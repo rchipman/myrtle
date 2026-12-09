@@ -1,0 +1,64 @@
+{
+  "id": "the-two-beasts-quiz",
+  "idea": "the-two-beasts",
+  "book": "revelation",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the sea beast look like?",
+      "choices": [
+        "A leopard, with a bear's feet and a lion's mouth",
+        "A dragon with wings",
+        "A great red ox",
+        "A serpent with a crown"
+      ],
+      "answer": 0,
+      "explanation": "“The beast I saw was like a leopard, with the feet of a bear and the mouth of a lion.”",
+      "ref": "Rev 13:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the beast from the earth have?",
+      "choices": [
+        "Ten horns and seven heads",
+        "Eyes like fire",
+        "Wings like an eagle",
+        "Two horns like a lamb"
+      ],
+      "answer": 3,
+      "explanation": "“This beast had two horns like a lamb, but spoke like a dragon.”",
+      "ref": "Rev 13:11",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was the mark placed?",
+      "choices": [
+        "On the left shoulder",
+        "On the right hand or the forehead",
+        "On the heart",
+        "On the door of each house"
+      ],
+      "answer": 1,
+      "explanation": "“to receive a mark on their right hand or on their forehead,”",
+      "ref": "Rev 13:16",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does John say the number of the beast is?",
+      "choices": [
+        "The number of an angel",
+        "The number of the days of the world",
+        "The number of the tribes",
+        "The number of a man"
+      ],
+      "answer": 3,
+      "explanation": "“for it is the number of a man”",
+      "ref": "Rev 13:18",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

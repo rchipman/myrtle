@@ -1,0 +1,37 @@
+{
+  "id": "revelation-chapter-17",
+  "book": "revelation",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What color was the beast the woman sat on?",
+      "choices": ["Scarlet", "White", "Black", "Pale green"],
+      "answer": 0,
+      "explanation": "“a scarlet beast”",
+      "ref": "Rev 17:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the angel say the seven heads were?",
+      "choices": [
+        "Seven churches",
+        "Seven seas",
+        "Seven mountains",
+        "Seven trumpets"
+      ],
+      "answer": 2,
+      "explanation": "“The seven heads are seven mountains”",
+      "ref": "Rev 17:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who will overcome the ten kings who make war on him?",
+      "choices": ["The eagle", "The Lamb", "Michael", "The two witnesses"],
+      "answer": 1,
+      "explanation": "“the Lamb will triumph over them”",
+      "ref": "Rev 17:14"
+    }
+  ],
+  "status": "draft"
+}

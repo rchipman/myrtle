@@ -1,0 +1,59 @@
+{
+  "id": "the-woman-and-the-dragon-quiz",
+  "idea": "the-woman-and-the-dragon",
+  "book": "revelation",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the woman wearing as a crown?",
+      "choices": [
+        "Seven stars",
+        "A golden wreath",
+        "Twelve pearls",
+        "Twelve stars"
+      ],
+      "answer": 3,
+      "explanation": "“a crown of twelve stars on her head”",
+      "ref": "Rev 12:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who fought against the dragon in heaven?",
+      "choices": [
+        "Michael and his angels",
+        "Gabriel and his angels",
+        "The twenty-four elders",
+        "The two witnesses"
+      ],
+      "answer": 0,
+      "explanation": "“Michael and his angels fought against the dragon,”",
+      "ref": "Rev 12:7",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "How did God's people conquer the accuser?",
+      "choices": [
+        "By the sword",
+        "By fasting and prayer",
+        "By the blood of the Lamb and their testimony",
+        "By hiding in the wilderness"
+      ],
+      "answer": 2,
+      "explanation": "“They have conquered him by the blood of the Lamb and by the word of their testimony.”",
+      "ref": "Rev 12:11",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What helped the woman when the serpent sent a river after her?",
+      "choices": ["An angel", "The sea", "The earth", "A great eagle's nest"],
+      "answer": 2,
+      "explanation": "“But the earth helped the woman”",
+      "ref": "Rev 12:16",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

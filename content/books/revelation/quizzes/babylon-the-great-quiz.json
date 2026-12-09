@@ -1,0 +1,64 @@
+{
+  "id": "babylon-the-great-quiz",
+  "idea": "babylon-the-great",
+  "book": "revelation",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the second angel cry out?",
+      "choices": [
+        "Fear God and give Him glory",
+        "Fallen is Babylon the great",
+        "Blessed are the dead",
+        "Worship the One who made heaven"
+      ],
+      "answer": 1,
+      "explanation": "“Fallen, fallen is Babylon the great,”",
+      "ref": "Rev 14:8",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did the kings gather for battle?",
+      "choices": [
+        "The valley of Jezreel",
+        "Mount Zion",
+        "Armageddon",
+        "The river Jordan"
+      ],
+      "answer": 2,
+      "explanation": "“the place that in Hebrew is called Armageddon.”",
+      "ref": "Rev 16:16",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What was written on the woman's forehead?",
+      "choices": [
+        "Babylon the great",
+        "Mystery of iniquity",
+        "The queen of heaven",
+        "The great harlot of Rome"
+      ],
+      "answer": 0,
+      "explanation": "“BABYLON THE GREAT,”",
+      "ref": "Rev 17:5",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the mighty angel throw into the sea?",
+      "choices": [
+        "A stone like a great millstone",
+        "A golden bowl",
+        "A burning mountain",
+        "The key of the Abyss"
+      ],
+      "answer": 0,
+      "explanation": "“picked up a stone the size of a great millstone and cast it into the sea,”",
+      "ref": "Rev 18:21",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

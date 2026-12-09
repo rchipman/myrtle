@@ -1,0 +1,42 @@
+{
+  "id": "revelation-chapter-19",
+  "book": "revelation",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who are blessed in chapter 19?",
+      "choices": [
+        "Those invited to the marriage supper of the Lamb",
+        "Those who sail the sea",
+        "Those who rule the nations",
+        "Those who build the temple"
+      ],
+      "answer": 0,
+      "explanation": "“Blessed are those who are invited to the marriage supper of the Lamb.”",
+      "ref": "Rev 19:9"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the rider's name?",
+      "choices": [
+        "The Lion of Judah",
+        "The Prince of Peace",
+        "The Word of God",
+        "The Holy One"
+      ],
+      "answer": 2,
+      "explanation": "“His name is The Word of God.”",
+      "ref": "Rev 19:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where were the beast and the false prophet thrown?",
+      "choices": ["The Abyss", "The sea", "The lake of fire", "The desert"],
+      "answer": 2,
+      "explanation": "“the fiery lake of burning sulfur”",
+      "ref": "Rev 19:20"
+    }
+  ],
+  "status": "draft"
+}

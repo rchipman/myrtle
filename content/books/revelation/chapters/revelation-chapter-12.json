@@ -1,0 +1,42 @@
+{
+  "id": "revelation-chapter-12",
+  "book": "revelation",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What color was the great dragon?",
+      "choices": ["Black", "Green", "Red", "Gold"],
+      "answer": 2,
+      "explanation": "“a huge red dragon”",
+      "ref": "Rev 12:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long was the woman nourished in the wilderness?",
+      "choices": [
+        "Forty days",
+        "1,260 days",
+        "Seven years",
+        "One thousand days"
+      ],
+      "answer": 1,
+      "explanation": "“1,260 days”",
+      "ref": "Rev 12:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was the woman given so she could fly to her place?",
+      "choices": [
+        "A chariot of fire",
+        "A white horse",
+        "A cloud",
+        "Two wings of a great eagle"
+      ],
+      "answer": 3,
+      "explanation": "“two wings of a great eagle”",
+      "ref": "Rev 12:14"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,148 @@
+{
+  "book": "revelation",
+  "status": "draft",
+  "intro": "People have read Revelation as a map of the future, a hidden history of the church, a picture of Rome's fall and a poem about God beating evil. It took longer than any other New Testament book to be accepted everywhere. It has also inspired more art, music and guessing of dates than almost any other book.",
+  "entries": [
+    {
+      "id": "irenaeus-revelation",
+      "era": "Church fathers",
+      "date": "about 180",
+      "who": "Irenaeus of Lyons",
+      "tradition": "Other",
+      "text": "Irenaeus treated Revelation as the work of John, the Lord's disciple, and gives the earliest date for it. He discussed the number 666 at length, knew of copies reading 616, and refused to guess the beast's name.",
+      "quote": {
+        "text": "For that was seen no very long time since, but almost in our day, towards the end of Domitian's reign.",
+        "source": "irenaeus-against-heresies-5-30",
+        "where": "Against Heresies, book 5, chapter 30"
+      },
+      "sources": [
+        "irenaeus-against-heresies-5-30",
+        "wikipedia-number-of-the-beast"
+      ]
+    },
+    {
+      "id": "dionysius-revelation",
+      "era": "Church fathers",
+      "date": "about 250",
+      "who": "Dionysius of Alexandria",
+      "tradition": "Other",
+      "text": "Dionysius, bishop of Alexandria, compared the Greek of Revelation with the Gospel of John and decided they had different authors. He still called it the work of a holy man, but his doubts shaped how many Eastern churches saw the book for centuries.",
+      "quote": {
+        "text": "But I cannot readily admit that he was the apostle, the son of Zebedee, the brother of James, by whom the Gospel of John and the Catholic Epistle were written.",
+        "source": "eusebius-church-history-7",
+        "where": "Eusebius, Church History, book 7, chapter 25"
+      },
+      "sources": [
+        "eusebius-church-history-7",
+        "wikipedia-dionysius-of-alexandria"
+      ]
+    },
+    {
+      "id": "victorinus-revelation",
+      "era": "Church fathers",
+      "date": "about 300",
+      "who": "Victorinus of Pettau",
+      "tradition": "Other",
+      "text": "Victorinus wrote the oldest commentary on Revelation that still survives. He read the woman drunk on the saints' blood as Rome and the beast as Nero, who he thought would return from the dead to attack from the East.",
+      "sources": ["wikipedia-victorinus-of-pettau"]
+    },
+    {
+      "id": "ticonius-revelation",
+      "era": "Church fathers",
+      "date": "about 380",
+      "who": "Ticonius",
+      "tradition": "Other",
+      "text": "Ticonius lived in North Africa. He read Revelation as a picture of the church's life now, not a list of future events. His commentary is lost, but it shaped Augustine and many Latin writers after him.",
+      "sources": ["wikipedia-ticonius"]
+    },
+    {
+      "id": "augustine-revelation",
+      "era": "Church fathers",
+      "date": "about 420",
+      "who": "Augustine of Hippo",
+      "tradition": "Other",
+      "text": "Augustine once expected a future thousand-year reign but changed his mind. In City of God he read the thousand years as the present age of the church, when Satan is bound and the saints already reign with Christ. This became the main view in the West.",
+      "quote": {
+        "text": "Therefore the Church even now is the kingdom of Christ, and the kingdom of heaven.",
+        "source": "augustine-city-of-god-20",
+        "where": "City of God, book 20, chapter 9"
+      },
+      "sources": ["augustine-city-of-god-20", "wikipedia-millennialism"]
+    },
+    {
+      "id": "andrew-of-caesarea-revelation",
+      "era": "Byzantine church",
+      "date": "about 600",
+      "who": "Andrew of Caesarea",
+      "tradition": "Orthodox",
+      "text": "Andrew was a bishop in what is now Turkey. He wrote the oldest Greek commentary on Revelation by a church father. Most later Eastern readers followed him, and about 100 Greek copies of his work survive.",
+      "sources": ["wikipedia-andreas-of-caesarea"]
+    },
+    {
+      "id": "joachim-revelation",
+      "era": "Middle Ages",
+      "date": "about 1196",
+      "who": "Joachim of Fiore",
+      "tradition": "Catholic",
+      "text": "Joachim, an Italian abbot, read Revelation as a map of all church history. He divided history into an age of the Father, an age of the Son and a coming age of the Holy Spirit, and his followers expected it to begin around 1260.",
+      "sources": ["wikipedia-joachim-of-fiore"]
+    },
+    {
+      "id": "luther-revelation",
+      "era": "Reformation",
+      "date": "about 1522",
+      "who": "Martin Luther",
+      "tradition": "Protestant",
+      "text": "In his first German New Testament, Luther said he could not see the Holy Spirit in Revelation and left readers free to judge it for themselves. From 1530 he replaced that short preface with a much longer one that explains the book's pictures.",
+      "quote": {
+        "text": "I miss more than one thing in this book, and it makes me consider it to be neither apostolic nor prophetic.",
+        "source": "bible-researcher-luther-disputed-books",
+        "where": "Preface to the Revelation of St. John, 1522"
+      },
+      "sources": ["bible-researcher-luther-disputed-books"]
+    },
+    {
+      "id": "newton-revelation",
+      "era": "Early modern",
+      "date": "about 1733",
+      "who": "Isaac Newton",
+      "tradition": "Protestant",
+      "text": "The great scientist spent years on the prophecies of Daniel and Revelation. His Observations, published after his death, read them as history written in advance, the way many Protestants of his time did.",
+      "sources": [
+        "newton-observations-daniel",
+        "wikipedia-historicism-christianity"
+      ]
+    },
+    {
+      "id": "miller-revelation",
+      "era": "Modern",
+      "date": "about 1844",
+      "who": "William Miller",
+      "tradition": "Protestant",
+      "text": "Miller, an American Baptist preacher, worked out from the prophecies that Christ would return around 1843. His followers settled on October 22, 1844. When nothing happened, the day became known as the Great Disappointment.",
+      "sources": ["wikipedia-great-disappointment"]
+    },
+    {
+      "id": "darby-revelation",
+      "era": "Modern",
+      "date": "about 1830 to 1995",
+      "who": "John Nelson Darby and his heirs",
+      "tradition": "Protestant",
+      "text": "Darby taught that believers would be caught up before a seven-year tribulation, and that most of Revelation is still to come. The Scofield Reference Bible spread his view, and the Left Behind novels made it famous.",
+      "sources": [
+        "wikipedia-john-nelson-darby",
+        "wikipedia-rapture",
+        "wikipedia-left-behind"
+      ]
+    },
+    {
+      "id": "critical-revelation",
+      "era": "Modern scholarship",
+      "date": "about 1900 to today",
+      "who": "Historical-critical scholars",
+      "tradition": "Critical",
+      "text": "Many scholars read Revelation as an apocalypse written to churches under Roman rule. Most date it about 95, under Domitian, though some argue for the late 60s, under Nero. Most doubt that the same man wrote the Gospel of John.",
+      "sources": ["wikipedia-book-of-revelation", "wikipedia-preterism"]
+    }
+  ]
+}

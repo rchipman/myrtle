@@ -1,0 +1,42 @@
+{
+  "id": "revelation-chapter-16",
+  "book": "revelation",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happened when the second bowl was poured into the sea?",
+      "choices": ["It dried up", "It turned to blood", "It froze", "It boiled"],
+      "answer": 1,
+      "explanation": "“it turned to blood”",
+      "ref": "Rev 16:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened to the Euphrates at the sixth bowl?",
+      "choices": [
+        "It turned to blood",
+        "It flooded the land",
+        "Its water dried up",
+        "It turned bitter"
+      ],
+      "answer": 2,
+      "explanation": "“its water was dried up”",
+      "ref": "Rev 16:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What fell from the sky at the seventh bowl?",
+      "choices": [
+        "Great hailstones",
+        "Burning stars",
+        "Fiery locusts",
+        "Bitter rain"
+      ],
+      "answer": 0,
+      "explanation": "“great hailstones weighing almost a hundred pounds each”",
+      "ref": "Rev 16:21"
+    }
+  ],
+  "status": "draft"
+}

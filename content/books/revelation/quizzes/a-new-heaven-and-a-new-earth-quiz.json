@@ -1,0 +1,54 @@
+{
+  "id": "a-new-heaven-and-a-new-earth-quiz",
+  "idea": "a-new-heaven-and-a-new-earth",
+  "book": "revelation",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was no more in the new heaven and new earth?",
+      "choices": ["The sea", "The sun", "The mountains", "The rivers"],
+      "answer": 0,
+      "explanation": "“and the sea was no more.”",
+      "ref": "Rev 21:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What were the city's gates made of?",
+      "choices": ["Gold", "Jasper", "Bronze", "Pearls"],
+      "answer": 3,
+      "explanation": "“the twelve gates were twelve pearls”",
+      "ref": "Rev 21:21",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "Why was there no temple in the city?",
+      "choices": [
+        "It had not been built yet",
+        "God and the Lamb are its temple",
+        "The city itself was too holy",
+        "The angels would not allow one"
+      ],
+      "answer": 1,
+      "explanation": "“the Lord God Almighty and the Lamb are its temple.”",
+      "ref": "Rev 21:22",
+      "page": 4
+    },
+    {
+      "id": "q4",
+      "prompt": "Whose names were on the city's twelve foundations?",
+      "choices": [
+        "The twelve tribes of Israel",
+        "The twelve angels",
+        "The twelve prophets",
+        "The twelve apostles of the Lamb"
+      ],
+      "answer": 3,
+      "explanation": "“bearing the names of the twelve apostles of the Lamb.”",
+      "ref": "Rev 21:14",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

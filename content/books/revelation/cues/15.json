@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "thing",
+      "title": "Seven last plagues",
+      "text": "The bowls that follow echo the plagues on Egypt in Exodus 7 to 12: sores, water turned to blood, darkness and hail."
+    },
+    {
+      "at": "3",
+      "to": "name:moses"
+    },
+    {
+      "at": "5-8",
+      "to": "word:tabernacle"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "The song of Moses and the Lamb",
+      "summary": "John sees those who conquered the beast standing beside a sea of glass mixed with fire. Holding harps from God, they sing the song of Moses and of the Lamb.",
+      "notes": [
+        {
+          "at": "3",
+          "text": "After crossing the Red Sea, Moses and Israel sang a song of victory (Exodus 15). This song stands beside a sea too, after a greater rescue."
+        }
+      ]
+    },
+    {
+      "at": "5-8",
+      "title": "Seven angels with seven bowls",
+      "summary": "The temple in heaven opens, and seven angels come out with the seven last plagues. They receive seven golden bowls full of God's wrath, and smoke from God's glory fills the temple.",
+      "notes": [
+        {
+          "at": "8",
+          "text": "When Moses finished the tabernacle and Solomon the temple, God's glory filled them so that no one could enter (Exodus 40:35; 1 Kings 8:10-11)."
+        }
+      ]
+    }
+  ]
+}
