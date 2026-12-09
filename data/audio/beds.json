@@ -553,6 +553,61 @@
       "license": "CC0",
       "sourceUrl": "https://archive.org/details/freepd",
       "note": "FreePD category misc; three-minute excerpt, faded at the ends; tagged as dedicated to the Public Domain in 2015; levelled to -16 LUFS"
+    },
+    "lament": {
+      "kind": "music",
+      "src": "/audio/beds/music-painful-disorientation.mp3",
+      "title": "Painful Disorientation",
+      "credit": "Kevin MacLeod",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "FreePD category misc; full piece, about a minute and a half, oboe and piano; the file's own tags name no licence (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "fall": {
+      "kind": "music",
+      "src": "/audio/beds/music-final-step.mp3",
+      "title": "Final Step",
+      "credit": "Rafael Krux",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "FreePD category scoring; full piece, about a minute and a half; the file's own tags name no licence (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "vain": {
+      "kind": "music",
+      "src": "/audio/beds/music-dreams-of-vain.mp3",
+      "title": "Dreams of Vain",
+      "credit": "Rafael Krux",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "FreePD category scoring; full piece, about a minute and a half; the file's own tags name no licence (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "inquiry": {
+      "kind": "music",
+      "src": "/audio/beds/music-asking-questions.mp3",
+      "title": "Asking Questions",
+      "credit": "Rafael Krux",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "FreePD category horror; full piece, about a minute and three-quarters; the file's own tags name no licence (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "prophet": {
+      "kind": "music",
+      "src": "/audio/beds/music-forest-night.mp3",
+      "title": "Forest Night",
+      "credit": "Phase Shift",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "FreePD category misc; full piece, about two and a half minutes; the tags carry no licence either, only a note that it was first found on givelifebacktomusic.com; the file's own tags name no licence (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "drips": {
+      "kind": "sound",
+      "src": "/audio/beds/sound-cavern-drips.mp3",
+      "title": "Water drips in Treak Cliff Cavern, Derbyshire",
+      "credit": "Andy Mabbett",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_drips_in_Treak_Cliff_Cavern,_Derbyshire.flac",
+      "gain": 0.7,
+      "note": "recorded 2014; a minute and twenty seconds, faded at the ends; levelled to -16 LUFS"
     }
   },
   "chapters": {
@@ -4471,6 +4526,1034 @@
       },
       {
         "at": "15-16",
+        "clip": "fire"
+      }
+    ],
+    "Jer 1": [
+      {
+        "at": "1-10",
+        "clip": "consecrated"
+      },
+      {
+        "at": "11-19",
+        "clip": "prophet"
+      }
+    ],
+    "Jer 2": [
+      {
+        "at": "1-3",
+        "clip": "memory"
+      },
+      {
+        "at": "4-13",
+        "clip": "vain"
+      },
+      {
+        "at": "14-28",
+        "clip": "oppression"
+      },
+      {
+        "at": "29-37",
+        "clip": "marked"
+      },
+      {
+        "at": "12-13",
+        "clip": "drips"
+      }
+    ],
+    "Jer 3": [
+      {
+        "at": "1-5",
+        "clip": "mourning"
+      },
+      {
+        "at": "6-10",
+        "clip": "marked"
+      },
+      {
+        "at": "11-18",
+        "clip": "mercy"
+      },
+      {
+        "at": "19-25",
+        "clip": "lament"
+      }
+    ],
+    "Jer 4": [
+      {
+        "at": "1-4",
+        "clip": "mercy"
+      },
+      {
+        "at": "5-18",
+        "clip": "conflict"
+      },
+      {
+        "at": "19-31",
+        "clip": "lament"
+      },
+      {
+        "at": "11-12",
+        "clip": "wind"
+      }
+    ],
+    "Jer 5": [
+      {
+        "at": "1-9",
+        "clip": "inquiry"
+      },
+      {
+        "at": "10-19",
+        "clip": "revolt"
+      },
+      {
+        "at": "20-31",
+        "clip": "plague"
+      }
+    ],
+    "Jer 6": [
+      {
+        "at": "1-8",
+        "clip": "pursuit"
+      },
+      {
+        "at": "9-15",
+        "clip": "deep"
+      },
+      {
+        "at": "16-21",
+        "clip": "vigil"
+      },
+      {
+        "at": "22-30",
+        "clip": "revolt"
+      }
+    ],
+    "Jer 7": [
+      {
+        "at": "1-7",
+        "clip": "consecrated"
+      },
+      {
+        "at": "8-15",
+        "clip": "inquiry"
+      },
+      {
+        "at": "16-19",
+        "clip": "revolt"
+      },
+      {
+        "at": "20-28",
+        "clip": "rite"
+      },
+      {
+        "at": "29-34",
+        "clip": "requiem"
+      },
+      {
+        "at": "2-11",
+        "clip": "crowd"
+      },
+      {
+        "at": "20",
+        "clip": "fire"
+      }
+    ],
+    "Jer 8": [
+      {
+        "at": "1-3",
+        "clip": "requiem"
+      },
+      {
+        "at": "4-13",
+        "clip": "vain"
+      },
+      {
+        "at": "14-17",
+        "clip": "pursuit"
+      },
+      {
+        "at": "18-22",
+        "clip": "lament"
+      }
+    ],
+    "Jer 9": [
+      {
+        "at": "1-11",
+        "clip": "lament"
+      },
+      {
+        "at": "12-16",
+        "clip": "secret"
+      },
+      {
+        "at": "17-22",
+        "clip": "mourning"
+      },
+      {
+        "at": "23-26",
+        "clip": "gentle"
+      }
+    ],
+    "Jer 10": [
+      {
+        "at": "1-10",
+        "clip": "vain"
+      },
+      {
+        "at": "11-16",
+        "clip": "wonder"
+      },
+      {
+        "at": "17-25",
+        "clip": "plague"
+      },
+      {
+        "at": "13",
+        "clip": "wind"
+      }
+    ],
+    "Jer 11": [
+      {
+        "at": "1-8",
+        "clip": "consecrated"
+      },
+      {
+        "at": "9-17",
+        "clip": "secret"
+      },
+      {
+        "at": "18-23",
+        "clip": "prophet"
+      }
+    ],
+    "Jer 12": [
+      {
+        "at": "1-6",
+        "clip": "prophet"
+      },
+      {
+        "at": "7-13",
+        "clip": "lament"
+      },
+      {
+        "at": "14-17",
+        "clip": "mercy"
+      }
+    ],
+    "Jer 13": [
+      {
+        "at": "1-11",
+        "clip": "rite"
+      },
+      {
+        "at": "12-14",
+        "clip": "plague"
+      },
+      {
+        "at": "15-17",
+        "clip": "lament"
+      },
+      {
+        "at": "18-27",
+        "clip": "balaam"
+      },
+      {
+        "at": "4-7",
+        "clip": "stream"
+      }
+    ],
+    "Jer 14": [
+      {
+        "at": "1-6",
+        "clip": "desert"
+      },
+      {
+        "at": "7-9",
+        "clip": "lament"
+      },
+      {
+        "at": "10-18",
+        "clip": "oppression"
+      },
+      {
+        "at": "19-22",
+        "clip": "mourning"
+      }
+    ],
+    "Jer 15": [
+      {
+        "at": "1-9",
+        "clip": "requiem"
+      },
+      {
+        "at": "10-14",
+        "clip": "lament"
+      },
+      {
+        "at": "15-18",
+        "clip": "prophet"
+      },
+      {
+        "at": "19-21",
+        "clip": "promise"
+      }
+    ],
+    "Jer 16": [
+      {
+        "at": "1-9",
+        "clip": "requiem"
+      },
+      {
+        "at": "10-13",
+        "clip": "wandering"
+      },
+      {
+        "at": "14-15",
+        "clip": "promise"
+      },
+      {
+        "at": "16-18",
+        "clip": "hor"
+      },
+      {
+        "at": "19-21",
+        "clip": "horizon"
+      }
+    ],
+    "Jer 17": [
+      {
+        "at": "1-4",
+        "clip": "marked"
+      },
+      {
+        "at": "5-8",
+        "clip": "cleansing"
+      },
+      {
+        "at": "9-13",
+        "clip": "secret"
+      },
+      {
+        "at": "14-18",
+        "clip": "lament"
+      },
+      {
+        "at": "19-27",
+        "clip": "consecrated"
+      },
+      {
+        "at": "7-8",
+        "clip": "stream"
+      }
+    ],
+    "Jer 18": [
+      {
+        "at": "1-10",
+        "clip": "gentle"
+      },
+      {
+        "at": "11-17",
+        "clip": "vain"
+      },
+      {
+        "at": "18-23",
+        "clip": "secret"
+      },
+      {
+        "at": "17",
+        "clip": "wind"
+      }
+    ],
+    "Jer 19": [
+      {
+        "at": "1-9",
+        "clip": "plague"
+      },
+      {
+        "at": "10-13",
+        "clip": "conflict"
+      },
+      {
+        "at": "14-15",
+        "clip": "secret"
+      }
+    ],
+    "Jer 20": [
+      {
+        "at": "1-6",
+        "clip": "inquiry"
+      },
+      {
+        "at": "7-10",
+        "clip": "lament"
+      },
+      {
+        "at": "11-13",
+        "clip": "promise"
+      },
+      {
+        "at": "14-18",
+        "clip": "mourning"
+      }
+    ],
+    "Jer 21": [
+      {
+        "at": "1-7",
+        "clip": "inquiry"
+      },
+      {
+        "at": "8-10",
+        "clip": "plague"
+      },
+      {
+        "at": "11-14",
+        "clip": "marked"
+      },
+      {
+        "at": "10-12",
+        "clip": "fire"
+      }
+    ],
+    "Jer 22": [
+      {
+        "at": "1-9",
+        "clip": "crown"
+      },
+      {
+        "at": "10-12",
+        "clip": "lament"
+      },
+      {
+        "at": "13-19",
+        "clip": "honor"
+      },
+      {
+        "at": "20-23",
+        "clip": "mourning"
+      },
+      {
+        "at": "24-30",
+        "clip": "marked"
+      }
+    ],
+    "Jer 23": [
+      {
+        "at": "1-4",
+        "clip": "mourning"
+      },
+      {
+        "at": "5-8",
+        "clip": "promise"
+      },
+      {
+        "at": "9-15",
+        "clip": "plague"
+      },
+      {
+        "at": "16-32",
+        "clip": "vain"
+      },
+      {
+        "at": "33-40",
+        "clip": "secret"
+      },
+      {
+        "at": "19-20",
+        "clip": "wind"
+      }
+    ],
+    "Jer 24": [
+      {
+        "at": "1-3",
+        "clip": "harvest"
+      },
+      {
+        "at": "4-7",
+        "clip": "promise"
+      },
+      {
+        "at": "8-10",
+        "clip": "oppression"
+      }
+    ],
+    "Jer 25": [
+      {
+        "at": "1-7",
+        "clip": "vigil"
+      },
+      {
+        "at": "8-14",
+        "clip": "marked"
+      },
+      {
+        "at": "15-29",
+        "clip": "conflict"
+      },
+      {
+        "at": "30-38",
+        "clip": "requiem"
+      },
+      {
+        "at": "30-31",
+        "clip": "thunder"
+      }
+    ],
+    "Jer 26": [
+      {
+        "at": "1-6",
+        "clip": "consecrated"
+      },
+      {
+        "at": "7-19",
+        "clip": "inquiry"
+      },
+      {
+        "at": "20-24",
+        "clip": "plague"
+      },
+      {
+        "at": "8-16",
+        "clip": "crowd"
+      }
+    ],
+    "Jer 27": [
+      {
+        "at": "1-11",
+        "clip": "rite"
+      },
+      {
+        "at": "12-15",
+        "clip": "vain"
+      },
+      {
+        "at": "16-22",
+        "clip": "consecrated"
+      }
+    ],
+    "Jer 28": [
+      {
+        "at": "1-11",
+        "clip": "inquiry"
+      },
+      {
+        "at": "12-17",
+        "clip": "conflict"
+      },
+      {
+        "at": "5-11",
+        "clip": "crowd"
+      }
+    ],
+    "Jer 29": [
+      {
+        "at": "1-3",
+        "clip": "wandering"
+      },
+      {
+        "at": "4-9",
+        "clip": "gentle"
+      },
+      {
+        "at": "10-14",
+        "clip": "sunrise"
+      },
+      {
+        "at": "15-23",
+        "clip": "plague"
+      },
+      {
+        "at": "24-32",
+        "clip": "secret"
+      },
+      {
+        "at": "22",
+        "clip": "fire"
+      }
+    ],
+    "Jer 30": [
+      {
+        "at": "1-3",
+        "clip": "promise"
+      },
+      {
+        "at": "4-7",
+        "clip": "lament"
+      },
+      {
+        "at": "8-11",
+        "clip": "consolation"
+      },
+      {
+        "at": "12-17",
+        "clip": "mercy"
+      },
+      {
+        "at": "18-22",
+        "clip": "song"
+      },
+      {
+        "at": "23-24",
+        "clip": "plague"
+      },
+      {
+        "at": "23-24",
+        "clip": "wind"
+      }
+    ],
+    "Jer 31": [
+      {
+        "at": "1-6",
+        "clip": "love"
+      },
+      {
+        "at": "7-14",
+        "clip": "consolation"
+      },
+      {
+        "at": "15-17",
+        "clip": "lament"
+      },
+      {
+        "at": "18-22",
+        "clip": "mercy"
+      },
+      {
+        "at": "23-30",
+        "clip": "harvest"
+      },
+      {
+        "at": "31-34",
+        "clip": "covenant"
+      },
+      {
+        "at": "35-37",
+        "clip": "wonder"
+      },
+      {
+        "at": "38-40",
+        "clip": "peace"
+      },
+      {
+        "at": "9-12",
+        "clip": "stream"
+      }
+    ],
+    "Jer 32": [
+      {
+        "at": "1-5",
+        "clip": "conflict"
+      },
+      {
+        "at": "6-15",
+        "clip": "harp"
+      },
+      {
+        "at": "16-25",
+        "clip": "prophet"
+      },
+      {
+        "at": "26-35",
+        "clip": "plague"
+      },
+      {
+        "at": "36-44",
+        "clip": "newthing"
+      },
+      {
+        "at": "29",
+        "clip": "fire"
+      }
+    ],
+    "Jer 33": [
+      {
+        "at": "1-3",
+        "clip": "secret"
+      },
+      {
+        "at": "4-9",
+        "clip": "mercy"
+      },
+      {
+        "at": "10-13",
+        "clip": "sunrise"
+      },
+      {
+        "at": "14-18",
+        "clip": "crown"
+      },
+      {
+        "at": "19-26",
+        "clip": "covenant"
+      }
+    ],
+    "Jer 34": [
+      {
+        "at": "1-7",
+        "clip": "revolt"
+      },
+      {
+        "at": "8-10",
+        "clip": "light"
+      },
+      {
+        "at": "11-16",
+        "clip": "plague"
+      },
+      {
+        "at": "17-22",
+        "clip": "marked"
+      }
+    ],
+    "Jer 35": [
+      {
+        "at": "1-11",
+        "clip": "nomadic"
+      },
+      {
+        "at": "12-17",
+        "clip": "oppression"
+      },
+      {
+        "at": "18-19",
+        "clip": "honor"
+      }
+    ],
+    "Jer 36": [
+      {
+        "at": "1-8",
+        "clip": "vigil"
+      },
+      {
+        "at": "9-19",
+        "clip": "inquiry"
+      },
+      {
+        "at": "20-26",
+        "clip": "oppression"
+      },
+      {
+        "at": "27-32",
+        "clip": "prophet"
+      },
+      {
+        "at": "22-25",
+        "clip": "fire"
+      }
+    ],
+    "Jer 37": [
+      {
+        "at": "1-10",
+        "clip": "pursuit"
+      },
+      {
+        "at": "11-16",
+        "clip": "inquiry"
+      },
+      {
+        "at": "17-21",
+        "clip": "secret"
+      }
+    ],
+    "Jer 38": [
+      {
+        "at": "1-5",
+        "clip": "conflict"
+      },
+      {
+        "at": "6-13",
+        "clip": "deep"
+      },
+      {
+        "at": "14-28",
+        "clip": "secret"
+      },
+      {
+        "at": "6-13",
+        "clip": "drips"
+      }
+    ],
+    "Jer 39": [
+      {
+        "at": "1-10",
+        "clip": "fall"
+      },
+      {
+        "at": "11-14",
+        "clip": "requiem"
+      },
+      {
+        "at": "15-18",
+        "clip": "mercy"
+      },
+      {
+        "at": "8-10",
+        "clip": "fire"
+      }
+    ],
+    "Jer 40": [
+      {
+        "at": "1-6",
+        "clip": "memory"
+      },
+      {
+        "at": "7-12",
+        "clip": "harvest"
+      },
+      {
+        "at": "13-16",
+        "clip": "secret"
+      }
+    ],
+    "Jer 41": [
+      {
+        "at": "1-3",
+        "clip": "secret"
+      },
+      {
+        "at": "4-10",
+        "clip": "oppression"
+      },
+      {
+        "at": "11-18",
+        "clip": "pursuit"
+      }
+    ],
+    "Jer 42": [
+      {
+        "at": "1-6",
+        "clip": "inquiry"
+      },
+      {
+        "at": "7-12",
+        "clip": "mercy"
+      },
+      {
+        "at": "13-22",
+        "clip": "desert"
+      }
+    ],
+    "Jer 43": [
+      {
+        "at": "1-7",
+        "clip": "wandering"
+      },
+      {
+        "at": "8-13",
+        "clip": "marked"
+      },
+      {
+        "at": "12-13",
+        "clip": "fire"
+      }
+    ],
+    "Jer 44": [
+      {
+        "at": "1-14",
+        "clip": "oppression"
+      },
+      {
+        "at": "15-19",
+        "clip": "vain"
+      },
+      {
+        "at": "20-30",
+        "clip": "hor"
+      },
+      {
+        "at": "15-19",
+        "clip": "crowd"
+      }
+    ],
+    "Jer 45": [
+      {
+        "at": "1-5",
+        "clip": "prophet"
+      }
+    ],
+    "Jer 46": [
+      {
+        "at": "1-12",
+        "clip": "pursuit"
+      },
+      {
+        "at": "13-24",
+        "clip": "revolt"
+      },
+      {
+        "at": "25-26",
+        "clip": "oppression"
+      },
+      {
+        "at": "27-28",
+        "clip": "consolation"
+      }
+    ],
+    "Jer 47": [
+      {
+        "at": "1-7",
+        "clip": "tyre"
+      },
+      {
+        "at": "1-7",
+        "clip": "waves"
+      }
+    ],
+    "Jer 48": [
+      {
+        "at": "1-10",
+        "clip": "conflict"
+      },
+      {
+        "at": "11-17",
+        "clip": "vain"
+      },
+      {
+        "at": "18-28",
+        "clip": "desert"
+      },
+      {
+        "at": "29-39",
+        "clip": "lament"
+      },
+      {
+        "at": "40-47",
+        "clip": "marked"
+      },
+      {
+        "at": "45-46",
+        "clip": "fire"
+      }
+    ],
+    "Jer 49": [
+      {
+        "at": "1-6",
+        "clip": "revolt"
+      },
+      {
+        "at": "7-22",
+        "clip": "hor"
+      },
+      {
+        "at": "23-27",
+        "clip": "plague"
+      },
+      {
+        "at": "28-33",
+        "clip": "nomadic"
+      },
+      {
+        "at": "34-39",
+        "clip": "pursuit"
+      },
+      {
+        "at": "27",
+        "clip": "fire"
+      },
+      {
+        "at": "36-37",
+        "clip": "wind"
+      }
+    ],
+    "Jer 50": [
+      {
+        "at": "1-3",
+        "clip": "marked"
+      },
+      {
+        "at": "4-10",
+        "clip": "wandering"
+      },
+      {
+        "at": "11-16",
+        "clip": "conflict"
+      },
+      {
+        "at": "17-20",
+        "clip": "mercy"
+      },
+      {
+        "at": "21-32",
+        "clip": "pursuit"
+      },
+      {
+        "at": "33-40",
+        "clip": "plague"
+      },
+      {
+        "at": "41-46",
+        "clip": "revolt"
+      },
+      {
+        "at": "32",
+        "clip": "fire"
+      }
+    ],
+    "Jer 51": [
+      {
+        "at": "1-14",
+        "clip": "conflict"
+      },
+      {
+        "at": "15-19",
+        "clip": "wonder"
+      },
+      {
+        "at": "20-33",
+        "clip": "revolt"
+      },
+      {
+        "at": "34-44",
+        "clip": "plague"
+      },
+      {
+        "at": "45-53",
+        "clip": "mercy"
+      },
+      {
+        "at": "54-58",
+        "clip": "fall"
+      },
+      {
+        "at": "59-64",
+        "clip": "farewell"
+      },
+      {
+        "at": "1-2",
+        "clip": "wind"
+      },
+      {
+        "at": "42",
+        "clip": "waves"
+      },
+      {
+        "at": "58",
+        "clip": "fire"
+      },
+      {
+        "at": "63-64",
+        "clip": "stream"
+      }
+    ],
+    "Jer 52": [
+      {
+        "at": "1-11",
+        "clip": "fall"
+      },
+      {
+        "at": "12-23",
+        "clip": "requiem"
+      },
+      {
+        "at": "24-30",
+        "clip": "wandering"
+      },
+      {
+        "at": "31-34",
+        "clip": "mercy"
+      },
+      {
+        "at": "13-14",
         "clip": "fire"
       }
     ]
