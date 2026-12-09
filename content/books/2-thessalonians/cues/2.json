@@ -1,0 +1,82 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:the-man-of-lawlessness"
+    },
+    {
+      "at": "1",
+      "to": "word:parousia"
+    },
+    {
+      "at": "2",
+      "to": "event:a-letter-seeming-to-be-from-us"
+    },
+    {
+      "at": "2",
+      "to": "word:day-of-the-lord"
+    },
+    {
+      "at": "3",
+      "to": "word:man-of-lawlessness"
+    },
+    {
+      "at": "4",
+      "to": "word:antichrist"
+    },
+    {
+      "at": "4",
+      "to": "thing",
+      "title": "The temple of God",
+      "text": "When Paul wrote, the Temple in Jerusalem still stood. About ten years earlier the emperor Caligula had ordered his statue set up inside it, and many Jews were ready to die to stop it. The Romans destroyed the Temple in the year 70."
+    },
+    {
+      "at": "5",
+      "to": "event:paul-told-them-in-person"
+    },
+    {
+      "at": "6-7",
+      "to": "idea:what-restrains"
+    },
+    {
+      "at": "6",
+      "to": "word:restrainer"
+    },
+    {
+      "at": "8-12",
+      "to": "idea:the-man-of-lawlessness"
+    },
+    {
+      "at": "9",
+      "to": "name:satan"
+    },
+    {
+      "at": "13-17",
+      "to": "idea:hold-to-the-traditions"
+    },
+    {
+      "at": "15",
+      "to": "word:traditions"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "The man of lawlessness",
+      "place": "thessalonica",
+      "cast": ["paul", "jesus", "satan"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Someone had told the church the day of the Lord had come, perhaps with a letter that claimed to be Paul's."
+        }
+      ]
+    },
+    {
+      "at": "13-17",
+      "title": "Stand firm",
+      "place": "thessalonica",
+      "cast": ["paul", "silas", "timothy"]
+    }
+  ]
+}

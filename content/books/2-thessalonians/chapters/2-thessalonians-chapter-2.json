@@ -1,0 +1,42 @@
+{
+  "id": "2-thessalonians-chapter-2",
+  "book": "2-thessalonians",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What subject does Paul take up at the start of chapter 2?",
+      "choices": [
+        "Food sacrificed to idols",
+        "Marriage",
+        "The coming of our Lord Jesus Christ",
+        "The Jewish law"
+      ],
+      "answer": 2,
+      "explanation": "“Now concerning the coming of our Lord Jesus Christ and our being gathered together to Him,”",
+      "ref": "2Thess 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose working will come with the lawless one?",
+      "choices": ["Michael's", "Satan's", "Caesar's", "Moses'"],
+      "answer": 1,
+      "explanation": "“The coming of the lawless one will be accompanied by the working of Satan,”",
+      "ref": "2Thess 2:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What has God given them, according to Paul's blessing?",
+      "choices": [
+        "Eternal comfort and good hope",
+        "Gold and silver",
+        "A strong city",
+        "Long life on earth"
+      ],
+      "answer": 0,
+      "explanation": "“who by grace has loved us and given us eternal comfort and good hope,”",
+      "ref": "2Thess 2:16"
+    }
+  ],
+  "status": "draft"
+}

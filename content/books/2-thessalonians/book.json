@@ -1,0 +1,113 @@
+{
+  "id": "2-thessalonians",
+  "osis": "2Thess",
+  "title": "2 Thessalonians",
+  "bigIdea": "Some said the day of the Lord had already come. This letter says it has not: a man of lawlessness must come first. Until then, stand firm, hold on to what you were taught and keep working.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter is from Paul, Silvanus (Silas) and Timothy, and it closes with Paul's own signature. Scholars are split on whether Paul wrote it or a follower wrote it in his name after his death.",
+      "certainty": "debated",
+      "refs": ["2Thess 1:1", "2Thess 3:17"],
+      "sources": [
+        "wikipedia-second-epistle-to-the-thessalonians",
+        "wikipedia-authorship-of-the-pauline-epistles"
+      ],
+      "positions": [
+        {
+          "label": "Paul wrote it",
+          "text": "Defenders note that Marcion, Irenaeus, Polycarp and others knew it as Paul's, that a church holding a real letter from Paul would hardly accept a fake, and that its signature matches Galatians. Bruce Metzger called the signature a token of genuineness. In a 2011 poll of 111 British scholars, 63 favored Paul.",
+          "sources": ["wikipedia-second-epistle-to-the-thessalonians"]
+        },
+        {
+          "label": "A later follower wrote it",
+          "text": "Since J. E. C. Schmidt in 1798 and William Wrede in 1903, critics have argued that its style and its view of the end differ too much from 1 Thessalonians. Bart Ehrman, Beverly Gaventa and Udo Schnelle think a follower of Paul wrote it after his death, perhaps between 80 and 115.",
+          "sources": ["wikipedia-second-epistle-to-the-thessalonians"]
+        },
+        {
+          "label": "Two letters joined",
+          "text": "Jerome Murphy-O'Connor argued that it merges two or more genuine letters of Paul, which would explain its uneven style.",
+          "sources": ["wikipedia-second-epistle-to-the-thessalonians"]
+        }
+      ]
+    },
+    "audience": {
+      "text": "The same church as 1 Thessalonians, in the chief city of Roman Macedonia. They were still suffering persecution, some feared the day of the Lord had already come, and some had stopped working.",
+      "certainty": "scripture",
+      "refs": ["2Thess 1:1", "2Thess 1:4", "2Thess 2:2", "2Thess 3:11"],
+      "sources": ["wikipedia-thessaloniki"]
+    },
+    "setting": {
+      "text": "Someone, perhaps with a letter that claimed to be from Paul, had told the church that the day of the Lord had already come. This letter answers that claim, encourages the church under persecution and deals with members who would not work.",
+      "certainty": "scripture",
+      "refs": ["2Thess 2:1-2", "2Thess 3:6-12"],
+      "sources": ["wikipedia-second-epistle-to-the-thessalonians"]
+    },
+    "date": {
+      "text": "If Paul wrote it, it dates to about 51 or 52, a few months after 1 Thessalonians and probably from Corinth. If a follower wrote it, most place it between about 80 and 115.",
+      "certainty": "debated",
+      "refs": ["2Thess 2:15", "Acts 18:11"],
+      "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+      "positions": [
+        {
+          "label": "From Corinth, 51 to 52",
+          "text": "The traditional view is that Paul wrote it from Corinth not many months after the first letter, while Silas and Timothy were still with him.",
+          "sources": ["wikipedia-second-epistle-to-the-thessalonians"]
+        },
+        {
+          "label": "Later, 80 to 115",
+          "text": "Scholars who think a follower of Paul wrote it date it toward the end of the first century or early in the second, about the time Revelation was written.",
+          "sources": ["wikipedia-second-epistle-to-the-thessalonians"]
+        },
+        {
+          "label": "Before 1 Thessalonians",
+          "text": "A few have argued that this was the earlier letter. Hugo Grotius held this in the 1600s, and Charles Wanamaker argued it in his 1990 commentary.",
+          "sources": [
+            "heidegger-bible-handbook-1-thessalonians",
+            "gupta-best-commentaries-thessalonians"
+          ]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "A small scrap with the first verses of 2 Thessalonians survives in Papyrus 30, from the 200s. The oldest complete copies are in Codex Vaticanus and Codex Sinaiticus, from the 300s.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-second-epistle-to-the-thessalonians",
+        "wikipedia-papyrus-30",
+        "wikipedia-codex-vaticanus",
+        "wikipedia-codex-sinaiticus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 8,
+  "arcs": [
+    {
+      "id": "the-day-has-not-come",
+      "title": "The day has not come",
+      "range": "2Thess 1-2",
+      "summary": "Paul praises the church for holding on under persecution and promises that God will set things right when the Lord Jesus is revealed. He tells them the day of the Lord has not already come: first the man of lawlessness must appear, and something now holds him back. Meanwhile, stand firm."
+    },
+    {
+      "id": "keep-working",
+      "title": "Keep working",
+      "range": "2Thess 3",
+      "summary": "Paul asks for prayer, then deals with members who had stopped working and lived off others. He points to his own example and his rule that anyone unwilling to work should not eat. He signs the letter in his own hand."
+    }
+  ],
+  "tags": {
+    "passages": ["2Thess 1-3"],
+    "people": ["paul", "silas", "timothy", "jesus", "satan"],
+    "places": ["thessalonica", "macedonia", "corinth", "jerusalem-temple"],
+    "themes": ["hope", "faith", "discipleship", "kingdom-of-god", "love"],
+    "time": {
+      "from": 51,
+      "to": 115,
+      "certainty": "debated",
+      "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+      "note": "About 51 or 52 if Paul wrote it; about 80 to 115 if a follower did."
+    }
+  },
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2-thessalonians-chapter-1",
+  "book": "2-thessalonians",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who are named as the senders of the letter?",
+      "choices": [
+        "Peter, James, and John",
+        "Paul, Barnabas, and Mark",
+        "Paul alone",
+        "Paul, Silvanus, and Timothy"
+      ],
+      "answer": 3,
+      "explanation": "“Paul, Silvanus, and Timothy, To the church of the Thessalonians”",
+      "ref": "2Thess 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Paul says it is right for God to repay with affliction whom?",
+      "choices": [
+        "The church itself",
+        "Paul's friends",
+        "The angels",
+        "Those who afflict the church"
+      ],
+      "answer": 3,
+      "explanation": "“it is only right for God to repay with affliction those who afflict you,”",
+      "ref": "2Thess 1:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul pray God will count them worthy of?",
+      "choices": [
+        "A crown of gold",
+        "His calling",
+        "A seat in Rome",
+        "A long life"
+      ],
+      "answer": 1,
+      "explanation": "“that our God will count you worthy of His calling,”",
+      "ref": "2Thess 1:11"
+    }
+  ],
+  "status": "draft"
+}

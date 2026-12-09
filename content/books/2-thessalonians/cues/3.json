@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:hold-to-the-traditions"
+    },
+    {
+      "at": "6-15",
+      "to": "idea:if-anyone-will-not-work"
+    },
+    {
+      "at": "6",
+      "to": "word:undisciplined"
+    },
+    {
+      "at": "6",
+      "to": "word:traditions"
+    },
+    {
+      "at": "8",
+      "to": "event:working-night-and-day"
+    },
+    {
+      "at": "8",
+      "to": "word:tentmaker"
+    },
+    {
+      "at": "16-18",
+      "to": "idea:in-my-own-hand"
+    },
+    {
+      "at": "17",
+      "to": "word:secretary"
+    },
+    {
+      "at": "17",
+      "to": "thing",
+      "title": "Signed by hand",
+      "text": "Letters were usually written down by a trained scribe. The sender often added a last line in his own handwriting, which showed the letter was really his, much like a signature today."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Pray for us",
+      "place": "thessalonica",
+      "cast": ["paul", "silas", "timothy"]
+    },
+    {
+      "at": "6-15",
+      "title": "If anyone will not work",
+      "place": "thessalonica",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Acts says Paul worked as a tentmaker so he could support himself."
+        }
+      ]
+    },
+    {
+      "at": "16-18",
+      "title": "In my own hand",
+      "place": "corinth",
+      "cast": ["paul"]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:silas"
+    },
+    {
+      "at": "1",
+      "to": "event:a-second-letter"
+    },
+    {
+      "at": "1-12",
+      "to": "idea:in-blazing-fire"
+    },
+    {
+      "at": "4",
+      "to": "event:persecution-goes-on"
+    },
+    {
+      "at": "7",
+      "to": "word:parousia"
+    },
+    {
+      "at": "8",
+      "to": "thing",
+      "title": "Blazing fire",
+      "text": "Fire in the Bible often marks God's presence. God spoke to Moses from a burning bush and came down on Mount Sinai in fire. Isaiah pictures the Lord coming with fire to judge."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Growing faith",
+      "place": "thessalonica",
+      "cast": ["paul", "silas", "timothy"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The same three men send this letter as sent 1 Thessalonians."
+        }
+      ]
+    },
+    {
+      "at": "5-12",
+      "title": "Counted worthy",
+      "place": "thessalonica",
+      "cast": ["paul", "jesus"]
+    }
+  ]
+}
