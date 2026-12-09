@@ -7,6 +7,7 @@ import {
   bookMatrix,
   mvpGoals,
   type Cell,
+  type ColumnId,
 } from "@/lib/content/mvp-status";
 
 export const metadata: Metadata = {
@@ -19,6 +20,57 @@ export const metadata: Metadata = {
  * and a matrix of every book against each kind of work, all counted from the
  * content when the page renders. Not linked from the site.
  */
+/** Where a matrix cell leads: the index, filtered to that book and kind. */
+const CELL_LINK: Partial<
+  Record<ColumnId, { type: string; has?: string } | "book">
+> = {
+  card: "book",
+  ideas: { type: "idea" },
+  ideaQuizzes: { type: "idea", has: "quiz" },
+  chapterQuizzes: { type: "chapter", has: "quiz" },
+  award: "book",
+  reviewed: { type: "idea" },
+  cues: { type: "chapter", has: "cues" },
+  summaries: { type: "chapter", has: "scene summaries" },
+  speech: { type: "chapter", has: "dialogue" },
+  bsb: { type: "chapter", has: "narrated BSB" },
+  kjv: { type: "chapter", has: "narrated KJV" },
+  beds: { type: "chapter", has: "music" },
+  bedsHeard: { type: "chapter", has: "sound heard" },
+  cover: "book",
+  overviewArt: "book",
+  ideaArt: { type: "idea", has: "picture" },
+  chapterArt: { type: "chapter", has: "picture" },
+  map: "book",
+  reception: "book",
+  people: { type: "glossary" },
+  sheets: { type: "glossary", has: "full sheet" },
+  thenNow: { type: "term" },
+};
+
+/** Where a goal leads in the index. */
+const GOAL_LINK: Record<string, string> = {
+  decks: "type=book",
+  "chapter-quizzes": "type=chapter&has=quiz",
+  map: "type=glossary&has=on+map",
+  glossary: "type=glossary",
+  sheets: "has=full+sheet",
+  paths: "type=path",
+  beyond: "type=beyond",
+  "deep-dives": "type=dive",
+};
+
+const find = (q: string) => `/status/everything?${q}`;
+
+function cellHref(id: ColumnId, r: { osis: string; slug: string }) {
+  const to = CELL_LINK[id];
+  if (!to) return undefined;
+  if (to === "book") return `/read/${r.slug}`;
+  const p = new URLSearchParams({ type: to.type, book: r.osis });
+  if (to.has) p.set("has", to.has);
+  return find(p.toString());
+}
+
 export default function Page() {
   const rows = bookMatrix();
   const goals = mvpGoals(rows);
@@ -31,7 +83,12 @@ export default function Page() {
         <p className="text-ink-muted">
           Counted from the content as it is now. The goals come from{" "}
           <code>docs/plans/mvp.md</code>; the book columns follow the hydration
-          steps. Hidden from search and not linked anywhere.
+          steps. Hidden from search and not linked anywhere. Every goal and cell
+          links to examples;{" "}
+          <Link href="/status/everything" className="underline">
+            see everything built
+          </Link>
+          .
         </p>
       </header>
 
@@ -50,7 +107,16 @@ export default function Page() {
                 <div className="flex items-baseline justify-between gap-3">
                   <h3 className="font-medium">
                     <span className="text-ink-muted">{i + 1}. </span>
-                    {g.title}
+                    {GOAL_LINK[g.id] ? (
+                      <Link
+                        href={find(GOAL_LINK[g.id])}
+                        className="hover:underline"
+                      >
+                        {g.title}
+                      </Link>
+                    ) : (
+                      g.title
+                    )}
                   </h3>
                   <span className="shrink-0 tabular-nums">
                     {g.n.toLocaleString()}
@@ -146,6 +212,7 @@ export default function Page() {
                     <CellView
                       key={c.id}
                       cell={r.cells[c.id]}
+                      href={r.cells[c.id].n ? cellHref(c.id, r) : undefined}
                       edge={i === 0 || COLUMNS[i - 1].group !== c.group}
                     />
                   ))}
@@ -166,7 +233,15 @@ function tone(cell: Cell) {
   return "bg-gilt/40 text-ink";
 }
 
-function CellView({ cell, edge }: { cell: Cell; edge: boolean }) {
+function CellView({
+  cell,
+  edge,
+  href,
+}: {
+  cell: Cell;
+  edge: boolean;
+  href?: string;
+}) {
   const text =
     cell.of === 1
       ? cell.n
@@ -181,9 +256,18 @@ function CellView({ cell, edge }: { cell: Cell; edge: boolean }) {
     <td
       className={`p-0 text-center tabular-nums ${edge ? "border-l border-rule" : ""}`}
     >
-      <span className={`m-0.5 block rounded px-1.5 py-1 ${tone(cell)}`}>
-        {text}
-      </span>
+      {href ? (
+        <Link
+          href={href}
+          className={`m-0.5 block rounded px-1.5 py-1 hover:ring-1 hover:ring-ink ${tone(cell)}`}
+        >
+          {text}
+        </Link>
+      ) : (
+        <span className={`m-0.5 block rounded px-1.5 py-1 ${tone(cell)}`}>
+          {text}
+        </span>
+      )}
     </td>
   );
 }
@@ -207,7 +291,9 @@ function Legend() {
         <span className="mr-1 inline-block px-1.5">·</span>
         not started
       </span>
-      <span>Hover a column name for what it counts.</span>
+      <span>
+        Hover a column name for what it counts; click a cell for its examples.
+      </span>
     </p>
   );
 }
