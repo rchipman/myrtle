@@ -553,6 +553,30 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       of: 3,
       detail: "docs/plans/worlds.md",
     },
+    (() => {
+      // docs/plans/likenesses.md: rows whose last column starts "yes" are
+      // the people whose sketch gets a real face; done when the portrait
+      // manifest records the likeness source.
+      const plan = existsSync(at("docs/plans/likenesses.md"))
+        ? readFileSync(at("docs/plans/likenesses.md"), "utf8")
+        : "";
+      const want = plan
+        .split("\n")
+        .filter((l) => /\|\s*yes[^|]*\|\s*$/.test(l)).length;
+      const portraits =
+        json<{ portraits: Record<string, { likeness?: unknown }> }>(
+          "content/art/portraits.json",
+        )?.portraits ?? {};
+      const drawn = Object.values(portraits).filter((p) => p.likeness).length;
+      return {
+        id: "likenesses",
+        title: "Real faces where we know them",
+        done: "Every AI sketch of someone whose likeness survives (coins, busts, portraits from life) has features from that source, named in the caption; everyone else stays faceless.",
+        n: drawn,
+        of: want,
+        detail: "Sources to verify first; list in docs/plans/likenesses.md",
+      };
+    })(),
     {
       id: "world-events",
       title: "The world around the story",

@@ -636,3 +636,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Flash only (Rob): the art scripts default to gemini-3.1-flash-image-preview and refuse any Pro image model; Flash is much cheaper and good enough.
 - 2026-12-09: Real faces only from a source (Rob): an AI sketch gets facial features only when a likeness from the person's lifetime survives (coins, busts, portraits from life); the source is attached to the prompt and named in the caption. MVP item 12; list in docs/plans/likenesses.md.
 - 2026-12-09: Deep dives are visual essays (Rob): anecdotes, Did you know, Then & Now, pictures, references and quotes (the Bible's, or the person's own for figures like Luther), in parts like a path.
+- 2026-12-09: Status page shows real faces (MVP item 12), counted from docs/plans/likenesses.md against portraits with a likeness field.
