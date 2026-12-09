@@ -666,6 +666,18 @@ export const AUDIT: readonly {
     summary:
       "A place's panel on the Atlas now shows the same short lines as its glossary hover card (Then, Today, Known for) and links to its glossary page, so the facts are written once. Powers work the same way: a border whose empire has a glossary sheet of type power opens a card from that sheet (Assyria is the first, for the Neo-Assyrian Empire), instead of the separate powers file planned on 2026-12-07. The other powers need their sheets written.",
   },
+  {
+    date: "2026-12-09",
+    title: "Award wording and My Journey layout",
+    summary:
+      "The book award said bookmark in five places a reader sees (chapter end, book test, My Journey books, the new-award moment); it now says stamp, or seal for the tiered Scholar award. My Journey's loading state keeps a screen's height, so the footer no longer jumps (layout shift was 0.77).",
+  },
+  {
+    date: "2026-12-09",
+    title: "Still open from the audit",
+    summary:
+      "The glossary page is 4.1 MB of HTML with 802 images and wants splitting or lazy sections; the Atlas page carries 717 KB of place data; about 330 KB of script loads on every page; the hero images could be re-encoded smaller. A full link and console crawl of every page is still to run. None of these breaks a page.",
+  },
 ];
 
 export const NEEDS_ROB = [
