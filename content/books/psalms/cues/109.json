@@ -1,0 +1,32 @@
+{
+  "cues": [
+    {
+      "at": "8",
+      "to": "thing",
+      "title": "Quoted in Acts",
+      "text": "In Acts 1:20 Peter applies verse 8 to Judas: may another take his place."
+    },
+    {
+      "at": "6-20",
+      "to": "idea:by-the-rivers-of-babylon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-20",
+      "title": "Do not be silent",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Some readers think verses 6 to 19 quote the curses of the psalmist’s enemies against him, not his own words."
+        }
+      ]
+    },
+    {
+      "at": "21-31",
+      "title": "Help me, O LORD",
+      "cast": ["david"]
+    }
+  ]
+}

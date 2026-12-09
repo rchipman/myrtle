@@ -1,0 +1,114 @@
+{
+  "id": "five-books-of-praise",
+  "book": "psalms",
+  "arc": "book-four",
+  "order": 10,
+  "title": "Five books, five blessings: how the Psalms are shaped",
+  "body": [
+    "The Psalms are a book of five books: 1 to 41, 42 to 72, 73 to 89, 90 to 106, and 107 to 150. Each of the first four ends with a short blessing called a doxology: “Blessed be the LORD... Amen and amen.” Psalm 150 closes the whole. A Jewish midrash says Moses gave Israel five books of the law, and David gave five books of psalms.",
+    "Some scholars read a story in the seams. Book Two ends with a prayer for the king. Book Three ends with Psalm 89, where God’s promise to David seems broken and his crown lies in the dust. “Where, O Lord, is Your loving devotion of old?”",
+    "Book Four answers by going back before the kings. It opens with “A prayer of Moses,” Psalm 90: “Lord, You have been our dwelling place,” it begins, “through all generations.” Then comes the cry “The LORD reigns!” in Psalms 93 to 99. With no king on David’s throne, God is still King."
+  ],
+  "heads": ["The fallen crown", "The LORD reigns"],
+  "verses": ["Ps 41:13", "Ps 89:38-52", "Ps 90:1-2"],
+  "deeper": [
+    "The doxologies are at Psalms 41:13, 72:18-19, 89:52 and 106:48. Many scholars think editors added them to mark the books.",
+    "Psalm 90:4 says a thousand years are like a day in God’s sight, a verse 2 Peter 3:8 echoes. Isaac Watts turned Psalm 90 into “O God, Our Help in Ages Past.”",
+    "Gerald Wilson’s 1985 study of how the Psalter was edited began a wave of reading the book as a whole, not only one psalm at a time."
+  ],
+  "quotes": [
+    {
+      "ref": "Ps 41:13",
+      "translation": "BSB",
+      "text": "Blessed be the LORD, the God of Israel, from everlasting to everlasting. Amen and Amen."
+    },
+    {
+      "ref": "Ps 89:49",
+      "translation": "BSB",
+      "text": "Where, O Lord, is Your loving devotion of old, which You faithfully swore to David?"
+    },
+    {
+      "ref": "Ps 90:1",
+      "translation": "BSB",
+      "text": "Lord, You have been our dwelling place through all generations."
+    }
+  ],
+  "whereToRead": [
+    "Ps 41:13",
+    "Ps 72:18-20",
+    "Ps 89",
+    "Ps 90",
+    "Ps 93-99",
+    "Ps 106:48"
+  ],
+  "claims": [
+    {
+      "text": "Each of the first four books of the Psalms ends with a blessing of the LORD and “Amen.”",
+      "certainty": "scripture",
+      "refs": ["Ps 41:13", "Ps 72:19", "Ps 89:52", "Ps 106:48"]
+    },
+    {
+      "text": "Psalm 89 recalls God’s oath to David and then laments that his crown is in the dust.",
+      "certainty": "scripture",
+      "refs": ["Ps 89:3-4", "Ps 89:38-39"]
+    },
+    {
+      "text": "A Jewish midrash compares the five books of Psalms to the five books of Moses.",
+      "certainty": "tradition",
+      "sources": ["je-psalms"]
+    },
+    {
+      "text": "Whether the order of the five books tells a planned story is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-psalms"],
+      "positions": [
+        {
+          "label": "A deliberate story",
+          "text": "Gerald Wilson argued that editors placed royal psalms at the seams, so the books trace the rise and fall of David’s kings and turn to God as King.",
+          "sources": ["wikipedia-psalms"]
+        },
+        {
+          "label": "A gathered collection",
+          "text": "Others think the books grew from earlier smaller collections, and the doxologies mark where they were joined rather than a single plan.",
+          "sources": ["je-psalms", "biblegateway-encyclopedia-psalms"]
+        }
+      ]
+    },
+    {
+      "text": "Whether Moses wrote Psalm 90, as its heading says, is debated.",
+      "certainty": "debated",
+      "refs": ["Ps 90:1"],
+      "sources": ["wikipedia-psalm-90"],
+      "positions": [
+        {
+          "label": "By Moses",
+          "text": "Jewish and Christian tradition take the heading at its word, making it perhaps the oldest psalm.",
+          "sources": ["wikipedia-psalm-90"]
+        },
+        {
+          "label": "Named for Moses",
+          "text": "Many scholars think the heading honors Moses and that the psalm is later.",
+          "sources": ["wikipedia-psalm-90"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Ps 41:13",
+      "Ps 72:18-20",
+      "Ps 89:1-52",
+      "Ps 90:1-17",
+      "Ps 93:1",
+      "Ps 106:48"
+    ],
+    "people": ["moses", "david", "ethan"],
+    "places": [],
+    "themes": ["kingdom-of-god", "covenant", "hope"]
+  },
+  "card": {
+    "summary": "Five books, each closed with a blessing. Book Three ends with David’s crown in the dust; Book Four answers with Moses and The LORD reigns!",
+    "quote": 0
+  },
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-118",
+  "book": "psalms",
+  "chapter": 118,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What has become the cornerstone?",
+      "choices": [
+        "The altar",
+        "The temple gate",
+        "The stone the builders rejected",
+        "The ark"
+      ],
+      "answer": 2,
+      "explanation": "The stone the builders rejected has become the cornerstone.",
+      "ref": "Ps 118:22"
+    },
+    {
+      "id": "q2",
+      "prompt": "What day does the psalm celebrate?",
+      "choices": [
+        "This is the day that the LORD has made",
+        "The Sabbath",
+        "The New Year",
+        "Passover only"
+      ],
+      "answer": 0,
+      "explanation": "This is the day that the LORD has made",
+      "ref": "Ps 118:24"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is blessed?",
+      "choices": [
+        "The king of Egypt",
+        "The priests",
+        "He who comes in the name of the LORD",
+        "The rich"
+      ],
+      "answer": 2,
+      "explanation": "Blessed is he who comes in the name of the LORD.",
+      "ref": "Ps 118:26"
+    }
+  ],
+  "status": "draft"
+}

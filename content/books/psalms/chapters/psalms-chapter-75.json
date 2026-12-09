@@ -1,0 +1,32 @@
+{
+  "id": "psalms-chapter-75",
+  "book": "psalms",
+  "chapter": 75,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalm give God?",
+      "choices": ["Silence", "Gold", "A crown", "Thanks"],
+      "answer": 3,
+      "explanation": "We give thanks to You, O God",
+      "ref": "Ps 75:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who holds the pillars of the earth steady?",
+      "choices": ["The king", "God", "Atlas", "The priests"],
+      "answer": 1,
+      "explanation": "When the earth and all its dwellers quake, it is I who bear up its pillars.",
+      "ref": "Ps 75:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is in the hand of the LORD?",
+      "choices": ["A sword", "A scroll", "A crown", "A cup"],
+      "answer": 3,
+      "explanation": "For a cup is in the hand of the LORD, full of foaming wine mixed with spices.",
+      "ref": "Ps 75:8"
+    }
+  ],
+  "status": "draft"
+}

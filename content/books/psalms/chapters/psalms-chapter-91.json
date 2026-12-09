@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-91",
+  "book": "psalms",
+  "chapter": 91,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does he who dwells in the shelter of the Most High rest?",
+      "choices": [
+        "In the king’s palace",
+        "In Egypt",
+        "By the sea",
+        "In the shadow of the Almighty"
+      ],
+      "answer": 3,
+      "explanation": "He who dwells in the shelter of the Most High will abide in the shadow of the Almighty.",
+      "ref": "Ps 91:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom will God command to guard you?",
+      "choices": [
+        "The king’s guards",
+        "His angels",
+        "The priests",
+        "The prophets"
+      ],
+      "answer": 1,
+      "explanation": "For He will command His angels concerning you to guard you in all your ways.",
+      "ref": "Ps 91:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will you tread upon?",
+      "choices": [
+        "The waters",
+        "The clouds",
+        "The gates",
+        "The lion and the cobra"
+      ],
+      "answer": 3,
+      "explanation": "You will tread on the lion and cobra",
+      "ref": "Ps 91:13"
+    }
+  ],
+  "status": "draft"
+}

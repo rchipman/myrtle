@@ -1,0 +1,117 @@
+{
+  "id": "a-psalm-of-david",
+  "book": "psalms",
+  "arc": "book-one",
+  "order": 3,
+  "title": "“A Psalm of David”: the headings and Selah",
+  "body": [
+    "Most psalms start with a heading before the first line. “A Psalm of David, when he fled from his son Absalom.” “For the choirmaster. According to Gittith.” In the Hebrew, and in the Berean Standard Bible, the heading is counted as part of verse 1. About 116 of the 150 psalms have one.",
+    "The headings name David 73 times. Asaph has 12, the sons of Korah 11, Solomon two, and Moses, Ethan and Heman one each. Thirteen headings tie a psalm to a moment in David’s life, like Psalm 51 after Nathan confronted him. Others give tunes and instruments we no longer know.",
+    "Then there is Selah, a word set inside 39 psalms that is never part of a sentence. It may mark a pause, a lift in the music, or “forever.” No one now knows for sure. Psalm 72 ends, “Thus conclude the prayers of David son of Jesse,” yet more psalms of David follow.",
+    "One more puzzle: numbers. The Greek and Latin Bibles join Psalms 9 and 10 and split others, so most psalms there are one lower. Older books and Catholic Bibles may call Psalm 23 “Psalm 22.”"
+  ],
+  "heads": ["Who wrote them?", "Selah", "Two ways of counting"],
+  "verses": ["Ps 3:1", "Ps 51:1", "Ps 72:20", "Ps 9:1-10:18"],
+  "deeper": [
+    "The Talmud names ten elders who contributed to the Psalms, with David as the chief: Adam, Melchizedek, Abraham, Moses, Heman, Jeduthun, Asaph and the three sons of Korah.",
+    "Some heading words seem to be tunes, such as “The Doe of the Dawn” on Psalm 22 or “Lilies” on Psalm 45. Others are kinds of song: maskil, miktam, shiggaion.",
+    "Jesus quotes Psalm 110 as words David spoke by the Spirit, and Peter does the same with Psalm 16 in Acts 2."
+  ],
+  "quotes": [
+    {
+      "ref": "Ps 3:1",
+      "translation": "BSB",
+      "text": "A Psalm of David, when he fled from his son Absalom."
+    },
+    {
+      "ref": "Ps 72:20",
+      "translation": "BSB",
+      "text": "Thus conclude the prayers of David son of Jesse."
+    },
+    {
+      "ref": "Ps 3:2",
+      "translation": "BSB",
+      "text": "Many say of me, “God will not deliver him.” Selah"
+    }
+  ],
+  "whereToRead": ["Ps 3", "Ps 18:1", "Ps 51:1", "Ps 72:18-20", "Ps 90:1"],
+  "claims": [
+    {
+      "text": "About 116 of the 150 psalms have headings. They name David on 73, Asaph on 12, the sons of Korah on 11, Solomon on 2, and Moses, Ethan and Heman on one each.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-psalms"]
+    },
+    {
+      "text": "The Talmud names David and nine other elders as the writers of the Psalms.",
+      "certainty": "tradition",
+      "sources": ["talmud-bava-batra-14b-15a", "je-psalms"]
+    },
+    {
+      "text": "What “of David” means, and whether the headings are original, is debated.",
+      "certainty": "debated",
+      "refs": ["Ps 3:1", "Mark 12:36"],
+      "sources": [
+        "wikipedia-psalms",
+        "je-psalms",
+        "biblegateway-encyclopedia-psalms"
+      ],
+      "positions": [
+        {
+          "label": "David wrote them",
+          "text": "Many traditional readers take the headings as reliable notes of authorship. All Hebrew manuscripts have them, and the New Testament quotes psalms as David’s words.",
+          "sources": ["biblegateway-encyclopedia-psalms"]
+        },
+        {
+          "label": "Later editors’ notes",
+          "text": "Many scholars read them as added later. The Hebrew “of David” can also mean for David, about David, or in a royal collection.",
+          "sources": ["wikipedia-psalms", "je-psalms"]
+        }
+      ]
+    },
+    {
+      "text": "What Selah means is not known.",
+      "certainty": "debated",
+      "sources": ["wikipedia-selah"],
+      "positions": [
+        {
+          "label": "A pause",
+          "text": "The Greek translators wrote diapsalma, which many take as a break in the singing.",
+          "sources": ["wikipedia-selah"]
+        },
+        {
+          "label": "“Lift up”",
+          "text": "Some scholars link it to a root meaning to lift up, a cue to sing louder or strike cymbals.",
+          "sources": ["wikipedia-selah"]
+        },
+        {
+          "label": "“Forever”",
+          "text": "Aquila, Jerome and the Targum read it as “always,” as Jewish prayers use it.",
+          "sources": ["wikipedia-selah"]
+        }
+      ]
+    },
+    {
+      "text": "The Greek Septuagint and the Latin Vulgate join Psalms 9 and 10 and Psalms 114 and 115, and split Psalms 116 and 147, so most psalms there carry a number one lower than in the Hebrew.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-psalms", "biblegateway-encyclopedia-psalms"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Ps 3:1",
+      "Ps 18:1",
+      "Ps 51:1",
+      "Ps 72:20",
+      "Ps 90:1",
+      "Mark 12:35-37"
+    ],
+    "people": ["david", "asaph", "korah", "solomon", "moses", "heman", "ethan"],
+    "places": [],
+    "themes": ["faith"]
+  },
+  "card": {
+    "summary": "Who wrote the psalms, what Selah means, and why your Psalm 23 may be someone else’s Psalm 22: the small print at the top of the psalms.",
+    "quote": 0
+  },
+  "status": "draft"
+}

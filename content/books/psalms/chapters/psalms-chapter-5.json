@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-5",
+  "book": "psalms",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When does the psalmist lay his requests before God?",
+      "choices": [
+        "At midnight",
+        "In the morning",
+        "At noon",
+        "Only at the feasts"
+      ],
+      "answer": 1,
+      "explanation": "In the morning, O LORD, You hear my voice",
+      "ref": "Ps 5:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the throat of the wicked like?",
+      "choices": [
+        "A deep well",
+        "A roaring lion",
+        "A broken cup",
+        "An open grave"
+      ],
+      "answer": 3,
+      "explanation": "Their throats are open graves",
+      "ref": "Ps 5:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does God surround the righteous?",
+      "choices": [
+        "With fire",
+        "With favor like a shield",
+        "With angels",
+        "With walls"
+      ],
+      "answer": 1,
+      "explanation": "You surround them with the shield of Your favor",
+      "ref": "Ps 5:12"
+    }
+  ],
+  "status": "draft"
+}

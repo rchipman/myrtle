@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-131",
+  "book": "psalms",
+  "chapter": 131,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the psalmist’s heart not?",
+      "choices": ["Broken", "Afraid", "Hard", "Proud"],
+      "answer": 3,
+      "explanation": "My heart is not proud, O LORD, my eyes are not haughty.",
+      "ref": "Ps 131:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is his soul like?",
+      "choices": [
+        "A lion",
+        "A weaned child with its mother",
+        "An eagle",
+        "A storm"
+      ],
+      "answer": 1,
+      "explanation": "like a weaned child with his mother, like a weaned child is my soul within me.",
+      "ref": "Ps 131:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "In whom should Israel hope?",
+      "choices": ["In the king", "In their swords", "In Egypt", "In the LORD"],
+      "answer": 3,
+      "explanation": "O Israel, put your hope in the LORD, both now and forevermore.",
+      "ref": "Ps 131:3"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-109",
+  "book": "psalms",
+  "chapter": 109,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do his accusers give in return for his love?",
+      "choices": ["Gifts", "Accusation", "Praise", "Silence"],
+      "answer": 1,
+      "explanation": "In return for my love they accuse me, but I am a man of prayer.",
+      "ref": "Ps 109:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does he ask be taken by another?",
+      "choices": [
+        "His house",
+        "His crown",
+        "His field",
+        "The enemy’s position"
+      ],
+      "answer": 3,
+      "explanation": "may another take his position.",
+      "ref": "Ps 109:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will he do with his mouth?",
+      "choices": [
+        "Curse",
+        "Greatly thank the LORD",
+        "Stay silent",
+        "Sing of war"
+      ],
+      "answer": 1,
+      "explanation": "With my mouth I will thank the LORD profusely",
+      "ref": "Ps 109:30"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,30 @@
+{
+  "cues": [
+    {
+      "at": "22",
+      "to": "thing",
+      "title": "Cast your burden",
+      "text": "1 Peter 5:7 echoes this verse: cast all your anxiety on Him, because He cares for you."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Oh, that I had wings!",
+      "place": "jerusalem",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Some readers link this psalm to Ahithophel, David’s adviser who went over to Absalom."
+        }
+      ]
+    },
+    {
+      "at": "12-23",
+      "title": "It was my companion",
+      "place": "jerusalem",
+      "cast": ["david"]
+    }
+  ]
+}

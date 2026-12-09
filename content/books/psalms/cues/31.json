@@ -1,0 +1,28 @@
+{
+  "cues": [
+    {
+      "at": "5",
+      "to": "thing",
+      "title": "On the cross",
+      "text": "Luke 23:46 records Jesus praying verse 5 as he died. Jews also pray it before sleep."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Into Your hands",
+      "cast": ["david"]
+    },
+    {
+      "at": "9-24",
+      "title": "My times are in Your hands",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Terror on every side was also a phrase used by Jeremiah, who was threatened in Jerusalem."
+        }
+      ]
+    }
+  ]
+}

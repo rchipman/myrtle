@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-15",
+  "book": "psalms",
+  "chapter": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What question does Psalm 15 ask?",
+      "choices": [
+        "Who will sit on the throne?",
+        "What is man?",
+        "Why do the wicked prosper?",
+        "Who may dwell on God’s holy mountain?"
+      ],
+      "answer": 3,
+      "explanation": "Who may dwell on Your holy mountain?",
+      "ref": "Ps 15:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does such a person speak?",
+      "choices": [
+        "With flattery",
+        "Truth from his heart",
+        "With curses",
+        "Only in public"
+      ],
+      "answer": 1,
+      "explanation": "speaks the truth from his heart",
+      "ref": "Ps 15:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does he not do with his money?",
+      "choices": [
+        "Give to the poor",
+        "Pay his vows",
+        "Share it",
+        "Lend it at interest"
+      ],
+      "answer": 3,
+      "explanation": "who lends his money without interest",
+      "ref": "Ps 15:5"
+    }
+  ],
+  "status": "draft"
+}

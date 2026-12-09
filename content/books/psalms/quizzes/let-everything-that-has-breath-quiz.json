@@ -1,0 +1,54 @@
+{
+  "id": "let-everything-that-has-breath-quiz",
+  "idea": "let-everything-that-has-breath",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Hallelujah mean?",
+      "choices": ["God is with us", "Amen", "Praise the LORD", "Save us"],
+      "answer": 2,
+      "explanation": "Hallelujah! Praise the LORD, O my soul.",
+      "ref": "Ps 146:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which instrument is NOT named in Psalm 150?",
+      "choices": ["Horn", "Lyre", "Flute", "Drum made of bronze"],
+      "answer": 3,
+      "explanation": "Psalm 150 names horn, harp, lyre, tambourine, strings, flute and cymbals.",
+      "ref": "Ps 150:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is called to praise the LORD in the last verse of the Psalms?",
+      "choices": [
+        "Everything that has breath",
+        "Only the priests",
+        "The kings of the earth",
+        "The sons of Korah"
+      ],
+      "answer": 0,
+      "explanation": "Let everything that has breath praise the LORD! Hallelujah!",
+      "ref": "Ps 150:6",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How does the shape of the whole book run?",
+      "choices": [
+        "From praise to silence",
+        "From lament and trouble to praise",
+        "From law to curse",
+        "From Egypt to Babylon"
+      ],
+      "answer": 1,
+      "explanation": "The Psalms pass through tears and anger, but end in praise.",
+      "ref": "Ps 1:1",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

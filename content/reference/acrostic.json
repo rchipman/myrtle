@@ -1,0 +1,21 @@
+{
+  "id": "acrostic",
+  "kind": "word",
+  "placeholder": "artifact",
+  "term": "acrostic",
+  "forms": ["acrostics", "alphabet psalm"],
+  "summary": "A poem whose lines or stanzas begin with the letters of the alphabet in order. Psalm 119 gives eight verses to each of the 22 Hebrew letters.",
+  "body": [
+    "In an acrostic, each new line or group of lines starts with the next letter of the Hebrew alphabet, from aleph to tav. It may have helped singers learn a poem by heart, and it says the subject is covered from A to Z.",
+    "Psalms 9 and 10, 25, 34, 37, 111, 112, 119 and 145 use the pattern, as do the first four chapters of Lamentations and the poem about the capable wife in Proverbs 31. Psalm 119 is the longest: 22 stanzas of eight verses, every verse in a stanza starting with the same letter."
+  ],
+  "refs": ["Ps 119:1-176", "Ps 145:1-21", "Prov 31:10-31", "Lam 1:1-22"],
+  "claims": [
+    {
+      "text": "Psalm 119 has 176 verses in 22 stanzas of eight, one stanza for each letter of the Hebrew alphabet.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-psalm-119"]
+    }
+  ],
+  "status": "draft"
+}

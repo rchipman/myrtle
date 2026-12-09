@@ -1,0 +1,64 @@
+{
+  "id": "god-is-our-refuge-quiz",
+  "idea": "god-is-our-refuge",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In Psalm 42, the soul longs for God like what?",
+      "choices": [
+        "A bird that seeks its nest",
+        "A deer that pants for streams of water",
+        "A child that cries for milk",
+        "A field that waits for rain"
+      ],
+      "answer": 1,
+      "explanation": "As the deer pants for streams of water, so my soul longs after You, O God.",
+      "ref": "Ps 42:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Psalm 46 says we will not fear even if what happens?",
+      "choices": [
+        "The king dies",
+        "The harvest fails",
+        "The mountains fall into the sea",
+        "The temple is shut"
+      ],
+      "answer": 2,
+      "explanation": "We will not fear, though the earth is transformed and the mountains are toppled into the depths of the seas.",
+      "ref": "Ps 46:2",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What makes glad the city of God in Psalm 46?",
+      "choices": [
+        "Its high walls",
+        "Its many soldiers",
+        "Its golden gates",
+        "A river and its streams"
+      ],
+      "answer": 3,
+      "explanation": "There is a river whose streams delight the city of God.",
+      "ref": "Ps 46:4",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does God say in Psalm 46:10?",
+      "choices": [
+        "Be still and know that I am God",
+        "Arise and fight",
+        "Build Me a house",
+        "Go up to Zion"
+      ],
+      "answer": 0,
+      "explanation": "Be still and know that I am God; I will be exalted among the nations.",
+      "ref": "Ps 46:10",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

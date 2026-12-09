@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-129",
+  "book": "psalms",
+  "chapter": 129,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the plowmen plow?",
+      "choices": [
+        "Their fields",
+        "The psalmist’s back",
+        "The temple courts",
+        "The desert"
+      ],
+      "answer": 1,
+      "explanation": "The plowmen plowed over my back",
+      "ref": "Ps 129:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will those who hate Zion be like?",
+      "choices": [
+        "Trees by the river",
+        "Strong walls",
+        "The stars",
+        "Grass on the rooftops"
+      ],
+      "answer": 3,
+      "explanation": "May they be like grass on the rooftops, which withers before it can grow",
+      "ref": "Ps 129:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What has the LORD cut?",
+      "choices": [
+        "The cedars of Lebanon",
+        "The cords of the wicked",
+        "The bread",
+        "His hair"
+      ],
+      "answer": 1,
+      "explanation": "He has cut me from the cords of the wicked.",
+      "ref": "Ps 129:4"
+    }
+  ],
+  "status": "draft"
+}

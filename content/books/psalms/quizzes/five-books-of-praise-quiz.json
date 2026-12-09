@@ -1,0 +1,54 @@
+{
+  "id": "five-books-of-praise-quiz",
+  "idea": "five-books-of-praise",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does each of the first four books of Psalms end?",
+      "choices": [
+        "With a blessing of the LORD and amen",
+        "With a song of ascents",
+        "With a curse",
+        "With a list of kings"
+      ],
+      "answer": 0,
+      "explanation": "Blessed be the LORD, the God of Israel, from everlasting to everlasting. Amen and Amen.",
+      "ref": "Ps 41:13",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many books are the Psalms divided into?",
+      "choices": ["Three", "Five", "Seven", "Twelve"],
+      "answer": 1,
+      "explanation": "The Psalms are a book of five books, like the five books of Moses.",
+      "ref": "Ps 41:13",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Psalm 89 say has happened to the king’s crown?",
+      "choices": [
+        "It is made of gold",
+        "It is given to Solomon",
+        "It is sullied in the dust",
+        "It is hung in the temple"
+      ],
+      "answer": 2,
+      "explanation": "You have renounced the covenant with Your servant and sullied his crown in the dust.",
+      "ref": "Ps 89:39",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Whose name is on Psalm 90, which opens Book Four?",
+      "choices": ["David", "Asaph", "Solomon", "Moses"],
+      "answer": 3,
+      "explanation": "A prayer of Moses the man of God.",
+      "ref": "Ps 90:1",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

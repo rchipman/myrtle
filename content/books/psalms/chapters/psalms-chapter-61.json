@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-61",
+  "book": "psalms",
+  "chapter": 61,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does the psalmist ask to be led?",
+      "choices": [
+        "To the river",
+        "To the rock that is higher than I",
+        "To the king",
+        "To Egypt"
+      ],
+      "answer": 1,
+      "explanation": "Lead me to the rock that is higher than I.",
+      "ref": "Ps 61:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What has God been to him?",
+      "choices": [
+        "A judge",
+        "A stranger",
+        "A lamp",
+        "A refuge and a strong tower"
+      ],
+      "answer": 3,
+      "explanation": "For You have been my refuge, a tower of strength against the enemy.",
+      "ref": "Ps 61:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose life does the psalm pray to be prolonged?",
+      "choices": [
+        "The priest’s",
+        "The king’s",
+        "The psalmist’s son’s",
+        "The enemy’s"
+      ],
+      "answer": 1,
+      "explanation": "Increase the days of the king’s life",
+      "ref": "Ps 61:6"
+    }
+  ],
+  "status": "draft"
+}

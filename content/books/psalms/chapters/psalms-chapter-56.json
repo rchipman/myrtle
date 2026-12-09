@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-56",
+  "book": "psalms",
+  "chapter": 56,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who had seized David, according to the heading?",
+      "choices": [
+        "The Philistines in Gath",
+        "Saul’s men",
+        "The Edomites",
+        "The Ziphites"
+      ],
+      "answer": 0,
+      "explanation": "To the tune of “A Dove on Distant Oaks.” A Miktam of David, when the Philistines seized him in Gath.",
+      "ref": "Ps 56:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What has God put in his bottle?",
+      "choices": ["Oil", "Water from the rock", "The psalmist’s tears", "Wine"],
+      "answer": 2,
+      "explanation": "Put my tears in Your bottle—are they not in Your book?",
+      "ref": "Ps 56:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What can man do to me?",
+      "choices": [
+        "Nothing, since I trust in God",
+        "Everything",
+        "Only harm my body",
+        "Take my crown"
+      ],
+      "answer": 0,
+      "explanation": "What can man do to me?",
+      "ref": "Ps 56:11"
+    }
+  ],
+  "status": "draft"
+}

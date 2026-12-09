@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-99",
+  "book": "psalms",
+  "chapter": 99,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Between what is the LORD enthroned?",
+      "choices": ["The stars", "Two lions", "Two mountains", "The cherubim"],
+      "answer": 3,
+      "explanation": "He is enthroned above the cherubim",
+      "ref": "Ps 99:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which three called on the LORD and he answered?",
+      "choices": [
+        "Abraham, Isaac and Jacob",
+        "Moses, Aaron and Samuel",
+        "David, Solomon and Nathan",
+        "Elijah, Elisha and Isaiah"
+      ],
+      "answer": 1,
+      "explanation": "Moses and Aaron were among His priests",
+      "ref": "Ps 99:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does the psalm say to worship?",
+      "choices": [
+        "At the river",
+        "In the desert",
+        "In Egypt",
+        "At God’s holy mountain"
+      ],
+      "answer": 3,
+      "explanation": "Exalt the LORD our God and worship at His holy mountain, for the LORD our God is holy.",
+      "ref": "Ps 99:9"
+    }
+  ],
+  "status": "draft"
+}

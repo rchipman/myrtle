@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-104",
+  "book": "psalms",
+  "chapter": 104,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God wrap himself in?",
+      "choices": [
+        "Light as with a garment",
+        "Clouds of fire",
+        "Purple robes",
+        "Silence"
+      ],
+      "answer": 0,
+      "explanation": "He wraps Himself in light as with a garment",
+      "ref": "Ps 104:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What makes man’s heart glad?",
+      "choices": ["Gold", "War", "Wine", "Sleep"],
+      "answer": 2,
+      "explanation": "wine that gladdens the heart of man, oil that makes his face to shine, and bread that sustains his heart.",
+      "ref": "Ps 104:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God make to frolic in the sea?",
+      "choices": ["Leviathan", "Dolphins", "Whales only", "Fish of gold"],
+      "answer": 0,
+      "explanation": "There the ships pass, and Leviathan, which You formed to frolic there.",
+      "ref": "Ps 104:26"
+    }
+  ],
+  "status": "draft"
+}

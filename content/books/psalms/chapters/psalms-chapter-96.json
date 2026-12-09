@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-96",
+  "book": "psalms",
+  "chapter": 96,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What kind of song does the psalm call for?",
+      "choices": [
+        "A new song",
+        "A song of tears",
+        "A song of war",
+        "A song of Moses"
+      ],
+      "answer": 0,
+      "explanation": "Sing to the LORD a new song",
+      "ref": "Ps 96:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What are all the gods of the nations?",
+      "choices": ["Angels", "Kings", "Idols", "Stars"],
+      "answer": 2,
+      "explanation": "For all the gods of the nations are idols, but it is the LORD who made the heavens.",
+      "ref": "Ps 96:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will sing for joy?",
+      "choices": [
+        "All the trees of the forest",
+        "The armies",
+        "The priests",
+        "The tombs"
+      ],
+      "answer": 0,
+      "explanation": "Then all the trees of the forest will sing for joy",
+      "ref": "Ps 96:12"
+    }
+  ],
+  "status": "draft"
+}

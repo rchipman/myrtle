@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-24",
+  "book": "psalms",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom does the earth belong?",
+      "choices": ["The LORD", "The king", "The nations", "The rich"],
+      "answer": 0,
+      "explanation": "The earth is the LORD’s",
+      "ref": "Ps 24:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who may ascend the hill of the LORD?",
+      "choices": [
+        "Only the high priest",
+        "Only the king",
+        "He who has clean hands and a pure heart",
+        "Anyone with an offering"
+      ],
+      "answer": 2,
+      "explanation": "He who has clean hands and a pure heart",
+      "ref": "Ps 24:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is the King of glory?",
+      "choices": ["The LORD of Hosts", "David", "Solomon", "The high priest"],
+      "answer": 0,
+      "explanation": "The LORD of Hosts—He is the King of Glory",
+      "ref": "Ps 24:10"
+    }
+  ],
+  "status": "draft"
+}

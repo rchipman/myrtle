@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-12",
+  "book": "psalms",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom does the psalmist say have vanished?",
+      "choices": ["The faithful", "The kings", "The enemies", "The priests"],
+      "answer": 0,
+      "explanation": "the faithful have vanished",
+      "ref": "Ps 12:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How are the words of the LORD described?",
+      "choices": [
+        "Sharp like a sword",
+        "Sweet like honey",
+        "Flawless, like silver refined seven times",
+        "Loud like thunder"
+      ],
+      "answer": 2,
+      "explanation": "silver refined in a furnace",
+      "ref": "Ps 12:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "How do people speak to their neighbors?",
+      "choices": [
+        "With flattering lips",
+        "With kind words",
+        "With silence",
+        "With songs"
+      ],
+      "answer": 0,
+      "explanation": "flattering lips",
+      "ref": "Ps 12:2"
+    }
+  ],
+  "status": "draft"
+}

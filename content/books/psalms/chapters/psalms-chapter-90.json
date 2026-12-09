@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-90",
+  "book": "psalms",
+  "chapter": 90,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose prayer is Psalm 90, according to its heading?",
+      "choices": ["David", "Asaph", "Moses the man of God", "Solomon"],
+      "answer": 2,
+      "explanation": "A prayer of Moses the man of God.",
+      "ref": "Ps 90:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is a thousand years to God?",
+      "choices": [
+        "Like a day that passes",
+        "Like forever",
+        "Like a long sleep",
+        "Like nothing"
+      ],
+      "answer": 0,
+      "explanation": "For in Your sight a thousand years are but a day that passes, or a watch of the night.",
+      "ref": "Ps 90:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the psalm ask God to teach us?",
+      "choices": [
+        "To fight",
+        "To count the stars",
+        "To number our days",
+        "To build"
+      ],
+      "answer": 2,
+      "explanation": "So teach us to number our days, that we may present a heart of wisdom.",
+      "ref": "Ps 90:12"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-64",
+  "book": "psalms",
+  "chapter": 64,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do the wicked sharpen like swords?",
+      "choices": [
+        "Their tongues",
+        "Their spears",
+        "Their teeth",
+        "Their arrows of bronze"
+      ],
+      "answer": 0,
+      "explanation": "who sharpen their tongues like swords and aim their bitter words like arrows",
+      "ref": "Ps 64:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God shoot at the wicked?",
+      "choices": ["Fire", "Stones", "Arrows", "Lightning"],
+      "answer": 2,
+      "explanation": "But God will shoot them with arrows",
+      "ref": "Ps 64:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will the righteous do?",
+      "choices": [
+        "Rejoice in the LORD and take refuge in him",
+        "Flee to the hills",
+        "Seek revenge",
+        "Hide in caves"
+      ],
+      "answer": 0,
+      "explanation": "Let the righteous rejoice in the LORD and take refuge in Him",
+      "ref": "Ps 64:10"
+    }
+  ],
+  "status": "draft"
+}

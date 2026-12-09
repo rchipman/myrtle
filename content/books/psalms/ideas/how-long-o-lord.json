@@ -1,0 +1,82 @@
+{
+  "id": "how-long-o-lord",
+  "book": "psalms",
+  "arc": "book-three",
+  "order": 8,
+  "title": "How long, O LORD? The psalms of lament",
+  "body": [
+    "The most common kind of psalm is not praise. It is lament. “How long, O LORD? Will You forget me forever?” Psalm 13 asks the question four times in two verses. Laments complain to God, out loud, about enemies, sickness, guilt and silence from heaven.",
+    "Most laments turn. They begin with the complaint, ask God to act, and end in trust: “But I have trusted in Your loving devotion.” The turn often comes with no reason given. Some scholars think a priest spoke a word of comfort in between. Others think the turn is faith itself, choosing to hope.",
+    "Psalm 88 does not turn. Heman cries day and night and gets no answer. He asks whether the dead can praise God. His last word, in Hebrew, is “darkness.” That this prayer is in the Bible tells readers that even a prayer with no happy ending is still a prayer."
+  ],
+  "heads": ["The turn", "A psalm with no turn"],
+  "verses": ["Ps 13:1-2", "Ps 13:5-6", "Ps 88:1-18"],
+  "deeper": [
+    "Hermann Gunkel, who first sorted the psalms by kind, found that laments of one person are by far the most common type. About a third of the psalms are laments.",
+    "Jesus prayed a lament on the cross: “My God, My God, why have You forsaken Me?” from Psalm 22.",
+    "Psalm 88 is one of the Six Psalms read at the start of the Orthodox morning service, and is sung in Jewish tradition on Hoshana Rabbah."
+  ],
+  "quotes": [
+    {
+      "ref": "Ps 13:1",
+      "translation": "BSB",
+      "text": "How long, O LORD? Will You forget me forever? How long will You hide Your face from me?"
+    },
+    {
+      "ref": "Ps 13:5",
+      "translation": "BSB",
+      "text": "But I have trusted in Your loving devotion; my heart will rejoice in Your salvation."
+    },
+    {
+      "ref": "Ps 88:18",
+      "translation": "BSB",
+      "text": "You have removed my beloved and my friend; darkness is my closest companion."
+    }
+  ],
+  "whereToRead": ["Ps 13", "Ps 22", "Ps 42-43", "Ps 88"],
+  "claims": [
+    {
+      "text": "Psalm 13 asks “How long?” four times before ending in trust and song.",
+      "certainty": "scripture",
+      "refs": ["Ps 13:1-6"]
+    },
+    {
+      "text": "Psalm 88 ends with darkness as the psalmist’s closest companion.",
+      "certainty": "scripture",
+      "refs": ["Ps 88:18"]
+    },
+    {
+      "text": "Laments of one person are the most common kind of psalm.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-psalms", "psalms-wikipedia-hermann-gunkel"]
+    },
+    {
+      "text": "Why most laments suddenly turn from complaint to trust is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-psalms", "psalms-wikipedia-hermann-gunkel"],
+      "positions": [
+        {
+          "label": "A word from the priest",
+          "text": "Some scholars think a priest gave a word of assurance in worship between the complaint and the praise.",
+          "sources": ["psalms-wikipedia-hermann-gunkel"]
+        },
+        {
+          "label": "Faith that chooses to hope",
+          "text": "Others read the turn as the psalmist remembering God’s past faithfulness, with no outside word needed.",
+          "sources": ["wikipedia-psalms"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Ps 13:1-6", "Ps 22:1", "Ps 88:1-18"],
+    "people": ["david", "heman", "korah"],
+    "places": [],
+    "themes": ["faith", "hope"]
+  },
+  "card": {
+    "summary": "The most common psalm is a complaint. How long, O LORD? Most laments turn to trust. Psalm 88 never does, and it is still a prayer.",
+    "quote": 0
+  },
+  "status": "draft"
+}

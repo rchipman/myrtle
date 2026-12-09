@@ -1,0 +1,27 @@
+{
+  "cues": [
+    {
+      "at": "7",
+      "to": "name:jerusalem"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "In the morning",
+      "place": "jerusalem",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Bowing toward the temple was a way of praying even from far away, as Daniel later prayed toward Jerusalem."
+        }
+      ]
+    },
+    {
+      "at": "8-12",
+      "title": "Lead me in Your righteousness",
+      "cast": ["david"]
+    }
+  ]
+}

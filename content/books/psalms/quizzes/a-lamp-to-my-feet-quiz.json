@@ -1,0 +1,49 @@
+{
+  "id": "a-lamp-to-my-feet-quiz",
+  "idea": "a-lamp-to-my-feet",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many verses are in Psalm 119?",
+      "choices": ["150", "176", "119", "72"],
+      "answer": 1,
+      "explanation": "Psalm 119 has 176 verses, 22 stanzas of eight.",
+      "ref": "Ps 119:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What pattern does Psalm 119 follow?",
+      "choices": [
+        "The days of the week",
+        "The twelve tribes",
+        "The Hebrew alphabet",
+        "The ten commandments"
+      ],
+      "answer": 2,
+      "explanation": "Each of the 22 stanzas begins with the next letter of the Hebrew alphabet.",
+      "ref": "Ps 119:1",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What is God’s word to the psalmist’s feet?",
+      "choices": ["A sword", "A shield", "A sandal", "A lamp"],
+      "answer": 3,
+      "explanation": "Your word is a lamp to my feet and a light to my path.",
+      "ref": "Ps 119:105",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Where has the psalmist hidden God’s word?",
+      "choices": ["In his heart", "In the temple", "Under a stone", "In a jar"],
+      "answer": 0,
+      "explanation": "I have hidden Your word in my heart that I might not sin against You.",
+      "ref": "Ps 119:11",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

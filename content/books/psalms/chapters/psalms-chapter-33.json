@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-33",
+  "book": "psalms",
+  "chapter": 33,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What kind of song does the psalm call for?",
+      "choices": ["An old song", "A new song", "A sad song", "A war song"],
+      "answer": 1,
+      "explanation": "Sing to Him a new song",
+      "ref": "Ps 33:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How were the heavens made?",
+      "choices": [
+        "By the hands of angels",
+        "From the sea",
+        "By fire",
+        "By the word of the LORD"
+      ],
+      "answer": 3,
+      "explanation": "By the word of the LORD the heavens were made, and all the stars by the breath of His mouth.",
+      "ref": "Ps 33:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is a vain hope for deliverance?",
+      "choices": ["Prayer", "A horse", "A friend", "A shield"],
+      "answer": 1,
+      "explanation": "A horse is a vain hope for salvation",
+      "ref": "Ps 33:17"
+    }
+  ],
+  "status": "draft"
+}

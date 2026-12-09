@@ -1,0 +1,37 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "event:david-at-gath"
+    },
+    {
+      "at": "1-22",
+      "to": "word:acrostic"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Taste and see",
+      "place": "gath",
+      "cast": ["david", "achish"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "1 Samuel 21 names the king of Gath Achish. Abimelech may have been a royal title, like Pharaoh."
+        }
+      ]
+    },
+    {
+      "at": "11-22",
+      "title": "Come, children, listen to me",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "John 19:36 quotes a verse like this one when the soldiers did not break Jesus’ legs."
+        }
+      ]
+    }
+  ]
+}

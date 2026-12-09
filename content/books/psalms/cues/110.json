@@ -1,0 +1,26 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "idea:priest-and-king"
+    },
+    {
+      "at": "4",
+      "to": "name:melchizedek"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Sit at My right hand",
+      "place": "jerusalem",
+      "cast": ["david", "melchizedek"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The New Testament quotes this psalm more than any other."
+        }
+      ]
+    }
+  ]
+}

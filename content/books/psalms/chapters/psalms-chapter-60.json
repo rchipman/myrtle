@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-60",
+  "book": "psalms",
+  "chapter": 60,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many Edomites did Joab strike down in the Valley of Salt?",
+      "choices": ["12,000", "10,000", "500", "100,000"],
+      "answer": 0,
+      "explanation": "When he fought Aram-naharaim and Aram-zobah, and Joab returned and struck down 12,000 Edomites in the Valley of Salt.",
+      "ref": "Ps 60:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God call Moab?",
+      "choices": [
+        "His footstool",
+        "His treasure",
+        "His washbasin",
+        "His helmet"
+      ],
+      "answer": 2,
+      "explanation": "Moab is My washbasin",
+      "ref": "Ps 60:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is worthless, says the psalm?",
+      "choices": [
+        "The help of man",
+        "The law of God",
+        "The prayer of the poor",
+        "The temple"
+      ],
+      "answer": 0,
+      "explanation": "Give us aid against the enemy, for the help of man is worthless.",
+      "ref": "Ps 60:11"
+    }
+  ],
+  "status": "draft"
+}

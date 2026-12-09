@@ -1,0 +1,32 @@
+{
+  "id": "psalms-chapter-144",
+  "book": "psalms",
+  "chapter": 144,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God train David’s hands for?",
+      "choices": ["War", "Building", "Writing", "Music"],
+      "answer": 0,
+      "explanation": "Blessed be the LORD, my Rock, who trains my hands for war, my fingers for battle.",
+      "ref": "Ps 144:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is man like?",
+      "choices": ["A rock", "A lion", "A breath", "A tree"],
+      "answer": 2,
+      "explanation": "Man is like a breath",
+      "ref": "Ps 144:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What kind of song will David sing?",
+      "choices": ["A new song", "A sad song", "A love song", "A song of war"],
+      "answer": 0,
+      "explanation": "I will sing to You a new song, O God",
+      "ref": "Ps 144:9"
+    }
+  ],
+  "status": "draft"
+}

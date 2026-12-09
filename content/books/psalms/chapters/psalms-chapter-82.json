@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-82",
+  "book": "psalms",
+  "chapter": 82,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does God stand, according to Psalm 82?",
+      "choices": [
+        "In the temple",
+        "On Sinai",
+        "In the divine assembly",
+        "In Babylon"
+      ],
+      "answer": 2,
+      "explanation": "God presides in the divine assembly",
+      "ref": "Ps 82:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does God tell the judges to defend?",
+      "choices": [
+        "The weak and fatherless",
+        "The rich",
+        "The kings",
+        "Themselves"
+      ],
+      "answer": 0,
+      "explanation": "Defend the cause of the weak and fatherless",
+      "ref": "Ps 82:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God say to them?",
+      "choices": [
+        "You are dust",
+        "You are kings",
+        "You are gods",
+        "You are mine"
+      ],
+      "answer": 2,
+      "explanation": "I have said, ‘You are gods",
+      "ref": "Ps 82:6"
+    }
+  ],
+  "status": "draft"
+}

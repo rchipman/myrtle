@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-41",
+  "book": "psalms",
+  "chapter": 41,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who is blessed?",
+      "choices": [
+        "He who is strong",
+        "He who cares for the poor",
+        "He who has sons",
+        "He who builds"
+      ],
+      "answer": 1,
+      "explanation": "Blessed is the one who cares for the poor",
+      "ref": "Ps 41:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who lifted up his heel against the psalmist?",
+      "choices": [
+        "His brother",
+        "His son",
+        "The king",
+        "His close friend who shared his bread"
+      ],
+      "answer": 3,
+      "explanation": "Even my close friend whom I trusted, the one who shared my bread, has lifted up his heel against me.",
+      "ref": "Ps 41:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does the psalm end Book One?",
+      "choices": [
+        "Praise the LORD!",
+        "Blessed be the LORD, the God of Israel",
+        "Selah",
+        "Amen"
+      ],
+      "answer": 1,
+      "explanation": "Blessed be the LORD, the God of Israel, from everlasting to everlasting.",
+      "ref": "Ps 41:13"
+    }
+  ],
+  "status": "draft"
+}

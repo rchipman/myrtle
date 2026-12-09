@@ -1,0 +1,32 @@
+{
+  "id": "psalms-chapter-47",
+  "book": "psalms",
+  "chapter": 47,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalm call all peoples to do?",
+      "choices": ["Bow down", "Bring gifts", "Be silent", "Clap their hands"],
+      "answer": 3,
+      "explanation": "Clap your hands, all you peoples",
+      "ref": "Ps 47:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What sound goes with God’s going up?",
+      "choices": ["Thunder", "The sound of the horn", "Harps", "Silence"],
+      "answer": 1,
+      "explanation": "God has ascended amid shouts of joy, the LORD with the sound of the horn.",
+      "ref": "Ps 47:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Over what is God King?",
+      "choices": ["Israel only", "The temple", "The sea", "All the earth"],
+      "answer": 3,
+      "explanation": "For God is King of all the earth",
+      "ref": "Ps 47:7"
+    }
+  ],
+  "status": "draft"
+}

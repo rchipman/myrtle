@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "at": "8",
+      "to": "name:sinai"
+    },
+    {
+      "at": "15",
+      "to": "name:bashan"
+    },
+    {
+      "at": "18",
+      "to": "thing",
+      "title": "Quoted by Paul",
+      "text": "Paul quotes verse 18 in Ephesians 4:8 about Christ ascending and giving gifts to his people."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-18",
+      "title": "God arises",
+      "place": "sinai",
+      "cast": ["lord"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "He who rides on the clouds: a title Canaanites gave to Baal, here given to the LORD."
+        }
+      ]
+    },
+    {
+      "at": "19-35",
+      "title": "Procession into the sanctuary",
+      "place": "jerusalem",
+      "cast": ["lord"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Singers, musicians and girls with tambourines march into the sanctuary."
+        }
+      ]
+    }
+  ]
+}

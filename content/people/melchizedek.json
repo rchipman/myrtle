@@ -1,0 +1,45 @@
+{
+  "kind": "person",
+  "id": "melchizedek",
+  "name": "Melchizedek",
+  "aliases": [],
+  "say": {
+    "respell": "mel-KIZ-uh-dek"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "מַלְכִּי־צֶדֶק",
+    "translit": "Malki-tsedeq"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "King of Salem and priest of God Most High, who blessed Abraham with bread and wine. Psalm 110 names a king who is a priest forever in his order.",
+  "claims": [
+    {
+      "text": "Melchizedek king of Salem brought out bread and wine, blessed Abram, and Abram gave him a tenth of everything.",
+      "certainty": "scripture",
+      "refs": ["Gen 14:18-20"]
+    },
+    {
+      "text": "Psalm 110 says the LORD has sworn that the king is a priest forever in the order of Melchizedek.",
+      "certainty": "scripture",
+      "refs": ["Ps 110:4"]
+    },
+    {
+      "text": "Hebrews reads Psalm 110 as about Jesus, a high priest forever in the order of Melchizedek.",
+      "certainty": "scripture",
+      "refs": ["Heb 5:6", "Heb 7:1-17"]
+    },
+    {
+      "text": "Salem is usually taken to be Jerusalem, as Psalm 76 pairs Salem with Zion.",
+      "certainty": "consensus",
+      "refs": ["Ps 76:2"],
+      "sources": ["wikipedia-melchizedek"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 14:18-20", "Ps 110:4", "Heb 7:1-17"],
+    "people": ["abraham", "jesus"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

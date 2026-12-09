@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-80",
+  "book": "psalms",
+  "chapter": 80,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What line repeats through Psalm 80?",
+      "choices": [
+        "Restore us, and cause Your face to shine upon us",
+        "Praise the LORD",
+        "His loving devotion endures forever",
+        "Be still"
+      ],
+      "answer": 0,
+      "explanation": "Restore us, O God, and cause Your face to shine upon us, that we may be saved.",
+      "ref": "Ps 80:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God bring out of Egypt and plant?",
+      "choices": ["A cedar", "A fig tree", "A vine", "An olive tree"],
+      "answer": 2,
+      "explanation": "You uprooted a vine from Egypt",
+      "ref": "Ps 80:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What ravages the vine?",
+      "choices": ["The boar from the forest", "Locusts", "Lions", "Foxes"],
+      "answer": 0,
+      "explanation": "The boar from the forest ravages it, and the creatures of the field feed upon it.",
+      "ref": "Ps 80:13"
+    }
+  ],
+  "status": "draft"
+}

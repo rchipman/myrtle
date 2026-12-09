@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-103",
+  "book": "psalms",
+  "chapter": 103,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God do for all our diseases?",
+      "choices": ["Counts them", "Sends them", "Ignores them", "Heals them"],
+      "answer": 3,
+      "explanation": "He who forgives all your iniquities and heals all your diseases",
+      "ref": "Ps 103:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How far has God removed our transgressions from us?",
+      "choices": [
+        "As far as the sea",
+        "As far as the east is from the west",
+        "Up to the clouds",
+        "Beyond the hills"
+      ],
+      "answer": 1,
+      "explanation": "As far as the east is from the west, so far has He removed our transgressions from us.",
+      "ref": "Ps 103:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What are man’s days like?",
+      "choices": ["Iron", "Stone", "The stars", "Grass"],
+      "answer": 3,
+      "explanation": "As for man, his days are like grass—he blooms like a flower of the field",
+      "ref": "Ps 103:15"
+    }
+  ],
+  "status": "draft"
+}

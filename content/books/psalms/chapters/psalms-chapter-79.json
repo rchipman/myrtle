@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-79",
+  "book": "psalms",
+  "chapter": 79,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What have the nations done to Jerusalem?",
+      "choices": [
+        "Rebuilt it",
+        "Crowned it",
+        "Ignored it",
+        "Reduced it to rubble"
+      ],
+      "answer": 3,
+      "explanation": "they have defiled Your holy temple and reduced Jerusalem to rubble.",
+      "ref": "Ps 79:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the psalmist ask?",
+      "choices": [
+        "Who is like You?",
+        "How long, O LORD?",
+        "Where is Your temple?",
+        "Why do the nations rage?"
+      ],
+      "answer": 1,
+      "explanation": "How long, O LORD?",
+      "ref": "Ps 79:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will God’s people be called?",
+      "choices": [
+        "The lions of Judah",
+        "The stars of heaven",
+        "The kings of the earth",
+        "The sheep of His pasture"
+      ],
+      "answer": 3,
+      "explanation": "Then we Your people, the sheep of Your pasture, will thank You forever",
+      "ref": "Ps 79:13"
+    }
+  ],
+  "status": "draft"
+}

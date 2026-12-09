@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-7",
+  "book": "psalms",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose words is this psalm about, according to its heading?",
+      "choices": [
+        "Saul, son of Kish",
+        "Doeg the Edomite",
+        "Ahithophel",
+        "Cush, a Benjamite"
+      ],
+      "answer": 3,
+      "explanation": "concerning the words of Cush, a Benjamite",
+      "ref": "Ps 7:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happens to the one who digs a hole for others?",
+      "choices": [
+        "He finds water",
+        "He falls into it",
+        "He is rewarded",
+        "He builds a house"
+      ],
+      "answer": 1,
+      "explanation": "he has fallen into a pit of his own making",
+      "ref": "Ps 7:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God test?",
+      "choices": [
+        "Gold and silver",
+        "Kings and armies",
+        "Wind and fire",
+        "Hearts and minds"
+      ],
+      "answer": 3,
+      "explanation": "who searches hearts and minds",
+      "ref": "Ps 7:9"
+    }
+  ],
+  "status": "draft"
+}

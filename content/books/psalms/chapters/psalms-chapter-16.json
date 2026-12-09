@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-16",
+  "book": "psalms",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalmist call the LORD?",
+      "choices": [
+        "His portion and his cup",
+        "His sword and shield",
+        "His tower",
+        "His lamp"
+      ],
+      "answer": 0,
+      "explanation": "The LORD is my chosen portion and my cup",
+      "ref": "Ps 16:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where have the boundary lines fallen for him?",
+      "choices": [
+        "In the desert",
+        "By the sea",
+        "In pleasant places",
+        "In Egypt"
+      ],
+      "answer": 2,
+      "explanation": "The lines of my boundary have fallen in pleasant places",
+      "ref": "Ps 16:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will God not let His Holy One see?",
+      "choices": ["Decay", "Darkness", "Enemies", "War"],
+      "answer": 0,
+      "explanation": "nor will You let Your Holy One see decay",
+      "ref": "Ps 16:10"
+    }
+  ],
+  "status": "draft"
+}

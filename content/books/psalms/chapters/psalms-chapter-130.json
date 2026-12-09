@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-130",
+  "book": "psalms",
+  "chapter": 130,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "From where does the psalmist cry?",
+      "choices": [
+        "From the mountaintop",
+        "From the temple",
+        "Out of the depths",
+        "From Egypt"
+      ],
+      "answer": 2,
+      "explanation": "Out of the depths I cry to You, O LORD!",
+      "ref": "Ps 130:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who could stand if God kept track of iniquities?",
+      "choices": ["No one", "The priests", "The righteous", "The king"],
+      "answer": 0,
+      "explanation": "If You, O LORD, kept track of iniquities, then who, O Lord, could stand?",
+      "ref": "Ps 130:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who wait for the morning?",
+      "choices": ["Shepherds", "Farmers", "Watchmen", "Soldiers"],
+      "answer": 2,
+      "explanation": "My soul waits for the Lord more than watchmen wait for the morning—more than watchmen wait for the morning.",
+      "ref": "Ps 130:6"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,31 @@
+{
+  "cues": [
+    {
+      "at": "16",
+      "to": "word:selah"
+    },
+    {
+      "at": "1-10",
+      "to": "word:acrostic"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "I will tell of Your wonders",
+      "place": "jerusalem",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Zion is where God dwells in these psalms: a hill in Jerusalem and a name for the city."
+        }
+      ]
+    },
+    {
+      "at": "13-20",
+      "title": "Arise, O LORD",
+      "cast": ["david"]
+    }
+  ]
+}

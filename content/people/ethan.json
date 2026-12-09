@@ -1,0 +1,52 @@
+{
+  "kind": "person",
+  "id": "ethan",
+  "name": "Ethan the Ezrahite",
+  "aliases": ["Ethan"],
+  "say": {
+    "respell": "EE-thun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֵיתָן",
+    "translit": "Eitan"
+  },
+  "placeholder": "man",
+  "summary": "A wise man of Solomon’s day named in the heading of Psalm 89, the psalm that asks what became of God’s promise to David.",
+  "claims": [
+    {
+      "text": "Solomon was wiser than Ethan the Ezrahite, Heman, Calcol and Darda.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 4:31"]
+    },
+    {
+      "text": "Psalm 89 is headed “A Maskil of Ethan the Ezrahite.”",
+      "certainty": "scripture",
+      "refs": ["Ps 89:1"]
+    },
+    {
+      "text": "Whether this Ethan is the Levite singer Ethan of Chronicles, who led music with Heman and Asaph, is debated.",
+      "certainty": "debated",
+      "refs": ["1Chr 15:17-19", "1Kgs 4:31"],
+      "sources": ["wikipedia-psalm-89"],
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "Some readers think the wise man of Kings and the Levite singer of Chronicles are one person, so Psalm 89 comes from David’s temple singers.",
+          "sources": ["wikipedia-psalm-89"]
+        },
+        {
+          "label": "A name on a later psalm",
+          "text": "Many scholars think Psalm 89 laments the fall of David’s line and was written long after Solomon, perhaps after the exile began. The heading may honor a famous singer rather than name the writer.",
+          "sources": ["wikipedia-psalm-89"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 4:31", "1Chr 15:17-19", "Ps 89:1"],
+    "people": ["heman", "asaph", "solomon", "david"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

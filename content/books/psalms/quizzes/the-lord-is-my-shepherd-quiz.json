@@ -1,0 +1,59 @@
+{
+  "id": "the-lord-is-my-shepherd-quiz",
+  "idea": "the-lord-is-my-shepherd",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does the shepherd lead in Psalm 23?",
+      "choices": [
+        "To the high mountains",
+        "Into the city",
+        "Across the desert",
+        "Beside quiet waters"
+      ],
+      "answer": 3,
+      "explanation": "He makes me lie down in green pastures; He leads me beside quiet waters.",
+      "ref": "Ps 23:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the host do for the guest?",
+      "choices": [
+        "Anoints his head with oil",
+        "Washes his feet",
+        "Gives him a ring",
+        "Gives him a new name"
+      ],
+      "answer": 0,
+      "explanation": "You anoint my head with oil; my cup overflows.",
+      "ref": "Ps 23:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Why will the psalmist fear no evil?",
+      "choices": [
+        "Because he has no enemies",
+        "Because God is with him",
+        "Because the valley is short",
+        "Because he is strong"
+      ],
+      "answer": 1,
+      "explanation": "I will fear no evil, for You are with me.",
+      "ref": "Ps 23:4",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who quoted Psalm 91 to Jesus?",
+      "choices": ["Peter", "The high priest", "The devil", "A Pharisee"],
+      "answer": 2,
+      "explanation": "The devil quoted Psalm 91:11-12 when he tempted Jesus at the temple.",
+      "ref": "Matt 4:6",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-67",
+  "book": "psalms",
+  "chapter": 67,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalm ask God to make shine upon us?",
+      "choices": ["His sword", "The sun", "His lamp", "His face"],
+      "answer": 3,
+      "explanation": "May God be gracious to us and bless us, and cause His face to shine upon us, Selah",
+      "ref": "Ps 67:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the psalm ask the nations to do?",
+      "choices": [
+        "Bow to Israel",
+        "Be glad and sing for joy",
+        "Bring tribute",
+        "Go home"
+      ],
+      "answer": 1,
+      "explanation": "Let the nations be glad and sing for joy, for You judge the peoples justly and lead the nations of the earth.",
+      "ref": "Ps 67:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What has the earth yielded?",
+      "choices": ["Its gold", "Its kings", "Its dead", "Its harvest"],
+      "answer": 3,
+      "explanation": "The earth has yielded its harvest",
+      "ref": "Ps 67:6"
+    }
+  ],
+  "status": "draft"
+}

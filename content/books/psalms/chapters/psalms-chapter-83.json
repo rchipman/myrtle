@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-83",
+  "book": "psalms",
+  "chapter": 83,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do the enemies plan?",
+      "choices": [
+        "To make peace",
+        "To trade",
+        "To move away",
+        "To wipe out Israel as a nation"
+      ],
+      "answer": 3,
+      "explanation": "saying, Come, let us erase them as a nation",
+      "ref": "Ps 83:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does the psalm remember at the Kishon?",
+      "choices": ["Pharaoh", "Sisera and Jabin", "Og", "Goliath"],
+      "answer": 1,
+      "explanation": "Do to them as You did to Midian, as to Sisera and Jabin at the River Kishon",
+      "ref": "Ps 83:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does it ask the enemies to become like?",
+      "choices": [
+        "Stars",
+        "Mountains",
+        "Lions",
+        "Tumbleweed and chaff before the wind"
+      ],
+      "answer": 3,
+      "explanation": "Make them like tumbleweed, O my God, like chaff before the wind.",
+      "ref": "Ps 83:13"
+    }
+  ],
+  "status": "draft"
+}

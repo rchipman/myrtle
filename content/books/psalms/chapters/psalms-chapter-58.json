@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-58",
+  "book": "psalms",
+  "chapter": 58,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom does the psalm address?",
+      "choices": [
+        "The priests",
+        "The prophets",
+        "The rulers who judge unjustly",
+        "The children"
+      ],
+      "answer": 2,
+      "explanation": "Do you indeed speak justly, O rulers?",
+      "ref": "Ps 58:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What are the wicked compared to?",
+      "choices": [
+        "A deaf cobra",
+        "A roaring lion",
+        "A wild ox",
+        "A gentle lamb"
+      ],
+      "answer": 0,
+      "explanation": "Their venom is like the venom of a snake, like a cobra that shuts its ears",
+      "ref": "Ps 58:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will men say at the end?",
+      "choices": [
+        "Surely the wicked prosper",
+        "The king is dead",
+        "Surely there is a God who judges the earth",
+        "The temple is fallen"
+      ],
+      "answer": 2,
+      "explanation": "There is surely a God who judges the earth!",
+      "ref": "Ps 58:11"
+    }
+  ],
+  "status": "draft"
+}

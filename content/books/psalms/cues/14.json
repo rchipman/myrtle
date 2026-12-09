@@ -1,0 +1,27 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "thing",
+      "title": "Quoted by Paul",
+      "text": "Paul strings verses 1 to 3 together in Romans 3 to show that all people have sinned."
+    },
+    {
+      "at": "7",
+      "to": "name:jerusalem"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The fool says there is no God",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Psalm 53 is almost the same psalm, with God in place of the LORD."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-122",
+  "book": "psalms",
+  "chapter": 122,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When was the psalmist glad?",
+      "choices": [
+        "When the king came",
+        "When the rain fell",
+        "When they said, Let us go to the house of the LORD",
+        "When the war ended"
+      ],
+      "answer": 2,
+      "explanation": "I was glad when they said to me, “Let us go to the house of the LORD.”",
+      "ref": "Ps 122:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where are their feet standing?",
+      "choices": [
+        "Within the gates of Jerusalem",
+        "On the shore",
+        "On Sinai",
+        "In Egypt"
+      ],
+      "answer": 0,
+      "explanation": "Our feet are standing in your gates, O Jerusalem.",
+      "ref": "Ps 122:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the psalm call us to pray for?",
+      "choices": ["Rain", "Victory", "The peace of Jerusalem", "Riches"],
+      "answer": 2,
+      "explanation": "Pray for the peace of Jerusalem",
+      "ref": "Ps 122:6"
+    }
+  ],
+  "status": "draft"
+}

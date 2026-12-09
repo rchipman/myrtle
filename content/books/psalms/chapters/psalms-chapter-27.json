@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-27",
+  "book": "psalms",
+  "chapter": 27,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does David call the LORD in the first line?",
+      "choices": [
+        "My shield and my sword",
+        "My rock and my tower",
+        "My song",
+        "My light and my salvation"
+      ],
+      "answer": 3,
+      "explanation": "The LORD is my light and my salvation—whom shall I fear?",
+      "ref": "Ps 27:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What one thing does David ask of the LORD?",
+      "choices": [
+        "To defeat his enemies",
+        "To dwell in the house of the LORD all his days",
+        "To live long",
+        "To be rich"
+      ],
+      "answer": 1,
+      "explanation": "to dwell in the house of the LORD all the days of my life, to gaze on the beauty of the LORD and seek Him in His temple.",
+      "ref": "Ps 27:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who will receive him if his father and mother forsake him?",
+      "choices": ["His brothers", "The king", "The priests", "The LORD"],
+      "answer": 3,
+      "explanation": "Though my father and mother forsake me, the LORD will receive me.",
+      "ref": "Ps 27:10"
+    }
+  ],
+  "status": "draft"
+}

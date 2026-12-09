@@ -1,0 +1,82 @@
+{
+  "id": "songs-of-ascents",
+  "book": "psalms",
+  "arc": "book-five",
+  "order": 14,
+  "title": "I lift up my eyes to the hills: the songs of ascents",
+  "body": [
+    "Fifteen short psalms in a row, 120 to 134, carry the heading “A song of ascents.” Jerusalem sits high in the hills, and anyone coming to the temple went up. Many readers think pilgrims sang these songs on the road to the three great feasts.",
+    "They read like a journey. Psalm 120 starts far away among enemies. Psalm 121 looks to the hills: “From where does my help come? My help comes from the LORD.” Psalm 122 arrives: “Our feet are standing in your gates, O Jerusalem.” The last, Psalm 134, blesses the servants who stand in the temple at night.",
+    "In between are songs of ordinary life: a house the LORD must build, children like arrows, a quiet soul like a weaned child, brothers living in harmony. Psalm 126 remembers the return from captivity: “we were like dreamers.”"
+  ],
+  "heads": ["The road up", "Ordinary life on the way"],
+  "verses": ["Ps 120:1-7", "Ps 121:1-122:9", "Ps 126:1-6"],
+  "deeper": [
+    "The Mishnah says the Levites sang on the fifteen steps between two courts of the temple, and some link the fifteen songs to those steps.",
+    "Jews sing Psalm 126 before the grace after meals on the Sabbath. Psalm 121 is often placed in a room where a baby is born.",
+    "Four of the songs carry David’s name, 122, 124, 131 and 133, and one, Psalm 127, carries Solomon’s."
+  ],
+  "quotes": [
+    {
+      "ref": "Ps 121:1",
+      "translation": "BSB",
+      "text": "I lift up my eyes to the hills. From where does my help come?"
+    },
+    {
+      "ref": "Ps 121:2",
+      "translation": "BSB",
+      "text": "My help comes from the LORD, the Maker of heaven and earth."
+    },
+    {
+      "ref": "Ps 122:2",
+      "translation": "BSB",
+      "text": "Our feet are standing in your gates, O Jerusalem."
+    }
+  ],
+  "whereToRead": ["Ps 120-134"],
+  "claims": [
+    {
+      "text": "Psalms 120 to 134 each carry the heading “A song of ascents.”",
+      "certainty": "scripture",
+      "refs": ["Ps 120:1", "Ps 134:1"]
+    },
+    {
+      "text": "Psalm 126 remembers when the LORD restored the captives of Zion.",
+      "certainty": "scripture",
+      "refs": ["Ps 126:1"]
+    },
+    {
+      "text": "What “ascents” means is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-song-of-ascents"],
+      "positions": [
+        {
+          "label": "Pilgrims going up",
+          "text": "Many think pilgrims sang them going up to Jerusalem for the three feasts.",
+          "sources": ["wikipedia-song-of-ascents"]
+        },
+        {
+          "label": "The temple steps",
+          "text": "Some link them to the fifteen steps of the temple, where the Mishnah says Levites sang.",
+          "sources": ["wikipedia-song-of-ascents"]
+        },
+        {
+          "label": "The return from exile",
+          "text": "Others think they were gathered after the exile, for the people going up from Babylon.",
+          "sources": ["wikipedia-song-of-ascents"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Ps 120:1-134:3", "Ezra 7:9"],
+    "people": ["david", "solomon"],
+    "places": ["jerusalem", "zion", "jerusalem-temple"],
+    "themes": ["faith", "blessing", "hope"]
+  },
+  "card": {
+    "summary": "Fifteen songs for the road up to Jerusalem: I lift up my eyes to the hills. From where does my help come? My help comes from the LORD.",
+    "quote": 0
+  },
+  "status": "draft"
+}

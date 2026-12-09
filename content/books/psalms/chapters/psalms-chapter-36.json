@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-36",
+  "book": "psalms",
+  "chapter": 36,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How far does God’s loving devotion reach?",
+      "choices": ["To the heavens", "To the sea", "To Egypt", "To the hills"],
+      "answer": 0,
+      "explanation": "Your loving devotion, O LORD, reaches to the heavens, Your faithfulness to the clouds.",
+      "ref": "Ps 36:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where do people take refuge?",
+      "choices": [
+        "In a fortress",
+        "In the temple",
+        "In the shadow of God’s wings",
+        "In caves"
+      ],
+      "answer": 2,
+      "explanation": "How precious is Your loving devotion, O God, that the children of men take refuge in the shadow of Your wings!",
+      "ref": "Ps 36:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is with God?",
+      "choices": [
+        "The fountain of life",
+        "The book of kings",
+        "The keys of Sheol",
+        "The ark"
+      ],
+      "answer": 0,
+      "explanation": "For with You is the fountain of life",
+      "ref": "Ps 36:9"
+    }
+  ],
+  "status": "draft"
+}

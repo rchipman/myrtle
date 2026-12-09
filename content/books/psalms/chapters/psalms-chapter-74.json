@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-74",
+  "book": "psalms",
+  "chapter": 74,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What has the enemy destroyed?",
+      "choices": [
+        "The palace",
+        "The fields",
+        "Everything in the sanctuary",
+        "The walls of Babylon"
+      ],
+      "answer": 2,
+      "explanation": "Turn Your steps to the everlasting ruins, to everything in the sanctuary the enemy has destroyed.",
+      "ref": "Ps 74:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is no longer among them?",
+      "choices": ["Any prophet", "Any king", "Any harvest", "Any priest"],
+      "answer": 0,
+      "explanation": "There is no longer any prophet.",
+      "ref": "Ps 74:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the psalm say God crushed?",
+      "choices": [
+        "The walls of Jericho",
+        "The horns of the altar",
+        "The heads of Leviathan",
+        "The idols of Egypt"
+      ],
+      "answer": 2,
+      "explanation": "You crushed the heads of Leviathan",
+      "ref": "Ps 74:14"
+    }
+  ],
+  "status": "draft"
+}

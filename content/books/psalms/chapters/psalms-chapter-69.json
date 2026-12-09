@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-69",
+  "book": "psalms",
+  "chapter": 69,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Up to where have the waters risen?",
+      "choices": [
+        "Up to the hills",
+        "Up to his neck",
+        "To the gate",
+        "To the roof"
+      ],
+      "answer": 1,
+      "explanation": "Save me, O God, for the waters are up to my neck.",
+      "ref": "Ps 69:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What has consumed the psalmist?",
+      "choices": ["Fear of men", "Hunger", "Old age", "Zeal for God’s house"],
+      "answer": 3,
+      "explanation": "because zeal for Your house has consumed me, and the insults of those who insult You have fallen on me.",
+      "ref": "Ps 69:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did they give him for his thirst?",
+      "choices": ["Wine", "Vinegar", "Water", "Milk"],
+      "answer": 1,
+      "explanation": "They poisoned my food with gall and gave me vinegar to quench my thirst.",
+      "ref": "Ps 69:21"
+    }
+  ],
+  "status": "draft"
+}

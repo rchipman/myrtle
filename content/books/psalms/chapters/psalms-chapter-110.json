@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-110",
+  "book": "psalms",
+  "chapter": 110,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the LORD say to the psalmist’s Lord?",
+      "choices": [
+        "Go to Egypt",
+        "Build My house",
+        "Sit at My right hand",
+        "Rest now"
+      ],
+      "answer": 2,
+      "explanation": "“Sit at My right hand until I make Your enemies a footstool for Your feet.”",
+      "ref": "Ps 110:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "In what order is he a priest forever?",
+      "choices": [
+        "The order of Melchizedek",
+        "The order of Aaron",
+        "The order of Levi",
+        "The order of Moses"
+      ],
+      "answer": 0,
+      "explanation": "“You are a priest forever in the order of Melchizedek.”",
+      "ref": "Ps 110:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "From where will the LORD extend his scepter?",
+      "choices": ["Sinai", "Babylon", "Zion", "Egypt"],
+      "answer": 2,
+      "explanation": "The LORD extends Your mighty scepter from Zion",
+      "ref": "Ps 110:2"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:korah"
+    },
+    {
+      "at": "1",
+      "to": "idea:god-is-our-refuge"
+    },
+    {
+      "at": "6",
+      "to": "name:mount-hermon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "As the deer pants",
+      "place": "mount-hermon",
+      "cast": ["korah"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "He remembers leading the festival crowd up to the house of God, and now he is far away."
+        }
+      ]
+    },
+    {
+      "at": "6-11",
+      "title": "Deep calls to deep",
+      "place": "mount-hermon",
+      "cast": ["korah"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "The land of the Jordan, Hermon and Mount Mizar: the singer is far to the north, near the sources of the Jordan."
+        }
+      ]
+    }
+  ]
+}

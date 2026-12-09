@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-142",
+  "book": "psalms",
+  "chapter": 142,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was David when he prayed this?",
+      "choices": [
+        "In the palace",
+        "In Egypt",
+        "In the cave",
+        "On the battlefield"
+      ],
+      "answer": 2,
+      "explanation": "A Maskil of David, when he was in the cave.",
+      "ref": "Ps 142:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who cares for his soul?",
+      "choices": ["No one", "His brothers", "The king", "The priests"],
+      "answer": 0,
+      "explanation": "no one cares for my soul.",
+      "ref": "Ps 142:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does he ask God to free his soul from?",
+      "choices": ["Sheol", "Egypt", "Prison", "The sea"],
+      "answer": 2,
+      "explanation": "Free my soul from prison, that I may praise Your name.",
+      "ref": "Ps 142:7"
+    }
+  ],
+  "status": "draft"
+}

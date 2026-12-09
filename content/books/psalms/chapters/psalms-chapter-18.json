@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-18",
+  "book": "psalms",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "According to the heading, from whose hand had God delivered David?",
+      "choices": [
+        "Pharaoh",
+        "Goliath alone",
+        "Saul and all his enemies",
+        "Absalom"
+      ],
+      "answer": 2,
+      "explanation": "from the hand of Saul",
+      "ref": "Ps 18:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does David call the LORD?",
+      "choices": [
+        "My rock, my fortress and my deliverer",
+        "My shepherd",
+        "My father",
+        "My lamp"
+      ],
+      "answer": 0,
+      "explanation": "The LORD is my rock, my fortress, and my deliverer",
+      "ref": "Ps 18:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "With God’s help, what can David scale?",
+      "choices": ["A river", "A mountain", "A wall", "A chariot"],
+      "answer": 2,
+      "explanation": "with my God I can scale a wall",
+      "ref": "Ps 18:29"
+    }
+  ],
+  "status": "draft"
+}

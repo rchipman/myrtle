@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-3",
+  "book": "psalms",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "From whom was David fleeing when he wrote Psalm 3?",
+      "choices": [
+        "King Saul",
+        "The Philistines",
+        "Doeg the Edomite",
+        "His son Absalom"
+      ],
+      "answer": 3,
+      "explanation": "when he fled from his son Absalom",
+      "ref": "Ps 3:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does David call God?",
+      "choices": [
+        "A tower of iron",
+        "A shield around me",
+        "A cloud by day",
+        "A rock in the sea"
+      ],
+      "answer": 1,
+      "explanation": "a shield around me",
+      "ref": "Ps 3:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did David do though his enemies were many?",
+      "choices": [
+        "He ran to Egypt",
+        "He called for his army",
+        "He hid in a cave",
+        "He lay down and slept"
+      ],
+      "answer": 3,
+      "explanation": "I lie down and sleep",
+      "ref": "Ps 3:5"
+    }
+  ],
+  "status": "draft"
+}

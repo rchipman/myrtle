@@ -1,0 +1,76 @@
+{
+  "id": "tell-the-next-generation",
+  "book": "psalms",
+  "arc": "book-four",
+  "order": 11,
+  "title": "Tell the next generation: the history psalms",
+  "body": [
+    "Some psalms tell Israel’s story. Psalm 78, a long song of Asaph, opens like a teacher: “I will open my mouth in parables.” The things our fathers told us, it says, “we will not hide them from their children.” Then it tells of the exodus, the manna, and Israel’s stubborn heart in the wilderness.",
+    "Psalms 105 and 106 are a pair at the end of Book Four. Psalm 105 tells the story as God’s faithfulness: Abraham, Joseph, the plagues, the sea. Psalm 106 tells the same story as Israel’s failure: “We have sinned like our fathers.”",
+    "Together they hold both sides of the past. God remembered his covenant; the people forgot. Psalm 106 ends in exile with a prayer: “gather us from the nations.” The story is told so the next generation will trust God and not repeat their fathers’ mistakes."
+  ],
+  "heads": ["Two tellings of one story", "Why tell it?"],
+  "verses": ["Ps 78:1-8", "Ps 105:1-45", "Ps 106:6-48"],
+  "deeper": [
+    "Matthew 13:35 quotes Psalm 78:2 to explain why Jesus taught in parables. John 6:31 quotes the manna verse, “He gave them bread from heaven to eat.”",
+    "Psalm 78 has 72 verses, the second longest psalm after Psalm 119.",
+    "Psalm 136 retells the same story as a litany, with every line answered by “His loving devotion endures forever.” Jewish tradition calls it the Great Hallel."
+  ],
+  "quotes": [
+    {
+      "ref": "Ps 78:4",
+      "translation": "BSB",
+      "text": "We will not hide them from their children but will declare to the next generation the praises of the LORD and His might and the wonders He has performed."
+    },
+    {
+      "ref": "Ps 106:6",
+      "translation": "BSB",
+      "text": "We have sinned like our fathers; we have done wrong and acted wickedly."
+    },
+    {
+      "ref": "Ps 105:8",
+      "translation": "BSB",
+      "text": "He remembers His covenant forever, the word He ordained for a thousand generations—"
+    }
+  ],
+  "whereToRead": ["Ps 78", "Ps 105", "Ps 106", "Ps 136"],
+  "claims": [
+    {
+      "text": "Psalm 78 tells Israel’s story so the next generation will put their trust in God.",
+      "certainty": "scripture",
+      "refs": ["Ps 78:4-7"]
+    },
+    {
+      "text": "Psalm 105 praises God for keeping his covenant with Abraham, and Psalm 106 confesses that Israel sinned like their fathers.",
+      "certainty": "scripture",
+      "refs": ["Ps 105:8-9", "Ps 106:6"]
+    },
+    {
+      "text": "Matthew quotes Psalm 78:2 about Jesus speaking in parables.",
+      "certainty": "scripture",
+      "refs": ["Ps 78:2", "Matt 13:34-35"]
+    },
+    {
+      "text": "Psalms 78, 105 and 106 are often grouped as the history psalms.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-psalm-78"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Ps 78:1-72",
+      "Ps 105:1-45",
+      "Ps 106:1-48",
+      "Ps 136:1-26",
+      "Matt 13:35"
+    ],
+    "people": ["asaph", "moses", "abraham", "joseph", "aaron"],
+    "places": ["egypt", "red-sea", "mount-sinai"],
+    "themes": ["covenant", "redemption", "sin"]
+  },
+  "card": {
+    "summary": "Psalms 78, 105 and 106 retell Israel’s story, God’s faithfulness and the people’s failure, so the next generation will trust God.",
+    "quote": 0
+  },
+  "status": "draft"
+}

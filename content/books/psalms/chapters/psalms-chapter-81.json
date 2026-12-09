@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-81",
+  "book": "psalms",
+  "chapter": 81,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When does the psalm call for the ram’s horn to sound?",
+      "choices": [
+        "At midnight",
+        "At the New Moon and full moon",
+        "At harvest only",
+        "At a funeral"
+      ],
+      "answer": 1,
+      "explanation": "Sound the ram’s horn at the New Moon, and at the full moon on the day of our Feast.",
+      "ref": "Ps 81:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did God test Israel?",
+      "choices": [
+        "At the Red Sea",
+        "At Jericho",
+        "At Shiloh",
+        "At the waters of Meribah"
+      ],
+      "answer": 3,
+      "explanation": "I tested you at the waters of Meribah.",
+      "ref": "Ps 81:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What would God feed Israel with?",
+      "choices": [
+        "Manna",
+        "The finest wheat and honey from the rock",
+        "Quail",
+        "Bread and wine"
+      ],
+      "answer": 1,
+      "explanation": "with honey from the rock I would satisfy you.",
+      "ref": "Ps 81:16"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-38",
+  "book": "psalms",
+  "chapter": 38,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What has pierced the psalmist?",
+      "choices": ["A spear", "Thorns", "God’s arrows", "A sword"],
+      "answer": 2,
+      "explanation": "For Your arrows have pierced me deeply, and Your hand has pressed down on me.",
+      "ref": "Ps 38:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What has gone over his head?",
+      "choices": ["His iniquities", "The waters", "His enemies", "The clouds"],
+      "answer": 0,
+      "explanation": "For my iniquities have overwhelmed me",
+      "ref": "Ps 38:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who shun his disease?",
+      "choices": [
+        "His enemies",
+        "The priests",
+        "His beloved and friends",
+        "The king’s men"
+      ],
+      "answer": 2,
+      "explanation": "My beloved and friends shun my disease, and my kinsmen stand at a distance.",
+      "ref": "Ps 38:11"
+    }
+  ],
+  "status": "draft"
+}

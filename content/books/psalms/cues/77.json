@@ -1,0 +1,27 @@
+{
+  "cues": [
+    {
+      "at": "16-19",
+      "to": "event:israel-crosses-the-sea"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Will the Lord reject forever?",
+      "cast": ["asaph", "jeduthun"]
+    },
+    {
+      "at": "10-20",
+      "title": "Your way was through the sea",
+      "place": "red-sea",
+      "cast": ["moses", "aaron"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The psalm ends suddenly with Moses and Aaron leading the flock, as if the memory itself is the answer."
+        }
+      ]
+    }
+  ]
+}

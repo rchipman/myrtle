@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-100",
+  "book": "psalms",
+  "chapter": 100,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom does Psalm 100 call to shout for joy?",
+      "choices": ["All the earth", "Only Israel", "Only priests", "The kings"],
+      "answer": 0,
+      "explanation": "Make a joyful noise to the LORD, all the earth.",
+      "ref": "Ps 100:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What are we, according to verse 3?",
+      "choices": [
+        "Kings and priests",
+        "Dust and ashes",
+        "His people and the sheep of His pasture",
+        "Strangers"
+      ],
+      "answer": 2,
+      "explanation": "we are His people, and the sheep of His pasture.",
+      "ref": "Ps 100:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "How should we enter His gates?",
+      "choices": [
+        "With thanksgiving",
+        "With weeping",
+        "With gifts of gold",
+        "In silence"
+      ],
+      "answer": 0,
+      "explanation": "Enter His gates with thanksgiving and His courts with praise",
+      "ref": "Ps 100:4"
+    }
+  ],
+  "status": "draft"
+}

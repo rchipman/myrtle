@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-126",
+  "book": "psalms",
+  "chapter": 126,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When the LORD restored the captives of Zion, what were they like?",
+      "choices": [
+        "Like soldiers",
+        "Like old men",
+        "Like dreamers",
+        "Like strangers"
+      ],
+      "answer": 2,
+      "explanation": "When the LORD restored the captives of Zion, we were like dreamers.",
+      "ref": "Ps 126:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the psalm compare the restoration to?",
+      "choices": [
+        "Streams in the Negev",
+        "Snow on Hermon",
+        "Rain on the sea",
+        "Wind in the trees"
+      ],
+      "answer": 0,
+      "explanation": "Restore our captives, O LORD, like streams in the Negev.",
+      "ref": "Ps 126:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "How will those who sow in tears reap?",
+      "choices": [
+        "In silence",
+        "With weeping",
+        "With shouts of joy",
+        "With fear"
+      ],
+      "answer": 2,
+      "explanation": "Those who sow in tears will reap with shouts of joy.",
+      "ref": "Ps 126:5"
+    }
+  ],
+  "status": "draft"
+}

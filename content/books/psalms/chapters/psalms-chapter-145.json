@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-145",
+  "book": "psalms",
+  "chapter": 145,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is great and highly praised?",
+      "choices": ["The king", "The LORD", "The temple", "The sea"],
+      "answer": 1,
+      "explanation": "Great is the LORD and greatly to be praised",
+      "ref": "Ps 145:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "To whom is the LORD good?",
+      "choices": ["Only the priests", "Only Israel", "Only the rich", "All"],
+      "answer": 3,
+      "explanation": "The LORD is good to all",
+      "ref": "Ps 145:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What kind of kingdom does God have?",
+      "choices": [
+        "A small kingdom",
+        "An everlasting kingdom",
+        "A short kingdom",
+        "A kingdom by the sea"
+      ],
+      "answer": 1,
+      "explanation": "Your kingdom is an everlasting kingdom, and Your dominion endures through all generations.",
+      "ref": "Ps 145:13"
+    }
+  ],
+  "status": "draft"
+}

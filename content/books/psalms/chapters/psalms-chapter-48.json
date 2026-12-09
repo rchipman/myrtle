@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-48",
+  "book": "psalms",
+  "chapter": 48,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Psalm 48 compare Mount Zion to?",
+      "choices": [
+        "Like the peaks of Zaphon",
+        "Like the sea",
+        "Like the desert",
+        "Like Egypt"
+      ],
+      "answer": 0,
+      "explanation": "Beautiful in loftiness, the joy of all the earth, like the peaks of Zaphon is Mount Zion, the city of the great King.",
+      "ref": "Ps 48:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God shatter with the east wind?",
+      "choices": [
+        "The walls of Babylon",
+        "The towers of Egypt",
+        "The ships of Tarshish",
+        "The idols"
+      ],
+      "answer": 2,
+      "explanation": "With a wind from the east You wrecked the ships of Tarshish.",
+      "ref": "Ps 48:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the psalm invite people to count?",
+      "choices": ["Zion’s towers", "The stars", "The tribes", "The kings"],
+      "answer": 0,
+      "explanation": "March around Zion, encircle her, count her towers",
+      "ref": "Ps 48:12"
+    }
+  ],
+  "status": "draft"
+}

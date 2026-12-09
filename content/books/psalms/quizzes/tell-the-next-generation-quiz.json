@@ -1,0 +1,64 @@
+{
+  "id": "tell-the-next-generation-quiz",
+  "idea": "tell-the-next-generation",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Psalm 78 say it will speak?",
+      "choices": [
+        "In parables",
+        "In riddles of fire",
+        "In silence",
+        "In tongues"
+      ],
+      "answer": 0,
+      "explanation": "I will open my mouth in parables.",
+      "ref": "Ps 78:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who must hear the praises of the LORD, according to Psalm 78?",
+      "choices": [
+        "Only the priests",
+        "The next generation",
+        "The kings of the earth",
+        "The angels"
+      ],
+      "answer": 1,
+      "explanation": "We will declare to the next generation the praises of the LORD.",
+      "ref": "Ps 78:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Psalm 106 tell Israel’s story?",
+      "choices": [
+        "As a love song",
+        "As a list of kings",
+        "As a confession of sin",
+        "As a curse on Egypt"
+      ],
+      "answer": 2,
+      "explanation": "We have sinned like our fathers; we have done wrong and acted wickedly.",
+      "ref": "Ps 106:6",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Psalm 106 ask God to do at the end?",
+      "choices": [
+        "Build a new temple",
+        "Destroy Egypt",
+        "Raise up a judge",
+        "Gather us from the nations"
+      ],
+      "answer": 3,
+      "explanation": "Save us, O LORD our God, and gather us from the nations.",
+      "ref": "Ps 106:47",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

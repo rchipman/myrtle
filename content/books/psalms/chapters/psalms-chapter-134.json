@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-134",
+  "book": "psalms",
+  "chapter": 134,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who stand by night in the house of the LORD?",
+      "choices": [
+        "The kings",
+        "The soldiers",
+        "The servants of the LORD",
+        "The merchants"
+      ],
+      "answer": 2,
+      "explanation": "Come, bless the LORD, all you servants of the LORD who serve by night in the house of the LORD!",
+      "ref": "Ps 134:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What should they lift up in the sanctuary?",
+      "choices": [
+        "Their hands",
+        "Their swords",
+        "The ark",
+        "Their voices only"
+      ],
+      "answer": 0,
+      "explanation": "Lift up your hands to the sanctuary and bless the LORD!",
+      "ref": "Ps 134:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "From where will the LORD bless you?",
+      "choices": ["From Sinai", "From Egypt", "From Zion", "From the sea"],
+      "answer": 2,
+      "explanation": "May the LORD, the Maker of heaven and earth, bless you from Zion.",
+      "ref": "Ps 134:3"
+    }
+  ],
+  "status": "draft"
+}

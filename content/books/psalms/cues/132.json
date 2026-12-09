@@ -1,0 +1,30 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "idea:songs-of-ascents"
+    },
+    {
+      "at": "6",
+      "to": "event:ark-brought-to-zion"
+    },
+    {
+      "at": "6",
+      "to": "name:ephrathah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-18",
+      "title": "Remember David",
+      "place": "kiriath-jearim",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "The fields of Jaar may be Kiriath-jearim, where the ark rested for twenty years."
+        }
+      ]
+    }
+  ]
+}

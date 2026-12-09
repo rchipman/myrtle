@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-28",
+  "book": "psalms",
+  "chapter": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalmist fear if God is silent?",
+      "choices": [
+        "Being like those descending to the Pit",
+        "Losing his crown",
+        "Being forgotten by men",
+        "Losing his home"
+      ],
+      "answer": 0,
+      "explanation": "For if You remain silent, I will be like those descending to the Pit.",
+      "ref": "Ps 28:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Toward what does he lift his hands?",
+      "choices": ["The hills", "The stars", "God’s holy sanctuary", "The sea"],
+      "answer": 2,
+      "explanation": "Hear my cry for mercy when I call to You for help, when I lift up my hands toward Your holy sanctuary.",
+      "ref": "Ps 28:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does he call the LORD?",
+      "choices": [
+        "My strength and my shield",
+        "My shepherd",
+        "My fortress",
+        "My lamp"
+      ],
+      "answer": 0,
+      "explanation": "The LORD is my strength and my shield",
+      "ref": "Ps 28:7"
+    }
+  ],
+  "status": "draft"
+}

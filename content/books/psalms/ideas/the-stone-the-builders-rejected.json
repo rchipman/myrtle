@@ -1,0 +1,100 @@
+{
+  "id": "the-stone-the-builders-rejected",
+  "book": "psalms",
+  "arc": "book-five",
+  "order": 12,
+  "title": "The stone the builders rejected: the Hallel and the New Testament",
+  "body": [
+    "Psalms 113 to 118 are called the Hallel, from the Hebrew for praise. Jews sing them at Passover and other feasts. Psalm 114 remembers “when Israel departed from Egypt,” so they are also called the Egyptian Hallel. Psalm 118, the last, is a king’s thanksgiving at the temple gates.",
+    "Its lines echo through the Gospels. When Jesus rode into Jerusalem, crowds shouted its words: “Hosanna! Blessed is he who comes in the name of the Lord.” Jesus told the leaders, “The stone the builders rejected has become the cornerstone.” At the Last Supper, he and his disciples sang a hymn before going out, which may have been the Hallel.",
+    "No book of the Old Testament is quoted more in the New Testament than the Psalms. Jesus prayed them on the cross. The apostles preached from them. One count finds 116 of 263 Old Testament quotations in the New Testament come from the Psalms."
+  ],
+  "heads": ["Hosanna", "The book the New Testament quotes most"],
+  "verses": ["Ps 113:1-114:8", "Ps 118:19-29", "Matt 21:42"],
+  "deeper": [
+    "“Hosanna” is Hebrew for “save us, we pray,” the words of Psalm 118:25.",
+    "Psalm 118:24, “This is the day that the LORD has made,” is sung at Easter in many churches. Psalm 117, just before it, is the shortest chapter in the Bible.",
+    "Counts differ, depending on what one counts as a quotation, but every count puts the Psalms at or near the top, with Isaiah."
+  ],
+  "quotes": [
+    {
+      "ref": "Ps 118:22",
+      "translation": "BSB",
+      "text": "The stone the builders rejected has become the cornerstone."
+    },
+    {
+      "ref": "Ps 118:26",
+      "translation": "BSB",
+      "text": "Blessed is he who comes in the name of the LORD."
+    },
+    {
+      "ref": "Ps 118:24",
+      "translation": "BSB",
+      "text": "This is the day that the LORD has made; we will rejoice and be glad in it."
+    }
+  ],
+  "whereToRead": [
+    "Ps 113-118",
+    "Matt 21:1-11",
+    "Matt 21:42",
+    "Matt 26:30",
+    "Acts 4:11"
+  ],
+  "claims": [
+    {
+      "text": "Crowds greeted Jesus entering Jerusalem with words from Psalm 118: Blessed is he who comes in the name of the Lord.",
+      "certainty": "scripture",
+      "refs": ["Ps 118:25-26", "Matt 21:9"]
+    },
+    {
+      "text": "Jesus and Peter apply Psalm 118:22, the rejected stone, to Jesus.",
+      "certainty": "scripture",
+      "refs": ["Ps 118:22", "Matt 21:42", "Acts 4:11"]
+    },
+    {
+      "text": "Psalms 113-118, the Hallel, are recited on Jewish festivals and at the Passover Seder.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hallel"]
+    },
+    {
+      "text": "Whether the hymn sung at the Last Supper was the Hallel is debated.",
+      "certainty": "debated",
+      "refs": ["Matt 26:30", "Mark 14:26"],
+      "sources": ["wikipedia-hallel"],
+      "positions": [
+        {
+          "label": "The Hallel",
+          "text": "If the Last Supper was a Passover meal, the hymn was likely the second part of the Hallel, sung at the end of the Seder.",
+          "sources": ["wikipedia-hallel"]
+        },
+        {
+          "label": "Unknown",
+          "text": "Whether the meal was itself a Passover Seder is debated, so the hymn cannot be named for sure.",
+          "sources": ["wikipedia-hallel"]
+        }
+      ]
+    },
+    {
+      "text": "One count finds 116 of the 263 Old Testament quotations in the New Testament come from the Psalms.",
+      "certainty": "consensus",
+      "sources": ["gci-psalms-in-nt"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Ps 113:1-118:29",
+      "Matt 21:9",
+      "Matt 21:42",
+      "Matt 26:30",
+      "Acts 4:11"
+    ],
+    "people": ["jesus", "peter"],
+    "places": ["jerusalem", "jerusalem-temple"],
+    "themes": ["messiah", "passover", "redemption"]
+  },
+  "card": {
+    "summary": "Hosanna! The Hallel, Psalms 113 to 118, rings through the Gospels: the stone the builders rejected. No book is quoted in the New Testament more.",
+    "quote": 0
+  },
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-51",
+  "book": "psalms",
+  "chapter": 51,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who came to David, according to the heading of Psalm 51?",
+      "choices": ["Samuel", "Gad the seer", "Joab", "Nathan the prophet"],
+      "answer": 3,
+      "explanation": "When Nathan the prophet came to him after his adultery with Bathsheba.",
+      "ref": "Ps 51:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "With what does David ask to be cleansed?",
+      "choices": ["Oil", "Hyssop", "Wine", "Salt"],
+      "answer": 1,
+      "explanation": "Purify me with hyssop, and I will be clean",
+      "ref": "Ps 51:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does David ask God to create in him?",
+      "choices": [
+        "A strong arm",
+        "A new kingdom",
+        "A wise mind",
+        "A clean heart"
+      ],
+      "answer": 3,
+      "explanation": "Create in me a clean heart, O God, and renew a right spirit within me.",
+      "ref": "Ps 51:10"
+    }
+  ],
+  "status": "draft"
+}

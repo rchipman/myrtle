@@ -1,0 +1,32 @@
+{
+  "id": "psalms-chapter-93",
+  "book": "psalms",
+  "chapter": 93,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How is the LORD robed?",
+      "choices": ["In sackcloth", "In majesty", "In linen", "In light only"],
+      "answer": 1,
+      "explanation": "He is robed in majesty",
+      "ref": "Ps 93:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What have raised their voice?",
+      "choices": ["The mountains", "The stars", "The kings", "The rivers"],
+      "answer": 3,
+      "explanation": "the rivers have raised their voice",
+      "ref": "Ps 93:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What befits God’s house?",
+      "choices": ["Gold", "Holiness", "Silence", "Music"],
+      "answer": 1,
+      "explanation": "holiness adorns Your house, O LORD, for all the days to come.",
+      "ref": "Ps 93:5"
+    }
+  ],
+  "status": "draft"
+}

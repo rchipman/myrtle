@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-10",
+  "book": "psalms",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalmist ask at the start?",
+      "choices": [
+        "When will the harvest come?",
+        "Who will be king?",
+        "Why do You stand far away?",
+        "Where is the ark?"
+      ],
+      "answer": 2,
+      "explanation": "do You stand far off?",
+      "ref": "Ps 10:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is in all the thoughts of the wicked man?",
+      "choices": [
+        "There is no God",
+        "God is near",
+        "I must pray",
+        "I will give alms"
+      ],
+      "answer": 0,
+      "explanation": "in all his schemes there is no God",
+      "ref": "Ps 10:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose helper does God say he is?",
+      "choices": ["The rich", "The priests", "The fatherless", "The strong"],
+      "answer": 2,
+      "explanation": "You are the helper of the fatherless",
+      "ref": "Ps 10:14"
+    }
+  ],
+  "status": "draft"
+}

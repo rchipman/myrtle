@@ -1,0 +1,45 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "event:victory-in-the-valley-of-salt"
+    },
+    {
+      "at": "7-15",
+      "to": "god"
+    },
+    {
+      "at": "2",
+      "to": "idea:a-psalm-of-david"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-19",
+      "title": "He drew me out of deep waters",
+      "cast": ["david", "saul"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Earthquake, smoke, fire and thunder are the signs of Sinai. David pictures his rescue as God coming down as he did there."
+        }
+      ]
+    },
+    {
+      "at": "20-30",
+      "title": "With the faithful You are faithful",
+      "cast": ["david"]
+    },
+    {
+      "at": "31-50",
+      "title": "Who is a rock except our God?",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "50",
+          "text": "The same song appears in 2 Samuel 22, near the end of David’s story."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "idea:forsaken-and-pierced"
+    },
+    {
+      "at": "18",
+      "to": "word:casting-lots"
+    },
+    {
+      "at": "12",
+      "to": "name:bashan"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-21",
+      "title": "My God, why have You forsaken me?",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The Doe of the Dawn in the heading may be the name of a tune."
+        },
+        {
+          "at": "12",
+          "text": "Bashan, east of the Jordan, was known for its fat, strong cattle."
+        }
+      ]
+    },
+    {
+      "at": "22-31",
+      "title": "I will proclaim Your name",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "The psalm ends with the ends of the earth and people yet unborn turning to the LORD."
+        }
+      ]
+    }
+  ]
+}

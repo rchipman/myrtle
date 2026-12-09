@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-17",
+  "book": "psalms",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalmist ask God to keep him as?",
+      "choices": [
+        "A lamb in His fold",
+        "The apple of His eye",
+        "A sword in His hand",
+        "A seal on His ring"
+      ],
+      "answer": 1,
+      "explanation": "Keep me as the apple of Your eye",
+      "ref": "Ps 17:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does he ask to be hidden?",
+      "choices": [
+        "In a cave",
+        "In the temple",
+        "In the hills",
+        "In the shadow of God’s wings"
+      ],
+      "answer": 3,
+      "explanation": "hide me in the shadow of Your wings",
+      "ref": "Ps 17:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will satisfy him when he awakes?",
+      "choices": ["A feast", "Being in God’s presence", "Victory", "Rest"],
+      "answer": 1,
+      "explanation": "when I awake, I will be satisfied in Your presence",
+      "ref": "Ps 17:15"
+    }
+  ],
+  "status": "draft"
+}

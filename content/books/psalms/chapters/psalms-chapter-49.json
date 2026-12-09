@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-49",
+  "book": "psalms",
+  "chapter": 49,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What can no man do for his brother?",
+      "choices": [
+        "Feed him",
+        "Redeem him or pay his ransom to God",
+        "Bury him",
+        "Bless him"
+      ],
+      "answer": 1,
+      "explanation": "No man can possibly redeem his brother or pay his ransom to God.",
+      "ref": "Ps 49:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who does man in his pomp not endure like?",
+      "choices": [
+        "He is like the stars",
+        "He is like the angels",
+        "He is like the hills",
+        "He is like the beasts that perish"
+      ],
+      "answer": 3,
+      "explanation": "he is like the beasts that perish.",
+      "ref": "Ps 49:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will God redeem the psalmist from?",
+      "choices": ["Egypt", "Sheol", "Prison", "Debt"],
+      "answer": 1,
+      "explanation": "But God will redeem my life from Sheol, for He will surely take me to Himself.",
+      "ref": "Ps 49:15"
+    }
+  ],
+  "status": "draft"
+}

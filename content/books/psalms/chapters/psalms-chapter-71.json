@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-71",
+  "book": "psalms",
+  "chapter": 71,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Since when has the psalmist relied on God?",
+      "choices": [
+        "Since he became king",
+        "Since the exile",
+        "Since last year",
+        "Since birth"
+      ],
+      "answer": 3,
+      "explanation": "I have leaned on You since birth",
+      "ref": "Ps 71:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "When does he ask not to be cast away?",
+      "choices": ["In battle", "In old age", "At night", "In exile"],
+      "answer": 1,
+      "explanation": "Do not discard me in my old age",
+      "ref": "Ps 71:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom does he praise with the harp?",
+      "choices": [
+        "The king",
+        "His teacher",
+        "The sons of Korah",
+        "The Holy One of Israel"
+      ],
+      "answer": 3,
+      "explanation": "I will sing praise to You with the lyre, O Holy One of Israel.",
+      "ref": "Ps 71:22"
+    }
+  ],
+  "status": "draft"
+}

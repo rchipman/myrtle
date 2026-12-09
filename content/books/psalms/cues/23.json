@@ -1,0 +1,36 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "idea:the-lord-is-my-shepherd"
+    },
+    {
+      "at": "5",
+      "to": "word:anoint"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "The LORD is my shepherd",
+      "cast": ["david", "lord"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "A rod drove off wild animals; a staff guided and pulled back a straying sheep."
+        }
+      ]
+    },
+    {
+      "at": "5-6",
+      "title": "A table before me",
+      "cast": ["david", "lord"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Pouring oil on a guest’s head was a sign of welcome in the ancient Near East."
+        }
+      ]
+    }
+  ]
+}

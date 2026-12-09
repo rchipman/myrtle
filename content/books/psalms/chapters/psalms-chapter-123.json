@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-123",
+  "book": "psalms",
+  "chapter": 123,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom does the psalmist lift his eyes?",
+      "choices": [
+        "To the hills",
+        "To the king",
+        "To the sea",
+        "To God enthroned in heaven"
+      ],
+      "answer": 3,
+      "explanation": "I lift up my eyes to You, the One enthroned in heaven.",
+      "ref": "Ps 123:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Like whose eyes look to their master’s hand?",
+      "choices": ["Children’s", "Servants’", "Soldiers’", "Priests’"],
+      "answer": 1,
+      "explanation": "As the eyes of servants look to the hand of their master, as the eyes of a maidservant look to the hand of her mistress, so our eyes are on the LORD our God until He shows us mercy.",
+      "ref": "Ps 123:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What has the soul endured too long?",
+      "choices": ["Hunger", "Rain", "Sickness", "The scorn of the proud"],
+      "answer": 3,
+      "explanation": "We have endured much scorn from the arrogant, much contempt from the proud.",
+      "ref": "Ps 123:4"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-111",
+  "book": "psalms",
+  "chapter": 111,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where will the psalmist give thanks?",
+      "choices": [
+        "In the desert",
+        "In Egypt",
+        "In his house only",
+        "In the council of the upright"
+      ],
+      "answer": 3,
+      "explanation": "I will give thanks to the LORD with all my heart in the council of the upright and in the assembly.",
+      "ref": "Ps 111:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God provide for those who fear him?",
+      "choices": ["Gold", "Food", "Horses", "Swords"],
+      "answer": 1,
+      "explanation": "He provides food for those who fear Him",
+      "ref": "Ps 111:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the beginning of wisdom?",
+      "choices": ["Gold", "Old age", "Learning", "The fear of the LORD"],
+      "answer": 3,
+      "explanation": "The fear of the LORD is the beginning of wisdom",
+      "ref": "Ps 111:10"
+    }
+  ],
+  "status": "draft"
+}

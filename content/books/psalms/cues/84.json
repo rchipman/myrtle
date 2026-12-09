@@ -1,0 +1,28 @@
+{
+  "cues": [
+    {
+      "at": "6",
+      "to": "thing",
+      "title": "The Valley of Baca",
+      "text": "Baca may mean weeping or a kind of tree. Pilgrims pass through it and make it a place of springs."
+    },
+    {
+      "at": "10",
+      "to": "word:gatekeeper"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "How lovely is Your dwelling place",
+      "place": "jerusalem",
+      "cast": ["korah"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "A doorkeeper stood at the gate of the temple, a humble job close to God’s house."
+        }
+      ]
+    }
+  ]
+}

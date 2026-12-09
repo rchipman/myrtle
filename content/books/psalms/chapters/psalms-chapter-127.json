@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-127",
+  "book": "psalms",
+  "chapter": 127,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What happens unless the LORD builds the house?",
+      "choices": [
+        "It stands forever",
+        "It falls at once",
+        "It is sold",
+        "Its builders labor in vain"
+      ],
+      "answer": 3,
+      "explanation": "Unless the LORD builds the house, its builders labor in vain",
+      "ref": "Ps 127:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What are children, according to Psalm 127?",
+      "choices": ["A burden", "A heritage from the LORD", "A debt", "A test"],
+      "answer": 1,
+      "explanation": "Children are indeed a heritage from the LORD, and the fruit of the womb is His reward.",
+      "ref": "Ps 127:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What are the sons of one’s youth like?",
+      "choices": [
+        "Stones in a wall",
+        "Sheep in a fold",
+        "Stars in the sky",
+        "Arrows in the hand of a warrior"
+      ],
+      "answer": 3,
+      "explanation": "Like arrows in the hand of a warrior, so are children born in one’s youth.",
+      "ref": "Ps 127:4"
+    }
+  ],
+  "status": "draft"
+}

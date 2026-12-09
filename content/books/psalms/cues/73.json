@@ -1,0 +1,32 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:asaph"
+    },
+    {
+      "at": "1-28",
+      "to": "idea:until-i-entered-the-sanctuary"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "My feet had almost slipped",
+      "place": "jerusalem",
+      "cast": ["asaph"]
+    },
+    {
+      "at": "17-28",
+      "title": "Until I entered the sanctuary",
+      "place": "jerusalem",
+      "cast": ["asaph"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Receive me in glory may mean honor in this life, or being taken to God after death. Readers differ."
+        }
+      ]
+    }
+  ]
+}

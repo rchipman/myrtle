@@ -1,0 +1,59 @@
+{
+  "id": "create-in-me-a-clean-heart-quiz",
+  "idea": "create-in-me-a-clean-heart",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who came to David before Psalm 51, according to its heading?",
+      "choices": ["Samuel", "Gad the seer", "Nathan the prophet", "Saul"],
+      "answer": 2,
+      "explanation": "When Nathan the prophet came to him after his adultery with Bathsheba.",
+      "ref": "Ps 51:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does David ask God to create in him?",
+      "choices": [
+        "A new kingdom",
+        "A strong army",
+        "A long life",
+        "A clean heart"
+      ],
+      "answer": 3,
+      "explanation": "Create in me a clean heart, O God, and renew a right spirit within me.",
+      "ref": "Ps 51:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What sacrifice does God not despise?",
+      "choices": [
+        "A broken and contrite heart",
+        "A thousand rams",
+        "A tenth of the harvest",
+        "A golden altar"
+      ],
+      "answer": 0,
+      "explanation": "A broken and a contrite heart, O God, You will not despise.",
+      "ref": "Ps 51:17",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What happened while the psalmist kept silent about his sin?",
+      "choices": [
+        "He grew rich",
+        "His bones became brittle",
+        "His enemies left",
+        "He slept well"
+      ],
+      "answer": 1,
+      "explanation": "When I kept silent, my bones became brittle from my groaning all day long.",
+      "ref": "Ps 32:3",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

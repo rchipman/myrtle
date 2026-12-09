@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-34",
+  "book": "psalms",
+  "chapter": 34,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Before whom did David pretend to be insane?",
+      "choices": ["Saul", "Absalom", "Abimelech", "Pharaoh"],
+      "answer": 2,
+      "explanation": "Of David, when he pretended to be insane before Abimelech, so that the king drove him away.",
+      "ref": "Ps 34:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the psalm invite people to do?",
+      "choices": [
+        "Taste and see that the LORD is good",
+        "Go up to Zion",
+        "Count the stars",
+        "Build an altar"
+      ],
+      "answer": 0,
+      "explanation": "Taste and see that the LORD is good",
+      "ref": "Ps 34:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God protect, so that none is broken?",
+      "choices": ["His house", "His sword", "All his bones", "His crown"],
+      "answer": 2,
+      "explanation": "He protects all his bones",
+      "ref": "Ps 34:20"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-66",
+  "book": "psalms",
+  "chapter": 66,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who is called to shout for joy to God?",
+      "choices": [
+        "Only the priests",
+        "Only Israel",
+        "All the earth",
+        "The angels"
+      ],
+      "answer": 2,
+      "explanation": "Make a joyful noise to God, all the earth!",
+      "ref": "Ps 66:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God turn into dry land?",
+      "choices": ["The sea", "The Jordan only", "The desert", "The Nile"],
+      "answer": 0,
+      "explanation": "He turned the sea into dry land",
+      "ref": "Ps 66:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "How has God refined his people?",
+      "choices": ["Like gold", "Like bronze", "Like silver", "Like iron"],
+      "answer": 2,
+      "explanation": "You have refined us like silver.",
+      "ref": "Ps 66:10"
+    }
+  ],
+  "status": "draft"
+}

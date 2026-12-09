@@ -1,0 +1,43 @@
+{
+  "id": "selah",
+  "kind": "word",
+  "placeholder": "artifact",
+  "term": "Selah",
+  "forms": ["selah"],
+  "summary": "A Hebrew word set in the margin of the psalms. No one is sure what it means: a pause, a lift in the music, or “forever.”",
+  "body": [
+    "Selah appears 71 times in 39 psalms and three times in Habakkuk 3. It is never part of a sentence. It usually stands at the end of a line or a section, which is why most readers take it as a note for the singers or the players.",
+    "Old guesses differ. The Greek translators wrote diapsalma, perhaps a break in the music. Some Jewish and Christian translators read it as “always” or “forever,” and it is used that way in Jewish prayers. Others link it to a word for “lift up,” a sign to raise the voice or strike the cymbals. Many readers today simply pause there to think."
+  ],
+  "refs": ["Ps 3:2", "Ps 46:7", "Hab 3:3"],
+  "claims": [
+    {
+      "text": "Selah appears 71 times in the Psalms and three times in Habakkuk.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-selah"]
+    },
+    {
+      "text": "What Selah means is not known.",
+      "certainty": "debated",
+      "sources": ["wikipedia-selah"],
+      "positions": [
+        {
+          "label": "A pause or interlude",
+          "text": "The Greek diapsalma, and many modern readers, take it as a break in the singing, perhaps for the instruments to play.",
+          "sources": ["wikipedia-selah"]
+        },
+        {
+          "label": "“Lift up”",
+          "text": "Some scholars link it to a Hebrew root meaning to lift up: a cue to sing louder or to strike the cymbals.",
+          "sources": ["wikipedia-selah"]
+        },
+        {
+          "label": "“Forever”",
+          "text": "Aquila, Jerome and the Targum read it as “always” or “forever,” which is how Jewish prayers use it.",
+          "sources": ["wikipedia-selah"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

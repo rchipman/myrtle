@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-32",
+  "book": "psalms",
+  "chapter": 32,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who is blessed, according to Psalm 32?",
+      "choices": [
+        "He whose transgressions are forgiven",
+        "He who is rich",
+        "He who is strong",
+        "He who is king"
+      ],
+      "answer": 0,
+      "explanation": "Blessed is he whose transgressions are forgiven, whose sins are covered.",
+      "ref": "Ps 32:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened when the psalmist kept silent?",
+      "choices": [
+        "He became rich",
+        "He was praised",
+        "His bones became brittle",
+        "He slept well"
+      ],
+      "answer": 2,
+      "explanation": "When I kept silent, my bones became brittle from my groaning all day long.",
+      "ref": "Ps 32:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What animal does God say not to be like?",
+      "choices": ["The horse or the mule", "The fox", "The dog", "The goat"],
+      "answer": 0,
+      "explanation": "Do not be like the horse or mule, which have no understanding",
+      "ref": "Ps 32:9"
+    }
+  ],
+  "status": "draft"
+}

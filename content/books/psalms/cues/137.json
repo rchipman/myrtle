@@ -1,0 +1,34 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "event:weeping-by-the-rivers"
+    },
+    {
+      "at": "1-9",
+      "to": "idea:by-the-rivers-of-babylon"
+    },
+    {
+      "at": "7",
+      "to": "name:edom"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "By the rivers of Babylon",
+      "place": "babylon"
+    },
+    {
+      "at": "7-9",
+      "title": "Remember, O LORD",
+      "place": "babylon",
+      "notes": [
+        {
+          "at": "7",
+          "text": "Edom cheered when Jerusalem fell. The last lines are a raw cry for justice that readers have argued over for centuries."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "until-i-entered-the-sanctuary-quiz",
+  "idea": "until-i-entered-the-sanctuary",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Asaph almost stumble?",
+      "choices": [
+        "He was sick",
+        "He envied the prosperity of the wicked",
+        "He lost a battle",
+        "He was in exile"
+      ],
+      "answer": 1,
+      "explanation": "For I envied the arrogant when I saw the prosperity of the wicked.",
+      "ref": "Ps 73:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Asaph go before he understood?",
+      "choices": [
+        "The desert",
+        "The king’s palace",
+        "God’s sanctuary",
+        "The city gate"
+      ],
+      "answer": 2,
+      "explanation": "Until I entered God’s sanctuary; then I discerned their end.",
+      "ref": "Ps 73:17",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God hold, in Psalm 73?",
+      "choices": ["My crown", "My sword", "My scroll", "My right hand"],
+      "answer": 3,
+      "explanation": "Yet I am always with You; You hold my right hand.",
+      "ref": "Ps 73:23",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who preached Psalm 16 as a promise of the resurrection?",
+      "choices": ["Peter", "Asaph", "Solomon", "Ezra"],
+      "answer": 0,
+      "explanation": "Peter quoted Psalm 16:10 at Pentecost about Jesus rising from the dead.",
+      "ref": "Acts 2:27",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

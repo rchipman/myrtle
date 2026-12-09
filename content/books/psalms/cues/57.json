@@ -1,0 +1,38 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "event:david-hides-in-the-cave"
+    },
+    {
+      "at": "8",
+      "to": "word:lyre"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Among the lions",
+      "place": "adullam",
+      "cast": ["david", "saul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Do Not Destroy in the heading may be the name of a tune."
+        }
+      ]
+    },
+    {
+      "at": "7-11",
+      "title": "I will awaken the dawn",
+      "place": "adullam",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Verses 7 to 11 return as the first half of Psalm 108."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-150",
+  "book": "psalms",
+  "chapter": 150,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where should God be praised?",
+      "choices": [
+        "Only in Egypt",
+        "Only in silence",
+        "In His sanctuary",
+        "Only at night"
+      ],
+      "answer": 2,
+      "explanation": "Praise God in His sanctuary.",
+      "ref": "Ps 150:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "With what instrument does the psalm begin its list?",
+      "choices": ["The sound of the horn", "The flute", "Drums", "Bells"],
+      "answer": 0,
+      "explanation": "Praise Him with the sound of the horn",
+      "ref": "Ps 150:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the last verse call to praise the LORD?",
+      "choices": [
+        "Only the priests",
+        "Only Israel",
+        "Everything that has breath",
+        "The angels"
+      ],
+      "answer": 2,
+      "explanation": "Let everything that has breath praise the LORD!",
+      "ref": "Ps 150:6"
+    }
+  ],
+  "status": "draft"
+}

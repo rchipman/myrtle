@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-112",
+  "book": "psalms",
+  "chapter": 112,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who is blessed?",
+      "choices": [
+        "The man who fears the LORD",
+        "The king",
+        "The rich",
+        "The strong"
+      ],
+      "answer": 0,
+      "explanation": "Blessed is the man who fears the LORD, who greatly delights in His commandments.",
+      "ref": "Ps 112:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What dawns in the darkness for the upright?",
+      "choices": ["A storm", "Fear", "Light", "Silence"],
+      "answer": 2,
+      "explanation": "Light dawns in the darkness for the upright—for the gracious, compassionate, and righteous.",
+      "ref": "Ps 112:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the righteous man not fear?",
+      "choices": ["Bad news", "God", "The poor", "The night"],
+      "answer": 0,
+      "explanation": "He does not fear bad news",
+      "ref": "Ps 112:7"
+    }
+  ],
+  "status": "draft"
+}

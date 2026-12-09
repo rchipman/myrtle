@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-52",
+  "book": "psalms",
+  "chapter": 52,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did Doeg tell that David had gone to the house of Ahimelech?",
+      "choices": ["Saul", "Jonathan", "Samuel", "Achish"],
+      "answer": 0,
+      "explanation": "After Doeg the Edomite went to Saul and told him, “David has gone to the house of Ahimelech.” Why do you boast of evil, O mighty man?",
+      "ref": "Ps 52:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the psalmist like?",
+      "choices": [
+        "A cedar of Lebanon",
+        "A vine in Egypt",
+        "An olive tree flourishing in the house of God",
+        "A rock in the sea"
+      ],
+      "answer": 2,
+      "explanation": "But I am like an olive tree flourishing in the house of God",
+      "ref": "Ps 52:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the tongue of the boastful man like?",
+      "choices": ["A sharpened razor", "A drawn bow", "A lamp", "A serpent"],
+      "answer": 0,
+      "explanation": "Your tongue devises destruction like a sharpened razor, O worker of deceit.",
+      "ref": "Ps 52:2"
+    }
+  ],
+  "status": "draft"
+}

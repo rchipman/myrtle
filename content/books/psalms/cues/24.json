@@ -1,0 +1,31 @@
+{
+  "cues": [
+    {
+      "at": "7-10",
+      "to": "event:ark-brought-to-zion"
+    },
+    {
+      "at": "3",
+      "to": "idea:songs-of-ascents"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Who may ascend the hill?",
+      "place": "jerusalem"
+    },
+    {
+      "at": "7-10",
+      "title": "Lift up your heads, O gates",
+      "place": "jerusalem",
+      "cast": ["lord"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Many think this was sung as the ark came up to the city gates, with a question and answer between two choirs."
+        }
+      ]
+    }
+  ]
+}

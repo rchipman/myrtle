@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-135",
+  "book": "psalms",
+  "chapter": 135,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does God bring from His storehouses?",
+      "choices": ["Gold", "Manna", "Fire", "The wind"],
+      "answer": 3,
+      "explanation": "He generates the lightning with the rain and brings forth the wind from His storehouses.",
+      "ref": "Ps 135:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which two kings did God strike down?",
+      "choices": [
+        "Pharaoh and Sisera",
+        "Sihon and Og",
+        "Saul and Ahab",
+        "Nebuchadnezzar and Cyrus"
+      ],
+      "answer": 1,
+      "explanation": "Sihon king of the Amorites, Og king of Bashan, and all the kings of Canaan.",
+      "ref": "Ps 135:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What are the idols of the nations made of?",
+      "choices": ["Wood only", "Stone only", "Clay", "Silver and gold"],
+      "answer": 3,
+      "explanation": "The idols of the nations are silver and gold, made by the hands of men.",
+      "ref": "Ps 135:15"
+    }
+  ],
+  "status": "draft"
+}

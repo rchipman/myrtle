@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-57",
+  "book": "psalms",
+  "chapter": 57,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where had David fled from Saul?",
+      "choices": ["Into Egypt", "Into the cave", "To Moab", "Into the temple"],
+      "answer": 1,
+      "explanation": "To the tune of “Do Not Destroy.” A Miktam of David, when he fled from Saul into the cave.",
+      "ref": "Ps 57:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "In what does he take refuge until danger passes?",
+      "choices": [
+        "A fortress",
+        "The king’s palace",
+        "The Jordan",
+        "The shadow of God’s wings"
+      ],
+      "answer": 3,
+      "explanation": "In the shadow of Your wings I will take shelter until the danger has passed.",
+      "ref": "Ps 57:1"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will David awaken?",
+      "choices": ["The king", "The dawn", "His army", "The dead"],
+      "answer": 1,
+      "explanation": "I will awaken the dawn.",
+      "ref": "Ps 57:8"
+    }
+  ],
+  "status": "draft"
+}

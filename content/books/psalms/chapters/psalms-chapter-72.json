@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-72",
+  "book": "psalms",
+  "chapter": 72,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose name is on Psalm 72?",
+      "choices": ["Solomon", "David", "Asaph", "Moses"],
+      "answer": 0,
+      "explanation": "Of Solomon.",
+      "ref": "Ps 72:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How far does the psalm pray the king will rule?",
+      "choices": [
+        "From Dan to Beersheba",
+        "Over Egypt only",
+        "From sea to sea",
+        "Over Zion only"
+      ],
+      "answer": 2,
+      "explanation": "May he rule from sea to sea, and from the Euphrates to the ends of the earth.",
+      "ref": "Ps 72:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the last verse say?",
+      "choices": [
+        "The prayers of David son of Jesse are ended",
+        "The book of Solomon is ended",
+        "Here ends the law",
+        "Amen"
+      ],
+      "answer": 0,
+      "explanation": "Thus conclude the prayers of David son of Jesse.",
+      "ref": "Ps 72:20"
+    }
+  ],
+  "status": "draft"
+}

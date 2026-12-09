@@ -1,0 +1,32 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "thing",
+      "title": "Shiggaion",
+      "text": "The heading calls this a shiggaion. The word may mean a wild, passionate song, but no one is sure."
+    },
+    {
+      "at": "5",
+      "to": "word:selah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Judge me, O LORD",
+      "cast": ["david"]
+    },
+    {
+      "at": "10-17",
+      "title": "The digger falls in his pit",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The trap turning on the trapper is a common picture in the psalms and in Proverbs."
+        }
+      ]
+    }
+  ]
+}

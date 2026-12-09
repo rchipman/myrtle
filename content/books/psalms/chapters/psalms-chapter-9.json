@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-9",
+  "book": "psalms",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalmist say he will recount?",
+      "choices": [
+        "His own victories",
+        "All God’s wonders",
+        "The king’s secrets",
+        "The names of his enemies"
+      ],
+      "answer": 1,
+      "explanation": "I will recount all Your wonders",
+      "ref": "Ps 9:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the LORD for the oppressed?",
+      "choices": ["A judge", "A stranger", "A warning", "A refuge"],
+      "answer": 3,
+      "explanation": "a refuge for the oppressed",
+      "ref": "Ps 9:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happens to the nations who dug a pit?",
+      "choices": [
+        "They find gold",
+        "They fall into it",
+        "They escape",
+        "They build walls"
+      ],
+      "answer": 1,
+      "explanation": "The nations have fallen into a pit of their making",
+      "ref": "Ps 9:15"
+    }
+  ],
+  "status": "draft"
+}

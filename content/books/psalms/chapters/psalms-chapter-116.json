@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-116",
+  "book": "psalms",
+  "chapter": 116,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What had entangled the psalmist?",
+      "choices": ["The ropes of death", "Nets", "Thorns", "Chains of iron"],
+      "answer": 0,
+      "explanation": "The ropes of death entangled me",
+      "ref": "Ps 116:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does he lift up?",
+      "choices": [
+        "His sword",
+        "His hands only",
+        "The cup of salvation",
+        "The ark"
+      ],
+      "answer": 2,
+      "explanation": "I will lift the cup of salvation and call on the name of the LORD.",
+      "ref": "Ps 116:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is precious in the sight of the LORD?",
+      "choices": ["The death of His saints", "Gold", "Rubies", "The temple"],
+      "answer": 0,
+      "explanation": "Precious in the sight of the LORD is the death of His saints.",
+      "ref": "Ps 116:15"
+    }
+  ],
+  "status": "draft"
+}

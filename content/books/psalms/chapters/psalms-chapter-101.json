@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-101",
+  "book": "psalms",
+  "chapter": 101,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does David promise to walk in his house?",
+      "choices": [
+        "With a sword",
+        "With integrity of heart",
+        "In silence",
+        "With music"
+      ],
+      "answer": 1,
+      "explanation": "I will walk in my house with integrity of heart.",
+      "ref": "Ps 101:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will David do to the one who slanders his neighbor in secret?",
+      "choices": [
+        "Reward him",
+        "Make him a priest",
+        "Ignore him",
+        "Silence him"
+      ],
+      "answer": 3,
+      "explanation": "Whoever slanders his neighbor in secret, I will put to silence",
+      "ref": "Ps 101:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "When will he cut off the wicked?",
+      "choices": ["Every Sabbath", "Every morning", "Once a year", "At night"],
+      "answer": 1,
+      "explanation": "Every morning I will remove all the wicked of the land, that I may cut off every evildoer from the city of the LORD.",
+      "ref": "Ps 101:8"
+    }
+  ],
+  "status": "draft"
+}

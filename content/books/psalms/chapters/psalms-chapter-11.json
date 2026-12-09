@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-11",
+  "book": "psalms",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do some tell the psalmist to do?",
+      "choices": [
+        "Hide in the temple",
+        "Go to Egypt",
+        "Fight back",
+        "Flee like a bird to the mountains"
+      ],
+      "answer": 3,
+      "explanation": "Flee like a bird to your mountain",
+      "ref": "Ps 11:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What question does the psalmist answer?",
+      "choices": [
+        "Who will build the temple?",
+        "If the foundations are destroyed, what can the righteous do?",
+        "Who is the king?",
+        "Why do the nations rage?"
+      ],
+      "answer": 1,
+      "explanation": "If the foundations are destroyed",
+      "ref": "Ps 11:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where is the LORD’s throne?",
+      "choices": ["In Zion only", "In Egypt", "In the sea", "In heaven"],
+      "answer": 3,
+      "explanation": "the LORD is on His heavenly throne",
+      "ref": "Ps 11:4"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-8",
+  "book": "psalms",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How majestic is God’s name?",
+      "choices": [
+        "In all the earth",
+        "Only in Israel",
+        "In the temple alone",
+        "In heaven only"
+      ],
+      "answer": 0,
+      "explanation": "how majestic is Your name in all the earth",
+      "ref": "Ps 8:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the psalmist call the heavens?",
+      "choices": [
+        "A tent of gold",
+        "The throne of God",
+        "The work of God’s fingers",
+        "A sea of glass"
+      ],
+      "answer": 2,
+      "explanation": "the work of Your fingers",
+      "ref": "Ps 8:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did God make man?",
+      "choices": [
+        "A little lower than the angels",
+        "Equal to God",
+        "Out of light",
+        "Higher than the stars"
+      ],
+      "answer": 0,
+      "explanation": "a little lower than the angels",
+      "ref": "Ps 8:5"
+    }
+  ],
+  "status": "draft"
+}

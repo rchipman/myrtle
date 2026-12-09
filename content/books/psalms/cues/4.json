@@ -1,0 +1,27 @@
+{
+  "cues": [
+    {
+      "at": "4",
+      "to": "word:selah"
+    },
+    {
+      "at": "7",
+      "to": "thing",
+      "title": "Grain and new wine",
+      "text": "A good harvest meant joy and security. The psalmist says God’s gladness in his heart is greater than that."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "An evening prayer",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Psalms 3 and 4 are often read as a pair: a morning prayer and an evening prayer."
+        }
+      ]
+    }
+  ]
+}

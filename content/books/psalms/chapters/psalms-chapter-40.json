@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-40",
+  "book": "psalms",
+  "chapter": 40,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the psalmist do before God heard him?",
+      "choices": [
+        "Waited patiently for the LORD",
+        "Fought his enemies",
+        "Built an altar",
+        "Ran away"
+      ],
+      "answer": 0,
+      "explanation": "I waited patiently for the LORD",
+      "ref": "Ps 40:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did God set his feet?",
+      "choices": [
+        "In green pastures",
+        "On the mountains",
+        "On a rock",
+        "In the river"
+      ],
+      "answer": 2,
+      "explanation": "He set my feet upon a rock, and made my footsteps firm.",
+      "ref": "Ps 40:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God put in his mouth?",
+      "choices": ["A new song", "Honey", "Bread", "Fire"],
+      "answer": 0,
+      "explanation": "He put a new song in my mouth, a hymn of praise to our God.",
+      "ref": "Ps 40:3"
+    }
+  ],
+  "status": "draft"
+}

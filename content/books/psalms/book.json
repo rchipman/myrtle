@@ -3,17 +3,75 @@
   "osis": "Ps",
   "title": "Psalms",
   "genre": "wisdom",
-  "bigIdea": "Israel's songbook: praise, lament, thanks and longing, prayed to God in every season of life.",
+  "bigIdea": "Israel's prayer book in five books: from \"how long, O LORD?\" to \"let everything that has breath praise the LORD\", the whole range of prayer set to song.",
   "context": {
     "author": {
-      "text": "Many psalms carry David's name; others name Asaph, the sons of Korah, Moses or Solomon. Modern scholars do not take the headings as proof of authorship.",
+      "text": "The headings name David on 73 psalms, Asaph on 12, the sons of Korah on 11, Solomon on 2, and Moses, Ethan and Heman on one each. About a third have no name at all. What the headings mean, and when they were added, is debated.",
+      "certainty": "debated",
+      "refs": ["Ps 3:1", "Ps 72:20", "Ps 90:1", "Matt 22:43-44"],
+      "sources": [
+        "wikipedia-psalms",
+        "je-psalms",
+        "biblegateway-encyclopedia-psalms"
+      ],
+      "positions": [
+        {
+          "label": "The headings name the writers",
+          "text": "Many traditional Jewish and Christian readers take \"of David\" to mean David wrote the psalm. Every Hebrew manuscript has the headings, and Jesus speaks of David saying the words of Psalm 110.",
+          "sources": [
+            "biblegateway-encyclopedia-psalms",
+            "talmud-bava-batra-14b-15a"
+          ]
+        },
+        {
+          "label": "Later notes of collection or style",
+          "text": "Many modern scholars read the headings as notes added by later editors. \"Of David\" may mean for David, in David's style, or from a royal collection, and \"of Asaph\" may name a guild of temple singers.",
+          "sources": ["wikipedia-psalms", "je-psalms"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Most psalms belong to worship in Jerusalem: the temple on Mount Zion, its choirs, festivals and pilgrims. Others come from battles, sickness, exile in Babylon and the return.",
       "certainty": "consensus",
-      "sources": ["wikipedia-psalms"]
+      "refs": ["Ps 122:1-2", "Ps 137:1"],
+      "sources": ["wikipedia-psalms", "wikipedia-song-of-ascents"]
     },
     "date": {
-      "text": "The psalms were written over at least five centuries, from around the 10th century BC to after the exile.",
+      "text": "The psalms were written over many centuries, from perhaps the 900s BC to after the exile. When the collection took its final shape, and whether its five-book order was planned, is debated.",
+      "certainty": "debated",
+      "refs": ["Ps 72:20", "Ps 137:1"],
+      "sources": [
+        "wikipedia-psalms",
+        "je-psalms",
+        "biblegateway-encyclopedia-psalms"
+      ],
+      "positions": [
+        {
+          "label": "Gathered in stages up to Ezra",
+          "text": "Some conservative scholars see Book One gathered under David, later books added in stages, and the whole closed by about the 400s BC, in Ezra's time.",
+          "sources": ["biblegateway-encyclopedia-psalms"]
+        },
+        {
+          "label": "Shaped after the return",
+          "text": "Many scholars see the collection edited in the Second Temple period. The 1906 Jewish Encyclopedia placed the final gathering in the century before Christ.",
+          "sources": ["wikipedia-psalms", "je-psalms"]
+        },
+        {
+          "label": "Still open in the first century",
+          "text": "The Dead Sea Scrolls show Books One to Three in a settled order, but psalms 90 to 150 in different orders. Some scholars think the last two books were not fixed until about the first century AD.",
+          "sources": ["wikipedia-psalms", "wikipedia-great-psalms-scroll"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Psalms is the book found most often among the Dead Sea Scrolls, in about 40 scrolls. The Great Psalms Scroll from Cave 11 has psalms in a different order, with extra ones such as Psalm 151. The Greek Septuagint numbers most psalms one lower than the Hebrew. The full Hebrew is in the Leningrad Codex of 1008.",
       "certainty": "consensus",
-      "sources": ["wikipedia-psalms"]
+      "sources": [
+        "wikipedia-psalms",
+        "wikipedia-great-psalms-scroll",
+        "wikipedia-septuagint",
+        "wikipedia-leningrad-codex"
+      ]
     }
   },
   "storyPlace": "kingdom",
@@ -23,35 +81,51 @@
       "id": "book-one",
       "title": "Book One",
       "range": "Ps 1-41",
-      "summary": "Mostly psalms of David: trouble, trust and praise."
+      "summary": "Mostly psalms of David: two ways and a crowned king at the gate, then trouble, trust and praise, closing with a blessing on the LORD.",
+      "era": "kingdom"
     },
     {
       "id": "book-two",
       "title": "Book Two",
-      "range": "Ps 42-72"
+      "range": "Ps 42-72",
+      "summary": "Songs of the sons of Korah and of David, from longing for God in exile to Zion's refuge and David's confession, ending with a prayer for the king and \"the prayers of David son of Jesse are ended.\"",
+      "era": "kingdom"
     },
     {
       "id": "book-three",
       "title": "Book Three",
-      "range": "Ps 73-89"
+      "range": "Ps 73-89",
+      "summary": "A darker book: Asaph wrestles with why the wicked prosper and why the temple lies in ruins, Heman prays from the pit, and Ethan asks what became of the promise to David.",
+      "era": "divided-kingdom"
     },
     {
       "id": "book-four",
       "title": "Book Four",
-      "range": "Ps 90-106"
+      "range": "Ps 90-106",
+      "summary": "Opening with a prayer of Moses, these psalms answer the fallen crown with \"The LORD reigns!\" and retell Israel's story from the patriarchs to the exile.",
+      "era": "exile"
     },
     {
       "id": "book-five",
       "title": "Book Five",
       "range": "Ps 107-150",
-      "summary": "Songs of ascent, royal psalms and a closing burst of praise."
+      "summary": "Gathered home, Israel gives thanks: the Hallel, the long Torah psalm, the songs of ascents, the cry by Babylon's rivers, and a closing burst of praise.",
+      "era": "return"
     }
   ],
   "tags": {
     "passages": ["Ps 1-150"],
-    "people": ["david"],
-    "places": ["jerusalem"],
-    "themes": ["hope", "faith", "messiah"]
+    "people": ["david", "asaph", "korah", "solomon", "moses"],
+    "places": ["jerusalem", "zion"],
+    "themes": [
+      "hope",
+      "faith",
+      "messiah",
+      "forgiveness",
+      "creation",
+      "law",
+      "kingdom-of-god"
+    ]
   },
   "status": "draft"
 }

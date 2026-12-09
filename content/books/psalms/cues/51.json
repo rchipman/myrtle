@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "event:nathan-confronts-david"
+    },
+    {
+      "at": "7",
+      "to": "word:hyssop"
+    },
+    {
+      "at": "10",
+      "to": "idea:create-in-me-a-clean-heart"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Have mercy on me, O God",
+      "place": "jerusalem",
+      "cast": ["david", "nathan"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Against You only: David had wronged Uriah and Bathsheba, but he sees every sin as first against God."
+        }
+      ]
+    },
+    {
+      "at": "10-19",
+      "title": "Create in me a clean heart",
+      "place": "jerusalem",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "The last two verses pray for Jerusalem’s walls. Many scholars think they were added after the exile."
+        }
+      ]
+    }
+  ]
+}

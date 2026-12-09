@@ -1,0 +1,32 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:asaph"
+    },
+    {
+      "at": "9-13",
+      "to": "word:sacrifice"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "God summons the earth",
+      "place": "jerusalem",
+      "cast": ["asaph", "lord"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Zion, perfect in beauty, is where God shines out, as he once did from Sinai."
+        }
+      ]
+    },
+    {
+      "at": "7-23",
+      "title": "I have no need of your bulls",
+      "place": "jerusalem",
+      "cast": ["lord"]
+    }
+  ]
+}

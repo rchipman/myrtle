@@ -1,0 +1,32 @@
+{
+  "id": "psalms-chapter-108",
+  "book": "psalms",
+  "chapter": 108,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is David’s heart?",
+      "choices": ["Steadfast", "Broken", "Afraid", "Proud"],
+      "answer": 0,
+      "explanation": "My heart is steadfast, O God",
+      "ref": "Ps 108:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does he call to awake?",
+      "choices": ["His army", "His sons", "The harp and lyre", "The priests"],
+      "answer": 2,
+      "explanation": "Awake, O harp and lyre!",
+      "ref": "Ps 108:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God call Moab?",
+      "choices": ["His washbasin", "His throne", "His shield", "His vineyard"],
+      "answer": 0,
+      "explanation": "Moab is My washbasin",
+      "ref": "Ps 108:9"
+    }
+  ],
+  "status": "draft"
+}

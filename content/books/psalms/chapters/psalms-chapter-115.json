@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-115",
+  "book": "psalms",
+  "chapter": 115,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom does the psalm give glory?",
+      "choices": [
+        "To us",
+        "To the king",
+        "To the priests",
+        "To God’s name, not to us"
+      ],
+      "answer": 3,
+      "explanation": "Not to us, O LORD, not to us, but to Your name be the glory, because of Your loving devotion, because of Your faithfulness.",
+      "ref": "Ps 115:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do idols have but cannot use?",
+      "choices": [
+        "Hands that work",
+        "Mouths but cannot speak",
+        "Hearts that love",
+        "Eyes that see well"
+      ],
+      "answer": 1,
+      "explanation": "They have mouths, but cannot speak",
+      "ref": "Ps 115:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who does not praise the LORD?",
+      "choices": ["The children", "The stars", "The priests", "The dead"],
+      "answer": 3,
+      "explanation": "It is not the dead who praise the LORD, nor any who descend into silence.",
+      "ref": "Ps 115:17"
+    }
+  ],
+  "status": "draft"
+}

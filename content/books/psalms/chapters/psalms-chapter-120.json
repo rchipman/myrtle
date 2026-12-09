@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-120",
+  "book": "psalms",
+  "chapter": 120,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom did the psalmist call in his distress?",
+      "choices": ["The LORD", "His king", "His father", "The prophet"],
+      "answer": 0,
+      "explanation": "In my distress I cried to the LORD, and He answered me.",
+      "ref": "Ps 120:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does he dwell, sadly?",
+      "choices": [
+        "Jerusalem",
+        "Egypt",
+        "Meshech and the tents of Kedar",
+        "Bethel"
+      ],
+      "answer": 2,
+      "explanation": "Woe to me that I dwell in Meshech, that I live among the tents of Kedar!",
+      "ref": "Ps 120:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the psalmist for?",
+      "choices": ["Peace", "War", "Gold", "Fame"],
+      "answer": 0,
+      "explanation": "I am in favor of peace",
+      "ref": "Ps 120:7"
+    }
+  ],
+  "status": "draft"
+}

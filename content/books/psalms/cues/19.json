@@ -1,0 +1,36 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:the-heavens-declare"
+    },
+    {
+      "at": "7-11",
+      "to": "idea:a-lamp-to-my-feet"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The heavens declare",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Paul quotes verse 4 in Romans 10:18 about the good news going out to all the earth."
+        }
+      ]
+    },
+    {
+      "at": "7-14",
+      "title": "The law of the LORD is perfect",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "A redeemer was a family member who bought back land or freedom for a relative."
+        }
+      ]
+    }
+  ]
+}

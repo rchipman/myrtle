@@ -1,0 +1,45 @@
+{
+  "cues": [
+    {
+      "at": "9",
+      "to": "name:abraham"
+    },
+    {
+      "at": "17",
+      "to": "name:joseph"
+    },
+    {
+      "at": "39-41",
+      "to": "event:water-from-the-rock"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "Remember His covenant",
+      "cast": ["abraham"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Verses 1 to 15 also appear in 1 Chronicles 16, at the ark’s arrival in Jerusalem."
+        }
+      ]
+    },
+    {
+      "at": "16-25",
+      "title": "Joseph in Egypt",
+      "place": "egypt",
+      "cast": ["joseph", "jacob"]
+    },
+    {
+      "at": "26-38",
+      "title": "Moses and the plagues",
+      "place": "egypt",
+      "cast": ["moses", "aaron"]
+    },
+    {
+      "at": "39-45",
+      "title": "Into the land"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-114",
+  "book": "psalms",
+  "chapter": 114,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What kind of people did the house of Jacob leave?",
+      "choices": [
+        "A people of giants",
+        "Their own brothers",
+        "A people of foreign tongue",
+        "A people of the sea"
+      ],
+      "answer": 2,
+      "explanation": "When Israel departed from Egypt, the house of Jacob from a people of foreign tongue",
+      "ref": "Ps 114:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the sea do?",
+      "choices": [
+        "Looked and fled",
+        "Rose up",
+        "Stood still forever",
+        "Burned"
+      ],
+      "answer": 0,
+      "explanation": "The sea observed and fled",
+      "ref": "Ps 114:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God turn into a spring?",
+      "choices": ["The desert", "The sea", "The flint", "The temple"],
+      "answer": 2,
+      "explanation": "who turned the rock into a pool, the flint into a fountain of water!",
+      "ref": "Ps 114:8"
+    }
+  ],
+  "status": "draft"
+}

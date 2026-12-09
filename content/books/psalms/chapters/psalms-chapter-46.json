@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-46",
+  "book": "psalms",
+  "chapter": 46,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is God, according to Psalm 46?",
+      "choices": [
+        "Our judge and king",
+        "Our song",
+        "Our refuge and strength",
+        "Our shepherd"
+      ],
+      "answer": 2,
+      "explanation": "God is our refuge and strength, an ever-present help in times of trouble.",
+      "ref": "Ps 46:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What delights the city of God?",
+      "choices": ["A river’s streams", "Its towers", "Its gold", "Its feasts"],
+      "answer": 0,
+      "explanation": "There is a river whose streams delight the city of God, the holy place where the Most High dwells.",
+      "ref": "Ps 46:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God say in verse 10?",
+      "choices": [
+        "Arise and fight",
+        "Come and see",
+        "Be still and know that I am God",
+        "Build My house"
+      ],
+      "answer": 2,
+      "explanation": "Be still and know that I am God",
+      "ref": "Ps 46:10"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-94",
+  "book": "psalms",
+  "chapter": 94,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalm call God?",
+      "choices": [
+        "God of the sea",
+        "God of the harvest",
+        "God of vengeance",
+        "God of the dead"
+      ],
+      "answer": 2,
+      "explanation": "O LORD, God of vengeance, O God of vengeance, shine forth.",
+      "ref": "Ps 94:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the psalmist ask about the one who made the ear?",
+      "choices": [
+        "Does He not hear?",
+        "Is He asleep?",
+        "Is He tired?",
+        "Is He far away?"
+      ],
+      "answer": 0,
+      "explanation": "He who affixed the ear, can He not hear?",
+      "ref": "Ps 94:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What brings joy when anxieties multiply?",
+      "choices": ["Wine", "Music", "God’s consolation", "Sleep"],
+      "answer": 2,
+      "explanation": "When anxiety overwhelms me, Your consolation delights my soul.",
+      "ref": "Ps 94:19"
+    }
+  ],
+  "status": "draft"
+}

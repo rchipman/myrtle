@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-63",
+  "book": "psalms",
+  "chapter": 63,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In what land does David thirst for God?",
+      "choices": [
+        "A green land",
+        "The land of Egypt",
+        "A land of rivers",
+        "A dry and weary land"
+      ],
+      "answer": 3,
+      "explanation": "My body yearns for You in a dry and weary land without water.",
+      "ref": "Ps 63:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is better than life?",
+      "choices": ["Gold", "God’s loving devotion", "Wisdom", "Strength"],
+      "answer": 1,
+      "explanation": "Because Your loving devotion is better than life, my lips will glorify You.",
+      "ref": "Ps 63:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "When does David remember God?",
+      "choices": [
+        "At noon",
+        "At the feasts",
+        "In battle",
+        "On his bed in the watches of the night"
+      ],
+      "answer": 3,
+      "explanation": "When I remember You on my bed, I think of You through the watches of the night.",
+      "ref": "Ps 63:6"
+    }
+  ],
+  "status": "draft"
+}

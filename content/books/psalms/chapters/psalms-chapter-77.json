@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-77",
+  "book": "psalms",
+  "chapter": 77,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When did the psalmist seek the Lord?",
+      "choices": [
+        "At harvest",
+        "In the day of trouble",
+        "At his wedding",
+        "On the Sabbath"
+      ],
+      "answer": 1,
+      "explanation": "In the day of trouble I sought the Lord",
+      "ref": "Ps 77:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does he decide to remember?",
+      "choices": [
+        "His own deeds",
+        "The king’s laws",
+        "His enemies’ faults",
+        "The works of the LORD and his wonders of old"
+      ],
+      "answer": 3,
+      "explanation": "I will remember the works of the LORD",
+      "ref": "Ps 77:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was God’s path?",
+      "choices": [
+        "Through the desert only",
+        "Through the sea",
+        "Over the hills",
+        "Under the ground"
+      ],
+      "answer": 1,
+      "explanation": "Your path led through the sea, Your way through the mighty waters, but Your footprints were not to be found.",
+      "ref": "Ps 77:19"
+    }
+  ],
+  "status": "draft"
+}

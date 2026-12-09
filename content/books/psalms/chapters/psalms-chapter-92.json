@@ -1,0 +1,32 @@
+{
+  "id": "psalms-chapter-92",
+  "book": "psalms",
+  "chapter": 92,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "For what day is Psalm 92, according to its heading?",
+      "choices": ["The Sabbath", "The New Moon", "Passover", "A wedding"],
+      "answer": 0,
+      "explanation": "A song for the Sabbath day.",
+      "ref": "Ps 92:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will the righteous flourish like?",
+      "choices": ["A rose", "A vine", "A palm tree", "A cedar only"],
+      "answer": 2,
+      "explanation": "The righteous will flourish like a palm tree, and grow like a cedar in Lebanon.",
+      "ref": "Ps 92:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "When will they still bear fruit?",
+      "choices": ["In old age", "In winter", "At night", "In the spring only"],
+      "answer": 0,
+      "explanation": "In old age they will still bear fruit",
+      "ref": "Ps 92:14"
+    }
+  ],
+  "status": "draft"
+}

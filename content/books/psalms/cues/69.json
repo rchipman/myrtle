@@ -1,0 +1,32 @@
+{
+  "cues": [
+    {
+      "at": "9",
+      "to": "thing",
+      "title": "In the Gospels",
+      "text": "John 2:17 quotes verse 9 when Jesus cleared the temple, and the Gospels recall verse 21 at the cross."
+    },
+    {
+      "at": "22-28",
+      "to": "idea:by-the-rivers-of-babylon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-21",
+      "title": "The waters have come up to my neck",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Sinking in deep mire is a picture of trouble that keeps getting worse."
+        }
+      ]
+    },
+    {
+      "at": "22-36",
+      "title": "Let their table become a snare",
+      "cast": ["david"]
+    }
+  ]
+}

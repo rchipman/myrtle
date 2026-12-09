@@ -1,0 +1,59 @@
+{
+  "id": "the-heavens-declare-quiz",
+  "idea": "the-heavens-declare",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What question does Psalm 8 ask after looking at the stars?",
+      "choices": [
+        "Who made the sea?",
+        "How long, O LORD?",
+        "Why do the nations rage?",
+        "What is man that You are mindful of him?"
+      ],
+      "answer": 3,
+      "explanation": "Seeing the heavens, the psalmist asks what man is that God cares for him.",
+      "ref": "Ps 8:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Psalm 8 say God made man?",
+      "choices": [
+        "A little lower than the angels",
+        "Equal to the angels",
+        "Out of the stars",
+        "Like the beasts of the field"
+      ],
+      "answer": 0,
+      "explanation": "You made him a little lower than the angels; You crowned him with glory and honor.",
+      "ref": "Ps 8:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Psalm 19 says God’s laws are sweeter than what?",
+      "choices": ["Wine", "Honey", "Milk", "Figs"],
+      "answer": 1,
+      "explanation": "They are sweeter than honey, than honey from the comb.",
+      "ref": "Ps 19:10",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Psalm 104 say God formed Leviathan to do?",
+      "choices": [
+        "Guard the deep",
+        "Fight the dragon",
+        "Frolic in the sea",
+        "Swallow ships"
+      ],
+      "answer": 2,
+      "explanation": "There the ships pass, and Leviathan, which You formed to frolic there.",
+      "ref": "Ps 104:26",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

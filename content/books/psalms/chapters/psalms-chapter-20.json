@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-20",
+  "book": "psalms",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalm pray over the king?",
+      "choices": [
+        "May the LORD answer you in the day of trouble",
+        "May you live forever",
+        "May your enemies flee",
+        "May you build the temple"
+      ],
+      "answer": 0,
+      "explanation": "May the LORD answer you in the day of trouble",
+      "ref": "Ps 20:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "In what do some trust?",
+      "choices": [
+        "Silver and gold",
+        "Walls and towers",
+        "Chariots and horses",
+        "Idols"
+      ],
+      "answer": 2,
+      "explanation": "Some trust in chariots",
+      "ref": "Ps 20:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "In what does the psalmist trust?",
+      "choices": [
+        "The name of the LORD",
+        "His army",
+        "The king’s sword",
+        "The walls of Zion"
+      ],
+      "answer": 0,
+      "explanation": "the name of the LORD our God",
+      "ref": "Ps 20:7"
+    }
+  ],
+  "status": "draft"
+}

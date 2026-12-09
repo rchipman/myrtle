@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-43",
+  "book": "psalms",
+  "chapter": 43,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalmist ask God to send?",
+      "choices": ["Rain", "An army", "A king", "His light and His truth"],
+      "answer": 3,
+      "explanation": "Send out Your light and Your truth",
+      "ref": "Ps 43:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What instrument does he praise God with?",
+      "choices": ["The horn", "The harp", "The cymbals", "The flute"],
+      "answer": 1,
+      "explanation": "I will praise You with the harp, O God, my God.",
+      "ref": "Ps 43:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What question repeats from Psalm 42?",
+      "choices": [
+        "How long, O LORD?",
+        "Who is the King of glory?",
+        "What is man?",
+        "Why are you downcast, O my soul?"
+      ],
+      "answer": 3,
+      "explanation": "Why are you downcast, O my soul?",
+      "ref": "Ps 43:5"
+    }
+  ],
+  "status": "draft"
+}

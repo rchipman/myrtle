@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-133",
+  "book": "psalms",
+  "chapter": 133,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is good and pleasant?",
+      "choices": [
+        "When kings rule",
+        "When brothers live together in harmony",
+        "When there is rain",
+        "When the temple is built"
+      ],
+      "answer": 1,
+      "explanation": "Behold, how good and pleasant it is when brothers live together in harmony!",
+      "ref": "Ps 133:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is it like?",
+      "choices": [
+        "Wine in a cup",
+        "Gold in a box",
+        "Bread on a table",
+        "Precious oil running down Aaron’s beard"
+      ],
+      "answer": 3,
+      "explanation": "It is like fine oil on the head, running down on the beard, running down Aaron’s beard over the collar of his robes.",
+      "ref": "Ps 133:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What falls on Mount Zion?",
+      "choices": ["Snow", "The dew of Hermon", "Fire", "Rain from Egypt"],
+      "answer": 1,
+      "explanation": "It is like the dew of Hermon falling on the mountains of Zion.",
+      "ref": "Ps 133:3"
+    }
+  ],
+  "status": "draft"
+}

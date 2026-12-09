@@ -1,0 +1,29 @@
+{
+  "cues": [
+    {
+      "at": "6",
+      "to": "event:israel-crosses-the-sea"
+    },
+    {
+      "at": "10",
+      "to": "word:refiner"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Come and see what God has done"
+    },
+    {
+      "at": "13-20",
+      "title": "I will fulfill my vows",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "13",
+          "text": "The voice changes from we to I, as one worshiper comes to the temple with offerings."
+        }
+      ]
+    }
+  ]
+}

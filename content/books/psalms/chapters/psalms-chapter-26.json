@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-26",
+  "book": "psalms",
+  "chapter": 26,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalmist ask God to do to his heart and mind?",
+      "choices": ["Forget them", "Harden them", "Test them", "Heal them"],
+      "answer": 2,
+      "explanation": "Test me, O LORD, and try me",
+      "ref": "Ps 26:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does he wash in innocence?",
+      "choices": ["His hands", "His feet", "His robe", "His face"],
+      "answer": 0,
+      "explanation": "I wash my hands in innocence that I may go about Your altar, O LORD",
+      "ref": "Ps 26:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the psalmist love?",
+      "choices": [
+        "The king’s palace",
+        "The fields of his fathers",
+        "The house where God’s glory dwells",
+        "The city gate"
+      ],
+      "answer": 2,
+      "explanation": "O LORD, I love the house where You dwell, the place where Your glory resides.",
+      "ref": "Ps 26:8"
+    }
+  ],
+  "status": "draft"
+}

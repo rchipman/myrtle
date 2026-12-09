@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-45",
+  "book": "psalms",
+  "chapter": 45,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What kind of song is Psalm 45, according to its heading?",
+      "choices": [
+        "A war song",
+        "A love song",
+        "A funeral song",
+        "A song of ascents"
+      ],
+      "answer": 1,
+      "explanation": "A love song.",
+      "ref": "Ps 45:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the psalm say about God’s throne?",
+      "choices": [
+        "It is in Egypt",
+        "It is made of cedar",
+        "It is empty",
+        "It endures forever and ever"
+      ],
+      "answer": 3,
+      "explanation": "Your throne, O God, endures forever and ever, and justice is the scepter of Your kingdom.",
+      "ref": "Ps 45:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is all glorious within?",
+      "choices": [
+        "The high priest",
+        "The princess",
+        "The queen mother",
+        "The bridegroom"
+      ],
+      "answer": 1,
+      "explanation": "All glorious is the princess in her chamber",
+      "ref": "Ps 45:13"
+    }
+  ],
+  "status": "draft"
+}

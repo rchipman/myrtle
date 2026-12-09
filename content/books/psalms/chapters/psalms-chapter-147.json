@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-147",
+  "book": "psalms",
+  "chapter": 147,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom does the LORD gather?",
+      "choices": [
+        "The armies",
+        "The rich",
+        "The kings of Egypt",
+        "The exiles of Israel"
+      ],
+      "answer": 3,
+      "explanation": "He gathers the exiles of Israel.",
+      "ref": "Ps 147:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God count and name?",
+      "choices": ["The sands", "The stars", "The trees", "The fish"],
+      "answer": 1,
+      "explanation": "He determines the number of the stars",
+      "ref": "Ps 147:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does He spread like wool?",
+      "choices": ["Clouds", "Sand", "Light", "Snow"],
+      "answer": 3,
+      "explanation": "He spreads the snow like wool",
+      "ref": "Ps 147:16"
+    }
+  ],
+  "status": "draft"
+}

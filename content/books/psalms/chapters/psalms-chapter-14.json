@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-14",
+  "book": "psalms",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the fool say in his heart?",
+      "choices": [
+        "God is near",
+        "I will repent",
+        "There is no God",
+        "The king is wise"
+      ],
+      "answer": 2,
+      "explanation": "There is no God",
+      "ref": "Ps 14:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "From where does the LORD look down?",
+      "choices": [
+        "From heaven",
+        "From Zion",
+        "From the clouds of Sinai",
+        "From the sea"
+      ],
+      "answer": 0,
+      "explanation": "The LORD looks down from heaven",
+      "ref": "Ps 14:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does the psalmist hope salvation will come from?",
+      "choices": ["Egypt", "Babylon", "Zion", "The desert"],
+      "answer": 2,
+      "explanation": "Oh, that the salvation of Israel would come from Zion",
+      "ref": "Ps 14:7"
+    }
+  ],
+  "status": "draft"
+}

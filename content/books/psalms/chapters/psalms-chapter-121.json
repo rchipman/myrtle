@@ -1,0 +1,32 @@
+{
+  "id": "psalms-chapter-121",
+  "book": "psalms",
+  "chapter": 121,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To what does the psalmist lift his eyes?",
+      "choices": ["The stars", "The hills", "The temple", "The sea"],
+      "answer": 1,
+      "explanation": "I lift up my eyes to the hills.",
+      "ref": "Ps 121:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the Protector of Israel never do?",
+      "choices": ["Speak", "Move", "Rest on the Sabbath", "Slumber or sleep"],
+      "answer": 3,
+      "explanation": "Behold, the Protector of Israel will neither slumber nor sleep.",
+      "ref": "Ps 121:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will not strike you by day?",
+      "choices": ["The rain", "The sun", "The enemy", "Lightning"],
+      "answer": 1,
+      "explanation": "The sun will not strike you by day, nor the moon by night.",
+      "ref": "Ps 121:6"
+    }
+  ],
+  "status": "draft"
+}

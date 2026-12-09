@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-102",
+  "book": "psalms",
+  "chapter": 102,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What bird does the psalmist compare himself to?",
+      "choices": ["An eagle", "A dove", "A desert owl", "A raven"],
+      "answer": 2,
+      "explanation": "I am like a desert owl, like an owl among the ruins.",
+      "ref": "Ps 102:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What are his days like?",
+      "choices": [
+        "A lengthening shadow",
+        "A green tree",
+        "A running river",
+        "A song"
+      ],
+      "answer": 0,
+      "explanation": "My days are like lengthening shadows, and I wither away like grass.",
+      "ref": "Ps 102:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will wear out like a garment?",
+      "choices": [
+        "The temple",
+        "Kings",
+        "The earth and the heavens",
+        "Mountains"
+      ],
+      "answer": 2,
+      "explanation": "they will all wear out like a garment.",
+      "ref": "Ps 102:26"
+    }
+  ],
+  "status": "draft"
+}

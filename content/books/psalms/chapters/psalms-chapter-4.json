@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-4",
+  "book": "psalms",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the heading say this psalm is played with?",
+      "choices": ["Stringed instruments", "Flutes", "Horns", "Cymbals"],
+      "answer": 0,
+      "explanation": "With stringed instruments",
+      "ref": "Ps 4:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the psalm tell people to do on their beds?",
+      "choices": [
+        "Weep",
+        "Sing loudly",
+        "Search their hearts and be still",
+        "Count their money"
+      ],
+      "answer": 2,
+      "explanation": "search your heart and be still",
+      "ref": "Ps 4:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the psalmist do in peace?",
+      "choices": [
+        "Lie down and sleep",
+        "Go to battle",
+        "Build a house",
+        "Eat a feast"
+      ],
+      "answer": 0,
+      "explanation": "I will lie down and sleep in peace",
+      "ref": "Ps 4:8"
+    }
+  ],
+  "status": "draft"
+}

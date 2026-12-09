@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-13",
+  "book": "psalms",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What question does Psalm 13 begin with?",
+      "choices": [
+        "Why do the nations rage?",
+        "How long, O LORD?",
+        "Who may dwell in Your tent?",
+        "What is man?"
+      ],
+      "answer": 1,
+      "explanation": "How long, O LORD?",
+      "ref": "Ps 13:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the psalmist ask God to give his eyes?",
+      "choices": ["Tears", "Sleep", "Sight of his enemies", "Light"],
+      "answer": 3,
+      "explanation": "Give light to my eyes",
+      "ref": "Ps 13:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the psalmist say he will do at the end?",
+      "choices": [
+        "Flee to the hills",
+        "Sing to the LORD",
+        "Go to war",
+        "Stay silent"
+      ],
+      "answer": 1,
+      "explanation": "I will sing to the LORD",
+      "ref": "Ps 13:6"
+    }
+  ],
+  "status": "draft"
+}

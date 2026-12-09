@@ -1,0 +1,54 @@
+{
+  "id": "songs-of-ascents-quiz",
+  "idea": "songs-of-ascents",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many songs of ascents are there?",
+      "choices": ["Fifteen", "Seven", "Twelve", "Forty"],
+      "answer": 0,
+      "explanation": "Psalms 120 to 134, fifteen in all, are headed A song of ascents.",
+      "ref": "Ps 120:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does the psalmist’s help come from in Psalm 121?",
+      "choices": [
+        "From the hills",
+        "From the LORD, the Maker of heaven and earth",
+        "From the king",
+        "From his brothers"
+      ],
+      "answer": 1,
+      "explanation": "My help comes from the LORD, the Maker of heaven and earth.",
+      "ref": "Ps 121:2",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the Protector of Israel never do?",
+      "choices": ["Speak", "Leave the temple", "Slumber or sleep", "Get angry"],
+      "answer": 2,
+      "explanation": "The Protector of Israel will neither slumber nor sleep.",
+      "ref": "Ps 121:4",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What is good and pleasant, says Psalm 133?",
+      "choices": [
+        "A feast with wine",
+        "A full harvest",
+        "A king’s palace",
+        "Brothers living together in harmony"
+      ],
+      "answer": 3,
+      "explanation": "Behold, how good and pleasant it is when brothers live together in harmony!",
+      "ref": "Ps 133:1",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "the-stone-the-builders-rejected-quiz",
+  "idea": "the-stone-the-builders-rejected",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why is the Hallel also called the Egyptian Hallel?",
+      "choices": [
+        "It was written in Egypt",
+        "It was sung by Pharaoh",
+        "It is in Egyptian",
+        "Psalm 114 remembers Israel leaving Egypt"
+      ],
+      "answer": 3,
+      "explanation": "When Israel departed from Egypt, the house of Jacob from a people of foreign tongue.",
+      "ref": "Ps 114:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What has the stone the builders rejected become?",
+      "choices": [
+        "The cornerstone",
+        "A pile of rubble",
+        "An altar",
+        "A grave marker"
+      ],
+      "answer": 0,
+      "explanation": "The stone the builders rejected has become the cornerstone.",
+      "ref": "Ps 118:22",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which psalm did the crowds quote when Jesus rode into Jerusalem?",
+      "choices": ["Psalm 23", "Psalm 118", "Psalm 1", "Psalm 150"],
+      "answer": 1,
+      "explanation": "Blessed is he who comes in the name of the LORD.",
+      "ref": "Ps 118:26",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which Old Testament book does the New Testament quote most?",
+      "choices": ["Leviticus", "Esther", "Psalms", "Ruth"],
+      "answer": 2,
+      "explanation": "The Psalms are quoted more than any other book, with Isaiah close behind.",
+      "ref": "Matt 22:43-44",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

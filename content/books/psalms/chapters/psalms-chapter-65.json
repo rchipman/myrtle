@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-65",
+  "book": "psalms",
+  "chapter": 65,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does praise await God?",
+      "choices": ["In Egypt", "In Zion", "On Sinai", "In Babylon"],
+      "answer": 1,
+      "explanation": "Praise awaits You, O God, in Zion",
+      "ref": "Ps 65:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God do to the earth?",
+      "choices": [
+        "Shakes it",
+        "Burns it",
+        "Forgets it",
+        "Attends to it and waters it"
+      ],
+      "answer": 3,
+      "explanation": "You attend to the earth and water it",
+      "ref": "Ps 65:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What are the valleys covered with?",
+      "choices": ["Snow", "Grain", "Flocks of birds", "Rocks"],
+      "answer": 1,
+      "explanation": "The pastures are clothed with flocks, and the valleys are decked with grain.",
+      "ref": "Ps 65:13"
+    }
+  ],
+  "status": "draft"
+}

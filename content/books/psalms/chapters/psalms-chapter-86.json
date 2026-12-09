@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-86",
+  "book": "psalms",
+  "chapter": 86,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does David describe himself?",
+      "choices": [
+        "Rich and proud",
+        "Strong and tall",
+        "Poor and needy",
+        "A prophet"
+      ],
+      "answer": 2,
+      "explanation": "Incline Your ear, O LORD, and answer me, for I am poor and needy.",
+      "ref": "Ps 86:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will all the nations do?",
+      "choices": [
+        "Come and bow before God",
+        "Fight Israel",
+        "Build their own gods",
+        "Go home"
+      ],
+      "answer": 0,
+      "explanation": "All the nations You have made will come and bow before You, O Lord, and they will glorify Your name.",
+      "ref": "Ps 86:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is God slow to?",
+      "choices": ["Mercy", "Answer", "Anger", "Act"],
+      "answer": 2,
+      "explanation": "But You, O Lord, are a compassionate and gracious God, slow to anger, abounding in loving devotion and faithfulness.",
+      "ref": "Ps 86:15"
+    }
+  ],
+  "status": "draft"
+}

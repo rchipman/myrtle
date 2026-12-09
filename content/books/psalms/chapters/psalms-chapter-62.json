@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-62",
+  "book": "psalms",
+  "chapter": 62,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does the psalmist’s soul find rest?",
+      "choices": ["In sleep", "In riches", "In God alone", "In the king"],
+      "answer": 2,
+      "explanation": "In God alone my soul finds rest",
+      "ref": "Ps 62:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What are lowborn and highborn men, weighed on scales?",
+      "choices": [
+        "But a vapor",
+        "Heavier than gold",
+        "Solid as rock",
+        "Like the stars"
+      ],
+      "answer": 0,
+      "explanation": "Lowborn men are but a vapor",
+      "ref": "Ps 62:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What has God spoken once and twice?",
+      "choices": [
+        "That kings will fall",
+        "That the rain will come",
+        "That power belongs to God",
+        "That David will reign"
+      ],
+      "answer": 2,
+      "explanation": "that power belongs to God",
+      "ref": "Ps 62:11"
+    }
+  ],
+  "status": "draft"
+}

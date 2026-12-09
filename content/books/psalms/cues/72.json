@@ -1,0 +1,34 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:solomon"
+    },
+    {
+      "at": "10",
+      "to": "name:tarshish"
+    },
+    {
+      "at": "18-20",
+      "to": "idea:five-books-of-praise"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-17",
+      "title": "Endow the king with Your justice",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Tarshish, Sheba and Seba were far-off lands, at the ends of the known world."
+        }
+      ]
+    },
+    {
+      "at": "18-20",
+      "title": "Book Two ends"
+    }
+  ]
+}

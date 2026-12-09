@@ -1,0 +1,64 @@
+{
+  "id": "a-psalm-of-david-quiz",
+  "idea": "a-psalm-of-david",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What moment does the heading of Psalm 3 name?",
+      "choices": [
+        "When David fled from his son Absalom",
+        "When David killed Goliath",
+        "When David was crowned",
+        "When David built the temple"
+      ],
+      "answer": 0,
+      "explanation": "A Psalm of David, when he fled from his son Absalom.",
+      "ref": "Ps 3:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Psalm 72 end?",
+      "choices": [
+        "Here ends the book of Solomon",
+        "Thus conclude the prayers of David son of Jesse",
+        "Praise the LORD",
+        "Selah"
+      ],
+      "answer": 1,
+      "explanation": "Psalm 72 closes Book Two with the words, Thus conclude the prayers of David son of Jesse.",
+      "ref": "Ps 72:20",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What is Selah?",
+      "choices": [
+        "A city in Edom",
+        "The name of a singer",
+        "A word in the psalms whose meaning is uncertain",
+        "A kind of harp"
+      ],
+      "answer": 2,
+      "explanation": "Selah stands in 39 psalms. It may mean a pause, a lift in the music, or forever.",
+      "ref": "Ps 3:2",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why might an older Catholic Bible call Psalm 23 “Psalm 22”?",
+      "choices": [
+        "It is a different psalm",
+        "A page was lost",
+        "It counts the heading as a psalm",
+        "It follows the Greek and Latin numbering"
+      ],
+      "answer": 3,
+      "explanation": "The Greek and Latin Bibles join Psalms 9 and 10, so most psalms after that are one number lower.",
+      "ref": "Ps 23:1",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

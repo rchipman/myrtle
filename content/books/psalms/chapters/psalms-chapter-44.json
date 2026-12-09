@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-44",
+  "book": "psalms",
+  "chapter": 44,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What have the psalmist’s fathers told him?",
+      "choices": [
+        "What God did in their days",
+        "Where gold was hidden",
+        "How to fight",
+        "Who was king"
+      ],
+      "answer": 0,
+      "explanation": "our fathers have told us the work You did in their days, in the days of old.",
+      "ref": "Ps 44:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How are God’s people counted, says the psalm?",
+      "choices": [
+        "As stars of heaven",
+        "As sand by the sea",
+        "As sheep to be slaughtered",
+        "As a royal priesthood"
+      ],
+      "answer": 2,
+      "explanation": "we are considered as sheep to be slaughtered.",
+      "ref": "Ps 44:22"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the psalm call God to do?",
+      "choices": ["Wake up", "Be still", "Go away", "Rest"],
+      "answer": 0,
+      "explanation": "Wake up, O Lord!",
+      "ref": "Ps 44:23"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-139",
+  "book": "psalms",
+  "chapter": 139,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where can the psalmist go from God’s Spirit?",
+      "choices": ["To Sheol", "To the sea", "To the dark", "Nowhere"],
+      "answer": 3,
+      "explanation": "Where can I go to escape Your Spirit?",
+      "ref": "Ps 139:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did God knit the psalmist together?",
+      "choices": [
+        "In the dust",
+        "In his mother’s womb",
+        "In the garden",
+        "In the temple"
+      ],
+      "answer": 1,
+      "explanation": "You knit me together in my mother’s womb.",
+      "ref": "Ps 139:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "How is he made?",
+      "choices": [
+        "Quickly",
+        "By chance",
+        "Of iron",
+        "Fearfully and wonderfully"
+      ],
+      "answer": 3,
+      "explanation": "I praise You, for I am fearfully and wonderfully made.",
+      "ref": "Ps 139:14"
+    }
+  ],
+  "status": "draft"
+}

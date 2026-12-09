@@ -1,0 +1,94 @@
+{
+  "id": "god-is-our-refuge",
+  "book": "psalms",
+  "arc": "book-two",
+  "order": 7,
+  "title": "God is our refuge: the songs of Zion",
+  "body": [
+    "Book Two opens with songs from the sons of Korah, a family of temple singers. Psalm 42 longs for God “as the deer pants for streams of water.” Psalm 46 stands firm though the mountains fall into the sea: “God is our refuge and strength,” it sings, “an ever-present help in times of trouble.”",
+    "These are songs of Zion, the hill of the temple in Jerusalem. Psalm 46 sees a river making glad the city of God, though Jerusalem has no great river. Psalm 48 invites people to walk around Zion and count her towers. Psalm 84 sings, “How lovely is Your dwelling place.”",
+    "The city is loved because God is in her. Psalm 46 ends with God’s own voice: “Be still and know that I am God.” In the late 1520s Martin Luther turned this psalm into “A Mighty Fortress Is Our God,” the great hymn of the Reformation."
+  ],
+  "heads": ["The city of God", "Be still"],
+  "verses": ["Ps 42:1-11", "Ps 46:4-5", "Ps 46:10-11"],
+  "deeper": [
+    "The sons of Korah descend from the Korah who rebelled against Moses in Numbers 16. Numbers 26 notes that his sons did not die, and their family became singers and gatekeepers.",
+    "The river of Psalm 46 has been read as the spring of Gihon, as a picture of God’s presence, or as the river from the temple in Ezekiel 47 and Revelation 22.",
+    "Heinrich Heine called Luther’s hymn “the Marseillaise of the Reformation.” Johann Sebastian Bach built a cantata on it."
+  ],
+  "quotes": [
+    {
+      "ref": "Ps 46:1",
+      "translation": "BSB",
+      "text": "God is our refuge and strength, an ever-present help in times of trouble."
+    },
+    {
+      "ref": "Ps 46:10",
+      "translation": "BSB",
+      "text": "“Be still and know that I am God; I will be exalted among the nations, I will be exalted over the earth.”"
+    },
+    {
+      "ref": "Ps 84:1",
+      "translation": "BSB",
+      "text": "How lovely is Your dwelling place, O LORD of Hosts!"
+    }
+  ],
+  "whereToRead": ["Ps 42-49", "Ps 84", "Ps 87"],
+  "claims": [
+    {
+      "text": "Psalm 46 says God is our refuge and strength, so we will not fear though the mountains fall into the sea.",
+      "certainty": "scripture",
+      "refs": ["Ps 46:1-2"]
+    },
+    {
+      "text": "The sons of Korah did not die when Korah rebelled against Moses.",
+      "certainty": "scripture",
+      "refs": ["Num 26:11"]
+    },
+    {
+      "text": "Psalms 42-49, 84-85 and 87-88 are headed “of the sons of Korah.”",
+      "certainty": "consensus",
+      "sources": ["wikipedia-korah", "wikipedia-psalms"]
+    },
+    {
+      "text": "Martin Luther’s hymn “A Mighty Fortress Is Our God” is based on Psalm 46.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-psalm-46"]
+    },
+    {
+      "text": "What the river in Psalm 46:4 is, since Jerusalem has no great river, is debated.",
+      "certainty": "debated",
+      "refs": ["Ps 46:4", "Ezek 47:1-12"],
+      "sources": ["wikipedia-psalm-46"],
+      "positions": [
+        {
+          "label": "A picture of God’s presence",
+          "text": "Many readers take it as poetry for the life God gives his city, as in Ezekiel 47 and Revelation 22.",
+          "sources": ["wikipedia-psalm-46"]
+        },
+        {
+          "label": "A real spring",
+          "text": "Some point to the Gihon spring and its channels, which kept water flowing into Jerusalem in a siege.",
+          "sources": ["wikipedia-psalm-46"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Ps 42:1-11",
+      "Ps 46:1-11",
+      "Ps 48:1-14",
+      "Ps 84:1-12",
+      "Num 26:11"
+    ],
+    "people": ["korah"],
+    "places": ["zion", "jerusalem", "jerusalem-temple"],
+    "themes": ["faith", "hope"]
+  },
+  "card": {
+    "summary": "The sons of Korah sing of Zion, the city God makes glad: God is our refuge and strength. Luther made Psalm 46 into A Mighty Fortress.",
+    "quote": 0
+  },
+  "status": "draft"
+}

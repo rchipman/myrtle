@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "thing",
+      "title": "The nations rage",
+      "text": "In the ancient world a new king was a chance for subject nations to rebel. The psalm hears that noise from heaven."
+    },
+    {
+      "at": "6",
+      "to": "name:jerusalem"
+    },
+    {
+      "at": "7",
+      "to": "idea:the-gateway"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Why do the nations rage?",
+      "place": "jerusalem",
+      "cast": ["lord"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "God laughing is a bold picture: the plots of kings look small from heaven."
+        }
+      ]
+    },
+    {
+      "at": "7-12",
+      "title": "You are My Son",
+      "place": "jerusalem",
+      "cast": ["lord"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Kiss the Son may mean a kiss of loyalty, as subjects kissed a king’s hand or feet."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-22",
+  "book": "psalms",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Psalm 22 begin with?",
+      "choices": [
+        "The LORD is my shepherd",
+        "How long, O LORD?",
+        "My God, my God, why have You forsaken me?",
+        "Praise the LORD!"
+      ],
+      "answer": 2,
+      "explanation": "why have You forsaken me",
+      "ref": "Ps 22:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the enemies do with the psalmist’s clothing?",
+      "choices": ["Cast lots for it", "Burn it", "Tear it", "Wear it"],
+      "answer": 0,
+      "explanation": "cast lots for my clothing",
+      "ref": "Ps 22:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "What surrounds him like dogs?",
+      "choices": [
+        "Wild beasts",
+        "Soldiers of Egypt",
+        "A band of evil men",
+        "His own family"
+      ],
+      "answer": 2,
+      "explanation": "a band of evil men encircles me",
+      "ref": "Ps 22:16"
+    }
+  ],
+  "status": "draft"
+}

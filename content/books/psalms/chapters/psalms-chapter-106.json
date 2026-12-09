@@ -1,0 +1,32 @@
+{
+  "id": "psalms-chapter-106",
+  "book": "psalms",
+  "chapter": 106,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did our fathers rebel?",
+      "choices": ["At Jericho", "At Shiloh", "At the Red Sea", "At Babylon"],
+      "answer": 2,
+      "explanation": "but they rebelled by the sea, there at the Red Sea.",
+      "ref": "Ps 106:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did they make at Horeb?",
+      "choices": ["A calf", "A tower", "An altar to God", "A tent"],
+      "answer": 0,
+      "explanation": "At Horeb they made a calf and worshiped a molten image.",
+      "ref": "Ps 106:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who stood up and intervened, and the plague was stopped?",
+      "choices": ["Moses", "Joshua", "Phinehas", "Caleb"],
+      "answer": 2,
+      "explanation": "But Phinehas stood and intervened, and the plague was restrained.",
+      "ref": "Ps 106:30"
+    }
+  ],
+  "status": "draft"
+}

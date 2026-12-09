@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-39",
+  "book": "psalms",
+  "chapter": 39,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalmist ask God to show him?",
+      "choices": [
+        "The way home",
+        "His enemies’ plans",
+        "The future of Israel",
+        "The measure of his days"
+      ],
+      "answer": 3,
+      "explanation": "Show me, O LORD, my end and the measure of my days.",
+      "ref": "Ps 39:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does he say every man is at best?",
+      "choices": ["A tree", "But a breath", "A king", "A shadow on the wall"],
+      "answer": 1,
+      "explanation": "Truly each man at his best exists as but a breath.",
+      "ref": "Ps 39:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does he describe himself before God?",
+      "choices": [
+        "A king",
+        "A prophet",
+        "A priest",
+        "A foreigner and a stranger"
+      ],
+      "answer": 3,
+      "explanation": "For I am a foreigner dwelling with You, a stranger like all my fathers.",
+      "ref": "Ps 39:12"
+    }
+  ],
+  "status": "draft"
+}

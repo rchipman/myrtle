@@ -1,0 +1,162 @@
+{
+  "events": [
+    {
+      "id": "david-flees-from-absalom",
+      "title": "David flees from his son Absalom",
+      "kind": "journey",
+      "ref": "Ps 3:1",
+      "text": "Psalm 3 is set as David leaves Jerusalem barefoot and weeping, crossing the Kidron and the Jordan while Absalom takes the throne.",
+      "place": "mahanaim",
+      "status": "draft"
+    },
+    {
+      "id": "david-at-gath",
+      "title": "David pretends to be mad at Gath",
+      "kind": "other",
+      "ref": "Ps 34:1",
+      "text": "Psalms 34 and 56 are set at Gath, where David acted insane before the Philistine king so he would be sent away alive.",
+      "place": "gath",
+      "status": "draft"
+    },
+    {
+      "id": "doeg-informs-on-david",
+      "title": "Doeg the Edomite informs Saul",
+      "kind": "other",
+      "ref": "Ps 52:1",
+      "text": "Psalm 52 answers Doeg, who told Saul that the priests of Nob had helped David.",
+      "place": "nob",
+      "status": "draft"
+    },
+    {
+      "id": "david-hides-in-the-cave",
+      "title": "David hides in the cave",
+      "kind": "other",
+      "ref": "Ps 57:1",
+      "text": "Psalms 57 and 142 are prayers from the cave where David hid from Saul, at Adullam or En Gedi.",
+      "place": "adullam",
+      "status": "draft"
+    },
+    {
+      "id": "the-ziphites-betray-david",
+      "title": "The Ziphites betray David",
+      "kind": "other",
+      "ref": "Ps 54:1",
+      "text": "Psalm 54 is set when the men of Ziph told Saul that David was hiding among them.",
+      "place": "ziph",
+      "status": "draft"
+    },
+    {
+      "id": "saul-watches-davids-house",
+      "title": "Saul’s men watch David’s house",
+      "kind": "other",
+      "ref": "Ps 59:1",
+      "text": "Psalm 59 is set on the night Saul sent men to watch David’s house to kill him, and Michal let him down through a window.",
+      "place": "gibeah",
+      "status": "draft"
+    },
+    {
+      "id": "nathan-confronts-david",
+      "title": "Nathan confronts David",
+      "kind": "meeting",
+      "ref": "Ps 51:1",
+      "text": "Psalm 51 is set after the prophet Nathan told David the story of the poor man’s lamb and said, You are the man.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "victory-in-the-valley-of-salt",
+      "title": "Victory in the Valley of Salt",
+      "kind": "battle",
+      "ref": "Ps 60:1",
+      "text": "The heading of Psalm 60 recalls Joab striking down twelve thousand Edomites in the Valley of Salt.",
+      "location": {
+        "name": "Valley of Salt",
+        "lat": 31.2,
+        "lon": 35.0,
+        "confidence": "uncertain"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "ark-brought-to-zion",
+      "title": "The ark is brought up to Zion",
+      "kind": "journey",
+      "ref": "Ps 132:6-8",
+      "text": "Psalm 132 recalls David’s vow to find a dwelling for the ark, found in the fields of Jaar and carried up to Zion.",
+      "place": "kiriath-jearim",
+      "status": "draft"
+    },
+    {
+      "id": "israel-crosses-the-sea",
+      "title": "Israel crosses the sea",
+      "kind": "crossing",
+      "ref": "Ps 106:9",
+      "text": "Psalms 78, 106, 114 and 136 sing of God dividing the sea and leading his people through on dry ground.",
+      "place": "red-sea",
+      "status": "draft"
+    },
+    {
+      "id": "water-from-the-rock",
+      "title": "Water at Meribah and Massah",
+      "kind": "miracle",
+      "ref": "Ps 95:8",
+      "text": "Psalm 95 warns, do not harden your hearts as at Meribah, where Israel tested God in the wilderness.",
+      "place": "meribah",
+      "status": "draft"
+    },
+    {
+      "id": "shiloh-abandoned",
+      "title": "God abandons the tabernacle at Shiloh",
+      "kind": "other",
+      "ref": "Ps 78:60",
+      "text": "Psalm 78 says God abandoned the tent at Shiloh and gave his ark into captivity, then chose Zion and David.",
+      "place": "shiloh",
+      "status": "draft"
+    },
+    {
+      "id": "sisera-at-the-kishon",
+      "title": "Sisera and Jabin at the Kishon",
+      "kind": "battle",
+      "ref": "Ps 83:9",
+      "text": "Psalm 83 asks God to do to Israel’s enemies as he did to Sisera and Jabin at the brook of Kishon.",
+      "place": "kishon",
+      "status": "draft"
+    },
+    {
+      "id": "sihon-and-og-defeated",
+      "title": "Sihon and Og are struck down",
+      "kind": "battle",
+      "ref": "Ps 136:19-20",
+      "text": "Psalms 135 and 136 praise God who struck down Sihon king of the Amorites and Og king of Bashan.",
+      "place": "heshbon",
+      "status": "draft"
+    },
+    {
+      "id": "the-temple-burned",
+      "title": "The sanctuary is burned",
+      "kind": "other",
+      "ref": "Ps 74:3-7",
+      "text": "Psalms 74 and 79 lament the enemy smashing the carvings of the sanctuary and burning it to the ground.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "weeping-by-the-rivers",
+      "title": "Weeping by the rivers of Babylon",
+      "kind": "other",
+      "ref": "Ps 137:1",
+      "text": "Captives from Jerusalem sit by the rivers of Babylon and hang their harps on the willows.",
+      "place": "babylon",
+      "status": "draft"
+    },
+    {
+      "id": "the-captives-return",
+      "title": "The captives of Zion return",
+      "kind": "journey",
+      "ref": "Ps 126:1",
+      "text": "Psalm 126 remembers when the LORD restored the captives of Zion and they were like dreamers.",
+      "place": "jerusalem",
+      "status": "draft"
+    }
+  ]
+}

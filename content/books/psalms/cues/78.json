@@ -1,0 +1,56 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "idea:tell-the-next-generation"
+    },
+    {
+      "at": "13",
+      "to": "event:israel-crosses-the-sea"
+    },
+    {
+      "at": "15-16",
+      "to": "event:water-from-the-rock"
+    },
+    {
+      "at": "60",
+      "to": "event:shiloh-abandoned"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Tell the next generation",
+      "cast": ["asaph"]
+    },
+    {
+      "at": "9-39",
+      "title": "In the wilderness",
+      "place": "sinai",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Zoan was a city in the Nile delta, here standing for all Egypt."
+        }
+      ]
+    },
+    {
+      "at": "40-58",
+      "title": "Plagues and the land",
+      "place": "egypt"
+    },
+    {
+      "at": "59-72",
+      "title": "God chose David",
+      "place": "shiloh",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "60",
+          "text": "Shiloh had held the tabernacle. Jeremiah later pointed to its ruins as a warning."
+        }
+      ]
+    }
+  ]
+}

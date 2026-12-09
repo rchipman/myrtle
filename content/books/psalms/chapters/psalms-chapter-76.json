@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-76",
+  "book": "psalms",
+  "chapter": 76,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where is God’s dwelling place, according to Psalm 76?",
+      "choices": ["In Zion", "In Egypt", "On Sinai", "In Bethel"],
+      "answer": 0,
+      "explanation": "His tent is in Salem, His dwelling place in Zion.",
+      "ref": "Ps 76:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God break there?",
+      "choices": [
+        "The tablets of the law",
+        "The gates",
+        "The flaming arrows, shield and sword",
+        "The idols"
+      ],
+      "answer": 2,
+      "explanation": "There He shattered the flaming arrows, the shield and sword and weapons of war.",
+      "ref": "Ps 76:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the psalm tell people to do to the LORD?",
+      "choices": [
+        "Make vows and fulfill them",
+        "Hide from him",
+        "Build towers",
+        "Forget him"
+      ],
+      "answer": 0,
+      "explanation": "Make and fulfill your vows to the LORD your God",
+      "ref": "Ps 76:11"
+    }
+  ],
+  "status": "draft"
+}

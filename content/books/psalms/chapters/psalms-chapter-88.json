@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-88",
+  "book": "psalms",
+  "chapter": 88,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the psalmist’s life near?",
+      "choices": ["Sheol", "The temple", "Egypt", "His home"],
+      "answer": 0,
+      "explanation": "For my soul is full of troubles, and my life draws near to Sheol.",
+      "ref": "Ps 88:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does he ask God?",
+      "choices": [
+        "Why do the nations rage?",
+        "Who is the King of glory?",
+        "Do You work wonders for the dead?",
+        "What is man?"
+      ],
+      "answer": 2,
+      "explanation": "Do You work wonders for the dead?",
+      "ref": "Ps 88:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is his closest companion?",
+      "choices": ["Darkness", "His wife", "Hope", "A friend"],
+      "answer": 0,
+      "explanation": "darkness is my closest companion.",
+      "ref": "Ps 88:18"
+    }
+  ],
+  "status": "draft"
+}

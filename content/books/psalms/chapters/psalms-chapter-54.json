@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-54",
+  "book": "psalms",
+  "chapter": 54,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who told Saul that David was hiding among them?",
+      "choices": [
+        "The Edomites",
+        "The men of Gath",
+        "The Ziphites",
+        "The Philistines"
+      ],
+      "answer": 2,
+      "explanation": "When the Ziphites went to Saul and said, “Is David not hiding among us?” Save me, O God, by Your name, and vindicate me by Your might!",
+      "ref": "Ps 54:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does David call God?",
+      "choices": ["My helper", "My judge", "My father", "My tower"],
+      "answer": 0,
+      "explanation": "Surely God is my helper",
+      "ref": "Ps 54:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will David bring to God?",
+      "choices": [
+        "A golden crown",
+        "His sword",
+        "A sacrifice, given freely",
+        "A tenth of his flocks"
+      ],
+      "answer": 2,
+      "explanation": "Freely I will sacrifice to You",
+      "ref": "Ps 54:6"
+    }
+  ],
+  "status": "draft"
+}

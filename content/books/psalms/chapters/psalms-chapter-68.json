@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-68",
+  "book": "psalms",
+  "chapter": 68,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is God to the fatherless?",
+      "choices": ["A father", "A judge", "A stranger", "A rock"],
+      "answer": 0,
+      "explanation": "A father of the fatherless and a defender of widows is God in His holy habitation.",
+      "ref": "Ps 68:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does God set the lonely?",
+      "choices": [
+        "In palaces",
+        "In the desert",
+        "In families",
+        "In the temple"
+      ],
+      "answer": 2,
+      "explanation": "God settles the lonely in families",
+      "ref": "Ps 68:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God do when he ascended on high?",
+      "choices": [
+        "Led captives and received gifts",
+        "Built a city",
+        "Burned the hills",
+        "Wrote the law"
+      ],
+      "answer": 0,
+      "explanation": "You have led captives away.",
+      "ref": "Ps 68:18"
+    }
+  ],
+  "status": "draft"
+}

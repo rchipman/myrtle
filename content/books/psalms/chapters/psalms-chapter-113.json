@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-113",
+  "book": "psalms",
+  "chapter": 113,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "From when to when is God’s name praised?",
+      "choices": [
+        "From spring to fall",
+        "From where the sun rises to where it sets",
+        "From birth to death",
+        "From Sabbath to Sabbath"
+      ],
+      "answer": 1,
+      "explanation": "From where the sun rises to where it sets, the name of the LORD is praised.",
+      "ref": "Ps 113:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does God raise from the dust?",
+      "choices": ["The kings", "The proud", "The dead only", "The poor"],
+      "answer": 3,
+      "explanation": "He raises the poor from the dust and lifts the needy from the dump",
+      "ref": "Ps 113:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom does he settle in her home?",
+      "choices": [
+        "The widow",
+        "The barren woman",
+        "The princess",
+        "The stranger"
+      ],
+      "answer": 1,
+      "explanation": "He settles the barren woman in her home as a joyful mother to her children.",
+      "ref": "Ps 113:9"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-95",
+  "book": "psalms",
+  "chapter": 95,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom does the psalm invite us to shout to?",
+      "choices": [
+        "The king",
+        "The priests",
+        "The nations",
+        "The Rock of our salvation"
+      ],
+      "answer": 3,
+      "explanation": "let us shout to the Rock of our salvation!",
+      "ref": "Ps 95:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the psalm invite us to do before the LORD our Maker?",
+      "choices": ["Dance", "Kneel", "Shout", "Hide"],
+      "answer": 1,
+      "explanation": "let us kneel before the LORD our Maker.",
+      "ref": "Ps 95:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did the people harden their hearts?",
+      "choices": [
+        "At Jericho",
+        "At Sinai",
+        "At the Jordan",
+        "At Meribah and Massah"
+      ],
+      "answer": 3,
+      "explanation": "do not harden your hearts as you did at Meribah, in the day at Massah in the wilderness",
+      "ref": "Ps 95:8"
+    }
+  ],
+  "status": "draft"
+}

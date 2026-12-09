@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-132",
+  "book": "psalms",
+  "chapter": 132,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did David vow not to do until he found a place for the LORD?",
+      "choices": [
+        "Enter his house or go to bed",
+        "Eat bread",
+        "Cut his hair",
+        "Fight"
+      ],
+      "answer": 0,
+      "explanation": "I will not enter my house or get into my bed",
+      "ref": "Ps 132:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did they hear of the ark?",
+      "choices": ["In Shiloh", "In Egypt", "In Ephrathah", "In Babylon"],
+      "answer": 2,
+      "explanation": "We heard that the ark was in Ephrathah",
+      "ref": "Ps 132:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the LORD swear to David?",
+      "choices": [
+        "One of his descendants would sit on his throne",
+        "He would never die",
+        "He would build the temple",
+        "He would rule Egypt"
+      ],
+      "answer": 0,
+      "explanation": "The LORD swore an oath to David, a promise He will not revoke",
+      "ref": "Ps 132:11"
+    }
+  ],
+  "status": "draft"
+}

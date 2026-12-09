@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-59",
+  "book": "psalms",
+  "chapter": 59,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did Saul send to watch David’s house?",
+      "choices": ["His son Jonathan", "Doeg", "Abner alone", "His men"],
+      "answer": 3,
+      "explanation": "To the tune of “Do Not Destroy.” A Miktam of David, when Saul sent men to watch David’s house in order to kill him.",
+      "ref": "Ps 59:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How do the enemies return at evening?",
+      "choices": [
+        "Roaring like lions",
+        "Snarling like dogs",
+        "Singing",
+        "Silent"
+      ],
+      "answer": 1,
+      "explanation": "They return in the evening, snarling like dogs and prowling around the city.",
+      "ref": "Ps 59:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "When does the psalmist sing of God’s loving devotion?",
+      "choices": ["At midnight", "At noon", "In the evening", "In the morning"],
+      "answer": 3,
+      "explanation": "But I will sing of Your strength and proclaim Your loving devotion in the morning.",
+      "ref": "Ps 59:16"
+    }
+  ],
+  "status": "draft"
+}

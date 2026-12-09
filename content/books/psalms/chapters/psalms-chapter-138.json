@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-138",
+  "book": "psalms",
+  "chapter": 138,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Before whom will David sing praises?",
+      "choices": ["The kings", "The priests", "The gods", "The children"],
+      "answer": 2,
+      "explanation": "before the gods I sing Your praises.",
+      "ref": "Ps 138:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does the LORD regard?",
+      "choices": ["The lowly", "The proud", "The strong", "The rich"],
+      "answer": 0,
+      "explanation": "Though the LORD is on high, He attends to the lowly",
+      "ref": "Ps 138:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will the LORD fulfill?",
+      "choices": [
+        "His anger",
+        "The law",
+        "His purpose for the psalmist",
+        "A war"
+      ],
+      "answer": 2,
+      "explanation": "The LORD will fulfill His purpose for me.",
+      "ref": "Ps 138:8"
+    }
+  ],
+  "status": "draft"
+}

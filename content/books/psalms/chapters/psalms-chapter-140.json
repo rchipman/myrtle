@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-140",
+  "book": "psalms",
+  "chapter": 140,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is under their lips?",
+      "choices": ["The venom of a viper", "Honey", "Fire", "Salt"],
+      "answer": 0,
+      "explanation": "the venom of vipers is on their lips.",
+      "ref": "Ps 140:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does God cover in the day of battle?",
+      "choices": ["His feet", "His sword", "The psalmist’s head", "His house"],
+      "answer": 2,
+      "explanation": "O GOD the Lord, the strength of my salvation, You shield my head in the day of battle.",
+      "ref": "Ps 140:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom does the LORD uphold?",
+      "choices": [
+        "The poor and the needy",
+        "The proud",
+        "The rich",
+        "The kings"
+      ],
+      "answer": 0,
+      "explanation": "I know that the LORD upholds justice for the poor and defends the cause of the needy.",
+      "ref": "Ps 140:12"
+    }
+  ],
+  "status": "draft"
+}

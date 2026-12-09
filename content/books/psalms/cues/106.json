@@ -1,0 +1,43 @@
+{
+  "cues": [
+    {
+      "at": "7",
+      "to": "event:israel-crosses-the-sea"
+    },
+    {
+      "at": "17",
+      "to": "name:dathan"
+    },
+    {
+      "at": "30",
+      "to": "name:phinehas"
+    },
+    {
+      "at": "48",
+      "to": "idea:five-books-of-praise"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-46",
+      "title": "We have sinned like our fathers",
+      "cast": ["moses"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Moses standing in the breach: like a soldier filling a hole in a broken wall."
+        }
+      ]
+    },
+    {
+      "at": "47-48",
+      "title": "Book Four ends",
+      "notes": [
+        {
+          "at": "47",
+          "text": "Gather us from the nations: this prayer suggests the psalm took final shape during or after the exile."
+        }
+      ]
+    }
+  ]
+}

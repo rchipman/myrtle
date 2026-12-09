@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-19",
+  "book": "psalms",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What do the heavens declare?",
+      "choices": [
+        "The coming rain",
+        "The times of the feasts",
+        "The names of kings",
+        "The glory of God"
+      ],
+      "answer": 3,
+      "explanation": "The heavens declare the glory of God",
+      "ref": "Ps 19:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the sun compared to?",
+      "choices": [
+        "A king on his throne",
+        "A bridegroom coming out of his chamber",
+        "A lamp in a tent",
+        "A lion on the hunt"
+      ],
+      "answer": 1,
+      "explanation": "Like a bridegroom emerging from his chamber",
+      "ref": "Ps 19:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What are God’s laws sweeter than?",
+      "choices": ["Wine", "Figs", "Milk", "Honey from the comb"],
+      "answer": 3,
+      "explanation": "sweeter than honey",
+      "ref": "Ps 19:10"
+    }
+  ],
+  "status": "draft"
+}

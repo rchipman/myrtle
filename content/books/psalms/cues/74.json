@@ -1,0 +1,31 @@
+{
+  "cues": [
+    {
+      "at": "3-7",
+      "to": "event:the-temple-burned"
+    },
+    {
+      "at": "14",
+      "to": "name:leviathan"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Why have You rejected us forever?",
+      "place": "jerusalem",
+      "cast": ["asaph"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Most scholars link this lament to the Babylonian burning of the temple in about 586 BC."
+        }
+      ]
+    },
+    {
+      "at": "12-23",
+      "title": "Yet God is my King from of old",
+      "cast": ["lord"]
+    }
+  ]
+}

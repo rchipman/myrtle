@@ -1,0 +1,36 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "event:david-flees-from-absalom"
+    },
+    {
+      "at": "2",
+      "to": "word:selah"
+    },
+    {
+      "at": "3",
+      "to": "idea:a-psalm-of-david"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "O LORD, how my foes have increased!",
+      "place": "mahanaim",
+      "cast": ["david", "absalom"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "This is the first psalm with a heading tying it to a moment in David’s life. 2 Samuel 15 tells the story."
+        }
+      ]
+    },
+    {
+      "at": "5-8",
+      "title": "I lie down and sleep",
+      "place": "mahanaim",
+      "cast": ["david"]
+    }
+  ]
+}

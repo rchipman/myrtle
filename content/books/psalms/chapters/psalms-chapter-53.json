@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-53",
+  "book": "psalms",
+  "chapter": 53,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the fool say in his heart?",
+      "choices": [
+        "God sees me",
+        "There is no God",
+        "I will repent",
+        "I am wise"
+      ],
+      "answer": 1,
+      "explanation": "The fool says in his heart, “There is no God.” They are corrupt",
+      "ref": "Ps 53:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "From where does God look down?",
+      "choices": ["From Zion", "From Sinai", "From the sea", "From heaven"],
+      "answer": 3,
+      "explanation": "God looks down from heaven upon the sons of men to see if any understand, if any seek God.",
+      "ref": "Ps 53:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the psalmist long for?",
+      "choices": [
+        "A king from Egypt",
+        "Salvation for Israel out of Zion",
+        "Rain in summer",
+        "Gold from Ophir"
+      ],
+      "answer": 1,
+      "explanation": "Oh, that the salvation of Israel would come from Zion!",
+      "ref": "Ps 53:6"
+    }
+  ],
+  "status": "draft"
+}

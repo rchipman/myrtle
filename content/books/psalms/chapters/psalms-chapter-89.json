@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-89",
+  "book": "psalms",
+  "chapter": 89,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "With whom did God make a covenant?",
+      "choices": ["Abraham", "His chosen one, David", "Moses", "Noah"],
+      "answer": 1,
+      "explanation": "You said, I have made a covenant with My chosen one, I have sworn to David My servant",
+      "ref": "Ps 89:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom did God crush like one of the slain?",
+      "choices": ["Pharaoh", "Goliath", "Sisera", "Rahab"],
+      "answer": 3,
+      "explanation": "You crushed Rahab like a carcass",
+      "ref": "Ps 89:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Book Three end?",
+      "choices": [
+        "Praise the LORD!",
+        "Blessed be the LORD forever! Amen and Amen.",
+        "Selah",
+        "The end of the prayers of David"
+      ],
+      "answer": 1,
+      "explanation": "Amen and amen.",
+      "ref": "Ps 89:52"
+    }
+  ],
+  "status": "draft"
+}

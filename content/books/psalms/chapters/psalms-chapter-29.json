@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-29",
+  "book": "psalms",
+  "chapter": 29,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What thunders over the waters?",
+      "choices": [
+        "The sea",
+        "The voice of the LORD",
+        "The armies",
+        "The trumpet"
+      ],
+      "answer": 1,
+      "explanation": "The voice of the LORD is over the waters",
+      "ref": "Ps 29:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the voice of the LORD break?",
+      "choices": [
+        "The walls of Jericho",
+        "The gates of Egypt",
+        "The idols of Baal",
+        "The cedars of Lebanon"
+      ],
+      "answer": 3,
+      "explanation": "the LORD shatters the cedars of Lebanon.",
+      "ref": "Ps 29:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the LORD give his people at the end?",
+      "choices": ["War", "Peace", "Rain", "Gold"],
+      "answer": 1,
+      "explanation": "the LORD blesses His people with peace.",
+      "ref": "Ps 29:11"
+    }
+  ],
+  "status": "draft"
+}

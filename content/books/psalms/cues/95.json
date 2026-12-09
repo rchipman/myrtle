@@ -1,0 +1,27 @@
+{
+  "cues": [
+    {
+      "at": "8",
+      "to": "event:water-from-the-rock"
+    },
+    {
+      "at": "7-11",
+      "to": "thing",
+      "title": "Today, if you hear His voice",
+      "text": "Hebrews 3 and 4 quote these verses to warn readers not to harden their hearts."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Come, let us sing",
+      "place": "jerusalem"
+    },
+    {
+      "at": "8-11",
+      "title": "Do not harden your hearts",
+      "place": "meribah",
+      "cast": ["moses"]
+    }
+  ]
+}

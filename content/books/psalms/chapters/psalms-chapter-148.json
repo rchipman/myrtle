@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-148",
+  "book": "psalms",
+  "chapter": 148,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who are called to praise God?",
+      "choices": ["Sun and moon", "Only priests", "Only Israel", "Only angels"],
+      "answer": 0,
+      "explanation": "Praise Him, O sun and moon",
+      "ref": "Ps 148:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What creatures from the sea are called to praise?",
+      "choices": [
+        "Only fish",
+        "Only ships",
+        "The great sea creatures",
+        "Sea monsters of Egypt"
+      ],
+      "answer": 2,
+      "explanation": "Praise the LORD from the earth, all great sea creatures and ocean depths",
+      "ref": "Ps 148:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who should praise God?",
+      "choices": [
+        "Young men and maidens, old and young together",
+        "Only kings",
+        "Only priests",
+        "Only the wise"
+      ],
+      "answer": 0,
+      "explanation": "young men and maidens, old and young together.",
+      "ref": "Ps 148:12"
+    }
+  ],
+  "status": "draft"
+}

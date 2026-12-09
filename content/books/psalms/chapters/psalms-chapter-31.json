@@ -1,0 +1,42 @@
+{
+  "id": "psalms-chapter-31",
+  "book": "psalms",
+  "chapter": 31,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What words does the psalmist say, which Jesus prayed on the cross?",
+      "choices": [
+        "It is finished",
+        "Father, forgive them",
+        "I thirst",
+        "Into Your hands I commit my spirit"
+      ],
+      "answer": 3,
+      "explanation": "Into Your hands I commit my spirit",
+      "ref": "Ps 31:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does he say he has become like?",
+      "choices": ["A lion", "A broken vessel", "A tall tree", "A wall"],
+      "answer": 1,
+      "explanation": "I am like a broken vessel.",
+      "ref": "Ps 31:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does he say his times are?",
+      "choices": [
+        "In the stars",
+        "In the king’s book",
+        "In the dust",
+        "In God’s hands"
+      ],
+      "answer": 3,
+      "explanation": "My times are in Your hands",
+      "ref": "Ps 31:15"
+    }
+  ],
+  "status": "draft"
+}

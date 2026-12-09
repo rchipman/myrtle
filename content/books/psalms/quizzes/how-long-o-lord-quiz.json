@@ -1,0 +1,49 @@
+{
+  "id": "how-long-o-lord-quiz",
+  "idea": "how-long-o-lord",
+  "book": "psalms",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many times does Psalm 13 ask “How long?” in its first two verses?",
+      "choices": ["Two", "Seven", "One", "Four"],
+      "answer": 3,
+      "explanation": "How long, O LORD? Will You forget me forever? How long will You hide Your face from me? The question comes four times.",
+      "ref": "Ps 13:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the most common kind of psalm?",
+      "choices": ["Lament", "Royal psalm", "History psalm", "Song of ascents"],
+      "answer": 0,
+      "explanation": "Laments, complaints brought to God, are the most common kind.",
+      "ref": "Ps 13:1",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Psalm 13 end?",
+      "choices": [
+        "I will curse my enemies",
+        "I will sing to the LORD",
+        "I will go down to Sheol",
+        "I will flee to the mountains"
+      ],
+      "answer": 1,
+      "explanation": "I will sing to the LORD, for He has been good to me.",
+      "ref": "Ps 13:6",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What is the closest companion at the end of Psalm 88?",
+      "choices": ["Joy", "My friend", "Darkness", "Hope"],
+      "answer": 2,
+      "explanation": "You have removed my beloved and my friend; darkness is my closest companion.",
+      "ref": "Ps 88:18",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

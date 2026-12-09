@@ -1,0 +1,37 @@
+{
+  "id": "psalms-chapter-70",
+  "book": "psalms",
+  "chapter": 70,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalmist ask God to do quickly?",
+      "choices": ["Judge him", "Forget him", "Deliver him", "Bless the king"],
+      "answer": 2,
+      "explanation": "Hurry, O LORD, to help me!",
+      "ref": "Ps 70:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do those who love God’s salvation say?",
+      "choices": [
+        "Let God be magnified",
+        "Let us flee",
+        "Who is like us?",
+        "Let us rest"
+      ],
+      "answer": 0,
+      "explanation": "may those who love Your salvation always say, “Let God be magnified!”",
+      "ref": "Ps 70:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does he call himself?",
+      "choices": ["Rich and strong", "A prince", "Poor and needy", "A prophet"],
+      "answer": 2,
+      "explanation": "But I am poor and needy",
+      "ref": "Ps 70:5"
+    }
+  ],
+  "status": "draft"
+}

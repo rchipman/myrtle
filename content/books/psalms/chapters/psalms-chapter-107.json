@@ -1,0 +1,47 @@
+{
+  "id": "psalms-chapter-107",
+  "book": "psalms",
+  "chapter": 107,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the psalm say endures forever?",
+      "choices": [
+        "Man’s strength",
+        "The kings",
+        "The sea",
+        "God’s loving devotion"
+      ],
+      "answer": 3,
+      "explanation": "His loving devotion endures forever.",
+      "ref": "Ps 107:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who went out on the sea in ships?",
+      "choices": [
+        "Soldiers",
+        "Merchants on the mighty waters",
+        "Priests",
+        "Fishermen of Galilee"
+      ],
+      "answer": 1,
+      "explanation": "Others went out to sea in ships, conducting trade on the mighty waters.",
+      "ref": "Ps 107:23"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God do to the storm?",
+      "choices": [
+        "Made it stronger",
+        "Sent it to Egypt",
+        "Ignored it",
+        "Stilled it to a whisper"
+      ],
+      "answer": 3,
+      "explanation": "He calmed the storm to a whisper, and the waves of the sea were hushed.",
+      "ref": "Ps 107:29"
+    }
+  ],
+  "status": "draft"
+}

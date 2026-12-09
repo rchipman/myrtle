@@ -1,0 +1,32 @@
+{
+  "id": "psalms-chapter-149",
+  "book": "psalms",
+  "chapter": 149,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What kind of song does Psalm 149 call for?",
+      "choices": ["A love song", "A new song", "A war song", "A song of Moses"],
+      "answer": 1,
+      "explanation": "Sing to the LORD a new song—His praise in the assembly of the godly.",
+      "ref": "Ps 149:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How should they praise His name?",
+      "choices": ["In silence", "With weeping", "In secret", "With dancing"],
+      "answer": 3,
+      "explanation": "Let them praise His name with dancing, and make music to Him with tambourine and harp.",
+      "ref": "Ps 149:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is in their hands?",
+      "choices": ["A lamp", "A double-edged sword", "A cup", "A scroll"],
+      "answer": 1,
+      "explanation": "May the high praises of God be in their mouths, and a double-edged sword in their hands",
+      "ref": "Ps 149:6"
+    }
+  ],
+  "status": "draft"
+}

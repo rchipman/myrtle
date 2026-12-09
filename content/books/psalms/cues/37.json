@@ -1,0 +1,32 @@
+{
+  "cues": [
+    {
+      "at": "1-40",
+      "to": "word:acrostic"
+    },
+    {
+      "at": "11",
+      "to": "thing",
+      "title": "The meek will inherit",
+      "text": "Jesus echoes verse 11 in the Beatitudes: Blessed are the meek, for they will inherit the earth (Matthew 5:5)."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-20",
+      "title": "Do not fret",
+      "cast": ["david"]
+    },
+    {
+      "at": "21-40",
+      "title": "The meek will inherit the land",
+      "cast": ["david"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "A flourishing tree that is gone the next time you pass: the wicked do not last."
+        }
+      ]
+    }
+  ]
+}

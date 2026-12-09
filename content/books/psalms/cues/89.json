@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:ethan"
+    },
+    {
+      "at": "12",
+      "to": "name:tabor"
+    },
+    {
+      "at": "20",
+      "to": "word:anoint"
+    },
+    {
+      "at": "52",
+      "to": "idea:five-books-of-praise"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-37",
+      "title": "I will sing of the LORD’s loving devotion",
+      "cast": ["ethan", "david"]
+    },
+    {
+      "at": "38-51",
+      "title": "But You have rejected",
+      "cast": ["ethan"],
+      "notes": [
+        {
+          "at": "38",
+          "text": "The psalm turns: the crown of David is in the dust, and the promise seems broken."
+        }
+      ]
+    },
+    {
+      "at": "52-52",
+      "title": "Book Three ends"
+    }
+  ]
+}
