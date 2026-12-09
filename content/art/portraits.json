@@ -20,7 +20,7 @@
       "id": "jesus",
       "entity": "person:jesus",
       "kind": "person",
-      "standIn": "man",
+      "standIn": "jesus",
       "source": "docs/art/reference/jesus-v3.jpeg",
       "accent": "#3B4A8C",
       "accentName": "indigo",
@@ -317,6 +317,22 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A Jewish man of the first century: striped tunic, tasselled mantle."
+    },
+    {
+      "id": "placeholder-jesus",
+      "entity": "person:placeholder-jesus",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-jesus-v1.png",
+      "accent": "#3B4A8C",
+      "accentName": "indigo",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch for Jesus (Rob, 2026-12-08: \"We need a Jesus sketch\"): his painting's dress, curly hair and indigo mantle, faceless like the other sketches."
     },
     {
       "id": "placeholder-woman-first-century",

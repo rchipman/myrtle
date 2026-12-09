@@ -197,6 +197,8 @@ export const PLACEHOLDER_KINDS = [
   "boy-patriarchs",
   "girl-patriarchs",
   "man-first-century",
+  // his own sketch (Rob, 2026-12-08: "We need a Jesus sketch")
+  "jesus",
   "woman-first-century",
   "boy-first-century",
   "girl-first-century",
