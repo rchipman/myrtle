@@ -9,6 +9,12 @@ Myrtle page, at the level of the era front doors and book pages (Rob): its
 own hero, a sittings layout, and pictures and maps that carry the story, not a
 long single column.
 
+A dive is a **visual essay** (Rob, 2026-12-09): it should look great and read
+great, packed with anecdotes, Did you know facts, Then & Now words, pictures,
+references, and quotes, from the Bible or, for someone outside it (a Martin
+Luther dive), from the person's own words. It is broken into parts like a path,
+so the reader doesn't have to finish it in one sitting.
+
 ## Where we are
 
 The Abraham dive has 9 sections, about 920 words in all (about 100 a
