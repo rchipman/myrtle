@@ -1,0 +1,43 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "Seven thunders",
+      "text": "In Psalm 29 the voice of the LORD thunders seven times. Whatever these thunders said, John is told to keep it sealed."
+    },
+    {
+      "at": "5-7",
+      "to": "word:mystery"
+    },
+    {
+      "at": "8-11",
+      "to": "idea:the-two-witnesses"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The angel on the sea and land",
+      "summary": "Between the sixth and seventh trumpets, a mighty angel wrapped in a cloud plants one foot on the sea and one on the land. He swears there will be no more delay.",
+      "notes": [
+        {
+          "at": "5",
+          "text": "Raising a hand to heaven was how people swore an oath. The angel in Daniel 12:7 swears the same way about “a time, times, and half a time.”"
+        }
+      ]
+    },
+    {
+      "at": "8-11",
+      "title": "John eats the scroll",
+      "cast": ["john-matt-4-21"],
+      "summary": "A voice from heaven tells John to take the open scroll from the angel. He eats it. It is sweet in his mouth but bitter in his stomach, and he is told to prophesy again.",
+      "notes": [
+        {
+          "at": "10",
+          "text": "The sweet and bitter taste fits the message: good news of God's victory, but hard news of the judgment and suffering on the way to it."
+        }
+      ]
+    }
+  ]
+}

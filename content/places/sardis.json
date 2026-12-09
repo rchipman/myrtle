@@ -1,0 +1,43 @@
+{
+  "kind": "place",
+  "id": "sardis",
+  "name": "Sardis",
+  "say": {
+    "respell": "SAR-dis"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Σάρδεις",
+    "translit": "Sardeis"
+  },
+  "placeholder": "place-greco-roman-medium",
+  "summary": "The old capital of Lydia, the kingdom of Croesus, in the Roman province of Asia, near Sart in Turkey. Revelation tells its church that it has a name for being alive, but is dead.",
+  "claims": [
+    {
+      "text": "The church in Sardis is told: “you have a reputation for being alive, yet you are dead. Wake up.”",
+      "certainty": "scripture",
+      "refs": ["Rev 3:1-2"]
+    },
+    {
+      "text": "Sardis was the capital of the Lydian kingdom under kings like Croesus. Cyrus the Great took it in about 547 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sardis"]
+    },
+    {
+      "text": "An earthquake struck Sardis in AD 17, and Rome helped it rebuild with ten million sesterces and a break from taxes.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sardis"]
+    }
+  ],
+  "tags": {
+    "passages": ["Rev 1:11", "Rev 3:1-6"],
+    "places": ["thyatira", "philadelphia"]
+  },
+  "location": {
+    "lat": 38.488333,
+    "lon": 28.040278,
+    "confidence": "certain",
+    "sources": ["wikipedia-sardis"]
+  },
+  "status": "draft"
+}

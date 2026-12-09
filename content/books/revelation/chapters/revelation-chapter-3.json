@@ -1,0 +1,42 @@
+{
+  "id": "revelation-chapter-3",
+  "book": "revelation",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jesus tell the church in Sardis?",
+      "choices": [
+        "You have kept my word with little strength",
+        "You have abandoned your first love",
+        "You hold fast to my name",
+        "You have a reputation for being alive, yet you are dead"
+      ],
+      "answer": 3,
+      "explanation": "“you have a reputation for being alive, yet you are dead”",
+      "ref": "Rev 3:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Jesus say he will come if Sardis does not wake up?",
+      "choices": [
+        "Like a lion",
+        "Like a thief",
+        "Like the morning star",
+        "Like a storm"
+      ],
+      "answer": 1,
+      "explanation": "“I will come like a thief”",
+      "ref": "Rev 3:3"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Jesus counsel Laodicea to buy for its eyes?",
+      "choices": ["Water", "Light", "Oil", "Salve"],
+      "answer": 3,
+      "explanation": "“salve to anoint your eyes so that you may see”",
+      "ref": "Rev 3:18"
+    }
+  ],
+  "status": "draft"
+}

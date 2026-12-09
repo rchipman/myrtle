@@ -1,0 +1,49 @@
+{
+  "id": "the-seven-seals-quiz",
+  "idea": "the-seven-seals",
+  "book": "revelation",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the rider on the black horse hold?",
+      "choices": ["A bow", "A pair of scales", "A great sword", "A golden key"],
+      "answer": 1,
+      "explanation": "“its rider held in his hand a pair of scales”",
+      "ref": "Rev 6:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the name of the rider on the pale green horse?",
+      "choices": ["War", "Famine", "Destroyer", "Death"],
+      "answer": 3,
+      "explanation": "“Its rider’s name was Death, and Hades followed close behind.”",
+      "ref": "Rev 6:8",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What were the souls under the altar given?",
+      "choices": ["White robes", "Golden crowns", "Palm branches", "Harps"],
+      "answer": 0,
+      "explanation": "“each of them was given a white robe”",
+      "ref": "Rev 6:11",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What happened when the seventh seal was opened?",
+      "choices": [
+        "A great earthquake",
+        "The sun turned black",
+        "Silence in heaven for about half an hour",
+        "Seven thunders spoke"
+      ],
+      "answer": 2,
+      "explanation": "“there was silence in heaven for about half an hour”",
+      "ref": "Rev 8:1",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

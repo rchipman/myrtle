@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "thing",
+      "title": "An apocalypse",
+      "text": "The book's first word in Greek is apokalypsis, an unveiling. It names a kind of writing full of visions, symbols and numbers, like the second half of Daniel."
+    },
+    {
+      "at": "4-7",
+      "to": "thing",
+      "title": "Seven spirits",
+      "text": "Seven is the number of fullness in Revelation. Many readers take “the seven spirits before His throne” as a picture of the one Holy Spirit in his fullness."
+    },
+    {
+      "at": "8",
+      "to": "word:alpha-and-omega"
+    },
+    {
+      "at": "9-11",
+      "to": "idea:john-on-patmos"
+    },
+    {
+      "at": "12-16",
+      "to": "word:son-of-man"
+    },
+    {
+      "at": "17-18",
+      "to": "word:hades"
+    },
+    {
+      "at": "19-20",
+      "to": "word:lampstand"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "A letter to seven churches",
+      "summary": "John opens his book like a letter to seven churches in Asia. He blesses whoever reads it aloud, greets them from God, the seven spirits and Jesus, and says Jesus is coming with the clouds.",
+      "notes": [
+        {
+          "at": "3",
+          "text": "Most believers could not read, so letters like this were read aloud to the whole church. The blessing is for the reader and for everyone listening."
+        },
+        {
+          "at": "7",
+          "text": "This verse joins two prophecies: one like a son of man coming with the clouds (Daniel 7:13), and the people mourning for the one they pierced (Zechariah 12:10)."
+        }
+      ]
+    },
+    {
+      "at": "9-20",
+      "title": "The risen Jesus on Patmos",
+      "place": "patmos",
+      "cast": ["john-matt-4-21"],
+      "summary": "John, exiled on Patmos for his testimony about Jesus, hears a trumpet voice on the Lord's day. He turns and sees the risen Jesus, blazing with glory, among seven golden lampstands.",
+      "notes": [
+        {
+          "at": "9",
+          "text": "Patmos is a rocky island of about 34 square kilometers, roughly 60 kilometers off the coast from Miletus. Rome sometimes punished people by sending them to small islands."
+        },
+        {
+          "at": "13",
+          "text": "A long robe and a golden sash were the dress of a priest or a king. The high priest's garments in Exodus 28 had a woven sash."
+        },
+        {
+          "at": "16",
+          "text": "The sword is the short Roman kind, used for close fighting. Coming from his mouth, it stands for the power of his word."
+        }
+      ]
+    }
+  ]
+}

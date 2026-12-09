@@ -1,0 +1,42 @@
+{
+  "id": "revelation-chapter-8",
+  "book": "revelation",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the angel at the altar hold?",
+      "choices": [
+        "A golden censer",
+        "A silver trumpet",
+        "A measuring rod",
+        "A sickle"
+      ],
+      "answer": 0,
+      "explanation": "“another angel, who had a golden censer”",
+      "ref": "Rev 8:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What fell into the sea at the second trumpet?",
+      "choices": [
+        "A great star",
+        "Hail mixed with blood",
+        "A golden bowl",
+        "Something like a great mountain burning with fire"
+      ],
+      "answer": 3,
+      "explanation": "“something like a great mountain burning with fire was thrown into the sea”",
+      "ref": "Rev 8:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What flew overhead crying “Woe! Woe! Woe!”?",
+      "choices": ["An angel with a sword", "An eagle", "A dove", "A raven"],
+      "answer": 1,
+      "explanation": "“I heard an eagle flying overhead”",
+      "ref": "Rev 8:13"
+    }
+  ],
+  "status": "draft"
+}

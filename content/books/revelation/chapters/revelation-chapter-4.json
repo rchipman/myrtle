@@ -1,0 +1,37 @@
+{
+  "id": "revelation-chapter-4",
+  "book": "revelation",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What encircled the throne?",
+      "choices": [
+        "A ring of fire",
+        "A rainbow that gleamed like an emerald",
+        "A wall of jasper",
+        "A crowd of angels"
+      ],
+      "answer": 1,
+      "explanation": "“a rainbow that gleamed like an emerald encircled the throne”",
+      "ref": "Rev 4:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which of these was one of the four living creatures like?",
+      "choices": ["A bear", "A leopard", "A lion", "A dragon"],
+      "answer": 2,
+      "explanation": "“The first living creature was like a lion”",
+      "ref": "Rev 4:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many wings did each living creature have?",
+      "choices": ["Six", "Two", "Four", "Seven"],
+      "answer": 0,
+      "explanation": "“each of the four living creatures had six wings”",
+      "ref": "Rev 4:8"
+    }
+  ],
+  "status": "draft"
+}

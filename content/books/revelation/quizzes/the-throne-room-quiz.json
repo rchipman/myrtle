@@ -1,0 +1,49 @@
+{
+  "id": "the-throne-room-quiz",
+  "idea": "the-throne-room",
+  "book": "revelation",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did John see standing open in heaven?",
+      "choices": ["A window", "A scroll", "A gate of pearl", "A door"],
+      "answer": 3,
+      "explanation": "“I looked and saw a door standing open in heaven”",
+      "ref": "Rev 4:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many elders sat around the throne?",
+      "choices": ["Seven", "Twenty-four", "Twelve", "Seventy"],
+      "answer": 1,
+      "explanation": "“on these thrones sat twenty-four elders dressed in white”",
+      "ref": "Rev 4:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What was before the throne?",
+      "choices": [
+        "A river of fire",
+        "A golden altar",
+        "Something like a sea of glass",
+        "A field of lilies"
+      ],
+      "answer": 2,
+      "explanation": "“before the throne was something like a sea of glass, as clear as crystal”",
+      "ref": "Rev 4:6",
+      "page": 1
+    },
+    {
+      "id": "q4",
+      "prompt": "What do the elders cast before the throne?",
+      "choices": ["Their crowns", "Their robes", "Their harps", "Their swords"],
+      "answer": 0,
+      "explanation": "“They cast their crowns before the throne”",
+      "ref": "Rev 4:10",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

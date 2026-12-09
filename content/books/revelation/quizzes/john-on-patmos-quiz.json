@@ -1,0 +1,64 @@
+{
+  "id": "john-on-patmos-quiz",
+  "idea": "john-on-patmos",
+  "book": "revelation",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does John say brought him to Patmos?",
+      "choices": [
+        "A storm that wrecked his ship",
+        "The word of God and his testimony about Jesus",
+        "A trade journey for his family",
+        "A call to preach to the islanders"
+      ],
+      "answer": 1,
+      "explanation": "“because of the word of God and my testimony about Jesus”",
+      "ref": "Rev 1:9",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the voice John heard sound like?",
+      "choices": [
+        "A whisper",
+        "A rushing wind",
+        "A crowd of people",
+        "A trumpet"
+      ],
+      "answer": 3,
+      "explanation": "“I heard behind me a loud voice like a trumpet”",
+      "ref": "Rev 1:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did John see the Son of Man standing among?",
+      "choices": [
+        "Seven golden lampstands",
+        "Twelve thrones",
+        "Seven pillars of fire",
+        "Four living creatures"
+      ],
+      "answer": 0,
+      "explanation": "“among the lampstands was One like the Son of Man”",
+      "ref": "Rev 1:13",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Jesus say the seven lampstands are?",
+      "choices": [
+        "The seven spirits of God",
+        "The seven days of creation",
+        "The seven churches",
+        "The seven angels"
+      ],
+      "answer": 2,
+      "explanation": "“the seven lampstands are the seven churches”",
+      "ref": "Rev 1:20",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

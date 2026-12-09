@@ -1,0 +1,43 @@
+{
+  "kind": "place",
+  "id": "patmos",
+  "name": "Patmos",
+  "say": {
+    "respell": "PAT-mus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Πάτμος",
+    "translit": "Patmos"
+  },
+  "placeholder": "place-greco-roman-small",
+  "summary": "A small, rocky Greek island in the Aegean Sea, off the west coast of Turkey. John says he was there “because of the word of God” when he saw the visions of Revelation.",
+  "claims": [
+    {
+      "text": "John says he was on the island of Patmos because of the word of God and his testimony about Jesus, and that he saw his vision there on the Lord's day.",
+      "certainty": "scripture",
+      "refs": ["Rev 1:9-10"]
+    },
+    {
+      "text": "Patmos is one of the northernmost islands of the Dodecanese, about 34 square kilometers (13 square miles) in size, with a highest point of 269 meters.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-patmos"]
+    },
+    {
+      "text": "Christian tradition holds that John received his vision in a cave on the island, now the Cave of the Apocalypse. The Monastery of Saint John above it was begun by Christodoulos after the emperor Alexios I gave permission in 1088, and both are a World Heritage Site since 1999.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-patmos"]
+    }
+  ],
+  "tags": {
+    "passages": ["Rev 1:9-11"],
+    "places": ["ephesus"]
+  },
+  "location": {
+    "lat": 37.325,
+    "lon": 26.5417,
+    "confidence": "certain",
+    "sources": ["wikipedia-patmos"]
+  },
+  "status": "draft"
+}

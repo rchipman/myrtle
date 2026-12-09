@@ -1,0 +1,55 @@
+{
+  "kind": "place",
+  "id": "pergamum",
+  "name": "Pergamum",
+  "say": {
+    "respell": "PUR-guh-mum"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Πέργαμος",
+    "translit": "Pergamos"
+  },
+  "placeholder": "place-greco-roman-medium",
+  "summary": "A hilltop royal city in the Roman province of Asia, today Bergama in Turkey. Revelation says “the throne of Satan” is there, and that a faithful witness, Antipas, was killed there.",
+  "claims": [
+    {
+      "text": "The church in Pergamum lives “where the throne of Satan sits,” yet held fast even when Antipas was killed among them.",
+      "certainty": "scripture",
+      "refs": ["Rev 2:12-13"]
+    },
+    {
+      "text": "Pergamon was the capital of the Attalid kingdom from 281 to 133 BC. Its library was the second largest in the Greek world after Alexandria's.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pergamon"]
+    },
+    {
+      "text": "What “the throne of Satan” meant is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-pergamon"],
+      "positions": [
+        {
+          "label": "The great altar",
+          "text": "Many scholars think it points to the city's great altar, probably to Zeus and Athena, which looks like a giant throne. Its frieze is now in the Pergamon Museum in Berlin.",
+          "sources": ["wikipedia-pergamon"]
+        },
+        {
+          "label": "Emperor worship",
+          "text": "Others point to the imperial cult: Augustus allowed Pergamon a temple that was the first sign of emperor worship in the province of Asia.",
+          "sources": ["wikipedia-pergamon"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Rev 1:11", "Rev 2:12-17"],
+    "places": ["smyrna", "thyatira"]
+  },
+  "location": {
+    "lat": 39.1325,
+    "lon": 27.1842,
+    "confidence": "certain",
+    "sources": ["wikipedia-pergamon"]
+  },
+  "status": "draft"
+}

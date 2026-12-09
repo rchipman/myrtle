@@ -1,0 +1,59 @@
+{
+  "id": "the-seven-churches-quiz",
+  "idea": "the-seven-churches",
+  "book": "revelation",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jesus hold against the church in Ephesus?",
+      "choices": [
+        "It denied his name",
+        "It followed Jezebel",
+        "It has abandoned its first love",
+        "It was lukewarm"
+      ],
+      "answer": 2,
+      "explanation": "“You have abandoned your first love.”",
+      "ref": "Rev 2:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which church is told to be faithful even unto death?",
+      "choices": ["Smyrna", "Laodicea", "Sardis", "Ephesus"],
+      "answer": 0,
+      "explanation": "“Be faithful even unto death, and I will give you the crown of life.”",
+      "ref": "Rev 2:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What has Jesus placed before the church in Philadelphia?",
+      "choices": [
+        "A sealed scroll",
+        "A golden crown",
+        "A lampstand",
+        "An open door"
+      ],
+      "answer": 3,
+      "explanation": "“I have placed before you an open door, which no one can shut.”",
+      "ref": "Rev 3:8",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why is Jesus about to vomit Laodicea out of his mouth?",
+      "choices": [
+        "It worships idols",
+        "It is lukewarm",
+        "It persecutes the poor",
+        "It has no lampstand"
+      ],
+      "answer": 1,
+      "explanation": "“because you are lukewarm—neither hot nor cold”",
+      "ref": "Rev 3:16",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

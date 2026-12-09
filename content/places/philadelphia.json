@@ -1,0 +1,43 @@
+{
+  "kind": "place",
+  "id": "philadelphia",
+  "name": "Philadelphia",
+  "say": {
+    "respell": "fil-uh-DEL-fee-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Φιλαδέλφεια",
+    "translit": "Philadelpheia"
+  },
+  "placeholder": "place-greco-roman-medium",
+  "summary": "A city of the Roman province of Asia, today Alaşehir in Turkey. The risen Jesus has nothing against its church, and sets before it an open door no one can shut.",
+  "claims": [
+    {
+      "text": "The church in Philadelphia has “only a little strength,” yet has kept Jesus' word. He sets before it an open door that no one can shut.",
+      "certainty": "scripture",
+      "refs": ["Rev 3:7-8"]
+    },
+    {
+      "text": "The city was founded in 189 BC by King Eumenes II of Pergamon, who named it for his brother Attalus II. An earthquake badly damaged it in AD 17.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-philadelphia-lydia"]
+    },
+    {
+      "text": "It was the last Byzantine Greek stronghold in Asia Minor and kept the name Philadelphia until the Ottoman conquest in 1390.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-philadelphia-lydia"]
+    }
+  ],
+  "tags": {
+    "passages": ["Rev 1:11", "Rev 3:7-13"],
+    "places": ["sardis", "laodicea"]
+  },
+  "location": {
+    "lat": 38.35,
+    "lon": 28.516667,
+    "confidence": "certain",
+    "sources": ["wikipedia-philadelphia-lydia"]
+  },
+  "status": "draft"
+}

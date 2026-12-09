@@ -1,0 +1,116 @@
+{
+  "id": "revelation",
+  "osis": "Rev",
+  "title": "Revelation",
+  "bigIdea": "Exiled on Patmos, John sees the risen Jesus, the throne of God and the Lamb who was slain. Evil rages and falls, and God makes all things new.",
+  "genre": "apocalypse",
+  "context": {
+    "author": {
+      "text": "The writer calls himself John, a servant of Jesus and a brother in suffering, exiled on the island of Patmos. He never says which John he is, and that has been argued since the early church.",
+      "certainty": "debated",
+      "refs": ["Rev 1:1", "Rev 1:9", "Rev 22:8"],
+      "sources": ["wikipedia-book-of-revelation", "eusebius-church-history-7"],
+      "positions": [
+        {
+          "label": "John the apostle",
+          "text": "Justin Martyr and Irenaeus, in the 100s, took the writer to be John the apostle, the son of Zebedee. Many churches have held this view since, and some scholars still do.",
+          "sources": ["wikipedia-book-of-revelation"]
+        },
+        {
+          "label": "Another John",
+          "text": "Dionysius of Alexandria, about 250, accepted the book as inspired but doubted the apostle wrote it, since its Greek and style differ from John's Gospel. Many modern scholars agree and call the writer John of Patmos.",
+          "sources": [
+            "eusebius-church-history-7",
+            "wikipedia-book-of-revelation"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "The book is a letter to seven churches in the Roman province of Asia, in what is now western Turkey: Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia and Laodicea.",
+      "certainty": "scripture",
+      "refs": ["Rev 1:4", "Rev 1:11"]
+    },
+    "setting": {
+      "text": "John writes as a prophet who has seen visions while “in the Spirit on the Lord's day.” The churches face pressure from Rome and its cities, from false teachers and from their own drift, and he writes to call them to stay faithful.",
+      "certainty": "scripture",
+      "refs": ["Rev 1:3", "Rev 1:9-11", "Rev 22:6-7"],
+      "sources": ["wikipedia-book-of-revelation"]
+    },
+    "date": {
+      "text": "The book gives no year, and two dates are argued for.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-revelation",
+        "irenaeus-against-heresies-5-30"
+      ],
+      "positions": [
+        {
+          "label": "About 95, under Domitian",
+          "text": "Irenaeus, about 180, wrote that the vision was seen near the end of Domitian's reign. Many scholars date the book to about 95.",
+          "sources": [
+            "irenaeus-against-heresies-5-30",
+            "wikipedia-book-of-revelation"
+          ]
+        },
+        {
+          "label": "The 60s, after Nero",
+          "text": "Others date it to the late 60s, after Nero's persecution and before the temple fell in AD 70. This is the usual view of preterist readers, who see much of the book fulfilled in that time.",
+          "sources": ["wikipedia-book-of-revelation", "wikipedia-preterism"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Revelation survives in fewer Greek copies than any other New Testament book. The oldest are papyri from the 200s, among them Papyrus 47 and Papyrus 115. It is in Codex Sinaiticus and Codex Alexandrinus, but missing from Codex Vaticanus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-revelation", "wikipedia-codex-sinaiticus"]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 55,
+  "arcs": [
+    {
+      "id": "letters-to-the-churches",
+      "title": "Letters to the churches",
+      "range": "Rev 1:1-3:22",
+      "summary": "On Patmos, John sees the risen Jesus among seven lampstands. Jesus sends a message to each of seven churches in Asia, praising, warning and promising."
+    },
+    {
+      "id": "the-throne-and-the-seals",
+      "title": "The throne, the seals and the trumpets",
+      "range": "Rev 4:1-11:19",
+      "summary": "John is taken up to God's throne, where only the Lamb who was slain can open the sealed scroll. Seals and trumpets bring waves of judgment, and two witnesses prophesy in the great city."
+    },
+    {
+      "id": "the-dragon-and-babylon",
+      "title": "The dragon, the beasts and Babylon",
+      "range": "Rev 12:1-18:24",
+      "summary": "A dragon wars against a woman and her child, and two beasts rise to rule the world. Bowls of wrath are poured out, and Babylon the great falls in a single hour."
+    },
+    {
+      "id": "all-things-new",
+      "title": "All things new",
+      "range": "Rev 19:1-22:21",
+      "summary": "A rider on a white horse defeats the beast, and the dead are judged. John sees a new heaven, a new earth and a holy city where God lives with his people."
+    }
+  ],
+  "tags": {
+    "passages": ["Rev 1:1-22:21"],
+    "people": [
+      "john-son-of-zebedee",
+      "jesus",
+      "satan",
+      "michael-the-archangel"
+    ],
+    "places": ["patmos", "ephesus", "babylon", "jerusalem"],
+    "themes": ["hope", "kingdom-of-god", "creation", "resurrection", "nations"],
+    "time": {
+      "from": 64,
+      "to": 96,
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-revelation"],
+      "note": "The late 60s after Nero's persecution on one view; about 95, near the end of Domitian's reign, on the older and more common one."
+    }
+  },
+  "status": "draft"
+}

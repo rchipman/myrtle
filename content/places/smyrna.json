@@ -1,0 +1,43 @@
+{
+  "kind": "place",
+  "id": "smyrna",
+  "name": "Smyrna",
+  "say": {
+    "respell": "SMUR-nuh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Σμύρνα",
+    "translit": "Smyrna"
+  },
+  "placeholder": "place-greco-roman-medium",
+  "summary": "A great port city of the Roman province of Asia, today İzmir in Turkey. The risen Jesus tells its poor, persecuted church to be faithful even to death.",
+  "claims": [
+    {
+      "text": "The church in Smyrna is told that it is poor yet rich, that some will be thrown into prison, and to be faithful even unto death to receive the crown of life.",
+      "certainty": "scripture",
+      "refs": ["Rev 2:8-11"]
+    },
+    {
+      "text": "The ancient city lies inside today's İzmir, the official name of the city since 1930.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-smyrna"]
+    },
+    {
+      "text": "Polycarp, bishop of the church in Smyrna, was put to death there in the middle of the 100s.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-smyrna"]
+    }
+  ],
+  "tags": {
+    "passages": ["Rev 1:11", "Rev 2:8-11"],
+    "places": ["ephesus"]
+  },
+  "location": {
+    "lat": 38.41861,
+    "lon": 27.13917,
+    "confidence": "certain",
+    "sources": ["wikipedia-smyrna"]
+  },
+  "status": "draft"
+}

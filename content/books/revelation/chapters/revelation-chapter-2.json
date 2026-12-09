@@ -1,0 +1,42 @@
+{
+  "id": "revelation-chapter-2",
+  "book": "revelation",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is promised to the one who overcomes in Ephesus?",
+      "choices": [
+        "A white horse",
+        "A seat on a throne",
+        "To eat from the tree of life",
+        "A new temple"
+      ],
+      "answer": 2,
+      "explanation": "“I will grant the right to eat from the tree of life in the Paradise of God”",
+      "ref": "Rev 2:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which faithful witness was killed in Pergamum?",
+      "choices": ["Stephen", "Polycarp", "Antipas", "Timothy"],
+      "answer": 2,
+      "explanation": "“My faithful witness Antipas, who was killed among you”",
+      "ref": "Rev 2:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will the overcomer in Pergamum receive with a new name on it?",
+      "choices": [
+        "A white stone",
+        "A gold ring",
+        "A clay tablet",
+        "A silver coin"
+      ],
+      "answer": 0,
+      "explanation": "“a white stone inscribed with a new name”",
+      "ref": "Rev 2:17"
+    }
+  ],
+  "status": "draft"
+}

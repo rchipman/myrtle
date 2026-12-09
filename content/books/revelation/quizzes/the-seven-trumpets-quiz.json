@@ -1,0 +1,54 @@
+{
+  "id": "the-seven-trumpets-quiz",
+  "idea": "the-seven-trumpets",
+  "book": "revelation",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was the name of the star that fell on the rivers?",
+      "choices": ["Abaddon", "Morning Star", "Wormwood", "Apollyon"],
+      "answer": 2,
+      "explanation": "“The name of the star is Wormwood.”",
+      "ref": "Rev 8:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What came out of the smoke from the Abyss?",
+      "choices": ["Locusts", "Frogs", "Serpents", "Ravens"],
+      "answer": 0,
+      "explanation": "“out of the smoke, locusts descended on the earth”",
+      "ref": "Rev 9:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where were the four angels bound?",
+      "choices": [
+        "At the Jordan",
+        "At the Nile",
+        "At the gates of Babylon",
+        "At the great river Euphrates"
+      ],
+      "answer": 3,
+      "explanation": "“the four angels who are bound at the great river Euphrates”",
+      "ref": "Rev 9:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the rest of mankind do after the plagues?",
+      "choices": [
+        "They gave glory to God",
+        "They still did not repent",
+        "They hid in the caves",
+        "They begged for mercy"
+      ],
+      "answer": 1,
+      "explanation": "“still did not repent of the works of their hands”",
+      "ref": "Rev 9:20",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

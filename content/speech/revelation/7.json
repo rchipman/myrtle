@@ -1,0 +1,100 @@
+{
+  "book": "revelation",
+  "chapter": 7,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 0],
+      "to": [3, 111],
+      "text": "“Do not harm the land or sea or trees until we have placed a seal on the foreheads of the servants of our God.”",
+      "checked": true,
+      "label": "an angel from the east"
+    },
+    {
+      "id": "q2",
+      "from": [10, 36],
+      "to": [10, 100],
+      "text": "“Salvation to our God, who sits on the throne, and to the Lamb!”",
+      "checked": true,
+      "label": "the great multitude"
+    },
+    {
+      "id": "q3",
+      "from": [12, 8],
+      "to": [12, 127],
+      "text": "“Amen! Blessing and glory and wisdom and thanks and honor and power and strength be to our God forever and ever! Amen.”",
+      "checked": true,
+      "label": "all the angels"
+    },
+    {
+      "id": "q4",
+      "from": [13, 37],
+      "to": [13, 60],
+      "text": "“These in white robes,”",
+      "checked": true,
+      "label": "one of the elders"
+    },
+    {
+      "id": "q5",
+      "from": [13, 71],
+      "to": [13, 117],
+      "text": "“who are they, and where have they come from?”",
+      "checked": true,
+      "label": "one of the elders"
+    },
+    {
+      "id": "q6",
+      "from": [14, 0],
+      "to": [14, 6],
+      "text": "“Sir,”",
+      "checked": true,
+      "who": "john-matt-4-21"
+    },
+    {
+      "id": "q7",
+      "from": [14, 19],
+      "to": [14, 30],
+      "text": "“you know.”",
+      "checked": true,
+      "who": "john-matt-4-21"
+    },
+    {
+      "id": "q8",
+      "from": [14, 46],
+      "to": [17, 166],
+      "text": "“These are the ones who have come out of the great tribulation; they have washed their robes and made them white in the blood of the Lamb. For this reason, they are before the throne of God and serve Him day and night in His temple; and the One seated on the throne will spread His tabernacle over them. ‘Never again will they hunger, and never will they thirst; nor will the sun beat down upon them, nor any scorching heat.’ For the Lamb in the center of the throne will be their shepherd. ‘He will lead them to springs of living water,’ and ‘God will wipe away every tear from their eyes.’”",
+      "checked": true,
+      "label": "one of the elders"
+    },
+    {
+      "id": "q9",
+      "from": [16, 0],
+      "to": [16, 121],
+      "text": "‘Never again will they hunger, and never will they thirst; nor will the sun beat down upon them, nor any scorching heat.’",
+      "checked": true,
+      "label": "one of the elders",
+      "note": "These lines echo Isaiah 49:10.",
+      "within": "q8"
+    },
+    {
+      "id": "q10",
+      "from": [17, 65],
+      "to": [17, 112],
+      "text": "‘He will lead them to springs of living water,’",
+      "checked": true,
+      "label": "one of the elders",
+      "note": "Compare Isaiah 49:10 and Psalm 23:2.",
+      "within": "q8"
+    },
+    {
+      "id": "q11",
+      "from": [17, 117],
+      "to": [17, 165],
+      "text": "‘God will wipe away every tear from their eyes.’",
+      "checked": true,
+      "label": "one of the elders",
+      "note": "These words echo Isaiah 25:8.",
+      "within": "q8"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "censer",
+  "kind": "custom",
+  "term": "censer",
+  "forms": ["censers"],
+  "summary": "A pan or vessel for burning incense. Priests carried them in the temple; many churches still swing them on chains.",
+  "body": [
+    "A censer held hot coals with incense sprinkled on them, so that sweet smoke rose up. Priests used them in the tabernacle and temple, for example on the Day of Atonement (Leviticus 16:12-13).",
+    "In Revelation an angel offers incense with the prayers of the saints, then fills his golden censer with fire from the altar and throws it to the earth (8:3-5).",
+    "Catholic, Orthodox and Anglican churches still use censers, often on chains, called thuribles. Orthodox Christians say the rising smoke stands for the prayers of the church rising to heaven, much like Psalm 141:2. The huge censer of Santiago de Compostela in Spain, the Botafumeiro, weighs about 55 kilograms and swings from the ceiling."
+  ],
+  "refs": ["Lev 16:12-13", "Rev 8:3-5", "Ps 141:2"],
+  "claims": [
+    {
+      "text": "An angel with a golden censer offers incense with the prayers of the saints, then fills the censer with fire and hurls it to the earth.",
+      "certainty": "scripture",
+      "refs": ["Rev 8:3-5"]
+    },
+    {
+      "text": "Catholic, Orthodox and Anglican churches still use censers, or thuribles; the Botafumeiro at Santiago de Compostela weighs about 55 kilograms.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-censer"]
+    }
+  ],
+  "status": "draft"
+}

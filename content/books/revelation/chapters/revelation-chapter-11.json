@@ -1,0 +1,42 @@
+{
+  "id": "revelation-chapter-11",
+  "book": "revelation",
+  "chapter": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "For how long will the nations trample the holy city?",
+      "choices": ["Seven years", "42 months", "Seventy weeks", "Ten days"],
+      "answer": 1,
+      "explanation": "“they will trample the holy city for 42 months”",
+      "ref": "Rev 11:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What are the two witnesses called?",
+      "choices": [
+        "The two pillars and the two gates",
+        "The two horns and the two crowns",
+        "The two stars and the two angels",
+        "The two olive trees and the two lampstands"
+      ],
+      "answer": 3,
+      "explanation": "“These witnesses are the two olive trees and the two lampstands”",
+      "ref": "Rev 11:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the two witnesses go up to heaven?",
+      "choices": [
+        "In a chariot of fire",
+        "In a cloud",
+        "On a white horse",
+        "Up a ladder"
+      ],
+      "answer": 1,
+      "explanation": "“they went up to heaven in a cloud”",
+      "ref": "Rev 11:12"
+    }
+  ],
+  "status": "draft"
+}

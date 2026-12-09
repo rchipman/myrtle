@@ -1,0 +1,43 @@
+{
+  "kind": "place",
+  "id": "thyatira",
+  "name": "Thyatira",
+  "say": {
+    "respell": "thy-uh-TY-ruh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Θυάτειρα",
+    "translit": "Thyateira"
+  },
+  "placeholder": "place-greco-roman-medium",
+  "summary": "A busy trade town of the Roman province of Asia, today Akhisar in Turkey. It was home to Lydia, the seller of purple, and Revelation warns its church about a false prophetess it calls Jezebel.",
+  "claims": [
+    {
+      "text": "Lydia, who welcomed Paul at Philippi, was a seller of purple cloth from the city of Thyatira.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:14"]
+    },
+    {
+      "text": "The church in Thyatira is praised for its love and faith, but warned for tolerating “that woman Jezebel, who calls herself a prophetess.”",
+      "certainty": "scripture",
+      "refs": ["Rev 2:18-20"]
+    },
+    {
+      "text": "Thyatira was a center of the purple cloth trade. Inscriptions record more trade guilds there, among them dyers and bronze-smiths, than in any other city of Roman Asia.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-thyatira"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 16:14", "Rev 1:11", "Rev 2:18-29"],
+    "places": ["pergamum", "sardis"]
+  },
+  "location": {
+    "lat": 38.92009,
+    "lon": 27.836253,
+    "confidence": "certain",
+    "sources": ["wikipedia-thyatira"]
+  },
+  "status": "draft"
+}
