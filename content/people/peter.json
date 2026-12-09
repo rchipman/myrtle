@@ -48,11 +48,44 @@
           "sources": ["wikipedia-first-epistle-of-peter"]
         }
       ]
+    },
+    {
+      "text": "2 Peter opens “Simon Peter, a servant and apostle of Jesus Christ,” and its writer says he heard the voice from heaven on the holy mountain. It is the most disputed letter in the New Testament on the question of authorship.",
+      "certainty": "debated",
+      "refs": ["2Pet 1:1", "2Pet 1:16-18"],
+      "sources": [
+        "wikipedia-second-epistle-of-peter",
+        "eusebius-church-history-3"
+      ],
+      "positions": [
+        {
+          "label": "Peter wrote it",
+          "text": "Some scholars, such as Simon Kistemaker, hold that Peter wrote both letters. Jerome first suggested that Peter used different secretaries, which would explain why the Greek differs from 1 Peter.",
+          "sources": [
+            "wikipedia-second-epistle-of-peter",
+            "jerome-lives-of-illustrious-men"
+          ]
+        },
+        {
+          "label": "Written after his death",
+          "text": "Most critical scholars think a later follower wrote it in Peter's name, as a farewell “testament.” They point to its style, its use of Jude, and its treating Paul's letters as Scripture.",
+          "sources": ["wikipedia-second-epistle-of-peter"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Mark 1:16-18", "Mark 8:27-33", "1Pet 1:1", "1Pet 5:1"],
-    "people": ["jesus", "john-mark", "silas"],
+    "passages": [
+      "Mark 1:16-18",
+      "Mark 8:27-33",
+      "1Pet 1:1",
+      "1Pet 5:1",
+      "2Pet 1:1",
+      "2Pet 1:14-18",
+      "2Pet 3:1",
+      "2Pet 3:15-16"
+    ],
+    "people": ["jesus", "john-mark", "silas", "paul"],
     "places": ["babylon", "rome"]
   },
   "status": "draft"

@@ -1,0 +1,47 @@
+{
+  "id": "2-peter-chapter-1",
+  "book": "2-peter",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does the writer name himself at the start of the letter?",
+      "choices": [
+        "Peter, an elder in Babylon",
+        "Cephas, a fisherman",
+        "Simon Peter, a servant and apostle",
+        "Simon, son of John"
+      ],
+      "answer": 2,
+      "explanation": "“Simon Peter, a servant and apostle of Jesus Christ.”",
+      "ref": "2Pet 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the voice from the Majestic Glory say?",
+      "choices": [
+        "“Rise and walk.”",
+        "“This is My beloved Son, in whom I am well pleased.”",
+        "“Feed My sheep.”",
+        "“Go into all the world.”"
+      ],
+      "answer": 1,
+      "explanation": "“This is My beloved Son, in whom I am well pleased.”",
+      "ref": "2Pet 1:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Peter compare the word of the prophets to?",
+      "choices": [
+        "A sword with two edges",
+        "A seed in good soil",
+        "A rock in the sea",
+        "A lamp shining in a dark place"
+      ],
+      "answer": 3,
+      "explanation": "“As to a lamp shining in a dark place, until the day dawns and the morning star rises in your hearts.”",
+      "ref": "2Pet 1:19"
+    }
+  ],
+  "status": "draft"
+}

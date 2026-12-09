@@ -35,10 +35,22 @@
       "text": "Paul wrote Romans, probably from Corinth, in the mid-50s AD. The date is debated.",
       "certainty": "consensus",
       "sources": ["wikipedia-epistle-to-the-romans", "asbury-romans-origin"]
+    },
+    {
+      "text": "2 Peter calls Paul “our beloved brother” and says some parts of his letters are hard to understand. It places them beside “the rest of the Scriptures.”",
+      "certainty": "scripture",
+      "refs": ["2Pet 3:15-16"]
     }
   ],
   "status": "draft",
   "tags": {
-    "passages": ["Rom 1:1-7", "Rom 11:1", "Rom 15:22-33", "Rom 16:22"]
+    "passages": [
+      "Rom 1:1-7",
+      "Rom 11:1",
+      "Rom 15:22-33",
+      "Rom 16:22",
+      "2Pet 3:15-16"
+    ],
+    "people": ["peter"]
   }
 }

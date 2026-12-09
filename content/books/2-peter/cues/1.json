@@ -1,0 +1,80 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:peter"
+    },
+    {
+      "at": "1",
+      "to": "word:apostle"
+    },
+    {
+      "at": "3-11",
+      "to": "idea:add-to-your-faith"
+    },
+    {
+      "at": "4",
+      "to": "thing",
+      "title": "Partakers of the divine nature",
+      "text": "This phrase became a key verse for the Orthodox teaching of theosis, being made like God by grace. Christians differ on how far to take it."
+    },
+    {
+      "at": "12-15",
+      "to": "idea:eyewitnesses-of-his-majesty"
+    },
+    {
+      "at": "15",
+      "to": "thing",
+      "title": "Departure",
+      "text": "The Greek word here is exodos. Luke uses the same word when Moses and Elijah speak with Jesus about his coming “departure” at the transfiguration (Luke 9:31)."
+    },
+    {
+      "at": "16",
+      "to": "word:parousia"
+    },
+    {
+      "at": "16-18",
+      "to": "idea:eyewitnesses-of-his-majesty"
+    },
+    {
+      "at": "17",
+      "to": "name:jesus"
+    },
+    {
+      "at": "19",
+      "to": "thing",
+      "title": "The morning star",
+      "text": "The morning star is the planet Venus, bright in the east before sunrise. In Revelation 22:16 Jesus calls himself “the bright Morning Star.”"
+    },
+    {
+      "at": "19-21",
+      "to": "word:prophet"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Add to your faith",
+      "summary": "Peter greets those who share his precious faith. God's power has given them all they need, so they should build on their faith with goodness, knowledge, self-control, patience, godliness, kindness and love.",
+      "cast": ["peter", "jesus"]
+    },
+    {
+      "at": "12-15",
+      "title": "Before I go",
+      "summary": "Peter knows he will soon lay aside the tent of his body, as Jesus showed him. He wants to keep reminding his readers while he lives, so they can remember after he is gone.",
+      "cast": ["peter", "jesus"]
+    },
+    {
+      "at": "16-21",
+      "title": "On the holy mountain",
+      "summary": "Peter says he did not follow clever fables. He saw Jesus' majesty and heard God's voice on the holy mountain. The prophets' words shine like a lamp in a dark place until the morning star rises.",
+      "cast": ["peter", "jesus", "james", "john-matt-4-21"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Since the 200s some Christians have named Mount Tabor as this mountain. Others suggest Mount Hermon."
+        }
+      ]
+    }
+  ]
+}

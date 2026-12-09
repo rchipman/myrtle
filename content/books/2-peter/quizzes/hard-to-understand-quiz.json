@@ -1,0 +1,64 @@
+{
+  "id": "hard-to-understand-quiz",
+  "idea": "hard-to-understand",
+  "book": "2-peter",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Peter say this letter is?",
+      "choices": [
+        "His second letter to them",
+        "His first letter to them",
+        "His last will",
+        "A copy of Paul's letter"
+      ],
+      "answer": 0,
+      "explanation": "“Beloved, this is now my second letter to you.”",
+      "ref": "2Pet 3:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Peter call Paul?",
+      "choices": [
+        "A false teacher",
+        "A new prophet",
+        "His teacher",
+        "Our beloved brother"
+      ],
+      "answer": 3,
+      "explanation": "“Just as our beloved brother Paul also wrote you with the wisdom God gave him.”",
+      "ref": "2Pet 3:15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Peter say about some parts of Paul's letters?",
+      "choices": [
+        "They should be burned",
+        "They are hard to understand",
+        "They were written by James",
+        "They are only for Jews"
+      ],
+      "answer": 1,
+      "explanation": "“Some parts of his letters are hard to understand.”",
+      "ref": "2Pet 3:16",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "In what does Peter tell his readers to grow?",
+      "choices": [
+        "Wealth and honor",
+        "The wisdom of the Greeks",
+        "The grace and knowledge of Jesus Christ",
+        "Strength and numbers"
+      ],
+      "answer": 2,
+      "explanation": "“But grow in the grace and knowledge of our Lord and Savior Jesus Christ.”",
+      "ref": "2Pet 3:18",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

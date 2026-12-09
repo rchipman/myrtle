@@ -1,0 +1,59 @@
+{
+  "id": "add-to-your-faith-quiz",
+  "idea": "add-to-your-faith",
+  "book": "2-peter",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Peter say God's divine power has given believers?",
+      "choices": [
+        "Everything they need for life and godliness",
+        "Riches and long life",
+        "A land of their own",
+        "Power over their enemies"
+      ],
+      "answer": 0,
+      "explanation": "“His divine power has given us everything we need for life and godliness.”",
+      "ref": "2Pet 1:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Through God's promises, believers may become partakers of what?",
+      "choices": [
+        "The temple treasury",
+        "The kingdom of Rome",
+        "The wisdom of the Greeks",
+        "The divine nature"
+      ],
+      "answer": 3,
+      "explanation": "“So that through them you may become partakers of the divine nature.”",
+      "ref": "2Pet 1:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the last quality in Peter's list of things to add to faith?",
+      "choices": ["Knowledge", "Love", "Self-control", "Patience"],
+      "answer": 1,
+      "explanation": "“And to godliness, brotherly kindness; and to brotherly kindness, love.”",
+      "ref": "2Pet 1:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Peter say about someone who lacks these qualities?",
+      "choices": [
+        "He is a false prophet",
+        "He will never be forgiven",
+        "He is nearsighted to the point of blindness",
+        "He must leave the church"
+      ],
+      "answer": 2,
+      "explanation": "“But whoever lacks these traits is nearsighted to the point of blindness.”",
+      "ref": "2Pet 1:9",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

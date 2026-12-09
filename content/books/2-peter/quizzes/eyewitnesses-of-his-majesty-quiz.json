@@ -1,0 +1,59 @@
+{
+  "id": "eyewitnesses-of-his-majesty-quiz",
+  "idea": "eyewitnesses-of-his-majesty",
+  "book": "2-peter",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Peter call his body, which he must soon lay aside?",
+      "choices": ["A house", "A ship", "A tent", "A garment"],
+      "answer": 2,
+      "explanation": "“As long as I live in the tent of my body.”",
+      "ref": "2Pet 1:13",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Peter say he and the others did NOT follow?",
+      "choices": [
+        "The law of Moses",
+        "Cleverly devised fables",
+        "The words of the prophets",
+        "The voice from heaven"
+      ],
+      "answer": 1,
+      "explanation": "“For we did not follow cleverly devised fables.”",
+      "ref": "2Pet 1:16",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where were they when they heard the voice from heaven?",
+      "choices": [
+        "By the Sea of Galilee",
+        "In the temple courts",
+        "In an upper room",
+        "On the holy mountain"
+      ],
+      "answer": 3,
+      "explanation": "“We ourselves heard this voice from heaven when we were with Him on the holy mountain.”",
+      "ref": "2Pet 1:18",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How did the prophets speak from God?",
+      "choices": [
+        "Carried along by the Holy Spirit",
+        "By their own interpretation",
+        "By reading the stars",
+        "By the will of kings"
+      ],
+      "answer": 0,
+      "explanation": "“Men spoke from God as they were carried along by the Holy Spirit.”",
+      "ref": "2Pet 1:21",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

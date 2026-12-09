@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:heresy"
+    },
+    {
+      "at": "1-3",
+      "to": "idea:false-teachers"
+    },
+    {
+      "at": "4",
+      "to": "word:tartarus"
+    },
+    {
+      "at": "5",
+      "to": "name:noah"
+    },
+    {
+      "at": "6",
+      "to": "name:sodom"
+    },
+    {
+      "at": "7",
+      "to": "name:lot"
+    },
+    {
+      "at": "4-9",
+      "to": "idea:false-teachers"
+    },
+    {
+      "at": "15",
+      "to": "name:balaam"
+    },
+    {
+      "at": "22",
+      "to": "thing",
+      "title": "Two proverbs",
+      "text": "The saying about the dog comes from Proverbs 26:11. The saying about the washed sow is not found in the Old Testament."
+    },
+    {
+      "at": "17-22",
+      "to": "idea:false-teachers"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "False teachers will come",
+      "summary": "Just as Israel had false prophets, false teachers will slip into the church. They will deny the Master who bought them and, out of greed, exploit believers with made-up stories.",
+      "cast": ["peter"]
+    },
+    {
+      "at": "4-9",
+      "title": "God knows how to rescue",
+      "summary": "Peter recalls how God judged angels who sinned, the world of Noah's day and Sodom and Gomorrah. Yet he kept Noah safe and rescued Lot, so he knows how to rescue the godly.",
+      "cast": ["noah", "lot"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Jude tells a similar story of angels in chains, drawn from the Book of Enoch."
+        }
+      ]
+    },
+    {
+      "at": "10-16",
+      "title": "The way of Balaam",
+      "summary": "The false teachers are bold and greedy and feast with the church while deceiving it. They follow Balaam, the prophet who loved payment until his own donkey spoke and stopped him.",
+      "cast": ["balaam"]
+    },
+    {
+      "at": "17-22",
+      "title": "Springs without water",
+      "summary": "The false teachers promise freedom but are slaves themselves. Those who knew the right way and turned back are like a dog returning to its vomit and a washed pig going back to the mud.",
+      "cast": ["peter"]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "2-peter",
+  "osis": "2Pet",
+  "title": "2 Peter",
+  "bigIdea": "A farewell letter. Grow in faith, trust what the apostles saw and the prophets said, turn from false teachers, and wait patiently: the Lord keeps his promise.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter opens “Simon Peter, a servant and apostle of Jesus Christ.” The writer says Jesus has shown him he will die soon, that he heard God's voice on the holy mountain, and that this is his second letter. Who actually wrote it is the most disputed question about any New Testament letter.",
+      "certainty": "debated",
+      "refs": ["2Pet 1:1", "2Pet 1:14-18", "2Pet 3:1"],
+      "sources": [
+        "wikipedia-second-epistle-of-peter",
+        "eusebius-church-history-3",
+        "jerome-lives-of-illustrious-men",
+        "calvin-commentary-2-peter"
+      ],
+      "positions": [
+        {
+          "label": "Peter himself",
+          "text": "Some scholars, such as Simon Kistemaker, argue that the two letters come from one author. Jerome, in 392, suggested that Peter used a different secretary for each letter, which would explain why the Greek differs.",
+          "sources": [
+            "wikipedia-second-epistle-of-peter",
+            "jerome-lives-of-illustrious-men"
+          ]
+        },
+        {
+          "label": "A disciple at Peter's command",
+          "text": "John Calvin, in 1551, could not hear Peter's own voice in its language. He suggested that a disciple wrote it at Peter's command, but he was unwilling to reject it.",
+          "sources": ["calvin-commentary-2-peter"]
+        },
+        {
+          "label": "A testament in Peter's name",
+          "text": "Most critical scholars think a later follower wrote it after Peter's death. Bo Reicke, in 1964, and later Richard Bauckham read it as a “testament,” a farewell speech in a great teacher's name, which first readers would have recognized as such.",
+          "sources": [
+            "wikipedia-second-epistle-of-peter",
+            "wikipedia-bo-reicke"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "The letter is written to “those who have received a faith as precious as ours” and names no place. It calls itself the writer's second letter to them, which many readers take to point back to 1 Peter and its believers in Asia Minor. They know Paul's letters too.",
+      "certainty": "scripture",
+      "refs": ["2Pet 1:1", "2Pet 3:1", "2Pet 3:15-16"],
+      "sources": ["wikipedia-second-epistle-of-peter"]
+    },
+    "setting": {
+      "text": "False teachers have come into the churches, promising freedom while living for pleasure. Scoffers ask where the promised coming of Jesus is, since the first generation of believers has died and the world goes on as before.",
+      "certainty": "scripture",
+      "refs": ["2Pet 2:1-3", "2Pet 2:19", "2Pet 3:3-4"],
+      "sources": ["wikipedia-second-epistle-of-peter"]
+    },
+    "date": {
+      "text": "If Peter wrote it, it comes from just before his death in Rome, often put in the mid-60s. Scholars who think it was written in his name date it anywhere from about 80 to about 150. The letter knows a collection of Paul's letters and treats them as Scripture.",
+      "certainty": "debated",
+      "refs": ["2Pet 1:14", "2Pet 3:15-16"],
+      "sources": ["wikipedia-second-epistle-of-peter"],
+      "positions": [
+        {
+          "label": "The mid-60s",
+          "text": "Those who hold that Peter wrote it date it shortly before his death under Nero. Charles Bigg put it about 60.",
+          "sources": [
+            "wikipedia-second-epistle-of-peter",
+            "wikipedia-saint-peter"
+          ]
+        },
+        {
+          "label": "About 80 to 150",
+          "text": "Many critical scholars favor 80 to 90 or later. Richard Bauckham suggests 75 to 100, and some place it in the second century, as late as about 150.",
+          "sources": ["wikipedia-second-epistle-of-peter"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Papyrus 72, from the 200s or 300s, is the earliest copy and holds the whole letter, beside 1 Peter and Jude. Codex Vaticanus and Codex Sinaiticus, from the 300s, include it. The old Syriac Bible, the Peshitta, left it out.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-second-epistle-of-peter",
+        "wikipedia-papyrus-72",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 10,
+  "arcs": [
+    {
+      "id": "add-to-your-faith",
+      "title": "Add to your faith",
+      "range": "2Pet 1:1-21",
+      "summary": "God's power gives believers what they need, so they should build goodness, self-control and love on their faith. Peter reminds them he saw Christ's glory on the holy mountain."
+    },
+    {
+      "id": "false-teachers",
+      "title": "False teachers",
+      "range": "2Pet 2:1-22",
+      "summary": "False teachers will slip in, greedy and proud. God judged fallen angels, the ancient world and Sodom, but he rescued Noah and Lot. He knows how to rescue the godly."
+    },
+    {
+      "id": "the-day-of-the-lord",
+      "title": "The day of the Lord",
+      "range": "2Pet 3:1-18",
+      "summary": "Scoffers ask where Christ's coming is. To the Lord a day is like a thousand years, and he is patient. The day will come like a thief, and then a new heaven and earth."
+    }
+  ],
+  "tags": {
+    "passages": ["2Pet 1-3"],
+    "people": [
+      "peter",
+      "jesus",
+      "paul",
+      "noah",
+      "balaam",
+      "james-son-of-zebedee",
+      "john-son-of-zebedee"
+    ],
+    "places": ["sodom", "mount-tabor", "rome"],
+    "themes": [
+      "faith",
+      "hope",
+      "righteousness",
+      "discipleship",
+      "kingdom-of-god"
+    ],
+    "time": {
+      "from": 60,
+      "to": 150,
+      "certainty": "debated",
+      "sources": ["wikipedia-second-epistle-of-peter"],
+      "note": "The mid-60s if Peter wrote it before his death; about 80 to 150 on the view that it was written in his name."
+    }
+  },
+  "status": "draft"
+}

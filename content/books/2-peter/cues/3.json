@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "idea:hard-to-understand"
+    },
+    {
+      "at": "3-4",
+      "to": "word:parousia"
+    },
+    {
+      "at": "4",
+      "to": "word:fallen-asleep"
+    },
+    {
+      "at": "3-9",
+      "to": "idea:a-day-like-a-thousand-years"
+    },
+    {
+      "at": "9",
+      "to": "word:repentance"
+    },
+    {
+      "at": "10",
+      "to": "word:day-of-the-lord"
+    },
+    {
+      "at": "10",
+      "to": "thing",
+      "title": "Laid bare or burned up?",
+      "text": "The oldest Greek copies say the earth and its works “will be found.” Later copies say “burned up,” as in the King James Version. Modern versions read “laid bare.”"
+    },
+    {
+      "at": "10-13",
+      "to": "idea:a-day-like-a-thousand-years"
+    },
+    {
+      "at": "15",
+      "to": "name:paul"
+    },
+    {
+      "at": "14-18",
+      "to": "idea:hard-to-understand"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Where is his coming?",
+      "summary": "Peter warns that scoffers will ask why Jesus has not returned, since the world goes on as always. He reminds them that God's word once judged the world by water and keeps it now for fire.",
+      "cast": ["peter"]
+    },
+    {
+      "at": "8-13",
+      "title": "A day like a thousand years",
+      "summary": "To the Lord a day is like a thousand years. He is not slow but patient, wanting all to repent. The day of the Lord will come like a thief, and a new heaven and earth will follow.",
+      "cast": ["peter"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "This echoes Psalm 90:4: in God's sight a thousand years are like a day that passes."
+        }
+      ]
+    },
+    {
+      "at": "14-18",
+      "title": "Grow in grace",
+      "summary": "Peter urges his readers to live at peace and stay on guard. He calls Paul his beloved brother, admits some of his letters are hard to understand, and ends by telling them to grow in grace.",
+      "cast": ["peter", "paul"]
+    }
+  ]
+}

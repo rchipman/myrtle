@@ -11291,6 +11291,114 @@
         "src": "/art/world/domitian-called-lord-and-god.webp",
         "status": "draft"
       }
+    },
+    {
+      "id": "the-bar-kokhba-revolt",
+      "title": "The son of the star",
+      "year": {
+        "from": 132,
+        "to": 135,
+        "certainty": "consensus",
+        "sources": [
+          "wikipedia-simon-bar-kokhba",
+          "wikipedia-bar-kokhba-revolt",
+          "wikipedia-star-prophecy"
+        ]
+      },
+      "about": false,
+      "region": "Judea",
+      "location": {
+        "place": "Betar, near Jerusalem, Israel",
+        "lat": 31.73,
+        "lon": 35.14,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "From 132 to 135, Simon bar Koseba led the last great Jewish revolt against Rome. Rabbi Akiva saw him as the messiah and applied to him the words of Numbers 24:17, “a star will come out of Jacob,” so he was called Bar Kokhba, son of the star. He was killed when Betar fell in 135.",
+        "certainty": "consensus",
+        "sources": [
+          "wikipedia-simon-bar-kokhba",
+          "wikipedia-bar-kokhba-revolt",
+          "wikipedia-star-prophecy"
+        ]
+      },
+      "detail": "The revolt began after the emperor Hadrian planned to rebuild Jerusalem as a Roman city. Its defeat was a disaster for Judea. Scholars who date 2 Peter late place it in these years, when Christians, too, were reading the old star prophecy and the “morning star” of 2 Peter 1:19 in their own way.",
+      "status": "draft",
+      "image": {
+        "alt": "A worn silver coin showing the front of a temple with a star above it.",
+        "title": "Silver coin of the Bar Kokhba revolt, showing the temple and a star",
+        "credit": "Classical Numismatic Group, CC BY-SA 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barkokhba-silver-tetradrachm.jpg",
+        "src": "/art/world/the-bar-kokhba-revolt.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "marcion-is-expelled-from-rome",
+      "title": "Marcion's short Bible",
+      "year": {
+        "from": 144,
+        "to": 144,
+        "certainty": "consensus",
+        "sources": ["wikipedia-marcion-of-sinope"],
+        "note": "The year of his break with Rome is approximate."
+      },
+      "about": true,
+      "region": "Italy",
+      "location": {
+        "place": "Rome, Italy",
+        "lat": 41.89,
+        "lon": 12.49,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Marcion, a shipowner from Sinope in Pontus, published the earliest known list of Christian scriptures: ten letters of Paul and one gospel, with no Old Testament. The church at Rome expelled him in about 144.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-marcion-of-sinope"]
+      },
+      "detail": "Marcion's narrow list pushed other Christians to decide which writings they accepted. That debate lasted centuries, and 2 Peter was one of the last letters to win wide acceptance. Its warning that some twist Paul's letters has been read, by those who date it late, as aimed at teachers like him.",
+      "status": "draft",
+      "image": {
+        "alt": "A medieval painting of a seated saint dictating to a standing man who holds a book.",
+        "title": "John the Apostle with a figure identified by Robert Eisler as Marcion, Morgan Library MS 748, 11th century",
+        "credit": "Morgan Library, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apostle_John_and_Marcion_of_Sinope,_from_JPM_LIbrary_MS_748,_11th_c.jpg",
+        "src": "/art/world/marcion-is-expelled-from-rome.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "ptolemy-writes-the-almagest",
+      "title": "Ptolemy maps the heavens",
+      "year": {
+        "from": 150,
+        "to": 150,
+        "certainty": "consensus",
+        "sources": ["wikipedia-almagest"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Alexandria, Egypt",
+        "lat": 31.2,
+        "lon": 29.92,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In Alexandria, about 150, the astronomer Ptolemy finished the Almagest, with a catalogue of 1,022 stars. Its model of the heavens, with the earth at the center, was accepted for more than 1,200 years.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-almagest"]
+      },
+      "detail": "Ptolemy described a heaven of fixed, orderly spheres. 2 Peter, written somewhere between the 60s and about 150 depending on whom you ask, says the heavens themselves will one day pass away with a roar. Ancient readers knew both pictures.",
+      "status": "draft",
+      "image": {
+        "alt": "A medieval painted letter showing a crowned scholar holding an instrument to look at the sky.",
+        "title": "Ptolemy, in an initial from a Latin Almagest, about 1213, BnF Lat. 16200",
+        "credit": "Almagest Master, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almageste_de_Ptolémée_-_BNF_Lat16200_f1.jpg",
+        "src": "/art/world/ptolemy-writes-the-almagest.webp",
+        "status": "draft"
+      }
     }
   ]
 }
