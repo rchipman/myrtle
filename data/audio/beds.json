@@ -85,6 +85,134 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manh%C3%A3_fria_no_mar_-_Felipe_RuizBRX11.wav",
       "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "wonder": {
+      "kind": "music",
+      "src": "/audio/beds/music-infinite-wonder.mp3",
+      "title": "Infinite Wonder",
+      "credit": "Kevin MacLeod",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2015,
+      "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "garden": {
+      "kind": "music",
+      "src": "/audio/beds/music-magic-in-the-garden.mp3",
+      "title": "Magic in the Garden",
+      "credit": "Rafael Krux",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "levelled to -16 LUFS"
+    },
+    "journey": {
+      "kind": "music",
+      "src": "/audio/beds/music-journey-of-hope.mp3",
+      "title": "Journey of Hope",
+      "credit": "Alexander Nakarada",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "nomadic": {
+      "kind": "music",
+      "src": "/audio/beds/music-nomadic-sunset.mp3",
+      "title": "Nomadic Sunset",
+      "credit": "Alexander Nakarada",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "conflict": {
+      "kind": "music",
+      "src": "/audio/beds/music-beginning-of-conflict.mp3",
+      "title": "Beginning of Conflict",
+      "credit": "Rafael Krux",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "levelled to -16 LUFS"
+    },
+    "requiem": {
+      "kind": "music",
+      "src": "/audio/beds/music-burts-requiem.mp3",
+      "title": "Burt's Requiem",
+      "credit": "Alexander Nakarada",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "brothers": {
+      "kind": "music",
+      "src": "/audio/beds/music-brothers-unite.mp3",
+      "title": "Brothers Unite",
+      "credit": "Alexander Nakarada",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "gentle": {
+      "kind": "music",
+      "src": "/audio/beds/music-landras-dream.mp3",
+      "title": "Landra's Dream",
+      "credit": "Jason Shaw",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "levelled to -16 LUFS"
+    },
+    "promise": {
+      "kind": "music",
+      "src": "/audio/beds/music-wisdom-in-the-sun.mp3",
+      "title": "Wisdom in the Sun",
+      "credit": "Kevin MacLeod",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2014,
+      "note": "levelled to -16 LUFS"
+    },
+    "vigil": {
+      "kind": "music",
+      "src": "/audio/beds/music-night-vigil.mp3",
+      "title": "Night Vigil",
+      "credit": "Kevin MacLeod",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "rain": {
+      "kind": "sound",
+      "src": "/audio/beds/sound-rain.mp3",
+      "title": "October rain in Nepal",
+      "credit": "Nirmal Dulal",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:October_rain_in_Nepal.ogg",
+      "note": "one-minute recording; levelled to -16 LUFS"
+    },
+    "fire": {
+      "kind": "sound",
+      "src": "/audio/beds/sound-fire.mp3",
+      "title": "Bonfire burning",
+      "credit": "Work With Sounds / Werstas",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WWS_Bonfireburning.ogg",
+      "note": "levelled to -16 LUFS"
+    },
+    "stream": {
+      "kind": "sound",
+      "src": "/audio/beds/sound-stream.mp3",
+      "title": "Stream, river water up close",
+      "credit": "jackthemurray",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:433589_jackthemurray_stream-river-water-up-close.wav",
+      "note": "levelled to -16 LUFS"
+    },
+    "birdsong": {
+      "kind": "sound",
+      "src": "/audio/beds/sound-birdsong.mp3",
+      "title": "Birdsong, morning",
+      "credit": "Matutinho",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birdsong_morning_01.ogg",
+      "note": "two-minute excerpt, faded at the ends; levelled to -16 LUFS"
     }
   },
   "chapters": {
@@ -146,6 +274,618 @@
       {
         "at": "1-11",
         "clip": "desert"
+      }
+    ],
+    "Gen 1": [
+      {
+        "at": "1-10",
+        "clip": "waves"
+      },
+      {
+        "at": "11-25",
+        "clip": "birdsong"
+      },
+      {
+        "at": "1-31",
+        "clip": "wonder"
+      }
+    ],
+    "Gen 2": [
+      {
+        "at": "10-14",
+        "clip": "stream"
+      },
+      {
+        "at": "1-25",
+        "clip": "garden"
+      }
+    ],
+    "Gen 3": [
+      {
+        "at": "1-13",
+        "clip": "conflict"
+      },
+      {
+        "at": "14-24",
+        "clip": "requiem"
+      }
+    ],
+    "Gen 4": [
+      {
+        "at": "1-2",
+        "clip": "nomadic"
+      },
+      {
+        "at": "3-16",
+        "clip": "conflict"
+      },
+      {
+        "at": "17-24",
+        "clip": "desert"
+      },
+      {
+        "at": "25-26",
+        "clip": "promise"
+      }
+    ],
+    "Gen 5": [
+      {
+        "at": "1-32",
+        "clip": "promise"
+      }
+    ],
+    "Gen 6": [
+      {
+        "at": "1-13",
+        "clip": "conflict"
+      },
+      {
+        "at": "14-22",
+        "clip": "deep"
+      }
+    ],
+    "Gen 7": [
+      {
+        "at": "10-20",
+        "clip": "rain"
+      },
+      {
+        "at": "21-24",
+        "clip": "waves"
+      },
+      {
+        "at": "1-24",
+        "clip": "deep"
+      }
+    ],
+    "Gen 8": [
+      {
+        "at": "1-5",
+        "clip": "waves"
+      },
+      {
+        "at": "6-22",
+        "clip": "birdsong"
+      },
+      {
+        "at": "1-14",
+        "clip": "deep"
+      },
+      {
+        "at": "15-22",
+        "clip": "mercy"
+      }
+    ],
+    "Gen 9": [
+      {
+        "at": "1-17",
+        "clip": "promise"
+      },
+      {
+        "at": "18-27",
+        "clip": "conflict"
+      },
+      {
+        "at": "28-29",
+        "clip": "nomadic"
+      }
+    ],
+    "Gen 10": [
+      {
+        "at": "1-32",
+        "clip": "journey"
+      }
+    ],
+    "Gen 11": [
+      {
+        "at": "1-9",
+        "clip": "crowd"
+      },
+      {
+        "at": "1-9",
+        "clip": "conflict"
+      },
+      {
+        "at": "10-26",
+        "clip": "promise"
+      },
+      {
+        "at": "27-32",
+        "clip": "journey"
+      }
+    ],
+    "Gen 12": [
+      {
+        "at": "1-9",
+        "clip": "journey"
+      },
+      {
+        "at": "10-20",
+        "clip": "conflict"
+      }
+    ],
+    "Gen 13": [
+      {
+        "at": "1-13",
+        "clip": "nomadic"
+      },
+      {
+        "at": "14-18",
+        "clip": "promise"
+      }
+    ],
+    "Gen 14": [
+      {
+        "at": "1-16",
+        "clip": "pursuit"
+      },
+      {
+        "at": "17-24",
+        "clip": "promise"
+      }
+    ],
+    "Gen 15": [
+      {
+        "at": "17-21",
+        "clip": "fire"
+      },
+      {
+        "at": "1-11",
+        "clip": "promise"
+      },
+      {
+        "at": "12-21",
+        "clip": "vigil"
+      }
+    ],
+    "Gen 16": [
+      {
+        "at": "7-14",
+        "clip": "stream"
+      },
+      {
+        "at": "1-6",
+        "clip": "conflict"
+      },
+      {
+        "at": "7-16",
+        "clip": "desert"
+      }
+    ],
+    "Gen 17": [
+      {
+        "at": "1-27",
+        "clip": "promise"
+      }
+    ],
+    "Gen 18": [
+      {
+        "at": "1-15",
+        "clip": "gentle"
+      },
+      {
+        "at": "16-33",
+        "clip": "conflict"
+      }
+    ],
+    "Gen 19": [
+      {
+        "at": "4-11",
+        "clip": "crowd"
+      },
+      {
+        "at": "24-28",
+        "clip": "fire"
+      },
+      {
+        "at": "1-22",
+        "clip": "conflict"
+      },
+      {
+        "at": "23-29",
+        "clip": "requiem"
+      },
+      {
+        "at": "30-38",
+        "clip": "desert"
+      }
+    ],
+    "Gen 20": [
+      {
+        "at": "1-7",
+        "clip": "conflict"
+      },
+      {
+        "at": "8-18",
+        "clip": "nomadic"
+      }
+    ],
+    "Gen 21": [
+      {
+        "at": "8",
+        "clip": "crowd"
+      },
+      {
+        "at": "19-21",
+        "clip": "stream"
+      },
+      {
+        "at": "25-31",
+        "clip": "stream"
+      },
+      {
+        "at": "1-8",
+        "clip": "gentle"
+      },
+      {
+        "at": "9-14",
+        "clip": "conflict"
+      },
+      {
+        "at": "15-21",
+        "clip": "desert"
+      },
+      {
+        "at": "22-34",
+        "clip": "nomadic"
+      }
+    ],
+    "Gen 22": [
+      {
+        "at": "1-14",
+        "clip": "vigil"
+      },
+      {
+        "at": "15-19",
+        "clip": "promise"
+      },
+      {
+        "at": "20-24",
+        "clip": "nomadic"
+      }
+    ],
+    "Gen 23": [
+      {
+        "at": "10-18",
+        "clip": "crowd"
+      },
+      {
+        "at": "1-20",
+        "clip": "requiem"
+      }
+    ],
+    "Gen 24": [
+      {
+        "at": "11-21",
+        "clip": "stream"
+      },
+      {
+        "at": "1-14",
+        "clip": "journey"
+      },
+      {
+        "at": "15-67",
+        "clip": "gentle"
+      }
+    ],
+    "Gen 25": [
+      {
+        "at": "1-6",
+        "clip": "nomadic"
+      },
+      {
+        "at": "7-11",
+        "clip": "requiem"
+      },
+      {
+        "at": "12-18",
+        "clip": "nomadic"
+      },
+      {
+        "at": "19-34",
+        "clip": "conflict"
+      }
+    ],
+    "Gen 26": [
+      {
+        "at": "17-33",
+        "clip": "stream"
+      },
+      {
+        "at": "1-35",
+        "clip": "nomadic"
+      }
+    ],
+    "Gen 27": [
+      {
+        "at": "1-46",
+        "clip": "conflict"
+      }
+    ],
+    "Gen 28": [
+      {
+        "at": "1-9",
+        "clip": "journey"
+      },
+      {
+        "at": "10-17",
+        "clip": "vigil"
+      },
+      {
+        "at": "18-22",
+        "clip": "promise"
+      }
+    ],
+    "Gen 29": [
+      {
+        "at": "1-12",
+        "clip": "stream"
+      },
+      {
+        "at": "1-8",
+        "clip": "nomadic"
+      },
+      {
+        "at": "9-20",
+        "clip": "gentle"
+      },
+      {
+        "at": "21-35",
+        "clip": "conflict"
+      }
+    ],
+    "Gen 30": [
+      {
+        "at": "1-24",
+        "clip": "conflict"
+      },
+      {
+        "at": "25-43",
+        "clip": "nomadic"
+      }
+    ],
+    "Gen 31": [
+      {
+        "at": "1-16",
+        "clip": "nomadic"
+      },
+      {
+        "at": "17-42",
+        "clip": "pursuit"
+      },
+      {
+        "at": "43-55",
+        "clip": "brothers"
+      }
+    ],
+    "Gen 32": [
+      {
+        "at": "22-24",
+        "clip": "stream"
+      },
+      {
+        "at": "1-21",
+        "clip": "conflict"
+      },
+      {
+        "at": "22-32",
+        "clip": "vigil"
+      }
+    ],
+    "Gen 33": [
+      {
+        "at": "1-20",
+        "clip": "brothers"
+      }
+    ],
+    "Gen 34": [
+      {
+        "at": "20-24",
+        "clip": "crowd"
+      },
+      {
+        "at": "1-31",
+        "clip": "conflict"
+      }
+    ],
+    "Gen 35": [
+      {
+        "at": "1-5",
+        "clip": "journey"
+      },
+      {
+        "at": "6-15",
+        "clip": "promise"
+      },
+      {
+        "at": "16-29",
+        "clip": "requiem"
+      }
+    ],
+    "Gen 36": [
+      {
+        "at": "1-43",
+        "clip": "desert"
+      }
+    ],
+    "Gen 37": [
+      {
+        "at": "1-4",
+        "clip": "nomadic"
+      },
+      {
+        "at": "5-28",
+        "clip": "conflict"
+      },
+      {
+        "at": "29-36",
+        "clip": "requiem"
+      }
+    ],
+    "Gen 38": [
+      {
+        "at": "1-30",
+        "clip": "desert"
+      }
+    ],
+    "Gen 39": [
+      {
+        "at": "1-6",
+        "clip": "promise"
+      },
+      {
+        "at": "7-20",
+        "clip": "conflict"
+      },
+      {
+        "at": "21-23",
+        "clip": "deep"
+      }
+    ],
+    "Gen 40": [
+      {
+        "at": "1-23",
+        "clip": "deep"
+      }
+    ],
+    "Gen 41": [
+      {
+        "at": "55-57",
+        "clip": "crowd"
+      },
+      {
+        "at": "1-24",
+        "clip": "vigil"
+      },
+      {
+        "at": "25-46",
+        "clip": "promise"
+      },
+      {
+        "at": "47-57",
+        "clip": "desert"
+      }
+    ],
+    "Gen 42": [
+      {
+        "at": "1-5",
+        "clip": "desert"
+      },
+      {
+        "at": "6-35",
+        "clip": "conflict"
+      },
+      {
+        "at": "36-38",
+        "clip": "requiem"
+      }
+    ],
+    "Gen 43": [
+      {
+        "at": "31-34",
+        "clip": "crowd"
+      },
+      {
+        "at": "1-25",
+        "clip": "desert"
+      },
+      {
+        "at": "26-34",
+        "clip": "brothers"
+      }
+    ],
+    "Gen 44": [
+      {
+        "at": "1-17",
+        "clip": "conflict"
+      },
+      {
+        "at": "18-34",
+        "clip": "requiem"
+      }
+    ],
+    "Gen 45": [
+      {
+        "at": "1-28",
+        "clip": "brothers"
+      }
+    ],
+    "Gen 46": [
+      {
+        "at": "1-27",
+        "clip": "journey"
+      },
+      {
+        "at": "28-34",
+        "clip": "brothers"
+      }
+    ],
+    "Gen 47": [
+      {
+        "at": "1-12",
+        "clip": "nomadic"
+      },
+      {
+        "at": "13-26",
+        "clip": "desert"
+      },
+      {
+        "at": "27-31",
+        "clip": "promise"
+      }
+    ],
+    "Gen 48": [
+      {
+        "at": "1-22",
+        "clip": "promise"
+      }
+    ],
+    "Gen 49": [
+      {
+        "at": "1-28",
+        "clip": "promise"
+      },
+      {
+        "at": "29-33",
+        "clip": "requiem"
+      }
+    ],
+    "Gen 50": [
+      {
+        "at": "7-11",
+        "clip": "crowd"
+      },
+      {
+        "at": "1-14",
+        "clip": "requiem"
+      },
+      {
+        "at": "15-21",
+        "clip": "mercy"
+      },
+      {
+        "at": "22-26",
+        "clip": "promise"
       }
     ]
   }
