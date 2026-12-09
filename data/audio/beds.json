@@ -213,6 +213,83 @@
       "license": "CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birdsong_morning_01.ogg",
       "note": "two-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "oppression": {
+      "kind": "music",
+      "src": "/audio/beds/music-after-the-end.mp3",
+      "title": "After the End",
+      "credit": "Rafael Krux",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2018,
+      "note": "levelled to -16 LUFS"
+    },
+    "plague": {
+      "kind": "music",
+      "src": "/audio/beds/music-abstract-anxiety.mp3",
+      "title": "Abstract Anxiety",
+      "credit": "Severed Personality",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "three-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "rite": {
+      "kind": "music",
+      "src": "/audio/beds/music-ancient-rite.mp3",
+      "title": "Ancient Rite",
+      "credit": "Kevin MacLeod",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2019,
+      "note": "levelled to -16 LUFS"
+    },
+    "peace": {
+      "kind": "music",
+      "src": "/audio/beds/music-infinite-peace.mp3",
+      "title": "Infinite Peace",
+      "credit": "Kevin MacLeod",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2016,
+      "note": "levelled to -16 LUFS"
+    },
+    "light": {
+      "kind": "music",
+      "src": "/audio/beds/music-finally-see-the-light.mp3",
+      "title": "Finally See The Light",
+      "credit": "Bryan Teoh",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2020,
+      "note": "two-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "marked": {
+      "kind": "music",
+      "src": "/audio/beds/music-marked.mp3",
+      "title": "Marked",
+      "credit": "Alexander Nakarada",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2017,
+      "note": "levelled to -16 LUFS"
+    },
+    "thunder": {
+      "kind": "sound",
+      "src": "/audio/beds/sound-thunder.mp3",
+      "title": "Thunderstorm with rain and thunder claps",
+      "credit": "RHumphries",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhumphries_-_rbh-thunder-storm.ogg",
+      "note": "two-minute excerpt, faded at the ends; levelled to -16 LUFS"
+    },
+    "frogs": {
+      "kind": "sound",
+      "src": "/audio/beds/sound-frogs.mp3",
+      "title": "Western chorus frogs in full chorus",
+      "credit": "Dawn VanDeman",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudacris_triseriata_chorus.wav",
+      "note": "levelled to -16 LUFS"
     }
   },
   "chapters": {
@@ -886,6 +963,478 @@
       {
         "at": "22-26",
         "clip": "promise"
+      }
+    ],
+    "Exod 1": [
+      {
+        "at": "1-7",
+        "clip": "promise"
+      },
+      {
+        "at": "8-22",
+        "clip": "oppression"
+      }
+    ],
+    "Exod 2": [
+      {
+        "at": "1-10",
+        "clip": "gentle"
+      },
+      {
+        "at": "11-15",
+        "clip": "conflict"
+      },
+      {
+        "at": "16-22",
+        "clip": "nomadic"
+      },
+      {
+        "at": "23-25",
+        "clip": "oppression"
+      },
+      {
+        "at": "3-10",
+        "clip": "stream"
+      },
+      {
+        "at": "16-19",
+        "clip": "stream"
+      }
+    ],
+    "Exod 3": [
+      {
+        "at": "1-6",
+        "clip": "wonder"
+      },
+      {
+        "at": "7-22",
+        "clip": "promise"
+      },
+      {
+        "at": "2-6",
+        "clip": "fire"
+      }
+    ],
+    "Exod 4": [
+      {
+        "at": "1-17",
+        "clip": "vigil"
+      },
+      {
+        "at": "18-23",
+        "clip": "journey"
+      },
+      {
+        "at": "24-26",
+        "clip": "conflict"
+      },
+      {
+        "at": "27-31",
+        "clip": "brothers"
+      }
+    ],
+    "Exod 5": [
+      {
+        "at": "1-5",
+        "clip": "conflict"
+      },
+      {
+        "at": "6-23",
+        "clip": "oppression"
+      }
+    ],
+    "Exod 6": [
+      {
+        "at": "1-13",
+        "clip": "promise"
+      },
+      {
+        "at": "14-27",
+        "clip": "nomadic"
+      },
+      {
+        "at": "28-30",
+        "clip": "conflict"
+      }
+    ],
+    "Exod 7": [
+      {
+        "at": "1-13",
+        "clip": "conflict"
+      },
+      {
+        "at": "14-25",
+        "clip": "plague"
+      }
+    ],
+    "Exod 8": [
+      {
+        "at": "1-32",
+        "clip": "plague"
+      },
+      {
+        "at": "1-15",
+        "clip": "frogs"
+      }
+    ],
+    "Exod 9": [
+      {
+        "at": "1-35",
+        "clip": "plague"
+      },
+      {
+        "at": "22-35",
+        "clip": "thunder"
+      }
+    ],
+    "Exod 10": [
+      {
+        "at": "1-20",
+        "clip": "plague"
+      },
+      {
+        "at": "21-29",
+        "clip": "vigil"
+      }
+    ],
+    "Exod 11": [
+      {
+        "at": "1-10",
+        "clip": "vigil"
+      }
+    ],
+    "Exod 12": [
+      {
+        "at": "1-28",
+        "clip": "marked"
+      },
+      {
+        "at": "29-36",
+        "clip": "requiem"
+      },
+      {
+        "at": "37-42",
+        "clip": "journey"
+      },
+      {
+        "at": "43-51",
+        "clip": "marked"
+      },
+      {
+        "at": "37-41",
+        "clip": "crowd"
+      }
+    ],
+    "Exod 13": [
+      {
+        "at": "1-16",
+        "clip": "marked"
+      },
+      {
+        "at": "17-22",
+        "clip": "journey"
+      },
+      {
+        "at": "21-22",
+        "clip": "fire"
+      }
+    ],
+    "Exod 14": [
+      {
+        "at": "1-4",
+        "clip": "vigil"
+      },
+      {
+        "at": "5-14",
+        "clip": "pursuit"
+      },
+      {
+        "at": "15-31",
+        "clip": "light"
+      },
+      {
+        "at": "21-28",
+        "clip": "waves"
+      }
+    ],
+    "Exod 15": [
+      {
+        "at": "1-21",
+        "clip": "light"
+      },
+      {
+        "at": "22-24",
+        "clip": "desert"
+      },
+      {
+        "at": "25-27",
+        "clip": "nomadic"
+      },
+      {
+        "at": "27",
+        "clip": "stream"
+      }
+    ],
+    "Exod 16": [
+      {
+        "at": "1-12",
+        "clip": "conflict"
+      },
+      {
+        "at": "13-36",
+        "clip": "promise"
+      }
+    ],
+    "Exod 17": [
+      {
+        "at": "1-7",
+        "clip": "conflict"
+      },
+      {
+        "at": "8-16",
+        "clip": "pursuit"
+      },
+      {
+        "at": "6-7",
+        "clip": "stream"
+      }
+    ],
+    "Exod 18": [
+      {
+        "at": "1-12",
+        "clip": "brothers"
+      },
+      {
+        "at": "13-27",
+        "clip": "nomadic"
+      },
+      {
+        "at": "13-26",
+        "clip": "crowd"
+      }
+    ],
+    "Exod 19": [
+      {
+        "at": "1-8",
+        "clip": "promise"
+      },
+      {
+        "at": "9-25",
+        "clip": "rite"
+      },
+      {
+        "at": "16-25",
+        "clip": "thunder"
+      }
+    ],
+    "Exod 20": [
+      {
+        "at": "1-26",
+        "clip": "rite"
+      },
+      {
+        "at": "18-21",
+        "clip": "thunder"
+      }
+    ],
+    "Exod 21": [
+      {
+        "at": "1-36",
+        "clip": "peace"
+      }
+    ],
+    "Exod 22": [
+      {
+        "at": "1-31",
+        "clip": "peace"
+      }
+    ],
+    "Exod 23": [
+      {
+        "at": "1-19",
+        "clip": "peace"
+      },
+      {
+        "at": "20-33",
+        "clip": "promise"
+      }
+    ],
+    "Exod 24": [
+      {
+        "at": "1-8",
+        "clip": "promise"
+      },
+      {
+        "at": "9-11",
+        "clip": "wonder"
+      },
+      {
+        "at": "12-18",
+        "clip": "rite"
+      },
+      {
+        "at": "17-18",
+        "clip": "fire"
+      }
+    ],
+    "Exod 25": [
+      {
+        "at": "1-40",
+        "clip": "peace"
+      }
+    ],
+    "Exod 26": [
+      {
+        "at": "1-37",
+        "clip": "gentle"
+      }
+    ],
+    "Exod 27": [
+      {
+        "at": "1-21",
+        "clip": "peace"
+      }
+    ],
+    "Exod 28": [
+      {
+        "at": "1-43",
+        "clip": "wonder"
+      }
+    ],
+    "Exod 29": [
+      {
+        "at": "1-42",
+        "clip": "peace"
+      },
+      {
+        "at": "43-46",
+        "clip": "wonder"
+      }
+    ],
+    "Exod 30": [
+      {
+        "at": "1-38",
+        "clip": "gentle"
+      }
+    ],
+    "Exod 31": [
+      {
+        "at": "1-17",
+        "clip": "peace"
+      },
+      {
+        "at": "18",
+        "clip": "rite"
+      }
+    ],
+    "Exod 32": [
+      {
+        "at": "1-6",
+        "clip": "conflict"
+      },
+      {
+        "at": "7-10",
+        "clip": "vigil"
+      },
+      {
+        "at": "11-14",
+        "clip": "mercy"
+      },
+      {
+        "at": "15-29",
+        "clip": "conflict"
+      },
+      {
+        "at": "30-35",
+        "clip": "mercy"
+      },
+      {
+        "at": "1-6",
+        "clip": "crowd"
+      },
+      {
+        "at": "17-19",
+        "clip": "crowd"
+      }
+    ],
+    "Exod 33": [
+      {
+        "at": "1-11",
+        "clip": "vigil"
+      },
+      {
+        "at": "12-23",
+        "clip": "mercy"
+      }
+    ],
+    "Exod 34": [
+      {
+        "at": "1-9",
+        "clip": "rite"
+      },
+      {
+        "at": "10-28",
+        "clip": "promise"
+      },
+      {
+        "at": "29-35",
+        "clip": "wonder"
+      }
+    ],
+    "Exod 35": [
+      {
+        "at": "1-19",
+        "clip": "peace"
+      },
+      {
+        "at": "20-29",
+        "clip": "brothers"
+      },
+      {
+        "at": "30-35",
+        "clip": "peace"
+      }
+    ],
+    "Exod 36": [
+      {
+        "at": "1-38",
+        "clip": "gentle"
+      }
+    ],
+    "Exod 37": [
+      {
+        "at": "1-29",
+        "clip": "peace"
+      }
+    ],
+    "Exod 38": [
+      {
+        "at": "1-31",
+        "clip": "gentle"
+      }
+    ],
+    "Exod 39": [
+      {
+        "at": "1-31",
+        "clip": "peace"
+      },
+      {
+        "at": "32-43",
+        "clip": "wonder"
+      }
+    ],
+    "Exod 40": [
+      {
+        "at": "1-33",
+        "clip": "peace"
+      },
+      {
+        "at": "34-38",
+        "clip": "wonder"
+      },
+      {
+        "at": "38",
+        "clip": "fire"
       }
     ]
   }
