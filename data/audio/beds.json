@@ -608,6 +608,52 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_drips_in_Treak_Cliff_Cavern,_Derbyshire.flac",
       "gain": 0.7,
       "note": "recorded 2014; a minute and twenty seconds, faded at the ends; levelled to -16 LUFS"
+    },
+    "royal": {
+      "kind": "music",
+      "src": "/audio/beds/music-royal-coupling.mp3",
+      "title": "Royal Coupling",
+      "credit": "Kevin MacLeod",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "FreePD category misc; full piece, about two and a quarter minutes; the file's own tags name no licence (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "apocalypse": {
+      "kind": "music",
+      "src": "/audio/beds/music-dawn-of-the-apocalypse.mp3",
+      "title": "Dawn of the Apocalypse",
+      "credit": "Rafael Krux, CinematicWaves.com",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "FreePD category horror; full piece, about two and a half minutes; the file's own tags name no licence (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "nightvision": {
+      "kind": "music",
+      "src": "/audio/beds/music-midnight-green-house.mp3",
+      "title": "Midnight in the Green House",
+      "credit": "Kevin MacLeod",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2015,
+      "note": "FreePD category misc; three-minute excerpt, faded at the ends; a sparse, quiet piece; the file's own tags say only that it was dedicated to the Public Domain in October 2015 (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "stars": {
+      "kind": "music",
+      "src": "/audio/beds/music-shining-stars.mp3",
+      "title": "Shining Stars",
+      "credit": "FreePD.com",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "FreePD category romantic; full piece, about two and a half minutes; the file carries no tags at all, so no licence either (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "humble": {
+      "kind": "music",
+      "src": "/audio/beds/music-romantic-inspiration.mp3",
+      "title": "Romantic Inspiration",
+      "credit": "FreePD.com",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "note": "FreePD category romantic; full piece, about two and a half minutes; the file carries no tags at all, so no licence either (FreePD lists it as CC0); levelled to -16 LUFS"
     }
   },
   "chapters": {
@@ -5555,6 +5601,454 @@
       {
         "at": "13-14",
         "clip": "fire"
+      }
+    ],
+    "Dan 1": [
+      {
+        "at": "1-7",
+        "clip": "royal"
+      },
+      {
+        "at": "8-16",
+        "clip": "gentle"
+      },
+      {
+        "at": "17-21",
+        "clip": "promise"
+      }
+    ],
+    "Dan 2": [
+      {
+        "at": "1-13",
+        "clip": "secret"
+      },
+      {
+        "at": "14-23",
+        "clip": "vigil"
+      },
+      {
+        "at": "24-30",
+        "clip": "royal"
+      },
+      {
+        "at": "31-45",
+        "clip": "glory"
+      },
+      {
+        "at": "46-49",
+        "clip": "royal"
+      }
+    ],
+    "Dan 3": [
+      {
+        "at": "1-12",
+        "clip": "oppression"
+      },
+      {
+        "at": "13-23",
+        "clip": "conflict"
+      },
+      {
+        "at": "24-27",
+        "clip": "glory"
+      },
+      {
+        "at": "28-30",
+        "clip": "promise"
+      },
+      {
+        "at": "19-27",
+        "clip": "fire"
+      }
+    ],
+    "Dan 4": [
+      {
+        "at": "1-3",
+        "clip": "song"
+      },
+      {
+        "at": "4-18",
+        "clip": "secret"
+      },
+      {
+        "at": "19-27",
+        "clip": "inquiry"
+      },
+      {
+        "at": "28-33",
+        "clip": "oppression"
+      },
+      {
+        "at": "34-37",
+        "clip": "sunrise"
+      }
+    ],
+    "Dan 5": [
+      {
+        "at": "1-4",
+        "clip": "royal"
+      },
+      {
+        "at": "5-12",
+        "clip": "secret"
+      },
+      {
+        "at": "13-24",
+        "clip": "inquiry"
+      },
+      {
+        "at": "25-31",
+        "clip": "fall"
+      },
+      {
+        "at": "1-4",
+        "clip": "crowd"
+      }
+    ],
+    "Dan 6": [
+      {
+        "at": "1-9",
+        "clip": "secret"
+      },
+      {
+        "at": "10-18",
+        "clip": "vigil"
+      },
+      {
+        "at": "19-23",
+        "clip": "sunrise"
+      },
+      {
+        "at": "24-28",
+        "clip": "crown"
+      }
+    ],
+    "Dan 7": [
+      {
+        "at": "1-8",
+        "clip": "apocalypse"
+      },
+      {
+        "at": "9-14",
+        "clip": "glory"
+      },
+      {
+        "at": "15-27",
+        "clip": "balaam"
+      },
+      {
+        "at": "28",
+        "clip": "vigil"
+      },
+      {
+        "at": "2-3",
+        "clip": "wind"
+      },
+      {
+        "at": "2-3",
+        "clip": "waves"
+      },
+      {
+        "at": "9-10",
+        "clip": "fire"
+      }
+    ],
+    "Dan 8": [
+      {
+        "at": "1-7",
+        "clip": "apocalypse"
+      },
+      {
+        "at": "8-14",
+        "clip": "balaam"
+      },
+      {
+        "at": "15-19",
+        "clip": "glory"
+      },
+      {
+        "at": "20-26",
+        "clip": "apocalypse"
+      },
+      {
+        "at": "27",
+        "clip": "mourning"
+      }
+    ],
+    "Dan 9": [
+      {
+        "at": "1-19",
+        "clip": "lament"
+      },
+      {
+        "at": "20-23",
+        "clip": "glory"
+      },
+      {
+        "at": "24-27",
+        "clip": "vigil"
+      }
+    ],
+    "Dan 10": [
+      {
+        "at": "1-4",
+        "clip": "prophet"
+      },
+      {
+        "at": "5-9",
+        "clip": "glory"
+      },
+      {
+        "at": "10-19",
+        "clip": "mercy"
+      },
+      {
+        "at": "20-21",
+        "clip": "apocalypse"
+      },
+      {
+        "at": "4-9",
+        "clip": "stream"
+      }
+    ],
+    "Dan 11": [
+      {
+        "at": "1-20",
+        "clip": "pursuit"
+      },
+      {
+        "at": "21-35",
+        "clip": "oppression"
+      },
+      {
+        "at": "36-45",
+        "clip": "conflict"
+      }
+    ],
+    "Dan 12": [
+      {
+        "at": "1-4",
+        "clip": "sunrise"
+      },
+      {
+        "at": "5-7",
+        "clip": "glory"
+      },
+      {
+        "at": "8-13",
+        "clip": "farewell"
+      },
+      {
+        "at": "5-7",
+        "clip": "stream"
+      }
+    ],
+    "Zech 1": [
+      {
+        "at": "1-6",
+        "clip": "mercy"
+      },
+      {
+        "at": "7-21",
+        "clip": "nightvision"
+      }
+    ],
+    "Zech 2": [
+      {
+        "at": "1-9",
+        "clip": "nightvision"
+      },
+      {
+        "at": "10-13",
+        "clip": "stars"
+      }
+    ],
+    "Zech 3": [
+      {
+        "at": "1-7",
+        "clip": "consecrated"
+      },
+      {
+        "at": "8-10",
+        "clip": "covenant"
+      }
+    ],
+    "Zech 4": [
+      {
+        "at": "1-5",
+        "clip": "stars"
+      },
+      {
+        "at": "6-10",
+        "clip": "light"
+      },
+      {
+        "at": "11-14",
+        "clip": "stars"
+      }
+    ],
+    "Zech 5": [
+      {
+        "at": "1-4",
+        "clip": "secret"
+      },
+      {
+        "at": "5-11",
+        "clip": "balaam"
+      },
+      {
+        "at": "9",
+        "clip": "wind"
+      }
+    ],
+    "Zech 6": [
+      {
+        "at": "1-8",
+        "clip": "horizon"
+      },
+      {
+        "at": "9-15",
+        "clip": "crown"
+      },
+      {
+        "at": "5",
+        "clip": "wind"
+      }
+    ],
+    "Zech 7": [
+      {
+        "at": "1-7",
+        "clip": "inquiry"
+      },
+      {
+        "at": "8-14",
+        "clip": "lament"
+      },
+      {
+        "at": "14",
+        "clip": "wind"
+      }
+    ],
+    "Zech 8": [
+      {
+        "at": "1-8",
+        "clip": "sunrise"
+      },
+      {
+        "at": "9-17",
+        "clip": "promise"
+      },
+      {
+        "at": "18-19",
+        "clip": "harvest"
+      },
+      {
+        "at": "20-23",
+        "clip": "horizon"
+      }
+    ],
+    "Zech 9": [
+      {
+        "at": "1-8",
+        "clip": "tyre"
+      },
+      {
+        "at": "9-12",
+        "clip": "humble"
+      },
+      {
+        "at": "13-15",
+        "clip": "honor"
+      },
+      {
+        "at": "16-17",
+        "clip": "harvest"
+      }
+    ],
+    "Zech 10": [
+      {
+        "at": "1-2",
+        "clip": "harvest"
+      },
+      {
+        "at": "3-5",
+        "clip": "honor"
+      },
+      {
+        "at": "6-12",
+        "clip": "journey"
+      },
+      {
+        "at": "1",
+        "clip": "rain"
+      }
+    ],
+    "Zech 11": [
+      {
+        "at": "1-3",
+        "clip": "lament"
+      },
+      {
+        "at": "4-14",
+        "clip": "servant"
+      },
+      {
+        "at": "15-17",
+        "clip": "oppression"
+      },
+      {
+        "at": "1-3",
+        "clip": "fire"
+      }
+    ],
+    "Zech 12": [
+      {
+        "at": "1-9",
+        "clip": "conflict"
+      },
+      {
+        "at": "10-14",
+        "clip": "mourning"
+      }
+    ],
+    "Zech 13": [
+      {
+        "at": "1-6",
+        "clip": "cleansing"
+      },
+      {
+        "at": "7-9",
+        "clip": "servant"
+      },
+      {
+        "at": "1",
+        "clip": "stream"
+      },
+      {
+        "at": "9",
+        "clip": "fire"
+      }
+    ],
+    "Zech 14": [
+      {
+        "at": "1-5",
+        "clip": "apocalypse"
+      },
+      {
+        "at": "6-11",
+        "clip": "light"
+      },
+      {
+        "at": "12-15",
+        "clip": "plague"
+      },
+      {
+        "at": "16-21",
+        "clip": "consecrated"
+      },
+      {
+        "at": "8",
+        "clip": "stream"
       }
     ]
   }
