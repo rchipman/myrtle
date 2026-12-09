@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "idea:josiah-finds-the-book"
+    },
+    {
+      "at": "3-7",
+      "to": "word:high-place"
+    },
+    {
+      "at": "14-32",
+      "to": "idea:josiah-finds-the-book"
+    },
+    {
+      "at": "15",
+      "to": "name:hilkiah"
+    },
+    {
+      "at": "22-28",
+      "to": "name:huldah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Seeking at sixteen",
+      "place": "jerusalem",
+      "cast": ["josiah"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Chronicles dates Josiah's seeking to his eighth year and the cleansing to his twelfth, before the book is found."
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "Repairing the house",
+      "place": "jerusalem",
+      "cast": ["josiah", "shaphan", "hilkiah"]
+    },
+    {
+      "at": "14-21",
+      "title": "The Book of the Law",
+      "place": "jerusalem",
+      "cast": ["hilkiah", "shaphan", "josiah"]
+    },
+    {
+      "at": "22-28",
+      "title": "Huldah",
+      "place": "jerusalem",
+      "cast": ["huldah", "hilkiah"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Huldah is one of only a few women the Old Testament calls a prophetess, along with Miriam and Deborah."
+        }
+      ]
+    },
+    {
+      "at": "29-33",
+      "title": "A covenant read aloud",
+      "place": "jerusalem",
+      "cast": ["josiah"]
+    }
+  ]
+}

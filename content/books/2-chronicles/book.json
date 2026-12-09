@@ -1,0 +1,145 @@
+{
+  "id": "2-chronicles",
+  "osis": "2Chr",
+  "title": "2 Chronicles",
+  "genre": "history",
+  "bigIdea": "Solomon builds the temple and God's glory fills it. Judah's kings rise and fall as they seek the LORD or forsake him, until Jerusalem burns and Cyrus says: go up.",
+  "context": {
+    "author": {
+      "text": "Chronicles was one book in Hebrew, so 2 Chronicles has the same unnamed writer as 1 Chronicles, whom scholars call \"the Chronicler\". The Talmud names Ezra, finished by Nehemiah. Many modern scholars picture a priest or Levite in Jerusalem. The positions are set out with 1 Chronicles.",
+      "certainty": "debated",
+      "refs": ["2Chr 9:29", "2Chr 36:22-23"],
+      "sources": [
+        "wikipedia-books-of-chronicles",
+        "je-chronicles-books-of",
+        "talmud-bava-batra-14b-15a"
+      ],
+      "positions": [
+        {
+          "label": "Ezra, finished by Nehemiah",
+          "text": "The Talmud (Bava Batra 15a) says Ezra wrote the genealogy of Chronicles down to his own time and Nehemiah completed it. The last verses of 2 Chronicles are almost the same as the first verses of Ezra, which some take as a sign of one hand.",
+          "sources": [
+            "talmud-bava-batra-14b-15a",
+            "catholic-encyclopedia-paralipomenon"
+          ]
+        },
+        {
+          "label": "An unnamed Levite in Jerusalem",
+          "text": "The 1903 Jewish Encyclopedia thought the author was probably a Levite, perhaps a temple singer. That fits how much room 2 Chronicles gives the Levites, the singers and the gatekeepers in every reform.",
+          "sources": ["je-chronicles-books-of", "wikipedia-books-of-chronicles"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The story runs from Solomon's first year, about 970 BC on common reckonings, to the fall of Jerusalem in 587 or 586 BC, and ends with the decree of Cyrus in his first year over Babylon, 539 or 538 BC. It follows Judah alone after the kingdom splits.",
+      "certainty": "consensus",
+      "refs": ["2Chr 1:1", "2Chr 10:19", "2Chr 36:17-23"],
+      "sources": ["wikipedia-books-of-chronicles", "wikipedia-cyrus-the-great"]
+    },
+    "date": {
+      "text": "Written after the return from exile, since it ends with Cyrus. Most proposals run from about 400 to 250 BC, and many scholars favor about 350 to 300 BC. The positions are set out with 1 Chronicles.",
+      "certainty": "debated",
+      "refs": ["2Chr 36:22-23"],
+      "sources": [
+        "wikipedia-books-of-chronicles",
+        "je-chronicles-books-of",
+        "catholic-encyclopedia-paralipomenon"
+      ],
+      "positions": [
+        {
+          "label": "About 400s BC, in Ezra's time",
+          "text": "The 1911 Catholic Encyclopedia gives the end of the 400s or the start of the 300s BC as the Catholic view, which fits Ezra as author.",
+          "sources": ["catholic-encyclopedia-paralipomenon"]
+        },
+        {
+          "label": "About 350 to 250 BC",
+          "text": "Many scholars count the generations of David's line in 1 Chronicles 3 and land in the late Persian or early Greek period. The 1903 Jewish Encyclopedia put it at about 300 to 250 BC.",
+          "sources": ["wikipedia-books-of-chronicles", "je-chronicles-books-of"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "The only Dead Sea Scroll of Chronicles, 4Q118, from about 50 to 25 BC, keeps a few lines of 2 Chronicles 28:27 to 29:3. The Hebrew is complete in the Aleppo Codex and the Leningrad Codex of 1008, and the Greek in Codex Vaticanus. Codex Sinaiticus has lost 2 Chronicles.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-books-of-chronicles",
+        "wikipedia-2-chronicles-28",
+        "wikipedia-aleppo-codex",
+        "wikipedia-leningrad-codex",
+        "wikipedia-codex-vaticanus",
+        "wikipedia-codex-sinaiticus"
+      ]
+    }
+  },
+  "storyPlace": "divided-kingdom",
+  "readingMinutes": 115,
+  "arcs": [
+    {
+      "id": "solomon-builds-the-temple",
+      "title": "Solomon builds the temple",
+      "range": "2Chr 1:1-9:31",
+      "summary": "Solomon asks God for wisdom and builds the temple on Mount Moriah. When the singers praise God, a cloud fills the house, and after Solomon's prayer fire falls from heaven and God answers him by night.",
+      "era": "kingdom"
+    },
+    {
+      "id": "the-kingdom-divides",
+      "title": "The kingdom divides",
+      "range": "2Chr 10:1-16:14",
+      "summary": "Rehoboam's harsh answer splits the kingdom, and from here the book follows Judah alone. Abijah and Asa win when they rely on the LORD, and a prophet tells Asa that God is with you while you are with him.",
+      "era": "divided-kingdom"
+    },
+    {
+      "id": "the-house-of-ahab",
+      "title": "Jehoshaphat and the house of Ahab",
+      "range": "2Chr 17:1-24:27",
+      "summary": "Jehoshaphat teaches the law and wins a battle with singers in front, but his alliance with Ahab's family nearly ends David's line. A priest hides the last royal child, Joash, in the temple for six years.",
+      "era": "divided-kingdom"
+    },
+    {
+      "id": "pride-and-reform",
+      "title": "Pride and reform",
+      "range": "2Chr 25:1-32:33",
+      "summary": "Amaziah and Uzziah start well and fall through pride, and Ahaz shuts the temple doors. His son Hezekiah opens them on his first day, holds a great Passover and stands firm when Assyria comes.",
+      "era": "divided-kingdom"
+    },
+    {
+      "id": "manasseh-and-josiah",
+      "title": "Manasseh and Josiah",
+      "range": "2Chr 33:1-35:27",
+      "summary": "Manasseh is the worst of Judah's kings, but in chains in Babylon he humbles himself and God brings him home. His grandson Josiah seeks God as a boy, finds the book of the law and keeps a Passover like no other.",
+      "era": "divided-kingdom"
+    },
+    {
+      "id": "exile-and-return",
+      "title": "Exile and the call to return",
+      "range": "2Chr 36:1-23",
+      "summary": "Four last kings will not listen, and Babylon burns the temple and takes the people away. The land keeps its Sabbaths for seventy years, and then Cyrus tells God's people to go up.",
+      "era": "exile"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "2Chr 1-9",
+      "2Chr 10-16",
+      "2Chr 17-24",
+      "2Chr 25-32",
+      "2Chr 33-35",
+      "2Chr 36"
+    ],
+    "people": [
+      "solomon",
+      "rehoboam",
+      "asa",
+      "jehoshaphat",
+      "joash",
+      "uzziah",
+      "hezekiah",
+      "king-manasseh",
+      "josiah",
+      "cyrus"
+    ],
+    "places": ["jerusalem", "jerusalem-temple", "moriah", "babylon"],
+    "themes": ["covenant", "forgiveness", "faith", "kingdom-of-god"]
+  },
+  "status": "draft"
+}

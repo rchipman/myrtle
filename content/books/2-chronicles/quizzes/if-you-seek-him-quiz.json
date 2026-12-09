@@ -1,0 +1,64 @@
+{
+  "id": "if-you-seek-him-quiz",
+  "idea": "if-you-seek-him",
+  "book": "2-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Asa pray when Zerah's army came?",
+      "choices": [
+        "Give us more chariots",
+        "Do not let a mere mortal prevail against You",
+        "Send Egypt to help us",
+        "Let us flee to the hills"
+      ],
+      "answer": 1,
+      "explanation": "Do not let a mere mortal prevail against You.",
+      "ref": "2Chr 14:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the prophet Azariah promise if Judah sought the LORD?",
+      "choices": [
+        "He would be found by them",
+        "They would never fight again",
+        "The north would return",
+        "They would grow rich"
+      ],
+      "answer": 0,
+      "explanation": "If you seek Him, He will be found by you",
+      "ref": "2Chr 15:2",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What do the eyes of the LORD do, according to Hanani?",
+      "choices": [
+        "Sleep at night",
+        "Watch only the temple",
+        "Roam over all the earth",
+        "Look away from sinners"
+      ],
+      "answer": 2,
+      "explanation": "For the eyes of the LORD roam to and fro over all the earth",
+      "ref": "2Chr 16:9",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whom did Asa seek when his feet became diseased?",
+      "choices": [
+        "The LORD",
+        "The prophets",
+        "The priests",
+        "Only the physicians"
+      ],
+      "answer": 3,
+      "explanation": "he did not seek the LORD, but only the physicians.",
+      "ref": "2Chr 16:12",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "hezekiah-opens-the-doors-quiz",
+  "idea": "hezekiah-opens-the-doors",
+  "book": "2-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Hezekiah do in the first month of his reign?",
+      "choices": [
+        "Fought Assyria",
+        "Opened and repaired the temple doors",
+        "Built a new palace",
+        "Moved to Lachish"
+      ],
+      "answer": 1,
+      "explanation": "Hezekiah opened and repaired the doors of the house of the LORD.",
+      "ref": "2Chr 29:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom did Hezekiah invite to the Passover by letter?",
+      "choices": [
+        "Only Jerusalem",
+        "Egypt and Edom",
+        "Ephraim and Manasseh",
+        "The Assyrians"
+      ],
+      "answer": 2,
+      "explanation": "he also wrote letters to Ephraim and Manasseh inviting them",
+      "ref": "2Chr 30:1",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Hezekiah ask for those who ate without being purified?",
+      "choices": [
+        "That they be sent home",
+        "That the LORD provide atonement for them",
+        "That they pay a fine",
+        "That they eat again next year"
+      ],
+      "answer": 1,
+      "explanation": "May the LORD, who is good, provide atonement for everyone who sets his heart on seeking God",
+      "ref": "2Chr 30:18-19",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Hezekiah say was with the king of Assyria?",
+      "choices": [
+        "Only the arm of flesh",
+        "A thousand chariots",
+        "The gods of Babylon",
+        "A greater one"
+      ],
+      "answer": 0,
+      "explanation": "With him is only the arm of flesh",
+      "ref": "2Chr 32:8",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "the-cloud-fills-the-temple-quiz",
+  "idea": "the-cloud-fills-the-temple",
+  "book": "2-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was inside the ark when it was set in the temple?",
+      "choices": [
+        "Manna and Aaron's staff",
+        "The two tablets",
+        "A golden lampstand",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "There was nothing in the ark except the two tablets that Moses had placed in it at Horeb",
+      "ref": "2Chr 5:10",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the singers and trumpeters sing as the cloud came?",
+      "choices": [
+        "Holy, holy, holy",
+        "The LORD is my shepherd",
+        "His loving devotion endures forever",
+        "Arise, O LORD"
+      ],
+      "answer": 2,
+      "explanation": "For He is good; His loving devotion endures forever.",
+      "ref": "2Chr 5:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why could the priests not stand to minister?",
+      "choices": [
+        "The glory of the LORD filled the house",
+        "The ark was too heavy",
+        "The altar was too small",
+        "The doors were shut"
+      ],
+      "answer": 0,
+      "explanation": "so that the priests could not stand there to minister because of the cloud. For the glory of the LORD filled the house of God.",
+      "ref": "2Chr 5:14",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What happened when Solomon finished praying?",
+      "choices": [
+        "An earthquake shook the city",
+        "Rain began to fall",
+        "A prophet stood up to speak",
+        "Fire came down from heaven"
+      ],
+      "answer": 3,
+      "explanation": "When Solomon had finished praying, fire came down from heaven",
+      "ref": "2Chr 7:1",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "zerah-2chr-14-9",
+  "name": "Zerah the Cushite",
+  "aliases": ["Zerah"],
+  "say": {
+    "respell": "ZEER-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "זֶ֫רַח",
+    "translit": "Zeraḥ"
+  },
+  "placeholder": "egyptian",
+  "summary": "A Cushite who led a huge army against King Asa and was routed near Mareshah. No record outside the Bible names him.",
+  "claims": [
+    {
+      "text": "Zerah the Cushite came against Judah with an army of 1,000,000 men and 300 chariots.",
+      "certainty": "scripture",
+      "refs": ["2Chr 14:9"]
+    },
+    {
+      "text": "The LORD struck down the Cushites before Asa, and they fled as far as Gerar.",
+      "certainty": "scripture",
+      "refs": ["2Chr 14:12-13"]
+    },
+    {
+      "text": "Who he was is not known. Proposals include the Egyptian pharaohs Osorkon I or II, or a commander from Egypt's Nubian south.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-zerah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 14:9-15", "2Chr 16:8"],
+    "people": ["asa"],
+    "places": ["mareshah", "zephathah-valley"]
+  },
+  "status": "draft"
+}

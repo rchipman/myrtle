@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-2",
+  "book": "2-chronicles",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did Solomon ask for cedar and a skilled craftsman?",
+      "choices": [
+        "Pharaoh",
+        "Hiram king of Tyre",
+        "The queen of Sheba",
+        "The king of Moab"
+      ],
+      "answer": 1,
+      "explanation": "Then Solomon sent word to Hiram king of Tyre",
+      "ref": "2Chr 2:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Solomon say the house he built would be great?",
+      "choices": [
+        "Because his kingdom was rich",
+        "For our God is greater than all gods",
+        "To outdo Egypt",
+        "Because David asked"
+      ],
+      "answer": 1,
+      "explanation": "for our God is greater than all gods.",
+      "ref": "2Chr 2:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where would the logs from Lebanon be floated to?",
+      "choices": ["Joppa", "Ezion-geber", "Tyre", "Gaza"],
+      "answer": 0,
+      "explanation": "and we will float them to you as rafts by sea down to Joppa",
+      "ref": "2Chr 2:16"
+    }
+  ],
+  "status": "draft"
+}

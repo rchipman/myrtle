@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "idea:rehoboam-humbles-himself"
+    },
+    {
+      "at": "2-9",
+      "to": "event:shishak-invades"
+    },
+    {
+      "at": "2",
+      "to": "name:shishak"
+    },
+    {
+      "at": "9-11",
+      "to": "name:shishak"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Shishak comes up",
+      "place": "jerusalem",
+      "cast": ["rehoboam", "shishak"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Libyans and Cushites (from the upper Nile) march with Shishak, a king of Egypt from a family of Libyan descent."
+        }
+      ]
+    },
+    {
+      "at": "5-8",
+      "title": "They have humbled themselves",
+      "place": "jerusalem",
+      "cast": ["shemaiah", "rehoboam"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "God lets them serve Shishak so they learn the difference between serving him and serving \"the kings of other lands.\""
+        }
+      ]
+    },
+    {
+      "at": "9-12",
+      "title": "Bronze for gold",
+      "place": "jerusalem",
+      "cast": ["rehoboam", "shishak"]
+    },
+    {
+      "at": "13-16",
+      "title": "Rehoboam's reign",
+      "place": "jerusalem",
+      "cast": ["rehoboam", "naamah", "abijah"]
+    }
+  ]
+}

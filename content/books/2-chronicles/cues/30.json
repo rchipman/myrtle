@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-27",
+      "to": "event:hezekiahs-passover"
+    },
+    {
+      "at": "1-11",
+      "to": "idea:hezekiah-opens-the-doors"
+    },
+    {
+      "at": "1",
+      "to": "word:passover"
+    },
+    {
+      "at": "9",
+      "to": "idea:if-my-people"
+    },
+    {
+      "at": "17-27",
+      "to": "idea:hezekiah-opens-the-doors"
+    },
+    {
+      "at": "21",
+      "to": "word:unleavened-bread"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Letters from Beersheba to Dan",
+      "place": "jerusalem",
+      "cast": ["hezekiah"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Much of the north has fallen to Assyria by now, but Hezekiah's letters still go to all Israel."
+        },
+        {
+          "at": "11",
+          "text": "Some from Asher, Manasseh and Zebulun humble themselves and come."
+        }
+      ]
+    },
+    {
+      "at": "13-22",
+      "title": "A Passover out of order",
+      "place": "jerusalem",
+      "cast": ["hezekiah"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Many eat without being clean, and Hezekiah prays for them. God hears and heals the people."
+        }
+      ]
+    },
+    {
+      "at": "23-27",
+      "title": "Seven more days",
+      "place": "jerusalem",
+      "cast": ["hezekiah"]
+    }
+  ]
+}

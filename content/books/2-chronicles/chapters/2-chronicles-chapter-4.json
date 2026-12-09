@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-4",
+  "book": "2-chronicles",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the Sea stand on?",
+      "choices": ["Twelve oxen", "Four wheels", "A stone base", "Twelve lions"],
+      "answer": 0,
+      "explanation": "The Sea stood on twelve oxen",
+      "ref": "2Chr 4:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the Sea used for?",
+      "choices": [
+        "Storing grain",
+        "Washing by the priests",
+        "Cooling wine",
+        "Baptizing kings"
+      ],
+      "answer": 1,
+      "explanation": "but the priests used the Sea for washing.",
+      "ref": "2Chr 4:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where were the bronze objects cast?",
+      "choices": [
+        "In Jerusalem",
+        "In Tyre",
+        "In the plain of the Jordan",
+        "In Egypt"
+      ],
+      "answer": 2,
+      "explanation": "The king had them cast in clay molds in the plain of the Jordan",
+      "ref": "2Chr 4:17"
+    }
+  ],
+  "status": "draft"
+}

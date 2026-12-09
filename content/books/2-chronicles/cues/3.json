@@ -1,0 +1,71 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "idea:a-house-on-moriah"
+    },
+    {
+      "at": "1",
+      "to": "word:threshing-floor"
+    },
+    {
+      "at": "3",
+      "to": "word:cubit"
+    },
+    {
+      "at": "8-13",
+      "to": "name:most-holy-place"
+    },
+    {
+      "at": "14",
+      "to": "word:veil-of-the-temple"
+    },
+    {
+      "at": "15-17",
+      "to": "name:jachin-1kgs-7-21"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Building on Mount Moriah",
+      "place": "mount-moriah",
+      "cast": ["solomon", "ornan"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Only here does the Bible name the temple hill as Moriah, the land where Abraham was sent to offer Isaac (Genesis 22:2)."
+        }
+      ]
+    },
+    {
+      "at": "3-7",
+      "title": "Gold on every wall",
+      "place": "jerusalem",
+      "cast": ["solomon"]
+    },
+    {
+      "at": "8-14",
+      "title": "The Most Holy Place",
+      "place": "most-holy-place",
+      "notes": [
+        {
+          "at": "10",
+          "text": "The two cherubim stood with wings spread wall to wall, over the place where the ark would rest."
+        }
+      ]
+    },
+    {
+      "at": "15-17",
+      "title": "Jachin and Boaz",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Jachin may mean he establishes, and Boaz may mean in him is strength. The names stood at the door like a motto."
+        }
+      ]
+    }
+  ]
+}

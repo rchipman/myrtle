@@ -1,0 +1,23 @@
+{
+  "book": "2-chronicles",
+  "chapter": 36,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [23, 0],
+      "to": [23, 278],
+      "text": "“This is what Cyrus king of Persia says: ‘The LORD, the God of heaven, who has given me all the kingdoms of the earth, has appointed me to build a house for Him at Jerusalem in Judah. Whoever among you belongs to His people, may the LORD his God be with him, and may he go up.’”",
+      "checked": true,
+      "who": "cyrus"
+    },
+    {
+      "id": "q2",
+      "from": [23, 41],
+      "to": [23, 277],
+      "text": "‘The LORD, the God of heaven, who has given me all the kingdoms of the earth, has appointed me to build a house for Him at Jerusalem in Judah. Whoever among you belongs to His people, may the LORD his God be with him, and may he go up.’",
+      "checked": true,
+      "within": "q1",
+      "who": "cyrus"
+    }
+  ]
+}

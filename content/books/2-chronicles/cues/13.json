@@ -1,0 +1,70 @@
+{
+  "cues": [
+    {
+      "at": "1-18",
+      "to": "idea:abijah-on-mount-zemaraim"
+    },
+    {
+      "at": "4",
+      "to": "name:zemaraim"
+    },
+    {
+      "at": "5",
+      "to": "word:covenant-of-salt"
+    },
+    {
+      "at": "11",
+      "to": "word:lampstand"
+    },
+    {
+      "at": "4-18",
+      "to": "event:battle-of-zemaraim"
+    },
+    {
+      "at": "19",
+      "to": "name:bethel"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Two armies",
+      "place": "judah",
+      "cast": ["abijah", "jeroboam"]
+    },
+    {
+      "at": "4-12",
+      "title": "Abijah's speech",
+      "place": "zemaraim",
+      "cast": ["abijah"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "The \"covenant of salt\" means a promise meant to last, as salt keeps food from spoiling."
+        },
+        {
+          "at": "9",
+          "text": "Abijah mocks the northern priesthood: anyone with a bull and seven rams could get himself made a priest."
+        }
+      ]
+    },
+    {
+      "at": "13-20",
+      "title": "Ambush and victory",
+      "place": "zemaraim",
+      "cast": ["abijah", "jeroboam"]
+    },
+    {
+      "at": "21-22",
+      "title": "Abijah grows strong",
+      "place": "jerusalem",
+      "cast": ["abijah", "iddo-2chr-9-29"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Chronicles is silent on the sins 1 Kings 15:3 says Abijah committed. It tells only his stand at Zemaraim."
+        }
+      ]
+    }
+  ]
+}

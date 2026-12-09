@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-16",
+      "to": "event:joash-is-crowned"
+    },
+    {
+      "at": "11-16",
+      "to": "idea:the-hidden-king"
+    },
+    {
+      "at": "16",
+      "to": "name:jehoiada"
+    },
+    {
+      "at": "17",
+      "to": "name:baal"
+    },
+    {
+      "at": "19",
+      "to": "word:gatekeeper"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Jehoiada's plan",
+      "place": "jerusalem",
+      "cast": ["jehoiada"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Only priests and Levites may enter the temple. Even the coup keeps the rules of holiness."
+        }
+      ]
+    },
+    {
+      "at": "8-11",
+      "title": "Long live the king",
+      "place": "jerusalem",
+      "cast": ["jehoiada", "joash"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "They give the boy \"the Testimony,\" a copy of God's covenant, as part of the crowning (compare Deuteronomy 17:18)."
+        }
+      ]
+    },
+    {
+      "at": "12-15",
+      "title": "Treason!",
+      "place": "jerusalem",
+      "cast": ["athaliah", "jehoiada"]
+    },
+    {
+      "at": "16-21",
+      "title": "A covenant renewed",
+      "place": "jerusalem",
+      "cast": ["jehoiada", "joash", "mattan"]
+    }
+  ]
+}

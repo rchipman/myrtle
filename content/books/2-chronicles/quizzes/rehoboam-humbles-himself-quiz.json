@@ -1,0 +1,64 @@
+{
+  "id": "rehoboam-humbles-himself-quiz",
+  "idea": "rehoboam-humbles-himself",
+  "book": "2-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose advice did Rehoboam follow at Shechem?",
+      "choices": [
+        "The old men who served Solomon",
+        "The young men who grew up with him",
+        "The prophet Shemaiah",
+        "The priests"
+      ],
+      "answer": 1,
+      "explanation": "and spoke to them as the young men had advised",
+      "ref": "2Chr 10:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Rehoboam's army turn back from fighting the north?",
+      "choices": [
+        "Jeroboam paid tribute",
+        "Egypt attacked first",
+        "Shemaiah brought God's word that this was His doing",
+        "A plague struck the camp"
+      ],
+      "answer": 2,
+      "explanation": "for this is My doing",
+      "ref": "2Chr 11:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God say through Shemaiah when Shishak came?",
+      "choices": [
+        "I will fight for you",
+        "You have forsaken Me",
+        "Go out and win",
+        "Build more forts"
+      ],
+      "answer": 1,
+      "explanation": "You have forsaken Me; therefore, I have forsaken you into the hand of Shishak.",
+      "ref": "2Chr 12:5",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the king and the leaders say when they humbled themselves?",
+      "choices": [
+        "The LORD is righteous",
+        "We will fight to the end",
+        "Send for Egypt's help",
+        "Close the temple"
+      ],
+      "answer": 0,
+      "explanation": "The LORD is righteous.",
+      "ref": "2Chr 12:6",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2-chronicles-chapter-25",
+  "book": "2-chronicles",
+  "chapter": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How much did Amaziah pay to hire soldiers from Israel?",
+      "choices": [
+        "Ten talents",
+        "A hundred talents of silver",
+        "A thousand shekels",
+        "Nothing"
+      ],
+      "answer": 1,
+      "explanation": "for a hundred talents of silver.",
+      "ref": "2Chr 25:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Amaziah strike down ten thousand men of Seir?",
+      "choices": [
+        "The Valley of Salt",
+        "The Kidron Valley",
+        "Gerar",
+        "Jericho"
+      ],
+      "answer": 0,
+      "explanation": "led his troops to the Valley of Salt",
+      "ref": "2Chr 25:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Amaziah bring back from Edom?",
+      "choices": [
+        "Gold",
+        "The gods of the people of Seir",
+        "Horses",
+        "Captives only"
+      ],
+      "answer": 1,
+      "explanation": "he brought back the gods of the Seirites",
+      "ref": "2Chr 25:14"
+    }
+  ],
+  "status": "draft"
+}

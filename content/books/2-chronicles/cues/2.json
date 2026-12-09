@@ -1,0 +1,56 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "word:forced-labor"
+    },
+    {
+      "at": "3-10",
+      "to": "name:hiram"
+    },
+    {
+      "at": "3-6",
+      "to": "idea:a-house-on-moriah"
+    },
+    {
+      "at": "16",
+      "to": "name:joppa"
+    },
+    {
+      "at": "17-18",
+      "to": "word:forced-labor"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "A letter to Hiram",
+      "place": "jerusalem",
+      "cast": ["solomon", "hiram"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Solomon admits no house can hold God. The temple is a place to burn incense before him, not a home that contains him."
+        }
+      ]
+    },
+    {
+      "at": "11-16",
+      "title": "Hiram answers",
+      "place": "tyre",
+      "cast": ["hiram", "hiram-1kgs-7-13"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "In 1 Kings 7:14 Hiram the craftsman's mother is from Naphtali. Here she is from Dan. Both books agree his father was a man of Tyre."
+        }
+      ]
+    },
+    {
+      "at": "17-18",
+      "title": "Counting the foreigners",
+      "place": "jerusalem",
+      "cast": ["solomon"]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:jehu-1kgs-16-1"
+    },
+    {
+      "at": "3",
+      "to": "word:asherah-pole"
+    },
+    {
+      "at": "4-11",
+      "to": "idea:the-battle-is-gods"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Should you help the wicked?",
+      "place": "jerusalem",
+      "cast": ["jehu-1kgs-16-1", "jehoshaphat"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Jehu is the son of Hanani, the seer Asa threw in prison. Father and son both rebuke kings of Judah."
+        }
+      ]
+    },
+    {
+      "at": "4-11",
+      "title": "Judges in every city",
+      "place": "judah",
+      "cast": ["jehoshaphat", "amariah-2chr-19-11", "zebadiah-2chr-19-11"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "The name Jehoshaphat means the LORD judges, and his reform is about justice."
+        }
+      ]
+    }
+  ]
+}

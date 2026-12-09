@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-32",
+  "book": "2-chronicles",
+  "chapter": 32,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Hezekiah and his officials stop up before Sennacherib came?",
+      "choices": ["The springs", "The gates", "The roads", "The tombs"],
+      "answer": 0,
+      "explanation": "stopping up the waters of the springs outside the city",
+      "ref": "2Chr 32:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who did Hezekiah say was with Judah?",
+      "choices": [
+        "The army of Egypt",
+        "The LORD our God",
+        "A great host",
+        "The king of Babylon"
+      ],
+      "answer": 1,
+      "explanation": "but with us is the LORD our God to help us and to fight our battles.",
+      "ref": "2Chr 32:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Hezekiah channel the waters of the upper Gihon?",
+      "choices": [
+        "Down to the west side of the City of David",
+        "To the Kidron Valley",
+        "Into the temple",
+        "To Bethlehem"
+      ],
+      "answer": 0,
+      "explanation": "and channeled it down to the west side of the City of David.",
+      "ref": "2Chr 32:30"
+    }
+  ],
+  "status": "draft"
+}

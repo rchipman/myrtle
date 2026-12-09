@@ -1,0 +1,47 @@
+{
+  "id": "2-chronicles-chapter-24",
+  "book": "2-chronicles",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Joash do right?",
+      "choices": [
+        "All his life",
+        "All the days of Jehoiada the priest",
+        "Until he was twenty",
+        "For seven years"
+      ],
+      "answer": 1,
+      "explanation": "all the days of Jehoiada the priest.",
+      "ref": "2Chr 24:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was the chest for the temple money placed?",
+      "choices": [
+        "Outside the gate of the house of the LORD",
+        "In the palace",
+        "In the Most Holy Place",
+        "At the city gate"
+      ],
+      "answer": 0,
+      "explanation": "a chest was made and placed outside, at the gate of the house of the LORD.",
+      "ref": "2Chr 24:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was Zechariah stoned?",
+      "choices": [
+        "In the courtyard of the house of the LORD",
+        "In the Kidron Valley",
+        "At the city gate",
+        "In the palace"
+      ],
+      "answer": 0,
+      "explanation": "in the courtyard of the house of the LORD.",
+      "ref": "2Chr 24:21"
+    }
+  ],
+  "status": "draft"
+}

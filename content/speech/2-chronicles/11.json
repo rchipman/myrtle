@@ -1,0 +1,23 @@
+{
+  "book": "2-chronicles",
+  "chapter": 11,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [3, 0],
+      "to": [4, 141],
+      "text": "“Tell Rehoboam son of Solomon king of Judah and all the Israelites in Judah and Benjamin that this is what the LORD says: ‘You are not to go up and fight against your brothers. Each of you must return home, for this is My doing.’”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [4, 33],
+      "to": [4, 140],
+      "text": "‘You are not to go up and fight against your brothers. Each of you must return home, for this is My doing.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    }
+  ]
+}

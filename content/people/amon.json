@@ -1,0 +1,38 @@
+{
+  "kind": "person",
+  "id": "amon",
+  "name": "Amon",
+  "say": {
+    "respell": "AY-mun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אָמוֹן",
+    "translit": "ʾAmon"
+  },
+  "placeholder": "man",
+  "summary": "Manasseh's son, king of Judah for two years. He served his father's idols but never humbled himself as his father had, and his own servants killed him.",
+  "claims": [
+    {
+      "text": "He did not humble himself before the LORD as his father Manasseh had done.",
+      "certainty": "scripture",
+      "refs": ["2Chr 33:23"]
+    },
+    {
+      "text": "His servants killed him in his palace, and the people of the land made his son Josiah king.",
+      "certainty": "scripture",
+      "refs": ["2Chr 33:24-25"]
+    },
+    {
+      "text": "He reigned about 642 to 640 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-amon-of-judah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 33:21-25", "2Kgs 21:19-26"],
+    "people": ["king-manasseh", "josiah"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

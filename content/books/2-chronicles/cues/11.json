@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "name:shemaiah"
+    },
+    {
+      "at": "5-12",
+      "to": "idea:rehoboam-humbles-himself"
+    },
+    {
+      "at": "13-17",
+      "to": "word:levite"
+    },
+    {
+      "at": "18-23",
+      "to": "name:abijah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Do not fight your brothers",
+      "place": "jerusalem",
+      "cast": ["rehoboam", "shemaiah"]
+    },
+    {
+      "at": "5-12",
+      "title": "Cities of defense",
+      "place": "judah",
+      "cast": ["rehoboam"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Lachish, Azekah and Hebron ring the hills around Jerusalem, guarding the roads from the south and west."
+        }
+      ]
+    },
+    {
+      "at": "13-17",
+      "title": "The Levites come south",
+      "place": "jerusalem",
+      "cast": ["jeroboam"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Chronicles says Jeroboam made his own priests to serve \"goat demons and calf idols.\""
+        }
+      ]
+    },
+    {
+      "at": "18-23",
+      "title": "Rehoboam's family",
+      "place": "jerusalem",
+      "cast": ["rehoboam", "maacah-1kgs-15-2", "abijah"]
+    }
+  ]
+}

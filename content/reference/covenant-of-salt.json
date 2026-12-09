@@ -1,0 +1,25 @@
+{
+  "id": "covenant-of-salt",
+  "kind": "word",
+  "placeholder": "artifact-altar",
+  "term": "covenant of salt",
+  "summary": "A promise meant to last, named after salt, which keeps food from spoiling. Abijah says God gave the kingdom to David's line by one.",
+  "body": [
+    "In the ancient world, salt kept food from going bad, and eating someone's salt at a meal could bind you to them. So a covenant of salt was a promise that would not spoil. It is a bit like saying a deal is “set in stone.”",
+    "The phrase appears twice in the Bible. God gives the priests their share of the offerings as “a permanent covenant of salt” (Numbers 18:19). On Mount Zemaraim, Abijah reminds the north that God gave the kingship to David “and his descendants forever by a covenant of salt” (2 Chronicles 13:5). Every grain offering was seasoned with “the salt of the covenant” too (Leviticus 2:13)."
+  ],
+  "refs": ["2Chr 13:5", "Num 18:19", "Lev 2:13"],
+  "claims": [
+    {
+      "text": "Abijah says God gave the kingship of Israel to David and his descendants by a covenant of salt.",
+      "certainty": "scripture",
+      "refs": ["2Chr 13:5"]
+    },
+    {
+      "text": "In the ancient Near East, sharing salt, usually in bread, could seal a lasting bond of loyalty between two parties.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-covenant-of-salt"]
+    }
+  ],
+  "status": "draft"
+}

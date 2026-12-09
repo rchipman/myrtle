@@ -1,0 +1,56 @@
+{
+  "book": "2-chronicles",
+  "chapter": 32,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 98],
+      "to": [4, 162],
+      "text": "“Why should the kings of Assyria come and find plenty of water?”",
+      "checked": true,
+      "label": "the people"
+    },
+    {
+      "id": "q2",
+      "from": [7, 0],
+      "to": [8, 104],
+      "text": "“Be strong and courageous! Do not be afraid or discouraged before the king of Assyria and the vast army with him, for there is a greater One with us than with him. With him is only the arm of flesh, but with us is the LORD our God to help us and to fight our battles.”",
+      "checked": true,
+      "who": "hezekiah"
+    },
+    {
+      "id": "q3",
+      "from": [10, 0],
+      "to": [15, 274],
+      "text": "“This is what Sennacherib king of Assyria says: What is the basis of your confidence, that you remain in Jerusalem under siege? Is not Hezekiah misleading you to give you over to death by famine and thirst when he says, ‘The LORD our God will deliver us from the hand of the king of Assyria?’ Did not Hezekiah himself remove His high places and His altars and say to Judah and Jerusalem, ‘You must worship before one altar, and on it you shall burn sacrifices’? Do you not know what I and my fathers have done to all the peoples of the lands? Have the gods of these nations ever been able to deliver their land from my hand? Who among all the gods of these nations that my fathers devoted to destruction has been able to deliver his people from my hand? How then can your God deliver you from my hand? So now, do not let Hezekiah deceive you, and do not let him mislead you like this. Do not believe him, for no god of any nation or kingdom has been able to deliver his people from my hand or from the hand of my fathers. How much less will your God deliver you from my hand!”",
+      "checked": true,
+      "who": "sennacherib"
+    },
+    {
+      "id": "q4",
+      "from": [11, 92],
+      "to": [11, 164],
+      "text": "‘The LORD our God will deliver us from the hand of the king of Assyria?’",
+      "checked": true,
+      "within": "q3",
+      "who": "hezekiah"
+    },
+    {
+      "id": "q5",
+      "from": [12, 95],
+      "to": [12, 167],
+      "text": "‘You must worship before one altar, and on it you shall burn sacrifices’",
+      "checked": true,
+      "within": "q3",
+      "who": "hezekiah"
+    },
+    {
+      "id": "q6",
+      "from": [17, 83],
+      "to": [17, 224],
+      "text": "“Just as the gods of the nations did not deliver their people from my hand, so the God of Hezekiah will not deliver His people from my hand.”",
+      "checked": true,
+      "who": "sennacherib"
+    }
+  ]
+}

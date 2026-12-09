@@ -1,0 +1,59 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:altar"
+    },
+    {
+      "at": "2-6",
+      "to": "word:bronze-sea"
+    },
+    {
+      "at": "5",
+      "to": "word:bath"
+    },
+    {
+      "at": "7",
+      "to": "word:lampstand"
+    },
+    {
+      "at": "11-18",
+      "to": "name:hiram-1kgs-7-13"
+    },
+    {
+      "at": "19-22",
+      "to": "word:bread-of-the-presence"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The altar and the Sea",
+      "place": "jerusalem",
+      "cast": ["solomon"]
+    },
+    {
+      "at": "7-10",
+      "title": "Lampstands, tables and courts",
+      "place": "jerusalem"
+    },
+    {
+      "at": "11-18",
+      "title": "Hiram's bronze work",
+      "place": "jordan",
+      "cast": ["hiram-1kgs-7-13"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "The bronze was cast in clay ground between Succoth and Zarethan, in the Jordan valley, far from Jerusalem."
+        }
+      ]
+    },
+    {
+      "at": "19-22",
+      "title": "The golden things inside",
+      "place": "holy-place",
+      "cast": ["solomon"]
+    }
+  ]
+}

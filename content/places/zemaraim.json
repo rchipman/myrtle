@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "zemaraim",
+  "name": "Zemaraim",
+  "say": {
+    "respell": "zem-uh-RAY-im"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צְמָרַיִם",
+    "translit": "Tsemarayim"
+  },
+  "placeholder": "place-mountain",
+  "summary": "A hill in the hill country of Ephraim, and a town of Benjamin. King Abijah stood on Mount Zemaraim to call out to Jeroboam's army.",
+  "claims": [
+    {
+      "text": "Abijah stood on Mount Zemaraim in the hill country of Ephraim and spoke to Jeroboam and all Israel.",
+      "certainty": "scripture",
+      "refs": ["2Chr 13:4"]
+    },
+    {
+      "text": "Zemaraim is also listed among the towns of Benjamin.",
+      "certainty": "scripture",
+      "refs": ["Josh 18:22"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 13:4-12", "Josh 18:22"],
+    "people": ["abijah", "jeroboam"]
+  },
+  "location": {
+    "lat": 31.90879,
+    "lon": 35.2117,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:ahaziah"
+    },
+    {
+      "at": "2",
+      "to": "name:athaliah"
+    },
+    {
+      "at": "7-9",
+      "to": "name:jehu"
+    },
+    {
+      "at": "10-12",
+      "to": "idea:the-hidden-king"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The counsel of Ahab's house",
+      "place": "jerusalem",
+      "cast": ["ahaziah", "athaliah"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Athaliah was the daughter of Ahab and the granddaughter of Omri."
+        }
+      ]
+    },
+    {
+      "at": "7-9",
+      "title": "Ahaziah dies",
+      "place": "samaria",
+      "cast": ["ahaziah", "jehu"]
+    },
+    {
+      "at": "10-12",
+      "title": "Hidden in the temple",
+      "place": "jerusalem",
+      "cast": ["athaliah", "jehosheba", "joash"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Jehosheba was a king's daughter and a priest's wife. Both ties let her hide the boy where Athaliah would not look."
+        }
+      ]
+    }
+  ]
+}

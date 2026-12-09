@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-22",
+      "to": "event:sennacherib-withdraws"
+    },
+    {
+      "at": "1-22",
+      "to": "idea:hezekiah-opens-the-doors"
+    },
+    {
+      "at": "30",
+      "to": "name:gihon"
+    },
+    {
+      "at": "31",
+      "to": "name:babylon"
+    },
+    {
+      "at": "32",
+      "to": "name:isaiah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Stopping the springs",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "sennacherib"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Hezekiah rebuilds the broken wall and strengthens the Millo, the terraces of the old city."
+        }
+      ]
+    },
+    {
+      "at": "9-19",
+      "title": "Sennacherib's taunts",
+      "place": "jerusalem",
+      "cast": ["sennacherib", "hezekiah"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Sennacherib himself is besieging Lachish, southwest of Jerusalem. Assyrian reliefs of that siege are in the British Museum."
+        }
+      ]
+    },
+    {
+      "at": "20-23",
+      "title": "The angel",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "isaiah", "sennacherib"]
+    },
+    {
+      "at": "24-33",
+      "title": "Illness, pride and the Gihon tunnel",
+      "place": "jerusalem",
+      "cast": ["hezekiah"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "Envoys come from Babylon, and God leaves him alone \"to test him\" and to know what was in his heart."
+        }
+      ]
+    }
+  ]
+}

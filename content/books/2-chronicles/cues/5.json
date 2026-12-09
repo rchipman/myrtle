@@ -1,0 +1,56 @@
+{
+  "cues": [
+    {
+      "at": "2-10",
+      "to": "idea:the-cloud-fills-the-temple"
+    },
+    {
+      "at": "10",
+      "to": "name:sinai"
+    },
+    {
+      "at": "12",
+      "to": "name:asaph"
+    },
+    {
+      "at": "12",
+      "to": "word:lyre"
+    },
+    {
+      "at": "13-14",
+      "to": "event:the-temple-is-dedicated"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1",
+      "title": "The treasures brought in",
+      "place": "jerusalem",
+      "cast": ["solomon", "david"]
+    },
+    {
+      "at": "2-10",
+      "title": "The ark goes up",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "The Levites carry the ark this time. David learned that lesson after Uzzah died (1 Chronicles 15:13)."
+        }
+      ]
+    },
+    {
+      "at": "11-14",
+      "title": "The cloud",
+      "place": "holy-place",
+      "cast": ["asaph", "heman", "jeduthun"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "The singers and trumpeters praise \"with one voice.\" Chronicles places the glory's arrival at the moment of praise."
+        }
+      ]
+    }
+  ]
+}

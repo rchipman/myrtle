@@ -1,0 +1,26 @@
+{
+  "id": "bronze-sea",
+  "kind": "word",
+  "placeholder": "artifact",
+  "term": "bronze Sea",
+  "forms": ["Sea of cast metal"],
+  "summary": "A huge round bronze basin in the temple court, set on twelve bronze oxen. The priests washed in it.",
+  "body": [
+    "Solomon's “Sea” was a giant bronze bowl in the temple court, ten cubits (about 15 feet) across and five cubits high. It rested on twelve bronze oxen, three facing each direction. The priests used it for washing before they served. Think of a fountain basin in a town square, but far bigger and made for priests.",
+    "Chronicles says it held three thousand baths of water, while 1 Kings 7:26 says two thousand. Later King Ahaz took it down from the oxen (2 Kings 16:17), and the Babylonians broke it up and carried the bronze away (2 Kings 25:13)."
+  ],
+  "refs": ["2Chr 4:2-6", "1Kgs 7:23-26", "2Kgs 25:13"],
+  "claims": [
+    {
+      "text": "The Sea was ten cubits across, stood on twelve oxen, and was used by the priests for washing.",
+      "certainty": "scripture",
+      "refs": ["2Chr 4:2-6"]
+    },
+    {
+      "text": "The Sea stood in the south-eastern corner of the inner court and was made for the priests to wash.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-molten-sea"]
+    }
+  ],
+  "status": "draft"
+}

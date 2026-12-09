@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "abijah",
+  "name": "Abijah",
+  "aliases": ["Abijam"],
+  "say": {
+    "respell": "uh-BYE-juh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲבִיָּה",
+    "translit": "ʾAviyyah"
+  },
+  "placeholder": "man",
+  "summary": "Rehoboam's son and king of Judah for three years. Before a battle with Jeroboam he gave a speech from a hilltop, and Judah won when they cried out to God.",
+  "claims": [
+    {
+      "text": "Rehoboam made Abijah, son of Maacah, chief prince among his brothers, meaning to make him king.",
+      "certainty": "scripture",
+      "refs": ["2Chr 11:22"]
+    },
+    {
+      "text": "On Mount Zemaraim he told Israel that God had given the kingdom to David and his sons by a covenant of salt.",
+      "certainty": "scripture",
+      "refs": ["2Chr 13:4-5"]
+    },
+    {
+      "text": "1 Kings calls him Abijam and says his heart was not fully devoted to the LORD. Chronicles tells only his speech and his victory.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-abijah-of-judah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 11:20-22", "2Chr 13:1-14:1", "1Kgs 15:1-8"],
+    "people": ["rehoboam", "jeroboam", "asa"],
+    "places": ["jerusalem", "zemaraim"]
+  },
+  "status": "draft"
+}

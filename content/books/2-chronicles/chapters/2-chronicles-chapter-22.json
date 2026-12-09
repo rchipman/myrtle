@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-22",
+  "book": "2-chronicles",
+  "chapter": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who counseled Ahaziah to do evil?",
+      "choices": ["His mother", "The priests", "The Levites", "Jehu"],
+      "answer": 0,
+      "explanation": "for his mother was his counselor in wickedness.",
+      "ref": "2Chr 22:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Athaliah do when she saw her son was dead?",
+      "choices": [
+        "She fled to Egypt",
+        "She destroyed all the royal heirs",
+        "She made Joash king",
+        "She tore down the temple"
+      ],
+      "answer": 1,
+      "explanation": "she proceeded to annihilate all the royal heirs",
+      "ref": "2Chr 22:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was Joash hidden for six years?",
+      "choices": [
+        "In Samaria",
+        "In the house of God",
+        "In the wilderness",
+        "In Egypt"
+      ],
+      "answer": 1,
+      "explanation": "And Joash remained hidden with them in the house of God for six years",
+      "ref": "2Chr 22:12"
+    }
+  ],
+  "status": "draft"
+}

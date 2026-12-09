@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "2-15",
+      "to": "idea:if-you-seek-him"
+    },
+    {
+      "at": "3",
+      "to": "word:high-place"
+    },
+    {
+      "at": "3",
+      "to": "word:asherah-pole"
+    },
+    {
+      "at": "9-13",
+      "to": "event:asa-defeats-zerah"
+    },
+    {
+      "at": "9",
+      "to": "name:zerah-2chr-14-9"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Ten years of peace",
+      "place": "judah",
+      "cast": ["asa"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Asa builds while the land is quiet, \"because we have sought the LORD our God.\""
+        }
+      ]
+    },
+    {
+      "at": "9-15",
+      "title": "Zerah the Cushite",
+      "place": "zephathah-valley",
+      "cast": ["asa", "zerah-2chr-14-9"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Asa's prayer is short. Only God can \"help the powerless against the mighty.\""
+        }
+      ]
+    }
+  ]
+}

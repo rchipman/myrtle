@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "name:solomon"
+    },
+    {
+      "at": "12-13",
+      "to": "idea:hear-and-forgive"
+    },
+    {
+      "at": "13",
+      "to": "word:cubit"
+    },
+    {
+      "at": "18-21",
+      "to": "idea:hear-and-forgive"
+    },
+    {
+      "at": "36-39",
+      "to": "word:repentance"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Solomon blesses the people",
+      "place": "jerusalem",
+      "cast": ["solomon", "david"]
+    },
+    {
+      "at": "12-21",
+      "title": "On the bronze platform",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Solomon's question \"will God indeed dwell with man upon the earth?\" is answered in John 1:14, where the Word \"made His dwelling among us.\""
+        }
+      ]
+    },
+    {
+      "at": "22-39",
+      "title": "Seven kinds of trouble",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "Even a foreigner who comes from far away may pray toward this house and be heard."
+        }
+      ]
+    },
+    {
+      "at": "40-42",
+      "title": "Arise, O LORD",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "41",
+          "text": "These lines echo Psalm 132:8-10, a song about bringing the ark to its resting place."
+        }
+      ]
+    }
+  ]
+}

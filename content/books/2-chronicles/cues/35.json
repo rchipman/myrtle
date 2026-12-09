@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-19",
+      "to": "idea:josiah-finds-the-book"
+    },
+    {
+      "at": "1",
+      "to": "word:passover"
+    },
+    {
+      "at": "15",
+      "to": "word:gatekeeper"
+    },
+    {
+      "at": "20-24",
+      "to": "event:josiah-dies-at-megiddo"
+    },
+    {
+      "at": "20",
+      "to": "name:neco"
+    },
+    {
+      "at": "25",
+      "to": "name:jeremiah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-19",
+      "title": "The greatest Passover",
+      "place": "jerusalem",
+      "cast": ["josiah", "hilkiah"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Josiah tells the Levites to put the ark in the temple and stop carrying it on their shoulders."
+        },
+        {
+          "at": "18",
+          "text": "No Passover like it had been kept \"since the days of Samuel the prophet.\""
+        }
+      ]
+    },
+    {
+      "at": "20-24",
+      "title": "Megiddo",
+      "place": "megiddo",
+      "cast": ["josiah", "neco"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Josiah disguises himself for battle, as Ahab did at Ramoth (2 Chronicles 18:29)."
+        }
+      ]
+    },
+    {
+      "at": "25-27",
+      "title": "Laments for Josiah",
+      "place": "jerusalem",
+      "cast": ["jeremiah", "josiah"]
+    }
+  ]
+}

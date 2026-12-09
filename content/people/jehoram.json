@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "jehoram",
+  "name": "Jehoram",
+  "aliases": ["Joram"],
+  "say": {
+    "respell": "jih-HOR-um"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְהוֹרָם",
+    "translit": "Yehoram"
+  },
+  "placeholder": "man",
+  "summary": "Jehoshaphat's son and king of Judah for eight years. He married Ahab's daughter Athaliah, killed his brothers and walked in the ways of Israel's kings.",
+  "claims": [
+    {
+      "text": "When he had made his throne secure, he put all his brothers to the sword.",
+      "certainty": "scripture",
+      "refs": ["2Chr 21:4"]
+    },
+    {
+      "text": "He married a daughter of Ahab and did evil in the sight of the LORD.",
+      "certainty": "scripture",
+      "refs": ["2Chr 21:6"]
+    },
+    {
+      "text": "A letter came to him from Elijah the prophet, warning of judgment.",
+      "certainty": "scripture",
+      "refs": ["2Chr 21:12-15"]
+    },
+    {
+      "text": "He died to no one's regret and was not buried in the tombs of the kings.",
+      "certainty": "scripture",
+      "refs": ["2Chr 21:20"]
+    },
+    {
+      "text": "He reigned alone about 849 to 842 BC, after some years ruling beside his father.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jehoram-of-judah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 21:1-20", "2Kgs 8:16-24"],
+    "people": ["jehoshaphat", "athaliah", "ahab", "elijah"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

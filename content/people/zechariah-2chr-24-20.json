@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "zechariah-2chr-24-20",
+  "name": "Zechariah son of Jehoiada",
+  "aliases": ["Zechariah"],
+  "say": {
+    "respell": "zek-uh-RYE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "זְכַרְיָהוּ",
+    "translit": "Zekharyahu"
+  },
+  "placeholder": "man",
+  "summary": "A priest, the son of Jehoiada who had saved King Joash's life. When he warned the people, Joash had him stoned in the temple court.",
+  "claims": [
+    {
+      "text": "The Spirit of God came upon him, and he said that because they had forsaken the LORD, the LORD had forsaken them.",
+      "certainty": "scripture",
+      "refs": ["2Chr 24:20"]
+    },
+    {
+      "text": "By order of the king they stoned him in the courtyard of the house of the LORD.",
+      "certainty": "scripture",
+      "refs": ["2Chr 24:21"]
+    },
+    {
+      "text": "As he died he said, \"May the LORD see this and call you to account.\"",
+      "certainty": "scripture",
+      "refs": ["2Chr 24:22"]
+    },
+    {
+      "text": "Many readers take him to be the Zechariah Jesus names as the last martyr \"from the blood of Abel to the blood of Zechariah\", since Chronicles came last in the Hebrew Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-zechariah-ben-jehoiada"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 24:20-22", "Matt 23:35", "Luke 11:51"],
+    "people": ["jehoiada", "joash"],
+    "places": ["jerusalem-temple"]
+  },
+  "status": "draft"
+}

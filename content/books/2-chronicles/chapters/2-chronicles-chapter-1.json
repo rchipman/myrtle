@@ -1,0 +1,47 @@
+{
+  "id": "2-chronicles-chapter-1",
+  "book": "2-chronicles",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was the bronze altar on which Solomon offered a thousand burnt offerings?",
+      "choices": [
+        "At Gibeon",
+        "At Hebron",
+        "At Bethel",
+        "In Jerusalem's temple"
+      ],
+      "answer": 0,
+      "explanation": "Solomon offered sacrifices there before the LORD on the bronze altar at the Tent of Meeting, where he offered a thousand burnt offerings.",
+      "ref": "2Chr 1:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did God give Solomon riches as well as wisdom?",
+      "choices": [
+        "Solomon asked for both",
+        "He had won many wars",
+        "He had not asked for riches, wealth, honor or long life",
+        "David had prayed for it"
+      ],
+      "answer": 2,
+      "explanation": "Since this was in your heart instead of requesting riches or wealth or honor",
+      "ref": "2Chr 1:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Solomon import horses from?",
+      "choices": [
+        "Egypt and Kue",
+        "Tyre and Sidon",
+        "Sheba and Ophir",
+        "Assyria and Babylon"
+      ],
+      "answer": 0,
+      "explanation": "Solomon’s horses were imported from Egypt and Kue",
+      "ref": "2Chr 1:16"
+    }
+  ],
+  "status": "draft"
+}

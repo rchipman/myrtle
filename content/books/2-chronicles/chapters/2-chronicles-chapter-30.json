@@ -1,0 +1,47 @@
+{
+  "id": "2-chronicles-chapter-30",
+  "book": "2-chronicles",
+  "chapter": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why was the Passover kept in the second month?",
+      "choices": [
+        "Not enough priests had consecrated themselves",
+        "It was too cold",
+        "The king was ill",
+        "The temple was locked"
+      ],
+      "answer": 0,
+      "explanation": "because not enough priests had consecrated themselves",
+      "ref": "2Chr 30:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did many in Israel react to the couriers?",
+      "choices": [
+        "They wept",
+        "They scorned and mocked them",
+        "They paid them",
+        "They followed at once"
+      ],
+      "answer": 1,
+      "explanation": "but the people scorned and mocked them.",
+      "ref": "2Chr 30:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Since when had there been nothing like this in Jerusalem?",
+      "choices": [
+        "The days of Moses",
+        "The days of Solomon son of David",
+        "The days of Joshua",
+        "The days of Samuel"
+      ],
+      "answer": 1,
+      "explanation": "for nothing like this had happened there since the days of Solomon son of David king of Israel.",
+      "ref": "2Chr 30:26"
+    }
+  ],
+  "status": "draft"
+}

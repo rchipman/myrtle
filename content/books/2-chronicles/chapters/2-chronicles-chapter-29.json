@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-29",
+  "book": "2-chronicles",
+  "chapter": 29,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Hezekiah do in the first month of his first year?",
+      "choices": [
+        "He went to war",
+        "He opened the doors of the house of the LORD and repaired them",
+        "He built a palace",
+        "He called a fast"
+      ],
+      "answer": 1,
+      "explanation": "Hezekiah opened and repaired the doors of the house of the LORD.",
+      "ref": "2Chr 29:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many days did the cleansing of the temple take?",
+      "choices": ["Eight", "Sixteen", "Seven", "Forty"],
+      "answer": 1,
+      "explanation": "finishing on the sixteenth day of the first month.",
+      "ref": "2Chr 29:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who helped the priests because there were too few?",
+      "choices": [
+        "The Levites",
+        "The singers",
+        "The gatekeepers",
+        "The king's guard"
+      ],
+      "answer": 0,
+      "explanation": "their Levite brothers helped them",
+      "ref": "2Chr 29:34"
+    }
+  ],
+  "status": "draft"
+}

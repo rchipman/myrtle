@@ -1,0 +1,72 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "idea:clothing-the-captives"
+    },
+    {
+      "at": "3",
+      "to": "word:high-place"
+    },
+    {
+      "at": "8-15",
+      "to": "event:captives-returned-to-jericho"
+    },
+    {
+      "at": "9-13",
+      "to": "name:oded-2chr-28-9"
+    },
+    {
+      "at": "16-21",
+      "to": "name:tiglath-pileser"
+    },
+    {
+      "at": "22-25",
+      "to": "idea:clothing-the-captives"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "Ahaz turns away",
+      "place": "jerusalem",
+      "cast": ["ahaz", "pekah"]
+    },
+    {
+      "at": "9-15",
+      "title": "Clothed, fed and carried home",
+      "place": "samaria",
+      "cast": ["oded-2chr-28-9", "azariah-2chr-28-12", "berechiah-2chr-28-12"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Leaders of Ephraim stand with the prophet. Four of them are named."
+        }
+      ]
+    },
+    {
+      "at": "16-21",
+      "title": "Help that did not help",
+      "place": "jerusalem",
+      "cast": ["ahaz", "tiglath-pileser"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The Assyrian king Ahaz paid \"afflicted him rather than strengthening him.\""
+        }
+      ]
+    },
+    {
+      "at": "22-27",
+      "title": "Doors shut",
+      "place": "jerusalem",
+      "cast": ["ahaz", "hezekiah"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Ahaz shuts the doors of the temple. His son's first act will be to open them."
+        }
+      ]
+    }
+  ]
+}

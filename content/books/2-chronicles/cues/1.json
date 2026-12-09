@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:gibeon"
+    },
+    {
+      "at": "7-12",
+      "to": "idea:a-house-on-moriah"
+    },
+    {
+      "at": "3-12",
+      "to": "event:solomon-at-gibeon"
+    },
+    {
+      "at": "14-17",
+      "to": "name:kue"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "A thousand offerings at Gibeon",
+      "place": "gibeon",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "The tent Moses made still stood at Gibeon, while the ark was already in Jerusalem. Chronicles explains why the king worshiped there."
+        },
+        {
+          "at": "5",
+          "text": "Bezalel, who made the bronze altar, was the craftsman of the tabernacle in Exodus 31."
+        }
+      ]
+    },
+    {
+      "at": "7-13",
+      "title": "Ask for whatever you want",
+      "place": "gibeon",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Solomon asks for wisdom to lead, not for himself. God answers with wisdom and adds riches and honor."
+        }
+      ]
+    },
+    {
+      "at": "14-17",
+      "title": "Chariots, silver and horses",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Silver as common as stones is a way of saying the city had more wealth than anyone could count."
+        }
+      ]
+    }
+  ]
+}

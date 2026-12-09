@@ -1,0 +1,33 @@
+{
+  "kind": "person",
+  "id": "oded-2chr-28-9",
+  "name": "Oded",
+  "say": {
+    "respell": "OH-ded"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֹדֵד",
+    "translit": "ʿOded"
+  },
+  "placeholder": "man",
+  "summary": "A prophet in Samaria who met Israel's army coming home with captives from Judah and told them to send their kinsmen back. They did, with food, clothes and donkeys.",
+  "claims": [
+    {
+      "text": "He told Israel's army to return the captives taken from their kinsmen.",
+      "certainty": "scripture",
+      "refs": ["2Chr 28:9-11"]
+    },
+    {
+      "text": "The captives were clothed, fed, given sandals and brought to Jericho.",
+      "certainty": "scripture",
+      "refs": ["2Chr 28:15"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 28:8-15"],
+    "people": ["ahaz", "pekah"],
+    "places": ["samaria", "jericho"]
+  },
+  "status": "draft"
+}

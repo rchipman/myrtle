@@ -1,0 +1,34 @@
+{
+  "kind": "place",
+  "id": "zephathah-valley",
+  "name": "Valley of Zephathah",
+  "say": {
+    "respell": "ZEF-uh-thuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צְפַ֫תָה",
+    "translit": "Gei Tsefatah"
+  },
+  "placeholder": "place-plain",
+  "summary": "A valley near Mareshah in the low hills of Judah, where King Asa drew up his army against Zerah the Cushite.",
+  "claims": [
+    {
+      "text": "Asa lined up in battle formation in the Valley of Zephathah near Mareshah.",
+      "certainty": "scripture",
+      "refs": ["2Chr 14:10"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 14:9-15"],
+    "people": ["asa", "zerah-2chr-14-9"],
+    "places": ["mareshah"]
+  },
+  "location": {
+    "lat": 31.610556,
+    "lon": 34.953056,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

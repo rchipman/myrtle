@@ -1,0 +1,64 @@
+{
+  "id": "hear-and-forgive-quiz",
+  "idea": "hear-and-forgive",
+  "book": "2-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Solomon kneel to pray?",
+      "choices": [
+        "On a bronze platform in the court",
+        "Inside the Most Holy Place",
+        "On the roof of the palace",
+        "On the altar steps at Gibeon"
+      ],
+      "answer": 0,
+      "explanation": "He stood on it, knelt down before the whole assembly of Israel",
+      "ref": "2Chr 6:13",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Solomon ask God to do when people pray toward the temple?",
+      "choices": [
+        "Send fire",
+        "Make them rich",
+        "Hear and forgive",
+        "Defeat Egypt"
+      ],
+      "answer": 2,
+      "explanation": "May You hear and forgive.",
+      "ref": "2Chr 6:21",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who besides Israel did Solomon pray for?",
+      "choices": [
+        "Only the priests",
+        "The foreigner from a distant land",
+        "Hiram's craftsmen",
+        "The king of Egypt"
+      ],
+      "answer": 1,
+      "explanation": "And as for the foreigner who is not of Your people Israel but has come from a distant land",
+      "ref": "2Chr 6:32",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did Solomon expect his people would one day need forgiveness?",
+      "choices": [
+        "The temple was not finished",
+        "The ark would be lost",
+        "Their kings were foreigners",
+        "There is no one who does not sin"
+      ],
+      "answer": 3,
+      "explanation": "for there is no one who does not sin",
+      "ref": "2Chr 6:36",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

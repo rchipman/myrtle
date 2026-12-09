@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "event:queen-of-sheba-visits"
+    },
+    {
+      "at": "1",
+      "to": "name:sheba"
+    },
+    {
+      "at": "9",
+      "to": "word:talent"
+    },
+    {
+      "at": "21",
+      "to": "name:tarshish"
+    },
+    {
+      "at": "29-31",
+      "to": "name:ahijah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "The queen of Sheba",
+      "place": "jerusalem",
+      "cast": ["queen-of-sheba", "solomon"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "A foreign queen blesses the LORD, who set Solomon on \"His throne.\" Chronicles calls Israel's throne God's own."
+        },
+        {
+          "at": "1",
+          "text": "Jesus says this queen came \"from the ends of the earth\" to hear Solomon (Matthew 12:42)."
+        }
+      ]
+    },
+    {
+      "at": "13-28",
+      "title": "Gold, ivory and apes",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "The ivory throne had six steps and twelve lions. \"Nothing like this had ever been made for any kingdom.\""
+        }
+      ]
+    },
+    {
+      "at": "29-31",
+      "title": "Solomon dies",
+      "place": "jerusalem",
+      "cast": ["solomon", "rehoboam"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Chronicles leaves out Solomon's foreign wives and his turn to other gods, which 1 Kings 11 records."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-19",
+      "to": "idea:rehoboam-humbles-himself"
+    },
+    {
+      "at": "1",
+      "to": "name:shechem"
+    },
+    {
+      "at": "1-19",
+      "to": "event:the-kingdom-splits"
+    },
+    {
+      "at": "18",
+      "to": "word:forced-labor"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Lighten our yoke",
+      "place": "shechem",
+      "cast": ["rehoboam", "jeroboam"]
+    },
+    {
+      "at": "6-11",
+      "title": "Two kinds of advice",
+      "place": "shechem",
+      "cast": ["rehoboam"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "The young men had grown up with Rehoboam in the palace and knew only privilege."
+        }
+      ]
+    },
+    {
+      "at": "12-19",
+      "title": "To your tents, O Israel",
+      "place": "shechem",
+      "cast": ["rehoboam", "jeroboam", "adoram"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Chronicles points back to Ahijah's word to Jeroboam, which it never told. It expects readers to know Kings."
+        }
+      ]
+    }
+  ]
+}

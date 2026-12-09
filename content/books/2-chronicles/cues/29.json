@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "3",
+      "to": "idea:hezekiah-opens-the-doors"
+    },
+    {
+      "at": "4-19",
+      "to": "word:levite"
+    },
+    {
+      "at": "20-24",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "25",
+      "to": "name:gad-1sam-22-5"
+    },
+    {
+      "at": "25-30",
+      "to": "word:lyre"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "The doors opened",
+      "place": "jerusalem",
+      "cast": ["hezekiah"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Hezekiah acts in the first month of his first year. Chronicles makes worship his first priority."
+        }
+      ]
+    },
+    {
+      "at": "12-19",
+      "title": "Sixteen days of cleansing",
+      "place": "jerusalem",
+      "cast": ["hezekiah"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "The filth is carried out to the Kidron Valley, where Asa had burned Maacah's idol."
+        }
+      ]
+    },
+    {
+      "at": "20-30",
+      "title": "Offerings and song",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "asaph"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "David's order of singers came \"from the LORD through His prophets,\" Gad and Nathan."
+        }
+      ]
+    },
+    {
+      "at": "31-36",
+      "title": "More offerings than priests",
+      "place": "jerusalem",
+      "cast": ["hezekiah"]
+    }
+  ]
+}

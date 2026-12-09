@@ -1,0 +1,82 @@
+{
+  "cues": [
+    {
+      "at": "1-14",
+      "to": "idea:let-him-go-up"
+    },
+    {
+      "at": "6",
+      "to": "name:nebuchadnezzar"
+    },
+    {
+      "at": "15-19",
+      "to": "idea:let-him-go-up"
+    },
+    {
+      "at": "17-20",
+      "to": "event:jerusalem-burns"
+    },
+    {
+      "at": "21",
+      "to": "word:sabbath"
+    },
+    {
+      "at": "22-23",
+      "to": "event:cyrus-decree"
+    },
+    {
+      "at": "22-23",
+      "to": "name:cyrus"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Four kings in a row",
+      "place": "jerusalem",
+      "cast": [
+        "jehoahaz-2kgs-23-30",
+        "jehoiakim",
+        "jehoiachin",
+        "neco",
+        "nebuchadnezzar"
+      ]
+    },
+    {
+      "at": "11-16",
+      "title": "Zedekiah will not listen",
+      "place": "jerusalem",
+      "cast": ["zedekiah", "jeremiah"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Zedekiah rebelled against Nebuchadnezzar, who had made him \"swear by God.\""
+        }
+      ]
+    },
+    {
+      "at": "17-21",
+      "title": "The fall of Jerusalem",
+      "place": "jerusalem",
+      "cast": ["nebuchadnezzar"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "The land \"enjoyed its Sabbath rest\" for seventy years, as Jeremiah had said (Jeremiah 25:11)."
+        }
+      ]
+    },
+    {
+      "at": "22-23",
+      "title": "Let him go up",
+      "place": "persia",
+      "cast": ["cyrus"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "In the usual Hebrew order, the Bible ends here. Its last word is a verb that means let him go up."
+        }
+      ]
+    }
+  ]
+}

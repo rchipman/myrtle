@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "name:jehoiada"
+    },
+    {
+      "at": "4-14",
+      "to": "name:joash"
+    },
+    {
+      "at": "17-22",
+      "to": "idea:the-hidden-king"
+    },
+    {
+      "at": "20-22",
+      "to": "event:zechariah-is-stoned"
+    },
+    {
+      "at": "23-24",
+      "to": "name:syria"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Joash and Jehoiada",
+      "place": "jerusalem",
+      "cast": ["joash", "jehoiada"]
+    },
+    {
+      "at": "4-14",
+      "title": "The chest at the gate",
+      "place": "jerusalem",
+      "cast": ["joash", "jehoiada"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "The tax collected is the one Moses set for the tabernacle (Exodus 30:12-16)."
+        },
+        {
+          "at": "10",
+          "text": "The people give gladly, and the chest fills again and again."
+        }
+      ]
+    },
+    {
+      "at": "15-16",
+      "title": "Buried among kings",
+      "place": "jerusalem",
+      "cast": ["jehoiada"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Jehoiada is buried with the kings because he did good \"for God and His temple.\""
+        }
+      ]
+    },
+    {
+      "at": "17-22",
+      "title": "Zechariah",
+      "place": "jerusalem",
+      "cast": ["joash", "zechariah-2chr-24-20"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "In Matthew 23:35 Jesus names Zechariah son of Berechiah as the last martyr from Abel on. Many readers think he meant this Zechariah, though that is debated."
+        }
+      ]
+    },
+    {
+      "at": "23-27",
+      "title": "A small army wins",
+      "place": "jerusalem",
+      "cast": ["joash", "jozacar", "jehozabad"]
+    }
+  ]
+}

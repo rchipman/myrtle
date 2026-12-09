@@ -1,0 +1,37 @@
+{
+  "id": "2-chronicles-chapter-33",
+  "book": "2-chronicles",
+  "chapter": 33,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How old was Manasseh when he became king?",
+      "choices": ["Twelve", "Eight", "Twenty", "Sixteen"],
+      "answer": 0,
+      "explanation": "Manasseh was twelve years old when he became king",
+      "ref": "2Chr 33:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was Manasseh taken by the Assyrian commanders?",
+      "choices": ["Nineveh", "Babylon", "Egypt", "Damascus"],
+      "answer": 1,
+      "explanation": "bound him with bronze shackles, and took him to Babylon.",
+      "ref": "2Chr 33:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Manasseh come to know after he was brought back?",
+      "choices": [
+        "That the LORD is God",
+        "That Assyria was strong",
+        "That his son was wise",
+        "That the prophets lied"
+      ],
+      "answer": 0,
+      "explanation": "Then Manasseh knew that the LORD is God.",
+      "ref": "2Chr 33:13"
+    }
+  ],
+  "status": "draft"
+}

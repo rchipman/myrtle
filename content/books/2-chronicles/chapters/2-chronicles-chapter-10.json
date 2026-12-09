@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-10",
+  "book": "2-chronicles",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did all Israel go to make Rehoboam king?",
+      "choices": ["Hebron", "Shechem", "Bethel", "Gibeon"],
+      "answer": 1,
+      "explanation": "Rehoboam went to Shechem, for all Israel had gone there to make him king.",
+      "ref": "2Chr 10:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the young men tell Rehoboam to say about his little finger?",
+      "choices": [
+        "It was thicker than his father's waist",
+        "It would point the way",
+        "It was small but strong",
+        "It held the royal ring"
+      ],
+      "answer": 0,
+      "explanation": "My little finger is thicker than my father’s waist!",
+      "ref": "2Chr 10:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Israel cry when the king refused to listen?",
+      "choices": [
+        "Long live the king!",
+        "To your tents, O Israel!",
+        "Back to Egypt!",
+        "Give us Jeroboam's gods!"
+      ],
+      "answer": 1,
+      "explanation": "To your tents, O Israel!",
+      "ref": "2Chr 10:16"
+    }
+  ],
+  "status": "draft"
+}

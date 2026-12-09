@@ -1,0 +1,47 @@
+{
+  "book": "2-chronicles",
+  "chapter": 24,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [5, 49],
+      "to": [5, 180],
+      "text": "“Go out to the cities of Judah and collect the money due annually from all Israel, to repair the house of your God. Do it quickly.”",
+      "checked": true,
+      "who": "joash"
+    },
+    {
+      "id": "q2",
+      "from": [6, 54],
+      "to": [6, 237],
+      "text": "“Why have you not required the Levites to bring from Judah and Jerusalem the tax imposed by Moses the servant of the LORD and by the assembly of Israel for the Tent of the Testimony?”",
+      "checked": true,
+      "who": "joash"
+    },
+    {
+      "id": "q3",
+      "from": [20, 120],
+      "to": [20, 282],
+      "text": "“This is what God says: ‘Why do you transgress the commandments of the LORD so that you cannot prosper? Because you have forsaken the LORD, He has forsaken you.’”",
+      "checked": true,
+      "who": "zechariah-2chr-24-20"
+    },
+    {
+      "id": "q4",
+      "from": [20, 144],
+      "to": [20, 281],
+      "text": "‘Why do you transgress the commandments of the LORD so that you cannot prosper? Because you have forsaken the LORD, He has forsaken you.’",
+      "checked": true,
+      "within": "q3",
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [22, 173],
+      "to": [22, 221],
+      "text": "“May the LORD see this and call you to account.”",
+      "checked": true,
+      "who": "zechariah-2chr-24-20"
+    }
+  ]
+}

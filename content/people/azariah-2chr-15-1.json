@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "azariah-2chr-15-1",
+  "name": "Azariah son of Oded",
+  "aliases": ["Azariah"],
+  "say": {
+    "respell": "az-uh-RYE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֲזַרְיָ֫הוּ",
+    "translit": "ʿAzaryahu"
+  },
+  "placeholder": "man",
+  "summary": "A prophet who met King Asa after his victory. He told him that the LORD is with you when you are with him, and Asa took courage and began a reform.",
+  "claims": [
+    {
+      "text": "The Spirit of God came upon Azariah son of Oded.",
+      "certainty": "scripture",
+      "refs": ["2Chr 15:1"]
+    },
+    {
+      "text": "He told Asa, \"If you seek Him, He will be found by you.\"",
+      "certainty": "scripture",
+      "refs": ["2Chr 15:2"]
+    },
+    {
+      "text": "When Asa heard the prophecy, he took courage and removed the idols from the land.",
+      "certainty": "scripture",
+      "refs": ["2Chr 15:8"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 15:1-8"],
+    "people": ["asa"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

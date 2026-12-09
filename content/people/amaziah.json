@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "amaziah",
+  "name": "Amaziah",
+  "say": {
+    "respell": "am-uh-ZYE-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֲמַצְיָ֫הוּ",
+    "translit": "ʾAmatsyahu"
+  },
+  "placeholder": "man",
+  "summary": "A king of Judah, son of Joash. He beat Edom, then brought home Edom's gods and bowed to them, and his pride led him into a war with Israel that he lost.",
+  "claims": [
+    {
+      "text": "He did what was right in the eyes of the LORD, but not wholeheartedly.",
+      "certainty": "scripture",
+      "refs": ["2Chr 25:2"]
+    },
+    {
+      "text": "He sent home 100,000 hired soldiers from Israel when a man of God warned him.",
+      "certainty": "scripture",
+      "refs": ["2Chr 25:6-10"]
+    },
+    {
+      "text": "After defeating the Edomites he set up the gods of Seir as his own gods.",
+      "certainty": "scripture",
+      "refs": ["2Chr 25:14"]
+    },
+    {
+      "text": "He reigned about 797 to 768 BC on Edwin Thiele's widely used chronology.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-amaziah-of-judah"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 25:1-28", "2Kgs 14:1-20"],
+    "people": ["joash", "uzziah"],
+    "places": ["jerusalem", "lachish", "beth-shemesh"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "the-hidden-king-quiz",
+  "idea": "the-hidden-king",
+  "book": "2-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did the LORD not destroy the house of David under Jehoram?",
+      "choices": [
+        "Jehoram repented",
+        "Because of the covenant He made with David",
+        "Elijah prayed for him",
+        "Edom made peace"
+      ],
+      "answer": 1,
+      "explanation": "because of the covenant He had made with David",
+      "ref": "2Chr 21:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was Joash hidden for six years?",
+      "choices": [
+        "In the house of God",
+        "In a cave at En-gedi",
+        "In Egypt",
+        "In Samaria"
+      ],
+      "answer": 0,
+      "explanation": "And Joash remained hidden with them in the house of God for six years",
+      "ref": "2Chr 22:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did Joash do what was right?",
+      "choices": [
+        "All his life",
+        "For forty years",
+        "All the days of Jehoiada the priest",
+        "Until he was crowned"
+      ],
+      "answer": 2,
+      "explanation": "all the days of Jehoiada the priest",
+      "ref": "2Chr 24:2",
+      "page": 4
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Zechariah son of Jehoiada say to the people?",
+      "choices": [
+        "Long live the king",
+        "Repair the temple",
+        "Because you have forsaken the LORD, He has forsaken you",
+        "Go up to Ramoth-gilead"
+      ],
+      "answer": 2,
+      "explanation": "Because you have forsaken the LORD, He has forsaken you.",
+      "ref": "2Chr 24:20",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

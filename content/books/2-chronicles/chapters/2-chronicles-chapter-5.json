@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-5",
+  "book": "2-chronicles",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was in the ark?",
+      "choices": [
+        "Only the two tablets",
+        "Manna and Aaron's staff",
+        "The Book of the Law",
+        "Gold coins"
+      ],
+      "answer": 0,
+      "explanation": "There was nothing in the ark except the two tablets",
+      "ref": "2Chr 5:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "How many priests blew trumpets?",
+      "choices": ["Twelve", "Seventy", "120", "1,000"],
+      "answer": 2,
+      "explanation": "accompanied by 120 priests sounding trumpets",
+      "ref": "2Chr 5:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What filled the temple when the singers praised?",
+      "choices": [
+        "Smoke from the altar",
+        "A cloud",
+        "Bright light",
+        "A loud wind"
+      ],
+      "answer": 1,
+      "explanation": "the temple, the house of the LORD, was filled with a cloud",
+      "ref": "2Chr 5:13"
+    }
+  ],
+  "status": "draft"
+}

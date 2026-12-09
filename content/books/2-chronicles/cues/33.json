@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "idea:manasseh-humbles-himself"
+    },
+    {
+      "at": "3",
+      "to": "word:asherah-pole"
+    },
+    {
+      "at": "6",
+      "to": "word:medium"
+    },
+    {
+      "at": "11-13",
+      "to": "event:manasseh-taken-to-babylon"
+    },
+    {
+      "at": "12-13",
+      "to": "word:repentance"
+    },
+    {
+      "at": "21-25",
+      "to": "name:amon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Worse than the nations",
+      "place": "jerusalem",
+      "cast": ["manasseh-2kgs-20-21"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Chronicles says Manasseh led Judah to do \"greater evil than the nations that the LORD had destroyed.\""
+        }
+      ]
+    },
+    {
+      "at": "10-13",
+      "title": "In chains to Babylon",
+      "place": "babylon",
+      "cast": ["manasseh-2kgs-20-21"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Babylon was under Assyrian rule then, so an Assyrian army taking a king there fits the time."
+        }
+      ]
+    },
+    {
+      "at": "14-20",
+      "title": "Undoing what he did",
+      "place": "jerusalem",
+      "cast": ["manasseh-2kgs-20-21"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "His prayer is said to be written in the Records of the Seers. A later prayer in his name survives in some Bibles."
+        }
+      ]
+    },
+    {
+      "at": "21-25",
+      "title": "Amon",
+      "place": "jerusalem",
+      "cast": ["amon", "josiah"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Amon did not humble himself \"as his father Manasseh had done.\""
+        }
+      ]
+    }
+  ]
+}

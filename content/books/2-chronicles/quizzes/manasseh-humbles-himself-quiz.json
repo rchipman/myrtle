@@ -1,0 +1,59 @@
+{
+  "id": "manasseh-humbles-himself-quiz",
+  "idea": "manasseh-humbles-himself",
+  "book": "2-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long did Manasseh reign?",
+      "choices": [
+        "Twelve years",
+        "Twenty-nine years",
+        "Fifty-five years",
+        "Forty years"
+      ],
+      "answer": 2,
+      "explanation": "and he reigned in Jerusalem fifty-five years.",
+      "ref": "2Chr 33:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did the Assyrian commanders take Manasseh?",
+      "choices": ["To Nineveh", "To Babylon", "To Egypt", "To Damascus"],
+      "answer": 1,
+      "explanation": "and took him to Babylon.",
+      "ref": "2Chr 33:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Manasseh learn when God brought him back?",
+      "choices": [
+        "That the LORD is God",
+        "That Assyria was strong",
+        "That idols were useful",
+        "That his father was wrong"
+      ],
+      "answer": 0,
+      "explanation": "Then Manasseh knew that the LORD is God.",
+      "ref": "2Chr 33:13",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How was Amon different from his father?",
+      "choices": [
+        "He built more altars",
+        "He reigned longer",
+        "He did not humble himself",
+        "He fought Assyria"
+      ],
+      "answer": 2,
+      "explanation": "but he did not humble himself before the LORD as his father Manasseh had done",
+      "ref": "2Chr 33:23",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

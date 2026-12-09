@@ -1,0 +1,49 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:asherah-pole"
+    },
+    {
+      "at": "2",
+      "to": "word:levite"
+    },
+    {
+      "at": "4-10",
+      "to": "word:tithe"
+    },
+    {
+      "at": "11-19",
+      "to": "word:levite"
+    },
+    {
+      "at": "21",
+      "to": "idea:hezekiah-opens-the-doors"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1",
+      "title": "Idols torn down",
+      "place": "judah"
+    },
+    {
+      "at": "2-10",
+      "title": "Heaps of gifts",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "azariah-2chr-31-10"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "The gifts pile up from the third month to the seventh, from the grain harvest to the fruit harvest."
+        }
+      ]
+    },
+    {
+      "at": "11-21",
+      "title": "Storerooms and fair shares",
+      "place": "jerusalem",
+      "cast": ["hezekiah", "conaniah"]
+    }
+  ]
+}

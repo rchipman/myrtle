@@ -1,0 +1,39 @@
+{
+  "book": "2-chronicles",
+  "chapter": 12,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [5, 139],
+      "to": [5, 249],
+      "text": "“This is what the LORD says: ‘You have forsaken Me; therefore, I have forsaken you into the hand of Shishak.’”",
+      "checked": true,
+      "who": "shemaiah"
+    },
+    {
+      "id": "q2",
+      "from": [5, 168],
+      "to": [5, 248],
+      "text": "‘You have forsaken Me; therefore, I have forsaken you into the hand of Shishak.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [6, 67],
+      "to": [6, 91],
+      "text": "“The LORD is righteous.”",
+      "checked": true,
+      "label": "the king and the leaders"
+    },
+    {
+      "id": "q4",
+      "from": [7, 99],
+      "to": [8, 140],
+      "text": "“They have humbled themselves; I will not destroy them, but will soon grant them deliverance. My wrath will not be poured out on Jerusalem through Shishak. Nevertheless, they will become his servants, so that they may learn the difference between serving Me and serving the kings of other lands.”",
+      "checked": true,
+      "who": "lord"
+    }
+  ]
+}

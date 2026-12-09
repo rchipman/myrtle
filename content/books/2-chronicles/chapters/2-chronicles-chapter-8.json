@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-8",
+  "book": "2-chronicles",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Solomon build Tadmor?",
+      "choices": [
+        "In the wilderness",
+        "On the coast",
+        "In Egypt",
+        "By the Jordan"
+      ],
+      "answer": 0,
+      "explanation": "He built Tadmor in the wilderness",
+      "ref": "2Chr 8:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Solomon move Pharaoh's daughter out of the City of David?",
+      "choices": [
+        "The ark had entered those places",
+        "She asked to leave",
+        "Her palace was larger",
+        "David had ordered it"
+      ],
+      "answer": 0,
+      "explanation": "because the places the ark of the LORD has entered are holy.",
+      "ref": "2Chr 8:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Hiram's sailors go with Solomon's servants to get gold?",
+      "choices": ["Tarshish", "Ophir", "Sheba", "Crete"],
+      "answer": 1,
+      "explanation": "went with Solomon’s servants to Ophir",
+      "ref": "2Chr 8:18"
+    }
+  ],
+  "status": "draft"
+}

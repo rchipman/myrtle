@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:jehoshaphat"
+    },
+    {
+      "at": "6",
+      "to": "word:high-place"
+    },
+    {
+      "at": "7-9",
+      "to": "word:levite"
+    },
+    {
+      "at": "11",
+      "to": "word:tribute"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Seeking the God of his father",
+      "place": "judah",
+      "cast": ["jehoshaphat"]
+    },
+    {
+      "at": "7-9",
+      "title": "Teachers with the Book of the Law",
+      "place": "judah",
+      "cast": ["jehoshaphat"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Officials, Levites and priests travel together through the towns, teaching the people from the book."
+        }
+      ]
+    },
+    {
+      "at": "10-19",
+      "title": "Fear on the nations",
+      "place": "jerusalem",
+      "cast": ["jehoshaphat"]
+    }
+  ]
+}

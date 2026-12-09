@@ -1,0 +1,33 @@
+{
+  "kind": "person",
+  "id": "jahaziel-2chr-20-14",
+  "name": "Jahaziel",
+  "say": {
+    "respell": "juh-HAY-zee-el"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יַחֲזִיאֵל",
+    "translit": "Yaḥaziʾel"
+  },
+  "placeholder": "man",
+  "summary": "A Levite singer of Asaph's line. When three armies came against Judah, the Spirit of the LORD came on him and he told King Jehoshaphat the battle was God's.",
+  "claims": [
+    {
+      "text": "The Spirit of the LORD came upon him as he stood in the assembly.",
+      "certainty": "scripture",
+      "refs": ["2Chr 20:14"]
+    },
+    {
+      "text": "He said, \"the battle does not belong to you, but to God.\"",
+      "certainty": "scripture",
+      "refs": ["2Chr 20:15"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 20:14-17"],
+    "people": ["jehoshaphat", "asaph"],
+    "places": ["jerusalem-temple"]
+  },
+  "status": "draft"
+}

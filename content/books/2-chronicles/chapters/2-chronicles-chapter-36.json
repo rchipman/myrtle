@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-36",
+  "book": "2-chronicles",
+  "chapter": 36,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did Zedekiah not humble himself before?",
+      "choices": [
+        "Nebuchadnezzar",
+        "Jeremiah the prophet",
+        "The priests",
+        "Neco"
+      ],
+      "answer": 1,
+      "explanation": "before Jeremiah the prophet",
+      "ref": "2Chr 36:12"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did the LORD keep sending his messengers?",
+      "choices": [
+        "Because he had compassion on his people and his dwelling place",
+        "To warn Babylon",
+        "To count the people",
+        "To choose a new king"
+      ],
+      "answer": 0,
+      "explanation": "because He had compassion on them and on His dwelling place.",
+      "ref": "2Chr 36:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which king of Persia made a proclamation in his first year?",
+      "choices": ["Darius", "Cyrus", "Xerxes", "Artaxerxes"],
+      "answer": 1,
+      "explanation": "In the first year of Cyrus king of Persia",
+      "ref": "2Chr 36:22"
+    }
+  ],
+  "status": "draft"
+}

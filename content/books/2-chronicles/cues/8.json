@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "4",
+      "to": "name:tadmor"
+    },
+    {
+      "at": "7-10",
+      "to": "word:forced-labor"
+    },
+    {
+      "at": "13",
+      "to": "word:new-moon"
+    },
+    {
+      "at": "14",
+      "to": "word:gatekeeper"
+    },
+    {
+      "at": "17-18",
+      "to": "name:ophir"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Cities built and rebuilt",
+      "place": "jerusalem",
+      "cast": ["solomon", "hiram"]
+    },
+    {
+      "at": "7-10",
+      "title": "The labor force",
+      "place": "jerusalem",
+      "cast": ["solomon"]
+    },
+    {
+      "at": "11",
+      "title": "A palace for Pharaoh's daughter",
+      "place": "jerusalem",
+      "cast": ["solomon", "pharaoh-1kgs-3-1"]
+    },
+    {
+      "at": "12-16",
+      "title": "The work finished",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Solomon sets the gatekeepers at each gate, for this \"had been the command of David, the man of God.\""
+        }
+      ]
+    },
+    {
+      "at": "17-18",
+      "title": "Ships for Ophir",
+      "place": "ezion-geber",
+      "cast": ["solomon", "hiram"]
+    }
+  ]
+}

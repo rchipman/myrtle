@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-28",
+  "book": "2-chronicles",
+  "chapter": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Ahaz burn incense to other gods?",
+      "choices": [
+        "On Mount Zion",
+        "In the Valley of Ben-hinnom",
+        "At Bethel",
+        "In Damascus"
+      ],
+      "answer": 1,
+      "explanation": "Ahaz burned incense in the Valley of Ben-hinnom",
+      "ref": "2Chr 28:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who met the army of Israel returning with captives?",
+      "choices": [
+        "Elisha",
+        "A prophet of the LORD named Oded",
+        "Jehu",
+        "Micaiah"
+      ],
+      "answer": 1,
+      "explanation": "But a prophet of the LORD named Oded was there",
+      "ref": "2Chr 28:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where were the captives taken back to?",
+      "choices": ["Jericho, the City of Palms", "Samaria", "Bethel", "Hebron"],
+      "answer": 0,
+      "explanation": "to Jericho, the City of Palms",
+      "ref": "2Chr 28:15"
+    }
+  ],
+  "status": "draft"
+}

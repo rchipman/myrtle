@@ -1,0 +1,34 @@
+{
+  "kind": "place",
+  "id": "beracah-valley",
+  "name": "Valley of Beracah",
+  "say": {
+    "respell": "BAIR-uh-kuh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בְּרָכָה",
+    "translit": "ʿEmeq Berakhah"
+  },
+  "placeholder": "place-plain",
+  "summary": "A valley near Tekoa where Jehoshaphat's people gathered to bless the LORD after their enemies destroyed one another. Beracah means blessing.",
+  "claims": [
+    {
+      "text": "On the fourth day they assembled in the Valley of Beracah, where they blessed the LORD, and the place kept that name.",
+      "certainty": "scripture",
+      "refs": ["2Chr 20:26"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Chr 20:20-28"],
+    "people": ["jehoshaphat"],
+    "places": ["tekoa"]
+  },
+  "location": {
+    "lat": 31.60894,
+    "lon": 35.17164,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

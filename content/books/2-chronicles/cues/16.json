@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:ramah"
+    },
+    {
+      "at": "1-10",
+      "to": "idea:if-you-seek-him"
+    },
+    {
+      "at": "2-6",
+      "to": "name:ben-hadad"
+    },
+    {
+      "at": "7-10",
+      "to": "name:hanani"
+    },
+    {
+      "at": "12",
+      "to": "idea:if-you-seek-him"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Silver for Aram",
+      "place": "jerusalem",
+      "cast": ["asa", "baasha", "ben-hadad"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Asa pays from the treasuries of the temple and the palace to buy a foreign king's help."
+        }
+      ]
+    },
+    {
+      "at": "7-10",
+      "title": "Hanani's rebuke",
+      "place": "jerusalem",
+      "cast": ["hanani", "asa"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "\"The eyes of the LORD roam to and fro over all the earth\" to strengthen those whose hearts are fully his."
+        }
+      ]
+    },
+    {
+      "at": "11-14",
+      "title": "Diseased feet",
+      "place": "jerusalem",
+      "cast": ["asa"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "The fault is not that Asa saw doctors. It is that he did not also seek the LORD."
+        }
+      ]
+    }
+  ]
+}

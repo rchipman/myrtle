@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:ahab"
+    },
+    {
+      "at": "2-3",
+      "to": "name:ramoth"
+    },
+    {
+      "at": "7-27",
+      "to": "name:micaiah"
+    },
+    {
+      "at": "18-22",
+      "to": "god"
+    },
+    {
+      "at": "28-34",
+      "to": "event:ahab-dies-at-ramoth"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "A marriage alliance",
+      "place": "samaria",
+      "cast": ["jehoshaphat", "ahab"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Jehoshaphat's son Jehoram married Ahab's daughter Athaliah. That tie will nearly end David's line (2 Chronicles 22:10)."
+        }
+      ]
+    },
+    {
+      "at": "4-11",
+      "title": "Four hundred prophets",
+      "place": "samaria",
+      "cast": ["ahab", "jehoshaphat", "zedekiah-1kgs-22-11"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Zedekiah's iron horns act out the goring of Aram, the way prophets often acted out their messages."
+        }
+      ]
+    },
+    {
+      "at": "12-27",
+      "title": "Micaiah",
+      "place": "samaria",
+      "cast": ["micaiah", "ahab", "zedekiah-1kgs-22-11"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Micaiah sees Israel \"scattered on the hills like sheep without a shepherd.\" Jesus sees a crowd \"like sheep without a shepherd\" in Mark 6:34."
+        }
+      ]
+    },
+    {
+      "at": "28-34",
+      "title": "The arrow",
+      "place": "ramoth",
+      "cast": ["ahab", "jehoshaphat"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "Chronicles adds that the LORD helped Jehoshaphat when he cried out, turning the chariots away."
+        }
+      ]
+    }
+  ]
+}

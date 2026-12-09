@@ -1,0 +1,106 @@
+{
+  "book": "2-chronicles",
+  "chapter": 10,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 0],
+      "to": [4, 154],
+      "text": "“Your father put a heavy yoke on us. But now you must lighten the burden of your father’s service and the heavy yoke he put on us, and we will serve you.”",
+      "checked": true,
+      "who": "jeroboam",
+      "label": "Jeroboam and all Israel"
+    },
+    {
+      "id": "q2",
+      "from": [5, 19],
+      "to": [5, 51],
+      "text": "“Come back to me in three days.”",
+      "checked": true,
+      "who": "rehoboam"
+    },
+    {
+      "id": "q3",
+      "from": [6, 100],
+      "to": [6, 150],
+      "text": "“How do you advise me to respond to these people?”",
+      "checked": true,
+      "who": "rehoboam"
+    },
+    {
+      "id": "q4",
+      "from": [7, 14],
+      "to": [7, 135],
+      "text": "“If you will be kind to these people and please them by speaking kind words to them, they will be your servants forever.”",
+      "checked": true,
+      "label": "the elders"
+    },
+    {
+      "id": "q5",
+      "from": [9, 15],
+      "to": [9, 150],
+      "text": "“What message do you advise that we send back to these people who have spoken to me, saying, ‘Lighten the yoke your father put on us’?”",
+      "checked": true,
+      "who": "rehoboam"
+    },
+    {
+      "id": "q6",
+      "from": [9, 108],
+      "to": [9, 148],
+      "text": "‘Lighten the yoke your father put on us’",
+      "checked": true,
+      "within": "q5",
+      "label": "the people"
+    },
+    {
+      "id": "q7",
+      "from": [10, 49],
+      "to": [11, 154],
+      "text": "“This is how you should answer these people who said to you, ‘Your father made our yoke heavy, but you must make it lighter.’ This is what you should tell them: ‘My little finger is thicker than my father’s waist! Whereas my father burdened you with a heavy yoke, I will add to your yoke. Whereas my father scourged you with whips, I will scourge you with scorpions.’”",
+      "checked": true,
+      "label": "the young men"
+    },
+    {
+      "id": "q8",
+      "from": [10, 110],
+      "to": [10, 174],
+      "text": "‘Your father made our yoke heavy, but you must make it lighter.’",
+      "checked": true,
+      "within": "q7",
+      "label": "the people"
+    },
+    {
+      "id": "q9",
+      "from": [10, 210],
+      "to": [11, 153],
+      "text": "‘My little finger is thicker than my father’s waist! Whereas my father burdened you with a heavy yoke, I will add to your yoke. Whereas my father scourged you with whips, I will scourge you with scorpions.’",
+      "checked": true,
+      "within": "q7",
+      "who": "rehoboam"
+    },
+    {
+      "id": "q10",
+      "from": [12, 93],
+      "to": [12, 128],
+      "text": "“Come back to me on the third day.”",
+      "checked": true,
+      "who": "rehoboam"
+    },
+    {
+      "id": "q11",
+      "from": [14, 56],
+      "to": [14, 200],
+      "text": "“Whereas my father made your yoke heavy, I will add to your yoke. Whereas my father scourged you with whips, I will scourge you with scorpions.”",
+      "checked": true,
+      "who": "rehoboam"
+    },
+    {
+      "id": "q12",
+      "from": [16, 89],
+      "to": [16, 228],
+      "text": "“What portion do we have in David, and what inheritance in the son of Jesse? To your tents, O Israel! Look now to your own house, O David!”",
+      "checked": true,
+      "label": "all Israel"
+    }
+  ]
+}

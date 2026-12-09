@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-3",
+  "book": "2-chronicles",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On whose threshing floor was the temple built?",
+      "choices": ["Boaz's", "Gideon's", "Ornan the Jebusite's", "Nabal's"],
+      "answer": 2,
+      "explanation": "on the threshing floor of Ornan the Jebusite",
+      "ref": "2Chr 3:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Solomon place in the Most Holy Place?",
+      "choices": [
+        "Two cherubim",
+        "Two lions",
+        "The bronze Sea",
+        "Ten lampstands"
+      ],
+      "answer": 0,
+      "explanation": "he made two cherubim",
+      "ref": "2Chr 3:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What were the two pillars in front of the temple named?",
+      "choices": [
+        "Moses and Aaron",
+        "Jachin and Boaz",
+        "Zion and Moriah",
+        "Judah and Israel"
+      ],
+      "answer": 1,
+      "explanation": "The pillar on the south he named Jachin, and the pillar on the north he named Boaz.",
+      "ref": "2Chr 3:17"
+    }
+  ],
+  "status": "draft"
+}

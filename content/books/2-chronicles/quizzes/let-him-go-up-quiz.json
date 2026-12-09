@@ -1,0 +1,59 @@
+{
+  "id": "let-him-go-up-quiz",
+  "idea": "let-him-go-up",
+  "book": "2-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did Zedekiah not humble himself before?",
+      "choices": ["Huldah", "Jeremiah the prophet", "Nebuchadnezzar", "Cyrus"],
+      "answer": 1,
+      "explanation": "did not humble himself before Jeremiah the prophet",
+      "ref": "2Chr 36:12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did the LORD send messengers again and again?",
+      "choices": [
+        "He had compassion on them",
+        "He wanted tribute",
+        "He was testing Babylon",
+        "The priests asked Him"
+      ],
+      "answer": 0,
+      "explanation": "because He had compassion on them and on His dwelling place",
+      "ref": "2Chr 36:15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did the land enjoy its Sabbath rest?",
+      "choices": [
+        "Seven years",
+        "Forty years",
+        "Until seventy years were completed",
+        "One hundred years"
+      ],
+      "answer": 2,
+      "explanation": "until seventy years were completed",
+      "ref": "2Chr 36:21",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What are the last words of 2 Chronicles?",
+      "choices": [
+        "And Jerusalem fell",
+        "Amen and amen",
+        "The LORD is God",
+        "May he go up"
+      ],
+      "answer": 3,
+      "explanation": "may the LORD his God be with him, and may he go up.",
+      "ref": "2Chr 36:23",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

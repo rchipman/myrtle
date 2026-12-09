@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "idea:the-hidden-king"
+    },
+    {
+      "at": "8-10",
+      "to": "name:edom"
+    },
+    {
+      "at": "12-15",
+      "to": "name:elijah"
+    },
+    {
+      "at": "16-17",
+      "to": "name:philistia"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Jehoram's brothers",
+      "place": "jerusalem",
+      "cast": ["jehoram", "jehoshaphat"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Even so, the LORD would not destroy the house of David, \"because of the covenant He had made with David.\""
+        }
+      ]
+    },
+    {
+      "at": "8-11",
+      "title": "Edom and Libnah revolt",
+      "place": "edom",
+      "cast": ["jehoram"]
+    },
+    {
+      "at": "12-15",
+      "title": "A letter from Elijah",
+      "place": "jerusalem",
+      "cast": ["elijah", "jehoram"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "This is the only writing by Elijah the Bible records. Kings tells his whole story without it."
+        }
+      ]
+    },
+    {
+      "at": "16-20",
+      "title": "A lonely death",
+      "place": "jerusalem",
+      "cast": ["jehoram"]
+    }
+  ]
+}

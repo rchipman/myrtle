@@ -1,0 +1,74 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "idea:the-battle-is-gods"
+    },
+    {
+      "at": "2",
+      "to": "name:engedi"
+    },
+    {
+      "at": "14-17",
+      "to": "name:jahaziel-2chr-20-14"
+    },
+    {
+      "at": "15-17",
+      "to": "god"
+    },
+    {
+      "at": "20-26",
+      "to": "event:valley-of-beracah"
+    },
+    {
+      "at": "35-37",
+      "to": "name:eliezer-2chr-20-37"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "The whole nation prays",
+      "place": "jerusalem",
+      "cast": ["jehoshaphat"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Jehoshaphat calls Abraham God's \"friend.\" The title returns in Isaiah 41:8 and James 2:23."
+        },
+        {
+          "at": "12",
+          "text": "The prayer ends with a plain admission: \"We do not know what to do, but our eyes are upon You.\""
+        }
+      ]
+    },
+    {
+      "at": "14-19",
+      "title": "Jahaziel's word",
+      "place": "jerusalem",
+      "cast": ["jahaziel-2chr-20-14", "jehoshaphat"]
+    },
+    {
+      "at": "20-30",
+      "title": "Singers in front",
+      "place": "beracah-valley",
+      "cast": ["jehoshaphat"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Singers go out ahead of the army to praise \"the splendor of His holiness.\""
+        },
+        {
+          "at": "26",
+          "text": "Beracah means blessing. The valley was named for the praise sung there."
+        }
+      ]
+    },
+    {
+      "at": "31-37",
+      "title": "Ships that never sailed",
+      "place": "ezion-geber",
+      "cast": ["jehoshaphat", "ahaziah-1kgs-22-40", "eliezer-2chr-20-37"]
+    }
+  ]
+}

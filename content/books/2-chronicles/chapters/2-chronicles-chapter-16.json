@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-16",
+  "book": "2-chronicles",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Baasha build up Ramah?",
+      "choices": [
+        "To guard against Egypt",
+        "To keep anyone from going to or coming from Asa",
+        "To make it his capital",
+        "To store grain"
+      ],
+      "answer": 1,
+      "explanation": "to prevent anyone from leaving or entering the territory of Asa king of Judah.",
+      "ref": "2Chr 16:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Asa do to Hanani the seer?",
+      "choices": [
+        "He rewarded him",
+        "He put him in prison",
+        "He made him a priest",
+        "He sent him to Damascus"
+      ],
+      "answer": 1,
+      "explanation": "he put the man in prison.",
+      "ref": "2Chr 16:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Asa seek when his feet were diseased?",
+      "choices": ["Only the physicians", "The LORD", "Hanani", "The priests"],
+      "answer": 0,
+      "explanation": "he did not seek the LORD, but only the physicians.",
+      "ref": "2Chr 16:12"
+    }
+  ],
+  "status": "draft"
+}

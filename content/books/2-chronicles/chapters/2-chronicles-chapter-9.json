@@ -1,0 +1,42 @@
+{
+  "id": "2-chronicles-chapter-9",
+  "book": "2-chronicles",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did the queen of Sheba come to Jerusalem?",
+      "choices": [
+        "To test Solomon with difficult questions",
+        "To marry Solomon",
+        "To make war",
+        "To buy horses"
+      ],
+      "answer": 0,
+      "explanation": "she came to test him with difficult questions.",
+      "ref": "2Chr 9:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the queen say about the report she had heard?",
+      "choices": [
+        "It was false",
+        "Not even half had been told to her",
+        "It was exaggerated",
+        "It was about another king"
+      ],
+      "answer": 1,
+      "explanation": "Indeed, not half of the greatness of your wisdom was told to me.",
+      "ref": "2Chr 9:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did Solomon reign in Jerusalem over all Israel?",
+      "choices": ["Twenty years", "Thirty years", "Forty years", "Fifty years"],
+      "answer": 2,
+      "explanation": "Solomon reigned in Jerusalem over all Israel forty years.",
+      "ref": "2Chr 9:30"
+    }
+  ],
+  "status": "draft"
+}

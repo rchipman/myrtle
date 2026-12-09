@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "2-16",
+      "to": "idea:when-he-became-powerful"
+    },
+    {
+      "at": "4",
+      "to": "name:moses"
+    },
+    {
+      "at": "6",
+      "to": "word:talent"
+    },
+    {
+      "at": "11-12",
+      "to": "event:amaziah-in-the-salt-valley"
+    },
+    {
+      "at": "18",
+      "to": "name:joash-2kgs-13-9"
+    },
+    {
+      "at": "21-24",
+      "to": "event:amaziah-at-beth-shemesh"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "A careful start",
+      "place": "jerusalem",
+      "cast": ["amaziah"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Amaziah spares the killers' children, following Deuteronomy 24:16."
+        }
+      ]
+    },
+    {
+      "at": "5-13",
+      "title": "Hired troops sent home",
+      "place": "jerusalem",
+      "cast": ["amaziah"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "The man of God's answer is simple: \"The LORD is able to give you much more than this.\""
+        }
+      ]
+    },
+    {
+      "at": "14-16",
+      "title": "The gods of Seir",
+      "place": "jerusalem",
+      "cast": ["amaziah"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The prophet asks why Amaziah would worship gods that could not even save their own people from him."
+        }
+      ]
+    },
+    {
+      "at": "17-24",
+      "title": "The thistle and the cedar",
+      "place": "beth-shemesh",
+      "cast": ["amaziah", "joash-2kgs-13-9"]
+    },
+    {
+      "at": "25-28",
+      "title": "Amaziah's end",
+      "place": "lachish",
+      "cast": ["amaziah"]
+    }
+  ]
+}

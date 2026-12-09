@@ -1,0 +1,32 @@
+{
+  "id": "2-chronicles-chapter-35",
+  "book": "2-chronicles",
+  "chapter": 35,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "On what day of the first month was the Passover lamb slaughtered?",
+      "choices": ["The fourteenth", "The first", "The tenth", "The twentieth"],
+      "answer": 0,
+      "explanation": "on the fourteenth day of the first month.",
+      "ref": "2Chr 35:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Josiah go out to fight Neco?",
+      "choices": ["Carchemish", "The plain of Megiddo", "Jericho", "Gaza"],
+      "answer": 1,
+      "explanation": "but went to fight him on the Plain of Megiddo.",
+      "ref": "2Chr 35:22"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who chanted a lament for Josiah?",
+      "choices": ["Isaiah", "Jeremiah", "Huldah", "Ezekiel"],
+      "answer": 1,
+      "explanation": "Then Jeremiah lamented over Josiah",
+      "ref": "2Chr 35:25"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "josiah-finds-the-book-quiz",
+  "idea": "josiah-finds-the-book",
+  "book": "2-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Hilkiah find in the temple?",
+      "choices": [
+        "The ark",
+        "The Book of the Law",
+        "Solomon's crown",
+        "A golden calf"
+      ],
+      "answer": 1,
+      "explanation": "Hilkiah the priest found the Book of the Law of the LORD given by Moses.",
+      "ref": "2Chr 34:14",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Josiah do when he heard the words of the Law?",
+      "choices": [
+        "He tore his clothes",
+        "He burned the book",
+        "He went to war",
+        "He fled the city"
+      ],
+      "answer": 0,
+      "explanation": "he tore his clothes",
+      "ref": "2Chr 34:19",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Since whose days had there been no Passover like Josiah's?",
+      "choices": ["Hezekiah's", "Solomon's", "Samuel the prophet's", "Moses'"],
+      "answer": 2,
+      "explanation": "No such Passover had been observed in Israel since the days of Samuel the prophet.",
+      "ref": "2Chr 35:18",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whose words from the mouth of God did Josiah not listen to?",
+      "choices": ["Jeremiah's", "Huldah's", "Hilkiah's", "Neco's"],
+      "answer": 3,
+      "explanation": "He did not listen to Neco’s words from the mouth of God",
+      "ref": "2Chr 35:22",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

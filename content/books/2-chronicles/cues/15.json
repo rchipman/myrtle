@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:azariah-2chr-15-1"
+    },
+    {
+      "at": "1-16",
+      "to": "idea:if-you-seek-him"
+    },
+    {
+      "at": "16",
+      "to": "word:asherah-pole"
+    },
+    {
+      "at": "16",
+      "to": "name:kidron"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "The LORD is with you",
+      "place": "judah",
+      "cast": ["azariah-2chr-15-1", "asa"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "\"If you seek Him, He will be found by you\" is the thread that runs through the rest of the book."
+        }
+      ]
+    },
+    {
+      "at": "8-15",
+      "title": "A covenant with all their heart",
+      "place": "jerusalem",
+      "cast": ["asa"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "People from Ephraim, Manasseh and Simeon cross over to Judah. For Chronicles, God's people are still bigger than the southern kingdom."
+        }
+      ]
+    },
+    {
+      "at": "16-19",
+      "title": "Maacah removed",
+      "place": "kidron",
+      "cast": ["asa", "maacah-1kgs-15-2"]
+    }
+  ]
+}
