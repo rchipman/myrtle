@@ -1,0 +1,111 @@
+{
+  "id": "crucified-with-christ",
+  "book": "galatians",
+  "arc": "pauls-gospel",
+  "order": 4,
+  "title": "Crucified with Christ",
+  "body": [
+    "Paul turns his words to Peter into a short summary of his gospel. Even Jews by birth, he says, know that a person is not justified, made right with God, “by works of the law,” but by faith in Jesus Christ. That is why they too have believed in him. If being right with God came through the law, then Christ died for nothing.",
+    "Then Paul speaks very personally. “I have been crucified with Christ,” he writes. “I no longer live, but Christ lives in me.” The life he lives now, he lives by faith in the Son of God, “who loved me and gave Himself up for me.” Many Christians have taken this verse as a picture of their own faith: the old self has died, and a new life has begun."
+  ],
+  "heads": ["Christ lives in me"],
+  "verses": ["Gal 2:15-16", "Gal 2:17-21"],
+  "deeper": [
+    "What are “works of the law”? Martin Luther and many Protestants read them as any good deeds done to earn God's favor. Since the 1970s and 1980s, scholars of the “New Perspective,” such as E. P. Sanders, James Dunn and N. T. Wright, have argued that Paul means the badges that marked out Jews, like circumcision, food laws and the Sabbath. Others answer that Paul's words reach wider than these markers.",
+    "“Faith in Jesus Christ” can also be translated “the faith of Jesus Christ” or “the faithfulness of Jesus Christ.” The Greek phrase, pistis Christou, can mean either. Some, like Richard Hays, think Paul means Christ's own faithfulness to God, even to the cross. Others think Paul means our trust in Christ, as most English Bibles read."
+  ],
+  "quotes": [
+    {
+      "ref": "Gal 2:16",
+      "translation": "BSB",
+      "text": "know that a man is not justified by works of the law, but by faith in Jesus Christ. So we, too, have believed in Christ Jesus, that we may be justified by faith in Christ and not by works of the law, because by works of the law no one will be justified."
+    },
+    {
+      "ref": "Gal 2:20",
+      "translation": "BSB",
+      "text": "I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I live in the body, I live by faith in the Son of God, who loved me and gave Himself up for me."
+    },
+    {
+      "ref": "Gal 2:21",
+      "translation": "BSB",
+      "text": "I do not set aside the grace of God. For if righteousness comes through the law, then Christ died for nothing."
+    }
+  ],
+  "whereToRead": ["Gal 2:15-21", "Rom 3:21-28"],
+  "claims": [
+    {
+      "text": "Paul says a man is not justified by works of the law but by faith in Jesus Christ.",
+      "certainty": "scripture",
+      "refs": ["Gal 2:16"]
+    },
+    {
+      "text": "Paul says he has been crucified with Christ and that Christ lives in him.",
+      "certainty": "scripture",
+      "refs": ["Gal 2:20"]
+    },
+    {
+      "text": "What Paul means by “works of the law” is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-new-perspective-on-paul"],
+      "positions": [
+        {
+          "label": "Good deeds to earn favor",
+          "text": "In the Lutheran reading, works of the law are any efforts to earn God's acceptance by keeping commands.",
+          "sources": [
+            "wikipedia-new-perspective-on-paul",
+            "luther-galatians-gutenberg"
+          ]
+        },
+        {
+          "label": "Jewish identity markers",
+          "text": "The New Perspective of Sanders, Dunn and Wright holds that Paul means the marks of Jewish identity, like circumcision and food laws, that kept Gentiles out.",
+          "sources": [
+            "wikipedia-new-perspective-on-paul",
+            "wright-new-perspectives"
+          ]
+        },
+        {
+          "label": "Both, or something wider",
+          "text": "Later scholars answer that the markers were in view but that Paul's point reaches all human effort to stand right with God.",
+          "sources": ["wikipedia-new-perspective-on-paul"]
+        }
+      ]
+    },
+    {
+      "text": "Whether pistis Christou means faith in Christ or the faithfulness of Christ is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-pistis-christou",
+        "crossway-pistis-christou",
+        "grasso-pistis-christou"
+      ],
+      "positions": [
+        {
+          "label": "Faith in Christ",
+          "text": "The phrase means the believer's trust in Christ, as most English Bibles translate it.",
+          "sources": ["crossway-pistis-christou", "wikipedia-pistis-christou"]
+        },
+        {
+          "label": "The faithfulness of Christ",
+          "text": "The phrase means Christ's own faithfulness to God, shown in his death, as Richard Hays argued.",
+          "sources": [
+            "wikipedia-richard-b-hays",
+            "grasso-pistis-christou",
+            "wikipedia-pistis-christou"
+          ]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Gal 2:15-21"],
+    "people": ["paul", "peter", "jesus"],
+    "places": ["antioch"],
+    "themes": ["faith", "law", "righteousness", "grace"]
+  },
+  "card": {
+    "summary": "Paul says no one is made right with God by works of the law, but by faith in Christ. “Christ lives in me,” he writes.",
+    "quote": 1
+  },
+  "status": "draft"
+}

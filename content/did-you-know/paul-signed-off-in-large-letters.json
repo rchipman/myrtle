@@ -1,0 +1,37 @@
+{
+  "id": "paul-signed-off-in-large-letters",
+  "title": "Paul signed off in large letters",
+  "claim": {
+    "text": "Paul usually had a helper write his letters down; Romans even names the scribe, Tertius. Near the end of Galatians Paul takes the pen himself and points out the “large letters” he is using. Why he wrote so large is debated.",
+    "certainty": "debated",
+    "refs": ["Gal 6:11", "Rom 16:22"],
+    "sources": ["wikipedia-epistle-to-the-galatians"],
+    "positions": [
+      {
+        "label": "For emphasis",
+        "text": "Paul wrote big to underline his closing words, much as we might use bold type.",
+        "sources": ["wikipedia-epistle-to-the-galatians"]
+      },
+      {
+        "label": "Weak eyes or an unpractised hand",
+        "text": "Paul may have had poor eyesight, or was not used to writing out letters himself.",
+        "sources": ["wikipedia-epistle-to-the-galatians"]
+      }
+    ]
+  },
+  "tags": {
+    "passages": ["Gal 6:11", "Rom 16:22"],
+    "people": ["paul"],
+    "places": ["galatia"]
+  },
+  "from": "/read/galatians/a-new-creation",
+  "status": "draft",
+  "image": {
+    "src": "/art/ideas/galatians/papyrus-46-galatians-opening.webp",
+    "alt": "A brown, ragged page of papyrus covered in rows of small Greek capital letters, with a short heading line in the middle.",
+    "title": "Papyrus 46, about 200: the end of Ephesians and the opening of Galatians, University of Michigan",
+    "credit": "Image: University of Michigan, public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ann_Arbor,_University_of_Michigan_P.Mich.inv._6238_(Papyrus_46)_fol._158r_Eph_6,_20–Gal_1,_8.jpg",
+    "status": "draft"
+  }
+}

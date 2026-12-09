@@ -1,0 +1,140 @@
+{
+  "id": "galatians",
+  "osis": "Gal",
+  "title": "Galatians",
+  "bigIdea": "Teachers tell the Galatians that Gentile believers must be circumcised. Paul answers that people are made right with God through faith in Christ, and the Spirit sets them free to love.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "Paul wrote Galatians, along with “all the brothers with me”. Scholars do not question that Paul wrote it; he even says he finished it in large letters in his own hand.",
+      "certainty": "consensus",
+      "refs": ["Gal 1:1-2", "Gal 6:11"],
+      "sources": ["wikipedia-epistle-to-the-galatians"]
+    },
+    "audience": {
+      "text": "Paul writes “to the churches of Galatia”, believers he had first taught when an illness brought him there. Which Galatia he means, the old Celtic lands in the north or the Roman province's southern cities, is debated.",
+      "certainty": "debated",
+      "refs": ["Gal 1:2", "Gal 4:13-14"],
+      "sources": ["wikipedia-epistle-to-the-galatians", "wikipedia-galatia"],
+      "positions": [
+        {
+          "label": "North Galatia",
+          "text": "The churches were among the Celtic Galatians around Ancyra, Pessinus and Gordium, visited on the journeys of Acts 16:6 and 18:23. Older scholars and many in Germany, such as Helmut Koester, held this view.",
+          "sources": ["wikipedia-epistle-to-the-galatians"]
+        },
+        {
+          "label": "South Galatia",
+          "text": "The churches were Pisidian Antioch, Iconium, Lystra and Derbe, all in the Roman province of Galatia, founded on the journey of Acts 13 and 14. William Ramsay argued for this from his travels in Asia Minor.",
+          "sources": [
+            "wikipedia-epistle-to-the-galatians",
+            "wikipedia-william-mitchell-ramsay"
+          ]
+        }
+      ]
+    },
+    "setting": {
+      "text": "After Paul left, other teachers came and urged the Galatian believers to be circumcised. Paul writes in alarm, retelling his call, his meetings in Jerusalem and his clash with Peter at Antioch.",
+      "certainty": "scripture",
+      "refs": ["Gal 1:6-7", "Gal 2:11-14", "Gal 5:2-3", "Gal 6:12-13"]
+    },
+    "date": {
+      "text": "The date depends on where the churches were and on how Galatians 2 fits with Acts. Most place the letter between the late 40s and the mid-50s AD.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-galatians"],
+      "positions": [
+        {
+          "label": "Early, about 48 to 49",
+          "text": "If the churches were in the south, Paul may have written before the Jerusalem council of Acts 15, which would make Galatians perhaps his earliest letter.",
+          "sources": ["wikipedia-epistle-to-the-galatians"]
+        },
+        {
+          "label": "Later, about 50 to 57",
+          "text": "If the churches were in the north, or Galatians 2 tells of the council itself, the letter came later, perhaps from Ephesus or Macedonia in the mid-50s.",
+          "sources": ["wikipedia-epistle-to-the-galatians"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "The oldest surviving copy of Galatians is in Papyrus 46, a book of Paul's letters from about AD 200. The oldest complete copies are in Codex Vaticanus and Codex Sinaiticus, from the fourth century.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-epistle-to-the-galatians",
+        "wikipedia-papyrus-46",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 20,
+  "arcs": [
+    {
+      "id": "pauls-gospel",
+      "title": "Paul defends his gospel",
+      "range": "Gal 1-2",
+      "summary": "Paul is amazed the Galatians are turning away. He tells how God called him, how Jerusalem's leaders shook his hand, and how he stood up to Peter at Antioch."
+    },
+    {
+      "id": "faith-and-the-law",
+      "title": "Children of Abraham",
+      "range": "Gal 3-4",
+      "summary": "Paul argues from Abraham, the curse of the law and the guardian who watches over a child. In Christ, Jews and Gentiles are one family, heirs who cry “Abba, Father.”"
+    },
+    {
+      "id": "life-in-the-spirit",
+      "title": "Free to love",
+      "range": "Gal 5-6",
+      "summary": "Christ has set them free, so they must not go back to slavery. The Spirit grows love, joy and peace, and they carry one another's burdens. Only a new creation counts."
+    }
+  ],
+  "tags": {
+    "passages": ["Gal 1-6"],
+    "people": [
+      "paul",
+      "peter",
+      "james-brother-of-jesus",
+      "john-son-of-zebedee",
+      "barnabas",
+      "titus",
+      "abraham",
+      "sarah",
+      "hagar",
+      "isaac",
+      "moses",
+      "jesus"
+    ],
+    "places": [
+      "galatia",
+      "jerusalem",
+      "antioch",
+      "damascus",
+      "arabia",
+      "syria",
+      "cilicia",
+      "judea",
+      "mount-sinai",
+      "antioch-of-pisidia",
+      "iconium",
+      "lystra",
+      "derbe"
+    ],
+    "themes": [
+      "faith",
+      "grace",
+      "law",
+      "righteousness",
+      "jews-and-gentiles",
+      "promise",
+      "love",
+      "covenant"
+    ],
+    "time": {
+      "from": 48,
+      "to": 57,
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-galatians"],
+      "note": "The late 40s to mid-50s AD; the place it was written from is unknown."
+    }
+  },
+  "status": "draft"
+}

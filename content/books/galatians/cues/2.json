@@ -1,0 +1,65 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "event:the-pillars-shake-hands"
+    },
+    {
+      "at": "3-5",
+      "to": "name:titus"
+    },
+    {
+      "at": "6-10",
+      "to": "idea:right-hand-of-fellowship"
+    },
+    {
+      "at": "11-14",
+      "to": "idea:to-his-face"
+    },
+    {
+      "at": "15-18",
+      "to": "word:justification"
+    },
+    {
+      "at": "19-21",
+      "to": "idea:crucified-with-christ"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "The pillars",
+      "place": "jerusalem",
+      "cast": [
+        "paul",
+        "barnabas",
+        "titus",
+        "james-matt-13-55",
+        "peter",
+        "john-matt-4-21"
+      ],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Acts 15:2 also sends Paul and Barnabas up to Jerusalem over the question of circumcision."
+        },
+        {
+          "at": "10",
+          "text": "Paul's collection for the poor in Jerusalem fills 2 Corinthians 8 and 9."
+        }
+      ]
+    },
+    {
+      "at": "11-21",
+      "title": "Face to face at Antioch",
+      "place": "antioch",
+      "cast": ["paul", "peter", "barnabas"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "In Acts 10 Peter learns in a vision not to call any person unclean, and he eats with the Gentile Cornelius."
+        }
+      ]
+    }
+  ]
+}

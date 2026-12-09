@@ -1,0 +1,32 @@
+{
+  "kind": "place",
+  "id": "syria",
+  "name": "Syria",
+  "say": {
+    "respell": "SEER-ee-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Συρία",
+    "translit": "Syria"
+  },
+  "placeholder": "place-roman",
+  "summary": "A large Roman province north of Judea, with Antioch as its chief city. Paul worked in Syria and Cilicia after his first visit to Jerusalem.",
+  "claims": [
+    {
+      "text": "After fifteen days in Jerusalem, Paul went into the regions of Syria and Cilicia.",
+      "certainty": "scripture",
+      "refs": ["Gal 1:21"]
+    },
+    {
+      "text": "The letter from the Jerusalem council was addressed to the Gentile believers in Antioch, Syria and Cilicia.",
+      "certainty": "scripture",
+      "refs": ["Acts 15:23"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gal 1:21", "Acts 15:23", "Acts 15:41"],
+    "places": ["antioch", "cilicia", "damascus"]
+  },
+  "status": "draft"
+}

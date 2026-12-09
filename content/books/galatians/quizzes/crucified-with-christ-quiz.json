@@ -1,0 +1,59 @@
+{
+  "id": "crucified-with-christ-quiz",
+  "idea": "crucified-with-christ",
+  "book": "galatians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "According to Paul, how is a person justified?",
+      "choices": [
+        "By keeping the Sabbath",
+        "By faith in Jesus Christ",
+        "By being circumcised",
+        "By visiting Jerusalem"
+      ],
+      "answer": 1,
+      "explanation": "“A man is not justified by works of the law, but by faith in Jesus Christ.”",
+      "ref": "Gal 2:16",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say would be true if righteousness came through the law?",
+      "choices": [
+        "Moses would be greater than Abraham",
+        "The Gentiles would be lost",
+        "Christ died for nothing",
+        "The temple would last forever"
+      ],
+      "answer": 2,
+      "explanation": "“If righteousness comes through the law, then Christ died for nothing.”",
+      "ref": "Gal 2:21",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Who does Paul say now lives in him?",
+      "choices": ["Christ", "Moses", "Abraham", "An angel"],
+      "answer": 0,
+      "explanation": "“I no longer live, but Christ lives in me.”",
+      "ref": "Gal 2:20",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What do New Perspective scholars think “works of the law” mainly means?",
+      "choices": [
+        "Roman laws",
+        "Temple sacrifices only",
+        "Laws about money",
+        "Marks of Jewish identity like circumcision"
+      ],
+      "answer": 3,
+      "explanation": "Sanders, Dunn and Wright argued Paul meant the badges that set Jews apart, like circumcision and food laws.",
+      "ref": "Gal 2:16",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

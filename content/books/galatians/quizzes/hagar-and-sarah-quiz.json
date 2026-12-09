@@ -1,0 +1,59 @@
+{
+  "id": "hagar-and-sarah-quiz",
+  "idea": "hagar-and-sarah",
+  "book": "galatians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does Paul say he first preached to the Galatians?",
+      "choices": [
+        "Because of a storm",
+        "Because of an illness",
+        "Because Peter sent him",
+        "Because of a dream"
+      ],
+      "answer": 1,
+      "explanation": "“It was because of an illness that I first preached the gospel to you.”",
+      "ref": "Gal 4:13",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say the Galatians would have given him?",
+      "choices": [
+        "Their own eyes",
+        "Their houses",
+        "A horse",
+        "Gold and silver"
+      ],
+      "answer": 0,
+      "explanation": "“You would have torn out your eyes and given them to me.”",
+      "ref": "Gal 4:15",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which mountain does Paul say Hagar stands for?",
+      "choices": [
+        "Mount Zion",
+        "Mount Carmel",
+        "Mount of Olives",
+        "Mount Sinai"
+      ],
+      "answer": 3,
+      "explanation": "“Hagar stands for Mount Sinai in Arabia.”",
+      "ref": "Gal 4:25",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Whose children does Paul say believers are?",
+      "choices": ["Hagar's", "Ishmael's", "The free woman's", "Pharaoh's"],
+      "answer": 2,
+      "explanation": "“We are not children of the slave woman, but of the free woman.”",
+      "ref": "Gal 4:31",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

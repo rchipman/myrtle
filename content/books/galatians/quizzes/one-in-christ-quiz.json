@@ -1,0 +1,54 @@
+{
+  "id": "one-in-christ-quiz",
+  "idea": "one-in-christ",
+  "book": "galatians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many years after the promise to Abraham does Paul say the law came?",
+      "choices": ["40", "430", "70", "1,000"],
+      "answer": 1,
+      "explanation": "“The law that came 430 years later does not revoke the covenant previously established by God.”",
+      "ref": "Gal 3:17",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say the law was, to lead us to Christ?",
+      "choices": ["A wall", "A judge", "A guardian", "A king"],
+      "answer": 2,
+      "explanation": "“The law became our guardian to lead us to Christ.”",
+      "ref": "Gal 3:24",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which pair is NOT in Paul's list in Galatians 3:28?",
+      "choices": [
+        "Jew nor Greek",
+        "Slave nor free",
+        "Male nor female",
+        "Rich nor poor"
+      ],
+      "answer": 3,
+      "explanation": "Paul lists Jew and Greek, slave and free, male and female.",
+      "ref": "Gal 3:28",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does the Spirit of God's Son cry out in believers' hearts?",
+      "choices": [
+        "“Abba, Father!”",
+        "“Holy, holy, holy!”",
+        "“Hosanna!”",
+        "“Maranatha!”"
+      ],
+      "answer": 0,
+      "explanation": "God sent the Spirit of His Son into our hearts, “crying out, ‘Abba, Father!’”",
+      "ref": "Gal 4:6",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

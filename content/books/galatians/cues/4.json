@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "word:adoption"
+    },
+    {
+      "at": "6-7",
+      "to": "word:abba"
+    },
+    {
+      "at": "8-11",
+      "to": "thing",
+      "title": "Days and seasons",
+      "text": "Paul worries that the Galatians are keeping special days and seasons. He may mean Jewish feasts, the old festivals of their gods, or both."
+    },
+    {
+      "at": "12-20",
+      "to": "event:first-preaching-in-galatia"
+    },
+    {
+      "at": "21-23",
+      "to": "name:hagar"
+    },
+    {
+      "at": "24-27",
+      "to": "idea:hagar-and-sarah"
+    },
+    {
+      "at": "28-31",
+      "to": "name:isaac"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-20",
+      "title": "Sons and heirs",
+      "place": "galatia",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "In Acts 14:11-12 the people of Lystra took Paul and Barnabas for gods."
+        }
+      ]
+    },
+    {
+      "at": "21-31",
+      "title": "Two mothers",
+      "place": "galatia",
+      "cast": ["paul", "abraham", "hagar", "sarah", "isaac"],
+      "notes": [
+        {
+          "at": "23",
+          "text": "Genesis 16 tells of Hagar and her son Ishmael, and Genesis 21 of Isaac's birth."
+        },
+        {
+          "at": "27",
+          "text": "Isaiah 54:1 first spoke to Jerusalem after the exile in Babylon."
+        },
+        {
+          "at": "30",
+          "text": "In Genesis 21:12 God tells Abraham to listen to Sarah."
+        }
+      ]
+    }
+  ]
+}

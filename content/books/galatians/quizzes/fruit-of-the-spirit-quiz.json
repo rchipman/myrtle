@@ -1,0 +1,54 @@
+{
+  "id": "fruit-of-the-spirit-quiz",
+  "idea": "fruit-of-the-spirit",
+  "book": "galatians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why does Paul say Christ has set us free?",
+      "choices": ["For freedom", "For the temple", "For the law", "For Rome"],
+      "answer": 0,
+      "explanation": "“It is for freedom that Christ has set us free.”",
+      "ref": "Gal 5:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say matters in Christ Jesus?",
+      "choices": [
+        "Being circumcised",
+        "Keeping special days",
+        "Faith expressing itself through love",
+        "Being born a Jew"
+      ],
+      "answer": 2,
+      "explanation": "“What matters is faith expressing itself through love.”",
+      "ref": "Gal 5:6",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which single command does Paul say fulfills the entire law?",
+      "choices": [
+        "Honor your father and mother",
+        "Love your neighbor as yourself",
+        "Remember the Sabbath",
+        "Do not steal"
+      ],
+      "answer": 1,
+      "explanation": "“The entire law is fulfilled in a single decree: ‘Love your neighbor as yourself.’”",
+      "ref": "Gal 5:14",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which of these is NOT in Paul's list of the fruit of the Spirit?",
+      "choices": ["Joy", "Patience", "Self-control", "Courage"],
+      "answer": 3,
+      "explanation": "The nine are love, joy, peace, patience, kindness, goodness, faithfulness, gentleness and self-control.",
+      "ref": "Gal 5:22-23",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

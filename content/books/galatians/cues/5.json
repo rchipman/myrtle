@@ -1,0 +1,48 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "word:circumcision"
+    },
+    {
+      "at": "7-12",
+      "to": "thing",
+      "title": "A crude joke",
+      "text": "In verse 12 Paul makes a rough joke. The troublemakers want to cut the Galatians; he wishes their knife would slip and they would cut everything off."
+    },
+    {
+      "at": "13-18",
+      "to": "idea:fruit-of-the-spirit"
+    },
+    {
+      "at": "19-26",
+      "to": "word:fruit-of-the-spirit"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Stand firm",
+      "place": "galatia",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Jesus warned his disciples about the leaven of the Pharisees in Matthew 16:6."
+        }
+      ]
+    },
+    {
+      "at": "13-26",
+      "title": "Walk by the Spirit",
+      "place": "galatia",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Jesus called this the second great commandment in Mark 12:31."
+        }
+      ]
+    }
+  ]
+}

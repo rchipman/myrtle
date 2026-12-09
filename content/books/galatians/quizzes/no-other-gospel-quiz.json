@@ -1,0 +1,54 @@
+{
+  "id": "no-other-gospel-quiz",
+  "idea": "no-other-gospel",
+  "book": "galatians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say about anyone, even an angel, who preaches a different gospel?",
+      "choices": [
+        "He should be welcomed with care",
+        "He should be under a curse",
+        "He should be sent to Jerusalem",
+        "He should be tested by the elders"
+      ],
+      "answer": 1,
+      "explanation": "Paul says, “let him be under a curse!” and repeats it.",
+      "ref": "Gal 1:8-9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Paul say he received his gospel?",
+      "choices": [
+        "From Peter in Jerusalem",
+        "From Barnabas in Antioch",
+        "From the teachers in Tarsus",
+        "By a revelation from Jesus Christ"
+      ],
+      "answer": 3,
+      "explanation": "“I received it by revelation from Jesus Christ.”",
+      "ref": "Gal 1:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Paul go before returning to Damascus?",
+      "choices": ["Arabia", "Rome", "Egypt", "Cyprus"],
+      "answer": 0,
+      "explanation": "“I went into Arabia and later returned to Damascus.”",
+      "ref": "Gal 1:17",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How long did Paul stay with Cephas on his first visit to Jerusalem?",
+      "choices": ["Three days", "Forty days", "Fifteen days", "Three years"],
+      "answer": 2,
+      "explanation": "“I stayed with him fifteen days.”",
+      "ref": "Gal 1:18",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

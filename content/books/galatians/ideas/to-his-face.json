@@ -1,0 +1,85 @@
+{
+  "id": "to-his-face",
+  "book": "galatians",
+  "arc": "pauls-gospel",
+  "order": 3,
+  "title": "To his face",
+  "body": [
+    "In Antioch, Jewish and Gentile believers ate together, and Peter ate with them. Then some men came from James in Jerusalem. Peter began to draw back and eat apart, because he was afraid of “the circumcision group.” The other Jewish believers followed him, and even Barnabas was led astray.",
+    "Paul calls it hypocrisy. Peter had been living like a Gentile, yet now his example was pressing Gentiles to live like Jews. So Paul opposed Peter “to his face,” in front of everyone. For Paul, sharing a table was not a small matter of manners. If Jewish and Gentile believers could not eat together, the church would split in two, and the truth of the gospel was at stake."
+  ],
+  "heads": ["Hypocrisy"],
+  "verses": ["Gal 2:11-13", "Gal 2:14"],
+  "deeper": [
+    "Who won at Antioch? Paul never says how Peter answered. Some scholars think Paul lost this argument: the church of Antioch sided with Peter and Barnabas, and Paul soon set out on his own. Others think Peter accepted the rebuke, since Acts 15 has him defending the Gentiles, and the two apostles are later honored side by side.",
+    "Early Christians were troubled by the clash. John Chrysostom and Jerome suggested it was staged, with Peter and Paul acting out a quarrel to teach the church. Augustine strongly disagreed in letters to Jerome: if Paul wrote that Peter was wrong when he was not, then Scripture would be telling a lie."
+  ],
+  "quotes": [
+    {
+      "ref": "Gal 2:11",
+      "translation": "BSB",
+      "text": "When Cephas came to Antioch, however, I opposed him to his face, because he stood condemned."
+    },
+    {
+      "ref": "Gal 2:14",
+      "translation": "BSB",
+      "text": "When I saw that they were not walking in line with the truth of the gospel, I said to Cephas in front of them all, “If you, who are a Jew, live like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?”"
+    }
+  ],
+  "whereToRead": ["Gal 2:11-14", "Acts 15:6-11", "Acts 15:36-41"],
+  "claims": [
+    {
+      "text": "When Peter drew back from eating with Gentiles at Antioch, Paul opposed him to his face.",
+      "certainty": "scripture",
+      "refs": ["Gal 2:11-14"]
+    },
+    {
+      "text": "Who won the argument at Antioch is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-incident-at-antioch"],
+      "positions": [
+        {
+          "label": "Paul lost the argument",
+          "text": "Some historians think the Antioch church sided with Peter and Barnabas, and Paul left to work on his own; one called it a failure of political bravado.",
+          "sources": ["wikipedia-incident-at-antioch"]
+        },
+        {
+          "label": "Peter accepted the rebuke",
+          "text": "Others, including Catholic tradition, hold that Peter saw the justice of Paul's words, as his later stand in Acts 15 suggests.",
+          "sources": ["wikipedia-incident-at-antioch"]
+        }
+      ]
+    },
+    {
+      "text": "Early church writers disagreed about whether the clash was real.",
+      "certainty": "debated",
+      "sources": ["myers-jerome-augustine-antioch"],
+      "positions": [
+        {
+          "label": "A staged lesson",
+          "text": "Chrysostom and Jerome read it as an agreed act, a quarrel played out to teach the church.",
+          "sources": [
+            "chrysostom-commentary-galatians-2",
+            "myers-jerome-augustine-antioch"
+          ]
+        },
+        {
+          "label": "A real rebuke",
+          "text": "Augustine argued that Paul really did correct Peter, or else Scripture would contain a falsehood.",
+          "sources": ["augustine-letter-40", "myers-jerome-augustine-antioch"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Gal 2:11-14"],
+    "people": ["paul", "peter", "barnabas", "james-brother-of-jesus"],
+    "places": ["antioch", "jerusalem"],
+    "themes": ["jews-and-gentiles", "discipleship"]
+  },
+  "card": {
+    "summary": "When Peter stopped eating with Gentile believers at Antioch, Paul confronted him in front of the whole church.",
+    "quote": 0
+  },
+  "status": "draft"
+}

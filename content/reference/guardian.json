@@ -1,0 +1,25 @@
+{
+  "id": "guardian",
+  "kind": "custom",
+  "term": "guardian",
+  "forms": ["guardians", "schoolmaster", "tutor"],
+  "summary": "In Greek and Roman homes, a slave or freed man who watched over a boy, walking him to school and keeping him in line until he grew up.",
+  "body": [
+    "The Greek word is paidagogos, built from “child” and “I lead.” He was usually a slave or a freed man, and his job was less to teach than to watch over the boy: carrying his things, guarding him in the street and correcting his manners. When the boy came of age, he no longer needed one.",
+    "Paul says the law “became our guardian to lead us to Christ” (Galatians 3:24), and now that faith has come, “we are no longer under a guardian.” The King James calls him a “schoolmaster.” Our word pedagogue, a teacher, comes from the same Greek word."
+  ],
+  "refs": ["Gal 3:24-25", "Gal 4:1-2", "1Cor 4:15"],
+  "claims": [
+    {
+      "text": "Paul says the law was a guardian to lead us to Christ, and that once faith came we are no longer under a guardian.",
+      "certainty": "scripture",
+      "refs": ["Gal 3:24-25"]
+    },
+    {
+      "text": "A paidagogos was a slave or freed man put in charge of boys, whose main duty was to watch over them rather than to teach.",
+      "certainty": "consensus",
+      "sources": ["barnes-galatians-3", "wikipedia-pedagogy"]
+    }
+  ],
+  "status": "draft"
+}

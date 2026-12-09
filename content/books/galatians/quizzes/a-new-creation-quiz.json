@@ -1,0 +1,64 @@
+{
+  "id": "a-new-creation-quiz",
+  "idea": "a-new-creation",
+  "book": "galatians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose burdens does Paul tell the Galatians to carry?",
+      "choices": [
+        "Only their own",
+        "One another's",
+        "The apostles'",
+        "The Romans'"
+      ],
+      "answer": 1,
+      "explanation": "“Carry one another’s burdens, and in this way you will fulfill the law of Christ.”",
+      "ref": "Gal 6:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say a man will reap?",
+      "choices": [
+        "Whatever he sows",
+        "Nothing at all",
+        "Twice what he sows",
+        "What his father sowed"
+      ],
+      "answer": 0,
+      "explanation": "“Whatever a man sows, he will reap in return.”",
+      "ref": "Gal 6:7",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul say about the letters he wrote with his own hand?",
+      "choices": [
+        "They were in Hebrew",
+        "They were in red ink",
+        "They were very small",
+        "They were large"
+      ],
+      "answer": 3,
+      "explanation": "“See what large letters I am using to write to you with my own hand!”",
+      "ref": "Gal 6:11",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Paul say counts, instead of circumcision?",
+      "choices": [
+        "A long life",
+        "A good name",
+        "A new creation",
+        "A strong church"
+      ],
+      "answer": 2,
+      "explanation": "“What counts is a new creation.”",
+      "ref": "Gal 6:15",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

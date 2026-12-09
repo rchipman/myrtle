@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "word:burden"
+    },
+    {
+      "at": "6-10",
+      "to": "thing",
+      "title": "Sowing and reaping",
+      "text": "Paul uses a farmer's picture. What you plant decides what you harvest, so keep doing good and do not give up."
+    },
+    {
+      "at": "11-13",
+      "to": "thing",
+      "title": "Large letters",
+      "text": "Paul usually had a helper write his letters down. Here he takes the pen himself and writes big, to make his last words stand out."
+    },
+    {
+      "at": "14-16",
+      "to": "idea:a-new-creation"
+    },
+    {
+      "at": "17-18",
+      "to": "word:stigmata"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Carry one another's burdens",
+      "place": "galatia",
+      "cast": ["paul"]
+    },
+    {
+      "at": "11-18",
+      "title": "In his own hand",
+      "place": "galatia",
+      "cast": ["paul", "jesus"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Romans 16:22 names Tertius, the man who wrote down Romans for Paul."
+        },
+        {
+          "at": "15",
+          "text": "2 Corinthians 5:17 says that anyone in Christ is a new creation."
+        }
+      ]
+    }
+  ]
+}

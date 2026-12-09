@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "thing",
+      "title": "Bewitched",
+      "text": "Paul's word for bewitched was used of the evil eye and magic spells. He asks who has cast a spell on the Galatians."
+    },
+    {
+      "at": "6-9",
+      "to": "name:abraham"
+    },
+    {
+      "at": "10-14",
+      "to": "idea:abraham-and-the-curse"
+    },
+    {
+      "at": "15-22",
+      "to": "thing",
+      "title": "430 years",
+      "text": "Paul counts from God's promise to Abraham to the law given at Sinai. A later law, he says, cannot cancel an earlier promise."
+    },
+    {
+      "at": "23-25",
+      "to": "word:guardian"
+    },
+    {
+      "at": "26-29",
+      "to": "idea:one-in-christ"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "Who has bewitched you?",
+      "place": "galatia",
+      "cast": ["paul", "abraham"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Deuteronomy 21:22-23 is about the body of an executed man hung on a tree, which had to be buried before night."
+        }
+      ]
+    },
+    {
+      "at": "15-29",
+      "title": "The promise and the guardian",
+      "place": "galatia",
+      "cast": ["paul", "abraham"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Exodus 12:40 says the Israelites lived in Egypt for 430 years."
+        },
+        {
+          "at": "28",
+          "text": "Colossians 3:11 has a similar list: no Greek or Jew, slave or free, but Christ is all."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "to-his-face-quiz",
+  "idea": "to-his-face",
+  "book": "galatians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Peter stop eating with Gentile believers?",
+      "choices": [
+        "He was ill",
+        "He feared the circumcision group",
+        "He was fasting",
+        "He had left for Rome"
+      ],
+      "answer": 1,
+      "explanation": "“When they arrived, he began to draw back and separate himself, for fear of those in the circumcision group.”",
+      "ref": "Gal 2:12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who else was led astray by the hypocrisy?",
+      "choices": ["Titus", "Silas", "John Mark", "Barnabas"],
+      "answer": 3,
+      "explanation": "“Even Barnabas was led astray.”",
+      "ref": "Gal 2:13",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Paul oppose Peter?",
+      "choices": [
+        "In a private letter",
+        "Through a messenger",
+        "To his face, in front of them all",
+        "Before a Roman court"
+      ],
+      "answer": 2,
+      "explanation": "Paul opposed him “to his face” and spoke “in front of them all.”",
+      "ref": "Gal 2:11-14",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Who argued in letters to Jerome that the clash was real?",
+      "choices": ["Augustine", "Origen", "Tertullian", "Ambrose"],
+      "answer": 0,
+      "explanation": "Augustine said that if the rebuke were staged, Scripture would contain a falsehood.",
+      "ref": "Gal 2:11",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

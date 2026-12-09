@@ -1,0 +1,42 @@
+{
+  "id": "galatians-chapter-5",
+  "book": "galatians",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say a little leaven does?",
+      "choices": [
+        "Spoils the bread",
+        "Makes the bread sweet",
+        "Has no effect",
+        "Works through the whole batch of dough"
+      ],
+      "answer": 3,
+      "explanation": "“A little leaven works through the whole batch of dough.”",
+      "ref": "Gal 5:9"
+    },
+    {
+      "id": "q2",
+      "prompt": "Paul says the Galatians were doing something well. What?",
+      "choices": ["Running", "Singing", "Building", "Fasting"],
+      "answer": 0,
+      "explanation": "“You were running so well. Who has obstructed you from obeying the truth?”",
+      "ref": "Gal 5:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "If you are led by the Spirit, what does Paul say you are not under?",
+      "choices": [
+        "The emperor",
+        "The law",
+        "The elders",
+        "A curse of sickness"
+      ],
+      "answer": 1,
+      "explanation": "“If you are led by the Spirit, you are not under the law.”",
+      "ref": "Gal 5:18"
+    }
+  ],
+  "status": "draft"
+}

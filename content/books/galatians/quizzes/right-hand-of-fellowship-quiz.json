@@ -1,0 +1,54 @@
+{
+  "id": "right-hand-of-fellowship-quiz",
+  "idea": "right-hand-of-fellowship",
+  "book": "galatians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which Greek believer did Paul bring to Jerusalem?",
+      "choices": ["Timothy", "Titus", "Luke", "Apollos"],
+      "answer": 1,
+      "explanation": "“I took Titus along also.” He was a Greek and was not compelled to be circumcised.",
+      "ref": "Gal 2:1-3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who were the three leaders Paul calls “pillars”?",
+      "choices": [
+        "Peter, Andrew and Philip",
+        "Barnabas, Silas and Mark",
+        "James, Cephas and John",
+        "Stephen, Philip and James"
+      ],
+      "answer": 2,
+      "explanation": "“James, Cephas, and John, those reputed to be pillars.”",
+      "ref": "Gal 2:9",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the pillars ask Paul and Barnabas to remember?",
+      "choices": ["The poor", "The Sabbath", "The temple tax", "The prophets"],
+      "answer": 0,
+      "explanation": "“They only asked us to remember the poor, the very thing I was eager to do.”",
+      "ref": "Gal 2:10",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which visit in Acts do some scholars match with Galatians 2, instead of the council of Acts 15?",
+      "choices": [
+        "The trip to Cyprus",
+        "The visit to Athens",
+        "The voyage to Rome",
+        "The famine visit of Acts 11"
+      ],
+      "answer": 3,
+      "explanation": "Some match it with the famine visit of Acts 11, which would put the letter before the council.",
+      "ref": "Acts 11:27-30",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

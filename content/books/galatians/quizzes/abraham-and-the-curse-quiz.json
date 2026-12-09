@@ -1,0 +1,59 @@
+{
+  "id": "abraham-and-the-curse-quiz",
+  "idea": "abraham-and-the-curse",
+  "book": "galatians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul call the Galatians at the start of chapter 3?",
+      "choices": [
+        "Beloved children",
+        "Foolish Galatians",
+        "Faithful saints",
+        "Brave soldiers"
+      ],
+      "answer": 1,
+      "explanation": "“O foolish Galatians! Who has bewitched you?”",
+      "ref": "Gal 3:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What happened when Abraham believed God?",
+      "choices": [
+        "It was credited to him as righteousness",
+        "He was made a king",
+        "He was given the law",
+        "He was sent to Egypt"
+      ],
+      "answer": 0,
+      "explanation": "“Abraham believed God, and it was credited to him as righteousness.”",
+      "ref": "Gal 3:6",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which prophet does Paul quote: “The righteous will live by faith”?",
+      "choices": ["Isaiah", "Jeremiah", "Amos", "Habakkuk"],
+      "answer": 3,
+      "explanation": "Paul quotes Habakkuk 2:4.",
+      "ref": "Gal 3:11",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How does Paul say Christ redeemed us from the curse of the law?",
+      "choices": [
+        "By keeping every law",
+        "By becoming a curse for us",
+        "By rebuilding the temple",
+        "By writing a new law"
+      ],
+      "answer": 2,
+      "explanation": "“Christ redeemed us from the curse of the law by becoming a curse for us.”",
+      "ref": "Gal 3:13",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

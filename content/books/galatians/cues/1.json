@@ -1,0 +1,70 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "thing",
+      "title": "No thanks this time",
+      "text": "In most of his letters Paul thanks God for the church right after the greeting. Here he skips the thanks and goes straight to his worry."
+    },
+    {
+      "at": "6-10",
+      "to": "word:anathema"
+    },
+    {
+      "at": "11-16",
+      "to": "idea:no-other-gospel"
+    },
+    {
+      "at": "17",
+      "to": "event:into-arabia"
+    },
+    {
+      "at": "18",
+      "to": "event:fifteen-days-with-cephas"
+    },
+    {
+      "at": "19-20",
+      "to": "name:james-matt-13-55"
+    },
+    {
+      "at": "21-24",
+      "to": "event:syria-and-cilicia"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "A different gospel",
+      "place": "galatia",
+      "cast": ["paul", "jesus"]
+    },
+    {
+      "at": "11-17",
+      "title": "Called by grace",
+      "place": "damascus",
+      "cast": ["paul", "jesus"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Acts 8:3 tells how Saul went from house to house, dragging believers off to prison."
+        },
+        {
+          "at": "17",
+          "text": "Acts 9 does not mention Arabia; it moves straight from Paul's preaching in Damascus to his escape."
+        }
+      ]
+    },
+    {
+      "at": "18-24",
+      "title": "Fifteen days with Cephas",
+      "place": "jerusalem",
+      "cast": ["paul", "peter", "james-matt-13-55"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Acts 9:26-27 says Barnabas brought Paul to the apostles when the believers in Jerusalem were afraid of him."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "person",
+  "id": "james-brother-of-jesus",
+  "name": "James, the Lord's brother",
+  "say": {
+    "respell": "JAYMZ"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἰάκωβος",
+    "translit": "Iakobos"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A brother of Jesus who led the church in Jerusalem. Paul met him on his first visit there, and later James was one of the three “pillars” who shook Paul's hand. He is not James the son of Zebedee.",
+  "claims": [
+    {
+      "text": "On his first visit to Jerusalem, Paul saw none of the other apostles except Peter and “James, the Lord's brother.”",
+      "certainty": "scripture",
+      "refs": ["Gal 1:18-19"]
+    },
+    {
+      "text": "James, Peter and John, who seemed to be pillars, gave Paul and Barnabas the right hand of fellowship.",
+      "certainty": "scripture",
+      "refs": ["Gal 2:9"]
+    },
+    {
+      "text": "When men came to Antioch from James, Peter drew back from eating with Gentile believers.",
+      "certainty": "scripture",
+      "refs": ["Gal 2:12"]
+    },
+    {
+      "text": "James spoke at the Jerusalem council, and Paul later reported to him and the elders.",
+      "certainty": "scripture",
+      "refs": ["Acts 15:13-21", "Acts 21:18"]
+    },
+    {
+      "text": "Christians differ on how James was Jesus's brother.",
+      "certainty": "debated",
+      "sources": ["wikipedia-galatians-1"],
+      "positions": [
+        {
+          "label": "A brother by birth",
+          "text": "Many Protestants read “the Lord's brother” plainly, as a son of Mary and Joseph born after Jesus.",
+          "sources": ["wikipedia-galatians-1"]
+        },
+        {
+          "label": "A close relative",
+          "text": "Catholic tradition identifies him with James the son of Alphaeus, also called James the Less, a relative of Jesus rather than a son of Mary.",
+          "sources": ["wikipedia-galatians-1"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Gal 1:19",
+      "Gal 2:9",
+      "Gal 2:12",
+      "Acts 15:13",
+      "Acts 21:18",
+      "1Cor 15:7"
+    ],
+    "people": ["peter", "john-son-of-zebedee", "paul", "jesus"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

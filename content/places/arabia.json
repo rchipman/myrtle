@@ -1,0 +1,42 @@
+{
+  "kind": "place",
+  "id": "arabia",
+  "name": "Arabia",
+  "say": {
+    "respell": "uh-RAY-bee-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀραβία",
+    "translit": "Arabia"
+  },
+  "placeholder": "place-desert",
+  "summary": "The desert lands south and east of Damascus. In Paul's day “Arabia” most likely meant the Nabataean kingdom, whose capital was Petra. Paul went there soon after he met Jesus.",
+  "claims": [
+    {
+      "text": "After God revealed his Son to him, Paul went away into Arabia and then returned to Damascus.",
+      "certainty": "scripture",
+      "refs": ["Gal 1:17"]
+    },
+    {
+      "text": "Paul calls Sinai a mountain in Arabia.",
+      "certainty": "scripture",
+      "refs": ["Gal 4:25"]
+    },
+    {
+      "text": "By “Arabia”, Paul most likely meant the Nabataean kingdom, ruled in those years by King Aretas IV.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-galatians-4",
+        "wikipedia-nabataean-kingdom",
+        "bar-paul-in-arabia"
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Gal 1:17", "Gal 4:25", "2Cor 11:32"],
+    "people": ["paul", "aretas"],
+    "places": ["damascus", "mount-sinai"]
+  },
+  "status": "draft"
+}
