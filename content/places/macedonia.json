@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "macedonia",
+  "name": "Macedonia",
+  "say": {
+    "respell": "mass-uh-DOH-nee-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Μακεδονία",
+    "translit": "Makedonia"
+  },
+  "placeholder": "place-roman",
+  "summary": "The Roman province of northern Greece, with the cities of Philippi, Thessalonica and Berea. Paul planned to pass through it on his way to Corinth.",
+  "claims": [
+    {
+      "text": "A vision of a man of Macedonia calling for help led Paul to cross from Asia into Europe.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:9-10"]
+    },
+    {
+      "text": "Paul told the Corinthians he would come to them after passing through Macedonia.",
+      "certainty": "scripture",
+      "refs": ["1Cor 16:5"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 16:9-10", "1Cor 16:5"],
+    "people": ["paul"]
+  },
+  "location": {
+    "lat": 41.6,
+    "lon": 22.54,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

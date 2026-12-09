@@ -1,0 +1,59 @@
+{
+  "id": "a-little-leaven-quiz",
+  "idea": "a-little-leaven",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul tell the church to do about the man in chapter 5?",
+      "choices": [
+        "Make him a church leader",
+        "Send him to Jerusalem",
+        "Put him out of their fellowship",
+        "Ignore it as his private business"
+      ],
+      "answer": 2,
+      "explanation": "“Expel the wicked man from among you.” Paul hopes the man will still be saved.",
+      "ref": "1Cor 5:13",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who does Paul call “our Passover lamb”?",
+      "choices": ["Moses", "Apollos", "Isaac", "Christ"],
+      "answer": 3,
+      "explanation": "“For Christ, our Passover lamb, has been sacrificed.”",
+      "ref": "1Cor 5:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul say is better than suing a fellow believer?",
+      "choices": [
+        "Being wronged or cheated",
+        "Paying the judge first",
+        "Going to a court in another city",
+        "Moving away"
+      ],
+      "answer": 0,
+      "explanation": "“Why not rather be wronged? Why not rather be cheated?”",
+      "ref": "1Cor 6:7",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who did Paul mean in his earlier letter about not associating with immoral people?",
+      "choices": [
+        "Everyone in Corinth",
+        "People inside the church who live that way",
+        "Only the city's rulers",
+        "People who had never heard of Christ"
+      ],
+      "answer": 1,
+      "explanation": "Paul says he did not mean the people of this world, or they would have to leave the world.",
+      "ref": "1Cor 5:10-11",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

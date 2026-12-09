@@ -1,0 +1,64 @@
+{
+  "id": "one-body-many-parts-quiz",
+  "idea": "one-body-many-parts",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say no one can say except by the Holy Spirit?",
+      "choices": [
+        "“Jesus is Lord”",
+        "“Caesar is Lord”",
+        "“Great is Artemis”",
+        "“I follow Paul”"
+      ],
+      "answer": 0,
+      "explanation": "No one can say “Jesus is Lord” except by the Holy Spirit.",
+      "ref": "1Cor 12:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul say about the parts of the body that seem weaker?",
+      "choices": [
+        "They should be hidden",
+        "They will be removed",
+        "They are indispensable",
+        "They belong to another body"
+      ],
+      "answer": 2,
+      "explanation": "“The parts of the body that seem to be weaker are indispensable.”",
+      "ref": "1Cor 12:22",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What happens when one part of the body is honored?",
+      "choices": [
+        "The others grow jealous",
+        "Every part rejoices with it",
+        "It must leave the body",
+        "Nothing changes"
+      ],
+      "answer": 1,
+      "explanation": "“If one part is honored, every part rejoices with it.”",
+      "ref": "1Cor 12:26",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Besides 1 Corinthians 12, where else does Paul list spiritual gifts?",
+      "choices": [
+        "Genesis 1 and Exodus 20",
+        "Psalm 23 and Isaiah 53",
+        "Romans 12 and Ephesians 4",
+        "Mark 1 and John 3"
+      ],
+      "answer": 2,
+      "explanation": "The lists differ, which suggests Paul was giving examples.",
+      "ref": "1Cor 12:28",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,100 @@
+{
+  "cues": [
+    {
+      "at": "1-11",
+      "to": "idea:raised-on-the-third-day"
+    },
+    {
+      "at": "12-28",
+      "to": "word:firstfruits"
+    },
+    {
+      "at": "29-34",
+      "to": "event:wild-beasts-at-ephesus"
+    },
+    {
+      "at": "35-49",
+      "to": "idea:death-swallowed-up"
+    },
+    {
+      "at": "50-58",
+      "to": "thing",
+      "title": "The trumpet",
+      "text": "Trumpets called Israel to gather and marked holy days. The prophets and Jesus spoke of a trumpet blast on the day of the Lord."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Of first importance",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "This James is probably Jesus' brother, who did not believe during Jesus' ministry (John 7:5) but later led the church in Jerusalem."
+        },
+        {
+          "at": "8",
+          "text": "“One untimely born” means a birth that came too early or out of the normal order."
+        }
+      ]
+    },
+    {
+      "at": "12-28",
+      "title": "If Christ is not raised",
+      "place": "corinth",
+      "cast": [],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Paul echoes Psalm 110:1, the Old Testament verse the New Testament quotes most often."
+        },
+        {
+          "at": "28",
+          "text": "Paul pictures Christ handing the kingdom back to the Father, so that God is all in all."
+        }
+      ]
+    },
+    {
+      "at": "29-34",
+      "title": "Baptized for the dead",
+      "place": "ephesus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "32",
+          "text": "“Let us eat and drink, for tomorrow we die” comes from Isaiah 22:13."
+        },
+        {
+          "at": "33",
+          "text": "“Bad company corrupts good character” is a line from the Greek playwright Menander."
+        }
+      ]
+    },
+    {
+      "at": "35-49",
+      "title": "The seed and the body",
+      "place": "corinth",
+      "cast": [],
+      "notes": [
+        {
+          "at": "39",
+          "text": "Paul lists people, animals, birds and fish, the reverse of the order in which Genesis 1 tells of their making."
+        }
+      ]
+    },
+    {
+      "at": "50-58",
+      "title": "The last trumpet",
+      "place": "corinth",
+      "cast": [],
+      "notes": [
+        {
+          "at": "54",
+          "text": "Paul joins Isaiah 25:8 and Hosea 13:14 into one shout of victory."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "place",
+  "id": "galatia",
+  "name": "Galatia",
+  "say": {
+    "respell": "guh-LAY-shuh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Γαλατία",
+    "translit": "Galatia"
+  },
+  "placeholder": "place-roman",
+  "summary": "A region of central Asia Minor, in today's Turkey. Paul wrote a letter to its churches and gave them the same directions for the collection as the Corinthians.",
+  "claims": [
+    {
+      "text": "Paul passed through the region of Phrygia and Galatia on his journeys.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:6"]
+    },
+    {
+      "text": "Paul told the Corinthians to set aside money for the collection just as he had directed the churches of Galatia.",
+      "certainty": "scripture",
+      "refs": ["1Cor 16:1"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 16:6", "1Cor 16:1", "Gal 1:2"],
+    "people": ["paul"]
+  },
+  "location": {
+    "lat": 39.266667,
+    "lon": 32.983333,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

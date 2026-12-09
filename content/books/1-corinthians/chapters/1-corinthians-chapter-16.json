@@ -1,0 +1,42 @@
+{
+  "id": "1-corinthians-chapter-16",
+  "book": "1-corinthians",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose household were the first converts in Achaia?",
+      "choices": ["Chloe's", "Crispus's", "Stephanas's", "Gallio's"],
+      "answer": 2,
+      "explanation": "“Stephanas and his household were the first converts in Achaia.”",
+      "ref": "1Cor 16:15"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who sent greetings along with the church that met in their house?",
+      "choices": [
+        "Lydia and Silas",
+        "Gaius and Erastus",
+        "Philip and his daughters",
+        "Aquila and Prisca"
+      ],
+      "answer": 3,
+      "explanation": "“Aquila and Prisca greet you warmly in the Lord, and so does the church that meets at their house.”",
+      "ref": "1Cor 16:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Paul tell them to greet one another?",
+      "choices": [
+        "With a bow",
+        "With a gift",
+        "With a holy kiss",
+        "With a song"
+      ],
+      "answer": 2,
+      "explanation": "“Greet one another with a holy kiss.”",
+      "ref": "1Cor 16:20"
+    }
+  ],
+  "status": "draft"
+}

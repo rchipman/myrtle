@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "event:paul-comes-in-weakness"
+    },
+    {
+      "at": "6-16",
+      "to": "idea:the-message-of-the-cross"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Paul arrives in weakness",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Acts 18 tells how Paul came to Corinth from Athens, where he had debated philosophers in the Areopagus."
+        }
+      ]
+    },
+    {
+      "at": "6-16",
+      "title": "God's hidden wisdom",
+      "place": "corinth",
+      "cast": [],
+      "notes": [
+        {
+          "at": "9",
+          "text": "These words loosely echo Isaiah 64:4."
+        },
+        {
+          "at": "14",
+          "text": "Paul contrasts the “natural” person with the “spiritual” one, words he uses again for the body in chapter 15."
+        }
+      ]
+    }
+  ]
+}

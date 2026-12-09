@@ -1,0 +1,106 @@
+{
+  "id": "the-lords-supper",
+  "book": "1-corinthians",
+  "arc": "freedom-and-worship",
+  "order": 9,
+  "title": "The Lord's Supper",
+  "body": [
+    "The Corinthian church met in homes for a shared meal that included the bread and the cup. But the meal had come to mirror the city's class divisions. Wealthier members ate their own food first, and some even got drunk, while poorer members went hungry. Paul says this is not really the Lord's Supper at all. It shames those who have nothing.",
+    "Paul reminds them of the words he passed on, the oldest written account of the Last Supper. On the night he was betrayed, Jesus took bread, gave thanks and said, “This is My body, which is for you.” He took the cup and called it the new covenant in his blood. Each time the church eats and drinks, it proclaims the Lord's death until he comes.",
+    "So Paul warns against eating “in an unworthy manner.” Each person should examine themselves, because anyone who eats without recognizing the body brings judgment on themselves. His practical answer is simple: when you gather to eat, wait for one another. Earlier he wrote that because there is one loaf, all who share it are one body."
+  ],
+  "heads": ["What Paul received", "Recognizing the body"],
+  "verses": ["1Cor 11:17-22", "1Cor 11:23-26", "1Cor 11:27-34"],
+  "deeper": [
+    "1 Corinthians is usually dated to the mid-50s, earlier than the written Gospels in most scholars' view. That makes 11:23-26 the earliest surviving written record of Jesus' words at the Last Supper. Its wording is close to Luke's version (Luke 22:19-20).",
+    "Churches understand Jesus' words differently. Catholics teach that the bread and wine become Christ's body and blood, called transubstantiation. The Orthodox also confess a real change but do not define how it happens. Lutherans teach that Christ's body and blood are truly present “in, with and under” the bread and wine. Calvin taught a real but spiritual presence received by faith. Zwingli, and many Baptists and other evangelicals, see the meal mainly as a memorial."
+  ],
+  "quotes": [
+    {
+      "ref": "1Cor 11:24-25",
+      "translation": "BSB",
+      "text": "and when He had given thanks, He broke it and said, “This is My body, which is for you; do this in remembrance of Me.” In the same way, after supper He took the cup, saying, “This cup is the new covenant in My blood; do this, as often as you drink it, in remembrance of Me.”",
+      "speech": [
+        {
+          "who": "jesus",
+          "text": "This is My body, which is for you; do this in remembrance of Me."
+        },
+        {
+          "who": "jesus",
+          "text": "This cup is the new covenant in My blood; do this, as often as you drink it, in remembrance of Me."
+        }
+      ]
+    },
+    {
+      "ref": "1Cor 11:26",
+      "translation": "BSB",
+      "text": "For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until He comes."
+    },
+    {
+      "ref": "1Cor 10:17",
+      "translation": "BSB",
+      "text": "Because there is one loaf, we who are many are one body; for we all partake of the one loaf."
+    }
+  ],
+  "whereToRead": ["1Cor 11:17-34", "1Cor 10:16-17", "Luke 22:14-20"],
+  "claims": [
+    {
+      "text": "Paul says some at the meal go hungry while others get drunk, and that this is not the Lord's Supper.",
+      "certainty": "scripture",
+      "refs": ["1Cor 11:20-22"]
+    },
+    {
+      "text": "Paul hands on Jesus' words over the bread and cup at the supper on the night he was betrayed.",
+      "certainty": "scripture",
+      "refs": ["1Cor 11:23-25"]
+    },
+    {
+      "text": "1 Corinthians is generally dated to the mid-50s AD, before the written Gospels.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-first-corinthians"]
+    },
+    {
+      "text": "How Christ is present in the Lord's Supper is debated among churches.",
+      "certainty": "debated",
+      "sources": [
+        "ccc-eucharist",
+        "oca-holy-eucharist",
+        "wikipedia-eucharistic-theology",
+        "thirty-nine-articles"
+      ],
+      "positions": [
+        {
+          "label": "Catholic",
+          "text": "The bread and wine become the body and blood of Christ by transubstantiation, and Christ is present whole and entire.",
+          "sources": ["ccc-eucharist"]
+        },
+        {
+          "label": "Orthodox",
+          "text": "The gifts truly become Christ's body and blood, a mystery the church confesses without defining how.",
+          "sources": ["oca-holy-eucharist"]
+        },
+        {
+          "label": "Lutheran and Reformed",
+          "text": "Lutherans teach Christ's real bodily presence in, with and under the bread and wine. Calvin and the Reformed teach a real spiritual presence received by faith, and the Anglican Articles say the body of Christ is received only after a heavenly and spiritual manner.",
+          "sources": ["wikipedia-eucharistic-theology", "thirty-nine-articles"]
+        },
+        {
+          "label": "Memorial",
+          "text": "Following Zwingli, many Baptist and evangelical churches see the supper mainly as a remembrance of Christ's death that strengthens faith.",
+          "sources": ["wikipedia-eucharistic-theology"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Cor 11:17-34", "1Cor 10:16-17", "Luke 22:14-20"],
+    "people": ["paul", "jesus"],
+    "places": ["corinth"],
+    "themes": ["covenant", "love", "passover"]
+  },
+  "card": {
+    "summary": "At Corinth the church's shared meal had split rich from poor. Paul reminds them of Jesus' words at the Last Supper and tells them to wait for one another.",
+    "quote": 1
+  },
+  "status": "draft"
+}

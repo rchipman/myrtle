@@ -11,7 +11,7 @@
     "translit": "Korinthos"
   },
   "placeholder": "place-roman",
-  "summary": "A Greek port city where Paul spent time. Romans was most likely written from there.",
+  "summary": "A rich Roman colony on the narrow isthmus of Greece, between two seas. Paul founded a church there, stayed a year and a half, and later wrote it the letters 1 and 2 Corinthians.",
   "claims": [
     {
       "text": "Acts says Paul went to Corinth and stayed with Aquila and Priscilla.",
@@ -22,10 +22,30 @@
       "text": "Romans was probably written from Corinth.",
       "certainty": "consensus",
       "sources": ["wikipedia-epistle-to-the-romans", "asbury-romans-origin"]
+    },
+    {
+      "text": "Paul stayed in Corinth a year and a half, teaching the word of God.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:11"]
+    },
+    {
+      "text": "Paul wrote to “the church of God in Corinth”.",
+      "certainty": "scripture",
+      "refs": ["1Cor 1:2"]
+    },
+    {
+      "text": "The Roman general Mummius destroyed Corinth in 146 BC. Julius Caesar refounded it as a Roman colony in 44 BC, and it became the capital of the province of Achaea.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ancient-corinth"]
+    },
+    {
+      "text": "Corinth had two harbors, Lechaeum on the Gulf of Corinth to the west and Cenchreae on the Saronic Gulf to the east, and above it rose the steep hill of the Acrocorinth.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ancient-corinth", "wikipedia-acrocorinth"]
     }
   ],
   "tags": {
-    "passages": ["Acts 18:1-3", "Rom 16:23"]
+    "passages": ["Acts 18:1-3", "Acts 18:11", "1Cor 1:2", "Rom 16:23"]
   },
   "location": {
     "lat": 37.905785,

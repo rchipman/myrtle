@@ -1,0 +1,50 @@
+{
+  "kind": "person",
+  "id": "sosthenes",
+  "name": "Sosthenes",
+  "say": {
+    "respell": "SOS-thuh-neez"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Σωσθένης",
+    "translit": "Sōsthenēs"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A leader of the synagogue in Corinth who was beaten in front of Gallio's court. A Sosthenes joins Paul in sending 1 Corinthians; whether they are the same man is debated.",
+  "claims": [
+    {
+      "text": "Sosthenes, the leader of the synagogue in Corinth, was seized and beaten in front of the judgment seat while Gallio paid no attention.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:17"]
+    },
+    {
+      "text": "Paul names “our brother Sosthenes” as co-sender of 1 Corinthians.",
+      "certainty": "scripture",
+      "refs": ["1Cor 1:1"]
+    },
+    {
+      "text": "Whether the synagogue leader of Acts 18 is the same man as the co-sender of 1 Corinthians is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-sosthenes"],
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "Eusebius and Theodoret, among early writers, took them to be one person, a synagogue leader who later became a believer.",
+          "sources": ["wikipedia-sosthenes"]
+        },
+        {
+          "label": "Two different men",
+          "text": "Others, among them the scholar Wilhelm Michaelis, note that the name was common and see no need to link the two.",
+          "sources": ["wikipedia-sosthenes"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 18:17", "1Cor 1:1"],
+    "people": ["paul", "gallio"],
+    "places": ["corinth"]
+  },
+  "status": "draft"
+}

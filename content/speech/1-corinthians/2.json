@@ -1,0 +1,24 @@
+{
+  "book": "1-corinthians",
+  "chapter": 2,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [9, 26],
+      "to": [9, 131],
+      "text": "“No eye has seen, no ear has heard, no heart has imagined, what God has prepared for those who love Him.”",
+      "checked": true,
+      "label": "Scripture",
+      "note": "Loosely echoes Isaiah 64:4."
+    },
+    {
+      "id": "q2",
+      "from": [16, 0],
+      "to": [16, 64],
+      "text": "“For who has known the mind of the Lord, so as to instruct Him?”",
+      "checked": true,
+      "who": "isaiah",
+      "note": "Isaiah 40:13."
+    }
+  ]
+}

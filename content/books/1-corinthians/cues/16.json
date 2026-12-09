@@ -1,0 +1,78 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "event:collection-for-jerusalem"
+    },
+    {
+      "at": "5-12",
+      "to": "name:timothy"
+    },
+    {
+      "at": "13-18",
+      "to": "name:stephanas"
+    },
+    {
+      "at": "19-24",
+      "to": "word:maranatha"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "The collection",
+      "place": "corinth",
+      "cast": [],
+      "notes": [
+        {
+          "at": "2",
+          "text": "This is one of the earliest hints that Christians set aside the first day of the week, Sunday."
+        }
+      ]
+    },
+    {
+      "at": "5-12",
+      "title": "Travel plans",
+      "place": "ephesus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Pentecost fell in late spring, about seven weeks after Passover, when ships could sail again."
+        },
+        {
+          "at": "12",
+          "text": "Paul calls Apollos “our brother” and does not order him about. Apollos was not under Paul's command."
+        }
+      ]
+    },
+    {
+      "at": "13-18",
+      "title": "Stand firm",
+      "place": "ephesus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Fortunatus and Achaicus are Latin names, which were common in a Roman colony like Corinth."
+        }
+      ]
+    },
+    {
+      "at": "19-24",
+      "title": "Greetings and a farewell",
+      "place": "ephesus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "Aquila and Prisca had moved from Corinth to Ephesus with Paul (Acts 18:18-19)."
+        },
+        {
+          "at": "21",
+          "text": "Paul usually spoke his letters to a scribe. Romans 16:22 names one, Tertius."
+        }
+      ]
+    }
+  ]
+}

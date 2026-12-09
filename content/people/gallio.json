@@ -1,0 +1,38 @@
+{
+  "kind": "person",
+  "id": "gallio",
+  "name": "Gallio",
+  "say": {
+    "respell": "GAL-ee-oh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Γαλλίων",
+    "translit": "Galliōn"
+  },
+  "placeholder": "roman",
+  "summary": "The Roman proconsul of Achaia who refused to hear the case against Paul in Corinth. He was the brother of the philosopher Seneca.",
+  "claims": [
+    {
+      "text": "When Gallio was proconsul of Achaia, the Jews of Corinth brought Paul before the judgment seat, and Gallio refused to judge the case.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:12-16"]
+    },
+    {
+      "text": "An inscription found at Delphi, a letter from the emperor Claudius, names Gallio as proconsul and dates his term to about AD 51 to 52. It is one of the fixed points for dating Paul's life.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gallio-inscription", "wikipedia-gallio"]
+    },
+    {
+      "text": "Gallio was the older brother of the Stoic philosopher Seneca the Younger.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gallio"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 18:12-17"],
+    "people": ["paul", "sosthenes"],
+    "places": ["corinth", "achaia"]
+  },
+  "status": "draft"
+}

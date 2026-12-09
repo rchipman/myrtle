@@ -1,0 +1,59 @@
+{
+  "id": "married-or-single-quiz",
+  "idea": "married-or-single",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does chapter 7 begin?",
+      "choices": [
+        "Paul greets the emperor",
+        "Paul starts answering questions the Corinthians wrote to him",
+        "Paul tells the story of his conversion",
+        "Paul lists the church's elders"
+      ],
+      "answer": 1,
+      "explanation": "“Now for the matters you wrote about.”",
+      "ref": "1Cor 7:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul tell a believer whose unbelieving spouse is willing to stay?",
+      "choices": [
+        "Divorce at once",
+        "Move to another church",
+        "Do not divorce",
+        "Stop speaking to them"
+      ],
+      "answer": 2,
+      "explanation": "“If a brother has an unbelieving wife and she is willing to live with him, he must not divorce her.”",
+      "ref": "1Cor 7:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Paul describe both marriage and singleness?",
+      "choices": [
+        "As sins to avoid",
+        "As gifts from God",
+        "As choices for the rich",
+        "As rules from Moses"
+      ],
+      "answer": 1,
+      "explanation": "“Each man has his own gift from God; one has this gift, another has that.”",
+      "ref": "1Cor 7:7",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which apostle does Paul say took his wife with him on his travels?",
+      "choices": ["Barnabas", "Timothy", "Apollos", "Peter (Cephas)"],
+      "answer": 3,
+      "explanation": "Paul mentions “the Lord's brothers and Cephas” taking believing wives along.",
+      "ref": "1Cor 9:5",
+      "page": 6
+    }
+  ],
+  "status": "draft"
+}

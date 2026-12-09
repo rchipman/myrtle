@@ -1,0 +1,59 @@
+{
+  "id": "love-is-patient-quiz",
+  "idea": "love-is-patient",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Without love, what does Paul say speaking in tongues is like?",
+      "choices": [
+        "A sweet song",
+        "A trumpet calling to battle",
+        "A whisper in the dark",
+        "A ringing gong or a clanging cymbal"
+      ],
+      "answer": 3,
+      "explanation": "“I am only a ringing gong or a clanging cymbal.”",
+      "ref": "1Cor 13:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which of these does Paul say love does NOT do?",
+      "choices": [
+        "Rejoice in the truth",
+        "Keep an account of wrongs",
+        "Bear all things",
+        "Hope all things"
+      ],
+      "answer": 1,
+      "explanation": "Love “keeps no account of wrongs.”",
+      "ref": "1Cor 13:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which three things does Paul say remain?",
+      "choices": [
+        "Wisdom, power and glory",
+        "Prophecy, tongues and knowledge",
+        "Law, temple and sacrifice",
+        "Faith, hope and love"
+      ],
+      "answer": 3,
+      "explanation": "“And now these three remain: faith, hope, and love.”",
+      "ref": "1Cor 13:13",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which word did the King James Version use for love in this chapter?",
+      "choices": ["Kindness", "Charity", "Mercy", "Friendship"],
+      "answer": 1,
+      "explanation": "The KJV followed the Latin caritas.",
+      "ref": "1Cor 13:13",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

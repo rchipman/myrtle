@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "stephanas",
+  "name": "Stephanas",
+  "say": {
+    "respell": "STEF-uh-nus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Στεφανᾶς",
+    "translit": "Stephanas"
+  },
+  "placeholder": "man-first-century",
+  "summary": "One of the first believers in Achaia. Paul baptized his household, and Stephanas later came to Paul in Ephesus with Fortunatus and Achaicus.",
+  "claims": [
+    {
+      "text": "Paul baptized the household of Stephanas.",
+      "certainty": "scripture",
+      "refs": ["1Cor 1:16"]
+    },
+    {
+      "text": "The household of Stephanas were the first converts in Achaia and devoted themselves to serving the saints.",
+      "certainty": "scripture",
+      "refs": ["1Cor 16:15"]
+    },
+    {
+      "text": "Paul rejoiced at the arrival of Stephanas, Fortunatus and Achaicus, who refreshed his spirit.",
+      "certainty": "scripture",
+      "refs": ["1Cor 16:17-18"]
+    },
+    {
+      "text": "Stephanas and his two companions probably carried the Corinthians' letter to Paul, and perhaps carried 1 Corinthians back.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-stephanas"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Cor 1:16", "1Cor 16:15-18"],
+    "people": ["paul"],
+    "places": ["corinth", "achaia", "ephesus"]
+  },
+  "status": "draft"
+}

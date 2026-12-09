@@ -1,0 +1,42 @@
+{
+  "id": "1-corinthians-chapter-8",
+  "book": "1-corinthians",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say an idol is?",
+      "choices": [
+        "A lesser god",
+        "A dangerous spirit to be feared",
+        "Nothing at all in the world",
+        "A sacred work of art"
+      ],
+      "answer": 2,
+      "explanation": "“We know that an idol is nothing at all in the world.”",
+      "ref": "1Cor 8:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who could be ruined by a stronger believer's knowledge?",
+      "choices": [
+        "The temple priest",
+        "A weak brother for whom Christ died",
+        "The butcher",
+        "The city ruler"
+      ],
+      "answer": 1,
+      "explanation": "“So this weak brother, for whom Christ died, is destroyed by your knowledge.”",
+      "ref": "1Cor 8:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What would Paul give up so as not to make a brother stumble?",
+      "choices": ["Meat", "Wine", "Bread", "Travel"],
+      "answer": 0,
+      "explanation": "“I will never eat meat again, so that I will not cause him to stumble.”",
+      "ref": "1Cor 8:13"
+    }
+  ],
+  "status": "draft"
+}

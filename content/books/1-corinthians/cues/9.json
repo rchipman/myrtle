@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-14",
+      "to": "name:barnabas"
+    },
+    {
+      "at": "15-23",
+      "to": "idea:run-to-win"
+    },
+    {
+      "at": "24-27",
+      "to": "event:isthmian-games-race"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "An apostle's rights",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "This is the only place the New Testament says Peter's wife traveled with him."
+        },
+        {
+          "at": "9",
+          "text": "Deuteronomy 25:4 let an ox eat from the grain it was threshing."
+        }
+      ]
+    },
+    {
+      "at": "15-23",
+      "title": "All things to all people",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "In Acts, Paul has Timothy circumcised and joins a temple vow in Jerusalem, both ways of living as a Jew among Jews (Acts 16:3; 21:26)."
+        }
+      ]
+    },
+    {
+      "at": "24-27",
+      "title": "Running for the prize",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "The word “disqualified” was used of an athlete who failed the test and was ruled out."
+        }
+      ]
+    }
+  ]
+}

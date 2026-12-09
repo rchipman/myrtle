@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:a-little-leaven"
+    },
+    {
+      "at": "6-8",
+      "to": "word:unleavened-bread"
+    },
+    {
+      "at": "9-13",
+      "to": "thing",
+      "title": "A lost letter",
+      "text": "Paul mentions a letter he had already written to Corinth. It has not survived, though some scholars think a piece of it may be in 2 Corinthians 6:14-7:1."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "A shocking case",
+      "place": "corinth",
+      "cast": [],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Leviticus 18:8 forbids a man to have relations with his father's wife."
+        },
+        {
+          "at": "5",
+          "text": "“Hand this man over to Satan” probably means putting him outside the church, back into the world where Satan works."
+        }
+      ]
+    },
+    {
+      "at": "6-8",
+      "title": "Clean out the leaven",
+      "place": "corinth",
+      "cast": [],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Jewish families still search the house for leaven on the night before Passover."
+        }
+      ]
+    },
+    {
+      "at": "9-13",
+      "title": "The earlier letter",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Paul borrows a phrase from Deuteronomy, where it closes several laws (Deuteronomy 17:7)."
+        }
+      ]
+    }
+  ]
+}

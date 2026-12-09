@@ -1,0 +1,28 @@
+{
+  "kind": "person",
+  "id": "chloe",
+  "name": "Chloe",
+  "say": {
+    "respell": "KLOH-ee"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Χλόη",
+    "translit": "Chloē"
+  },
+  "placeholder": "woman-first-century",
+  "summary": "A woman whose household, or “people”, told Paul about the quarrels in the church at Corinth.",
+  "claims": [
+    {
+      "text": "Some from Chloe's household told Paul that there were quarrels among the Corinthians.",
+      "certainty": "scripture",
+      "refs": ["1Cor 1:11"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Cor 1:11"],
+    "people": ["paul"],
+    "places": ["corinth"]
+  },
+  "status": "draft"
+}

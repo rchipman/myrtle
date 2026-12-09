@@ -1,0 +1,97 @@
+{
+  "id": "raised-on-the-third-day",
+  "book": "1-corinthians",
+  "arc": "resurrection-and-farewell",
+  "order": 13,
+  "title": "Raised on the third day",
+  "body": [
+    "Paul saves the biggest question for last. Some in Corinth were saying there is no resurrection of the dead. Paul answers by repeating the message he received and passed on: Christ died for our sins, was buried, and was raised on the third day. Then he appeared to Cephas, to the Twelve, to more than five hundred at once, to James, and last of all to Paul.",
+    "Paul spells out what is at stake. If the dead are not raised, then Christ was not raised, preaching is useless, faith is futile and believers are still in their sins. Christians would be the most pitied people on earth. “But Christ has indeed been raised,” he writes, the firstfruits, like the first part of a harvest that promises the rest will follow.",
+    "Paul compares Christ with Adam. In Adam all die, and in Christ all will be made alive, each in turn: Christ first, then his people when he comes. Christ will reign until every enemy is defeated, and “the last enemy to be destroyed is death.” Why would Paul risk his life every day, he asks, even fighting “wild beasts” at Ephesus, if the dead are not raised?"
+  ],
+  "heads": ["If Christ has not been raised", "The last enemy"],
+  "verses": ["1Cor 15:1-11", "1Cor 15:12-20", "1Cor 15:21-34"],
+  "deeper": [
+    "Verses 3-5 read like a short creed that Paul had learned by heart, with balanced lines and words he does not usually use. Many scholars think he received it within a few years of Jesus' death, which would make it one of the earliest Christian statements of faith.",
+    "Verse 29 mentions people “baptized for the dead,” and no one is sure what it means. One count found more than forty explanations. Many scholars think some Corinthians were being baptized on behalf of believers who had died, a practice Paul mentions without approving or condemning. A church council at Carthage in 397 forbade baptizing the dead. Since 1840, Latter-day Saints have performed baptisms for the dead in their temples."
+  ],
+  "quotes": [
+    {
+      "ref": "1Cor 15:3-5",
+      "translation": "BSB",
+      "text": "For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve."
+    },
+    {
+      "ref": "1Cor 15:20",
+      "translation": "BSB",
+      "text": "But Christ has indeed been raised from the dead, the firstfruits of those who have fallen asleep."
+    },
+    {
+      "ref": "1Cor 15:26",
+      "translation": "BSB",
+      "text": "The last enemy to be destroyed is death."
+    }
+  ],
+  "whereToRead": ["1Cor 15:1-34", "Luke 24:1-12", "Acts 9:1-9"],
+  "claims": [
+    {
+      "text": "Paul lists appearances of the risen Christ to Cephas, the Twelve, more than five hundred, James, all the apostles and himself.",
+      "certainty": "scripture",
+      "refs": ["1Cor 15:5-8"]
+    },
+    {
+      "text": "Some in Corinth said there is no resurrection of the dead.",
+      "certainty": "scripture",
+      "refs": ["1Cor 15:12"]
+    },
+    {
+      "text": "Many scholars regard 1 Corinthians 15:3-5 as an early creed Paul received and passed on.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-1-corinthians-15"]
+    },
+    {
+      "text": "What “baptized for the dead” in 1 Corinthians 15:29 means is debated; one survey counted more than forty readings.",
+      "certainty": "debated",
+      "sources": [
+        "carson-baptism-for-the-dead",
+        "wikipedia-baptism-for-the-dead"
+      ],
+      "positions": [
+        {
+          "label": "Proxy baptism Paul does not endorse",
+          "text": "Some Corinthians were being baptized on behalf of the dead, and Paul mentions the practice only to show it makes no sense without resurrection. D. A. Carson thinks this the likeliest reading.",
+          "sources": ["carson-baptism-for-the-dead"]
+        },
+        {
+          "label": "Other readings",
+          "text": "Many other readings exist, such as people being baptized because of the witness of believers who had died, or in hope of meeting them again.",
+          "sources": [
+            "wikipedia-baptism-for-the-dead",
+            "carson-baptism-for-the-dead"
+          ]
+        },
+        {
+          "label": "Latter-day Saint practice",
+          "text": "The Church of Jesus Christ of Latter-day Saints reads the verse as support for proxy baptism, which Joseph Smith introduced in 1840 and which is performed in its temples.",
+          "sources": ["wikipedia-baptism-for-the-dead"]
+        }
+      ]
+    },
+    {
+      "text": "The Council of Carthage in 397 forbade baptism of the dead.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-baptism-for-the-dead"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Cor 15:1-34"],
+    "people": ["paul", "peter", "adam", "jesus"],
+    "places": ["corinth", "ephesus"],
+    "themes": ["resurrection", "faith", "hope"]
+  },
+  "card": {
+    "summary": "Some in Corinth denied the resurrection. Paul repeats the early creed that Christ died, was buried and rose on the third day, and lists those who saw him.",
+    "quote": 1
+  },
+  "status": "draft"
+}

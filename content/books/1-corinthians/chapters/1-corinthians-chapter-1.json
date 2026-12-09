@@ -1,0 +1,37 @@
+{
+  "id": "1-corinthians-chapter-1",
+  "book": "1-corinthians",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom is the letter addressed?",
+      "choices": [
+        "The Jews of Rome",
+        "The elders of Ephesus",
+        "The church of God in Corinth",
+        "Theophilus"
+      ],
+      "answer": 2,
+      "explanation": "“To the church of God in Corinth.”",
+      "ref": "1Cor 1:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does Paul name as writing the letter with him?",
+      "choices": ["Silas", "Barnabas", "Sosthenes", "Luke"],
+      "answer": 2,
+      "explanation": "“Paul, called to be an apostle of Christ Jesus by the will of God, and our brother Sosthenes.”",
+      "ref": "1Cor 1:1"
+    },
+    {
+      "id": "q3",
+      "prompt": "Besides Crispus and Gaius, whose household does Paul remember baptizing?",
+      "choices": ["Stephanas", "Chloe", "Lydia", "Cornelius"],
+      "answer": 0,
+      "explanation": "“I also baptized the household of Stephanas.”",
+      "ref": "1Cor 1:16"
+    }
+  ],
+  "status": "draft"
+}

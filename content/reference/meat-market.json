@@ -1,0 +1,25 @@
+{
+  "id": "meat-market",
+  "kind": "custom",
+  "term": "meat market",
+  "forms": ["meat markets"],
+  "summary": "A city's market hall for meat and fish, the macellum. Some of its meat came from animals sacrificed at temples, which troubled some believers.",
+  "body": [
+    "Roman towns had a covered market called a macellum, with shops around a courtyard selling meat, fish and other food. Archaeologists have found an inscription naming a macellum at Corinth.",
+    "Temples sacrificed animals, and meat not eaten at the temple could end up for sale. A shopper often could not tell where a cut had come from. Paul tells the Corinthians they may eat anything sold in the meat market without asking (1 Corinthians 10:25), unless someone points out that it was offered to an idol (10:28)."
+  ],
+  "refs": ["1 Cor 10:25", "1 Cor 10:28"],
+  "claims": [
+    {
+      "text": "Paul allows eating anything sold in the meat market without raising questions of conscience.",
+      "certainty": "scripture",
+      "refs": ["1 Cor 10:25"]
+    },
+    {
+      "text": "The Roman macellum was a provisions market, and the Greek word Paul uses comes from the Latin macellum.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-macellum"]
+    }
+  ],
+  "status": "draft"
+}

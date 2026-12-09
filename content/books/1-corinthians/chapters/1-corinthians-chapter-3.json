@@ -1,0 +1,37 @@
+{
+  "id": "1-corinthians-chapter-3",
+  "book": "1-corinthians",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Paul feed the Corinthians because they were not ready for solid food?",
+      "choices": ["Wine", "Bread", "Honey", "Milk"],
+      "answer": 3,
+      "explanation": "“I gave you milk, not solid food.”",
+      "ref": "1Cor 3:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the one foundation, according to Paul?",
+      "choices": ["Jesus Christ", "Paul", "Peter", "The law"],
+      "answer": 0,
+      "explanation": "“No one can lay a foundation other than the one already laid, which is Jesus Christ.”",
+      "ref": "1Cor 3:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What will test each builder's work?",
+      "choices": [
+        "A Roman inspector",
+        "An earthquake",
+        "Fire, on the Day",
+        "The church elders"
+      ],
+      "answer": 2,
+      "explanation": "“It will be revealed with fire, and the fire will prove the quality of each man's work.”",
+      "ref": "1Cor 3:13"
+    }
+  ],
+  "status": "draft"
+}

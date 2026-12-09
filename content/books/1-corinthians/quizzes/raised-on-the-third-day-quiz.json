@@ -1,0 +1,59 @@
+{
+  "id": "raised-on-the-third-day-quiz",
+  "idea": "raised-on-the-third-day",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "According to the message Paul passed on, on which day was Christ raised?",
+      "choices": [
+        "The first day",
+        "The seventh day",
+        "The fortieth day",
+        "The third day"
+      ],
+      "answer": 3,
+      "explanation": "“He was raised on the third day according to the Scriptures.”",
+      "ref": "1Cor 15:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many people does Paul say saw the risen Jesus at one time?",
+      "choices": [
+        "Twelve",
+        "More than five hundred",
+        "Seventy",
+        "Three thousand"
+      ],
+      "answer": 1,
+      "explanation": "“He appeared to more than five hundred brothers at once.”",
+      "ref": "1Cor 15:6",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What harvest word does Paul use for the risen Christ?",
+      "choices": [
+        "The last sheaf",
+        "The gleanings",
+        "The firstfruits",
+        "The threshing floor"
+      ],
+      "answer": 2,
+      "explanation": "“Christ has indeed been raised from the dead, the firstfruits of those who have fallen asleep.”",
+      "ref": "1Cor 15:20",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Paul call the last enemy to be destroyed?",
+      "choices": ["Rome", "Hunger", "Old age", "Death"],
+      "answer": 3,
+      "explanation": "“The last enemy to be destroyed is death.”",
+      "ref": "1Cor 15:26",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

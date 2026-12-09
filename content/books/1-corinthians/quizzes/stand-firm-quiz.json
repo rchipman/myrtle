@@ -1,0 +1,64 @@
+{
+  "id": "stand-firm-quiz",
+  "idea": "stand-firm",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who was the collection Paul organized for?",
+      "choices": [
+        "The poor believers in Jerusalem",
+        "The temple of Apollo",
+        "Paul's own travel costs",
+        "The city rulers of Corinth"
+      ],
+      "answer": 0,
+      "explanation": "Paul says the gift will be taken to Jerusalem.",
+      "ref": "1Cor 16:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Until which festival did Paul plan to stay in Ephesus?",
+      "choices": [
+        "Pentecost",
+        "Passover",
+        "The Feast of Booths",
+        "The Isthmian Games"
+      ],
+      "answer": 0,
+      "explanation": "“I will stay in Ephesus until Pentecost.”",
+      "ref": "1Cor 16:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does “Maranatha” mean?",
+      "choices": [
+        "Peace be with you",
+        "Come, O Lord!",
+        "God is great",
+        "Grace and truth"
+      ],
+      "answer": 1,
+      "explanation": "The BSB translates the Aramaic phrase as “Come, O Lord!”",
+      "ref": "1Cor 16:22",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does 1 Corinthians 5:9 show about Paul's letters to Corinth?",
+      "choices": [
+        "He wrote only one letter",
+        "Corinth wrote to Rome first",
+        "James wrote the first letter",
+        "He had written an earlier letter that has not survived"
+      ],
+      "answer": 3,
+      "explanation": "Paul says, “I wrote you in my letter not to associate with sexually immoral people.”",
+      "ref": "1Cor 5:9",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

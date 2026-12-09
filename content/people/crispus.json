@@ -1,0 +1,33 @@
+{
+  "kind": "person",
+  "id": "crispus",
+  "name": "Crispus",
+  "say": {
+    "respell": "KRIS-pus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Κρίσπος",
+    "translit": "Krispos"
+  },
+  "placeholder": "man-first-century",
+  "summary": "The leader of the synagogue in Corinth, who believed in the Lord with his whole household. Paul baptized him himself.",
+  "claims": [
+    {
+      "text": "Crispus, the leader of the synagogue, and his whole household believed in the Lord.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:8"]
+    },
+    {
+      "text": "Paul says he baptized none of the Corinthians except Crispus and Gaius.",
+      "certainty": "scripture",
+      "refs": ["1Cor 1:14"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 18:8", "1Cor 1:14"],
+    "people": ["paul"],
+    "places": ["corinth"]
+  },
+  "status": "draft"
+}

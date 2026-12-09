@@ -1,0 +1,64 @@
+{
+  "id": "the-lords-supper-quiz",
+  "idea": "the-lords-supper",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What was going wrong at the Corinthians' shared meal?",
+      "choices": [
+        "No one came",
+        "They used the wrong kind of bread",
+        "Some ate and drank too much while others went hungry",
+        "They met in a pagan temple"
+      ],
+      "answer": 2,
+      "explanation": "“While one remains hungry, another gets drunk.”",
+      "ref": "1Cor 11:21",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "According to Paul, what did Jesus call the cup?",
+      "choices": [
+        "The new covenant in his blood",
+        "The cup of the prophets",
+        "The cup of blessing for Corinth",
+        "The cup of the kingdom of Rome"
+      ],
+      "answer": 0,
+      "explanation": "“This cup is the new covenant in My blood.”",
+      "ref": "1Cor 11:25",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What practical answer does Paul give for the meal?",
+      "choices": [
+        "Wait for one another",
+        "Eat in silence",
+        "Meet only once a year",
+        "Let the richest host decide"
+      ],
+      "answer": 0,
+      "explanation": "“When you come together to eat, wait for one another.”",
+      "ref": "1Cor 11:33",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which view sees the Lord's Supper mainly as a memorial?",
+      "choices": [
+        "The Catholic teaching of transubstantiation",
+        "The Orthodox teaching",
+        "Zwingli's, shared by many Baptists",
+        "The Lutheran teaching"
+      ],
+      "answer": 2,
+      "explanation": "Zwingli and many evangelicals stress “do this in remembrance of Me.”",
+      "ref": "1Cor 11:24",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "1-corinthians",
+  "osis": "1Cor",
+  "title": "1 Corinthians",
+  "bigIdea": "Paul writes to a gifted church that is full of quarrels. He answers its problems one by one with the cross, with love that builds others up, and with the hope that the dead will rise.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "Paul wrote 1 Corinthians, naming Sosthenes as his co-sender. Almost all scholars accept that the letter is Paul's own.",
+      "certainty": "consensus",
+      "refs": ["1Cor 1:1", "1Cor 16:21"],
+      "sources": ["wikipedia-first-corinthians"]
+    },
+    "audience": {
+      "text": "Paul writes “to the church of God in Corinth”, a church he had founded, made up mostly of Gentiles with some Jewish believers, meeting in homes.",
+      "certainty": "scripture",
+      "refs": ["1Cor 1:2", "1Cor 3:6", "1Cor 12:2", "Acts 18:1-11"]
+    },
+    "setting": {
+      "text": "Paul wrote from Ephesus, where he planned to stay until Pentecost. He had heard reports from Chloe's household and had a letter from the Corinthians with questions.",
+      "certainty": "scripture",
+      "refs": ["1Cor 16:8", "1Cor 1:11", "1Cor 7:1", "1Cor 16:17"]
+    },
+    "date": {
+      "text": "The letter is usually dated to about AD 53 to 57, during Paul's long stay in Ephesus, a few years after he founded the church in Corinth.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-first-corinthians", "wikipedia-gallio-inscription"]
+    },
+    "manuscripts": {
+      "text": "The oldest surviving copy of 1 Corinthians is in Papyrus 46, a book of Paul's letters dated to about AD 200. The oldest complete copies are in Codex Vaticanus and Codex Sinaiticus, from the fourth century.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-first-corinthians",
+        "wikipedia-papyrus-46",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 40,
+  "arcs": [
+    {
+      "id": "divisions",
+      "title": "A divided church",
+      "range": "1Cor 1-4",
+      "summary": "The church has split into fan clubs around its teachers. Paul answers with the message of the cross, which turns the world's idea of wisdom upside down."
+    },
+    {
+      "id": "body-and-holiness",
+      "title": "Bodies that belong to God",
+      "range": "1Cor 5-7",
+      "summary": "Reports of sexual sin and lawsuits reach Paul. He teaches that the body belongs to the Lord, then answers the church's questions about marriage and staying single."
+    },
+    {
+      "id": "freedom-and-worship",
+      "title": "Freedom, worship and love",
+      "range": "1Cor 8-14",
+      "summary": "Food offered to idols, the Lord's Supper and spiritual gifts all raise one question: how should free people treat one another? Paul's answer is love that builds others up."
+    },
+    {
+      "id": "resurrection-and-farewell",
+      "title": "Raised with Christ",
+      "range": "1Cor 15-16",
+      "summary": "Some in Corinth deny that the dead will rise. Paul sets out the gospel of the risen Christ and the hope of a new body, then closes with plans, a collection and greetings."
+    }
+  ],
+  "tags": {
+    "passages": ["1Cor 1-16"],
+    "people": [
+      "paul",
+      "sosthenes",
+      "apollos",
+      "peter",
+      "chloe",
+      "stephanas",
+      "crispus",
+      "timothy",
+      "aquila",
+      "priscilla",
+      "jesus"
+    ],
+    "places": [
+      "corinth",
+      "ephesus",
+      "macedonia",
+      "achaia",
+      "galatia",
+      "jerusalem"
+    ],
+    "themes": [
+      "love",
+      "resurrection",
+      "grace",
+      "discipleship",
+      "faith",
+      "hope"
+    ],
+    "time": {
+      "from": 53,
+      "to": 57,
+      "certainty": "consensus",
+      "sources": ["wikipedia-first-corinthians"],
+      "note": "The mid-50s AD, written in Ephesus."
+    }
+  },
+  "status": "draft"
+}

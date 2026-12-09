@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "achaia",
+  "name": "Achaia",
+  "say": {
+    "respell": "uh-KAY-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἀχαΐα",
+    "translit": "Achaia"
+  },
+  "placeholder": "place-roman",
+  "summary": "The Roman province of southern Greece. Its capital was Corinth, where its governor, the proconsul, held court.",
+  "claims": [
+    {
+      "text": "Gallio was proconsul of Achaia when the Jews of Corinth brought Paul before him.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:12"]
+    },
+    {
+      "text": "Paul calls the household of Stephanas the first converts in Achaia.",
+      "certainty": "scripture",
+      "refs": ["1Cor 16:15"]
+    },
+    {
+      "text": "After Julius Caesar refounded Corinth as a Roman colony in 44 BC, it became the capital of the province of Achaea.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ancient-corinth"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 18:12", "1Cor 16:15"],
+    "people": ["paul", "gallio", "stephanas"],
+    "places": ["corinth"]
+  },
+  "location": {
+    "lat": 38.72,
+    "lon": 22.54,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

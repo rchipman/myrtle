@@ -1,0 +1,59 @@
+{
+  "id": "tongues-and-prophecy-quiz",
+  "idea": "tongues-and-prophecy",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In church, how many understandable words would Paul rather speak than ten thousand in a tongue?",
+      "choices": ["Twelve", "Forty", "Five", "One hundred"],
+      "answer": 2,
+      "explanation": "“I would rather speak five coherent words to instruct others than ten thousand words in a tongue.”",
+      "ref": "1Cor 14:19",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many people does Paul say may speak in tongues in one meeting?",
+      "choices": [
+        "Two or at most three, one at a time",
+        "Everyone at once",
+        "Only the leader",
+        "Seven, one for each day"
+      ],
+      "answer": 0,
+      "explanation": "“Two, or at most three, should speak in turn, and someone must interpret.”",
+      "ref": "1Cor 14:27",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which earlier verse seems hard to fit with 14:34-35?",
+      "choices": [
+        "1:12, about the factions",
+        "11:5, where women pray and prophesy",
+        "9:24, about the race",
+        "5:7, about the Passover lamb"
+      ],
+      "answer": 1,
+      "explanation": "Paul assumes in 11:5 that women pray and prophesy aloud.",
+      "ref": "1Cor 11:5",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which revival that began in 1906 helped start the Pentecostal movement?",
+      "choices": [
+        "The Great Awakening in New England",
+        "The Reformation in Wittenberg",
+        "Azusa Street in Los Angeles",
+        "The Welsh hymn revival in London"
+      ],
+      "answer": 2,
+      "explanation": "The Azusa Street revival spread speaking in tongues around the world.",
+      "ref": "1Cor 14:39",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

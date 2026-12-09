@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "thing",
+      "title": "Steward",
+      "text": "A steward managed a household or estate for its owner, often as a trusted slave. Paul says the apostles manage God's mysteries and must prove faithful."
+    },
+    {
+      "at": "8-13",
+      "to": "thing",
+      "title": "The arena",
+      "text": "Paul pictures the apostles as condemned prisoners brought out last in the arena to die. The whole world, angels and people alike, watches the show."
+    },
+    {
+      "at": "14-21",
+      "to": "name:timothy"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Servants and stewards",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "“Do not go beyond what is written” may have been a known saying. Its exact meaning is unclear."
+        }
+      ]
+    },
+    {
+      "at": "8-13",
+      "title": "Fools for Christ",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Paul worked with his own hands as a tentmaker, alongside Aquila and Priscilla (Acts 18:3)."
+        },
+        {
+          "at": "13",
+          "text": "The word for “scum” meant the dirt scraped or rubbed off something."
+        }
+      ]
+    },
+    {
+      "at": "14-21",
+      "title": "A father's warning",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "The word translated “guardians” meant a slave who walked a child to school and watched over him."
+        },
+        {
+          "at": "17",
+          "text": "Timothy had been with Paul in Corinth when the church began (Acts 18:5)."
+        }
+      ]
+    }
+  ]
+}

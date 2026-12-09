@@ -1,0 +1,108 @@
+{
+  "events": [
+    {
+      "id": "paul-comes-in-weakness",
+      "title": "Paul arrives in Corinth",
+      "kind": "journey",
+      "ref": "1 Cor 2:1-5",
+      "text": "Paul comes to Corinth in weakness and fear, preaching only Christ crucified rather than clever speech.",
+      "place": "corinth",
+      "status": "draft"
+    },
+    {
+      "id": "chloes-people-report",
+      "title": "Chloe's people bring news",
+      "kind": "meeting",
+      "ref": "1 Cor 1:10-12",
+      "text": "Members of Chloe's household travel to Paul and report that the church in Corinth is splitting into rival groups.",
+      "place": "ephesus",
+      "status": "draft"
+    },
+    {
+      "id": "stephanas-arrives",
+      "title": "Stephanas reaches Paul",
+      "kind": "meeting",
+      "ref": "1 Cor 16:15-18",
+      "text": "Stephanas, Fortunatus and Achaicus come from Corinth to Paul and refresh his spirit.",
+      "place": "ephesus",
+      "status": "draft"
+    },
+    {
+      "id": "timothy-sent",
+      "title": "Timothy is sent",
+      "kind": "journey",
+      "ref": "1 Cor 4:17",
+      "text": "Paul sends Timothy, his faithful son in the Lord, to remind the Corinthians of his ways in Christ.",
+      "place": "corinth",
+      "status": "draft"
+    },
+    {
+      "id": "isthmian-games-race",
+      "title": "The Isthmian Games",
+      "kind": "other",
+      "ref": "1 Cor 9:24-27",
+      "text": "Paul pictures runners competing for a crown, like the athletes at the famous games held near Corinth.",
+      "location": {
+        "name": "Isthmia, site of the Isthmian Games",
+        "lat": 37.916,
+        "lon": 22.994,
+        "confidence": "certain"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "wild-beasts-at-ephesus",
+      "title": "Wild beasts at Ephesus",
+      "kind": "other",
+      "ref": "1 Cor 15:32",
+      "text": "Paul says he fought with wild beasts at Ephesus, probably a picture for fierce human opponents.",
+      "place": "ephesus",
+      "status": "draft"
+    },
+    {
+      "id": "collection-for-jerusalem",
+      "title": "Gifts for Jerusalem",
+      "kind": "journey",
+      "ref": "1 Cor 16:1-4",
+      "text": "Paul asks the church to set money aside each Sunday for the believers in Jerusalem, to be carried there by people they choose.",
+      "place": "jerusalem",
+      "status": "draft"
+    },
+    {
+      "id": "churches-of-galatia",
+      "title": "The churches of Galatia",
+      "kind": "other",
+      "ref": "1 Cor 16:1",
+      "text": "Paul tells the Corinthians to give in the same way he directed the churches of Galatia.",
+      "place": "galatia",
+      "status": "draft"
+    },
+    {
+      "id": "through-macedonia",
+      "title": "Plans to pass through Macedonia",
+      "kind": "journey",
+      "ref": "1 Cor 16:5-7",
+      "text": "Paul plans to travel through Macedonia and then stay the winter with the Corinthians.",
+      "place": "macedonia",
+      "status": "draft"
+    },
+    {
+      "id": "a-wide-door-at-ephesus",
+      "title": "A wide door at Ephesus",
+      "kind": "other",
+      "ref": "1 Cor 16:8-9",
+      "text": "Paul stays in Ephesus until Pentecost, because a great door for work has opened there, with many opponents.",
+      "place": "ephesus",
+      "status": "draft"
+    },
+    {
+      "id": "church-in-their-house",
+      "title": "The church at Aquila and Prisca's",
+      "kind": "meeting",
+      "ref": "1 Cor 16:19",
+      "text": "Aquila and Prisca, with the church that meets at their house, send warm greetings from Asia.",
+      "place": "ephesus",
+      "status": "draft"
+    }
+  ]
+}

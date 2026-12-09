@@ -1,0 +1,40 @@
+{
+  "book": "1-corinthians",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [4, 26],
+      "to": [4, 42],
+      "text": "“I follow Paul,”",
+      "checked": true,
+      "label": "one member"
+    },
+    {
+      "id": "q2",
+      "from": [4, 56],
+      "to": [4, 75],
+      "text": "“I follow Apollos,”",
+      "checked": true,
+      "label": "another member"
+    },
+    {
+      "id": "q3",
+      "from": [19, 78],
+      "to": [19, 120],
+      "text": "“He catches the wise in their craftiness.”",
+      "checked": true,
+      "who": "eliphaz",
+      "note": "Job 5:13, spoken by Job’s friend Eliphaz."
+    },
+    {
+      "id": "q4",
+      "from": [20, 11],
+      "to": [20, 69],
+      "text": "“The Lord knows that the thoughts of the wise are futile.”",
+      "checked": true,
+      "label": "the psalmist",
+      "note": "Psalm 94:11."
+    }
+  ]
+}

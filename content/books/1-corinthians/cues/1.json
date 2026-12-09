@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "name:sosthenes"
+    },
+    {
+      "at": "10-17",
+      "to": "name:chloe"
+    },
+    {
+      "at": "18-31",
+      "to": "idea:the-message-of-the-cross"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Greetings to Corinth",
+      "place": "corinth",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Sosthenes may be the synagogue leader beaten outside Gallio's court in Acts 18:17, though the name was common."
+        },
+        {
+          "at": "2",
+          "text": "Paul calls the church “called to be holy” before he corrects a single one of its problems."
+        }
+      ]
+    },
+    {
+      "at": "10-17",
+      "title": "Quarrels reported",
+      "place": "ephesus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Cephas is the Aramaic form of Peter's name. Both names mean “rock.”"
+        },
+        {
+          "at": "14",
+          "text": "Crispus had led the synagogue in Corinth (Acts 18:8). Gaius may be the host Paul mentions in Romans 16:23."
+        }
+      ]
+    },
+    {
+      "at": "18-31",
+      "title": "Foolishness and power",
+      "place": "corinth",
+      "cast": [],
+      "notes": [
+        {
+          "at": "22",
+          "text": "By “Greeks” Paul means non-Jews in general, not only people from Greece."
+        },
+        {
+          "at": "26",
+          "text": "The church probably had a few well-off members but many ordinary workers and slaves."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "because-of-the-angels-quiz",
+  "idea": "because-of-the-angels",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul assume women do when the church meets?",
+      "choices": [
+        "Stay at home",
+        "Lead temple sacrifices",
+        "Only collect the offering",
+        "Pray and prophesy"
+      ],
+      "answer": 3,
+      "explanation": "“Every woman who prays or prophesies with her head uncovered dishonors her head.”",
+      "ref": "1Cor 11:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "For what reason does Paul say a woman should have a sign of authority on her head?",
+      "choices": [
+        "Because of the weather",
+        "Because of the angels",
+        "Because of the emperor's law",
+        "Because of the Passover"
+      ],
+      "answer": 1,
+      "explanation": "“A woman ought to have a sign of authority on her head, because of the angels.”",
+      "ref": "1Cor 11:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul say about men and women “in the Lord”?",
+      "choices": [
+        "Men need not listen to women",
+        "Women must not pray",
+        "Neither is independent of the other",
+        "They should worship in separate buildings"
+      ],
+      "answer": 2,
+      "explanation": "“In the Lord, however, woman is not independent of man, nor is man independent of woman.”",
+      "ref": "1Cor 11:11",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "When did Catholic church law stop requiring women to cover their heads in church?",
+      "choices": ["1517", "1870", "1945", "1983"],
+      "answer": 3,
+      "explanation": "The 1917 Code of Canon Law required it; the 1983 Code left it out.",
+      "ref": "1Cor 11:5",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "i-follow-paul-quiz",
+  "idea": "i-follow-paul",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who told Paul about the quarrels in Corinth?",
+      "choices": [
+        "Aquila and Priscilla",
+        "Apollos himself",
+        "People from Chloe's household",
+        "A letter from Gallio"
+      ],
+      "answer": 2,
+      "explanation": "“Some from Chloe's household have informed me that there are quarrels among you.”",
+      "ref": "1Cor 1:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How does Paul describe his work and Apollos's work?",
+      "choices": [
+        "One built the walls, the other the roof",
+        "One planted, the other watered, but God made it grow",
+        "One was the shepherd, the other the gatekeeper",
+        "One sowed, the other sold the harvest"
+      ],
+      "answer": 1,
+      "explanation": "“I planted the seed and Apollos watered it, but God made it grow.”",
+      "ref": "1Cor 3:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul tell the church it is, together?",
+      "choices": [
+        "A school of wise teachers",
+        "A new city council",
+        "God's temple, where God's Spirit lives",
+        "A colony of Jerusalem"
+      ],
+      "answer": 2,
+      "explanation": "“You yourselves are God's temple, and … God's Spirit dwells in you.”",
+      "ref": "1Cor 3:16",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did the church in Rome write 1 Clement to Corinth around AD 96?",
+      "choices": [
+        "The church had stopped meeting",
+        "Some members had pushed out the church's elders",
+        "Corinth had been destroyed",
+        "Paul's letter had been lost"
+      ],
+      "answer": 1,
+      "explanation": "1 Clement deals with a new split in which church leaders were removed, and it points back to Paul's letter.",
+      "ref": "1Cor 1:10",
+      "page": 5
+    }
+  ],
+  "status": "draft"
+}

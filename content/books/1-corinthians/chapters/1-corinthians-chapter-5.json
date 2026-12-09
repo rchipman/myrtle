@@ -1,0 +1,37 @@
+{
+  "id": "1-corinthians-chapter-5",
+  "book": "1-corinthians",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does a little leaven do?",
+      "choices": [
+        "Makes the bread sweeter",
+        "Spoils only one corner",
+        "Works through the whole batch of dough",
+        "Nothing at all"
+      ],
+      "answer": 2,
+      "explanation": "“A little leaven works through the whole batch of dough.”",
+      "ref": "1Cor 5:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which festival picture does Paul use in this chapter?",
+      "choices": ["Pentecost", "Passover", "The Day of Atonement", "Purim"],
+      "answer": 1,
+      "explanation": "“Christ, our Passover lamb, has been sacrificed.”",
+      "ref": "1Cor 5:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who does Paul say will judge those outside the church?",
+      "choices": ["The church", "God", "The Roman governor", "No one"],
+      "answer": 1,
+      "explanation": "“God will judge those outside.”",
+      "ref": "1Cor 5:13"
+    }
+  ],
+  "status": "draft"
+}

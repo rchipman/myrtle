@@ -1,0 +1,64 @@
+{
+  "id": "love-builds-up-quiz",
+  "idea": "love-builds-up",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Complete Paul's saying: “Knowledge puffs up, but …”",
+      "choices": [
+        "faith tears down",
+        "wisdom stays humble",
+        "hope endures",
+        "love builds up"
+      ],
+      "answer": 3,
+      "explanation": "“Knowledge puffs up, but love builds up.”",
+      "ref": "1Cor 8:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why would Paul rather never eat meat again?",
+      "choices": [
+        "Because meat was too expensive",
+        "So he does not cause a fellow believer to fall",
+        "Because he was ill",
+        "Because the market was closed"
+      ],
+      "answer": 1,
+      "explanation": "“If what I eat causes my brother to stumble, I will never eat meat again.”",
+      "ref": "1Cor 8:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which meat does Paul say believers may eat without asking questions?",
+      "choices": [
+        "Meat sold in the market",
+        "Only meat eaten at temple meals",
+        "Only meat from Jerusalem",
+        "None at all"
+      ],
+      "answer": 0,
+      "explanation": "“Eat anything sold in the meat market without raising questions of conscience.”",
+      "ref": "1Cor 10:25",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What was a macellum?",
+      "choices": [
+        "A temple of Apollo",
+        "A Roman law court",
+        "A harbor building",
+        "A market for meat and other food"
+      ],
+      "answer": 3,
+      "explanation": "Paul's word for the meat market comes from this Latin name.",
+      "ref": "1Cor 10:25",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

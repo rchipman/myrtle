@@ -1,0 +1,59 @@
+{
+  "id": "you-were-washed-quiz",
+  "idea": "you-were-washed",
+  "book": "1-corinthians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul say right after his list of wrongdoers?",
+      "choices": [
+        "“None of you will ever be forgiven.”",
+        "“Such people never lived in Corinth.”",
+        "“Only outsiders do these things.”",
+        "“And that is what some of you were.”"
+      ],
+      "answer": 3,
+      "explanation": "Paul goes on: “But you were washed, you were sanctified, you were justified.”",
+      "ref": "1Cor 6:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which Corinthian slogan does Paul quote and then answer?",
+      "choices": [
+        "“Knowledge is power.”",
+        "“The gods are many.”",
+        "“Wisdom belongs to the Greeks.”",
+        "“Everything is permissible for me.”"
+      ],
+      "answer": 3,
+      "explanation": "Paul answers that not everything is beneficial and he will not be mastered by anything.",
+      "ref": "1Cor 6:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul call a believer's body?",
+      "choices": [
+        "A temple of the Holy Spirit",
+        "A prison for the soul",
+        "A tent that does not matter",
+        "A gift to the city"
+      ],
+      "answer": 0,
+      "explanation": "“Your body is a temple of the Holy Spirit who is in you.”",
+      "ref": "1Cor 6:19",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which word in Paul's list is first found here in surviving Greek writing?",
+      "choices": ["Agape", "Ekklesia", "Arsenokoitai", "Apostolos"],
+      "answer": 2,
+      "explanation": "Because the word is so rare, translators and scholars disagree about its exact meaning.",
+      "ref": "1Cor 6:9",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

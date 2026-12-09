@@ -1,0 +1,37 @@
+{
+  "id": "1-corinthians-chapter-12",
+  "book": "1-corinthians",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Into what does Paul say all were baptized in one Spirit?",
+      "choices": ["One city", "One synagogue", "One family name", "One body"],
+      "answer": 3,
+      "explanation": "“In one Spirit we were all baptized into one body.”",
+      "ref": "1Cor 12:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does Paul list first among the roles God appointed in the church?",
+      "choices": ["Apostles", "Teachers", "Healers", "Speakers in tongues"],
+      "answer": 0,
+      "explanation": "“God has appointed first of all apostles, second prophets, third teachers.”",
+      "ref": "1Cor 12:28"
+    },
+    {
+      "id": "q3",
+      "prompt": "What can the eye not say to the hand?",
+      "choices": [
+        "“Follow me.”",
+        "“I do not need you.”",
+        "“You are greater.”",
+        "“Be quiet.”"
+      ],
+      "answer": 1,
+      "explanation": "The eye cannot say to the hand, “I do not need you.”",
+      "ref": "1Cor 12:21"
+    }
+  ],
+  "status": "draft"
+}
