@@ -1,0 +1,82 @@
+# The Whole Story: rewrite, narration and guided playback
+
+Rob (9 December 2026): once every book is hydrated, rewrite The Whole Story
+so it feels coherent from end to end. Outline first, agree it, then write,
+then narrate with Gemini and wire the interface to follow the voice.
+
+## Order of work
+
+1. **Outline** (after the last book, Revelation). One document: the 7 arcs,
+   every session's title, its one-line point, the ideas and verses it draws
+   on, its spotlight person or place, its picture, and the thread that ties it
+   to the session before and after. Rob reviews and changes it before any
+   writing.
+2. **Write** the sessions from the agreed outline, all four Gospels for the
+   Jesus arc (today it draws only on Mark), the existing 8 Genesis sessions
+   reworked to fit. Drafts ship marked draft.
+3. **Script**: every session gets a narration script alongside its text (see
+   below). Rob hears a sample session before the rest are voiced.
+4. **Voice** with Gemini TTS through Batch: one narrator (Sulafat, a style
+   between grandmother storyteller and lively teacher). Bible quotes are not
+   voiced by Gemini: they play Bob Souer's BSB narration from the verse
+   timings already in data/audio/bsb.
+5. **Guided playback**: the interface follows the voice.
+6. **Ambience**: a scene vignette, music and sound bed per session, ducked
+   under the voice.
+
+## Arcs (draft, agreed in principle)
+
+| Arc | Title                     | Covers                           | Sessions  |
+| --- | ------------------------- | -------------------------------- | --------- |
+| 1   | In the Beginning          | Creation, the patriarchs         | about 8   |
+| 2   | Out of Egypt              | Exodus to the edge of the land   | about 5   |
+| 3   | A Land and a King         | Joshua, judges, Saul, David      | about 6   |
+| 4   | Kingdoms Fall and Rise    | Divided kingdom, exile, return   | about 6   |
+| 5   | The King Has Come         | The Gospels                      | about 8   |
+| 6   | To the Ends of the Earth  | Acts and the letters             | about 5   |
+| 7   | All Things New            | Revelation                       | about 2   |
+
+Each arc earns its own award (meaning card and verse); the Whole Story award
+stays as the award for finishing all seven. The board shows "Arc N of 7".
+Session URLs stay `/path/<session>`.
+
+## What the narrator says (beyond the written text)
+
+The script is the session text plus short spoken links the reader never sees
+written down:
+
+- **Welcome and recap**: where we are in the story, what came before.
+- **Quote lead-ins**: "Listen to Genesis chapter 1, verse 31." Then the BSB
+  narration plays the exact verses.
+- **Pictures**: what the painting or image shows, who made it and when, and
+  one line of its history.
+- **Quiz**: an introduction ("Let's see what stuck"), and after each answer a
+  short reinforcement of why the right answer is right, for right and wrong
+  choices alike.
+- **Reflect**: the question read aloud, then a pause.
+- **Award**: a voiced moment for each arc award and the final award, reading
+  its meaning and verse.
+- **Hand-off**: a line pointing ahead to the next session.
+
+Generated lines follow the reader copy rules: grade 8 to 10, no em dashes,
+no gore, drafts marked draft.
+
+## Guided playback (code)
+
+- **Script format**: each session gets a list of steps. Each step names what
+  is on screen (title, idea card, picture, verse, quiz question, reflect,
+  award) and what plays (a narrator clip, or a BSB verse range).
+- **Player**: plays steps in order, advances the slides as each clip ends,
+  highlights the verse words in time with the BSB timings, waits on quiz
+  questions and reflect, and resumes after the reader answers.
+- **Controls**: play and pause, back and forward a step, a captions view,
+  and a way to read without the voice. Progress counts the same either way.
+- **Audio files**: narrator clips stored per session and step, so a changed
+  line only revoices that clip.
+- **Ambience**: the session's sound bed under the voice, lowered while
+  anyone speaks.
+
+## Cost
+
+A 3½-minute session cost about 5 cents to voice at full price, and Batch
+halves it. About 40 sessions with the extra spoken links is a few dollars.
