@@ -32,6 +32,8 @@ export function ScenePreview({
 }) {
   const box = useRef<HTMLDialogElement>(null);
   const [at, setAt] = useState(0);
+  // the whole picture loads only once it is opened (the page has 160 of them)
+  const [open, setOpen] = useState(false);
   const srcs = images ?? bands.map((b) => `/art/atlas/band-${b}.webp`);
   const many = srcs.length > 1;
   const src = (i: number) => srcs[i];
@@ -49,6 +51,7 @@ export function ScenePreview({
             type="button"
             onClick={() => {
               setAt(i);
+              setOpen(true);
               box.current?.showModal();
             }}
             aria-label={`See ${label(i)} whole`}
@@ -75,6 +78,7 @@ export function ScenePreview({
       <dialog
         ref={box}
         aria-label={label(at)}
+        onClose={() => setOpen(false)}
         onClick={(e) => {
           if (!(e.target as Element).closest("button")) box.current?.close();
         }}
@@ -86,17 +90,19 @@ export function ScenePreview({
         className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none flex-col bg-page p-0 text-ink open:flex backdrop:bg-black/60 backdrop:backdrop-blur-sm"
       >
         <div className="relative flex min-h-0 flex-1 cursor-zoom-out items-center justify-center p-4 sm:p-10">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={src(at)}
-            alt={label(at)}
-            width={size[0]}
-            height={size[1]}
-            className={cn(
-              "max-h-full w-auto max-w-full object-contain",
-              !images && "mix-blend-multiply",
-            )}
-          />
+          {open && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={src(at)}
+              alt={label(at)}
+              width={size[0]}
+              height={size[1]}
+              className={cn(
+                "max-h-full w-auto max-w-full object-contain",
+                !images && "mix-blend-multiply",
+              )}
+            />
+          )}
         </div>
         <div className="flex shrink-0 items-center justify-center gap-4 px-6 pb-6 font-ui text-sm text-ink-muted">
           {many && (

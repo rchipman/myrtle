@@ -5,27 +5,13 @@ import { Celebrations } from "@/components/progress/celebration";
 import { SiteFooter } from "@/components/shell/site-footer";
 import { SiteHeader } from "@/components/shell/site-header";
 import { pathIndex } from "@/lib/content/paths";
-import {
-  cardTitles,
-  journeyAwards,
-  journeyBookEras,
-  journeyCatalog,
-  journeyStations,
-} from "@/lib/content/site-content";
 import { CONTAINER } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
 export default function SiteLayout({ children }: LayoutProps<"/">) {
-  const journey = {
-    catalog: journeyCatalog(),
-    stations: journeyStations(),
-    awards: journeyAwards(),
-    bookEras: journeyBookEras(),
-    cardTitles: cardTitles(),
-  };
   return (
     <PathProvider path={pathIndex()}>
-      <SiteHeader journey={journey} />
+      <SiteHeader />
       {/* overflow-x: clip lets the hero chart bleed past the gutter without a scrollbar. */}
       <div className="overflow-x-clip">
         <main
@@ -45,7 +31,7 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
         <SiteFooter />
       </div>
       <DepthDefaults />
-      <Celebrations data={journey} />
+      <Celebrations />
     </PathProvider>
   );
 }

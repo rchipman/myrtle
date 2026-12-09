@@ -1,6 +1,8 @@
 /**
  * Crops each approved portrait, and every stand-in placeholder, into web tokens:
  *   {id}-medallion.webp  (640px) — the painted circle, trimmed inside the brushed edge
+ *   {id}-medallion-sm.webp (192px) — the same circle for tokens of 96px and
+ *                        under (the site audit: 640px files shown at 56px)
  *   {id}-bust.webp       (256px) — face-centred bust for rows, cards and pins
  *   {id}-face.webp       (128px) — the face alone, for tokens of 40px and under,
  *                        where a bust leaves the face too small (places: the bust)
@@ -71,6 +73,10 @@ for (const p of manifest.portraits) {
     .resize(640, 640)
     .webp({ quality: 82 })
     .toFile(path.join(outDir, `${p.id}-medallion.webp`));
+  await sharp(path.join(outDir, `${p.id}-medallion.webp`))
+    .resize(192, 192)
+    .webp({ quality: 80 })
+    .toFile(path.join(outDir, `${p.id}-medallion-sm.webp`));
   await sharp(src)
     .extract(box(width, height, p.focus[0], p.focus[1] + b.dy, b.size))
     .resize(256, 256)

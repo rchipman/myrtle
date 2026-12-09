@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Letterhead, MyrtleMarkSmall } from "@/components/myrtle/brand";
-import type { JourneyData } from "@/lib/progress/hooks";
 import { JourneyBadge } from "./journey-badge";
 import { NavLinks } from "./nav-links";
 import { StoryRibbon } from "./story-ribbon";
@@ -8,7 +7,7 @@ import { eraDoorIds } from "@/lib/content/era-door";
 import { CONTAINER } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
-export function SiteHeader({ journey }: { journey: JourneyData }) {
+export function SiteHeader() {
   return (
     <header>
       <a
@@ -35,12 +34,10 @@ export function SiteHeader({ journey }: { journey: JourneyData }) {
           aria-label="Main"
           className="order-3 -mx-2 w-full overflow-x-auto [scrollbar-width:none] md:order-none md:mx-0 md:ml-auto md:w-auto"
         >
-          <NavLinks
-            journey={<JourneyBadge data={journey} className="max-md:hidden" />}
-          />
+          <NavLinks journey={<JourneyBadge className="max-md:hidden" />} />
         </nav>
         <div className="flex items-center gap-2 max-md:ml-auto">
-          <JourneyBadge data={journey} compact className="md:hidden" />
+          <JourneyBadge compact className="md:hidden" />
         </div>
       </div>
       <StoryRibbon doors={eraDoorIds()} />

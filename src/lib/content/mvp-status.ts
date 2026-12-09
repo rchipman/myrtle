@@ -151,10 +151,16 @@ export const COLUMNS = [
     hint: "Author, date, manuscripts, setting",
   },
   {
+    id: "cardBack",
+    group: "Pictures",
+    label: "Card back",
+    hint: "The deck's back: the book's scene and its cast medallions, no new art; uncollected cards show it face down (Rob, 2026-12-09)",
+  },
+  {
     id: "ideaArt",
     group: "Pictures",
-    label: "Idea pictures",
-    hint: "Key ideas with a picture",
+    label: "Card fronts",
+    hint: "Key ideas with their own picture; the rest show a cast medallion until one is found or made",
   },
   {
     id: "chapterArt",
@@ -378,6 +384,10 @@ export function bookMatrix(): BookRow[] {
         of: 1,
       },
       overviewArt: { n: overview, of: 4 },
+      cardBack: {
+        n: existsSync(at("public/art/books", slug, "card-back.webp")) ? 1 : 0,
+        of: 1,
+      },
       ideaArt: {
         n: Object.keys(ideaArt).filter((k) => k.startsWith(`${slug}/`)).length,
         of: ideas.length || undefined,
@@ -644,6 +654,12 @@ export const AUDIT: readonly {
     summary:
       "The Atlas now has its own section here. It showed one gap: the 94 powers in the era borders have no cards (content/powers.json was planned on 2026-12-07 but never written), so clicking a power opens nothing. To bring to Rob after the audit.",
   },
+  {
+    date: "2026-12-09",
+    title: "Lighter pages",
+    summary:
+      "Every page carried the whole journey catalog (about 460 KB) for the header badge; it now loads once per visit from /api/journey, so a page like /beyond fell from 643 KB to 141 KB. The art page no longer downloads all 164 full-size scene images up front (16 MB); each loads when opened. Small medallions use a new 192px file instead of the 640px one (1.7 MB for all 217, against 12 MB). Production builds read the content once instead of once per page.",
+  },
 ];
 
 export const NEEDS_ROB = [
@@ -651,6 +667,7 @@ export const NEEDS_ROB = [
   "Check the myrtle-feedback@tinyforestlabs.com mailbox exists",
   "Spend: the quiz checker (about $110 for 3,600 questions) and art",
   "Whether entity paths (goal 3) mean what we took them to mean",
+  "Card backs: the look of one deck's back (book scene and cast medallions), mocked up for you before the other 65. Cards not yet collected lie face down, collected ones face up, so progress shows at a glance",
 ];
 
 /**

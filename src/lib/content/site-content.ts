@@ -44,7 +44,26 @@ import type {
 } from "./schema";
 import { isWorkQuote } from "./schema";
 
-export const getContent = cache(() => withClips(loadContentOrThrow()));
+/**
+ * The content, read and checked once per process in a production build or
+ * server (the audit, 2026-12-09: React's cache lasts one render, so each of the
+ * ~2,900 pages re-read and re-parsed all of it). React's cache does nothing
+ * outside a render, so a route handler (/api/journey) re-parsed it on every
+ * call, dozens of times; in dev one read is kept for a few seconds instead, so
+ * edits still show up on reload.
+ */
+let loaded: ReturnType<typeof withClips> | undefined;
+const DEV_KEEP_MS = 5000;
+export const getContent = cache(() => {
+  if (process.env.NODE_ENV === "production")
+    return (loaded ??= withClips(loadContentOrThrow()));
+  if (!loaded) {
+    loaded = withClips(loadContentOrThrow());
+    // a timer, not Date.now(), which Cache Components flags in a prerender
+    setTimeout(() => (loaded = undefined), DEV_KEEP_MS).unref?.();
+  }
+  return loaded;
+});
 
 /**
  * Names the narrator says (Rob, 2026-12-08: "slice out pronunciations from

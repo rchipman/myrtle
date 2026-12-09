@@ -3,13 +3,6 @@ import { PathProvider } from "@/components/path/path-context";
 import { Celebrations } from "@/components/progress/celebration";
 import { JourneyDataProvider } from "@/components/shell/journey-badge";
 import { pathIndex } from "@/lib/content/paths";
-import {
-  cardTitles,
-  journeyAwards,
-  journeyBookEras,
-  journeyCatalog,
-  journeyStations,
-} from "@/lib/content/site-content";
 
 /**
  * Focus mode: a Path session or a milestone review fills the screen, with no
@@ -18,16 +11,9 @@ import {
  * away from the one thing on screen.
  */
 export default function FocusLayout({ children }: LayoutProps<"/">) {
-  const journey = {
-    catalog: journeyCatalog(),
-    stations: journeyStations(),
-    awards: journeyAwards(),
-    bookEras: journeyBookEras(),
-    cardTitles: cardTitles(),
-  };
   return (
     <PathProvider path={pathIndex()}>
-      <JourneyDataProvider data={journey}>
+      <JourneyDataProvider>
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded focus:bg-surface-raised focus:px-3 focus:py-2 focus:font-ui focus:text-sm"
@@ -38,7 +24,7 @@ export default function FocusLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <DepthDefaults />
-        <Celebrations data={journey} />
+        <Celebrations />
       </JourneyDataProvider>
     </PathProvider>
   );

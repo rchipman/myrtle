@@ -93,10 +93,17 @@ export function Portrait({
       }}
     >
       <Image
-        // at 40px and under a bust leaves the face too small: the face crop
+        // at 40px and under a bust leaves the face too small: the face crop;
+        // a medallion shown at 96px or less takes the 192px file
         src={portraitSrc(
           id,
-          variant === "bust" && size <= 40 ? "face" : variant,
+          variant === "bust"
+            ? size <= 40
+              ? "face"
+              : "bust"
+            : size * (readingScale ? 1.5 : 1) <= 96
+              ? "medallion-sm"
+              : "medallion",
         )}
         alt={alt ?? ""}
         width={size}
