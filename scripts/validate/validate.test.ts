@@ -317,6 +317,7 @@ describe("content validator", () => {
       source: `docs/art/scenes/${id}.png`,
       focus: [0.5, 0.5],
       calm: "top-left",
+      model: "pro",
       review: "approved",
       ...over,
     });
