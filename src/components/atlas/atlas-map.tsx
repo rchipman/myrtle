@@ -363,9 +363,12 @@ export function AtlasMap({
     [pinned, zoomFor, padding],
   );
 
-  /** Frames a set of places (all of them when empty). */
+  /** Frames a set of places (all of them when empty). `drift`: the
+   * reading's slow wander (below) will play over the frame, so leave room
+   * for it and the medallions (Rob, 2026-12-08: "make sure there is enough
+   * margin for the parallax effect not to lose the medallions"). */
   const frame = useCallback(
-    (set: Spot[], jump = false) =>
+    (set: Spot[], jump = false, drift = false) =>
       // after React has drawn what changed (an era's timeline in the dock,
       // a slide-out), so the padding sees the map as it will be
       requestAnimationFrame(() =>
@@ -392,10 +395,12 @@ export function AtlasMap({
             ],
             {
               // a little more on the right: labels run that way
-              padding: fitPadding(m, {
-                ...padding(),
-                right: padding().right + 72,
-              }),
+              padding: fitPadding(
+                m,
+                drift
+                  ? roomToDrift(m, padding())
+                  : { ...padding(), right: padding().right + 72 },
+              ),
               maxZoom: 10,
               duration: jump || reduceMotion() ? 0 : 1200,
             },
@@ -433,7 +438,7 @@ export function AtlasMap({
     // the chapter's small map shows them (Rob, 2026-12-08: "i would assume
     // they would be the same")
     const all = pinned.filter((p) => ids.includes(p.id));
-    if (all.length > 1) frame(all);
+    if (all.length > 1) frame(all, false, true);
   });
   useEffect(() => {
     const on = (e: Event) => followReading(e);
@@ -1182,7 +1187,8 @@ export function AtlasMap({
     const ids = new Set(named);
     if (focus) ids.add(focus);
     const set = pinned.filter((p) => ids.has(p.id));
-    if (set.length) frame(set);
+    // the wander goes on while the reading plays
+    if (set.length) frame(set, false, scene.on);
   });
   useEffect(() => {
     const c = cover.current;
@@ -1210,6 +1216,7 @@ export function AtlasMap({
     };
     m.on("movestart", mine);
     const LEG = 20000;
+    // DRIFT (top of file): the reach of each leg, which roomToDrift leaves
     let k = 0;
     let base = 0;
     let mid = m.getCenter();
@@ -1220,7 +1227,7 @@ export function AtlasMap({
       const a = (k * Math.PI) / 3;
       m.easeTo({
         center: mid,
-        offset: [Math.cos(a) * 46, Math.sin(a) * 28],
+        offset: [Math.cos(a) * DRIFT.x, Math.sin(a) * DRIFT.y],
         // several places framed together: never in past the frame, or
         // they drift off the edges
         zoom: several.current
@@ -2294,6 +2301,35 @@ function Cinema({ scene, onLeave }: { scene: MiniScene; onLeave: () => void }) {
  * its own first, with what is on screen kept where it is, and the fit is
  * given none of its own.
  */
+/** How far the reading's slow wander takes the map from its rest, in px. */
+const DRIFT = { x: 46, y: 28 };
+/** Half a named medallion (56px), with its ring and shadow. */
+const MEDAL_HALF = 34;
+
+/**
+ * Padding for a frame the wander will play over: each side gains the
+ * drift and half a medallion, so the places stay whole on screen at every
+ * point of the loop. The right side also keeps the names, which run that
+ * way. On a short or narrow screen the extra shrinks so the places still
+ * fit, with at least 120px of open map between the paddings.
+ */
+function roomToDrift(
+  m: MlMap,
+  base: { top: number; bottom: number; left: number; right: number },
+) {
+  const { clientWidth: w, clientHeight: h } = m.getContainer();
+  const fit = (want: number, open: number) =>
+    Math.max(0, Math.min(want, Math.floor((open - 120) / 2)));
+  const y = fit(DRIFT.y + MEDAL_HALF, h - base.top - base.bottom);
+  const x = fit(DRIFT.x + MEDAL_HALF, w - base.left - base.right - 72);
+  return {
+    top: base.top + y,
+    bottom: base.bottom + y,
+    left: base.left + x,
+    right: base.right + 72 + x,
+  };
+}
+
 function fitPadding(
   m: MlMap,
   want: { top: number; bottom: number; left: number; right: number },
