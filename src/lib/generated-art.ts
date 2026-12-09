@@ -122,7 +122,7 @@ function nameTally(): Tally {
   const tally: Tally = new Map();
   for (const e of nameEntries().values()) {
     if (own.has(e.id) || e.id === "lord") continue;
-    const id = standIn(nameStandInKind(e));
+    const id = standIn(nameStandInKind(e), e.id);
     if (!id) continue;
     const [osis, ch] = (e.first ?? "").split(".");
     const chapter = Number(ch);

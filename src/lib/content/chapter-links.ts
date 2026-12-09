@@ -250,7 +250,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
                 stagePortrait(`${own.kind}:${own.id}`, osis, chapter, v) ??
                 own.portrait,
             }
-          : withPortrait(standIn(nameStandInKind(e)))),
+          : withPortrait(standIn(nameStandInKind(e), e.id))),
         links,
       });
     }

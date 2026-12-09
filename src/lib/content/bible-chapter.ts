@@ -69,7 +69,7 @@ function viewFor(e: NameEntry, ours: Map<string, MentionView>): MentionView {
     glossary: false,
     mark: markOfName(e),
     // no art of its own: the stand-in for its kind and time, never a letter
-    portrait: standIn(nameStandInKind(e)),
+    portrait: standIn(nameStandInKind(e), e.id),
   };
 }
 

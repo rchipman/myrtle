@@ -37,7 +37,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { basename, join, relative } from "node:path";
 import { z } from "zod";
-import { ERA_PLACE } from "../art";
+import { ERA_PLACE, standInTake } from "../art";
 import {
   Award,
   BeyondEra,
@@ -520,7 +520,7 @@ function fillPlaceholders(content: Content) {
           ? "concept"
           : undefined);
     if (kind && ready.has(`placeholder-${kind}`))
-      e.portrait = `placeholder-${kind}`;
+      e.portrait = standInTake(`placeholder-${kind}`, e.id);
   }
   // Journey stations without a painting show their era's setting.
   for (const s of content.stations) {

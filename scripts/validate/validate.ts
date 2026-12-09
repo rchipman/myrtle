@@ -254,7 +254,8 @@ export function validate(
   for (const p of content.portraits.filter((p) => p.placeholder))
     if (
       !(PLACEHOLDER_KINDS as readonly string[]).includes(
-        p.id.replace(/^placeholder-/, ""),
+        // a second take of a kind (standInTake): placeholder-<kind>-b
+        p.id.replace(/^placeholder-/, "").replace(/-b$/, ""),
       ) &&
       !p.id.startsWith("placeholder-canon-") &&
       !p.id.startsWith("placeholder-hub-") &&

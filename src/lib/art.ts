@@ -29,9 +29,27 @@ export function portraitSrc(
  * undefined if there is none. Stand-ins awaiting Rob's review show while
  * drafts do (SHOW_DRAFTS).
  */
-export function standIn(kind: PlaceholderKind | undefined): string | undefined {
+export function standIn(
+  kind: PlaceholderKind | undefined,
+  seed?: string,
+): string | undefined {
   const p = kind && portraits.get(`placeholder-${kind}`);
-  return p && (p.review === "approved" || SHOW_DRAFTS) ? p.id : undefined;
+  if (!p || !(p.review === "approved" || SHOW_DRAFTS)) return undefined;
+  return seed ? standInTake(p.id, seed) : p.id;
+}
+
+/**
+ * A stand-in with a second take ("placeholder-man-b", the Flash take not
+ * chosen first) shows it for about half the people who use it, picked by
+ * their id so each always gets the same one (Rob, 2026-12-09: more variety
+ * among the stand-ins).
+ */
+export function standInTake(id: string, seed: string): string {
+  const b = portraits.get(`${id}-b`);
+  if (!b || !(b.review === "approved" || SHOW_DRAFTS)) return id;
+  let h = 0;
+  for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return h % 2 ? b.id : id;
 }
 
 /** The sections of the generated art page a portrait can sit in. */
