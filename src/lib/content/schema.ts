@@ -219,6 +219,25 @@ export const PLACEHOLDER_KINDS = [
   "soldier-roman",
   "official",
   "prophet",
+  // more faces for variety (Rob, 2026-12-09: no repeated face in a book's key players)
+  "fisherman",
+  "disciple-old",
+  "disciple-young",
+  "pharisee",
+  "greek",
+  "tax-collector",
+  "king-old",
+  "king-young",
+  "king-foreign",
+  "woman-old",
+  "woman-young",
+  "prophetess",
+  "woman-wealthy",
+  "elder",
+  "young-man",
+  "farmer",
+  "commander",
+  "champion-foreign",
   // speakers named only by a label (Rob, 2026-12-09: groups that speak, crowds)
   "crowd",
   "crowd-first-century",
@@ -629,6 +648,12 @@ export const PortraitAsset = z.object({
    * only the AI sketches (its entity's `placeholder`; Rob, 2026-12-07).
    */
   standIn: z.enum(PLACEHOLDER_KINDS).optional(),
+  /**
+   * This painting's own sketch (a portrait id), shown in its place instead
+   * of the generic stand-in when the reader keeps only the AI sketches, so
+   * Paul is drawn as Paul (Rob, 2026-12-09).
+   */
+  sketch: Id.optional(),
   source: z.string(),
   accent: z.string().regex(/^#[0-9a-fA-F]{6}$/),
   accentName: z.string(),

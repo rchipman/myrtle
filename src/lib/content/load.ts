@@ -494,7 +494,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     }
     content.eras.sort((a, b) => a.order - b.order);
   }
-  fillPlaceholders(content);
+  fillPlaceholders(content, standInFaces(root));
   return { content, issues };
 }
 
@@ -504,7 +504,21 @@ export function loadContent(root = join(process.cwd(), "content")): {
  * places the one they name. Stand-ins still awaiting Rob's review show
  * while drafts do (SHOW_DRAFTS).
  */
-function fillPlaceholders(content: Content) {
+/**
+ * The stand-in each person and place without art of its own wears, chosen so
+ * a book's key players and key places never share one (content/art/stand-in-faces.json, written by
+ * npm run art:stand-ins).
+ */
+function standInFaces(root: string): Map<string, string> {
+  const file = join(root, "art/stand-in-faces.json");
+  if (!existsSync(file)) return new Map();
+  const raw = JSON.parse(readFileSync(file, "utf8")) as {
+    faces?: Record<string, string>;
+  };
+  return new Map(Object.entries(raw.faces ?? {}));
+}
+
+function fillPlaceholders(content: Content, faces: Map<string, string>) {
   const ready = new Set(
     content.portraits
       .filter((p) => p.placeholder && (p.review === "approved" || SHOW_DRAFTS))
@@ -519,8 +533,10 @@ function fillPlaceholders(content: Content) {
         : e.kind === "theme"
           ? "concept"
           : undefined);
-    if (kind && ready.has(`placeholder-${kind}`))
-      e.portrait = standInTake(`placeholder-${kind}`, e.id);
+    if (!kind || !ready.has(`placeholder-${kind}`)) continue;
+    const face = faces.get(`${e.kind}:${e.id}`);
+    e.portrait =
+      face && ready.has(face) ? face : standInTake(`placeholder-${kind}`, e.id);
   }
   // Journey stations without a painting show their era's setting.
   for (const s of content.stations) {

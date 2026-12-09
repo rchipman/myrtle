@@ -1,0 +1,35 @@
+{
+  "kind": "person",
+  "id": "simon-the-zealot",
+  "name": "Simon the Zealot",
+  "portrait": "sketch-simon-the-zealot",
+  "say": {
+    "respell": "SY-mun the ZEL-ut"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Σίμων ὁ ζηλωτής",
+    "translit": "Simōn ho zēlōtēs"
+  },
+  "aliases": ["Simon the Cananaean"],
+  "placeholder": "man-first-century",
+  "summary": "One of the Twelve, called the Zealot to tell him apart from Simon Peter. The name may mean he was once zealous for the Law or for freeing Israel from Rome.",
+  "claims": [
+    {
+      "text": "Simon is named among the twelve apostles, called the Zealot or the Cananaean.",
+      "certainty": "scripture",
+      "refs": ["Matthew 10:4", "Mark 3:18", "Luke 6:15"]
+    },
+    {
+      "text": "He waited and prayed with the others in the upper room after the ascension.",
+      "certainty": "scripture",
+      "refs": ["Acts 1:13-14"]
+    }
+  ],
+  "tags": {
+    "passages": ["Matthew 10:4", "Mark 3:18", "Luke 6:15", "Acts 1:13"],
+    "people": ["jesus"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

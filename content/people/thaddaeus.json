@@ -1,0 +1,45 @@
+{
+  "kind": "person",
+  "id": "thaddaeus",
+  "name": "Thaddaeus",
+  "portrait": "sketch-thaddaeus",
+  "say": {
+    "respell": "THAD-ee-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Θαδδαῖος",
+    "translit": "Thaddaios"
+  },
+  "aliases": ["Judas son of James"],
+  "placeholder": "man-first-century",
+  "summary": "One of the Twelve. Matthew and Mark call him Thaddaeus; Luke and Acts seem to call the same man Judas son of James. In John he asks Jesus a question at the Last Supper.",
+  "claims": [
+    {
+      "text": "Thaddaeus is named among the twelve apostles in Matthew and Mark.",
+      "certainty": "scripture",
+      "refs": ["Matthew 10:3", "Mark 3:18"]
+    },
+    {
+      "text": "Where Matthew and Mark name Thaddaeus, Luke's list of the Twelve has Judas son of James instead.",
+      "certainty": "scripture",
+      "refs": ["Luke 6:16", "Acts 1:13"]
+    },
+    {
+      "text": "Judas (not Iscariot) asked Jesus why he would show himself to the disciples and not to the world.",
+      "certainty": "scripture",
+      "refs": ["John 14:22"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Matthew 10:3",
+      "Mark 3:18",
+      "Luke 6:16",
+      "John 14:22",
+      "Acts 1:13"
+    ],
+    "people": ["jesus"]
+  },
+  "status": "draft"
+}

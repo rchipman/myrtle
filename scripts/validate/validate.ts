@@ -239,6 +239,8 @@ export function validate(
         `${p.id}`,
         "no section of the generated art page shows it: give it one in portraitShelf (src/lib/art.ts)",
       );
+    if (p.sketch && !content.portraits.some((q) => q.id === p.sketch))
+      err(p.file, `${p.id}.sketch`, `no portrait "${p.sketch}"`);
     for (const [i, s] of (p.stages ?? []).entries()) {
       if (!BOOK_BY_OSIS.has(s.book))
         err(p.file, `${p.id}.stages[${i}].book`, `unknown book "${s.book}"`);
@@ -254,11 +256,13 @@ export function validate(
   for (const p of content.portraits.filter((p) => p.placeholder))
     if (
       !(PLACEHOLDER_KINDS as readonly string[]).includes(
-        // a second take of a kind (standInTake): placeholder-<kind>-b
-        p.id.replace(/^placeholder-/, "").replace(/-b$/, ""),
+        // another take of a kind (standInTake): placeholder-<kind>-b to -h
+        p.id.replace(/^placeholder-/, "").replace(/-[b-h]$/, ""),
       ) &&
       !p.id.startsWith("placeholder-canon-") &&
       !p.id.startsWith("placeholder-hub-") &&
+      // a named person's or place's own sketch (Rob, 2026-12-09)
+      !p.id.startsWith("sketch-") &&
       !(
         p.kind === "theme" &&
         themeIds.has(p.id.replace(/^placeholder-theme-/, ""))
@@ -516,6 +520,13 @@ export function validate(
 
   // ---- books
   for (const b of content.books) {
+    // Every book page and idea page draws the book's own sketch.
+    if (!fileExists(`/art/covers/sketch/books/${b.id}.webp`))
+      err(
+        b.file,
+        "sketch",
+        `no sketch at public/art/covers/sketch/books/${b.id}.webp`,
+      );
     if (!parseRef(b.osis) || parseRef(b.osis)!.ranges[0].start.book !== b.osis)
       err(b.file, "osis", `"${b.osis}" is not an OSIS book id`);
     if (!eraIds.has(b.storyPlace))

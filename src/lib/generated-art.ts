@@ -38,7 +38,7 @@ import { allScenes, eraSceneId } from "@/lib/scenes";
 import { spineArt } from "@/lib/spine-sketch";
 import type { SpeechFile } from "@/lib/speech-tags";
 import { bookSketchSrc, eraSketchSrc } from "@/components/myrtle/era-sketch";
-import { ERAS, type EraId } from "@/lib/story";
+import { ERAS } from "@/lib/story";
 
 export const MODELS: Record<
   ImageModel,
@@ -275,7 +275,8 @@ export function portraitUses(): Map<string, ArtUses> {
 
 /** A portrait's subject, or a stand-in's kind in plain words. */
 export function nameOfPortrait(p: PortraitAsset): string {
-  if (!p.placeholder) {
+  // a named sketch is a stand-in by its look, but has a subject
+  if (!p.placeholder || p.id.startsWith("sketch-")) {
     const [kind, id] = p.entity.split(":");
     const name =
       getContent().entities.find((e) => e.kind === kind && e.id === id)?.name ??
@@ -453,7 +454,7 @@ export function coverSketches(): {
   // the top of each book's page and its key ideas' pages: its own, else its
   // era's (components/myrtle/era-sketch.tsx)
   for (const b of books)
-    push(bookSketchSrc(b.id, b.storyPlace as EraId), {
+    push(bookSketchSrc(b.id), {
       label: `The ${b.title} page`,
       href: `/read/${b.id}`,
     });

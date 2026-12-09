@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { createElement } from "react";
-import { getPortrait, portraitSrc, standIn } from "@/lib/art";
+import { getPortrait, namedSketch, portraitSrc, standIn } from "@/lib/art";
 import { PLACEHOLDER_KINDS, type PlaceholderKind } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import {
@@ -129,7 +129,8 @@ function SketchTwin({
   locked: boolean;
   inset: number;
 }) {
-  const sketch = !asset.placeholder && standIn(asset.standIn);
+  const sketch =
+    !asset.placeholder && (namedSketch(asset.sketch) ?? standIn(asset.standIn));
   if (!sketch) return null;
   return (
     <Image

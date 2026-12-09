@@ -191,6 +191,7 @@ export default async function Page() {
   const named = by("portraits");
   const proStandIns = by("pro-stand-ins");
   const people = by("people");
+  const namedSketches = by("named-sketches");
   const stages = by("stages");
   const placeSketches = by("place");
   const themes = by("theme");
@@ -329,6 +330,19 @@ export default async function Page() {
           note="Stand-ins for callings, peoples, crowds and heavenly beings, so a name with no portrait still has a figure with no face."
         >
           <Medallions items={people} />
+        </Group>
+      ),
+    },
+    {
+      model: "flash",
+      images: namedSketches.length,
+      node: (
+        <Group
+          id="flash-named-sketches"
+          title="Named sketches"
+          note="The main people and places drawn in the sketch style, each recognisable by dress and emblem, faceless like the rest. They stand in for the paintings when only sketches show."
+        >
+          <Medallions items={namedSketches} />
         </Group>
       ),
     },

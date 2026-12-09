@@ -32,7 +32,6 @@ import { ideaPageArt } from "@/lib/idea-art";
 import { IdeaNeighbour } from "@/components/myrtle/idea-neighbour";
 import { bookArt } from "@/lib/book-art";
 import { bookSketchSrc } from "@/components/myrtle/era-sketch";
-import type { EraId } from "@/lib/story";
 
 /** "In this idea", grouped as on the opened book's people-and-places page. */
 const GROUPS = [
@@ -117,10 +116,6 @@ export default async function Page({
   const entities = taggedEntities(idea.tags);
   const facts = factsForIdea(visibleFacts(), idea).map(factView);
 
-  // the backdrop: the book's own sketch, as on the book's page, else the
-  // sketch of the era this part of the book is set in
-  const era = (arc?.era ?? book.storyPlace) as EraId;
-
   // its first picture; else one of its tiles; else the book's own painting,
   // so the front page never shows an empty frame
   const own = ideaPageArt(book.id, idea.id).find((s) => s.image);
@@ -136,7 +131,7 @@ export default async function Page({
       <div
         aria-hidden
         className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[30rem] w-screen -translate-x-1/2 bg-cover bg-[center_40%] opacity-30 mask-b-from-30% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
-        style={{ backgroundImage: `url(${bookSketchSrc(book.id, era)})` }}
+        style={{ backgroundImage: `url(${bookSketchSrc(book.id)})` }}
       />
       {/* No breadcrumb, as on the book's page: one way back, to this idea's
           place in the book, and the book's chapters and ideas to jump to */}

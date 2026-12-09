@@ -150,7 +150,7 @@ export default async function BookOverviewPage({
         aria-hidden
         className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[36rem] w-screen -translate-x-1/2 bg-cover bg-[center_35%] opacity-35 mask-b-from-40% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
         style={{
-          backgroundImage: `url(${bookSketchSrc(book.id, (found.storyPlace ?? "kingdom") as EraId)})`,
+          backgroundImage: `url(${bookSketchSrc(book.id)})`,
         }}
       />
       {/* The cover: the words on the left, centred on the painting framed
@@ -416,10 +416,7 @@ export default async function BookOverviewPage({
       {catalog?.chapters?.length === chapters && (
         <BookTestPanel
           id="test"
-          sketch={bookSketchSrc(
-            book.id,
-            (found.storyPlace ?? "kingdom") as EraId,
-          )}
+          sketch={bookSketchSrc(book.id)}
           book={book.id}
           osis={book.osis}
           title={book.title}

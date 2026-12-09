@@ -539,7 +539,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
     {
       id: "beyond",
       title: "Beyond: 5 to 8 more paths",
-      done: "Besides How We Got the Bible.",
+      done: "Besides How We Got the Bible. Plus the books outside the 66 (the Apocrypha, the Pseudepigrapha, the New Testament apocrypha) as history, not hydrated like the books.",
       n: beyondEras,
       of: 5,
       detail: "Counted as Beyond eras written",

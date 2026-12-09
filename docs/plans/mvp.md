@@ -28,7 +28,7 @@ reads, readers send feedback, and anything iffy gets discussed and revised.
 | 4 | **Map with 100 to 150 locations and journeys** | That many places drawn on the Atlas with certainty, plus journeys. | 224 written places, 15 journeys (910 located names imported) |
 | 5 | **Glossary fully baked** | Every person, place, object and concept the content tags has an entry with a summary, pronunciation, original name and a sourced claim, and none is a stub. | 103 entities, 21 words |
 | 6 | **10 to 15 paths** | Story and topic paths: The Whole Story from Genesis to Revelation, plus others. Each stop has one AI sketch with an openly licensed (Commons) art swap (Rob, 2026-12-09). | 4 (The Whole Story with 16 sessions, The Christmas Story, Jesus in the Old Testament, The Exodus) |
-| 7 | **Beyond: 5 to 8 more paths** | Besides How We Got the Bible. | 1 (eras I and II) |
+| 7 | **Beyond: 5 to 8 more paths** | Besides How We Got the Bible. Plus the books outside the 66, told as history rather than hydrated like the books: the Apocrypha (Tobit, Judith, Maccabees, Wisdom, Sirach, Baruch and the rest), the Pseudepigrapha (1 Enoch, Jubilees) and the New Testament apocrypha (the Gospel of Thomas and others): what each is, when it was written, who kept it and why it was left in or out (Rob, 2026-12-09). | 1 (eras I and II) |
 | 8 | **Deep dives for the top 10** | A deep dive each for the 10 most important people, events, concepts or places. | 1 |
 
 | 9 | **Explorer and Scholar modes, the Journal** | Explorer (the default: nothing locked, progress by views) and Scholar (today's rules), switchable anytime. Bookmarks, notes and verse highlights with reflections, opened in modals and kept in a Journal. Awards can be shared. See docs/plans/modes-and-journal.md. | 0 |
@@ -91,6 +91,7 @@ Suggested Beyond paths (How We Got the Bible is already one):
 - How Jews read the Bible
 - The Bible in art
 - Canons compared
+- The other books: the Apocrypha, the Pseudepigrapha and the New Testament apocrypha, as history (Rob, 2026-12-09)
 
 ## Scale and method
 

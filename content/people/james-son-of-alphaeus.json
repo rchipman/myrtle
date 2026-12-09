@@ -1,0 +1,34 @@
+{
+  "kind": "person",
+  "id": "james-son-of-alphaeus",
+  "name": "James son of Alphaeus",
+  "portrait": "sketch-james-son-of-alphaeus",
+  "say": {
+    "respell": "JAYMZ, son of al-FEE-us"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἰάκωβος ὁ τοῦ Ἁλφαίου",
+    "translit": "Iakōbos ho tou Halphaiou"
+  },
+  "placeholder": "man-first-century",
+  "summary": "One of the Twelve, named in every list of the apostles. The Gospels tell us almost nothing else about him; he is sometimes called James the Less.",
+  "claims": [
+    {
+      "text": "James son of Alphaeus is named among the twelve apostles Jesus chose.",
+      "certainty": "scripture",
+      "refs": ["Matthew 10:3", "Mark 3:18", "Luke 6:15"]
+    },
+    {
+      "text": "After the ascension he waited and prayed with the others in the upper room in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Acts 1:13-14"]
+    }
+  ],
+  "tags": {
+    "passages": ["Matthew 10:3", "Mark 3:18", "Luke 6:15", "Acts 1:13"],
+    "people": ["jesus"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

@@ -45,7 +45,8 @@
         0.33
       ],
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "sketch": "sketch-moses"
     },
     {
       "id": "abraham",
@@ -60,7 +61,8 @@
         0.34
       ],
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "sketch": "sketch-abraham"
     },
     {
       "id": "david",
@@ -75,7 +77,8 @@
         0.34
       ],
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "sketch": "sketch-david"
     },
     {
       "id": "mary",
@@ -90,7 +93,8 @@
         0.36
       ],
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "sketch": "sketch-mary"
     },
     {
       "id": "paul",
@@ -105,7 +109,8 @@
         0.38
       ],
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "sketch": "sketch-paul"
     },
     {
       "id": "peter",
@@ -121,7 +126,8 @@
       ],
       "model": "pro",
       "review": "approved",
-      "notes": "Masts a bit tall."
+      "notes": "Masts a bit tall.",
+      "sketch": "sketch-peter"
     },
     {
       "id": "noah",
@@ -136,7 +142,8 @@
         0.34
       ],
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "sketch": "sketch-noah"
     },
     {
       "id": "joseph",
@@ -151,7 +158,8 @@
         0.31
       ],
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "sketch": "sketch-joseph"
     },
     {
       "id": "ruth",
@@ -166,7 +174,8 @@
         0.33
       ],
       "model": "pro",
-      "review": "approved"
+      "review": "approved",
+      "sketch": "sketch-ruth"
     },
     {
       "id": "jerusalem",
@@ -183,7 +192,8 @@
       "scale": 1.5,
       "model": "pro",
       "review": "approved",
-      "notes": "Place vignette; first-century city with Herod's Temple."
+      "notes": "Place vignette; first-century city with Herod's Temple.",
+      "sketch": "sketch-jerusalem"
     },
     {
       "id": "placeholder-man",
@@ -356,6 +366,108 @@
       "notes": "Stand-in medallion. A Jewish man of the first century: striped tunic, tasselled mantle."
     },
     {
+      "id": "placeholder-man-first-century-c",
+      "entity": "person:placeholder-man-first-century-c",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-man-first-century-c-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "scale": 1.9,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Another take of the first-century man stand-in, cut from a Flash study sheet of six variants on one bust (Rob's idea, 2026-12-09). Faceless. Black curly hair and full beard, striped prayer shawl."
+    },
+    {
+      "id": "placeholder-man-first-century-d",
+      "entity": "person:placeholder-man-first-century-d",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-man-first-century-d-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "scale": 1.9,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Another take of the first-century man stand-in, cut from a Flash study sheet of six variants on one bust (Rob's idea, 2026-12-09). Faceless. Striped headcloth, short beard, brown cloak."
+    },
+    {
+      "id": "placeholder-man-first-century-e",
+      "entity": "person:placeholder-man-first-century-e",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-man-first-century-e-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "scale": 1.9,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Another take of the first-century man stand-in, cut from a Flash study sheet of six variants on one bust (Rob's idea, 2026-12-09). Faceless. Balding, grey beard, blue mantle."
+    },
+    {
+      "id": "placeholder-man-first-century-f",
+      "entity": "person:placeholder-man-first-century-f",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-man-first-century-f-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "scale": 1.9,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Another take of the first-century man stand-in, cut from a Flash study sheet of six variants on one bust (Rob's idea, 2026-12-09). Faceless. Long dark hair and beard, rough fleece."
+    },
+    {
+      "id": "placeholder-man-first-century-g",
+      "entity": "person:placeholder-man-first-century-g",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-man-first-century-g-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "scale": 1.9,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Another take of the first-century man stand-in, cut from a Flash study sheet of six variants on one bust (Rob's idea, 2026-12-09). Faceless. Red hair, trimmed beard, green tunic with a strap."
+    },
+    {
+      "id": "placeholder-man-first-century-h",
+      "entity": "person:placeholder-man-first-century-h",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-man-first-century-h-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "scale": 1.9,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Another take of the first-century man stand-in, cut from a Flash study sheet of six variants on one bust (Rob's idea, 2026-12-09). Faceless. White beard and white head covering, cream mantle."
+    },
+    {
       "id": "placeholder-jesus",
       "entity": "person:placeholder-jesus",
       "kind": "person",
@@ -388,6 +500,91 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in medallion. A Jewish woman of the first century, mantle over the head."
+    },
+    {
+      "id": "placeholder-woman-first-century-c",
+      "entity": "person:placeholder-woman-first-century-c",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-first-century-c-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "scale": 1.9,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Another take of the first-century woman stand-in, cut from a Flash study sheet of six variants on one bust (Rob's idea, 2026-12-09). Faceless. Red mantle over the head."
+    },
+    {
+      "id": "placeholder-woman-first-century-d",
+      "entity": "person:placeholder-woman-first-century-d",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-first-century-d-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "scale": 1.9,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Another take of the first-century woman stand-in, cut from a Flash study sheet of six variants on one bust (Rob's idea, 2026-12-09). Faceless. Pale veil, dark hair, brown dress."
+    },
+    {
+      "id": "placeholder-woman-first-century-e",
+      "entity": "person:placeholder-woman-first-century-e",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-first-century-e-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "scale": 1.9,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Another take of the first-century woman stand-in, cut from a Flash study sheet of six variants on one bust (Rob's idea, 2026-12-09). Faceless. Long braid, light headscarf, woven belt."
+    },
+    {
+      "id": "placeholder-woman-first-century-f",
+      "entity": "person:placeholder-woman-first-century-f",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-first-century-f-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "scale": 1.9,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Another take of the first-century woman stand-in, cut from a Flash study sheet of six variants on one bust (Rob's idea, 2026-12-09). Faceless. Saffron mantle with a woven edge, green dress."
+    },
+    {
+      "id": "placeholder-woman-first-century-g",
+      "entity": "person:placeholder-woman-first-century-g",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-first-century-g-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "scale": 1.9,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Another take of the first-century woman stand-in, cut from a Flash study sheet of six variants on one bust (Rob's idea, 2026-12-09). Faceless. Indigo mantle over a white veil."
     },
     {
       "id": "placeholder-boy-first-century",
@@ -2090,6 +2287,584 @@
       "scale": 1.55
     },
     {
+      "id": "placeholder-fisherman",
+      "entity": "person:placeholder-fisherman",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-fisherman-v1.png",
+      "accent": "#4A6F8A",
+      "accentName": "sea blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A Galilean fisherman: rough tunic, net over the shoulder, lake behind.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-fisherman-b",
+      "entity": "person:placeholder-fisherman-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-fisherman-v2.png",
+      "accent": "#4A6F8A",
+      "accentName": "sea blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the fisherman stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A Galilean fisherman: rough tunic, net over the shoulder, lake behind.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-disciple-old",
+      "entity": "person:placeholder-disciple-old",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-disciple-old-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. An older first-century believer: grey beard, brown mantle, staff.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-disciple-old-b",
+      "entity": "person:placeholder-disciple-old-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-disciple-old-v2.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the disciple-old stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. An older first-century believer: grey beard, brown mantle, staff.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-disciple-young",
+      "entity": "person:placeholder-disciple-young",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-disciple-young-v1.png",
+      "accent": "#7A8450",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A young first-century believer: light tunic, travel bag, a rolled letter.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-disciple-young-b",
+      "entity": "person:placeholder-disciple-young-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-disciple-young-v2.png",
+      "accent": "#7A8450",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the disciple-young stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A young first-century believer: light tunic, travel bag, a rolled letter.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-pharisee",
+      "entity": "person:placeholder-pharisee",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-pharisee-v1.png",
+      "accent": "#2F4A6B",
+      "accentName": "deep blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A Pharisee or teacher of the law: prayer shawl with blue tassels, phylactery, scroll.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-pharisee-b",
+      "entity": "person:placeholder-pharisee-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-pharisee-v2.png",
+      "accent": "#2F4A6B",
+      "accentName": "deep blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the pharisee stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A Pharisee or teacher of the law: prayer shawl with blue tassels, phylactery, scroll.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-greek",
+      "entity": "person:placeholder-greek",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-greek-v1.png",
+      "accent": "#4A7BA0",
+      "accentName": "Aegean blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A Greek man of a Roman-era city: chiton and blue-bordered himation, wax tablet.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-greek-b",
+      "entity": "person:placeholder-greek-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-greek-v2.png",
+      "accent": "#4A7BA0",
+      "accentName": "Aegean blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the greek stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A Greek man of a Roman-era city: chiton and blue-bordered himation, wax tablet.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-tax-collector",
+      "entity": "person:placeholder-tax-collector",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-tax-collector-v1.png",
+      "accent": "#B8923A",
+      "accentName": "coin gold",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A first-century tax collector: green tunic, money pouch and coins.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-tax-collector-b",
+      "entity": "person:placeholder-tax-collector-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-tax-collector-v2.png",
+      "accent": "#B8923A",
+      "accentName": "coin gold",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the tax-collector stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A first-century tax collector: green tunic, money pouch and coins.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-king-old",
+      "entity": "person:placeholder-king-old",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-king-old-v1.png",
+      "accent": "#6B3A6B",
+      "accentName": "royal purple",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. An aged king of Israel or Judah: white hair and beard, gold circlet, red mantle, staff.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-king-old-b",
+      "entity": "person:placeholder-king-old-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-king-old-v2.png",
+      "accent": "#6B3A6B",
+      "accentName": "royal purple",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the king-old stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. An aged king of Israel or Judah: white hair and beard, gold circlet, red mantle, staff.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-king-young",
+      "entity": "person:placeholder-king-young",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-king-young-v1.png",
+      "accent": "#3A5A8A",
+      "accentName": "royal blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A young king of Judah: black curls, slim circlet, blue mantle, sword.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-king-young-b",
+      "entity": "person:placeholder-king-young-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-king-young-v2.png",
+      "accent": "#3A5A8A",
+      "accentName": "royal blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the king-young stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A young king of Judah: black curls, slim circlet, blue mantle, sword.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-king-foreign",
+      "entity": "person:placeholder-king-foreign",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-king-foreign-v1.png",
+      "accent": "#9A6A3A",
+      "accentName": "bronze",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A king of a neighbouring land (Moab, Aram, Ammon): tall banded cap, curled beard, fringed robe.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-king-foreign-b",
+      "entity": "person:placeholder-king-foreign-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-king-foreign-v2.png",
+      "accent": "#9A6A3A",
+      "accentName": "bronze",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the king-foreign stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A king of a neighbouring land (Moab, Aram, Ammon): tall banded cap, curled beard, fringed robe.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-woman-old",
+      "entity": "person:placeholder-woman-old",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-old-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. An elderly woman: grey hair under a plain head covering, dark shawl, walking stick.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-woman-young",
+      "entity": "person:placeholder-woman-young",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-young-v1.png",
+      "accent": "#B5534A",
+      "accentName": "rose madder",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A young woman of ancient Israel: braided hair, red dress, water jar.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-woman-young-b",
+      "entity": "person:placeholder-woman-young-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-young-v2.png",
+      "accent": "#B5534A",
+      "accentName": "rose madder",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the woman-young stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A young woman of ancient Israel: braided hair, red dress, water jar.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-prophetess",
+      "entity": "person:placeholder-prophetess",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-prophetess-v1.png",
+      "accent": "#2E3560",
+      "accentName": "deep indigo",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A prophetess of Israel: indigo head covering, cream dress, hand raised.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-prophetess-b",
+      "entity": "person:placeholder-prophetess-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-prophetess-v2.png",
+      "accent": "#2E3560",
+      "accentName": "deep indigo",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the prophetess stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A prophetess of Israel: indigo head covering, cream dress, hand raised.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-woman-wealthy",
+      "entity": "person:placeholder-woman-wealthy",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-wealthy-v1.png",
+      "accent": "#6B2E5A",
+      "accentName": "Tyrian purple",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A well-to-do woman of a Roman-era Greek city: purple mantle, pinned hair, gold earrings.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-woman-wealthy-b",
+      "entity": "person:placeholder-woman-wealthy-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-woman-wealthy-v2.png",
+      "accent": "#6B2E5A",
+      "accentName": "Tyrian purple",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the woman-wealthy stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A well-to-do woman of a Roman-era Greek city: purple mantle, pinned hair, gold earrings.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-elder",
+      "entity": "person:placeholder-elder",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-elder-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. An old man of Israel: white beard, head cloth, striped cloak, shepherd staff.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-elder-b",
+      "entity": "person:placeholder-elder-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-elder-v2.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the elder stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. An old man of Israel: white beard, head cloth, striped cloak, shepherd staff.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-young-man",
+      "entity": "person:placeholder-young-man",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-young-man-v1.png",
+      "accent": "#7A8450",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A young man of Israel: dark hair tied back, green tunic, sling.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-young-man-b",
+      "entity": "person:placeholder-young-man-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-young-man-v2.png",
+      "accent": "#7A8450",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the young-man stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A young man of Israel: dark hair tied back, green tunic, sling.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-farmer",
+      "entity": "person:placeholder-farmer",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-farmer-v1.png",
+      "accent": "#C9A445",
+      "accentName": "wheat gold",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A farmer of Israel: knotted head cloth, work tunic, winnowing fork, sheaves.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-farmer-b",
+      "entity": "person:placeholder-farmer-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-farmer-v2.png",
+      "accent": "#C9A445",
+      "accentName": "wheat gold",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the farmer stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A farmer of Israel: knotted head cloth, work tunic, winnowing fork, sheaves.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-commander",
+      "entity": "person:placeholder-commander",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-commander-v1.png",
+      "accent": "#6E6E6E",
+      "accentName": "iron grey",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. An older army commander: bronze helmet, scale armour, greying beard.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-commander-b",
+      "entity": "person:placeholder-commander-b",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-commander-v2.png",
+      "accent": "#6E6E6E",
+      "accentName": "iron grey",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Second take of the commander stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. An older army commander: bronze helmet, scale armour, greying beard.",
+      "scale": 1.55
+    },
+    {
+      "id": "placeholder-champion-foreign",
+      "entity": "person:placeholder-champion-foreign",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-champion-foreign-v1.png",
+      "accent": "#9A6A3A",
+      "accentName": "bronze",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A Philistine or Canaanite warrior: feathered headdress, bronze breastplate, shield and spear.",
+      "scale": 1.55
+    },
+    {
       "id": "placeholder-crowd",
       "entity": "person:placeholder-crowd",
       "kind": "person",
@@ -2731,6 +3506,533 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sketch-abraham",
+      "entity": "person:abraham",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-abraham-v1.png",
+      "accent": "#D9A021",
+      "accentName": "saffron",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-david",
+      "entity": "person:david",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-david-v1.png",
+      "accent": "#9E1B2C",
+      "accentName": "crimson",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-mary",
+      "entity": "person:mary-mother-of-jesus",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-mary-v1.png",
+      "accent": "#7FA6CC",
+      "accentName": "soft sky blue",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-joseph",
+      "entity": "person:joseph",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-joseph-v1.png",
+      "accent": "#B4562E",
+      "accentName": "many-colored robe",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-ruth",
+      "entity": "person:ruth",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-ruth-v1.png",
+      "accent": "#C9A13B",
+      "accentName": "barley gold",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-jerusalem",
+      "entity": "place:jerusalem",
+      "kind": "place",
+      "source": "docs/art/reference/sketch-jerusalem-v1.png",
+      "accent": "#D8CDB4",
+      "accentName": "limestone white",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "scale": 1.2,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-moses",
+      "entity": "person:moses",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-moses-v1.png",
+      "accent": "#A8482A",
+      "accentName": "burnt terracotta",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-andrew",
+      "entity": "person:andrew",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-andrew-v1.png",
+      "accent": "#5E8CA8",
+      "accentName": "sea blue",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-james-son-of-zebedee",
+      "entity": "person:james-son-of-zebedee",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-james-son-of-zebedee-v1.png",
+      "accent": "#A8463A",
+      "accentName": "madder red",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-john-son-of-zebedee",
+      "entity": "person:john-son-of-zebedee",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-john-son-of-zebedee-v1.png",
+      "accent": "#B8553F",
+      "accentName": "vermilion",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-philip",
+      "entity": "person:philip",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-philip-v1.png",
+      "accent": "#6F7F4A",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-matthew-the-apostle",
+      "entity": "person:matthew-the-apostle",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-matthew-the-apostle-v1.png",
+      "accent": "#C9A23E",
+      "accentName": "ochre gold",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-thomas",
+      "entity": "person:thomas",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-thomas-v1.png",
+      "accent": "#4D6A8C",
+      "accentName": "slate blue",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-judas-iscariot",
+      "entity": "person:judas-iscariot",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-judas-iscariot-v1.png",
+      "accent": "#C9A23E",
+      "accentName": "ochre gold",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-matthias",
+      "entity": "person:matthias",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-matthias-v1.png",
+      "accent": "#7E9A72",
+      "accentName": "sage",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-nathanael",
+      "entity": "person:nathanael",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-nathanael-v1.png",
+      "accent": "#A65A5A",
+      "accentName": "rose madder",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-james-son-of-alphaeus",
+      "entity": "person:james-son-of-alphaeus",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-james-son-of-alphaeus-v1.png",
+      "accent": "#7A5C8C",
+      "accentName": "violet",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-thaddaeus",
+      "entity": "person:thaddaeus",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-thaddaeus-v1.png",
+      "accent": "#3F7F76",
+      "accentName": "teal",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-simon-the-zealot",
+      "entity": "person:simon-the-zealot",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-simon-the-zealot-v1.png",
+      "accent": "#B8653A",
+      "accentName": "burnt orange",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-mary-magdalene",
+      "entity": "person:mary-magdalene",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-mary-magdalene-v1.png",
+      "accent": "#8C3A3A",
+      "accentName": "crimson",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-john-the-baptist",
+      "entity": "person:john-the-baptist",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-john-the-baptist-v1.png",
+      "accent": "#8A6A44",
+      "accentName": "camel brown",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-martha",
+      "entity": "person:martha",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-martha-v1.png",
+      "accent": "#B87A4A",
+      "accentName": "terracotta",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-lazarus",
+      "entity": "person:lazarus",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-lazarus-v1.png",
+      "accent": "#C8B48A",
+      "accentName": "linen",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-barnabas",
+      "entity": "person:barnabas",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-barnabas-v1.png",
+      "accent": "#B8653A",
+      "accentName": "burnt orange",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-timothy",
+      "entity": "person:timothy",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-timothy-v1.png",
+      "accent": "#6F7F4A",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-luke",
+      "entity": "person:luke",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-luke-v1.png",
+      "accent": "#4D7A9C",
+      "accentName": "blue",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-stephen",
+      "entity": "person:stephen",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-stephen-v1.png",
+      "accent": "#9C3A3A",
+      "accentName": "martyr red",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-john-mark",
+      "entity": "person:john-mark",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-john-mark-v1.png",
+      "accent": "#C9A23E",
+      "accentName": "ochre gold",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+    },
+    {
+      "id": "sketch-paul",
+      "entity": "person:paul",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-paul-v1.png",
+      "accent": "#5D6B7A",
+      "accentName": "slate blue-grey",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09). Drawn from the faceless stand-ins only: with the painting as a reference the first takes kept its face."
+    },
+    {
+      "id": "sketch-peter",
+      "entity": "person:peter",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-peter-v1.png",
+      "accent": "#2F7C7A",
+      "accentName": "sea teal",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09). Drawn from the faceless stand-ins only: with the painting as a reference the first takes kept its face."
+    },
+    {
+      "id": "sketch-noah",
+      "entity": "person:noah",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-noah-v1.png",
+      "accent": "#6B7A2E",
+      "accentName": "olive green",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09). Drawn from the faceless stand-ins only: with the painting as a reference the first takes kept its face."
     }
   ]
 }

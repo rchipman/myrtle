@@ -39,24 +39,46 @@ export function standIn(
 }
 
 /**
- * A stand-in with a second take ("placeholder-man-b", the Flash take not
- * chosen first) shows it for about half the people who use it, picked by
- * their id so each always gets the same one (Rob, 2026-12-09: more variety
+ * A painting's own sketch (its `sketch` id), or undefined while it is missing
+ * or awaiting review with drafts hidden; the generic stand-in shows then.
+ */
+export function namedSketch(id: string | undefined): string | undefined {
+  const p = id && portraits.get(id);
+  if (!p || !(p.review === "approved" || SHOW_DRAFTS)) return undefined;
+  return p.id;
+}
+
+/**
+ * A stand-in with more takes ("placeholder-man-b", the Flash take not
+ * chosen first, or "-c" on from a study sheet) spreads them across the
+ * people who use it, picked by their id so each always gets the same one (Rob, 2026-12-09: more variety
  * among the stand-ins).
  */
 export function standInTake(id: string, seed: string): string {
-  const b = portraits.get(`${id}-b`);
-  if (!b || !(b.review === "approved" || SHOW_DRAFTS)) return id;
+  const takes = [id, ...TAKE_LETTERS.map((l) => `${id}-${l}`)].filter(
+    (t, i) => {
+      const p = portraits.get(t);
+      return i === 0 || (p && (p.review === "approved" || SHOW_DRAFTS));
+    },
+  );
   let h = 0;
   for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  return h % 2 ? b.id : id;
+  return takes[h % takes.length];
 }
+
+/**
+ * The letters a stand-in's extra takes carry: "-b" is the second Flash take,
+ * "-c" on are cut from a study sheet of variants on the same bust (Rob,
+ * 2026-12-09: "like an artist trying out options").
+ */
+export const TAKE_LETTERS = ["b", "c", "d", "e", "f", "g", "h"] as const;
 
 /** The sections of the generated art page a portrait can sit in. */
 export type PortraitShelf =
   | "portraits"
   | "pro-stand-ins"
   | "people"
+  | "named-sketches"
   | "stages"
   | "place"
   | "theme"
@@ -72,6 +94,7 @@ export function portraitShelf(p: PortraitAsset): PortraitShelf | undefined {
   if (p.model === "pro") return p.placeholder ? "pro-stand-ins" : "portraits";
   if (p.model !== "flash") return undefined;
   if (p.id.startsWith("stage-")) return "stages";
+  if (p.id.startsWith("sketch-")) return "named-sketches";
   if (!p.placeholder) return undefined;
   const kind = /^placeholder-(place|theme|canon|hub)-/.exec(p.id)?.[1];
   return (kind as PortraitShelf | undefined) ?? "people";
