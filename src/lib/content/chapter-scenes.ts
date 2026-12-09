@@ -10,11 +10,14 @@
  * chapter whose places have none shows nothing.
  */
 import "server-only";
+import { cacheLife } from "next/cache";
 import { atlasSketches, land } from "@/lib/atlas";
 import { chapterLinks } from "@/lib/content/chapter-links";
 import { chapterEra } from "@/lib/content/name-reach";
 import { chapterBeds } from "@/lib/content/sound-beds";
 import interiors from "../../../data/atlas/interiors.json";
+import verseIndex from "../../../data/bible/bsb/index.json";
+import { BOOKS } from "@/lib/bible/books";
 import {
   SCENE_BANDS,
   SEA_SOUNDS,
@@ -25,6 +28,8 @@ import {
 
 /** A stretch of verses and its scene: public/art/atlas/band-{band}.webp,
  * one of the kind's three paintings, steady for the chapter. */
+const VERSES = verseIndex.chapters as Record<string, number[]>;
+
 export type SceneRun = { from: number; band: string };
 
 /** The stretches of the chapter set indoors (data/atlas/interiors.json). */
@@ -91,4 +96,35 @@ export function chapterMedals(
       return medal ? [[p.id, medal]] : [];
     }),
   );
+}
+
+/** Where each painted scene shows, for the scenes page (Rob, 2026-12-08:
+ * "maybe we should build a gallery page for it like our sources, sounds and
+ * music pages ... to say where and when they are used"): by painting
+ * (band-{band}.webp), each chapter and the verses it covers. */
+export async function sceneUses(): Promise<
+  Record<string, { osis: string; chapter: number; from: number; to: number }[]>
+> {
+  "use cache";
+  cacheLife("max");
+  const uses: Record<
+    string,
+    { osis: string; chapter: number; from: number; to: number }[]
+  > = {};
+  for (const b of BOOKS) {
+    const counts = VERSES[b.osis] ?? [];
+    counts.forEach((verses, i) => {
+      const runs = chapterScenes(b.osis, i + 1, verses);
+      runs.forEach((r, j) => {
+        const to = (runs[j + 1]?.from ?? verses + 1) - 1;
+        (uses[r.band] ??= []).push({
+          osis: b.osis,
+          chapter: i + 1,
+          from: r.from,
+          to,
+        });
+      });
+    });
+  }
+  return uses;
 }
