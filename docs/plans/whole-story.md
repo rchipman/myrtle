@@ -45,7 +45,10 @@ Session URLs stay `/path/<session>`.
 The script is the session text plus short spoken links the reader never sees
 written down:
 
-- **Welcome and recap**: where we are in the story, what came before.
+- **Welcome back and recap**: only when the reader is jumping back in (a new
+  visit, or opening a session that isn't the next one after the session they
+  just finished). Going straight on from the last session skips it and starts
+  with the hand-off. Rob loves the idea; it just shouldn't repeat itself.
 - **Quote lead-ins**: "Listen to Genesis chapter 1, verse 31." Then the BSB
   narration plays the exact verses.
 - **Pictures**: what the painting or image shows, who made it and when, and
