@@ -511,7 +511,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
     {
       id: "paths",
       title: "10 to 15 paths",
-      done: "Story and topic paths, The Whole Story first.",
+      done: "Story and topic paths, The Whole Story first. Each stop has one AI sketch with an openly licensed (Commons) art swap.",
       n: paths.filter((p) => !entityKinds.includes(p.kind ?? "")).length,
       of: 10,
       detail: paths
