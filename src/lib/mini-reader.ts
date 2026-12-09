@@ -125,6 +125,10 @@ export type MiniScene = {
    * shows the whole of the Bible's lands instead (Rob, 2026-12-08: "i guess
    * just the general area of the middle east"). */
   placeless?: boolean;
+  /** Darkness on the face of the deep: the map is dark until light is
+   * made (Rob, 2026-12-08: "starting dark and then becoming light when god
+   * says let there be light would be cool"). See DARK_UNTIL. */
+  dark?: boolean;
   /** The verse being read, for the Atlas's watch mode to show as a
    * subtitle (Rob, 2026-12-08: "a subtitles like verse at the top of the
    * atlas in that mode - very cinematic"). */
@@ -151,6 +155,9 @@ export type MiniScene = {
     speaking?: boolean;
   };
 };
+
+/** Chapters that open in the dark, by the verse light comes in. */
+export const DARK_UNTIL: Record<string, number> = { "gen/1": 3 };
 
 /** Who says what in a chapter (/api/voices/bsb/jonah/1). */
 export type MiniVoices = {

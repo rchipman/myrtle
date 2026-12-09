@@ -1605,6 +1605,15 @@ html[data-atlas-cinema][data-cinema-notes] .atlas-pops {
 html[data-atlas-cinema][data-cinema-notes] .atlas-pops > li:not(:last-child) {
   display: none;
 }
+/* Genesis 1:1-2, darkness over the deep (lib/mini-reader.ts, DARK_UNTIL):
+   the map lies dark, then light comes in slowly as God speaks it. */
+.maplibregl-canvas {
+  transition: filter 4s ease-in-out;
+}
+html[data-atlas-dark] .maplibregl-canvas {
+  filter: brightness(0.14) saturate(0.6);
+  transition: filter 1.2s ease;
+}
 /* Shown only in Watch mode: the letterbox's own player (mini-reader.tsx). */
 .cinema-show {
   display: none;

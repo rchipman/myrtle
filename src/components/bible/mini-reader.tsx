@@ -22,6 +22,7 @@ import {
 import { cn } from "@/lib/cn";
 import { autoplayOn } from "@/lib/chapter-finish";
 import {
+  DARK_UNTIL,
   MINI_CLAIM,
   MINI_HANDOFF,
   MINI_ERA,
@@ -477,6 +478,7 @@ export function MiniReader() {
       clip: sceneOn ? clip : null,
       places: chapterPlaces ? chapterPlaces.split(" ") : [],
       placeless: onAtlas && follow && !!ctx && !chapterPlaces,
+      dark: sceneOn && !!ctxKey && v < (DARK_UNTIL[ctxKey] ?? 0),
       line: line
         ? {
             v,
@@ -499,6 +501,7 @@ export function MiniReader() {
     chapterPlaces,
     follow,
     ctx,
+    ctxKey,
     line,
     v,
     said,

@@ -1165,7 +1165,9 @@ export function AtlasMap({
   const atSea = SEA_SOUNDS.has(scene.clip ?? "");
   const kindOf = (place: AtlasPlace | null) => sceneKind(place, era);
   const landView: LandView | null =
-    !scene.on || !look.scenes || (!atSea && !chosen)
+    // a chapter naming no place (Genesis 1) has no scene below it (Rob,
+    // 2026-12-08: "probably no vingette at first")
+    !scene.on || !look.scenes || scene.placeless || (!atSea && !chosen)
       ? null
       : (() => {
           const ground: Landscape = atSea ? "sea" : (chosen?.land ?? "hills");
@@ -1197,6 +1199,16 @@ export function AtlasMap({
   // places - i guess just the general area of the middle east"). After the
   // era's own framing (readEra), and again as Watch mode comes and goes.
   const placeless = scene.on && !!scene.placeless;
+  // before light is made (Genesis 1:1-2) the map lies dark
+  const dark = scene.on && !!scene.dark;
+  useEffect(() => {
+    const html = document.documentElement;
+    if (dark) html.dataset.atlasDark = "";
+    else delete html.dataset.atlasDark;
+    return () => {
+      delete html.dataset.atlasDark;
+    };
+  }, [dark]);
   const toLands = useEffectEvent(() => {
     const m = map.current;
     if (!m) return;
@@ -1477,10 +1489,13 @@ export function AtlasMap({
               place.id !== focus &&
               !scene.places?.includes(place.id)
             }
+            // and none of the places either: there are none yet (Rob,
+            // 2026-12-08: "the map pins look odd")
             away={
-              !!scene.places?.length &&
-              !scene.places.includes(place.id) &&
-              place.id !== focus
+              (scene.on && !!scene.placeless) ||
+              (!!scene.places?.length &&
+                !scene.places.includes(place.id) &&
+                place.id !== focus)
             }
             steps={stepsOf.get(place.id)}
             stops={trip?.stops.filter((st) => st.place === place.id)}
