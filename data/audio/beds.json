@@ -950,6 +950,46 @@
       "sourceUrl": "https://archive.org/details/freepd",
       "year": 2019,
       "note": "FreePD category romantic; three-minute cut, faded at the ends; the file's own tags name no licence (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "onestep": {
+      "kind": "music",
+      "src": "/audio/beds/music-one-step-closer.mp3",
+      "title": "One Step Closer",
+      "credit": "Rafael Krux",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2018,
+      "note": "FreePD category misc (file tag: Fantasy); a minute and a half, faded at the ends, kept for going up to the hill of the LORD in the Psalms; the file's own tags name no licence (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "princess": {
+      "kind": "music",
+      "src": "/audio/beds/music-neptunian-princess.mp3",
+      "title": "Neptunian Princess",
+      "credit": "Bryan Teoh",
+      "license": "CC0",
+      "sourceUrl": "https://archive.org/details/freepd",
+      "year": 2020,
+      "note": "FreePD category misc; two minutes, slow, faded at the ends; the file's own tag says it was dedicated to the Public Domain in 2020 (FreePD lists it as CC0); levelled to -16 LUFS"
+    },
+    "waterfall": {
+      "kind": "sound",
+      "src": "/audio/beds/sound-waterfall.mp3",
+      "title": "Water fall",
+      "credit": "Benzband",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_fall.ogg",
+      "gain": 0.7,
+      "note": "white water at the foot of a waterfall, about half a minute, steady; levelled to -16 LUFS"
+    },
+    "lake": {
+      "kind": "sound",
+      "src": "/audio/beds/sound-lake-shore.mp3",
+      "title": "Lake Okeechobee Surf in April 2016",
+      "credit": "Andrew Migneault",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Okeechobee_Surf_in_April_2016.ogg",
+      "gain": 0.5,
+      "note": "light surf lapping a lake shore, recorded 2016; two and a half minutes, faded at the ends; kept quiet for the still waters of Psalm 23; levelled to -16 LUFS"
     }
   },
   "chapters": {
@@ -9207,6 +9247,610 @@
       {
         "at": "25-27",
         "clip": "glory"
+      }
+    ],
+    "Ps 1": [
+      {
+        "at": "1-6",
+        "clip": "teach"
+      }
+    ],
+    "Ps 2": [
+      {
+        "at": "1-6",
+        "clip": "rulers"
+      },
+      {
+        "at": "7-12",
+        "clip": "crown"
+      }
+    ],
+    "Ps 3": [
+      {
+        "at": "1-8",
+        "clip": "vigil"
+      }
+    ],
+    "Ps 4": [
+      {
+        "at": "1-8",
+        "clip": "kalimba"
+      }
+    ],
+    "Ps 5": [
+      {
+        "at": "1-12",
+        "clip": "prayer"
+      }
+    ],
+    "Ps 6": [
+      {
+        "at": "1-7",
+        "clip": "lament"
+      },
+      {
+        "at": "8-10",
+        "clip": "mercy"
+      }
+    ],
+    "Ps 7": [
+      {
+        "at": "1-17",
+        "clip": "inquiry"
+      }
+    ],
+    "Ps 8": [
+      {
+        "at": "1-9",
+        "clip": "stars"
+      }
+    ],
+    "Ps 9": [
+      {
+        "at": "1-20",
+        "clip": "horizon"
+      }
+    ],
+    "Ps 10": [
+      {
+        "at": "1-11",
+        "clip": "mourning"
+      },
+      {
+        "at": "12-18",
+        "clip": "reflect"
+      }
+    ],
+    "Ps 11": [
+      {
+        "at": "1-7",
+        "clip": "promise"
+      }
+    ],
+    "Ps 12": [
+      {
+        "at": "1-8",
+        "clip": "servant"
+      }
+    ],
+    "Ps 13": [
+      {
+        "at": "1-4",
+        "clip": "nightvision"
+      },
+      {
+        "at": "5-6",
+        "clip": "consolation"
+      }
+    ],
+    "Ps 14": [
+      {
+        "at": "1-6",
+        "clip": "vain"
+      },
+      {
+        "at": "7",
+        "clip": "light"
+      }
+    ],
+    "Ps 15": [
+      {
+        "at": "1-5",
+        "clip": "consecrated"
+      }
+    ],
+    "Ps 16": [
+      {
+        "at": "1-11",
+        "clip": "harp"
+      }
+    ],
+    "Ps 17": [
+      {
+        "at": "1-14",
+        "clip": "vigil"
+      },
+      {
+        "at": "15",
+        "clip": "sunrise"
+      }
+    ],
+    "Ps 18": [
+      {
+        "at": "1-6",
+        "clip": "prayer"
+      },
+      {
+        "at": "7-19",
+        "clip": "glory"
+      },
+      {
+        "at": "20-30",
+        "clip": "honor"
+      },
+      {
+        "at": "31-45",
+        "clip": "pursuit"
+      },
+      {
+        "at": "46-50",
+        "clip": "crown"
+      }
+    ],
+    "Ps 19": [
+      {
+        "at": "1-6",
+        "clip": "wonder"
+      },
+      {
+        "at": "7-14",
+        "clip": "teach"
+      }
+    ],
+    "Ps 20": [
+      {
+        "at": "1-9",
+        "clip": "honor"
+      }
+    ],
+    "Ps 21": [
+      {
+        "at": "1-13",
+        "clip": "rulers"
+      }
+    ],
+    "Ps 22": [
+      {
+        "at": "1-21",
+        "clip": "passion"
+      },
+      {
+        "at": "22-31",
+        "clip": "light"
+      }
+    ],
+    "Ps 23": [
+      {
+        "at": "1-6",
+        "clip": "consolation"
+      },
+      {
+        "at": "1-3",
+        "clip": "lake"
+      }
+    ],
+    "Ps 24": [
+      {
+        "at": "1-6",
+        "clip": "onestep"
+      },
+      {
+        "at": "7-10",
+        "clip": "crown"
+      }
+    ],
+    "Ps 25": [
+      {
+        "at": "1-22",
+        "clip": "gentle"
+      }
+    ],
+    "Ps 26": [
+      {
+        "at": "1-12",
+        "clip": "reflect"
+      }
+    ],
+    "Ps 27": [
+      {
+        "at": "1-6",
+        "clip": "sunrise"
+      },
+      {
+        "at": "7-14",
+        "clip": "prayer"
+      }
+    ],
+    "Ps 28": [
+      {
+        "at": "1-5",
+        "clip": "servant"
+      },
+      {
+        "at": "6-9",
+        "clip": "horizon"
+      }
+    ],
+    "Ps 29": [
+      {
+        "at": "1-9",
+        "clip": "glory"
+      },
+      {
+        "at": "10-11",
+        "clip": "peace"
+      },
+      {
+        "at": "3-9",
+        "clip": "thunder"
+      }
+    ],
+    "Ps 30": [
+      {
+        "at": "1-12",
+        "clip": "harvest"
+      }
+    ],
+    "Ps 31": [
+      {
+        "at": "1-13",
+        "clip": "aquarium"
+      },
+      {
+        "at": "14-24",
+        "clip": "promise"
+      }
+    ],
+    "Ps 32": [
+      {
+        "at": "1-11",
+        "clip": "confession"
+      }
+    ],
+    "Ps 33": [
+      {
+        "at": "1-22",
+        "clip": "newthing"
+      }
+    ],
+    "Ps 34": [
+      {
+        "at": "1-10",
+        "clip": "garden"
+      },
+      {
+        "at": "11-22",
+        "clip": "teach"
+      }
+    ],
+    "Ps 35": [
+      {
+        "at": "1-10",
+        "clip": "conflict"
+      },
+      {
+        "at": "11-28",
+        "clip": "mourning"
+      }
+    ],
+    "Ps 36": [
+      {
+        "at": "1-4",
+        "clip": "fall"
+      },
+      {
+        "at": "5-12",
+        "clip": "wonder"
+      }
+    ],
+    "Ps 37": [
+      {
+        "at": "1-40",
+        "clip": "peace"
+      }
+    ],
+    "Ps 38": [
+      {
+        "at": "1-22",
+        "clip": "requiem"
+      }
+    ],
+    "Ps 39": [
+      {
+        "at": "1-13",
+        "clip": "reflect"
+      }
+    ],
+    "Ps 40": [
+      {
+        "at": "1-10",
+        "clip": "newthing"
+      },
+      {
+        "at": "11-17",
+        "clip": "lament"
+      }
+    ],
+    "Ps 41": [
+      {
+        "at": "1-13",
+        "clip": "farewell"
+      }
+    ],
+    "Ps 42": [
+      {
+        "at": "1-11",
+        "clip": "sea"
+      },
+      {
+        "at": "6-8",
+        "clip": "waterfall"
+      }
+    ],
+    "Ps 43": [
+      {
+        "at": "1-5",
+        "clip": "deep"
+      }
+    ],
+    "Ps 44": [
+      {
+        "at": "1-8",
+        "clip": "honor"
+      },
+      {
+        "at": "9-26",
+        "clip": "servant"
+      }
+    ],
+    "Ps 45": [
+      {
+        "at": "1-9",
+        "clip": "minuet"
+      },
+      {
+        "at": "10-17",
+        "clip": "princess"
+      }
+    ],
+    "Ps 46": [
+      {
+        "at": "1-11",
+        "clip": "stillness"
+      },
+      {
+        "at": "2-3",
+        "clip": "waves"
+      },
+      {
+        "at": "4-6",
+        "clip": "stream"
+      }
+    ],
+    "Ps 47": [
+      {
+        "at": "1-9",
+        "clip": "wonder"
+      }
+    ],
+    "Ps 48": [
+      {
+        "at": "1-14",
+        "clip": "mana3"
+      }
+    ],
+    "Ps 49": [
+      {
+        "at": "1-20",
+        "clip": "song"
+      }
+    ],
+    "Ps 50": [
+      {
+        "at": "1-23",
+        "clip": "rite"
+      }
+    ],
+    "Ps 51": [
+      {
+        "at": "1-9",
+        "clip": "mercy"
+      },
+      {
+        "at": "10-19",
+        "clip": "cleansing"
+      }
+    ],
+    "Ps 52": [
+      {
+        "at": "1-7",
+        "clip": "inquiry"
+      },
+      {
+        "at": "8-9",
+        "clip": "garden"
+      }
+    ],
+    "Ps 53": [
+      {
+        "at": "1-6",
+        "clip": "oppression"
+      }
+    ],
+    "Ps 54": [
+      {
+        "at": "1-7",
+        "clip": "desert"
+      }
+    ],
+    "Ps 55": [
+      {
+        "at": "1-15",
+        "clip": "farewell"
+      },
+      {
+        "at": "16-23",
+        "clip": "consolation"
+      }
+    ],
+    "Ps 56": [
+      {
+        "at": "1-13",
+        "clip": "prophet"
+      }
+    ],
+    "Ps 57": [
+      {
+        "at": "1-6",
+        "clip": "balaam"
+      },
+      {
+        "at": "7-11",
+        "clip": "sunrise"
+      }
+    ],
+    "Ps 58": [
+      {
+        "at": "1-11",
+        "clip": "marked"
+      }
+    ],
+    "Ps 59": [
+      {
+        "at": "1-15",
+        "clip": "revolt"
+      },
+      {
+        "at": "16-17",
+        "clip": "horizon"
+      }
+    ],
+    "Ps 60": [
+      {
+        "at": "1-5",
+        "clip": "tyre"
+      },
+      {
+        "at": "6-12",
+        "clip": "pursuit"
+      }
+    ],
+    "Ps 61": [
+      {
+        "at": "1-8",
+        "clip": "wandering"
+      }
+    ],
+    "Ps 62": [
+      {
+        "at": "1-12",
+        "clip": "covenant"
+      }
+    ],
+    "Ps 63": [
+      {
+        "at": "1-11",
+        "clip": "love"
+      }
+    ],
+    "Ps 64": [
+      {
+        "at": "1-10",
+        "clip": "secret"
+      }
+    ],
+    "Ps 65": [
+      {
+        "at": "1-13",
+        "clip": "harvest"
+      },
+      {
+        "at": "9-13",
+        "clip": "rain"
+      }
+    ],
+    "Ps 66": [
+      {
+        "at": "1-12",
+        "clip": "miracle"
+      },
+      {
+        "at": "13-20",
+        "clip": "consecrated"
+      }
+    ],
+    "Ps 67": [
+      {
+        "at": "1-7",
+        "clip": "light"
+      }
+    ],
+    "Ps 68": [
+      {
+        "at": "1-6",
+        "clip": "glory"
+      },
+      {
+        "at": "7-18",
+        "clip": "journey"
+      },
+      {
+        "at": "19-27",
+        "clip": "rite"
+      },
+      {
+        "at": "28-35",
+        "clip": "crown"
+      }
+    ],
+    "Ps 69": [
+      {
+        "at": "1-21",
+        "clip": "lament"
+      },
+      {
+        "at": "22-29",
+        "clip": "inquiry"
+      },
+      {
+        "at": "30-36",
+        "clip": "horizon"
+      }
+    ],
+    "Ps 70": [
+      {
+        "at": "1-5",
+        "clip": "mourning"
+      }
+    ],
+    "Ps 71": [
+      {
+        "at": "1-24",
+        "clip": "memory"
+      }
+    ],
+    "Ps 72": [
+      {
+        "at": "1-14",
+        "clip": "rulers"
+      },
+      {
+        "at": "15-20",
+        "clip": "glory"
+      },
+      {
+        "at": "6-7",
+        "clip": "rain"
       }
     ]
   }
