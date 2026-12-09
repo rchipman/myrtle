@@ -79,6 +79,29 @@ no gore, drafts marked draft.
 - **Ambience**: the session's sound bed under the voice, lowered while
   anyone speaks.
 
+## The Atlas inside the path
+
+Rob (9 December 2026): the path gets a Watch mode like the Atlas, and the
+Atlas should be part of the "where" and "when" of each step, not a separate
+trip.
+
+- **Map inset**: a small live map in a corner of the path screen. Each step
+  can name places, a journey, an era and a year; as the narrator reaches it,
+  the map flies there, draws the journey and moves the timeline. Tap it to
+  open it large.
+- **Full Atlas and back**: opening the Atlas from a step lands on that era,
+  place and moment (the Atlas already takes `?era=` and `?focus=`; add
+  `?moment=` and `?from=`), and shows a "Back to the path" chip that returns
+  to the same step. Narration pauses while away and resumes on return.
+- **Watch mode for the path**: the session plays full screen like the
+  Atlas's Watch mode: letterbox, the verse as a subtitle, the scene or the
+  map behind, the narrator and sound bed. The script decides which is
+  behind each step: the painting, the scene vignette, or the map.
+- **Script fields**: each step can carry `map: {era, year, places, journey}`
+  so the same data drives the inset, the full Atlas link and Watch mode.
+- Build the map pieces as one shared component so the Atlas, the path and
+  the era front doors all use it.
+
 ## Cost
 
 A 3½-minute session cost about 5 cents to voice at full price, and Batch
