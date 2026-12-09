@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Into what will the nations beat their swords?",
-      "choices": ["Crowns", "Plowshares", "Shields", "Coins"],
-      "answer": 1,
+      "choices": ["Plowshares", "Crowns", "Shields", "Coins"],
+      "answer": 0,
       "explanation": "They will beat their swords into plowshares",
       "ref": "Isa 2:4"
     },
@@ -24,11 +24,11 @@
       "prompt": "To whom will people throw away their idols of silver and gold?",
       "choices": [
         "To the priests",
-        "To the moles and bats",
+        "To the fire",
         "To the river",
-        "To the fire"
+        "To the moles and bats"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "men will cast away to the moles and bats their idols of silver and gold",
       "ref": "Isa 2:20"
     }

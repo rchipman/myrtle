@@ -14,16 +14,16 @@
     {
       "id": "q2",
       "prompt": "How many days was Ezekiel to lie on his right side for the house of Judah?",
-      "choices": ["7 days", "390 days", "40 days", "70 days"],
-      "answer": 2,
+      "choices": ["40 days", "390 days", "7 days", "70 days"],
+      "answer": 0,
       "explanation": "I have assigned to you 40 days, a day for each year",
       "ref": "Ezek 4:6"
     },
     {
       "id": "q3",
       "prompt": "What did God allow Ezekiel to bake his bread over instead?",
-      "choices": ["Olive wood", "Cow dung", "Charcoal", "Hot stones"],
-      "answer": 1,
+      "choices": ["Olive wood", "Charcoal", "Cow dung", "Hot stones"],
+      "answer": 2,
       "explanation": "I will let you use cow dung instead of human excrement",
       "ref": "Ezek 4:15"
     }

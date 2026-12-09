@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How was Ruth related to King David?",
-      "choices": ["His mother", "His great-grandmother", "His sister-in-law"],
-      "answer": 1,
+      "choices": ["His great-grandmother", "His mother", "His sister-in-law"],
+      "answer": 0,
       "explanation": "Obed was the father of Jesse, and Jesse was the father of David, so Ruth, Obed's mother, was David's great-grandmother (Ruth 4:17).",
       "ref": "Ruth 4:17",
       "page": 1
@@ -16,11 +16,11 @@
       "id": "q2",
       "prompt": "Which line of descent does Ruth 4:21-22 give?",
       "choices": [
-        "Boaz, Obed, Jesse, David",
+        "Jesse, Obed, Boaz, David",
         "Obed, Boaz, David, Jesse",
-        "Jesse, Obed, Boaz, David"
+        "Boaz, Obed, Jesse, David"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Boaz was the father of Obed, Obed of Jesse, and Jesse of David (Ruth 4:21-22).",
       "ref": "Ruth 4:21-22",
       "page": 1
@@ -29,11 +29,11 @@
       "id": "q3",
       "prompt": "What does Matthew 1:5 say about Ruth?",
       "choices": [
-        "That she was the mother of Obed by Boaz, so she appears in Jesus's family tree",
         "That she left Bethlehem for Moab",
+        "That she was the mother of Obed by Boaz, so she appears in Jesus's family tree",
         "That she was the wife of Salmon"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Matthew writes \"Boaz the father of Obed by Ruth\" in his list of Jesus's ancestors (Matt 1:5).",
       "ref": "Matt 1:5",
       "page": 3

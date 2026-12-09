@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Whom did the Spirit of God come upon to speak to Asa?",
-      "choices": ["Hanani", "Azariah son of Oded", "Shemaiah", "Iddo"],
-      "answer": 1,
+      "choices": ["Hanani", "Iddo", "Shemaiah", "Azariah son of Oded"],
+      "answer": 3,
       "explanation": "Now the Spirit of God came upon Azariah son of Oded.",
       "ref": "2Chr 15:1"
     },
@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "Why did many from Israel come over to Asa?",
       "choices": [
-        "They saw that the LORD his God was with him",
         "They were paid",
+        "They saw that the LORD his God was with him",
         "Their land had a famine",
         "Baasha drove them out"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "when they saw that the LORD his God was with him.",
       "ref": "2Chr 15:9"
     },

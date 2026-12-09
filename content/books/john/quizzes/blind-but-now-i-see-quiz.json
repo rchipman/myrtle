@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did the disciples ask about the man born blind?",
       "choices": [
-        "Who would heal him",
         "Who sinned, this man or his parents",
+        "Who would heal him",
         "Why he begged at the temple",
         "Where his family lived"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "“Rabbi, who sinned, this man or his parents, that he was born blind?”",
       "ref": "John 9:2",
       "page": 1
@@ -36,11 +36,11 @@
       "prompt": "What did the man say he knew for sure?",
       "choices": [
         "That Jesus was Elijah",
-        "That he was blind, but now he sees",
+        "That the Sabbath was broken",
         "That the Pharisees were right",
-        "That the Sabbath was broken"
+        "That he was blind, but now he sees"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "“There is one thing I do know: I was blind, but now I see!”",
       "ref": "John 9:25",
       "page": 3

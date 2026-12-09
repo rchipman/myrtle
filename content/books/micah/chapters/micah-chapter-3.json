@@ -8,19 +8,19 @@
       "prompt": "What does Micah ask the leaders of Jacob?",
       "choices": [
         "Where is your king?",
-        "Should you not know justice?",
+        "Who sent you?",
         "Why do you weep?",
-        "Who sent you?"
+        "Should you not know justice?"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Should you not know justice?",
       "ref": "Mic 3:1"
     },
     {
       "id": "q2",
       "prompt": "For what do the priests teach?",
-      "choices": ["For a price", "For the poor", "For free", "For the king"],
-      "answer": 0,
+      "choices": ["For the poor", "For a price", "For free", "For the king"],
+      "answer": 1,
       "explanation": "her priests teach for a price",
       "ref": "Mic 3:11"
     },

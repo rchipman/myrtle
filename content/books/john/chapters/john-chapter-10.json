@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why did Jesus say he had come?",
       "choices": [
-        "That they may have life and have it in all its fullness",
         "To bring a sword",
+        "That they may have life and have it in all its fullness",
         "To call the righteous",
         "To judge the world"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "I have come that they may have life, and have it in all its fullness.",
       "ref": "John 10:10"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "Where in the temple was Jesus walking at the Feast of Dedication?",
       "choices": [
-        "In the Holy Place",
         "In Solomon's Colonnade",
+        "In the Holy Place",
         "At the Beautiful Gate",
         "In the treasury"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "And Jesus was walking in the temple courts in Solomon's Colonnade.",
       "ref": "John 10:23"
     },
@@ -35,10 +35,10 @@
       "choices": [
         "To Bethany near Jerusalem",
         "Back to Nazareth",
-        "To Samaria",
-        "Beyond the Jordan, where John had first been baptizing"
+        "Beyond the Jordan, where John had first been baptizing",
+        "To Samaria"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Then Jesus went back across the Jordan to the place where John had first been baptizing.",
       "ref": "John 10:40"
     }

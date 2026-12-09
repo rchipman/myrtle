@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "What will the peoples do toward the mountain of the LORD's house?",
       "choices": [
-        "Stream to it",
-        "Run from it",
         "Build a wall around it",
+        "Run from it",
+        "Stream to it",
         "Forget it"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "the peoples will stream to it.",
       "ref": "Mic 4:1"
     },
     {
       "id": "q2",
       "prompt": "Whom will the LORD gather on that day?",
-      "choices": ["The kings", "The lame", "The priests", "The rich"],
-      "answer": 1,
+      "choices": ["The kings", "The rich", "The priests", "The lame"],
+      "answer": 3,
       "explanation": "I will gather the lame",
       "ref": "Mic 4:6"
     },

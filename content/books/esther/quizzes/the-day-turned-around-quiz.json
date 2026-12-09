@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why could the king not simply cancel Haman's decree?",
       "choices": [
-        "Haman had hidden it",
         "A decree sealed with the king's ring could not be revoked",
+        "Haman had hidden it",
         "The scribes refused",
         "It had already been carried out"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "cannot be revoked",
       "ref": "Esth 8:8",
       "page": 2
@@ -22,11 +22,11 @@
       "prompt": "What did the second decree allow the Jews to do?",
       "choices": [
         "Leave Persia",
-        "Assemble and defend themselves",
         "Take Haman's place",
+        "Assemble and defend themselves",
         "Rebuild Jerusalem"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "the right to assemble and defend themselves",
       "ref": "Esth 8:11",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "What was the time like for the Jews after Mordecai went out in royal robes?",
       "choices": [
         "A time of mourning",
-        "A time of light and gladness",
+        "A time of fasting",
         "A time of fear",
-        "A time of fasting"
+        "A time of light and gladness"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "a time of light and gladness",
       "ref": "Esth 8:16",
       "page": 3
@@ -50,11 +50,11 @@
       "prompt": "What did the Jews not do on the day of fighting?",
       "choices": [
         "Gather in their cities",
-        "Defend themselves",
         "Lay a hand on the plunder",
+        "Defend themselves",
         "Win"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "they did not lay a hand on the plunder",
       "ref": "Esth 9:10",
       "page": 4

@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What does Paul say a person is to confess with the mouth?",
       "choices": [
-        "\"Jesus is Lord\"",
         "\"I have kept the law\"",
+        "\"Jesus is Lord\"",
         "\"Abraham is our father\"",
         "\"Caesar is not lord\""
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "If you confess with your mouth, Jesus is Lord, and believe in your heart that God raised Him from the dead, you will be saved.",
       "ref": "Rom 10:9"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "According to Paul, how does faith come?",
       "choices": [
-        "By seeing signs",
         "By hearing",
+        "By seeing signs",
         "By works of the law",
         "By birth"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Faith comes by hearing, and hearing by the word of Christ.",
       "ref": "Rom 10:17"
     }

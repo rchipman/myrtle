@@ -14,8 +14,8 @@
     {
       "id": "q2",
       "prompt": "In which month was the Pur cast?",
-      "choices": ["Adar", "Nisan", "Sivan", "Tebeth"],
-      "answer": 1,
+      "choices": ["Adar", "Sivan", "Nisan", "Tebeth"],
+      "answer": 2,
       "explanation": "in the first month, the month of Nisan",
       "ref": "Esth 3:7"
     },
@@ -24,11 +24,11 @@
       "prompt": "How was the decree sealed?",
       "choices": [
         "With wax from the temple",
-        "With the king's signet ring",
+        "It was not sealed",
         "With Haman's own seal",
-        "It was not sealed"
+        "With the king's signet ring"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "sealed with the royal signet ring",
       "ref": "Esth 3:12"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why did Jabez's mother give him his name?",
       "choices": [
-        "Because he was born in Bethlehem",
         "Because I bore him in pain",
+        "Because he was born in Bethlehem",
         "Because he was the firstborn",
         "Because God heard her"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Because I bore him in pain",
       "ref": "1Chr 4:9",
       "page": 1
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "What did Jabez ask God to enlarge?",
-      "choices": ["His territory", "His house", "His flock", "His army"],
-      "answer": 0,
+      "choices": ["His flock", "His house", "His territory", "His army"],
+      "answer": 2,
       "explanation": "enlarge my territory",
       "ref": "1Chr 4:10",
       "page": 2
@@ -32,10 +32,10 @@
       "choices": [
         "Jabez became a judge",
         "Jabez built an altar",
-        "God granted his request",
-        "Jabez went into exile"
+        "Jabez went into exile",
+        "God granted his request"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "And God granted the request of Jabez.",
       "ref": "1Chr 4:10",
       "page": 2
@@ -45,11 +45,11 @@
       "prompt": "How did Jabez compare with his brothers?",
       "choices": [
         "He was the youngest",
-        "He was the strongest",
+        "He was more honorable",
         "He was the richest",
-        "He was more honorable"
+        "He was the strongest"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Jabez was more honorable than his brothers",
       "ref": "1Chr 4:9",
       "page": 1

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What food did the boy have?",
       "choices": [
-        "Seven loaves and a few fish",
         "Five barley loaves and two small fish",
+        "Seven loaves and a few fish",
         "Figs and cheese",
         "Twelve loaves"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Here is a boy with five barley loaves and two small fish.",
       "ref": "John 6:9",
       "page": 1
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "Which Old Testament food did the crowd bring up?",
       "choices": [
-        "The manna in the wilderness",
+        "The Passover lamb",
         "The quail at Kibroth",
         "Elijah's bread from the ravens",
-        "The Passover lamb"
+        "The manna in the wilderness"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Our fathers ate the manna in the wilderness.",
       "ref": "John 6:31",
       "page": 2
@@ -45,11 +45,11 @@
       "prompt": "What did Peter say when Jesus asked if the Twelve wanted to leave?",
       "choices": [
         "“We will go back to fishing”",
-        "“Show us a sign first”",
         "“Lord, to whom would we go?”",
+        "“Show us a sign first”",
         "“Let us go with John”"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Simon Peter replied, “Lord, to whom would we go? You have the words of eternal life.”",
       "ref": "John 6:68",
       "page": 3

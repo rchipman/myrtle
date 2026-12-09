@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What did Joshua tell the people of Joseph to do if their land was too small?",
       "choices": [
-        "Go up to the forest and clear land",
-        "Cross back over the Jordan",
         "Take land from Judah",
+        "Cross back over the Jordan",
+        "Go up to the forest and clear land",
         "Cast lots again"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "If the hill country is too small for you, go to the forest and clear an area for yourself.",
       "ref": "Josh 17:15"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What did the Canaanites of the valley have that made Joseph afraid?",
       "choices": [
-        "Iron chariots",
+        "Horses from Egypt",
         "Giant warriors",
         "High walls",
-        "Horses from Egypt"
+        "Iron chariots"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "All the Canaanites who live in the valley have iron chariots.",
       "ref": "Josh 17:16"
     }

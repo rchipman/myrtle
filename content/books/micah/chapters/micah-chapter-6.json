@@ -14,16 +14,16 @@
     {
       "id": "q2",
       "prompt": "Which king of Moab does God tell his people to remember?",
-      "choices": ["Eglon", "Mesha", "Balak", "Og"],
-      "answer": 2,
+      "choices": ["Balak", "Mesha", "Eglon", "Og"],
+      "answer": 0,
       "explanation": "remember what Balak king of Moab counseled",
       "ref": "Mic 6:5"
     },
     {
       "id": "q3",
       "prompt": "Whose statutes have the people kept?",
-      "choices": ["David's", "Omri's", "Solomon's", "Moses'"],
-      "answer": 1,
+      "choices": ["David's", "Solomon's", "Omri's", "Moses'"],
+      "answer": 2,
       "explanation": "You have kept the statutes of Omri",
       "ref": "Mic 6:16"
     }

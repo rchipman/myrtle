@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Mordecai wear when he heard of the decree?",
       "choices": [
-        "Royal robes",
         "Sackcloth and ashes",
+        "Royal robes",
         "Armor",
         "His best clothes"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "put on sackcloth and ashes",
       "ref": "Esth 4:1",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "Why was Esther afraid to go to the king?",
       "choices": [
         "He was away at war",
-        "Anyone who came unsummoned could be put to death",
         "Haman guarded the door",
+        "Anyone who came unsummoned could be put to death",
         "She was ill"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Only if the king extends the gold scepter may that person live.",
       "ref": "Esth 4:11",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "According to Mordecai, what would happen if Esther stayed silent?",
       "choices": [
         "The Jews would surely all die",
-        "Relief would come from another place",
+        "Haman would change his mind",
         "The king would find out anyway",
-        "Haman would change his mind"
+        "Relief would come from another place"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "relief and deliverance for the Jews will arise from another place",
       "ref": "Esth 4:14",
       "page": 3

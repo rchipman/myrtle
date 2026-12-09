@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Ezekiel answer when God asked if the bones could live?",
       "choices": [
-        "Yes, surely",
-        "No, never",
         "O Lord GOD, only You know",
+        "No, never",
+        "Yes, surely",
         "Ask the elders"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "only You know",
       "ref": "Ezek 37:3",
       "page": 1
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "What was missing after sinews, flesh and skin covered the bones?",
-      "choices": ["Clothes", "Breath", "Names", "Weapons"],
-      "answer": 1,
+      "choices": ["Clothes", "Names", "Breath", "Weapons"],
+      "answer": 2,
       "explanation": "there was no breath in them",
       "ref": "Ezek 37:8",
       "page": 2
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "What were the people saying in 37:11?",
       "choices": [
-        "Our bones are dried up, and our hope has perished",
+        "The LORD is with us",
         "We will go home soon",
         "Babylon is our home now",
-        "The LORD is with us"
+        "Our bones are dried up, and our hope has perished"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Our bones are dried up, and our hope has perished",
       "ref": "Ezek 37:11",
       "page": 3

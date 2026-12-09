@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Does holy meat carried in a garment make other food holy?",
-      "choices": ["Yes, always", "No", "Only bread", "Only on the Sabbath"],
-      "answer": 1,
+      "choices": ["No", "Yes, always", "Only bread", "Only on the Sabbath"],
+      "answer": 0,
       "explanation": "does that item become holy?” “No,” replied the priests",
       "ref": "Hag 2:12",
       "page": 1
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "When a man came expecting twenty measures of grain, how many did he find?",
-      "choices": ["Five", "Ten", "Fifteen", "Twenty"],
-      "answer": 1,
+      "choices": ["Five", "Twenty", "Fifteen", "Ten"],
+      "answer": 3,
       "explanation": "a heap of twenty ephahs of grain, there were but ten",
       "ref": "Hag 2:16",
       "page": 3
@@ -39,12 +39,12 @@
       "id": "q4",
       "prompt": "What did God promise from the day the foundation was laid?",
       "choices": [
-        "I will bless you",
         "I will judge you",
+        "I will bless you",
         "I will send rain once",
         "I will send a king"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "But from this day on, I will bless you",
       "ref": "Hag 2:19",
       "page": 4

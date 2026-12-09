@@ -6,16 +6,16 @@
     {
       "id": "q1",
       "prompt": "What is the LORD's arm not too short to do?",
-      "choices": ["Fight", "Save", "Build", "Write"],
-      "answer": 1,
+      "choices": ["Fight", "Build", "Save", "Write"],
+      "answer": 2,
       "explanation": "Surely the arm of the LORD is not too short to save",
       "ref": "Isa 59:1"
     },
     {
       "id": "q2",
       "prompt": "What has stumbled in the public square?",
-      "choices": ["Justice", "Truth", "The king", "The prophet"],
-      "answer": 1,
+      "choices": ["Justice", "The prophet", "The king", "Truth"],
+      "answer": 3,
       "explanation": "For truth has stumbled in the public square",
       "ref": "Isa 59:14"
     },

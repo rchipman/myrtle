@@ -8,11 +8,11 @@
       "prompt": "Who is told to go down and sit in the dust?",
       "choices": [
         "Daughter Zion",
-        "The Virgin Daughter of Babylon",
+        "The Daughter of Tyre",
         "The king of Egypt",
-        "The Daughter of Tyre"
+        "The Virgin Daughter of Babylon"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Go down and sit in the dust, O Virgin Daughter of Babylon",
       "ref": "Isa 47:1"
     },
@@ -27,8 +27,8 @@
     {
       "id": "q3",
       "prompt": "What do Babylon's astrologers observe?",
-      "choices": ["The sea", "The stars", "Birds", "The moon only"],
-      "answer": 1,
+      "choices": ["The stars", "The sea", "Birds", "The moon only"],
+      "answer": 0,
       "explanation": "your astrologers who observe the stars",
       "ref": "Isa 47:13"
     }

@@ -16,12 +16,12 @@
       "id": "q2",
       "prompt": "To whom were the articles counted out?",
       "choices": [
-        "Ezra the scribe",
         "Sheshbazzar the prince of Judah",
+        "Ezra the scribe",
         "Jeshua the priest",
         "Haggai the prophet"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "who counted them out to Sheshbazzar the prince of Judah",
       "ref": "Ezra 1:8",
       "page": 1
@@ -39,12 +39,12 @@
       "id": "q4",
       "prompt": "What did the families give toward rebuilding?",
       "choices": [
-        "61,000 darics of gold",
+        "Nothing until the temple was done",
         "A thousand cedar logs",
         "Twelve golden lampstands",
-        "Nothing until the temple was done"
+        "61,000 darics of gold"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "61,000 darics of gold, 5,000 minas of silver, and 100 priestly garments",
       "ref": "Ezra 2:69",
       "page": 3

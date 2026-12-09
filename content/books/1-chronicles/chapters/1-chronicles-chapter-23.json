@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many Levites thirty years or older were counted?",
-      "choices": ["38,000", "24,000", "4,000", "288"],
-      "answer": 0,
+      "choices": ["4,000", "24,000", "38,000", "288"],
+      "answer": 2,
       "explanation": "the total number of men was 38,000",
       "ref": "1Chr 23:3"
     },
@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What were Aaron and his descendants set apart to do?",
       "choices": [
-        "To consecrate the most holy things",
+        "To keep the treasuries",
         "To guard the gates",
         "To lead the army",
-        "To keep the treasuries"
+        "To consecrate the most holy things"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Aaron and his descendants were set apart forever to consecrate the most holy things",
       "ref": "1Chr 23:13"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "When were the Levites to stand to give thanks and praise?",
       "choices": [
-        "Every morning and evening",
         "Only on the Sabbath",
+        "Every morning and evening",
         "Once a year",
         "At the new moon only"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "They were also to stand every morning to give thanks and praise to the LORD, and likewise in the evening.",
       "ref": "1Chr 23:30"
     }

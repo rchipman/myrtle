@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who were the women at the north gate weeping for?",
-      "choices": ["Their sons", "Tammuz", "King Josiah", "The fallen city"],
-      "answer": 1,
+      "choices": ["Tammuz", "Their sons", "King Josiah", "The fallen city"],
+      "answer": 0,
       "explanation": "weeping for Tammuz",
       "ref": "Ezek 8:14",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "Which way were the twenty-five men facing as they bowed?",
       "choices": [
         "Toward the temple",
-        "East, toward the sun",
         "West, toward the sea",
+        "East, toward the sun",
         "North, toward Babylon"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "their faces toward the east",
       "ref": "Ezek 8:16",
       "page": 1
@@ -31,11 +31,11 @@
       "prompt": "Who received a mark on the forehead?",
       "choices": [
         "The priests",
-        "Those who sighed and groaned over the abominations",
+        "Everyone in the city",
         "The king's officers",
-        "Everyone in the city"
+        "Those who sighed and groaned over the abominations"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "put a mark on the foreheads of the men sighing and groaning",
       "ref": "Ezek 9:4",
       "page": 2
@@ -44,12 +44,12 @@
       "id": "q4",
       "prompt": "Where did the glory of the LORD stop after leaving the city?",
       "choices": [
-        "Over the mountain east of the city",
         "On Mount Sinai",
+        "Over the mountain east of the city",
         "By the River Kebar",
         "In Babylon"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "stood over the mountain east of the city",
       "ref": "Ezek 11:23",
       "page": 3

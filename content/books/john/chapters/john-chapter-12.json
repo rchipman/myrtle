@@ -9,26 +9,26 @@
       "choices": [
         "Water from the well",
         "Olive oil",
-        "Wine",
-        "Expensive perfume of pure nard"
+        "Expensive perfume of pure nard",
+        "Wine"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Mary took about a pint of expensive perfume, made of pure nard, and she anointed Jesus' feet and wiped them with her hair.",
       "ref": "John 12:3"
     },
     {
       "id": "q2",
       "prompt": "What did the crowd wave as Jesus came into Jerusalem?",
-      "choices": ["Palm branches", "Olive branches", "Red cloths", "Banners"],
-      "answer": 0,
+      "choices": ["Banners", "Olive branches", "Red cloths", "Palm branches"],
+      "answer": 3,
       "explanation": "They took palm branches and went out to meet Him, shouting: “Hosanna!”",
       "ref": "John 12:13"
     },
     {
       "id": "q3",
       "prompt": "What did Jesus ride into Jerusalem?",
-      "choices": ["A horse", "A camel", "A young donkey", "A chariot"],
-      "answer": 2,
+      "choices": ["A horse", "A young donkey", "A camel", "A chariot"],
+      "answer": 1,
       "explanation": "Finding a young donkey, Jesus sat on it, as it is written.",
       "ref": "John 12:14"
     }

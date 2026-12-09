@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did the Sea stand on?",
-      "choices": ["Twelve oxen", "Four wheels", "A stone base", "Twelve lions"],
-      "answer": 0,
+      "choices": ["Twelve lions", "Four wheels", "A stone base", "Twelve oxen"],
+      "answer": 3,
       "explanation": "The Sea stood on twelve oxen",
       "ref": "2Chr 4:4"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Where were the bronze objects cast?",
       "choices": [
-        "In Jerusalem",
-        "In Tyre",
         "In the plain of the Jordan",
+        "In Tyre",
+        "In Jerusalem",
         "In Egypt"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "The king had them cast in clay molds in the plain of the Jordan",
       "ref": "2Chr 4:17"
     }

@@ -19,16 +19,16 @@
     {
       "id": "q2",
       "prompt": "How were the priests divided?",
-      "choices": ["By lot", "By age", "By the king's choice", "By their skill"],
-      "answer": 0,
+      "choices": ["By the king's choice", "By age", "By lot", "By their skill"],
+      "answer": 2,
       "explanation": "Thus they were divided by lot",
       "ref": "1Chr 24:5"
     },
     {
       "id": "q3",
       "prompt": "How many heads of families came from Eleazar's descendants?",
-      "choices": ["Sixteen", "Eight", "Twelve", "Twenty-four"],
-      "answer": 0,
+      "choices": ["Twenty-four", "Eight", "Twelve", "Sixteen"],
+      "answer": 3,
       "explanation": "There were sixteen heads of families from the descendants of Eleazar",
       "ref": "1Chr 24:4"
     }

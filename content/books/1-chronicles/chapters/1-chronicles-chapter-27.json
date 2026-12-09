@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many men were in each division of the army?",
-      "choices": ["24,000", "12,000", "1,000", "100,000"],
-      "answer": 0,
+      "choices": ["1,000", "12,000", "24,000", "100,000"],
+      "answer": 2,
       "explanation": "There were 24,000 men in each division",
       "ref": "1Chr 27:1"
     },
@@ -15,20 +15,20 @@
       "id": "q2",
       "prompt": "Why did David not count men aged twenty or under?",
       "choices": [
-        "The LORD had said He would make Israel as numerous as the stars",
+        "There was not enough time",
         "They were too young to fight",
         "Joab refused",
-        "There was not enough time"
+        "The LORD had said He would make Israel as numerous as the stars"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "because the LORD had said that He would make Israel as numerous as the stars of the sky",
       "ref": "1Chr 27:23"
     },
     {
       "id": "q3",
       "prompt": "Who was the king's friend?",
-      "choices": ["Hushai the Archite", "Ahithophel", "Joab", "Nathan"],
-      "answer": 0,
+      "choices": ["Ahithophel", "Hushai the Archite", "Joab", "Nathan"],
+      "answer": 1,
       "explanation": "Hushai the Archite was the king’s friend.",
       "ref": "1Chr 27:33"
     }

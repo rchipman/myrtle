@@ -24,8 +24,8 @@
     {
       "id": "q3",
       "prompt": "Where are the exiles from Jerusalem who will possess the cities of the Negev?",
-      "choices": ["In Sepharad", "In Tarshish", "In Nineveh", "In Ophir"],
-      "answer": 0,
+      "choices": ["In Nineveh", "In Tarshish", "In Sepharad", "In Ophir"],
+      "answer": 2,
       "explanation": "and the exiles from Jerusalem who are in Sepharad will possess the cities of the Negev",
       "ref": "Obad 1:20",
       "page": 3
@@ -33,8 +33,8 @@
     {
       "id": "q4",
       "prompt": "To whom will the kingdom belong?",
-      "choices": ["To Edom", "To the deliverers", "To the LORD", "To Babylon"],
-      "answer": 2,
+      "choices": ["To Edom", "To the deliverers", "To Babylon", "To the LORD"],
+      "answer": 3,
       "explanation": "And the kingdom will belong to the LORD.",
       "ref": "Obad 1:21",
       "page": 4

@@ -8,11 +8,11 @@
       "prompt": "What did Peter say when he decided what to do in Galilee?",
       "choices": [
         "“Let us go to Jerusalem”",
-        "“Let us pray”",
         "“I am going fishing”",
+        "“Let us pray”",
         "“Let us wait here”"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "“I am going fishing,” said Simon Peter.",
       "ref": "John 21:3"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What did Peter do when he heard, “It is the Lord!”?",
       "choices": [
-        "Hid in the boat",
         "Put on his outer garment and jumped into the sea",
+        "Hid in the boat",
         "Rowed faster",
         "Fell asleep"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "As soon as Simon Peter heard that it was the Lord, he put on his outer garment and jumped into the sea.",
       "ref": "John 21:7"
     },
@@ -35,10 +35,10 @@
       "choices": [
         "They were kept secret",
         "They were written in the law",
-        "They were forgotten",
-        "The world could not contain the books if every one were written"
+        "The world could not contain the books if every one were written",
+        "They were forgotten"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "If all of them were written down, I suppose that not even the world itself would have space for the books that would be written.",
       "ref": "John 21:25"
     }

@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "What was in the ark?",
       "choices": [
-        "Only the two tablets",
-        "Manna and Aaron's staff",
         "The Book of the Law",
+        "Manna and Aaron's staff",
+        "Only the two tablets",
         "Gold coins"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "There was nothing in the ark except the two tablets",
       "ref": "2Chr 5:10"
     },
     {
       "id": "q2",
       "prompt": "How many priests blew trumpets?",
-      "choices": ["Twelve", "Seventy", "120", "1,000"],
-      "answer": 2,
+      "choices": ["Twelve", "Seventy", "1,000", "120"],
+      "answer": 3,
       "explanation": "accompanied by 120 priests sounding trumpets",
       "ref": "2Chr 5:12"
     },

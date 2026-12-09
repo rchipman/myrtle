@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "In what year did Isaiah have his vision in the temple?",
       "choices": [
-        "The year Hezekiah was born",
         "The year King Uzziah died",
+        "The year Hezekiah was born",
         "The year Samaria fell",
         "The year Ahaz was crowned"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "In the year that King Uzziah died",
       "ref": "Isa 6:1"
     },
@@ -29,11 +29,11 @@
       "prompt": "What did the seraph touch Isaiah's mouth with?",
       "choices": [
         "A drop of oil",
-        "A glowing coal",
+        "A branch of hyssop",
         "A scroll",
-        "A branch of hyssop"
+        "A glowing coal"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "a glowing coal that he had taken with tongs from the altar",
       "ref": "Isa 6:6"
     }

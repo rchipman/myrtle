@@ -8,19 +8,19 @@
       "prompt": "What will the day be like?",
       "choices": [
         "A gentle rain",
-        "A burning furnace",
         "A long night",
+        "A burning furnace",
         "A great feast"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "the day is coming, burning like a furnace",
       "ref": "Mal 4:1"
     },
     {
       "id": "q2",
       "prompt": "Whose law does God tell them to remember?",
-      "choices": ["David's", "Moses'", "Solomon's", "Ezra's"],
-      "answer": 1,
+      "choices": ["David's", "Ezra's", "Solomon's", "Moses'"],
+      "answer": 3,
       "explanation": "Remember the law of My servant Moses",
       "ref": "Mal 4:4"
     },

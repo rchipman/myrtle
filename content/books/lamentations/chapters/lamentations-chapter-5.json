@@ -8,11 +8,11 @@
       "prompt": "Whom do the people say they submitted to for bread?",
       "choices": [
         "Edom and Moab",
-        "Egypt and Assyria",
+        "Persia and Media",
         "Tyre and Sidon",
-        "Persia and Media"
+        "Egypt and Assyria"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "We submitted to Egypt and Assyria to get enough bread.",
       "ref": "Lam 5:6"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What do the people say about the LORD's reign?",
       "choices": [
-        "It has ended",
-        "It is only in heaven",
         "He reigns forever",
+        "It is only in heaven",
+        "It has ended",
         "It will begin after the exile"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "You, O LORD, reign forever",
       "ref": "Lam 5:19"
     }

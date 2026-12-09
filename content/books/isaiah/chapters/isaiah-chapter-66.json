@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What does God call the earth?",
-      "choices": ["My garden", "My footstool", "My throne", "My vineyard"],
-      "answer": 1,
+      "choices": ["My garden", "My throne", "My footstool", "My vineyard"],
+      "answer": 2,
       "explanation": "Heaven is My throne, and earth is My footstool",
       "ref": "Isa 66:1"
     },
@@ -16,11 +16,11 @@
       "prompt": "Whom does God esteem?",
       "choices": [
         "The rich and wise",
-        "He who is humble and contrite in spirit",
+        "The famous",
         "The mighty in battle",
-        "The famous"
+        "He who is humble and contrite in spirit"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "he who is humble and contrite in spirit, who trembles at My word",
       "ref": "Isa 66:2"
     },

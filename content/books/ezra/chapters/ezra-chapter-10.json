@@ -8,11 +8,11 @@
       "prompt": "What would happen to anyone who did not come to Jerusalem within three days?",
       "choices": [
         "He would be fined one shekel",
-        "He would forfeit all his property",
+        "Nothing would happen",
         "He would be sent to Persia",
-        "Nothing would happen"
+        "He would forfeit all his property"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "would forfeit all his property",
       "ref": "Ezra 10:8"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What did the priests who had married foreign women offer for their guilt?",
       "choices": [
-        "A bull",
         "A ram from the flock",
+        "A bull",
         "Two doves",
         "Silver coins"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "they presented a ram from the flock as a guilt offering",
       "ref": "Ezra 10:19"
     }

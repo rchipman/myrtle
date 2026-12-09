@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Along which land's rivers is the land of whirring wings?",
-      "choices": ["Egypt", "Cush", "Assyria", "Edom"],
-      "answer": 1,
+      "choices": ["Egypt", "Edom", "Assyria", "Cush"],
+      "answer": 3,
       "explanation": "along the rivers of Cush",
       "ref": "Isa 18:1"
     },
@@ -27,8 +27,8 @@
     {
       "id": "q3",
       "prompt": "Where will the tall, smooth-skinned people bring gifts?",
-      "choices": ["To Babylon", "To Mount Zion", "To Memphis", "To Nineveh"],
-      "answer": 1,
+      "choices": ["To Mount Zion", "To Babylon", "To Memphis", "To Nineveh"],
+      "answer": 0,
       "explanation": "to Mount Zion, the place of the Name of the LORD of Hosts",
       "ref": "Isa 18:7"
     }

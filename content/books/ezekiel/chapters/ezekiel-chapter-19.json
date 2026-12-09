@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What animal stands for the princes' mother in the lament?",
-      "choices": ["An eagle", "A lioness", "A she-bear", "A she-wolf"],
-      "answer": 1,
+      "choices": ["An eagle", "A she-wolf", "A she-bear", "A lioness"],
+      "answer": 3,
       "explanation": "What was your mother? A lioness among the lions!",
       "ref": "Ezek 19:2"
     },
@@ -16,11 +16,11 @@
       "prompt": "Where was the first young lion led away with hooks?",
       "choices": [
         "To Babylon",
-        "To Assyria",
         "To the land of Egypt",
+        "To Assyria",
         "To Edom"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "With hooks they led him away to the land of Egypt.",
       "ref": "Ezek 19:4"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Where is the vine planted now?",
       "choices": [
-        "By abundant waters",
-        "On a high mountain",
         "In the wilderness, in a dry and thirsty land",
+        "On a high mountain",
+        "By abundant waters",
         "In the king's garden"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Now it is planted in the wilderness, in a dry and thirsty land.",
       "ref": "Ezek 19:13"
     }

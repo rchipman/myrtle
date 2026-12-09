@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "Where did Ezekiel see the water flowing from?",
       "choices": [
-        "From under the threshold of the temple",
         "From a rock in the desert",
+        "From under the threshold of the temple",
         "From the clouds above Jerusalem",
         "From the River Kebar"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "I saw water flowing from under the threshold of the temple toward the east",
       "ref": "Ezek 47:1"
     },
     {
       "id": "q2",
       "prompt": "How deep was the water after the third thousand cubits?",
-      "choices": ["Ankle-deep", "Knee-deep", "Too deep to cross", "Waist-deep"],
-      "answer": 3,
+      "choices": ["Waist-deep", "Knee-deep", "Too deep to cross", "Ankle-deep"],
+      "answer": 0,
       "explanation": "Again he measured a thousand cubits and led me through waist-deep water.",
       "ref": "Ezek 47:4"
     },

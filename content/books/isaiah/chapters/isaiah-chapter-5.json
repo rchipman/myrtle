@@ -14,16 +14,16 @@
     {
       "id": "q2",
       "prompt": "Who is the vineyard of the LORD of Hosts?",
-      "choices": ["Egypt", "The house of Israel", "The temple", "Babylon"],
-      "answer": 1,
+      "choices": ["The house of Israel", "Egypt", "The temple", "Babylon"],
+      "answer": 0,
       "explanation": "For the vineyard of the LORD of Hosts is the house of Israel",
       "ref": "Isa 5:7"
     },
     {
       "id": "q3",
       "prompt": "What do some people call evil, says Isaiah?",
-      "choices": ["Foolish", "Good", "Wise", "Holy"],
-      "answer": 1,
+      "choices": ["Foolish", "Wise", "Good", "Holy"],
+      "answer": 2,
       "explanation": "Woe to those who call evil good and good evil",
       "ref": "Isa 5:20"
     }

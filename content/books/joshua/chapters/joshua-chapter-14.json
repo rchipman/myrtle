@@ -14,16 +14,16 @@
     {
       "id": "q2",
       "prompt": "How old was Caleb when he asked for his hill country?",
-      "choices": ["Forty", "Sixty-five", "Eighty-five", "One hundred ten"],
-      "answer": 2,
+      "choices": ["Eighty-five", "Sixty-five", "Forty", "One hundred ten"],
+      "answer": 0,
       "explanation": "Here I am today, eighty-five years old.",
       "ref": "Josh 14:10"
     },
     {
       "id": "q3",
       "prompt": "What city did Joshua give Caleb?",
-      "choices": ["Hebron", "Jerusalem", "Shechem", "Debir"],
-      "answer": 0,
+      "choices": ["Shechem", "Jerusalem", "Hebron", "Debir"],
+      "answer": 2,
       "explanation": "Joshua blessed Caleb and gave him Hebron as an inheritance.",
       "ref": "Josh 14:13"
     }

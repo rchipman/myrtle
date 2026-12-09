@@ -8,11 +8,11 @@
       "prompt": "Who turned Solomon's heart after other gods?",
       "choices": [
         "His advisers",
-        "His wives",
         "Hiram of Tyre",
+        "His wives",
         "The queen of Sheba"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "For when Solomon grew old, his wives turned his heart after other gods, and he was not wholeheartedly devoted to the LORD his God, as his father David had been.",
       "ref": "1Kgs 11:4",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "What did God say He would do because of Solomon's sin?",
       "choices": [
         "Destroy Jerusalem at once",
-        "Tear the kingdom away from him",
+        "Send a famine",
         "Take away his wisdom",
-        "Send a famine"
+        "Tear the kingdom away from him"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Because you have done this and have not kept My covenant and My statutes, which I have commanded you, I will tear the kingdom away from you and give it to your servant.",
       "ref": "1Kgs 11:11",
       "page": 2
@@ -34,16 +34,16 @@
     {
       "id": "q3",
       "prompt": "Into how many pieces did Ahijah tear his cloak?",
-      "choices": ["Two", "Seven", "Ten", "Twelve"],
-      "answer": 3,
+      "choices": ["Two", "Twelve", "Ten", "Seven"],
+      "answer": 1,
       "explanation": "And Ahijah took hold of the new cloak he was wearing, tore it into twelve pieces,",
       "ref": "1Kgs 11:30"
     },
     {
       "id": "q4",
       "prompt": "Where did Jeroboam flee from Solomon?",
-      "choices": ["To Tyre", "To Moab", "To Egypt", "To Damascus"],
-      "answer": 2,
+      "choices": ["To Egypt", "To Moab", "To Tyre", "To Damascus"],
+      "answer": 0,
       "explanation": "Solomon therefore sought to kill Jeroboam. But Jeroboam arose and fled to Egypt, to Shishak king of Egypt, where he remained until the death of Solomon.",
       "ref": "1Kgs 11:40",
       "page": 3

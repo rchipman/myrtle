@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "Where had the vast army reached when Jehoshaphat heard of it?",
       "choices": [
-        "Jericho",
         "Hazazon-tamar, that is, En-gedi",
+        "Jericho",
         "Bethlehem",
         "Hebron"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "they are already in Hazazon-tamar” (that is, En-gedi).",
       "ref": "2Chr 20:2"
     },
     {
       "id": "q2",
       "prompt": "On whom did the Spirit of the LORD come in the assembly?",
-      "choices": ["Jahaziel", "Jehu", "Eliezer", "Zechariah"],
-      "answer": 0,
+      "choices": ["Eliezer", "Jehu", "Jahaziel", "Zechariah"],
+      "answer": 2,
       "explanation": "Then the Spirit of the LORD came upon Jahaziel",
       "ref": "2Chr 20:14"
     },
@@ -29,11 +29,11 @@
       "prompt": "Why were Jehoshaphat's ships wrecked?",
       "choices": [
         "A storm sent by Moab",
-        "He had allied himself with Ahaziah",
+        "Pirates attacked",
         "They were too heavy",
-        "Pirates attacked"
+        "He had allied himself with Ahaziah"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Because you have allied yourself with Ahaziah, the LORD has destroyed your works.",
       "ref": "2Chr 20:37"
     }

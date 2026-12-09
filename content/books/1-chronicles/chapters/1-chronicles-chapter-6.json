@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Who were the children of Amram?",
       "choices": [
-        "Aaron, Moses, and Miriam",
         "Nadab, Abihu, and Eleazar",
+        "Aaron, Moses, and Miriam",
         "Gershon, Kohath, and Merari",
         "Korah, Dathan, and Abiram"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The children of Amram: Aaron, Moses, and Miriam.",
       "ref": "1Chr 6:3"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Who did all the work of the Most Holy Place?",
       "choices": [
-        "Aaron and his sons",
-        "The singers",
         "The gatekeepers",
+        "The singers",
+        "Aaron and his sons",
         "The sons of Merari"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "But Aaron and his sons did all the work of the Most Holy Place.",
       "ref": "1Chr 6:49"
     }

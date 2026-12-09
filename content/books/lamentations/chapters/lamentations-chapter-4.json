@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "What bird does the poet compare the cruel daughter of his people to?",
-      "choices": ["An eagle", "A dove", "An ostrich", "A raven"],
-      "answer": 2,
+      "choices": ["An ostrich", "A dove", "An eagle", "A raven"],
+      "answer": 0,
       "explanation": "like an ostrich in the wilderness",
       "ref": "Lam 4:3"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What did the kings of the earth not believe could happen?",
       "choices": [
-        "That an enemy could enter the gates of Jerusalem",
-        "That Babylon could fall",
         "That the temple was built",
+        "That Babylon could fall",
+        "That an enemy could enter the gates of Jerusalem",
         "That Judah had a king"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "that an enemy or a foe could enter the gates of Jerusalem",
       "ref": "Lam 4:12"
     }

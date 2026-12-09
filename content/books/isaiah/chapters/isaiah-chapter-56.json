@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who should not say, 'I am but a dry tree'?",
-      "choices": ["The foreigner", "The eunuch", "The priest", "The widow"],
-      "answer": 1,
+      "choices": ["The eunuch", "The foreigner", "The priest", "The widow"],
+      "answer": 0,
       "explanation": "And let the eunuch not say, “I am but a dry tree.”",
       "ref": "Isa 56:3"
     },
@@ -16,19 +16,19 @@
       "prompt": "What will God's house be called?",
       "choices": [
         "A house of sacrifice",
-        "A house of prayer for all the nations",
         "A house of kings",
+        "A house of prayer for all the nations",
         "A house of judgment"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "for My house will be called a house of prayer for all the nations",
       "ref": "Isa 56:7"
     },
     {
       "id": "q3",
       "prompt": "What are Israel's watchmen compared to?",
-      "choices": ["Lions", "Mute dogs", "Sleeping sheep", "Blind owls"],
-      "answer": 1,
+      "choices": ["Lions", "Blind owls", "Sleeping sheep", "Mute dogs"],
+      "answer": 3,
       "explanation": "they are all mute dogs, they cannot bark",
       "ref": "Isa 56:10"
     }

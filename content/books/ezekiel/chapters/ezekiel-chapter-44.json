@@ -8,11 +8,11 @@
       "prompt": "Why was the east gate to remain shut?",
       "choices": [
         "It was too old to open",
-        "The LORD, the God of Israel, had entered through it",
+        "Enemies had broken it",
         "The king had ordered it closed",
-        "Enemies had broken it"
+        "The LORD, the God of Israel, had entered through it"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "because the LORD, the God of Israel, has entered through it. Therefore it will remain shut.",
       "ref": "Ezek 44:2"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What must the priests wear when they enter the gates of the inner court?",
       "choices": [
-        "Linen garments",
         "Wool robes",
+        "Linen garments",
         "Leather belts",
         "Purple cloaks"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "they are to wear linen garments",
       "ref": "Ezek 44:17"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What did God say was the priests' inheritance?",
       "choices": [
-        "The best fields of Judah",
+        "God himself",
         "A city of their own",
         "A tenth of the king's gold",
-        "God himself"
+        "The best fields of Judah"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "In regard to their inheritance, I am their inheritance.",
       "ref": "Ezek 44:28"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Where did Solomon build Tadmor?",
       "choices": [
-        "In the wilderness",
+        "By the Jordan",
         "On the coast",
         "In Egypt",
-        "By the Jordan"
+        "In the wilderness"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "He built Tadmor in the wilderness",
       "ref": "2Chr 8:4"
     },
@@ -20,20 +20,20 @@
       "id": "q2",
       "prompt": "Why did Solomon move Pharaoh's daughter out of the City of David?",
       "choices": [
-        "The ark had entered those places",
         "She asked to leave",
+        "The ark had entered those places",
         "Her palace was larger",
         "David had ordered it"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "because the places the ark of the LORD has entered are holy.",
       "ref": "2Chr 8:11"
     },
     {
       "id": "q3",
       "prompt": "Where did Hiram's sailors go with Solomon's servants to get gold?",
-      "choices": ["Tarshish", "Ophir", "Sheba", "Crete"],
-      "answer": 1,
+      "choices": ["Ophir", "Tarshish", "Sheba", "Crete"],
+      "answer": 0,
       "explanation": "went with Solomon’s servants to Ophir",
       "ref": "2Chr 8:18"
     }

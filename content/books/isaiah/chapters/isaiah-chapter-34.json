@@ -6,16 +6,16 @@
     {
       "id": "q1",
       "prompt": "What will the skies be rolled up like?",
-      "choices": ["A tent", "A scroll", "A carpet", "A garment"],
-      "answer": 1,
+      "choices": ["A scroll", "A tent", "A carpet", "A garment"],
+      "answer": 0,
       "explanation": "The skies will be rolled up like a scroll",
       "ref": "Isa 34:4"
     },
     {
       "id": "q2",
       "prompt": "Which land is singled out for judgment in this chapter?",
-      "choices": ["Egypt", "Edom", "Moab", "Philistia"],
-      "answer": 1,
+      "choices": ["Egypt", "Moab", "Edom", "Philistia"],
+      "answer": 2,
       "explanation": "then it will come down upon Edom",
       "ref": "Isa 34:5"
     },
@@ -24,11 +24,11 @@
       "prompt": "What does the prophet tell readers to search and read?",
       "choices": [
         "The stars",
-        "The scroll of the LORD",
+        "The book of kings",
         "The law of Moses",
-        "The book of kings"
+        "The scroll of the LORD"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Search and read the scroll of the LORD",
       "ref": "Isa 34:16"
     }

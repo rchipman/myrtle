@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "In what language was the letter to Artaxerxes written?",
-      "choices": ["Hebrew", "Greek", "Aramaic", "Egyptian"],
-      "answer": 2,
+      "choices": ["Aramaic", "Greek", "Hebrew", "Egyptian"],
+      "answer": 0,
       "explanation": "It was written in Aramaic and then translated.",
       "ref": "Ezra 4:7"
     },
@@ -29,11 +29,11 @@
       "prompt": "What did the letter warn would happen if the city was rebuilt?",
       "choices": [
         "The Jews would attack Babylon",
-        "No more tribute, duty, or toll would be paid",
         "The river would flood",
+        "No more tribute, duty, or toll would be paid",
         "Egypt would invade"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "they will not pay tribute, duty, or toll",
       "ref": "Ezra 4:13"
     }

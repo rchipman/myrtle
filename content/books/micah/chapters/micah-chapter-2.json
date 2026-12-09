@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "What do they take from a man?",
-      "choices": ["His sheep", "His home", "His sword", "His name"],
-      "answer": 1,
+      "choices": ["His home", "His sheep", "His sword", "His name"],
+      "answer": 0,
       "explanation": "They deprive a man of his home",
       "ref": "Mic 2:2"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "How will God bring the remnant together?",
       "choices": [
-        "Like sheep in a pen",
-        "Like fish in a net",
         "Like stars in the sky",
+        "Like fish in a net",
+        "Like sheep in a pen",
         "Like bricks in a wall"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "I will bring them together like sheep in a pen",
       "ref": "Mic 2:12"
     }

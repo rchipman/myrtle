@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Where was Mordecai sitting when he learned of the plot?",
       "choices": [
-        "In the temple",
         "At the king's gate",
+        "In the temple",
         "In the harem court",
         "In the market"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "while Mordecai was sitting at the king’s gate",
       "ref": "Esth 2:21",
       "page": 1
@@ -36,11 +36,11 @@
       "prompt": "Where was the matter written down?",
       "choices": [
         "On the palace wall",
-        "In the Book of the Chronicles",
+        "It was never written down",
         "In a letter to Jerusalem",
-        "It was never written down"
+        "In the Book of the Chronicles"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "recorded in the Book of the Chronicles",
       "ref": "Esth 2:23",
       "page": 3

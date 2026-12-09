@@ -6,16 +6,16 @@
     {
       "id": "q1",
       "prompt": "What will one write on his hand?",
-      "choices": ["His own name", "The LORD's", "Israel", "A prayer"],
-      "answer": 1,
+      "choices": ["His own name", "Israel", "The LORD's", "A prayer"],
+      "answer": 2,
       "explanation": "will write on his hand, ‘The LORD’s,’",
       "ref": "Isa 44:5"
     },
     {
       "id": "q2",
       "prompt": "What does the woodworker do with the other half of the tree he burns?",
-      "choices": ["Sells it", "Makes a god", "Builds a house", "Plants it"],
-      "answer": 1,
+      "choices": ["Sells it", "Plants it", "Builds a house", "Makes a god"],
+      "answer": 3,
       "explanation": "From the rest he makes a god",
       "ref": "Isa 44:17"
     },

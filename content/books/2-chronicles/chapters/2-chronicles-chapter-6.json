@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Solomon stand and kneel on to pray?",
       "choices": [
-        "The altar steps",
         "A bronze platform",
+        "The altar steps",
         "The ark",
         "His throne"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Solomon had made a bronze platform",
       "ref": "2Chr 6:13"
     },
@@ -34,11 +34,11 @@
       "prompt": "Why did Solomon say the people would surely sin?",
       "choices": [
         "They had no king",
-        "There is no one who does not sin",
+        "Their enemies would force them",
         "The law was too hard",
-        "Their enemies would force them"
+        "There is no one who does not sin"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "for there is no one who does not sin",
       "ref": "2Chr 6:36"
     }

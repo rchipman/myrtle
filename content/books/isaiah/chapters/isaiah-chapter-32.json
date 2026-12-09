@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How will the coming king reign?",
-      "choices": ["In splendor", "In righteousness", "In anger", "In secret"],
-      "answer": 1,
+      "choices": ["In splendor", "In secret", "In anger", "In righteousness"],
+      "answer": 3,
       "explanation": "a king will reign in righteousness",
       "ref": "Isa 32:1"
     },
@@ -27,8 +27,8 @@
     {
       "id": "q3",
       "prompt": "What will the work of righteousness be?",
-      "choices": ["Wealth", "Peace", "Victory", "Fame"],
-      "answer": 1,
+      "choices": ["Peace", "Wealth", "Victory", "Fame"],
+      "answer": 0,
       "explanation": "The work of righteousness will be peace",
       "ref": "Isa 32:17"
     }

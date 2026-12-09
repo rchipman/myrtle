@@ -8,11 +8,11 @@
       "prompt": "What did the foreman tell Boaz about Ruth?",
       "choices": [
         "She was a widow of Bethlehem who had lost her land",
-        "She had asked to glean only at the edges, as the law allowed",
+        "She was the Moabitess who came back with Naomi, and had worked since morning",
         "She was a servant girl Naomi had sent out to earn wages",
-        "She was the Moabitess who came back with Naomi, and had worked since morning"
+        "She had asked to glean only at the edges, as the law allowed"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "He said she was the Moabitess who returned with Naomi, that she had asked to glean among the sheaves, and that she had kept at it from morning with only a short rest.",
       "ref": "Ruth 2:6-7"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What did Boaz give Ruth at mealtime?",
       "choices": [
-        "Bread and wine at his own table",
         "Bread dipped in vinegar sauce, and roasted grain",
+        "Bread and wine at his own table",
         "Six measures of barley to take home",
         "A share of the harvesters' wages"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "He invited her to dip her bread in the vinegar sauce and offered her roasted grain. She ate her fill and had some left over, which she took home to Naomi.",
       "ref": "Ruth 2:14"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "How much barley did Ruth have after her first day of gleaning?",
       "choices": [
-        "About an ephah",
-        "Six measures",
         "A single sheaf",
+        "Six measures",
+        "About an ephah",
         "About an omer"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "When she beat out what she had gleaned, it came to about an ephah of barley, a large amount for one day. The six measures come later, at the threshing floor.",
       "ref": "Ruth 2:17"
     }

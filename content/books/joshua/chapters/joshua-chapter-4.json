@@ -8,11 +8,11 @@
       "prompt": "Where did Joshua set up a second set of twelve stones?",
       "choices": [
         "On Mount Ebal",
-        "In the middle of the Jordan, where the priests stood",
+        "At Shiloh",
         "At the gate of Jericho",
-        "At Shiloh"
+        "In the middle of the Jordan, where the priests stood"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Joshua also set up twelve stones in the middle of the Jordan where the priests carrying the ark had stood.",
       "ref": "Josh 4:9"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "On what day of the first month did the people come up out of the Jordan?",
-      "choices": ["The first", "The tenth", "The fourteenth", "The twentieth"],
-      "answer": 1,
+      "choices": ["The tenth", "The first", "The fourteenth", "The twentieth"],
+      "answer": 0,
       "explanation": "On the tenth day of the first month the people went up from the Jordan and camped at Gilgal.",
       "ref": "Josh 4:19"
     }

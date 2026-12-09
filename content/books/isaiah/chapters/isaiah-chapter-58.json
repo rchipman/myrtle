@@ -8,11 +8,11 @@
       "prompt": "What does God say the people do on the day of their fast?",
       "choices": [
         "Pray all day",
-        "Oppress all their workers",
+        "Visit the temple",
         "Give to the poor",
-        "Visit the temple"
+        "Oppress all their workers"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "you oppress all your workers",
       "ref": "Isa 58:3"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "Which of these is part of the fast God has chosen?",
       "choices": [
-        "To share your bread with the hungry",
         "To wear sackcloth",
+        "To share your bread with the hungry",
         "To skip meals for a week",
         "To sit in ashes"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "to share your bread with the hungry",
       "ref": "Isa 58:7"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What will those who rebuild ancient ruins be called?",
       "choices": [
-        "Builders of Zion",
         "Repairer of the Breach",
+        "Builders of Zion",
         "Sons of the King",
         "Keepers of the Wall"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "you will be called Repairer of the Breach",
       "ref": "Isa 58:12"
     }

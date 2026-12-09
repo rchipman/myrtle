@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Where did Jesus sit down to rest in Samaria?",
       "choices": [
-        "By the Jordan River",
         "By Jacob's well",
+        "By the Jordan River",
         "In the synagogue",
         "Under a fig tree"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Jacob's well was there, and Jesus, weary from His journey, sat down by the well.",
       "ref": "John 4:6",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "What did Jesus say about the water he gives?",
       "choices": [
         "It must be drawn at dawn",
-        "Whoever drinks it will never thirst",
         "It comes from the temple",
+        "Whoever drinks it will never thirst",
         "It is only for Israel"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Whoever drinks the water I give him will never thirst.",
       "ref": "John 4:14",
       "page": 2
@@ -35,12 +35,12 @@
       "id": "q3",
       "prompt": "What did the woman leave behind when she went back to town?",
       "choices": [
-        "Her water jar",
+        "Her bucket and rope",
         "Her cloak",
         "Her sandals",
-        "Her bucket and rope"
+        "Her water jar"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The woman left her water jar, went back into the town, and said to the people, “Come, see a man...”",
       "ref": "John 4:28",
       "page": 4

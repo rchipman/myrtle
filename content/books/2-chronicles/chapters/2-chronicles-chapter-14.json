@@ -15,20 +15,20 @@
       "id": "q2",
       "prompt": "Who came against Judah with a vast army?",
       "choices": [
-        "Shishak of Egypt",
         "Zerah the Cushite",
+        "Shishak of Egypt",
         "Baasha of Israel",
         "Ben-hadad of Aram"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Then Zerah the Cushite came against them",
       "ref": "2Chr 14:9"
     },
     {
       "id": "q3",
       "prompt": "How far did Asa pursue the Cushites?",
-      "choices": ["To Gerar", "To Egypt", "To the Red Sea", "To Beersheba"],
-      "answer": 0,
+      "choices": ["To the Red Sea", "To Egypt", "To Gerar", "To Beersheba"],
+      "answer": 2,
       "explanation": "Asa and his army pursued them as far as Gerar.",
       "ref": "2Chr 14:13"
     }

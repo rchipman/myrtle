@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "What did the sisters' message to Jesus say?",
       "choices": [
-        "“Lord, the one You love is sick”",
+        "“Hide, the leaders are coming”",
         "“Lazarus has died”",
         "“Come quickly to Jerusalem”",
-        "“Hide, the leaders are coming”"
+        "“Lord, the one You love is sick”"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "So the sisters sent word to Jesus, “Lord, the one You love is sick.”",
       "ref": "John 11:3"
     },
     {
       "id": "q2",
       "prompt": "When Jesus decided to go back to Judea, which disciple said, “Let us also go, so that we may die with Him”?",
-      "choices": ["Peter", "Andrew", "Thomas", "John"],
-      "answer": 2,
+      "choices": ["Peter", "Thomas", "Andrew", "John"],
+      "answer": 1,
       "explanation": "Then Thomas called Didymus said to his fellow disciples, “Let us also go, so that we may die with Him.”",
       "ref": "John 11:16"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What did Martha warn when Jesus asked for the stone to be taken away?",
       "choices": [
-        "The tomb was sealed by Rome",
         "By now there would be a bad odor",
+        "The tomb was sealed by Rome",
         "The mourners would be angry",
         "The stone was too heavy"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "“Lord, by now he stinks,” said Martha, the sister of the dead man. “It has already been four days.”",
       "ref": "John 11:39"
     }

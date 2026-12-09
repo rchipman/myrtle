@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "What did the people of Judah bring in the third month?",
       "choices": [
-        "Weapons",
         "The tithe, in heaps",
+        "Weapons",
         "Gold for the king",
         "Nothing"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "and they laid them in large heaps.",
       "ref": "2Chr 31:6"
     },
     {
       "id": "q2",
       "prompt": "What did Hezekiah prepare in the house of the LORD for the gifts?",
-      "choices": ["Storerooms", "A new altar", "A treasury chest", "A tower"],
-      "answer": 0,
+      "choices": ["A treasury chest", "A new altar", "Storerooms", "A tower"],
+      "answer": 2,
       "explanation": "Hezekiah commanded them to prepare storerooms in the house of the LORD",
       "ref": "2Chr 31:11"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "How did Hezekiah do all he undertook?",
       "choices": [
-        "With all his heart",
+        "With fear",
         "With great haste",
         "With the help of Egypt",
-        "With fear"
+        "With all his heart"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "He acted with all his heart in every work that he began",
       "ref": "2Chr 31:21"
     }

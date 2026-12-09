@@ -22,11 +22,11 @@
       "prompt": "What did Jesus say to his mother from the cross?",
       "choices": [
         "“Go back to Nazareth”",
-        "“Woman, here is your son”",
         "“Do not weep for me”",
+        "“Woman, here is your son”",
         "“Pray for them”"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "He said to His mother, “Woman, here is your son.”",
       "ref": "John 19:26",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "What were Jesus' last words in John's account?",
       "choices": [
         "“Father, forgive them”",
-        "“It is finished”",
+        "“Peace be with you”",
         "“Into Your hands”",
-        "“Peace be with you”"
+        "“It is finished”"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "When Jesus had received the sour wine, He said, “It is finished.”",
       "ref": "John 19:30",
       "page": 3
@@ -48,8 +48,8 @@
     {
       "id": "q4",
       "prompt": "Who brought about seventy-five pounds of myrrh and aloes for the burial?",
-      "choices": ["Peter", "Mary Magdalene", "Nicodemus", "Lazarus"],
-      "answer": 2,
+      "choices": ["Peter", "Nicodemus", "Mary Magdalene", "Lazarus"],
+      "answer": 1,
       "explanation": "Nicodemus... also brought a mixture of myrrh and aloes, about seventy-five pounds.",
       "ref": "John 19:39",
       "page": 4

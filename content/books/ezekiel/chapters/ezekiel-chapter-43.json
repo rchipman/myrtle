@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "From which direction did Ezekiel see the glory of the God of Israel coming?",
       "choices": [
-        "From the east",
         "From the north",
+        "From the east",
         "From the west",
         "From the south"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "and I saw the glory of the God of Israel coming from the east.",
       "ref": "Ezek 43:2"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What was God's voice like?",
       "choices": [
-        "A gentle whisper",
+        "The roar of many waters",
         "A trumpet blast",
         "Rolling thunder",
-        "The roar of many waters"
+        "A gentle whisper"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "His voice was like the roar of many waters",
       "ref": "Ezek 43:2"
     },

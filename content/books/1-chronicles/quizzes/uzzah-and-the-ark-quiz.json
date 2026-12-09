@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why did David want to bring back the ark?",
       "choices": [
-        "The Philistines demanded it",
         "We did not inquire of Him in the days of Saul",
+        "The Philistines demanded it",
         "The priests had lost it",
         "Nathan told him to"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "for we did not inquire of Him in the days of Saul",
       "ref": "1Chr 13:3",
       "page": 1
@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "How did they carry the ark from the house of Abinadab?",
       "choices": [
-        "On a new cart",
-        "On the Levites' shoulders",
         "On a camel",
+        "On the Levites' shoulders",
+        "On a new cart",
         "In a boat"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "they carried the ark of God from the house of Abinadab on a new cart",
       "ref": "1Chr 13:7",
       "page": 2
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "What did David name the place where Uzzah died?",
-      "choices": ["Bethel", "Ebenezer", "Perez-uzzah", "Gilgal"],
-      "answer": 2,
+      "choices": ["Bethel", "Ebenezer", "Gilgal", "Perez-uzzah"],
+      "answer": 3,
       "explanation": "he named that place Perez-uzzah",
       "ref": "1Chr 13:11",
       "page": 3
@@ -43,8 +43,8 @@
     {
       "id": "q4",
       "prompt": "How long did the ark stay with the family of Obed-edom?",
-      "choices": ["Seven days", "Forty years", "One year", "Three months"],
-      "answer": 3,
+      "choices": ["Seven days", "Three months", "One year", "Forty years"],
+      "answer": 1,
       "explanation": "for three months",
       "ref": "1Chr 13:14",
       "page": 4

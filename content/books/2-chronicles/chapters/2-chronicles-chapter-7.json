@@ -14,8 +14,8 @@
     {
       "id": "q2",
       "prompt": "How long did they keep the dedication of the altar?",
-      "choices": ["Three days", "One day", "Seven days", "Forty days"],
-      "answer": 2,
+      "choices": ["Seven days", "One day", "Three days", "Forty days"],
+      "answer": 0,
       "explanation": "for the dedication of the altar had lasted seven days",
       "ref": "2Chr 7:9"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "What did God say he would do if his people humbled themselves and prayed?",
       "choices": [
-        "Hear, forgive and heal their land",
-        "Give them a new king",
         "Make them rich",
+        "Give them a new king",
+        "Hear, forgive and heal their land",
         "Destroy their enemies at once"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "then I will hear from heaven, forgive their sin, and heal their land.",
       "ref": "2Chr 7:14"
     }

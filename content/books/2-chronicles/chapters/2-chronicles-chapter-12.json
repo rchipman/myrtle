@@ -8,11 +8,11 @@
       "prompt": "When did Shishak attack Jerusalem?",
       "choices": [
         "Rehoboam's first year",
-        "Rehoboam's fifth year",
         "Solomon's last year",
+        "Rehoboam's fifth year",
         "Abijah's first year"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "In the fifth year of Rehoboam’s reign",
       "ref": "2Chr 12:2"
     },
@@ -21,11 +21,11 @@
       "prompt": "What did Rehoboam make to replace Solomon's gold shields?",
       "choices": [
         "Silver shields",
-        "Bronze shields",
+        "Nothing",
         "Wooden shields",
-        "Nothing"
+        "Bronze shields"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Then King Rehoboam made bronze shields in their place",
       "ref": "2Chr 12:10"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Why did Rehoboam do evil?",
       "choices": [
-        "He did not set his heart to seek the LORD",
         "He was too young",
+        "He did not set his heart to seek the LORD",
         "Egypt forced him",
         "His mother misled him"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "he did not set his heart to seek the LORD.",
       "ref": "2Chr 12:14"
     }

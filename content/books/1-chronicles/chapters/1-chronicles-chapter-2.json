@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "Why did the LORD put Er to death?",
       "choices": [
-        "He was wicked in the sight of the LORD",
-        "He touched the ark",
         "He took a census",
+        "He touched the ark",
+        "He was wicked in the sight of the LORD",
         "He worshiped idols in Egypt"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Er, Judah’s firstborn, was wicked in the sight of the LORD.",
       "ref": "1Chr 2:3"
     },
     {
       "id": "q2",
       "prompt": "Which son of Jesse was David?",
-      "choices": ["The firstborn", "The third", "The seventh", "The twelfth"],
-      "answer": 2,
+      "choices": ["The firstborn", "The third", "The twelfth", "The seventh"],
+      "answer": 3,
       "explanation": "and David seventh",
       "ref": "1Chr 2:15"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Who were the three sons of Zeruiah?",
       "choices": [
-        "Abishai, Joab, and Asahel",
         "Amnon, Absalom, and Solomon",
+        "Abishai, Joab, and Asahel",
         "Eliab, Abinadab, and Shimea",
         "Er, Onan, and Shelah"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "And the three sons of Zeruiah were Abishai, Joab, and Asahel.",
       "ref": "1Chr 2:16"
     }

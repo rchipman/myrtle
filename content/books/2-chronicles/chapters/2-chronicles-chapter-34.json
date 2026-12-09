@@ -8,11 +8,11 @@
       "prompt": "How old was Josiah when he began to seek the God of David?",
       "choices": [
         "Eight, in his first year",
-        "Sixteen, in his eighth year",
         "Twenty, in his twelfth year",
+        "Sixteen, in his eighth year",
         "Twenty-six, in his eighteenth year"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "In the eighth year of his reign, while he was still young, Josiah began to seek the God of his father David",
       "ref": "2Chr 34:3"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What did Josiah do when he heard the words of the Law?",
       "choices": [
-        "He tore his clothes",
+        "He fled",
         "He laughed",
         "He burned the book",
-        "He fled"
+        "He tore his clothes"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "he tore his clothes",
       "ref": "2Chr 34:19"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Where did the prophetess Huldah live?",
       "choices": [
-        "In the Second District of Jerusalem",
         "In Bethel",
+        "In the Second District of Jerusalem",
         "In Anathoth",
         "In Shiloh"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "She lived in Jerusalem, in the Second District.",
       "ref": "2Chr 34:22"
     }

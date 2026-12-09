@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What job does God give Ezekiel in 3:17?",
       "choices": [
-        "A judge",
         "A watchman for the house of Israel",
+        "A judge",
         "A builder of the temple",
         "A king's adviser"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "I have made you a watchman for the house of Israel",
       "ref": "Ezek 3:17",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "If Ezekiel does not warn the wicked man, what will God do?",
       "choices": [
         "Forgive the wicked man anyway",
-        "Hold Ezekiel responsible for his blood",
         "Send another prophet",
+        "Hold Ezekiel responsible for his blood",
         "Make Ezekiel king"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "I will hold you responsible for his blood",
       "ref": "Ezek 3:18",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "What does God say he wants for the wicked in 33:11?",
       "choices": [
         "That they die quickly",
-        "That they turn from their ways and live",
+        "That they offer more sacrifices",
         "That they leave the land",
-        "That they offer more sacrifices"
+        "That they turn from their ways and live"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "that the wicked should turn from their ways and live",
       "ref": "Ezek 33:11",
       "page": 3

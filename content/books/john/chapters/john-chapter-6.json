@@ -8,11 +8,11 @@
       "prompt": "After the feeding, what did the crowd want to do with Jesus?",
       "choices": [
         "Send him away",
-        "Take him to Jerusalem for trial",
         "Make him king by force",
+        "Take him to Jerusalem for trial",
         "Ask him to stay as their rabbi"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Jesus realized that they were about to come and make Him king by force.",
       "ref": "John 6:15"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "Which of the Twelve did Jesus say was “a devil”?",
-      "choices": ["Peter", "Thomas", "Philip", "Judas son of Simon Iscariot"],
-      "answer": 3,
+      "choices": ["Peter", "Thomas", "Judas son of Simon Iscariot", "Philip"],
+      "answer": 2,
       "explanation": "He was speaking about Judas, the son of Simon Iscariot. For although Judas was one of the Twelve, he was later to betray Jesus.",
       "ref": "John 6:70-71"
     }

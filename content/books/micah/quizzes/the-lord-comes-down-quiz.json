@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "In the days of which kings of Judah did Micah speak?",
       "choices": [
-        "Saul, David and Solomon",
         "Jotham, Ahaz and Hezekiah",
+        "Saul, David and Solomon",
         "Josiah, Jehoiakim and Zedekiah",
         "Asa, Jehoshaphat and Joram"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "in the days of Jotham, Ahaz, and Hezekiah, kings of Judah",
       "ref": "Mic 1:1",
       "page": 1
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "What will the mountains do beneath the LORD?",
-      "choices": ["Melt", "Sing", "Rise up", "Turn to gold"],
-      "answer": 0,
+      "choices": ["Turn to gold", "Sing", "Rise up", "Melt"],
+      "answer": 3,
       "explanation": "The mountains will melt beneath Him",
       "ref": "Mic 1:4",
       "page": 2

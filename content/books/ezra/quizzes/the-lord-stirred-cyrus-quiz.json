@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Whose spirit did the LORD stir to send the proclamation?",
       "choices": [
-        "Nebuchadnezzar king of Babylon",
         "Cyrus king of Persia",
+        "Nebuchadnezzar king of Babylon",
         "Darius king of Persia",
         "Zerubbabel prince of Judah"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "the LORD stirred the spirit of Cyrus king of Persia",
       "ref": "Ezra 1:1",
       "page": 1
@@ -31,11 +31,11 @@
       "prompt": "What did Cyrus say God had appointed him to do?",
       "choices": [
         "Conquer Egypt",
-        "Build a house for Him at Jerusalem",
+        "Find the lost ark",
         "Rebuild the walls of Babylon",
-        "Find the lost ark"
+        "Build a house for Him at Jerusalem"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "has appointed me to build a house for Him at Jerusalem in Judah",
       "ref": "Ezra 1:2",
       "page": 2
@@ -45,11 +45,11 @@
       "prompt": "Who got ready to go up and rebuild?",
       "choices": [
         "Every Jew in Babylon",
-        "Only the priests",
         "Everyone whose spirit God had stirred",
+        "Only the priests",
         "Soldiers sent by the king"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "everyone whose spirit God had stirred",
       "ref": "Ezra 1:5",
       "page": 3

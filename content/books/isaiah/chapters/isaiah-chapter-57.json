@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "With whom does the high and holy One also dwell?",
       "choices": [
-        "With kings",
         "With the oppressed and humble in spirit",
+        "With kings",
         "With the angels only",
         "With the priests"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "and with the oppressed and humble in spirit",
       "ref": "Isa 57:15"
     },
@@ -29,11 +29,11 @@
       "prompt": "What are the wicked like?",
       "choices": [
         "A dry desert",
-        "The storm-tossed sea",
         "A fallen tree",
+        "The storm-tossed sea",
         "A broken jar"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "But the wicked are like the storm-tossed sea",
       "ref": "Isa 57:20"
     }

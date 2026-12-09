@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "Whom had Judah married?",
       "choices": [
-        "The daughter of a foreign god",
-        "The daughters of Levi",
         "Princesses of Persia",
+        "The daughters of Levi",
+        "The daughter of a foreign god",
         "Widows of Jerusalem"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "by marrying the daughter of a foreign god.",
       "ref": "Mal 2:11",
       "page": 2
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "Who was a witness between a man and the wife of his youth?",
-      "choices": ["The priest", "The LORD", "Her father", "The elders"],
-      "answer": 1,
+      "choices": ["The priest", "The elders", "Her father", "The LORD"],
+      "answer": 3,
       "explanation": "the LORD has been a witness between you and the wife of your youth",
       "ref": "Mal 2:14",
       "page": 3

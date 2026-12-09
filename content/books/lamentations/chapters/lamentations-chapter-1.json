@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What does Jerusalem become, according to verse 1?",
-      "choices": ["A widow", "A fortress", "A bride", "A desert"],
-      "answer": 0,
+      "choices": ["A desert", "A fortress", "A bride", "A widow"],
+      "answer": 3,
       "explanation": "She who was great among the nations has become a widow.",
       "ref": "Lam 1:1"
     },
@@ -16,11 +16,11 @@
       "prompt": "What do the city's lovers do?",
       "choices": [
         "Send her gifts",
-        "Rebuild her walls",
         "Betray her and become her enemies",
+        "Rebuild her walls",
         "Weep with her"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "All her friends have betrayed her; they have become her enemies.",
       "ref": "Lam 1:2"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What have the people traded their treasures for?",
       "choices": [
-        "Weapons",
         "Food to stay alive",
+        "Weapons",
         "Horses from Egypt",
         "Peace with Babylon"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "They have traded their treasures for food to keep themselves alive.",
       "ref": "Lam 1:11"
     }

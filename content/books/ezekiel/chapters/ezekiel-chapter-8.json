@@ -8,11 +8,11 @@
       "prompt": "Who was sitting before Ezekiel when God's hand fell on him?",
       "choices": [
         "The priests of the temple",
-        "The elders of Judah",
+        "The king's officials",
         "His wife and sons",
-        "The king's officials"
+        "The elders of Judah"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "the elders of Judah were sitting before me",
       "ref": "Ezek 8:1"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Which way were the twenty-five men bowing at the temple's entrance?",
       "choices": [
-        "To the west",
-        "To the north",
         "To the east, toward the sun",
+        "To the north",
+        "To the west",
         "To the south"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "they were bowing to the east in worship of the sun",
       "ref": "Ezek 8:16"
     }

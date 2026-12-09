@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "About how many Israelites were killed at the first attack on Ai?",
-      "choices": ["Three", "Thirty-six", "Three hundred", "Three thousand"],
-      "answer": 1,
+      "choices": ["Thirty-six", "Three", "Three hundred", "Three thousand"],
+      "answer": 0,
       "explanation": "The men of Ai struck down about thirty-six of them.",
       "ref": "Josh 7:5",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "How was Achan found out?",
       "choices": [
         "A dream",
-        "By lot, tribe by tribe, down to one man",
         "His wife told Joshua",
+        "By lot, tribe by tribe, down to one man",
         "The spies saw him"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The tribe the LORD selects shall come forward clan by clan, then family by family, then man by man.",
       "ref": "Josh 7:14",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "What did Achan take from Jericho?",
       "choices": [
         "A sword and a shield",
-        "A cloak from Shinar, silver and a bar of gold",
+        "The king's crown",
         "A golden calf",
-        "The king's crown"
+        "A cloak from Shinar, silver and a bar of gold"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "I saw a beautiful cloak from Shinar, two hundred shekels of silver, and a bar of gold.",
       "ref": "Josh 7:21",
       "page": 2

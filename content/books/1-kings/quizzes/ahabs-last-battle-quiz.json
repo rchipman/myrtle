@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Ben-hadad's servants say about Israel's God?",
       "choices": [
-        "He is a god of the sea",
         "Their gods are gods of the hills",
+        "He is a god of the sea",
         "He is the god of Egypt",
         "He has no power"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Their gods are gods of the hills. That is why they prevailed over us.",
       "ref": "1Kgs 20:23",
       "page": 1
@@ -31,11 +31,11 @@
       "prompt": "What did Micaiah promise to speak?",
       "choices": [
         "Whatever the king wanted",
-        "Whatever the LORD told him",
+        "Nothing at all",
         "Only good news",
-        "Nothing at all"
+        "Whatever the LORD told him"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "As surely as the LORD lives, I will speak whatever the LORD tells me.",
       "ref": "1Kgs 22:14",
       "page": 2

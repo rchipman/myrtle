@@ -6,16 +6,16 @@
     {
       "id": "q1",
       "prompt": "From which direction has God aroused one who subdues kings?",
-      "choices": ["The west", "The east", "The south", "The sea"],
-      "answer": 1,
+      "choices": ["The east", "The west", "The south", "The sea"],
+      "answer": 0,
       "explanation": "Who has aroused one from the east",
       "ref": "Isa 41:2"
     },
     {
       "id": "q2",
       "prompt": "What does God call Abraham?",
-      "choices": ["My servant", "My friend", "My prophet", "My son"],
-      "answer": 1,
+      "choices": ["My servant", "My prophet", "My friend", "My son"],
+      "answer": 2,
       "explanation": "descendant of Abraham My friend",
       "ref": "Isa 41:8"
     },
@@ -24,11 +24,11 @@
       "prompt": "What does God promise to make Israel into?",
       "choices": [
         "A mighty army",
-        "A threshing sledge, new and sharp",
+        "A strong tower",
         "A great tree",
-        "A strong tower"
+        "A threshing sledge, new and sharp"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "I will make you into a threshing sledge, new and sharp",
       "ref": "Isa 41:15"
     }

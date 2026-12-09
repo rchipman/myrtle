@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who carried the exiles away to Babylon in the first place?",
-      "choices": ["Cyrus", "Nebuchadnezzar", "Darius", "Pharaoh Neco"],
-      "answer": 1,
+      "choices": ["Cyrus", "Darius", "Nebuchadnezzar", "Pharaoh Neco"],
+      "answer": 2,
       "explanation": "carried away to Babylon by Nebuchadnezzar its king",
       "ref": "Ezra 2:1"
     },
@@ -16,11 +16,11 @@
       "prompt": "What happened to priests who could not find their family records?",
       "choices": [
         "They were made Levites",
-        "They were excluded from the priesthood as unclean",
+        "They became the leaders",
         "They were sent back to Babylon",
-        "They became the leaders"
+        "They were excluded from the priesthood as unclean"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "so were excluded from the priesthood as unclean",
       "ref": "Ezra 2:62"
     },

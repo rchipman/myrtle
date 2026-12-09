@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did David ask the people at the end of his life?",
       "choices": [
-        "Who will go to war for me?",
         "Who is willing to consecrate himself to the LORD today?",
+        "Who will go to war for me?",
         "Who will be king after me?",
         "Who will carry the ark?"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Now who is willing to consecrate himself to the LORD today?",
       "ref": "1Chr 29:5",
       "page": 1
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "What did David say our days on earth are like?",
-      "choices": ["A shadow", "A river", "A flower", "A song"],
-      "answer": 0,
+      "choices": ["A song", "A river", "A flower", "A shadow"],
+      "answer": 3,
       "explanation": "Our days on earth are like a shadow",
       "ref": "1Chr 29:15",
       "page": 3
@@ -43,8 +43,8 @@
     {
       "id": "q4",
       "prompt": "How long did David reign over Israel?",
-      "choices": ["Twenty years", "Seven years", "Fifty years", "Forty years"],
-      "answer": 3,
+      "choices": ["Twenty years", "Forty years", "Fifty years", "Seven years"],
+      "answer": 1,
       "explanation": "The length of David’s reign over Israel was forty years",
       "ref": "1Chr 29:27",
       "page": 4

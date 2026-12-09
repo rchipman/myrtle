@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many prophets did Ahab gather before going to war?",
-      "choices": ["Forty", "About four hundred", "Seven thousand", "Twelve"],
-      "answer": 1,
+      "choices": ["Forty", "Seven thousand", "About four hundred", "Twelve"],
+      "answer": 2,
       "explanation": "So the king of Israel assembled the prophets, about four hundred men, and asked them, Should I go to war against Ramoth-gilead, or should I refrain?",
       "ref": "1Kgs 22:6"
     },
@@ -16,11 +16,11 @@
       "prompt": "What did Micaiah say he would speak?",
       "choices": [
         "Whatever the king wished",
-        "Whatever the LORD told him",
+        "Nothing",
         "Only good news",
-        "Nothing"
+        "Whatever the LORD told him"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "But Micaiah said, As surely as the LORD lives, I will speak whatever the LORD tells me.",
       "ref": "1Kgs 22:14"
     },

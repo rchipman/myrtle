@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many times did Israel march around Jericho on the seventh day?",
-      "choices": ["Once", "Three times", "Seven times", "Twelve times"],
-      "answer": 2,
+      "choices": ["Seven times", "Three times", "Once", "Twelve times"],
+      "answer": 0,
       "explanation": "On the seventh day they marched around the city seven times in the same manner.",
       "ref": "Josh 6:15",
       "page": 1
@@ -16,12 +16,12 @@
       "id": "q2",
       "prompt": "What did the priests carry in front of the ark?",
       "choices": [
-        "Seven rams' horns",
-        "Twelve stones",
         "Burning torches",
+        "Twelve stones",
+        "Seven rams' horns",
         "Swords"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Have seven priests carry seven rams' horns in front of the ark.",
       "ref": "Josh 6:4",
       "page": 1
@@ -31,11 +31,11 @@
       "prompt": "Kathleen Kenyon dated the destruction of Jericho's walls to about when?",
       "choices": [
         "About 1400 BC",
-        "About 1550 BC, at the end of the Middle Bronze Age",
+        "About AD 70",
         "About 600 BC",
-        "About AD 70"
+        "About 1550 BC, at the end of the Middle Bronze Age"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Kenyon dated the destruction to the end of the Middle Bronze Age, earlier than Joshua's time.",
       "ref": "Josh 6:20",
       "page": 2

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did God tell Joshua when he was old?",
       "choices": [
-        "You have taken all the land",
         "Very much of the land remains to be possessed",
+        "You have taken all the land",
         "Go back across the Jordan",
         "Give your staff to Caleb"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "You are now old and advanced in years, and very much of the land remains to be possessed.",
       "ref": "Josh 13:1"
     },
@@ -21,19 +21,19 @@
       "prompt": "Why did the tribe of Levi receive no inheritance?",
       "choices": [
         "They had sinned at Peor",
-        "The food offerings to the LORD were their inheritance",
         "They were too few",
+        "The food offerings to the LORD were their inheritance",
         "They lived east of the Jordan"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The food offerings to the LORD, the God of Israel, are their inheritance.",
       "ref": "Josh 13:14"
     },
     {
       "id": "q3",
       "prompt": "Which diviner did the Israelites also kill with the sword?",
-      "choices": ["Balaam son of Beor", "Korah", "Jannes", "Sihon"],
-      "answer": 0,
+      "choices": ["Sihon", "Korah", "Jannes", "Balaam son of Beor"],
+      "answer": 3,
       "explanation": "The Israelites also killed the diviner Balaam son of Beor along with the others they put to the sword.",
       "ref": "Josh 13:22"
     }

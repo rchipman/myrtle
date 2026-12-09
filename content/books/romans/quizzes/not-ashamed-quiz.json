@@ -8,11 +8,11 @@
       "prompt": "What does Paul say the gospel is?",
       "choices": [
         "A set of rules for the people of Israel",
-        "The power of God for salvation to everyone who believes",
         "A history of the city of Rome",
+        "The power of God for salvation to everyone who believes",
         "A reward for people who keep the law perfectly"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Romans 1:16 calls the gospel the power of God for salvation to everyone who believes.",
       "ref": "Rom 1:16-17"
     },
@@ -22,10 +22,10 @@
       "choices": [
         "Only the Jews",
         "Only the Greeks",
-        "Everyone who believes, first to the Jew and then to the Greek",
-        "Only the people of Rome"
+        "Only the people of Rome",
+        "Everyone who believes, first to the Jew and then to the Greek"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Paul says it is for everyone who believes, “first to the Jew, then to the Greek”.",
       "ref": "Rom 1:16"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Which line from the prophets does Paul quote in Romans 1:17?",
       "choices": [
-        "“The righteous will live by faith.”",
         "“The Lord is my shepherd.”",
+        "“The righteous will live by faith.”",
         "“Love your neighbor as yourself.”",
         "“Let my people go.”"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Paul writes “just as it is written: The righteous will live by faith” (quoting Habakkuk 2:4).",
       "ref": "Rom 1:17"
     },
@@ -46,12 +46,12 @@
       "id": "q4",
       "prompt": "Why does Paul say, in Romans 1:17, that the gospel matters?",
       "choices": [
-        "It hides God's righteousness",
         "It reveals the righteousness of God that comes by faith",
+        "It hides God's righteousness",
         "It replaces the Law and the Prophets",
         "It makes Rome the centre of the church"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Verse 17 says the gospel “reveals the righteousness of God that comes by faith from start to finish”.",
       "ref": "Rom 1:17"
     }

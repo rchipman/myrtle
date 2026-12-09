@@ -20,20 +20,20 @@
       "id": "q2",
       "prompt": "Until when does God promise to bear up His people?",
       "choices": [
-        "Until the harvest",
         "Until they turn gray",
+        "Until the harvest",
         "Until the exile ends",
         "Until the king dies"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "I will bear you up when you turn gray",
       "ref": "Isa 46:4"
     },
     {
       "id": "q3",
       "prompt": "What does God summon from the east?",
-      "choices": ["A storm", "A bird of prey", "A swarm of locusts", "A star"],
-      "answer": 1,
+      "choices": ["A storm", "A swarm of locusts", "A bird of prey", "A star"],
+      "answer": 2,
       "explanation": "I summon a bird of prey from the east",
       "ref": "Isa 46:11"
     }

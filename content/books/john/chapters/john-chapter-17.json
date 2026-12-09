@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "How does Jesus describe eternal life in his prayer?",
       "choices": [
-        "Living forever in Jerusalem",
-        "Keeping every commandment",
         "Knowing the only true God and Jesus Christ whom he sent",
+        "Keeping every commandment",
+        "Living forever in Jerusalem",
         "Seeing the temple restored"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Now this is eternal life, that they may know You, the only true God, and Jesus Christ, whom You have sent.",
       "ref": "John 17:3"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "Which one did Jesus say was lost, so that Scripture would be fulfilled?",
       "choices": [
-        "The son of destruction",
-        "Thomas",
         "Nicodemus",
+        "Thomas",
+        "The son of destruction",
         "None of the Twelve"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Not one of them has been lost, except the son of destruction, so that the Scripture would be fulfilled.",
       "ref": "John 17:12"
     },

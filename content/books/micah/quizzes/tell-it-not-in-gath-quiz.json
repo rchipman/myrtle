@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "What are the people of Beth-leaphrah told to roll in?",
-      "choices": ["Ashes", "The dust", "Mud", "Sackcloth"],
-      "answer": 1,
+      "choices": ["Ashes", "Mud", "The dust", "Sackcloth"],
+      "answer": 2,
       "explanation": "Roll in the dust in Beth-leaphrah.",
       "ref": "Mic 1:10",
       "page": 2
@@ -24,8 +24,8 @@
     {
       "id": "q3",
       "prompt": "What will the houses of Achzib prove to be to the kings of Israel?",
-      "choices": ["Strong", "Empty", "Deceptive", "Rich"],
-      "answer": 2,
+      "choices": ["Strong", "Empty", "Rich", "Deceptive"],
+      "answer": 3,
       "explanation": "the houses of Achzib will prove deceptive to the kings of Israel.",
       "ref": "Mic 1:14",
       "page": 3
@@ -33,8 +33,8 @@
     {
       "id": "q4",
       "prompt": "Where will the glory of Israel come?",
-      "choices": ["Adullam", "Jericho", "Shiloh", "Hebron"],
-      "answer": 0,
+      "choices": ["Jericho", "Adullam", "Shiloh", "Hebron"],
+      "answer": 1,
       "explanation": "The glory of Israel will come to Adullam.",
       "ref": "Mic 1:15",
       "page": 1

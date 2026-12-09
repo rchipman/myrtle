@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Gog is the chief prince of which places?",
       "choices": [
-        "Moab and Ammon",
         "Meshech and Tubal",
+        "Moab and Ammon",
         "Tyre and Sidon",
         "Egypt and Cush"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "the chief prince of Meshech and Tubal",
       "ref": "Ezek 38:2",
       "page": 1
@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "From which direction does Gog come?",
       "choices": [
-        "The far north",
-        "The far south",
         "The western sea",
+        "The far south",
+        "The far north",
         "The eastern desert"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "out of the far north",
       "ref": "Ezek 38:15",
       "page": 1
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "How long will Israel spend burying Gog's hordes?",
-      "choices": ["Seven days", "Seven months", "Seven years", "Forty years"],
-      "answer": 1,
+      "choices": ["Seven days", "Forty years", "Seven years", "Seven months"],
+      "answer": 3,
       "explanation": "For seven months",
       "ref": "Ezek 39:12",
       "page": 2

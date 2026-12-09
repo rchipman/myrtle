@@ -6,16 +6,16 @@
     {
       "id": "q1",
       "prompt": "How many prophets of Baal were on Mount Carmel?",
-      "choices": ["Seven", "Seventy", "450", "1,000"],
-      "answer": 2,
+      "choices": ["Seven", "Seventy", "1,000", "450"],
+      "answer": 3,
       "explanation": "Then Elijah said to the people, I am the only remaining prophet of the LORD, but Baal has four hundred and fifty prophets.",
       "ref": "1Kgs 18:22"
     },
     {
       "id": "q2",
       "prompt": "How many waterpots did Elijah have filled and poured out each time?",
-      "choices": ["One", "Two", "Four", "Twelve"],
-      "answer": 2,
+      "choices": ["One", "Four", "Two", "Twelve"],
+      "answer": 1,
       "explanation": "Next, he arranged the wood, cut up the bull, placed it on the wood, and said, Fill four waterpots and pour the water on the offering and on the wood. Do it a second time, he said, and they did it a second time. Do it a third time, he said, and they did it a third time.",
       "ref": "1Kgs 18:33-34"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "How big was the first cloud Elijah's servant saw over the sea?",
       "choices": [
-        "As big as a mountain",
         "As small as a man's hand",
+        "As big as a mountain",
         "As wide as the sky",
         "Like a chariot"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "There is a cloud as small as a man's hand rising from the sea.",
       "ref": "1Kgs 18:44"
     }

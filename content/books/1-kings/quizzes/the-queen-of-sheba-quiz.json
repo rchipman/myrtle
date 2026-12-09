@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why did the queen of Sheba come to Solomon?",
       "choices": [
-        "To make war",
         "To test him with difficult questions",
+        "To make war",
         "To marry him",
         "To buy horses"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Now when the queen of Sheba heard about the fame of Solomon concerning the name of the LORD, she came to test him with difficult questions.",
       "ref": "1Kgs 10:1",
       "page": 1
@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "What did the queen say after seeing Solomon's wisdom?",
       "choices": [
-        "Not even half was told to me",
-        "Egypt is greater",
         "I have seen this before",
+        "Egypt is greater",
+        "Not even half was told to me",
         "Your God is like mine"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "But I did not believe these things until I came and saw with my own eyes. Indeed, not even half was told to me. Your wisdom and prosperity have far exceeded the report I heard.",
       "ref": "1Kgs 10:7",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "Whom did the queen bless?",
       "choices": [
         "Her own gods",
-        "The LORD, Solomon's God",
+        "Hiram",
         "Pharaoh",
-        "Hiram"
+        "The LORD, Solomon's God"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Blessed be the LORD your God, who has delighted in you to set you on the throne of Israel. Because of the LORD's eternal love for Israel, He has made you king to carry out justice and righteousness.",
       "ref": "1Kgs 10:9",
       "page": 2

@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "Which two men sided with Adonijah when he tried to become king?",
       "choices": [
-        "Nathan and Zadok",
         "Joab and Abiathar",
+        "Nathan and Zadok",
         "Benaiah and Shimei",
         "Hushai and Ahithophel"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "So Adonijah conferred with Joab son of Zeruiah and with Abiathar the priest, who supported him.",
       "ref": "1Kgs 1:7"
     },
@@ -29,11 +29,11 @@
       "prompt": "What animal did Solomon ride down to Gihon to be anointed?",
       "choices": [
         "A white horse",
-        "David's own mule",
         "A camel",
+        "David's own mule",
         "A young donkey"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Then Zadok the priest, Nathan the prophet, and Benaiah son of Jehoiada, along with the Cherethites and Pelethites, went down and set Solomon on King David's mule, and they escorted him to Gihon.",
       "ref": "1Kgs 1:38"
     }

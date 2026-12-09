@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Which name opens 1 Chronicles?",
-      "choices": ["Abraham", "Adam", "Moses", "David"],
-      "answer": 1,
+      "choices": ["Adam", "Abraham", "Moses", "David"],
+      "answer": 0,
       "explanation": "Adam, Seth, Enosh,",
       "ref": "1Chr 1:1",
       "page": 1
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "According to 5:2, what came from Judah?",
-      "choices": ["A ruler", "The birthright", "The priesthood", "The ark"],
-      "answer": 0,
+      "choices": ["The ark", "The birthright", "The priesthood", "A ruler"],
+      "answer": 3,
       "explanation": "Judah prevailed over his brothers and a ruler came from him",
       "ref": "1Chr 5:2",
       "page": 3
@@ -40,11 +40,11 @@
       "prompt": "Why, according to 9:1, was Judah exiled to Babylon?",
       "choices": [
         "Because of a long famine",
-        "Because they asked for a king",
+        "Because of their unfaithfulness",
         "Because they lost a war over trade",
-        "Because of their unfaithfulness"
+        "Because they asked for a king"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Judah was exiled to Babylon because of their unfaithfulness",
       "ref": "1Chr 9:1",
       "page": 4

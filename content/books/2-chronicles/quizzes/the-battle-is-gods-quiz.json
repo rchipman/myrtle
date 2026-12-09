@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Jehoshaphat tell the judges he appointed?",
       "choices": [
-        "Judge for the king",
         "You are not judging for man, but for the LORD",
+        "Judge for the king",
         "Take what gifts you are offered",
         "Judge only the rich"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "you are not judging for man, but for the LORD",
       "ref": "2Chr 19:6",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "How did Jehoshaphat end his prayer before the vast army?",
       "choices": [
         "We will fight to the last",
-        "Our eyes are upon You",
         "Send us chariots",
+        "Our eyes are upon You",
         "Forgive our fathers"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "We do not know what to do, but our eyes are upon You.",
       "ref": "2Chr 20:12",
       "page": 2
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "Whose battle did Jahaziel say it was?",
-      "choices": ["The king's", "The Levites'", "God's", "Moab's"],
-      "answer": 2,
+      "choices": ["The king's", "The Levites'", "Moab's", "God's"],
+      "answer": 3,
       "explanation": "for the battle does not belong to you, but to God.",
       "ref": "2Chr 20:15",
       "page": 3
@@ -44,12 +44,12 @@
       "id": "q4",
       "prompt": "Who went out in front of Judah's army?",
       "choices": [
-        "Singers praising the LORD",
         "The king's chariots",
+        "Singers praising the LORD",
         "The priests with the ark",
         "Archers from Benjamin"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "As they went out before the army, they were singing",
       "ref": "2Chr 20:21",
       "page": 4

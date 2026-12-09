@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Who did David say may carry the ark?",
       "choices": [
-        "No one but the Levites",
+        "The Philistines",
         "Only the king",
         "Any man of Judah",
-        "The Philistines"
+        "No one but the Levites"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "No one but the Levites may carry the ark of God",
       "ref": "1Chr 15:2"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "Which musicians were to sound the bronze cymbals?",
       "choices": [
-        "Heman, Asaph, and Ethan",
         "Zadok and Abiathar",
+        "Heman, Asaph, and Ethan",
         "Uzzah and Ahio",
         "Nathan and Gad"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The musicians Heman, Asaph, and Ethan were to sound the bronze cymbals.",
       "ref": "1Chr 15:19"
     },

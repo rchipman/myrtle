@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "Why did God answer the tribes' prayers against the Hagrites?",
       "choices": [
-        "Because they put their trust in God",
-        "Because they offered a sacrifice",
         "Because they had more men",
+        "Because they offered a sacrifice",
+        "Because they put their trust in God",
         "Because a prophet was with them"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Because they put their trust in God, He answered their prayers.",
       "ref": "1Chr 5:20"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Which king of Assyria took the eastern tribes into exile?",
       "choices": [
-        "Pul, also called Tiglath-pileser",
+        "Esarhaddon",
         "Sennacherib",
         "Nebuchadnezzar",
-        "Esarhaddon"
+        "Pul, also called Tiglath-pileser"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Pul king of Assyria (that is, Tiglath-pileser king of Assyria)",
       "ref": "1Chr 5:26"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Where do the wicked plot evil?",
       "choices": [
-        "In the city gate",
         "On their beds",
+        "In the city gate",
         "In the temple",
         "At the market"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "plot evil on their beds!",
       "ref": "Mic 2:1",
       "page": 1
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "What do the powerful covet and seize?",
-      "choices": ["Fields", "Horses", "Gold", "Swords"],
-      "answer": 0,
+      "choices": ["Gold", "Horses", "Fields", "Swords"],
+      "answer": 2,
       "explanation": "They covet fields and seize them",
       "ref": "Mic 2:2",
       "page": 1
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "What did the people tell Micah?",
-      "choices": ["Go home", "Do not preach", "Speak louder", "Write it down"],
-      "answer": 1,
+      "choices": ["Go home", "Write it down", "Speak louder", "Do not preach"],
+      "answer": 3,
       "explanation": "“Do not preach,” they preach.",
       "ref": "Mic 2:6",
       "page": 3

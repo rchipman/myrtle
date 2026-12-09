@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "In which king's sixth year was the temple completed?",
-      "choices": ["Cyrus", "Darius", "Artaxerxes", "Xerxes"],
-      "answer": 1,
+      "choices": ["Darius", "Cyrus", "Artaxerxes", "Xerxes"],
+      "answer": 0,
       "explanation": "in the sixth year of the reign of King Darius",
       "ref": "Ezra 6:15",
       "page": 1
@@ -26,11 +26,11 @@
       "prompt": "Which feast did the exiles keep on the fourteenth day of the first month?",
       "choices": [
         "The Feast of Tabernacles",
-        "The Passover",
+        "Purim",
         "The Day of Atonement",
-        "Purim"
+        "The Passover"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "On the fourteenth day of the first month, the exiles kept the Passover.",
       "ref": "Ezra 6:19",
       "page": 3

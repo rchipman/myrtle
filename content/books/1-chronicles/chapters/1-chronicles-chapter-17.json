@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What did Nathan first tell David?",
       "choices": [
-        "Do all that is in your heart, for God is with you",
-        "Wait for a sign",
         "Ask the priests",
+        "Wait for a sign",
+        "Do all that is in your heart, for God is with you",
         "You are not the one"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Do all that is in your heart, for God is with you.",
       "ref": "1Chr 17:2"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What did God promise David's son would build?",
       "choices": [
-        "A house for God",
+        "A fleet of ships",
         "A wall around Jerusalem",
         "A palace for himself",
-        "A fleet of ships"
+        "A house for God"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "He will build a house for Me, and I will establish his throne forever.",
       "ref": "1Chr 17:12"
     }

@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How long had Lazarus been in the tomb when Jesus arrived?",
-      "choices": ["One day", "Three days", "Four days", "A week"],
-      "answer": 2,
+      "choices": ["Four days", "Three days", "One day", "A week"],
+      "answer": 0,
       "explanation": "Jesus found that Lazarus had already spent four days in the tomb.",
       "ref": "John 11:17",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "What did Jesus tell Martha he is?",
       "choices": [
         "The light of the world",
-        "The resurrection and the life",
         "The bread of life",
+        "The resurrection and the life",
         "The true vine"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "“I am the resurrection and the life. Whoever believes in Me will live, even though he dies.”",
       "ref": "John 11:25",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "How did Lazarus come out of the tomb?",
       "choices": [
         "Carried by his sisters",
-        "With hands and feet bound in strips of linen",
+        "Through a back opening",
         "Dressed in white",
-        "Through a back opening"
+        "With hands and feet bound in strips of linen"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The man who had been dead came out with his hands and feet bound in strips of linen.",
       "ref": "John 11:44",
       "page": 3

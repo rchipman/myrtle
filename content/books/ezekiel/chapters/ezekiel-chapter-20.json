@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "What did God give Israel as a sign between them?",
-      "choices": ["The rainbow", "His Sabbaths", "Circumcision", "The ark"],
-      "answer": 1,
+      "choices": ["The rainbow", "Circumcision", "His Sabbaths", "The ark"],
+      "answer": 2,
       "explanation": "I also gave them My Sabbaths as a sign between us",
       "ref": "Ezek 20:12"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What were the people saying about Ezekiel?",
       "choices": [
-        "“Is he not just telling parables?”",
+        "“He is a true prophet”",
         "“He is mad”",
         "“He speaks for Babylon”",
-        "“He is a true prophet”"
+        "“Is he not just telling parables?”"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Is he not just telling parables?",
       "ref": "Ezek 20:49"
     }

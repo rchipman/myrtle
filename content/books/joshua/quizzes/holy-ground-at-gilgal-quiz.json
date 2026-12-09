@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did God say he had rolled away at Gilgal?",
       "choices": [
-        "The stone of a tomb",
         "The reproach of Egypt",
+        "The stone of a tomb",
         "The walls of Jericho",
         "The clouds"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Today I have rolled away the reproach of Egypt from you. So that place has been called Gilgal.",
       "ref": "Josh 5:9",
       "page": 1
@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "What happened the day after Israel ate the produce of the land?",
       "choices": [
-        "The manna stopped",
-        "The ark was captured",
         "The Jordan flooded",
+        "The ark was captured",
+        "The manna stopped",
         "Moses returned"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The day after they had eaten from the produce of the land, the manna ceased.",
       "ref": "Josh 5:12",
       "page": 2
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "How did the Commander answer: are you for us or for our enemies?",
-      "choices": ["For you", "For your enemies", "Neither", "He said nothing"],
-      "answer": 2,
+      "choices": ["For you", "For your enemies", "He said nothing", "Neither"],
+      "answer": 3,
       "explanation": "Neither, He replied. I have now come as Commander of the LORD's army.",
       "ref": "Josh 5:14",
       "page": 3

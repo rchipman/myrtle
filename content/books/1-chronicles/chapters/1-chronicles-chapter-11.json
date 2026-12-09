@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who became chief commander by being first to strike down a Jebusite?",
-      "choices": ["Joab", "Abishai", "Benaiah", "Abner"],
-      "answer": 0,
+      "choices": ["Abner", "Abishai", "Benaiah", "Joab"],
+      "answer": 3,
       "explanation": "And Joab son of Zeruiah went up first, and he became the chief.",
       "ref": "1Chr 11:6"
     },
@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "Why did David refuse to drink the water from Bethlehem?",
       "choices": [
-        "The men had risked their lives to bring it",
         "It was not clean",
+        "The men had risked their lives to bring it",
         "He had taken a vow to fast",
         "It was a Philistine well"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Because they had brought it at the risk of their lives, David refused to drink it.",
       "ref": "1Chr 11:19"
     },

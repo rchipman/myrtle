@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What reason does Paul give for not judging a brother?",
       "choices": [
-        "We will all stand before God's judgment seat",
         "Only the apostles may judge",
+        "We will all stand before God's judgment seat",
         "The weak will soon leave",
         "Judging is the work of the rulers"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Why, then, do you judge your brother? For we will all stand before God's judgment seat.",
       "ref": "Rom 14:10"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What does Paul say the kingdom of God is a matter of?",
       "choices": [
-        "Eating and drinking",
-        "Special days and seasons",
         "Righteousness, peace, and joy in the Holy Spirit",
+        "Special days and seasons",
+        "Eating and drinking",
         "Knowledge and strength"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "The kingdom of God is not a matter of eating and drinking, but of righteousness, peace, and joy in the Holy Spirit.",
       "ref": "Rom 14:17"
     }

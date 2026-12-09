@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "On which day did the Jews in Susa rest and feast?",
       "choices": [
-        "The thirteenth",
-        "The fourteenth",
         "The fifteenth",
+        "The fourteenth",
+        "The thirteenth",
         "The first"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "So they rested on the fifteenth day",
       "ref": "Esth 9:18",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "Besides feasting, what were the days of Purim for?",
       "choices": [
         "Fasting and silence",
-        "Sending gifts to one another and to the poor",
         "Building new houses",
+        "Sending gifts to one another and to the poor",
         "Traveling to Jerusalem"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "of sending gifts to one another and to the poor",
       "ref": "Esth 9:22",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "Where does the name Purim come from?",
       "choices": [
         "The name of a king",
-        "The word Pur, the lot",
+        "The month of Adar",
         "A Persian city",
-        "The month of Adar"
+        "The word Pur, the lot"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Therefore these days are called Purim, from the word Pur.",
       "ref": "Esth 9:26",
       "page": 3

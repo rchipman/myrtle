@@ -22,11 +22,11 @@
       "prompt": "Where did the Rabshakeh stop outside Jerusalem?",
       "choices": [
         "At the Fish Gate",
-        "By the aqueduct of the upper pool",
         "On the Mount of Olives",
+        "By the aqueduct of the upper pool",
         "At the Pool of Bethesda"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "he stopped by the aqueduct of the upper pool",
       "ref": "Isa 36:2",
       "page": 2
@@ -37,10 +37,10 @@
       "choices": [
         "Burned it",
         "Sent it to Egypt",
-        "Spread it out before the LORD",
-        "Read it to the people"
+        "Read it to the people",
+        "Spread it out before the LORD"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "went up to the house of the LORD and spread it out before the LORD",
       "ref": "Isa 37:14",
       "page": 3
@@ -48,8 +48,8 @@
     {
       "id": "q4",
       "prompt": "Where did Sennacherib go after his army was struck?",
-      "choices": ["Babylon", "Damascus", "Lachish", "Nineveh"],
-      "answer": 3,
+      "choices": ["Babylon", "Nineveh", "Lachish", "Damascus"],
+      "answer": 1,
       "explanation": "He returned to Nineveh and stayed there",
       "ref": "Isa 37:37",
       "page": 3

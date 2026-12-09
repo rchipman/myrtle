@@ -14,8 +14,8 @@
     {
       "id": "q2",
       "prompt": "For how long did Isaiah go barefoot as a sign?",
-      "choices": ["Forty days", "Seven months", "Three years", "Ten years"],
-      "answer": 2,
+      "choices": ["Three years", "Seven months", "Forty days", "Ten years"],
+      "answer": 0,
       "explanation": "has gone naked and barefoot for three years",
       "ref": "Isa 20:3"
     },
@@ -24,11 +24,11 @@
       "prompt": "Against which two lands was Isaiah's sign aimed?",
       "choices": [
         "Moab and Edom",
-        "Egypt and Cush",
         "Aram and Israel",
+        "Egypt and Cush",
         "Tyre and Sidon"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "as a sign and omen against Egypt and Cush",
       "ref": "Isa 20:3"
     }

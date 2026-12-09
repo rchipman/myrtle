@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did the first great eagle take from Lebanon?",
       "choices": [
-        "A lion cub",
         "The top of the cedar",
+        "A lion cub",
         "A vine branch",
         "A golden crown"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "came to Lebanon and took away the top of the cedar",
       "ref": "Ezek 17:3"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What will nest under the cedar God plants on Israel's mountain?",
       "choices": [
-        "Birds of every kind",
+        "Doves only",
         "Lions and bears",
         "Bees",
-        "Doves only"
+        "Birds of every kind"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Birds of every kind will nest under it",
       "ref": "Ezek 17:23"
     }

@@ -16,12 +16,12 @@
       "id": "q2",
       "prompt": "What was the weather when the people gathered in the square?",
       "choices": [
-        "Scorching heat",
         "Heavy rain",
+        "Scorching heat",
         "A dust storm",
         "Snow and ice"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "trembling regarding this matter and because of the heavy rain",
       "ref": "Ezra 10:9",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "Did everyone agree with the plan?",
       "choices": [
         "Yes, every man agreed",
-        "No, a few men opposed it",
         "No, the priests refused",
+        "No, a few men opposed it",
         "Only the women agreed"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Only Jonathan son of Asahel and Jahzeiah son of Tikvah, supported by Meshullam and Shabbethai the Levite, opposed this plan.",
       "ref": "Ezra 10:15",
       "page": 3
@@ -45,11 +45,11 @@
       "prompt": "What does the last verse of the book say?",
       "choices": [
         "The temple was finished",
-        "Some of the men had children by these wives",
+        "The walls were rebuilt",
         "Ezra returned to Babylon",
-        "The walls were rebuilt"
+        "Some of the men had children by these wives"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "some of them had children by these wives",
       "ref": "Ezra 10:44",
       "page": 4

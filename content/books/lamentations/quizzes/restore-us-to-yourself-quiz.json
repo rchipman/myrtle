@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "What do the people say about their fathers in verse 7?",
       "choices": [
-        "They were righteous",
         "They sinned, and we bear their punishment",
+        "They were righteous",
         "They fled to Egypt",
         "They rebuilt the walls"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Our fathers sinned and are no more, but we bear their punishment.",
       "ref": "Lam 5:7",
       "page": 2
@@ -44,12 +44,12 @@
       "id": "q4",
       "prompt": "Why do synagogue readers repeat verse 21 after verse 22?",
       "choices": [
-        "So the reading ends with hope",
+        "Because verse 21 was added later",
         "Because verse 22 is missing in Hebrew",
         "To make 23 verses",
-        "Because verse 21 was added later"
+        "So the reading ends with hope"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Restore us to Yourself, O LORD, so we may return",
       "ref": "Lam 5:21",
       "page": 3

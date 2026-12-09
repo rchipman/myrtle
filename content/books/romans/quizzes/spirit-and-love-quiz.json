@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does the speaker in Romans 7:19 say about doing good?",
       "choices": [
-        "He does not do the good he wants, but keeps doing the evil he does not want",
         "He always does good",
+        "He does not do the good he wants, but keeps doing the evil he does not want",
         "He no longer cares about good",
         "He thinks good is impossible to know"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Romans 7:19 says “I do not do the good I want to do. Instead, I keep on doing the evil I do not want to do.”",
       "ref": "Rom 7:19-20"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What does the Spirit do for believers, according to Romans 8:15-16?",
       "choices": [
-        "Makes them God's adopted children and testifies to it",
-        "Frees them from having any hardship",
         "Gives them a list of new laws",
+        "Frees them from having any hardship",
+        "Makes them God's adopted children and testifies to it",
         "Takes them out of the world"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Paul says they received “the Spirit of adoption” and that the Spirit testifies they are God's children.",
       "ref": "Rom 8:15-17"
     },
@@ -46,12 +46,12 @@
       "id": "q4",
       "prompt": "What does Romans 8:38-39 say about God's love in Christ?",
       "choices": [
-        "Nothing in all creation can separate us from it",
+        "It is limited to angels",
         "It lasts only while we are faithful",
         "It is shown only in good times",
-        "It is limited to angels"
+        "Nothing in all creation can separate us from it"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Paul is convinced that nothing in all creation will be able to separate believers from God's love in Christ Jesus.",
       "ref": "Rom 8:38-39"
     }

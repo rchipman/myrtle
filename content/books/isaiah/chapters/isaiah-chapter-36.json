@@ -8,11 +8,11 @@
       "prompt": "In which year of Hezekiah's reign did Sennacherib attack?",
       "choices": [
         "The first",
-        "The fourteenth",
+        "The thirtieth",
         "The twentieth",
-        "The thirtieth"
+        "The fourteenth"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "In the fourteenth year of Hezekiah’s reign",
       "ref": "Isa 36:1"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "In which language did Hezekiah's officials ask the Rabshakeh to speak?",
-      "choices": ["Hebrew", "Aramaic", "Egyptian", "Greek"],
-      "answer": 1,
+      "choices": ["Aramaic", "Hebrew", "Egyptian", "Greek"],
+      "answer": 0,
       "explanation": "Please speak to your servants in Aramaic",
       "ref": "Isa 36:11"
     }

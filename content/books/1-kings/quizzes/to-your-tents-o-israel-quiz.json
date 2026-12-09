@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What did the people ask Rehoboam to do?",
       "choices": [
-        "Build a new temple",
         "Lighten the heavy yoke",
+        "Build a new temple",
         "Go to war with Egypt",
         "Lower the price of grain"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Your father put a heavy yoke on us. But now you must lighten the burden of your father's service and the heavy yoke he put on us, and we will serve you.",
       "ref": "1Kgs 12:4",
       "page": 1
@@ -30,11 +30,11 @@
       "prompt": "Whose advice did Rehoboam follow?",
       "choices": [
         "The elders who served Solomon",
-        "The young men he grew up with",
         "The prophet Ahijah",
+        "The young men he grew up with",
         "Jeroboam"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "and spoke to them as the young men had advised, saying, Whereas my father made your yoke heavy, I will add to your yoke. Whereas my father scourged you with whips, I will scourge you with scorpions.",
       "ref": "1Kgs 12:14",
       "page": 2
@@ -42,8 +42,8 @@
     {
       "id": "q4",
       "prompt": "Which tribe stayed with the house of David?",
-      "choices": ["Ephraim", "Benjamin alone", "Judah", "Dan"],
-      "answer": 2,
+      "choices": ["Ephraim", "Benjamin alone", "Dan", "Judah"],
+      "answer": 3,
       "explanation": "When all Israel heard that Jeroboam had returned, they summoned him to the assembly and made him king over all Israel. Only the tribe of Judah followed the house of David.",
       "ref": "1Kgs 12:20",
       "page": 3

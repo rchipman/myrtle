@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "When did the LORD appear to Solomon to answer his prayer?",
       "choices": [
-        "At noon in the temple court",
         "At night",
+        "At noon in the temple court",
         "At dawn on Mount Zion",
         "During the feast"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "the LORD appeared to him at night",
       "ref": "2Chr 7:12",
       "page": 1
@@ -35,12 +35,12 @@
       "id": "q3",
       "prompt": "What did Hezekiah say God would not do if the people returned?",
       "choices": [
-        "Turn His face from them",
+        "Let them win every war",
         "Send them rain",
         "Give them a king",
-        "Let them win every war"
+        "Turn His face from them"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "He will not turn His face away from you if you return to Him.",
       "ref": "2Chr 30:9",
       "page": 2
@@ -50,11 +50,11 @@
       "prompt": "What would the temple become if the people forsook the LORD?",
       "choices": [
         "A palace for kings",
-        "A storehouse",
+        "A heap of rubble",
         "A home for Levites",
-        "A heap of rubble"
+        "A storehouse"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "And when this temple has become a heap of rubble",
       "ref": "2Chr 7:21",
       "page": 3

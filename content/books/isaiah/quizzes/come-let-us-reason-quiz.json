@@ -22,11 +22,11 @@
       "prompt": "What does God tell the people to do for the fatherless and the widow?",
       "choices": [
         "Give them land",
-        "Defend and plead for them",
         "Send them to the temple",
+        "Defend and plead for them",
         "Pay their taxes"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Defend the fatherless and plead the case of the widow",
       "ref": "Isa 1:17",
       "page": 2
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "Sins like scarlet will become as white as what?",
-      "choices": ["Milk", "Linen", "Snow", "Salt"],
-      "answer": 2,
+      "choices": ["Milk", "Linen", "Salt", "Snow"],
+      "answer": 3,
       "explanation": "they will be as white as snow",
       "ref": "Isa 1:18",
       "page": 3
@@ -43,8 +43,8 @@
     {
       "id": "q4",
       "prompt": "In Isaiah's song, what did the vineyard produce?",
-      "choices": ["Figs", "Thorns only", "Nothing at all", "Sour grapes"],
-      "answer": 3,
+      "choices": ["Figs", "Sour grapes", "Nothing at all", "Thorns only"],
+      "answer": 1,
       "explanation": "but the fruit it produced was sour",
       "ref": "Isa 5:2",
       "page": 4

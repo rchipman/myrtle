@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What did the widow of Zarephath have left?",
       "choices": [
-        "Some figs",
         "A handful of flour and a little oil",
+        "Some figs",
         "A loaf and a fish",
         "Nothing at all"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "only a handful of flour in a jar and a little oil in a jug.",
       "ref": "1Kgs 17:12"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What did the widow say after Elijah raised her son?",
       "choices": [
-        "Now I know that you are a man of God",
-        "Go away from my house",
         "Tell no one",
+        "Go away from my house",
+        "Now I know that you are a man of God",
         "Bless the LORD of Baal"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Then the woman said to Elijah, Now I know that you are a man of God and that the word of the LORD from your mouth is truth.",
       "ref": "1Kgs 17:24"
     }

@@ -8,11 +8,11 @@
       "prompt": "What did the LORD tell Rehoboam's army through Shemaiah?",
       "choices": [
         "Go up and win",
-        "Do not fight against your brothers",
+        "Attack Egypt instead",
         "Wait three days",
-        "Attack Egypt instead"
+        "Do not fight against your brothers"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "You are not to go up and fight against your brothers.",
       "ref": "2Chr 11:4"
     },
@@ -20,20 +20,20 @@
       "id": "q2",
       "prompt": "Why did the Levites leave their lands in the north?",
       "choices": [
-        "Jeroboam had rejected them as priests",
         "A famine came",
+        "Jeroboam had rejected them as priests",
         "They were paid to leave",
         "Egypt invaded"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "because Jeroboam and his sons had rejected them as priests of the LORD.",
       "ref": "2Chr 11:14"
     },
     {
       "id": "q3",
       "prompt": "For how long did the people walk in the way of David and Solomon?",
-      "choices": ["One year", "Three years", "Seven years", "Forty years"],
-      "answer": 1,
+      "choices": ["Three years", "One year", "Seven years", "Forty years"],
+      "answer": 0,
       "explanation": "because they walked for three years in the way of David and Solomon.",
       "ref": "2Chr 11:17"
     }

@@ -8,19 +8,19 @@
       "prompt": "To whom are the people told to look as the rock they were cut from?",
       "choices": [
         "Moses and Miriam",
-        "Abraham and Sarah",
         "David and Bathsheba",
+        "Abraham and Sarah",
         "Noah and his wife"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Look to Abraham your father, and to Sarah who gave you birth",
       "ref": "Isa 51:2"
     },
     {
       "id": "q2",
       "prompt": "What will God make Zion's wilderness like?",
-      "choices": ["A fortress", "Eden", "Babylon", "A sea"],
-      "answer": 1,
+      "choices": ["A fortress", "A sea", "Babylon", "Eden"],
+      "answer": 3,
       "explanation": "He will make her wilderness like Eden",
       "ref": "Isa 51:3"
     },

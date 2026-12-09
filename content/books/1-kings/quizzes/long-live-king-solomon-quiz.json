@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who claimed to be king while David was old and ill?",
-      "choices": ["Absalom", "Adonijah", "Joab", "Amnon"],
-      "answer": 1,
+      "choices": ["Absalom", "Amnon", "Joab", "Adonijah"],
+      "answer": 3,
       "explanation": "At that time Adonijah, David's son by Haggith, began to exalt himself, saying, I will be king! And he acquired chariots and horsemen and fifty men to run ahead of him.",
       "ref": "1Kgs 1:5",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "Who warned Bathsheba and planned how to speak to David?",
-      "choices": ["Zadok", "Benaiah", "Nathan", "Abiathar"],
-      "answer": 2,
+      "choices": ["Zadok", "Nathan", "Benaiah", "Abiathar"],
+      "answer": 1,
       "explanation": "Then Nathan said to Bathsheba the mother of Solomon, Have you not heard that Adonijah son of Haggith has become king, and our lord David does not know it? Now please, come and let me advise you. Save your own life and the life of your son Solomon.",
       "ref": "1Kgs 1:11-12",
       "page": 2
@@ -40,11 +40,11 @@
       "prompt": "What did Adonijah grab when he heard the news?",
       "choices": [
         "His sword",
-        "The horns of the altar",
         "The ark of the covenant",
+        "The horns of the altar",
         "His father's robe"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "But Adonijah, in fear of Solomon, got up and went to take hold of the horns of the altar.",
       "ref": "1Kgs 1:50",
       "page": 3

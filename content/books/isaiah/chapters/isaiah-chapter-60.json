@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What will those from Sheba bring?",
       "choices": [
-        "Spices and silk",
         "Gold and frankincense",
+        "Spices and silk",
         "Silver and iron",
         "Wine and oil"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "bearing gold and frankincense",
       "ref": "Isa 60:6"
     },
@@ -34,11 +34,11 @@
       "prompt": "What will Zion name her walls and gates?",
       "choices": [
         "Strength and Glory",
-        "Salvation and Praise",
         "Peace and Justice",
+        "Salvation and Praise",
         "Hope and Joy"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "you will name your walls Salvation and your gates Praise",
       "ref": "Isa 60:18"
     }

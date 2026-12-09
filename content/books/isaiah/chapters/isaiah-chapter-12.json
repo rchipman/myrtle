@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does the singer say the LORD GOD has become?",
       "choices": [
-        "My shield and my sword",
         "My strength and my song",
+        "My shield and my sword",
         "My rock and my fortress",
         "My shepherd and my guide"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "For the LORD GOD is my strength and my song",
       "ref": "Isa 12:2"
     },
@@ -21,11 +21,11 @@
       "prompt": "From what will people draw water with joy?",
       "choices": [
         "The wells of Jacob",
-        "The springs of salvation",
         "The river of God",
+        "The springs of salvation",
         "The pool of Siloam"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "With joy you will draw water from the springs of salvation",
       "ref": "Isa 12:3"
     },
@@ -34,11 +34,11 @@
       "prompt": "Who is great among the citizens of Zion?",
       "choices": [
         "The king",
-        "The Holy One of Israel",
+        "The remnant",
         "The high priest",
-        "The remnant"
+        "The Holy One of Israel"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "for great among you is the Holy One of Israel",
       "ref": "Isa 12:6"
     }

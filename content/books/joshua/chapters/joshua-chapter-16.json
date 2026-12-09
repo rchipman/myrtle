@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Which tribe did the allotment in chapter 16 go to?",
       "choices": [
-        "The sons of Joseph, Ephraim and Manasseh",
-        "Judah",
         "Benjamin",
+        "Judah",
+        "The sons of Joseph, Ephraim and Manasseh",
         "Dan"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "So Ephraim and Manasseh, the sons of Joseph, received their inheritance.",
       "ref": "Josh 16:4"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "Who did Ephraim fail to drive out of Gezer?",
       "choices": [
-        "The Canaanites",
+        "The Edomites",
         "The Philistines",
         "The Amorites",
-        "The Edomites"
+        "The Canaanites"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "They did not drive out the Canaanites who lived in Gezer, so the Canaanites dwell among the Ephraimites to this day.",
       "ref": "Josh 16:10"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Where did the allotment for Joseph begin on the east?",
       "choices": [
-        "At the Jordan at Jericho",
         "At the Sea of Galilee",
+        "At the Jordan at Jericho",
         "At Mount Hermon",
         "At the Arnon Valley"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The allotment for the descendants of Joseph extended from the Jordan at Jericho.",
       "ref": "Josh 16:1"
     }

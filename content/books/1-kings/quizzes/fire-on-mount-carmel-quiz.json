@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did Ahab call Elijah?",
-      "choices": ["Man of God", "Troubler of Israel", "My father", "My friend"],
-      "answer": 1,
+      "choices": ["Man of God", "My friend", "My father", "Troubler of Israel"],
+      "answer": 3,
       "explanation": "When Ahab saw Elijah, he said to him, Is that you, O troubler of Israel?",
       "ref": "1Kgs 18:17",
       "page": 1
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "How many stones did Elijah use for the altar?",
-      "choices": ["Seven", "Ten", "Twelve", "Forty"],
-      "answer": 2,
+      "choices": ["Twelve", "Ten", "Seven", "Forty"],
+      "answer": 0,
       "explanation": "And Elijah took twelve stones, one for each tribe of the sons of Jacob, to whom the word of the LORD had come and said, Israel shall be your name.",
       "ref": "1Kgs 18:31",
       "page": 3
@@ -39,12 +39,12 @@
       "id": "q4",
       "prompt": "What did Elijah's servant see from the top of Carmel on the seventh time?",
       "choices": [
-        "A cloud as small as a man's hand",
-        "An army",
         "A great fire",
+        "An army",
+        "A cloud as small as a man's hand",
         "Ahab's chariot"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "On the seventh time the servant reported, There is a cloud as small as a man's hand rising from the sea.",
       "ref": "1Kgs 18:44",
       "page": 3

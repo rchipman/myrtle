@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does the man say about his hope in verse 18?",
       "choices": [
-        "It has grown stronger",
         "It has perished",
+        "It has grown stronger",
         "It is in the king",
         "It is in Egypt"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "My strength has perished, along with my hope from the LORD.",
       "ref": "Lam 3:18",
       "page": 1
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "What does the man call the LORD in verse 24?",
-      "choices": ["My portion", "My fortress", "My shepherd", "My judge"],
-      "answer": 0,
+      "choices": ["My judge", "My fortress", "My shepherd", "My portion"],
+      "answer": 3,
       "explanation": "The LORD is my portion",
       "ref": "Lam 3:24",
       "page": 3

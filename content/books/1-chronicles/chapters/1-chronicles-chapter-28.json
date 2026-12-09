@@ -14,8 +14,8 @@
     {
       "id": "q2",
       "prompt": "What did David tell Solomon the LORD searches?",
-      "choices": ["Every heart", "The stars", "The tribes", "The treasuries"],
-      "answer": 0,
+      "choices": ["The tribes", "The stars", "Every heart", "The treasuries"],
+      "answer": 2,
       "explanation": "for the LORD searches every heart and understands the intent of every thought",
       "ref": "1Chr 28:9"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "How did David say the LORD made the plan clear to him?",
       "choices": [
-        "In writing by His hand upon him",
+        "By casting lots",
         "In a dream",
         "Through Nathan",
-        "By casting lots"
+        "In writing by His hand upon him"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "the LORD has made clear to me in writing by His hand upon me",
       "ref": "1Chr 28:19"
     }

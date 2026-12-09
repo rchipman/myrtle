@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why were the blind man's parents afraid to answer the Pharisees?",
       "choices": [
-        "They had not seen the healing",
+        "Anyone who confessed Jesus as Christ would be put out of the synagogue",
         "They were Samaritans",
         "They owed money to the temple",
-        "Anyone who confessed Jesus as Christ would be put out of the synagogue"
+        "They had not seen the healing"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "The Jews had already determined that anyone who confessed Jesus as the Christ would be put out of the synagogue.",
       "ref": "John 9:22"
     },
@@ -21,11 +21,11 @@
       "prompt": "What did the parents tell the Pharisees to do?",
       "choices": [
         "Ask Jesus",
-        "Ask their son, who was old enough to speak for himself",
         "Ask the priest",
+        "Ask their son, who was old enough to speak for himself",
         "Wait until the Sabbath was over"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Ask him. He is old enough to speak for himself.",
       "ref": "John 9:21"
     },
@@ -35,10 +35,10 @@
       "choices": [
         "He went home",
         "He asked for proof",
-        "He said, “Lord, I believe,” and worshiped him",
-        "He ran to tell his parents"
+        "He ran to tell his parents",
+        "He said, “Lord, I believe,” and worshiped him"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "“Lord, I believe,” he said. And he worshiped Jesus.",
       "ref": "John 9:38"
     }

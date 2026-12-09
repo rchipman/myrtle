@@ -8,11 +8,11 @@
       "prompt": "On which day of Adar did the fighting take place in the provinces?",
       "choices": [
         "The first",
-        "The thirteenth",
+        "The thirtieth",
         "The twentieth",
-        "The thirtieth"
+        "The thirteenth"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "On the thirteenth day of the twelfth month",
       "ref": "Esth 9:1"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "What was the name given to these days?",
-      "choices": ["Passover", "Purim", "Booths", "Hanukkah"],
-      "answer": 1,
+      "choices": ["Purim", "Passover", "Booths", "Hanukkah"],
+      "answer": 0,
       "explanation": "these days are called Purim",
       "ref": "Esth 9:26"
     }

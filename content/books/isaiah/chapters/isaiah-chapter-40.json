@@ -8,19 +8,19 @@
       "prompt": "What are the opening words God speaks in this chapter?",
       "choices": [
         "Hear, O Israel",
-        "Comfort, comfort My people",
         "Woe to you",
+        "Comfort, comfort My people",
         "Arise, shine"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Comfort, comfort My people",
       "ref": "Isa 40:1"
     },
     {
       "id": "q2",
       "prompt": "What does the voice call people to prepare in the wilderness?",
-      "choices": ["A tent", "The way for the LORD", "A well", "An altar"],
-      "answer": 1,
+      "choices": ["A tent", "An altar", "A well", "The way for the LORD"],
+      "answer": 3,
       "explanation": "Prepare the way for the LORD in the wilderness",
       "ref": "Isa 40:3"
     },

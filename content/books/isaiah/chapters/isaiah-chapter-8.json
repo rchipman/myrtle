@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "Whose gently flowing waters had the people rejected?",
-      "choices": ["The Jordan's", "Shiloah's", "The Nile's", "The Euphrates'"],
-      "answer": 1,
+      "choices": ["Shiloah's", "The Jordan's", "The Nile's", "The Euphrates'"],
+      "answer": 0,
       "explanation": "rejected the gently flowing waters of Shiloah",
       "ref": "Isa 8:6"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What does the LORD become to both houses of Israel?",
       "choices": [
-        "A stone of stumbling",
-        "A tower of strength",
         "A cup of wrath",
+        "A tower of strength",
+        "A stone of stumbling",
         "A mighty river"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "a stone of stumbling and a rock of offense",
       "ref": "Isa 8:14"
     }

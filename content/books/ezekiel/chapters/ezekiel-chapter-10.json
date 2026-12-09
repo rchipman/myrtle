@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What was the man in linen told to scatter over the city?",
-      "choices": ["Ashes", "Salt", "Burning coals", "Water"],
-      "answer": 2,
+      "choices": ["Ashes", "Burning coals", "Salt", "Water"],
+      "answer": 1,
       "explanation": "Fill your hands with burning coals from among the cherubim and scatter them over the city.",
       "ref": "Ezek 10:2"
     },
@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What were the wheels called in Ezekiel's hearing?",
       "choices": [
-        "The wheels of fire",
         "The whirling wheels",
+        "The wheels of fire",
         "The wheels of glory",
         "The chariot wheels"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "I heard the wheels being called “the whirling wheels.”",
       "ref": "Ezek 10:13"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Where did the cherubim stop with the glory of God above them?",
       "choices": [
-        "At the entrance of the east gate",
-        "On the Mount of Olives",
         "By the River Kebar",
+        "On the Mount of Olives",
+        "At the entrance of the east gate",
         "Over the bronze altar"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "they stopped at the entrance of the east gate of the house of the LORD",
       "ref": "Ezek 10:19"
     }

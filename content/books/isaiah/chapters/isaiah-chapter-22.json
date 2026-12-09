@@ -8,19 +8,19 @@
       "prompt": "What do the people say as they feast instead of mourning?",
       "choices": [
         "Let us pray, for God will save",
-        "Let us eat and drink, for tomorrow we die",
         "Let us flee to the mountains",
+        "Let us eat and drink, for tomorrow we die",
         "Let us build a tower"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Let us eat and drink, for tomorrow we die!",
       "ref": "Isa 22:13"
     },
     {
       "id": "q2",
       "prompt": "What was Shebna carving for himself?",
-      "choices": ["A throne", "A tomb", "A statue", "A seal"],
-      "answer": 1,
+      "choices": ["A throne", "A seal", "A statue", "A tomb"],
+      "answer": 3,
       "explanation": "to carve out a tomb for yourself here",
       "ref": "Isa 22:16"
     },

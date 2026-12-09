@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why was Ezekiel told to write down the date?",
       "choices": [
-        "It was the day the temple burned",
         "On that day the king of Babylon laid siege to Jerusalem",
+        "It was the day the temple burned",
         "It was the day he was called",
         "It was a feast day"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "on this very day the king of Babylon has laid siege to Jerusalem",
       "ref": "Ezek 24:2"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What did God say about the rusted pot?",
       "choices": [
-        "Its rust will not come off",
-        "It will be made new",
         "It will be sold",
+        "It will be made new",
+        "Its rust will not come off",
         "It will be filled with wine"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "to the pot now rusted, whose rust will not come off",
       "ref": "Ezek 24:6"
     },
@@ -34,11 +34,11 @@
       "prompt": "What happened to Ezekiel's wife?",
       "choices": [
         "She was taken captive",
-        "She died in the evening",
+        "She became a prophetess",
         "She fled to Egypt",
-        "She became a prophetess"
+        "She died in the evening"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "and in the evening my wife died",
       "ref": "Ezek 24:18"
     }

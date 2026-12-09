@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many men did Jeroboam line up against Abijah?",
-      "choices": ["400,000", "800,000", "100,000", "1,000,000"],
-      "answer": 1,
+      "choices": ["800,000", "400,000", "100,000", "1,000,000"],
+      "answer": 0,
       "explanation": "with 800,000 chosen and mighty men of valor.",
       "ref": "2Chr 13:3"
     },
@@ -16,19 +16,19 @@
       "prompt": "What did Abijah say the north had with them as gods?",
       "choices": [
         "Baal and Asherah",
-        "The golden calves",
         "The gods of Egypt",
+        "The golden calves",
         "The sun and moon"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "you have with you the golden calves that Jeroboam made for you as gods.",
       "ref": "2Chr 13:8"
     },
     {
       "id": "q3",
       "prompt": "Who blew the trumpets when Judah was surrounded?",
-      "choices": ["The Levites", "The king", "The priests", "The singers"],
-      "answer": 2,
+      "choices": ["The Levites", "The king", "The singers", "The priests"],
+      "answer": 3,
       "explanation": "Then the priests blew the trumpets",
       "ref": "2Chr 13:14"
     }

@@ -15,20 +15,20 @@
       "id": "q2",
       "prompt": "Which two kings east of the Jordan did Moses defeat?",
       "choices": [
-        "Sihon and Og",
+        "Adoni-zedek and Hoham",
         "Jabin and Sisera",
         "Balak and Balaam",
-        "Adoni-zedek and Hoham"
+        "Sihon and Og"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Moses and Israel struck down Sihon king of the Amorites and Og king of Bashan.",
       "ref": "Josh 12:1-6"
     },
     {
       "id": "q3",
       "prompt": "Which city in the list of kings is named first?",
-      "choices": ["Jericho", "Jerusalem", "Hazor", "Ai"],
-      "answer": 0,
+      "choices": ["Jerusalem", "Jericho", "Hazor", "Ai"],
+      "answer": 1,
       "explanation": "The list begins with the king of Jericho, then the king of Ai.",
       "ref": "Josh 12:9"
     }

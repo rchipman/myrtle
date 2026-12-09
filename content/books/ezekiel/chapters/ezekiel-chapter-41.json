@@ -21,11 +21,11 @@
       "prompt": "What did the man call the room twenty cubits long and twenty cubits wide?",
       "choices": [
         "The treasury",
-        "The Most Holy Place",
+        "The king's chamber",
         "The priests' kitchen",
-        "The king's chamber"
+        "The Most Holy Place"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "This is the Most Holy Place.",
       "ref": "Ezek 41:4"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What two faces did each carved cherub have?",
       "choices": [
-        "A man and a young lion",
         "An eagle and an ox",
+        "A man and a young lion",
         "A lion and an eagle",
         "A man and an ox"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "the face of a man was toward the palm tree on one side, and the face of a young lion was toward the palm tree on the other side.",
       "ref": "Ezek 41:19"
     }

@@ -19,16 +19,16 @@
     {
       "id": "q2",
       "prompt": "How many berries are left atop the beaten olive tree?",
-      "choices": ["One", "Two or three", "Ten", "None"],
-      "answer": 1,
+      "choices": ["Two or three", "One", "Ten", "None"],
+      "answer": 0,
       "explanation": "two or three berries atop the tree",
       "ref": "Isa 17:6"
     },
     {
       "id": "q3",
       "prompt": "Like what are the raging nations driven before the wind?",
-      "choices": ["Smoke", "Chaff on the hills", "Leaves in autumn", "Sand"],
-      "answer": 1,
+      "choices": ["Smoke", "Leaves in autumn", "Chaff on the hills", "Sand"],
+      "answer": 2,
       "explanation": "driven before the wind like chaff on the hills",
       "ref": "Isa 17:13"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Who were the first to resettle their own property in their cities?",
       "choices": [
-        "Kings, prophets, and scribes",
         "Israelites, priests, Levites, and temple servants",
+        "Kings, prophets, and scribes",
         "Soldiers and their families",
         "Merchants from Tyre"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Israelites, priests, Levites, and temple servants",
       "ref": "1Chr 9:2",
       "page": 1
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "What did the chief gatekeepers do every morning?",
       "choices": [
-        "Opened the house of God",
+        "Rang a bell",
         "Sang the morning psalm",
         "Counted the people",
-        "Rang a bell"
+        "Opened the house of God"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "opening it every morning",
       "ref": "1Chr 9:27",
       "page": 3
@@ -45,11 +45,11 @@
       "prompt": "Who does the writer say first appointed the gatekeepers to their positions?",
       "choices": [
         "Solomon and Zadok",
-        "Ezra and Nehemiah",
+        "David and Samuel the seer",
         "Moses and Aaron",
-        "David and Samuel the seer"
+        "Ezra and Nehemiah"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "David and Samuel the seer had appointed them to their positions of trust.",
       "ref": "1Chr 9:22",
       "page": 4

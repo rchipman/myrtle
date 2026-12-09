@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why did David say the task was great?",
       "choices": [
-        "The palace was not for man, but for the LORD God",
         "Solomon was too old",
+        "The palace was not for man, but for the LORD God",
         "The enemies were many",
         "There was no gold"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "because this palace is not for man, but for the LORD God",
       "ref": "1Chr 29:1"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "How long did David reign over Israel?",
       "choices": [
-        "Forty years",
-        "Thirty-three years",
         "Seven years",
+        "Thirty-three years",
+        "Forty years",
         "Twenty years"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The length of David’s reign over Israel was forty years",
       "ref": "1Chr 29:27"
     }

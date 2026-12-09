@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "How many were chosen to be gatekeepers at the thresholds?",
-      "choices": ["212", "24", "4,000", "300"],
-      "answer": 0,
+      "choices": ["4,000", "24", "212", "300"],
+      "answer": 2,
       "explanation": "The number of those chosen to be gatekeepers at the thresholds was 212.",
       "ref": "1Chr 9:22"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Why were the musicians exempt from other duties?",
       "choices": [
-        "Because they were on duty day and night",
+        "Because the king paid them",
         "Because they were priests",
         "Because they were too old",
-        "Because the king paid them"
+        "Because they were on duty day and night"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "because they were on duty day and night",
       "ref": "1Chr 9:33"
     }

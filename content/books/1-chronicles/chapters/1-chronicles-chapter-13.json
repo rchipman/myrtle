@@ -20,20 +20,20 @@
       "id": "q2",
       "prompt": "How did they carry the ark from Abinadab's house?",
       "choices": [
-        "On a new cart",
-        "On the Levites' shoulders",
         "On a camel",
+        "On the Levites' shoulders",
+        "On a new cart",
         "In a chariot"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "So they carried the ark of God from the house of Abinadab on a new cart",
       "ref": "1Chr 13:7"
     },
     {
       "id": "q3",
       "prompt": "How long did the ark stay in Obed-edom's house?",
-      "choices": ["Three months", "Three days", "Seven years", "Twenty years"],
-      "answer": 0,
+      "choices": ["Twenty years", "Three days", "Seven years", "Three months"],
+      "answer": 3,
       "explanation": "the ark of God remained with the family of Obed-edom in his house for three months",
       "ref": "1Chr 13:14"
     }

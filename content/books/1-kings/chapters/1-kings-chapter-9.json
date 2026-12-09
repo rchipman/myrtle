@@ -8,11 +8,11 @@
       "prompt": "Which three cities did Solomon build with forced labor?",
       "choices": [
         "Bethel, Dan and Shiloh",
-        "Hazor, Megiddo and Gezer",
+        "Hebron, Jericho and Ai",
         "Tyre, Sidon and Gaza",
-        "Hebron, Jericho and Ai"
+        "Hazor, Megiddo and Gezer"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "This is the account of the forced labor that King Solomon imposed to build the house of the LORD, his own palace, the supporting terraces, and the wall of Jerusalem, as well as Hazor, Megiddo, and Gezer.",
       "ref": "1Kgs 9:15"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "Where did Solomon build a fleet of ships?",
-      "choices": ["Joppa", "Ezion-geber, near Eloth", "Tyre", "Ashkelon"],
-      "answer": 1,
+      "choices": ["Ezion-geber, near Eloth", "Joppa", "Tyre", "Ashkelon"],
+      "answer": 0,
       "explanation": "King Solomon also assembled a fleet of ships at Ezion-geber, which is near Eloth in Edom, on the shore of the Red Sea.",
       "ref": "1Kgs 9:26"
     }

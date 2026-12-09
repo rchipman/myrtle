@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Which two kings marched against Jerusalem in the days of Ahaz?",
       "choices": [
-        "Sennacherib and Tirhakah",
         "Rezin and Pekah",
+        "Sennacherib and Tirhakah",
         "Hiram and Jehu",
         "Nebuchadnezzar and Cyrus"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Rezin king of Aram marched up to wage war against Jerusalem. He was accompanied by Pekah son of Remaliah",
       "ref": "Isa 7:1"
     },
@@ -34,11 +34,11 @@
       "prompt": "What does God call the two kings Ahaz fears?",
       "choices": [
         "Two roaring lions",
-        "Two smoldering stubs of firewood",
+        "Two broken reeds",
         "Two dry wells",
-        "Two broken reeds"
+        "Two smoldering stubs of firewood"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "these two smoldering stubs of firewood",
       "ref": "Isa 7:4"
     }

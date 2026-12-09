@@ -17,11 +17,11 @@
       "prompt": "What was the sign that God would keep his promise?",
       "choices": [
         "Rain from a clear sky",
-        "The shadow went back ten steps",
         "Fire on the altar",
+        "The shadow went back ten steps",
         "A dove landed on the palace"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "So the sunlight went back the ten steps it had descended",
       "ref": "Isa 38:8",
       "page": 1
@@ -32,10 +32,10 @@
       "choices": [
         "The dead in Sheol",
         "Only the priests",
-        "The living",
-        "The kings of the earth"
+        "The kings of the earth",
+        "The living"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "The living, only the living, can thank You",
       "ref": "Isa 38:19",
       "page": 2
@@ -43,8 +43,8 @@
     {
       "id": "q4",
       "prompt": "Where did the envoys who saw Hezekiah's treasures come from?",
-      "choices": ["Egypt", "Assyria", "Tyre", "Babylon"],
-      "answer": 3,
+      "choices": ["Egypt", "Babylon", "Tyre", "Assyria"],
+      "answer": 1,
       "explanation": "from Babylon",
       "ref": "Isa 39:3",
       "page": 3

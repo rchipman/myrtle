@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "According to this chapter, who is the one who will die?",
       "choices": [
-        "The son of a wicked father",
         "The soul who sins",
+        "The son of a wicked father",
         "Everyone in the city",
         "The firstborn"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The soul who sins is the one who will die.",
       "ref": "Ezek 18:4"
     },
@@ -34,11 +34,11 @@
       "prompt": "What does God tell the house of Israel to fashion for themselves?",
       "choices": [
         "A new altar",
-        "A new heart and a new spirit",
         "A new king",
+        "A new heart and a new spirit",
         "A new temple"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "fashion for yourselves a new heart and a new spirit",
       "ref": "Ezek 18:31"
     }

@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "On whose threshing floor was the temple built?",
-      "choices": ["Boaz's", "Gideon's", "Ornan the Jebusite's", "Nabal's"],
-      "answer": 2,
+      "choices": ["Boaz's", "Gideon's", "Nabal's", "Ornan the Jebusite's"],
+      "answer": 3,
       "explanation": "on the threshing floor of Ornan the Jebusite",
       "ref": "2Chr 3:1"
     },
@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What did Solomon place in the Most Holy Place?",
       "choices": [
-        "Two cherubim",
         "Two lions",
+        "Two cherubim",
         "The bronze Sea",
         "Ten lampstands"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "he made two cherubim",
       "ref": "2Chr 3:10"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What were the two pillars in front of the temple named?",
       "choices": [
-        "Moses and Aaron",
         "Jachin and Boaz",
+        "Moses and Aaron",
         "Zion and Moriah",
         "Judah and Israel"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The pillar on the south he named Jachin, and the pillar on the north he named Boaz.",
       "ref": "2Chr 3:17"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Tyre say about itself?",
       "choices": [
-        "“I am perfect in beauty”",
-        "“I am older than the sea”",
         "“I am the queen of the nations”",
+        "“I am older than the sea”",
+        "“I am perfect in beauty”",
         "“I will never fall”"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "I am perfect in beauty.",
       "ref": "Ezek 27:3"
     },
@@ -34,11 +34,11 @@
       "prompt": "What did Tyre's builders take from Lebanon?",
       "choices": [
         "Stone for its walls",
-        "Silver for its coins",
         "A cedar to make its mast",
+        "Silver for its coins",
         "Horses for its army"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "They took a cedar from Lebanon to make a mast for you.",
       "ref": "Ezek 27:5"
     }

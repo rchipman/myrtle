@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What name does Isaiah give the city where David camped?",
-      "choices": ["Ariel", "Salem", "Jebus", "Moriah"],
-      "answer": 0,
+      "choices": ["Moriah", "Salem", "Jebus", "Ariel"],
+      "answer": 3,
       "explanation": "Woe to you, O Ariel, the city of Ariel where David camped!",
       "ref": "Isa 29:1"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What can the pottery not rightly say of the potter?",
       "choices": [
-        "He is too slow",
         "He has no understanding",
+        "He is too slow",
         "He is too strong",
         "He is far away"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Can the pottery say of the potter, “He has no understanding”?",
       "ref": "Isa 29:16"
     }

@@ -14,16 +14,16 @@
     {
       "id": "q2",
       "prompt": "Where did Josiah go out to fight Neco?",
-      "choices": ["Carchemish", "The plain of Megiddo", "Jericho", "Gaza"],
-      "answer": 1,
+      "choices": ["Carchemish", "Jericho", "The plain of Megiddo", "Gaza"],
+      "answer": 2,
       "explanation": "but went to fight him on the Plain of Megiddo.",
       "ref": "2Chr 35:22"
     },
     {
       "id": "q3",
       "prompt": "Who chanted a lament for Josiah?",
-      "choices": ["Isaiah", "Jeremiah", "Huldah", "Ezekiel"],
-      "answer": 1,
+      "choices": ["Isaiah", "Ezekiel", "Huldah", "Jeremiah"],
+      "answer": 3,
       "explanation": "Then Jeremiah lamented over Josiah",
       "ref": "2Chr 35:25"
     }

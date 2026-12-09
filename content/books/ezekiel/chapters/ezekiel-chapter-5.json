@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did God tell Ezekiel to use as a barber's razor?",
       "choices": [
-        "A sharp sword",
-        "A flint knife",
         "A potter's shard",
+        "A flint knife",
+        "A sharp sword",
         "A reaping sickle"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "take a sharp sword, use it as a barber’s razor",
       "ref": "Ezek 5:1"
     },
@@ -22,10 +22,10 @@
       "choices": [
         "Bury them in the ground",
         "Throw them into the river",
-        "Tie them in the folds of his garment",
-        "Give them to the elders"
+        "Give them to the elders",
+        "Tie them in the folds of his garment"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "take a few strands of hair and secure them in the folds of your garment",
       "ref": "Ezek 5:3"
     },

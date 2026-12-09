@@ -6,16 +6,16 @@
     {
       "id": "q1",
       "prompt": "Who had charge of the women in the harem?",
-      "choices": ["Haman", "Hegai", "Hathach", "Harbonah"],
-      "answer": 1,
+      "choices": ["Haman", "Hathach", "Hegai", "Harbonah"],
+      "answer": 2,
       "explanation": "placed under the care of Hegai, the custodian of the women",
       "ref": "Esth 2:8"
     },
     {
       "id": "q2",
       "prompt": "How long did the young women's beauty treatments last?",
-      "choices": ["Thirty days", "Six months", "Twelve months", "Three years"],
-      "answer": 2,
+      "choices": ["Thirty days", "Six months", "Three years", "Twelve months"],
+      "answer": 3,
       "explanation": "In the twelve months before her turn to go to King Xerxes",
       "ref": "Esth 2:12"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "What did the king proclaim when Esther became queen?",
       "choices": [
-        "A tax holiday in the provinces",
         "A war on Greece",
+        "A tax holiday in the provinces",
         "A new law for women",
         "A new capital"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "He proclaimed a tax holiday in the provinces",
       "ref": "Esth 2:18"
     }

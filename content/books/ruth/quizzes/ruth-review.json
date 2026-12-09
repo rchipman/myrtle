@@ -18,11 +18,11 @@
       "id": "q2",
       "prompt": "What did Israel's law make possible for Ruth in Boaz's field?",
       "choices": [
-        "Gleaning what the harvesters left behind",
+        "Taking a share of the harvest as a wage",
         "Owning the field after a year",
-        "Taking a share of the harvest as a wage"
+        "Gleaning what the harvesters left behind"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The law told landowners to leave the edges and gleanings for the poor and the foreigner (Lev 19:9-10), and Ruth gleaned after the harvesters (Ruth 2:3).",
       "ref": "Lev 19:9-10"
     },
@@ -42,11 +42,11 @@
       "id": "q4",
       "prompt": "What did the nearer relative do to hand over his right to redeem?",
       "choices": [
-        "He gave Boaz his cloak",
         "He took off his sandal and gave it to Boaz",
+        "He gave Boaz his cloak",
         "He signed a scroll before the elders"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "He removed his sandal and said, \"Buy it for yourself\" (Ruth 4:8).",
       "ref": "Ruth 4:7-8"
     },
@@ -54,11 +54,11 @@
       "id": "q5",
       "prompt": "How did Boaz treat Ruth, though she was a foreigner?",
       "choices": [
-        "He protected and fed her, and blessed her for what she had done for Naomi",
+        "He refused to speak to her",
         "He told her to glean only at the very edge of the field",
-        "He refused to speak to her"
+        "He protected and fed her, and blessed her for what she had done for Naomi"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Boaz told his young men not to touch her, gave her food, and honored her care for Naomi (Ruth 2:8-12).",
       "ref": "Ruth 2:8-12"
     },
@@ -66,11 +66,11 @@
       "id": "q6",
       "prompt": "How does the book of Ruth end?",
       "choices": [
-        "With a family tree that leads to King David",
         "With Ruth returning to Moab",
+        "With a family tree that leads to King David",
         "With the death of Boaz"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The book closes with the generations of Perez down to David (Ruth 4:18-22).",
       "ref": "Ruth 4:18-22"
     }

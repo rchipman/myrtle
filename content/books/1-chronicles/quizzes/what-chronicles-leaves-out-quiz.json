@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did David administer for all his people?",
       "choices": [
-        "Taxes and labor",
         "Justice and righteousness",
+        "Taxes and labor",
         "Feasts and festivals",
         "Land and cattle"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "administered justice and righteousness for all his people",
       "ref": "1Chr 18:14",
       "page": 1
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "Whom did Elhanan son of Jair kill?",
       "choices": [
-        "Lahmi the brother of Goliath",
+        "The king of Ammon",
         "Goliath himself",
         "Sippai of the Rephaim",
-        "The king of Ammon"
+        "Lahmi the brother of Goliath"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Elhanan son of Jair killed Lahmi the brother of Goliath the Gittite",
       "ref": "1Chr 20:5",
       "page": 3
@@ -45,11 +45,11 @@
       "prompt": "Where does the writer say David's acts are written?",
       "choices": [
         "In the Book of Jashar",
-        "In the scroll of Moses",
+        "In the Chronicles of Samuel, Nathan, and Gad",
         "In the Book of the Wars of the LORD",
-        "In the Chronicles of Samuel, Nathan, and Gad"
+        "In the scroll of Moses"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "the Chronicles of Samuel the Seer, the Chronicles of Nathan the Prophet, and the Chronicles of Gad the Seer",
       "ref": "1Chr 29:29",
       "page": 4

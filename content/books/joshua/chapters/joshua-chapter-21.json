@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many cities were given to the Levites in all?",
-      "choices": ["Twelve", "Thirty-one", "Forty-eight", "Seventy"],
-      "answer": 2,
+      "choices": ["Twelve", "Forty-eight", "Thirty-one", "Seventy"],
+      "answer": 1,
       "explanation": "The cities of the Levites within Israel were forty-eight in all, with their pasturelands.",
       "ref": "Josh 21:41"
     },
@@ -27,8 +27,8 @@
     {
       "id": "q3",
       "prompt": "What did the LORD give Israel, according to the end of chapter 21?",
-      "choices": ["Rest on every side", "A king", "A temple", "Iron chariots"],
-      "answer": 0,
+      "choices": ["A temple", "A king", "Rest on every side", "Iron chariots"],
+      "answer": 2,
       "explanation": "The LORD gave them rest on every side, just as He had sworn to their fathers.",
       "ref": "Josh 21:44"
     }

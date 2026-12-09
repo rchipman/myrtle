@@ -7,28 +7,28 @@
       "id": "q1",
       "prompt": "Why did Jabez's mother give him his name?",
       "choices": [
-        "Because she bore him in pain",
-        "Because he was born in Bethlehem",
         "Because he was the firstborn",
+        "Because he was born in Bethlehem",
+        "Because she bore him in pain",
         "Because he was strong"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Because I bore him in pain.",
       "ref": "1Chr 4:9"
     },
     {
       "id": "q2",
       "prompt": "Who lived at Netaim and Gederah in the service of the king?",
-      "choices": ["Potters", "Scribes", "Weavers", "Singers"],
-      "answer": 0,
+      "choices": ["Singers", "Scribes", "Weavers", "Potters"],
+      "answer": 3,
       "explanation": "These were the potters who lived at Netaim and Gederah.",
       "ref": "1Chr 4:23"
     },
     {
       "id": "q3",
       "prompt": "Where did five hundred Simeonites strike down the last of the Amalekites?",
-      "choices": ["Mount Seir", "Mount Gilboa", "Gezer", "Hebron"],
-      "answer": 0,
+      "choices": ["Mount Gilboa", "Mount Seir", "Gezer", "Hebron"],
+      "answer": 1,
       "explanation": "went to Mount Seir and struck down the remnant of the Amalekites who had escaped",
       "ref": "1Chr 4:42-43"
     }

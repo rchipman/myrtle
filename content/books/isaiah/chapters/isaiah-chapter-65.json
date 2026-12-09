@@ -8,11 +8,11 @@
       "prompt": "To whom did God say 'Here I am! Here I am!'?",
       "choices": [
         "To the priests",
-        "To a nation that did not call My name",
+        "To the prophets",
         "To the king",
-        "To the prophets"
+        "To a nation that did not call My name"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "To a nation that did not call My name, I said, ‘Here I am! Here I am!’",
       "ref": "Isa 65:1"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "What will the lion eat?",
-      "choices": ["Meat", "Straw like the ox", "Honey", "Nothing"],
-      "answer": 1,
+      "choices": ["Straw like the ox", "Meat", "Honey", "Nothing"],
+      "answer": 0,
       "explanation": "the lion will eat straw like the ox",
       "ref": "Isa 65:25"
     }

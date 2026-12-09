@@ -16,12 +16,12 @@
       "id": "q2",
       "prompt": "What did foreigners cast lots for?",
       "choices": [
-        "The temple treasures",
         "Jerusalem",
+        "The temple treasures",
         "The king's robes",
         "The fields of Judah"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "foreigners entered his gate and cast lots for Jerusalem",
       "ref": "Obad 1:11",
       "page": 2
@@ -44,12 +44,12 @@
       "id": "q4",
       "prompt": "What did the sons of Edom shout on the day Jerusalem fell?",
       "choices": [
-        "Tear it down to its foundations!",
+        "Spare the temple!",
         "Save the king!",
         "Let us flee!",
-        "Spare the temple!"
+        "Tear it down to its foundations!"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "tear it down to its foundations!",
       "ref": "Ps 137:7",
       "page": 4

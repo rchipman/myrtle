@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Where did Israel set up the Tent of Meeting?",
-      "choices": ["Gilgal", "Shiloh", "Jericho", "Hebron"],
-      "answer": 1,
+      "choices": ["Shiloh", "Gilgal", "Jericho", "Hebron"],
+      "answer": 0,
       "explanation": "The whole congregation of Israel assembled at Shiloh and set up the Tent of Meeting there.",
       "ref": "Josh 18:1",
       "page": 1
@@ -25,12 +25,12 @@
       "id": "q3",
       "prompt": "How did Joshua divide the land among the seven tribes?",
       "choices": [
-        "By casting lots before the LORD",
+        "By asking Egypt",
         "By a race",
         "By size of army",
-        "By asking Egypt"
+        "By casting lots before the LORD"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Joshua cast lots for them in the presence of the LORD at Shiloh.",
       "ref": "Josh 18:10",
       "page": 2
@@ -39,12 +39,12 @@
       "id": "q4",
       "prompt": "Why did the daughters of Zelophehad ask for land?",
       "choices": [
-        "Their father had no sons",
         "They were Levites",
+        "Their father had no sons",
         "They were from Jericho",
         "They won a battle"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Zelophehad had no sons but only daughters, and the LORD commanded Moses to give them an inheritance.",
       "ref": "Josh 17:3-4",
       "page": 3

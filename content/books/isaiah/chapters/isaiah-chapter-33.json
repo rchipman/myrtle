@@ -8,19 +8,19 @@
       "prompt": "What is called Zion's treasure?",
       "choices": [
         "Its gold",
-        "The fear of the LORD",
         "The temple",
+        "The fear of the LORD",
         "Its walls"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The fear of the LORD is Zion’s treasure",
       "ref": "Isa 33:6"
     },
     {
       "id": "q2",
       "prompt": "Whom will the people's eyes see in his beauty?",
-      "choices": ["The King", "The priest", "The prophet", "The bride"],
-      "answer": 0,
+      "choices": ["The bride", "The priest", "The prophet", "The King"],
+      "answer": 3,
       "explanation": "Your eyes will see the King in His beauty",
       "ref": "Isa 33:17"
     },

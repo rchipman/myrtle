@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "Which disciple asked Jesus to show them the Father?",
-      "choices": ["Thomas", "Judas (not Iscariot)", "Peter", "Philip"],
-      "answer": 3,
+      "choices": ["Philip", "Judas (not Iscariot)", "Peter", "Thomas"],
+      "answer": 0,
       "explanation": "Philip said to Him, “Lord, show us the Father, and that will be enough for us.”",
       "ref": "John 14:8"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What did Jesus say the Holy Spirit would do?",
       "choices": [
-        "Teach them all things and remind them of what he said",
-        "Give them gold and silver",
         "Build a new temple",
+        "Give them gold and silver",
+        "Teach them all things and remind them of what he said",
         "Make them kings"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "But the Advocate, the Holy Spirit... will teach you all things and will remind you of everything I have told you.",
       "ref": "John 14:26"
     }

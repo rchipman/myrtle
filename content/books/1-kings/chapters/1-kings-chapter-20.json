@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What did Ahab tell Ben-hadad about the one who puts on his armor?",
       "choices": [
-        "He should run",
         "He should not boast like one who takes it off",
+        "He should run",
         "He should pray",
         "He should stay home"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "And the king of Israel replied, Tell him: The one putting on his armor should not boast like one taking it off.",
       "ref": "1Kgs 20:11"
     },
@@ -34,11 +34,11 @@
       "prompt": "What did the Arameans say about the LORD after their first defeat?",
       "choices": [
         "Their God rules all lands",
-        "Their gods are gods of the hills",
         "Their God lives in the sea",
+        "Their gods are gods of the hills",
         "Their God has no power"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Their gods are gods of the hills. That is why they prevailed over us.",
       "ref": "1Kgs 20:23"
     }

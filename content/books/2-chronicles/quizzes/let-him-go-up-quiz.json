@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Whom did Zedekiah not humble himself before?",
-      "choices": ["Huldah", "Jeremiah the prophet", "Nebuchadnezzar", "Cyrus"],
-      "answer": 1,
+      "choices": ["Jeremiah the prophet", "Huldah", "Nebuchadnezzar", "Cyrus"],
+      "answer": 0,
       "explanation": "did not humble himself before Jeremiah the prophet",
       "ref": "2Chr 36:12",
       "page": 1
@@ -16,12 +16,12 @@
       "id": "q2",
       "prompt": "Why did the LORD send messengers again and again?",
       "choices": [
-        "He had compassion on them",
-        "He wanted tribute",
         "He was testing Babylon",
+        "He wanted tribute",
+        "He had compassion on them",
         "The priests asked Him"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "because He had compassion on them and on His dwelling place",
       "ref": "2Chr 36:15",
       "page": 2
@@ -32,10 +32,10 @@
       "choices": [
         "Seven years",
         "Forty years",
-        "Until seventy years were completed",
-        "One hundred years"
+        "One hundred years",
+        "Until seventy years were completed"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "until seventy years were completed",
       "ref": "2Chr 36:21",
       "page": 3
@@ -45,11 +45,11 @@
       "prompt": "What are the last words of 2 Chronicles?",
       "choices": [
         "And Jerusalem fell",
-        "Amen and amen",
+        "May he go up",
         "The LORD is God",
-        "May he go up"
+        "Amen and amen"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "may the LORD his God be with him, and may he go up.",
       "ref": "2Chr 36:23",
       "page": 4

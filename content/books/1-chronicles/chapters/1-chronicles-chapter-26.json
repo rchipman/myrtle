@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why did Obed-edom have eight sons?",
       "choices": [
-        "For God had blessed Obed-edom",
+        "Because he lived long",
         "Because he had many wives",
         "Because the king gave them to him",
-        "Because he lived long"
+        "For God had blessed Obed-edom"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "For God had blessed Obed-edom.",
       "ref": "1Chr 26:5"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "Which gate's lot fell to Obed-edom?",
       "choices": [
-        "The South Gate",
         "The East Gate",
+        "The South Gate",
         "The Fish Gate",
         "The Sheep Gate"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The lot for the South Gate fell to Obed-edom",
       "ref": "1Chr 26:15"
     },

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What was the proverb the exiles quoted?",
       "choices": [
-        "Pride goes before a fall",
         "The fathers have eaten sour grapes, and the teeth of the children are set on edge",
+        "Pride goes before a fall",
         "As the mother, so the daughter",
         "The early bird catches the worm"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The fathers have eaten sour grapes, and the teeth of the children are set on edge",
       "ref": "Ezek 18:2",
       "page": 1
@@ -35,12 +35,12 @@
       "id": "q3",
       "prompt": "What happens to a wicked person who turns from all his sins?",
       "choices": [
-        "He will surely live",
+        "He must pay a fine",
         "He must still die",
         "He must leave the land",
-        "He must pay a fine"
+        "He will surely live"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "he will surely live",
       "ref": "Ezek 18:21",
       "page": 3

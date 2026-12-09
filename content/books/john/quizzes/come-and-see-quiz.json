@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did John the Baptist call Jesus when he saw him coming?",
       "choices": [
-        "The Son of David",
         "The Lamb of God",
+        "The Son of David",
         "The Prophet like Moses",
         "The Light of Israel"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "John saw Jesus and said, “Look, the Lamb of God, who takes away the sin of the world!”",
       "ref": "John 1:29",
       "page": 2
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "What new name did Jesus give Simon?",
-      "choices": ["Cephas, or Peter", "Didymus", "Boanerges", "Barnabas"],
-      "answer": 0,
+      "choices": ["Barnabas", "Didymus", "Boanerges", "Cephas, or Peter"],
+      "answer": 3,
       "explanation": "“You are Simon son of John. You will be called Cephas” (which is translated as Peter).",
       "ref": "John 1:42",
       "page": 3
@@ -38,8 +38,8 @@
     {
       "id": "q4",
       "prompt": "Who asked whether anything good could come from Nazareth?",
-      "choices": ["Andrew", "Philip", "John the Baptist", "Nathanael"],
-      "answer": 3,
+      "choices": ["Andrew", "Nathanael", "John the Baptist", "Philip"],
+      "answer": 1,
       "explanation": "“Can anything good come from Nazareth?” Nathanael asked.",
       "ref": "John 1:46",
       "page": 3

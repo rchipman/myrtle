@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Solomon ask God for at Gibeon?",
       "choices": [
-        "Riches and honor",
-        "Victory over his enemies",
         "Wisdom and knowledge",
+        "Victory over his enemies",
+        "Riches and honor",
         "A long life"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Now grant me wisdom and knowledge, so that I may lead this people.",
       "ref": "2Chr 1:10",
       "page": 1
@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "Why did Solomon say no house could really hold God?",
       "choices": [
-        "The heavens cannot contain Him",
-        "God lives only on Sinai",
         "The land was too small",
+        "God lives only on Sinai",
+        "The heavens cannot contain Him",
         "Hiram's cedar was too costly"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "since the heavens, even the highest heavens, cannot contain Him",
       "ref": "2Chr 2:6",
       "page": 2
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "On which mountain did Solomon build the temple?",
-      "choices": ["Mount Zion", "Mount Moriah", "Mount Gilboa", "Mount Carmel"],
-      "answer": 1,
+      "choices": ["Mount Zion", "Mount Carmel", "Mount Gilboa", "Mount Moriah"],
+      "answer": 3,
       "explanation": "Then Solomon began to build the house of the LORD in Jerusalem on Mount Moriah",
       "ref": "2Chr 3:1",
       "page": 3
@@ -45,11 +45,11 @@
       "prompt": "What did the bronze Sea stand on?",
       "choices": [
         "Four lions",
-        "A stone platform",
+        "Twelve oxen",
         "Ten wheeled stands",
-        "Twelve oxen"
+        "A stone platform"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "The Sea stood on twelve oxen",
       "ref": "2Chr 4:4",
       "page": 4

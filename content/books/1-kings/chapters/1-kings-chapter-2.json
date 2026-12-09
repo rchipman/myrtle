@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did David tell Solomon as he was about to die?",
       "choices": [
-        "Build a palace",
         "Be strong and prove yourself a man",
+        "Build a palace",
         "Make peace with Egypt",
         "Never go to war"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "I am about to go the way of all the earth. So be strong and prove yourself a man.",
       "ref": "1Kgs 2:2"
     },
@@ -21,19 +21,19 @@
       "prompt": "Where did Joab run when he heard Solomon had acted?",
       "choices": [
         "To Gath",
-        "To the tent of the LORD, where he took hold of the horns of the altar",
         "To Hebron",
+        "To the tent of the LORD, where he took hold of the horns of the altar",
         "To the Jordan River"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "When the news reached Joab, who had conspired with Adonijah but not with Absalom, he fled to the tent of the LORD and took hold of the horns of the altar.",
       "ref": "1Kgs 2:28"
     },
     {
       "id": "q3",
       "prompt": "Who did Solomon put over the army in Joab's place?",
-      "choices": ["Zadok", "Benaiah son of Jehoiada", "Abiathar", "Shimei"],
-      "answer": 1,
+      "choices": ["Zadok", "Shimei", "Abiathar", "Benaiah son of Jehoiada"],
+      "answer": 3,
       "explanation": "And the king appointed Benaiah son of Jehoiada in Joab's place over the army, and he appointed Zadok the priest in Abiathar's place.",
       "ref": "1Kgs 2:35"
     }

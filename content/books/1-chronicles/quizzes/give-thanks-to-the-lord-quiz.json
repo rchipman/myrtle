@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did David give every man and woman of Israel?",
       "choices": [
-        "A silver coin",
         "A loaf of bread, a date cake, and a raisin cake",
+        "A silver coin",
         "A new robe",
         "A cup of wine and oil"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "a loaf of bread, a date cake, and a raisin cake",
       "ref": "1Chr 16:3",
       "page": 1
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "Finish the line: Give thanks to the LORD, for...",
-      "choices": ["He is good", "He is near", "He is king", "He is just"],
-      "answer": 0,
+      "choices": ["He is just", "He is near", "He is king", "He is good"],
+      "answer": 3,
       "explanation": "for He is good",
       "ref": "1Chr 16:34",
       "page": 3
@@ -45,11 +45,11 @@
       "prompt": "Where did Zadok and the priests serve before the tabernacle?",
       "choices": [
         "At Shiloh",
-        "At Hebron",
+        "At the high place in Gibeon",
         "At Bethel",
-        "At the high place in Gibeon"
+        "At Hebron"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "at the high place in Gibeon",
       "ref": "1Chr 16:39",
       "page": 4

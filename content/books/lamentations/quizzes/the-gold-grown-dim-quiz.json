@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "Which city's punishment does the poet say was smaller than Jerusalem's?",
-      "choices": ["Nineveh's", "Babylon's", "Sodom's", "Tyre's"],
-      "answer": 2,
+      "choices": ["Sodom's", "Babylon's", "Nineveh's", "Tyre's"],
+      "answer": 0,
       "explanation": "greater than that of Sodom",
       "ref": "Lam 4:6",
       "page": 2
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "What does the poet call the LORD's anointed?",
       "choices": [
-        "The breath of our life",
-        "The light of the nations",
         "The lion of Judah",
+        "The light of the nations",
+        "The breath of our life",
         "The shepherd of Israel"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The LORD’s anointed, the breath of our life",
       "ref": "Lam 4:20",
       "page": 3
@@ -45,11 +45,11 @@
       "prompt": "What good news does Zion hear at the end of chapter 4?",
       "choices": [
         "The temple is rebuilt",
-        "Her punishment is complete",
+        "Her king is free",
         "Babylon has fallen",
-        "Her king is free"
+        "Her punishment is complete"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "your punishment is complete",
       "ref": "Lam 4:22",
       "page": 4

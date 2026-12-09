@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "Where were the people living while God's house lay in ruins?",
-      "choices": ["In tents", "In paneled houses", "In caves", "In Babylon"],
-      "answer": 1,
+      "choices": ["In tents", "In caves", "In paneled houses", "In Babylon"],
+      "answer": 2,
       "explanation": "to live in your paneled houses, while this house lies in ruins",
       "ref": "Hag 1:4",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "Where did their wages go, according to Haggai?",
       "choices": [
         "Into the temple treasury",
-        "Into a bag pierced through",
+        "Into the ground",
         "To the Persian king",
-        "Into the ground"
+        "Into a bag pierced through"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "You earn wages to put into a bag pierced through",
       "ref": "Hag 1:6",
       "page": 3
@@ -43,8 +43,8 @@
     {
       "id": "q4",
       "prompt": "What did God tell the people to bring down from the hills?",
-      "choices": ["Stones", "Water", "Lumber", "Sheep"],
-      "answer": 2,
+      "choices": ["Stones", "Lumber", "Water", "Sheep"],
+      "answer": 1,
       "explanation": "Go up into the hills, bring down lumber, and build the house",
       "ref": "Hag 1:8",
       "page": 4

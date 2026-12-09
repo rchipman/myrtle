@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What will the lame do?",
       "choices": [
-        "Sit by the gate",
         "Leap like a deer",
+        "Sit by the gate",
         "Walk with a staff",
         "Be carried"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "the lame will leap like a deer",
       "ref": "Isa 35:6"
     },
@@ -29,11 +29,11 @@
       "prompt": "What is the highway called?",
       "choices": [
         "The King's Highway",
-        "The Way of Holiness",
         "The Road of Return",
+        "The Way of Holiness",
         "The Path of Peace"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "a highway called the Way of Holiness",
       "ref": "Isa 35:8"
     }

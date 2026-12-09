@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "How did the people answer when God said, \"I have loved you\"?",
       "choices": [
-        "They thanked him",
         "They asked how he had loved them",
+        "They thanked him",
         "They stayed silent",
         "They offered a sacrifice"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "How have You loved us?",
       "ref": "Mal 1:2",
       "page": 1
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "Which brother does God say he loved?",
-      "choices": ["Esau", "Jacob", "Joseph", "Ishmael"],
-      "answer": 1,
+      "choices": ["Esau", "Joseph", "Jacob", "Ishmael"],
+      "answer": 2,
       "explanation": "Yet Jacob I have loved, but Esau I have hated",
       "ref": "Mal 1:2-3",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "What did God say about Edom's plans to rebuild?",
       "choices": [
         "He would help them",
-        "They may build, but he would demolish",
+        "They would rebuild in a day",
         "They must ask Persia",
-        "They would rebuild in a day"
+        "They may build, but he would demolish"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "They may build, but I will demolish.",
       "ref": "Mal 1:4",
       "page": 3

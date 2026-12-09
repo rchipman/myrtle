@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "Who sent Jehoram a letter?",
-      "choices": ["Elisha", "Elijah the prophet", "Isaiah", "Jehu"],
-      "answer": 1,
+      "choices": ["Elijah the prophet", "Elisha", "Isaiah", "Jehu"],
+      "answer": 0,
       "explanation": "Then a letter came to Jehoram from Elijah the prophet",
       "ref": "2Chr 21:12"
     },
@@ -29,11 +29,11 @@
       "prompt": "How was Jehoram's death received?",
       "choices": [
         "With great mourning",
-        "He died, to no one’s regret",
         "With a great fire in his honor",
+        "He died, to no one’s regret",
         "With a national fast"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "He died, to no one’s regret",
       "ref": "2Chr 21:20"
     }

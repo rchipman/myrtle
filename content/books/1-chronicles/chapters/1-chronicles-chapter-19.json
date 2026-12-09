@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "Why did David send messengers to Hanun?",
       "choices": [
-        "To console him concerning his father",
+        "To ask for his daughter",
         "To demand tribute",
         "To spy out the land",
-        "To ask for his daughter"
+        "To console him concerning his father"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "So David sent messengers to console Hanun concerning his father.",
       "ref": "1Chr 19:2"
     },
     {
       "id": "q2",
       "prompt": "Where did David tell his shamed men to stay?",
-      "choices": ["Jericho", "Hebron", "Gibeon", "Bethlehem"],
-      "answer": 0,
+      "choices": ["Hebron", "Jericho", "Gibeon", "Bethlehem"],
+      "answer": 1,
       "explanation": "Stay in Jericho until your beards have grown back",
       "ref": "1Chr 19:5"
     },

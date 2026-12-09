@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Hiram king of Tyre send to David?",
       "choices": [
-        "Cedar logs, stonemasons, and carpenters",
         "Gold and silver",
+        "Cedar logs, stonemasons, and carpenters",
         "Chariots and horses",
         "Singers and harps"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "along with cedar logs, stonemasons, and carpenters",
       "ref": "1Chr 14:1"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What would the sound in the tops of the balsam trees mean?",
       "choices": [
-        "That God had gone out before them",
-        "That the Philistines were fleeing",
         "That rain was coming",
+        "That the Philistines were fleeing",
+        "That God had gone out before them",
         "That the ark was near"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "because this will mean that God has gone out before you to strike the camp of the Philistines",
       "ref": "1Chr 14:15"
     }

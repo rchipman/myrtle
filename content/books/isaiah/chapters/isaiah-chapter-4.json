@@ -6,16 +6,16 @@
     {
       "id": "q1",
       "prompt": "How many women take hold of one man?",
-      "choices": ["Two", "Three", "Seven", "Ten"],
-      "answer": 2,
+      "choices": ["Two", "Three", "Ten", "Seven"],
+      "answer": 3,
       "explanation": "seven women will take hold of one man",
       "ref": "Isa 4:1"
     },
     {
       "id": "q2",
       "prompt": "What will those left in Jerusalem be called?",
-      "choices": ["Holy", "Mighty", "Rich", "Free"],
-      "answer": 0,
+      "choices": ["Mighty", "Holy", "Rich", "Free"],
+      "answer": 1,
       "explanation": "whoever is left in Jerusalem will be called holy",
       "ref": "Isa 4:3"
     },
@@ -23,12 +23,12 @@
       "id": "q3",
       "prompt": "What will the LORD create over Mount Zion by day?",
       "choices": [
-        "A rainbow",
         "A cloud of smoke",
+        "A rainbow",
         "A wall of stone",
         "A bright star"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "a cloud of smoke by day and a glowing flame of fire by night",
       "ref": "Isa 4:5"
     }

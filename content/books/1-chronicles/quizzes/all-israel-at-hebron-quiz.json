@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did all Israel say to David at Hebron?",
       "choices": [
-        "Give us a king like the nations",
         "Here we are, your own flesh and blood",
+        "Give us a king like the nations",
         "We will not follow the son of Jesse",
         "Bring back the ark of God"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Here we are, your own flesh and blood.",
       "ref": "1Chr 11:1",
       "page": 1
@@ -35,12 +35,12 @@
       "id": "q3",
       "prompt": "What did David do with the water from the well at Bethlehem?",
       "choices": [
-        "He poured it out to the LORD",
+        "He sent it to Saul",
         "He gave it to his men",
         "He drank it gladly",
-        "He sent it to Saul"
+        "He poured it out to the LORD"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "he poured it out to the LORD",
       "ref": "1Chr 11:18",
       "page": 3
@@ -50,11 +50,11 @@
       "prompt": "What did the men of Issachar understand?",
       "choices": [
         "The law of Moses",
-        "The Philistine language",
+        "The times",
         "The way to Jerusalem",
-        "The times"
+        "The Philistine language"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "men who understood the times and knew what Israel should do",
       "ref": "1Chr 12:32",
       "page": 4

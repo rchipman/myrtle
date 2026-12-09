@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Whose assistant was Joshua before he led Israel?",
-      "choices": ["Aaron", "Moses", "Caleb", "Eleazar"],
-      "answer": 1,
+      "choices": ["Moses", "Aaron", "Caleb", "Eleazar"],
+      "answer": 0,
       "explanation": "The LORD spoke to Joshua son of Nun, Moses' assistant.",
       "ref": "Josh 1:1",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "What does God tell Joshua to meditate on day and night?",
       "choices": [
         "The stars of heaven",
-        "The Book of the Law",
         "The map of the land",
+        "The Book of the Law",
         "The names of the tribes"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "This Book of the Law must not depart from your mouth; meditate on it day and night.",
       "ref": "Josh 1:8",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "What does God promise Joshua?",
       "choices": [
         "A long life with no enemies",
-        "That he will never leave him nor forsake him",
+        "That Moses will return",
         "A crown and a palace",
-        "That Moses will return"
+        "That he will never leave him nor forsake him"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "As I was with Moses, so will I be with you; I will never leave you nor forsake you.",
       "ref": "Josh 1:5",
       "page": 1

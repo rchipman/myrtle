@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why was the Passover kept in the second month?",
       "choices": [
-        "Not enough priests had consecrated themselves",
-        "It was too cold",
         "The king was ill",
+        "It was too cold",
+        "Not enough priests had consecrated themselves",
         "The temple was locked"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "because not enough priests had consecrated themselves",
       "ref": "2Chr 30:3"
     },
@@ -21,11 +21,11 @@
       "prompt": "How did many in Israel react to the couriers?",
       "choices": [
         "They wept",
-        "They scorned and mocked them",
+        "They followed at once",
         "They paid them",
-        "They followed at once"
+        "They scorned and mocked them"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "but the people scorned and mocked them.",
       "ref": "2Chr 30:10"
     },

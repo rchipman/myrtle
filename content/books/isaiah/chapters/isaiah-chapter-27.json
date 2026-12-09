@@ -6,16 +6,16 @@
     {
       "id": "q1",
       "prompt": "Which sea creature will the LORD bring judgment on?",
-      "choices": ["Behemoth", "Leviathan", "Rahab", "Tannin the whale"],
-      "answer": 1,
+      "choices": ["Leviathan", "Behemoth", "Rahab", "Tannin the whale"],
+      "answer": 0,
       "explanation": "bring judgment on Leviathan the fleeing serpent",
       "ref": "Isa 27:1"
     },
     {
       "id": "q2",
       "prompt": "What will Israel fill the whole world with?",
-      "choices": ["Soldiers", "Fruit", "Gold", "Songs"],
-      "answer": 1,
+      "choices": ["Soldiers", "Gold", "Fruit", "Songs"],
+      "answer": 2,
       "explanation": "fill the whole world with fruit",
       "ref": "Isa 27:6"
     },
@@ -24,11 +24,11 @@
       "prompt": "What will sound to call home the exiles from Assyria and Egypt?",
       "choices": [
         "A silver trumpet",
-        "A great ram's horn",
+        "A herald's cry",
         "A temple bell",
-        "A herald's cry"
+        "A great ram's horn"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "a great ram’s horn will sound",
       "ref": "Isa 27:13"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "When did David put the singers in charge of the music?",
       "choices": [
-        "After Solomon died",
         "After the ark rested there",
+        "After Solomon died",
         "After the exile",
         "After the flood"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "after the ark rested there",
       "ref": "1Chr 6:31",
       "page": 1
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "Who served at Heman's right hand?",
-      "choices": ["Asaph", "Ethan", "Zadok", "Joab"],
-      "answer": 0,
+      "choices": ["Joab", "Ethan", "Zadok", "Asaph"],
+      "answer": 3,
       "explanation": "Heman’s kinsman was Asaph, who served at his right hand",
       "ref": "1Chr 6:39",
       "page": 2
@@ -40,11 +40,11 @@
       "prompt": "Why were the musicians exempt from other duties?",
       "choices": [
         "They were too old to work",
-        "They were priests",
+        "They were on duty day and night",
         "They lived far away",
-        "They were on duty day and night"
+        "They were priests"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "they were on duty day and night",
       "ref": "1Chr 9:33",
       "page": 3

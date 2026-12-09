@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Whose advice did Rehoboam follow at Shechem?",
       "choices": [
-        "The old men who served Solomon",
         "The young men who grew up with him",
+        "The old men who served Solomon",
         "The prophet Shemaiah",
         "The priests"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "and spoke to them as the young men had advised",
       "ref": "2Chr 10:14",
       "page": 1
@@ -36,11 +36,11 @@
       "prompt": "What did God say through Shemaiah when Shishak came?",
       "choices": [
         "I will fight for you",
-        "You have forsaken Me",
+        "Build more forts",
         "Go out and win",
-        "Build more forts"
+        "You have forsaken Me"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "You have forsaken Me; therefore, I have forsaken you into the hand of Shishak.",
       "ref": "2Chr 12:5",
       "page": 3
@@ -49,12 +49,12 @@
       "id": "q4",
       "prompt": "What did the king and the leaders say when they humbled themselves?",
       "choices": [
-        "The LORD is righteous",
         "We will fight to the end",
+        "The LORD is righteous",
         "Send for Egypt's help",
         "Close the temple"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The LORD is righteous.",
       "ref": "2Chr 12:6",
       "page": 4

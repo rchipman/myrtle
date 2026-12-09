@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What was inside the ark when it was set in the temple?",
       "choices": [
-        "Manna and Aaron's staff",
         "The two tablets",
+        "Manna and Aaron's staff",
         "A golden lampstand",
         "Nothing at all"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "There was nothing in the ark except the two tablets that Moses had placed in it at Horeb",
       "ref": "2Chr 5:10",
       "page": 1
@@ -35,12 +35,12 @@
       "id": "q3",
       "prompt": "Why could the priests not stand to minister?",
       "choices": [
-        "The glory of the LORD filled the house",
+        "The doors were shut",
         "The ark was too heavy",
         "The altar was too small",
-        "The doors were shut"
+        "The glory of the LORD filled the house"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "so that the priests could not stand there to minister because of the cloud. For the glory of the LORD filled the house of God.",
       "ref": "2Chr 5:14",
       "page": 2
@@ -50,11 +50,11 @@
       "prompt": "What happened when Solomon finished praying?",
       "choices": [
         "An earthquake shook the city",
-        "Rain began to fall",
+        "Fire came down from heaven",
         "A prophet stood up to speak",
-        "Fire came down from heaven"
+        "Rain began to fall"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "When Solomon had finished praying, fire came down from heaven",
       "ref": "2Chr 7:1",
       "page": 3

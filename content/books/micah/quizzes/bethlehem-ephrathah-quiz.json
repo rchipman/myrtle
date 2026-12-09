@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "From which town will the ruler over Israel come?",
-      "choices": ["Jerusalem", "Bethlehem Ephrathah", "Samaria", "Hebron"],
-      "answer": 1,
+      "choices": ["Bethlehem Ephrathah", "Jerusalem", "Samaria", "Hebron"],
+      "answer": 0,
       "explanation": "But you, Bethlehem Ephrathah",
       "ref": "Mic 5:2",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "How does Micah describe Bethlehem among the clans of Judah?",
-      "choices": ["Small", "Proud", "Rich", "Ancient"],
-      "answer": 0,
+      "choices": ["Rich", "Proud", "Small", "Ancient"],
+      "answer": 2,
       "explanation": "who are small among the clans of Judah",
       "ref": "Mic 5:2",
       "page": 1
@@ -26,11 +26,11 @@
       "prompt": "In whose strength will the ruler shepherd his flock?",
       "choices": [
         "His own",
-        "The strength of the LORD",
+        "The strength of the priests",
         "The strength of Assyria",
-        "The strength of the priests"
+        "The strength of the LORD"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "He will stand and shepherd His flock in the strength of the LORD",
       "ref": "Mic 5:4",
       "page": 2
@@ -38,8 +38,8 @@
     {
       "id": "q4",
       "prompt": "Who asked where the Christ was to be born?",
-      "choices": ["Herod", "Pilate", "Caesar", "Nicodemus"],
-      "answer": 0,
+      "choices": ["Pilate", "Herod", "Caesar", "Nicodemus"],
+      "answer": 1,
       "explanation": "he asked them where the Christ was to be born.",
       "ref": "Matt 2:4",
       "page": 3

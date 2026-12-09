@@ -17,11 +17,11 @@
       "prompt": "What will rest on the new king?",
       "choices": [
         "A golden crown",
-        "The Spirit of the LORD",
         "The ark of the covenant",
+        "The Spirit of the LORD",
         "A royal robe"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The Spirit of the LORD will rest on Him",
       "ref": "Isa 11:2",
       "page": 2
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "Which animal will live with the lamb?",
-      "choices": ["The bear", "The fox", "The wolf", "The eagle"],
-      "answer": 2,
+      "choices": ["The bear", "The fox", "The eagle", "The wolf"],
+      "answer": 3,
       "explanation": "The wolf will live with the lamb",
       "ref": "Isa 11:6",
       "page": 3
@@ -38,8 +38,8 @@
     {
       "id": "q4",
       "prompt": "Who leads the animals in Isaiah's picture?",
-      "choices": ["A shepherd", "A king", "An angel", "A little child"],
-      "answer": 3,
+      "choices": ["A shepherd", "A little child", "An angel", "A king"],
+      "answer": 1,
       "explanation": "a little child will lead them",
       "ref": "Isa 11:6",
       "page": 3

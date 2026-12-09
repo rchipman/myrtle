@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who was the father of Saul?",
-      "choices": ["Kish", "Ner", "Jesse", "Abner"],
-      "answer": 0,
+      "choices": ["Jesse", "Ner", "Kish", "Abner"],
+      "answer": 2,
       "explanation": "Kish was the father of Saul",
       "ref": "1Chr 8:33"
     },
@@ -15,20 +15,20 @@
       "id": "q2",
       "prompt": "What were the sons of Ulam known as?",
       "choices": [
-        "Mighty men of valor, archers",
+        "Shepherds",
         "Singers and musicians",
         "Scribes",
-        "Shepherds"
+        "Mighty men of valor, archers"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The sons of Ulam were mighty men of valor, archers",
       "ref": "1Chr 8:40"
     },
     {
       "id": "q3",
       "prompt": "Who was the son of Jonathan?",
-      "choices": ["Merib-baal", "Esh-baal", "Abinadab", "Kish"],
-      "answer": 0,
+      "choices": ["Esh-baal", "Merib-baal", "Abinadab", "Kish"],
+      "answer": 1,
       "explanation": "The son of Jonathan: Merib-baal",
       "ref": "1Chr 8:34"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "From where does the figure with crimson garments come?",
       "choices": [
-        "From Egypt",
         "From Edom, from Bozrah",
+        "From Egypt",
         "From Babylon",
         "From Sinai"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Who is this coming from Edom, from Bozrah with crimson-stained garments?",
       "ref": "Isa 63:1"
     },
@@ -21,19 +21,19 @@
       "prompt": "What has he trodden alone?",
       "choices": [
         "The road",
-        "The winepress",
         "The threshing floor",
+        "The winepress",
         "The battlefield"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "I have trodden the winepress alone",
       "ref": "Isa 63:3"
     },
     {
       "id": "q3",
       "prompt": "What does the people's prayer call the LORD?",
-      "choices": ["Our Judge", "Our Father", "Our King", "Our Rock"],
-      "answer": 1,
+      "choices": ["Our Judge", "Our Rock", "Our King", "Our Father"],
+      "answer": 3,
       "explanation": "You, O LORD, are our Father",
       "ref": "Isa 63:16"
     }

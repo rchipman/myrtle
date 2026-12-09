@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did God say he would overturn?",
-      "choices": ["City walls", "Royal thrones", "The temple", "The altar"],
-      "answer": 1,
+      "choices": ["Royal thrones", "City walls", "The temple", "The altar"],
+      "answer": 0,
       "explanation": "I will overturn royal thrones",
       "ref": "Hag 2:22",
       "page": 1
@@ -29,8 +29,8 @@
     {
       "id": "q3",
       "prompt": "Which king had Jeremiah said God would pull off like a signet ring?",
-      "choices": ["Coniah son of Jehoiakim", "Hezekiah", "Darius", "Cyrus"],
-      "answer": 0,
+      "choices": ["Cyrus", "Hezekiah", "Darius", "Coniah son of Jehoiakim"],
+      "answer": 3,
       "explanation": "even if you, Coniah son of Jehoiakim king of Judah, were a signet ring on My right hand, I would pull you off",
       "ref": "Jer 22:24",
       "page": 3

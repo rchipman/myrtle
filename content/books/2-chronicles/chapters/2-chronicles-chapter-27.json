@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why did Jotham grow powerful?",
       "choices": [
-        "He ordered his ways before the LORD his God",
-        "He married well",
         "He had a big army",
+        "He married well",
+        "He ordered his ways before the LORD his God",
         "He paid tribute"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "because he ordered his ways before the LORD his God.",
       "ref": "2Chr 27:6"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "Which gate of the house of the LORD did Jotham rebuild?",
       "choices": [
-        "The Upper Gate",
+        "The Sheep Gate",
         "The Fish Gate",
         "The Water Gate",
-        "The Sheep Gate"
+        "The Upper Gate"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Jotham rebuilt the Upper Gate of the house of the LORD",
       "ref": "2Chr 27:3"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Whose king did Jotham defeat in war?",
       "choices": [
-        "The Ammonites'",
         "The Philistines'",
+        "The Ammonites'",
         "The Edomites'",
         "The Arameans'"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Jotham waged war against the king of the Ammonites and defeated them",
       "ref": "2Chr 27:5"
     }

@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "How many days did the cleansing of the temple take?",
-      "choices": ["Eight", "Sixteen", "Seven", "Forty"],
-      "answer": 1,
+      "choices": ["Sixteen", "Eight", "Seven", "Forty"],
+      "answer": 0,
       "explanation": "finishing on the sixteenth day of the first month.",
       "ref": "2Chr 29:17"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Who helped the priests because there were too few?",
       "choices": [
-        "The Levites",
-        "The singers",
         "The gatekeepers",
+        "The singers",
+        "The Levites",
         "The king's guard"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "their Levite brothers helped them",
       "ref": "2Chr 29:34"
     }

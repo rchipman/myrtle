@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why did the queen of Sheba come to Jerusalem?",
       "choices": [
-        "To test Solomon with difficult questions",
-        "To marry Solomon",
         "To make war",
+        "To marry Solomon",
+        "To test Solomon with difficult questions",
         "To buy horses"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "she came to test him with difficult questions.",
       "ref": "2Chr 9:1"
     },
@@ -21,19 +21,19 @@
       "prompt": "What did the queen say about the report she had heard?",
       "choices": [
         "It was false",
-        "Not even half had been told to her",
+        "It was about another king",
         "It was exaggerated",
-        "It was about another king"
+        "Not even half had been told to her"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Indeed, not half of the greatness of your wisdom was told to me.",
       "ref": "2Chr 9:6"
     },
     {
       "id": "q3",
       "prompt": "How long did Solomon reign in Jerusalem over all Israel?",
-      "choices": ["Twenty years", "Thirty years", "Forty years", "Fifty years"],
-      "answer": 2,
+      "choices": ["Twenty years", "Forty years", "Thirty years", "Fifty years"],
+      "answer": 1,
       "explanation": "Solomon reigned in Jerusalem over all Israel forty years.",
       "ref": "2Chr 9:30"
     }

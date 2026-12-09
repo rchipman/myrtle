@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "What does the city become in verse 1?",
-      "choices": ["A queen", "A widow", "A bride", "A mother of many"],
-      "answer": 1,
+      "choices": ["A queen", "A bride", "A widow", "A mother of many"],
+      "answer": 2,
       "explanation": "She who was great among the nations has become a widow.",
       "ref": "Lam 1:1",
       "page": 1
@@ -26,11 +26,11 @@
       "prompt": "Why do the roads to Zion mourn?",
       "choices": [
         "They were washed away",
-        "No one comes to the appointed feasts",
+        "The king closed the gates",
         "The enemy blocked them",
-        "The king closed the gates"
+        "No one comes to the appointed feasts"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "because no one comes to her appointed feasts",
       "ref": "Lam 1:4",
       "page": 1
@@ -38,8 +38,8 @@
     {
       "id": "q4",
       "prompt": "On which day do Jews read Lamentations?",
-      "choices": ["Passover", "Yom Kippur", "Tisha B'Av", "Purim"],
-      "answer": 2,
+      "choices": ["Passover", "Tisha B'Av", "Yom Kippur", "Purim"],
+      "answer": 1,
       "explanation": "How lonely lies the city, once so full of people!",
       "ref": "Lam 1:1",
       "page": 3

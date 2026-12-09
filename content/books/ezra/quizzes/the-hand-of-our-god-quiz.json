@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who was missing when Ezra looked over the people at the canal?",
-      "choices": ["The priests", "The Levites", "The singers", "The children"],
-      "answer": 1,
+      "choices": ["The Levites", "The priests", "The singers", "The children"],
+      "answer": 0,
       "explanation": "I found no Levites there",
       "ref": "Ezra 8:15",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "Why did Ezra not ask the king for soldiers?",
       "choices": [
         "The king had none to spare",
-        "He was ashamed, since he had told the king God protects those who seek him",
         "The road was perfectly safe",
+        "He was ashamed, since he had told the king God protects those who seek him",
         "The soldiers would not obey a priest"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "For I was ashamed to ask the king for an escort of soldiers and horsemen",
       "ref": "Ezra 8:22",
       "page": 2
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "What did Ezra tell the priests about themselves and the articles?",
       "choices": [
-        "They were holy to the LORD",
+        "They should be hidden",
         "They belonged to the king",
         "They should be sold in Jerusalem",
-        "They should be hidden"
+        "They were holy to the LORD"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "You are holy to the LORD, and these articles are holy.",
       "ref": "Ezra 8:28",
       "page": 3

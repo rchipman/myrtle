@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What was the man in Ezekiel's vision holding?",
       "choices": [
-        "A sword and a shield",
         "A linen cord and a measuring rod",
+        "A sword and a shield",
         "A scroll and a pen",
         "A lamp and a trumpet"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "a linen cord and a measuring rod",
       "ref": "Ezek 40:3",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "From which direction did the glory of God come back?",
       "choices": [
         "From the north",
-        "From the east",
         "From the west",
+        "From the east",
         "From the south"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "coming from the east",
       "ref": "Ezek 43:2",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "What was God's voice like?",
       "choices": [
         "A whisper",
-        "The roar of many waters",
+        "Thunder in the north",
         "A trumpet",
-        "Thunder in the north"
+        "The roar of many waters"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "like the roar of many waters",
       "ref": "Ezek 43:2",
       "page": 2

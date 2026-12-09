@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What does Paul say believers were baptized into?",
       "choices": [
-        "Christ's death",
-        "The law of Moses",
         "A new city",
+        "The law of Moses",
+        "Christ's death",
         "A school of teachers"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Romans 6:3 says all who were baptized into Christ Jesus were baptized into his death.",
       "ref": "Rom 6:3-4"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What is the purpose of being buried with Christ, according to Romans 6:4?",
       "choices": [
-        "That we too may walk in newness of life",
+        "That we may become rulers",
         "That we may avoid ever suffering",
         "That we may escape the law of Moses",
-        "That we may become rulers"
+        "That we too may walk in newness of life"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Paul writes that as Christ was raised, “we too may walk in newness of life”.",
       "ref": "Rom 6:3-4"
     },
@@ -46,12 +46,12 @@
       "id": "q4",
       "prompt": "How does Romans 6:23 set sin and God's gift side by side?",
       "choices": [
-        "The wages of sin is death, but God's gift is eternal life",
         "Sin earns eternal life",
+        "The wages of sin is death, but God's gift is eternal life",
         "God's gift is death",
         "Sin and the gift are the same"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Romans 6:23 says the wages of sin is death, but the gift of God is eternal life in Christ Jesus.",
       "ref": "Rom 6:23"
     }

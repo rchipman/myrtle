@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many years did God add to Hezekiah's life?",
-      "choices": ["Five", "Ten", "Fifteen", "Forty"],
-      "answer": 2,
+      "choices": ["Fifteen", "Ten", "Five", "Forty"],
+      "answer": 0,
       "explanation": "I will add fifteen years to your life",
       "ref": "Isa 38:5"
     },
@@ -22,8 +22,8 @@
     {
       "id": "q3",
       "prompt": "What did Isaiah say to put on Hezekiah's boil?",
-      "choices": ["Olive oil", "A lump of pressed figs", "Salt", "Wine"],
-      "answer": 1,
+      "choices": ["Olive oil", "Wine", "Salt", "A lump of pressed figs"],
+      "answer": 3,
       "explanation": "Prepare a lump of pressed figs and apply it to the boil",
       "ref": "Isa 38:21"
     }

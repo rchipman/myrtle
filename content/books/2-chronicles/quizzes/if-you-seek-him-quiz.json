@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Asa pray when Zerah's army came?",
       "choices": [
-        "Give us more chariots",
         "Do not let a mere mortal prevail against You",
+        "Give us more chariots",
         "Send Egypt to help us",
         "Let us flee to the hills"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Do not let a mere mortal prevail against You.",
       "ref": "2Chr 14:11",
       "page": 1
@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "What did the prophet Azariah promise if Judah sought the LORD?",
       "choices": [
-        "He would be found by them",
-        "They would never fight again",
         "The north would return",
+        "They would never fight again",
+        "He would be found by them",
         "They would grow rich"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "If you seek Him, He will be found by you",
       "ref": "2Chr 15:2",
       "page": 2
@@ -37,10 +37,10 @@
       "choices": [
         "Sleep at night",
         "Watch only the temple",
-        "Roam over all the earth",
-        "Look away from sinners"
+        "Look away from sinners",
+        "Roam over all the earth"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "For the eyes of the LORD roam to and fro over all the earth",
       "ref": "2Chr 16:9",
       "page": 3
@@ -50,11 +50,11 @@
       "prompt": "Whom did Asa seek when his feet became diseased?",
       "choices": [
         "The LORD",
-        "The prophets",
+        "Only the physicians",
         "The priests",
-        "Only the physicians"
+        "The prophets"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "he did not seek the LORD, but only the physicians.",
       "ref": "2Chr 16:12",
       "page": 4

@@ -14,8 +14,8 @@
     {
       "id": "q2",
       "prompt": "What did God hold back because his house lay in ruins?",
-      "choices": ["The sun", "Dew and crops", "Their enemies", "The river"],
-      "answer": 1,
+      "choices": ["Dew and crops", "The sun", "Their enemies", "The river"],
+      "answer": 0,
       "explanation": "the heavens have withheld their dew and the earth has withheld its crops",
       "ref": "Hag 1:10"
     },
@@ -24,11 +24,11 @@
       "prompt": "What did the people do after hearing Haggai?",
       "choices": [
         "Ignored him",
-        "Feared the LORD and obeyed",
         "Sent him away",
+        "Feared the LORD and obeyed",
         "Wrote to the king"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "obeyed the voice of the LORD their God... So the people feared the LORD",
       "ref": "Hag 1:12"
     }

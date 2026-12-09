@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who met Israel's army as it came back to Samaria?",
-      "choices": ["Isaiah", "A prophet named Oded", "King Ahaz", "Elisha"],
-      "answer": 1,
+      "choices": ["A prophet named Oded", "Isaiah", "King Ahaz", "Elisha"],
+      "answer": 0,
       "explanation": "But a prophet of the LORD named Oded was there",
       "ref": "2Chr 28:9",
       "page": 2
@@ -16,12 +16,12 @@
       "id": "q2",
       "prompt": "What question did Oded ask the soldiers?",
       "choices": [
-        "Are you not also guilty before the LORD your God?",
-        "Where is your king?",
         "Why did you lose?",
+        "Where is your king?",
+        "Are you not also guilty before the LORD your God?",
         "Who will pay for this?"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "But are you not also guilty before the LORD your God?",
       "ref": "2Chr 28:10",
       "page": 2
@@ -32,10 +32,10 @@
       "choices": [
         "To Damascus",
         "To Samaria's prison",
-        "To Jericho, the City of Palms",
-        "To Egypt"
+        "To Egypt",
+        "To Jericho, the City of Palms"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "So they brought them to Jericho, the City of Palms, to their brothers.",
       "ref": "2Chr 28:15",
       "page": 3
@@ -45,11 +45,11 @@
       "prompt": "What did Ahaz do to the house of the LORD?",
       "choices": [
         "Repaired its doors",
-        "Added a new court",
+        "Shut its doors",
         "Covered it with gold",
-        "Shut its doors"
+        "Added a new court"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "shut the doors of the house of the LORD",
       "ref": "2Chr 28:24",
       "page": 4

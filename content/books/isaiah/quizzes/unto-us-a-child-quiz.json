@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What does Isaiah say the people walking in darkness have seen?",
-      "choices": ["A great light", "A pillar of cloud", "A new temple"],
-      "answer": 0,
+      "choices": ["A pillar of cloud", "A great light", "A new temple"],
+      "answer": 1,
       "explanation": "Isaiah 9:2 says they “have seen a great light.”",
       "ref": "Isa 9:2",
       "page": 1
@@ -24,8 +24,8 @@
     {
       "id": "q3",
       "prompt": "On whose throne will the child reign?",
-      "choices": ["Saul's", "David's", "Pharaoh's"],
-      "answer": 1,
+      "choices": ["Saul's", "Pharaoh's", "David's"],
+      "answer": 2,
       "explanation": "Isaiah 9:7 says he will reign on the throne of David and over his kingdom.",
       "ref": "Isa 9:7",
       "page": 2
@@ -34,11 +34,11 @@
       "id": "q4",
       "prompt": "What did God promise David through Nathan?",
       "choices": [
-        "His throne would be established forever",
         "He would build the temple himself",
+        "His throne would be established forever",
         "He would never face war"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "God said David's house, kingdom and throne would be established forever.",
       "ref": "2 Sam 7:12-16",
       "page": 3

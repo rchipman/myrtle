@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did the king hold out to Esther?",
       "choices": [
-        "His signet ring",
         "His gold scepter",
+        "His signet ring",
         "His sword",
         "A cup of wine"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The king extended the gold scepter",
       "ref": "Esth 5:2",
       "page": 1
@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "How much did the king offer Esther?",
       "choices": [
-        "Up to half the kingdom",
-        "A city of her choice",
         "A thousand talents",
+        "A city of her choice",
+        "Up to half the kingdom",
         "Haman's house"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Even up to half the kingdom",
       "ref": "Esth 5:3",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "What spoiled Haman's joy?",
       "choices": [
         "The queen ignored him",
-        "Mordecai did not rise or tremble before him",
+        "He lost his money",
         "The king was angry",
-        "He lost his money"
+        "Mordecai did not rise or tremble before him"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "who did not rise or tremble in fear at his presence",
       "ref": "Esth 5:9",
       "page": 3
@@ -50,11 +50,11 @@
       "prompt": "Who advised Haman to build a gallows?",
       "choices": [
         "The king",
-        "Hegai",
         "His wife Zeresh and his friends",
+        "Hegai",
         "Memucan"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "His wife Zeresh and all his friends told him",
       "ref": "Esth 5:14",
       "page": 4

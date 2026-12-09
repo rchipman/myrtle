@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who counseled Ahaziah to do evil?",
-      "choices": ["His mother", "The priests", "The Levites", "Jehu"],
-      "answer": 0,
+      "choices": ["Jehu", "The priests", "The Levites", "His mother"],
+      "answer": 3,
       "explanation": "for his mother was his counselor in wickedness.",
       "ref": "2Chr 22:3"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Where was Joash hidden for six years?",
       "choices": [
-        "In Samaria",
         "In the house of God",
+        "In Samaria",
         "In the wilderness",
         "In Egypt"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "And Joash remained hidden with them in the house of God for six years",
       "ref": "2Chr 22:12"
     }

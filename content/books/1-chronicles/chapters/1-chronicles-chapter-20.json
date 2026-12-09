@@ -19,16 +19,16 @@
     {
       "id": "q2",
       "prompt": "Who killed Lahmi the brother of Goliath?",
-      "choices": ["Elhanan son of Jair", "David", "Abishai", "Benaiah"],
-      "answer": 0,
+      "choices": ["Abishai", "David", "Elhanan son of Jair", "Benaiah"],
+      "answer": 2,
       "explanation": "Elhanan son of Jair killed Lahmi the brother of Goliath the Gittite",
       "ref": "1Chr 20:5"
     },
     {
       "id": "q3",
       "prompt": "How many fingers did the man at Gath have on each hand?",
-      "choices": ["Six", "Five", "Four", "Seven"],
-      "answer": 0,
+      "choices": ["Seven", "Five", "Four", "Six"],
+      "answer": 3,
       "explanation": "six fingers on each hand and six toes on each foot",
       "ref": "1Chr 20:6"
     }

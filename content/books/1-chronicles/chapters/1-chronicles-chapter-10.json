@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "How did Saul die?",
       "choices": [
-        "He fell on his own sword",
         "He was struck by an arrow",
+        "He fell on his own sword",
         "He was taken captive",
         "He died in his sleep"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "So Saul took his own sword and fell on it.",
       "ref": "1Chr 10:4"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "Whom did Saul consult instead of the LORD?",
-      "choices": ["A medium", "A prophet", "A priest", "Samuel's sons"],
-      "answer": 0,
+      "choices": ["A priest", "A prophet", "A medium", "Samuel's sons"],
+      "answer": 2,
       "explanation": "and even consulted a medium for guidance",
       "ref": "1Chr 10:13"
     }

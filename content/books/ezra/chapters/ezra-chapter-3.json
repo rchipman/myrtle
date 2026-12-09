@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "In which month did the people gather in Jerusalem as one man?",
       "choices": [
-        "The first month",
-        "The fifth month",
         "The seventh month",
+        "The fifth month",
+        "The first month",
         "The twelfth month"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "the people assembled as one man in Jerusalem",
       "ref": "Ezra 3:1"
     },
@@ -21,11 +21,11 @@
       "prompt": "Which feast did they keep while the temple was still unbuilt?",
       "choices": [
         "Passover",
-        "The Feast of Tabernacles",
         "Purim",
+        "The Feast of Tabernacles",
         "The Feast of Weeks"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "They also celebrated the Feast of Tabernacles in accordance with what is written",
       "ref": "Ezra 3:4"
     },
@@ -34,11 +34,11 @@
       "prompt": "Why could no one tell the shouts of joy from the weeping?",
       "choices": [
         "The singers were too far away",
-        "The people were making so much noise",
+        "Everyone was weeping",
         "It was night",
-        "Everyone was weeping"
+        "The people were making so much noise"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "because the people were making so much noise",
       "ref": "Ezra 3:13"
     }

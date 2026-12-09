@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did Jesus wrap around his waist before washing the disciples' feet?",
-      "choices": ["A rope", "A towel", "A purple sash", "A fishing net"],
-      "answer": 1,
+      "choices": ["A towel", "A rope", "A purple sash", "A fishing net"],
+      "answer": 0,
       "explanation": "He laid aside His outer garments, and wrapped a towel around His waist.",
       "ref": "John 13:4",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "What did Peter ask for after Jesus said, “Unless I wash you, you have no part with Me”?",
       "choices": [
         "To wash Jesus' feet instead",
-        "His hands and his head as well",
         "To leave the room",
+        "His hands and his head as well",
         "A basin of his own"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "“Then, Lord,” Simon Peter replied, “not only my feet, but my hands and my head as well!”",
       "ref": "John 13:9",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "What was the new commandment Jesus gave?",
       "choices": [
         "Keep the Sabbath",
-        "Love one another as I have loved you",
+        "Pray three times a day",
         "Sell all you have",
-        "Pray three times a day"
+        "Love one another as I have loved you"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "A new commandment I give you: Love one another. As I have loved you, so you also must love one another.",
       "ref": "John 13:34",
       "page": 3

@@ -22,11 +22,11 @@
       "prompt": "What does Isaiah call the fallen king?",
       "choices": [
         "Great dragon of the sea",
-        "Day star, son of the dawn",
         "Lion of the north",
+        "Day star, son of the dawn",
         "Cedar of Lebanon"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "O day star, son of the dawn",
       "ref": "Isa 14:12",
       "page": 2
@@ -37,10 +37,10 @@
       "choices": [
         "The stars of God",
         "A great cedar",
-        "The Most High",
-        "The kings of old"
+        "The kings of old",
+        "The Most High"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "I will make myself like the Most High",
       "ref": "Isa 14:14",
       "page": 2
@@ -48,8 +48,8 @@
     {
       "id": "q4",
       "prompt": "Where is the proud king brought down to?",
-      "choices": ["Egypt", "The sea", "Babylon's gates", "Sheol"],
-      "answer": 3,
+      "choices": ["Egypt", "Sheol", "Babylon's gates", "The sea"],
+      "answer": 1,
       "explanation": "But you will be brought down to Sheol",
       "ref": "Isa 14:15",
       "page": 2

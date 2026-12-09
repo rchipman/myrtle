@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Whom does Paul commend to the church as a servant of the church in Cenchrea?",
-      "choices": ["Prisca", "Junia", "Phoebe", "Julia"],
-      "answer": 2,
+      "choices": ["Phoebe", "Junia", "Prisca", "Julia"],
+      "answer": 0,
       "explanation": "I commend to you our sister Phoebe, a servant of the church in Cenchrea.",
       "ref": "Rom 16:1"
     },
@@ -16,11 +16,11 @@
       "prompt": "What does Paul say Prisca and Aquila did for him?",
       "choices": [
         "They paid for his journey",
-        "They risked their lives for him",
         "They carried his letter to Rome",
+        "They risked their lives for him",
         "They taught him the gospel"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Greet Prisca and Aquila, my fellow workers in Christ Jesus, who have risked their lives for me.",
       "ref": "Rom 16:3-4"
     },

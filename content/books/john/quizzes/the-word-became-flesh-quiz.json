@@ -7,11 +7,11 @@
       "id": "q1",
       "prompt": "How does John's Gospel begin?",
       "choices": [
-        "“In the beginning was the Word”",
+        "“In those days a decree went out”",
         "“This is the record of the genealogy of Jesus”",
-        "“In those days a decree went out”"
+        "“In the beginning was the Word”"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "John 1:1: “In the beginning was the Word.”",
       "ref": "John 1:1"
     },
@@ -26,8 +26,8 @@
     {
       "id": "q3",
       "prompt": "What did the Word become?",
-      "choices": ["A prophet", "Flesh", "A king in Jerusalem"],
-      "answer": 1,
+      "choices": ["Flesh", "A prophet", "A king in Jerusalem"],
+      "answer": 0,
       "explanation": "“The Word became flesh and made His dwelling among us.”",
       "ref": "John 1:14"
     },

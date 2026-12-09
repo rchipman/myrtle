@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "In which year of his reign did Cyrus send out his proclamation?",
       "choices": [
-        "His first year",
         "His seventh year",
+        "His first year",
         "His twentieth year",
         "His last year"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "In the first year of Cyrus king of Persia",
       "ref": "Ezra 1:1"
     },
@@ -20,20 +20,20 @@
       "id": "q2",
       "prompt": "What did Cyrus say the neighbors of the returning Jews should give them?",
       "choices": [
-        "Swords and shields",
         "Silver, gold, goods, and livestock",
+        "Swords and shields",
         "Land in Babylon",
         "Nothing at all"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "with silver, gold, goods, and livestock",
       "ref": "Ezra 1:4"
     },
     {
       "id": "q3",
       "prompt": "How many gold bowls were in the inventory?",
-      "choices": ["12", "30", "410", "1,000"],
-      "answer": 1,
+      "choices": ["12", "410", "30", "1,000"],
+      "answer": 2,
       "explanation": "30 gold bowls",
       "ref": "Ezra 1:10"
     }

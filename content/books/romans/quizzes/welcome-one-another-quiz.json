@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does Paul tell the believers to do about the weak in faith in Romans 14:1?",
       "choices": [
-        "Accept them without passing judgment on their opinions",
         "Correct them in public",
+        "Accept them without passing judgment on their opinions",
         "Avoid them",
         "Make them follow the strong"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Verse 1 says “Accept him whose faith is weak, without passing judgment on his opinions.”",
       "ref": "Rom 14:1"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Why does Paul say believers should accept one another in Romans 15:7?",
       "choices": [
-        "Because Christ accepted them",
-        "Because it is the law of Rome",
         "Because it is easy",
+        "Because it is the law of Rome",
+        "Because Christ accepted them",
         "Because the weak will leave"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Verse 7 says “Accept one another, then, just as Christ accepted you, in order to bring glory to God.”",
       "ref": "Rom 15:7"
     },
@@ -46,12 +46,12 @@
       "id": "q4",
       "prompt": "What does Romans 15:5-6 hope will result from believers living in harmony?",
       "choices": [
-        "That they glorify God with one mind and one voice",
+        "That they avoid all disagreement",
         "That they win arguments",
         "That they stop meeting together",
-        "That they avoid all disagreement"
+        "That they glorify God with one mind and one voice"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Paul prays that with one mind and one voice they may glorify the God and Father of our Lord Jesus Christ.",
       "ref": "Rom 15:5-12"
     }

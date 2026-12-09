@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who did Jesus say is the keeper of the vineyard?",
-      "choices": ["Moses", "Peter", "His Father", "The high priest"],
-      "answer": 2,
+      "choices": ["Moses", "Peter", "The high priest", "His Father"],
+      "answer": 3,
       "explanation": "I am the true vine, and My Father is the keeper of the vineyard.",
       "ref": "John 15:1"
     },
@@ -15,20 +15,20 @@
       "id": "q2",
       "prompt": "What did Jesus say no one has greater love than?",
       "choices": [
-        "Laying down his life for his friends",
         "Giving all he owns to the poor",
+        "Laying down his life for his friends",
         "Forgiving seven times",
         "Keeping the whole law"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Greater love has no one than this, that he lay down his life for his friends.",
       "ref": "John 15:13"
     },
     {
       "id": "q3",
       "prompt": "What did Jesus call his disciples instead of servants?",
-      "choices": ["Brothers", "Friends", "Sons", "Students"],
-      "answer": 1,
+      "choices": ["Friends", "Brothers", "Sons", "Students"],
+      "answer": 0,
       "explanation": "No longer do I call you servants... But I have called you friends.",
       "ref": "John 15:15"
     }

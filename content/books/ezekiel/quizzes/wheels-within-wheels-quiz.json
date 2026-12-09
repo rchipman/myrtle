@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Where was Ezekiel when the heavens opened?",
       "choices": [
-        "In the temple in Jerusalem",
         "By the River Kebar among the exiles",
+        "In the temple in Jerusalem",
         "On Mount Sinai",
         "In the palace of Babylon"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "while I was among the exiles by the River Kebar",
       "ref": "Ezek 1:1",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "How does Ezekiel describe the workmanship of the wheels?",
       "choices": [
         "Like a chariot of gold",
-        "Like a wheel within a wheel",
         "Like a potter's wheel",
+        "Like a wheel within a wheel",
         "Like the wheel of a ship"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "a wheel within a wheel",
       "ref": "Ezek 1:16",
       "page": 2
@@ -35,12 +35,12 @@
       "id": "q3",
       "prompt": "Which four faces did each living creature have?",
       "choices": [
-        "A man, a lion, an ox and an eagle",
+        "Four human faces",
         "A man, a bear, a horse and a dove",
         "A lion, a lamb, a wolf and a hawk",
-        "Four human faces"
+        "A man, a lion, an ox and an eagle"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The form of their faces was that of a man, and each of the four had the face of a lion on the right side, the face of an ox on the left side, and also the face of an eagle.",
       "ref": "Ezek 1:10",
       "page": 4

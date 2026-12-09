@@ -20,20 +20,20 @@
       "id": "q2",
       "prompt": "What had the LORD told the man of God not to do in Bethel?",
       "choices": [
-        "Speak to the king",
         "Eat bread or drink water there",
+        "Speak to the king",
         "Sleep there",
         "Look back"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "For this is what I was commanded by the word of the LORD: You must not eat bread or drink water or return by the way you came.",
       "ref": "1Kgs 13:9"
     },
     {
       "id": "q3",
       "prompt": "What killed the man of God on the road home?",
-      "choices": ["A bear", "A lion", "Soldiers", "A storm"],
-      "answer": 1,
+      "choices": ["A bear", "Soldiers", "A lion", "A storm"],
+      "answer": 2,
       "explanation": "As he went on his way, a lion met him on the road and killed him, and his body was left lying in the road, with the donkey and the lion standing beside it.",
       "ref": "1Kgs 13:24"
     }

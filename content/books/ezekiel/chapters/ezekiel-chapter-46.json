@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "On which days was the east gate of the inner court to be opened?",
       "choices": [
-        "On every day of the week",
+        "On the Sabbath and the New Moon",
         "Only on the Day of Atonement",
         "Only when the king died",
-        "On the Sabbath and the New Moon"
+        "On every day of the week"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "but on the Sabbath day and on the day of the New Moon it shall be opened.",
       "ref": "Ezek 46:1"
     },
@@ -34,11 +34,11 @@
       "prompt": "What was to be offered every morning as a daily burnt offering?",
       "choices": [
         "A young bull",
-        "A year-old lamb",
+        "A ram",
         "Two turtledoves",
-        "A ram"
+        "A year-old lamb"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "And you shall provide an unblemished year-old lamb as a daily burnt offering to the LORD",
       "ref": "Ezek 46:13"
     }

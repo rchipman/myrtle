@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "Where did Achan hide what he had taken?",
       "choices": [
-        "In a cave",
         "In the ground inside his tent",
+        "In a cave",
         "Among the baggage",
         "In the ark"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "They are hidden in the ground inside my tent, with the silver underneath.",
       "ref": "Josh 7:21"
     },
@@ -29,11 +29,11 @@
       "prompt": "What did Joshua and the elders do after the defeat at Ai?",
       "choices": [
         "They marched on Ai at once",
-        "They tore their clothes and fell facedown before the ark",
         "They sent spies to Bethel",
+        "They tore their clothes and fell facedown before the ark",
         "They went back across the Jordan"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Joshua tore his clothes and fell facedown before the ark of the LORD until evening, as did the elders.",
       "ref": "Josh 7:6"
     }

@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What is the Hebrew word for something devoted to the LORD for destruction?",
-      "choices": ["Shalom", "Herem", "Hesed", "Torah"],
-      "answer": 1,
+      "choices": ["Herem", "Shalom", "Hesed", "Torah"],
+      "answer": 0,
       "explanation": "The city and everything in it must be devoted to the LORD for destruction, the Hebrew herem.",
       "ref": "Josh 6:17",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "Who in Jericho was spared?",
       "choices": [
         "The king",
-        "Rahab and those in her house",
         "The priests of Jericho",
+        "Rahab and those in her house",
         "No one"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Only Rahab the prostitute and all those with her in her house will live.",
       "ref": "Josh 6:17",
       "page": 1
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "Which ancient king also boasted of devoting a town to destruction?",
       "choices": [
-        "Mesha of Moab",
+        "Solomon",
         "Hammurabi of Babylon",
         "Cyrus of Persia",
-        "Solomon"
+        "Mesha of Moab"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The Mesha Stele records that Mesha devoted the people of Nebo to destruction for his god.",
       "ref": "Josh 6:21",
       "page": 2

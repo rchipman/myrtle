@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did Joshua hold out toward Ai as a signal?",
-      "choices": ["A torch", "His battle lance", "The ark", "A scarlet cord"],
-      "answer": 1,
+      "choices": ["His battle lance", "A torch", "The ark", "A scarlet cord"],
+      "answer": 0,
       "explanation": "Hold out your battle lance toward Ai, for into your hand I will deliver the city.",
       "ref": "Josh 8:18",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "What does the name Ai mean?",
-      "choices": ["The ruin", "The fortress", "The spring", "The gate"],
-      "answer": 0,
+      "choices": ["The spring", "The fortress", "The ruin", "The gate"],
+      "answer": 2,
       "explanation": "Ai means the ruin, and Joshua made it a permanent heap of ruins.",
       "ref": "Josh 8:28",
       "page": 2
@@ -26,11 +26,11 @@
       "prompt": "What did Joshua build on Mount Ebal?",
       "choices": [
         "A palace",
-        "An altar of uncut stones",
+        "A tomb for Moses",
         "A wall",
-        "A tomb for Moses"
+        "An altar of uncut stones"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "An altar of uncut stones on which no iron tool has been used.",
       "ref": "Josh 8:31",
       "page": 3

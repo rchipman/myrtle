@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Where did the people live securely, each under their own vine and fig tree?",
       "choices": [
-        "From Dan to Beersheba",
-        "From Egypt to Babylon",
         "Only in Jerusalem",
+        "From Egypt to Babylon",
+        "From Dan to Beersheba",
         "From Tyre to Sidon"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Throughout the days of Solomon, Judah and Israel dwelt securely from Dan to Beersheba, each man under his own vine and his own fig tree.",
       "ref": "1Kgs 4:25",
       "page": 1
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "Who was in charge of the forced labor?",
-      "choices": ["Benaiah", "Adoniram", "Zadok", "Hiram"],
-      "answer": 1,
+      "choices": ["Benaiah", "Hiram", "Zadok", "Adoniram"],
+      "answer": 3,
       "explanation": "He sent them to Lebanon in monthly shifts of 10,000 men, so that they would spend one month in Lebanon and two months at home. And Adoniram was in charge of the forced labor.",
       "ref": "1Kgs 5:14",
       "page": 2
@@ -43,8 +43,8 @@
     {
       "id": "q4",
       "prompt": "Where did Solomon's ships sail from to bring back gold?",
-      "choices": ["Joppa", "Ezion-geber", "Tyre", "Gaza"],
-      "answer": 1,
+      "choices": ["Ezion-geber", "Joppa", "Tyre", "Gaza"],
+      "answer": 0,
       "explanation": "King Solomon also assembled a fleet of ships at Ezion-geber, which is near Eloth in Edom, on the shore of the Red Sea.",
       "ref": "1Kgs 9:26",
       "page": 3

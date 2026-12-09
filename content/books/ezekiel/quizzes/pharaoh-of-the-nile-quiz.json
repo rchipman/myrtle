@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "What had Egypt been to the house of Israel?",
-      "choices": ["A strong wall", "A staff of reed", "A shepherd", "A father"],
-      "answer": 1,
+      "choices": ["A strong wall", "A shepherd", "A staff of reed", "A father"],
+      "answer": 2,
       "explanation": "a staff of reed",
       "ref": "Ezek 29:6",
       "page": 1
@@ -31,11 +31,11 @@
       "prompt": "What did God say he had broken?",
       "choices": [
         "Pharaoh's crown",
-        "The arm of Pharaoh",
+        "Pharaoh's ships",
         "The walls of Memphis",
-        "Pharaoh's ships"
+        "The arm of Pharaoh"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "I have broken the arm of Pharaoh",
       "ref": "Ezek 30:21",
       "page": 2

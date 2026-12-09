@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Micah say would happen to Zion?",
       "choices": [
-        "It would be rebuilt in gold",
         "It would be plowed like a field",
+        "It would be rebuilt in gold",
         "It would be flooded",
         "It would become a palace"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Zion will be plowed like a field",
       "ref": "Mic 3:12",
       "page": 2
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "For what do Jerusalem's leaders judge?",
-      "choices": ["For a bribe", "For the poor", "For the king", "For nothing"],
-      "answer": 0,
+      "choices": ["For the king", "For the poor", "For a bribe", "For nothing"],
+      "answer": 2,
       "explanation": "Her leaders judge for a bribe",
       "ref": "Mic 3:11",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "By what does Micah say he is filled with power?",
       "choices": [
         "The king's command",
-        "The Spirit of the LORD",
+        "The law of Moses",
         "The wisdom of Egypt",
-        "The law of Moses"
+        "The Spirit of the LORD"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "I am filled with power by the Spirit of the LORD",
       "ref": "Mic 3:8",
       "page": 2

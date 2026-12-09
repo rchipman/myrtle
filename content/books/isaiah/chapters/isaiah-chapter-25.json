@@ -8,11 +8,11 @@
       "prompt": "What does the LORD prepare on this mountain?",
       "choices": [
         "A feast for the priests only",
-        "A lavish banquet for all the peoples",
+        "A wedding for the king",
         "A sacrifice of bulls",
-        "A wedding for the king"
+        "A lavish banquet for all the peoples"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "a lavish banquet for all the peoples",
       "ref": "Isa 25:6"
     },
@@ -27,8 +27,8 @@
     {
       "id": "q3",
       "prompt": "What will the Lord GOD wipe away from every face?",
-      "choices": ["Dust", "The tears", "Shame", "Paint"],
-      "answer": 1,
+      "choices": ["The tears", "Dust", "Shame", "Paint"],
+      "answer": 0,
       "explanation": "The Lord GOD will wipe away the tears from every face",
       "ref": "Isa 25:8"
     }

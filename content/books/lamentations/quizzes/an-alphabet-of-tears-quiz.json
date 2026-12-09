@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Why does chapter 3 have 66 verses?",
       "choices": [
-        "It joins three older poems",
         "Each Hebrew letter gets three lines",
+        "It joins three older poems",
         "It counts the years of exile",
         "A scribe added verses later"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "I am the man who has seen affliction",
       "ref": "Lam 3:1",
       "page": 1
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "Which chapter has 22 lines but does not follow the alphabet?",
-      "choices": ["Chapter 1", "Chapter 2", "Chapter 4", "Chapter 5"],
-      "answer": 3,
+      "choices": ["Chapter 1", "Chapter 2", "Chapter 5", "Chapter 4"],
+      "answer": 2,
       "explanation": "Remember, O LORD, what has happened to us.",
       "ref": "Lam 5:1",
       "page": 1
@@ -31,11 +31,11 @@
       "prompt": "How did the rabbis explain pe coming before ayin?",
       "choices": [
         "A scribe made a mistake",
-        "Pe means mouth and ayin means eye",
+        "The poems were sung backward",
         "Ayin was not yet invented",
-        "The poems were sung backward"
+        "Pe means mouth and ayin means eye"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "All your enemies open their mouths against you.",
       "ref": "Lam 2:16",
       "page": 3
@@ -44,12 +44,12 @@
       "id": "q4",
       "prompt": "What is the qinah beat?",
       "choices": [
-        "A line of three beats answered by two",
         "A drum played at feasts",
+        "A line of three beats answered by two",
         "A line repeated twice",
         "A rhyme at the end of each line"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "For my groans are many, and my heart is faint.",
       "ref": "Lam 1:22",
       "page": 4

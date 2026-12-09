@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "In Ezekiel 16, what does God say to the abandoned baby?",
-      "choices": ["Go away", "Live!", "Be quiet", "Grow strong"],
-      "answer": 1,
+      "choices": ["Live!", "Go away", "Be quiet", "Grow strong"],
+      "answer": 0,
       "explanation": "There I said to you, ‘Live!’",
       "ref": "Ezek 16:6",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "What do the sisters Oholah and Oholibah stand for?",
       "choices": [
         "Egypt and Assyria",
-        "Samaria and Jerusalem",
         "Moab and Ammon",
+        "Samaria and Jerusalem",
         "Tyre and Sidon"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Oholah is Samaria, and Oholibah is Jerusalem",
       "ref": "Ezek 23:4",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "At the end of chapter 16, what will God remember?",
       "choices": [
         "Every sin she committed",
-        "The covenant he made in the days of her youth",
+        "The names of her kings",
         "The walls of the city",
-        "The names of her kings"
+        "The covenant he made in the days of her youth"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "I will remember the covenant I made with you in the days of your youth",
       "ref": "Ezek 16:60",
       "page": 3

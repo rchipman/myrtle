@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "Until whose death did the manslayer stay in the city?",
-      "choices": ["The high priest", "The king", "The avenger", "Joshua"],
-      "answer": 0,
+      "choices": ["The avenger", "The king", "The high priest", "Joshua"],
+      "answer": 2,
       "explanation": "He stays in that city until the death of the high priest serving at that time.",
       "ref": "Josh 20:6"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Where did the manslayer state his case?",
       "choices": [
-        "At the entrance of the city gate, to the elders",
+        "Before Joshua at Shiloh",
         "Before the ark",
         "At the Jordan",
-        "Before Joshua at Shiloh"
+        "At the entrance of the city gate, to the elders"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "He is to stand at the entrance of the city gate and state his case before the elders.",
       "ref": "Josh 20:4"
     }

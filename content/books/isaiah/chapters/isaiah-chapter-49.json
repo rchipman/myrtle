@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Like what did God make the servant's mouth?",
-      "choices": ["A trumpet", "A sharp sword", "A lamp", "A honeycomb"],
-      "answer": 1,
+      "choices": ["A sharp sword", "A trumpet", "A lamp", "A honeycomb"],
+      "answer": 0,
       "explanation": "He made My mouth like a sharp sword",
       "ref": "Isa 49:2"
     },
@@ -16,11 +16,11 @@
       "prompt": "To where will God's salvation reach through the servant?",
       "choices": [
         "To Jerusalem only",
-        "To the ends of the earth",
         "To Babylon",
+        "To the ends of the earth",
         "To the islands only"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "to bring My salvation to the ends of the earth",
       "ref": "Isa 49:6"
     },
@@ -29,11 +29,11 @@
       "prompt": "Where has God inscribed Zion?",
       "choices": [
         "On stone tablets",
-        "On the palms of His hands",
+        "In a scroll",
         "On the temple doors",
-        "In a scroll"
+        "On the palms of His hands"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "I have inscribed you on the palms of My hands",
       "ref": "Isa 49:16"
     }

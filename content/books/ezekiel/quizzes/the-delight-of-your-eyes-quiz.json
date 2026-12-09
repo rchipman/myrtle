@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did God tell Ezekiel to write down in 24:2?",
       "choices": [
-        "The names of the elders",
         "The date the siege began",
+        "The names of the elders",
         "A song of mourning",
         "The size of the temple"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "write down today’s date",
       "ref": "Ezek 24:2",
       "page": 1
@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "When did Ezekiel's wife die?",
       "choices": [
-        "In the evening of the day he spoke to the people",
-        "On his first day in Babylon",
         "After the temple fell",
+        "On his first day in Babylon",
+        "In the evening of the day he spoke to the people",
         "Before he was called"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "in the evening my wife died",
       "ref": "Ezek 24:18",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "What did God call the temple in 24:21?",
       "choices": [
         "The house of stone",
-        "The desire of your eyes",
+        "A tent of meeting",
         "A den of robbers",
-        "A tent of meeting"
+        "The desire of your eyes"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "the desire of your eyes",
       "ref": "Ezek 24:21",
       "page": 3

@@ -8,11 +8,11 @@
       "prompt": "Why would Naboth not give Ahab his vineyard?",
       "choices": [
         "The price was too low",
-        "It was the inheritance of his fathers",
+        "The king owed him money",
         "It was too far away",
-        "The king owed him money"
+        "It was the inheritance of his fathers"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "But Naboth replied, The LORD forbid that I should give you the inheritance of my fathers.",
       "ref": "1Kgs 21:3"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What did Jezebel's letters tell the elders to have two scoundrels do?",
       "choices": [
-        "Free Naboth",
         "Testify that Naboth cursed God and the king",
+        "Free Naboth",
         "Buy the vineyard",
         "Hide Naboth"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "But seat two scoundrels opposite him and have them testify, You have cursed both God and the king! Then take him out and stone him to death.",
       "ref": "1Kgs 21:10"
     }

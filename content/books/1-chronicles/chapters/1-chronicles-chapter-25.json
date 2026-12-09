@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Whose sons were set apart to prophesy with lyres, harps and cymbals?",
       "choices": [
-        "Asaph, Heman, and Jeduthun",
         "Zadok and Abiathar",
+        "Asaph, Heman, and Jeduthun",
         "Nathan and Gad",
         "Joab and Abishai"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "set apart some of the sons of Asaph, Heman, and Jeduthun",
       "ref": "1Chr 25:1"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Who cast lots for their duties?",
       "choices": [
-        "Young and old alike, teacher as well as pupil",
-        "Only the leaders",
         "Only the oldest",
+        "Only the leaders",
+        "Young and old alike, teacher as well as pupil",
         "Only the king's sons"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "young and old alike, teacher as well as pupil",
       "ref": "1Chr 25:8"
     }

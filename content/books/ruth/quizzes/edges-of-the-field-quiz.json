@@ -7,11 +7,11 @@
       "id": "q1",
       "prompt": "What does Leviticus 19:9-10 tell a landowner to do at harvest?",
       "choices": [
-        "Reap right to the edges of the field so nothing is wasted",
         "Not reap to the very edges or gather every gleaning, and leave it for the poor and the foreigner",
+        "Reap right to the edges of the field so nothing is wasted",
         "Sell the gleanings and give the money to the priests"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The law says not to reap to the very edges or gather the gleanings, but to leave them for the poor and the foreigner (Lev 19:9-10).",
       "ref": "Lev 19:9-10",
       "page": 2
@@ -21,10 +21,10 @@
       "prompt": "Under Deuteronomy 24:19, what should a harvester do with a sheaf forgotten in the field?",
       "choices": [
         "Go back at once and fetch it",
-        "Leave it for the foreigner, the fatherless and the widow",
-        "Give it to the town elders"
+        "Give it to the town elders",
+        "Leave it for the foreigner, the fatherless and the widow"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "A forgotten sheaf is to be left for the foreigner, the fatherless and the widow (Deut 24:19).",
       "ref": "Deut 24:19",
       "page": 2
@@ -33,11 +33,11 @@
       "id": "q3",
       "prompt": "Which of the people named in Deuteronomy 24:19 describes Ruth?",
       "choices": [
-        "A foreigner and a widow",
         "A landowner and a judge",
+        "A foreigner and a widow",
         "A priest and a foreigner"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Deuteronomy names the foreigner and the widow, and Ruth was a Moabite widow (Deut 24:19; Ruth 1:4-5).",
       "ref": "Deut 24:19",
       "page": 3

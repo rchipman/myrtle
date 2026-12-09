@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What does the LORD call Cyrus in verse 1?",
-      "choices": ["His servant", "His anointed", "His son", "His enemy"],
-      "answer": 1,
+      "choices": ["His anointed", "His servant", "His son", "His enemy"],
+      "answer": 0,
       "explanation": "This is what the LORD says to Cyrus His anointed",
       "ref": "Isa 45:1"
     },
@@ -16,19 +16,19 @@
       "prompt": "What does the clay ask the potter in the woe?",
       "choices": [
         "Why did you make me?",
-        "What are you making?",
         "When will you finish?",
+        "What are you making?",
         "Where is the kiln?"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Does the clay ask the potter, ‘What are you making?’",
       "ref": "Isa 45:9"
     },
     {
       "id": "q3",
       "prompt": "What will every knee do before God?",
-      "choices": ["Rest", "Bow", "Tremble", "Run"],
-      "answer": 1,
+      "choices": ["Rest", "Run", "Tremble", "Bow"],
+      "answer": 3,
       "explanation": "Every knee will bow before Me",
       "ref": "Isa 45:23"
     }

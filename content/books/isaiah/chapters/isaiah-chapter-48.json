@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What does God say about Israel's neck and forehead?",
       "choices": [
-        "Iron and bronze",
-        "Gold and silver",
         "Wood and stone",
+        "Gold and silver",
+        "Iron and bronze",
         "Clay and straw"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "your neck is iron and your forehead is bronze",
       "ref": "Isa 48:4"
     },
@@ -21,11 +21,11 @@
       "prompt": "In what furnace has God tested Israel?",
       "choices": [
         "The furnace of Babylon",
-        "The furnace of affliction",
+        "The furnace of the temple",
         "The furnace of gold",
-        "The furnace of the temple"
+        "The furnace of affliction"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "I have tested you in the furnace of affliction",
       "ref": "Isa 48:10"
     },

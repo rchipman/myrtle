@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Where did the water come from?",
       "choices": [
-        "From a spring in Babylon",
         "From under the threshold of the temple",
+        "From a spring in Babylon",
         "From the Jordan River",
         "From the clouds"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "water flowing from under the threshold of the temple",
       "ref": "Ezek 47:1",
       "page": 1
@@ -36,11 +36,11 @@
       "prompt": "What happens to the Dead Sea when the river reaches it?",
       "choices": [
         "It dries up",
-        "Its water becomes fresh",
+        "It freezes",
         "It turns red",
-        "It freezes"
+        "Its water becomes fresh"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "the water there becomes fresh",
       "ref": "Ezek 47:8",
       "page": 2
@@ -50,11 +50,11 @@
       "prompt": "What will be the name of the city?",
       "choices": [
         "New Babylon",
-        "The City of David",
         "THE LORD IS THERE",
+        "The City of David",
         "Zion the Great"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "THE LORD IS THERE",
       "ref": "Ezek 48:35",
       "page": 3

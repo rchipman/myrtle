@@ -19,16 +19,16 @@
     {
       "id": "q2",
       "prompt": "What are our righteous acts like?",
-      "choices": ["Gold", "Filthy rags", "Sweet incense", "Strong walls"],
-      "answer": 1,
+      "choices": ["Filthy rags", "Gold", "Sweet incense", "Strong walls"],
+      "answer": 0,
       "explanation": "all our righteous acts are like filthy rags",
       "ref": "Isa 64:6"
     },
     {
       "id": "q3",
       "prompt": "What does the prayer say we are, if God is the potter?",
-      "choices": ["The wheel", "The clay", "The kiln", "The jar"],
-      "answer": 1,
+      "choices": ["The wheel", "The kiln", "The clay", "The jar"],
+      "answer": 2,
       "explanation": "we are the clay, and You are the potter",
       "ref": "Isa 64:8"
     }

@@ -16,12 +16,12 @@
       "id": "q2",
       "prompt": "Where did Edom's people live?",
       "choices": [
-        "By the rivers of Babylon",
-        "On the shore of the Great Sea",
         "In the clefts of the rocks",
+        "On the shore of the Great Sea",
+        "By the rivers of Babylon",
         "In the cities of the plain"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "O dwellers in the clefts of the rocks whose habitation is the heights",
       "ref": "Obad 1:3",
       "page": 2
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "What had deceived Edom?",
       "choices": [
-        "The pride of its heart",
-        "Its false prophets",
         "The wine of its feasts",
+        "Its false prophets",
+        "The pride of its heart",
         "The gods of Egypt"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The pride of your heart has deceived you",
       "ref": "Obad 1:3",
       "page": 2
@@ -45,11 +45,11 @@
       "prompt": "Even if Edom made its nest where, God would bring it down?",
       "choices": [
         "On Mount Sinai",
-        "Among the stars",
+        "On the walls of Babylon",
         "In the cedars of Lebanon",
-        "On the walls of Babylon"
+        "Among the stars"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Though you soar like the eagle and make your nest among the stars, even from there I will bring you down",
       "ref": "Obad 1:4",
       "page": 3

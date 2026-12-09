@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did King Xerxes impose on the land?",
-      "choices": ["A new law of the Medes", "Tribute", "A fast", "A census"],
-      "answer": 1,
+      "choices": ["A new law of the Medes", "A census", "A fast", "Tribute"],
+      "answer": 3,
       "explanation": "imposed tribute",
       "ref": "Esth 10:1"
     },
@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "Where were Mordecai's deeds recorded?",
       "choices": [
-        "In the Book of the Chronicles of the Kings of Media and Persia",
         "On the walls of Susa",
+        "In the Book of the Chronicles of the Kings of Media and Persia",
         "In the Law of Moses",
         "Nowhere"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Book of the Chronicles of the Kings of Media and Persia",
       "ref": "Esth 10:2"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "How did Mordecai stand among the Jews?",
       "choices": [
-        "He was feared and avoided",
         "He was preeminent and highly favored",
+        "He was feared and avoided",
         "He was forgotten",
         "He was rejected"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "preeminent among the Jews and highly favored by his many kinsmen",
       "ref": "Esth 10:3"
     }

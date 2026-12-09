@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "How did the elders describe themselves to Tattenai?",
       "choices": [
-        "Servants of the God of heaven and earth",
+        "Priests of the sun",
         "Soldiers of the king of Persia",
         "Merchants from Babylon",
-        "Priests of the sun"
+        "Servants of the God of heaven and earth"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "We are servants of the God of heaven and earth",
       "ref": "Ezra 5:11"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What did Tattenai ask the king to do?",
       "choices": [
-        "Send an army",
         "Search the royal archives",
+        "Send an army",
         "Visit Jerusalem himself",
         "Pay the builders"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "let a search be made of the royal archives in Babylon",
       "ref": "Ezra 5:17"
     }

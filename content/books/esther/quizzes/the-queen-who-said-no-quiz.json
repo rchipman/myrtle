@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How long did the king display the riches of his kingdom?",
-      "choices": ["7 days", "40 days", "180 days", "3 years"],
-      "answer": 2,
+      "choices": ["7 days", "180 days", "40 days", "3 years"],
+      "answer": 1,
       "explanation": "for a full 180 days",
       "ref": "Esth 1:4",
       "page": 1
@@ -16,12 +16,12 @@
       "id": "q2",
       "prompt": "What did Queen Vashti do when the king sent for her?",
       "choices": [
-        "She came at once",
         "She refused to come",
+        "She came at once",
         "She sent her maids instead",
         "She fled the city"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Queen Vashti, however, refused to come",
       "ref": "Esth 1:12",
       "page": 2

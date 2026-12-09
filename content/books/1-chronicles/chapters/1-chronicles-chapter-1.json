@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "Why was Peleg given his name?",
       "choices": [
-        "Because in his days the earth was divided",
-        "Because he was the firstborn",
         "Because he was born during a flood",
+        "Because he was the firstborn",
+        "Because in his days the earth was divided",
         "Because he built a great city"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "One was named Peleg, because in his days the earth was divided",
       "ref": "1Chr 1:19"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Who were the sons of Abraham named in 1:28?",
       "choices": [
-        "Isaac and Ishmael",
+        "Isaac and Esau",
         "Jacob and Esau",
         "Shem and Ham",
-        "Isaac and Esau"
+        "Isaac and Ishmael"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The sons of Abraham were Isaac and Ishmael.",
       "ref": "1Chr 1:28"
     }

@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who does God say will rule over the people?",
-      "choices": ["Foreign kings", "Children", "Priests", "Prophets"],
-      "answer": 1,
+      "choices": ["Foreign kings", "Priests", "Children", "Prophets"],
+      "answer": 2,
       "explanation": "children will rule over them",
       "ref": "Isa 3:4"
     },
@@ -16,11 +16,11 @@
       "prompt": "What does God say the leaders grind?",
       "choices": [
         "Grain for the poor",
-        "The faces of the poor",
+        "The stones of the temple",
         "Their swords",
-        "The stones of the temple"
+        "The faces of the poor"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "grind the faces of the poor",
       "ref": "Isa 3:15"
     },

@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What fell on the fleeing armies at Beth-horon?",
-      "choices": ["Fire", "Large hailstones", "Frogs", "Manna"],
-      "answer": 1,
+      "choices": ["Large hailstones", "Fire", "Frogs", "Manna"],
+      "answer": 0,
       "explanation": "The LORD cast down on them large hailstones from the sky.",
       "ref": "Josh 10:11",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "Over which valley did Joshua ask the moon to stand still?",
-      "choices": ["Achor", "Aijalon", "Jezreel", "Hinnom"],
-      "answer": 1,
+      "choices": ["Achor", "Jezreel", "Aijalon", "Hinnom"],
+      "answer": 2,
       "explanation": "O sun, stand still over Gibeon, O moon, over the Valley of Aijalon.",
       "ref": "Josh 10:12",
       "page": 1
@@ -25,12 +25,12 @@
       "id": "q3",
       "prompt": "Which older book does Joshua 10 quote?",
       "choices": [
-        "The Book of Jashar",
+        "The Book of the Dead",
         "The Book of Enoch",
         "The Book of Psalms",
-        "The Book of the Dead"
+        "The Book of Jashar"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Is this not written in the Book of Jashar?",
       "ref": "Josh 10:13",
       "page": 2
@@ -39,12 +39,12 @@
       "id": "q4",
       "prompt": "Where did the five kings hide?",
       "choices": [
-        "In a cave at Makkedah",
         "In Jericho",
+        "In a cave at Makkedah",
         "In the Jordan",
         "In Egypt"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "The five kings had fled and hidden in the cave at Makkedah.",
       "ref": "Josh 10:16",
       "page": 2

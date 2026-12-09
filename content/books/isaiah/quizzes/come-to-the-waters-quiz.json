@@ -22,11 +22,11 @@
       "prompt": "How much does the food and drink cost?",
       "choices": [
         "A shekel",
-        "Nothing",
         "Half a day's wage",
+        "Nothing",
         "A tenth of the harvest"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "without money and without cost",
       "ref": "Isa 55:1",
       "page": 1
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "God's ways are higher than ours, as the heavens are higher than what?",
-      "choices": ["The mountains", "The clouds", "The earth", "The sea"],
-      "answer": 2,
+      "choices": ["The mountains", "The clouds", "The sea", "The earth"],
+      "answer": 3,
       "explanation": "For as the heavens are higher than the earth",
       "ref": "Isa 55:9",
       "page": 2
@@ -45,11 +45,11 @@
       "prompt": "What will the trees of the field do?",
       "choices": [
         "Bow down",
-        "Bear fruit",
+        "Clap their hands",
         "Lose their leaves",
-        "Clap their hands"
+        "Bear fruit"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "all the trees of the field will clap their hands",
       "ref": "Isa 55:12",
       "page": 3

@@ -20,20 +20,20 @@
       "id": "q2",
       "prompt": "What did Esther first send to Mordecai?",
       "choices": [
-        "Money",
-        "A letter",
         "Clothes to replace his sackcloth",
+        "A letter",
+        "Money",
         "Food"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "She sent clothes for Mordecai to wear instead of his sackcloth",
       "ref": "Esth 4:4"
     },
     {
       "id": "q3",
       "prompt": "Who carried messages between Esther and Mordecai?",
-      "choices": ["Hegai", "Hathach", "Memucan", "Bigthan"],
-      "answer": 1,
+      "choices": ["Hegai", "Memucan", "Hathach", "Bigthan"],
+      "answer": 2,
       "explanation": "Then Esther summoned Hathach",
       "ref": "Esth 4:5"
     }

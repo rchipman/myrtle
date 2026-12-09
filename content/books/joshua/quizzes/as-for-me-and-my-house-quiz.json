@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Where did Joshua gather the tribes for his last covenant?",
-      "choices": ["Jericho", "Shechem", "Shiloh", "Gilgal"],
-      "answer": 1,
+      "choices": ["Shechem", "Jericho", "Shiloh", "Gilgal"],
+      "answer": 0,
       "explanation": "Joshua assembled all the tribes of Israel at Shechem.",
       "ref": "Josh 24:1",
       "page": 1
@@ -17,11 +17,11 @@
       "prompt": "What did Joshua say about his own house?",
       "choices": [
         "We will return to Egypt",
-        "We will serve the LORD",
         "We will serve the Amorite gods",
+        "We will serve the LORD",
         "We will move east"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "As for me and my house, we will serve the LORD!",
       "ref": "Josh 24:15",
       "page": 2
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "What did Joshua set up as a witness?",
       "choices": [
-        "A large stone under the oak",
+        "A tent",
         "A golden calf",
         "A tower",
-        "A tent"
+        "A large stone under the oak"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "He took a large stone and set it up there under the oak.",
       "ref": "Josh 24:26",
       "page": 3
@@ -45,11 +45,11 @@
       "prompt": "How old was Joshua when he died?",
       "choices": [
         "Eighty-five",
-        "A hundred",
         "A hundred and ten",
+        "A hundred",
         "A hundred and twenty"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Joshua son of Nun, the servant of the LORD, died at the age of 110.",
       "ref": "Josh 24:29",
       "page": 3

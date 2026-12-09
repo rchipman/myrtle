@@ -19,8 +19,8 @@
     {
       "id": "q2",
       "prompt": "What filled the house of the LORD so the priests could not stand to minister?",
-      "choices": ["Smoke", "The cloud", "Water", "Light"],
-      "answer": 1,
+      "choices": ["The cloud", "Smoke", "Water", "Light"],
+      "answer": 0,
       "explanation": "And when the priests came out of the Holy Place, the cloud filled the house of the LORD so that the priests could not stand there to minister because of the cloud. For the glory of the LORD filled the house of the LORD.",
       "ref": "1Kgs 8:10-11"
     },
@@ -29,11 +29,11 @@
       "prompt": "What did Solomon say even the highest heavens cannot do?",
       "choices": [
         "Hold back the rain",
-        "Contain God",
         "Hear his prayer",
+        "Contain God",
         "Stand forever"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "But will God indeed dwell upon the earth? The heavens, even the highest heavens, cannot contain You, much less this temple I have built.",
       "ref": "1Kgs 8:27"
     }

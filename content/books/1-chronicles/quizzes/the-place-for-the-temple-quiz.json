@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Where did David see the angel of the LORD standing?",
       "choices": [
-        "On the city wall",
         "Between heaven and earth",
+        "On the city wall",
         "At the gate of Bethlehem",
         "By the Jordan"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "standing between heaven and earth",
       "ref": "1Chr 21:16",
       "page": 1
@@ -35,12 +35,12 @@
       "id": "q3",
       "prompt": "How did the LORD answer David at the altar?",
       "choices": [
-        "With fire from heaven",
+        "With a voice from a cloud",
         "With a dream",
         "With rain",
-        "With a voice from a cloud"
+        "With fire from heaven"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "who answered him with fire from heaven on the altar of burnt offering",
       "ref": "1Chr 21:26",
       "page": 3
@@ -48,8 +48,8 @@
     {
       "id": "q4",
       "prompt": "On what mountain did Solomon later build the house of the LORD?",
-      "choices": ["Mount Zion", "Mount Gilboa", "Mount Carmel", "Mount Moriah"],
-      "answer": 3,
+      "choices": ["Mount Zion", "Mount Moriah", "Mount Carmel", "Mount Gilboa"],
+      "answer": 1,
       "explanation": "on Mount Moriah",
       "ref": "2Chr 3:1",
       "page": 4

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Mary Magdalene find when she came to the tomb?",
       "choices": [
-        "Soldiers asleep",
         "The stone removed from the entrance",
+        "Soldiers asleep",
         "The other women already there",
         "The tomb sealed shut"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "She saw that the stone had been removed from the entrance.",
       "ref": "John 20:1",
       "page": 1
@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "Who did Mary at first think Jesus was?",
-      "choices": ["An angel", "The gardener", "Peter", "A soldier"],
-      "answer": 1,
+      "choices": ["An angel", "Peter", "The gardener", "A soldier"],
+      "answer": 2,
       "explanation": "Thinking He was the gardener, she said, “Sir, if you have carried Him off, tell me where.”",
       "ref": "John 20:15",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "When did Mary recognize Jesus?",
       "choices": [
         "When he broke bread",
-        "When he said her name",
+        "When the angels told her",
         "When she saw his hands",
-        "When the angels told her"
+        "When he said her name"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Jesus said to her, “Mary.” She turned and said to Him in Hebrew, “Rabboni!”",
       "ref": "John 20:16",
       "page": 2

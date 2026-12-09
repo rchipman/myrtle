@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What news made Naomi set out from Moab for home?",
       "choices": [
-        "That Elimelech's field in Bethlehem was being sold",
-        "That the famine had reached Moab as well",
         "That the LORD had provided food for His people",
+        "That the famine had reached Moab as well",
+        "That Elimelech's field in Bethlehem was being sold",
         "That a relative in Bethlehem would take her in"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Naomi heard in Moab that the LORD had attended to His people by providing them with food, so she set out for Judah.",
       "ref": "Ruth 1:6"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "How does Ruth seal her promise to Naomi?",
       "choices": [
-        "She asks the LORD to punish her if anything but death separates them",
-        "She swears by the gods of her own people",
         "She asks Naomi to bless her in the LORD's name",
+        "She swears by the gods of her own people",
+        "She asks the LORD to punish her if anything but death separates them",
         "She promises to return to Moab only if Naomi dies"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Ruth ends with an oath: “May the LORD punish me, and ever so severely, if anything but death separates you and me.” She swears by Naomi's God, not by the gods of Moab.",
       "ref": "Ruth 1:17"
     },
@@ -34,11 +34,11 @@
       "prompt": "When did Naomi and Ruth arrive in Bethlehem?",
       "choices": [
         "At the end of the wheat harvest",
-        "At the beginning of the barley harvest",
+        "While the famine was at its worst",
         "At the start of the grape harvest",
-        "While the famine was at its worst"
+        "At the beginning of the barley harvest"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "They arrived at the beginning of the barley harvest, which sets up Ruth's gleaning in chapter 2.",
       "ref": "Ruth 1:22"
     }

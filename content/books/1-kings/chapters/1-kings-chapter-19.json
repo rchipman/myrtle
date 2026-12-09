@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Under what kind of tree did Elijah ask to die?",
-      "choices": ["A fig tree", "A broom tree", "A cedar", "An oak"],
-      "answer": 1,
+      "choices": ["A fig tree", "A cedar", "A broom tree", "An oak"],
+      "answer": 2,
       "explanation": "while he himself went a day's journey into the wilderness. He sat down under a broom tree and prayed that he might die. I have had enough, LORD, he said. Take my life, for I am no better than my fathers.",
       "ref": "1Kgs 19:4"
     },
@@ -16,11 +16,11 @@
       "prompt": "Where did Elijah go after forty days and forty nights?",
       "choices": [
         "Mount Carmel",
-        "Horeb, the mountain of God",
+        "The Jordan",
         "Mount Zion",
-        "The Jordan"
+        "Horeb, the mountain of God"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "So he got up and ate and drank. And strengthened by that food, he walked forty days and forty nights until he reached Horeb, the mountain of God.",
       "ref": "1Kgs 19:8"
     },

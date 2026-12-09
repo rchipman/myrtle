@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Who was king of Hazor?",
-      "choices": ["Adoni-zedek", "Jabin", "Mesha", "Og"],
-      "answer": 1,
+      "choices": ["Jabin", "Adoni-zedek", "Mesha", "Og"],
+      "answer": 0,
       "explanation": "Jabin king of Hazor heard about these things and sent word to the kings of the north.",
       "ref": "Josh 11:1",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "What did God tell Joshua to do to the enemy's chariots?",
-      "choices": ["Keep them", "Burn them", "Give them to Egypt", "Bury them"],
-      "answer": 1,
+      "choices": ["Keep them", "Give them to Egypt", "Burn them", "Bury them"],
+      "answer": 2,
       "explanation": "You are to hamstring their horses and burn up their chariots.",
       "ref": "Josh 11:6",
       "page": 1
@@ -24,8 +24,8 @@
     {
       "id": "q3",
       "prompt": "How many kings are listed as defeated in Joshua 12?",
-      "choices": ["Seven", "Twelve", "Thirty-one", "Seventy"],
-      "answer": 2,
+      "choices": ["Seven", "Twelve", "Seventy", "Thirty-one"],
+      "answer": 3,
       "explanation": "So there were thirty-one kings in all.",
       "ref": "Josh 12:24",
       "page": 2
@@ -34,12 +34,12 @@
       "id": "q4",
       "prompt": "Which archaeologist thinks Israel burned Hazor's palace?",
       "choices": [
-        "Amnon Ben-Tor",
         "Sharon Zuckerman",
+        "Amnon Ben-Tor",
         "Galileo",
         "Kathleen Kenyon"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Ben-Tor holds that the burning of the 13th century palace fits Joshua 11.",
       "ref": "Josh 11:10-11",
       "page": 3

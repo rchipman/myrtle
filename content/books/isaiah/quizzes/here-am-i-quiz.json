@@ -20,8 +20,8 @@
     {
       "id": "q2",
       "prompt": "How many wings did each of the seraphim have?",
-      "choices": ["Two", "Six", "Four", "Eight"],
-      "answer": 1,
+      "choices": ["Two", "Four", "Six", "Eight"],
+      "answer": 2,
       "explanation": "Above Him stood seraphim, each having six wings",
       "ref": "Isa 6:2",
       "page": 1
@@ -32,10 +32,10 @@
       "choices": [
         "A drop of oil",
         "A scroll",
-        "A glowing coal from the altar",
-        "The hem of a robe"
+        "The hem of a robe",
+        "A glowing coal from the altar"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "in his hand was a glowing coal that he had taken with tongs from the altar",
       "ref": "Isa 6:6",
       "page": 2
@@ -45,11 +45,11 @@
       "prompt": "What did Isaiah answer when God asked whom he should send?",
       "choices": [
         "Send someone else",
-        "I am too young",
+        "Here am I. Send me!",
         "Who am I to go?",
-        "Here am I. Send me!"
+        "I am too young"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Here am I. Send me!",
       "ref": "Isa 6:8",
       "page": 3

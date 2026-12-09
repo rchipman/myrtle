@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Where did God appear to Solomon in a dream?",
-      "choices": ["Shiloh", "Gibeon", "Bethel", "Hebron"],
-      "answer": 1,
+      "choices": ["Gibeon", "Shiloh", "Bethel", "Hebron"],
+      "answer": 0,
       "explanation": "One night at Gibeon the LORD appeared to Solomon in a dream, and God said, Ask, and I will give it to you!",
       "ref": "1Kgs 3:5",
       "page": 2
@@ -31,11 +31,11 @@
       "prompt": "What kind of heart did God promise to give Solomon?",
       "choices": [
         "A brave and fearless heart",
-        "A wise and discerning heart",
+        "A heart of stone",
         "A cheerful heart",
-        "A heart of stone"
+        "A wise and discerning heart"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "I will give you a wise and discerning heart, so that there will never have been another like you, nor will there ever be.",
       "ref": "1Kgs 3:12",
       "page": 3

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "How long did Joash do right?",
       "choices": [
-        "All his life",
         "All the days of Jehoiada the priest",
+        "All his life",
         "Until he was twenty",
         "For seven years"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "all the days of Jehoiada the priest.",
       "ref": "2Chr 24:2"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "Where was the chest for the temple money placed?",
       "choices": [
-        "Outside the gate of the house of the LORD",
-        "In the palace",
         "In the Most Holy Place",
+        "In the palace",
+        "Outside the gate of the house of the LORD",
         "At the city gate"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "a chest was made and placed outside, at the gate of the house of the LORD.",
       "ref": "2Chr 24:8"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Where was Zechariah stoned?",
       "choices": [
-        "In the courtyard of the house of the LORD",
+        "In the palace",
         "In the Kidron Valley",
         "At the city gate",
-        "In the palace"
+        "In the courtyard of the house of the LORD"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "in the courtyard of the house of the LORD.",
       "ref": "2Chr 24:21"
     }

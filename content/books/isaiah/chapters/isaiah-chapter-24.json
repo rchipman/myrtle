@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What does the earth stagger like?",
       "choices": [
-        "A tree in the wind",
         "A drunkard",
+        "A tree in the wind",
         "A ship at sea",
         "An old man"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The earth staggers like a drunkard",
       "ref": "Isa 24:20"
     },
@@ -34,11 +34,11 @@
       "prompt": "Where will the LORD of Hosts reign?",
       "choices": [
         "On Mount Sinai",
-        "On Mount Zion and in Jerusalem",
         "In heaven only",
+        "On Mount Zion and in Jerusalem",
         "In Babylon"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "the LORD of Hosts will reign on Mount Zion and in Jerusalem",
       "ref": "Isa 24:23"
     }

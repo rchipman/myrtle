@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "To whom did David first commit the song of thanksgiving?",
       "choices": [
-        "Asaph and his associates",
-        "Nathan the prophet",
         "Zadok the priest",
+        "Nathan the prophet",
+        "Asaph and his associates",
         "Solomon his son"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "David first committed to Asaph and his associates",
       "ref": "1Chr 16:7"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What endures forever, according to the song?",
       "choices": [
-        "His loving devotion",
+        "The city of Jerusalem",
         "The temple",
         "David's army",
-        "The city of Jerusalem"
+        "His loving devotion"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "His loving devotion endures forever.",
       "ref": "1Chr 16:34"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What did David do after the people went home?",
       "choices": [
-        "Returned home to bless his household",
         "Went to war",
+        "Returned home to bless his household",
         "Went up to Gibeon",
         "Built an altar"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "and David returned home to bless his household",
       "ref": "1Chr 16:43"
     }

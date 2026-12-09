@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did God say to the abandoned baby lying in the open field?",
-      "choices": ["“Rise!”", "“Live!”", "“Come!”", "“Be clean!”"],
-      "answer": 1,
+      "choices": ["“Rise!”", "“Come!”", "“Live!”", "“Be clean!”"],
+      "answer": 2,
       "explanation": "I said to you, ‘Live!’",
       "ref": "Ezek 16:6"
     },
@@ -16,11 +16,11 @@
       "prompt": "Whom does God name as Jerusalem's older and younger sisters?",
       "choices": [
         "Edom and Moab",
-        "Samaria and Sodom",
+        "Egypt and Assyria",
         "Tyre and Sidon",
-        "Egypt and Assyria"
+        "Samaria and Sodom"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Your older sister was Samaria ... your younger sister was Sodom",
       "ref": "Ezek 16:46"
     },

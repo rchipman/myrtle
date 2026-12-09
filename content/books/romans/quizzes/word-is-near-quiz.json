@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "How does Paul describe the Israelites in Romans 10:2?",
       "choices": [
-        "Zealous for God, but not on the basis of knowledge",
         "Indifferent to God",
+        "Zealous for God, but not on the basis of knowledge",
         "Open to the gospel",
         "Hostile to the law"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Verse 2 says “they are zealous for God, but not on the basis of knowledge”.",
       "ref": "Rom 10:1-3"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What does Romans 10:12 say about Jew and Greek?",
       "choices": [
-        "There is no difference, for the same Lord is Lord of all",
-        "Jews and Greeks are saved by different means",
         "Greeks must become Jews first",
+        "Jews and Greeks are saved by different means",
+        "There is no difference, for the same Lord is Lord of all",
         "Only Jews may call on the Lord"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Paul writes that there is no difference between Jew and Greek because the same Lord is Lord of all.",
       "ref": "Rom 10:12-13"
     },
@@ -46,12 +46,12 @@
       "id": "q4",
       "prompt": "Which best describes what Romans 10:4 says about Christ and the law?",
       "choices": [
-        "Christ is the end of the law, to bring righteousness to everyone who believes",
+        "The law saves those who keep it perfectly",
         "Christ came to make the law harder",
         "Christ has nothing to do with the law",
-        "The law saves those who keep it perfectly"
+        "Christ is the end of the law, to bring righteousness to everyone who believes"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Verse 4 states “Christ is the end of the law, to bring righteousness to everyone who believes.”",
       "ref": "Rom 10:4"
     }

@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What is the source of change that Paul describes in Romans 12:2?",
       "choices": [
-        "The renewing of the mind",
-        "Following the customs of the world",
         "Strict control of others",
+        "Following the customs of the world",
+        "The renewing of the mind",
         "Escaping from society"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Verse 2 says “be transformed by the renewing of your mind”.",
       "ref": "Rom 12:1-2"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "Which instruction comes from Romans 12:17-18?",
       "choices": [
-        "Do not repay evil for evil, and live at peace if possible",
+        "Judge everyone at once",
         "Repay evil with equal evil",
         "Avoid all neighbours",
-        "Judge everyone at once"
+        "Do not repay evil for evil, and live at peace if possible"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Paul says “Do not repay anyone evil for evil” and “live at peace with everyone” where possible.",
       "ref": "Rom 12:17-18"
     },
@@ -46,12 +46,12 @@
       "id": "q4",
       "prompt": "How does Paul close his teaching on how to treat enemies in Romans 12:21?",
       "choices": [
-        "Overcome evil with good",
         "Overcome evil with force",
+        "Overcome evil with good",
         "Ignore evil",
         "Report evil to the emperor"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Verse 21 says “Do not be overcome by evil, but overcome evil with good.”",
       "ref": "Rom 12:21"
     }

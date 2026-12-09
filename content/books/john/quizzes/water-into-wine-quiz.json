@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Mary tell the servants at the wedding?",
       "choices": [
-        "“Fetch more wine from the town”",
         "“Do whatever He tells you”",
+        "“Fetch more wine from the town”",
         "“Ask the bridegroom”",
         "“Wait until evening”"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "His mother said to the servants, “Do whatever He tells you.”",
       "ref": "John 2:5",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "What were the six stone jars used for?",
       "choices": [
         "Storing wine",
-        "Jewish rites of purification",
         "Carrying oil",
+        "Jewish rites of purification",
         "Collecting rain"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Six stone water jars had been set there for the Jewish rites of purification.",
       "ref": "John 2:6",
       "page": 2
@@ -36,11 +36,11 @@
       "prompt": "What surprised the master of the banquet?",
       "choices": [
         "The jars were empty",
-        "The bridegroom had saved the fine wine until now",
+        "The wine was mixed with water",
         "Jesus had left",
-        "The wine was mixed with water"
+        "The bridegroom had saved the fine wine until now"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "“Everyone serves the fine wine first... But you have saved the fine wine until now!”",
       "ref": "John 2:10",
       "page": 2
@@ -49,12 +49,12 @@
       "id": "q4",
       "prompt": "What does John call what happened at Cana?",
       "choices": [
-        "The first of Jesus' signs",
         "His last miracle",
+        "The first of Jesus' signs",
         "A parable",
         "A dream"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Jesus performed this, the first of His signs, at Cana in Galilee.",
       "ref": "John 2:11",
       "page": 3

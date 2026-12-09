@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did Joshua hold out toward Ai as the signal?",
-      "choices": ["A torch", "His battle lance", "The ark", "A banner"],
-      "answer": 1,
+      "choices": ["A torch", "A banner", "The ark", "His battle lance"],
+      "answer": 3,
       "explanation": "Hold out your battle lance toward Ai, for into your hand I will deliver the city.",
       "ref": "Josh 8:18"
     },
@@ -27,8 +27,8 @@
     {
       "id": "q3",
       "prompt": "On what mountain did Joshua build an altar after Ai?",
-      "choices": ["Mount Gerizim", "Mount Ebal", "Mount Nebo", "Mount Carmel"],
-      "answer": 1,
+      "choices": ["Mount Ebal", "Mount Gerizim", "Mount Nebo", "Mount Carmel"],
+      "answer": 0,
       "explanation": "Joshua built an altar to the LORD, the God of Israel, on Mount Ebal.",
       "ref": "Josh 8:30"
     }

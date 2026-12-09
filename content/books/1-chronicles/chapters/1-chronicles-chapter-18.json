@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did the Moabites bring David?",
-      "choices": ["Tribute", "Cedar logs", "Horses", "Hostages"],
-      "answer": 0,
+      "choices": ["Cedar logs", "Tribute", "Horses", "Hostages"],
+      "answer": 1,
       "explanation": "they became subject to David and brought him tribute",
       "ref": "1Chr 18:2"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "How did David govern all his people?",
       "choices": [
-        "He administered justice and righteousness",
-        "He raised taxes",
         "He ruled through Joab",
+        "He raised taxes",
+        "He administered justice and righteousness",
         "He let the tribes rule themselves"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "administered justice and righteousness for all his people",
       "ref": "1Chr 18:14"
     }

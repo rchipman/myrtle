@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Where was Ezekiel when the heavens opened?",
       "choices": [
-        "By the River Euphrates at Babylon",
         "By the River Kebar among the exiles",
+        "By the River Euphrates at Babylon",
         "In the temple court in Jerusalem",
         "On Mount Carmel"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "while I was among the exiles by the River Kebar, the heavens opened",
       "ref": "Ezek 1:1"
     },
@@ -29,11 +29,11 @@
       "prompt": "What did the rims of the wheels look like?",
       "choices": [
         "Covered in gold",
-        "Full of eyes all around",
+        "Hidden in cloud",
         "Burning with fire",
-        "Hidden in cloud"
+        "Full of eyes all around"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "all four rims were full of eyes all around",
       "ref": "Ezek 1:18"
     }

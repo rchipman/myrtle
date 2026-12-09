@@ -21,19 +21,19 @@
       "prompt": "What did God tell the princes of Israel to stop doing?",
       "choices": [
         "Building palaces",
-        "Dispossessing his people",
+        "Going to war",
         "Marrying foreign wives",
-        "Going to war"
+        "Dispossessing his people"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Stop dispossessing My people",
       "ref": "Ezek 45:9"
     },
     {
       "id": "q3",
       "prompt": "How many gerahs would make a shekel?",
-      "choices": ["Twenty", "Ten", "Twelve", "Sixty"],
-      "answer": 0,
+      "choices": ["Ten", "Twenty", "Twelve", "Sixty"],
+      "answer": 1,
       "explanation": "The shekel will consist of twenty gerahs.",
       "ref": "Ezek 45:12"
     }

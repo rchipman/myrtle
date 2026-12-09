@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What does God say He will lay in Zion?",
       "choices": [
-        "A golden altar",
         "A tested stone, a precious cornerstone",
+        "A golden altar",
         "A new law",
         "A royal throne"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "a tested stone, a precious cornerstone",
       "ref": "Isa 28:16"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "Why is the bed too short, as the saying goes?",
       "choices": [
-        "To stretch out on",
-        "To sit on",
         "To hide under",
+        "To sit on",
+        "To stretch out on",
         "To carry"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "the bed is too short to stretch out on",
       "ref": "Isa 28:20"
     }

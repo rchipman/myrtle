@@ -8,11 +8,11 @@
       "prompt": "What does the Lord do to his altar, according to verse 7?",
       "choices": [
         "He rebuilds it",
-        "He rejects it",
         "He moves it to Babylon",
+        "He rejects it",
         "He covers it in gold"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The Lord has rejected His altar",
       "ref": "Lam 2:7"
     },
@@ -21,11 +21,11 @@
       "prompt": "What do the elders of Zion do in verse 10?",
       "choices": [
         "Flee to Egypt",
-        "Sit on the ground in silence",
+        "Sing a victory song",
         "Rebuild the gates",
-        "Sing a victory song"
+        "Sit on the ground in silence"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "sit on the ground in silence",
       "ref": "Lam 2:10"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What do passers-by say about the city?",
       "choices": [
-        "Is this the city called the perfection of beauty?",
         "This city will rise again",
+        "Is this the city called the perfection of beauty?",
         "This city was always poor",
         "We will help this city"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Is this the city that was called the perfection of beauty, the joy of all the earth?",
       "ref": "Lam 2:15"
     }

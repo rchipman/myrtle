@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Which disciple said, “We do not know where You are going, so how can we know the way?”",
-      "choices": ["Peter", "Thomas", "Philip", "Judas Iscariot"],
-      "answer": 1,
+      "choices": ["Thomas", "Peter", "Philip", "Judas Iscariot"],
+      "answer": 0,
       "explanation": "“Lord,” said Thomas, “we do not know where You are going, so how can we know the way?”",
       "ref": "John 14:5",
       "page": 1
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "Whom did Jesus say the Father would send to be with the disciples forever?",
       "choices": [
-        "Another Advocate, the Spirit of truth",
+        "A new high priest",
         "An angel",
         "Elijah",
-        "A new high priest"
+        "Another Advocate, the Spirit of truth"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "He will give you another Advocate to be with you forever, the Spirit of truth.",
       "ref": "John 14:16-17",
       "page": 3

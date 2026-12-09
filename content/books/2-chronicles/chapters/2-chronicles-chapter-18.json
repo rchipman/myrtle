@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "Whom did Ahab invite to go with him against Ramoth-gilead?",
-      "choices": ["Jehoshaphat", "Ben-hadad", "Elijah", "Jehu"],
-      "answer": 0,
+      "choices": ["Ben-hadad", "Jehoshaphat", "Elijah", "Jehu"],
+      "answer": 1,
       "explanation": "Will you go with me against Ramoth-gilead?",
       "ref": "2Chr 18:3"
     },
@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What did Micaiah promise to speak?",
       "choices": [
-        "Whatever pleased the king",
         "Whatever my God tells me",
+        "Whatever pleased the king",
         "Only good news",
         "Nothing at all"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "I will speak whatever my God tells me.",
       "ref": "2Chr 18:13"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "How was Ahab struck in the battle?",
       "choices": [
-        "By an arrow shot without special aim",
-        "By a sword",
         "By a falling wall",
+        "By a sword",
+        "By an arrow shot without special aim",
         "By a spear from Jehoshaphat"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "a certain man drew his bow without taking special aim",
       "ref": "2Chr 18:33"
     }

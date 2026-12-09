@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Elijah pray under the broom tree?",
       "choices": [
-        "For rain",
         "That he might die",
+        "For rain",
         "For Ahab to repent",
         "For a new king"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "He sat down under a broom tree and prayed that he might die. I have had enough, LORD, he said. Take my life, for I am no better than my fathers.",
       "ref": "1Kgs 19:4",
       "page": 1
@@ -22,11 +22,11 @@
       "prompt": "What came after the wind, the earthquake and the fire?",
       "choices": [
         "A flood",
-        "A still, small voice",
         "An army of angels",
+        "A still, small voice",
         "Darkness"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "After the earthquake there was a fire, but the LORD was not in the fire. And after the fire came a still, small voice.",
       "ref": "1Kgs 19:12",
       "page": 2
@@ -34,8 +34,8 @@
     {
       "id": "q3",
       "prompt": "How many in Israel had not bowed to Baal, God said?",
-      "choices": ["Seventy", "Seven hundred", "Seven thousand", "Only Elijah"],
-      "answer": 2,
+      "choices": ["Seventy", "Seven hundred", "Only Elijah", "Seven thousand"],
+      "answer": 3,
       "explanation": "Nevertheless, I have reserved seven thousand in Israel",
       "ref": "1Kgs 19:18",
       "page": 3

@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did the Ammonites shout when God's sanctuary was profaned?",
-      "choices": ["“Woe!”", "“Hosanna!”", "“Aha!”", "“Amen!”"],
-      "answer": 2,
+      "choices": ["“Woe!”", "“Aha!”", "“Hosanna!”", "“Amen!”"],
+      "answer": 1,
       "explanation": "Because you exclaimed, “Aha!” when My sanctuary was profaned",
       "ref": "Ezek 25:3"
     },
@@ -15,12 +15,12 @@
       "id": "q2",
       "prompt": "What would the Ammonite city of Rabbah become?",
       "choices": [
-        "A port for ships",
         "A pasture for camels",
+        "A port for ships",
         "A home for jackals",
         "A field of salt"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "I will make Rabbah a pasture for camels",
       "ref": "Ezek 25:5"
     },
@@ -28,12 +28,12 @@
       "id": "q3",
       "prompt": "What did Moab and Seir say about the house of Judah?",
       "choices": [
-        "It was like all the other nations",
-        "It would rise again",
         "It was too strong to defeat",
+        "It would rise again",
+        "It was like all the other nations",
         "It belonged to Egypt"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Look, the house of Judah is like all the other nations",
       "ref": "Ezek 25:8"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Hezekiah do in the first month of his reign?",
       "choices": [
-        "Fought Assyria",
         "Opened and repaired the temple doors",
+        "Fought Assyria",
         "Built a new palace",
         "Moved to Lachish"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Hezekiah opened and repaired the doors of the house of the LORD.",
       "ref": "2Chr 29:3",
       "page": 1
@@ -36,11 +36,11 @@
       "prompt": "What did Hezekiah ask for those who ate without being purified?",
       "choices": [
         "That they be sent home",
-        "That the LORD provide atonement for them",
+        "That they eat again next year",
         "That they pay a fine",
-        "That they eat again next year"
+        "That the LORD provide atonement for them"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "May the LORD, who is good, provide atonement for everyone who sets his heart on seeking God",
       "ref": "2Chr 30:18-19",
       "page": 3
@@ -49,12 +49,12 @@
       "id": "q4",
       "prompt": "What did Hezekiah say was with the king of Assyria?",
       "choices": [
-        "Only the arm of flesh",
         "A thousand chariots",
+        "Only the arm of flesh",
         "The gods of Babylon",
         "A greater one"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "With him is only the arm of flesh",
       "ref": "2Chr 32:8",
       "page": 4

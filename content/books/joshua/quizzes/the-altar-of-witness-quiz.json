@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "What did the eastern tribes build by the Jordan?",
-      "choices": ["A tower", "An imposing altar", "A bridge", "A city"],
-      "answer": 1,
+      "choices": ["An imposing altar", "A tower", "A bridge", "A city"],
+      "answer": 0,
       "explanation": "They built an imposing altar there by the Jordan.",
       "ref": "Josh 22:10",
       "page": 1
@@ -15,8 +15,8 @@
     {
       "id": "q2",
       "prompt": "Who led the delegation to question the eastern tribes?",
-      "choices": ["Joshua", "Phinehas son of Eleazar", "Caleb", "Achan"],
-      "answer": 1,
+      "choices": ["Joshua", "Caleb", "Phinehas son of Eleazar", "Achan"],
+      "answer": 2,
       "explanation": "The Israelites sent Phinehas son of Eleazar the priest to the land of Gilead.",
       "ref": "Josh 22:13",
       "page": 2
@@ -26,11 +26,11 @@
       "prompt": "What did the eastern tribes say the altar was for?",
       "choices": [
         "Burnt offerings",
-        "A witness that they belonged to the LORD",
+        "A boundary marker for taxes",
         "A watchtower",
-        "A boundary marker for taxes"
+        "A witness that they belonged to the LORD"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Not for burnt offerings or sacrifices, but as a witness between us and you.",
       "ref": "Josh 22:28",
       "page": 2

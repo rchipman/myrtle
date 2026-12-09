@@ -6,24 +6,24 @@
     {
       "id": "q1",
       "prompt": "What word does God repeat about the land of Israel?",
-      "choices": ["The end", "Peace", "Return", "Remember"],
-      "answer": 0,
+      "choices": ["Peace", "The end", "Return", "Remember"],
+      "answer": 1,
       "explanation": "The end! The end has come upon the four corners of the land.",
       "ref": "Ezek 7:2"
     },
     {
       "id": "q2",
       "prompt": "What will the people throw into the streets?",
-      "choices": ["Their idols", "Their bread", "Their silver", "Their swords"],
-      "answer": 2,
+      "choices": ["Their silver", "Their bread", "Their idols", "Their swords"],
+      "answer": 0,
       "explanation": "They will throw their silver into the streets",
       "ref": "Ezek 7:19"
     },
     {
       "id": "q3",
       "prompt": "When disaster comes, what will people seek from a prophet?",
-      "choices": ["A sign", "A vision", "A blessing", "A sacrifice"],
-      "answer": 1,
+      "choices": ["A sign", "A blessing", "A vision", "A sacrifice"],
+      "answer": 2,
       "explanation": "Then they will seek a vision from a prophet",
       "ref": "Ezek 7:26"
     }

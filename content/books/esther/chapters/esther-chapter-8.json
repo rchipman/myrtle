@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "How did the couriers ride with the second decree?",
       "choices": [
-        "On camels",
         "On swift horses bred from the royal mares",
+        "On camels",
         "On foot",
         "By ship"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "riding on swift horses bred from the royal mares",
       "ref": "Esth 8:10"
     },
@@ -34,11 +34,11 @@
       "prompt": "What colors were Mordecai's royal garments?",
       "choices": [
         "Red and gold",
-        "Blue and white",
         "Black and silver",
+        "Blue and white",
         "Green and purple"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "royal garments of blue and white",
       "ref": "Esth 8:15"
     }

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "Whom does the city call to in verse 12?",
       "choices": [
-        "Her priests",
         "All who pass by",
+        "Her priests",
         "The king of Babylon",
         "Her children"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Is this nothing to you, all you who pass by?",
       "ref": "Lam 1:12",
       "page": 1
@@ -21,12 +21,12 @@
       "id": "q2",
       "prompt": "What does the city say about the LORD in verse 18?",
       "choices": [
-        "He is righteous, and she rebelled",
-        "He forgot her",
         "He was too weak to save her",
+        "He forgot her",
+        "He is righteous, and she rebelled",
         "He has no part in her trouble"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The LORD is righteous, yet I rebelled against His command.",
       "ref": "Lam 1:18",
       "page": 2
@@ -37,10 +37,10 @@
       "choices": [
         "A potter breaking a jar",
         "A shepherd losing sheep",
-        "Grapes trampled in a winepress",
-        "A storm at sea"
+        "A storm at sea",
+        "Grapes trampled in a winepress"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Like grapes in a winepress, the Lord has trampled the Virgin Daughter of Judah.",
       "ref": "Lam 1:15",
       "page": 1

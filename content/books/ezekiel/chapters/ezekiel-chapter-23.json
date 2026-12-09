@@ -7,20 +7,20 @@
       "id": "q1",
       "prompt": "What were the names of the two sisters?",
       "choices": [
-        "Oholah and Oholibah",
-        "Leah and Rachel",
         "Mahlah and Noah",
+        "Leah and Rachel",
+        "Oholah and Oholibah",
         "Orpah and Ruth"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The older was named Oholah, and her sister was named Oholibah.",
       "ref": "Ezek 23:4"
     },
     {
       "id": "q2",
       "prompt": "Which city does Oholibah stand for?",
-      "choices": ["Samaria", "Jerusalem", "Babylon", "Tyre"],
-      "answer": 1,
+      "choices": ["Samaria", "Tyre", "Babylon", "Jerusalem"],
+      "answer": 3,
       "explanation": "Oholah is Samaria, and Oholibah is Jerusalem",
       "ref": "Ezek 23:4"
     },

@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What could the archers from Benjamin do?",
       "choices": [
-        "Shoot and sling with both the right and left hands",
-        "Shoot fire arrows",
         "Hit targets in the dark",
+        "Shoot fire arrows",
+        "Shoot and sling with both the right and left hands",
         "Shoot from chariots"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "they were archers using both the right and left hands to sling stones and shoot arrows",
       "ref": "1Chr 12:2"
     },
@@ -20,12 +20,12 @@
       "id": "q2",
       "prompt": "What were the Gadites' faces like?",
       "choices": [
-        "The faces of lions",
+        "The sun",
         "The faces of eagles",
         "Flint",
-        "The sun"
+        "The faces of lions"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "whose faces were like the faces of lions",
       "ref": "1Chr 12:8"
     },
@@ -33,12 +33,12 @@
       "id": "q3",
       "prompt": "What did the men of Issachar understand?",
       "choices": [
-        "The times, and what Israel should do",
         "The stars",
+        "The times, and what Israel should do",
         "The law of Moses",
         "The Philistines' plans"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "men who understood the times and knew what Israel should do",
       "ref": "1Chr 12:32"
     }

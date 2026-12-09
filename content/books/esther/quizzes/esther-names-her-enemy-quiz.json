@@ -7,12 +7,12 @@
       "id": "q1",
       "prompt": "What did Esther ask the king for at the second banquet?",
       "choices": [
-        "Haman's estate",
         "Her life and the lives of her people",
+        "Haman's estate",
         "Half the kingdom",
         "A new palace"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "grant me my life as my petition, and the lives of my people as my request",
       "ref": "Esth 7:3",
       "page": 1
@@ -30,12 +30,12 @@
       "id": "q3",
       "prompt": "Where did the king go in his fury?",
       "choices": [
-        "To the palace garden",
+        "To the treasury",
         "To the throne room",
         "To the king's gate",
-        "To the treasury"
+        "To the palace garden"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "went to the palace garden",
       "ref": "Esth 7:7",
       "page": 3
@@ -43,8 +43,8 @@
     {
       "id": "q4",
       "prompt": "Who told the king about the gallows at Haman's house?",
-      "choices": ["Esther", "Mordecai", "Harbonah", "Zeresh"],
-      "answer": 2,
+      "choices": ["Esther", "Harbonah", "Mordecai", "Zeresh"],
+      "answer": 1,
       "explanation": "Then Harbonah, one of the eunuchs attending the king, said",
       "ref": "Esth 7:9",
       "page": 4

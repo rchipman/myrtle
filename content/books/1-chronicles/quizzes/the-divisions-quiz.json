@@ -6,8 +6,8 @@
     {
       "id": "q1",
       "prompt": "How many Levites thirty years and older were counted?",
-      "choices": ["24,000", "38,000", "4,000", "288"],
-      "answer": 1,
+      "choices": ["38,000", "24,000", "4,000", "288"],
+      "answer": 0,
       "explanation": "the total number of men was 38,000",
       "ref": "1Chr 23:3",
       "page": 1
@@ -24,8 +24,8 @@
     {
       "id": "q3",
       "prompt": "How many singers were trained and skillful in the songs of the LORD?",
-      "choices": ["288", "70", "12", "1,000"],
-      "answer": 0,
+      "choices": ["1,000", "70", "12", "288"],
+      "answer": 3,
       "explanation": "they numbered 288",
       "ref": "1Chr 25:7",
       "page": 3
@@ -35,11 +35,11 @@
       "prompt": "How were the gates given out to the gatekeepers?",
       "choices": [
         "By the king's choice",
-        "By age",
+        "They cast lots",
         "By tribe",
-        "They cast lots"
+        "By age"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "They cast lots for each gate",
       "ref": "1Chr 26:13",
       "page": 4

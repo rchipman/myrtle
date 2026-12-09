@@ -14,16 +14,16 @@
     {
       "id": "q2",
       "prompt": "What does God appoint the servant to be for the nations?",
-      "choices": ["A judge", "A light to the nations", "A warning", "A king"],
-      "answer": 1,
+      "choices": ["A light to the nations", "A judge", "A warning", "A king"],
+      "answer": 0,
       "explanation": "a light to the nations",
       "ref": "Isa 42:6"
     },
     {
       "id": "q3",
       "prompt": "What does God say He will not yield to another?",
-      "choices": ["His land", "His glory", "His temple", "His people"],
-      "answer": 1,
+      "choices": ["His land", "His temple", "His glory", "His people"],
+      "answer": 2,
       "explanation": "I will not yield My glory to another",
       "ref": "Isa 42:8"
     }

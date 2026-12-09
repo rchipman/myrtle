@@ -15,20 +15,20 @@
       "id": "q2",
       "prompt": "What did Hezekiah show the envoys?",
       "choices": [
-        "Only the temple",
         "Everything in his treasure house",
+        "Only the temple",
         "Nothing at all",
         "His army only"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "showed them what was in his treasure house",
       "ref": "Isa 39:2"
     },
     {
       "id": "q3",
       "prompt": "Where did Isaiah say the palace treasures would be carried?",
-      "choices": ["To Egypt", "To Babylon", "To Assyria", "To Persia"],
-      "answer": 1,
+      "choices": ["To Egypt", "To Assyria", "To Babylon", "To Persia"],
+      "answer": 2,
       "explanation": "will be carried off to Babylon",
       "ref": "Isa 39:6"
     }

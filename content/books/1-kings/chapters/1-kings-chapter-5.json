@@ -8,11 +8,11 @@
       "prompt": "Which king sent cedar and cypress logs for the Temple?",
       "choices": [
         "Pharaoh of Egypt",
-        "Hiram king of Tyre",
+        "The king of Moab",
         "Ben-hadad of Aram",
-        "The king of Moab"
+        "Hiram king of Tyre"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "So Hiram provided Solomon with all the cedar and cypress timber he wanted,",
       "ref": "1Kgs 5:10"
     },
@@ -32,8 +32,8 @@
     {
       "id": "q3",
       "prompt": "How many men were drafted from all Israel as forced labor?",
-      "choices": ["3,000", "30,000", "300", "300,000"],
-      "answer": 1,
+      "choices": ["30,000", "3,000", "300", "300,000"],
+      "answer": 0,
       "explanation": "Then King Solomon conscripted a labor force of 30,000 men from all Israel.",
       "ref": "1Kgs 5:13"
     }

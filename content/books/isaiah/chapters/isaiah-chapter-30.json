@@ -14,8 +14,8 @@
     {
       "id": "q2",
       "prompt": "Where does God say their strength would lie?",
-      "choices": ["In horses", "In quiet confidence", "In walls", "In allies"],
-      "answer": 1,
+      "choices": ["In horses", "In walls", "In quiet confidence", "In allies"],
+      "answer": 2,
       "explanation": "your strength would lie in quiet confidence",
       "ref": "Isa 30:15"
     },
@@ -24,11 +24,11 @@
       "prompt": "What command will the people hear behind them?",
       "choices": [
         "Turn back",
-        "This is the way. Walk in it.",
+        "Stand and fight",
         "Flee to the hills",
-        "Stand and fight"
+        "This is the way. Walk in it."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "This is the way. Walk in it.",
       "ref": "Isa 30:21"
     }
