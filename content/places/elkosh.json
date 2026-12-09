@@ -1,0 +1,78 @@
+{
+  "kind": "place",
+  "id": "elkosh",
+  "name": "Elkosh",
+  "say": {
+    "respell": "EL-kosh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֶלְקֹשִׁי",
+    "translit": "Elqoshi"
+  },
+  "aliases": ["Elkoshite", "Elcese"],
+  "placeholder": "place-israel",
+  "summary": "The hometown of the prophet Nahum, named only once in the Bible. Galilee, southern Judah and Alqosh in northern Iraq have all been suggested.",
+  "claims": [
+    {
+      "text": "Nahum is called the Elkoshite.",
+      "certainty": "scripture",
+      "refs": ["Nah 1:1"]
+    },
+    {
+      "text": "Where Elkosh was is not known.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-nahum",
+        "eb1911-nahum",
+        "wikipedia-alqosh"
+      ],
+      "positions": [
+        {
+          "label": "Galilee",
+          "text": "Jerome said a village called Elcese was still shown in Galilee in his day. A modern Israeli village near the Lebanese border was named Elkosh in 1949 on the idea that it stood in that area.",
+          "sources": ["jewish-encyclopedia-nahum-book", "wikipedia-elkosh"]
+        },
+        {
+          "label": "Alqosh",
+          "text": "A tomb of Nahum is shown at Alqosh, north of Mosul in Iraq. The traveler Austen Henry Layard heard there in 1847 that the tradition was very ancient.",
+          "sources": ["wikipedia-alqosh", "wikipedia-tomb-of-nahum"]
+        },
+        {
+          "label": "Southern Judah",
+          "text": "The scholar Eberhard Nestle pointed to a place called Elkesi beyond Beit Jibrin, in the old land of Simeon.",
+          "sources": ["eb1911-nahum"]
+        }
+      ]
+    },
+    {
+      "text": "Some have also tied Nahum to Capernaum, whose name means village of Nahum, but there is apparently no link with the prophet.",
+      "certainty": "debated",
+      "sources": ["wikipedia-capernaum", "eb1911-nahum"],
+      "positions": [
+        {
+          "label": "A link",
+          "text": "Older writers suggested Capernaum was named for the prophet.",
+          "sources": ["eb1911-nahum"]
+        },
+        {
+          "label": "No link",
+          "text": "Kfar Nahum means village of comfort, and the town was founded centuries after Nahum.",
+          "sources": ["wikipedia-capernaum"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Nah 1:1"],
+    "people": ["nahum-nah-1-1"],
+    "places": ["galilee", "capernaum"]
+  },
+  "location": {
+    "lat": 33.12139,
+    "lon": 35.33833,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

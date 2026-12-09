@@ -1,0 +1,72 @@
+{
+  "kind": "place",
+  "id": "thebes",
+  "name": "Thebes",
+  "say": {
+    "respell": "THEEBZ"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נֹא",
+    "translit": "No"
+  },
+  "aliases": ["No", "No-Amon", "Waset", "Luxor"],
+  "placeholder": "place-river",
+  "summary": "The great city of Upper Egypt on the Nile, home of the temples of Karnak and Luxor. Assyria sacked it in about 663 BC, and Nahum asks Nineveh, Are you better than Thebes?",
+  "claims": [
+    {
+      "text": "Nahum compares Nineveh to Thebes, which stood by the Nile with water all around it, and yet went into exile.",
+      "certainty": "scripture",
+      "refs": ["Nah 3:8-10"]
+    },
+    {
+      "text": "Jeremiah and Ezekiel also speak of God's judgment on Thebes and on Amon, its god.",
+      "certainty": "scripture",
+      "refs": ["Jer 46:25", "Ezek 30:14-16"]
+    },
+    {
+      "text": "Thebes stood on the Nile about 800 kilometers (500 miles) south of the Mediterranean. The temples of Karnak and Luxor stand on its east bank.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-thebes-egypt"]
+    },
+    {
+      "text": "Ashurbanipal's army took Thebes in 663 BC, ending the rule of the Kushite pharaohs over Egypt.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sack-of-thebes"]
+    },
+    {
+      "text": "Assyrian records say Thebes was thoroughly plundered, but digs at Thebes have found no clear sign of destruction, and its officials stayed in office.",
+      "certainty": "debated",
+      "sources": ["wikipedia-sack-of-thebes"],
+      "positions": [
+        {
+          "label": "A great sack",
+          "text": "Assyrian texts say the people were deported and much treasure was carried off, including two large obelisks.",
+          "sources": ["wikipedia-sack-of-thebes"]
+        },
+        {
+          "label": "Less than claimed",
+          "text": "Archaeologists see more continuity than damage at Thebes, so the sack may have been smaller than the boasts.",
+          "sources": ["wikipedia-sack-of-thebes"]
+        }
+      ]
+    },
+    {
+      "text": "John Calvin thought the No of Nahum 3:8 was Alexandria. Modern readers agree it is Thebes.",
+      "certainty": "tradition",
+      "sources": ["calvin-jonah-micah-nahum", "wikipedia-thebes-egypt"]
+    }
+  ],
+  "tags": {
+    "passages": ["Nah 3:8-10", "Jer 46:25", "Ezek 30:14-16"],
+    "people": ["osnappar", "tirhakah"],
+    "places": ["egypt", "cush"]
+  },
+  "location": {
+    "lat": 25.720556,
+    "lon": 32.610278,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

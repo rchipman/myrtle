@@ -1,0 +1,54 @@
+{
+  "id": "the-river-gates-open-quiz",
+  "idea": "the-river-gates-open",
+  "book": "nahum",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What color are the shields of the mighty men?",
+      "choices": ["Gold", "Black", "Red", "White"],
+      "answer": 2,
+      "explanation": "The shields of his mighty men are red",
+      "ref": "Nah 2:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What are thrown open?",
+      "choices": [
+        "The temple doors",
+        "The river gates",
+        "The prison cells",
+        "The treasure rooms"
+      ],
+      "answer": 1,
+      "explanation": "The river gates are thrown open",
+      "ref": "Nah 2:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What has Nineveh been like throughout her days?",
+      "choices": [
+        "A pool of water",
+        "A tall cedar",
+        "A walled garden",
+        "A full storehouse"
+      ],
+      "answer": 0,
+      "explanation": "Nineveh has been like a pool of water throughout her days",
+      "ref": "Nah 2:8",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What do the people cry as Nineveh drains away?",
+      "choices": ["Help us!", "Stop! Stop!", "Run! Run!", "Save the king!"],
+      "answer": 1,
+      "explanation": "“Stop! Stop!” they cry, but no one turns back.",
+      "ref": "Nah 2:8",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

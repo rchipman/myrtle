@@ -1,0 +1,41 @@
+{
+  "id": "when-the-river-becomes-its-enemy",
+  "title": "An old story says the river helped Nineveh fall",
+  "claim": {
+    "text": "Nahum 2:6 says the river gates are opened and the palace melts away. The Greek historian Diodorus, writing in about 50 BC, tells of an old prophecy that no one would take Nineveh unless the river first became its enemy. In his story, floods broke down part of the wall. Historians are not sure how much of this really happened.",
+    "certainty": "debated",
+    "sources": ["diodorus-library-2", "wikipedia-fall-of-nineveh"],
+    "positions": [
+      {
+        "label": "A real flood",
+        "text": "Diodorus, using the older writer Ctesias, says heavy rains made the river burst through the walls, fulfilling an oracle that the city would fall when the river became its enemy.",
+        "sources": ["diodorus-library-2", "wikipedia-fall-of-nineveh"]
+      },
+      {
+        "label": "A dammed river",
+        "text": "One modern theory says the attackers blocked and then released the Khosr River so that its water broke through the defenses.",
+        "sources": ["wikipedia-fall-of-nineveh"]
+      },
+      {
+        "label": "Poetry, not a report",
+        "text": "Others note that Diodorus wrote centuries later and may have mixed up several battles. River gates and flooding may simply be Nahum's way of saying the city was overwhelmed.",
+        "sources": ["wikipedia-fall-of-nineveh"]
+      }
+    ]
+  },
+  "tags": {
+    "passages": ["Nah 2:6"],
+    "people": [],
+    "places": ["nineveh"]
+  },
+  "from": "/read/nahum/the-river-gates-open",
+  "status": "draft",
+  "image": {
+    "src": "/art/ideas/nahum/nergal-gate.webp",
+    "alt": "A rebuilt mudbrick gate tower with notched battlements stands on a hill, with the pale outline of a winged guardian figure on its wall.",
+    "title": "The rebuilt Nergal Gate at Nineveh, Mosul, Iraq, 2008",
+    "credit": "Photo: JoAnn S. Makinano, U.S. Air Force, public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nergal_gate_in_Nineveh.JPG",
+    "status": "draft"
+  }
+}

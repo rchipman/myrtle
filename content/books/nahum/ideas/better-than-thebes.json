@@ -1,0 +1,119 @@
+{
+  "id": "better-than-thebes",
+  "book": "nahum",
+  "arc": "the-city-of-blood",
+  "order": 5,
+  "title": "Are you better than Thebes?",
+  "body": [
+    "Chapter 3 opens with a cry. Woe to the city of blood, full of lies, full of plunder, never without prey. Whips crack, wheels rumble and horses gallop. Nahum names Nineveh's crimes plainly: violence, deceit and endless taking.",
+    "Next comes a hard picture. God says he will lift Nineveh's skirts and show its shame to the nations. The prophets often pictured a city as a woman, and they used this same shaming against Jerusalem too. It means Nineveh will be exposed before the world it bullied. Many readers today find the image troubling, because it borrows from real violence done to women.",
+    "Then a question Nineveh could not dodge. Are you better than **Thebes**? Thebes was Egypt's great city on the Nile, with water all around it like a wall. Cush and Egypt were its strength, and Put and Libya were its allies. Yet Assyria itself had carried Thebes' people into exile. If Thebes could fall, so could Nineveh."
+  ],
+  "heads": ["Shamed before the nations", "Remember Thebes"],
+  "verses": ["Nah 3:1-2", "Nah 3:5-7", "Nah 3:8-11"],
+  "deeper": [
+    "Assyria's army under Ashurbanipal took Thebes in about 663 BC. Assyrian records boast of a great sack, but archaeologists have found little sign of damage, and Thebes' officials stayed in office.",
+    "The Hebrew calls Thebes No-Amon, the city of the god Amon. Calvin thought it meant Alexandria, but that city was not built until three centuries after Nahum.",
+    "Isaiah, Jeremiah and Ezekiel use the picture of a shamed woman for Babylon, Jerusalem and Samaria as well."
+  ],
+  "quotes": [
+    {
+      "ref": "Nah 3:8",
+      "translation": "BSB",
+      "text": "Are you better than Thebes, stationed by the Nile with water around her, whose rampart was the sea, whose wall was the water?"
+    },
+    {
+      "ref": "Nah 3:1",
+      "translation": "BSB",
+      "text": "Woe to the city of blood, full of lies, full of plunder, never without prey."
+    },
+    {
+      "ref": "Nah 3:7",
+      "translation": "BSB",
+      "text": "Then all who see you will recoil from you and say, ‘Nineveh is devastated; who will grieve for her?’",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Then all who see you will recoil from you and say, ‘Nineveh is devastated; who will grieve for her?’"
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Nah 3:1-11", "Jer 46:25", "Isa 47:1-3"],
+  "claims": [
+    {
+      "text": "Nineveh is called the city of blood, full of lies and plunder.",
+      "certainty": "scripture",
+      "refs": ["Nah 3:1"]
+    },
+    {
+      "text": "God says he will expose Nineveh's shame to the nations and make a spectacle of it.",
+      "certainty": "scripture",
+      "refs": ["Nah 3:5-6"]
+    },
+    {
+      "text": "Thebes stood by the Nile with water around it, Cush and Egypt were its strength, and still it went into exile.",
+      "certainty": "scripture",
+      "refs": ["Nah 3:8-10"]
+    },
+    {
+      "text": "The Assyrians under Ashurbanipal took Thebes in 663 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sack-of-thebes", "wikipedia-ashurbanipal"]
+    },
+    {
+      "text": "How badly Thebes was damaged is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-sack-of-thebes"],
+      "positions": [
+        {
+          "label": "A great sack",
+          "text": "Assyrian texts say the city was thoroughly sacked, its people deported and two large obelisks carried off.",
+          "sources": ["wikipedia-sack-of-thebes"]
+        },
+        {
+          "label": "Little damage",
+          "text": "Digs at Thebes show no clear signs of destruction, and the same officials held office before and after.",
+          "sources": ["wikipedia-sack-of-thebes"]
+        }
+      ]
+    },
+    {
+      "text": "How to read the picture of Nineveh as a shamed woman is debated.",
+      "certainty": "debated",
+      "refs": ["Nah 3:4-6", "Jer 13:22-26"],
+      "sources": [
+        "wikipedia-rape-in-the-hebrew-bible",
+        "calvin-jonah-micah-nahum"
+      ],
+      "positions": [
+        {
+          "label": "Public exposure",
+          "text": "Calvin read it as God stripping away Nineveh's fine dress so its real ugliness would show.",
+          "sources": ["calvin-jonah-micah-nahum"]
+        },
+        {
+          "label": "A harmful image",
+          "text": "Many modern scholars point out that the prophets often pictured cities as women punished with sexual violence, and they argue the image harms real women.",
+          "sources": ["wikipedia-rape-in-the-hebrew-bible"]
+        }
+      ]
+    },
+    {
+      "text": "Calvin thought the No of Nahum 3:8 was Alexandria. Modern readers identify it as Thebes.",
+      "certainty": "tradition",
+      "sources": ["calvin-jonah-micah-nahum", "wikipedia-thebes-egypt"]
+    }
+  ],
+  "tags": {
+    "passages": ["Nah 3:1-11", "Jer 46:25", "Ezek 30:14-16"],
+    "people": ["osnappar"],
+    "places": ["nineveh", "thebes", "egypt", "cush"],
+    "themes": ["sin", "nations", "righteousness"]
+  },
+  "card": {
+    "summary": "Thebes had the Nile for a wall and Egypt and Cush for its strength, and Assyria still took it. Nahum asks Nineveh: are you any better?",
+    "quote": 0
+  },
+  "status": "draft"
+}

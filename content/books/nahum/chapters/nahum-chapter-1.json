@@ -1,0 +1,47 @@
+{
+  "id": "nahum-chapter-1",
+  "book": "nahum",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which places wither before the LORD?",
+      "choices": [
+        "Bashan and Carmel",
+        "Gilead and Bashan",
+        "Sharon and Carmel",
+        "Moab and Edom"
+      ],
+      "answer": 0,
+      "explanation": "Bashan and Carmel wither",
+      "ref": "Nah 1:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What will God make an end of Nineveh with?",
+      "choices": [
+        "A great fire",
+        "An overwhelming flood",
+        "A swarm of locusts",
+        "A mighty army"
+      ],
+      "answer": 1,
+      "explanation": "But with an overwhelming flood He will make an end of Nineveh",
+      "ref": "Nah 1:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many times will affliction rise up?",
+      "choices": [
+        "Seven times",
+        "Not a second time",
+        "Three times",
+        "Every year"
+      ],
+      "answer": 1,
+      "explanation": "Affliction will not rise up a second time.",
+      "ref": "Nah 1:9"
+    }
+  ],
+  "status": "draft"
+}

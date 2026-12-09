@@ -1,0 +1,44 @@
+{
+  "id": "slow-to-anger-great-in-power-quiz",
+  "idea": "slow-to-anger-great-in-power",
+  "book": "nahum",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which city is Nahum's burden against?",
+      "choices": ["Babylon", "Damascus", "Nineveh", "Tyre"],
+      "answer": 2,
+      "explanation": "This is the burden against Nineveh",
+      "ref": "Nah 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "The LORD is slow to anger and great in what?",
+      "choices": ["Mercy", "Power", "Wisdom", "Glory"],
+      "answer": 1,
+      "explanation": "The LORD is slow to anger and great in power",
+      "ref": "Nah 1:3",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What are the dust beneath God's feet?",
+      "choices": ["The stars", "The clouds", "The mountains", "The nations"],
+      "answer": 1,
+      "explanation": "clouds are the dust beneath His feet",
+      "ref": "Nah 1:3",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What is the LORD in the day of distress?",
+      "choices": ["A stronghold", "A judge", "A shepherd", "A storm"],
+      "answer": 0,
+      "explanation": "The LORD is good, a stronghold in the day of distress",
+      "ref": "Nah 1:7",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

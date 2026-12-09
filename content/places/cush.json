@@ -1,0 +1,55 @@
+{
+  "kind": "place",
+  "id": "cush",
+  "name": "Cush",
+  "say": {
+    "respell": "KUSH"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "כּוּשׁ",
+    "translit": "Kush"
+  },
+  "aliases": ["Ethiopia", "Kush", "Nubia"],
+  "placeholder": "place-river",
+  "summary": "The land up the Nile south of Egypt, in what is now Sudan. Its kings ruled Egypt for a time, and Nahum names Cush as Thebes' great strength.",
+  "claims": [
+    {
+      "text": "The Gihon river of Eden winds through the whole land of Cush.",
+      "certainty": "scripture",
+      "refs": ["Gen 2:13"]
+    },
+    {
+      "text": "Tirhakah king of Cush marched out against Sennacherib in Hezekiah's day.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:9"]
+    },
+    {
+      "text": "Cush and Egypt were Thebes' boundless strength, Nahum says, but they could not save it.",
+      "certainty": "scripture",
+      "refs": ["Nah 3:9-10"]
+    },
+    {
+      "text": "Xerxes ruled from India to Cush, and in Acts an Ethiopian official reads Isaiah on his way home.",
+      "certainty": "scripture",
+      "refs": ["Esth 1:1", "Acts 8:27-28"]
+    },
+    {
+      "text": "Kushite kings ruled Egypt as its Twenty-fifth Dynasty. Taharqa, the Bible's Tirhakah, was one of them, and Assyria drove them out of Egypt by 663 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-taharqa", "wikipedia-sack-of-thebes"]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 2:13", "2Kgs 19:9", "Nah 3:9", "Acts 8:27"],
+    "people": ["tirhakah"],
+    "places": ["egypt", "thebes"]
+  },
+  "location": {
+    "lat": 16.935139,
+    "lon": 33.75075,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

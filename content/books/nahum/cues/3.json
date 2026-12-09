@@ -1,0 +1,89 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "thing",
+      "title": "Woe",
+      "text": "Woe was a cry of grief, heard at funerals. The prophets used it to mourn a city or a people before their fall, as Amos does for those at ease in Zion (Amos 6:1)."
+    },
+    {
+      "at": "5-7",
+      "to": "idea:better-than-thebes"
+    },
+    {
+      "at": "8",
+      "to": "name:thebes"
+    },
+    {
+      "at": "9",
+      "to": "name:cush"
+    },
+    {
+      "at": "10",
+      "to": "event:thebes-goes-into-exile"
+    },
+    {
+      "at": "11-14",
+      "to": "thing",
+      "title": "Get ready for the siege",
+      "text": "A city under siege needed water inside its walls and strong walls to keep the enemy out. Nahum mocks Nineveh: draw water and patch the brickwork all you like, it will not be enough."
+    },
+    {
+      "at": "15-17",
+      "to": "word:locust"
+    },
+    {
+      "at": "18",
+      "to": "thing",
+      "title": "Shepherds asleep",
+      "text": "The Bible often calls kings and leaders shepherds. Here the shepherds sleep while the flock scatters on the mountains, the opposite of what a good shepherd does."
+    },
+    {
+      "at": "19",
+      "to": "idea:your-constant-cruelty"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Woe to the city of blood",
+      "place": "nineveh",
+      "notes": [
+        {
+          "at": "5",
+          "text": "God speaks here, and the picture is harsh. The prophets often pictured a city as a woman, and some readers today find this image troubling."
+        }
+      ]
+    },
+    {
+      "at": "8-10",
+      "title": "Remember Thebes",
+      "place": "thebes",
+      "notes": [
+        {
+          "at": "8",
+          "text": "Thebes, in the south of Egypt, was taken by Assyria in about 663 BC. Nineveh’s own army had done it."
+        },
+        {
+          "at": "9",
+          "text": "Put was a land in Africa: some think it means Libya, others the land of Punt. Cush lay to the south of Egypt, in what is now Sudan."
+        }
+      ]
+    },
+    {
+      "at": "11-19",
+      "title": "No healing",
+      "place": "nineveh",
+      "notes": [
+        {
+          "at": "16",
+          "text": "Locusts eat everything green and then fly away. The merchants and officials of Nineveh will leave just as fast."
+        },
+        {
+          "at": "19",
+          "text": "Nahum ends with a question, and so does Jonah. Both books are about Nineveh."
+        }
+      ]
+    }
+  ]
+}

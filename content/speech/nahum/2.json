@@ -1,0 +1,38 @@
+{
+  "book": "nahum",
+  "chapter": 2,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [8, 88],
+      "to": [8, 101],
+      "text": "“Stop! Stop!”",
+      "checked": true,
+      "label": "the people of Nineveh"
+    },
+    {
+      "id": "q2",
+      "from": [9, 0],
+      "to": [9, 39],
+      "text": "“Plunder the silver! Plunder the gold!”",
+      "checked": true,
+      "label": "the attackers"
+    },
+    {
+      "id": "q3",
+      "from": [13, 0],
+      "to": [13, 27],
+      "text": "“Behold, I am against you,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [13, 56],
+      "to": [13, 241],
+      "text": "“I will reduce your chariots to cinders, and the sword will devour your young lions. I will cut off your prey from the earth, and the voices of your messengers will no longer be heard.”",
+      "checked": true,
+      "who": "lord"
+    }
+  ]
+}

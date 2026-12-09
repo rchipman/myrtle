@@ -1,0 +1,42 @@
+{
+  "id": "nahum-chapter-3",
+  "book": "nahum",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does Thebes stand?",
+      "choices": [
+        "By the Euphrates",
+        "By the Nile",
+        "By the Great Sea",
+        "By the Jordan"
+      ],
+      "answer": 1,
+      "explanation": "stationed by the Nile",
+      "ref": "Nah 3:8"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who were Thebes' allies?",
+      "choices": [
+        "Put and Libya",
+        "Tyre and Sidon",
+        "Moab and Ammon",
+        "Elam and Media"
+      ],
+      "answer": 0,
+      "explanation": "Put and Libya were her allies",
+      "ref": "Nah 3:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "Nineveh's scribes are like clouds of what?",
+      "choices": ["Dust", "Smoke", "Locusts", "Birds"],
+      "answer": 2,
+      "explanation": "and your scribes like clouds of locusts",
+      "ref": "Nah 3:17"
+    }
+  ],
+  "status": "draft"
+}

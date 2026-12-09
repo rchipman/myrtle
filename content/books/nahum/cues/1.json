@@ -1,0 +1,96 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:burden"
+    },
+    {
+      "at": "2",
+      "to": "word:acrostic"
+    },
+    {
+      "at": "3",
+      "to": "idea:slow-to-anger-great-in-power"
+    },
+    {
+      "at": "4",
+      "to": "event:bashan-and-carmel-wither"
+    },
+    {
+      "at": "5-6",
+      "to": "god"
+    },
+    {
+      "at": "7",
+      "to": "thing",
+      "title": "A stronghold",
+      "text": "A stronghold was a high, walled place where people ran for safety when an enemy came. Psalm 46 opens with the same idea, calling God a refuge and strength."
+    },
+    {
+      "at": "8",
+      "to": "idea:the-river-gates-open"
+    },
+    {
+      "at": "9-11",
+      "to": "thing",
+      "title": "A plotter of evil",
+      "text": "Nahum does not name the plotter. Assyria’s kings had marched against Judah before: Sennacherib surrounded Jerusalem in the days of King Hezekiah (2 Kings 18-19)."
+    },
+    {
+      "at": "12-13",
+      "to": "idea:feet-on-the-mountains"
+    },
+    {
+      "at": "14",
+      "to": "name:nineveh"
+    },
+    {
+      "at": "15",
+      "to": "event:a-herald-on-the-mountains"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1",
+      "title": "The burden against Nineveh",
+      "place": "elkosh",
+      "cast": ["nahum-nah-1-1"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Nahum’s name means comfort. All the book tells us about him is that he came from Elkosh."
+        }
+      ]
+    },
+    {
+      "at": "2-8",
+      "title": "The LORD in the storm",
+      "place": "bashan",
+      "notes": [
+        {
+          "at": "2",
+          "text": "In Hebrew, the lines from about verse 2 to verse 8 start with letters in alphabet order, at least part of the way."
+        },
+        {
+          "at": "3",
+          "text": "This verse finishes a sentence from Exodus 34:6-7, the words God spoke to Moses on Mount Sinai."
+        }
+      ]
+    },
+    {
+      "at": "9-15",
+      "title": "Two messages",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "12",
+          "text": "Here God turns from Nineveh to Judah. Assyria had made Judah pay it tribute (2 Kings 18:14)."
+        },
+        {
+          "at": "15",
+          "text": "Isaiah 52:7 uses nearly the same words, and Paul quotes Isaiah in Romans 10:15 about people who bring the good news of Jesus."
+        }
+      ]
+    }
+  ]
+}

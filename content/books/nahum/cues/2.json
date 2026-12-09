@@ -1,0 +1,68 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "thing",
+      "title": "One who scatters",
+      "text": "Nahum does not name the attacker. History tells us that Babylonians and Medes took Nineveh in about 612 BC."
+    },
+    {
+      "at": "2",
+      "to": "name:jacob"
+    },
+    {
+      "at": "3-5",
+      "to": "thing",
+      "title": "Chariots in the streets",
+      "text": "Chariots were the fastest and most feared weapons of the ancient world. Assyria’s own chariots had frightened nation after nation. Now an enemy’s chariots race through Nineveh."
+    },
+    {
+      "at": "6",
+      "to": "event:the-river-gates-thrown-open"
+    },
+    {
+      "at": "7-10",
+      "to": "idea:the-river-gates-open"
+    },
+    {
+      "at": "11-12",
+      "to": "idea:where-is-the-lions-lair"
+    },
+    {
+      "at": "13",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Nineveh attacked",
+      "place": "nineveh",
+      "notes": [
+        {
+          "at": "6",
+          "text": "Nineveh sat on the Tigris, and the Khosr river ran through the city. Some think attackers used the water against it; others read the line as poetry."
+        },
+        {
+          "at": "8",
+          "text": "The pool of water may be a picture of a city full of people, now draining away as they flee."
+        }
+      ]
+    },
+    {
+      "at": "11-13",
+      "title": "The lions’ den",
+      "place": "nineveh",
+      "notes": [
+        {
+          "at": "11",
+          "text": "Assyrian kings hunted lions for show and carved the hunts on their palace walls at Nineveh."
+        },
+        {
+          "at": "13",
+          "text": "Behold, I am against you comes twice in Nahum, here and again in 3:5."
+        }
+      ]
+    }
+  ]
+}

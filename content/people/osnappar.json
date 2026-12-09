@@ -1,0 +1,58 @@
+{
+  "kind": "person",
+  "id": "osnappar",
+  "name": "Ashurbanipal",
+  "say": {
+    "respell": "ah-shoor-BAH-nee-pahl"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אָסְנַפַּר",
+    "translit": "Osnappar"
+  },
+  "aliases": ["Osnappar", "Asnapper", "Ashurbanipal"],
+  "placeholder": "babylonian",
+  "summary": "The last great king of Assyria, who ruled from Nineveh while Nahum spoke against it. He sacked Thebes in Egypt, gathered a famous library, and had his lion hunts carved in stone.",
+  "claims": [
+    {
+      "text": "Ezra remembers the great and honorable Ashurbanipal, who deported peoples and settled them in Samaria.",
+      "certainty": "scripture",
+      "refs": ["Ezra 4:10"]
+    },
+    {
+      "text": "He ruled the Neo-Assyrian Empire from 669 BC until his death in 631 BC. He is almost certainly the Osnappar of Ezra 4:10.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ashurbanipal"]
+    },
+    {
+      "text": "His army sacked Thebes in 663 BC, the event Nahum points to in Nahum 3:8-10.",
+      "certainty": "consensus",
+      "refs": ["Nah 3:8-10"],
+      "sources": ["wikipedia-sack-of-thebes"]
+    },
+    {
+      "text": "His older brother Shamash-shum-ukin, king of Babylon, rebelled in 652 BC and died when Ashurbanipal took Babylon in 648 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ashurbanipal"]
+    },
+    {
+      "text": "He built the Library of Ashurbanipal at Nineveh. More than 30,000 of its clay tablets survive.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ashurbanipal", "wikipedia-library-of-ashurbanipal"]
+    },
+    {
+      "text": "Stone reliefs from his palace show him hunting lions, a display of his power to protect his land.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-lion-hunt-of-ashurbanipal",
+        "wikipedia-ashurbanipal"
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Ezra 4:10", "Nah 3:8-10"],
+    "people": ["nahum-nah-1-1", "sennacherib"],
+    "places": ["nineveh", "assyria", "thebes", "samaria"]
+  },
+  "status": "draft"
+}

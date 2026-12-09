@@ -1,0 +1,109 @@
+{
+  "id": "nahum",
+  "osis": "Nah",
+  "title": "Nahum",
+  "genre": "prophets",
+  "bigIdea": "Assyria had crushed nation after nation from its capital at Nineveh. Nahum tells the people it hurt that God is slow to anger but not blind, and that the empire's own cruelty will bring it down.",
+  "context": {
+    "author": {
+      "text": "The book calls itself the vision of Nahum the Elkoshite. His name means comfort, and nothing else is told about him.",
+      "certainty": "tradition",
+      "refs": ["Nah 1:1"],
+      "sources": ["wikipedia-book-of-nahum", "eb1911-nahum"]
+    },
+    "audience": {
+      "text": "The words are aimed at Nineveh and its king, but they were spoken for Judah, which had lived for a century under Assyria's yoke and is told to keep its feasts again.",
+      "certainty": "scripture",
+      "refs": ["Nah 1:12-15", "Nah 3:18-19"]
+    },
+    "setting": {
+      "text": "Nineveh on the Tigris was the capital of the Assyrian Empire, rich with trade and plunder. Nahum already knows that the great Egyptian city of Thebes has fallen, so the book looks back on that and ahead to Nineveh's own fall.",
+      "certainty": "scripture",
+      "refs": ["Nah 2:8-9", "Nah 3:8-10", "Nah 3:16"]
+    },
+    "date": {
+      "text": "Nahum gives no king's name. The fall of Thebes in 663 BC has already happened, and the fall of Nineveh in 612 BC has not, so most scholars place him somewhere between those two dates.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-nahum",
+        "jewish-encyclopedia-nahum-book",
+        "eb1911-nahum"
+      ],
+      "positions": [
+        {
+          "label": "Soon after Thebes fell",
+          "text": "The fall of Thebes reads like fresh news, and Assyria still seems strong. That points to a date not long after 663 BC, around 650.",
+          "sources": ["jewish-encyclopedia-nahum-book", "eb1911-nahum"]
+        },
+        {
+          "label": "Just before Nineveh fell",
+          "text": "The siege in chapter 2 sounds close at hand, so many older critics put the book shortly before 612 BC, when Babylon and the Medes were already closing in.",
+          "sources": ["jewish-encyclopedia-nahum-book", "eb1911-nahum"]
+        },
+        {
+          "label": "Much earlier",
+          "text": "Josephus placed Nahum in the reign of King Jotham, in the 700s BC, and some old commentators put him about fifty years after Jonah.",
+          "sources": ["josephus-antiquities-9", "wikipedia-book-of-nahum"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Nahum was copied as one of the Twelve Prophets. Among the Dead Sea Scrolls is a commentary on Nahum from the first century BC, and the oldest complete Hebrew copy is in the Leningrad Codex of AD 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-nahum",
+        "wikipedia-pesher-nahum",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "divided-kingdom",
+  "readingMinutes": 6,
+  "arcs": [
+    {
+      "id": "slow-to-anger",
+      "title": "Slow to anger, great in power",
+      "range": "Nah 1:1-15",
+      "summary": "A poem about the LORD who is patient but will not leave the guilty unpunished. He is a stronghold for those who trust him, and Judah hears the good news that the yoke will be broken."
+    },
+    {
+      "id": "nineveh-falls",
+      "title": "Nineveh falls",
+      "range": "Nah 2:1-13",
+      "summary": "Red shields and racing chariots fill the streets, the river gates open, and the palace gives way. The lions' den that was stuffed with prey is empty."
+    },
+    {
+      "id": "the-city-of-blood",
+      "title": "The city of blood",
+      "range": "Nah 3:1-19",
+      "summary": "Woe to the city of lies and plunder. If great Thebes could fall, so can Nineveh, and when it does, everyone it hurt will clap."
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Nah 1:3",
+      "Nah 1:7",
+      "Nah 1:15",
+      "Nah 2:6",
+      "Nah 3:8",
+      "Nah 3:19",
+      "Exod 34:6-7",
+      "Jonah 4:2",
+      "Isa 52:7"
+    ],
+    "people": ["nahum-nah-1-1", "jonah", "osnappar"],
+    "places": [
+      "nineveh",
+      "assyria",
+      "elkosh",
+      "thebes",
+      "egypt",
+      "cush",
+      "bashan",
+      "mount-carmel",
+      "lebanon"
+    ],
+    "themes": ["nations", "sin", "righteousness", "hope"]
+  },
+  "status": "draft"
+}

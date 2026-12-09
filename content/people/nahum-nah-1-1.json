@@ -1,0 +1,74 @@
+{
+  "kind": "person",
+  "id": "nahum-nah-1-1",
+  "name": "Nahum",
+  "say": {
+    "respell": "NAY-um"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "נַחוּם",
+    "translit": "Naḥum"
+  },
+  "aliases": ["Nahum the Elkoshite", "Naum"],
+  "placeholder": "man",
+  "summary": "The prophet whose book announces the fall of Nineveh, the capital of Assyria. His name means comfort, and he is called the Elkoshite, from a town no one can place for sure.",
+  "claims": [
+    {
+      "text": "The book is called the burden against Nineveh, the vision of Nahum the Elkoshite.",
+      "certainty": "scripture",
+      "refs": ["Nah 1:1"]
+    },
+    {
+      "text": "His name means comfort.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nahum", "eb1911-nahum"]
+    },
+    {
+      "text": "Nahum knows that Thebes in Egypt has already fallen, which happened in 663 BC, and he speaks before Nineveh fell in 612 BC.",
+      "certainty": "consensus",
+      "refs": ["Nah 3:8-10"],
+      "sources": ["wikipedia-book-of-nahum", "wikipedia-sack-of-thebes"]
+    },
+    {
+      "text": "Where Nahum came from is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-book-of-nahum",
+        "jewish-encyclopedia-nahum-book",
+        "eb1911-nahum"
+      ],
+      "positions": [
+        {
+          "label": "Alqosh in Iraq",
+          "text": "A tomb of Nahum is shown at Alqosh, north of Mosul, near the ruins of Nineveh. The Jewish Encyclopedia judged that tradition no older than the 1500s.",
+          "sources": [
+            "wikipedia-tomb-of-nahum",
+            "jewish-encyclopedia-nahum-book"
+          ]
+        },
+        {
+          "label": "Galilee",
+          "text": "Jerome, around AD 400, said a small village called Elcese was still shown in Galilee.",
+          "sources": ["jewish-encyclopedia-nahum-book", "eb1911-nahum"]
+        },
+        {
+          "label": "Southern Judah",
+          "text": "Some scholars placed Elkosh in the south, in the old land of Simeon near Beit Jibrin.",
+          "sources": ["eb1911-nahum"]
+        }
+      ]
+    },
+    {
+      "text": "Eastern churches honor Nahum as a saint, with a feast day on December 1.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-nahum"]
+    }
+  ],
+  "tags": {
+    "passages": ["Nah 1:1"],
+    "people": ["jonah"],
+    "places": ["elkosh", "nineveh", "thebes"]
+  },
+  "status": "draft"
+}

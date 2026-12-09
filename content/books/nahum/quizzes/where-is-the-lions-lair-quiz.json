@@ -1,0 +1,54 @@
+{
+  "id": "where-is-the-lions-lair-quiz",
+  "idea": "where-is-the-lions-lair",
+  "book": "nahum",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What animals does Nahum use to picture Nineveh?",
+      "choices": ["Wolves", "Bears", "Lions", "Eagles"],
+      "answer": 2,
+      "explanation": "Where is the lions’ lair",
+      "ref": "Nah 2:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the lion fill its dens with?",
+      "choices": ["The kill", "Gold", "Bones", "Straw"],
+      "answer": 0,
+      "explanation": "It filled its dens with the kill",
+      "ref": "Nah 2:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What will God reduce to cinders?",
+      "choices": [
+        "Nineveh's idols",
+        "Nineveh's chariots",
+        "Nineveh's ships",
+        "Nineveh's gates"
+      ],
+      "answer": 1,
+      "explanation": "I will reduce your chariots to cinders",
+      "ref": "Nah 2:13",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whose voices will no longer be heard?",
+      "choices": [
+        "Your prophets",
+        "Your singers",
+        "Your messengers",
+        "Your children"
+      ],
+      "answer": 2,
+      "explanation": "and the voices of your messengers will no longer be heard",
+      "ref": "Nah 2:13",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

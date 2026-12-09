@@ -1,0 +1,44 @@
+{
+  "id": "feet-on-the-mountains-quiz",
+  "idea": "feet-on-the-mountains",
+  "book": "nahum",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does a plotter of evil come from?",
+      "choices": ["Egypt", "Nineveh", "Edom", "Samaria"],
+      "answer": 1,
+      "explanation": "From you, O Nineveh, comes forth a plotter of evil against the LORD",
+      "ref": "Nah 1:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will God break from Judah's neck?",
+      "choices": ["A chain of gold", "Their yoke", "A heavy stone", "A rope"],
+      "answer": 1,
+      "explanation": "For I will now break their yoke from your neck",
+      "ref": "Nah 1:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the one on the mountains bring?",
+      "choices": ["Good news", "A warning", "An army", "Rain"],
+      "answer": 0,
+      "explanation": "the feet of one who brings good news, who proclaims peace",
+      "ref": "Nah 1:15",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What is Judah told to celebrate?",
+      "choices": ["Its victories", "Its feasts", "Its kings", "Its harvest"],
+      "answer": 1,
+      "explanation": "Celebrate your feasts, O Judah",
+      "ref": "Nah 1:15",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

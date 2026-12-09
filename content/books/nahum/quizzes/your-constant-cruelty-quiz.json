@@ -1,0 +1,54 @@
+{
+  "id": "your-constant-cruelty-quiz",
+  "idea": "your-constant-cruelty",
+  "book": "nahum",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What are Nineveh's fortresses compared to?",
+      "choices": [
+        "Fig trees with ripe figs",
+        "Sand castles",
+        "Rotten logs",
+        "Broken pots"
+      ],
+      "answer": 0,
+      "explanation": "All your fortresses are fig trees with the first ripe figs",
+      "ref": "Nah 3:12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Nineveh's merchants are more than what?",
+      "choices": [
+        "The sand of the sea",
+        "The stars of the sky",
+        "The leaves of the forest",
+        "The fish of the river"
+      ],
+      "answer": 1,
+      "explanation": "You have multiplied your merchants more than the stars of the sky",
+      "ref": "Nah 3:16",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What are the king of Assyria's shepherds doing?",
+      "choices": ["Fighting", "Fleeing", "Slumbering", "Feasting"],
+      "answer": 2,
+      "explanation": "O king of Assyria, your shepherds slumber",
+      "ref": "Nah 3:18",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What do all who hear the news of Nineveh do?",
+      "choices": ["Weep", "Applaud", "Flee", "Pray"],
+      "answer": 1,
+      "explanation": "All who hear the news of you applaud your downfall",
+      "ref": "Nah 3:19",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

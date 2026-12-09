@@ -1,0 +1,98 @@
+{
+  "id": "the-river-gates-open",
+  "book": "nahum",
+  "arc": "nineveh-falls",
+  "order": 3,
+  "title": "The river gates open",
+  "body": [
+    "Chapter 2 reads like a battle seen up close. Guard the fortress! Watch the road! The attackers carry red shields and wear scarlet. **Chariots** flash like fire, race through the streets and dart about like lightning. Inside, Nineveh's nobles stumble as they hurry to the wall.",
+    "Then one short line changes everything. The river gates are thrown open and the palace collapses. Nineveh had been like a pool of water, Nahum says, full and calm for as long as anyone could remember. Now it is draining away. Stop! Stop! the officers shout, but no one turns back.",
+    "The looting follows. Plunder the silver! Plunder the gold! There is no end to the treasure, wealth Assyria had taken from other nations for centuries. Then the scene ends in a few short words: she is emptied, desolate, laid waste. Hearts melt and knees knock.",
+    "Nineveh did fall in about 612 BC to an army of Babylonians and Medes after a siege of about three months, and its palace was burned. Ancient writers and modern scholars both connect water with the city's fall, though how is still argued."
+  ],
+  "heads": ["One short line", "Plunder the gold!", "What happened"],
+  "verses": ["Nah 2:1-5", "Nah 2:6-8", "Nah 2:9-10", "Nah 1:8"],
+  "deeper": [
+    "The Greek historian Diodorus, writing centuries later, tells of an old prophecy that no enemy would take the city unless the river first became its enemy.",
+    "Nineveh stood where the Khosr River meets the Tigris, and the Khosr ran right through the city. Eighteen canals brought water down from the hills.",
+    "The fire that burned Nineveh's palaces may have helped save its library: the clay tablets were baked hard in the flames."
+  ],
+  "quotes": [
+    {
+      "ref": "Nah 2:6",
+      "translation": "BSB",
+      "text": "The river gates are thrown open and the palace collapses."
+    },
+    {
+      "ref": "Nah 2:8",
+      "translation": "BSB",
+      "text": "Nineveh has been like a pool of water throughout her days, but now it is draining away. “Stop! Stop!” they cry, but no one turns back."
+    },
+    {
+      "ref": "Nah 2:4",
+      "translation": "BSB",
+      "text": "The chariots dash through the streets; they rush around the plazas, appearing like torches, darting about like lightning."
+    }
+  ],
+  "whereToRead": ["Nah 2:1-10", "Nah 1:8"],
+  "claims": [
+    {
+      "text": "The attackers have red shields and scarlet clothes, and chariots rush through the streets like lightning.",
+      "certainty": "scripture",
+      "refs": ["Nah 2:3-4"]
+    },
+    {
+      "text": "The river gates are thrown open, the palace collapses, and Nineveh drains away like a pool.",
+      "certainty": "scripture",
+      "refs": ["Nah 2:6-8"]
+    },
+    {
+      "text": "Nineveh fell in 612 BC to a coalition of Babylonians, Medes and others after a siege of about three months. Temples were looted and the palace burned.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-fall-of-nineveh", "wikipedia-nineveh"]
+    },
+    {
+      "text": "Nineveh stood where the Khosr River meets the Tigris, and the Khosr divides the site in two.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nineveh"]
+    },
+    {
+      "text": "Whether a flood helped bring Nineveh down, as Nahum 2:6 and 2:8 seem to say, is debated.",
+      "certainty": "debated",
+      "refs": ["Nah 1:8", "Nah 2:6"],
+      "sources": [
+        "diodorus-library-2",
+        "wikipedia-fall-of-nineveh",
+        "jewish-encyclopedia-nahum-book"
+      ],
+      "positions": [
+        {
+          "label": "A real flood",
+          "text": "Diodorus, using the older writer Ctesias, says heavy rains made the river burst through the walls, fulfilling an oracle that the city would fall when the river became its enemy.",
+          "sources": ["diodorus-library-2", "wikipedia-fall-of-nineveh"]
+        },
+        {
+          "label": "A dammed river",
+          "text": "One modern theory says the attackers blocked and then released the Khosr River so that its water broke through the defenses.",
+          "sources": ["wikipedia-fall-of-nineveh"]
+        },
+        {
+          "label": "Poetry, not a report",
+          "text": "Others note that Diodorus wrote centuries later and may have mixed up several battles. River gates and flooding may simply be Nahum's way of saying the city was overwhelmed.",
+          "sources": ["wikipedia-fall-of-nineveh"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Nah 2:1-10", "Nah 1:8"],
+    "people": ["nahum-nah-1-1"],
+    "places": ["nineveh", "assyria", "media", "babylon"],
+    "themes": ["nations", "righteousness"]
+  },
+  "card": {
+    "summary": "Red shields, racing chariots, and then one short line: the river gates are thrown open. Nineveh drains away like a pool, and no one turns back.",
+    "quote": 0
+  },
+  "status": "draft"
+}

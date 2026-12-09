@@ -1,0 +1,59 @@
+{
+  "id": "better-than-thebes-quiz",
+  "idea": "better-than-thebes",
+  "book": "nahum",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Nahum call Nineveh at the start of chapter 3?",
+      "choices": [
+        "The city of gold",
+        "The city of blood",
+        "The great city",
+        "The city of palms"
+      ],
+      "answer": 1,
+      "explanation": "Woe to the city of blood",
+      "ref": "Nah 3:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will God show the kingdoms?",
+      "choices": [
+        "Nineveh's wealth",
+        "Nineveh's shame",
+        "Nineveh's armies",
+        "Nineveh's gods"
+      ],
+      "answer": 1,
+      "explanation": "I will show your nakedness to the nations and your shame to the kingdoms",
+      "ref": "Nah 3:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Which city does Nahum compare Nineveh to?",
+      "choices": ["Babylon", "Thebes", "Tyre", "Sodom"],
+      "answer": 1,
+      "explanation": "Are you better than Thebes",
+      "ref": "Nah 3:8",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Which lands were Thebes' boundless strength?",
+      "choices": [
+        "Cush and Egypt",
+        "Edom and Moab",
+        "Tyre and Sidon",
+        "Media and Persia"
+      ],
+      "answer": 0,
+      "explanation": "Cush and Egypt were her boundless strength",
+      "ref": "Nah 3:9",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

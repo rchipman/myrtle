@@ -1,0 +1,31 @@
+{
+  "book": "nahum",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [5, 0],
+      "to": [5, 27],
+      "text": "“Behold, I am against you,”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [5, 56],
+      "to": [7, 138],
+      "text": "“I will lift your skirts over your face. I will show your nakedness to the nations and your shame to the kingdoms. I will pelt you with filth and treat you with contempt; I will make a spectacle of you. Then all who see you will recoil from you and say, ‘Nineveh is devastated; who will grieve for her?’ Where can I find comforters for you?”",
+      "checked": true,
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [7, 51],
+      "to": [7, 100],
+      "text": "‘Nineveh is devastated; who will grieve for her?’",
+      "checked": true,
+      "within": "q2",
+      "label": "all who see Nineveh"
+    }
+  ]
+}
