@@ -1,0 +1,42 @@
+{
+  "id": "song-of-songs-chapter-7",
+  "book": "song-of-songs",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Finish the line: “I belong to my beloved, and…”",
+      "choices": [
+        "…his desire is for me",
+        "…he is my king",
+        "…he is far away",
+        "…my brothers agree"
+      ],
+      "answer": 0,
+      "explanation": "I belong to my beloved, and his desire is for me.",
+      "ref": "Song 7:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does she invite him to go?",
+      "choices": [
+        "To the city",
+        "To the countryside",
+        "To the temple",
+        "To the sea"
+      ],
+      "answer": 1,
+      "explanation": "let us go to the countryside",
+      "ref": "Song 7:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which plants send forth a fragrance?",
+      "choices": ["The lilies", "The mandrakes", "The cedars", "The roses"],
+      "answer": 1,
+      "explanation": "The mandrakes send forth a fragrance",
+      "ref": "Song 7:13"
+    }
+  ],
+  "status": "draft"
+}

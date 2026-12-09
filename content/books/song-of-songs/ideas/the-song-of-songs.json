@@ -1,0 +1,115 @@
+{
+  "id": "the-song-of-songs",
+  "book": "song-of-songs",
+  "arc": "draw-me-after-you",
+  "order": 1,
+  "title": "The Song of Songs",
+  "body": [
+    "The book opens with its own title: “Solomon’s Song of Songs.” In Hebrew that is a way of saying “the greatest song,” like “Holy of Holies” for the holiest place. Then, with no story to set the scene, a woman speaks. She longs for her beloved’s kisses and says his love is sweeter than wine.",
+    "The whole book is a love poem in many voices. Mostly a young woman and a young man speak to and about each other. A group of women, the daughters of Jerusalem, answer like a chorus, and we hear from watchmen and the woman’s brothers. The Bible never says who speaks each line, so translations add headings as their best guess.",
+    "God is never clearly named, and there is no law, prayer or history. That has made the Song one of the most argued-over books in the Bible. Jewish teachers long read it as a picture of God’s love for Israel, and Christians as Christ’s love for the church or the soul. Most scholars today start with the plain sense: a poem that honors love between a woman and a man.",
+    "Some rabbis once questioned whether it belonged in Scripture at all. Rabbi Akiva answered that all the Writings are holy, but the Song of Songs is the holy of holies."
+  ],
+  "heads": ["Many voices", "Love poem or parable?", "The holy of holies"],
+  "verses": ["Song 1:1", "Song 1:4", "Song 1:2", "Song 1:1"],
+  "deeper": [
+    "The Greek and Latin titles became “the Canticle of Canticles,” which is why some older Bibles call it Canticles.",
+    "Origen, in the 200s AD, read it as a wedding song between Christ and the church, or the Word and the soul. Rashi, in the 1000s, read every “Solomon” in it as God, the King to whom peace belongs.",
+    "Rabbi Akiva also warned against singing it in taverns as a party song."
+  ],
+  "quotes": [
+    {
+      "ref": "Song 1:1",
+      "translation": "BSB",
+      "text": "This is Solomon’s Song of Songs."
+    },
+    {
+      "ref": "Song 1:2",
+      "translation": "BSB",
+      "text": "Let him kiss me with the kisses of his mouth! For your love is more delightful than wine."
+    },
+    {
+      "ref": "Song 1:4",
+      "translation": "BSB",
+      "text": "Take me away with you—let us hurry! May the king bring me to his chambers. We will rejoice and delight in you; we will praise your love more than wine. It is only right that they adore you."
+    }
+  ],
+  "whereToRead": ["Song 1:1-4"],
+  "claims": [
+    {
+      "text": "This is Solomon’s Song of Songs.",
+      "certainty": "scripture",
+      "refs": ["Song 1:1"]
+    },
+    {
+      "text": "“Song of songs” is a Hebrew way of saying the greatest song, like “Holy of Holies” for the most holy place.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-song-of-songs"]
+    },
+    {
+      "text": "In the Mishnah, Rabbi Akiva says that all the Writings are holy, but the Song of Songs is the holy of holies.",
+      "certainty": "consensus",
+      "sources": ["mishnah-yadayim-3-5"]
+    },
+    {
+      "text": "How should the Song be read?",
+      "certainty": "debated",
+      "refs": ["Song 1:2-4"],
+      "sources": ["wikipedia-song-of-songs"],
+      "positions": [
+        {
+          "label": "As a love poem",
+          "text": "Most scholars today read it as what it seems to be: love poetry between a woman and a man. One priest-scholar calls it a collection of love songs gathered around a single theme.",
+          "sources": ["wikipedia-song-of-songs"]
+        },
+        {
+          "label": "God and Israel",
+          "text": "The Targum and Rashi read it as a story of God and his people, from the exodus to the exile and the hope of redemption. This Jewish reading was the main one for more than a thousand years.",
+          "sources": ["posen-targum-song-of-songs", "sefaria-rashi-song-1-1"]
+        },
+        {
+          "label": "Christ and the church, or the soul",
+          "text": "From Origen on, Christian teachers such as Gregory of Nyssa and Bernard of Clairvaux read the bride as the church or the soul and the bridegroom as Christ.",
+          "sources": [
+            "wikipedia-song-of-songs",
+            "wikipedia-origen",
+            "churchlife-bernard-song"
+          ]
+        },
+        {
+          "label": "Both at once",
+          "text": "Some readers take it first as a true love poem, then also see in human love a picture of God’s love, the way other books of the Bible picture God as a husband.",
+          "sources": ["isbe-song-of-songs"]
+        }
+      ]
+    },
+    {
+      "text": "Does the Song tell one story?",
+      "certainty": "debated",
+      "refs": ["Song 3:6-11", "Song 8:11-12"],
+      "sources": ["wikipedia-song-of-songs"],
+      "positions": [
+        {
+          "label": "One poem with a frame",
+          "text": "Some point out that the Song has no signs of being stitched together, and see one poem held together by its refrains, repeated words and themes.",
+          "sources": ["wikipedia-song-of-songs"]
+        },
+        {
+          "label": "A collection of songs",
+          "text": "Others see a collection of separate love songs, because the scene, speaker and mood change suddenly and there is no clear story. One 1800s idea was that they were songs sung at a village wedding week.",
+          "sources": ["wikipedia-song-of-songs", "isbe-song-of-songs"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Song 1:1-4", "1Kgs 4:32"],
+    "people": ["solomon"],
+    "themes": ["love"]
+  },
+  "card": {
+    "summary": "Solomon’s Song of Songs: the greatest song. A woman and a man speak of love, and readers have heard God’s love in it too.",
+    "quote": 0
+  },
+  "status": "draft"
+}

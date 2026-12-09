@@ -1,0 +1,42 @@
+{
+  "id": "song-of-songs-chapter-2",
+  "book": "song-of-songs",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does she call herself in 2:1?",
+      "choices": [
+        "A rose of Sharon",
+        "A cedar of Lebanon",
+        "A dove of the valley",
+        "A fig of Judah"
+      ],
+      "answer": 0,
+      "explanation": "I am a rose of Sharon",
+      "ref": "Song 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does he say she is like among the maidens?",
+      "choices": [
+        "A star among clouds",
+        "A lily among the thorns",
+        "A gem among stones",
+        "A deer among sheep"
+      ],
+      "answer": 1,
+      "explanation": "Like a lily among the thorns",
+      "ref": "Song 2:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is past, so that the flowers appear?",
+      "choices": ["The war", "The winter", "The famine", "The night"],
+      "answer": 1,
+      "explanation": "For now the winter is past",
+      "ref": "Song 2:11"
+    }
+  ],
+  "status": "draft"
+}

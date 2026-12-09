@@ -1,0 +1,37 @@
+{
+  "id": "song-of-songs-chapter-1",
+  "book": "song-of-songs",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the woman say his love is more delightful than?",
+      "choices": ["Honey", "Wine", "Gold", "Spring water"],
+      "answer": 1,
+      "explanation": "For your love is more delightful than wine.",
+      "ref": "Song 1:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "To what does she say her beloved is like in the vineyards of En-gedi?",
+      "choices": [
+        "A cluster of henna blossoms",
+        "A cedar tree",
+        "A fig tree",
+        "A lion"
+      ],
+      "answer": 0,
+      "explanation": "a cluster of henna blossoms in the vineyards of En-gedi",
+      "ref": "Song 1:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does he say her eyes are like?",
+      "choices": ["Stars", "Doves", "Pools", "Jewels"],
+      "answer": 1,
+      "explanation": "Your eyes are like doves.",
+      "ref": "Song 1:15"
+    }
+  ],
+  "status": "draft"
+}

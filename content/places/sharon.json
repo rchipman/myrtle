@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "sharon",
+  "name": "Sharon",
+  "say": {
+    "respell": "SHAIR-un"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "שָׁרוֹן",
+    "translit": "Sharon"
+  },
+  "aliases": ["the plain of Sharon"],
+  "placeholder": "place-israel",
+  "summary": "The wide coastal plain of Israel north of Joppa, once thick with oak woods and famous for its flowers and pastures.",
+  "claims": [
+    {
+      "text": "David’s herds grazed in Sharon, and the prophets used its beauty as a picture of a land in bloom.",
+      "certainty": "scripture",
+      "refs": ["1Chr 27:29", "Isa 35:2", "Isa 65:10"]
+    },
+    {
+      "text": "The woman calls herself “a rose of Sharon, a lily of the valleys.”",
+      "certainty": "scripture",
+      "refs": ["Song 2:1"]
+    },
+    {
+      "text": "The Sharon plain runs about 90 kilometers along the Mediterranean coast, from Nahal Taninim south to the Yarkon River. Its name probably comes from a word for a thick forest.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sharon-plain"]
+    }
+  ],
+  "tags": {
+    "passages": ["Song 2:1", "Isa 35:2"],
+    "people": []
+  },
+  "location": {
+    "lat": 32.4,
+    "lon": 34.883,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

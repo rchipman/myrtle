@@ -1,0 +1,56 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "idea:the-night-search"
+    },
+    {
+      "at": "5",
+      "to": "idea:do-not-stir-up-love"
+    },
+    {
+      "at": "6-11",
+      "to": "idea:solomons-procession"
+    },
+    {
+      "at": "6-11",
+      "to": "event:solomons-wedding-procession"
+    },
+    {
+      "at": "9",
+      "to": "name:lebanon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Searching the city at night",
+      "notes": [
+        {
+          "at": "3",
+          "text": "Watchmen walked the walls and streets of ancient cities at night, watching for fire, thieves and enemies."
+        },
+        {
+          "at": "4",
+          "text": "Bringing him to her mother’s house would mean bringing him home to her family, in the open."
+        }
+      ]
+    },
+    {
+      "at": "6-11",
+      "title": "Solomon’s carriage comes",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "A “column of smoke” may be the dust of a great company on the move, or the smoke of incense burned as it came."
+        },
+        {
+          "at": "8",
+          "text": "Sixty armed men guard the carriage against “the terror of the night,” the dangers of travelling after dark."
+        }
+      ]
+    }
+  ]
+}

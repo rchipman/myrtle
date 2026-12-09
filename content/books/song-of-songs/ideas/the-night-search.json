@@ -1,0 +1,81 @@
+{
+  "id": "the-night-search",
+  "book": "song-of-songs",
+  "arc": "arise-my-love",
+  "order": 5,
+  "title": "The night search",
+  "body": [
+    "Twice the woman goes looking for her beloved at night. The first time, she lies awake, misses him, and gets up to walk the city streets and squares. She asks the watchmen, “Have you seen the one I love?” Just past them she finds him, holds him and will not let go.",
+    "The second time goes wrong. He knocks while she is in bed, she hesitates, and when she opens the door he is gone. She calls and he does not answer. This time the watchmen beat her and take her cloak. She tells the daughters of Jerusalem: if you find him, tell him I am sick with love.",
+    "“How is your beloved better than others?” they ask. So she describes him, head to foot, in gold, ivory and cedar, and ends: “This is my beloved, and this is my friend.” Then they offer to help her look."
+  ],
+  "heads": ["A door opened too late", "My beloved and my friend"],
+  "verses": ["Song 3:1", "Song 5:6", "Song 5:16"],
+  "deeper": [
+    "Many readers take one or both searches as dreams. She says, “I sleep, but my heart is awake” (5:2).",
+    "In the allegorical reading, the lost beloved was God seeming far away. Medieval Christian writers used these verses for the soul’s search for God in dark times."
+  ],
+  "quotes": [
+    {
+      "ref": "Song 3:1",
+      "translation": "BSB",
+      "text": "On my bed at night I sought the one I love; I sought him, but did not find him."
+    },
+    {
+      "ref": "Song 5:6",
+      "translation": "BSB",
+      "text": "I opened for my beloved, but he had turned and gone. My heart sank at his departure. I sought him but did not find him. I called, but he did not answer."
+    },
+    {
+      "ref": "Song 5:16",
+      "translation": "BSB",
+      "text": "His mouth is most sweet; he is altogether lovely. This is my beloved, and this is my friend, O daughters of Jerusalem."
+    }
+  ],
+  "whereToRead": ["Song 3:1-5", "Song 5:2-6:3"],
+  "claims": [
+    {
+      "text": "On my bed at night I sought the one I love; I sought him, but did not find him.",
+      "certainty": "scripture",
+      "refs": ["Song 3:1"]
+    },
+    {
+      "text": "I opened for my beloved, but he had turned and gone.",
+      "certainty": "scripture",
+      "refs": ["Song 5:6"]
+    },
+    {
+      "text": "This is my beloved, and this is my friend, O daughters of Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Song 5:16"]
+    },
+    {
+      "text": "Are the night searches real or dreams?",
+      "certainty": "debated",
+      "refs": ["Song 3:1", "Song 5:2"],
+      "sources": ["wikipedia-song-of-songs"],
+      "positions": [
+        {
+          "label": "Dreams",
+          "text": "Both searches begin in bed at night, and 5:2 says “I sleep, but my heart is awake,” so many read them as dreams of longing and fear of loss.",
+          "sources": ["wikipedia-song-of-songs", "wikipedia-song-of-songs-3"]
+        },
+        {
+          "label": "Real nights",
+          "text": "Others read them as real nights in the city: she really refused, changed her mind, and went out looking. The poem leaves it open.",
+          "sources": ["wikipedia-song-of-songs-5"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Song 3:1-5", "Song 5:2-16", "Song 6:1-3"],
+    "people": [],
+    "themes": ["love"]
+  },
+  "card": {
+    "summary": "She searches the night streets for the one she loves. Once she finds him; once the watchmen beat her.",
+    "quote": 2
+  },
+  "status": "draft"
+}

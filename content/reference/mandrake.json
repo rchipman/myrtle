@@ -1,0 +1,37 @@
+{
+  "id": "mandrake",
+  "kind": "word",
+  "term": "mandrake",
+  "forms": ["mandrakes"],
+  "summary": "A low plant with a thick forked root and yellow or orange fruit with a strong smell. In the ancient world people thought it helped a woman have children.",
+  "body": [
+    "The mandrake is a low, leafy plant of the Mediterranean and the land of Israel, with bell-shaped flowers and round yellow or orange fruit. Its thick root often splits in two, so it can look a little like a person, and many old legends grew up around it. The whole plant is poisonous if eaten in any amount.",
+    "The Hebrew word is duda’im, “love plants.” The ancient Greek and Latin translators made it “mandrakes,” and many Bibles since have followed them. In Genesis, Rachel trades with Leah for mandrakes Reuben found in the field, because people believed they helped a woman have children (Genesis 30:14-16). In the Song, the woman says the mandrakes give off their scent as she invites her beloved out to the vineyards in spring (Song 7:13)."
+  ],
+  "refs": ["Gen 30:14-16", "Song 7:13"],
+  "claims": [
+    {
+      "text": "Rachel asked Leah for the mandrakes Reuben found, and the Song says the mandrakes give off their fragrance.",
+      "certainty": "scripture",
+      "refs": ["Gen 30:14-16", "Song 7:13"]
+    },
+    {
+      "text": "The Hebrew duda’im, “love plants,” has been translated mandrake since the Septuagint, but some translations keep a more literal meaning.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mandrake", "wikipedia-mandragora-officinarum"],
+      "positions": [
+        {
+          "label": "The mandrake",
+          "text": "The Septuagint and the Latin Vulgate call it the mandrake, a poisonous plant with a forked root linked with having children, and many later translations follow them.",
+          "sources": ["wikipedia-mandrake", "wikipedia-mandragora-officinarum"]
+        },
+        {
+          "label": "Love plants",
+          "text": "Others, following Luther’s German Bible, give a more literal translation of the Hebrew instead of naming the mandrake.",
+          "sources": ["wikipedia-mandrake"]
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

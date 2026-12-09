@@ -1,0 +1,42 @@
+{
+  "id": "song-of-songs-chapter-4",
+  "book": "song-of-songs",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does he call his bride in 4:12?",
+      "choices": [
+        "A garden locked up",
+        "A city on a hill",
+        "A tower of David",
+        "A lamp in the night"
+      ],
+      "answer": 0,
+      "explanation": "you are a garden locked up",
+      "ref": "Song 4:12"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does he ask her to come with him from?",
+      "choices": ["Egypt", "Lebanon", "Edom", "Gilead"],
+      "answer": 1,
+      "explanation": "Come with me from Lebanon, my bride",
+      "ref": "Song 4:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Which winds does she ask to breathe on her garden?",
+      "choices": [
+        "North and south",
+        "East and west",
+        "Only the east",
+        "The four winds"
+      ],
+      "answer": 0,
+      "explanation": "Awake, O north wind, and come, O south wind.",
+      "ref": "Song 4:16"
+    }
+  ],
+  "status": "draft"
+}

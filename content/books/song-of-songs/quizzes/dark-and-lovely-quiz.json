@@ -1,0 +1,64 @@
+{
+  "id": "dark-and-lovely-quiz",
+  "idea": "dark-and-lovely",
+  "book": "song-of-songs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the woman compare herself to?",
+      "choices": [
+        "The cedars of Lebanon",
+        "The tents of Kedar",
+        "The towers of Jerusalem",
+        "The stars of heaven"
+      ],
+      "answer": 1,
+      "explanation": "like the tents of Kedar, like the curtains of Solomon",
+      "ref": "Song 1:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why is her skin dark?",
+      "choices": [
+        "She was born far away",
+        "The sun has gazed upon her",
+        "She was in mourning",
+        "She works with dye"
+      ],
+      "answer": 1,
+      "explanation": "for the sun has gazed upon me",
+      "ref": "Song 1:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What job did her brothers give her?",
+      "choices": [
+        "Keeper of the vineyards",
+        "Water carrier",
+        "Weaver",
+        "Shepherd of camels"
+      ],
+      "answer": 0,
+      "explanation": "they made me a keeper of the vineyards",
+      "ref": "Song 1:6",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Where does he tell her to graze her young goats?",
+      "choices": [
+        "By the temple",
+        "Near the tents of the shepherds",
+        "At the river Jordan",
+        "In the king’s garden"
+      ],
+      "answer": 1,
+      "explanation": "graze your young goats near the tents of the shepherds",
+      "ref": "Song 1:8",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

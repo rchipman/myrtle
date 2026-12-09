@@ -1,0 +1,33 @@
+{
+  "id": "myrrh",
+  "kind": "word",
+  "term": "myrrh",
+  "forms": [],
+  "summary": "A bitter, sweet-smelling gum from thorny desert trees of Arabia and the Horn of Africa. It was costly, and it was used in perfume, anointing oil and burial.",
+  "body": [
+    "Myrrh is a reddish gum-resin that oozes from cuts in the bark of small thorny Commiphora trees. They grow in dry lands such as Somalia, Yemen and Oman. Its name comes from a Semitic root meaning “bitter.” People burned it as incense and mixed it into perfumes and oils, and Egyptians used it in embalming.",
+    "In the Bible myrrh goes into the holy anointing oil (Exodus 30:23), and Esther is treated with oil of myrrh for six months before she meets the king (Esther 2:12). The Song of Songs is full of it: the woman keeps her beloved like a pouch of myrrh (Song 1:13), Solomon’s procession smells of it (3:6), and her hands drip with it at the door (5:5). Wise men brought myrrh to the child Jesus (Matthew 2:11), and Nicodemus brought myrrh and aloes for his burial (John 19:39)."
+  ],
+  "refs": [
+    "Exod 30:23",
+    "Esth 2:12",
+    "Song 1:13",
+    "Song 3:6",
+    "Song 5:5",
+    "Matt 2:11",
+    "John 19:39"
+  ],
+  "claims": [
+    {
+      "text": "Myrrh was part of the holy anointing oil, a gift to the child Jesus, and one of the spices brought for his burial.",
+      "certainty": "scripture",
+      "refs": ["Exod 30:23", "Matt 2:11", "John 19:39"]
+    },
+    {
+      "text": "Myrrh is a gum-resin from thorny Commiphora trees of the Horn of Africa and Arabia. Its name comes from a Semitic root meaning bitter, and it was used in perfume, incense and Egyptian embalming.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-myrrh"]
+    }
+  ],
+  "status": "draft"
+}

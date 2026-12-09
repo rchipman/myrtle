@@ -1,0 +1,54 @@
+{
+  "id": "my-beloved-is-mine-quiz",
+  "idea": "my-beloved-is-mine",
+  "book": "song-of-songs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does she finish the line “My beloved is mine…”?",
+      "choices": [
+        "…and I am his",
+        "…and he is my king",
+        "…for a season",
+        "…and my brothers’"
+      ],
+      "answer": 0,
+      "explanation": "My beloved is mine and I am his",
+      "ref": "Song 2:16",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Among what does he pasture his flock?",
+      "choices": ["The thorns", "The lilies", "The rocks", "The cedars"],
+      "answer": 1,
+      "explanation": "he pastures his flock among the lilies",
+      "ref": "Song 6:3",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "In 7:10, what does she say is for her?",
+      "choices": ["His crown", "His vineyard", "His desire", "His silver"],
+      "answer": 2,
+      "explanation": "I belong to my beloved, and his desire is for me.",
+      "ref": "Song 7:10",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What do the friends call her when they ask her to come back?",
+      "choices": [
+        "Daughter of Zion",
+        "The Shulammite",
+        "Queen of Sheba",
+        "Rose of Sharon"
+      ],
+      "answer": 1,
+      "explanation": "Come back, come back, O Shulammite!",
+      "ref": "Song 6:13",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

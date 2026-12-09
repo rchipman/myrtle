@@ -1,0 +1,37 @@
+{
+  "id": "song-of-songs-chapter-6",
+  "book": "song-of-songs",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where has her beloved gone down to?",
+      "choices": ["The sea", "His garden", "The city gate", "The temple"],
+      "answer": 1,
+      "explanation": "My beloved has gone down to his garden",
+      "ref": "Song 6:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which city does he compare her beauty to, along with Jerusalem?",
+      "choices": ["Tirzah", "Samaria", "Damascus", "Tyre"],
+      "answer": 0,
+      "explanation": "You are as beautiful, my darling, as Tirzah",
+      "ref": "Song 6:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "What do the friends call her in 6:13?",
+      "choices": [
+        "The Shulammite",
+        "The bride of Lebanon",
+        "The rose",
+        "The queen"
+      ],
+      "answer": 0,
+      "explanation": "Come back, come back, O Shulammite!",
+      "ref": "Song 6:13"
+    }
+  ],
+  "status": "draft"
+}

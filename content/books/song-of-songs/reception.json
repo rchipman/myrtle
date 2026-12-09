@@ -1,0 +1,120 @@
+{
+  "book": "song-of-songs",
+  "status": "draft",
+  "intro": "The Song of Songs never names God, yet rabbis called it the holiest book of all, and monks preached on it for years. Some readers hear in it the love of God and his people. Others hear two young people in love. Many hear both.",
+  "entries": [
+    {
+      "id": "scrolls-at-qumran",
+      "era": "Dead Sea Scrolls",
+      "date": "about 30 BC to AD 50",
+      "who": "Scrolls from Qumran",
+      "tradition": "Jewish",
+      "text": "Four scrolls found near the Dead Sea hold pieces of the Song. One of them, 4Q107, leaves out some verses, so it may be a shorter version of the poem, or a copy made for a special use.",
+      "sources": ["wikipedia-4q107", "wikipedia-song-of-songs"]
+    },
+    {
+      "id": "rabbi-akiva",
+      "era": "Rabbinic",
+      "date": "about AD 100 to 135",
+      "who": "Rabbi Akiva",
+      "tradition": "Jewish",
+      "text": "When the rabbis asked whether the Song belonged in Scripture, Rabbi Akiva defended it as the holiest of all the Writings, a song of God and Israel. He also warned against singing it in taverns as if it were a common love song.",
+      "quote": {
+        "text": "all the Writings are holy, but Song of Songs is the Holy of Holies",
+        "source": "wikipedia-song-of-songs",
+        "where": "Mishnah Yadayim 3:5, as quoted on Wikipedia"
+      },
+      "sources": ["wikipedia-song-of-songs", "sefaria-rashi-song-1-1"]
+    },
+    {
+      "id": "origen",
+      "era": "Church fathers",
+      "date": "about AD 240",
+      "who": "Origen",
+      "tradition": "Other",
+      "text": "Origen of Alexandria wrote ten books on the Song and two sermons. He read the bride as the church and also as each believing soul, and the bridegroom as Christ. Christian readers followed his lead for more than a thousand years.",
+      "quote": {
+        "text": "Origen, whilst in his other books he has surpassed all others, has in the Song of Songs surpassed himself.",
+        "source": "jerome-preface-origen-song",
+        "where": "Jerome, preface to his translation of Origen’s homilies, AD 383"
+      },
+      "sources": ["jerome-preface-origen-song", "wikipedia-song-of-songs"]
+    },
+    {
+      "id": "theodore-of-mopsuestia",
+      "era": "Church fathers",
+      "date": "about AD 400, condemned in 553",
+      "who": "Theodore of Mopsuestia",
+      "tradition": "Orthodox",
+      "text": "Theodore, a bishop of the school of Antioch, read the Song only as a love poem, written by Solomon for the daughter of Pharaoh. Long after his death the Second Council of Constantinople (553) condemned his writings. His plain reading became the usual one among scholars from the 1700s on.",
+      "sources": [
+        "wikipedia-song-of-songs",
+        "wikipedia-theodore-of-mopsuestia",
+        "wikipedia-second-council-of-constantinople"
+      ]
+    },
+    {
+      "id": "the-targum",
+      "era": "Rabbinic",
+      "date": "about the 700s AD",
+      "who": "The Targum of the Song of Songs",
+      "tradition": "Jewish",
+      "text": "This Aramaic retelling, from the land of Israel, reads the Song as the story of Israel and God: the exodus, Mount Sinai, the golden calf, the temple, the exiles and the hope of the Messiah. The lovers’ longing becomes Israel’s longing for God.",
+      "sources": ["posen-targum-song-of-songs"]
+    },
+    {
+      "id": "rashi",
+      "era": "Medieval",
+      "date": "about 1100",
+      "who": "Rashi",
+      "tradition": "Jewish",
+      "text": "Rashi, the great teacher of Troyes in France, follows the rabbis: every “Solomon” in the Song means God, the King to whom peace belongs. He says the Song is the people of Israel singing to God, and he did not read it as a poem of human love.",
+      "sources": ["sefaria-rashi-song-1-1", "wikipedia-song-of-songs"]
+    },
+    {
+      "id": "bernard-of-clairvaux",
+      "era": "Medieval",
+      "date": "about 1135 to 1153",
+      "who": "Bernard of Clairvaux",
+      "tradition": "Catholic",
+      "text": "Bernard began preaching on the Song to his monks at Clairvaux in Advent 1135 and kept going until his death in 1153, in 86 sermons. He did not try to explain every verse. He used its warm words as a way into the soul’s love for God.",
+      "sources": ["churchlife-bernard-song", "wikipedia-bernard-of-clairvaux"]
+    },
+    {
+      "id": "martin-luther",
+      "era": "Reformation",
+      "date": "about 1530",
+      "who": "Martin Luther",
+      "tradition": "Protestant",
+      "text": "Luther set aside the readings about the soul. He called the Song a hymn of thanks to God for good and peaceful government, with Solomon praising God for his kingdom. Jarrett Carty notes that no one before or since has read it quite this way.",
+      "sources": ["carty-luther-song"]
+    },
+    {
+      "id": "palestrina",
+      "era": "Music",
+      "date": "about 1584",
+      "who": "Giovanni Pierluigi da Palestrina",
+      "tradition": "Catholic",
+      "text": "Palestrina set the Latin text of the Song in 29 motets for five voices, sung without instruments. They are among the best-loved works of Renaissance church music.",
+      "sources": ["wikipedia-song-of-songs"]
+    },
+    {
+      "id": "love-poetry",
+      "era": "Modern scholarship",
+      "date": "about the 1700s to today",
+      "who": "Modern scholars",
+      "tradition": "Critical",
+      "text": "Most modern scholars read the Song as poetry about human love. Many compare it with Egyptian love songs written about a thousand years earlier, with their gardens, “sister” and “brother” and longing at the door. Others still hold that God’s love is its deeper subject.",
+      "sources": ["wikipedia-song-of-songs", "noegel-egyptian-love-poetry"]
+    },
+    {
+      "id": "passover-and-sabbath",
+      "era": "Jewish practice",
+      "date": "about the 700s to the present day",
+      "who": "Synagogues at Passover and on Friday nights",
+      "tradition": "Jewish",
+      "text": "Many Jews read the Song at Passover, a custom first recorded in the 700s, as a picture of the love between God and Israel. Every Friday night the hymn Lekhah Dodi, written in Safed in the 1500s, welcomes the Sabbath as a bride with words from Song 7:11: “Come, my beloved.”",
+      "sources": ["wikipedia-song-of-songs", "wikipedia-lekhah-dodi"]
+    }
+  ]
+}

@@ -7462,6 +7462,175 @@
         "status": "draft"
       },
       "realms": ["Zhou Dynasty"]
+    },
+    {
+      "id": "egyptian-love-songs",
+      "title": "Egyptians write love songs",
+      "year": {
+        "from": -1300,
+        "to": -1150,
+        "certainty": "consensus",
+        "sources": ["noegel-egyptian-love-poetry"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Thebes (Deir el-Medina)",
+        "lat": 25.73,
+        "lon": 32.6,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Egyptian love poems survive in four papyrus collections, some fragments and one large inscribed potsherd, all from about 1300 to 1150 BC.",
+        "certainty": "consensus",
+        "sources": ["noegel-egyptian-love-poetry"]
+      },
+      "detail": "In these poems a young woman and a young man take turns speaking of their longing, and call each other “sister” and “brother” as loving names. They speak of locked doors, the first light of morning, gardens, perfume and love that makes one dizzy like wine. Many of the same pictures appear in the Song of Songs, so some scholars think Egyptian love songs shaped the biblical poem, while others think both drew on shared ways of speaking about love.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/egyptian-love-songs.webp",
+        "alt": "An Egyptian wall painting of seated women musicians clapping and playing a double flute.",
+        "title": "Musicians at a banquet, wall painting from the tomb-chapel of Nebamun, Thebes, about 1350 BC. British Museum",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funerary_banquet_of_Nebamun.jpg",
+        "status": "draft"
+      },
+      "realms": ["New Kingdom of Egypt"]
+    },
+    {
+      "id": "tyrian-purple",
+      "title": "Phoenicians make royal purple dye",
+      "year": {
+        "from": -1570,
+        "to": -1570,
+        "certainty": "debated",
+        "sources": ["wikipedia-tyrian-purple"]
+      },
+      "about": true,
+      "region": "Lebanon (Phoenicia)",
+      "location": {
+        "place": "Tyre",
+        "lat": 33.27,
+        "lon": 35.2,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Tyrian purple, a dye made from sea snails and named for the city of Tyre, may have been used by the Phoenicians as early as 1570 BC.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-tyrian-purple"]
+      },
+      "detail": "Making the dye took tens of thousands of snails and much hard work, so purple cloth was costly and became a mark of kings and the rich. Its color did not fade but grew brighter in the sun. The Song of Songs gives Solomon’s carriage a seat of purple cloth (3:10) and says the woman’s hair is like purple (7:5). Shells found on Crete suggest the Minoans may have made the dye even earlier.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/tyrian-purple.webp",
+        "alt": "A heap of spiny murex sea snail shells, the source of the ancient purple dye.",
+        "title": "Murex shells at Tyre, Lebanon",
+        "credit": "Roman Deckert, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MurexShells-MurexHotel-TyreSour_RomanDeckert082019.jpg",
+        "status": "draft"
+      },
+      "realms": ["Phoenicia"]
+    },
+    {
+      "id": "incense-trade-route",
+      "title": "Caravans carry myrrh and frankincense from Arabia",
+      "year": {
+        "from": -300,
+        "to": 200,
+        "certainty": "consensus",
+        "sources": ["wikipedia-incense-trade-route"]
+      },
+      "about": true,
+      "region": "Arabia to the Mediterranean",
+      "location": {
+        "place": "Petra",
+        "lat": 30.33,
+        "lon": 35.44,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The land trade in incense from South Arabia to the Mediterranean flourished from about the 200s BC to the AD 100s.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-incense-trade-route"]
+      },
+      "detail": "Camel caravans carried frankincense and myrrh north from South Arabia through kingdoms such as Saba to Petra and on to Gaza. The Nabataeans, who built Petra, grew rich by controlling the route. The Song of Songs is full of these costly spices: myrrh, frankincense, nard, saffron, cinnamon and aloes (4:14), and Solomon’s procession is “scented with myrrh and frankincense from all the spices of the merchant” (3:6).",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/incense-trade-route.webp",
+        "alt": "Stone ruins of the Nabataean town of Avdat on a desert hilltop.",
+        "title": "Avdat, a Nabataean town on the incense route in the Negev, Israel",
+        "credit": "Godot13, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Israel-2013-Avdat_02.jpg",
+        "status": "draft"
+      },
+      "realms": ["Sabaeans"]
+    },
+    {
+      "id": "theocritus-idylls",
+      "title": "Theocritus writes poems of shepherds in love",
+      "year": {
+        "from": -275,
+        "to": -260,
+        "certainty": "debated",
+        "sources": ["wikipedia-theocritus", "wikipedia-song-of-songs"]
+      },
+      "about": true,
+      "region": "Egypt (Alexandria)",
+      "location": {
+        "place": "Alexandria",
+        "lat": 31.2,
+        "lon": 29.92,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Theocritus, a Greek poet from Sicily who probably lived for a time in Alexandria under Ptolemy II, created Greek pastoral poetry.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-theocritus", "wikipedia-song-of-songs"]
+      },
+      "detail": "His Idylls are short poems about shepherds and country people who sing, compete and fall in love among flocks, springs and flowers. Scholars point out parallels between them and the Song of Songs, with its shepherd lover, flocks and lilies. Some take this as a clue that the Song was finished in the 200s BC, while others think both simply used old pictures of country love.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/theocritus-idylls.webp",
+        "alt": "A Roman marble portrait of a bearded man.",
+        "title": "Marble portrait traditionally identified as Theocritus (it may show Epicurus), 1st century AD. Louvre, Paris",
+        "credit": "Photo: Marie-Lan Nguyen, CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theocritus_Campana_Louvre_Ma227.jpg",
+        "status": "draft"
+      },
+      "realms": ["Ptolemaic Kingdom"]
+    },
+    {
+      "id": "sangam-love-poetry",
+      "title": "Tamil poets sing of love in the Sangam poems",
+      "year": {
+        "from": -300,
+        "to": 300,
+        "certainty": "debated",
+        "sources": ["wikipedia-sangam-literature"]
+      },
+      "about": true,
+      "region": "India",
+      "location": {
+        "place": "Madurai",
+        "lat": 9.93,
+        "lon": 78.12,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Most scholars place the Sangam period of early Tamil poetry between about 300 BC and about AD 300. Its poems are largely about love (akam) and war (puram).",
+        "certainty": "consensus",
+        "sources": ["wikipedia-sangam-literature"]
+      },
+      "detail": "The Sangam collection holds 2,381 poems by 473 poets, and about three quarters of them are akam, poems of love. Each is set in a landscape, such as mountains, pastoral forest, farmland by a river, the seashore or dry land, that fits its mood. Like the Song of Songs, they let the land itself speak of longing, meeting and waiting.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/sangam-love-poetry.webp",
+        "alt": "A bundle of long, narrow palm-leaf pages covered in small Tamil writing.",
+        "title": "Palm-leaf manuscript of old Tamil literature. U. V. Swaminatha Iyer Library, Chennai",
+        "credit": "Ms Sarah Welch, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palm-leaf_manuscript,_ancient_and_medieval_Tamil_literature_(partly_Sangam_era),_Languages_in_the_manuscript_Tamil_Telugu_Sanskrit,_Scripts_Grantha_Telugu_Tamil,_Hindu_Shaivism_monastery,_UVSL_589.jpg",
+        "status": "draft"
+      }
     }
   ]
 }

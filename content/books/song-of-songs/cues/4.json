@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:gilead"
+    },
+    {
+      "at": "8",
+      "to": "event:come-with-me-from-lebanon"
+    },
+    {
+      "at": "8",
+      "to": "name:lebanon"
+    },
+    {
+      "at": "9-16",
+      "to": "idea:a-garden-locked"
+    },
+    {
+      "at": "13-14",
+      "to": "word:nard"
+    },
+    {
+      "at": "14",
+      "to": "word:myrrh"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "How beautiful you are",
+      "notes": [
+        {
+          "at": "1",
+          "text": "Gilead is the hill country east of the Jordan. The tribes of Reuben and Gad chose it because it was good land for flocks (Numbers 32:1)."
+        },
+        {
+          "at": "4",
+          "text": "In Ezekiel, soldiers hung their shields on the walls of Tyre (Ezekiel 27:11). The picture is of a tall, proud tower, strong and splendid."
+        }
+      ]
+    },
+    {
+      "at": "8-16",
+      "title": "Come with me from Lebanon",
+      "notes": [
+        {
+          "at": "8",
+          "text": "Senir and Hermon are names for the high, snowy mountain in the far north, a wild place far from the towns."
+        },
+        {
+          "at": "15",
+          "text": "Snow on the Lebanon and Hermon ranges melts into cold springs and streams, the freshest water in the land."
+        }
+      ]
+    }
+  ]
+}

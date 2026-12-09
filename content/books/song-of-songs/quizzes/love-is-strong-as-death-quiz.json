@@ -1,0 +1,54 @@
+{
+  "id": "love-is-strong-as-death-quiz",
+  "idea": "love-is-strong-as-death",
+  "book": "song-of-songs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does she ask him to set her as a seal?",
+      "choices": [
+        "On his door",
+        "Over his heart",
+        "On his crown",
+        "On his sword"
+      ],
+      "answer": 1,
+      "explanation": "Set me as a seal over your heart",
+      "ref": "Song 8:6",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Love is as strong as what?",
+      "choices": ["A lion", "Death", "The sea", "A mountain"],
+      "answer": 1,
+      "explanation": "For love is as strong as death",
+      "ref": "Song 8:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What cannot quench love?",
+      "choices": ["Mighty waters", "Time", "Gold", "Distance"],
+      "answer": 0,
+      "explanation": "Mighty waters cannot quench love",
+      "ref": "Song 8:7",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does she say about her own vineyard?",
+      "choices": [
+        "It was sold",
+        "It is mine to give",
+        "It was burned",
+        "Her brothers own it"
+      ],
+      "answer": 1,
+      "explanation": "But my own vineyard is mine to give",
+      "ref": "Song 8:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

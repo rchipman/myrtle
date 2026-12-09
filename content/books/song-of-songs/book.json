@@ -1,0 +1,136 @@
+{
+  "id": "song-of-songs",
+  "osis": "Song",
+  "title": "Song of Songs",
+  "genre": "wisdom",
+  "bigIdea": "A woman and a man long for each other, lose each other in the night and find each other again. The poem says love is a gift to wait for, keep and treasure, as strong as death.",
+  "context": {
+    "author": {
+      "text": "The first line calls it “Solomon’s Song of Songs,” and Solomon appears in it as a king on his wedding day. But the poem never says who wrote it, and the Hebrew words for “Solomon’s” can mean by, for or about him. Readers differ.",
+      "certainty": "debated",
+      "refs": ["Song 1:1", "Song 3:7-11", "Song 8:11-12"],
+      "sources": ["wikipedia-song-of-songs", "wikipedia-solomon"],
+      "positions": [
+        {
+          "label": "Solomon wrote it",
+          "text": "Jewish and Christian tradition long held that King Solomon wrote it. First Kings 4:32 says he wrote 1,005 songs, and this was counted as the best of them.",
+          "sources": ["wikipedia-song-of-songs", "wikipedia-solomon"]
+        },
+        {
+          "label": "Written for or about Solomon",
+          "text": "Some read the first line as a dedication: a song in honor of Solomon, or one set in his court, written by a poet whose name is lost.",
+          "sources": ["wikipedia-song-of-songs"]
+        },
+        {
+          "label": "A later collection",
+          "text": "Many modern scholars think it was gathered much later from love songs, perhaps over a long time, with Solomon as a figure in the poems rather than their author.",
+          "sources": ["wikipedia-song-of-songs"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The Song tells no clear story. Its voices move between the countryside and Jerusalem: vineyards and pastures, a garden with spices, city streets at night, and the king’s wedding procession, with places from En-gedi to Lebanon and Damascus.",
+      "certainty": "scripture",
+      "refs": ["Song 1:14", "Song 3:2", "Song 3:6-11", "Song 4:8", "Song 7:4"]
+    },
+    "date": {
+      "text": "If Solomon wrote it, it comes from about 970 to 931 BC. Since the 1800s most scholars have placed it much later, about the 3rd century BC, because its Hebrew shows Aramaic influence. Guesses run from the 10th to the 2nd century BC.",
+      "certainty": "debated",
+      "refs": ["Song 1:1"],
+      "sources": ["wikipedia-song-of-songs", "wikipedia-solomon"],
+      "positions": [
+        {
+          "label": "Solomon’s reign",
+          "text": "On the traditional view, the Song comes from Solomon’s court, about 970 to 931 BC. Some scholars point out that the old capital Tirzah sits beside Jerusalem in 6:4, which fits an early date.",
+          "sources": ["wikipedia-song-of-songs", "wikipedia-song-of-songs-6"]
+        },
+        {
+          "label": "The Persian or Greek period",
+          "text": "Most modern scholars date it about the 3rd century BC, after the exile, from its late Hebrew, its Aramaic touches and a Persian word for an orchard, pardes (4:13).",
+          "sources": ["wikipedia-song-of-songs", "wikipedia-achaemenid-empire"]
+        },
+        {
+          "label": "Old songs, gathered late",
+          "text": "Others think older love songs were collected and edited over centuries, so no single date fits every part. Some doubt the language really requires a late date.",
+          "sources": ["wikipedia-song-of-songs"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Four Dead Sea Scrolls hold pieces of the Song (4Q106, 4Q107, 4Q108 and 6Q6), copied about 30 BC to AD 50. One of them, 4Q107, skips some verses, so it may be a shorter version. The full Hebrew is in the Leningrad Codex of 1008. The Aleppo Codex has lost the Song from 3:11 on since 1947.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-song-of-songs",
+        "wikipedia-4q107",
+        "wikipedia-song-of-songs-1",
+        "wikipedia-song-of-songs-8",
+        "wikipedia-leningrad-codex",
+        "wikipedia-aleppo-codex"
+      ]
+    }
+  },
+  "storyPlace": "kingdom",
+  "readingMinutes": 12,
+  "arcs": [
+    {
+      "id": "draw-me-after-you",
+      "title": "Draw me after you",
+      "range": "Song 1:1-2:7",
+      "summary": "A young woman longs for the man she loves. She is dark from working in the vineyards, and the two praise each other in pictures of flowers, doves and cedar beams. Then comes the first charge: do not stir up love too soon.",
+      "era": "kingdom"
+    },
+    {
+      "id": "arise-my-love",
+      "title": "Arise, my love",
+      "range": "Song 2:8-3:5",
+      "summary": "He comes leaping over the hills and calls her out into the spring. At night she searches the city streets for him, finds him and will not let him go.",
+      "era": "kingdom"
+    },
+    {
+      "id": "the-wedding-day",
+      "title": "The wedding day",
+      "range": "Song 3:6-5:1",
+      "summary": "King Solomon’s procession comes up from the wilderness on his wedding day. The man praises his bride from head to toe and calls her a garden locked up, and she invites him in.",
+      "era": "kingdom"
+    },
+    {
+      "id": "i-opened-but-he-was-gone",
+      "title": "I opened, but he was gone",
+      "range": "Song 5:2-6:3",
+      "summary": "He knocks at night, but when she opens the door he is gone. She searches again, the watchmen beat her, and she tells the daughters of Jerusalem why her beloved is like no one else.",
+      "era": "kingdom"
+    },
+    {
+      "id": "come-back-o-shulammite",
+      "title": "Come back, O Shulammite",
+      "range": "Song 6:4-8:4",
+      "summary": "He praises her again as bright as the dawn. They call to the Shulammite as she dances, and she invites her beloved out to the fields and vineyards in the spring.",
+      "era": "kingdom"
+    },
+    {
+      "id": "love-is-strong-as-death",
+      "title": "Love is strong as death",
+      "range": "Song 8:5-14",
+      "summary": "She asks him to set her as a seal on his heart, for love is as strong as death and no flood can put it out. The poem ends with her brothers, a vineyard, and one last call: come away.",
+      "era": "kingdom"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Song 1:5-6",
+      "Song 2:7",
+      "Song 2:10-13",
+      "Song 2:16",
+      "Song 3:1-5",
+      "Song 3:6-11",
+      "Song 4:12-5:1",
+      "Song 5:2-8",
+      "Song 6:3",
+      "Song 8:6-7"
+    ],
+    "people": ["solomon"],
+    "places": ["jerusalem", "engedi", "lebanon", "tirzah"],
+    "themes": ["love", "creation"]
+  },
+  "status": "draft"
+}

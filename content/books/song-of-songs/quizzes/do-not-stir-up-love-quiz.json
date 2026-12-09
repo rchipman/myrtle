@@ -1,0 +1,45 @@
+{
+  "id": "do-not-stir-up-love-quiz",
+  "idea": "do-not-stir-up-love",
+  "book": "song-of-songs",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many times does the woman give the charge not to stir up love?",
+      "choices": ["Once", "Twice", "Three times", "Seven times"],
+      "answer": 2,
+      "explanation": "Do not arouse or awaken love until the time is right.",
+      "ref": "Song 8:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "By what animals does she make her friends promise?",
+      "choices": [
+        "Lions and leopards",
+        "Gazelles and does of the field",
+        "Doves and sparrows",
+        "Sheep and goats"
+      ],
+      "answer": 1,
+      "explanation": "I adjure you by the gazelles and does of the field",
+      "ref": "Song 2:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "When should love be awakened?",
+      "choices": [
+        "At sunrise",
+        "At the harvest",
+        "Until the time is right",
+        "Never"
+      ],
+      "answer": 2,
+      "explanation": "Do not arouse or awaken love until the time is right.",
+      "ref": "Song 2:7",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

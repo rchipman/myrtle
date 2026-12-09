@@ -1,0 +1,42 @@
+{
+  "id": "song-of-songs-chapter-5",
+  "book": "song-of-songs",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does she say about her sleep in 5:2?",
+      "choices": [
+        "I sleep, but my heart is awake",
+        "I could not sleep at all",
+        "I slept until morning",
+        "I dreamed of the sea"
+      ],
+      "answer": 0,
+      "explanation": "I sleep, but my heart is awake.",
+      "ref": "Song 5:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the watchmen take from her?",
+      "choices": ["Her ring", "Her cloak", "Her lamp", "Her shoes"],
+      "answer": 1,
+      "explanation": "they took away my cloak",
+      "ref": "Song 5:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does she finish, “This is my beloved…”?",
+      "choices": [
+        "…and this is my friend",
+        "…and this is my king",
+        "…and he is gone",
+        "…and he is mine alone"
+      ],
+      "answer": 0,
+      "explanation": "This is my beloved, and this is my friend",
+      "ref": "Song 5:16"
+    }
+  ],
+  "status": "draft"
+}

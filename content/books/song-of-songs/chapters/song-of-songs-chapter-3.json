@@ -1,0 +1,42 @@
+{
+  "id": "song-of-songs-chapter-3",
+  "book": "song-of-songs",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did she meet on their rounds of the city?",
+      "choices": [
+        "The priests",
+        "The watchmen",
+        "The merchants",
+        "The shepherds"
+      ],
+      "answer": 1,
+      "explanation": "I encountered the watchmen on their rounds of the city",
+      "ref": "Song 3:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whose carriage is it that comes up from the wilderness?",
+      "choices": ["Pharaoh’s", "Solomon’s", "David’s", "The queen’s"],
+      "answer": 1,
+      "explanation": "Behold, it is Solomon’s carriage",
+      "ref": "Song 3:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What was the day of Solomon’s wedding called?",
+      "choices": [
+        "The day of the Lord",
+        "The day of his heart’s rejoicing",
+        "The day of the harvest",
+        "The day of rest"
+      ],
+      "answer": 1,
+      "explanation": "the day of his heart’s rejoicing",
+      "ref": "Song 3:11"
+    }
+  ],
+  "status": "draft"
+}
