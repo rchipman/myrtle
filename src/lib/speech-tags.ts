@@ -58,6 +58,8 @@ export type VerseSpeech = {
   speaker?: string;
   /** The speaker's index id ("lord" for God), for the read-along's speaker. */
   who?: string;
+  /** A stand-in sketch for a speaker named only by a label ("the crowd"). */
+  portrait?: string;
   divine?: "god" | "jesus";
 };
 

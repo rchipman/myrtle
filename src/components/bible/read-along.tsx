@@ -537,7 +537,9 @@ export function ReadAlong({
       key: `${s.who ?? ""}|${name}`,
       name,
       kind: known?.kind ?? "person",
-      ...(known?.portrait && { portrait: known.portrait }),
+      ...((known?.portrait ?? s.portrait) && {
+        portrait: known?.portrait ?? s.portrait,
+      }),
       ...((s.divine || known?.divine) && { divine: true }),
     };
   }

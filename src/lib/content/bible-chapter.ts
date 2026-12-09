@@ -24,7 +24,7 @@ import { isVisible } from "./load";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { atlasBookHref } from "@/lib/atlas-href";
 import { getContent, toEntityView } from "./site-content";
-import { nameStandInKind, standIn } from "@/lib/art";
+import { nameStandInKind, speakerStandInKind, standIn } from "@/lib/art";
 import { chapterEra, featuredIn, nameWhere } from "./name-reach";
 import type { EraId } from "@/lib/story";
 import {
@@ -122,7 +122,17 @@ function chapterSpeech(
   for (const [v, list] of speechByVerse(quotes, lengths, (id) =>
     id === "lord" ? "God" : nameEntry(id)?.name,
   ))
-    out.set(v, [...(out.get(v) ?? []), ...list]);
+    out.set(v, [
+      ...(out.get(v) ?? []),
+      ...list.map((s) => {
+        // a speaker named only by a label gets the sketch for their kind
+        const p =
+          !s.who && s.speaker
+            ? standIn(speakerStandInKind(s.speaker, book))
+            : undefined;
+        return p ? { ...s, portrait: p } : s;
+      }),
+    ]);
   return out;
 }
 

@@ -127,9 +127,96 @@ function beingStandIn(id: string): PlaceholderKind {
   if (ADVERSARIES.has(id)) return "adversary";
   if (GRECO_ROMAN_GODS.has(id)) return "idol-greco-roman";
   // the LORD is never pictured but by a hand; the bronze serpent is a thing
-  if (id === "lord") return "concept";
+  // the LORD, and Azazel (a name the scapegoat goes to, not a figure)
+  if (id === "lord" || id === "azazel") return "concept";
   if (id === "nehushtan") return "artifact";
   return "idol-canaanite";
+}
+
+/**
+ * A stand-in for a speaker the tagged speech names only by a label ("the
+ * crowd", "the chief priests and elders", "an angel of the Lord", "the
+ * serpent"): Rob, 2026-12-09, groups that speak and crowds get a medallion.
+ * By the label's words and the book's era; undefined for God, Scripture,
+ * the Holy Spirit and labels too loose to picture ("you, Israel").
+ */
+export function speakerStandInKind(
+  label: string,
+  book: string,
+): PlaceholderKind | undefined {
+  const nt = NT_BOOKS.has(book);
+  const first = book === "Gen";
+  // God, the Spirit and Scripture have no figure; nor do "you" and "those who"
+  if (
+    /^(God\b|the LORD\b|the Lord\b|the (Holy )?Spirit\b|the wisdom of God|Scripture|the psalmist|the Book|you\b|those\b|people speaking|God’s|God's)/.test(
+      label,
+    )
+  )
+    return undefined;
+  const l = label.toLowerCase();
+  const has = (re: RegExp) => re.test(l);
+  if (has(/seraph|cherub|living creature/)) return "heavenly-creature";
+  if (
+    has(
+      /\bangels?\b|man clothed in linen|man with the measuring|holy one|watcher|commander of the lord/,
+    )
+  )
+    return "angel";
+  if (has(/\bdevil\b|\bsatan\b/)) return "adversary";
+  if (has(/unclean (spirit|demon)|evil spirit|\bdemons?\b|demon-possessed/))
+    return "unclean-spirit";
+  if (has(/\bserpent\b/)) return "serpent";
+  if (has(/donkey/)) return "donkey";
+  if (has(/^(a |the )?voice\b/)) return "voice";
+  if (has(/^wisdom$|^you, to wisdom/)) return "wisdom";
+  if (
+    has(
+      /^(the )?(daughter (of )?)?(zion|jerusalem|babylon|my people|the city)$|^zion,/,
+    )
+  )
+    return "city-woman";
+  if (has(/shepherds?\b/)) return "shepherds";
+  if (has(/\b(beggar|blind|lame|lepers?|paralyzed|crippled)\b/))
+    return nt ? "beggar" : "man";
+  if (has(/chief priests|council|sanhedrin|elders of the jews|jewish elders/))
+    return "sanhedrin";
+  if (has(/\belders\b/)) return nt ? "sanhedrin" : "elders";
+  if (has(/high priest/)) return nt ? "priest-first-century" : "priest";
+  if (has(/\b(priests|levites)\b/))
+    return nt ? "priest-first-century" : "priest";
+  if (has(/\b(crowds?|multitude|the people|all the people|men of the city)\b/))
+    return nt ? "crowd-first-century" : "crowd";
+  if (has(/\b(israelites|israel|judah|people of)\b/))
+    return nt ? "crowd-first-century" : "crowd";
+  if (has(/philistines/)) return "group-sea-peoples";
+  if (has(/egyptians/)) return "group-egyptian";
+  if (has(/chaldeans|babylonians|assyrians/)) return "group-mesopotamian";
+  if (
+    has(/\b(disciples|apostles|pharisees|sadducees|jews|believers|brothers)\b/)
+  )
+    return nt ? "group-first-century" : "group-israelite";
+  if (has(/centurion|soldiers?\b/)) return nt ? "soldier-roman" : "soldier";
+  if (has(/\bqueen\b/)) return "queen";
+  if (has(/\bking\b/)) return "king";
+  if (has(/prophets?\b|man of god|diviners/)) return "prophet";
+  if (has(/commander|captain|warriors?\b/)) return "soldier";
+  if (has(/official|governor|steward|scribe|clerk|eunuch/)) return "official";
+  const woman = has(
+    /\b(woman|women|daughters?|mother|wife|widow|girl|maid|bride|medium)\b/,
+  );
+  if (woman)
+    return nt ? "woman-first-century" : first ? "woman-patriarchs" : "woman";
+  if (
+    has(/\b(men|servants|sailors|spies|sons|mourners|tribal heads|survivors)\b/)
+  )
+    return nt ? "group-first-century" : "group-israelite";
+  if (
+    has(
+      /\b(man|father|son|servant|master|landowner|owner|keeper|watchman|bridegroom|teacher|messenger|amalekite|person|expert|horseman|survivor|someone|anyone)\b/,
+    )
+  )
+    return nt ? "man-first-century" : first ? "man-patriarchs" : "man";
+  return undefined;
 }
 
 /**

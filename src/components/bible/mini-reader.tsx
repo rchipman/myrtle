@@ -365,7 +365,9 @@ export function MiniReader() {
     const voice: NonNullable<MiniScene["voice"]> = {
       name,
       kind: known?.kind ?? "person",
-      ...(known?.portrait && { portrait: known.portrait }),
+      ...((known?.portrait ?? s.portrait) && {
+        portrait: known?.portrait ?? s.portrait,
+      }),
       ...((s.divine || known?.divine) && { divine: true }),
       ...(s.who === "lord" && { god: true }),
       ...(s === now_ && { speaking: true }),
