@@ -1,0 +1,37 @@
+{
+  "id": "a-corinth-pavement-names-erastus",
+  "title": "A Corinth pavement names an Erastus",
+  "claim": {
+    "text": "In Romans, written from Corinth, Paul sends greetings from “Erastus, the city treasurer.” In 1929 archaeologists in Corinth uncovered a paving stone whose Latin says that Erastus laid the pavement at his own expense, in return for being made aedile, an official in charge of streets and markets. Whether he is the same man is debated.",
+    "certainty": "debated",
+    "refs": ["Rom 16:23"],
+    "sources": ["wikipedia-erastus-of-corinth"],
+    "positions": [
+      {
+        "label": "Probably the same man",
+        "text": "Some scholars think the date of the stone and the rare name make it likely that this is the Erastus Paul knew.",
+        "sources": ["wikipedia-erastus-of-corinth"]
+      },
+      {
+        "label": "Probably someone else",
+        "text": "Others note that the stone may date to the second century and that the Greek word in Romans may mean a lower office than aedile.",
+        "sources": ["wikipedia-erastus-of-corinth"]
+      }
+    ]
+  },
+  "tags": {
+    "passages": ["Rom 16:23", "Acts 19:22"],
+    "people": ["paul"],
+    "places": ["corinth"]
+  },
+  "from": "/read/1-corinthians/i-follow-paul",
+  "status": "draft",
+  "image": {
+    "src": "/art/facts/erastus-inscription.webp",
+    "alt": "A long gray paving stone set in the ground with large Latin capital letters carved across it, partly worn.",
+    "title": "The Erastus inscription near the theater of ancient Corinth",
+    "credit": "Photo: Rduncan2, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erastus_stone_at_Theater_of_Corinth.jpg",
+    "status": "draft"
+  }
+}

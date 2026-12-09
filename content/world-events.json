@@ -8755,6 +8755,209 @@
         "status": "draft"
       },
       "realms": ["Kingdom of Aksum"]
+    },
+    {
+      "id": "king-of-na-gold-seal",
+      "title": "A Han emperor sends a gold seal to Japan",
+      "year": {
+        "from": 57,
+        "to": 57,
+        "certainty": "consensus",
+        "sources": ["wikipedia-king-of-na-gold-seal"]
+      },
+      "about": false,
+      "region": "Japan",
+      "location": {
+        "place": "Shikanoshima island, Fukuoka",
+        "lat": 33.66,
+        "lon": 130.3,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Book of the Later Han records that in the year 57 the emperor Guangwu gave a seal to an envoy from Na, a small kingdom in Japan. A gold seal that matches the record was found by a farmer on Shikanoshima island in 1784.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-king-of-na-gold-seal"]
+      },
+      "detail": "The seal is a small square of solid gold with a coiled snake for a handle. Its five characters name the king of Na of Wa, under the Han. It is one of the earliest written records of Japan and is now a National Treasure in the Fukuoka City Museum.",
+      "status": "draft",
+      "image": {
+        "alt": "A small square seal of gold with a coiled snake handle on top, set on a plain stand.",
+        "title": "The King of Na gold seal, Han dynasty, Fukuoka City Museum",
+        "credit": "Public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_of_Na_gold_seal.jpg",
+        "src": "/art/world/king-of-na-gold-seal.webp",
+        "status": "draft"
+      },
+      "realms": ["Han Dynasty"]
+    },
+    {
+      "id": "nero-becomes-emperor",
+      "title": "Nero becomes emperor of Rome",
+      "year": {
+        "from": 54,
+        "to": 54,
+        "certainty": "consensus",
+        "sources": ["wikipedia-nero"]
+      },
+      "about": false,
+      "region": "Italy",
+      "location": {
+        "place": "Rome",
+        "lat": 41.89,
+        "lon": 12.49,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Nero became Roman emperor in the year 54 at the age of 16, after the death of his adoptive father Claudius. Ancient writers say his mother Agrippina poisoned Claudius, though modern historians are less sure.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-nero"]
+      },
+      "detail": "His early years were guided by the philosopher Seneca, brother of Gallio, the governor Paul met in Corinth. Later Nero turned to cruelty and blamed the Christians of Rome for the great fire of 64. He died in 68, and Christian tradition holds that Paul and Peter were put to death during his reign.",
+      "status": "draft",
+      "image": {
+        "alt": "A worn bronze face of a young man, broken away at the top and sides.",
+        "title": "Bronze portrait of Nero from the first years of his reign, Capitoline Museums, Rome",
+        "credit": "Photo: Marie-Lan Nguyen, CC BY 2.5, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nero_Musei_Capitolini_MC2825.jpg",
+        "src": "/art/world/nero-becomes-emperor.webp",
+        "status": "draft"
+      },
+      "realms": ["Roman Empire"]
+    },
+    {
+      "id": "rome-and-parthia-fight-over-armenia",
+      "title": "Rome and Parthia fight over Armenia",
+      "year": {
+        "from": 58,
+        "to": 63,
+        "certainty": "consensus",
+        "sources": ["wikipedia-roman-parthian-war-of-58-63"]
+      },
+      "about": false,
+      "region": "Armenia",
+      "location": {
+        "place": "Artaxata, Armenia",
+        "lat": 39.96,
+        "lon": 44.55,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "From 58 to 63, Rome and the Parthian Empire fought over who would control the kingdom of Armenia. The Roman general Corbulo took the Armenian capital, but in the end both sides agreed that the Parthian prince Tiridates would rule as king, crowned by Nero.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-roman-parthian-war-of-58-63"]
+      },
+      "detail": "Tiridates was the brother of the Parthian king Vologases I. In 66 he traveled to Rome and received his crown from Nero in a grand ceremony. The deal kept a fragile peace between the two great powers for about fifty years.",
+      "status": "draft",
+      "image": {
+        "alt": "A silver coin showing the side view of a bearded king with long curled hair and a band around his head.",
+        "title": "Silver tetradrachm of the Parthian king Vologases I, minted at Seleucia",
+        "credit": "Photo: Classical Numismatic Group, CC BY-SA 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetradrachm_of_Vologases_I,_minted_at_Seleucia.jpg",
+        "src": "/art/world/rome-and-parthia-fight-over-armenia.webp",
+        "status": "draft"
+      },
+      "realms": ["Roman Empire", "Parthian Empire"]
+    },
+    {
+      "id": "arikamedu",
+      "title": "Roman goods reach a port in southern India",
+      "year": {
+        "from": -100,
+        "to": 100,
+        "certainty": "debated",
+        "sources": ["wikipedia-arikamedu"]
+      },
+      "about": true,
+      "region": "Southern India",
+      "location": {
+        "place": "Arikamedu, near Puducherry",
+        "lat": 11.9,
+        "lon": 79.82,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Arikamedu, on the east coast of India, was a trading port in the first centuries BC and AD. Archaeologists have found Roman pottery and wine jars there, signs of trade that reached across the Indian Ocean from the Roman world.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-arikamedu"]
+      },
+      "detail": "The British archaeologist Mortimer Wheeler dug there in 1945 and found red Roman tableware made in Italy. The port also made beads and fine cloth. Its trade with the Mediterranean ran through the Red Sea ports of Roman Egypt.",
+      "status": "draft",
+      "image": {
+        "alt": "Ruined brick walls stand among green trees at the end of a dirt path, with a few visitors in front of them.",
+        "title": "The archaeological site of Arikamedu, Puducherry",
+        "credit": "Photo: Karthik Easvur, CC BY-SA 4.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arikamedu_wide_angle.jpg",
+        "src": "/art/world/arikamedu.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "ban-chao-in-the-western-regions",
+      "title": "Ban Chao leads Han China into Central Asia",
+      "year": {
+        "from": 73,
+        "to": 102,
+        "certainty": "consensus",
+        "sources": ["wikipedia-ban-chao"]
+      },
+      "about": false,
+      "region": "Central Asia",
+      "location": {
+        "place": "Kashgar, Xinjiang",
+        "lat": 39.47,
+        "lon": 75.99,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Beginning in the year 73, the Han general Ban Chao spent almost thirty years winning back control of the oasis cities of the Tarim Basin, along the Silk Road. In 97 he sent an envoy, Gan Ying, west toward the Roman Empire.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-ban-chao"]
+      },
+      "detail": "Ban Chao came from a family of historians: his brother Ban Gu and sister Ban Zhao wrote the Book of Han. Gan Ying reached the shores of the Persian Gulf or the Black Sea but turned back, so Rome and China never met face to face.",
+      "status": "draft",
+      "image": {
+        "alt": "A tall stone statue of a bearded man in long robes stands on a high base against a blue sky.",
+        "title": "Modern statue of Ban Chao in Kashgar, China",
+        "credit": "Photo: John Hill, CC BY-SA 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_commemorating_Ban_Chao,_Kashgar.jpg",
+        "src": "/art/world/ban-chao-in-the-western-regions.webp",
+        "status": "draft"
+      },
+      "realms": ["Han Dynasty"]
+    },
+    {
+      "id": "neros-canal-at-corinth",
+      "title": "Nero tries to cut a canal at Corinth",
+      "year": {
+        "from": 67,
+        "to": 67,
+        "certainty": "consensus",
+        "sources": ["wikipedia-corinth-canal"]
+      },
+      "about": false,
+      "region": "Greece",
+      "location": {
+        "place": "Isthmus of Corinth",
+        "lat": 37.93,
+        "lon": 22.98,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In the year 67 Nero began digging a canal across the Isthmus of Corinth, breaking the ground himself with a golden shovel. Thousands of prisoners from the Jewish war were sent to dig, but the work stopped when Nero died the next year.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-corinth-canal", "wikipedia-nero"]
+      },
+      "detail": "Ships had long been dragged across the isthmus on a stone roadway called the Diolkos. The canal was finally cut between 1881 and 1893, partly along the line Nero's workers had begun.",
+      "status": "draft",
+      "image": {
+        "alt": "An aerial view of the narrow neck of land between two gulfs of blue sea, with mountains beyond.",
+        "title": "The Isthmus of Corinth from the air, 2018",
+        "credit": "Photo: Wolfgang Moroder, CC BY-SA 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corinth_Canal_Greece_aerial_view.jpg",
+        "src": "/art/world/neros-canal-at-corinth.webp",
+        "status": "draft"
+      },
+      "realms": ["Roman Empire"]
     }
   ]
 }
