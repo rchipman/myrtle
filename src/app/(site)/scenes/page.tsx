@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { cn } from "@/lib/cn";
+import { ScenePreview } from "@/components/myrtle/scene-preview";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { sceneUses } from "@/lib/content/chapter-scenes";
 import {
@@ -208,28 +208,7 @@ function Section({
       <ul className="grid gap-x-8 gap-y-10 sm:grid-cols-2">
         {scenes.map((s) => (
           <li key={s.kind} id={s.kind} className="scroll-mt-24">
-            <div
-              className={
-                s.bands.length > 1 ? "grid grid-cols-3 gap-1" : undefined
-              }
-            >
-              {s.bands.map((b) => (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  key={b}
-                  src={`/art/atlas/band-${b}.webp`}
-                  alt=""
-                  loading="lazy"
-                  width={1584}
-                  height={672}
-                  // the painted strip along the foot, not the bare paper above it
-                  className={cn(
-                    "w-full object-cover object-bottom mix-blend-multiply",
-                    s.bands.length > 1 ? "aspect-[3/2]" : "aspect-[3/1]",
-                  )}
-                />
-              ))}
-            </div>
+            <ScenePreview name={s.name} bands={s.bands} />
             <h3 className="mt-2 font-reading text-lg font-medium">{s.name}</h3>
             <Where uses={s.where} />
           </li>
