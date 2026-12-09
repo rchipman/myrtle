@@ -1,0 +1,50 @@
+{
+  "id": "a-good-soldier-quiz",
+  "idea": "a-good-soldier",
+  "book": "2-timothy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom should Timothy entrust what he heard from Paul?",
+      "choices": [
+        "Only his own family",
+        "The rulers of Ephesus",
+        "Faithful men who will be qualified to teach others",
+        "No one at all"
+      ],
+      "answer": 2,
+      "explanation": "“entrust these to faithful men who will be qualified to teach others as well”",
+      "ref": "2Tim 2:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "When does a competitor receive the crown?",
+      "choices": [
+        "When he is the youngest",
+        "When he pays the judges",
+        "When he runs alone",
+        "When he competes according to the rules"
+      ],
+      "answer": 3,
+      "explanation": "“a competitor does not receive the crown unless he competes according to the rules”",
+      "ref": "2Tim 2:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul say cannot be chained?",
+      "choices": [
+        "The word of God",
+        "Paul himself",
+        "The church at Rome",
+        "The soldiers who guard him"
+      ],
+      "answer": 0,
+      "explanation": "“But the word of God cannot be chained!”",
+      "ref": "2Tim 2:9",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

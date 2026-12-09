@@ -1,0 +1,50 @@
+{
+  "id": "guard-the-treasure-quiz",
+  "idea": "guard-the-treasure",
+  "book": "2-timothy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul tell Timothy not to be ashamed of?",
+      "choices": [
+        "His family in Lystra",
+        "His young age",
+        "His Greek father",
+        "The testimony of our Lord, or of Paul His prisoner"
+      ],
+      "answer": 3,
+      "explanation": "“So do not be ashamed of the testimony of our Lord, or of me, His prisoner.”",
+      "ref": "2Tim 1:8",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which two men in the province of Asia does Paul name among those who deserted him?",
+      "choices": [
+        "Phygelus and Hermogenes",
+        "Lois and Eunice",
+        "Luke and Mark",
+        "Prisca and Aquila"
+      ],
+      "answer": 0,
+      "explanation": "“including Phygelus and Hermogenes”",
+      "ref": "2Tim 1:15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Onesiphorus do when he arrived in Rome?",
+      "choices": [
+        "Went straight to the emperor",
+        "Searched diligently until he found Paul",
+        "Opened a school",
+        "Sailed on to Spain"
+      ],
+      "answer": 1,
+      "explanation": "“he searched diligently until he found me”",
+      "ref": "2Tim 1:17",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

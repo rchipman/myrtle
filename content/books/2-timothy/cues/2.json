@@ -1,0 +1,108 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "idea:a-good-soldier"
+    },
+    {
+      "at": "3",
+      "to": "thing",
+      "title": "A soldier's life",
+      "text": "Roman soldiers signed on for about 25 years. They could not legally marry while serving and were expected to put the army before everything else."
+    },
+    {
+      "at": "5",
+      "to": "thing",
+      "title": "According to the rules",
+      "text": "Athletes at the Olympic Games swore an oath before a statue of Zeus that they had trained for ten months and would not cheat."
+    },
+    {
+      "at": "8",
+      "to": "name:david"
+    },
+    {
+      "at": "9",
+      "to": "event:paul-a-prisoner-in-rome"
+    },
+    {
+      "at": "11",
+      "to": "thing",
+      "title": "A trustworthy saying",
+      "text": "This is the fourth of five trustworthy sayings in the letters to Timothy and Titus. The lines come in pairs, like a short poem or hymn."
+    },
+    {
+      "at": "14-26",
+      "to": "idea:an-unashamed-workman"
+    },
+    {
+      "at": "17",
+      "to": "name:hymenaeus"
+    },
+    {
+      "at": "17",
+      "to": "name:philetus"
+    },
+    {
+      "at": "17",
+      "to": "thing",
+      "title": "Gangrene",
+      "text": "Gangrene is flesh that dies and spreads to the healthy flesh around it. Greek doctors knew it well and wrote about how to treat it."
+    },
+    {
+      "at": "19",
+      "to": "name:moses"
+    },
+    {
+      "at": "19",
+      "to": "name:korah"
+    },
+    {
+      "at": "20",
+      "to": "thing",
+      "title": "Gold, silver, wood and clay",
+      "text": "A rich Roman house had silver dishes for guests and cheap clay pots for scraps and waste. Both were useful, but not for the same jobs."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Soldier, athlete, farmer",
+      "summary": "Writing from Rome, Paul tells Timothy to pass the teaching on to faithful people who can teach others. Like a soldier, an athlete and a farmer, Timothy must work hard and endure.",
+      "place": "rome",
+      "cast": ["paul", "timothy"]
+    },
+    {
+      "at": "8-13",
+      "title": "The word is not chained",
+      "summary": "Paul, chained like a criminal in Rome, reminds Timothy of Jesus Christ, raised from the dead and descended from David. Paul's chains cannot stop God's word, and Christ remains faithful.",
+      "place": "rome",
+      "cast": ["paul", "timothy", "jesus", "david"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Paul says he endures everything for the sake of the elect, so that they too will be saved."
+        }
+      ]
+    },
+    {
+      "at": "14-19",
+      "title": "A firm foundation",
+      "summary": "Paul warns Timothy that in Ephesus Hymenaeus and Philetus are teaching that the resurrection is past, and some believe them. But God's foundation stands, because the Lord knows his own.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy", "hymenaeus", "philetus"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "The first saying on the seal comes from Moses' words during Korah's rebellion."
+        }
+      ]
+    },
+    {
+      "at": "20-26",
+      "title": "Vessels for honor",
+      "summary": "From Rome, Paul tells Timothy to be like a clean dish ready for its master's use. He must flee youthful passions and gently correct those who oppose him, so they may repent.",
+      "place": "rome",
+      "cast": ["paul", "timothy"]
+    }
+  ]
+}

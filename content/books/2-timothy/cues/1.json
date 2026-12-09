@@ -1,0 +1,132 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:apostle"
+    },
+    {
+      "at": "1",
+      "to": "event:paul-a-prisoner-in-rome"
+    },
+    {
+      "at": "2",
+      "to": "name:timothy"
+    },
+    {
+      "at": "1-7",
+      "to": "idea:sincere-faith"
+    },
+    {
+      "at": "3",
+      "to": "thing",
+      "title": "Night and day",
+      "text": "Paul says he serves God with a clear conscience, as his ancestors did. He sees his faith in Christ as the faith of Israel, not a new religion."
+    },
+    {
+      "at": "5",
+      "to": "name:lois"
+    },
+    {
+      "at": "5",
+      "to": "name:eunice"
+    },
+    {
+      "at": "6",
+      "to": "word:laying-on-of-hands"
+    },
+    {
+      "at": "8",
+      "to": "thing",
+      "title": "The Lord's prisoner",
+      "text": "A Roman prisoner often depended on friends for food and clothing. Visiting him could bring suspicion, so standing by a prisoner took courage."
+    },
+    {
+      "at": "8-18",
+      "to": "idea:guard-the-treasure"
+    },
+    {
+      "at": "10",
+      "to": "word:parousia"
+    },
+    {
+      "at": "11",
+      "to": "word:apostle"
+    },
+    {
+      "at": "12",
+      "to": "thing",
+      "title": "What I have entrusted",
+      "text": "The Greek word is a banking and legal term for a deposit left in someone's keeping, which the keeper must hand back safe and whole."
+    },
+    {
+      "at": "15",
+      "to": "name:asia"
+    },
+    {
+      "at": "15",
+      "to": "event:asia-deserts-paul"
+    },
+    {
+      "at": "15",
+      "to": "name:phygelus"
+    },
+    {
+      "at": "15",
+      "to": "name:hermogenes"
+    },
+    {
+      "at": "16",
+      "to": "name:onesiphorus"
+    },
+    {
+      "at": "17",
+      "to": "event:onesiphorus-searches-rome"
+    },
+    {
+      "at": "18",
+      "to": "name:ephesus"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "To my beloved child",
+      "summary": "About AD 64 to 67, Paul writes from prison in Rome to Timothy, his beloved child in the faith, far away in Ephesus. He greets him with grace, mercy and peace from God.",
+      "place": "rome",
+      "cast": ["paul", "timothy", "jesus"]
+    },
+    {
+      "at": "3-7",
+      "title": "Fan into flame",
+      "summary": "From his cell in Rome, Paul remembers Timothy's tears and his family's faith, from his grandmother Lois to his mother Eunice. He urges Timothy to stir up God's gift, because God gives power, not fear.",
+      "place": "rome",
+      "cast": ["paul", "timothy", "lois", "eunice"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Paul laid hands on Timothy, and 1 Timothy says the elders did too. The two may be the same event."
+        }
+      ]
+    },
+    {
+      "at": "8-14",
+      "title": "Not ashamed",
+      "summary": "Paul, chained in Rome, asks Timothy not to be ashamed of the gospel or of him, but to share in suffering. God saved us by grace, and Timothy must guard the good teaching he was given.",
+      "place": "rome",
+      "cast": ["paul", "timothy", "jesus"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Paul says Christ has abolished death and brought life and immortality to light."
+        }
+      ]
+    },
+    {
+      "at": "15-18",
+      "title": "Deserted, and found",
+      "summary": "Paul tells Timothy that everyone in Asia has turned away from him, Phygelus and Hermogenes too. Only Onesiphorus came to Rome, searched until he found Paul, and was not ashamed of his chains.",
+      "place": "rome",
+      "cast": ["paul", "phygelus", "hermogenes", "onesiphorus"]
+    }
+  ]
+}

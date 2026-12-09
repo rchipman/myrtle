@@ -1,0 +1,50 @@
+{
+  "id": "sincere-faith-quiz",
+  "idea": "sincere-faith",
+  "book": "2-timothy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who does Paul say first had the sincere faith that is now in Timothy?",
+      "choices": [
+        "His grandmother Lois and his mother Eunice",
+        "His father and grandfather",
+        "Peter and John",
+        "The elders at Ephesus"
+      ],
+      "answer": 0,
+      "explanation": "“which first dwelt in your grandmother Lois and your mother Eunice”",
+      "ref": "2Tim 1:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul tell Timothy to fan into flame?",
+      "choices": [
+        "The fire on the altar",
+        "The gift of God",
+        "His anger at false teachers",
+        "The lamps of the church"
+      ],
+      "answer": 1,
+      "explanation": "“fan into flame the gift of God”",
+      "ref": "2Tim 1:6",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What kind of spirit does Paul say God has NOT given us?",
+      "choices": [
+        "A spirit of power",
+        "A spirit of love",
+        "A spirit of fear",
+        "A spirit of self-control"
+      ],
+      "answer": 2,
+      "explanation": "“For God has not given us a spirit of fear”",
+      "ref": "2Tim 1:7",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

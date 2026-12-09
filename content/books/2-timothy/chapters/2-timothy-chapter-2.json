@@ -1,0 +1,42 @@
+{
+  "id": "2-timothy-chapter-2",
+  "book": "2-timothy",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who should be the first to partake of the crops?",
+      "choices": [
+        "The landowner",
+        "The hardworking farmer",
+        "The tax collector",
+        "The soldier"
+      ],
+      "answer": 1,
+      "explanation": "“The hardworking farmer should be the first to partake of the crops.”",
+      "ref": "2Tim 2:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "Jesus Christ is descended from whom, according to verse 8?",
+      "choices": ["Moses", "Levi", "David", "Elijah"],
+      "answer": 2,
+      "explanation": "“descended from David”",
+      "ref": "2Tim 2:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul tell Timothy to flee?",
+      "choices": [
+        "The city of Rome",
+        "The elders",
+        "The Scriptures",
+        "Youthful passions"
+      ],
+      "answer": 3,
+      "explanation": "“Flee from youthful passions”",
+      "ref": "2Tim 2:22"
+    }
+  ],
+  "status": "draft"
+}

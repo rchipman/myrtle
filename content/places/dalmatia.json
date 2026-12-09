@@ -1,0 +1,33 @@
+{
+  "kind": "place",
+  "id": "dalmatia",
+  "name": "Dalmatia",
+  "say": {
+    "respell": "dal-MAY-shuh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Δαλματία",
+    "translit": "Dalmatia"
+  },
+  "placeholder": "place-roman",
+  "summary": "A Roman region on the eastern coast of the Adriatic Sea, in today's Croatia and its neighbors. Titus went there while Paul was in prison in Rome.",
+  "claims": [
+    {
+      "text": "Titus left Paul in Rome and went to Dalmatia.",
+      "certainty": "scripture",
+      "refs": ["2Tim 4:10"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Tim 4:10"],
+    "people": ["titus", "paul"]
+  },
+  "location": {
+    "lat": 43.812761,
+    "lon": 16.218756,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "eunice",
+  "name": "Eunice",
+  "say": {
+    "respell": "YOO-niss"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Εὐνίκη",
+    "translit": "Eunikē",
+    "meaning": "good victory"
+  },
+  "placeholder": "woman-first-century",
+  "summary": "Timothy's mother, a Jewish believer married to a Greek. Paul says her sincere faith, and her mother Lois's before her, now lives in Timothy, who knew the Scriptures from infancy.",
+  "claims": [
+    {
+      "text": "Paul says the sincere faith in Timothy dwelt first in his grandmother Lois and his mother Eunice.",
+      "certainty": "scripture",
+      "refs": ["2Tim 1:5"]
+    },
+    {
+      "text": "Timothy's mother was a Jewish woman who believed, and his father was a Greek.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:1"]
+    },
+    {
+      "text": "Eunice is named only in 2 Timothy 1:5. Writers such as Albert Barnes linked her to Timothy's knowing the Scriptures from infancy (3:15).",
+      "certainty": "consensus",
+      "sources": ["wikipedia-eunice-biblical-figure"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Tim 1:5", "Acts 16:1", "2Tim 3:15"],
+    "people": ["timothy", "lois", "paul"],
+    "places": ["lystra"]
+  },
+  "status": "draft"
+}

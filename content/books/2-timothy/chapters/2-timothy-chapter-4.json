@@ -1,0 +1,42 @@
+{
+  "id": "2-timothy-chapter-4",
+  "book": "2-timothy",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Paul leave his cloak?",
+      "choices": [
+        "With Luke in Rome",
+        "With Titus in Crete",
+        "With Lydia in Philippi",
+        "With Carpus at Troas"
+      ],
+      "answer": 3,
+      "explanation": "“bring the cloak that I left with Carpus at Troas”",
+      "ref": "2Tim 4:13"
+    },
+    {
+      "id": "q2",
+      "prompt": "Who did great harm to Paul?",
+      "choices": [
+        "Alexander the coppersmith",
+        "Erastus",
+        "Tychicus",
+        "Eubulus"
+      ],
+      "answer": 0,
+      "explanation": "“Alexander the coppersmith did great harm to me.”",
+      "ref": "2Tim 4:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "Before what season does Paul ask Timothy to come?",
+      "choices": ["Summer", "Winter", "Passover", "Harvest"],
+      "answer": 1,
+      "explanation": "“Make every effort to come to me before winter.”",
+      "ref": "2Tim 4:21"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,226 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "word:parousia"
+    },
+    {
+      "at": "1-22",
+      "to": "idea:i-have-finished-the-race"
+    },
+    {
+      "at": "3",
+      "to": "word:itching-ears"
+    },
+    {
+      "at": "4",
+      "to": "thing",
+      "title": "Myths",
+      "text": "Greek cities were full of stories about gods and heroes. Paul warns that some will leave the truth for stories that please them."
+    },
+    {
+      "at": "6",
+      "to": "word:drink-offering"
+    },
+    {
+      "at": "8",
+      "to": "word:crown-of-righteousness"
+    },
+    {
+      "at": "10",
+      "to": "name:demas"
+    },
+    {
+      "at": "10",
+      "to": "event:demas-leaves-for-thessalonica"
+    },
+    {
+      "at": "10",
+      "to": "name:crescens"
+    },
+    {
+      "at": "10",
+      "to": "event:crescens-goes-to-galatia"
+    },
+    {
+      "at": "10",
+      "to": "name:titus"
+    },
+    {
+      "at": "10",
+      "to": "name:dalmatia"
+    },
+    {
+      "at": "10",
+      "to": "event:titus-goes-to-dalmatia"
+    },
+    {
+      "at": "11",
+      "to": "name:luke"
+    },
+    {
+      "at": "11",
+      "to": "name:mark"
+    },
+    {
+      "at": "12",
+      "to": "name:tychicus"
+    },
+    {
+      "at": "12",
+      "to": "event:tychicus-sent-to-ephesus"
+    },
+    {
+      "at": "13",
+      "to": "name:carpus"
+    },
+    {
+      "at": "13",
+      "to": "event:cloak-left-at-troas"
+    },
+    {
+      "at": "13",
+      "to": "word:parchment"
+    },
+    {
+      "at": "14",
+      "to": "name:alexander"
+    },
+    {
+      "at": "14",
+      "to": "thing",
+      "title": "Alexander the coppersmith",
+      "text": "An Alexander was handed over to Satan in 1 Timothy, and another spoke in the riot at Ephesus in Acts. We do not know whether any of them are the same man."
+    },
+    {
+      "at": "16",
+      "to": "event:paul-first-defense"
+    },
+    {
+      "at": "17",
+      "to": "thing",
+      "title": "The lion's mouth",
+      "text": "Calvin noted that many took the lion to mean Nero. Others read it as a picture of deadly danger, as in the Psalms."
+    },
+    {
+      "at": "19",
+      "to": "name:priscilla"
+    },
+    {
+      "at": "19",
+      "to": "name:aquila"
+    },
+    {
+      "at": "19",
+      "to": "name:onesiphorus"
+    },
+    {
+      "at": "20",
+      "to": "name:erastus"
+    },
+    {
+      "at": "20",
+      "to": "event:erastus-stays-at-corinth"
+    },
+    {
+      "at": "20",
+      "to": "name:trophimus"
+    },
+    {
+      "at": "20",
+      "to": "event:trophimus-left-sick-at-miletus"
+    },
+    {
+      "at": "21",
+      "to": "name:linus"
+    },
+    {
+      "at": "21",
+      "to": "name:claudia"
+    },
+    {
+      "at": "21",
+      "to": "name:pudens"
+    },
+    {
+      "at": "21",
+      "to": "name:eubulus"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Preach the word",
+      "summary": "Paul, in prison in Rome, solemnly charges Timothy before God and Christ to preach the word in every season. A time is coming when people with itching ears will turn from the truth to myths.",
+      "place": "rome",
+      "cast": ["paul", "timothy", "jesus"]
+    },
+    {
+      "at": "6-8",
+      "title": "Poured out",
+      "summary": "Expecting to die soon in Rome, Paul says he is being poured out like a drink offering. He has fought the good fight, finished the race and kept the faith, and a crown is waiting for him.",
+      "place": "rome",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Paul says the crown is not only for him but for all who have longed for Christ's appearing."
+        }
+      ]
+    },
+    {
+      "at": "9-15",
+      "title": "Come quickly",
+      "summary": "Alone in Rome except for Luke, Paul asks Timothy to hurry to him. Demas has left, others are away on errands, and Paul wants Mark, his cloak, his scrolls and his parchments.",
+      "place": "rome",
+      "cast": [
+        "paul",
+        "luke",
+        "demas",
+        "crescens",
+        "titus",
+        "mark",
+        "tychicus",
+        "carpus",
+        "alexander"
+      ],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Paul once refused to take Mark on a journey (Acts 15:37-39). Now he calls Mark useful to him."
+        }
+      ]
+    },
+    {
+      "at": "16-18",
+      "title": "The Lord stood by me",
+      "summary": "Paul tells Timothy that at his first hearing in a Roman court no one stood with him. But the Lord stood by him and gave him strength, so the message was heard and he was rescued.",
+      "place": "rome",
+      "cast": ["paul"]
+    },
+    {
+      "at": "19-22",
+      "title": "Before winter",
+      "summary": "Paul ends his letter from Rome with greetings for Prisca, Aquila and Onesiphorus' household. He begs Timothy to come before winter, and Linus and others send greetings.",
+      "place": "rome",
+      "cast": [
+        "paul",
+        "timothy",
+        "priscilla",
+        "aquila",
+        "erastus",
+        "trophimus",
+        "eubulus",
+        "pudens",
+        "linus",
+        "claudia"
+      ],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Ships stopped sailing the Mediterranean in winter, so if Timothy waited too long he could not come until spring."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "thing",
+      "title": "The last days",
+      "text": "Many early Christians believed the last days began with Christ's coming. Paul describes them as dangerous times, already arriving in Timothy's own church."
+    },
+    {
+      "at": "1-17",
+      "to": "idea:all-scripture-is-god-breathed"
+    },
+    {
+      "at": "6",
+      "to": "thing",
+      "title": "Into households",
+      "text": "Teachers in the Greek world often found students and patrons in private homes. Paul warns of men who slip into homes and win over people burdened with sin."
+    },
+    {
+      "at": "8",
+      "to": "name:jannes"
+    },
+    {
+      "at": "8",
+      "to": "name:jambres"
+    },
+    {
+      "at": "8",
+      "to": "name:moses"
+    },
+    {
+      "at": "11",
+      "to": "name:antioch-acts-13-14"
+    },
+    {
+      "at": "11",
+      "to": "name:iconium"
+    },
+    {
+      "at": "11",
+      "to": "name:lystra"
+    },
+    {
+      "at": "11",
+      "to": "event:persecutions-at-antioch-iconium-lystra"
+    },
+    {
+      "at": "15",
+      "to": "name:timothy"
+    },
+    {
+      "at": "16",
+      "to": "word:god-breathed"
+    },
+    {
+      "at": "16",
+      "to": "thing",
+      "title": "Scripture in Timothy's day",
+      "text": "For Timothy, the Holy Scriptures he knew from childhood were the Jewish Scriptures, likely read in Greek. Later Christians applied Paul's words to the New Testament as well."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Terrible times",
+      "summary": "Paul warns Timothy in Ephesus that terrible times will come in the last days. Some people will look godly but deny God's power, opposing the truth as Jannes and Jambres opposed Moses.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy", "jannes", "jambres", "moses"]
+    },
+    {
+      "at": "10-13",
+      "title": "You know my life",
+      "summary": "Paul reminds Timothy of the persecutions he suffered in Antioch, Iconium and Lystra, the towns of Timothy's youth. Everyone who wants to live a godly life will be persecuted.",
+      "place": "lystra",
+      "cast": ["paul", "timothy"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Acts tells how Paul was stoned at Lystra and left for dead, then got up and went back into the city."
+        }
+      ]
+    },
+    {
+      "at": "14-17",
+      "title": "God-breathed",
+      "summary": "Paul tells Timothy to hold on to what he learned from childhood, in the Holy Scriptures his family taught him. All Scripture is God-breathed and equips God's servant for every good work.",
+      "place": "ephesus",
+      "cast": ["paul", "timothy"]
+    }
+  ]
+}

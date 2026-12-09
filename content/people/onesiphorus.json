@@ -1,0 +1,56 @@
+{
+  "kind": "person",
+  "id": "onesiphorus",
+  "name": "Onesiphorus",
+  "say": {
+    "respell": "oh-nee-SIF-oh-rus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ὀνησίφορος",
+    "translit": "Onēsiphoros",
+    "meaning": "bringing profit"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A believer from Ephesus who came to Rome, searched until he found Paul in prison, and was not ashamed of his chains. Paul prays for mercy on him and greets his household.",
+  "claims": [
+    {
+      "text": "Onesiphorus often refreshed Paul, was not ashamed of his chains, and searched diligently in Rome until he found him.",
+      "certainty": "scripture",
+      "refs": ["2Tim 1:16-17"]
+    },
+    {
+      "text": "Paul sends greetings to the household of Onesiphorus.",
+      "certainty": "scripture",
+      "refs": ["2Tim 4:19"]
+    },
+    {
+      "text": "Readers differ on whether Paul's prayer for Onesiphorus is a prayer for a man who had died.",
+      "certainty": "debated",
+      "sources": ["wikipedia-onesiphorus"],
+      "positions": [
+        {
+          "label": "He had died",
+          "text": "Because Paul speaks of him in the past tense and greets only his household, some scholars think he had died. Catholics cite 1:16-18, with 2 Maccabees 12:40-46, as an early example of prayer for the dead.",
+          "sources": ["wikipedia-onesiphorus"]
+        },
+        {
+          "label": "Not a prayer for the dead",
+          "text": "Some Protestants who oppose prayer for the dead reject this reading, and the passage does not say that he had died.",
+          "sources": ["wikipedia-onesiphorus"]
+        }
+      ]
+    },
+    {
+      "text": "Later tradition says Onesiphorus was martyred at Parium, in what is now northwest Turkey; the Orthodox count him among the Seventy sent out by Jesus.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-onesiphorus"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Tim 1:16-18", "2Tim 4:19"],
+    "people": ["paul", "timothy"],
+    "places": ["rome", "ephesus"]
+  },
+  "status": "draft"
+}

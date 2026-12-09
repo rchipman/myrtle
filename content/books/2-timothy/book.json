@@ -1,0 +1,149 @@
+{
+  "id": "2-timothy",
+  "osis": "2Tim",
+  "title": "2 Timothy",
+  "bigIdea": "Paul is in chains in Rome and expects to die soon. In his last letter he tells Timothy to be brave, guard the truth, hold on to the Scriptures and come to him before winter.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter names Paul as its writer and Timothy as the one who receives it. The church read it as Paul's last letter from early times, but since the 1800s many scholars have argued that a follower wrote it after Paul's death, in the form of a farewell. Others hold that Paul wrote it, perhaps with a secretary.",
+      "certainty": "debated",
+      "refs": ["2Tim 1:1-2", "2Tim 4:6-8"],
+      "sources": [
+        "wikipedia-second-epistle-to-timothy",
+        "wikipedia-pastoral-epistles",
+        "wikipedia-authorship-of-the-pauline-epistles"
+      ],
+      "positions": [
+        {
+          "label": "Paul wrote it",
+          "text": "The letter says it is from Paul and is full of personal news, names and requests. Some scholars who doubt 1 Timothy and Titus still think 2 Timothy is Paul's own. Jerome Murphy-O'Connor argued that Paul wrote 2 Timothy and that the other two letters were later modeled on it.",
+          "sources": [
+            "wikipedia-second-epistle-to-timothy",
+            "wikipedia-authorship-of-the-pauline-epistles"
+          ]
+        },
+        {
+          "label": "A follower wrote it after Paul's death",
+          "text": "Many critical scholars group all three Pastoral Letters together and date them between about 90 and 140, calling their writer the Pastor. Raymond Brown suggested that a follower who knew of Paul's last days wrote 2 Timothy as a farewell testament in his name.",
+          "sources": [
+            "wikipedia-second-epistle-to-timothy",
+            "wikipedia-pastoral-epistles"
+          ]
+        },
+        {
+          "label": "Paul through a secretary",
+          "text": "Some take a middle view: Paul, in prison, gave the letter's content to a secretary, as he did for other letters. That could explain both Paul's voice and the unusual words.",
+          "sources": [
+            "wikipedia-authorship-of-the-pauline-epistles",
+            "wikipedia-pastoral-epistles"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "Timothy, Paul's beloved child in the faith, who is probably still in Ephesus. Paul asks him to come to Rome quickly, before winter, and to bring Mark with him.",
+      "certainty": "scripture",
+      "refs": ["2Tim 1:2", "2Tim 4:9-13", "2Tim 4:21"],
+      "sources": ["wikipedia-second-epistle-to-timothy"]
+    },
+    "setting": {
+      "text": "Paul is a prisoner in Rome, chained like a criminal. Everyone in Asia has turned away from him, Demas has left, and only Luke is with him. He has had a first hearing and expects to die soon.",
+      "certainty": "scripture",
+      "refs": ["2Tim 1:15-17", "2Tim 2:9", "2Tim 4:6-17"],
+      "sources": ["wikipedia-second-epistle-to-timothy"]
+    },
+    "date": {
+      "text": "If Paul wrote it, it comes from his last imprisonment in Rome, about 64 to 67, shortly before his death under Nero. Scholars who think a follower wrote it usually place it between about 90 and 140.",
+      "certainty": "debated",
+      "refs": ["2Tim 4:6"],
+      "sources": [
+        "wikipedia-second-epistle-to-timothy",
+        "wikipedia-pastoral-epistles",
+        "wikipedia-paul-the-apostle"
+      ],
+      "positions": [
+        {
+          "label": "About 64 to 67",
+          "text": "Those who hold that Paul wrote it place it in a second Roman imprisonment, after his release from the first, just before his execution under Nero.",
+          "sources": [
+            "wikipedia-paul-the-apostle",
+            "wikipedia-second-epistle-to-timothy"
+          ]
+        },
+        {
+          "label": "About 90 to 140",
+          "text": "Many critical scholars date it, with 1 Timothy and Titus, between the end of the first century and the middle of the second.",
+          "sources": [
+            "wikipedia-second-epistle-to-timothy",
+            "wikipedia-pastoral-epistles"
+          ]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Papyrus 46, from about 200, does not include the letters to Timothy and Titus. The oldest full copies are in Codex Sinaiticus, from about 330 to 360, followed by Codex Alexandrinus and Codex Ephraemi in the 400s.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-second-epistle-to-timothy",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-papyrus-46"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 10,
+  "arcs": [
+    {
+      "id": "not-ashamed",
+      "title": "Not ashamed",
+      "range": "2Tim 1",
+      "summary": "Paul remembers Timothy's faith, handed down from his grandmother and mother, and urges him to fan God's gift into flame. He is not ashamed of his chains, and he thanks God for Onesiphorus, who found him in Rome when others turned away."
+    },
+    {
+      "id": "a-good-soldier",
+      "title": "A good soldier",
+      "range": "2Tim 2",
+      "summary": "Like a soldier, an athlete and a farmer, Timothy must work hard and endure. Paul is chained, but the word of God is not. Timothy must handle the word of truth with care and gently correct those who oppose him."
+    },
+    {
+      "id": "finish-the-race",
+      "title": "Finish the race",
+      "range": "2Tim 3-4",
+      "summary": "Hard times will come, but Timothy has the God-breathed Scriptures. Facing death, Paul says he has finished the race and kept the faith, and he asks Timothy to come to him before winter."
+    }
+  ],
+  "tags": {
+    "passages": ["2Tim 1-4"],
+    "people": [
+      "paul",
+      "timothy",
+      "jesus",
+      "lois",
+      "eunice",
+      "onesiphorus",
+      "hymenaeus",
+      "demas",
+      "luke",
+      "john-mark",
+      "titus",
+      "tychicus",
+      "priscilla",
+      "aquila",
+      "moses"
+    ],
+    "places": ["rome", "ephesus", "asia", "troas", "lystra"],
+    "themes": ["faith", "discipleship", "hope", "resurrection", "grace"],
+    "time": {
+      "from": 64,
+      "to": 140,
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-second-epistle-to-timothy",
+        "wikipedia-pastoral-epistles"
+      ],
+      "note": "About 64 to 67 if Paul wrote it; between about 90 and 140 if a follower did."
+    }
+  },
+  "status": "draft"
+}

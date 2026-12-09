@@ -1,0 +1,30 @@
+{
+  "id": "parchment",
+  "kind": "word",
+  "term": "parchments",
+  "forms": ["parchment"],
+  "summary": "Writing sheets made from animal skin. Paul asks Timothy to bring his scrolls, “especially the parchments.”",
+  "body": [
+    "Parchment is made from the skin of a sheep, goat or calf, scraped, stretched and dried until it is thin and smooth. It lasted longer than papyrus, which was made from reeds and could be written on both sides.",
+    "The Greek word in 2 Timothy 4:13 is membrana, borrowed from Latin, and it appears nowhere else in the New Testament. Nobody knows what Paul's parchments held. Guesses include copies of the Scriptures, his own notes, or blank sheets. By the 300s, great Bibles such as Codex Sinaiticus were written on parchment."
+  ],
+  "refs": ["2Tim 4:13"],
+  "claims": [
+    {
+      "text": "Paul asks Timothy to bring his scrolls, especially the parchments.",
+      "certainty": "scripture",
+      "refs": ["2Tim 4:13"]
+    },
+    {
+      "text": "The Greek word membrana is of Latin origin and means a written sheepskin, a parchment.",
+      "certainty": "consensus",
+      "sources": ["biblehub-strongs-3200"]
+    },
+    {
+      "text": "Codex Sinaiticus, from the 300s, is written on parchment.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex-sinaiticus"]
+    }
+  ],
+  "status": "draft"
+}
