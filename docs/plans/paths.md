@@ -115,6 +115,20 @@ of what happened. Counts below are content files that mention the topic.
   Gregorian calendar 0, Anno Domini 0. The outline below is written; the
   research is not.
 
+**Existing paths to revisit** (written 5 to 6 December, before many books
+were hydrated):
+
+- **The Whole Story**: its 8 Jesus sessions draw only on Mark, so the birth
+  and John are missing. Rewrite that arc from all four Gospels.
+- **Jesus in the Old Testament**: extend once Hebrews is done. Give
+  Bethlehem its own stop from Micah's idea, and consider Hosea 11:1,
+  Malachi's messenger and the kinsman-redeemer in Ruth.
+- **The Christmas Story** and **The Exodus**: fine. Christmas could link
+  Micah 5:2 to Micah's idea.
+- **How We Got the Bible**: revisit with Beyond, using the books' material
+  on Jerome and the Dead Sea Scrolls.
+- All of them get the arc build's scene, sound and narrator per session.
+
 ## Every path needs the same machinery first
 
 Built (6 December 2026): session ids are unique across every path, so sessions
