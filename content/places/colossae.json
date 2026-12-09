@@ -1,0 +1,43 @@
+{
+  "kind": "place",
+  "id": "colossae",
+  "name": "Colossae",
+  "say": {
+    "respell": "kuh-LOSS-ee"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Κολοσσαί",
+    "translit": "Kolossai"
+  },
+  "placeholder": "place-roman",
+  "summary": "A small town in the Lycus valley of the province of Asia, about 100 miles east of Ephesus, near Laodicea and Hierapolis. Paul wrote Colossians to the church there.",
+  "claims": [
+    {
+      "text": "Paul's letter to the Colossians is addressed to the saints and faithful brothers in Christ at Colossae.",
+      "certainty": "scripture",
+      "refs": ["Col 1:2"]
+    },
+    {
+      "text": "Epaphras, who brought the gospel to Colossae, worked hard for the believers there and in Laodicea and Hierapolis.",
+      "certainty": "scripture",
+      "refs": ["Col 1:7", "Col 4:12-13"]
+    },
+    {
+      "text": "Colossae was a city in the Lycus valley known for its springs. The mound of the old city near Honaz in Turkey has never been fully dug.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-colossae"]
+    }
+  ],
+  "tags": {
+    "passages": ["Col 1:2", "Col 4:12-13", "Col 4:16"],
+    "places": ["laodicea", "ephesus"]
+  },
+  "location": {
+    "lat": 37.78664,
+    "lon": 29.25994,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

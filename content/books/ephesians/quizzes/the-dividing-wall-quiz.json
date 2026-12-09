@@ -1,0 +1,59 @@
+{
+  "id": "the-dividing-wall-quiz",
+  "idea": "the-dividing-wall",
+  "book": "ephesians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Ephesians say Christ has torn down?",
+      "choices": [
+        "The walls of Jericho",
+        "The temple of Artemis",
+        "The dividing wall of hostility",
+        "The gates of Rome"
+      ],
+      "answer": 2,
+      "explanation": "He “has torn down the dividing wall of hostility.”",
+      "ref": "Eph 2:14",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Christ create out of Jews and Gentiles?",
+      "choices": [
+        "One new man",
+        "Two new nations",
+        "A new priesthood",
+        "A new kingdom of Israel"
+      ],
+      "answer": 0,
+      "explanation": "“To create in Himself one new man out of the two, thus making peace.”",
+      "ref": "Eph 2:15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is the cornerstone of God's household?",
+      "choices": ["Peter", "Paul", "Moses", "Christ Jesus"],
+      "answer": 3,
+      "explanation": "Built on the apostles and prophets, “with Christ Jesus Himself as the cornerstone.”",
+      "ref": "Eph 2:20",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why was Paul seized in the Jerusalem temple, according to Acts?",
+      "choices": [
+        "He refused to pay the temple tax",
+        "People thought he had brought a Gentile inside",
+        "He spoke in the Holy of Holies",
+        "He tore down the barrier"
+      ],
+      "answer": 1,
+      "explanation": "They thought Paul had brought Trophimus the Ephesian into the temple.",
+      "ref": "Acts 21:28-29",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

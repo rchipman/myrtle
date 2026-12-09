@@ -1,0 +1,54 @@
+{
+  "id": "saved-by-grace-quiz",
+  "idea": "saved-by-grace",
+  "book": "ephesians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Ephesians say the readers were in their trespasses and sins?",
+      "choices": ["Asleep", "Lost at sea", "In prison", "Dead"],
+      "answer": 3,
+      "explanation": "“You were dead in your trespasses and sins.”",
+      "ref": "Eph 2:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "God is “rich in” what?",
+      "choices": ["Gold", "Patience", "Mercy", "Wisdom"],
+      "answer": 2,
+      "explanation": "“God, who is rich in mercy, made us alive with Christ.”",
+      "ref": "Eph 2:4-5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why does Ephesians say salvation is “not by works”?",
+      "choices": [
+        "So that no one will work hard",
+        "So that no one can boast",
+        "So that the law is kept",
+        "So that the priests are honored"
+      ],
+      "answer": 1,
+      "explanation": "“Not by works, so that no one can boast.”",
+      "ref": "Eph 2:9",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Ephesians say believers were created in Christ Jesus to do?",
+      "choices": [
+        "Good works",
+        "Rule the nations",
+        "Keep the feasts",
+        "Build the temple"
+      ],
+      "answer": 0,
+      "explanation": "“We are God's workmanship, created in Christ Jesus to do good works.”",
+      "ref": "Eph 2:10",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

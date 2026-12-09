@@ -1,0 +1,37 @@
+{
+  "id": "ephesians-chapter-6",
+  "book": "ephesians",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which commandment does Ephesians call the first with a promise?",
+      "choices": [
+        "Do not steal",
+        "Honor your father and mother",
+        "Remember the Sabbath",
+        "Do not murder"
+      ],
+      "answer": 1,
+      "explanation": "“Honor your father and mother” is “the first commandment with a promise.”",
+      "ref": "Eph 6:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What piece of armor is salvation?",
+      "choices": ["The belt", "The helmet", "The shield", "The shoes"],
+      "answer": 1,
+      "explanation": "“Take the helmet of salvation.”",
+      "ref": "Eph 6:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom does Paul send to tell the readers how he is doing?",
+      "choices": ["Timothy", "Titus", "Silas", "Tychicus"],
+      "answer": 3,
+      "explanation": "“Tychicus, the beloved brother and faithful servant in the Lord, will tell you everything.”",
+      "ref": "Eph 6:21"
+    }
+  ],
+  "status": "draft"
+}

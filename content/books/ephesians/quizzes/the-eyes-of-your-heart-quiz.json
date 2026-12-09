@@ -1,0 +1,59 @@
+{
+  "id": "the-eyes-of-your-heart-quiz",
+  "idea": "the-eyes-of-your-heart",
+  "book": "ephesians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Paul pray will be enlightened?",
+      "choices": [
+        "The lamps of the temple",
+        "The eyes of your heart",
+        "The minds of the rulers",
+        "The pages of the law"
+      ],
+      "answer": 1,
+      "explanation": "“I ask that the eyes of your heart may be enlightened.”",
+      "ref": "Eph 1:18",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did God seat Christ after raising him from the dead?",
+      "choices": [
+        "On the throne of David in Jerusalem",
+        "In the temple of Artemis",
+        "Among the prophets of old",
+        "At His right hand in the heavenly realms"
+      ],
+      "answer": 3,
+      "explanation": "God “raised Him from the dead and seated Him at His right hand in the heavenly realms.”",
+      "ref": "Eph 1:20",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Ephesians call the church?",
+      "choices": ["His body", "His temple guard", "His army", "His school"],
+      "answer": 0,
+      "explanation": "The church “is His body, the fullness of Him who fills all in all.”",
+      "ref": "Eph 1:23",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did new believers in Ephesus burn, according to Acts?",
+      "choices": [
+        "The temple of Artemis",
+        "Their idols of silver",
+        "Their scrolls of magic",
+        "The city's tax records"
+      ],
+      "answer": 2,
+      "explanation": "Many who had practiced magic brought their scrolls together and burned them in public.",
+      "ref": "Acts 19:19",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

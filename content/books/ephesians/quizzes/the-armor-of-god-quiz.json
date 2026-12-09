@@ -1,0 +1,59 @@
+{
+  "id": "the-armor-of-god-quiz",
+  "idea": "the-armor-of-god",
+  "book": "ephesians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Our struggle is not against what?",
+      "choices": [
+        "Hunger and thirst",
+        "Wind and waves",
+        "Fire and sword",
+        "Flesh and blood"
+      ],
+      "answer": 3,
+      "explanation": "“Our struggle is not against flesh and blood.”",
+      "ref": "Eph 6:12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the sword of the Spirit?",
+      "choices": ["The cross", "The law of Moses", "The word of God", "Prayer"],
+      "answer": 2,
+      "explanation": "“The sword of the Spirit, which is the word of God.”",
+      "ref": "Eph 6:17",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the shield of faith put out?",
+      "choices": [
+        "The fires of the temple",
+        "The flaming arrows of the evil one",
+        "The lamps of the night",
+        "The anger of the rulers"
+      ],
+      "answer": 1,
+      "explanation": "“The shield of faith, with which you can extinguish all the flaming arrows of the evil one.”",
+      "ref": "Eph 6:16",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Paul call himself as he asks for prayer?",
+      "choices": [
+        "An ambassador in chains",
+        "A soldier of Rome",
+        "A prophet of Asia",
+        "A servant of Caesar"
+      ],
+      "answer": 0,
+      "explanation": "“The mystery of the gospel, for which I am an ambassador in chains.”",
+      "ref": "Eph 6:19-20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

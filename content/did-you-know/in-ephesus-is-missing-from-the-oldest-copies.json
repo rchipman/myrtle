@@ -1,0 +1,45 @@
+{
+  "id": "in-ephesus-is-missing-from-the-oldest-copies",
+  "title": "“In Ephesus” is missing from the oldest copies",
+  "claim": {
+    "text": "Most Bibles address the letter “to the saints in Ephesus”. But the words “in Ephesus” are not in Papyrus 46, one of the earliest copies of the letter, or in the best early manuscripts. Who the letter was first sent to is debated.",
+    "certainty": "debated",
+    "refs": ["Eph 1:1", "Col 4:16"],
+    "sources": ["wikipedia-epistle-to-the-ephesians", "wikipedia-ephesians-1"],
+    "positions": [
+      {
+        "label": "A letter for many churches",
+        "text": "Most scholars think it was a circular letter, meant to be passed around the churches of the province of Asia, with the place left open.",
+        "sources": ["wikipedia-epistle-to-the-ephesians"]
+      },
+      {
+        "label": "Sent to Laodicea",
+        "text": "Marcion's early collection called it the letter to the Laodiceans, and some link it to the letter from Laodicea in Colossians 4:16.",
+        "sources": [
+          "wikipedia-epistle-to-the-ephesians",
+          "tertullian-against-marcion-5"
+        ]
+      },
+      {
+        "label": "Sent to Ephesus",
+        "text": "Tertullian said the church's tradition was that it went to Ephesus, and the title in every later copy agrees.",
+        "sources": ["tertullian-against-marcion-5"]
+      }
+    ]
+  },
+  "tags": {
+    "passages": ["Eph 1:1", "Col 4:16"],
+    "people": ["paul"],
+    "places": ["ephesus", "laodicea"]
+  },
+  "from": "/read/ephesians/every-spiritual-blessing",
+  "status": "draft",
+  "image": {
+    "src": "/art/ideas/ephesians/papyrus-46-ephesians-6.webp",
+    "alt": "A brown, ragged papyrus page covered in rows of small Greek capital letters.",
+    "title": "Papyrus 46, about 200: Ephesians 6:8-18, University of Michigan",
+    "credit": "Image: University of Michigan, public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ann_Arbor,_University_of_Michigan_P.Mich.inv._6238_(Papyrus_46)_fol._157v_Eph_6,_8–18.jpg",
+    "status": "draft"
+  }
+}

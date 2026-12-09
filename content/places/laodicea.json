@@ -1,0 +1,66 @@
+{
+  "kind": "place",
+  "id": "laodicea",
+  "name": "Laodicea",
+  "say": {
+    "respell": "lay-OD-ih-SEE-uh"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Λαοδίκεια",
+    "translit": "Laodikeia"
+  },
+  "placeholder": "place-roman",
+  "summary": "A rich trading city in the Lycus valley of the province of Asia, a few miles from Colossae. Paul mentions a letter to the Laodiceans, and Revelation has a message for its church.",
+  "claims": [
+    {
+      "text": "Paul asks that Colossians be read in the church of the Laodiceans, and that the Colossians also read the letter from Laodicea.",
+      "certainty": "scripture",
+      "refs": ["Col 4:16"]
+    },
+    {
+      "text": "In Revelation, the risen Jesus calls the church in Laodicea lukewarm, neither hot nor cold.",
+      "certainty": "scripture",
+      "refs": ["Rev 3:14-16"]
+    },
+    {
+      "text": "An earthquake destroyed Laodicea in about the year 60, and its people rebuilt it with their own money.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-laodicea-on-the-lycus"]
+    },
+    {
+      "text": "Some scholars think the lost letter from Laodicea is our Ephesians, sent around to several churches.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-epistle-to-the-laodiceans",
+        "wikipedia-epistle-to-the-ephesians"
+      ],
+      "positions": [
+        {
+          "label": "It is Ephesians",
+          "text": "Marcion in the 2nd century called this letter the letter to the Laodiceans, and some modern scholars think a circular letter would have reached Laodicea.",
+          "sources": [
+            "wikipedia-epistle-to-the-ephesians",
+            "tertullian-against-marcion-5"
+          ]
+        },
+        {
+          "label": "A lost letter",
+          "text": "Others think Paul's letter to Laodicea is simply lost, and that Ephesians was sent to Ephesus, as church tradition held.",
+          "sources": ["wikipedia-epistle-to-the-laodiceans"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Col 4:13-16", "Rev 3:14-22"],
+    "places": ["colossae", "ephesus"]
+  },
+  "location": {
+    "lat": 37.835833,
+    "lon": 29.1075,
+    "confidence": "certain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

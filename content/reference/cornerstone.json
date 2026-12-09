@@ -1,0 +1,25 @@
+{
+  "id": "cornerstone",
+  "kind": "custom",
+  "term": "cornerstone",
+  "forms": ["cornerstones", "capstone"],
+  "summary": "The main stone at the corner of a building, set first so that every other stone lines up with it.",
+  "body": [
+    "Builders in the ancient world laid one large, carefully cut stone at the corner of a new wall. The rest of the building was measured from it, so if the cornerstone was true, the walls would be true as well.",
+    "Ephesians says the church is a building built on “the foundation of the apostles and prophets,” with Christ Jesus himself as “the cornerstone” (Ephesians 2:20). Peter and the Gospels use Psalm 118, where the stone the builders rejected becomes the cornerstone, to speak of Jesus too."
+  ],
+  "refs": ["Eph 2:20-22", "Ps 118:22", "1Pet 2:6-7", "Isa 28:16"],
+  "claims": [
+    {
+      "text": "Ephesians calls Christ Jesus the cornerstone of a household built on the apostles and prophets.",
+      "certainty": "scripture",
+      "refs": ["Eph 2:19-20"]
+    },
+    {
+      "text": "Psalm 118 says the stone the builders rejected has become the cornerstone, and 1 Peter applies it to Jesus.",
+      "certainty": "scripture",
+      "refs": ["Ps 118:22", "1Pet 2:7"]
+    }
+  ],
+  "status": "draft"
+}

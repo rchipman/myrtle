@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "thing",
+      "title": "The first commandment with a promise",
+      "text": "Honor your father and mother is the fifth of the Ten Commandments. In Exodus 20:12 and Deuteronomy 5:16 it comes with a promise of long life in the land."
+    },
+    {
+      "at": "5-9",
+      "to": "word:household-code"
+    },
+    {
+      "at": "10-17",
+      "to": "idea:the-armor-of-god"
+    },
+    {
+      "at": "18-20",
+      "to": "event:a-prisoner-in-rome"
+    },
+    {
+      "at": "21-22",
+      "to": "event:tychicus-is-sent"
+    },
+    {
+      "at": "23-24",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Children and slaves",
+      "place": "ephesus",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Colossians 4:1 also tells masters to treat their slaves justly, knowing they too have a Master in heaven."
+        }
+      ]
+    },
+    {
+      "at": "10-20",
+      "title": "The full armor of God",
+      "place": "ephesus",
+      "cast": ["paul", "satan"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Isaiah 11:5 says righteousness will be the belt around the waist of the coming king."
+        }
+      ]
+    },
+    {
+      "at": "21-24",
+      "title": "Tychicus and a blessing",
+      "place": "ephesus",
+      "cast": ["paul", "tychicus"]
+    }
+  ]
+}

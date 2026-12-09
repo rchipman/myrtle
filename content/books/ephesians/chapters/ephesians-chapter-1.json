@@ -1,0 +1,47 @@
+{
+  "id": "ephesians-chapter-1",
+  "book": "ephesians",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom is the letter addressed in most Bibles?",
+      "choices": [
+        "The church in Rome",
+        "The churches of Galatia",
+        "The saints in Ephesus",
+        "The saints in Philippi"
+      ],
+      "answer": 2,
+      "explanation": "“To the saints in Ephesus, the faithful in Christ Jesus.”",
+      "ref": "Eph 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Ephesians call the Holy Spirit in chapter 1?",
+      "choices": [
+        "The pledge of our inheritance",
+        "The cornerstone",
+        "The head of the church",
+        "The ruler of the air"
+      ],
+      "answer": 0,
+      "explanation": "The Spirit “is the pledge of our inheritance.”",
+      "ref": "Eph 1:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "God made Christ head over everything for whom?",
+      "choices": [
+        "The angels",
+        "The emperor",
+        "Israel's priests",
+        "The church"
+      ],
+      "answer": 3,
+      "explanation": "God “made Him head over everything for the church.”",
+      "ref": "Eph 1:22"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "word:sacrifice"
+    },
+    {
+      "at": "3-13",
+      "to": "idea:put-off-the-old-self"
+    },
+    {
+      "at": "14",
+      "to": "thing",
+      "title": "Wake up, O sleeper",
+      "text": "No Old Testament verse says exactly this, though it echoes Isaiah 60:1, Arise, shine. Many think it is a line from an early Christian song."
+    },
+    {
+      "at": "21-30",
+      "to": "idea:submit-to-one-another"
+    },
+    {
+      "at": "31-33",
+      "to": "word:mystery"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-20",
+      "title": "Children of light",
+      "place": "ephesus",
+      "cast": ["paul", "jesus"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "On the day of Pentecost, people mocked the Spirit-filled apostles as drunk on new wine (Acts 2:13)."
+        }
+      ]
+    },
+    {
+      "at": "21-33",
+      "title": "Wives and husbands",
+      "place": "ephesus",
+      "cast": ["paul", "jesus", "adam", "eve"],
+      "notes": [
+        {
+          "at": "31",
+          "text": "Jesus quotes the same verse from Genesis when asked about divorce, in Matthew 19:5."
+        }
+      ]
+    }
+  ]
+}

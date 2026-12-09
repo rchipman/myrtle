@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "tychicus",
+  "name": "Tychicus",
+  "say": {
+    "respell": "TIK-ih-kus"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Τυχικός",
+    "translit": "Tychikos"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A believer from the province of Asia who traveled with Paul and carried his letters. Ephesians and Colossians both say Paul sent him to bring news and encourage the church.",
+  "claims": [
+    {
+      "text": "Tychicus, from the province of Asia, was one of the men who traveled with Paul from Greece toward Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Acts 20:4"]
+    },
+    {
+      "text": "Paul calls Tychicus a beloved brother and faithful servant in the Lord, and sends him so that the readers will know how Paul is doing and be encouraged.",
+      "certainty": "scripture",
+      "refs": ["Eph 6:21-22", "Col 4:7-8"]
+    },
+    {
+      "text": "Later letters say Paul sent Tychicus to Ephesus and planned to send him or Artemas to Titus in Crete.",
+      "certainty": "scripture",
+      "refs": ["2Tim 4:12", "Titus 3:12"]
+    },
+    {
+      "text": "Because Ephesians and Colossians describe Tychicus's errand in almost the same words, many scholars think he carried both letters on one trip into Asia.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tychicus", "wikipedia-epistle-to-the-colossians"]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Acts 20:4",
+      "Eph 6:21-22",
+      "Col 4:7-8",
+      "2Tim 4:12",
+      "Titus 3:12"
+    ],
+    "people": ["paul"],
+    "places": ["ephesus", "colossae"]
+  },
+  "status": "draft"
+}

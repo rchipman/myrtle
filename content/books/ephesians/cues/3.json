@@ -1,0 +1,41 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "event:a-prisoner-in-rome"
+    },
+    {
+      "at": "2-6",
+      "to": "word:mystery"
+    },
+    {
+      "at": "8",
+      "to": "thing",
+      "title": "Less than the least",
+      "text": "In 1 Corinthians 15:9 Paul calls himself the least of the apostles, because he once persecuted the church. Here he goes further, less than the least of all the saints."
+    },
+    {
+      "at": "14-21",
+      "to": "idea:length-and-width-and-height-and-depth"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "The prisoner and the mystery",
+      "cast": ["paul"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Philemon 1 also opens with Paul as a prisoner of Christ Jesus."
+        }
+      ]
+    },
+    {
+      "at": "14-21",
+      "title": "On bended knee",
+      "place": "ephesus",
+      "cast": ["paul", "jesus"]
+    }
+  ]
+}

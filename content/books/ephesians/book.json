@@ -1,0 +1,132 @@
+{
+  "id": "ephesians",
+  "osis": "Eph",
+  "title": "Ephesians",
+  "bigIdea": "God's plan is to bring all things together in Christ. By grace, Jews and Gentiles become one body, so they should live as one: in love, at home and standing firm against evil.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter names Paul as its writer, a prisoner for the sake of the Gentiles. Church tradition always accepted that, but many modern scholars think a later follower of Paul wrote it in his name, partly because it is so close to Colossians.",
+      "certainty": "debated",
+      "refs": ["Eph 1:1", "Eph 3:1"],
+      "sources": [
+        "wikipedia-epistle-to-the-ephesians",
+        "wikipedia-authorship-of-the-pauline-epistles"
+      ],
+      "positions": [
+        {
+          "label": "Paul wrote it",
+          "text": "The letter says it is from Paul, and early writers such as Ignatius and Tertullian treated it as his. Harold Hoehner, who wrote a long defense of Paul as author, surveyed 279 commentaries from 1519 to 2001 and found that 54% held that Paul wrote it.",
+          "sources": [
+            "wikipedia-epistle-to-the-ephesians",
+            "tertullian-against-marcion-5"
+          ]
+        },
+        {
+          "label": "A follower wrote it",
+          "text": "Others point to its long sentences, new words and its close borrowing from Colossians. Raymond Brown estimated that about 80% of critical scholars think Paul did not write it, and scholars such as Edgar Goodspeed and C. L. Mitton argued for a later follower.",
+          "sources": [
+            "wikipedia-epistle-to-the-ephesians",
+            "wikipedia-authorship-of-the-pauline-epistles"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "Most Bibles read “to the saints in Ephesus,” but the words “in Ephesus” are missing from the oldest copies. The letter greets no one by name, though Paul had lived in Ephesus for more than two years. Who it was first sent to is debated.",
+      "certainty": "debated",
+      "refs": ["Eph 1:1", "Eph 1:15", "Eph 3:2", "Acts 19:10"],
+      "sources": ["wikipedia-epistle-to-the-ephesians", "wikipedia-papyrus-46"],
+      "positions": [
+        {
+          "label": "The church in Ephesus",
+          "text": "Church tradition, as Tertullian put it, held that the letter was sent to the Ephesians, and most later copies name Ephesus.",
+          "sources": [
+            "tertullian-against-marcion-5",
+            "wikipedia-epistle-to-the-ephesians"
+          ]
+        },
+        {
+          "label": "A circular letter",
+          "text": "Many scholars think it was meant to be passed around several churches in the province of Asia, perhaps with a blank for each place. Some link it to the letter from Laodicea in Colossians 4:16, and Marcion called it the letter to the Laodiceans.",
+          "sources": [
+            "wikipedia-epistle-to-the-ephesians",
+            "wikipedia-epistle-to-the-laodiceans"
+          ]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The writer is in chains, “an ambassador in chains,” and sends Tychicus to tell the readers how he is doing. Colossians says Tychicus brought that letter too, so the two letters may have traveled together.",
+      "certainty": "scripture",
+      "refs": ["Eph 3:1", "Eph 4:1", "Eph 6:20-22", "Col 4:7-9"]
+    },
+    "date": {
+      "text": "The date depends on who wrote it. Those who hold that Paul wrote it usually place it during his house arrest in Rome, about 60 to 62. Those who think a follower wrote it place it later in the first century.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-ephesians"],
+      "positions": [
+        {
+          "label": "About 60 to 62, from Rome",
+          "text": "Tradition says Paul wrote it while a prisoner in Rome, at about the same time as Colossians and Philemon.",
+          "sources": ["wikipedia-epistle-to-the-ephesians"]
+        },
+        {
+          "label": "About 70 to 100",
+          "text": "Scholars who think a follower wrote it date it after Paul's death, perhaps in the 70s or 80s, and some suggest it was written in Ephesus itself.",
+          "sources": ["wikipedia-epistle-to-the-ephesians"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "The oldest surviving copy of Ephesians is in Papyrus 46, a book of Paul's letters from about AD 200, where it comes between 2 Corinthians and Galatians. Papyrus 46 does not have the words “in Ephesus” in 1:1. The oldest complete copies are in Codex Vaticanus and Codex Sinaiticus, from the fourth century.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-epistle-to-the-ephesians",
+        "wikipedia-ephesians-1",
+        "wikipedia-papyrus-46",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 20,
+  "arcs": [
+    {
+      "id": "riches-in-christ",
+      "title": "Riches in Christ",
+      "range": "Eph 1-3",
+      "summary": "Paul praises God for every blessing in Christ and prays that the readers will see it. Gentiles, once far away, have been brought near. The wall is down, and Jews and Gentiles are one new people, a temple where God lives."
+    },
+    {
+      "id": "walk-worthy",
+      "title": "Walk worthy of the calling",
+      "range": "Eph 4-6",
+      "summary": "So live as one body, using the gifts Christ gives. Put off the old self and put on the new. Submit to one another at home, and stand firm in the full armor of God."
+    }
+  ],
+  "tags": {
+    "passages": ["Eph 1-6"],
+    "people": ["paul", "tychicus", "jesus", "adam", "eve", "satan"],
+    "places": ["ephesus", "asia", "rome", "colossae", "laodicea"],
+    "themes": [
+      "grace",
+      "faith",
+      "jews-and-gentiles",
+      "love",
+      "redemption",
+      "creation",
+      "kingdom-of-god",
+      "hope"
+    ],
+    "time": {
+      "from": 60,
+      "to": 100,
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-ephesians"],
+      "note": "About 60 to 62 if Paul wrote it in Rome; later in the first century if a follower wrote it."
+    }
+  },
+  "status": "draft"
+}

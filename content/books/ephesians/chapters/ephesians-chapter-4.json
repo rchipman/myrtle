@@ -1,0 +1,37 @@
+{
+  "id": "ephesians-chapter-4",
+  "book": "ephesians",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many baptisms does Paul say there are?",
+      "choices": ["Two", "Three", "One", "Seven"],
+      "answer": 2,
+      "explanation": "“One Lord, one faith, one baptism.”",
+      "ref": "Eph 4:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Which group is NOT among the gifts Christ gave in 4:11?",
+      "choices": ["Evangelists", "Kings", "Pastors and teachers", "Prophets"],
+      "answer": 1,
+      "explanation": "Christ gave “apostles... prophets... evangelists... pastors and teachers.”",
+      "ref": "Eph 4:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What should believers not grieve?",
+      "choices": [
+        "The Holy Spirit of God",
+        "Their parents",
+        "The angels",
+        "Their teachers"
+      ],
+      "answer": 0,
+      "explanation": "“Do not grieve the Holy Spirit of God, in whom you were sealed for the day of redemption.”",
+      "ref": "Eph 4:30"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:one-body-and-many-gifts"
+    },
+    {
+      "at": "8-10",
+      "to": "thing",
+      "title": "He descended",
+      "text": "Readers differ on where Christ went down: to the realm of the dead, to earth as a man, or in the Spirit at Pentecost to give gifts."
+    },
+    {
+      "at": "11-12",
+      "to": "word:apostle"
+    },
+    {
+      "at": "17-24",
+      "to": "idea:put-off-the-old-self"
+    },
+    {
+      "at": "26",
+      "to": "thing",
+      "title": "Be angry, yet do not sin",
+      "text": "These words are Psalm 4:4 as the Greek Old Testament words it. Many English Bibles of the psalm read, Tremble and do not sin."
+    },
+    {
+      "at": "30",
+      "to": "word:pledge"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "One body",
+      "place": "ephesus",
+      "cast": ["paul", "jesus"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Psalm 68 pictures God going up in triumph, followed by a train of captives."
+        }
+      ]
+    },
+    {
+      "at": "17-32",
+      "title": "The old self and the new",
+      "place": "ephesus",
+      "cast": ["paul", "satan"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "Speak truthfully to your neighbor comes from Zechariah 8:16."
+        }
+      ]
+    }
+  ]
+}
