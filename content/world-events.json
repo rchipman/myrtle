@@ -8958,6 +8958,197 @@
         "status": "draft"
       },
       "realms": ["Roman Empire"]
+    },
+    {
+      "id": "taejo-becomes-king-of-goguryeo",
+      "title": "A boy becomes king of Goguryeo in Korea",
+      "year": {
+        "from": 53,
+        "to": 53,
+        "certainty": "consensus",
+        "sources": ["wikipedia-taejo-of-goguryeo"]
+      },
+      "about": true,
+      "region": "Korea and Manchuria",
+      "location": {
+        "place": "Gungnae City, near Ji'an",
+        "lat": 41.12,
+        "lon": 126.18,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In about the year 53, a seven-year-old boy became King Taejo of Goguryeo, the northernmost of Korea's Three Kingdoms. During his long reign the young state grew and became a centrally ruled kingdom.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-taejo-of-goguryeo"]
+      },
+      "detail": "His mother ruled for him while he was a child. Old records give him a reign of 93 years, one of the longest claimed for any monarch, though historians doubt it. Goguryeo later held much of Korea and Manchuria for centuries.",
+      "status": "draft",
+      "image": {
+        "alt": "A painted hunting scene: riders on horseback draw bows at running deer and a tiger among wavy hills.",
+        "title": "Hunting scene from the Tomb of the Hunters, a Goguryeo tomb mural painted centuries after Taejo",
+        "credit": "Mural: unknown Goguryeo painter, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goguryeo_tomb_mural.jpg",
+        "src": "/art/world/taejo-becomes-king-of-goguryeo.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "thomas-lands-at-muziris",
+      "title": "Thomas lands in India, as tradition tells",
+      "year": {
+        "from": 50,
+        "to": 52,
+        "certainty": "debated",
+        "sources": ["wikipedia-thomas-the-apostle"]
+      },
+      "about": true,
+      "region": "Southern India",
+      "location": {
+        "place": "Muziris, near Kodungallur, Kerala",
+        "lat": 10.22,
+        "lon": 76.2,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Saint Thomas Christians of India hold that the apostle Thomas landed at Muziris on the coast of Kerala in about the year 52 and founded churches there. Historians still dispute whether he came.",
+        "certainty": "debated",
+        "sources": ["wikipedia-thomas-the-apostle"],
+        "positions": [
+          {
+            "label": "Thomas came to India",
+            "text": "The Saint Thomas Christians trace their churches to his landing at Muziris and his death at Mylapore, near Chennai.",
+            "sources": ["wikipedia-thomas-the-apostle"]
+          },
+          {
+            "label": "The visit is uncertain",
+            "text": "Many historians say the visit cannot be proved, though Muziris did trade with the Roman world, so travel there was possible.",
+            "sources": ["wikipedia-thomas-the-apostle"]
+          }
+        ]
+      },
+      "detail": "Muziris was a busy port of the Chera kingdom, trading pepper and spices with ships from Roman Egypt. Christians in Kerala name seven churches they say Thomas founded. Paul was writing to Corinth at about the same time.",
+      "status": "draft",
+      "image": {
+        "alt": "A white church with a dome and cross stands behind a garden and a paved square under a blue sky.",
+        "title": "St. Thomas Church at Kodungallur, Kerala, where tradition says Thomas landed",
+        "credit": "Photo: Sujithvv, CC BY-SA 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodungaloor_Mar_Thoma_Church.jpg",
+        "src": "/art/world/thomas-lands-at-muziris.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "earthquake-destroys-laodicea",
+      "title": "An earthquake levels Laodicea",
+      "year": {
+        "from": 60,
+        "to": 60,
+        "certainty": "consensus",
+        "sources": ["wikipedia-laodicea-on-the-lycus"]
+      },
+      "about": true,
+      "region": "Asia Minor",
+      "realms": ["Roman Empire"],
+      "location": {
+        "place": "Laodicea on the Lycus, near Denizli",
+        "lat": 37.836,
+        "lon": 29.107,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In about the year 60, in Nero's reign, a great earthquake destroyed Laodicea in the Roman province of Asia. The people refused help from the emperor and rebuilt the city with their own money.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-laodicea-on-the-lycus"]
+      },
+      "detail": "Laodicea was a rich trading city near Colossae and Hierapolis. Paul mentions a letter to the Laodiceans in Colossians 4:16. In Revelation the risen Jesus tells the church there it says, I am rich and need nothing (Revelation 3:17).",
+      "status": "draft",
+      "image": {
+        "alt": "A row of tall ancient marble columns stands in a dry field, with fallen column pieces lying in front.",
+        "title": "Columns standing in the ruins of Laodicea on the Lycus, Turkey",
+        "credit": "Photo: Basak, CC0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laodicea_on_the_Lycus,_2021.jpg",
+        "src": "/art/world/earthquake-destroys-laodicea.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "nero-sends-centurions-up-the-nile",
+      "title": "Nero sends soldiers up the Nile",
+      "year": {
+        "from": 66,
+        "to": 66,
+        "certainty": "consensus",
+        "sources": ["wikipedia-kingdom-of-kush"]
+      },
+      "about": true,
+      "region": "Nubia and South Sudan",
+      "realms": ["Roman Empire", "Kingdom of Kush"],
+      "location": {
+        "place": "The Sudd, South Sudan",
+        "lat": 7.5,
+        "lon": 30.5,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In about the year 66, Nero sent two centurions up the Nile through Kush. Seneca says they went to find the source of the river; Pliny says they were planning an attack.",
+        "certainty": "debated",
+        "sources": ["wikipedia-kingdom-of-kush"],
+        "positions": [
+          {
+            "label": "Exploring",
+            "text": "Seneca says the centurions were sent to find the source of the Nile.",
+            "sources": ["wikipedia-kingdom-of-kush"]
+          },
+          {
+            "label": "Scouting for war",
+            "text": "Pliny says they were scouting for an attack on Kush.",
+            "sources": ["wikipedia-kingdom-of-kush"]
+          }
+        ]
+      },
+      "detail": "The soldiers passed through Meroe, the capital of Kush, and went on as far as the great swamps of the White Nile, where the reeds stopped them. Nero died in 68, and Rome never attacked Kush.",
+      "status": "draft",
+      "image": {
+        "alt": "A view from space of a vast swamp, pale water threading through dark land under thin clouds.",
+        "title": "The Sudd swamps of the White Nile, photographed from Gemini 6 in 1965",
+        "credit": "Photo: NASA, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:S65-63161_The_As_Sudd_swamp,_Sudan,_on_the_Earth.jpg",
+        "src": "/art/world/nero-sends-centurions-up-the-nile.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "nazca-lines",
+      "title": "The Nazca draw giant lines in the Peruvian desert",
+      "year": {
+        "from": -200,
+        "to": 500,
+        "certainty": "consensus",
+        "sources": ["wikipedia-nazca-lines"]
+      },
+      "about": true,
+      "region": "Peru",
+      "location": {
+        "place": "Nazca Desert, Peru",
+        "lat": -14.72,
+        "lon": -75.13,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "From about 200 BC to about the year 500, the Nazca people of Peru made huge lines and animal shapes in the desert. They moved dark stones aside to show the pale ground below.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-nazca-lines"]
+      },
+      "detail": "Some figures, like the hummingbird, are best seen from the air, though they can be made out from nearby hills. All the lines together run more than 1,300 kilometers. Drones have found hundreds of new figures in this century.",
+      "status": "draft",
+      "image": {
+        "alt": "A huge hummingbird outline scratched into gray desert ground, seen from above, with long straight lines crossing it.",
+        "title": "The hummingbird of the Nazca lines, Peru",
+        "credit": "Photo: Unukorno, CC BY 3.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nazca_Lines_Hummingbird_(cropped).jpg",
+        "src": "/art/world/nazca-lines.webp",
+        "status": "draft"
+      }
     }
   ]
 }

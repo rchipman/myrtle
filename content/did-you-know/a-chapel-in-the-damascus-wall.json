@@ -1,0 +1,25 @@
+{
+  "id": "a-chapel-in-the-damascus-wall",
+  "title": "A chapel in Damascus marks Paul's basket escape",
+  "claim": {
+    "text": "Paul says he was let down in a basket through a window in the Damascus wall. A small chapel built in 1939 near the old Kisan Gate uses stones from that gate, which tradition names as the place where he got away.",
+    "certainty": "tradition",
+    "refs": ["2Cor 11:32-33"],
+    "sources": ["wikipedia-chapel-of-saint-paul", "wikipedia-bab-kisan"]
+  },
+  "tags": {
+    "passages": ["2Cor 11:32-33", "Acts 9:23-25"],
+    "people": ["paul", "aretas"],
+    "places": ["damascus"]
+  },
+  "from": "/read/2-corinthians/a-basket-over-the-wall",
+  "status": "draft",
+  "image": {
+    "src": "/art/facts/chapel-of-saint-paul-damascus.webp",
+    "alt": "A tall tower of pale stone blocks carved with round cross symbols, with an arched doorway behind trees and an iron gate.",
+    "title": "The Chapel of Saint Paul at the Kisan Gate, Damascus",
+    "credit": "Photo: Bassel Khabbaz, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bab_Kisan_-_Chapel_of_St._Paul.jpg",
+    "status": "draft"
+  }
+}
