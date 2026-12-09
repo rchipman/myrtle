@@ -1,0 +1,64 @@
+{
+  "id": "elihu-speaks-up-quiz",
+  "idea": "elihu-speaks-up",
+  "book": "job",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why was Elihu angry with Job's three friends?",
+      "choices": [
+        "They left too early",
+        "They condemned Job without refuting him",
+        "They were too kind",
+        "They spoke too little"
+      ],
+      "answer": 1,
+      "explanation": "because they had failed to refute Job, and yet had condemned him.",
+      "ref": "Job 32:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Elihu say about his age?",
+      "choices": [
+        "He was the oldest",
+        "He was young in years",
+        "He was a hundred years old",
+        "He did not know his age"
+      ],
+      "answer": 1,
+      "explanation": "I am young in years, while you are old",
+      "ref": "Job 32:6",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Elihu say God does through affliction?",
+      "choices": [
+        "Rescues the afflicted and opens their ears",
+        "Destroys them",
+        "Ignores them",
+        "Makes them rich"
+      ],
+      "answer": 0,
+      "explanation": "God rescues the afflicted by their affliction and opens their ears in oppression.",
+      "ref": "Job 36:15",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why do many scholars think Elihu's speeches were added later?",
+      "choices": [
+        "He speaks in Greek",
+        "He is missing from the opening and ending",
+        "He is a woman",
+        "He curses God"
+      ],
+      "answer": 1,
+      "explanation": "Elihu is not in the opening story, and God never mentions him at the end.",
+      "ref": "Job 32:1-6",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "person",
+  "id": "eliphaz-job-2-11",
+  "name": "Eliphaz the Temanite",
+  "aliases": ["Eliphaz"],
+  "say": {
+    "respell": "EL-ih-faz"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֱלִיפַז",
+    "translit": "ʾElifaz"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "The first and likely the oldest of Job's three friends, from Teman in Edom. He tells of a voice in the night and says the innocent never perish.",
+  "claims": [
+    {
+      "text": "Eliphaz the Temanite came with Bildad and Zophar to comfort Job.",
+      "certainty": "scripture",
+      "refs": ["Job 2:11"]
+    },
+    {
+      "text": "He asked, \"Who, being innocent, has ever perished?\"",
+      "certainty": "scripture",
+      "refs": ["Job 4:7"]
+    },
+    {
+      "text": "He told of a spirit that glided past his face in a vision of the night.",
+      "certainty": "scripture",
+      "refs": ["Job 4:12-17"]
+    },
+    {
+      "text": "The LORD's anger burned against Eliphaz and his two friends, and Job prayed for them.",
+      "certainty": "scripture",
+      "refs": ["Job 42:7-9"]
+    },
+    {
+      "text": "Teman was a town or region of Edom known for its wise men, and Genesis lists an Eliphaz as Esau's son and Teman as Eliphaz's son.",
+      "certainty": "consensus",
+      "refs": ["Gen 36:10-11", "Jer 49:7"],
+      "sources": ["wikipedia-book-of-job"]
+    }
+  ],
+  "tags": {
+    "passages": ["Job 4-5", "Job 15", "Job 22", "Job 42:7-9"],
+    "people": ["job", "bildad", "zophar"],
+    "places": ["edom"]
+  },
+  "status": "draft"
+}

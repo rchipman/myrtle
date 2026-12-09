@@ -1,0 +1,37 @@
+{
+  "id": "job-chapter-17",
+  "book": "job",
+  "chapter": 17,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Job say awaits him?",
+      "choices": ["A feast", "The grave", "A journey", "A new house"],
+      "answer": 1,
+      "explanation": "the grave awaits me",
+      "ref": "Job 17:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What has God made Job among the people?",
+      "choices": ["A king", "A byword", "A judge", "A teacher"],
+      "answer": 1,
+      "explanation": "He has made me a byword among the people",
+      "ref": "Job 17:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does Job say he will spread out his bed?",
+      "choices": [
+        "In darkness",
+        "In the field",
+        "At the city gate",
+        "On the roof"
+      ],
+      "answer": 0,
+      "explanation": "if I spread out my bed in darkness",
+      "ref": "Job 17:13"
+    }
+  ],
+  "status": "draft"
+}

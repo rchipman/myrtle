@@ -1,0 +1,42 @@
+{
+  "id": "job-chapter-21",
+  "book": "job",
+  "chapter": 21,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What question does Job ask about the wicked?",
+      "choices": [
+        "Why do the wicked live on?",
+        "Why are the wicked poor?",
+        "Where do the wicked hide?",
+        "Who are the wicked?"
+      ],
+      "answer": 0,
+      "explanation": "Why do the wicked live on",
+      "ref": "Job 21:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do the children of the wicked do?",
+      "choices": ["Work the fields", "Skip about", "Mourn", "Go hungry"],
+      "answer": 1,
+      "explanation": "their children skip about",
+      "ref": "Job 21:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does Job describe his friends’ answers?",
+      "choices": [
+        "Full of falsehood",
+        "Full of wisdom",
+        "Short and kind",
+        "Sweet as honey"
+      ],
+      "answer": 0,
+      "explanation": "your answers remain full of falsehood",
+      "ref": "Job 21:34"
+    }
+  ],
+  "status": "draft"
+}

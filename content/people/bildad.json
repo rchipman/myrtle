@@ -1,0 +1,44 @@
+{
+  "kind": "person",
+  "id": "bildad",
+  "name": "Bildad the Shuhite",
+  "aliases": ["Bildad"],
+  "say": {
+    "respell": "BIL-dad"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "בִּלְדַּד",
+    "translit": "Bildad"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "The second of Job's three friends. He appeals to the wisdom of the fathers and insists that God does not pervert justice.",
+  "claims": [
+    {
+      "text": "Bildad the Shuhite came with Eliphaz and Zophar to comfort Job.",
+      "certainty": "scripture",
+      "refs": ["Job 2:11"]
+    },
+    {
+      "text": "He asked, \"Does God pervert justice?\" and said Job's sons were punished for their sin.",
+      "certainty": "scripture",
+      "refs": ["Job 8:3-4"]
+    },
+    {
+      "text": "He told Job to ask the former generation and learn what the fathers discovered.",
+      "certainty": "scripture",
+      "refs": ["Job 8:8"]
+    },
+    {
+      "text": "His last speech is only six verses long, one sign that the third round of speeches is broken or rearranged.",
+      "certainty": "consensus",
+      "refs": ["Job 25:1-6"],
+      "sources": ["wikipedia-book-of-job", "je-job-the-book-of"]
+    }
+  ],
+  "tags": {
+    "passages": ["Job 8", "Job 18", "Job 25"],
+    "people": ["job", "eliphaz-job-2-11", "zophar"]
+  },
+  "status": "draft"
+}

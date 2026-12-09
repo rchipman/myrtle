@@ -1,0 +1,38 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "10-17",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "If only I knew where to find Him",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "East, west, north and south: Job searches every direction and finds no sign of God."
+        }
+      ]
+    },
+    {
+      "at": "10-17",
+      "title": "I will come forth as gold",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Gold is refined in fire. Job trusts that his testing will prove him pure."
+        }
+      ]
+    }
+  ]
+}

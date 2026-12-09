@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "event:elihu-breaks-in"
+    },
+    {
+      "at": "2",
+      "to": "name:elihu"
+    },
+    {
+      "at": "3-22",
+      "to": "idea:elihu-speaks-up"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Elihu’s anger",
+      "place": "uz",
+      "cast": ["elihu", "job", "eliphaz-job-2-11", "bildad", "zophar"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Elihu has been listening all along, though the book never mentions him until now."
+        }
+      ]
+    },
+    {
+      "at": "6-22",
+      "title": "Young, but full of words",
+      "place": "uz",
+      "cast": ["elihu"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "New wine gives off gas as it ferments. Elihu feels ready to burst like a skin full of it."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "may-the-day-perish-quiz",
+  "idea": "may-the-day-perish",
+  "book": "job",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Job curse?",
+      "choices": ["God", "His friends", "The day of his birth", "His wife"],
+      "answer": 2,
+      "explanation": "Job opened his mouth and cursed the day of his birth.",
+      "ref": "Job 3:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Job say God had done to him?",
+      "choices": [
+        "Hedged him in",
+        "Forgotten him",
+        "Made him rich",
+        "Sent him away"
+      ],
+      "answer": 0,
+      "explanation": "whom God has hedged in",
+      "ref": "Job 3:23",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did God say at the end about how Job had spoken?",
+      "choices": [
+        "He spoke foolishly",
+        "He should be punished",
+        "He spoke accurately about God",
+        "He talked too much"
+      ],
+      "answer": 2,
+      "explanation": "you have not spoken about Me accurately, as My servant Job has",
+      "ref": "Job 42:7",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

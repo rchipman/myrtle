@@ -1,0 +1,42 @@
+{
+  "id": "job-chapter-25",
+  "book": "job",
+  "chapter": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Bildad ask about a man?",
+      "choices": [
+        "How can a man be just before God?",
+        "Why is a man poor?",
+        "Where is a man from?",
+        "When does a man die?"
+      ],
+      "answer": 0,
+      "explanation": "How then can a man be just before God?",
+      "ref": "Job 25:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Bildad say about the moon?",
+      "choices": [
+        "It is brighter than the sun",
+        "Even it does not shine in God’s sight",
+        "It made the stars",
+        "It guards the sea"
+      ],
+      "answer": 1,
+      "explanation": "If even the moon does not shine",
+      "ref": "Job 25:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Bildad call man?",
+      "choices": ["A king", "A maggot", "A lion", "A tree"],
+      "answer": 1,
+      "explanation": "who is but a maggot",
+      "ref": "Job 25:6"
+    }
+  ],
+  "status": "draft"
+}

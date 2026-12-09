@@ -1,0 +1,64 @@
+{
+  "id": "my-servant-job-will-pray-quiz",
+  "idea": "my-servant-job-will-pray",
+  "book": "job",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the LORD say about Job's three friends?",
+      "choices": [
+        "They spoke well",
+        "They did not speak accurately about Him",
+        "They must leave Uz",
+        "They were wise"
+      ],
+      "answer": 1,
+      "explanation": "you have not spoken about Me accurately, as My servant Job has",
+      "ref": "Job 42:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "When did the LORD restore Job's prosperity?",
+      "choices": [
+        "After Job prayed for his friends",
+        "After Job built an altar",
+        "After Elihu spoke",
+        "After a year"
+      ],
+      "answer": 0,
+      "explanation": "After Job had prayed for his friends, the LORD restored his prosperity",
+      "ref": "Job 42:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Job give his daughters?",
+      "choices": [
+        "Nothing",
+        "An inheritance among their brothers",
+        "A house in Edom",
+        "A flock of sheep each"
+      ],
+      "answer": 1,
+      "explanation": "their father granted them an inheritance among their brothers.",
+      "ref": "Job 42:15",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did James say about Job?",
+      "choices": [
+        "He was impatient",
+        "You have heard of Job's perseverance",
+        "He was a king",
+        "He never existed"
+      ],
+      "answer": 1,
+      "explanation": "You have heard of Job’s perseverance",
+      "ref": "Jas 5:11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

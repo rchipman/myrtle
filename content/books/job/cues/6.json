@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "14-18",
+      "to": "thing",
+      "title": "Wadis",
+      "text": "A wadi is a desert streambed that runs full after the winter rains and dries up in summer. Travelers who count on it can die of thirst."
+    },
+    {
+      "at": "19",
+      "to": "name:tema"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Heavier than the sand",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Even now Job takes comfort that he has not denied the words of the Holy One."
+        }
+      ]
+    },
+    {
+      "at": "14-30",
+      "title": "Friends like dry streams",
+      "place": "uz",
+      "cast": ["job", "eliphaz-job-2-11"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Job asks to be shown his error. For now the friends point to no sin; they only assume there must be one."
+        }
+      ]
+    }
+  ]
+}

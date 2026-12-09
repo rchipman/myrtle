@@ -1,0 +1,54 @@
+{
+  "id": "a-man-in-uz-quiz",
+  "idea": "a-man-in-uz",
+  "book": "job",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Job live?",
+      "choices": ["Egypt", "The land of Uz", "Jerusalem", "Babylon"],
+      "answer": 1,
+      "explanation": "There was a man in the land of Uz whose name was Job.",
+      "ref": "Job 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Job do after his children's feasts?",
+      "choices": [
+        "Scolded them",
+        "Gave money to the poor",
+        "Offered burnt offerings for them",
+        "Sent them away"
+      ],
+      "answer": 2,
+      "explanation": "He rose early to offer burnt offerings for all of them, in case they had cursed God in their hearts.",
+      "ref": "Job 1:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What is missing from the book of Job?",
+      "choices": [
+        "Any mention of God",
+        "Any prayers",
+        "Any animals",
+        "Any mention of the law of Moses or Israel"
+      ],
+      "answer": 3,
+      "explanation": "Job offers sacrifices himself, and there is no law of Moses or Israel in the book.",
+      "ref": "Job 1:5",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which prophet names Job with Noah and Daniel?",
+      "choices": ["Ezekiel", "Isaiah", "Jonah", "Amos"],
+      "answer": 0,
+      "explanation": "even if these three men—Noah, Daniel, and Job—were in it",
+      "ref": "Ezek 14:14",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

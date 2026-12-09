@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "13-19",
+      "to": "idea:a-mediator-between-us"
+    },
+    {
+      "at": "20-28",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Worthless physicians",
+      "place": "uz",
+      "cast": ["job", "eliphaz-job-2-11", "bildad", "zophar"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Job warns his friends that lying to defend God is still lying. At the end, God agrees with him."
+        }
+      ]
+    },
+    {
+      "at": "13-19",
+      "title": "Though He slay me",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Older Bibles read this line as a vow of trust. The Hebrew can also be read as Job giving up hope, so translations differ."
+        }
+      ]
+    },
+    {
+      "at": "20-28",
+      "title": "Speak to me",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "25",
+          "text": "A windblown leaf and dry chaff: Job feels too small to be worth God’s anger."
+        }
+      ]
+    }
+  ]
+}

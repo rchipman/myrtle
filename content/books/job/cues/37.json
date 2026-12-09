@@ -1,0 +1,38 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "god"
+    },
+    {
+      "at": "14-24",
+      "to": "event:elihu-breaks-in"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "The thunder of His voice",
+      "place": "uz",
+      "cast": ["elihu"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Snow and heavy rain both come at God’s word, in Elihu’s picture."
+        }
+      ]
+    },
+    {
+      "at": "14-24",
+      "title": "Stand still and consider",
+      "place": "uz",
+      "cast": ["elihu", "job"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Golden splendor out of the north: Elihu’s words lead straight into God’s arrival in the storm."
+        }
+      ]
+    }
+  ]
+}

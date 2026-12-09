@@ -1,0 +1,63 @@
+{
+  "kind": "person",
+  "id": "elihu",
+  "name": "Elihu",
+  "say": {
+    "respell": "ih-LIE-hyoo"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אֱלִיהוּ",
+    "translit": "ʾElihu"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A young man, the son of Barachel the Buzite. He waits until the old men are done. Then he speaks for six chapters, angry at Job and at the three friends.",
+  "claims": [
+    {
+      "text": "Elihu son of Barachel the Buzite, of the family of Ram, burned with anger at Job and at his three friends.",
+      "certainty": "scripture",
+      "refs": ["Job 32:2-3"]
+    },
+    {
+      "text": "He waited because he was young and the others were old.",
+      "certainty": "scripture",
+      "refs": ["Job 32:4-6"]
+    },
+    {
+      "text": "He said God speaks through dreams and through pain, and spoke of a mediator who finds a ransom.",
+      "certainty": "scripture",
+      "refs": ["Job 33:14-24"]
+    },
+    {
+      "text": "Elihu is not named in the prologue or the epilogue.",
+      "certainty": "scripture",
+      "refs": ["Job 2:11", "Job 42:7-9"]
+    },
+    {
+      "text": "Were Elihu's speeches part of the first book?",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-elihu-job",
+        "je-job-the-book-of",
+        "maimonides-guide-3-23"
+      ],
+      "positions": [
+        {
+          "label": "Added later",
+          "text": "Many scholars think another writer added Elihu's speeches. He appears and vanishes without notice, and his Hebrew has more Aramaic words than the rest. The 1906 Jewish Encyclopedia held this view.",
+          "sources": ["wikipedia-elihu-job", "je-job-the-book-of"]
+        },
+        {
+          "label": "Part of the plan",
+          "text": "Others, from Budde to some modern readers, defend them as original. Maimonides gave Elihu a higher place than the three friends, younger in years but greater in wisdom.",
+          "sources": ["je-job-the-book-of", "maimonides-guide-3-23"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Job 32-37"],
+    "people": ["job", "eliphaz-job-2-11", "bildad", "zophar"]
+  },
+  "status": "draft"
+}

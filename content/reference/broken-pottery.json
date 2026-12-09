@@ -1,0 +1,31 @@
+{
+  "id": "broken-pottery",
+  "kind": "custom",
+  "placeholder": "artifact",
+  "term": "broken pottery",
+  "forms": ["potsherd", "potsherds"],
+  "summary": "Pieces of smashed clay pots lay everywhere in an ancient town. People scraped with them, scooped with them and even wrote letters on them.",
+  "body": [
+    "Clay jars and bowls broke all the time, and the pieces, called potsherds, piled up on every rubbish heap outside the town. A sharp shard was the nearest tool to hand for anyone sitting there. Job, covered in sores and sitting among the ashes, takes one to scrape his skin.",
+    "Shards were also the cheap notepaper of the ancient world. Scribes wrote short letters, receipts and lists on them in ink. Archaeologists call these written pieces ostraca, and finds such as the Lachish letters were written this way."
+  ],
+  "refs": ["Job 2:8", "Job 41:30", "Ps 22:15"],
+  "claims": [
+    {
+      "text": "Job took a piece of broken pottery to scrape himself as he sat among the ashes.",
+      "certainty": "scripture",
+      "refs": ["Job 2:8"]
+    },
+    {
+      "text": "Ostraca are pieces of pottery with writing on them, a cheap writing surface in the ancient Near East.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ostracon"]
+    },
+    {
+      "text": "The Lachish letters were written in ink on pottery shards.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-lachish-letters"]
+    }
+  ],
+  "status": "draft"
+}

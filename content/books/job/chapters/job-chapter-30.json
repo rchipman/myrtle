@@ -1,0 +1,42 @@
+{
+  "id": "job-chapter-30",
+  "book": "job",
+  "chapter": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who mocks Job now?",
+      "choices": [
+        "Men younger than he is",
+        "His wife",
+        "The kings",
+        "His servants"
+      ],
+      "answer": 0,
+      "explanation": "men younger than I am",
+      "ref": "Job 30:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Job say happens when he cries out to God?",
+      "choices": [
+        "You do not answer",
+        "You send rain",
+        "You heal me",
+        "You send an angel"
+      ],
+      "answer": 0,
+      "explanation": "I cry out to You for help, but You do not answer",
+      "ref": "Job 30:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "To what is Job’s harp tuned?",
+      "choices": ["Joy", "Mourning", "War", "Dancing"],
+      "answer": 1,
+      "explanation": "My harp is tuned to mourning",
+      "ref": "Job 30:31"
+    }
+  ],
+  "status": "draft"
+}

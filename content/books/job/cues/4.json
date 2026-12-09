@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:eliphaz-job-2-11"
+    },
+    {
+      "at": "2-11",
+      "to": "idea:the-friends-neat-answer"
+    },
+    {
+      "at": "12-21",
+      "to": "event:the-friends-debate-job"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Eliphaz begins gently",
+      "place": "uz",
+      "cast": ["eliphaz-job-2-11", "job"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "This is the friends’ rule in one line: the innocent never perish. The whole debate puts it to the test."
+        }
+      ]
+    },
+    {
+      "at": "12-21",
+      "title": "A voice in the night",
+      "place": "uz",
+      "cast": ["eliphaz-job-2-11"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Eliphaz rests his teaching on a strange night vision, not on anything God has said to Job."
+        }
+      ]
+    }
+  ]
+}

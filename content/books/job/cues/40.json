@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "event:the-lord-answers-from-the-whirlwind"
+    },
+    {
+      "at": "6-14",
+      "to": "idea:behemoth-and-leviathan"
+    },
+    {
+      "at": "15",
+      "to": "name:behemoth"
+    },
+    {
+      "at": "16-24",
+      "to": "idea:behemoth-and-leviathan"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "A hand over the mouth",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Job had said he would come before God like a prince. Now he has nothing to say."
+        }
+      ]
+    },
+    {
+      "at": "6-14",
+      "title": "Would you condemn Me?",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "God’s question goes to the heart of the book: can Job defend himself without blaming God?"
+        }
+      ]
+    },
+    {
+      "at": "15-24",
+      "title": "Look at Behemoth",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "Behemoth rests among reeds and lotus plants, much as a hippo does."
+        }
+      ]
+    }
+  ]
+}

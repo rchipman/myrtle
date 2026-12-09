@@ -1,0 +1,37 @@
+{
+  "id": "job-chapter-32",
+  "book": "job",
+  "chapter": 32,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose son was Elihu?",
+      "choices": ["Barachel", "Ram", "Eliphaz", "Buz"],
+      "answer": 0,
+      "explanation": "Elihu son of Barachel the Buzite",
+      "ref": "Job 32:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why had Elihu waited to speak?",
+      "choices": [
+        "He was ill",
+        "The others were older",
+        "He was traveling",
+        "He was afraid of Job"
+      ],
+      "answer": 1,
+      "explanation": "because the others were older than he",
+      "ref": "Job 32:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Elihu says his belly is like what?",
+      "choices": ["Unvented wine", "A drum", "An empty jar", "A furnace"],
+      "answer": 0,
+      "explanation": "my belly is like unvented wine",
+      "ref": "Job 32:19"
+    }
+  ],
+  "status": "draft"
+}

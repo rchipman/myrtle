@@ -1,0 +1,151 @@
+{
+  "id": "job",
+  "osis": "Job",
+  "title": "Job",
+  "genre": "wisdom",
+  "bigIdea": "A good man loses everything and will not curse God or pretend he deserved it. His friends defend a neat theology, Job pleads for a hearing, and the LORD answers him out of the whirlwind.",
+  "context": {
+    "author": {
+      "text": "The book never names its writer. The Talmud says Moses wrote it. Many modern scholars think an Israelite poet, writing much later, took an old story about a righteous man named Job and built the great poem around it.",
+      "certainty": "debated",
+      "refs": ["Job 1:1", "Ezek 14:14"],
+      "sources": [
+        "talmud-bava-batra-14b-15a",
+        "wikipedia-book-of-job",
+        "je-job-the-book-of"
+      ],
+      "positions": [
+        {
+          "label": "Moses",
+          "text": "A teaching in the Talmud (Bava Batra 15a) says Moses wrote his own book, the portion of Balaam and the book of Job. Rabbi Levi bar Lahma added that Job lived in Moses' time.",
+          "sources": ["talmud-bava-batra-14b-15a", "je-job"]
+        },
+        {
+          "label": "A later Israelite poet",
+          "text": "Wikipedia's summary of modern scholarship calls the author almost certainly an Israelite who reworked an older legend. Ezekiel already knows Job as a famous righteous man.",
+          "sources": ["wikipedia-book-of-job"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Job lives in the land of Uz, east of Israel, perhaps in Edom or northern Arabia. He measures wealth in flocks and herds, offers sacrifices himself as a family head, and lives about 140 years after his trials, all of which feel like the age of the patriarchs. No king, temple or law of Moses appears.",
+      "certainty": "debated",
+      "refs": ["Job 1:1-5", "Job 42:16"],
+      "sources": ["wikipedia-book-of-job", "wikipedia-land-of-uz", "je-job"],
+      "positions": [
+        {
+          "label": "In the time of the patriarchs",
+          "text": "Some rabbis placed Job in the days of Abraham or of Jacob, and one baraita said his life ran from Israel's going down to Egypt to the exodus. Many Christian readers set him in the same age because of how the book describes his life.",
+          "sources": ["je-job", "talmud-bava-batra-14b-15a"]
+        },
+        {
+          "label": "A story told in an old setting",
+          "text": "Other rabbis placed Job in the days of the Persian king Ahasuerus or among the exiles who returned. Maimonides took the spread of opinions as a sign the story was a parable, and many modern scholars read the old-time setting as the frame of a later poem.",
+          "sources": [
+            "talmud-bava-batra-14b-15a",
+            "maimonides-guide-3-22",
+            "wikipedia-book-of-job"
+          ]
+        }
+      ]
+    },
+    "date": {
+      "text": "When it was written is one of the open questions about the book. Suggestions run from the age of Moses to the 400s BC.",
+      "certainty": "debated",
+      "refs": ["Ezek 14:14"],
+      "sources": [
+        "wikipedia-book-of-job",
+        "je-job-the-book-of",
+        "talmud-bava-batra-14b-15a"
+      ],
+      "positions": [
+        {
+          "label": "Early, by Moses",
+          "text": "The Talmud tradition that Moses wrote Job makes it one of the oldest books in the Bible, and some traditional Christian readers agree.",
+          "sources": ["talmud-bava-batra-14b-15a"]
+        },
+        {
+          "label": "About the 600s BC",
+          "text": "The 1906 Jewish Encyclopedia lists several scholars who dated the poem to the 600s BC.",
+          "sources": ["je-job-the-book-of"]
+        },
+        {
+          "label": "About the 500s to 300s BC",
+          "text": "Many recent scholars point to its Hebrew and date it to the Persian period, about 540 to 330 BC. Others in the Jewish Encyclopedia list chose the 400s BC.",
+          "sources": ["wikipedia-book-of-job", "je-job-the-book-of"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Among the Dead Sea Scrolls are Hebrew pieces of Job and an Aramaic translation of it found in Cave 11. The Greek Septuagint is a free rendering and adds a closing note that makes Job a king of Edom. The full Hebrew is in the Aleppo Codex and the Leningrad Codex of 1008.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-book-of-job",
+        "wikipedia-job-biblical-figure",
+        "je-job-the-book-of",
+        "wikipedia-aleppo-codex",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  },
+  "storyPlace": "patriarchs",
+  "readingMinutes": 80,
+  "arcs": [
+    {
+      "id": "heaven-and-the-ash-heap",
+      "title": "In heaven and on the ash heap",
+      "range": "Job 1:1-3:26",
+      "summary": "In God's court the accuser asks whether Job fears God for nothing, and Job loses his wealth, his children and his health. He blesses the LORD, sits silent with his friends for seven days, and then curses the day he was born.",
+      "era": "patriarchs"
+    },
+    {
+      "id": "three-rounds-with-the-friends",
+      "title": "Three rounds with the friends",
+      "range": "Job 4:1-27:23",
+      "summary": "Eliphaz, Bildad and Zophar insist that God punishes the wicked and rewards the good, so Job must have sinned. Job will not confess what he did not do, and he calls for a mediator, a witness and a redeemer.",
+      "era": "patriarchs"
+    },
+    {
+      "id": "wisdom-and-job-s-last-word",
+      "title": "Where wisdom is found",
+      "range": "Job 28:1-31:40",
+      "summary": "A poem asks where wisdom can be found and answers that the fear of the Lord is wisdom. Job remembers his old life, mourns his new one and signs his oath of innocence.",
+      "era": "patriarchs"
+    },
+    {
+      "id": "elihu-speaks",
+      "title": "Elihu speaks",
+      "range": "Job 32:1-37:24",
+      "summary": "A young man named Elihu, angry at everyone, says God speaks through dreams and pain to turn people back. He ends with a storm gathering in the sky.",
+      "era": "patriarchs"
+    },
+    {
+      "id": "the-lord-from-the-whirlwind",
+      "title": "The LORD from the whirlwind",
+      "range": "Job 38:1-41:34",
+      "summary": "The LORD answers Job with questions about the earth's foundations, the stars, the wild animals, Behemoth and Leviathan. He never mentions the wager in heaven.",
+      "era": "patriarchs"
+    },
+    {
+      "id": "the-end-of-the-story",
+      "title": "The end of the story",
+      "range": "Job 42:1-17",
+      "summary": "Job says that now his eyes have seen God. The LORD rebukes the friends, Job prays for them, and he is given twice what he had, with three daughters who share his inheritance.",
+      "era": "patriarchs"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Job 1:21",
+      "Job 13:15",
+      "Job 19:25-27",
+      "Job 28:28",
+      "Job 38:4",
+      "Job 42:5-6"
+    ],
+    "people": ["job", "satan", "eliphaz-job-2-11", "bildad", "zophar", "elihu"],
+    "places": ["uz", "edom"],
+    "themes": ["faith", "providence", "hope", "creation", "righteousness"]
+  },
+  "status": "draft"
+}

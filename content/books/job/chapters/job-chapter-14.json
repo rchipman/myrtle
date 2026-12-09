@@ -1,0 +1,42 @@
+{
+  "id": "job-chapter-14",
+  "book": "job",
+  "chapter": 14,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does Job describe man, born of woman?",
+      "choices": [
+        "Strong and wise",
+        "Short of days and full of trouble",
+        "Long-lived",
+        "Free from care"
+      ],
+      "answer": 1,
+      "explanation": "is short of days and full of trouble",
+      "ref": "Job 14:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Job say there is hope for?",
+      "choices": ["A tree", "A stone", "A river", "A cloud"],
+      "answer": 0,
+      "explanation": "For there is hope for a tree",
+      "ref": "Job 14:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What question does Job ask about a man who dies?",
+      "choices": [
+        "Will he live again?",
+        "Where is his gold?",
+        "Who will bury him?",
+        "Will his sons remember him?"
+      ],
+      "answer": 0,
+      "explanation": "When a man dies, will he live again?",
+      "ref": "Job 14:14"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "job-chapter-34",
+  "book": "job",
+  "chapter": 34,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Elihu says the ear tests words as the mouth does what?",
+      "choices": ["Tastes food", "Speaks", "Sings", "Drinks water"],
+      "answer": 0,
+      "explanation": "For the ear tests words as the mouth tastes food.",
+      "ref": "Job 34:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Elihu say is far from God?",
+      "choices": ["To do wrong", "To listen", "To speak", "To judge"],
+      "answer": 0,
+      "explanation": "Far be it from God to do wrong",
+      "ref": "Job 34:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Elihu say about Job’s words?",
+      "choices": [
+        "They are wise",
+        "They lack insight",
+        "They are poetry",
+        "They are true"
+      ],
+      "answer": 1,
+      "explanation": "his words lack insight",
+      "ref": "Job 34:35"
+    }
+  ],
+  "status": "draft"
+}

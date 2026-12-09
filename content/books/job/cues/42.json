@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:now-my-eyes-have-seen-you"
+    },
+    {
+      "at": "7-9",
+      "to": "idea:my-servant-job-will-pray"
+    },
+    {
+      "at": "10-13",
+      "to": "event:job-is-restored"
+    },
+    {
+      "at": "14",
+      "to": "name:jemimah"
+    },
+    {
+      "at": "15-17",
+      "to": "idea:my-servant-job-will-pray"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Now my eyes have seen You",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Job never learns about the scene in heaven. What changes him is meeting God."
+        }
+      ]
+    },
+    {
+      "at": "7-9",
+      "title": "Job prays for his friends",
+      "place": "uz",
+      "cast": ["job", "eliphaz-job-2-11", "bildad", "zophar"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Seven bulls and seven rams was a large offering, fit for a serious wrong."
+        }
+      ]
+    },
+    {
+      "at": "10-17",
+      "title": "Double what he had",
+      "place": "uz",
+      "cast": ["job", "jemimah"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Daughters usually inherited only when there were no sons. Job gives his daughters a share alongside their brothers."
+        }
+      ]
+    }
+  ]
+}

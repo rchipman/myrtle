@@ -1,0 +1,50 @@
+{
+  "id": "now-my-eyes-have-seen-you-quiz",
+  "idea": "now-my-eyes-have-seen-you",
+  "book": "job",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Job say about God's plans?",
+      "choices": [
+        "They often fail",
+        "No plan of His can be thwarted",
+        "They are unfair",
+        "They are hidden from no one"
+      ],
+      "answer": 1,
+      "explanation": "no plan of Yours can be thwarted.",
+      "ref": "Job 42:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Job say had changed?",
+      "choices": [
+        "He had more money",
+        "Before he had heard of God, now he had seen Him",
+        "His friends had left",
+        "His sores were healed"
+      ],
+      "answer": 1,
+      "explanation": "My ears had heard of You, but now my eyes have seen You.",
+      "ref": "Job 42:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where did Job say he repented?",
+      "choices": [
+        "In the temple",
+        "In dust and ashes",
+        "At the city gate",
+        "On a mountain"
+      ],
+      "answer": 1,
+      "explanation": "I repent in dust and ashes.",
+      "ref": "Job 42:6",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

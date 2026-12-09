@@ -1,0 +1,32 @@
+{
+  "id": "job-chapter-20",
+  "book": "job",
+  "chapter": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How long does Zophar say the triumph of the wicked lasts?",
+      "choices": ["Forever", "It is brief", "Seven years", "A lifetime"],
+      "answer": 1,
+      "explanation": "the triumph of the wicked has been brief",
+      "ref": "Job 20:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Zophar says the wicked man will fly away like what?",
+      "choices": ["A bird", "A dream", "An arrow", "Smoke"],
+      "answer": 1,
+      "explanation": "He will fly away like a dream",
+      "ref": "Job 20:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the wicked man’s food turn into?",
+      "choices": ["Gold", "The venom of cobras", "Ashes", "Stone"],
+      "answer": 1,
+      "explanation": "into the venom of cobras within him",
+      "ref": "Job 20:14"
+    }
+  ],
+  "status": "draft"
+}

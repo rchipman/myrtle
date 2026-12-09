@@ -1,0 +1,40 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "13-23",
+      "to": "thing",
+      "title": "A broken third round",
+      "text": "Bildad’s last speech is only six verses, and Zophar has none at all. Some scholars think parts of chapters 24 to 27 have slipped out of place."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "I will hold to my integrity",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Job will not lie to end the argument. Agreeing with his friends would mean confessing sins he did not commit."
+        }
+      ]
+    },
+    {
+      "at": "7-23",
+      "title": "The wicked man’s portion",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "21",
+          "text": "The east wind was the hot desert wind that could wither crops in a day."
+        }
+      ]
+    }
+  ]
+}

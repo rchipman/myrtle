@@ -1,0 +1,80 @@
+{
+  "kind": "person",
+  "id": "job",
+  "name": "Job",
+  "say": {
+    "respell": "JOBE"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אִיּוֹב",
+    "translit": "ʾIyyov"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "A blameless man of the land of Uz who lost his children, his wealth and his health, argued with his friends and with God, and was answered from the whirlwind.",
+  "claims": [
+    {
+      "text": "Job was blameless and upright, feared God and shunned evil.",
+      "certainty": "scripture",
+      "refs": ["Job 1:1"]
+    },
+    {
+      "text": "He lost his flocks, his servants and his ten children in one day, and then was struck with painful sores.",
+      "certainty": "scripture",
+      "refs": ["Job 1:13-19", "Job 2:7"]
+    },
+    {
+      "text": "The LORD told Job's friends that they had not spoken accurately about him, as his servant Job had.",
+      "certainty": "scripture",
+      "refs": ["Job 42:7"]
+    },
+    {
+      "text": "Ezekiel names Job with Noah and Daniel as righteous men, and James holds up his perseverance.",
+      "certainty": "scripture",
+      "refs": ["Ezek 14:14", "Jas 5:11"]
+    },
+    {
+      "text": "Was Job a real person?",
+      "certainty": "debated",
+      "sources": [
+        "talmud-bava-batra-14b-15a",
+        "maimonides-guide-3-22",
+        "wikipedia-job-biblical-figure"
+      ],
+      "positions": [
+        {
+          "label": "A real man",
+          "text": "In the Talmud, Rabbi Shmuel bar Nahmani answers that the book names Job and his city, so he was real. Most rabbis, and later Thomas Aquinas, read him as a historical man.",
+          "sources": [
+            "talmud-bava-batra-14b-15a",
+            "wikipedia-job-biblical-figure",
+            "livingbulwark-aquinas-job"
+          ]
+        },
+        {
+          "label": "A parable",
+          "text": "One sage in the same Talmud passage said Job never existed and the story is a parable. Maimonides called the book a poetic fiction written to teach about God's care for the world.",
+          "sources": ["talmud-bava-batra-14b-15a", "maimonides-guide-3-22"]
+        }
+      ]
+    },
+    {
+      "text": "Muslims honor him as the prophet Ayyub, and several places, among them a hill near Salalah in Oman, claim his tomb.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-job-biblical-figure"]
+    }
+  ],
+  "tags": {
+    "passages": ["Job 1:1-2:13", "Job 42:1-17", "Ezek 14:14", "Jas 5:11"],
+    "people": [
+      "eliphaz-job-2-11",
+      "bildad",
+      "zophar",
+      "elihu",
+      "satan",
+      "jemimah"
+    ],
+    "places": ["uz"]
+  },
+  "status": "draft"
+}

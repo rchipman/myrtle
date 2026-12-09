@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:elihu"
+    },
+    {
+      "at": "2-37",
+      "to": "event:elihu-breaks-in"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "Far be it from God",
+      "place": "uz",
+      "cast": ["elihu"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "Elihu’s main point is that God can never do wrong."
+        }
+      ]
+    },
+    {
+      "at": "16-30",
+      "title": "No favorites",
+      "place": "uz",
+      "cast": ["elihu"],
+      "notes": [
+        {
+          "at": "19",
+          "text": "God does not favor rich over poor, Elihu says, since all are the work of His hands."
+        }
+      ]
+    },
+    {
+      "at": "31-37",
+      "title": "Job speaks without knowledge",
+      "place": "uz",
+      "cast": ["elihu", "job"],
+      "notes": [
+        {
+          "at": "35",
+          "text": "Elihu’s verdict echoes words God will soon use about Job’s own speech."
+        }
+      ]
+    }
+  ]
+}

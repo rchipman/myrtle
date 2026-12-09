@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:eliphaz-job-2-11"
+    },
+    {
+      "at": "2-23",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "24",
+      "to": "name:ophir"
+    },
+    {
+      "at": "25-30",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Eliphaz accuses",
+      "place": "uz",
+      "cast": ["eliphaz-job-2-11", "job"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Eliphaz now names sins Job has not done: taking pledges, starving the hungry, sending widows away. Job denies each one in chapter 31."
+        }
+      ]
+    },
+    {
+      "at": "12-20",
+      "title": "Does God see?",
+      "place": "uz",
+      "cast": ["eliphaz-job-2-11"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Job has not said this. Eliphaz puts the words in his mouth."
+        }
+      ]
+    },
+    {
+      "at": "21-30",
+      "title": "Make peace with Him",
+      "place": "uz",
+      "cast": ["eliphaz-job-2-11"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Ophir was a far-off land famous for its fine gold."
+        }
+      ]
+    }
+  ]
+}

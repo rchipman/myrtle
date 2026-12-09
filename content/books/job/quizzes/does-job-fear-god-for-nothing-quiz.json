@@ -1,0 +1,50 @@
+{
+  "id": "does-job-fear-god-for-nothing-quiz",
+  "idea": "does-job-fear-god-for-nothing",
+  "book": "job",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What question did Satan ask the LORD about Job?",
+      "choices": [
+        "Is Job really rich?",
+        "Does Job fear God for nothing?",
+        "Where is Job now?",
+        "Will Job pray?"
+      ],
+      "answer": 1,
+      "explanation": "Does Job fear God for nothing?",
+      "ref": "Job 1:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What limit did the LORD set in the first test?",
+      "choices": [
+        "Satan must not touch Job himself",
+        "Satan must not touch his animals",
+        "Satan had only one day",
+        "Satan could not use fire"
+      ],
+      "answer": 0,
+      "explanation": "you must not lay a hand on the man himself",
+      "ref": "Job 1:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the Hebrew ha-satan mean?",
+      "choices": [
+        "The serpent",
+        "The fallen star",
+        "The adversary or accuser",
+        "The destroyer"
+      ],
+      "answer": 2,
+      "explanation": "Ha-satan means the adversary or the accuser.",
+      "ref": "Job 1:6",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,66 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:leviathan"
+    },
+    {
+      "at": "2-23",
+      "to": "idea:behemoth-and-leviathan"
+    },
+    {
+      "at": "24",
+      "to": "word:millstone"
+    },
+    {
+      "at": "25-29",
+      "to": "idea:behemoth-and-leviathan"
+    },
+    {
+      "at": "30",
+      "to": "word:broken-pottery"
+    },
+    {
+      "at": "31-34",
+      "to": "idea:behemoth-and-leviathan"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "Can you catch Leviathan?",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Keeping Leviathan as a pet on a leash is meant to sound absurd."
+        }
+      ]
+    },
+    {
+      "at": "12-24",
+      "title": "Scales and fire",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Leviathan breathes smoke and fire, sounding less like an animal than a dragon."
+        }
+      ]
+    },
+    {
+      "at": "25-34",
+      "title": "King over the proud",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "34",
+          "text": "God’s speech ends here. The last word is that Leviathan rules over every proud creature."
+        }
+      ]
+    }
+  ]
+}

@@ -6792,6 +6792,171 @@
         "src": "/art/world/nabopolassar-takes-babylon.webp",
         "status": "draft"
       }
+    },
+    {
+      "id": "ziggurat-of-ur",
+      "title": "Ur-Nammu raises the great ziggurat of Ur",
+      "year": {
+        "from": -2100,
+        "to": -2001,
+        "certainty": "consensus",
+        "sources": ["wikipedia-ziggurat-of-ur"]
+      },
+      "about": true,
+      "region": "Mesopotamia (Iraq)",
+      "location": {
+        "place": "Ur",
+        "lat": 30.963,
+        "lon": 46.103,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "King Ur-Nammu of Ur built a great stepped temple tower, a ziggurat, in the 21st century BC. It is the best preserved ziggurat in Mesopotamia.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-ziggurat-of-ur"]
+      },
+      "detail": "Its Sumerian name means house whose foundation creates terror. By the 500s BC it had crumbled, and the Babylonian king Nabonidus restored it. Leonard Woolley dug it out in the 1920s and 1930s. Later tradition linked a nearby house to Abraham, who came from Ur.",
+      "status": "draft",
+      "image": {
+        "alt": "A massive mud-brick tower with sloping walls and a broad central stairway, under a clear desert sky.",
+        "title": "The ziggurat of Ur near Nasiriyah, Iraq, with its rebuilt front and stairway",
+        "credit": "Photo: Tla2006, public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg",
+        "src": "/art/world/ziggurat-of-ur.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "kanesh-merchant-letters",
+      "title": "Assyrian merchants trade from Kanesh in Anatolia",
+      "year": {
+        "from": -2000,
+        "to": -1750,
+        "certainty": "consensus",
+        "sources": ["wikipedia-kultepe"]
+      },
+      "about": true,
+      "region": "Anatolia (Turkey)",
+      "location": {
+        "place": "Kültepe (Kanesh)",
+        "lat": 38.85,
+        "lon": 35.635,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "In the early 2000s BC, Assyrian traders set up a merchant quarter at Kanesh in central Turkey. More than 23,000 clay tablets, mostly their letters and records, have been found in their homes.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-kultepe"]
+      },
+      "detail": "The traders called their quarter a karum, the Assyrian word for a trading district. It sat in the lower city beside a large mound. The tablets are the largest set of texts ever found in private homes in the ancient Near East, and they show family businesses at work over long distances.",
+      "status": "draft",
+      "image": {
+        "alt": "Rows of low stone foundations of an ancient palace on a dry, grassy hill.",
+        "title": "Foundations of the palace on the upper mound at Kültepe, ancient Kanesh",
+        "credit": "Photo: Klaus-Peter Simon, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%BCltepeOberstadtPalast.jpg",
+        "src": "/art/world/kanesh-merchant-letters.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "mari-falls-to-babylon",
+      "title": "Babylon destroys the city of Mari",
+      "year": {
+        "from": -1761,
+        "to": -1759,
+        "certainty": "consensus",
+        "sources": ["wikipedia-mari-syria"]
+      },
+      "about": true,
+      "region": "Syria",
+      "location": {
+        "place": "Mari (Tell Hariri)",
+        "lat": 34.549,
+        "lon": 40.889,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Mari, a rich trading city on the Euphrates, was destroyed by Babylonia in about 1761 BC. It had flourished on the river trade routes for more than a thousand years.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-mari-syria"]
+      },
+      "detail": "Mari sat halfway between Sumer in the south and Ebla and the Levant in the west. It was destroyed and rebuilt more than once before an Amorite dynasty made it a capital. After Babylon's attack it lived on only as a small settlement before it was forgotten.",
+      "status": "draft",
+      "image": {
+        "alt": "Weathered mud-brick walls and mounds of an excavated city under a blue sky.",
+        "title": "The ruins of Mari at Tell Hariri, Syria",
+        "credit": "Photo: Heretiq, CC BY-SA 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MariZiggurat.jpg",
+        "src": "/art/world/mari-falls-to-babylon.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "nebra-sky-disc",
+      "title": "A bronze disc maps the sky in Germany",
+      "year": {
+        "from": -1800,
+        "to": -1600,
+        "certainty": "consensus",
+        "sources": ["wikipedia-nebra-sky-disc"]
+      },
+      "about": true,
+      "region": "Germany",
+      "location": {
+        "place": "Nebra, Mittelberg hill",
+        "lat": 51.284,
+        "lon": 11.52,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Nebra sky disc, a bronze plate set with a gold sun or moon, a crescent and stars, was made about 1800 to 1600 BC. It is the oldest known concrete picture of things in the sky from anywhere in the world.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-nebra-sky-disc"]
+      },
+      "detail": "A cluster of seven gold stars on it is usually read as the Pleiades, the star group Job 38:31 names. Gold arcs along its edges seem to mark the sunrise points between the solstices. It was dug up on a hill near Nebra in 1999.",
+      "status": "draft",
+      "image": {
+        "alt": "A round green bronze disc set with a gold sun, a crescent moon, small gold stars and curved gold bands at the edge.",
+        "title": "The Nebra sky disc, about 1800 to 1600 BC. State Museum of Prehistory, Halle",
+        "credit": "Photo: Frank Vincentz, public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nebra_disc_1.jpg",
+        "src": "/art/world/nebra-sky-disc.webp",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "ludlul-bel-nemeqi",
+      "title": "A Babylonian poet writes of a righteous sufferer",
+      "year": {
+        "from": -1307,
+        "to": -1282,
+        "certainty": "consensus",
+        "sources": ["wikipedia-ludlul-bel-nemeqi"]
+      },
+      "about": true,
+      "region": "Babylonia (Iraq)",
+      "location": {
+        "place": "Babylon",
+        "lat": 32.536,
+        "lon": 44.421,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In about 1307 to 1282 BC a Babylonian poet wrote Ludlul bel nemeqi, I Will Praise the Lord of Wisdom. A just man is struck by sickness and asks why, and he is at last healed by the god Marduk.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-ludlul-bel-nemeqi"]
+      },
+      "detail": "The poem was written in Akkadian on four tablets, 480 lines in all. It is sometimes called the Babylonian Job. Unlike Job, it ends as a hymn of thanks for recovery rather than with a voice from the storm.",
+      "status": "draft",
+      "image": {
+        "alt": "A clay tablet covered in tight rows of wedge-shaped writing, on display in a museum.",
+        "title": "A tablet of Ludlul bel nemeqi from Nineveh",
+        "credit": "Photo: Zunkir, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ludlul_bel_nemeqi_Ninive.jpg",
+        "src": "/art/world/ludlul-bel-nemeqi.webp",
+        "status": "draft"
+      }
     }
   ]
 }

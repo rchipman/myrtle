@@ -1,0 +1,37 @@
+{
+  "id": "job-chapter-40",
+  "book": "job",
+  "chapter": 40,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where does Job place his hand?",
+      "choices": [
+        "Over his mouth",
+        "On his head",
+        "On his heart",
+        "On the ground"
+      ],
+      "answer": 0,
+      "explanation": "I place my hand over my mouth",
+      "ref": "Job 40:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Behemoth feed on?",
+      "choices": ["Fish", "Grass", "Meat", "Honey"],
+      "answer": 1,
+      "explanation": "He feeds on grass like an ox.",
+      "ref": "Job 40:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is Behemoth called among God’s works?",
+      "choices": ["The least", "The foremost", "The newest", "The smallest"],
+      "answer": 1,
+      "explanation": "He is the foremost of God’s works",
+      "ref": "Job 40:19"
+    }
+  ],
+  "status": "draft"
+}

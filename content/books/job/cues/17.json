@@ -1,0 +1,38 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "13-16",
+      "to": "word:sheol"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "The grave awaits",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "A pledge was a guarantee given for a debt. Job asks God Himself to stand surety for him."
+        }
+      ]
+    },
+    {
+      "at": "10-16",
+      "title": "Where then is my hope?",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Job calls the worm his mother and sister, as if the grave were now his family."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "job-chapter-3",
+  "book": "job",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Job curse?",
+      "choices": ["God", "His friends", "The day of his birth", "His wife"],
+      "answer": 2,
+      "explanation": "cursed the day of his birth",
+      "ref": "Job 3:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "In Job’s picture of death, who finds rest?",
+      "choices": [
+        "Only kings",
+        "The weary",
+        "Only the righteous",
+        "No one at all"
+      ],
+      "answer": 1,
+      "explanation": "there the weary find rest",
+      "ref": "Job 3:17"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Job say has happened to him?",
+      "choices": [
+        "The thing I feared has overtaken me",
+        "I have found peace",
+        "My friends have healed me",
+        "I have been richly blessed"
+      ],
+      "answer": 0,
+      "explanation": "For the thing I feared has overtaken me",
+      "ref": "Job 3:25"
+    }
+  ],
+  "status": "draft"
+}

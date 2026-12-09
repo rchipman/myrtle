@@ -1,0 +1,38 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:eliphaz-job-2-11"
+    },
+    {
+      "at": "2-35",
+      "to": "event:the-friends-debate-job"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-16",
+      "title": "Your own mouth condemns you",
+      "place": "uz",
+      "cast": ["eliphaz-job-2-11", "job"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Eliphaz mocks Job: was he born before the hills? Only God’s wisdom is that old."
+        }
+      ]
+    },
+    {
+      "at": "17-35",
+      "title": "The wicked man’s fate",
+      "place": "uz",
+      "cast": ["eliphaz-job-2-11"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Eliphaz paints the wicked as living in fear. Job will soon answer that many of them live in comfort."
+        }
+      ]
+    }
+  ]
+}

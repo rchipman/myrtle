@@ -1,0 +1,47 @@
+{
+  "id": "job-chapter-4",
+  "book": "job",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What had Job done for others before his trouble?",
+      "choices": [
+        "Built them houses",
+        "Strengthened their feeble hands",
+        "Lent them money",
+        "Taught them to farm"
+      ],
+      "answer": 1,
+      "explanation": "have strengthened their feeble hands",
+      "ref": "Job 4:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What question does Eliphaz ask about the innocent?",
+      "choices": [
+        "Why do the innocent suffer?",
+        "Who, being innocent, has ever perished?",
+        "Is anyone truly innocent?",
+        "Where do the innocent go?"
+      ],
+      "answer": 1,
+      "explanation": "Who, being innocent, has ever perished?",
+      "ref": "Job 4:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "How did a secret word come to Eliphaz?",
+      "choices": [
+        "From a prophet",
+        "In a letter",
+        "In visions in the night",
+        "From his father"
+      ],
+      "answer": 2,
+      "explanation": "In disquieting visions in the night",
+      "ref": "Job 4:13"
+    }
+  ],
+  "status": "draft"
+}

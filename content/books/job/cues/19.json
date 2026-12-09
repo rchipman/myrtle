@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "13-29",
+      "to": "idea:i-know-that-my-redeemer-lives"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "Ten times you have scolded me",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Job will not accept the friends’ logic. He says plainly that God has wronged him."
+        }
+      ]
+    },
+    {
+      "at": "13-22",
+      "title": "Forgotten by all",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "The saying by the skin of your teeth comes from this verse."
+        }
+      ]
+    },
+    {
+      "at": "23-29",
+      "title": "My Redeemer lives",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "24",
+          "text": "Job wants his words cut into rock so no one can erase them. Ancient kings carved their own records that way."
+        }
+      ]
+    }
+  ]
+}

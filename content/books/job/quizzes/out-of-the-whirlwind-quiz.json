@@ -1,0 +1,64 @@
+{
+  "id": "out-of-the-whirlwind-quiz",
+  "idea": "out-of-the-whirlwind",
+  "book": "job",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did the LORD answer Job?",
+      "choices": [
+        "In a dream",
+        "Through Elihu",
+        "Out of the whirlwind",
+        "With a letter"
+      ],
+      "answer": 2,
+      "explanation": "Then the LORD answered Job out of the whirlwind",
+      "ref": "Job 38:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God ask Job first?",
+      "choices": [
+        "Where were you when I laid the foundations of the earth?",
+        "Why did you sin?",
+        "Where are your friends?",
+        "What is your name?"
+      ],
+      "answer": 0,
+      "explanation": "Where were you when I laid the foundations of the earth?",
+      "ref": "Job 38:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Which stars does God name in 38:31?",
+      "choices": [
+        "The Big Dipper and the North Star",
+        "The Pleiades and Orion",
+        "The sun and moon",
+        "Venus and Mars"
+      ],
+      "answer": 1,
+      "explanation": "Can you bind the chains of the Pleiades or loosen the belt of Orion?",
+      "ref": "Job 38:31",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Where does God say he sends rain?",
+      "choices": [
+        "Only on Israel",
+        "On a land where no man lives",
+        "Only on the righteous",
+        "Only on Uz"
+      ],
+      "answer": 1,
+      "explanation": "to bring rain on a barren land, on a desert where no man lives",
+      "ref": "Job 38:26",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,73 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:a-man-in-uz"
+    },
+    {
+      "at": "6-12",
+      "to": "idea:does-job-fear-god-for-nothing"
+    },
+    {
+      "at": "13-17",
+      "to": "event:raiders-and-fire-take-job-s-flocks"
+    },
+    {
+      "at": "18-19",
+      "to": "event:the-house-falls-on-job-s-children"
+    },
+    {
+      "at": "20-22",
+      "to": "idea:the-lord-gave"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "A blameless man in Uz",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Seven thousand sheep and three thousand camels made Job very rich. Wealth in his world was counted in flocks and herds, not coins."
+        }
+      ]
+    },
+    {
+      "at": "6-12",
+      "title": "Before the LORD",
+      "cast": ["satan"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "The Hebrew says ha-satan, the accuser, with “the” in front. It reads more like a title than a name."
+        }
+      ]
+    },
+    {
+      "at": "13-19",
+      "title": "Four messengers",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "The fire of God that fell from heaven may mean lightning."
+        }
+      ]
+    },
+    {
+      "at": "20-22",
+      "title": "Job worships",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Tearing a robe and shaving the head were signs of deep mourning."
+        }
+      ]
+    }
+  ]
+}

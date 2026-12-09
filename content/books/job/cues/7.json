@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1-8",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "9-10",
+      "to": "word:sheol"
+    },
+    {
+      "at": "11-21",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "A weaver’s shuttle",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "A shuttle carries thread back and forth across a loom very fast. Job’s days fly by just as quickly."
+        }
+      ]
+    },
+    {
+      "at": "11-21",
+      "title": "What is man?",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Psalm 8 asks the same question in praise. Job turns it into a complaint: why will God not look away?"
+        }
+      ]
+    }
+  ]
+}

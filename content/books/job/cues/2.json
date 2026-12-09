@@ -1,0 +1,51 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:does-job-fear-god-for-nothing"
+    },
+    {
+      "at": "7-8",
+      "to": "word:broken-pottery"
+    },
+    {
+      "at": "9-10",
+      "to": "idea:the-lord-gave"
+    },
+    {
+      "at": "11-13",
+      "to": "idea:seven-days-of-silence"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Skin for skin",
+      "cast": ["satan"]
+    },
+    {
+      "at": "7-10",
+      "title": "Among the ashes",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Job’s wife had lost all ten children too. Readers over the centuries have judged her very differently."
+        }
+      ]
+    },
+    {
+      "at": "11-13",
+      "title": "Three friends come",
+      "place": "uz",
+      "cast": ["job", "eliphaz-job-2-11", "bildad", "zophar"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Jewish mourners still sit shiva for seven days after a burial, often low to the ground."
+        }
+      ]
+    }
+  ]
+}

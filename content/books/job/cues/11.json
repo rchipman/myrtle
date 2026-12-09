@@ -1,0 +1,58 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:zophar"
+    },
+    {
+      "at": "2-7",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "8-12",
+      "to": "word:sheol"
+    },
+    {
+      "at": "13-20",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Zophar loses patience",
+      "place": "uz",
+      "cast": ["zophar", "job"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Zophar tells Job he deserves even worse than he has had. It is the harshest line yet."
+        }
+      ]
+    },
+    {
+      "at": "7-12",
+      "title": "Higher than the heavens",
+      "place": "uz",
+      "cast": ["zophar"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Zophar is right that God is beyond knowing. His mistake is thinking he knows why Job suffers."
+        }
+      ]
+    },
+    {
+      "at": "13-20",
+      "title": "Put away your sin",
+      "place": "uz",
+      "cast": ["zophar", "job"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Zophar promises a bright future, but only if Job confesses a sin he says he never did."
+        }
+      ]
+    }
+  ]
+}

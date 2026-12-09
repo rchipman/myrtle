@@ -1,0 +1,37 @@
+{
+  "id": "job-chapter-16",
+  "book": "job",
+  "chapter": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Job call his friends?",
+      "choices": [
+        "Miserable comforters",
+        "Faithful friends",
+        "Wise judges",
+        "Kind brothers"
+      ],
+      "answer": 0,
+      "explanation": "miserable comforters are you all",
+      "ref": "Job 16:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What has Job sewn over his skin?",
+      "choices": ["Linen", "Sackcloth", "Leather", "Silk"],
+      "answer": 1,
+      "explanation": "I have sewn sackcloth over my skin",
+      "ref": "Job 16:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does Job say his witness is?",
+      "choices": ["In Uz", "In heaven", "In Teman", "In the grave"],
+      "answer": 1,
+      "explanation": "Even now my witness is in heaven",
+      "ref": "Job 16:19"
+    }
+  ],
+  "status": "draft"
+}

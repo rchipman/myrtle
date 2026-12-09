@@ -1,0 +1,37 @@
+{
+  "id": "job-chapter-29",
+  "book": "job",
+  "chapter": 29,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Job take his seat in the old days?",
+      "choices": [
+        "In the temple",
+        "In the public square by the city gate",
+        "On a hill",
+        "By the river"
+      ],
+      "answer": 1,
+      "explanation": "When I went out to the city gate and took my seat in the public square",
+      "ref": "Job 29:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "Job says he served as eyes to whom?",
+      "choices": ["The blind", "The king", "The young", "The priests"],
+      "answer": 0,
+      "explanation": "I served as eyes to the blind",
+      "ref": "Job 29:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Job say was his robe and turban?",
+      "choices": ["Gold", "Justice", "Linen", "Purple"],
+      "answer": 1,
+      "explanation": "justice was my robe and my turban",
+      "ref": "Job 29:14"
+    }
+  ],
+  "status": "draft"
+}

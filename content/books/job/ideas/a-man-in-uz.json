@@ -1,0 +1,87 @@
+{
+  "id": "a-man-in-uz",
+  "book": "job",
+  "arc": "heaven-and-the-ash-heap",
+  "order": 1,
+  "title": "A man in the land of Uz",
+  "body": [
+    "The book opens like a folk tale: “There was a man in the land of Uz whose name was Job.” He is blameless and upright, he fears God, and he is the greatest man of the East. He has seven sons, three daughters and thousands of sheep, camels, oxen and donkeys. After his children’s feasts he rises early to offer burnt offerings for them, in case they cursed God in their hearts.",
+    "Job is not an Israelite king or prophet. He lives in Uz, which Lamentations ties to Edom. He offers sacrifices himself, as Abraham did, with no priest or temple. There is no law of Moses in the book, and no mention of Israel at all. The story speaks to anyone, anywhere, who has tried to live well.",
+    "When did Job live, and did he live at all? The Talmud records a lively argument. Rabbis placed him in the days of Abraham, Jacob, Moses, or the return from exile. One sage said Job never existed and the story was a parable. Another answered that the book names his land and his name, so he was real. Ezekiel and James both speak of him as a real man."
+  ],
+  "heads": ["A man from outside Israel", "Real man or parable?"],
+  "verses": ["Job 1:1-5", "Lam 4:21", "Ezek 14:14"],
+  "deeper": [
+    "The rabbis played with the name Uz. In Bava Batra 15a, Rava links it to the spies’ question whether there were trees (eitz) in the land, and reads it as Moses asking whether Job, long-lived as a tree, was still alive. Maimonides read Uz as a command, “take counsel”: think hard about this story.",
+    "The Greek Septuagint adds a closing note that makes Job a grandson of Esau and a king of Edom, the Jobab of Genesis 36:33. Many Christians and Jews have set Job in the age of the patriarchs because of his long life, his wealth in flocks and his family sacrifices.",
+    "Ezekiel names Job beside Noah and Daniel as famous righteous men, which suggests his story was known before Ezekiel’s day, about 590 BC."
+  ],
+  "quotes": [
+    {
+      "ref": "Job 1:1",
+      "translation": "BSB",
+      "text": "There was a man in the land of Uz whose name was Job. And this man was blameless and upright, fearing God and shunning evil."
+    },
+    {
+      "ref": "Ezek 14:14",
+      "translation": "BSB",
+      "text": "then even if these three men—Noah, Daniel, and Job—were in it, their righteousness could deliver only themselves, declares the Lord GOD."
+    }
+  ],
+  "whereToRead": ["Job 1:1-5"],
+  "claims": [
+    {
+      "text": "Job lived in the land of Uz and was blameless and upright, fearing God and shunning evil.",
+      "certainty": "scripture",
+      "refs": ["Job 1:1"]
+    },
+    {
+      "text": "Job offered burnt offerings for his children after their feasts.",
+      "certainty": "scripture",
+      "refs": ["Job 1:5"]
+    },
+    {
+      "text": "Ezekiel names Job with Noah and Daniel as righteous men.",
+      "certainty": "scripture",
+      "refs": ["Ezek 14:14"]
+    },
+    {
+      "text": "Did Job really live, and when?",
+      "certainty": "debated",
+      "refs": ["Job 1:1"],
+      "sources": [
+        "talmud-bava-batra-14b-15a",
+        "je-job",
+        "maimonides-guide-3-22",
+        "wikipedia-book-of-job"
+      ],
+      "positions": [
+        {
+          "label": "A real man of the patriarchs' time",
+          "text": "Rabbi Shmuel bar Nahmani said the book gives Job's name and city, so he was real. Rabbis variously placed him in the days of Abraham, Jacob or Moses, and many Christians read him as a man of the patriarchal age.",
+          "sources": ["talmud-bava-batra-14b-15a", "je-job"]
+        },
+        {
+          "label": "A parable or a poem built on an old tale",
+          "text": "One sage in the Talmud said Job never existed and the story was a parable. Maimonides called it a poetic fiction, and many modern scholars think an Israelite poet built the book around an old legend.",
+          "sources": [
+            "talmud-bava-batra-14b-15a",
+            "maimonides-guide-3-22",
+            "wikipedia-book-of-job"
+          ]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Job 1:1-5", "Ezek 14:14", "Jas 5:11"],
+    "people": ["job", "abraham"],
+    "places": ["uz", "edom"],
+    "themes": ["righteousness", "faith"]
+  },
+  "card": {
+    "summary": "There was a man in the land of Uz named Job, blameless and upright. Was he a man of Abraham's age, or the hero of a parable?",
+    "quote": 0
+  },
+  "status": "draft"
+}

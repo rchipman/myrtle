@@ -1,0 +1,47 @@
+{
+  "id": "job-chapter-2",
+  "book": "job",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Satan say a man will give up for his life?",
+      "choices": [
+        "Half of what he owns",
+        "All he owns",
+        "His friends",
+        "His good name"
+      ],
+      "answer": 1,
+      "explanation": "A man will give up all he owns in exchange for his life.",
+      "ref": "Job 2:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Job use to scrape himself?",
+      "choices": [
+        "A knife",
+        "A piece of broken pottery",
+        "A flat stone",
+        "A stick"
+      ],
+      "answer": 1,
+      "explanation": "a piece of broken pottery to scrape himself",
+      "ref": "Job 2:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did the friends sit silently with Job?",
+      "choices": [
+        "Three days",
+        "Forty days",
+        "Seven days and seven nights",
+        "One night"
+      ],
+      "answer": 2,
+      "explanation": "seven days and seven nights",
+      "ref": "Job 2:13"
+    }
+  ],
+  "status": "draft"
+}

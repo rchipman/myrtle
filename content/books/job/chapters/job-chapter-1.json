@@ -1,0 +1,42 @@
+{
+  "id": "job-chapter-1",
+  "book": "job",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did Job live?",
+      "choices": ["Uz", "Ur", "Ophir", "Goshen"],
+      "answer": 0,
+      "explanation": "There was a man in the land of Uz whose name was Job.",
+      "ref": "Job 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What question did Satan ask the LORD about Job?",
+      "choices": [
+        "Is Job truly rich?",
+        "Does Job fear God for nothing?",
+        "Where is Job’s wife?",
+        "Who are Job’s friends?"
+      ],
+      "answer": 1,
+      "explanation": "Does Job fear God for nothing?",
+      "ref": "Job 1:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Job say after he lost everything?",
+      "choices": [
+        "Why was I ever born?",
+        "I will curse God.",
+        "The LORD gave, and the LORD has taken away.",
+        "I will leave the land of Uz."
+      ],
+      "answer": 2,
+      "explanation": "The LORD gave, and the LORD has taken away.",
+      "ref": "Job 1:21"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,51 @@
+{
+  "book": "job",
+  "chapter": 28,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 0],
+      "to": [28, 113],
+      "text": "“Surely there is a mine for silver and a place where gold is refined. Iron is taken from the earth, and copper is smelted from ore. Man puts an end to the darkness; he probes the farthest recesses for ore in deepest darkness. Far from human habitation he cuts a shaft in places forgotten by the foot of man. Far from men he dangles and sways. Food may come from the earth, but from below it is transformed as by fire. Its rocks are the source of sapphires, containing flecks of gold. No bird of prey knows that path; no falcon’s eye has seen it. Proud beasts have never trodden it; no lion has ever prowled over it. The miner strikes the flint; he overturns mountains at their base. He hews out channels in the rocks, and his eyes spot every treasure. He stops up the sources of the streams to bring what is hidden to light. But where can wisdom be found, and where does understanding dwell? No man can know its value, nor is it found in the land of the living. The ocean depths say, ‘It is not in me,’ while the sea declares, ‘It is not with me.’ It cannot be bought with gold, nor can its price be weighed out in silver. It cannot be valued in the gold of Ophir, in precious onyx or sapphire. Neither gold nor crystal can compare to it, nor jewels of fine gold be exchanged for it. Coral and quartz are unworthy of mention; the price of wisdom is beyond rubies. Topaz from Cush cannot compare to it, nor can it be valued in pure gold. From where, then, does wisdom come, and where does understanding dwell? It is hidden from the eyes of every living thing and concealed from the birds of the air. Abaddon and Death say, ‘We have heard a rumor about it.’ But God understands its way, and He knows its place. For He looks to the ends of the earth and sees everything under the heavens. When God fixed the weight of the wind and measured out the waters, when He set a limit for the rain and a path for the thunderbolt, then He looked at wisdom and appraised it; He established it and searched it out. And He said to man, ‘Behold, the fear of the Lord, that is wisdom, and to turn away from evil is understanding.’”",
+      "checked": true,
+      "who": "job",
+      "note": "The text runs on from Job's discourse in chapter 27, so this is tagged as Job's. Many scholars read chapter 28 as an interlude in the narrator's voice."
+    },
+    {
+      "id": "q2",
+      "from": [14, 22],
+      "to": [14, 40],
+      "text": "‘It is not in me,’",
+      "checked": true,
+      "within": "q1",
+      "label": "the ocean depths"
+    },
+    {
+      "id": "q3",
+      "from": [14, 65],
+      "to": [14, 85],
+      "text": "‘It is not with me.’",
+      "checked": true,
+      "within": "q1",
+      "label": "the sea"
+    },
+    {
+      "id": "q4",
+      "from": [22, 23],
+      "to": [22, 56],
+      "text": "‘We have heard a rumor about it.’",
+      "checked": true,
+      "within": "q1",
+      "label": "Abaddon and Death"
+    },
+    {
+      "id": "q5",
+      "from": [28, 20],
+      "to": [28, 112],
+      "text": "‘Behold, the fear of the Lord, that is wisdom, and to turn away from evil is understanding.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    }
+  ]
+}

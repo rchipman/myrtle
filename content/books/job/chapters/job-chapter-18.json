@@ -1,0 +1,42 @@
+{
+  "id": "job-chapter-18",
+  "book": "job",
+  "chapter": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Bildad say happens to the lamp of the wicked?",
+      "choices": [
+        "It shines brighter",
+        "It is put out",
+        "It is stolen",
+        "It is moved"
+      ],
+      "answer": 1,
+      "explanation": "the lamp of the wicked is extinguished",
+      "ref": "Job 18:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where is the wicked man marched off to?",
+      "choices": ["The king of terrors", "The city gate", "The sea", "Egypt"],
+      "answer": 0,
+      "explanation": "is marched off to the king of terrors",
+      "ref": "Job 18:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happens to the memory of the wicked?",
+      "choices": [
+        "It lasts forever",
+        "It perishes from the earth",
+        "It is written down",
+        "It becomes a song"
+      ],
+      "answer": 1,
+      "explanation": "The memory of him perishes from the earth",
+      "ref": "Job 18:17"
+    }
+  ],
+  "status": "draft"
+}

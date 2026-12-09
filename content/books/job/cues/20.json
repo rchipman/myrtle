@@ -1,0 +1,38 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:zophar"
+    },
+    {
+      "at": "2-29",
+      "to": "event:the-friends-debate-job"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-11",
+      "title": "The wicked soon vanish",
+      "place": "uz",
+      "cast": ["zophar"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Zophar’s point is that a wicked man’s joy never lasts. Job will answer with wicked men who prosper all their lives."
+        }
+      ]
+    },
+    {
+      "at": "12-29",
+      "title": "Sweet in the mouth",
+      "place": "uz",
+      "cast": ["zophar"],
+      "notes": [
+        {
+          "at": "12",
+          "text": "Zophar pictures evil as a sweet treat kept under the tongue that turns sour in the stomach."
+        }
+      ]
+    }
+  ]
+}

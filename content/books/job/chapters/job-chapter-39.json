@@ -1,0 +1,32 @@
+{
+  "id": "job-chapter-39",
+  "book": "job",
+  "chapter": 39,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did God make the wild donkey’s home?",
+      "choices": ["The city", "The wilderness", "The temple", "The sea"],
+      "answer": 1,
+      "explanation": "I made the wilderness his home",
+      "ref": "Job 39:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "Where does the ostrich leave her eggs?",
+      "choices": ["In a tree", "On the ground", "In a cave", "On a rock"],
+      "answer": 1,
+      "explanation": "she leaves her eggs on the ground",
+      "ref": "Job 39:14"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does the eagle make his nest?",
+      "choices": ["On high", "In the reeds", "On the ground", "By the river"],
+      "answer": 0,
+      "explanation": "make his nest on high",
+      "ref": "Job 39:27"
+    }
+  ],
+  "status": "draft"
+}

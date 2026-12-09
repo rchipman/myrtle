@@ -1,0 +1,37 @@
+{
+  "id": "job-chapter-12",
+  "book": "job",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Job say will die with his friends?",
+      "choices": ["Wisdom itself", "Their flocks", "Their names", "Their fear"],
+      "answer": 0,
+      "explanation": "you are the people with whom wisdom itself will die",
+      "ref": "Job 12:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does Job tell his friends to ask?",
+      "choices": [
+        "The priests",
+        "The animals and the birds",
+        "The kings",
+        "The elders of Uz"
+      ],
+      "answer": 1,
+      "explanation": "But ask the animals, and they will instruct you",
+      "ref": "Job 12:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "To whom does Job say wisdom and strength belong?",
+      "choices": ["To kings", "To the old", "To God", "To the young"],
+      "answer": 2,
+      "explanation": "Wisdom and strength belong to God",
+      "ref": "Job 12:13"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "job-chapter-5",
+  "book": "job",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Man is born to trouble as surely as what?",
+      "choices": [
+        "Rain falls down",
+        "Sparks fly upward",
+        "The sun rises",
+        "Rivers run to the sea"
+      ],
+      "answer": 1,
+      "explanation": "Yet man is born to trouble as surely as sparks fly upward.",
+      "ref": "Job 5:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Eliphaz say God does to the wise?",
+      "choices": [
+        "Makes them kings",
+        "Catches them in their craftiness",
+        "Gives them riches",
+        "Leaves them alone"
+      ],
+      "answer": 1,
+      "explanation": "He catches the wise in their craftiness",
+      "ref": "Job 5:13"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom does Eliphaz call blessed?",
+      "choices": [
+        "The man whom God corrects",
+        "The man with many sons",
+        "The man who never suffers",
+        "The man who travels far"
+      ],
+      "answer": 0,
+      "explanation": "Blessed indeed is the man whom God corrects",
+      "ref": "Job 5:17"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "job-chapter-8",
+  "book": "job",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Bildad say about Job’s children?",
+      "choices": [
+        "They were taken by raiders",
+        "They sinned and God gave them over",
+        "They were too young to know",
+        "They were wiser than Job"
+      ],
+      "answer": 1,
+      "explanation": "When your children sinned against Him, He gave them over to their rebellion.",
+      "ref": "Job 8:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom does Bildad tell Job to ask?",
+      "choices": ["The priests", "Past generations", "The king", "The stars"],
+      "answer": 1,
+      "explanation": "Please inquire of past generations",
+      "ref": "Job 8:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "The godless man’s security is like what?",
+      "choices": [
+        "A stone wall",
+        "A spider’s web",
+        "A tall cedar",
+        "A deep well"
+      ],
+      "answer": 1,
+      "explanation": "his security is in a spider’s web",
+      "ref": "Job 8:14"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "job-chapter-26",
+  "book": "job",
+  "chapter": 26,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Job say God hangs the earth on?",
+      "choices": ["Pillars", "Nothing", "A great turtle", "Chains"],
+      "answer": 1,
+      "explanation": "He hangs the earth upon nothing",
+      "ref": "Job 26:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is naked before God?",
+      "choices": ["Sheol", "The sea", "The sun", "The desert"],
+      "answer": 0,
+      "explanation": "Sheol is naked before God",
+      "ref": "Job 26:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Job call all that we see of God’s works?",
+      "choices": [
+        "The fringes of His ways",
+        "The whole of His plan",
+        "His final word",
+        "His secret"
+      ],
+      "answer": 0,
+      "explanation": "these are but the fringes of His ways",
+      "ref": "Job 26:14"
+    }
+  ],
+  "status": "draft"
+}

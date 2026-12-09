@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:here-is-my-signature"
+    },
+    {
+      "at": "7",
+      "to": "word:city-gate"
+    },
+    {
+      "at": "8-25",
+      "to": "idea:here-is-my-signature"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The months gone by",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Cream and oil were signs of a rich, easy life."
+        }
+      ]
+    },
+    {
+      "at": "7-17",
+      "title": "Eyes to the blind",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "These are the very good deeds Eliphaz accused Job of neglecting."
+        }
+      ]
+    },
+    {
+      "at": "18-25",
+      "title": "Like a king among his troops",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "Job had expected to die old and safe in his own nest."
+        }
+      ]
+    }
+  ]
+}

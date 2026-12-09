@@ -1,0 +1,38 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:bildad"
+    },
+    {
+      "at": "2-21",
+      "to": "event:the-friends-debate-job"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "Bildad again",
+      "place": "uz",
+      "cast": ["bildad", "job"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Bildad is stung that Job treats his friends as dumb cattle."
+        }
+      ]
+    },
+    {
+      "at": "5-21",
+      "title": "The lamp of the wicked",
+      "place": "uz",
+      "cast": ["bildad"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "The king of terrors is a picture of death itself, marching the wicked away."
+        }
+      ]
+    }
+  ]
+}

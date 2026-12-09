@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "teman-jer-49-7",
+  "name": "Teman",
+  "say": {
+    "respell": "TEE-mun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "תֵּימָן",
+    "translit": "Teman"
+  },
+  "aliases": [],
+  "placeholder": "place-patriarchs",
+  "summary": "A town or district of Edom, home of Job's friend Eliphaz. The prophets speak of it as a place known for wise men.",
+  "claims": [
+    {
+      "text": "Eliphaz the Temanite came to comfort Job.",
+      "certainty": "scripture",
+      "refs": ["Job 2:11"]
+    },
+    {
+      "text": "Jeremiah asks whether wisdom is no longer in Teman.",
+      "certainty": "scripture",
+      "refs": ["Jer 49:7"]
+    },
+    {
+      "text": "Genesis names Teman as a grandson of Esau, son of Eliphaz.",
+      "certainty": "scripture",
+      "refs": ["Gen 36:11"]
+    }
+  ],
+  "tags": {
+    "passages": ["Job 2:11", "Jer 49:7", "Obad 1:9", "Amos 1:12"],
+    "people": ["eliphaz-job-2-11", "esau"]
+  },
+  "location": {
+    "lat": 30.203813,
+    "lon": 35.732568,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
+  "status": "draft"
+}

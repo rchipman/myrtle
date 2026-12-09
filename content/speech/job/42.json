@@ -1,0 +1,40 @@
+{
+  "book": "job",
+  "chapter": 42,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [2, 0],
+      "to": [6, 60],
+      "text": "“I know that You can do all things and that no plan of Yours can be thwarted. You asked, ‘Who is this who conceals My counsel without knowledge?’ Surely I spoke of things I did not understand, things too wonderful for me to know. You said, ‘Listen now, and I will speak. I will question you, and you shall inform Me.’ My ears had heard of You, but now my eyes have seen You. Therefore I despise myself, and I repent in dust and ashes.”",
+      "checked": true,
+      "who": "job"
+    },
+    {
+      "id": "q2",
+      "from": [3, 11],
+      "to": [3, 67],
+      "text": "‘Who is this who conceals My counsel without knowledge?’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [4, 10],
+      "to": [4, 87],
+      "text": "‘Listen now, and I will speak. I will question you, and you shall inform Me.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [7, 79],
+      "to": [8, 293],
+      "text": "“My wrath is kindled against you and your two friends. For you have not spoken about Me accurately, as My servant Job has. So now, take seven bulls and seven rams, go to My servant Job, and sacrifice a burnt offering for yourselves. Then My servant Job will pray for you, for I will accept his prayer and not deal with you according to your folly. For you have not spoken accurately about Me, as My servant Job has.”",
+      "checked": true,
+      "who": "lord"
+    }
+  ]
+}

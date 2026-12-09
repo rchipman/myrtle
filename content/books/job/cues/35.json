@@ -1,0 +1,38 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:elihu"
+    },
+    {
+      "at": "2-16",
+      "to": "event:elihu-breaks-in"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-8",
+      "title": "What do you give Him?",
+      "place": "uz",
+      "cast": ["elihu", "job"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Elihu argues that God gains nothing from our goodness and loses nothing from our sin."
+        }
+      ]
+    },
+    {
+      "at": "9-16",
+      "title": "Songs in the night",
+      "place": "uz",
+      "cast": ["elihu"],
+      "notes": [
+        {
+          "at": "10",
+          "text": "People cry out in trouble, Elihu says, but forget to seek the God who gives songs in the night."
+        }
+      ]
+    }
+  ]
+}

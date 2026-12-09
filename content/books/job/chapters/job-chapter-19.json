@@ -1,0 +1,37 @@
+{
+  "id": "job-chapter-19",
+  "book": "job",
+  "chapter": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many times does Job say his friends have scolded him?",
+      "choices": ["Twice", "Seven times", "Ten times", "Forty times"],
+      "answer": 2,
+      "explanation": "Ten times now you have reproached me",
+      "ref": "Job 19:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "Job says he has escaped by the skin of what?",
+      "choices": ["My hands", "My teeth", "My feet", "My head"],
+      "answer": 1,
+      "explanation": "I have escaped by the skin of my teeth",
+      "ref": "Job 19:20"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Job say he knows?",
+      "choices": [
+        "That my Redeemer lives",
+        "That my wealth will return",
+        "That my friends are right",
+        "That I will die soon"
+      ],
+      "answer": 0,
+      "explanation": "But I know that my Redeemer lives",
+      "ref": "Job 19:25"
+    }
+  ],
+  "status": "draft"
+}

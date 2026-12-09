@@ -1,0 +1,62 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "7-11",
+      "to": "idea:why-do-the-wicked-live-on"
+    },
+    {
+      "at": "12",
+      "to": "word:lyre"
+    },
+    {
+      "at": "13",
+      "to": "word:sheol"
+    },
+    {
+      "at": "14-34",
+      "to": "idea:why-do-the-wicked-live-on"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Listen to me",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "Putting a hand over the mouth was a sign of being shocked into silence."
+        }
+      ]
+    },
+    {
+      "at": "7-16",
+      "title": "Why do the wicked live on?",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Job turns the friends’ picture upside down. Many wicked people die rich and at peace."
+        }
+      ]
+    },
+    {
+      "at": "17-34",
+      "title": "Empty comfort",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Rich and poor, Job says, end the same way, under the dust."
+        }
+      ]
+    }
+  ]
+}

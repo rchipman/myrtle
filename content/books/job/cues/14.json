@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "13",
+      "to": "word:sheol"
+    },
+    {
+      "at": "14-22",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Short of days",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "A flower and a shadow: both pictures stress how quickly a life passes."
+        }
+      ]
+    },
+    {
+      "at": "7-12",
+      "title": "Hope for a tree",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "A cut tree can sprout again from its stump. Job wonders why a man cannot."
+        }
+      ]
+    },
+    {
+      "at": "13-22",
+      "title": "Will he live again?",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Job asks the question outright. Later readers heard in it the first stirrings of a hope of resurrection."
+        }
+      ]
+    }
+  ]
+}

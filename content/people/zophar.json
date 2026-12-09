@@ -1,0 +1,56 @@
+{
+  "kind": "person",
+  "id": "zophar",
+  "name": "Zophar the Naamathite",
+  "aliases": ["Zophar"],
+  "say": {
+    "respell": "ZOH-far"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "צוֹפַר",
+    "translit": "Tsofar"
+  },
+  "placeholder": "man-patriarchs",
+  "summary": "The third of Job's three friends and the bluntest. He tells Job that God has exacted less than his guilt deserves.",
+  "claims": [
+    {
+      "text": "Zophar the Naamathite came with Eliphaz and Bildad to comfort Job.",
+      "certainty": "scripture",
+      "refs": ["Job 2:11"]
+    },
+    {
+      "text": "He told Job that God had exacted from him less than his iniquity deserved.",
+      "certainty": "scripture",
+      "refs": ["Job 11:6"]
+    },
+    {
+      "text": "He asked, \"Can you fathom the deep things of God?\"",
+      "certainty": "scripture",
+      "refs": ["Job 11:7"]
+    },
+    {
+      "text": "Zophar has no speech in the third round of the debate in the received text, and some scholars move part of chapter 27 to him.",
+      "certainty": "debated",
+      "refs": ["Job 27:13-23"],
+      "sources": ["wikipedia-book-of-job", "je-job-the-book-of"],
+      "positions": [
+        {
+          "label": "A speech was lost or moved",
+          "text": "Many scholars think the third round was disturbed in copying, and they give Job 27:13-23, which sounds like the friends, to Zophar.",
+          "sources": ["wikipedia-book-of-job", "je-job-the-book-of"]
+        },
+        {
+          "label": "His silence is the point",
+          "text": "Others read the text as it stands: the friends run out of words, Bildad's last speech is short, and Zophar has nothing left to say.",
+          "sources": ["wikipedia-book-of-job"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Job 11", "Job 20"],
+    "people": ["job", "eliphaz-job-2-11", "bildad"]
+  },
+  "status": "draft"
+}

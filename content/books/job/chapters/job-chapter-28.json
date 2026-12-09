@@ -1,0 +1,37 @@
+{
+  "id": "job-chapter-28",
+  "book": "job",
+  "chapter": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the poem say is smelted from ore?",
+      "choices": ["Copper", "Glass", "Salt", "Clay"],
+      "answer": 0,
+      "explanation": "copper is smelted from ore",
+      "ref": "Job 28:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the price of wisdom beyond?",
+      "choices": ["Rubies", "Bread", "Cattle", "Land"],
+      "answer": 0,
+      "explanation": "the price of wisdom is beyond rubies",
+      "ref": "Job 28:18"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does God tell man is wisdom?",
+      "choices": [
+        "The fear of the Lord",
+        "A long life",
+        "Great riches",
+        "Many sons"
+      ],
+      "answer": 0,
+      "explanation": "the fear of the Lord, that is wisdom",
+      "ref": "Job 28:28"
+    }
+  ],
+  "status": "draft"
+}

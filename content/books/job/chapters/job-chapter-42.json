@@ -1,0 +1,42 @@
+{
+  "id": "job-chapter-42",
+  "book": "job",
+  "chapter": 42,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Job say his eyes have done now?",
+      "choices": [
+        "Have seen God",
+        "Have wept",
+        "Have closed",
+        "Have grown dim"
+      ],
+      "answer": 0,
+      "explanation": "but now my eyes have seen You",
+      "ref": "Job 42:5"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did God tell the friends Job would do for them?",
+      "choices": [
+        "Pray for them",
+        "Forgive their debts",
+        "Teach them",
+        "Build them a house"
+      ],
+      "answer": 0,
+      "explanation": "My servant Job will pray for you",
+      "ref": "Job 42:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Job name his first daughter?",
+      "choices": ["Keziah", "Jemimah", "Keren-happuch", "Dinah"],
+      "answer": 1,
+      "explanation": "He named his first daughter Jemimah",
+      "ref": "Job 42:14"
+    }
+  ],
+  "status": "draft"
+}

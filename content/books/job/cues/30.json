@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-14",
+      "to": "event:job-signs-his-defense"
+    },
+    {
+      "at": "15-31",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-14",
+      "title": "Mocked by outcasts",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "The young men who mock Job are outcasts themselves. His fall has put him lower still."
+        }
+      ]
+    },
+    {
+      "at": "15-23",
+      "title": "You do not answer",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "This is Job’s hardest complaint: he cries out, and God only looks at him."
+        }
+      ]
+    },
+    {
+      "at": "24-31",
+      "title": "A brother of jackals",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "29",
+          "text": "Jackals and ostriches were desert animals known for their mournful cries."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "7-25",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "A laughingstock",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Job answers with sarcasm: when his friends die, wisdom will die with them."
+        }
+      ]
+    },
+    {
+      "at": "7-12",
+      "title": "Ask the animals",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "This is one of the very few places in the speeches where the name the LORD appears."
+        }
+      ]
+    },
+    {
+      "at": "13-25",
+      "title": "Wisdom belongs to God",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "17",
+          "text": "Job lists judges, kings and priests brought low. Power on earth is no proof of God’s favor."
+        }
+      ]
+    }
+  ]
+}

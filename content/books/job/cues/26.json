@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "6",
+      "to": "word:sheol"
+    },
+    {
+      "at": "7-11",
+      "to": "god"
+    },
+    {
+      "at": "12",
+      "to": "name:rahab-job-9-13"
+    },
+    {
+      "at": "13-14",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "How you have helped!",
+      "place": "uz",
+      "cast": ["job", "bildad"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Job’s thanks are sarcastic. Bildad’s speech has not helped him at all."
+        }
+      ]
+    },
+    {
+      "at": "5-14",
+      "title": "He hangs the earth on nothing",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "7",
+          "text": "Job pictures the earth hanging in space with nothing to hold it up."
+        }
+      ]
+    }
+  ]
+}

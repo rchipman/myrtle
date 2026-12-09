@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:elihu"
+    },
+    {
+      "at": "2-25",
+      "to": "event:elihu-breaks-in"
+    },
+    {
+      "at": "26-33",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-15",
+      "title": "God rescues through affliction",
+      "place": "uz",
+      "cast": ["elihu"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "This is Elihu’s key idea: God can use suffering to open a person’s ears."
+        }
+      ]
+    },
+    {
+      "at": "16-25",
+      "title": "Magnify His work",
+      "place": "uz",
+      "cast": ["elihu", "job"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Elihu turns from arguing to praise. He calls God the greatest teacher."
+        }
+      ]
+    },
+    {
+      "at": "26-33",
+      "title": "The gathering storm",
+      "place": "uz",
+      "cast": ["elihu"],
+      "notes": [
+        {
+          "at": "27",
+          "text": "Elihu describes rain forming from mist and cloud. A storm seems to be gathering as he speaks."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "idea:why-do-the-wicked-live-on"
+    },
+    {
+      "at": "2",
+      "to": "word:boundary-stone"
+    },
+    {
+      "at": "3-12",
+      "to": "idea:why-do-the-wicked-live-on"
+    },
+    {
+      "at": "13-18",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "19",
+      "to": "word:sheol"
+    },
+    {
+      "at": "20-25",
+      "to": "event:the-friends-debate-job"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "The poor go hungry",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Taking a widow’s only ox as a pledge left her with no way to plow."
+        }
+      ]
+    },
+    {
+      "at": "13-25",
+      "title": "Friends of the dark",
+      "place": "uz",
+      "cast": ["job"],
+      "notes": [
+        {
+          "at": "16",
+          "text": "Many houses had walls of mud brick, so a thief could dig right through them."
+        }
+      ]
+    }
+  ]
+}

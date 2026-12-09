@@ -1,0 +1,32 @@
+{
+  "id": "job-chapter-41",
+  "book": "job",
+  "chapter": 41,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "With what does God ask if Job can pull in Leviathan?",
+      "choices": ["A hook", "A net", "His bare hands", "A boat"],
+      "answer": 0,
+      "explanation": "Can you pull in Leviathan with a hook",
+      "ref": "Job 41:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What streams from Leviathan’s mouth?",
+      "choices": ["Water", "Firebrands", "Honey", "Songs"],
+      "answer": 1,
+      "explanation": "Firebrands stream from his mouth",
+      "ref": "Job 41:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is Leviathan king over?",
+      "choices": ["All the proud", "The fish", "The birds", "The rivers"],
+      "answer": 0,
+      "explanation": "he is king over all the proud",
+      "ref": "Job 41:34"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "seven-days-of-silence-quiz",
+  "idea": "seven-days-of-silence",
+  "book": "job",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Job's friends come?",
+      "choices": [
+        "To ask for money",
+        "To sympathize with him and comfort him",
+        "To judge him",
+        "To take his land"
+      ],
+      "answer": 1,
+      "explanation": "to go and sympathize with Job and comfort him",
+      "ref": "Job 2:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did they sit with Job in silence?",
+      "choices": [
+        "One night",
+        "Three days",
+        "Seven days and seven nights",
+        "Forty days"
+      ],
+      "answer": 2,
+      "explanation": "they sat on the ground with him for seven days and seven nights",
+      "ref": "Job 2:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did no one speak?",
+      "choices": [
+        "They were angry",
+        "They saw how intense his suffering was",
+        "They were afraid of Satan",
+        "They had nothing to eat"
+      ],
+      "answer": 1,
+      "explanation": "because they saw how intense his suffering was",
+      "ref": "Job 2:13",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

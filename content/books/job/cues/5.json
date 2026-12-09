@@ -1,0 +1,44 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "event:the-friends-debate-job"
+    },
+    {
+      "at": "8-27",
+      "to": "god"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Born to trouble",
+      "place": "uz",
+      "cast": ["eliphaz-job-2-11"]
+    },
+    {
+      "at": "8-16",
+      "title": "Appeal to God",
+      "place": "uz",
+      "cast": ["eliphaz-job-2-11"],
+      "notes": [
+        {
+          "at": "13",
+          "text": "Paul quotes this line in 1 Corinthians 3:19. It is one of the few verses of Job cited in the New Testament."
+        }
+      ]
+    },
+    {
+      "at": "17-27",
+      "title": "Blessed is the one God corrects",
+      "place": "uz",
+      "cast": ["eliphaz-job-2-11", "job"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "Eliphaz promises Job a ripe old age. In the end Job does live long, but not for the reason Eliphaz gives."
+        }
+      ]
+    }
+  ]
+}

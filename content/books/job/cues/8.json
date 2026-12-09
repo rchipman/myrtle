@@ -1,0 +1,42 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:bildad"
+    },
+    {
+      "at": "2-7",
+      "to": "idea:the-friends-neat-answer"
+    },
+    {
+      "at": "8-22",
+      "to": "event:the-friends-debate-job"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Bildad: God is just",
+      "place": "uz",
+      "cast": ["bildad", "job"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Bildad says Job’s children died for their own sin. The reader knows from chapter 1 that this is not why."
+        }
+      ]
+    },
+    {
+      "at": "8-22",
+      "title": "Ask the old generations",
+      "place": "uz",
+      "cast": ["bildad"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "A spider’s web looks like a home but gives way the moment you lean on it."
+        }
+      ]
+    }
+  ]
+}

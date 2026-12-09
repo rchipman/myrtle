@@ -1,0 +1,52 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "event:elihu-breaks-in"
+    },
+    {
+      "at": "14-23",
+      "to": "idea:elihu-speaks-up"
+    },
+    {
+      "at": "24",
+      "to": "word:ransom"
+    },
+    {
+      "at": "25-33",
+      "to": "idea:elihu-speaks-up"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Hear me, Job",
+      "place": "uz",
+      "cast": ["elihu", "job"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Elihu promises not to frighten Job. He too was formed from clay."
+        }
+      ]
+    },
+    {
+      "at": "14-30",
+      "title": "God speaks in many ways",
+      "place": "uz",
+      "cast": ["elihu"],
+      "notes": [
+        {
+          "at": "15",
+          "text": "Elihu says God speaks through dreams and through pain. Suffering can be a warning, not only a punishment."
+        }
+      ]
+    },
+    {
+      "at": "31-33",
+      "title": "Be silent and listen",
+      "place": "uz",
+      "cast": ["elihu", "job"]
+    }
+  ]
+}
