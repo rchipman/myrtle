@@ -15,10 +15,17 @@
  * Safari on iPhone ignores an audio element's volume; where Web Audio is
  * missing they fall back to the element's own volume.
  */
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export type BedKind = "music" | "sound";
-export type BedClip = { id: string; src: string; gain: number; kind: BedKind };
+export type BedClip = {
+  id: string;
+  src: string;
+  gain: number;
+  kind: BedKind;
+  /** Its mood playlist, itself included (data/audio/moods.json). */
+  list?: Omit<BedClip, "list">[];
+};
 export type Bed = { from: number; to: number; clip: BedClip };
 
 /** How loud a bed sits under the voice at a gain of 1 (every clip is levelled
@@ -58,6 +65,36 @@ const handing: Partial<Record<BedKind, number>> = {};
 const owner: Partial<Record<BedKind, symbol>> = {};
 /** How long the next chapter has to start before the bed fades out. */
 const HANDOFF_MS = 9000;
+/**
+ * So a long stretch doesn't wear one piece thin (Rob, 2026-12-08: "we dont
+ * want one song to repeat more than 3 times maybe before it fades to
+ * something else ... unless the song is really long"): a piece plays at most
+ * three times through and never past seven minutes in a row, counting only
+ * while it is heard and carrying across chapters, then fades to the next
+ * piece in its mood playlist.
+ */
+const MAX_PLAYS = 3;
+const MAX_SECS = 420;
+const TICK_SECS = 5;
+/** How long each layer's current piece has been heard, in seconds. */
+const heard: Partial<Record<BedKind, { id: string; secs: number }>> = {};
+/** The piece standing in for a stretch's own once that has played its fill. */
+const standIn: Partial<Record<BedKind, { for: string; clip: BedClip }>> = {};
+
+/** What a layer plays for the clip its stretch names. */
+function playingFor(kind: BedKind, want: BedClip | undefined) {
+  const s = standIn[kind];
+  return want && s?.for === want.id ? s.clip : want;
+}
+
+/** The next piece in the mood after the one playing. */
+function nextInMood(want: BedClip, now: string) {
+  const list = want.list ?? [];
+  if (list.length < 2) return undefined;
+  const i = list.findIndex((c) => c.id === now);
+  const next = list[(i + 1) % list.length];
+  return next.id === now ? undefined : next;
+}
 
 function audioContext() {
   if (typeof AudioContext === "undefined") return null;
@@ -138,10 +175,14 @@ export function useSoundBed({
   // before the first verse is reached the first stretch's bed is already up
   const at = verse < 1 ? 1 : verse;
   const on = level > 0;
-  const want =
-    on && playing && beds.length
+  const stretch =
+    on && beds.length
       ? beds.find((b) => at >= b.from && at <= b.to)?.clip
       : undefined;
+  // a stand-in for another stretch's piece is ignored (playingFor); a stretch
+  // that comes back to a piece already rotated away from keeps the stand-in
+  const [, turn] = useState(0);
+  const want = playing ? playingFor(kind, stretch) : undefined;
 
   /** Call from the click that starts the reading: an iPhone opens audio
    * only inside a tap. */
@@ -182,6 +223,29 @@ export function useSoundBed({
     // the bed changes with the clip wanted and the slider, nothing else
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [want?.id, level, playing]);
+
+  // count how long the piece has been heard; past its fill, move on in its mood
+  useEffect(() => {
+    if (!stretch || !want || kind !== "music") return;
+    const self = me.current;
+    const id = window.setInterval(() => {
+      if (owner[kind] !== self) return;
+      const t = tracks.get(want.id);
+      if (!t || t.el.paused) return;
+      let h = heard[kind];
+      if (h?.id !== want.id) h = heard[kind] = { id: want.id, secs: 0 };
+      h.secs += TICK_SECS;
+      const d = t.el.duration;
+      const fill = Number.isFinite(d) && d > 0 ? d * MAX_PLAYS : MAX_SECS;
+      if (h.secs < Math.min(fill, MAX_SECS)) return;
+      const next = nextInMood(stretch, want.id);
+      if (!next) return;
+      standIn[kind] = { for: stretch.id, clip: next };
+      turn((n) => n + 1);
+    }, TICK_SECS * 1000);
+    return () => window.clearInterval(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stretch?.id, want?.id, kind]);
 
   useEffect(
     () => () => {

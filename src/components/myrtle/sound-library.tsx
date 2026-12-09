@@ -19,6 +19,8 @@ export type LibraryClip = {
   title: string;
   credit: string;
   year?: number;
+  /** The mood playlist it belongs to (data/audio/moods.json). */
+  mood?: string;
   license: string;
   sourceUrl: string;
   /** Where it plays; a draft chapter's sounds are not yet listened to in place. */
@@ -209,6 +211,11 @@ function Shelf({
               </button>
               <div className="min-w-0 flex-1 font-ui">
                 <p className="font-reading text-lg leading-snug">{c.title}</p>
+                {c.mood ? (
+                  <p className="text-xs tracking-wide text-ink-muted uppercase">
+                    {c.mood}
+                  </p>
+                ) : null}
                 <p className="text-sm text-ink-muted">
                   {c.credit}
                   {c.year ? `, ${c.year}` : ""} ·{" "}

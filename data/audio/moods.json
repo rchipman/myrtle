@@ -1,0 +1,124 @@
+{
+  "_note": "Mood playlists for the music layer (Rob, 2026-12-08: \"we dont want one song to repeat more than 3 times maybe before it fades to something else ... maybe creating mood playlists could work\"). A piece plays at most three times through, and never past seven minutes, then fades to the next piece in its mood. Each clip sits in one mood at most; a clip in none just loops.",
+  "moods": {
+    "tender": {
+      "label": "Tender and merciful",
+      "clips": [
+        "mercy",
+        "gentle",
+        "consolation",
+        "love",
+        "memory",
+        "harp",
+        "garden",
+        "parable"
+      ]
+    },
+    "peace": {
+      "label": "Peace and promise",
+      "clips": [
+        "peace",
+        "promise",
+        "covenant",
+        "cleansing",
+        "song",
+        "teach"
+      ]
+    },
+    "wonder": {
+      "label": "Wonder and glory",
+      "clips": [
+        "wonder",
+        "glory",
+        "light",
+        "stars",
+        "sunrise",
+        "newthing",
+        "horizon",
+        "miracle"
+      ]
+    },
+    "journey": {
+      "label": "On the road",
+      "clips": [
+        "journey",
+        "nomadic",
+        "desert",
+        "wandering",
+        "hor",
+        "brothers"
+      ]
+    },
+    "conflict": {
+      "label": "Conflict and battle",
+      "clips": [
+        "conflict",
+        "pursuit",
+        "revolt",
+        "tyre"
+      ]
+    },
+    "dread": {
+      "label": "Dread and judgment",
+      "clips": [
+        "plague",
+        "oppression",
+        "apocalypse",
+        "fall",
+        "marked",
+        "vain",
+        "inquiry"
+      ]
+    },
+    "grief": {
+      "label": "Grief",
+      "clips": [
+        "requiem",
+        "mourning",
+        "lament",
+        "farewell",
+        "servant",
+        "passion"
+      ]
+    },
+    "night": {
+      "label": "Night and mystery",
+      "clips": [
+        "vigil",
+        "secret",
+        "balaam",
+        "deep",
+        "sea",
+        "nightvision",
+        "prophet",
+        "galilee"
+      ]
+    },
+    "holy": {
+      "label": "Holy ground",
+      "clips": [
+        "consecrated",
+        "rite",
+        "prayer"
+      ]
+    },
+    "joy": {
+      "label": "Joy and feasting",
+      "clips": [
+        "feast",
+        "harvest",
+        "inn",
+        "patience",
+        "humble"
+      ]
+    },
+    "court": {
+      "label": "The king's court",
+      "clips": [
+        "crown",
+        "honor",
+        "royal"
+      ]
+    }
+  }
+}

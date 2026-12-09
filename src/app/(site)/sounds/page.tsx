@@ -27,6 +27,7 @@ export default function Page() {
     title: c.title,
     credit: c.credit,
     year: c.year,
+    mood: c.mood,
     license: c.license,
     sourceUrl: c.sourceUrl,
     chapters: c.chapters.flatMap(({ key, status }) => {

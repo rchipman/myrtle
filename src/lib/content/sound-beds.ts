@@ -35,6 +35,23 @@ type BedsFile = {
   chapters: Record<string, Array<{ at: string; clip: string }>>;
 };
 
+/** Mood playlists for the music (data/audio/moods.json): when a piece has
+ * played long enough the player fades to the next piece in its mood. */
+type MoodsFile = { moods: Record<string, { label: string; clips: string[] }> };
+
+function loadMoods(): MoodsFile {
+  const file = join(process.cwd(), "data/audio/moods.json");
+  if (!existsSync(file)) return { moods: {} };
+  return JSON.parse(readFileSync(file, "utf8")) as MoodsFile;
+}
+
+/** The mood a clip belongs to, if any. */
+export function moodOf(clip: string) {
+  for (const [id, m] of Object.entries(loadMoods().moods))
+    if (m.clips.includes(clip)) return { id, label: m.label, clips: m.clips };
+  return undefined;
+}
+
 function load(): BedsFile {
   const file = join(process.cwd(), "data/audio/beds.json");
   if (!existsSync(file)) return { clips: {}, chapters: {} };
@@ -49,10 +66,20 @@ export function chapterBeds(osis: string, chapter: number) {
     const src = data.clips[clip];
     if (!src) continue;
     const [a, b = a] = at.split("-").map(Number);
+    const list = (moodOf(clip)?.clips ?? []).flatMap((id) => {
+      const c = data.clips[id];
+      return c ? [{ id, src: c.src, gain: c.gain ?? 1, kind: c.kind }] : [];
+    });
     beds.push({
       from: a,
       to: b,
-      clip: { id: clip, src: src.src, gain: src.gain ?? 1, kind: src.kind },
+      clip: {
+        id: clip,
+        src: src.src,
+        gain: src.gain ?? 1,
+        kind: src.kind,
+        ...(list.length > 1 ? { list } : {}),
+      },
     });
     if (!used.some((u) => u.id === clip)) used.push({ id: clip, ...src });
   }
@@ -68,6 +95,7 @@ export function allBeds() {
   return Object.entries(data.clips).map(([id, src]) => ({
     id,
     ...src,
+    mood: moodOf(id)?.label,
     chapters: Object.entries(data.chapters)
       .filter(([, list]) => list.some((b) => b.clip === id))
       .map(([key]) => ({
