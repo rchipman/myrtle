@@ -14,6 +14,10 @@ const nextConfig: NextConfig = {
   },
   partialPrefetching: true,
   images: {
+    // Served as is, not resized (Rob, 2026-12-09): Vercel's free plan allows
+    // 5,000 image transformations a month, then shows broken images. Turn
+    // this back off if we move to Vercel Pro, to get resized AVIF/WebP again.
+    unoptimized: true,
     // AVIF first, WebP fallback (the hero scenes keep their transparent edges in both).
     formats: ["image/avif", "image/webp"],
     qualities: [75],
