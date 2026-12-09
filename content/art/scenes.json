@@ -1,5 +1,5 @@
 {
-  "$comment": "Hero scenes (16:9). Every image is an AI-assisted illustration (Gemini 3 Pro Image) reviewed against docs/ILLUSTRATION_GUIDE.md; briefs in scripts/art/prompts.json → scenes. focus = where crops should centre. calm = a quiet area that can carry overlaid text. Run `npm run art:scenes` after editing.",
+  "$comment": "Hero scenes (16:9). Every image is an AI-assisted illustration (Gemini 3 Pro Image, so model: pro) reviewed against docs/ILLUSTRATION_GUIDE.md; briefs in scripts/art/prompts.json → scenes. focus = where crops should centre. calm = a quiet area that can carry overlaid text. Run `npm run art:scenes` after editing.",
   "opening": [
     "scene-creation",
     "scene-noah",
@@ -27,6 +27,7 @@
         0.45
       ],
       "calm": "none",
+      "model": "pro",
       "review": "approved",
       "notes": "v2 rejected: houses in Eden."
     },
@@ -45,6 +46,7 @@
         0.5
       ],
       "calm": "none",
+      "model": "pro",
       "review": "approved"
     },
     {
@@ -61,6 +63,7 @@
         0.5
       ],
       "calm": "top-left",
+      "model": "pro",
       "review": "approved"
     },
     {
@@ -77,6 +80,7 @@
         0.5
       ],
       "calm": "none",
+      "model": "pro",
       "review": "approved",
       "notes": "Strong centre; good for narrow crops."
     },
@@ -94,6 +98,7 @@
         0.55
       ],
       "calm": "none",
+      "model": "pro",
       "review": "approved",
       "notes": "The sky above David is too small for overlaid text. Goliath's armour is generic Bronze Age; fine for v1 (see the guide's open notes)."
     },
@@ -111,6 +116,7 @@
         0.55
       ],
       "calm": "top-right",
+      "model": "pro",
       "review": "approved"
     },
     {
@@ -128,6 +134,7 @@
         0.55
       ],
       "calm": "none",
+      "model": "pro",
       "review": "approved",
       "notes": "v1 rejected: conflated Matthew's star with Luke's shepherds."
     },
@@ -145,6 +152,7 @@
         0.5
       ],
       "calm": "top-left",
+      "model": "pro",
       "review": "approved"
     },
     {
@@ -162,6 +170,7 @@
         0.5
       ],
       "calm": "none",
+      "model": "pro",
       "review": "approved"
     },
     {
@@ -178,6 +187,7 @@
         0.5
       ],
       "calm": "top-right",
+      "model": "pro",
       "review": "approved",
       "notes": "v2 rejected: included Peter, who wasn't on the voyage."
     },
@@ -192,6 +202,7 @@
         0.68
       ],
       "calm": "none",
+      "model": "pro",
       "review": "approved",
       "notes": "Home page Read door (Rob, 2026-12-07). No era."
     },
@@ -206,6 +217,7 @@
         0.45
       ],
       "calm": "none",
+      "model": "pro",
       "review": "approved",
       "notes": "Home page Atlas door (Rob, 2026-12-07). No era. Earlier tries wrote place names on the map; this one is pictures only."
     },
@@ -220,6 +232,7 @@
         0.5
       ],
       "calm": "none",
+      "model": "pro",
       "review": "approved",
       "notes": "Home page Paths door (Rob, 2026-12-07). No era."
     }

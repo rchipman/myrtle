@@ -1,6 +1,7 @@
 "use client";
 /**
- * A painted scene's paintings on /scenes, each one a button that opens it
+ * A generated picture on /generated-art (a painted scene's paintings, a hero
+ * scene or a sketch), each one a button that opens it
  * whole (Rob, 2026-12-08: "be cool for a user to be able to click to preview
  * them on that page"). The page crops each painting to its strip along the
  * foot; the preview shows all of it on the page's paper, in a native modal
@@ -14,25 +15,35 @@ import { cn } from "@/lib/cn";
 
 export function ScenePreview({
   name,
-  bands,
+  bands = [],
+  images,
+  thumb,
+  size = [1584, 672],
 }: {
   name: string;
   /** The paintings, as public/art/atlas/band-{band}.webp. */
-  bands: string[];
+  bands?: string[];
+  /** Or the pictures' own paths under public/, shown whole-ish. */
+  images?: string[];
+  /** The thumbnail's crop, in place of a band's strip along the foot. */
+  thumb?: string;
+  /** The pictures' natural size, for their layout before they load. */
+  size?: [number, number];
 }) {
   const box = useRef<HTMLDialogElement>(null);
   const [at, setAt] = useState(0);
-  const many = bands.length > 1;
-  const src = (b: string) => `/art/atlas/band-${b}.webp`;
+  const srcs = images ?? bands.map((b) => `/art/atlas/band-${b}.webp`);
+  const many = srcs.length > 1;
+  const src = (i: number) => srcs[i];
   const step = (by: number) =>
-    setAt((i) => (i + by + bands.length) % bands.length);
+    setAt((i) => (i + by + srcs.length) % srcs.length);
   const label = (i: number) =>
-    many ? `${name}, painting ${i + 1} of ${bands.length}` : name;
+    many ? `${name}, painting ${i + 1} of ${srcs.length}` : name;
 
   return (
     <>
       <div className={many ? "grid grid-cols-3 gap-1" : undefined}>
-        {bands.map((b, i) => (
+        {srcs.map((b, i) => (
           <button
             key={b}
             type="button"
@@ -45,15 +56,17 @@ export function ScenePreview({
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={src(b)}
+              src={src(i)}
               alt=""
               loading="lazy"
-              width={1584}
-              height={672}
+              width={size[0]}
+              height={size[1]}
               // the painted strip along the foot, not the bare paper above it
               className={cn(
-                "w-full object-cover object-bottom mix-blend-multiply transition-opacity hover:opacity-85",
-                many ? "aspect-[3/2]" : "aspect-[3/1]",
+                "w-full object-cover transition-opacity hover:opacity-85",
+                !images && "mix-blend-multiply",
+                thumb ??
+                  cn("object-bottom", many ? "aspect-[3/2]" : "aspect-[3/1]"),
               )}
             />
           </button>
@@ -75,11 +88,14 @@ export function ScenePreview({
         <div className="relative flex min-h-0 flex-1 cursor-zoom-out items-center justify-center p-4 sm:p-10">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={src(bands[at])}
+            src={src(at)}
             alt={label(at)}
-            width={1584}
-            height={672}
-            className="max-h-full w-auto max-w-full object-contain mix-blend-multiply"
+            width={size[0]}
+            height={size[1]}
+            className={cn(
+              "max-h-full w-auto max-w-full object-contain",
+              !images && "mix-blend-multiply",
+            )}
           />
         </div>
         <div className="flex shrink-0 items-center justify-center gap-4 px-6 pb-6 font-ui text-sm text-ink-muted">
@@ -97,7 +113,7 @@ export function ScenePreview({
             {name}
             {many && (
               <span className="ml-2 font-ui text-sm text-ink-muted">
-                {at + 1} of {bands.length}
+                {at + 1} of {srcs.length}
               </span>
             )}
           </p>

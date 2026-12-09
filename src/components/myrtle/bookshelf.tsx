@@ -30,18 +30,14 @@ import { bookSide } from "@/lib/progress/model";
 import { chaptersRead } from "@/lib/progress/rules";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS } from "@/lib/bible/books";
+import { spineArt } from "@/lib/spine-sketch";
 import { cn } from "@/lib/cn";
 import { Jump, Meter, pickUp } from "./book-progress";
 
 const TONES = ["spine-tone-0", "spine-tone-1", "spine-tone-2"];
 
-/**
- * Each spine's sketched binding (Rob, 2026-12-07): dark leather for a written
- * book, pale linen for the rest, three of each in /art/covers/sketch/spines/
- * (Gemini Flash, AI-assisted sketches). A book always gets the same one, and
- * neighbours differ; globals.css draws it, mirrored on every other book.
- */
-const SKETCH_ORDER = [0, 2, 1, 2, 0, 1];
+/* Each spine's sketched binding is lib/spine-sketch.ts's; globals.css draws
+   it, mirrored on every other book. */
 /** Each binding's plain stretch between its bands, as shares of its height. */
 const PLAIN: Record<string, [number, number]> = {
   "dark-1": [0.35, 0.8],
@@ -60,7 +56,7 @@ function spineSketch(
   written: boolean,
 ) {
   const i = BOOKS.findIndex((x) => x.osis === osis);
-  const art = `${written ? "dark" : "pale"}-${SKETCH_ORDER[i % 6] + 1}`;
+  const art = spineArt(osis, written);
   const [from, to] = PLAIN[art];
   return {
     sketch: `${art}${i % 2 ? "-flip" : ""}`,

@@ -611,6 +611,15 @@ export type BeyondQuiz = z.infer<typeof BeyondQuiz>;
 
 // ---------- Art ----------
 
+/**
+ * The image model that made a generated picture (Rob, 2026-12-09: the
+ * Generated art page groups by it): pro is Nano Banana Pro
+ * (gemini-3-pro-image-preview), finished paintings; flash is Gemini Flash
+ * (gemini-3.1-flash-image-preview), unfinished faceless sketches.
+ */
+export const ImageModel = z.enum(["pro", "flash"]);
+export type ImageModel = z.infer<typeof ImageModel>;
+
 export const PortraitAsset = z.object({
   id: Id,
   entity: z.string().regex(/^(person|place|object|theme):[a-z0-9-]+$/),
@@ -627,6 +636,8 @@ export const PortraitAsset = z.object({
   focus: z.tuple([z.number().min(0).max(1), z.number().min(0).max(1)]),
   /** Widens the bust and face crops for a subject drawn larger (default 1). */
   scale: z.number().min(0.5).max(2.4).optional(),
+  /** The image model that made it. */
+  model: ImageModel,
   review: z.enum(["pending", "approved", "rejected"]),
   /** A stand-in medallion, not anyone's portrait (see PLACEHOLDER_KINDS). */
   placeholder: z.boolean().optional(),
@@ -655,6 +666,8 @@ export const SceneAsset = z.object({
   focus: z.tuple([z.number().min(0).max(1), z.number().min(0).max(1)]),
   /** A quiet region that can carry overlaid text, if any. */
   calm: z.enum(["top-left", "top-right", "none"]),
+  /** The image model that made it. */
+  model: ImageModel,
   review: z.enum(["pending", "approved", "rejected"]),
   notes: z.string().optional(),
 });
