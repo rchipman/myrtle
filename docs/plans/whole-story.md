@@ -118,6 +118,12 @@ trip.
 - Build the map pieces as one shared component so the Atlas, the path and
   the era front doors all use it.
 
+## Pictures for each stop (Rob, 2026-12-09)
+
+One sketch per path stop, in the site's unfinished sketch style (faceless figures, charcoal lines, blocked-in colour), made with Gemini Flash through `scripts/art/batch.mjs`. Each sketch has an openly licensed painting from Wikimedia Commons as its swap, shown when the reader turns AI art off. Decide the stops' pictures once the outline is agreed.
+
+This is part of retiring all Nano Banana Pro art for one consistent style: the painted hero scenes the paths use now are redone as sketches, and the AI art setting becomes on/off instead of all, sketches or off. A test on 2026-12-09 (Red Sea, nativity, Moses, Jesus) showed Flash handles the style well; scenes take two to four tries, about $0.03 a try in batch.
+
 ## Cost
 
 A 3½-minute session cost about 5 cents to voice at full price, and Batch
