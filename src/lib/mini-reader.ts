@@ -121,6 +121,10 @@ export type MiniScene = {
    * the map shows only these (Rob, 2026-12-08: "reduce the dots to the ones
    * mentioned in the chapter, like the mini map"). */
   places?: string[];
+  /** The chapter, once known, names no place at all (Genesis 1): the map
+   * shows the whole of the Bible's lands instead (Rob, 2026-12-08: "i guess
+   * just the general area of the middle east"). */
+  placeless?: boolean;
   /** The verse being read, for the Atlas's watch mode to show as a
    * subtitle (Rob, 2026-12-08: "a subtitles like verse at the top of the
    * atlas in that mode - very cinematic"). */

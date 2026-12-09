@@ -137,7 +137,7 @@ export function AtlasPops({
     <ol
       aria-live="polite"
       aria-label="Notes on the reading"
-      className="cinema-hide pointer-events-none fixed inset-x-3 top-16 z-30 flex flex-col font-ui sm:inset-x-auto sm:left-5 sm:w-[21rem] md:[html[data-mini-open]:has([data-dodge]:not([hidden]))_&]:left-[calc(23rem+1.75rem)]"
+      className="atlas-pops cinema-hide pointer-events-none fixed inset-x-3 top-16 z-30 flex flex-col font-ui sm:inset-x-auto sm:left-5 sm:w-[21rem] md:[html[data-mini-open]:has([data-dodge]:not([hidden]))_&]:left-[calc(23rem+1.75rem)]"
     >
       {shown.map((p) => (
         // the room (rows 1fr, and the gap under it) opens and closes with

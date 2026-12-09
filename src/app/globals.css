@@ -1590,6 +1590,21 @@ html[data-atlas-cinema] .maplibregl-ctrl {
     opacity 600ms ease,
     visibility 0s 600ms;
 }
+/* Watch mode with its Notes switch on (atlas-map.tsx, Cinema): the
+   reading's notes come back, one at a time, over the foot of the map just
+   above the bottom bar, clear of the verse hanging from the top. */
+html[data-atlas-cinema][data-cinema-notes] .atlas-pops {
+  opacity: 1;
+  visibility: visible;
+  top: auto;
+  bottom: calc(9vh + 1rem);
+  left: 1.25rem;
+  z-index: 45;
+  transition: opacity 600ms ease;
+}
+html[data-atlas-cinema][data-cinema-notes] .atlas-pops > li:not(:last-child) {
+  display: none;
+}
 /* Shown only in Watch mode: the letterbox's own player (mini-reader.tsx). */
 .cinema-show {
   display: none;

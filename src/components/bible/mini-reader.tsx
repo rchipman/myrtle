@@ -476,6 +476,7 @@ export function MiniReader() {
       on: sceneOn,
       clip: sceneOn ? clip : null,
       places: chapterPlaces ? chapterPlaces.split(" ") : [],
+      placeless: onAtlas && follow && !!ctx && !chapterPlaces,
       line: line
         ? {
             v,
@@ -496,6 +497,8 @@ export function MiniReader() {
     sceneOn,
     clip,
     chapterPlaces,
+    follow,
+    ctx,
     line,
     v,
     said,

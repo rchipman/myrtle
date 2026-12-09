@@ -27,6 +27,7 @@ import {
   Clapperboard,
   Globe2,
   List,
+  MessageSquareText,
   X,
 } from "lucide-react";
 import { GodMark } from "@/components/myrtle/god-mark";
@@ -1190,6 +1191,26 @@ export function AtlasMap({
     // the wander goes on while the reading plays
     if (set.length) frame(set, false, scene.on);
   });
+  // a chapter naming no place (Genesis 1): the Bible's lands as a whole,
+  // Egypt to Mesopotamia, the drift going on over them (Rob, 2026-12-08:
+  // "we will have to remove the atlas or something since we dont have
+  // places - i guess just the general area of the middle east"). After the
+  // era's own framing (readEra), and again as Watch mode comes and goes.
+  const placeless = scene.on && !!scene.placeless;
+  const toLands = useEffectEvent(() => {
+    const m = map.current;
+    if (!m) return;
+    setFocus(null);
+    m.fitBounds(LANDS, {
+      padding: fitPadding(m, roomToDrift(m, padding())),
+      duration: reduceMotion() ? 0 : 1600,
+    });
+  });
+  useEffect(() => {
+    if (!placeless) return;
+    const t = setTimeout(() => toLands(), watching ? 1000 : 400);
+    return () => clearTimeout(t);
+  }, [placeless, watching]);
   useEffect(() => {
     const c = cover.current;
     if (c.watch === watching && c.scene === sceneUp) return;
@@ -1202,8 +1223,8 @@ export function AtlasMap({
   // the reading staying in one place: the map wanders slowly around it,
   // never far, and comes back (Rob, 2026-12-08: "should kinda meander
   // around a centeral point (the medallion) so it doesnt just pan out")
-  const hereLon = chosen?.at?.lon;
-  const hereLat = chosen?.at?.lat;
+  const hereLon = chosen?.at?.lon ?? (placeless ? LANDS_MID[0] : undefined);
+  const hereLat = chosen?.at?.lat ?? (placeless ? LANDS_MID[1] : undefined);
   useEffect(() => {
     const m = map.current;
     if (!scene.on || hereLon == null || hereLat == null || !m) return;
@@ -2193,9 +2214,31 @@ function Spoken({
   return <>{parts}</>;
 }
 
+/** Watch mode's notes switch, kept per device: off unless turned on. */
+const WATCH_NOTES = "myrtle:watch-notes";
+
 function Cinema({ scene, onLeave }: { scene: MiniScene; onLeave: () => void }) {
   const line = scene.line;
   const voice = scene.voice;
+  // the reading's notes (atlas-pops.tsx), hidden in Watch mode unless asked
+  // for, then one at a time over the foot of the map (Rob, 2026-12-08:
+  // "should watch also have info bubbles optionally?")
+  // drawn only once a reading plays in the browser, never on the server
+  const [notes, setNotes] = useState(
+    () => localStorage.getItem(WATCH_NOTES) === "on",
+  );
+  useEffect(() => {
+    const html = document.documentElement;
+    if (notes) html.dataset.cinemaNotes = "";
+    else delete html.dataset.cinemaNotes;
+    return () => {
+      delete html.dataset.cinemaNotes;
+    };
+  }, [notes]);
+  const toggleNotes = () => {
+    localStorage.setItem(WATCH_NOTES, notes ? "off" : "on");
+    setNotes(!notes);
+  };
   return (
     <div className="atlas-cinema pointer-events-none absolute inset-0 z-40">
       <div className="atlas-cinema-bar absolute inset-x-0 top-0 h-[9vh]" />
@@ -2278,7 +2321,20 @@ function Cinema({ scene, onLeave }: { scene: MiniScene; onLeave: () => void }) {
           </div>
         </div>
       )}
-      <div className="atlas-cinema-bar atlas-cinema-foot absolute inset-x-0 bottom-0 flex h-[9vh] items-center justify-end px-4 md:px-6">
+      <div className="atlas-cinema-bar atlas-cinema-foot absolute inset-x-0 bottom-0 flex h-[9vh] items-center justify-end gap-1 px-4 md:px-6">
+        <button
+          type="button"
+          role="switch"
+          aria-checked={notes}
+          onClick={toggleNotes}
+          className={cn(
+            "pointer-events-auto inline-flex h-8 items-center gap-1.5 rounded-full px-3 font-ui text-xs hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-white",
+            notes ? "text-white/90" : "text-white/60",
+          )}
+        >
+          <MessageSquareText aria-hidden className="size-3.5" />
+          Notes {notes ? "on" : "off"}
+        </button>
         <button
           type="button"
           onClick={onLeave}
@@ -2292,15 +2348,13 @@ function Cinema({ scene, onLeave }: { scene: MiniScene; onLeave: () => void }) {
   );
 }
 
-/**
- * The padding to give fitBounds for the map to end padded by `want`.
- * MapLibre adds the padding a camera move left on the map to the one a fit
- * is given, so a fit after a padded flight was padded twice, and in Watch
- * mode, between the verse and the scene, could not fit at all and stayed
- * on one place ("Map cannot fit within canvas"). The map takes `want` as
- * its own first, with what is on screen kept where it is, and the fit is
- * given none of its own.
- */
+/** The Bible's lands, the Nile to the Persian Gulf, for a chapter that
+ * names no place, and their middle. */
+const LANDS: [[number, number], [number, number]] = [
+  [28, 24],
+  [50, 38],
+];
+const LANDS_MID = [39, 31] as const;
 /** How far the reading's slow wander takes the map from its rest, in px. */
 const DRIFT = { x: 46, y: 28 };
 /** Half a named medallion (56px), with its ring and shadow. */
@@ -2330,6 +2384,15 @@ function roomToDrift(
   };
 }
 
+/**
+ * The padding to give fitBounds for the map to end padded by `want`.
+ * MapLibre adds the padding a camera move left on the map to the one a fit
+ * is given, so a fit after a padded flight was padded twice, and in Watch
+ * mode, between the verse and the scene, could not fit at all and stayed
+ * on one place ("Map cannot fit within canvas"). The map takes `want` as
+ * its own first, with what is on screen kept where it is, and the fit is
+ * given none of its own.
+ */
 function fitPadding(
   m: MlMap,
   want: { top: number; bottom: number; left: number; right: number },
