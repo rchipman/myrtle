@@ -58,6 +58,13 @@ const MODELS: Array<{
       "Drafts are judged the same way as finished pictures; a stand-in is replaced, not polished.",
   },
   {
+    name: "Gemini 3.8 Flash TTS",
+    maker: "Google",
+    did: "The narrator's voice for the guided paths, starting with The Whole Story: introducing each Bible reading and picture, the quizzes and the awards. The Bible readings themselves stay the recorded human narrations.",
+    effort:
+      "One narrator voice and style, chosen by ear from trial readings. Lines are generated in batches, listened to, and redone where a name or a pause is wrong.",
+  },
+  {
     name: "MMS forced alignment",
     maker: "Meta",
     did: "Lines up the recorded Bible readings with the text, word by word, so the reader can play a single verse and highlight each word as it is read.",
