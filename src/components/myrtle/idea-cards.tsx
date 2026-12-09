@@ -1,12 +1,8 @@
 import Image from "next/image";
 import { Fragment, type ReactNode } from "react";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
-import {
-  getPassage,
-  passageText,
-  quoteAlternate,
-  quoteSegments,
-} from "@/lib/bible/text-core";
+import { quoteExtras } from "@/lib/content/quote-listen";
+import { getPassage, passageText, quoteSegments } from "@/lib/bible/text-core";
 import {
   isWorkQuote,
   type AnyQuote,
@@ -145,8 +141,7 @@ export function IdeaCards({
       ref: formatRef(ref),
       translation: "BSB" as const,
       text,
-      segments: quoteSegments({ ref, translation: "BSB", text }),
-      alt: quoteAlternate({ ref, translation: "BSB", text }),
+      ...quoteExtras({ ref, translation: "BSB", text }),
     };
   };
   const quoteSegs = idea.quotes.map((q) =>
@@ -222,8 +217,8 @@ export function IdeaCards({
             ref: isValidRef(x.ref) ? formatRef(x.ref) : x.ref,
             translation: x.translation,
             text: x.text,
+            ...quoteExtras(x),
             segments: quoteSegs[i],
-            alt: quoteAlternate(x),
           };
         };
         return (

@@ -1,6 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { Headphones, Pause } from "lucide-react";
+import { useSoundBed, type Bed } from "@/components/bible/sound-bed";
+import { readMix, type Mix } from "@/components/bible/sound-mix";
 import type { Translation } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { hasDivine, type SpeechSegment } from "@/lib/speech";
@@ -14,11 +17,28 @@ export type QuoteView = {
   text: string;
   /** Words of God and of Jesus, from quoteSegments (server-side). */
   segments?: SpeechSegment[];
+  /** The verses read aloud, where the book is narrated (quoteListen, server-side). */
+  listen?: Listen;
   /**
    * The same verses in the other translation (quoteAlternate, server-side),
    * shown instead when the reader has chosen it in the My Journey menu.
    */
-  alt?: { translation: Translation; text: string; segments?: SpeechSegment[] };
+  alt?: {
+    translation: Translation;
+    text: string;
+    segments?: SpeechSegment[];
+    listen?: Listen;
+  };
+};
+
+/** The shape of quoteListen (src/lib/content/quote-listen.ts). */
+type Listen = {
+  src: string;
+  narrator: string;
+  start: number;
+  end: number;
+  verse: number;
+  beds: Bed[];
 };
 
 const CREDIT: Record<Translation, string> = {
@@ -100,6 +120,8 @@ function Passage({ quote }: { quote: QuoteView }) {
   const global = useTranslation();
   // This quote's own choice, once the reader flips it; until then the site's.
   const [pick, setPick] = useState<Translation | null>(null);
+  const shown = alt ? (pick ?? global) : quote.translation;
+  const listen = versions.find((v) => v.translation === shown)?.listen;
   return (
     <div
       className={cn(alt && "tr-pair")}
@@ -126,6 +148,9 @@ function Passage({ quote }: { quote: QuoteView }) {
           <span title={CREDIT[quote.translation]}>{quote.translation}</span>
         )}
         <VerseLink reference={quote.ref} />
+        {listen && (
+          <ListenButton key={shown} listen={listen} label={quote.ref} />
+        )}
         {alt && (
           <TranslationSwitch
             small
@@ -140,5 +165,90 @@ function Passage({ quote }: { quote: QuoteView }) {
         )}
       </div>
     </div>
+  );
+}
+
+/** The one quote being heard, so starting another stops it. */
+let stopCurrent: (() => void) | null = null;
+
+/**
+ * Hear the quoted verses in the narrator's voice, with the reader's own
+ * mix from the reading player: the narration's level, and the music and
+ * scene sounds of that stretch of the chapter (Rob, 2026-12-09).
+ */
+function ListenButton({ listen, label }: { listen: Listen; label: string }) {
+  const el = useRef<HTMLAudioElement | null>(null);
+  const [playing, setPlaying] = useState(false);
+  const [mix, setMix] = useState<Mix | null>(null);
+  const layer = (kind: "music" | "sound") => ({
+    kind,
+    beds: listen.beds,
+    verse: listen.verse,
+    playing,
+    level: mix?.[kind] ?? 0,
+  });
+  const music = useSoundBed(layer("music"));
+  const sound = useSoundBed(layer("sound"));
+
+  function stop() {
+    el.current?.pause();
+    setPlaying(false);
+    if (stopCurrent === stop) stopCurrent = null;
+  }
+
+  function play() {
+    stopCurrent?.();
+    const m = readMix();
+    setMix(m);
+    // an iPhone opens audio only inside the tap
+    music.prime();
+    sound.prime();
+    const a = (el.current ??= new Audio());
+    a.preload = "auto";
+    // the narrator turned all the way down would leave nothing to hear
+    a.volume = m.voice > 0 ? m.voice : 1;
+    const from = listen.start / 1000;
+    const to = listen.end / 1000;
+    a.ontimeupdate = () => {
+      if (a.currentTime >= to) stop();
+    };
+    a.onended = stop;
+    const go = () => {
+      a.currentTime = from;
+      void a.play().catch(stop);
+    };
+    if (!a.src.startsWith(listen.src)) {
+      a.src = `${listen.src}#t=${from},${to}`;
+      a.addEventListener("loadedmetadata", go, { once: true });
+      a.load();
+    } else go();
+    stopCurrent = stop;
+    setPlaying(true);
+  }
+
+  // leaving the page stops it
+  useEffect(
+    () => () => {
+      el.current?.pause();
+    },
+    [],
+  );
+
+  return (
+    <button
+      type="button"
+      onClick={() => (playing ? stop() : play())}
+      aria-pressed={playing}
+      aria-label={`${playing ? "Stop" : "Listen to"} ${label}`}
+      title={`Read by ${listen.narrator}`}
+      className="inline-flex items-center gap-1 rounded-full px-1.5 py-0.5 text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+    >
+      {playing ? (
+        <Pause aria-hidden className="size-3.5" />
+      ) : (
+        <Headphones aria-hidden className="size-3.5" />
+      )}
+      {playing ? "Stop" : "Listen"}
+    </button>
   );
 }

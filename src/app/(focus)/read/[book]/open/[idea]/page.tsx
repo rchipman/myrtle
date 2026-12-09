@@ -9,7 +9,7 @@ import { QuoteStack } from "@/components/myrtle/quote-block";
 import { ViewRecorder } from "@/components/progress/reading";
 import { EscapeTo } from "@/components/shell/escape-to";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
-import { quoteAlternate, quoteSegments } from "@/lib/bible/text-core";
+import { quoteExtras } from "@/lib/content/quote-listen";
 import { displayFace } from "@/lib/card-faces";
 import { ideaCardArt } from "@/lib/card-art";
 import { neighbours } from "@/lib/content/read";
@@ -101,8 +101,7 @@ export default async function Page({
               ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
               translation: q.translation,
               text: q.text,
-              segments: quoteSegments(q),
-              alt: quoteAlternate(q),
+              ...quoteExtras(q),
             },
           ]
         : [],

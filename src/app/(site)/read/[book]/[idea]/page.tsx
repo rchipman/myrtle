@@ -13,7 +13,7 @@ import { ArrowLeft } from "lucide-react";
 import { BookJump } from "@/components/myrtle/book-jump";
 import { verseHref } from "@/lib/bible/bible-href";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
-import { quoteAlternate, quoteSegments } from "@/lib/bible/text-core";
+import { quoteExtras } from "@/lib/content/quote-listen";
 import { ideaCardArt } from "@/lib/card-art";
 import { arcsWithIdeas, neighbours } from "@/lib/content/read";
 import {
@@ -223,8 +223,7 @@ export default async function Page({
                     ref: isValidRef(key.ref) ? formatRef(key.ref) : key.ref,
                     translation: key.translation,
                     text: key.text,
-                    segments: quoteSegments(key),
-                    alt: quoteAlternate(key),
+                    ...quoteExtras(key),
                   }}
                 />
               </section>
