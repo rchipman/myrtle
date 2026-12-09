@@ -84,6 +84,55 @@ const groupStandIn = (id: string): PlaceholderKind =>
   GROUP_OF.get(id) ?? "group-israelite";
 
 /**
+ * What a person of the name index did, when its one line says so of them
+ * (Rob, 2026-12-09: sketches for callings, for variety): "Priest who…",
+ * "A Gadite warrior…", "King of Gezer…". A line about a relative ("Father
+ * of Shaphan the scribe") names someone else's calling, so it counts only
+ * in the first few words and never after a family word.
+ */
+const CALLINGS: Array<[string, RegExp]> = [
+  ["angel", /^(arch)?angels?$/],
+  ["priest", /^(high-?)?priests?$|^levites?$/],
+  ["king", /^kings?$/],
+  ["queen", /^queens?$/],
+  ["prophet", /^prophets?$/],
+  ["soldier", /^(soldiers?|warriors?|commanders?|captains?|centurions?)$/],
+  [
+    "official",
+    /^(officials?|governors?|stewards?|scribes?|secretary|recorder|eunuch|chamberlain)$/,
+  ],
+];
+const KIN =
+  /^(father|mother|son|sons|daughter|wife|husband|brother|sister|descendant|ancestor|grandson|grandfather|member|one|family|clan|tribe|nephew|uncle|servant|fellow)$/;
+export function calling(brief: string): string | undefined {
+  const words = brief
+    .toLowerCase()
+    .replace(/[^a-z\s-]/g, " ")
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 4);
+  for (const w of words) {
+    if (KIN.test(w)) return undefined;
+    const hit = CALLINGS.find(([, re]) => re.test(w));
+    if (hit) return hit[0];
+  }
+  return undefined;
+}
+
+/** Spirits and gods of the name index (kind "being"). */
+const ADVERSARIES = new Set(["satan", "lucifer", "abaddon", "legion"]);
+const GRECO_ROMAN_GODS = new Set(["artemis", "hermes", "zeus"]);
+function beingStandIn(id: string): PlaceholderKind {
+  if (id === "gabriel" || id === "michael") return "angel";
+  if (ADVERSARIES.has(id)) return "adversary";
+  if (GRECO_ROMAN_GODS.has(id)) return "idol-greco-roman";
+  // the LORD is never pictured but by a hand; the bronze serpent is a thing
+  if (id === "lord") return "concept";
+  if (id === "nehushtan") return "artifact";
+  return "idol-canaanite";
+}
+
+/**
  * The stand-in kind for a name from the Bible's name index (one Myrtle has
  * not written up). People: an Egyptian, Babylonian or Persian, or Roman man
  * by the index's nation or description; otherwise a man or woman of the
@@ -100,16 +149,27 @@ export function nameStandInKind(e: {
   about?: string;
   brief?: string;
 }): PlaceholderKind {
+  if (e.kind === "being") return beingStandIn(e.id ?? "");
   if (e.kind === "person") {
     const woman = e.gender === "female";
     const tribe = e.tribe ?? "";
+    const about = e.about ?? "";
+    const nt = /New Testament/.test(about);
+    const job = calling(e.brief ?? "");
+    if (job === "angel") return "angel";
+    if (woman && job === "queen") return "queen";
     if (!woman) {
+      if (job === "soldier" && (nt || /\bcenturion\b/i.test(e.brief ?? "")))
+        return "soldier-roman";
       if (tribe === "Egypt") return "egyptian";
       if (/^(Mesopotamia|Persian?|Assyria)$/.test(tribe)) return "babylonian";
-      if (tribe === "Italy" || /\b(Roman|centurion)\b/i.test(e.brief ?? ""))
-        return "roman";
+      if (tribe === "Italy" || /\bRoman\b/.test(e.brief ?? "")) return "roman";
+      // a Levite of the first century (Barnabas) served no altar
+      if (job === "priest" && !(nt && /levite/i.test(e.brief ?? "")))
+        return nt ? "priest-first-century" : "priest";
+      if (job === "king" || job === "soldier" || job === "official") return job;
+      if (job === "prophet") return "prophet";
     }
-    const about = e.about ?? "";
     if (/New Testament/.test(about))
       return woman ? "woman-first-century" : "man-first-century";
     if (/Patriarchs/.test(about) || tribe === "Early Patriarch")

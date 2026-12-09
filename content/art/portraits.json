@@ -1637,6 +1637,186 @@
       "review": "pending",
       "placeholder": true,
       "notes": "My Journey hub row sketch medallion (Flash, Rob asked 2026-12-08)."
+    },
+    {
+      "id": "placeholder-angel",
+      "entity": "person:placeholder-angel",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-angel-v1.png",
+      "accent": "#7FA6CC",
+      "accentName": "soft sky blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. An angel: a heavenly messenger in white linen, wings only blocked in, a soft light behind."
+    },
+    {
+      "id": "placeholder-adversary",
+      "entity": "person:placeholder-adversary",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-adversary-v1.png",
+      "accent": "#5D6B7A",
+      "accentName": "slate blue-grey",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. The Adversary: a hooded figure in shadow with a serpent over one shoulder, unsettling, not frightening."
+    },
+    {
+      "id": "placeholder-idol-canaanite",
+      "entity": "person:placeholder-idol-canaanite",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-idol-canaanite-v1.png",
+      "accent": "#A8482A",
+      "accentName": "burnt terracotta",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A god of the nations: a small bronze storm-god idol on a plinth beside an incense stand."
+    },
+    {
+      "id": "placeholder-idol-greco-roman",
+      "entity": "person:placeholder-idol-greco-roman",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-idol-greco-roman-v1.png",
+      "accent": "#D8CDB4",
+      "accentName": "limestone white",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A Greek or Roman god: a weathered marble temple statue before a column."
+    },
+    {
+      "id": "placeholder-priest",
+      "entity": "person:placeholder-priest",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-priest-v1.png",
+      "accent": "#3E5C7A",
+      "accentName": "ink blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A priest or Levite: white linen tunic, sash and turban, incense smoke beside him."
+    },
+    {
+      "id": "placeholder-priest-first-century",
+      "entity": "person:placeholder-priest-first-century",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-priest-first-century-v1.png",
+      "accent": "#3B4A8C",
+      "accentName": "indigo",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A priest of Herod's Temple: white linen with a blue and purple sash, the Temple courts behind."
+    },
+    {
+      "id": "placeholder-king",
+      "entity": "person:placeholder-king",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-king-v1.png",
+      "accent": "#7A2E2A",
+      "accentName": "oxblood",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A king of Israel or Judah: gold circlet, purple mantle, wooden sceptre."
+    },
+    {
+      "id": "placeholder-queen",
+      "entity": "person:placeholder-queen",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-queen-v1.png",
+      "accent": "#9E1B2C",
+      "accentName": "crimson",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A queen of the ancient Near East: crimson and gold robe, diadem and linen veil."
+    },
+    {
+      "id": "placeholder-soldier",
+      "entity": "person:placeholder-soldier",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-soldier-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "bronze",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. An Israelite warrior: bronze helmet, scale corselet, spear and round shield, at rest."
+    },
+    {
+      "id": "placeholder-soldier-roman",
+      "entity": "person:placeholder-soldier-roman",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-soldier-roman-v1.png",
+      "accent": "#9E1B2C",
+      "accentName": "crimson",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A Roman legionary: helmet with cheek guards, plate armour, red cloak and shield, at rest."
+    },
+    {
+      "id": "placeholder-official",
+      "entity": "person:placeholder-official",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-official-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "ink brown",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A royal official or scribe: fringed linen robe, reed pens in his sash, a sealed scroll."
+    },
+    {
+      "id": "placeholder-prophet",
+      "entity": "person:placeholder-prophet",
+      "kind": "person",
+      "source": "docs/art/reference/placeholder-prophet-v1.png",
+      "accent": "#C49A5A",
+      "accentName": "dusty ochre",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A prophet: rough hair mantle, leather belt and a tall staff."
     }
   ]
 }
