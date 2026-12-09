@@ -9,7 +9,6 @@ const LINKS = [
   { href: "/sounds", label: "Sounds and music" },
   { href: "/generated-art", label: "Generated art" },
   { href: "/about/how-we-built-this", label: "How we built this" },
-  { href: "/credits", label: "Credits" },
   { href: "/report", label: "Report a problem" },
 ];
 

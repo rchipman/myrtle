@@ -2,7 +2,12 @@
 
 Status: draft for discussion, 9 December 2026. Rob: "a deep dive should take
 some time to get through as the name implies". We set the format together;
-Abraham is the test case. No new dives until it is agreed.
+Abraham is the test case. No new dives until it is agreed, and the rebuild waits until the books are done (Rob).
+
+The page itself should be a stunning example of a well designed and laid out
+Myrtle page, at the level of the era front doors and book pages (Rob): its
+own hero, a sittings layout, and pictures and maps that carry the story, not a
+long single column.
 
 ## Where we are
 

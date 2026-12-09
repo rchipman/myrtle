@@ -134,6 +134,12 @@ const DATA: Array<{ what: string; who: string; licence: string; use: string }> =
       licence: "ODbL 1.0 (data), BSD and CC BY (tiles)",
       use: "The Atlas's base map.",
     },
+    {
+      what: "Typefaces: EB Garamond, IM Fell, Geist, Geist Mono and Atkinson Hyperlegible Next",
+      who: "Georg Duffner and Octavio Pardo; Igino Marini; Vercel; Braille Institute",
+      licence: "SIL Open Font License 1.1",
+      use: "Scripture and reading (EB Garamond), old-print display type (IM Fell), the interface (Geist), and the Legible reading face in Reading settings (Atkinson). Served from our own site.",
+    },
   ];
 
 function Section({

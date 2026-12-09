@@ -1,14 +1,10 @@
-import type { Metadata } from "next";
-import { ComingSoon } from "@/components/shell/coming-soon";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = { title: "Credits" };
-
+/**
+ * Credits live on How we built this (texts, data, art, sound, typefaces) and
+ * Our sources (everything our writing cites). Rob, 2026-12-09: "do we need
+ * the credits link in the footer?" No: this old address just goes there.
+ */
 export default function Page() {
-  return (
-    <ComingSoon
-      title="Credits"
-      blurb="Every text, dataset, image and font we use, with its license."
-      milestone="M7"
-    />
-  );
+  redirect("/about/how-we-built-this");
 }
