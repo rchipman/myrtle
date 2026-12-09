@@ -25,9 +25,10 @@ export type CueFile = {
     title: string;
     /**
      * The scene's context in a tweet (Rob, 2026-12-09: "give me a short tweet
-     * of the context of the scene"): who, where, and what led here, 40 to
-     * 280 characters, reader voice. Shown on quote tooltips and the sound
-     * review.
+     * of the context of the scene"): it answers the 5 Ws (Rob, 2026-12-09):
+     * who, what, when, where and why, folded into one or two plain
+     * sentences, 40 to 280 characters. Shown on quote tooltips and the
+     * sound review.
      */
     summary?: string;
     /** Where it happens: a place in the index of names. */
