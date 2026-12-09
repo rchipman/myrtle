@@ -1,0 +1,71 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "idea:the-levites-carry-the-ark"
+    },
+    {
+      "at": "14-24",
+      "to": "word:lyre"
+    },
+    {
+      "at": "25-28",
+      "to": "event:ark-enters-jerusalem"
+    },
+    {
+      "at": "29",
+      "to": "name:michal"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-13",
+      "title": "Only the Levites",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "13",
+          "text": "\"The proper order\" points back to the law of Moses: the ark was to ride on poles on the Kohathites' shoulders (Numbers 4:15; 7:9)."
+        }
+      ]
+    },
+    {
+      "at": "14-24",
+      "title": "Singers and gatekeepers",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "20",
+          "text": "Alamoth and Sheminith are music terms whose meaning is lost. Some think they meant high and low voices. Both appear in psalm headings (Psalms 46 and 6)."
+        },
+        {
+          "at": "22",
+          "text": "The Hebrew word for Chenaniah's task can mean singing or carrying, so he may have led the music or the carrying."
+        }
+      ]
+    },
+    {
+      "at": "25-28",
+      "title": "Up to the City of David",
+      "place": "jerusalem",
+      "cast": ["obed-edom", "chenaniah"],
+      "notes": [
+        {
+          "at": "26",
+          "text": "The sacrifice comes because God helped the carriers. After Uzzah, they give thanks that all went well this time."
+        }
+      ]
+    },
+    {
+      "at": "29",
+      "title": "Michal at the window",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "29",
+          "text": "Chronicles keeps Michal's scorn in a single verse and leaves out her quarrel with David in 2 Samuel 6:20-23."
+        }
+      ]
+    }
+  ]
+}

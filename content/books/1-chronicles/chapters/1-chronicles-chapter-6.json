@@ -1,0 +1,42 @@
+{
+  "id": "1-chronicles-chapter-6",
+  "book": "1-chronicles",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who were the children of Amram?",
+      "choices": [
+        "Aaron, Moses, and Miriam",
+        "Nadab, Abihu, and Eleazar",
+        "Gershon, Kohath, and Merari",
+        "Korah, Dathan, and Abiram"
+      ],
+      "answer": 0,
+      "explanation": "The children of Amram: Aaron, Moses, and Miriam.",
+      "ref": "1Chr 6:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "By whose hand did the LORD send Judah and Jerusalem into exile?",
+      "choices": ["Nebuchadnezzar", "Tiglath-pileser", "Pharaoh Neco", "Cyrus"],
+      "answer": 0,
+      "explanation": "by the hand of Nebuchadnezzar",
+      "ref": "1Chr 6:15"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who did all the work of the Most Holy Place?",
+      "choices": [
+        "Aaron and his sons",
+        "The singers",
+        "The gatekeepers",
+        "The sons of Merari"
+      ],
+      "answer": 0,
+      "explanation": "But Aaron and his sons did all the work of the Most Holy Place.",
+      "ref": "1Chr 6:49"
+    }
+  ],
+  "status": "draft"
+}

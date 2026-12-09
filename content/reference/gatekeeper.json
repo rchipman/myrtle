@@ -1,0 +1,31 @@
+{
+  "id": "gatekeeper",
+  "kind": "custom",
+  "placeholder": "man",
+  "term": "gatekeeper",
+  "forms": ["gatekeepers", "doorkeeper", "doorkeepers"],
+  "summary": "A Levite who guarded the gates and storerooms of the tent of the LORD and later the temple, opening the doors each morning and keeping watch at night.",
+  "body": [
+    "In Chronicles the gatekeepers are Levites, a whole order with families and duties of their own. They guarded the thresholds, kept the keys, watched over the storerooms and treasuries, and opened the house of God every morning. Some spent the night on guard around it.",
+    "1 Chronicles 9 says David and Samuel the seer appointed them, and that 212 served after the exile. Chapter 26 has them cast lots for each gate, north, south, east and west, young and old alike. Today a building's security guards and door staff do some of the same work, but no one now holds the post as a sacred duty passed from father to son."
+  ],
+  "refs": ["1Chr 9:17-27", "1Chr 23:5", "1Chr 26:12-19"],
+  "claims": [
+    {
+      "text": "The four chief gatekeepers were Levites, in charge of the rooms and treasuries, and they opened the house of God every morning.",
+      "certainty": "scripture",
+      "refs": ["1Chr 9:26-27"]
+    },
+    {
+      "text": "The gatekeepers cast lots for each gate according to their families, young and old alike.",
+      "certainty": "scripture",
+      "refs": ["1Chr 26:13"]
+    },
+    {
+      "text": "Besides singing and playing music, Levites who were not priests served as guards of the sanctuary.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-levite"]
+    }
+  ],
+  "status": "draft"
+}

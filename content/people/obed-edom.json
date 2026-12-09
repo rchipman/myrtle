@@ -1,0 +1,52 @@
+{
+  "kind": "person",
+  "id": "obed-edom",
+  "name": "Obed-edom",
+  "aliases": [],
+  "say": {
+    "respell": "OH-bed EE-dum"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֹבֵד אֱדֹם",
+    "translit": "ʿOved ʾEdom"
+  },
+  "placeholder": "man",
+  "summary": "The man of Gath in whose house the ark stayed three months after Uzzah died. God blessed his household, and Chronicles lists him among the Levite gatekeepers.",
+  "claims": [
+    {
+      "text": "The ark stayed in the house of Obed-edom for three months, and the LORD blessed his household.",
+      "certainty": "scripture",
+      "refs": ["1Chr 13:13-14"]
+    },
+    {
+      "text": "Obed-edom had eight sons, for God had blessed him, and the lot for the South Gate fell to him.",
+      "certainty": "scripture",
+      "refs": ["1Chr 26:4-5", "1Chr 26:15"]
+    },
+    {
+      "text": "Whether Obed-edom the Gittite was a Philistine or a Levite is debated.",
+      "certainty": "debated",
+      "refs": ["2Sam 6:10", "1Chr 16:38"],
+      "sources": ["wikipedia-obed-edom"],
+      "positions": [
+        {
+          "label": "A Philistine made a Levite",
+          "text": "Many scholars read \"Gittite\" as a man from the Philistine city of Gath, and think Chronicles gave him a Levite family line.",
+          "sources": ["wikipedia-obed-edom"]
+        },
+        {
+          "label": "A Levite from a town called Gath",
+          "text": "Others say \"Gittite\" names a town, not a people. The Levite town of Gath-rimmon belonged to the Kohathites, so he could have been a Levite all along.",
+          "sources": ["wikipedia-obed-edom"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Chr 13:13-14", "1Chr 15:18-25", "1Chr 26:4-8"],
+    "people": ["uzzah", "david", "jeduthun"],
+    "places": ["gath", "jerusalem"]
+  },
+  "status": "draft"
+}

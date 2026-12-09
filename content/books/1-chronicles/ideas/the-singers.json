@@ -1,0 +1,98 @@
+{
+  "id": "the-singers",
+  "book": "1-chronicles",
+  "arc": "from-adam-to-the-exile",
+  "order": 3,
+  "title": "The singers David appointed",
+  "body": [
+    "Chronicles gives music a place no other history in the Bible does. In the middle of Levi's family tree, it stops to name \"the men David put in charge of the music in the house of the LORD after the ark rested there.\" Before there was a temple, they sang before the tent where Israel worshiped.",
+    "Three leaders stand out, one from each branch of Levi's tribe. Heman, a grandson of the prophet Samuel, stood in the middle. His kinsman Asaph \"served at his right hand,\" and Ethan stood on the left. The writer traces each one's ancestors back to Levi, as carefully as he traces the priests.",
+    "Later, the musicians who came back from exile lived in the temple rooms. They \"were exempt from other duties because they were on duty day and night.\" In Chronicles, praise is not a pleasant extra. It is the work of whole families, handed from father to son.",
+    "Several of these names appear in the book of Psalms. Twelve psalms carry Asaph's name (Psalm 50 and Psalms 73 to 83), Psalm 88 names Heman the Ezrahite, and Psalms 39, 62 and 77 mention Jeduthun. Whether these men wrote the psalms, or the songs came down through the families of singers who bore their names, is an open question."
+  ],
+  "heads": [
+    "Heman, Asaph and Ethan",
+    "On duty day and night",
+    "Names in the Psalms"
+  ],
+  "verses": ["1Chr 6:31-32", "1Chr 6:33-47", "1Chr 9:33", "1Chr 25:1"],
+  "deeper": [
+    "Ben Sira, writing about 180 BC, remembered David as the king who \"set singers also before the altar\" (Sirach 47:9).",
+    "Many scholars think the writer of Chronicles was a Levite from Jerusalem. That would explain the loving detail he gives to the singers and gatekeepers.",
+    "A Heman and an Ethan also appear among the sons of Zerah in Judah (2:6), and 1 Kings 4:31 names Heman and Ethan as famous wise men. How they relate to the Levite singers is not clear."
+  ],
+  "quotes": [
+    {
+      "ref": "1Chr 6:31",
+      "translation": "BSB",
+      "text": "These are the men David put in charge of the music in the house of the LORD after the ark rested there."
+    },
+    {
+      "ref": "1Chr 6:32",
+      "translation": "BSB",
+      "text": "They ministered with song before the tabernacle, the Tent of Meeting, until Solomon built the house of the LORD in Jerusalem."
+    },
+    {
+      "ref": "1Chr 9:33",
+      "translation": "BSB",
+      "text": "Those who were musicians, the heads of Levite families, stayed in the temple chambers and were exempt from other duties because they were on duty day and night."
+    }
+  ],
+  "whereToRead": ["1Chr 6:31-48", "1Chr 9:33"],
+  "claims": [
+    {
+      "text": "David put Levites in charge of the music before the tabernacle after the ark came to rest.",
+      "certainty": "scripture",
+      "refs": ["1Chr 6:31-32"]
+    },
+    {
+      "text": "Heman the singer was a son of Joel and a grandson of Samuel; Asaph served at his right hand and Ethan on his left.",
+      "certainty": "scripture",
+      "refs": ["1Chr 6:33", "1Chr 6:39", "1Chr 6:44"]
+    },
+    {
+      "text": "The musicians were on duty day and night and were free of other duties.",
+      "certainty": "scripture",
+      "refs": ["1Chr 9:33"]
+    },
+    {
+      "text": "Twelve psalms are credited to Asaph: Psalm 50 and Psalms 73 to 83.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-asaph"]
+    },
+    {
+      "text": "Psalms 39, 62 and 77 carry Jeduthun's name in their headings.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jeduthun"]
+    },
+    {
+      "text": "Is Heman the singer the same as Heman the Ezrahite of Psalm 88?",
+      "certainty": "debated",
+      "refs": ["Ps 88:1", "1Chr 2:6", "1Chr 6:33"],
+      "sources": ["wikipedia-heman"],
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "Heman the Ezrahite may be one of the three Levites David put over the music, the grandson of Samuel whom Chronicles calls \"the king's seer\" (25:5).",
+          "sources": ["wikipedia-heman"]
+        },
+        {
+          "label": "A different Heman",
+          "text": "\"Ezrahite\" is often read as \"of Zerah\", which would tie Psalm 88's Heman to Zerah of the tribe of Judah (1 Chronicles 2:6) rather than to Levi.",
+          "sources": ["wikipedia-heman"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Chr 6:31-48", "1Chr 9:33"],
+    "people": ["asaph", "heman", "jeduthun", "samuel", "david"],
+    "places": ["jerusalem-temple"],
+    "themes": ["faith"]
+  },
+  "card": {
+    "summary": "Chronicles names the Levite singers David put in charge of music, families on duty day and night whose names live on in the Psalms.",
+    "quote": 0
+  },
+  "status": "draft"
+}

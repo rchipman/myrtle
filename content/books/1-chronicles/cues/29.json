@@ -1,0 +1,71 @@
+{
+  "cues": [
+    {
+      "at": "1-9",
+      "to": "word:daric"
+    },
+    {
+      "at": "10-20",
+      "to": "idea:yours-o-lord"
+    },
+    {
+      "at": "21-25",
+      "to": "event:solomon-anointed"
+    },
+    {
+      "at": "26-30",
+      "to": "name:nathan"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-9",
+      "title": "Gifts for the house",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "4",
+          "text": "Ophir was a land famous for fine gold, perhaps in Arabia, East Africa or India. A pottery piece from Tell Qasile reads \"gold of Ophir for Beth-horon\"."
+        },
+        {
+          "at": "7",
+          "text": "Darics were first struck under Darius I of Persia, about five hundred years after David. The writer seems to count in the money of his own day."
+        }
+      ]
+    },
+    {
+      "at": "10-20",
+      "title": "\"Yours, O LORD\"",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "15",
+          "text": "David calls the people foreigners and strangers before God, as Abraham called himself among the Hittites (Genesis 23:4)."
+        }
+      ]
+    },
+    {
+      "at": "21-25",
+      "title": "Solomon on the throne",
+      "place": "jerusalem",
+      "cast": ["solomon", "zadok"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "\"A second time\" looks back to 23:1. This anointing before the whole assembly gives Solomon all Israel's backing."
+        }
+      ]
+    },
+    {
+      "at": "26-30",
+      "title": "David dies",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "29",
+          "text": "The records of Samuel, Nathan and Gad are lost, unless the writer means parts of the books of Samuel and Kings."
+        }
+      ]
+    }
+  ]
+}

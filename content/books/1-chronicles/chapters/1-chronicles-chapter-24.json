@@ -1,0 +1,37 @@
+{
+  "id": "1-chronicles-chapter-24",
+  "book": "1-chronicles",
+  "chapter": 24,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Eleazar and Ithamar serve as priests?",
+      "choices": [
+        "Nadab and Abihu died before their father and had no sons",
+        "They were chosen by David",
+        "They were the oldest",
+        "Moses appointed them"
+      ],
+      "answer": 0,
+      "explanation": "But Nadab and Abihu died before their father did, and they had no sons",
+      "ref": "1Chr 24:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "How were the priests divided?",
+      "choices": ["By lot", "By age", "By the king's choice", "By their skill"],
+      "answer": 0,
+      "explanation": "Thus they were divided by lot",
+      "ref": "1Chr 24:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "How many heads of families came from Eleazar's descendants?",
+      "choices": ["Sixteen", "Eight", "Twelve", "Twenty-four"],
+      "answer": 0,
+      "explanation": "There were sixteen heads of families from the descendants of Eleazar",
+      "ref": "1Chr 24:4"
+    }
+  ],
+  "status": "draft"
+}

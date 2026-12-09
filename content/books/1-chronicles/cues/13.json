@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-4",
+      "to": "idea:uzzah-and-the-ark"
+    },
+    {
+      "at": "5-8",
+      "to": "name:kiriath-jearim"
+    },
+    {
+      "at": "9-14",
+      "to": "event:uzzah-dies"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-4",
+      "title": "\"Let us bring back the ark\"",
+      "notes": [
+        {
+          "at": "3",
+          "text": "2 Samuel tells of the Philistine wars before the ark is moved. Chronicles moves the ark first, putting worship ahead of war."
+        }
+      ]
+    },
+    {
+      "at": "5-8",
+      "title": "A new cart",
+      "place": "kiriath-jearim",
+      "cast": ["uzzah", "ahio"],
+      "notes": [
+        {
+          "at": "5",
+          "text": "From Shihor of Egypt to Lebo-hamath marks the widest borders Israel ever claimed, from the edge of Egypt to Syria."
+        },
+        {
+          "at": "6",
+          "text": "The ark was pictured as God's throne or footstool, with two gold cherubim on its lid."
+        }
+      ]
+    },
+    {
+      "at": "9-14",
+      "title": "Uzzah and Obed-edom",
+      "place": "perez-uzza",
+      "cast": ["uzzah", "obed-edom"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "2 Samuel 6:6 calls it the threshing floor of Nacon. Chidon may be another name for it, or a copyist's variant."
+        },
+        {
+          "at": "13",
+          "text": "Obed-edom is called a Gittite, usually a man of Gath. Later chapters list an Obed-edom among the Levite gatekeepers and singers."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "asaph",
+  "name": "Asaph",
+  "aliases": [],
+  "say": {
+    "respell": "AY-saf"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אָסָף",
+    "translit": "ʾAsaph"
+  },
+  "placeholder": "man",
+  "summary": "A Levite singer whom David set over the music before the ark. Twelve psalms carry his name, and his family of singers still served after the exile.",
+  "claims": [
+    {
+      "text": "David left Asaph and his associates before the ark to minister there every day, with Asaph sounding the cymbals.",
+      "certainty": "scripture",
+      "refs": ["1Chr 16:4-7", "1Chr 16:37"]
+    },
+    {
+      "text": "Asaph's sons were set apart to prophesy with lyres, harps and cymbals.",
+      "certainty": "scripture",
+      "refs": ["1Chr 25:1-2"]
+    },
+    {
+      "text": "Psalm 50 and Psalms 73 to 83 carry Asaph's name in their headings.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-asaph"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Chr 15:16-19", "1Chr 16:4-7", "1Chr 25:1-2"],
+    "people": ["david", "heman", "jeduthun"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

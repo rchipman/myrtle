@@ -1,0 +1,54 @@
+{
+  "id": "from-adam-quiz",
+  "idea": "from-adam",
+  "book": "1-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which name opens 1 Chronicles?",
+      "choices": ["Abraham", "Adam", "Moses", "David"],
+      "answer": 1,
+      "explanation": "Adam, Seth, Enosh,",
+      "ref": "1Chr 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which three sons of Noah does chapter 1 list?",
+      "choices": [
+        "Isaac, Ishmael, and Esau",
+        "Cain, Abel, and Seth",
+        "Shem, Ham, and Japheth",
+        "Reuben, Levi, and Judah"
+      ],
+      "answer": 2,
+      "explanation": "The sons of Noah: Shem, Ham, and Japheth.",
+      "ref": "1Chr 1:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "According to 5:2, what came from Judah?",
+      "choices": ["A ruler", "The birthright", "The priesthood", "The ark"],
+      "answer": 0,
+      "explanation": "Judah prevailed over his brothers and a ruler came from him",
+      "ref": "1Chr 5:2",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Why, according to 9:1, was Judah exiled to Babylon?",
+      "choices": [
+        "Because of a long famine",
+        "Because they asked for a king",
+        "Because they lost a war over trade",
+        "Because of their unfaithfulness"
+      ],
+      "answer": 3,
+      "explanation": "Judah was exiled to Babylon because of their unfaithfulness",
+      "ref": "1Chr 9:1",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

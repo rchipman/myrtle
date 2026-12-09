@@ -1,0 +1,59 @@
+{
+  "id": "the-prayer-of-jabez-quiz",
+  "idea": "the-prayer-of-jabez",
+  "book": "1-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Jabez's mother give him his name?",
+      "choices": [
+        "Because he was born in Bethlehem",
+        "Because I bore him in pain",
+        "Because he was the firstborn",
+        "Because God heard her"
+      ],
+      "answer": 1,
+      "explanation": "Because I bore him in pain",
+      "ref": "1Chr 4:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jabez ask God to enlarge?",
+      "choices": ["His territory", "His house", "His flock", "His army"],
+      "answer": 0,
+      "explanation": "enlarge my territory",
+      "ref": "1Chr 4:10",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How does the writer end the story of Jabez?",
+      "choices": [
+        "Jabez became a judge",
+        "Jabez built an altar",
+        "God granted his request",
+        "Jabez went into exile"
+      ],
+      "answer": 2,
+      "explanation": "And God granted the request of Jabez.",
+      "ref": "1Chr 4:10",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How did Jabez compare with his brothers?",
+      "choices": [
+        "He was the youngest",
+        "He was the strongest",
+        "He was the richest",
+        "He was more honorable"
+      ],
+      "answer": 3,
+      "explanation": "Jabez was more honorable than his brothers",
+      "ref": "1Chr 4:9",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

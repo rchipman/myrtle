@@ -1,0 +1,59 @@
+{
+  "id": "the-place-for-the-temple-quiz",
+  "idea": "the-place-for-the-temple",
+  "book": "1-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did David see the angel of the LORD standing?",
+      "choices": [
+        "On the city wall",
+        "Between heaven and earth",
+        "At the gate of Bethlehem",
+        "By the Jordan"
+      ],
+      "answer": 1,
+      "explanation": "standing between heaven and earth",
+      "ref": "1Chr 21:16",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How much did David pay Ornan for the site?",
+      "choices": [
+        "Fifty shekels of silver",
+        "Nothing at all",
+        "Six hundred shekels of gold",
+        "Four hundred shekels of silver"
+      ],
+      "answer": 2,
+      "explanation": "So David paid Ornan six hundred shekels of gold for the site.",
+      "ref": "1Chr 21:25",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How did the LORD answer David at the altar?",
+      "choices": [
+        "With fire from heaven",
+        "With a dream",
+        "With rain",
+        "With a voice from a cloud"
+      ],
+      "answer": 0,
+      "explanation": "who answered him with fire from heaven on the altar of burnt offering",
+      "ref": "1Chr 21:26",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "On what mountain did Solomon later build the house of the LORD?",
+      "choices": ["Mount Zion", "Mount Gilboa", "Mount Carmel", "Mount Moriah"],
+      "answer": 3,
+      "explanation": "on Mount Moriah",
+      "ref": "2Chr 3:1",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

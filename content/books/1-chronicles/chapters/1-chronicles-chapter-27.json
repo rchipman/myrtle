@@ -1,0 +1,37 @@
+{
+  "id": "1-chronicles-chapter-27",
+  "book": "1-chronicles",
+  "chapter": 27,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many men were in each division of the army?",
+      "choices": ["24,000", "12,000", "1,000", "100,000"],
+      "answer": 0,
+      "explanation": "There were 24,000 men in each division",
+      "ref": "1Chr 27:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did David not count men aged twenty or under?",
+      "choices": [
+        "The LORD had said He would make Israel as numerous as the stars",
+        "They were too young to fight",
+        "Joab refused",
+        "There was not enough time"
+      ],
+      "answer": 0,
+      "explanation": "because the LORD had said that He would make Israel as numerous as the stars of the sky",
+      "ref": "1Chr 27:23"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who was the king's friend?",
+      "choices": ["Hushai the Archite", "Ahithophel", "Joab", "Nathan"],
+      "answer": 0,
+      "explanation": "Hushai the Archite was the king’s friend.",
+      "ref": "1Chr 27:33"
+    }
+  ],
+  "status": "draft"
+}

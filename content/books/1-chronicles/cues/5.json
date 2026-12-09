@@ -1,0 +1,64 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "word:birthright"
+    },
+    {
+      "at": "11-17",
+      "to": "name:bashan"
+    },
+    {
+      "at": "18-22",
+      "to": "event:war-with-the-hagrites"
+    },
+    {
+      "at": "23-26",
+      "to": "event:eastern-tribes-exiled"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "Reuben loses the birthright",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Chronicles splits the firstborn's honor in two: the birthright goes to Joseph, but the ruler comes from Judah."
+        }
+      ]
+    },
+    {
+      "at": "11-17",
+      "title": "Gad in Bashan",
+      "place": "bashan",
+      "notes": [
+        {
+          "at": "17",
+          "text": "Jotham of Judah and Jeroboam II of Israel both ruled in the 700s BC, shortly before Assyria swept over the land east of the Jordan."
+        }
+      ]
+    },
+    {
+      "at": "18-22",
+      "title": "War with the Hagrites",
+      "place": "gilead",
+      "notes": [
+        {
+          "at": "20",
+          "text": "Crying out and trusting God, then being helped, is a pattern Chronicles returns to again and again, as with Kings Asa and Jehoshaphat in 2 Chronicles."
+        }
+      ]
+    },
+    {
+      "at": "23-26",
+      "title": "Half of Manasseh and the exile",
+      "notes": [
+        {
+          "at": "26",
+          "text": "Pul was another name for Tiglath-pileser III, king of Assyria from about 745 to 727 BC. A Babylonian king list calls him Pulu."
+        }
+      ]
+    }
+  ]
+}

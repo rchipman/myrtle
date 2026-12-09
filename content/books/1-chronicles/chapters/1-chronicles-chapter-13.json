@@ -1,0 +1,42 @@
+{
+  "id": "1-chronicles-chapter-13",
+  "book": "1-chronicles",
+  "chapter": 13,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did David say they had not done in the days of Saul?",
+      "choices": [
+        "Inquired of God",
+        "Kept the Sabbath",
+        "Fought the Philistines",
+        "Counted the people"
+      ],
+      "answer": 0,
+      "explanation": "for we did not inquire of Him in the days of Saul",
+      "ref": "1Chr 13:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "How did they carry the ark from Abinadab's house?",
+      "choices": [
+        "On a new cart",
+        "On the Levites' shoulders",
+        "On a camel",
+        "In a chariot"
+      ],
+      "answer": 0,
+      "explanation": "So they carried the ark of God from the house of Abinadab on a new cart",
+      "ref": "1Chr 13:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "How long did the ark stay in Obed-edom's house?",
+      "choices": ["Three months", "Three days", "Seven years", "Twenty years"],
+      "answer": 0,
+      "explanation": "the ark of God remained with the family of Obed-edom in his house for three months",
+      "ref": "1Chr 13:14"
+    }
+  ],
+  "status": "draft"
+}

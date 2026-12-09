@@ -1,0 +1,159 @@
+{
+  "book": "1-chronicles",
+  "status": "draft",
+  "intro": "For centuries Chronicles was the book few people read: Greek Bibles called it \"things left out\", and a medieval rabbi said it was rarely studied. Yet it closes the Hebrew Bible, it gave the church David the singer, and modern critics fought over whether its history could be trusted. In 2000 one prayer from its lists of names became a bestseller.",
+  "entries": [
+    {
+      "id": "ben-sira-david-the-singer",
+      "era": "Second Temple",
+      "date": "about 180 BC",
+      "who": "Ben Sira",
+      "tradition": "Jewish",
+      "text": "In his hymn to Israel's famous men, the teacher Ben Sira praises David less as a warrior than as the king who set up the temple music. That is the David of Chronicles, and Ben Sira may be its earliest known reader.",
+      "quote": {
+        "text": "He set singers also before the altar, that by their voices they might make sweet melody, and daily sing praises in their songs.",
+        "source": "wikisource-kjv-sirach-47",
+        "where": "Sirach 47:9 (KJV)"
+      },
+      "sources": ["wikisource-kjv-sirach-47", "wikipedia-books-of-chronicles"]
+    },
+    {
+      "id": "septuagint-things-left-out",
+      "era": "Second Temple",
+      "date": "about 200 to 100 BC",
+      "who": "The Greek Septuagint",
+      "tradition": "Other",
+      "text": "The Greek translators split the one Hebrew book in two and named it Paralipomenon, \"things left out\". The name made it sound like a supplement to Samuel and Kings, and Greek and Latin Bibles placed it right after Kings, where most Christian Bibles still have it.",
+      "sources": [
+        "je-chronicles-books-of",
+        "catholic-encyclopedia-paralipomenon"
+      ]
+    },
+    {
+      "id": "gospels-abel-to-zechariah",
+      "era": "New Testament",
+      "date": "about AD 80 to 90",
+      "who": "The New Testament",
+      "tradition": "Other",
+      "text": "Jesus speaks of the blood of the righteous \"from Abel to Zechariah\". Many read this as the first and last murders in the Hebrew Bible, from Genesis to the priest stoned in 2 Chronicles 24, which would mean Chronicles already came last. Others note that Matthew calls him the son of Berechiah, not Jehoiada, and think another Zechariah is meant.",
+      "quote": {
+        "text": "from the blood of righteous Abel to the blood of Zechariah son of Berechiah, whom you murdered between the temple and the altar.",
+        "source": "bsb",
+        "where": "Matthew 23:35 (BSB)"
+      },
+      "sources": ["bsb", "wikipedia-zechariah-ben-jehoiada"]
+    },
+    {
+      "id": "jerome-chronicle-of-all-history",
+      "era": "Church fathers",
+      "date": "about AD 391",
+      "who": "Jerome",
+      "tradition": "Catholic",
+      "text": "Translating the Hebrew Bible into Latin, Jerome called the book a chronicle of the whole of sacred history, since it runs from Adam to the return from exile. His phrase gave the book its English name, Chronicles.",
+      "quote": {
+        "text": "Chronicon totius divinae historiae",
+        "source": "je-chronicles-books-of",
+        "where": "Jerome, Prologus Galeatus"
+      },
+      "sources": [
+        "je-chronicles-books-of",
+        "catholic-encyclopedia-paralipomenon"
+      ]
+    },
+    {
+      "id": "talmud-ezra-wrote-it",
+      "era": "Rabbinic",
+      "date": "about AD 500",
+      "who": "The Babylonian Talmud",
+      "tradition": "Jewish",
+      "text": "The Talmud names Ezra as the writer of the genealogies of Chronicles, down to his own day, and says Nehemiah finished it. The rabbis used it more for sermons than as exact history. They often took two names in it to mean one person.",
+      "sources": ["talmud-bava-batra-14b-15a", "je-chronicles-books-of"]
+    },
+    {
+      "id": "radak-a-book-no-one-studied",
+      "era": "Medieval",
+      "date": "about 1200",
+      "who": "Radak (David Kimhi)",
+      "tradition": "Jewish",
+      "text": "Writing in Provence, Radak said that people did not study Chronicles and that he knew of no early commentator who had explained it. He read the long lists of names as a road to David. He saw that no king of Edom was followed by his son, but every king of David's line was.",
+      "sources": ["radak-introduction-chronicles"]
+    },
+    {
+      "id": "wellhausen-david-the-churchman",
+      "era": "Modern critics",
+      "date": "about 1806 to 1878",
+      "who": "De Wette and Wellhausen",
+      "tradition": "Critical",
+      "text": "German critics, first W. M. L. de Wette and then Julius Wellhausen, compared Chronicles line by line with Samuel and Kings. They judged it a late, priestly rewrite with little historical worth, and their verdict shaped how scholars read the book for a century.",
+      "quote": {
+        "text": "See what Chronicles has made out of David! The founder of the kingdom has become the founder of the temple and the public worship",
+        "source": "wellhausen-prolegomena",
+        "where": "Prolegomena, chapter VI (1885 English)"
+      },
+      "sources": [
+        "wellhausen-prolegomena",
+        "catholic-encyclopedia-paralipomenon"
+      ]
+    },
+    {
+      "id": "jewish-encyclopedia-a-temple-singer",
+      "era": "Modern critics",
+      "date": "about 1903",
+      "who": "The Jewish Encyclopedia",
+      "tradition": "Jewish",
+      "text": "The Jewish Encyclopedia noticed how much care the book gives to the lesser temple workers, above all the singers. It guessed that the writer was one of them.",
+      "quote": {
+        "text": "the author seems to have been a Levite, possibly one of the Temple choir",
+        "source": "je-chronicles-books-of",
+        "where": "\"Chronicles, Books of\" (1903)"
+      },
+      "sources": ["je-chronicles-books-of"]
+    },
+    {
+      "id": "catholic-encyclopedia-copyists-numbers",
+      "era": "Modern critics",
+      "date": "about 1911",
+      "who": "The Catholic Encyclopedia",
+      "tradition": "Catholic",
+      "text": "The Catholic Encyclopedia answered the critics. It granted that some numbers, like 7,000 charioteers against 700 in Samuel, were too large, but laid most of them on copyists, since numbers were once written as letters.",
+      "quote": {
+        "text": "textual errors in names and in numbers, which latter originally were only indicated by letters, are especially numerous.",
+        "source": "catholic-encyclopedia-paralipomenon",
+        "where": "\"Paralipomenon\" (1911)"
+      },
+      "sources": ["catholic-encyclopedia-paralipomenon"]
+    },
+    {
+      "id": "all-things-come-of-thee",
+      "era": "Modern churches",
+      "date": "about 1936",
+      "who": "Church offertory",
+      "tradition": "Protestant",
+      "text": "David's words over the gifts for the temple became a short sung response in English-speaking churches, used as the offering is brought forward. A 1936 hymnal for children sets it to a tune by Beethoven.",
+      "quote": {
+        "text": "for all things come of thee, and of thine own have we given thee.",
+        "source": "kjv-ebible",
+        "where": "1 Chronicles 29:14 (KJV)"
+      },
+      "sources": ["hymnary-all-things-come-of-thee", "kjv-ebible"]
+    },
+    {
+      "id": "japhet-a-book-of-its-own",
+      "era": "Recent scholars",
+      "date": "about 1989 to 1993",
+      "who": "Sara Japhet",
+      "tradition": "Jewish",
+      "text": "The Israeli scholar Sara Japhet wrote a full study of the book's ideas and a major commentary. Many see her as a leading expert on Chronicles. Her work is often linked with the view, now held by many, that the Chronicler did not also write Ezra and Nehemiah.",
+      "sources": ["wikipedia-sara-japhet", "wikipedia-books-of-chronicles"]
+    },
+    {
+      "id": "prayer-of-jabez-bestseller",
+      "era": "Today",
+      "date": "about 2000",
+      "who": "Bruce Wilkinson",
+      "tradition": "Protestant",
+      "text": "The American pastor Bruce Wilkinson's short book urged readers to pray Jabez's prayer every day. It sold over nine million copies by 2002 and topped the New York Times list. Some Christian critics said it made God sound like Santa Claus; others found in it a call to trust God with everything.",
+      "sources": ["wikipedia-the-prayer-of-jabez"]
+    }
+  ]
+}

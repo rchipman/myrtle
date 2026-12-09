@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "word:casting-lots"
+    },
+    {
+      "at": "7-19",
+      "to": "idea:the-divisions"
+    },
+    {
+      "at": "20-31",
+      "to": "name:zadok"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Priests by lot",
+      "place": "jerusalem",
+      "cast": ["zadok"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "Leviticus 10:1-2 tells why Nadab and Abihu died: they offered fire the LORD had not commanded."
+        },
+        {
+          "at": "6",
+          "text": "A Levite scribe wrote down each lot as it was drawn, with the king, the priests and the leaders looking on, like an official record."
+        }
+      ]
+    },
+    {
+      "at": "7-19",
+      "title": "Twenty-four divisions",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "18",
+          "text": "Lists of the twenty-four divisions were later carved in stone in synagogues. A piece of one was found at Caesarea."
+        }
+      ]
+    },
+    {
+      "at": "20-31",
+      "title": "The rest of the Levites",
+      "place": "jerusalem"
+    }
+  ]
+}

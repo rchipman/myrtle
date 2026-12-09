@@ -1,0 +1,54 @@
+{
+  "id": "saul-was-unfaithful-quiz",
+  "idea": "saul-was-unfaithful",
+  "book": "1-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where did many of Israel's men fall in battle against the Philistines?",
+      "choices": ["Mount Carmel", "Hebron", "Mount Gilboa", "Gibeon"],
+      "answer": 2,
+      "explanation": "many fell slain on Mount Gilboa",
+      "ref": "1Chr 10:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who came and took the bodies of Saul and his sons?",
+      "choices": [
+        "The men of Jabesh-gilead",
+        "The priests of Nob",
+        "David's mighty men",
+        "The Philistine lords"
+      ],
+      "answer": 0,
+      "explanation": "all their men of valor set out and retrieved the bodies of Saul and his sons",
+      "ref": "1Chr 10:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Saul consult for guidance, according to 10:13?",
+      "choices": ["A prophet", "A medium", "A priest", "His armor-bearer"],
+      "answer": 1,
+      "explanation": "even consulted a medium for guidance",
+      "ref": "1Chr 10:13",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does David later say the people failed to do in the days of Saul?",
+      "choices": [
+        "Pay their taxes",
+        "Fight the Philistines",
+        "Keep the Sabbath",
+        "Inquire of God"
+      ],
+      "answer": 3,
+      "explanation": "we did not inquire of Him in the days of Saul",
+      "ref": "1Chr 13:3",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

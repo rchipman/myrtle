@@ -1,0 +1,106 @@
+{
+  "id": "what-chronicles-leaves-out",
+  "book": "1-chronicles",
+  "arc": "a-house-for-david",
+  "order": 11,
+  "title": "What Chronicles leaves out",
+  "body": [
+    "Chapters 18 to 20 move quickly through David's wars against the Philistines, Moab, Zobah, Aram, Edom and Ammon. Again and again: \"So the LORD made David victorious wherever he went.\" David \"reigned over all Israel and administered justice and righteousness for all his people.\" It reads like a short report of success.",
+    "Chapter 20 starts with a line also found in 2 Samuel: \"In the spring, at the time when kings march out to war,\" Joab led the army, \"but David remained in Jerusalem.\" In Samuel this is where David sees Bathsheba, sends for her, and has her husband Uriah killed. Chronicles skips all of it and moves straight to the fall of Rabbah.",
+    "Much else is missing. There is no Absalom revolt, no Amnon and Tamar, no flight from Jerusalem, and almost nothing of Saul's long chase after David. The giants are still killed, including Goliath's brother Lahmi, but the story where David grows tired in battle and must be rescued (2 Samuel 21:15-17) is gone.",
+    "Why? The writer knew Samuel well and copied much of it. He tells readers where to find more: David's acts \"from first to last\" are written in the records of Samuel, Nathan and Gad. Some readers think he left out what did not help his purpose. Others think he was reshaping David into an ideal king."
+  ],
+  "heads": ["In the spring", "Other gaps", "Why leave it out?"],
+  "verses": ["1Chr 18:1-14", "1Chr 20:1-3", "1Chr 20:4-8", "1Chr 29:29"],
+  "deeper": [
+    "The Greek translation called Chronicles Paraleipomena, \"things left out,\" as if it were a supplement to Samuel and Kings. Jerome's Latin Bible kept the name Paralipomenon.",
+    "Chronicles does not hide David's every fault. It tells the census in chapter 21, where David says, \"I am the one who has sinned.\"",
+    "Bathsheba is not erased. The list of David's sons names her as the mother of Solomon, \"Bathsheba daughter of Ammiel\" (3:5). The Hebrew spells her name Bathshua there."
+  ],
+  "quotes": [
+    {
+      "ref": "1Chr 18:14",
+      "translation": "BSB",
+      "text": "Thus David reigned over all Israel and administered justice and righteousness for all his people:"
+    },
+    {
+      "ref": "1Chr 20:1",
+      "translation": "BSB",
+      "text": "In the spring, at the time when kings march out to war, Joab led out the army and ravaged the land of the Ammonites. He came to Rabbah and besieged it, but David remained in Jerusalem."
+    },
+    {
+      "ref": "1Chr 29:29",
+      "translation": "BSB",
+      "text": "Now the acts of King David, from first to last, are indeed written in the Chronicles of Samuel the Seer, the Chronicles of Nathan the Prophet, and the Chronicles of Gad the Seer,"
+    }
+  ],
+  "whereToRead": ["1Chr 18:1-20:8", "2Sam 11:1-12:31"],
+  "claims": [
+    {
+      "text": "Chronicles and 2 Samuel open the siege of Rabbah with the same words about spring and David staying in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["1Chr 20:1", "2Sam 11:1"]
+    },
+    {
+      "text": "Chronicles tells of the siege of Rabbah without the story of David and Bathsheba.",
+      "certainty": "scripture",
+      "refs": ["1Chr 20:1-3", "2Sam 11:2-12:25"]
+    },
+    {
+      "text": "Chronicles names Bathsheba daughter of Ammiel as the mother of Solomon.",
+      "certainty": "scripture",
+      "refs": ["1Chr 3:5"]
+    },
+    {
+      "text": "The writer says David's acts were written in the records of Samuel, Nathan and Gad.",
+      "certainty": "scripture",
+      "refs": ["1Chr 29:29"]
+    },
+    {
+      "text": "Chronicles omits David's adultery, the rape of Tamar, the murder of Amnon and Absalom's rebellion, and gives more space to the temple and its worship.",
+      "certainty": "consensus",
+      "sources": [
+        "catholic-encyclopedia-paralipomenon",
+        "je-chronicles-books-of"
+      ]
+    },
+    {
+      "text": "Why does Chronicles leave out David's sin with Bathsheba?",
+      "certainty": "debated",
+      "refs": ["1Chr 20:1", "2Sam 11:1-27"],
+      "sources": [
+        "je-chronicles-books-of",
+        "catholic-encyclopedia-paralipomenon",
+        "wellhausen-prolegomena"
+      ],
+      "positions": [
+        {
+          "label": "To edify readers",
+          "text": "The 1903 Jewish Encyclopedia says almost all the omissions are explained by the chronicler's wish to edify his readers, and that they do not discredit the stories left out.",
+          "sources": ["je-chronicles-books-of"]
+        },
+        {
+          "label": "A partial picture, not a false one",
+          "text": "The 1911 Catholic Encyclopedia says the writer meant a history for edification, not a full one. Leaving out the faults of a model king is like a speech of praise: \"correct as far as it goes, only it is not complete.\"",
+          "sources": ["catholic-encyclopedia-paralipomenon"]
+        },
+        {
+          "label": "History reshaped",
+          "text": "Julius Wellhausen argued in 1878 that the chronicler rewrote David to fit the religion of his own day. \"See what Chronicles has made out of David!\" he wrote: the founder of the kingdom became the founder of the temple and its worship.",
+          "sources": ["wellhausen-prolegomena"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Chr 18:1-20:8"],
+    "people": ["david", "joab", "bathsheba", "uriah"],
+    "places": ["jerusalem", "ammon", "edom", "moab", "damascus", "gath"],
+    "themes": ["kingdom-of-god", "sin"]
+  },
+  "card": {
+    "summary": "Chronicles tells David's wars and the siege of Rabbah, but not Bathsheba. Readers have long asked why it leaves her story out.",
+    "quote": 1
+  },
+  "status": "draft"
+}

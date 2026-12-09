@@ -1,0 +1,85 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "idea:satan-stood-against-israel"
+    },
+    {
+      "at": "7-13",
+      "to": "word:census"
+    },
+    {
+      "at": "14-17",
+      "to": "word:sackcloth"
+    },
+    {
+      "at": "18-27",
+      "to": "idea:the-place-for-the-temple"
+    },
+    {
+      "at": "28-30",
+      "to": "name:gibeon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The census",
+      "cast": ["joab"],
+      "notes": [
+        {
+          "at": "3",
+          "text": "Even Joab, a hard man, sees the count as guilt. Many think counting fighting men meant trusting in numbers rather than in God."
+        },
+        {
+          "at": "6",
+          "text": "Joab leaves out Levi and Benjamin. Levi was never counted for war (Numbers 1:49), and the tabernacle stood in Benjamin's land at Gibeon."
+        }
+      ]
+    },
+    {
+      "at": "7-13",
+      "title": "Three choices",
+      "place": "jerusalem",
+      "cast": ["gad-1sam-22-5"]
+    },
+    {
+      "at": "14-17",
+      "title": "The angel over Jerusalem",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "16",
+          "text": "Only Chronicles shows the angel standing between heaven and earth with a drawn sword. It recalls the angel Balaam met (Numbers 22:31) and the one Joshua met (Joshua 5:13)."
+        }
+      ]
+    },
+    {
+      "at": "18-27",
+      "title": "Ornan's threshing floor",
+      "place": "mount-moriah",
+      "cast": ["ornan", "gad-1sam-22-5"],
+      "notes": [
+        {
+          "at": "20",
+          "text": "Ornan and his four sons see the angel too, and the sons hide. Threshing floors sat on open high ground, where the wind could carry off the chaff."
+        },
+        {
+          "at": "26",
+          "text": "Fire from heaven on an altar is rare in the Bible: for Aaron (Leviticus 9:24), for Elijah (1 Kings 18:38), and for Solomon's temple (2 Chronicles 7:1). It marks the place as chosen."
+        }
+      ]
+    },
+    {
+      "at": "28-30",
+      "title": "Why David did not go to Gibeon",
+      "place": "mount-moriah",
+      "notes": [
+        {
+          "at": "30",
+          "text": "Fear of the angel's sword kept David from Gibeon's altar. So he kept worshiping at Ornan's floor, and that is where the temple would stand."
+        }
+      ]
+    }
+  ]
+}

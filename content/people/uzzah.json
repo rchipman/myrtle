@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "uzzah",
+  "name": "Uzzah",
+  "aliases": [],
+  "say": {
+    "respell": "UZ-uh"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֻזָּא",
+    "translit": "ʿUzzaʾ"
+  },
+  "placeholder": "man",
+  "summary": "A son of Abinadab who drove the cart carrying the ark. When the oxen stumbled he took hold of the ark, and God struck him down.",
+  "claims": [
+    {
+      "text": "Uzzah reached out and took hold of the ark when the oxen stumbled, and God struck him down.",
+      "certainty": "scripture",
+      "refs": ["1Chr 13:9-10", "2Sam 6:6-7"]
+    },
+    {
+      "text": "Because the LORD had burst forth against Uzzah, David named the place Perez-uzzah.",
+      "certainty": "scripture",
+      "refs": ["1Chr 13:11"]
+    },
+    {
+      "text": "Readers have long asked why he died. Answers include breaking the law for carrying holy things and failing to trust that God could keep the ark safe.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-uzzah"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Chr 13:7-11", "2Sam 6:3-8"],
+    "people": ["david", "obed-edom"],
+    "places": ["kiriath-jearim"]
+  },
+  "status": "draft"
+}

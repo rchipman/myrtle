@@ -1,0 +1,59 @@
+{
+  "id": "those-who-came-back-quiz",
+  "idea": "those-who-came-back",
+  "book": "1-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who were the first to resettle their own property in their cities?",
+      "choices": [
+        "Kings, prophets, and scribes",
+        "Israelites, priests, Levites, and temple servants",
+        "Soldiers and their families",
+        "Merchants from Tyre"
+      ],
+      "answer": 1,
+      "explanation": "Israelites, priests, Levites, and temple servants",
+      "ref": "1Chr 9:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How many gatekeepers were chosen to guard the thresholds?",
+      "choices": ["12", "70", "212", "1,000"],
+      "answer": 2,
+      "explanation": "The number of those chosen to be gatekeepers at the thresholds was 212.",
+      "ref": "1Chr 9:22",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the chief gatekeepers do every morning?",
+      "choices": [
+        "Opened the house of God",
+        "Sang the morning psalm",
+        "Counted the people",
+        "Rang a bell"
+      ],
+      "answer": 0,
+      "explanation": "opening it every morning",
+      "ref": "1Chr 9:27",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who does the writer say first appointed the gatekeepers to their positions?",
+      "choices": [
+        "Solomon and Zadok",
+        "Ezra and Nehemiah",
+        "Moses and Aaron",
+        "David and Samuel the seer"
+      ],
+      "answer": 3,
+      "explanation": "David and Samuel the seer had appointed them to their positions of trust.",
+      "ref": "1Chr 9:22",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

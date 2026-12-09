@@ -1,0 +1,42 @@
+{
+  "id": "1-chronicles-chapter-10",
+  "book": "1-chronicles",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did Saul die?",
+      "choices": [
+        "He fell on his own sword",
+        "He was struck by an arrow",
+        "He was taken captive",
+        "He died in his sleep"
+      ],
+      "answer": 0,
+      "explanation": "So Saul took his own sword and fell on it.",
+      "ref": "1Chr 10:4"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the men of Jabesh do after burying the bones?",
+      "choices": [
+        "Fasted seven days",
+        "Built an altar",
+        "Crowned David",
+        "Burned the city"
+      ],
+      "answer": 0,
+      "explanation": "And they buried their bones under the oak in Jabesh and fasted seven days.",
+      "ref": "1Chr 10:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Saul consult instead of the LORD?",
+      "choices": ["A medium", "A prophet", "A priest", "Samuel's sons"],
+      "answer": 0,
+      "explanation": "and even consulted a medium for guidance",
+      "ref": "1Chr 10:13"
+    }
+  ],
+  "status": "draft"
+}

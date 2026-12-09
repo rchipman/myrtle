@@ -1,0 +1,75 @@
+{
+  "book": "1-chronicles",
+  "chapter": 16,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [8, 0],
+      "to": [36, 73],
+      "text": "“Give thanks to the LORD; call upon His name; make known His deeds among the nations. Sing to Him, sing praises to Him; tell of all His wonders. Glory in His holy name; let the hearts of those who seek the LORD rejoice. Seek out the LORD and His strength; seek His face always. Remember the wonders He has done, His marvels, and the judgments He has pronounced, O offspring of His servant Israel, O sons of Jacob, His chosen ones. He is the LORD our God; His judgments carry throughout the earth. Remember His covenant forever, the word He ordained for a thousand generations— the covenant He made with Abraham, and the oath He swore to Isaac. He confirmed it to Jacob as a decree, to Israel as an everlasting covenant: ‘I will give you the land of Canaan as the portion of your inheritance.’ When they were few in number, few indeed, and strangers in the land, they wandered from nation to nation, from one kingdom to another. He let no man oppress them; He rebuked kings on their behalf: ‘Do not touch My anointed ones! Do no harm to My prophets!’ Sing to the LORD, all the earth. Proclaim His salvation day after day. Declare His glory among the nations, His wonders among all peoples. For great is the LORD, and greatly to be praised; He is to be feared above all gods. For all the gods of the nations are idols, but it is the LORD who made the heavens. Splendor and majesty are before Him; strength and joy fill His dwelling. Ascribe to the LORD, O families of the nations, ascribe to the LORD glory and strength. Ascribe to the LORD the glory due His name; bring an offering and come before Him. Worship the LORD in the splendor of His holiness; tremble before Him, all the earth. The world is firmly established; it cannot be moved. Let the heavens be glad, and the earth rejoice. Let them say among the nations, ‘The LORD reigns!’ Let the sea resound, and all that fills it; let the fields exult, and all that is in them. Then the trees of the forest will sing for joy before the LORD, for He is coming to judge the earth. Give thanks to the LORD, for He is good; His loving devotion endures forever. Then cry out: ‘Save us, O God of our salvation; gather and deliver us from the nations, that we may give thanks to Your holy name, that we may glory in Your praise.’ Blessed be the LORD, the God of Israel, from everlasting to everlasting.”",
+      "checked": true,
+      "who": "asaph",
+      "note": "The psalm David gave Asaph and his relatives to sing."
+    },
+    {
+      "id": "q2",
+      "from": [18, 0],
+      "to": [18, 72],
+      "text": "‘I will give you the land of Canaan as the portion of your inheritance.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [22, 0],
+      "to": [22, 59],
+      "text": "‘Do not touch My anointed ones! Do no harm to My prophets!’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [31, 80],
+      "to": [31, 98],
+      "text": "‘The LORD reigns!’",
+      "checked": true,
+      "within": "q1",
+      "label": "the nations"
+    },
+    {
+      "id": "q5",
+      "from": [35, 14],
+      "to": [35, 165],
+      "text": "‘Save us, O God of our salvation; gather and deliver us from the nations, that we may give thanks to Your holy name, that we may glory in Your praise.’",
+      "checked": true,
+      "within": "q1",
+      "label": "the people"
+    },
+    {
+      "id": "q6",
+      "from": [36, 100],
+      "to": [36, 107],
+      "text": "“Amen!”",
+      "checked": true,
+      "label": "the people"
+    },
+    {
+      "id": "q7",
+      "from": [36, 112],
+      "to": [36, 130],
+      "text": "“Praise the LORD!”",
+      "checked": true,
+      "label": "the people"
+    },
+    {
+      "id": "q8",
+      "from": [41, 116],
+      "to": [41, 154],
+      "text": "“His loving devotion endures forever.”",
+      "checked": true,
+      "label": "the singers"
+    }
+  ]
+}

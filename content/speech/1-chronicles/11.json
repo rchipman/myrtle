@@ -1,0 +1,55 @@
+{
+  "book": "1-chronicles",
+  "chapter": 11,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [1, 59],
+      "to": [2, 199],
+      "text": "“Here we are, your own flesh and blood. Even in times past, while Saul was king, you were the one who led Israel out and brought them back. And the LORD your God said, ‘You will shepherd My people Israel, and you will be ruler over them.’”",
+      "checked": true,
+      "label": "all Israel"
+    },
+    {
+      "id": "q2",
+      "from": [2, 128],
+      "to": [2, 198],
+      "text": "‘You will shepherd My people Israel, and you will be ruler over them.’",
+      "checked": true,
+      "within": "q1",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [5, 35],
+      "to": [5, 64],
+      "text": "“You will never get in here.”",
+      "checked": true,
+      "label": "the people of Jebus"
+    },
+    {
+      "id": "q4",
+      "from": [6, 20],
+      "to": [6, 97],
+      "text": "“Whoever is the first to strike down a Jebusite will become chief commander.”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q5",
+      "from": [17, 33],
+      "to": [17, 123],
+      "text": "“Oh, that someone would get me a drink of water from the well near the gate of Bethlehem!”",
+      "checked": true,
+      "who": "david"
+    },
+    {
+      "id": "q6",
+      "from": [19, 8],
+      "to": [19, 111],
+      "text": "“Far be it from me, my God, to do this! How can I drink the blood of these men who risked their lives?”",
+      "checked": true,
+      "who": "david"
+    }
+  ]
+}

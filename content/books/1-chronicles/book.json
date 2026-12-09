@@ -1,0 +1,151 @@
+{
+  "id": "1-chronicles",
+  "osis": "1Chr",
+  "title": "1 Chronicles",
+  "genre": "history",
+  "bigIdea": "Told for Jews home from exile, Israel's story runs from Adam to David. David brings the ark to Jerusalem, sets the Levites singing, and readies all things for the temple his son will build.",
+  "context": {
+    "author": {
+      "text": "The book never names its writer. Scholars call him \"the Chronicler\". The Talmud says Ezra wrote the genealogies of Chronicles down to his own day and Nehemiah finished the book. Many modern scholars picture a priest or Levite in Jerusalem, perhaps a temple singer.",
+      "certainty": "debated",
+      "refs": ["1Chr 9:1", "1Chr 29:29"],
+      "sources": [
+        "wikipedia-books-of-chronicles",
+        "je-chronicles-books-of",
+        "catholic-encyclopedia-paralipomenon",
+        "talmud-bava-batra-14b-15a"
+      ],
+      "positions": [
+        {
+          "label": "Ezra, finished by Nehemiah",
+          "text": "The Talmud (Bava Batra 15a) says Ezra wrote his own book and the genealogy of Chronicles down to his time, and Nehemiah completed it. The 1911 Catholic Encyclopedia says older writers held Ezra wrote it and most Catholic authors of its day still did.",
+          "sources": [
+            "talmud-bava-batra-14b-15a",
+            "catholic-encyclopedia-paralipomenon"
+          ]
+        },
+        {
+          "label": "An unnamed Levite in Jerusalem",
+          "text": "The 1903 Jewish Encyclopedia thought the author \"seems to have been a Levite, possibly one of the Temple choir\". Wikipedia describes the scholarly picture of a well-educated priestly writer based in Jerusalem.",
+          "sources": ["je-chronicles-books-of", "wikipedia-books-of-chronicles"]
+        },
+        {
+          "label": "The same hand as Ezra-Nehemiah?",
+          "text": "Some scholars point to shared language and ideas and hold that one writer or school produced Chronicles and Ezra-Nehemiah. Many now doubt it, and Sara Japhet's studies are often cited on that side.",
+          "sources": ["wikipedia-books-of-chronicles", "wikipedia-sara-japhet"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "The story runs from Adam to the death of David, but it is told for people who have come back from exile in Babylon. Chapter 9 lists those who resettled Jerusalem, and David's royal line in chapter 3 runs on for generations after the exile.",
+      "certainty": "scripture",
+      "refs": ["1Chr 1:1", "1Chr 3:17-24", "1Chr 9:1-3", "1Chr 29:26-28"]
+    },
+    "date": {
+      "text": "It must be later than 539 BC, when Persia let the exiles return, since it lists people who came back. Proposals run from about 400 to 250 BC, and many scholars favor about 350 to 300 BC.",
+      "certainty": "debated",
+      "refs": ["1Chr 3:17-24", "1Chr 9:1-3"],
+      "sources": [
+        "wikipedia-books-of-chronicles",
+        "je-chronicles-books-of",
+        "catholic-encyclopedia-paralipomenon"
+      ],
+      "positions": [
+        {
+          "label": "About 400s BC, in Ezra's time",
+          "text": "The 1911 Catholic Encyclopedia gives the end of the 400s or the start of the 300s BC as the Catholic view, which fits Ezra as author.",
+          "sources": ["catholic-encyclopedia-paralipomenon"]
+        },
+        {
+          "label": "About 350 to 300 BC",
+          "text": "Many scholars count the generations of David's line after King Jehoiachin, down to Anani in 3:24, and land in the late Persian or early Greek period. Steven McKenzie is cited for 350 to 300 BC.",
+          "sources": ["wikipedia-books-of-chronicles"]
+        },
+        {
+          "label": "About 300 to 250 BC",
+          "text": "The 1903 Jewish Encyclopedia dated it to about 300 to 250 BC and \"not later than B.C. 200\".",
+          "sources": ["je-chronicles-books-of"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Very little of Chronicles survives among the Dead Sea Scrolls: one small fragment, 4Q118, from about 50 to 25 BC, holds a few lines of 2 Chronicles. The Hebrew is complete in the Aleppo Codex and the Leningrad Codex of 1008, and the Greek in Codex Vaticanus and Codex Alexandrinus. Codex Sinaiticus keeps 1 Chronicles 9:27 to 19:17.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-books-of-chronicles",
+        "wikipedia-1-chronicles-1",
+        "wikipedia-2-chronicles-28",
+        "wikipedia-aleppo-codex",
+        "wikipedia-leningrad-codex",
+        "wikipedia-codex-sinaiticus"
+      ]
+    }
+  },
+  "storyPlace": "kingdom",
+  "readingMinutes": 95,
+  "arcs": [
+    {
+      "id": "from-adam-to-the-exile",
+      "title": "From Adam to the exile",
+      "range": "1Chr 1:1-9:44",
+      "summary": "Nine chapters of names run from Adam through Abraham and Israel's twelve sons, with Judah, David's line and the Levites given the most room. They end with Judah exiled to Babylon and the people who came back to live in Jerusalem.",
+      "era": "kingdom"
+    },
+    {
+      "id": "king-over-all-israel",
+      "title": "King over all Israel",
+      "range": "1Chr 10:1-12:40",
+      "summary": "Saul dies on Mount Gilboa for his unfaithfulness, and the kingdom passes to David. All Israel comes to Hebron to make him king, he takes Jerusalem, and warriors from every tribe join him.",
+      "era": "kingdom"
+    },
+    {
+      "id": "the-ark-comes-to-jerusalem",
+      "title": "The ark comes to Jerusalem",
+      "range": "1Chr 13:1-16:43",
+      "summary": "David's first try to move the ark ends with Uzzah's death. The second time the Levites carry it on poles, singers and players lead the way, and Asaph's choir sings a psalm of thanks before it.",
+      "era": "kingdom"
+    },
+    {
+      "id": "a-house-for-david",
+      "title": "A house for David",
+      "range": "1Chr 17:1-20:8",
+      "summary": "David wants to build God a house, but God promises to build David a house: a son whose throne will last forever. David wins his wars, while the story of Bathsheba is left out.",
+      "era": "kingdom"
+    },
+    {
+      "id": "ready-for-the-temple",
+      "title": "Ready for the temple",
+      "range": "1Chr 21:1-29:30",
+      "summary": "A census brings a plague that stops at Ornan's threshing floor, and David names it the place for the temple. He gathers gold and stone, sorts the priests, Levites, singers and gatekeepers, hands Solomon the plans and blesses God before he dies.",
+      "era": "kingdom"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "1Chr 1-9",
+      "1Chr 10-12",
+      "1Chr 13-16",
+      "1Chr 17-20",
+      "1Chr 21-29"
+    ],
+    "people": [
+      "adam",
+      "david",
+      "saul",
+      "solomon",
+      "nathan",
+      "asaph",
+      "ornan",
+      "ezra"
+    ],
+    "places": [
+      "jerusalem",
+      "hebron",
+      "kiriath-jearim",
+      "jerusalem-temple",
+      "moriah"
+    ],
+    "themes": ["covenant", "promise", "messiah", "kingdom-of-god"]
+  },
+  "status": "draft"
+}

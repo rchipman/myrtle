@@ -1,0 +1,41 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "word:lyre"
+    },
+    {
+      "at": "8-31",
+      "to": "idea:the-divisions"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Prophesying with music",
+      "place": "jerusalem",
+      "cast": ["asaph", "heman", "jeduthun"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Here to prophesy means inspired singing in worship, not telling the future. 1 Samuel 10:5 also pictures prophets with harps and lyres."
+        },
+        {
+          "at": "4",
+          "text": "Read together in Hebrew, the last names of Heman's sons sound like a prayer: \"Be gracious to me, LORD, be gracious to me; you are my God.\""
+        }
+      ]
+    },
+    {
+      "at": "8-31",
+      "title": "Lots for the singers",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "31",
+          "text": "Twenty-four lots of twelve singers each make 288, the total given in verse 7."
+        }
+      ]
+    }
+  ]
+}

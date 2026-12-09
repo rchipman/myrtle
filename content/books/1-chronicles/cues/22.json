@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "idea:the-place-for-the-temple"
+    },
+    {
+      "at": "6-16",
+      "to": "idea:a-man-of-peace"
+    },
+    {
+      "at": "17-19",
+      "to": "name:solomon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Stone, iron and cedar",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "2",
+          "text": "The stonecutters were foreigners living in Israel. Large building work was often done by such labor gangs in the ancient world."
+        },
+        {
+          "at": "5",
+          "text": "Solomon is called young and inexperienced. He was perhaps about twenty when he became king, though the Bible never gives his age."
+        }
+      ]
+    },
+    {
+      "at": "6-16",
+      "title": "A charge to Solomon",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "A hundred thousand talents of gold would weigh over 3,000 tons. Many think the figure is meant to show great wealth, not an exact count."
+        }
+      ]
+    },
+    {
+      "at": "17-19",
+      "title": "Help him, leaders of Israel",
+      "place": "jerusalem"
+    }
+  ]
+}

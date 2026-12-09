@@ -1,0 +1,59 @@
+{
+  "id": "a-house-for-david-quiz",
+  "idea": "a-house-for-david",
+  "book": "1-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was the ark of the covenant while David lived in a house of cedar?",
+      "choices": ["In the temple", "Under a tent", "In Gibeon", "In Philistia"],
+      "answer": 1,
+      "explanation": "the ark of the covenant of the LORD is under a tent",
+      "ref": "1Chr 17:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Whom did God say He would raise up to build Him a house?",
+      "choices": [
+        "Nathan the prophet",
+        "Hiram of Tyre",
+        "One of David's own sons",
+        "The Levites"
+      ],
+      "answer": 2,
+      "explanation": "one of your own sons",
+      "ref": "1Chr 17:11",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "In Chronicles, over whose house and kingdom will the son be set?",
+      "choices": [
+        "God's house and kingdom",
+        "Saul's house and kingdom",
+        "Judah's house and kingdom",
+        "Egypt's house and kingdom"
+      ],
+      "answer": 0,
+      "explanation": "I will set him over My house and My kingdom forever",
+      "ref": "1Chr 17:14",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What question did David ask when he sat before the LORD?",
+      "choices": [
+        "Why not me?",
+        "When will it be built?",
+        "Where shall it stand?",
+        "Who am I, O LORD God?"
+      ],
+      "answer": 3,
+      "explanation": "Who am I, O LORD God",
+      "ref": "1Chr 17:16",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

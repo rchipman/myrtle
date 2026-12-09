@@ -1,0 +1,52 @@
+{
+  "kind": "person",
+  "id": "heman",
+  "name": "Heman",
+  "aliases": [],
+  "say": {
+    "respell": "HEE-mun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "הֵימָן",
+    "translit": "Heman"
+  },
+  "placeholder": "man",
+  "summary": "A Levite singer, grandson of the prophet Samuel, who led temple music with Asaph and Jeduthun. Chronicles calls him the king's seer.",
+  "claims": [
+    {
+      "text": "Heman the singer was the son of Joel, the son of Samuel.",
+      "certainty": "scripture",
+      "refs": ["1Chr 6:33"]
+    },
+    {
+      "text": "Heman had fourteen sons and three daughters, and all of them made music in the house of the LORD.",
+      "certainty": "scripture",
+      "refs": ["1Chr 25:5-6"]
+    },
+    {
+      "text": "Whether this Heman is the Heman the Ezrahite named in Psalm 88 and 1 Kings 4:31 is debated.",
+      "certainty": "debated",
+      "refs": ["1Kgs 4:31", "Ps 88:1"],
+      "sources": ["wikipedia-heman"],
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "Some readers think the singer of Chronicles and the wise man of Kings are one person, so Psalm 88 is his song.",
+          "sources": ["wikipedia-heman"]
+        },
+        {
+          "label": "Two different men",
+          "text": "Others note that \"Ezrahite\" can mean \"of Zerah\", from Judah's family, while the singer was a Levite. Chronicles also lists a Heman among Zerah's sons.",
+          "sources": ["wikipedia-heman"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Chr 6:33", "1Chr 15:17-19", "1Chr 25:4-6"],
+    "people": ["samuel", "asaph", "jeduthun"],
+    "places": ["jerusalem"]
+  },
+  "status": "draft"
+}

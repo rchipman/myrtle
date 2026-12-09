@@ -1,0 +1,70 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "name:asaph"
+    },
+    {
+      "at": "7-22",
+      "to": "idea:give-thanks-to-the-lord"
+    },
+    {
+      "at": "23-36",
+      "to": "god"
+    },
+    {
+      "at": "37-43",
+      "to": "name:gibeon"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "The ark in its tent",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "3",
+          "text": "Bread, a date cake and a raisin cake for every man and woman made this a feast for the whole people."
+        }
+      ]
+    },
+    {
+      "at": "7-22",
+      "title": "A song of thanks",
+      "place": "jerusalem",
+      "cast": ["asaph"],
+      "notes": [
+        {
+          "at": "8",
+          "text": "Verses 8 to 22 match Psalm 105:1-15, verses 23 to 33 match Psalm 96, and verses 34 to 36 echo Psalm 106."
+        },
+        {
+          "at": "22",
+          "text": "\"My anointed ones\" here means Abraham, Isaac and Jacob, whom God guarded as they wandered among other nations."
+        }
+      ]
+    },
+    {
+      "at": "23-36",
+      "title": "Sing to the LORD, all the earth",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "36",
+          "text": "The people answer \"Amen\" and praise the LORD, the way congregations still answer at the end of a prayer."
+        }
+      ]
+    },
+    {
+      "at": "37-43",
+      "title": "At Jerusalem and Gibeon",
+      "notes": [
+        {
+          "at": "39",
+          "text": "The old tabernacle and its altar stood at Gibeon, about 6 miles (10 km) northwest of Jerusalem. Until the temple, worship went on in two places."
+        }
+      ]
+    }
+  ]
+}

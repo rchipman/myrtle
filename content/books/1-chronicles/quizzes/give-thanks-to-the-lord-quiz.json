@@ -1,0 +1,59 @@
+{
+  "id": "give-thanks-to-the-lord-quiz",
+  "idea": "give-thanks-to-the-lord",
+  "book": "1-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did David give every man and woman of Israel?",
+      "choices": [
+        "A silver coin",
+        "A loaf of bread, a date cake, and a raisin cake",
+        "A new robe",
+        "A cup of wine and oil"
+      ],
+      "answer": 1,
+      "explanation": "a loaf of bread, a date cake, and a raisin cake",
+      "ref": "1Chr 16:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "To whom did David first commit the song of thanksgiving?",
+      "choices": [
+        "Nathan the prophet",
+        "Zadok the priest",
+        "Asaph and his associates",
+        "Solomon his son"
+      ],
+      "answer": 2,
+      "explanation": "David first committed to Asaph and his associates this song of thanksgiving",
+      "ref": "1Chr 16:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Finish the line: Give thanks to the LORD, for...",
+      "choices": ["He is good", "He is near", "He is king", "He is just"],
+      "answer": 0,
+      "explanation": "for He is good",
+      "ref": "1Chr 16:34",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did Zadok and the priests serve before the tabernacle?",
+      "choices": [
+        "At Shiloh",
+        "At Hebron",
+        "At Bethel",
+        "At the high place in Gibeon"
+      ],
+      "answer": 3,
+      "explanation": "at the high place in Gibeon",
+      "ref": "1Chr 16:39",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

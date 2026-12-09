@@ -1,0 +1,60 @@
+{
+  "cues": [
+    {
+      "at": "1-6",
+      "to": "event:saul-dies-on-gilboa"
+    },
+    {
+      "at": "7-10",
+      "to": "thing",
+      "title": "Dagon",
+      "text": "Dagon was a god of the Philistines, with temples at Ashdod and Gaza. Years before, his statue had fallen face down before the ark in his own temple (1 Samuel 5:1-5)."
+    },
+    {
+      "at": "11-12",
+      "to": "event:jabesh-buries-saul"
+    },
+    {
+      "at": "13-14",
+      "to": "idea:saul-was-unfaithful"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-6",
+      "title": "Defeat on Mount Gilboa",
+      "place": "mount-gilboa",
+      "notes": [
+        {
+          "at": "6",
+          "text": "\"All his house\" died together, yet Saul's son Ish-bosheth went on to rule for two years (2 Samuel 2:10). Here \"house\" may mean those with him in the battle."
+        }
+      ]
+    },
+    {
+      "at": "7-10",
+      "title": "The Philistines move in",
+      "notes": [
+        {
+          "at": "10",
+          "text": "1 Samuel 31:10 says Saul's armor went to the temple of the Ashtoreths. Chronicles names the temple of Dagon."
+        }
+      ]
+    },
+    {
+      "at": "11-12",
+      "title": "Jabesh remembers",
+      "place": "jabesh"
+    },
+    {
+      "at": "13-14",
+      "title": "Why Saul died",
+      "notes": [
+        {
+          "at": "14",
+          "text": "1 Samuel 28:6 says Saul did ask the LORD, who did not answer him. Chronicles judges that he never truly sought him."
+        }
+      ]
+    }
+  ]
+}

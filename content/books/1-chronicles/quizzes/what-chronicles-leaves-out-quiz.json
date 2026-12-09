@@ -1,0 +1,59 @@
+{
+  "id": "what-chronicles-leaves-out-quiz",
+  "idea": "what-chronicles-leaves-out",
+  "book": "1-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did David administer for all his people?",
+      "choices": [
+        "Taxes and labor",
+        "Justice and righteousness",
+        "Feasts and festivals",
+        "Land and cattle"
+      ],
+      "answer": 1,
+      "explanation": "administered justice and righteousness for all his people",
+      "ref": "1Chr 18:14",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did David remain in the spring when Joab led out the army?",
+      "choices": ["In Hebron", "In Bethlehem", "In Jerusalem", "In Gibeon"],
+      "answer": 2,
+      "explanation": "but David remained in Jerusalem",
+      "ref": "1Chr 20:1",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom did Elhanan son of Jair kill?",
+      "choices": [
+        "Lahmi the brother of Goliath",
+        "Goliath himself",
+        "Sippai of the Rephaim",
+        "The king of Ammon"
+      ],
+      "answer": 0,
+      "explanation": "Elhanan son of Jair killed Lahmi the brother of Goliath the Gittite",
+      "ref": "1Chr 20:5",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Where does the writer say David's acts are written?",
+      "choices": [
+        "In the Book of Jashar",
+        "In the scroll of Moses",
+        "In the Book of the Wars of the LORD",
+        "In the Chronicles of Samuel, Nathan, and Gad"
+      ],
+      "answer": 3,
+      "explanation": "the Chronicles of Samuel the Seer, the Chronicles of Nathan the Prophet, and the Chronicles of Gad the Seer",
+      "ref": "1Chr 29:29",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

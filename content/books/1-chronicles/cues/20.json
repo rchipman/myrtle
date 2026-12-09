@@ -1,0 +1,40 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "idea:what-chronicles-leaves-out"
+    },
+    {
+      "at": "4-8",
+      "to": "event:giants-of-gath"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Rabbah falls",
+      "place": "ammon",
+      "cast": ["joab"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "A talent of gold weighs about 75 pounds (34 kg). The Hebrew for \"their king\" can also be read as Milcom, Ammon's god, so the crown may have been the idol's."
+        }
+      ]
+    },
+    {
+      "at": "4-8",
+      "title": "Giants of the Philistines",
+      "notes": [
+        {
+          "at": "5",
+          "text": "2 Samuel 21:19 says Elhanan killed Goliath himself. Some think Chronicles explains the two accounts; others think a copyist misread one of the texts."
+        },
+        {
+          "at": "8",
+          "text": "Rapha links these men with the Rephaim, a people remembered as giants in Israel's old stories (Deuteronomy 2:10-11)."
+        }
+      ]
+    }
+  ]
+}

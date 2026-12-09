@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "jeduthun",
+  "name": "Jeduthun",
+  "aliases": ["Ethan"],
+  "say": {
+    "respell": "jeh-DOO-thun"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יְדוּתוּן",
+    "translit": "Yedutun"
+  },
+  "placeholder": "man",
+  "summary": "A Levite singer of David's day who led music with Asaph and Heman. He prophesied with the harp, and three psalms carry his name.",
+  "claims": [
+    {
+      "text": "Jeduthun's sons prophesied with the harp, giving thanks and praise to the LORD.",
+      "certainty": "scripture",
+      "refs": ["1Chr 25:3"]
+    },
+    {
+      "text": "Heman and Jeduthun served at Gibeon with trumpets and cymbals, to give thanks to the LORD.",
+      "certainty": "scripture",
+      "refs": ["1Chr 16:41-42"]
+    },
+    {
+      "text": "Psalms 39, 62 and 77 name Jeduthun in their headings. Many think he is the same man as Ethan, the singer of 1 Chronicles 15.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jeduthun"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Chr 16:41-42", "1Chr 25:1-3"],
+    "people": ["asaph", "heman", "obed-edom"],
+    "places": ["gibeon"]
+  },
+  "status": "draft"
+}

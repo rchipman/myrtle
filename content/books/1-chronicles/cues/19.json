@@ -1,0 +1,63 @@
+{
+  "cues": [
+    {
+      "at": "1-5",
+      "to": "event:envoys-shamed"
+    },
+    {
+      "at": "6-9",
+      "to": "word:talent"
+    },
+    {
+      "at": "10-15",
+      "to": "name:joab"
+    },
+    {
+      "at": "16-19",
+      "to": "name:david"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Shamed envoys",
+      "place": "ammon",
+      "notes": [
+        {
+          "at": "4",
+          "text": "A full beard marked a free man's honor. Cutting it and their clothes made the envoys a public joke, an insult to David himself."
+        },
+        {
+          "at": "5",
+          "text": "Jericho was the first town on the road home from Ammon after crossing the Jordan."
+        }
+      ]
+    },
+    {
+      "at": "6-9",
+      "title": "Ammon hires an army",
+      "place": "ammon",
+      "notes": [
+        {
+          "at": "7",
+          "text": "Medeba lay on the high plain east of the Dead Sea, south of the Ammonite capital."
+        }
+      ]
+    },
+    {
+      "at": "10-15",
+      "title": "Joab and Abishai",
+      "cast": ["abishai"]
+    },
+    {
+      "at": "16-19",
+      "title": "Aram makes peace",
+      "notes": [
+        {
+          "at": "18",
+          "text": "2 Samuel 10:18 counts seven hundred charioteers. Chronicles has seven thousand, one of the number differences between the books."
+        }
+      ]
+    }
+  ]
+}

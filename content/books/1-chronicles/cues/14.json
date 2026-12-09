@@ -1,0 +1,61 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:hiram"
+    },
+    {
+      "at": "3-7",
+      "to": "name:solomon"
+    },
+    {
+      "at": "8-12",
+      "to": "event:baal-perazim"
+    },
+    {
+      "at": "13-17",
+      "to": "thing",
+      "title": "Balsam trees",
+      "text": "The Hebrew word, baka, names a tree or shrub whose kind is not known. Other translations call it mulberry or poplar."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Cedar from Tyre",
+      "place": "jerusalem",
+      "notes": [
+        {
+          "at": "1",
+          "text": "The cedars of Lebanon were the finest timber of the ancient world. Kings from Egypt to Assyria sent for them to build palaces and temples."
+        }
+      ]
+    },
+    {
+      "at": "3-7",
+      "title": "David's family grows",
+      "place": "jerusalem"
+    },
+    {
+      "at": "8-12",
+      "title": "Baal-perazim",
+      "place": "baal-perazim",
+      "notes": [
+        {
+          "at": "12",
+          "text": "2 Samuel 5:21 says David and his men carried the idols away. Chronicles adds that he had them burned, as Deuteronomy 7:5 commands."
+        }
+      ]
+    },
+    {
+      "at": "13-17",
+      "title": "Sound in the balsam trees",
+      "notes": [
+        {
+          "at": "16",
+          "text": "Gibeon to Gezer runs west, down from the hills to the coastal plain, about 15 miles (24 km). The Philistines were driven back toward their own land."
+        }
+      ]
+    }
+  ]
+}

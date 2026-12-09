@@ -1,0 +1,80 @@
+{
+  "cues": [
+    {
+      "at": "1-7",
+      "to": "name:ziklag"
+    },
+    {
+      "at": "16-18",
+      "to": "name:jesse"
+    },
+    {
+      "at": "19-22",
+      "to": "name:saul"
+    },
+    {
+      "at": "23-40",
+      "to": "idea:all-israel-at-hebron"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-7",
+      "title": "Archers from Benjamin",
+      "place": "ziklag",
+      "notes": [
+        {
+          "at": "2",
+          "text": "Benjamin means \"son of the right hand\", yet its fighters were famous for the left. These men could shoot and sling with either hand."
+        }
+      ]
+    },
+    {
+      "at": "8-15",
+      "title": "Gadites cross the Jordan",
+      "notes": [
+        {
+          "at": "15",
+          "text": "The first month falls in spring, when melting snow from Mount Hermon swells the Jordan. Crossing it then was dangerous."
+        }
+      ]
+    },
+    {
+      "at": "16-18",
+      "title": "\"We are yours, O David!\"",
+      "cast": ["amasai"],
+      "notes": [
+        {
+          "at": "18",
+          "text": "The Hebrew says the Spirit \"clothed\" Amasai, a phrase used for a few people moved to speak for God."
+        }
+      ]
+    },
+    {
+      "at": "19-22",
+      "title": "Men of Manasseh",
+      "notes": [
+        {
+          "at": "19",
+          "text": "These men joined David as he marched with the Philistines toward Gilboa. The Philistine lords sent him back (1 Samuel 29)."
+        }
+      ]
+    },
+    {
+      "at": "23-37",
+      "title": "The army at Hebron",
+      "place": "hebron"
+    },
+    {
+      "at": "38-40",
+      "title": "Three days of feasting",
+      "place": "hebron",
+      "notes": [
+        {
+          "at": "40",
+          "text": "Food came from as far north as Issachar, Zebulun and Naphtali, several days' journey from Hebron."
+        }
+      ]
+    }
+  ]
+}

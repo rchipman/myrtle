@@ -1,0 +1,64 @@
+{
+  "id": "a-man-of-peace-quiz",
+  "idea": "a-man-of-peace",
+  "book": "1-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How did David describe his son Solomon?",
+      "choices": [
+        "Wise and strong",
+        "Young and inexperienced",
+        "Proud and stubborn",
+        "Old and tired"
+      ],
+      "answer": 1,
+      "explanation": "My son Solomon is young and inexperienced",
+      "ref": "1Chr 22:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why was David not to build a house for God's Name?",
+      "choices": [
+        "He was too old",
+        "He lived in Hebron",
+        "He had shed much blood",
+        "He had no gold"
+      ],
+      "answer": 2,
+      "explanation": "You have shed much blood and waged great wars.",
+      "ref": "1Chr 22:8",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did David promise Solomon if he seeks God?",
+      "choices": [
+        "He will be found by you",
+        "You will be rich",
+        "You will live long",
+        "Your enemies will flee"
+      ],
+      "answer": 0,
+      "explanation": "If you seek Him, He will be found by you",
+      "ref": "1Chr 28:9",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How did David say the LORD made the plan clear to him?",
+      "choices": [
+        "By a dream at night",
+        "Through the Urim",
+        "By a voice from the ark",
+        "In writing by His hand upon me"
+      ],
+      "answer": 3,
+      "explanation": "in writing by His hand upon me",
+      "ref": "1Chr 28:19",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

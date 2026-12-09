@@ -1,0 +1,37 @@
+{
+  "id": "1-chronicles-chapter-3",
+  "book": "1-chronicles",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who was David's firstborn?",
+      "choices": ["Amnon", "Absalom", "Solomon", "Adonijah"],
+      "answer": 0,
+      "explanation": "The firstborn was Amnon by Ahinoam of Jezreel",
+      "ref": "1Chr 3:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How long did David reign in Hebron?",
+      "choices": [
+        "Seven years and six months",
+        "Three years",
+        "Forty years",
+        "Thirty-three years"
+      ],
+      "answer": 0,
+      "explanation": "where he reigned seven years and six months",
+      "ref": "1Chr 3:4"
+    },
+    {
+      "id": "q3",
+      "prompt": "Whose son was Zerubbabel, according to 3:19?",
+      "choices": ["Pedaiah", "Jeconiah", "Hezekiah", "Josiah"],
+      "answer": 0,
+      "explanation": "The sons of Pedaiah: Zerubbabel and Shimei.",
+      "ref": "1Chr 3:19"
+    }
+  ],
+  "status": "draft"
+}

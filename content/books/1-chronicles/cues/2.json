@@ -1,0 +1,50 @@
+{
+  "cues": [
+    {
+      "at": "1-2",
+      "to": "name:joseph"
+    },
+    {
+      "at": "3-17",
+      "to": "name:jesse"
+    },
+    {
+      "at": "18-55",
+      "to": "name:bethlehem"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-2",
+      "title": "Israel's twelve sons"
+    },
+    {
+      "at": "3-17",
+      "title": "From Judah to David",
+      "notes": [
+        {
+          "at": "7",
+          "text": "Achar is the man Joshua 7 calls Achan. The spelling here matches the Hebrew word for trouble, the same play on words as Joshua 7:25."
+        },
+        {
+          "at": "15",
+          "text": "1 Samuel 16:10-11 gives Jesse eight sons, but here David is the seventh. Some think one son died young and was left off."
+        }
+      ]
+    },
+    {
+      "at": "18-55",
+      "title": "The clans of Caleb and Jerahmeel",
+      "notes": [
+        {
+          "at": "34",
+          "text": "Verse 31 names a son of Sheshan, Ahlai, yet verse 34 says Sheshan had no sons. Some think Ahlai died young; others think Ahlai was a daughter."
+        },
+        {
+          "at": "55",
+          "text": "The Kenites of the house of Rechab come back in Jeremiah 35, where the Rechabites still refuse to drink wine."
+        }
+      ]
+    }
+  ]
+}

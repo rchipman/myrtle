@@ -1,0 +1,103 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "idea:all-israel-at-hebron"
+    },
+    {
+      "at": "4-9",
+      "to": "event:david-takes-jerusalem"
+    },
+    {
+      "at": "10-14",
+      "to": "thing",
+      "title": "The Three",
+      "text": "The Three were the most famous of David's mighty men. Chronicles names Jashobeam and Eleazar; the third, Shammah, appears in 2 Samuel 23:11."
+    },
+    {
+      "at": "15-19",
+      "to": "event:water-from-bethlehem"
+    },
+    {
+      "at": "20-25",
+      "to": "name:benaiah"
+    },
+    {
+      "at": "26-47",
+      "to": "name:uriah"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "King at Hebron",
+      "place": "hebron"
+    },
+    {
+      "at": "4-9",
+      "title": "The fortress of Zion",
+      "place": "jerusalem",
+      "cast": ["joab"],
+      "notes": [
+        {
+          "at": "4",
+          "text": "Jebus was a small town on a narrow ridge south of today's Old City walls, perhaps a dozen acres in all."
+        },
+        {
+          "at": "6",
+          "text": "2 Samuel 5:8 speaks of a water shaft here. Chronicles tells instead how Joab won his post as commander."
+        },
+        {
+          "at": "8",
+          "text": "The Millo was probably a filled terrace or earthwork. A great stepped stone structure on the City of David's slope may be part of it."
+        }
+      ]
+    },
+    {
+      "at": "10-14",
+      "title": "Jashobeam and Eleazar",
+      "notes": [
+        {
+          "at": "11",
+          "text": "2 Samuel 23:8 gives the number Jashobeam killed as eight hundred, not three hundred."
+        }
+      ]
+    },
+    {
+      "at": "15-19",
+      "title": "Water from Bethlehem",
+      "place": "bethlehem",
+      "notes": [
+        {
+          "at": "15",
+          "text": "The cave of Adullam lies about a dozen miles (20 km) west of Bethlehem. David had hidden there while running from Saul (1 Samuel 22:1)."
+        }
+      ]
+    },
+    {
+      "at": "20-25",
+      "title": "Abishai and Benaiah",
+      "cast": ["abishai"],
+      "notes": [
+        {
+          "at": "22",
+          "text": "Snow is rare in the hills of Judah, but it does fall in some winters."
+        }
+      ]
+    },
+    {
+      "at": "26-47",
+      "title": "The mighty men",
+      "notes": [
+        {
+          "at": "41",
+          "text": "Uriah the Hittite, Bathsheba's husband, is named among David's best men. Chronicles never tells his story."
+        },
+        {
+          "at": "42",
+          "text": "From here on, the list goes past where 2 Samuel 23 ends, with more names, many from east of the Jordan."
+        }
+      ]
+    }
+  ]
+}

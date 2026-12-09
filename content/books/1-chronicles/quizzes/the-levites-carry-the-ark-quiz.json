@@ -1,0 +1,59 @@
+{
+  "id": "the-levites-carry-the-ark-quiz",
+  "idea": "the-levites-carry-the-ark",
+  "book": "1-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who alone may carry the ark of God, according to David?",
+      "choices": [
+        "The priests' servants",
+        "The Levites",
+        "The elders",
+        "The mighty men"
+      ],
+      "answer": 1,
+      "explanation": "No one but the Levites may carry the ark of God",
+      "ref": "1Chr 15:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How did the Levites carry the ark this time?",
+      "choices": [
+        "On their shoulders with the poles",
+        "On a new cart",
+        "On a chariot",
+        "On a boat"
+      ],
+      "answer": 0,
+      "explanation": "on their shoulders with the poles",
+      "ref": "1Chr 15:15",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why was Chenaniah the director of the music?",
+      "choices": [
+        "He was David's brother",
+        "He was the oldest",
+        "He was highly skilled",
+        "He was a priest"
+      ],
+      "answer": 2,
+      "explanation": "because he was highly skilled",
+      "ref": "1Chr 15:22",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who looked down from a window and despised David?",
+      "choices": ["Bathsheba", "Abigail", "Ahinoam", "Michal"],
+      "answer": 3,
+      "explanation": "Saul’s daughter Michal looked down from a window",
+      "ref": "1Chr 15:29",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

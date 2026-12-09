@@ -1,0 +1,26 @@
+{
+  "id": "lyre",
+  "kind": "custom",
+  "placeholder": "artifact",
+  "term": "lyre",
+  "forms": ["lyres"],
+  "summary": "A small stringed instrument with two arms and a crossbar, held and plucked. The Hebrew kinnor was David's instrument.",
+  "body": [
+    "The Hebrew word is kinnor. It had a sound box with two arms rising from it, joined by a crossbar, and strings ran from the crossbar down to the box. Josephus says it had ten strings and was played with a pick, though 1 Samuel says David played it with his hand. English Bibles call it a harp or a lyre.",
+    "In Chronicles, Levite singers play lyres beside harps and cymbals before the ark and in the temple. The kinnor appears on coins from the Bar Kokhba revolt, and luthiers today build copies from those pictures. In Modern Hebrew the same word means violin."
+  ],
+  "refs": ["Gen 4:21", "1Sam 16:23", "1Chr 15:16", "1Chr 25:1-6"],
+  "claims": [
+    {
+      "text": "David told the Levite leaders to appoint singers with harps, lyres and cymbals.",
+      "certainty": "scripture",
+      "refs": ["1Chr 15:16"]
+    },
+    {
+      "text": "The kinnor is the first stringed instrument named in the Bible and the one it names most often. Its exact shape is not certain, but it is usually pictured as a lyre.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kinnor"]
+    }
+  ],
+  "status": "draft"
+}

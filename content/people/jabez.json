@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "jabez",
+  "name": "Jabez",
+  "aliases": [],
+  "say": {
+    "respell": "JAY-bez"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יַעְבֵּץ",
+    "translit": "Yaʿbetz"
+  },
+  "placeholder": "man",
+  "summary": "A man of Judah, more honorable than his brothers, whose name sounds like the Hebrew for pain. He prayed for blessing and God granted his request.",
+  "claims": [
+    {
+      "text": "Jabez called on God to bless him, enlarge his territory and keep him from harm, and God granted his request.",
+      "certainty": "scripture",
+      "refs": ["1Chr 4:9-10"]
+    },
+    {
+      "text": "His name is close to a Hebrew word for pain or sorrow. Jewish tradition linked him with Othniel, the first judge.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jabez", "talmud-temurah-16a"]
+    },
+    {
+      "text": "The 2000 book The Prayer of Jabez made his two verses widely known, selling millions of copies.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-the-prayer-of-jabez"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Chr 4:9-10"],
+    "people": ["judah"],
+    "places": []
+  },
+  "status": "draft"
+}

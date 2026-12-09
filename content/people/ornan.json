@@ -1,0 +1,39 @@
+{
+  "kind": "person",
+  "id": "ornan",
+  "name": "Ornan",
+  "aliases": ["Araunah"],
+  "say": {
+    "respell": "OR-nan"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "אָרְנָן",
+    "translit": "ʾOrnan"
+  },
+  "placeholder": "man",
+  "summary": "A Jebusite who was threshing wheat when he saw the angel. David bought his threshing floor for an altar, and the temple was later built there.",
+  "claims": [
+    {
+      "text": "Ornan offered David the threshing floor, oxen and wheat for free, but David insisted on paying full price.",
+      "certainty": "scripture",
+      "refs": ["1Chr 21:20-25"]
+    },
+    {
+      "text": "Solomon built the temple on Mount Moriah, on the threshing floor of Ornan.",
+      "certainty": "scripture",
+      "refs": ["2Chr 3:1"]
+    },
+    {
+      "text": "2 Samuel calls him Araunah. Chronicles uses the spelling Ornan.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-araunah"]
+    }
+  ],
+  "tags": {
+    "passages": ["1Chr 21:15-28", "2Sam 24:16-25"],
+    "people": ["david"],
+    "places": ["jerusalem", "moriah"]
+  },
+  "status": "draft"
+}

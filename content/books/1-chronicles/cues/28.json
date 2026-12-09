@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "at": "1-10",
+      "to": "idea:a-man-of-peace"
+    },
+    {
+      "at": "11-21",
+      "to": "word:lampstand"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-10",
+      "title": "David speaks to the assembly",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "2",
+          "text": "A footstool for our God pictures the ark as the step before God's throne in heaven."
+        }
+      ]
+    },
+    {
+      "at": "11-21",
+      "title": "The plans for the temple",
+      "place": "jerusalem",
+      "cast": ["solomon"],
+      "notes": [
+        {
+          "at": "11",
+          "text": "Like Moses with the tabernacle (Exodus 25:9, 40), David receives a pattern for the house. The design is God's, not his."
+        },
+        {
+          "at": "18",
+          "text": "Only here are the cherubim called a chariot. Ezekiel later sees cherubim carrying God's throne like a chariot (Ezekiel 10)."
+        },
+        {
+          "at": "20",
+          "text": "\"Be strong and courageous\" are the words Moses spoke to Joshua (Deuteronomy 31:7) as he handed on his work."
+        }
+      ]
+    }
+  ]
+}

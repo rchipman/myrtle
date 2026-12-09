@@ -1,0 +1,49 @@
+{
+  "id": "satan-stood-against-israel-quiz",
+  "idea": "satan-stood-against-israel",
+  "book": "1-chronicles",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In 1 Chronicles, who incited David to take a census of Israel?",
+      "choices": ["Joab", "Satan", "Gad the seer", "The Philistines"],
+      "answer": 1,
+      "explanation": "Then Satan rose up against Israel and incited David to take a census of Israel.",
+      "ref": "1Chr 21:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "In 2 Samuel 24:1, who stirred up David to number the people?",
+      "choices": ["Joab", "Absalom", "The LORD", "Ornan"],
+      "answer": 2,
+      "explanation": "and He stirred up David against them",
+      "ref": "2Sam 24:1",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How many men who drew the sword did Joab count in all Israel?",
+      "choices": ["1,100,000", "600,000", "70,000", "38,000"],
+      "answer": 0,
+      "explanation": "In all Israel there were 1,100,000 men who drew the sword",
+      "ref": "1Chr 21:5",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Into whose hand did David choose to fall?",
+      "choices": [
+        "The hands of men",
+        "The hand of the Philistines",
+        "The hand of Joab",
+        "The hand of the LORD"
+      ],
+      "answer": 3,
+      "explanation": "let me fall into the hand of the LORD",
+      "ref": "1Chr 21:13",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}
