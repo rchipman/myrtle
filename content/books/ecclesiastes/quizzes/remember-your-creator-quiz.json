@@ -1,0 +1,59 @@
+{
+  "id": "remember-your-creator-quiz",
+  "idea": "remember-your-creator",
+  "book": "ecclesiastes",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "When should you remember your Creator?",
+      "choices": [
+        "In old age",
+        "On feast days",
+        "When you are rich",
+        "In the days of your youth"
+      ],
+      "answer": 3,
+      "explanation": "Remember your Creator in the days of your youth",
+      "ref": "Eccl 12:1",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What tree blossoms in the poem?",
+      "choices": [
+        "The almond tree",
+        "The fig tree",
+        "The olive tree",
+        "The cedar"
+      ],
+      "answer": 0,
+      "explanation": "when the almond tree blossoms, the grasshopper loses its spring",
+      "ref": "Eccl 12:5",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "Where does the spirit return, according to 12:7?",
+      "choices": [
+        "To the ground",
+        "To God who gave it",
+        "To the sea",
+        "To Sheol"
+      ],
+      "answer": 1,
+      "explanation": "and the spirit returns to God who gave it",
+      "ref": "Eccl 12:7",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "For Rashi, what do the grinders stand for?",
+      "choices": ["The hands", "The eyes", "The teeth", "The ears"],
+      "answer": 2,
+      "explanation": "Rashi read the poem as an old body, with the grinders as the teeth.",
+      "ref": "Eccl 12:3",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "qoheleth",
+  "kind": "role",
+  "placeholder": "man",
+  "term": "Qoheleth",
+  "forms": ["says the Teacher", "I, the Teacher", "words of the Teacher"],
+  "summary": "“The Teacher” translates Qoheleth, the speaker of Ecclesiastes: one who gathers an assembly and speaks to it.",
+  "body": [
+    "Ecclesiastes never gives its speaker a name. It calls him Qoheleth (also spelled Kohelet), from a Hebrew word for gathering people into an assembly, a qahal. The BSB translates it “the Teacher,” and older Bibles say “the Preacher.” The Greek title Ecclesiastes means much the same: one who speaks to an assembly, the ekklēsia.",
+    "Rashi explained the name by saying the speaker gathered much wisdom. Qoheleth calls himself the son of David and king in Jerusalem, and tradition took him to be Solomon, though the book never says so. Today the nearest role might be a lecturer or a preacher who sums up a lifetime of thinking for anyone who will listen."
+  ],
+  "refs": ["Eccl 1:1", "Eccl 1:12", "Eccl 7:27", "Eccl 12:9-10"],
+  "claims": [
+    {
+      "text": "The speaker of Ecclesiastes calls himself the Teacher, son of David, king in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Eccl 1:1", "Eccl 1:12"]
+    },
+    {
+      "text": "Qoheleth means something like one who convenes or addresses an assembly (qahal), and the Greek title Ecclesiastes translates it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ecclesiastes"]
+    },
+    {
+      "text": "Rashi explained the name Kohelet as one who gathered much wisdom.",
+      "certainty": "tradition",
+      "sources": ["rashi-on-ecclesiastes-1-1"]
+    }
+  ],
+  "status": "draft"
+}

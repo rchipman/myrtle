@@ -1,0 +1,35 @@
+{
+  "id": "eternity-in-their-hearts-quiz",
+  "idea": "eternity-in-their-hearts",
+  "book": "ecclesiastes",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What has God set in the hearts of men?",
+      "choices": ["Eternity", "Fear", "Gold", "Laws"],
+      "answer": 0,
+      "explanation": "He has also set eternity in the hearts of men",
+      "ref": "Eccl 3:11",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the Teacher call eating, drinking and finding satisfaction in work?",
+      "choices": ["A trap", "The gift of God", "A sin", "A waste of time"],
+      "answer": 1,
+      "explanation": "every man should eat and drink and find satisfaction in all his labor—this is the gift of God",
+      "ref": "Eccl 3:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Where do all come from and return to?",
+      "choices": ["The sea", "The stars", "Dust", "The garden"],
+      "answer": 2,
+      "explanation": "all come from dust, and all return to dust",
+      "ref": "Eccl 3:20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

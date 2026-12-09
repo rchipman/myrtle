@@ -1,0 +1,59 @@
+{
+  "id": "the-limits-of-wisdom-quiz",
+  "idea": "the-limits-of-wisdom",
+  "book": "ecclesiastes",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What has the Teacher seen in his futile life?",
+      "choices": [
+        "The wicked always punished",
+        "Every wise man rich",
+        "A righteous man perishing and a wicked man living long",
+        "The sea grow full"
+      ],
+      "answer": 2,
+      "explanation": "A righteous man perishing in his righteousness, and a wicked man living long in his wickedness.",
+      "ref": "Eccl 7:15",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the Teacher say there is no such thing as?",
+      "choices": [
+        "A wise king",
+        "A faithful friend",
+        "A good name",
+        "A righteous man who never sins"
+      ],
+      "answer": 3,
+      "explanation": "Surely there is no righteous man on earth who does good and never sins.",
+      "ref": "Eccl 7:20",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the Teacher find God made mankind?",
+      "choices": ["Upright", "Wise", "Rich", "Free"],
+      "answer": 0,
+      "explanation": "God made mankind upright, but they have sought out many schemes.",
+      "ref": "Eccl 7:29",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Can even the wise man comprehend the work done under the sun?",
+      "choices": [
+        "Yes, if he studies",
+        "No, he is unable to",
+        "Only in old age",
+        "Only if he is king"
+      ],
+      "answer": 1,
+      "explanation": "even if the wise man claims to know, he is unable to comprehend",
+      "ref": "Eccl 8:17",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

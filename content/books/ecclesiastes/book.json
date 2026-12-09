@@ -1,0 +1,122 @@
+{
+  "id": "ecclesiastes",
+  "osis": "Eccl",
+  "title": "Ecclesiastes",
+  "genre": "wisdom",
+  "bigIdea": "A king called the Teacher tries every road to lasting gain and finds each one a breath. So he takes life as God’s gift: eat, work, love, and remember your Creator.",
+  "context": {
+    "author": {
+      "text": "The book calls its speaker Qoheleth, “the Teacher,” son of David and king in Jerusalem, but it never names Solomon. A second voice speaks about the Teacher at the start and the end. Readers differ on who wrote it.",
+      "certainty": "debated",
+      "refs": ["Eccl 1:1", "Eccl 1:12", "Eccl 12:9-10"],
+      "sources": ["wikipedia-ecclesiastes", "talmud-bava-batra-14b-15a"],
+      "positions": [
+        {
+          "label": "Solomon in his old age",
+          "text": "Rabbinic tradition held that King Solomon wrote the book late in life, and a teaching in the Talmud (Bava Batra 15a) says Hezekiah and his colleagues wrote it down. Many Christians read it the same way.",
+          "sources": ["wikipedia-ecclesiastes", "talmud-bava-batra-14b-15a"]
+        },
+        {
+          "label": "A later writer speaking as Solomon",
+          "text": "Most modern critical scholars think a later sage wrote in Solomon’s voice, a known form of royal autobiography. Even in the early church, Gregory of Nyssa wrote that it was by “another Solomon.”",
+          "sources": ["wikipedia-ecclesiastes"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Ecclesiastes tells no story. A king in Jerusalem looks back on his search for what lasts: his houses, vineyards, gardens and pools, his servants and singers, the courts of law, the house of God, the fields and the market.",
+      "certainty": "scripture",
+      "refs": ["Eccl 1:12-13", "Eccl 2:4-8", "Eccl 3:16", "Eccl 5:1"]
+    },
+    "date": {
+      "text": "If Solomon wrote it, it comes from about 970 to 931 BC. Its Hebrew uses Persian loanwords such as pardes, “park” (2:5), and the Jewish writer Ben Sira echoes it by about 180 BC.",
+      "certainty": "debated",
+      "refs": ["Eccl 2:5"],
+      "sources": ["wikipedia-ecclesiastes", "wikipedia-solomon"],
+      "positions": [
+        {
+          "label": "Solomon’s reign",
+          "text": "On the traditional view, Solomon wrote it in his old age, about 970 to 931 BC.",
+          "sources": ["wikipedia-ecclesiastes", "wikipedia-solomon"]
+        },
+        {
+          "label": "The Persian period",
+          "text": "Some scholars date it about 450 to 330 BC, under Persian rule. They point to the Persian loanwords and many Aramaisms, and see no sign of Greek thought.",
+          "sources": ["wikipedia-ecclesiastes", "wikipedia-achaemenid-empire"]
+        },
+        {
+          "label": "The Greek period",
+          "text": "Others date it about 330 to 180 BC, after Alexander, and hear echoes of Greek ideas such as fate and the quiet pleasures the Epicureans praised.",
+          "sources": ["wikipedia-ecclesiastes"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "Pieces of Ecclesiastes survive in the Dead Sea Scrolls from Cave 4. The oldest, 4Q109, was dated by its handwriting to about 175 to 150 BC, and a 2025 study using AI suggests it could be older still. The full Hebrew is in the Leningrad Codex of 1008. The Aleppo Codex lost its Ecclesiastes pages after 1947.",
+      "certainty": "consensus",
+      "sources": [
+        "usc-wsrp-qohelet",
+        "groningen-scrolls-older-2025",
+        "wikipedia-ecclesiastes-1",
+        "wikipedia-leningrad-codex",
+        "wikipedia-aleppo-codex"
+      ]
+    }
+  },
+  "storyPlace": "kingdom",
+  "readingMinutes": 25,
+  "arcs": [
+    {
+      "id": "all-is-futile",
+      "title": "All is futile",
+      "range": "Eccl 1:1-2:26",
+      "summary": "The Teacher cries that everything is a breath and the world runs in circles. As king he tests wisdom, pleasure and great works, and finds that the wise man dies just like the fool.",
+      "era": "kingdom"
+    },
+    {
+      "id": "a-time-for-everything",
+      "title": "A time for everything",
+      "range": "Eccl 3:1-5:20",
+      "summary": "There is a time for every purpose under heaven, but no one can see God’s work from beginning to end. The Teacher looks at injustice, envy, loneliness, vows and money, and praises eating and working with joy as God’s gift.",
+      "era": "kingdom"
+    },
+    {
+      "id": "who-knows-what-is-good",
+      "title": "Who knows what is good?",
+      "range": "Eccl 6:1-8:17",
+      "summary": "Riches that cannot be enjoyed, the house of mourning, and a righteous man who dies young while a wicked man lives long. Wisdom helps, but even the wise cannot find out what God is doing.",
+      "era": "kingdom"
+    },
+    {
+      "id": "one-fate-for-all",
+      "title": "One fate for all",
+      "range": "Eccl 9:1-11:6",
+      "summary": "The same end comes to the righteous and the wicked, so eat your bread with joy and work with all your might. Time and chance happen to all, so be wise, be generous, and sow your seed anyway.",
+      "era": "kingdom"
+    },
+    {
+      "id": "remember-your-creator",
+      "title": "Remember your Creator",
+      "range": "Eccl 11:7-12:14",
+      "summary": "Rejoice while you are young and remember your Creator before the days of darkness, in a poem of the end of life. Then a second voice sums up: fear God and keep His commandments.",
+      "era": "kingdom"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Eccl 1:2",
+      "Eccl 1:9",
+      "Eccl 3:1-8",
+      "Eccl 3:11",
+      "Eccl 4:9-12",
+      "Eccl 9:7-10",
+      "Eccl 11:1",
+      "Eccl 12:1-7",
+      "Eccl 12:13"
+    ],
+    "people": ["solomon"],
+    "places": ["jerusalem"],
+    "themes": ["creation", "providence", "hope"]
+  },
+  "status": "draft"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ecclesiastes-chapter-2",
+  "book": "ecclesiastes",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the Teacher first test himself with?",
+      "choices": ["Pleasure", "Fasting", "War", "Prayer"],
+      "answer": 0,
+      "explanation": "I will test you with pleasure; enjoy what is good!",
+      "ref": "Eccl 2:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did he build to water his groves?",
+      "choices": ["Canals", "Reservoirs", "Wells", "Aqueducts"],
+      "answer": 1,
+      "explanation": "I built reservoirs to water my groves of flourishing trees.",
+      "ref": "Eccl 2:6"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did he hate all he had toiled for?",
+      "choices": [
+        "It was stolen",
+        "It burned down",
+        "He must leave it to the man after him",
+        "No one praised it"
+      ],
+      "answer": 2,
+      "explanation": "I must leave it to the man who comes after me",
+      "ref": "Eccl 2:18"
+    }
+  ],
+  "status": "draft"
+}

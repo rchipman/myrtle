@@ -1,0 +1,118 @@
+{
+  "id": "the-kings-experiment",
+  "book": "ecclesiastes",
+  "arc": "all-is-futile",
+  "order": 2,
+  "title": "The king’s experiment",
+  "body": [
+    "Speaking as a king in Jerusalem, the Teacher sets his mind to explore by wisdom all that is done under heaven. He grows wiser than anyone before him. But he learns a hard lesson: with much wisdom comes much sorrow, and as knowledge grows, grief increases.",
+    "So he tests pleasure. He cheers himself with wine, builds houses, plants vineyards, and makes gardens, parks and pools. He gathers servants, herds, silver and gold, singers and many concubines. Whatever his eyes desire, he does not deny himself. Yet when he looks back on it all, he finds it futile, a pursuit of the wind.",
+    "Wisdom is better than folly, as light is better than darkness. But one fate overcomes them both. The wise man will die just like the fool, and both will be forgotten. Worse, he must leave all his work to a man who may be a fool. So he hated life, he says, and his heart began to despair.",
+    "Then comes a different note, one the book will sound again and again. Nothing is better for a man than to eat and drink and enjoy his work, and this too is from the hand of God. Readers differ on whether this joy is the book’s answer or only a comfort in the dark."
+  ],
+  "heads": [
+    "Houses, gardens and gold",
+    "The wise die like fools",
+    "From the hand of God"
+  ],
+  "verses": ["Eccl 1:18", "Eccl 2:11", "Eccl 2:16", "Eccl 2:24"],
+  "deeper": [
+    "The picture fits what 1 Kings tells of Solomon’s wisdom, wealth, buildings and many wives (1 Kings 3 to 11), though the Teacher never uses Solomon’s name.",
+    "The word for “parks” in 2:5, pardes, is a Persian loanword. It is one of the clues scholars use in dating the book.",
+    "Jesus tells of a rich fool who says to himself, “Eat, drink, and be merry,” and dies that night, leaving his goods to others (Luke 12:19-20).",
+    "Preaching on 2:7, Gregory of Nyssa in the 300s attacked the owning of slaves outright, a rare voice in the ancient world."
+  ],
+  "quotes": [
+    {
+      "ref": "Eccl 1:18",
+      "translation": "BSB",
+      "text": "For with much wisdom comes much sorrow, and as knowledge grows, grief increases."
+    },
+    {
+      "ref": "Eccl 2:11",
+      "translation": "BSB",
+      "text": "Yet when I considered all the works that my hands had accomplished and what I had toiled to achieve, I found everything to be futile, a pursuit of the wind; there was nothing to be gained under the sun."
+    },
+    {
+      "ref": "Eccl 2:24",
+      "translation": "BSB",
+      "text": "Nothing is better for a man than to eat and drink and enjoy his work. I have also seen that this is from the hand of God."
+    }
+  ],
+  "whereToRead": ["Eccl 1:12-2:26"],
+  "claims": [
+    {
+      "text": "With much wisdom comes much sorrow.",
+      "certainty": "scripture",
+      "refs": ["Eccl 1:18"]
+    },
+    {
+      "text": "The Teacher built houses, planted vineyards and made gardens, parks and pools.",
+      "certainty": "scripture",
+      "refs": ["Eccl 2:4-6"]
+    },
+    {
+      "text": "The wise man will die just like the fool.",
+      "certainty": "scripture",
+      "refs": ["Eccl 2:16"]
+    },
+    {
+      "text": "Nothing is better for a man than to eat and drink and enjoy his work, and this is from the hand of God.",
+      "certainty": "scripture",
+      "refs": ["Eccl 2:24"]
+    },
+    {
+      "text": "Pardes, “park” or “orchard,” is a Persian loanword.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ecclesiastes"]
+    },
+    {
+      "text": "Gregory of Nyssa’s fourth homily on Ecclesiastes, on 2:7, condemns slave-owning.",
+      "certainty": "tradition",
+      "sources": [
+        "gregory-nyssa-homily-4-ecclesiastes",
+        "huffmaster-gregory-nyssa-slavery"
+      ]
+    },
+    {
+      "text": "Is Ecclesiastes a book of despair or of joy?",
+      "certainty": "debated",
+      "refs": ["Eccl 2:17", "Eccl 2:24"],
+      "sources": ["wikipedia-ecclesiastes", "hinlicky-luther-ecclesiastes"],
+      "positions": [
+        {
+          "label": "A book of despair",
+          "text": "Some readers find it deeply pessimistic: the Teacher hates life and praises the dead. Herman Melville called it “the fine hammered steel of woe.” The later Jewish books Wisdom of Solomon and Sirach push back against its sense of futility.",
+          "sources": ["wikipedia-ecclesiastes", "gutenberg-moby-dick"]
+        },
+        {
+          "label": "A preacher of joy",
+          "text": "Others hear its calls to enjoy food, work and love as God’s gift (2:24, 3:13, 5:18, 8:15, 9:7) as the heart of the book. Martin Luther took 2:24 as a key and rejected reading it as contempt for the world.",
+          "sources": ["wikipedia-ecclesiastes", "hinlicky-luther-ecclesiastes"]
+        },
+        {
+          "label": "A search still under way",
+          "text": "Another reading treats its clashing verdicts as steps in a search, sayings meant to provoke thought rather than settle it, with the verdict coming only at the end.",
+          "sources": ["wikipedia-ecclesiastes"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "Eccl 1:12-2:26",
+      "1Kgs 3:12",
+      "1Kgs 4:32",
+      "1Kgs 10:23",
+      "1Kgs 11:3",
+      "Luke 12:16-21"
+    ],
+    "people": ["solomon"],
+    "themes": ["providence"]
+  },
+  "card": {
+    "summary": "As king, the Teacher tries wisdom, pleasure and great works, and finds that the wise man dies just like the fool.",
+    "quote": 2
+  },
+  "status": "draft"
+}

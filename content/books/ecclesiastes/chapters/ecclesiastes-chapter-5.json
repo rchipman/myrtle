@@ -1,0 +1,37 @@
+{
+  "id": "ecclesiastes-chapter-5",
+  "book": "ecclesiastes",
+  "chapter": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why should you guard your steps at the house of God?",
+      "choices": [
+        "To avoid the crowds",
+        "To listen rather than offer the sacrifice of fools",
+        "To find a seat",
+        "To pay the tax"
+      ],
+      "answer": 1,
+      "explanation": "Draw near to listen rather than to offer the sacrifice of fools",
+      "ref": "Eccl 5:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "What do many words bring, like many dreams?",
+      "choices": ["Wisdom", "Peace", "Futility", "Riches"],
+      "answer": 2,
+      "explanation": "For as many dreams bring futility, so do many words.",
+      "ref": "Eccl 5:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "How does a man depart, as he came from the womb?",
+      "choices": ["Rich", "Wise", "Alone and singing", "Naked"],
+      "answer": 3,
+      "explanation": "naked as he arrived. He takes nothing for his labor",
+      "ref": "Eccl 5:15"
+    }
+  ],
+  "status": "draft"
+}

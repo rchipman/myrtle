@@ -1,0 +1,54 @@
+{
+  "id": "cast-your-bread-on-the-waters-quiz",
+  "idea": "cast-your-bread-on-the-waters",
+  "book": "ecclesiastes",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who saved the small city under siege?",
+      "choices": [
+        "A poor wise man",
+        "A mighty king",
+        "A band of soldiers",
+        "A prophet"
+      ],
+      "answer": 0,
+      "explanation": "Now a poor wise man was found in the city, and he saved the city by his wisdom.",
+      "ref": "Eccl 9:15",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What makes the perfumer’s oil stink?",
+      "choices": ["Old age", "Dead flies", "Rain", "Smoke"],
+      "answer": 1,
+      "explanation": "As dead flies bring a stench to the perfumer’s oil, so a little folly outweighs wisdom and honor.",
+      "ref": "Eccl 10:1",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does 11:1 tell you to cast upon the waters?",
+      "choices": ["Your nets", "Your stones", "Your bread", "Your cares"],
+      "answer": 2,
+      "explanation": "Cast your bread upon the waters, for after many days you will find it again.",
+      "ref": "Eccl 11:1",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What happens to the one who watches the wind?",
+      "choices": [
+        "He grows wise",
+        "He becomes rich",
+        "He sees the future",
+        "He will fail to sow"
+      ],
+      "answer": 3,
+      "explanation": "He who watches the wind will fail to sow",
+      "ref": "Eccl 11:4",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

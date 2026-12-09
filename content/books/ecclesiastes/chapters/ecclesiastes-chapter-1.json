@@ -1,0 +1,42 @@
+{
+  "id": "ecclesiastes-chapter-1",
+  "book": "ecclesiastes",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the Teacher say about the sea?",
+      "choices": [
+        "It is never full",
+        "It rises every year",
+        "It is dried up",
+        "It is made of glass"
+      ],
+      "answer": 0,
+      "explanation": "All the rivers flow into the sea, yet the sea is never full",
+      "ref": "Eccl 1:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the eye never satisfied with?",
+      "choices": ["Gold", "Seeing", "Sleep", "Light"],
+      "answer": 1,
+      "explanation": "the eye is not satisfied with seeing, nor the ear content with hearing",
+      "ref": "Eccl 1:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Where was the Teacher king?",
+      "choices": [
+        "In Babylon",
+        "In Egypt",
+        "Over Israel in Jerusalem",
+        "In Samaria"
+      ],
+      "answer": 2,
+      "explanation": "I, the Teacher, was king over Israel in Jerusalem.",
+      "ref": "Eccl 1:12"
+    }
+  ],
+  "status": "draft"
+}

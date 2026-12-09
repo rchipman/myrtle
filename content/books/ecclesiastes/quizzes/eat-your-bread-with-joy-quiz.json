@@ -1,0 +1,49 @@
+{
+  "id": "eat-your-bread-with-joy-quiz",
+  "idea": "eat-your-bread-with-joy",
+  "book": "ecclesiastes",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How should you eat your bread, according to 9:7?",
+      "choices": ["With joy", "In silence", "With tears", "Alone"],
+      "answer": 0,
+      "explanation": "Go, eat your bread with joy, and drink your wine with a cheerful heart",
+      "ref": "Eccl 9:7",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What should your garments always be?",
+      "choices": ["Purple", "White", "Torn", "Black"],
+      "answer": 1,
+      "explanation": "Let your garments always be white, and never spare the oil for your head.",
+      "ref": "Eccl 9:8",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Who does the Teacher say to enjoy life with?",
+      "choices": [
+        "Your king",
+        "Your servants",
+        "Your beloved wife",
+        "Your teachers"
+      ],
+      "answer": 2,
+      "explanation": "Enjoy life with your beloved wife all the days of the fleeting life that God has given you",
+      "ref": "Eccl 9:9",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "In the Gilgamesh epic, who gives the hero similar advice?",
+      "choices": ["A king", "A prophet", "A shepherd", "A tavern keeper"],
+      "answer": 3,
+      "explanation": "A tavern keeper, later named Siduri, tells him to accept death and enjoy his life.",
+      "ref": "Eccl 9:7-9",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "one-fate-for-all-quiz",
+  "idea": "one-fate-for-all",
+  "book": "ecclesiastes",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who shares a common fate, according to 9:2?",
+      "choices": [
+        "Only the wicked",
+        "Only kings",
+        "Only the poor",
+        "The righteous and the wicked"
+      ],
+      "answer": 3,
+      "explanation": "There is a common fate for the righteous and the wicked",
+      "ref": "Eccl 9:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What is better than a dead lion?",
+      "choices": [
+        "A live dog",
+        "A sleeping bear",
+        "A strong ox",
+        "A young lion"
+      ],
+      "answer": 0,
+      "explanation": "for even a live dog is better than a dead lion",
+      "ref": "Eccl 9:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What is there none of in Sheol?",
+      "choices": [
+        "Darkness",
+        "Work, planning, knowledge or wisdom",
+        "Silence",
+        "Dust"
+      ],
+      "answer": 1,
+      "explanation": "in Sheol, where you are going, there is no work or planning or knowledge or wisdom",
+      "ref": "Eccl 9:10",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What happens to all, according to 9:11?",
+      "choices": [
+        "Riches and fame",
+        "Judgment and fire",
+        "Time and chance",
+        "Rest and peace"
+      ],
+      "answer": 2,
+      "explanation": "For time and chance happen to all.",
+      "ref": "Eccl 9:11",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

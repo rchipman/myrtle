@@ -1,0 +1,37 @@
+{
+  "id": "ecclesiastes-chapter-9",
+  "book": "ecclesiastes",
+  "chapter": 9,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whose hands are the righteous and the wise in?",
+      "choices": ["The king’s", "God’s", "Their own", "The priests’"],
+      "answer": 1,
+      "explanation": "the righteous and the wise, as well as their deeds, are in God’s hands",
+      "ref": "Eccl 9:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "How are people caught in an evil time, like what creatures?",
+      "choices": [
+        "Sheep in a pen",
+        "Lions in a pit",
+        "Fish in a net and birds in a snare",
+        "Bees in a hive"
+      ],
+      "answer": 2,
+      "explanation": "Like fish caught in a cruel net or birds trapped in a snare",
+      "ref": "Eccl 9:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "What did a mighty king build against the small city?",
+      "choices": ["A bridge", "A temple", "A wall of fire", "Siege ramps"],
+      "answer": 3,
+      "explanation": "A mighty king came against it, surrounded it, and built large siege ramps against it.",
+      "ref": "Eccl 9:14"
+    }
+  ],
+  "status": "draft"
+}

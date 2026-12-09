@@ -1,0 +1,45 @@
+{
+  "id": "the-house-of-mourning-quiz",
+  "idea": "the-house-of-mourning",
+  "book": "ecclesiastes",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is a good name better than?",
+      "choices": ["Silver", "A large house", "A long life", "Fine perfume"],
+      "answer": 3,
+      "explanation": "A good name is better than fine perfume",
+      "ref": "Eccl 7:1",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "Which house is it better to enter?",
+      "choices": [
+        "A house of mourning",
+        "A house of feasting",
+        "A king’s house",
+        "A house of trade"
+      ],
+      "answer": 0,
+      "explanation": "It is better to enter a house of mourning than a house of feasting",
+      "ref": "Eccl 7:2",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the laughter of the fool like?",
+      "choices": [
+        "Rain on the roof",
+        "Crackling thorns under the pot",
+        "A sounding trumpet",
+        "Wind in the trees"
+      ],
+      "answer": 1,
+      "explanation": "For like the crackling of thorns under the pot, so is the laughter of the fool.",
+      "ref": "Eccl 7:6",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

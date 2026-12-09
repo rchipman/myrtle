@@ -1,0 +1,42 @@
+{
+  "id": "ecclesiastes-chapter-10",
+  "book": "ecclesiastes",
+  "chapter": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the Teacher say he has seen on horseback?",
+      "choices": ["Kings", "Priests", "Children", "Slaves"],
+      "answer": 3,
+      "explanation": "I have seen slaves on horseback, while princes go on foot like slaves.",
+      "ref": "Eccl 10:7"
+    },
+    {
+      "id": "q2",
+      "prompt": "What happens when the axe is dull?",
+      "choices": [
+        "More strength must be used",
+        "The tree falls anyway",
+        "The work stops",
+        "The wood rots"
+      ],
+      "answer": 0,
+      "explanation": "If the axe is dull and the blade unsharpened, more strength must be exerted",
+      "ref": "Eccl 10:10"
+    },
+    {
+      "id": "q3",
+      "prompt": "Through laziness, what happens to the roof?",
+      "choices": [
+        "It is sold",
+        "It caves in",
+        "It is painted",
+        "It is taken away"
+      ],
+      "answer": 1,
+      "explanation": "Through laziness the roof caves in",
+      "ref": "Eccl 10:18"
+    }
+  ],
+  "status": "draft"
+}

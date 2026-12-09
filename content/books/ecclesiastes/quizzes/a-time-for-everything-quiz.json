@@ -1,0 +1,59 @@
+{
+  "id": "a-time-for-everything-quiz",
+  "idea": "a-time-for-everything",
+  "book": "ecclesiastes",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How does the poem begin?",
+      "choices": [
+        "To everything there is a season",
+        "In the beginning God created",
+        "The LORD is my shepherd",
+        "Remember the Sabbath day"
+      ],
+      "answer": 0,
+      "explanation": "To everything there is a season, and a time for every purpose under heaven",
+      "ref": "Eccl 3:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which pair is in the poem?",
+      "choices": [
+        "A time to sail and a time to land",
+        "A time to weep and a time to laugh",
+        "A time to buy and a time to sell",
+        "A time to sing and a time to sleep"
+      ],
+      "answer": 1,
+      "explanation": "a time to weep and a time to laugh, a time to mourn and a time to dance",
+      "ref": "Eccl 3:4",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the poem end with?",
+      "choices": [
+        "A time to rest",
+        "A time to be born",
+        "A time for war and a time for peace",
+        "A time to build"
+      ],
+      "answer": 2,
+      "explanation": "a time to love and a time to hate, a time for war and a time for peace",
+      "ref": "Eccl 3:8",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Which band took these verses to number one in 1965?",
+      "choices": ["The Beatles", "The Beach Boys", "The Supremes", "The Byrds"],
+      "answer": 3,
+      "explanation": "The Byrds’ “Turn! Turn! Turn!” went to number one in 1965.",
+      "ref": "Eccl 3:1-8",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

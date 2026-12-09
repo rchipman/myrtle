@@ -1,0 +1,47 @@
+{
+  "id": "ecclesiastes-chapter-4",
+  "book": "ecclesiastes",
+  "chapter": 4,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did the Teacher say is better off than both the dead and the living?",
+      "choices": [
+        "The king",
+        "The rich man",
+        "He who has not yet existed",
+        "The wise man"
+      ],
+      "answer": 2,
+      "explanation": "But better than both is he who has not yet existed",
+      "ref": "Eccl 4:3"
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the fool do with his hands?",
+      "choices": [
+        "Builds a wall",
+        "Lifts them in prayer",
+        "Counts money",
+        "Folds them"
+      ],
+      "answer": 3,
+      "explanation": "The fool folds his hands and consumes his own flesh.",
+      "ref": "Eccl 4:5"
+    },
+    {
+      "id": "q3",
+      "prompt": "What is a poor but wise youth better than?",
+      "choices": [
+        "An old but foolish king",
+        "A rich merchant",
+        "A strong soldier",
+        "A learned priest"
+      ],
+      "answer": 0,
+      "explanation": "Better is a poor but wise youth than an old but foolish king",
+      "ref": "Eccl 4:13"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "let-your-words-be-few-quiz",
+  "idea": "let-your-words-be-few",
+  "book": "ecclesiastes",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why should your words before God be few?",
+      "choices": [
+        "God is busy",
+        "Words are costly",
+        "The priest is listening",
+        "God is in heaven and you are on earth"
+      ],
+      "answer": 3,
+      "explanation": "For God is in heaven and you are on earth. So let your words be few.",
+      "ref": "Eccl 5:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What is better than making a vow and not fulfilling it?",
+      "choices": [
+        "Not vowing at all",
+        "Making two vows",
+        "Paying a fine",
+        "Asking a priest"
+      ],
+      "answer": 0,
+      "explanation": "It is better not to vow than to make a vow and not fulfill it.",
+      "ref": "Eccl 5:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who is never satisfied by money?",
+      "choices": [
+        "The worker",
+        "He who loves money",
+        "The king’s servant",
+        "The poor man"
+      ],
+      "answer": 1,
+      "explanation": "He who loves money is never satisfied by money",
+      "ref": "Eccl 5:10",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Whose sleep is sweet?",
+      "choices": ["The rich man’s", "The king’s", "The worker’s", "The fool’s"],
+      "answer": 2,
+      "explanation": "The sleep of the worker is sweet, whether he eats little or much",
+      "ref": "Eccl 5:12",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

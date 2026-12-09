@@ -1,0 +1,37 @@
+{
+  "id": "ecclesiastes-chapter-6",
+  "book": "ecclesiastes",
+  "chapter": 6,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What evil does the Teacher see in a rich man’s life?",
+      "choices": [
+        "God does not allow him to enjoy his riches",
+        "He has no house",
+        "His children are fools",
+        "He cannot sleep"
+      ],
+      "answer": 0,
+      "explanation": "but God does not allow him to enjoy them. Instead, a stranger will enjoy them.",
+      "ref": "Eccl 6:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What is all a man’s labor for, yet never satisfied?",
+      "choices": ["His eyes", "His mouth", "His king", "His land"],
+      "answer": 1,
+      "explanation": "All a man’s labor is for his mouth, yet his appetite is never satisfied.",
+      "ref": "Eccl 6:7"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does a man’s fleeting life pass like?",
+      "choices": ["A river", "A song", "A shadow", "A storm"],
+      "answer": 2,
+      "explanation": "he passes through his fleeting life like a shadow",
+      "ref": "Eccl 6:12"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "the-kings-experiment-quiz",
+  "idea": "the-kings-experiment",
+  "book": "ecclesiastes",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What comes with much wisdom, the Teacher says?",
+      "choices": ["Much wealth", "Long life", "Much sorrow", "Many friends"],
+      "answer": 2,
+      "explanation": "For with much wisdom comes much sorrow, and as knowledge grows, grief increases.",
+      "ref": "Eccl 1:18",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the Teacher build and plant to test pleasure?",
+      "choices": [
+        "Ships and harbors",
+        "A temple and an altar",
+        "Walls and towers",
+        "Houses, vineyards and gardens"
+      ],
+      "answer": 3,
+      "explanation": "I built houses and planted vineyards for myself. I made gardens and parks for myself",
+      "ref": "Eccl 2:4-5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What happens to the wise man in the end?",
+      "choices": [
+        "He dies just like the fool",
+        "He is remembered forever",
+        "He becomes king",
+        "He never grows old"
+      ],
+      "answer": 0,
+      "explanation": "Alas, the wise man will die just like the fool!",
+      "ref": "Eccl 2:16",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What is nothing better than, according to 2:24?",
+      "choices": [
+        "To gather gold",
+        "To eat, drink and enjoy your work",
+        "To rule a kingdom",
+        "To fast and pray"
+      ],
+      "answer": 1,
+      "explanation": "Nothing is better for a man than to eat and drink and enjoy his work.",
+      "ref": "Eccl 2:24",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

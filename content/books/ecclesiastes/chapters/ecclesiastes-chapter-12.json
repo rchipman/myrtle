@@ -1,0 +1,42 @@
+{
+  "id": "ecclesiastes-chapter-12",
+  "book": "ecclesiastes",
+  "chapter": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is snapped before the golden bowl is crushed?",
+      "choices": [
+        "The bronze chain",
+        "The silver cord",
+        "The bowstring",
+        "The tent rope"
+      ],
+      "answer": 1,
+      "explanation": "Remember Him before the silver cord is snapped and the golden bowl is crushed",
+      "ref": "Eccl 12:6"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the Teacher arrange, besides teaching the people?",
+      "choices": ["Many songs", "Many laws", "Many proverbs", "Many battles"],
+      "answer": 2,
+      "explanation": "he pondered, searched out, and arranged many proverbs",
+      "ref": "Eccl 12:9"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does much study do?",
+      "choices": [
+        "Makes one rich",
+        "Brings fame",
+        "Lengthens life",
+        "Wearies the body"
+      ],
+      "answer": 3,
+      "explanation": "much study wearies the body",
+      "ref": "Eccl 12:12"
+    }
+  ],
+  "status": "draft"
+}

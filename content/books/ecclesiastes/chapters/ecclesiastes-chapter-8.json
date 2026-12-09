@@ -1,0 +1,42 @@
+{
+  "id": "ecclesiastes-chapter-8",
+  "book": "ecclesiastes",
+  "chapter": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does a man’s wisdom do to his face?",
+      "choices": ["Ages it", "Hides it", "Brightens it", "Hardens it"],
+      "answer": 2,
+      "explanation": "A man’s wisdom brightens his face",
+      "ref": "Eccl 8:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why keep the king’s command, the Teacher says?",
+      "choices": [
+        "For a reward",
+        "To become rich",
+        "Because he is old",
+        "Because of your oath before God"
+      ],
+      "answer": 3,
+      "explanation": "Keep the king’s command, I say, because of your oath before God.",
+      "ref": "Eccl 8:2"
+    },
+    {
+      "id": "q3",
+      "prompt": "What happens when a sentence for a crime is not quickly carried out?",
+      "choices": [
+        "Hearts become set on doing evil",
+        "People forget the law",
+        "The king loses power",
+        "The judge is punished"
+      ],
+      "answer": 0,
+      "explanation": "the hearts of men become fully set on doing evil",
+      "ref": "Eccl 8:11"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "at": "1-3",
+      "to": "thing",
+      "title": "Oppression",
+      "text": "The Teacher sees the tears of the oppressed and no one to comfort them. Israel’s prophets cried out against the same thing, but here there is no promise of rescue, only grief."
+    },
+    {
+      "at": "4-12",
+      "to": "idea:two-are-better-than-one"
+    },
+    {
+      "at": "13-16",
+      "to": "thing",
+      "title": "The poor but wise youth",
+      "text": "The Teacher tells of a young man who rises from prison to the throne and is cheered by crowds. Those who come later will not rejoice in him either."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-3",
+      "title": "Tears with no comforter"
+    },
+    {
+      "at": "4-12",
+      "title": "Two are better than one",
+      "notes": [
+        {
+          "at": "12",
+          "text": "A cord of three strands was a strong rope. The saying climbs from one to two to three, as Hebrew sayings often do."
+        }
+      ]
+    },
+    {
+      "at": "13-16",
+      "title": "The crowd forgets the king",
+      "notes": [
+        {
+          "at": "16",
+          "text": "The Teacher gives no names, so the story works like a parable: crowds cheer the new ruler, then forget him too."
+        }
+      ]
+    }
+  ]
+}

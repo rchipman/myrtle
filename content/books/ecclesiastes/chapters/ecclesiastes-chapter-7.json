@@ -1,0 +1,47 @@
+{
+  "id": "ecclesiastes-chapter-7",
+  "book": "ecclesiastes",
+  "chapter": 7,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the Teacher say not to ask?",
+      "choices": [
+        "Who is the king?",
+        "What is wisdom?",
+        "Where does the wind go?",
+        "Why were the old days better than these?"
+      ],
+      "answer": 3,
+      "explanation": "Do not say, “Why were the old days better than these?”",
+      "ref": "Eccl 7:10"
+    },
+    {
+      "id": "q2",
+      "prompt": "Wisdom makes the wise man stronger than what?",
+      "choices": [
+        "Ten rulers in a city",
+        "A lion",
+        "An army",
+        "A mighty river"
+      ],
+      "answer": 0,
+      "explanation": "Wisdom makes the wise man stronger than ten rulers in a city.",
+      "ref": "Eccl 7:19"
+    },
+    {
+      "id": "q3",
+      "prompt": "Why not pay attention to every word spoken?",
+      "choices": [
+        "Words are futile",
+        "You may hear your servant cursing you",
+        "You will forget them",
+        "The king forbids it"
+      ],
+      "answer": 1,
+      "explanation": "or you may hear your servant cursing you",
+      "ref": "Eccl 7:21"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "futility-of-futilities-quiz",
+  "idea": "futility-of-futilities",
+  "book": "ecclesiastes",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who does the book say spoke these words?",
+      "choices": [
+        "Elijah the prophet",
+        "Ezra the scribe",
+        "A priest in Babylon",
+        "The Teacher, son of David"
+      ],
+      "answer": 3,
+      "explanation": "These are the words of the Teacher, the son of David, king in Jerusalem",
+      "ref": "Eccl 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the Teacher say everything is?",
+      "choices": ["Futile", "Holy", "New", "Good"],
+      "answer": 0,
+      "explanation": "Futility of futilities! Everything is futile!",
+      "ref": "Eccl 1:2",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the Hebrew word hevel mean in its plain sense?",
+      "choices": ["A stone", "A breath or vapor", "A king", "A river"],
+      "answer": 1,
+      "explanation": "Hevel means a breath or vapor; the BSB translates it “futile.”",
+      "ref": "Eccl 1:2",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What is there nothing of under the sun?",
+      "choices": ["Nothing wise", "Nothing evil", "Nothing new", "Nothing old"],
+      "answer": 2,
+      "explanation": "there is nothing new under the sun",
+      "ref": "Eccl 1:9",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

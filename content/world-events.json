@@ -7292,6 +7292,176 @@
         "status": "draft"
       },
       "realms": ["Greek City-States"]
+    },
+    {
+      "id": "harpers-song-of-intef",
+      "title": "An Egyptian harper sings: enjoy today",
+      "year": {
+        "from": -1353,
+        "to": -1336,
+        "certainty": "debated",
+        "sources": ["wikipedia-harpers-songs"]
+      },
+      "about": true,
+      "region": "Egypt",
+      "location": {
+        "place": "Thebes",
+        "lat": 25.7,
+        "lon": 32.64,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Harper’s songs, carved in Egyptian tombs and copied on papyrus, range from hope in the afterlife to doubt. The best known, the Song of the Harper of King Intef, is found in a New Kingdom copy and a tomb of the Amarna age.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-harpers-songs"]
+      },
+      "detail": "The Song of King Intef says no one comes back from the grave to tell us how the dead fare, so “follow your heart while you live” and wear fine linen and myrrh. Scholars often set it beside Ecclesiastes 9:7-10, which tells the reader to eat bread with joy, wear white and enjoy life, for there is no work in Sheol. Whether the Hebrew writer knew such songs, or both simply faced the same questions, is debated.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/harpers-song-of-intef.webp",
+        "alt": "A tomb painting of three women musicians, one playing a harp, one a lute and one a double flute.",
+        "title": "Musicians, wall painting in the tomb of Nakht, Thebes, about 1400 BC",
+        "credit": "Public domain, The Yorck Project",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maler_der_Grabkammer_des_Nacht_001.jpg",
+        "status": "draft"
+      },
+      "realms": ["New Kingdom of Egypt"]
+    },
+    {
+      "id": "standard-epic-of-gilgamesh",
+      "title": "The Epic of Gilgamesh takes its standard form",
+      "year": {
+        "from": -1300,
+        "to": -1000,
+        "certainty": "debated",
+        "sources": ["wikipedia-sin-leqi-unninni"]
+      },
+      "about": true,
+      "region": "Iraq (Babylonia)",
+      "location": {
+        "place": "Uruk",
+        "lat": 31.3,
+        "lon": 45.6,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "A scholar named Sîn-lēqi-unninni, who probably lived between 1300 and 1000 BC, is traditionally thought to have compiled the best-kept version of the Epic of Gilgamesh.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-sin-leqi-unninni"]
+      },
+      "detail": "The epic follows King Gilgamesh of Uruk, who searches for a way to escape death after his friend Enkidu dies. In an older version, the alewife Siduri tells him to fill his belly, dance, wear clean clothes, wash his head and love his wife and child. Her advice sounds very much like Ecclesiastes 9:7-9. Many scholars think the Teacher knew some form of this old advice, while others think the likeness came from shared wisdom across the ancient Near East.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/standard-epic-of-gilgamesh.webp",
+        "alt": "A broken clay tablet covered in rows of tiny wedge-shaped cuneiform writing.",
+        "title": "Tablet V of the Epic of Gilgamesh, Old Babylonian period. Sulaymaniyah Museum, Iraq",
+        "credit": "Osama Shukir Muhammed Amin FRCP(Glasg), CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tablet_V_of_the_Epic_of_Gilgamesh.jpg",
+        "status": "draft"
+      },
+      "realms": ["Babylonia"]
+    },
+    {
+      "id": "heraclitus-of-ephesus",
+      "title": "Heraclitus says everything flows",
+      "year": {
+        "from": -504,
+        "to": -501,
+        "certainty": "consensus",
+        "sources": ["wikipedia-heraclitus"]
+      },
+      "about": true,
+      "region": "Turkey (Ionia)",
+      "location": {
+        "place": "Ephesus",
+        "lat": 37.94,
+        "lon": 27.34,
+        "confidence": "certain"
+      },
+      "claim": {
+        "text": "Heraclitus, a Greek thinker from Ephesus, flourished about 500 BC. He taught that the world is always changing, in sayings like “No man ever steps in the same river twice.”",
+        "certainty": "consensus",
+        "sources": ["wikipedia-heraclitus"]
+      },
+      "detail": "Heraclitus wrote one book, and only pieces of it survive. Later writers called him “the weeping philosopher.” Readers have long compared his rivers and endless change with the opening of Ecclesiastes, where the rivers run to the sea and the sea is never full. Yet the two answer differently: Heraclitus sees endless change, while the Teacher sees nothing new under the sun.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/heraclitus-of-ephesus.webp",
+        "alt": "A painting of a sad old man in a dark robe, resting his hand on a globe of the world.",
+        "title": "Hendrick ter Brugghen, Heraclitus, 1628. Rijksmuseum, Amsterdam",
+        "credit": "Public domain, Rijksmuseum",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hendrik_ter_Brugghen_-_Heraclitus.jpg",
+        "status": "draft"
+      },
+      "realms": ["Achaemenid Empire"]
+    },
+    {
+      "id": "epicurus-founds-the-garden",
+      "title": "Epicurus opens his school, the Garden, in Athens",
+      "year": {
+        "from": -306,
+        "to": -306,
+        "certainty": "consensus",
+        "sources": ["wikipedia-epicurus"]
+      },
+      "about": true,
+      "region": "Greece",
+      "location": {
+        "place": "Athens",
+        "lat": 37.98,
+        "lon": 23.73,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Epicurus (341 to 270 BC) taught friendship, simple meals and freedom from fear at the Garden, his school in Athens.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-epicurus"]
+      },
+      "detail": "Epicurus said the gods do not step into human life and that death is nothing to us. Some scholars have heard Greek ideas like his in Ecclesiastes, with its simple joys and its doubt about what comes after death. Most now think the Teacher drew on older Near Eastern wisdom instead, and his call to fear God sets him far apart from Epicurus.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/epicurus-founds-the-garden.webp",
+        "alt": "A white marble bust of a bearded man with a calm, lined face.",
+        "title": "Marble bust of Epicurus, Roman copy of a Greek original",
+        "credit": "Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marble_Bust_of_Epicurus,_Roman_Copy.jpg",
+        "status": "draft"
+      },
+      "realms": ["Greek City-States"]
+    },
+    {
+      "id": "zhuangzi",
+      "title": "The Zhuangzi is written in China",
+      "year": {
+        "from": -476,
+        "to": -221,
+        "certainty": "consensus",
+        "sources": ["wikipedia-zhuangzi-book"]
+      },
+      "about": true,
+      "region": "China",
+      "location": {
+        "place": "China",
+        "lat": 34.6,
+        "lon": 112.4,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "The Zhuangzi, one of the two founding books of Taoism, was written during the late Warring States period (476 to 221 BC). It is named for its traditional author, Zhuang Zhou.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-zhuangzi-book"]
+      },
+      "detail": "The Zhuangzi is full of stories and jokes. In the most famous one, Zhuangzi dreams he is a butterfly and wakes not sure whether he is a man who dreamed of a butterfly or a butterfly dreaming of a man. Like Ecclesiastes, it doubts that people can fully grasp the world, and it treats life and death with calm. Unlike Ecclesiastes, it points toward the Way, not toward fearing God.",
+      "status": "draft",
+      "image": {
+        "src": "/art/world/zhuangzi.webp",
+        "alt": "A Japanese painting of a sage asleep beside a table while a butterfly flutters near him.",
+        "title": "Shibata Zeshin, Zhuangzi Dreaming of a Butterfly, 1888. Honolulu Museum of Art",
+        "credit": "Public domain, Honolulu Museum of Art",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:'Zhuangzi_Dreaming_of_a_Butterfly'_by_Shibata_Zeshin,_1888,_Honolulu_Museum_of_Art,_13879.1.JPG",
+        "status": "draft"
+      },
+      "realms": ["Zhou Dynasty"]
     }
   ]
 }

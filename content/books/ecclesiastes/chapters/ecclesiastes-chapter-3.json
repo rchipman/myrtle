@@ -1,0 +1,37 @@
+{
+  "id": "ecclesiastes-chapter-3",
+  "book": "ecclesiastes",
+  "chapter": 3,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which of these is in the poem of times?",
+      "choices": [
+        "A time to sail and a time to fish",
+        "A time to buy and a time to sell",
+        "A time to rule and a time to serve",
+        "A time to plant and a time to uproot"
+      ],
+      "answer": 3,
+      "explanation": "a time to plant and a time to uproot",
+      "ref": "Eccl 3:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the Teacher see in the place of judgment?",
+      "choices": ["Wickedness", "Kindness", "Silence", "Priests"],
+      "answer": 0,
+      "explanation": "in the place of judgment there is wickedness",
+      "ref": "Eccl 3:16"
+    },
+    {
+      "id": "q3",
+      "prompt": "What do men and beasts have the same of?",
+      "choices": ["Wisdom", "Breath", "Strength", "Speech"],
+      "answer": 1,
+      "explanation": "they all have the same breath",
+      "ref": "Eccl 3:19"
+    }
+  ],
+  "status": "draft"
+}

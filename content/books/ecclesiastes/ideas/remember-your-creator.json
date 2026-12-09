@@ -1,0 +1,105 @@
+{
+  "id": "remember-your-creator",
+  "book": "ecclesiastes",
+  "arc": "remember-your-creator",
+  "order": 12,
+  "title": "Remember your Creator",
+  "body": [
+    "Light is sweet, and it pleases the eyes to see the sun. So, the Teacher says, rejoice in all your years. Young man, let your heart be glad while you are young. Follow your heart and your eyes, but know that God will bring you to judgment for all these things. Youth and vigor are fleeting.",
+    "Remember your Creator in the days of your youth, he goes on, before the hard years come when you say you find no pleasure in them. Then comes a poem of pictures: the sun and stars grow dark, the keepers of the house tremble, the grinders stop because they are few, and those at the windows see dimly.",
+    "The almond tree blossoms, the grasshopper loses its spring, and man goes to his eternal home while mourners walk the streets. Remember Him before the silver cord snaps and the golden bowl is crushed, before the dust returns to the ground and the spirit returns to God who gave it.",
+    "Readers differ on what the pictures mean. Jewish tradition from the Targum to Rashi reads them as an aging body: for Rashi the grinders are the teeth and the windows the eyes. Others see a great house falling into ruin, a storm, a funeral, or the end of the world. In Hebrew, 12:1-7 is a single long sentence."
+  ],
+  "heads": [
+    "A poem of pictures",
+    "The silver cord",
+    "Old age, a storm, or the end?"
+  ],
+  "verses": ["Eccl 11:9", "Eccl 12:1", "Eccl 12:7", "Eccl 12:3"],
+  "deeper": [
+    "“The dust returns to the ground” looks back to Genesis, where God formed man from the dust and breathed in the breath of life (Gen 2:7, 3:19).",
+    "Line 23 of T. S. Eliot’s The Waste Land (1922) alludes to 12:5.",
+    "The almond tree blooms white early in the year, before other trees; Rashi says old age springs on a man just as the almond hurries to blossom."
+  ],
+  "quotes": [
+    {
+      "ref": "Eccl 12:1",
+      "translation": "BSB",
+      "text": "Remember your Creator in the days of your youth, before the days of adversity come and the years approach of which you will say, “I find no pleasure in them,”"
+    },
+    {
+      "ref": "Eccl 12:6",
+      "translation": "BSB",
+      "text": "Remember Him before the silver cord is snapped and the golden bowl is crushed, before the pitcher is shattered at the spring and the wheel is broken at the well,"
+    },
+    {
+      "ref": "Eccl 12:7",
+      "translation": "BSB",
+      "text": "before the dust returns to the ground from which it came and the spirit returns to God who gave it."
+    }
+  ],
+  "whereToRead": ["Eccl 11:7-12:8"],
+  "claims": [
+    {
+      "text": "Remember your Creator in the days of your youth.",
+      "certainty": "scripture",
+      "refs": ["Eccl 12:1"]
+    },
+    {
+      "text": "The dust returns to the ground from which it came and the spirit returns to God who gave it.",
+      "certainty": "scripture",
+      "refs": ["Eccl 12:7"]
+    },
+    {
+      "text": "Rashi read the keepers of the house as the ribs, the strong men as the legs, the grinders as the teeth and the windows as the eyes.",
+      "certainty": "tradition",
+      "sources": ["rashi-on-ecclesiastes-12-3"]
+    },
+    {
+      "text": "T. S. Eliot’s The Waste Land alludes to Ecclesiastes 12:5.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ecclesiastes"]
+    },
+    {
+      "text": "What do the pictures of 12:2-7 describe?",
+      "certainty": "debated",
+      "refs": ["Eccl 12:1-7"],
+      "sources": [
+        "dunham-ecclesiastes-12-1-7",
+        "wikipedia-ecclesiastes",
+        "wikipedia-ecclesiastes-12"
+      ],
+      "positions": [
+        {
+          "label": "An aging body",
+          "text": "The Targum, the Talmud, the Midrash, Rashi, Rashbam and Ibn Ezra read the poem as an allegory of old age, each picture standing for a part of the body. Many Christian readers, such as Franz Delitzsch, followed.",
+          "sources": [
+            "wikipedia-ecclesiastes",
+            "rashi-on-ecclesiastes-12-3",
+            "dunham-ecclesiastes-12-1-7"
+          ]
+        },
+        {
+          "label": "A house or a storm",
+          "text": "Some read it more literally: a great household falling silent and into ruin, or a gathering storm that darkens the sky and drives people indoors, as Christian Ginsburg suggested.",
+          "sources": ["dunham-ecclesiastes-12-1-7"]
+        },
+        {
+          "label": "A funeral or the end of the world",
+          "text": "Others see a town in mourning at a funeral, or, like C. L. Seow, pictures of the end of the world. Wikipedia’s summary of the chapter reads it as old age and the end of life told as the end of the world.",
+          "sources": ["dunham-ecclesiastes-12-1-7", "wikipedia-ecclesiastes-12"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Eccl 11:7-12:8", "Gen 2:7", "Gen 3:19"],
+    "people": [],
+    "themes": ["creation", "hope"]
+  },
+  "card": {
+    "summary": "Remember your Creator in your youth, before the silver cord snaps and the dust returns to the ground. What do the poem’s pictures mean?",
+    "quote": 0
+  },
+  "status": "draft"
+}
