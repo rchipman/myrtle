@@ -28,6 +28,8 @@ import { chapterSpeakers, chapterView } from "@/lib/content/bible-chapter";
 import { chapterAudio } from "@/lib/content/chapter-audio";
 import { ReadAlong } from "@/components/bible/read-along";
 import { chapterBeds } from "@/lib/content/sound-beds";
+import { chapterMedals, chapterScenes } from "@/lib/content/chapter-scenes";
+import { ReadingScene } from "@/components/bible/reading-scene";
 import { VerseMenu } from "@/components/bible/verse-menu";
 import { chapterLinks } from "@/lib/content/chapter-links";
 import { passageCards } from "@/lib/content/passage-cards";
@@ -98,11 +100,18 @@ function ChapterNav({ osis, chapter }: { osis: string; chapter: number }) {
             className={`-ml-3 ${FOCUS_QUIET}`}
           >
             <ArrowLeft aria-hidden className="size-4" />
-            <span className="sr-only sm:not-sr-only">{label(prev)}</span>
+            <span className="chapter-nav-label sr-only sm:not-sr-only">
+              {label(prev)}
+            </span>
           </Link>
         ) : (
           <span />
         )}
+        {/* the player, while painted scenes run along the page (ReadAlong) */}
+        <div
+          id="read-along-dock"
+          className="flex min-w-0 flex-1 justify-center empty:hidden"
+        />
         <PanelToggle />
         {next ? (
           <Link
@@ -111,7 +120,9 @@ function ChapterNav({ osis, chapter }: { osis: string; chapter: number }) {
             prefetch
             className={`-mr-3 ${FOCUS_QUIET}`}
           >
-            <span className="sr-only sm:not-sr-only">{label(next)}</span>
+            <span className="chapter-nav-label sr-only sm:not-sr-only">
+              {label(next)}
+            </span>
             <ArrowRight aria-hidden className="size-4" />
           </Link>
         ) : (
@@ -179,6 +190,13 @@ export default async function Page({
     : undefined;
   const scope = `${book.osis.toLowerCase()}-${chapter}`;
   const texts = TRANSLATIONS.map((t) => chapterView(t.id, book.osis, chapter));
+  const lastVerse = Math.max(
+    0,
+    ...texts[0].blocks.flatMap((b) =>
+      b.type === "verses" ? b.verses.map((v) => v.v) : [],
+    ),
+  );
+  const scenes = chapterScenes(book.osis, chapter, lastVerse);
   // Every chapter checked: the bookmark is earned by the questions and the test.
   const all = chapterQuizzes(id);
   const test =
@@ -206,11 +224,14 @@ export default async function Page({
           chapter={chapter}
           title={title}
           era={chapterEra(book.osis, chapter)}
+          medals={chapterMedals(book.osis, chapter)}
         />
       }
     >
       <EscapeTo href={back} />
       <LastChapterRecorder title={title} />
+      {/* the place and its weather, behind the text (reading-scene.tsx) */}
+      <ReadingScene runs={scenes} />
       <FocusBar
         measure
         leaveHref={back}
@@ -222,7 +243,7 @@ export default async function Page({
         </p>
       </FocusBar>
       {/* Line length is the reader's (Reading Settings), counted at the reading size */}
-      <article className="mx-auto w-full max-w-(--read-measure) pb-12 font-read text-read-0">
+      <article className="relative mx-auto w-full max-w-(--read-measure) pb-12 font-read text-read-0">
         <header className="pt-6 pb-6">
           <div className="mt-1 flex items-center gap-2">
             <h1 className="chapter-title type-headline-l">{title}</h1>
@@ -272,6 +293,7 @@ export default async function Page({
                       beds={beds}
                       bedCredits={bedCredits}
                       bedStatus={bedStatus}
+                      scenes={scenes.length > 0}
                       prefix={t.id.toLowerCase()}
                       next={next || undefined}
                     />

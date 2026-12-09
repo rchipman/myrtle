@@ -9,6 +9,8 @@ import type { ChapterAudio } from "@/lib/content/chapter-audio";
 import type { Bed } from "@/components/bible/sound-bed";
 import type { BookArtImage } from "@/lib/content/schema";
 import type { EraId } from "@/lib/story";
+import type { Speaker } from "@/lib/content/bible-chapter";
+import type { VerseSpeech } from "@/lib/speech-tags";
 
 /** A chapter the mini reader can play. */
 export type MiniChapter = {
@@ -105,6 +107,52 @@ export const mapFollowOn = () =>
   typeof localStorage === "undefined" || localStorage.getItem(FOLLOW) !== "off";
 export const setMapFollow = (on: boolean) =>
   localStorage.setItem(FOLLOW, on ? "on" : "off");
+
+/** On the Atlas, the scene around the reading (Rob, 2026-12-08: "more with
+ * the background when the location stays the same"): whether it is on,
+ * and the sound of the scene playing now (a clip
+ * id in data/audio/beds.json: waves, storm, underwater, crowd), which the
+ * map takes on as weather. */
+export const MINI_SCENE = "myrtle:mini-scene";
+export type MiniScene = {
+  on: boolean;
+  clip: string | null;
+  /** The places the chapter names (Atlas ids) while the map follows it:
+   * the map shows only these (Rob, 2026-12-08: "reduce the dots to the ones
+   * mentioned in the chapter, like the mini map"). */
+  places?: string[];
+  /** The verse being read, for the Atlas's watch mode to show as a
+   * subtitle (Rob, 2026-12-08: "a subtitles like verse at the top of the
+   * atlas in that mode - very cinematic"). */
+  line?: {
+    v: number;
+    text: string;
+    /** What is said in it, as offsets into `text`: drawn as the reader
+     * draws dialogue (Rob, 2026-12-08: "the dialogue should be bold like in
+     * reading mode"). */
+    speech?: { start: number; end: number; divine?: boolean }[];
+    /** The word being read now, as offsets into `text`: it swells a little
+     * while it is said (Rob, 2026-12-08: "make the current spoken word
+     * scale slightly and then go back down when the word ends"). */
+    word?: [from: number, to: number];
+  };
+  /** Who is speaking in it, if anyone: their medallion beside the verse
+   * (Rob, 2026-12-08: "that can have the cast medallion bubbles maybe? for
+   * speakers?"). `god` for the LORD, who has no picture. */
+  voice?: Speaker & {
+    god?: boolean;
+    /** Speaking now, not the telling around it: the medallion stays for
+     * the verse and lights while they speak (Rob, 2026-12-08: "the speaker
+     * should stay for the verse instead of popping in and out"). */
+    speaking?: boolean;
+  };
+};
+
+/** Who says what in a chapter (/api/voices/bsb/jonah/1). */
+export type MiniVoices = {
+  speech: Record<number, VerseSpeech[]>;
+  speakers: Record<string, Speaker>;
+};
 
 export type MiniClaim = { href: string; version: string; at?: number };
 

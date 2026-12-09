@@ -1122,7 +1122,10 @@ html[data-ai-art="off"] .spine[data-sketch^="pale"] {
    era covers in /art/covers/sketch/); "off" hides those too. A hidden image
    is hidden by where it lives, whichever component drew it, and its frame
    shows the hatched "picture to come" slot, or its kind icon where the
-   component gives one ([data-ai-art-icon]). Openly licensed art is untouched. */
+   component gives one ([data-ai-art-icon]). Openly licensed art is untouched.
+   God's hand (god-mark.tsx) counts as a sketch: it has no sketch of its own,
+   and a blank slot where God speaks reads as a gap (Rob, 2026-12-08: "lets
+   allow the god hand as a sketch in sketches mode"). */
 html[data-ai-art]
   img:is(
     [src*="/art/portraits/"],
@@ -1136,6 +1139,8 @@ html[data-ai-art]
   ):not(
     [src*="/portraits/placeholder-"],
     [src*="portraits%2Fplaceholder-"],
+    [src*="/art/marks/god-hand"],
+    [src*="art%2Fmarks%2Fgod-hand"],
     [src*="/art/covers/sketch/"],
     [src*="art%2Fcovers%2Fsketch%2F"]
   ),
@@ -1143,6 +1148,8 @@ html[data-ai-art="off"]
   img:is(
     [src*="/portraits/placeholder-"],
     [src*="portraits%2Fplaceholder-"],
+    [src*="/art/marks/god-hand"],
+    [src*="art%2Fmarks%2Fgod-hand"],
     [src*="/art/covers/sketch/"],
     [src*="art%2Fcovers%2Fsketch%2F"]
   ) {
@@ -1162,6 +1169,8 @@ html[data-ai-art]
       ):not(
         [src*="/portraits/placeholder-"],
         [src*="portraits%2Fplaceholder-"],
+        [src*="/art/marks/god-hand"],
+        [src*="art%2Fmarks%2Fgod-hand"],
         [src*="/art/covers/sketch/"],
         [src*="art%2Fcovers%2Fsketch%2F"]
       )
@@ -1171,6 +1180,8 @@ html[data-ai-art="off"]
     > img:is(
         [src*="/portraits/placeholder-"],
         [src*="portraits%2Fplaceholder-"],
+        [src*="/art/marks/god-hand"],
+        [src*="art%2Fmarks%2Fgod-hand"],
         [src*="/art/covers/sketch/"],
         [src*="art%2Fcovers%2Fsketch%2F"]
       )
@@ -1225,6 +1236,8 @@ html[data-ai-art]
       ):not(
         [src*="/portraits/placeholder-"],
         [src*="portraits%2Fplaceholder-"],
+        [src*="/art/marks/god-hand"],
+        [src*="art%2Fmarks%2Fgod-hand"],
         [src*="/art/covers/sketch/"],
         [src*="art%2Fcovers%2Fsketch%2F"]
       )
@@ -1235,6 +1248,8 @@ html[data-ai-art="off"]
     > img:is(
         [src*="/portraits/placeholder-"],
         [src*="portraits%2Fplaceholder-"],
+        [src*="/art/marks/god-hand"],
+        [src*="art%2Fmarks%2Fgod-hand"],
         [src*="/art/covers/sketch/"],
         [src*="art%2Fcovers%2Fsketch%2F"]
       )
@@ -1435,6 +1450,456 @@ html[data-marks] .mention-glyph {
 @media (prefers-reduced-motion: reduce) {
   .atlas-slide:not([hidden]) {
     animation: none;
+  }
+}
+
+/* ---------- The Atlas's scene ----------
+ * Weather over the map while a chapter is read aloud: the sound of the scene
+ * playing (data/audio/beds.json) shown, faintly (components/atlas/atlas-map.tsx,
+ * MapScene). Each layer fades in and out; with reduced motion they keep
+ * their colour and lose the movement. */
+.atlas-scene > * {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 2.5s ease;
+  pointer-events: none;
+}
+.atlas-scene > [data-on] {
+  opacity: 1;
+}
+.atlas-scene > *::before,
+.atlas-scene > *::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.atlas-scene-storm {
+  background:
+    radial-gradient(ellipse at 50% 45%, transparent 35%, rgb(6 10 18 / 0.5)),
+    rgb(10 16 28 / 0.28);
+}
+.atlas-scene-storm::before {
+  background: repeating-linear-gradient(
+    105deg,
+    transparent 0 18px,
+    rgb(205 220 240 / 0.09) 18px 19px
+  );
+  background-size: 240px 240px;
+  animation: atlas-rain 0.55s linear infinite;
+}
+.atlas-scene-storm::after {
+  background: rgb(225 235 255);
+  opacity: 0;
+  animation: atlas-flash 13s linear infinite;
+}
+.atlas-scene-underwater {
+  background:
+    linear-gradient(
+      to bottom,
+      rgb(4 34 46 / 0.35),
+      transparent 45%,
+      rgb(2 20 30 / 0.45)
+    ),
+    rgb(14 80 100 / 0.3);
+}
+.atlas-scene-underwater::before {
+  background:
+    radial-gradient(circle at 20% 30%, rgb(150 225 235 / 0.1), transparent 22%),
+    radial-gradient(
+      circle at 65% 60%,
+      rgb(150 225 235 / 0.08),
+      transparent 26%
+    ),
+    radial-gradient(circle at 85% 20%, rgb(150 225 235 / 0.07), transparent 18%);
+  background-size: 640px 420px;
+  animation: atlas-ripple 22s ease-in-out infinite alternate;
+}
+.atlas-scene-waves {
+  background: rgb(30 70 110 / 0.1);
+}
+.atlas-scene-waves::before {
+  background: repeating-linear-gradient(
+    175deg,
+    transparent 0 26px,
+    rgb(180 210 235 / 0.05) 26px 28px
+  );
+  background-size: 100% 280px;
+  animation: atlas-swell 9s linear infinite;
+}
+.atlas-scene-crowd {
+  background: radial-gradient(
+    ellipse at 50% 50%,
+    rgb(215 165 95 / 0.08),
+    rgb(120 80 40 / 0.2)
+  );
+}
+@keyframes atlas-rain {
+  to {
+    background-position: -64px 240px;
+  }
+}
+@keyframes atlas-flash {
+  0%,
+  91%,
+  92.4%,
+  93.6%,
+  100% {
+    opacity: 0;
+  }
+  92% {
+    opacity: 0.16;
+  }
+  93.2% {
+    opacity: 0.1;
+  }
+}
+@keyframes atlas-ripple {
+  to {
+    background-position: 120px 80px;
+  }
+}
+@keyframes atlas-swell {
+  to {
+    background-position: 0 280px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-scene > *::before,
+  .atlas-scene > *::after {
+    animation: none;
+  }
+}
+
+/* ---------- The Atlas's sketch scene ----------
+ * The place being read, as its sketch, while a chapter plays
+ * (components/atlas/map-land.tsx). "bottom": large at the foot of the map,
+ * its edges melting into it, shifting a little against the pointer.
+ * "margin": a small framed view in a corner, toned like the engraving. A new
+ * place: the two sketches cross-fade; with reduced motion, no shifting. */
+/* The Atlas's watch mode (atlas-map.tsx, Cinema): everything but the map
+   fades, the pins not in the chapter go, and letterbox bars slide in with
+   the verse along the top (Rob, 2026-12-08: "very cinematic"). */
+html[data-atlas-cinema] .cinema-hide,
+html[data-atlas-cinema] .atlas-pin[data-away],
+html[data-atlas-cinema] .maplibregl-ctrl {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 600ms ease,
+    visibility 0s 600ms;
+}
+/* Shown only in Watch mode: the letterbox's own player (mini-reader.tsx). */
+.cinema-show {
+  display: none;
+}
+html[data-atlas-cinema] .cinema-show {
+  display: flex;
+  animation: atlas-cinema-up 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-atlas-cinema] .cinema-show {
+    animation: none;
+  }
+}
+.atlas-cinema-bar {
+  background: oklch(0.14 0.005 60 / 0.92);
+  animation: atlas-cinema-in 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.atlas-cinema-line {
+  /* parchment, so the card reads as lifted off the black bar */
+  background: oklch(0.95 0.02 82 / 0.96);
+  color: oklch(0.24 0.012 60);
+  box-shadow:
+    0 0 0 1px oklch(0.4 0.03 70 / 0.18),
+    0 22px 48px -14px oklch(0 0 0 / 0.6);
+}
+.atlas-cinema-medal {
+  box-shadow:
+    0 0 0 3px oklch(0.95 0.02 82),
+    0 14px 30px -8px oklch(0 0 0 / 0.65);
+}
+/* The word being read swells a little and settles when it ends. A
+ * transform, on an inline box of its own, so no other word moves. */
+.atlas-cinema-word {
+  display: inline-block;
+  transform-origin: 50% 85%;
+  /* the words around it rest lighter, so the one said comes up darker as
+   * well as larger (Rob, 2026-12-08); still about 4.5:1 on the parchment */
+  opacity: 0.66;
+  transition:
+    scale 260ms ease-out,
+    opacity 260ms ease-out;
+}
+.atlas-cinema-word[data-now] {
+  scale: 1.06;
+  opacity: 1;
+  transition:
+    scale 70ms ease-out,
+    opacity 70ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-cinema-word,
+  .atlas-cinema-word[data-now] {
+    scale: 1;
+    transition: opacity 120ms linear;
+  }
+}
+/* The speaker stays for the verse: smaller through the telling around
+ * their words, full size while they speak, with a speech bubble that
+ * pops up beside them and goes again when they stop (Rob, 2026-12-08:
+ * "dont dim the medallion ... make it smaller, and when the speaking is
+ * occuring add a speech bubble"). */
+.atlas-cinema-medal {
+  position: relative;
+  transition: scale 380ms cubic-bezier(0.3, 1.4, 0.5, 1);
+  scale: 0.82;
+}
+.atlas-cinema-medal[data-speaking] {
+  scale: 1;
+}
+.atlas-cinema-says {
+  position: absolute;
+  top: -14px;
+  right: -22px;
+  transform-origin: 15% 90%;
+  opacity: 0;
+  scale: 0.3;
+  translate: -6px 8px;
+  transition:
+    opacity 180ms ease-in,
+    scale 220ms ease-in,
+    translate 220ms ease-in;
+}
+.atlas-cinema-medal[data-speaking] .atlas-cinema-says {
+  opacity: 1;
+  scale: 1;
+  translate: 0 0;
+  transition:
+    opacity 160ms ease-out,
+    scale 420ms cubic-bezier(0.3, 1.6, 0.5, 1),
+    translate 420ms cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+.atlas-cinema-says circle {
+  animation: atlas-says 1.2s ease-in-out infinite;
+}
+.atlas-cinema-says circle:nth-child(3) {
+  animation-delay: 0.15s;
+}
+.atlas-cinema-says circle:nth-child(4) {
+  animation-delay: 0.3s;
+}
+@keyframes atlas-says {
+  0%,
+  60%,
+  100% {
+    opacity: 0.35;
+  }
+  30% {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-cinema-medal,
+  .atlas-cinema-says,
+  .atlas-cinema-medal[data-speaking] .atlas-cinema-says {
+    transition: none;
+    translate: 0 0;
+  }
+  .atlas-cinema-medal {
+    scale: 1;
+  }
+  .atlas-cinema-says circle {
+    animation: none;
+  }
+}
+.atlas-cinema-foot {
+  animation-name: atlas-cinema-up;
+}
+@keyframes atlas-cinema-in {
+  from {
+    translate: 0 -100%;
+  }
+}
+@keyframes atlas-cinema-up {
+  from {
+    translate: 0 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-cinema-bar {
+    animation: none;
+  }
+}
+
+.atlas-sketches {
+  /* pinned to the foot of the screen, under the era strip (Rob, 2026-12-08) */
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 3;
+}
+/* The pins sit under the scene and the weather, which lie over the map like
+   a wash; the pointed-at, chosen or named place lifts above them with its
+   card (z-index 20 to 40, atlas-map.tsx), and so do the map's popups
+   (Rob, 2026-12-08: "the tooltips should show above the scene, but the pins
+   should not"). The scene is inside the map's own layer for this. */
+.atlas-full .atlas-scene {
+  z-index: 3;
+}
+.atlas-full .maplibregl-marker {
+  z-index: 2;
+}
+.atlas-full .maplibregl-popup {
+  z-index: 45;
+}
+.atlas-sketch {
+  position: absolute;
+  margin: 0;
+  transition: opacity 1.6s ease;
+  animation: atlas-sketch-fade 1.6s ease both;
+}
+.atlas-sketch[data-gone] {
+  opacity: 0;
+}
+.atlas-sketch img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.atlas-sketch[data-look="bottom"] {
+  /* the width of the page, fading up into the map (Rob, 2026-12-08) */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: min(20rem, 36vh);
+}
+.atlas-sketch[data-look="bottom"] img {
+  /* a little the other way from the pointer (--px, --py: -1 to 1, set by
+     map-land.tsx), as if the scene were further off than the map */
+  transform: translate(calc(var(--px, 0) * -14px), calc(var(--py, 0) * -7px))
+    scale(1.05);
+  transition: transform 0.8s ease-out;
+  object-fit: cover;
+  object-position: 50% 66%;
+  mix-blend-mode: multiply;
+  /* up into the map, and in at the sides past the sketch's round edge */
+  -webkit-mask-image:
+    linear-gradient(to top, #000 35%, transparent),
+    linear-gradient(
+      to right,
+      transparent 4%,
+      #000 22%,
+      #000 78%,
+      transparent 96%
+    );
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to top, #000 35%, transparent),
+    linear-gradient(
+      to right,
+      transparent 4%,
+      #000 22%,
+      #000 78%,
+      transparent 96%
+    );
+  mask-composite: intersect;
+}
+/* A place the verse being read names, while the mini player is up, and the
+   place clicked: its medallion in place of the dot, grown in with a little
+   spring, and its name set larger on the paper (atlas-map.tsx Pin). */
+.atlas-medal {
+  display: none;
+}
+:is(html[data-mini-on] .atlas-pin[data-named], .atlas-pin[aria-pressed="true"])
+  .atlas-dot {
+  display: none;
+}
+:is(html[data-mini-on] .atlas-pin[data-named], .atlas-pin[aria-pressed="true"])
+  .atlas-medal {
+  display: block;
+  margin-left: -20px;
+  border-radius: 9999px;
+  box-shadow: var(--shadow-raised);
+  animation: atlas-medal-in 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.25) both;
+}
+:is(html[data-mini-on] .atlas-pin[data-named], .atlas-pin[aria-pressed="true"])
+  .atlas-name {
+  padding: 0.1rem 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  box-shadow: var(--shadow-raised);
+  background: var(--color-surface-raised);
+}
+/* the same, on a chapter's small map while it is read aloud
+   (chapter-map.tsx) */
+.chapter-medal {
+  border-radius: 9999px;
+  /* grown out of the place's dot, which it stands in for */
+  box-shadow: var(--shadow-raised);
+  animation: chapter-medal-in 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.25) both;
+}
+.chapter-medal-name {
+  animation: atlas-sketch-fade 0.5s 0.2s ease-out both;
+}
+@keyframes chapter-medal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.08);
+  }
+  30% {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chapter-medal {
+    animation-name: atlas-sketch-fade;
+  }
+}
+@keyframes atlas-medal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(
+      html[data-mini-on] .atlas-pin[data-named],
+      .atlas-pin[aria-pressed="true"]
+    )
+    .atlas-medal {
+    animation-name: atlas-sketch-fade;
+  }
+}
+
+/* A wide scene painted for the foot of the screen (map-land.tsx
+   SCENE_BANDS): the land sits low with bare paper above it, so it is cut
+   from the top and shown whole across, the paper melting into the map. */
+.atlas-sketch[data-band] {
+  height: min(24rem, 46vh);
+}
+.atlas-sketch[data-band] img {
+  object-position: 50% 100%;
+  -webkit-mask-image: linear-gradient(to top, #000 60%, transparent);
+  mask-image: linear-gradient(to top, #000 60%, transparent);
+}
+[data-theme="ink"] .atlas-sketch img {
+  mix-blend-mode: normal;
+  filter: saturate(0.8) brightness(0.85);
+}
+html[data-ai-art="off"] .atlas-sketches {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-sketch[data-look="bottom"] img {
+    transform: scale(1.05);
+  }
+}
+@keyframes atlas-sketch-fade {
+  from {
+    opacity: 0;
   }
 }
 
@@ -1916,4 +2381,87 @@ html[data-ai-art] .hero-painted {
    inside the map, under the mini reader and the site's menus. */
 .maplibregl-map {
   isolation: isolate;
+}
+
+/* ---------- The chapter page's scene ----------
+ * The painted place the verses are in, faint along the foot of the screen
+ * behind the text, and the weather of the sound under the reading, fainter
+ * than on the Atlas (components/bible/reading-scene.tsx). */
+.read-weather {
+  opacity: 0.45;
+}
+/* with the panel open, the scene spans the reading, not the panel too
+ * (reader-shell.tsx) */
+@media (min-width: 64rem) {
+  [data-panel] .read-scene-box,
+  [data-panel] .chapter-note {
+    right: 22rem;
+  }
+  [data-panel] .scenes-invite {
+    right: calc(22rem + 1.25rem);
+  }
+}
+@media (min-width: 80rem) {
+  [data-panel] .read-scene-box,
+  [data-panel] .chapter-note {
+    right: 24rem;
+  }
+  [data-panel] .scenes-invite {
+    right: calc(24rem + 1.25rem);
+  }
+}
+.read-scene {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: min(18rem, 34vh);
+}
+.read-scene-veil {
+  height: min(14rem, 26vh);
+}
+html[data-ai-art="off"] .read-scene-veil {
+  display: none;
+}
+.read-scene img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 100%;
+  mix-blend-mode: multiply;
+  opacity: 0;
+  transition: opacity 1.6s ease;
+  mask-image: linear-gradient(to top, #000 45%, transparent);
+}
+.read-scene img[data-on] {
+  opacity: 0.42;
+}
+/* on dark paper the sketch turns to chalk: its paper drops away, its lines
+ * light */
+[data-theme="ink"] .read-scene img,
+[data-theme="ink"] .scene-peek,
+[data-theme="ink"] .atlas-sketch[data-band] img {
+  mix-blend-mode: screen;
+  filter: invert(1) hue-rotate(180deg) saturate(0.6) brightness(0.8);
+}
+html[data-ai-art="off"] .read-scene {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .read-scene img {
+    transition: none;
+  }
+}
+
+/* The player sits in the chapter's footer bar while painted scenes run along
+   the page (read-along.tsx): the chapter arrows and "In this chapter" keep
+   only their icons to give it room, their words still read out. */
+html[data-player-docked] .chapter-nav-label,
+html[data-player-docked] .panel-toggle-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

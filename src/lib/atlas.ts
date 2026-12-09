@@ -5,6 +5,36 @@
  * only; the page hands it to the map.
  */
 import "server-only";
+import landscapes from "../../data/atlas/landscapes.json";
+
+/** The land around a place and what stands there (data/atlas/landscapes.json). */
+export function land(id: string): {
+  land?: Landscape;
+  settlement?: Settlement;
+} {
+  const e = (
+    landscapes.places as Record<
+      string,
+      { land: Landscape } & Partial<Settlement>
+    >
+  )[id];
+  if (!e) return {};
+  return {
+    land: e.land,
+    settlement: e.size && { size: e.size, region: e.region },
+  };
+}
+
+/** The place sketches there are to show (the stand-in medallions,
+ * placeholder-place-*), by kind: the Atlas stands them in its paper scene. */
+export function atlasSketches(): Record<string, string> {
+  return Object.fromEntries(
+    PLACEHOLDER_KINDS.filter((k) => k.startsWith("place-")).flatMap((k) => {
+      const id = standIn(k);
+      return id ? [[k, id]] : [];
+    }),
+  );
+}
 import { swapPart } from "@/components/myrtle/art-swap";
 import { getPortrait } from "@/lib/art";
 import { isVisible } from "@/lib/content/load";
@@ -20,7 +50,11 @@ import type {
   AtlasPlace,
   AtlasPower,
   AtlasWorldEvent,
+  Landscape,
+  Settlement,
 } from "@/components/atlas/types";
+import { standIn } from "@/lib/art";
+import { PLACEHOLDER_KINDS } from "@/lib/content/schema";
 import { formatYears } from "@/lib/world-events";
 import { visiblePath } from "@/lib/content/paths";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
@@ -36,6 +70,7 @@ export function atlasPlaces(): AtlasPlace[] {
     .map((p) => ({
       id: p.id,
       kind: "place" as const,
+      ...land(p.id),
       name: p.name,
       summary: p.summary,
       say: p.say,

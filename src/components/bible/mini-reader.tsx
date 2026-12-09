@@ -31,13 +31,20 @@ import {
   type MiniChapter,
   type MiniClaim,
   type MiniContext,
+  type MiniVoices,
   type MiniHandoff,
   mapFollowOn,
+  MINI_SCENE,
+  type MiniScene,
   setMapFollow,
 } from "@/lib/mini-reader";
 import { startedListening } from "@/lib/listen-tour";
-import { readTranslation } from "@/lib/translation";
-import { readMix } from "./sound-mix";
+import {
+  applyTranslation,
+  readTranslation,
+  subscribeTranslation,
+} from "@/lib/translation";
+import { SoundMix, readMix, saveMix, type Mix } from "./sound-mix";
 import { useSoundBed } from "./sound-bed";
 import { AtlasPops } from "./atlas-pops";
 import { MiniContextPanel } from "./mini-context";
@@ -83,11 +90,19 @@ export function MiniReader() {
   // the music and the sound of the scene carry on under the reading, taken
   // up from the chapter page without a break (sound-bed.ts keeps the tracks)
   const beds = chapter?.beds ?? [];
-  const [mix] = useState(() =>
+  const [mix, setMix] = useState<Mix>(() =>
     typeof window === "undefined"
       ? { voice: 1, music: 0.7, sound: 1 }
       : readMix(),
   );
+  // the mixer in the player (Rob, 2026-12-08: "the mini player needs to have
+  // ambiance controls"), kept with the chapter page's
+  function setLevel(layer: keyof Mix, v: number) {
+    const m = { ...mix, [layer]: v };
+    setMix(m);
+    saveMix(m);
+    if (layer === "voice" && el.current) el.current.volume = v;
+  }
   const music = useSoundBed({
     kind: "music",
     beds: beds.filter((b) => b.clip.kind === "music"),
@@ -200,6 +215,24 @@ export function MiniReader() {
     };
   }, []);
 
+  // BSB or KJV, one setting for the site: switched here or anywhere else,
+  // the reading changes to it at the verse it was on (Rob, 2026-12-08:
+  // "both the new one and the site wide one")
+  const onTranslation = useEffectEvent(async () => {
+    const t = readTranslation();
+    if (!chapter || chapter.version === t) return;
+    const c = await fetchChapter(t, chapter.href);
+    if (!c) return;
+    const at =
+      c.audio.verses.find((x) => x.v === verse?.v)?.start ??
+      c.audio.verses[0]?.start ??
+      c.audio.start ??
+      0;
+    setText(undefined);
+    load(c, at, undefined, playing);
+  });
+  useEffect(() => subscribeTranslation(() => void onTranslation()), []);
+
   /** The chapter's reading is over: the next, with autoplay on. */
   const ended = useEffectEvent(async () => {
     const k = part.current + 1;
@@ -286,9 +319,11 @@ export function MiniReader() {
     };
   }, [chapter]);
 
-  // the chapter's words, when opened
+  // the chapter's words, when opened, or read on the Atlas (its watch mode
+  // shows the verse as a subtitle)
+  const wantText = open || (playing && pathOnAtlas(path));
   useEffect(() => {
-    if (!open || !chapter || text) return;
+    if (!wantText || !chapter || text) return;
     let gone = false;
     void fetch(
       `/api/verses/${chapter.version.toLowerCase()}/${chapter.book}/${chapter.chapter}`,
@@ -298,7 +333,44 @@ export function MiniReader() {
     return () => {
       gone = true;
     };
-  }, [open, chapter, text]);
+  }, [wantText, chapter, text]);
+  // and who says what in it, for the speaker beside the verse
+  const voicesKey =
+    wantText && chapter
+      ? `${chapter.version.toLowerCase()}/${chapter.book}/${chapter.chapter}`
+      : undefined;
+  const [voices, setVoices] = useState<{ key: string; v?: MiniVoices }>();
+  useEffect(() => {
+    if (!voicesKey || voices?.key === voicesKey) return;
+    let gone = false;
+    void fetch(`/api/voices/${voicesKey}`)
+      .then((r) => (r.ok ? (r.json() as Promise<MiniVoices>) : undefined))
+      .then((v) => !gone && setVoices({ key: voicesKey, v }));
+    return () => {
+      gone = true;
+    };
+  }, [voicesKey, voices?.key]);
+  const vo = voices?.key === voicesKey ? voices?.v : undefined;
+  const said = (() => {
+    // the verse's speaker for the whole verse: the one speaking now, else
+    // the last to have spoken in it, else the first who will
+    const ranges = (verse && vo?.speech[verse.v]) || [];
+    const at = verse?.words.findLast((w) => w[2] <= now + 1)?.[0] ?? -1;
+    const now_ = ranges.find((r) => at >= r.start && at < r.end);
+    const s = now_ ?? ranges.findLast((r) => r.end <= at) ?? ranges.at(0);
+    const known = s?.who ? vo?.speakers[s.who] : undefined;
+    const name = s?.speaker ?? known?.name;
+    if (!s || !name) return "";
+    const voice: NonNullable<MiniScene["voice"]> = {
+      name,
+      kind: known?.kind ?? "person",
+      ...(known?.portrait && { portrait: known.portrait }),
+      ...((s.divine || known?.divine) && { divine: true }),
+      ...(s.who === "lord" && { god: true }),
+      ...(s === now_ && { speaking: true }),
+    };
+    return JSON.stringify(voice);
+  })();
 
   // what the chapter touches, ready for when it is asked for
   const ctxKey = chapter && `${chapter.book}/${chapter.chapter}`;
@@ -315,7 +387,7 @@ export function MiniReader() {
 
   // on the Atlas the map follows the reading: to the places each verse
   // names, once each time they change
-  const onAtlas = path.startsWith("/atlas");
+  const onAtlas = pathOnAtlas(path);
   const [follow, setFollow] = useState(() =>
     typeof window === "undefined" ? true : mapFollowOn(),
   );
@@ -340,6 +412,96 @@ export function MiniReader() {
     eraSent.current = ctxKey ?? "";
     window.dispatchEvent(new CustomEvent(MINI_ERA, { detail: era }));
   }, [onAtlas, follow, ctx?.eraId, ctxKey]);
+  // and takes on the scene: the sound of it playing now, as weather (what
+  // of it shows is the waves menu's, lib/scene-look.ts)
+  const v = verse?.v ?? 0;
+  const clip = playing
+    ? (beds.find((b) => b.clip.kind === "sound" && b.from <= v && v <= b.to)
+        ?.clip.id ?? null)
+    : null;
+  const sceneOn = onAtlas && follow && playing;
+  const chapterPlaces =
+    onAtlas && follow
+      ? [...new Set(ctx?.places.flatMap((p) => (p.place ? [p.place] : [])))]
+          .sort()
+          .join(" ")
+      : "";
+  const line = sceneOn ? text?.[String(v)] : undefined;
+  const spoken = line
+    ? vo?.speech[v]?.map(({ start, end, divine }) => ({
+        start,
+        end,
+        ...(divine && { divine: true }),
+      }))
+    : undefined;
+  const spokenKey = JSON.stringify(spoken ?? null);
+  const swell = !!line && playing;
+  // the word being read, frame by frame: the audio's own clock ticks
+  // about four times a second, which skipped the short words (Rob,
+  // 2026-12-08: "the short words are not scaling"). Set only when it changes.
+  const [wordNow, setWordKey] = useState("");
+  const wordKey = swell ? wordNow : "";
+  const wordAt = useEffectEvent(() => {
+    const a = el.current;
+    const p = pieces[part.current];
+    if (!a || !p) return "";
+    const t = p.at + a.currentTime * 1000 - p.start;
+    const vs = verses.findLast((x) => x.start <= t + 1);
+    // a little early, as the eye expects the word with the sound
+    const w = vs?.words.find((w) => w[2] <= t + 40 && t + 40 < w[3]);
+    return w && vs?.v === v ? `${w[0]}-${w[1]}` : "";
+  });
+  useEffect(() => {
+    if (!swell) return;
+    let raf = 0;
+    // each word holds at least 120ms, or the shortest ("of", "to") were
+    // gone before they could swell; the next one catches up at once
+    let shown = "";
+    let since = 0;
+    const loop = (t: number) => {
+      const w = wordAt();
+      if (w !== shown && (t - since >= 120 || !shown)) {
+        shown = w;
+        since = t;
+        setWordKey(w);
+      }
+      raf = requestAnimationFrame(loop);
+    };
+    raf = requestAnimationFrame(loop);
+    return () => cancelAnimationFrame(raf);
+  }, [swell]);
+  useEffect(() => {
+    if (!onAtlas) return;
+    const detail: MiniScene = {
+      on: sceneOn,
+      clip: sceneOn ? clip : null,
+      places: chapterPlaces ? chapterPlaces.split(" ") : [],
+      line: line
+        ? {
+            v,
+            text: line,
+            speech: spoken,
+            ...(wordKey && {
+              word: wordKey.split("-").map(Number) as [number, number],
+            }),
+          }
+        : undefined,
+      voice: sceneOn && said ? JSON.parse(said) : undefined,
+    };
+    window.dispatchEvent(new CustomEvent(MINI_SCENE, { detail }));
+    // spoken is read through spokenKey, its value; the word through wordKey
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [
+    onAtlas,
+    sceneOn,
+    clip,
+    chapterPlaces,
+    line,
+    v,
+    said,
+    spokenKey,
+    wordKey,
+  ]);
   // a new chapter, or coming back to the Atlas: go to the places again
   useEffect(() => {
     sent.current = "";
@@ -412,11 +574,59 @@ export function MiniReader() {
           playing={playing}
         />
       )}
+      {onAtlas && (
+        // the Atlas's Watch mode hides the player above; this one sits in
+        // the bottom letterbox instead (Rob, 2026-12-08: "the letterbox
+        // needs a player probably in the bottom center")
+        <div
+          role="region"
+          aria-label={`Reading aloud: ${chapter.label}`}
+          className="cinema-show pointer-events-none fixed inset-x-0 bottom-0 z-50 h-[9vh] items-center justify-center font-ui text-white"
+        >
+          <div className="pointer-events-auto flex items-center gap-1">
+            <CinemaButton label="The verse before" onClick={() => step(-1)}>
+              <SkipBack aria-hidden className="size-4" />
+            </CinemaButton>
+            <button
+              type="button"
+              onClick={toggle}
+              aria-label={playing ? "Pause the reading" : "Play the reading"}
+              className="grid size-10 shrink-0 place-items-center rounded-full bg-white text-[oklch(0.14_0.005_60)] hover:bg-white/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              {playing ? (
+                <Pause aria-hidden className="size-4" />
+              ) : (
+                <Play aria-hidden className="size-4 translate-x-px" />
+              )}
+            </button>
+            <CinemaButton label="The next verse" onClick={() => step(1)}>
+              <SkipForward aria-hidden className="size-4" />
+            </CinemaButton>
+            <div className="ml-3 w-[min(16rem,40vw)]">
+              <p className="flex justify-between gap-3 text-[0.6875rem] tracking-[0.08em] text-white/60">
+                <span className="truncate">{chapter.label}</span>
+                <span className="shrink-0">
+                  {failed ? "Wouldn’t play" : `Verse ${verse?.v ?? 1}`}
+                </span>
+              </p>
+              <span
+                aria-hidden
+                className="mt-1.5 block h-0.5 overflow-hidden rounded-full bg-white/20"
+              >
+                <span
+                  className="block h-full bg-white/80 transition-[width] duration-300 ease-linear"
+                  style={{ width: `${progress * 100}%` }}
+                />
+              </span>
+            </div>
+          </div>
+        </div>
+      )}
       <div
         role="region"
         aria-label={`Reading aloud: ${chapter.label}`}
         className={cn(
-          "fixed inset-x-3 bottom-3 z-40 font-ui transition-[opacity,translate] duration-300 sm:inset-x-auto sm:right-5 sm:bottom-5 sm:w-[24rem] starting:translate-y-2 starting:opacity-0",
+          "cinema-hide fixed inset-x-3 bottom-3 z-40 font-ui transition-[opacity,translate] duration-300 sm:inset-x-auto sm:right-5 sm:bottom-5 sm:w-[24rem] starting:translate-y-2 starting:opacity-0",
           // the Atlas keeps its era timeline along the bottom, unless folded
           path.startsWith("/atlas") &&
             "bottom-32 sm:bottom-28 [html[data-eras-folded]_&]:bottom-16 sm:[html[data-eras-folded]_&]:bottom-5",
@@ -451,6 +661,29 @@ export function MiniReader() {
                   {name}
                 </button>
               ))}
+              <div
+                role="radiogroup"
+                aria-label="Bible text"
+                className="mb-1.5 ml-auto inline-flex items-center rounded-full border border-rule p-0.5"
+              >
+                {(["BSB", "KJV"] as const).map((t) => (
+                  <button
+                    key={t}
+                    type="button"
+                    role="radio"
+                    aria-checked={chapter.version === t}
+                    onClick={() => applyTranslation(t)}
+                    className={cn(
+                      "rounded-full px-2 py-0.5 text-[0.6875rem] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-focus",
+                      chapter.version === t
+                        ? "bg-surface-sunken text-ink"
+                        : "text-ink-muted hover:text-ink",
+                    )}
+                  >
+                    {t}
+                  </button>
+                ))}
+              </div>
             </div>
           )}
           {open && tab === "context" && (
@@ -569,6 +802,22 @@ export function MiniReader() {
             >
               <BookOpenText aria-hidden className="size-4" />
             </Link>
+            {(beds.length > 0 || (onAtlas && follow)) && (
+              <SoundMix
+                id="mini-sound-mix"
+                look={
+                  onAtlas && follow
+                    ? { weather: true, scenes: true }
+                    : undefined
+                }
+                end
+                className="max-sm:hidden"
+                mix={mix}
+                onLevel={setLevel}
+                music={beds.some((b) => b.clip.kind === "music")}
+                sound={beds.some((b) => b.clip.kind === "sound")}
+              />
+            )}
             <MiniButton label="Stop the reading" onClick={() => stop()}>
               <X aria-hidden className="size-4" />
             </MiniButton>
@@ -600,3 +849,27 @@ function MiniButton({
     </button>
   );
 }
+
+function CinemaButton({
+  label,
+  onClick,
+  children,
+}: {
+  label: string;
+  onClick: () => void;
+  children: React.ReactNode;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-label={label}
+      title={label}
+      className="grid size-9 shrink-0 place-items-center rounded-full text-white/60 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-white"
+    >
+      {children}
+    </button>
+  );
+}
+
+const pathOnAtlas = (path: string) => path.startsWith("/atlas");

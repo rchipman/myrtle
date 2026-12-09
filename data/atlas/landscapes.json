@@ -1,0 +1,593 @@
+{
+  "$comment": "The land around each place and what stands there, for the paper scene at the foot of the Atlas while a chapter is read aloud (components/atlas/map-land.tsx). land: sea, coast, river, spring, plain, hills, mountain or wilderness. size, for a settlement: camp, small, medium or large. region, where it is not the Levant: egyptian, mesopotamian or greco-roman (a Levant town turns Greco-Roman in the eras of Jesus and the early church). Rob, 2026-12-08: cities era and size appropriate, from the place sketches we already made.",
+  "places": {
+    "achor-valley": {
+      "land": "plain"
+    },
+    "achzib": {
+      "land": "hills",
+      "size": "small"
+    },
+    "admah": {
+      "land": "wilderness",
+      "size": "small"
+    },
+    "adullam": {
+      "land": "hills",
+      "size": "small"
+    },
+    "ahava": {
+      "land": "river",
+      "region": "mesopotamian"
+    },
+    "ai": {
+      "land": "hills",
+      "size": "small"
+    },
+    "aijalon": {
+      "land": "plain"
+    },
+    "ammon": {
+      "land": "hills"
+    },
+    "anathoth": {
+      "land": "hills",
+      "size": "small"
+    },
+    "aphek": {
+      "land": "plain",
+      "size": "small"
+    },
+    "arnon": {
+      "land": "river"
+    },
+    "ashdod": {
+      "land": "plain",
+      "size": "medium"
+    },
+    "ashkelon": {
+      "land": "coast",
+      "size": "medium"
+    },
+    "assyria": {
+      "land": "river",
+      "region": "mesopotamian"
+    },
+    "babel": {
+      "land": "river",
+      "size": "large",
+      "region": "mesopotamian"
+    },
+    "babylon": {
+      "land": "river",
+      "size": "large",
+      "region": "mesopotamian"
+    },
+    "bashan": {
+      "land": "hills"
+    },
+    "beersheba": {
+      "land": "plain",
+      "size": "medium"
+    },
+    "beth-aven": {
+      "land": "hills",
+      "size": "small"
+    },
+    "beth-shean": {
+      "land": "plain",
+      "size": "medium"
+    },
+    "beth-shemesh": {
+      "land": "hills",
+      "size": "small"
+    },
+    "bethany": {
+      "land": "hills",
+      "size": "small"
+    },
+    "bethel": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "bethlehem": {
+      "land": "hills",
+      "size": "small"
+    },
+    "bethphage": {
+      "land": "hills",
+      "size": "small"
+    },
+    "bethsaida": {
+      "land": "coast",
+      "size": "small"
+    },
+    "caesarea-philippi": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "cana": {
+      "land": "hills",
+      "size": "small"
+    },
+    "canaan": {
+      "land": "hills"
+    },
+    "capernaum": {
+      "land": "coast",
+      "size": "medium"
+    },
+    "carchemish": {
+      "land": "river",
+      "size": "medium",
+      "region": "mesopotamian"
+    },
+    "carmel": {
+      "land": "hills",
+      "size": "small"
+    },
+    "chebar": {
+      "land": "river",
+      "region": "mesopotamian"
+    },
+    "cherith": {
+      "land": "spring"
+    },
+    "chorazin": {
+      "land": "hills",
+      "size": "small"
+    },
+    "corinth": {
+      "land": "coast",
+      "size": "large",
+      "region": "greco-roman"
+    },
+    "damascus": {
+      "land": "plain",
+      "size": "large"
+    },
+    "dan": {
+      "land": "mountain",
+      "size": "medium"
+    },
+    "debir": {
+      "land": "hills",
+      "size": "small"
+    },
+    "dothan": {
+      "land": "hills",
+      "size": "small"
+    },
+    "ebenezer": {
+      "land": "hills",
+      "size": "camp"
+    },
+    "ecbatana": {
+      "land": "mountain",
+      "size": "large",
+      "region": "mesopotamian"
+    },
+    "eden": {
+      "land": "river"
+    },
+    "edom": {
+      "land": "mountain"
+    },
+    "egypt": {
+      "land": "river",
+      "region": "egyptian"
+    },
+    "ekron": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "elah-valley": {
+      "land": "plain"
+    },
+    "elim": {
+      "land": "spring",
+      "size": "camp"
+    },
+    "emmaus": {
+      "land": "hills",
+      "size": "small"
+    },
+    "en-dor": {
+      "land": "plain",
+      "size": "small"
+    },
+    "engedi": {
+      "land": "spring"
+    },
+    "etham": {
+      "land": "wilderness",
+      "size": "camp"
+    },
+    "ezion-geber": {
+      "land": "coast",
+      "size": "small"
+    },
+    "galilee": {
+      "land": "hills"
+    },
+    "gath": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "gaza": {
+      "land": "coast",
+      "size": "medium"
+    },
+    "gethsemane": {
+      "land": "hills"
+    },
+    "gezer": {
+      "land": "plain",
+      "size": "medium"
+    },
+    "gibeah": {
+      "land": "hills",
+      "size": "small"
+    },
+    "gibeon": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "gihon": {
+      "land": "spring"
+    },
+    "gilead": {
+      "land": "hills"
+    },
+    "gilgal": {
+      "land": "wilderness",
+      "size": "camp"
+    },
+    "golgotha": {
+      "land": "hills"
+    },
+    "hamath": {
+      "land": "river",
+      "size": "medium"
+    },
+    "haran": {
+      "land": "river",
+      "size": "medium",
+      "region": "mesopotamian"
+    },
+    "hazeroth": {
+      "land": "wilderness",
+      "size": "camp"
+    },
+    "hazor": {
+      "land": "plain",
+      "size": "large"
+    },
+    "hebron": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "heshbon": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "jabesh": {
+      "land": "hills",
+      "size": "small"
+    },
+    "jacobs-well": {
+      "land": "spring"
+    },
+    "jericho": {
+      "land": "spring",
+      "size": "medium"
+    },
+    "jerusalem": {
+      "land": "hills",
+      "size": "large"
+    },
+    "jerusalem-temple": {
+      "land": "hills",
+      "size": "large"
+    },
+    "jezreel": {
+      "land": "plain",
+      "size": "medium"
+    },
+    "joppa": {
+      "land": "coast",
+      "size": "medium"
+    },
+    "jordan-river": {
+      "land": "river"
+    },
+    "kadesh": {
+      "land": "spring",
+      "size": "camp"
+    },
+    "keilah": {
+      "land": "hills",
+      "size": "small"
+    },
+    "kibroth-hattaavah": {
+      "land": "wilderness",
+      "size": "camp"
+    },
+    "kidron-valley": {
+      "land": "hills"
+    },
+    "kiriath-jearim": {
+      "land": "hills",
+      "size": "small"
+    },
+    "kishon": {
+      "land": "river"
+    },
+    "lachish": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "lebanon": {
+      "land": "mountain"
+    },
+    "libnah": {
+      "land": "hills",
+      "size": "small"
+    },
+    "magog": {
+      "land": "mountain"
+    },
+    "mahanaim": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "makkedah": {
+      "land": "hills",
+      "size": "small"
+    },
+    "marah": {
+      "land": "wilderness"
+    },
+    "mareshah": {
+      "land": "hills",
+      "size": "small"
+    },
+    "media": {
+      "land": "mountain"
+    },
+    "megiddo": {
+      "land": "plain",
+      "size": "medium"
+    },
+    "michmash": {
+      "land": "hills",
+      "size": "small"
+    },
+    "midian": {
+      "land": "wilderness"
+    },
+    "mizpah": {
+      "land": "hills",
+      "size": "small"
+    },
+    "moab": {
+      "land": "hills"
+    },
+    "moresheth": {
+      "land": "hills",
+      "size": "small"
+    },
+    "moriah": {
+      "land": "mountain"
+    },
+    "mount-carmel": {
+      "land": "mountain"
+    },
+    "mount-ebal": {
+      "land": "mountain"
+    },
+    "mount-gerizim": {
+      "land": "mountain"
+    },
+    "mount-gilboa": {
+      "land": "mountain"
+    },
+    "mount-hermon": {
+      "land": "mountain"
+    },
+    "mount-hor": {
+      "land": "mountain"
+    },
+    "mount-nebo": {
+      "land": "mountain"
+    },
+    "mount-of-olives": {
+      "land": "mountain"
+    },
+    "mount-sinai": {
+      "land": "mountain"
+    },
+    "mount-tabor": {
+      "land": "mountain"
+    },
+    "nain": {
+      "land": "plain",
+      "size": "small"
+    },
+    "nazareth": {
+      "land": "hills",
+      "size": "small"
+    },
+    "nineveh": {
+      "land": "river",
+      "size": "large",
+      "region": "mesopotamian"
+    },
+    "nob": {
+      "land": "hills",
+      "size": "small"
+    },
+    "ono": {
+      "land": "plain",
+      "size": "small"
+    },
+    "ophrah": {
+      "land": "hills",
+      "size": "small"
+    },
+    "persia": {
+      "land": "mountain"
+    },
+    "pi-hahiroth": {
+      "land": "sea",
+      "size": "camp"
+    },
+    "pool-of-bethesda": {
+      "land": "spring"
+    },
+    "pool-of-siloam": {
+      "land": "spring"
+    },
+    "ramah": {
+      "land": "hills",
+      "size": "small"
+    },
+    "rameses": {
+      "land": "river",
+      "size": "large",
+      "region": "egyptian"
+    },
+    "ramoth-gilead": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "red-sea": {
+      "land": "sea"
+    },
+    "rephidim": {
+      "land": "wilderness",
+      "size": "camp"
+    },
+    "riblah": {
+      "land": "river",
+      "size": "small"
+    },
+    "rome": {
+      "land": "hills",
+      "size": "large",
+      "region": "greco-roman"
+    },
+    "samaria": {
+      "land": "hills",
+      "size": "large"
+    },
+    "sea-of-galilee": {
+      "land": "sea"
+    },
+    "sheba": {
+      "land": "wilderness"
+    },
+    "shechem": {
+      "land": "mountain",
+      "size": "medium"
+    },
+    "shiloh": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "shinar": {
+      "land": "plain",
+      "region": "mesopotamian"
+    },
+    "shittim": {
+      "land": "wilderness",
+      "size": "camp"
+    },
+    "shunem": {
+      "land": "plain",
+      "size": "small"
+    },
+    "sidon": {
+      "land": "coast",
+      "size": "medium"
+    },
+    "sodom": {
+      "land": "wilderness",
+      "size": "medium"
+    },
+    "succoth-exod-12-37": {
+      "land": "wilderness",
+      "size": "camp",
+      "region": "egyptian"
+    },
+    "susa": {
+      "land": "plain",
+      "size": "large",
+      "region": "mesopotamian"
+    },
+    "tahpanhes": {
+      "land": "river",
+      "size": "medium",
+      "region": "egyptian"
+    },
+    "tarshish": {
+      "land": "sea"
+    },
+    "tekoa": {
+      "land": "wilderness",
+      "size": "small"
+    },
+    "tel-abib": {
+      "land": "river",
+      "size": "small",
+      "region": "mesopotamian"
+    },
+    "timnath-heres": {
+      "land": "hills",
+      "size": "small"
+    },
+    "tirzah": {
+      "land": "hills",
+      "size": "medium"
+    },
+    "tyre": {
+      "land": "coast",
+      "size": "large"
+    },
+    "ur": {
+      "land": "river",
+      "size": "large",
+      "region": "mesopotamian"
+    },
+    "uz": {
+      "land": "wilderness"
+    },
+    "water-gate": {
+      "land": "hills"
+    },
+    "zarephath": {
+      "land": "coast",
+      "size": "small"
+    },
+    "zeboiim": {
+      "land": "wilderness",
+      "size": "small"
+    },
+    "ziklag": {
+      "land": "hills",
+      "size": "small"
+    },
+    "zion": {
+      "land": "hills",
+      "size": "large"
+    },
+    "ziph": {
+      "land": "wilderness",
+      "size": "small"
+    },
+    "zorah": {
+      "land": "hills",
+      "size": "small"
+    }
+  }
+}

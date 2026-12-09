@@ -159,16 +159,21 @@ export function removeBookLayers(m: MlMap) {
     if (m.getSource(id)) m.removeSource(id);
 }
 
-/** Shows one chapter: its places and events bright, what came before faint. */
-export function showChapter(m: MlMap, chapter: number) {
+/** Shows one chapter: its places and events bright, what came before faint.
+ * Places in `hidden` are left off: drawn instead as medallions over the map
+ * while the reading names them (chapter-map.tsx). */
+export function showChapter(m: MlMap, chapter: number, hidden: string[] = []) {
+  const now: ExpressionSpecification = hidden.length
+    ? ["all", named(chapter), ["!", ["in", ["get", "id"], ["literal", hidden]]]]
+    : named(chapter);
   if (!m.getLayer("book-now")) return;
   m.setFilter("book-past", [
     "all",
     ["<", ["get", "first"], chapter],
     ["!", named(chapter)],
   ]);
-  m.setFilter("book-now", named(chapter));
-  m.setFilter("book-now-label", named(chapter));
+  m.setFilter("book-now", now);
+  m.setFilter("book-now-label", now);
   m.setFilter("book-events", ["<=", ["get", "chapter"], chapter]);
   m.setPaintProperty("book-events", "circle-stroke-opacity", [
     "case",

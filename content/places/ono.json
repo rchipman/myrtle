@@ -29,5 +29,11 @@
     "people": ["nehemiah", "sanballat", "geshem"],
     "places": ["jerusalem"]
   },
+  "location": {
+    "lat": 32.027222,
+    "lon": 34.868056,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

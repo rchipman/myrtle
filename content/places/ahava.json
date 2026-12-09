@@ -35,5 +35,11 @@
     "people": ["ezra"],
     "places": ["babylon"]
   },
+  "location": {
+    "lat": 32.543333,
+    "lon": 44.422222,
+    "confidence": "likely",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

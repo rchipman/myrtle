@@ -3,6 +3,11 @@ import { createElement } from "react";
 import { getPortrait, portraitSrc, standIn } from "@/lib/art";
 import { PLACEHOLDER_KINDS, type PlaceholderKind } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
+import {
+  DIVINE_IDS,
+  DivineSeal,
+  divineRing,
+} from "@/components/myrtle/divine-seal";
 import { canonEmblem, themeEmblem } from "@/lib/theme-emblems";
 import {
   Amphora,
@@ -66,6 +71,8 @@ export function Portrait({
       />
     );
   const ringWidth = !ring ? 0 : Math.max(1.5, Math.round(size * 0.035));
+  // Jesus: the gold ring and the myrtle flower, always (divine-seal.tsx)
+  const divine = DIVINE_IDS.has(id);
   return (
     <span
       className={cn("relative inline-block shrink-0 rounded-full", className)}
@@ -78,8 +85,9 @@ export function Portrait({
           : size,
         padding: ringWidth,
         background: "var(--medallion-canvas)",
-        boxShadow:
-          accentRing && !locked
+        boxShadow: divine
+          ? `0 0 0 ${divineRing(size)}px var(--speech)`
+          : accentRing && !locked
             ? `0 0 0 ${Math.max(1.5, size * 0.03)}px ${asset.accent}`
             : undefined,
       }}
@@ -100,6 +108,7 @@ export function Portrait({
       />
       <SketchTwin asset={asset} size={size} locked={locked} inset={ringWidth} />
       <KindIcon id={id} kind={kind ?? asset.kind} size={size} />
+      {divine && <DivineSeal size={size} />}
     </span>
   );
 }

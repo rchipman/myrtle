@@ -18,6 +18,7 @@ import { useRouter } from "next/navigation";
 import { BookOpenCheck, Headphones, X } from "lucide-react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import { cn } from "@/lib/cn";
+import { NoteToast } from "@/components/progress/celebration";
 import {
   CHAPTER_FINISHED,
   IDLE_MS,
@@ -186,7 +187,28 @@ export function ChapterFinish({
   return (
     <>
       <div ref={end} aria-hidden className="h-px" />
-      {finish && (
+      {finish && !finish.fresh && finish.offer.length === 0 ? (
+        // heard or read again: no award, a quiet word in the corner
+        <div
+          aria-live="polite"
+          className="chapter-note pointer-events-none fixed inset-x-0 bottom-14 z-50 flex justify-center p-4 sm:justify-end sm:p-6"
+        >
+          <NoteToast
+            icon={Icon}
+            overline={finish.how === "listened" ? "Heard again" : "Read again"}
+            title={title}
+            action={
+              finish.ask
+                ? {
+                    label: "Try a question",
+                    onClick: () => window.dispatchEvent(new Event(OPEN_CHECK)),
+                  }
+                : undefined
+            }
+            onGone={() => setFinish(null)}
+          />
+        </div>
+      ) : finish ? (
         <div
           role="region"
           aria-label={`${title} finished`}
@@ -292,7 +314,7 @@ export function ChapterFinish({
             )}
           </div>
         </div>
-      )}
+      ) : null}
     </>
   );
 }

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { BookOpenCheck, Check, Headphones } from "lucide-react";
 import { Bookmark } from "@/components/myrtle/bookmark";
 import { Button } from "@/components/myrtle/button";
+import { Flower } from "@/components/myrtle/brand";
 import { Reflection } from "@/components/path/session-parts";
 import { useProgress } from "@/lib/progress/hooks";
 import {
@@ -92,18 +93,43 @@ export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
     arc && arcDone && (p.chapter === arc.to || !notes.has(arcKey));
 
   return (
-    <section aria-label={`Reading ${p.name}`} className="mt-10">
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-        <Button
-          type="button"
-          variant={here ? "secondary" : "primary"}
-          aria-pressed={here}
-          onClick={() => markChapter(p.book, p.chapter, !here)}
-        >
-          {here && <Check aria-hidden className="size-4" strokeWidth={2.5} />}
-          {here ? `${title} read` : `Mark ${title} read`}
-        </Button>
-        <p className="type-ui-caption text-ink-muted tabular-nums">
+    <section aria-label={`Reading ${p.name}`} className="mt-14">
+      {/* the end of the text, then one card for where the reader stands
+          (Rob, 2026-12-08: "that whole bottom section ... looks just tacked
+          on") */}
+      <div aria-hidden className="flex items-center gap-4">
+        <span className="h-px flex-1 bg-rule" />
+        <svg viewBox="-27 -27 54 54" className="size-5">
+          <Flower />
+        </svg>
+        <span className="h-px flex-1 bg-rule" />
+      </div>
+      <div className={cn(CARD, "mt-8 font-ui")}>
+        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-4">
+          <div className="min-w-0">
+            <p className="type-ui-overline text-ink-muted">
+              End of the chapter
+            </p>
+            <p className="mt-1 font-reading text-xl leading-tight">{title}</p>
+          </div>
+          <Button
+            type="button"
+            variant={here ? "secondary" : "primary"}
+            aria-pressed={here}
+            title={here ? "Tap to unmark" : undefined}
+            onClick={() => markChapter(p.book, p.chapter, !here)}
+          >
+            {here && <Check aria-hidden className="size-4" strokeWidth={2.5} />}
+            {here ? "Read" : `Mark ${title} read`}
+          </Button>
+        </div>
+        <BookStrip
+          chapters={p.chapters}
+          read={read}
+          here={p.chapter}
+          label={`${count} of ${p.chapters} chapters of ${p.name} read`}
+        />
+        <p className="mt-2 type-ui-caption text-ink-muted tabular-nums">
           {all
             ? p.chapters === 1
               ? `You've read ${p.name}.`
@@ -112,23 +138,25 @@ export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
           {!all && arc && !arcDone
             ? `, ${arcCount} of ${arcLen} in ${arc.title}.`
             : !all && "."}
-          {here && " Tap again to unmark."}
         </p>
+        {ways.size > 0 && (
+          <ul
+            aria-label={`Awards for ${title}`}
+            className="mt-4 flex flex-wrap gap-2 border-t border-rule pt-4"
+          >
+            {ways.has("listened") && (
+              <Award icon={<Headphones aria-hidden className="size-3.5" />}>
+                Listened
+              </Award>
+            )}
+            {ways.has("read") && (
+              <Award icon={<BookOpenCheck aria-hidden className="size-3.5" />}>
+                Read through
+              </Award>
+            )}
+          </ul>
+        )}
       </div>
-      {ways.size > 0 && (
-        <ul aria-label={`Awards for ${title}`} className="mt-3 flex gap-2">
-          {ways.has("listened") && (
-            <Award icon={<Headphones aria-hidden className="size-3.5" />}>
-              Listened
-            </Award>
-          )}
-          {ways.has("read") && (
-            <Award icon={<BookOpenCheck aria-hidden className="size-3.5" />}>
-              Read through
-            </Award>
-          )}
-        </ul>
-      )}
       {showArc && (
         <MarkCard
           overline={
@@ -217,7 +245,7 @@ function MarkCard(c: {
   todo: ReactNode;
 }) {
   return (
-    <div className={cn(CARD, "mt-6 flex gap-4 sm:gap-5")}>
+    <div className={cn(CARD, "mt-4 flex gap-4 sm:gap-5")}>
       <Bookmark
         size="md"
         label={c.label}
@@ -262,6 +290,52 @@ function TestLink({
     <Link href={`/read/${book}/test`} className={LINK}>
       {retake ? `Retake the ${name} test` : `Take the ${name} test`}
     </Link>
+  );
+}
+
+/**
+ * The book's chapters as a strip, read ones filled, this one marked: a
+ * segment each for a short book, one bar for a long one.
+ */
+function BookStrip({
+  chapters,
+  read,
+  here,
+  label,
+}: {
+  chapters: number;
+  read: Set<number>;
+  here: number;
+  label: string;
+}) {
+  if (chapters > 30) {
+    const share = read.size / chapters;
+    return (
+      <div
+        role="img"
+        aria-label={label}
+        className="mt-5 h-1.5 overflow-hidden rounded-full bg-surface-sunken"
+      >
+        <div
+          className="h-full rounded-full bg-(--gilt)"
+          style={{ width: `${share * 100}%` }}
+        />
+      </div>
+    );
+  }
+  return (
+    <div role="img" aria-label={label} className="mt-5 flex gap-1">
+      {Array.from({ length: chapters }, (_, i) => i + 1).map((c) => (
+        <span
+          key={c}
+          className={cn(
+            "h-1.5 flex-1 rounded-full",
+            read.has(c) ? "bg-(--gilt)" : "bg-surface-sunken",
+            c === here && "outline-2 outline-offset-2 outline-rule-strong",
+          )}
+        />
+      ))}
+    </div>
   );
 }
 

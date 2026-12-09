@@ -5,6 +5,7 @@ import {
   atlasMoments,
   atlasPlaces,
   atlasPowers,
+  atlasSketches,
   atlasWorldEvents,
 } from "@/lib/atlas";
 
@@ -29,6 +30,7 @@ export default function Page() {
       moments={atlasMoments()}
       events={atlasWorldEvents()}
       powers={atlasPowers()}
+      sketches={atlasSketches()}
     />
   );
 }

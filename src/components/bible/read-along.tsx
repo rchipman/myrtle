@@ -16,11 +16,12 @@
 import { useRouter } from "next/navigation";
 import { GodMark } from "@/components/myrtle/god-mark";
 import {
+  Ellipsis,
   ListEnd,
   Pause,
   Play,
-  SkipBack,
-  SkipForward,
+  ChevronLeft,
+  ChevronRight,
   Mic,
   Music,
   PanelRight,
@@ -36,6 +37,9 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
+import { createPortal } from "react-dom";
+import { useAiArt } from "@/lib/prefs";
+import { useSceneLook } from "@/lib/scene-look";
 import { Portrait } from "@/components/myrtle/portrait";
 import { SheetClose } from "@/components/myrtle/then-now-chip";
 import { cn } from "@/lib/cn";
@@ -49,6 +53,7 @@ import { claimFromMini, handToMini, stopMini } from "@/lib/mini-reader";
 import { PLAY_FROM } from "./verse-menu";
 import { useSoundBed, type Bed, type BedKind } from "./sound-bed";
 import { SoundMix, readMix, saveMix, type Mix } from "./sound-mix";
+import { READ_SCENE, type ReadScene } from "./reading-scene";
 import {
   AUTOPLAY_KEY,
   AUTOSTART_KEY,
@@ -62,6 +67,8 @@ import {
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
 const SPEEDS = [1, 1.25, 1.5, 0.85];
+/** The speeds slowest first, for the menu. */
+const ORDER = [3, 0, 1, 2];
 const FOCUS_KEY = "myrtle:read-focus";
 const PANEL_KEY = "myrtle:read-panel";
 /** How long a new piece of music names itself. */
@@ -128,7 +135,10 @@ export function ReadAlong({
   beds = [],
   bedCredits = [],
   bedStatus = "draft",
+  scenes = false,
 }: {
+  /** The page has painted scenes, for the waves menu's switch. */
+  scenes?: boolean;
   /** Draft until Rob has listened to this chapter's sounds in place. */
   bedStatus?: "draft" | "approved";
   /** Who made each sound under the reading, and its licence. */
@@ -340,6 +350,23 @@ export function ReadAlong({
     level: mix.sound,
   });
   const credited = bedCredits.filter((c) => mix[c.kind] > 0);
+  // the page's scene follows the reading (reading-scene.tsx): this player
+  // only speaks while it plays and as it stops, so the other translation's
+  // idle player stays quiet
+  const told = useRef(false);
+  useEffect(() => {
+    const on = playing || counting;
+    if (!on && !told.current) return;
+    told.current = on;
+    const clip = on
+      ? (soundBeds.find((b) => b.from <= bedVerse && bedVerse <= b.to)?.clip
+          .id ?? null)
+      : null;
+    const detail: ReadScene = { playing: on, verse: bedVerse, clip };
+    window.dispatchEvent(new CustomEvent(READ_SCENE, { detail }));
+    // soundBeds is made anew each render from beds, which do not change
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [playing, counting, bedVerse]);
   // a new piece of music names itself for a moment, beside the speaker's
   // chip (Rob, 2026-12-08: "when music changes ... say what it is and who
   // wrote it and when"); the last stays while it fades out
@@ -394,6 +421,23 @@ export function ReadAlong({
     return () => text.removeAttribute("data-read-focus");
   }, [open, focusOn, prefix, audio.verses]);
 
+  // while painted scenes run along the foot of the page the controls sit in
+  // the chapter's footer bar, off the painting (Rob, 2026-12-08: "the player
+  // is taking away from the scenes ... move the player to the footer")
+  const look = useSceneLook();
+  const ai = useAiArt();
+  const [dock, setDock] = useState<HTMLElement | null>(null);
+  useEffect(() => {
+    setDock(document.getElementById("read-along-dock"));
+  }, []);
+  const docked = open && scenes && look.scenes && ai !== "off" && !!dock;
+  useEffect(() => {
+    if (!docked) return;
+    const root = document.documentElement;
+    root.setAttribute("data-player-docked", "");
+    return () => root.removeAttribute("data-player-docked");
+  }, [docked]);
+
   // the controls sit under the text's own column, not the window's middle:
   // it moves when the panel opens beside it
   const bar = useRef<HTMLDivElement>(null);
@@ -402,7 +446,7 @@ export function ReadAlong({
     const text = document
       .getElementById(`${prefix}-v${audio.verses[0]?.v ?? 1}`)
       ?.closest(".read-scripture");
-    if (!open || !box || !text) return;
+    if (!open || docked || !box || !text) return;
     const place = () => {
       const r = text.getBoundingClientRect();
       box.style.left = `${r.left}px`;
@@ -416,7 +460,7 @@ export function ReadAlong({
       watch.disconnect();
       window.removeEventListener("resize", place);
     };
-  }, [open, prefix, audio.verses]);
+  }, [open, docked, prefix, audio.verses]);
 
   /** Until when the reader's own scrolling holds the text still. */
   const handsOff = useRef(0);
@@ -764,8 +808,7 @@ export function ReadAlong({
     if (to) seek(to.start);
   }
 
-  function nextSpeed() {
-    const s = (speed + 1) % SPEEDS.length;
+  function setSpeedTo(s: number) {
     setSpeed(s);
     if (player.current) player.current.playbackRate = SPEEDS[s];
   }
@@ -830,6 +873,7 @@ export function ReadAlong({
   const minutes = Math.max(1, Math.round(audio.duration / 60000));
   /** Where in the chapter's reading, from its start. */
   const at = Math.max(0, now - from);
+  const done = to > from ? Math.min(1, at / (to - from)) : 0;
   return (
     <>
       {pieces.map((p, i) => {
@@ -873,169 +917,217 @@ export function ReadAlong({
           <span className="text-ink-muted">{minutes} min</span>
         </button>
       )}
-      {open && (
-        <div
-          role="region"
-          ref={bar}
-          aria-label="Chapter reading"
-          className="pointer-events-none fixed inset-x-0 bottom-20 z-40 flex justify-center px-3"
-        >
-          <div className="pointer-events-auto relative">
+      {open &&
+        (() => {
+          const controls = (
             <div
-              inert={left !== null}
-              className={cn(
-                "flex items-center gap-1 rounded-full border border-rule bg-surface-raised/95 py-1 pr-1.5 pl-1.5 font-ui shadow-raised backdrop-blur-sm",
-                // into a ring and back: the pill's sides close in to a circle
-                // its own height, its controls fading
-                "[clip-path:inset(-1rem_round_999px)] transition-[clip-path] duration-300 ease-out *:transition-opacity *:duration-200 motion-reduce:transition-none motion-reduce:*:transition-none",
-                left !== null &&
-                  "[clip-path:inset(0_calc(50%-1.4375rem)_round_999px)] *:opacity-0",
-                grow &&
-                  "starting:[clip-path:inset(0_calc(50%-1.4375rem)_round_999px)] *:starting:opacity-0",
-              )}
+              role="region"
+              ref={bar}
+              aria-label="Chapter reading"
+              className={
+                docked
+                  ? "min-w-0"
+                  : "pointer-events-none fixed inset-x-0 bottom-20 z-40 flex justify-center px-3"
+              }
             >
-              <IconButton label="Back a verse" onClick={() => step(-1)}>
-                <SkipBack className="size-4" />
-              </IconButton>
-              <IconButton
-                label={playing ? "Pause" : "Play"}
-                onClick={() => (playing ? player.current?.pause() : start())}
-                strong
-              >
-                {playing ? (
-                  <Pause className="size-4" />
-                ) : (
-                  <Play className="size-4" />
-                )}
-              </IconButton>
-              <IconButton label="Next verse" onClick={() => step(1)}>
-                <SkipForward className="size-4" />
-              </IconButton>
-              {failed ? (
-                <span className="px-2 type-ui-caption text-ink-muted">
-                  The reading did not load.
-                </span>
-              ) : (
-                <label className="flex items-center gap-2 px-2 type-ui-caption text-ink-muted tabular-nums">
-                  <span className="hidden sm:inline">{clock(at)}</span>
-                  <input
-                    type="range"
-                    min={from}
-                    max={to}
-                    step={1000}
-                    value={Math.min(Math.max(now, from), to)}
-                    onChange={(e) => {
-                      const ms = Number(e.target.value);
-                      setNow(ms);
-                      seek(ms);
-                    }}
-                    aria-label="Where in the chapter"
-                    aria-valuetext={`${clock(at)} of ${clock(audio.duration)}`}
-                    className="h-1 w-24 cursor-pointer accent-(--speech) sm:w-40"
-                  />
-                  <span>{clock(audio.duration)}</span>
-                </label>
-              )}
-              {beds.length > 0 && (
-                <SoundMix
-                  mix={mix}
-                  onLevel={setLevel}
-                  music={musicBeds.length > 0}
-                  sound={soundBeds.length > 0}
-                  draft={bedStatus === "draft"}
-                />
-              )}
-              <button
-                type="button"
-                onClick={togglePanel}
-                aria-pressed={panelOn}
-                title="Panel: turn to who and what the story is on as it is read"
-                className={cn(
-                  "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
-                  panelOn
-                    ? "bg-surface-sunken text-ink"
-                    : "text-ink-muted hover:bg-ink/5 hover:text-ink",
-                )}
-              >
-                <PanelRight aria-hidden className="size-4" />
-                <span className="sr-only">
-                  Let the side panel follow the reading
-                </span>
-              </button>
-              <button
-                type="button"
-                onClick={toggleFocus}
-                aria-pressed={focusOn}
-                title="Focus: keep the line being read in one place and fade the rest"
-                className={cn(
-                  "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
-                  focusOn
-                    ? "bg-surface-sunken text-ink"
-                    : "text-ink-muted hover:bg-ink/5 hover:text-ink",
-                )}
-              >
-                <TextCursorInput aria-hidden className="size-4" />
-                <span className="sr-only">Focus on the line being read</span>
-              </button>
-              {next && (
-                <button
-                  type="button"
-                  onClick={toggleAutoNext}
-                  aria-pressed={autoNext}
-                  title="Autoplay: play the next chapter when this one ends"
+              <div className="pointer-events-auto relative">
+                <div
+                  inert={left !== null}
                   className={cn(
-                    "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
-                    autoNext
-                      ? "bg-surface-sunken text-ink"
-                      : "text-ink-muted hover:bg-ink/5 hover:text-ink",
+                    "flex items-center gap-1 rounded-full border border-rule bg-surface-raised/95 py-1 pr-1.5 pl-1.5 font-ui shadow-raised backdrop-blur-sm",
+                    // in the footer bar: one with it, no pill of its own
+                    docked &&
+                      "border-transparent bg-transparent px-0 shadow-none backdrop-blur-none",
+                    // into a ring and back: the pill's sides close in to a circle
+                    // its own height, its controls fading
+                    "[clip-path:inset(-1rem_round_999px)] transition-[clip-path] duration-300 ease-out *:transition-opacity *:duration-200 motion-reduce:transition-none motion-reduce:*:transition-none",
+                    left !== null &&
+                      "[clip-path:inset(0_calc(50%-1.4375rem)_round_999px)] *:opacity-0",
+                    grow &&
+                      "starting:[clip-path:inset(0_calc(50%-1.4375rem)_round_999px)] *:starting:opacity-0",
                   )}
                 >
-                  <ListEnd aria-hidden className="size-4" />
-                  <span className="sr-only">
-                    Play the next chapter when this one ends
+                  {/* a verse at a time: chevrons, not the bar-and-triangle of a
+                  track skip, which reads as "to the start" or "the next
+                  chapter" (Rob, 2026-12-08) */}
+                  <IconButton label="Back a verse" onClick={() => step(-1)}>
+                    <ChevronLeft className="size-4" />
+                  </IconButton>
+                  {/* the way through the chapter, as a ring round the play
+                      button (Rob, 2026-12-08); a verse is a tap away in the
+                      text, so the slider went */}
+                  <span
+                    className="relative grid size-10 place-items-center"
+                    role="progressbar"
+                    aria-label="Where in the chapter"
+                    aria-valuemin={0}
+                    aria-valuemax={100}
+                    aria-valuenow={Math.round(done * 100)}
+                    aria-valuetext={`${clock(at)} of ${clock(audio.duration)}`}
+                    title={`${clock(at)} of ${clock(audio.duration)}`}
+                  >
+                    <svg
+                      aria-hidden
+                      viewBox="0 0 40 40"
+                      className="pointer-events-none absolute inset-0 -rotate-90"
+                    >
+                      <circle
+                        cx="20"
+                        cy="20"
+                        r="18.5"
+                        fill="none"
+                        strokeWidth="2"
+                        className="stroke-rule"
+                      />
+                      <circle
+                        cx="20"
+                        cy="20"
+                        r="18.5"
+                        fill="none"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        pathLength={100}
+                        strokeDasharray={`${done * 100} 100`}
+                        className="stroke-(--speech) transition-[stroke-dasharray] duration-300 ease-linear motion-reduce:transition-none"
+                      />
+                    </svg>
+                    <IconButton
+                      label={playing ? "Pause" : "Play"}
+                      onClick={() =>
+                        playing ? player.current?.pause() : start()
+                      }
+                      strong
+                    >
+                      {playing ? (
+                        <Pause className="size-4" />
+                      ) : (
+                        <Play className="size-4" />
+                      )}
+                    </IconButton>
                   </span>
-                </button>
-              )}
-              <button
-                type="button"
-                onClick={nextSpeed}
-                aria-label={`Speed ${SPEEDS[speed]}×; change`}
-                className="min-w-11 rounded-full px-2 py-1.5 type-ui-caption text-ink-muted tabular-nums hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-              >
-                {SPEEDS[speed]}×
-              </button>
-              <IconButton label="Stop listening" onClick={close}>
-                <X className="size-4" />
-              </IconButton>
+                  <IconButton label="Next verse" onClick={() => step(1)}>
+                    <ChevronRight className="size-4" />
+                  </IconButton>
+                  {failed && (
+                    <span className="px-2 type-ui-caption text-ink-muted">
+                      The reading did not load.
+                    </span>
+                  )}
+                  {(beds.length > 0 || scenes) && (
+                    <SoundMix
+                      look={{ weather: soundBeds.length > 0, scenes }}
+                      mix={mix}
+                      onLevel={setLevel}
+                      music={musicBeds.length > 0}
+                      sound={soundBeds.length > 0}
+                      draft={bedStatus === "draft"}
+                    />
+                  )}
+                  {/* the rest in one menu, in words (Rob, 2026-12-08: "too
+                      much there ... the player be simplified") */}
+                  <button
+                    type="button"
+                    popoverTarget="read-more"
+                    style={{ anchorName: "--read-more" } as CSSProperties}
+                    aria-haspopup="dialog"
+                    title="More: the panel, focus, autoplay and speed"
+                    className="grid size-9 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+                  >
+                    <Ellipsis aria-hidden className="size-4" />
+                    <span className="sr-only">More</span>
+                  </button>
+                  <div
+                    id="read-more"
+                    style={
+                      {
+                        positionAnchor: "--read-more",
+                        left: "anchor(center)",
+                      } as CSSProperties
+                    }
+                    popover="auto"
+                    role="dialog"
+                    aria-label="More for the reading"
+                    className="inset-auto mb-2 w-72 translate-x-[-50%] rounded-xl border border-rule bg-surface-raised p-2 font-ui text-ink shadow-raised [bottom:anchor(top)]"
+                  >
+                    <MoreRow
+                      on={panelOn}
+                      onClick={togglePanel}
+                      icon={<PanelRight aria-hidden className="size-4" />}
+                      label="Panel follows along"
+                      hint="Turns to who and what the story is on"
+                    />
+                    <MoreRow
+                      on={focusOn}
+                      onClick={toggleFocus}
+                      icon={<TextCursorInput aria-hidden className="size-4" />}
+                      label="Focus"
+                      hint="Keeps the line being read in one place"
+                    />
+                    {next && (
+                      <MoreRow
+                        on={autoNext}
+                        onClick={toggleAutoNext}
+                        icon={<ListEnd aria-hidden className="size-4" />}
+                        label="Autoplay"
+                        hint="Plays the next chapter when this one ends"
+                      />
+                    )}
+                    <div className="flex items-center justify-between gap-3 px-2 pt-2 pb-1">
+                      <span className="text-sm">Speed</span>
+                      <span
+                        role="group"
+                        aria-label="Speed"
+                        className="flex rounded-full bg-surface-sunken p-0.5"
+                      >
+                        {ORDER.map((i) => (
+                          <button
+                            key={i}
+                            type="button"
+                            aria-pressed={speed === i}
+                            onClick={() => setSpeedTo(i)}
+                            className={cn(
+                              "min-w-10 rounded-full px-1.5 py-1 type-ui-caption tabular-nums focus-visible:outline-2 focus-visible:outline-focus",
+                              speed === i
+                                ? "bg-surface-raised text-ink shadow-raised"
+                                : "text-ink-muted hover:text-ink",
+                            )}
+                          >
+                            {SPEEDS[i]}×
+                          </button>
+                        ))}
+                      </span>
+                    </div>
+                  </div>
+                  <IconButton label="Stop listening" onClick={close}>
+                    <X className="size-4" />
+                  </IconButton>
+                </div>
+                {left !== null && next && (
+                  <Countdown left={left} label={next.label} onPause={stay} />
+                )}
+              </div>
             </div>
-            {left !== null && next && (
-              <Countdown left={left} label={next.label} onPause={stay} />
-            )}
-          </div>
-        </div>
-      )}
+          );
+          return docked ? createPortal(controls, dock) : controls;
+        })()}
       {open && said && (
         // in and out with a soft fade and lift; still where motion is reduced
         <div
           aria-live="polite"
           aria-hidden={!voice}
           className={cn(
-            "fixed bottom-36 left-3 z-40 flex max-w-[60vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm transition-[opacity,translate] duration-200 ease-out motion-reduce:transition-none md:bottom-20 md:left-5 starting:translate-y-1.5 starting:opacity-0",
+            "fixed left-3 z-40 flex max-w-[60vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm transition-[opacity,translate] duration-200 ease-out motion-reduce:transition-none md:left-5 starting:translate-y-1.5 starting:opacity-0",
+            docked ? "bottom-17" : "bottom-36 md:bottom-20",
             voice
               ? "translate-y-0 opacity-100"
               : "pointer-events-none translate-y-1.5 opacity-0",
           )}
         >
           {/* flex, not inline: an inline box leaves a descender's gap under the portrait */}
-          <span
-            className={cn(
-              "flex shrink-0 rounded-full",
-              said.divine && "ring-2 ring-(--speech) ring-offset-1",
-            )}
-          >
+          <span className={cn("flex shrink-0 rounded-full")}>
             {said.key.startsWith("lord|") ? (
               // no picture of God: the hand from the cloud
-              <GodMark size={36} ring={false} />
+              <GodMark size={36} />
             ) : (
               <Portrait
                 id={said.portrait ?? ""}
@@ -1069,7 +1161,13 @@ export function ReadAlong({
             "fixed left-3 z-40 flex max-w-[60vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm transition-[opacity,translate,bottom] duration-200 ease-out motion-reduce:transition-none md:left-5 starting:translate-y-1.5 starting:opacity-0",
             // the speaker's place, or stacked above while someone speaks
             // (Rob, 2026-12-08)
-            voice ? "bottom-52 md:bottom-36" : "bottom-36 md:bottom-20",
+            docked
+              ? voice
+                ? "bottom-33"
+                : "bottom-17"
+              : voice
+                ? "bottom-52 md:bottom-36"
+                : "bottom-36 md:bottom-20",
             tune && mix.music > 0
               ? "translate-y-0 opacity-100"
               : "pointer-events-none translate-y-1.5 opacity-0",
@@ -1277,6 +1375,48 @@ function Countdown({
   );
 }
 
+/** A switch in the player's More menu: an icon, its name, what it does. */
+function MoreRow({
+  on,
+  onClick,
+  icon,
+  label,
+  hint,
+}: {
+  on: boolean;
+  onClick: () => void;
+  icon: ReactNode;
+  label: string;
+  hint: string;
+}) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={on}
+      onClick={onClick}
+      className="flex w-full items-start gap-3 rounded-lg px-2 py-2 text-left hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
+    >
+      <span className={cn("mt-0.5", on ? "text-ink" : "text-ink-muted")}>
+        {icon}
+      </span>
+      <span className="grid flex-1">
+        <span className="text-sm">{label}</span>
+        <span className="type-ui-caption text-ink-muted">{hint}</span>
+      </span>
+      <span
+        aria-hidden
+        className={cn(
+          "mt-1 flex h-4 w-7 shrink-0 rounded-full p-0.5 transition-colors",
+          on ? "justify-end bg-ink" : "bg-ink/15",
+        )}
+      >
+        <span className="size-3 rounded-full bg-page" />
+      </span>
+    </button>
+  );
+}
+
 function IconButton({
   label,
   onClick,
@@ -1292,6 +1432,7 @@ function IconButton({
     <button
       type="button"
       aria-label={label}
+      title={label}
       onClick={onClick}
       className={cn(
         "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",

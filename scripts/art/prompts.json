@@ -1601,6 +1601,248 @@
         "docs/art/candidates/placeholder-place-roman-1796576397263-1.png"
       ],
       "subject": "A wide landscape sketch for the book of Romans, to sit faintly behind the book's page: Rome seen from across the Tiber: temples, the Palatine hill, aqueduct arches, a Roman road running in from the Appian way past tombs and pines, a ship's mast at the river port. No people. Wide landscape format: ignore any portrait or cover instruction and fill a 16:9 frame edge to edge, keeping the main subjects in the upper and middle part."
+    },
+    "atlas-band-water": {
+      "accent": "sea blue",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A wide stretch of the Mediterranean Sea: rolling waves along the whole bottom edge, a rocky headland rising at the far left corner and a low rocky shore with a few scrubby trees at the far right corner, one small ancient sailing ship far off on the water.",
+      "refs": ["docs/art/reference/placeholder-place-water-v1.png"]
+    },
+    "atlas-band-levant-medium": {
+      "accent": "terracotta",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "An ancient walled harbour town on the coast of the Levant in the eighth century BC, like Joppa: flat-roofed mud-brick and stone houses climbing a low hill at the right corner, a stone quay and a few moored wooden ships along the bottom, the sea along the left, a few palms and olive trees at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-levant-medium-v1.png"]
+    },
+    "atlas-band-mesopotamian-large": {
+      "accent": "lapis blue",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "The great Assyrian city of Nineveh in the eighth century BC beside the Tigris: long crenellated mud-brick walls and gates running along the bottom, a palace terrace and ziggurat-like platform at the right corner, the river with reeds and a few palms along the left corner, a dry low hill far off at the edge.",
+      "refs": ["docs/art/reference/placeholder-place-mesopotamian-large-v1.png"]
+    },
+    "atlas-band-levant-small": {
+      "accent": "ochre",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A small ancient hill village of the Levant: a cluster of flat-roofed stone and mud-brick houses with a threshing floor at the right corner, terraced olive groves and a stone wall along the bottom, a few fig trees and a well at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-levant-small-v1.png"]
+    },
+    "atlas-band-levant-large": {
+      "accent": "gold",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A great walled royal city of the Levant like Jerusalem or Samaria: thick stone walls and a gate tower along the bottom, tiers of houses and a palace on a hill rising at the right corner, olive terraces and a valley at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-levant-large-v1.png"]
+    },
+    "atlas-band-greco-roman-small": {
+      "accent": "terracotta",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A small village of Galilee or Judea in the first century AD: plain stone courtyard houses with flat roofs at the right corner, a lake shore with a few fishing boats and nets along the bottom, olive and fig trees at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-greco-roman-small-v1.png"]
+    },
+    "atlas-band-greco-roman-medium": {
+      "accent": "terracotta",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A first-century AD Roman provincial town: red-tiled roofs, a colonnaded street and a small temple with columns at the right corner, a paved road and low walls along the bottom, cypress and olive trees at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-greco-roman-medium-v1.png"]
+    },
+    "atlas-band-greco-roman-large": {
+      "accent": "gold",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A great Greco-Roman city of the first century AD like Ephesus, Corinth or Rome: marble colonnades, a theatre cut into a hill and temples at the right corner, a harbour with merchant ships and a paved quay along the bottom, cypress trees and an aqueduct at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-greco-roman-large-v1.png"]
+    },
+    "atlas-band-mesopotamian-medium": {
+      "accent": "ochre",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A walled mud-brick town of ancient Mesopotamia: flat roofs, a small stepped shrine at the right corner, irrigation canals and date palms along the bottom, reed beds by a river at the far left corner.",
+      "refs": [
+        "docs/art/reference/placeholder-place-mesopotamian-medium-v1.png"
+      ]
+    },
+    "atlas-band-mesopotamian-small": {
+      "accent": "ochre",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A small farming village of ancient Mesopotamia on a river plain: a few mud-brick houses and reed huts at the right corner, a canal and fields of barley along the bottom, tall date palms and a reed boat at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-mesopotamian-small-v1.png"]
+    },
+    "atlas-band-egyptian-large": {
+      "accent": "gold",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A great city of ancient Egypt on the Nile: temple pylons, obelisks and painted columns at the right corner, the Nile with papyrus boats along the bottom, palms and distant pyramids at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-egyptian-large-v1.png"]
+    },
+    "atlas-band-egyptian-medium": {
+      "accent": "ochre",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A mud-brick town of ancient Egypt on the Nile delta: flat-roofed houses and granaries at the right corner, a canal, fields and a shaduf for lifting water along the bottom, palms and papyrus at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-egyptian-medium-v1.png"]
+    },
+    "atlas-band-mountain": {
+      "accent": "slate blue",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "Rugged high mountains of the Sinai or Lebanon: a steep rocky peak rising at the right corner, boulder-strewn slopes and a thin path along the bottom, a lower ridge with a few cedars or acacias at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-mountain-v1.png"]
+    },
+    "atlas-band-plain": {
+      "accent": "olive",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "Open rolling country of the Levant: low hills, fields of grain and a dirt road along the bottom, an oak tree and a stone sheepfold at the right corner, olive trees on a slope at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-plain-v1.png"]
+    },
+    "atlas-band-river": {
+      "accent": "sea blue",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "The river Jordan winding through its valley: the water with reeds and willows along the bottom, a steep earthen bank with tamarisk thicket at the right corner, a pebble ford and low hills at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-river-v1.png"]
+    },
+    "atlas-band-spring": {
+      "accent": "sea blue",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A spring in dry country: clear water welling into a rocky pool with reeds and a few palms at the right corner, a stone trough and trampled path along the bottom, a rocky slope and a terebinth tree at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-spring-v1.png"]
+    },
+    "atlas-band-desert": {
+      "accent": "ochre",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "The wilderness of Judea or Sinai: bare wind-carved hills and wadis along the bottom, a tall rock outcrop at the right corner, a lone acacia and scattered stones at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-desert-v1.png"]
+    },
+    "atlas-band-camp": {
+      "accent": "ochre",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "A camp of black goat-hair tents in the wilderness: tents and a sheep pen at the right corner, flocks of sheep and goats grazing on dry ground along the bottom, a well and an acacia tree at the far left corner.",
+      "refs": ["docs/art/reference/placeholder-place-camp-v1.png"]
+    },
+    "atlas-band-sea-storm": {
+      "accent": "slate blue",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "The open sea in a great storm: steep breaking waves and spray along the whole bottom edge, a tall wave curling at the far right corner, a small ancient wooden ship with a torn sail heeling in the troughs, dark rain sweeping down at the far left corner.",
+      "refs": ["docs/art/reference/atlas-band-water-v1.png"]
+    },
+    "atlas-band-sea-deep": {
+      "accent": "sea blue",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "Deep under the sea: tall strands of seaweed and kelp rising at the far left and far right corners, rocks and sea grass along the bottom, a few fish and shafts of faint light falling through the water.",
+      "refs": ["docs/art/reference/atlas-band-water-v1.png"]
+    },
+    "atlas-band-interior-tent": {
+      "accent": "terracotta",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "Inside a large goat-hair tent of the patriarchs, seen from within: woven rugs and cushions along the bottom, clay water jars, a lamp and a grindstone, a tent pole and the sloping woven tent wall rising at the right corner, the open tent flap with bright desert light at the far left corner.",
+      "refs": [
+        "docs/art/reference/placeholder-place-camp-v1.png",
+        "docs/art/reference/atlas-band-levant-medium-v1.png"
+      ]
+    },
+    "atlas-band-interior-house": {
+      "accent": "ochre",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "Inside a simple stone house of the ancient Levant, seen from within: a beaten earth floor with a loom, clay storage jars and a small oil lamp along the bottom, a stone pillar and a raised sleeping platform at the right corner, a doorway into a sunlit courtyard at the far left corner.",
+      "refs": [
+        "docs/art/reference/placeholder-place-levant-small-v1.png",
+        "docs/art/reference/atlas-band-levant-medium-v1.png"
+      ]
+    },
+    "atlas-band-interior-upper-room": {
+      "accent": "terracotta",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "Inside an upper room of a first-century house in Jerusalem, seen from within: a low table with cushions, bread, a cup and oil lamps along the bottom, a stone stair rising at the right corner, an arched window with the evening sky at the far left corner. Nobody in the room.",
+      "refs": [
+        "docs/art/reference/placeholder-place-greco-roman-small-v1.png",
+        "docs/art/reference/atlas-band-levant-medium-v1.png"
+      ]
+    },
+    "atlas-band-interior-tabernacle": {
+      "accent": "gold",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "The court of the tabernacle in the wilderness: the bronze altar and the bronze basin along the bottom, the tall linen curtain fence on its posts at the far left corner, the woven tent of the sanctuary with its embroidered entrance curtain at the right corner. No figures.",
+      "refs": [
+        "docs/art/reference/placeholder-place-camp-v1.png",
+        "docs/art/reference/atlas-band-levant-medium-v1.png"
+      ]
+    },
+    "atlas-band-interior-temple-solomon": {
+      "accent": "gold",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "Solomon's temple in Jerusalem: the great bronze basin on twelve bronze oxen and the altar along the bottom, the two tall bronze pillars of the porch and cedar and gold doors at the right corner, the stone court wall and an olive tree at the far left corner. No figures.",
+      "refs": [
+        "docs/art/reference/placeholder-place-levant-large-v1.png",
+        "docs/art/reference/atlas-band-levant-medium-v1.png"
+      ]
+    },
+    "atlas-band-interior-temple-herod": {
+      "accent": "gold",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "The courts of Herod's temple in Jerusalem in the first century AD: broad paved courts and steps along the bottom, the white and gold sanctuary front rising at the right corner, a long roofed colonnade at the far left corner. No figures.",
+      "refs": [
+        "docs/art/reference/placeholder-place-greco-roman-large-v1.png",
+        "docs/art/reference/atlas-band-levant-medium-v1.png"
+      ]
+    },
+    "atlas-band-interior-synagogue": {
+      "accent": "ochre",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "Inside a first-century synagogue in Galilee, seen from within: stone benches stepped along the walls and a paved floor along the bottom, a reading stand with a scroll and stone columns at the right corner, a doorway with daylight at the far left corner. No figures.",
+      "refs": [
+        "docs/art/reference/placeholder-place-greco-roman-small-v1.png",
+        "docs/art/reference/atlas-band-levant-medium-v1.png"
+      ]
+    },
+    "atlas-band-interior-egyptian-court": {
+      "accent": "gold",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "Inside a pharaoh's throne hall in ancient Egypt: painted lotus columns rising at the far left and far right corners, a raised dais with an empty throne, braziers and tall fans along the bottom, painted walls fading upward. No figures.",
+      "refs": [
+        "docs/art/reference/placeholder-place-egyptian-large-v1.png",
+        "docs/art/reference/atlas-band-levant-medium-v1.png"
+      ]
+    },
+    "atlas-band-interior-palace": {
+      "accent": "gold",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "Inside a Persian or Babylonian royal palace hall: tall fluted columns with bull capitals at the right corner, glazed brick walls with lions and an empty throne along the bottom, hangings of white and blue linen and a garden court at the far left corner. No figures.",
+      "refs": [
+        "docs/art/reference/placeholder-place-mesopotamian-large-v1.png",
+        "docs/art/reference/atlas-band-levant-medium-v1.png"
+      ]
+    },
+    "atlas-band-interior-prison": {
+      "accent": "slate blue",
+      "style": "atlasBandStyle",
+      "aspect": "21:9",
+      "subject": "Inside an ancient stone prison: rough stone walls, an iron-barred door and a dry cistern opening along the bottom, chains and a single oil lamp at the right corner, a small high barred window with a shaft of light at the far left corner. No figures.",
+      "refs": [
+        "docs/art/reference/placeholder-place-mountain-v1.png",
+        "docs/art/reference/atlas-band-levant-medium-v1.png"
+      ]
     }
   },
   "placeholderStyleSuffix": "Style: the SAME hand-painted medallion style as the attached references (flat-to-soft painted planes, rich warm ochre, terracotta, olive and gold palette, soft light from the left, round medallion with a brushed edge fading into plain off-white canvas, subject contained inside the circle), but this painting is UNFINISHED, as if the painter is still at work on it: loose blocked-in underpainting in warm sepia and ochre, visible charcoal drawing lines and construction marks, broad flat masses not yet refined, some areas of bare primed canvas left showing, edges sketchy. Muted, with {ACCENT} only as a faint first wash. No face details at all: where a face would be, only a smooth blank softly shaded oval with no eyes, no nose, no mouth, no eyebrows. Generic and anonymous, not any particular person. Dignified and calm, never eerie or creepy. No halo, no text, no frame, no logo. Square image.",
@@ -1608,5 +1850,6 @@
   "markStyle": "Style: hand-painted illustration built from bold flat-to-soft painted planes with only 3–4 tone steps per color; strong clean silhouette with softened edges; rich warm palette of ochre, cream and gold with {ACCENT} as the single accent; soft light. Centered inside a round circular medallion whose brushed edge fades into a plain off-white canvas, everything contained inside the circle. Reverent, quiet, not cartoonish. No person, no face, no body: only a hand. No halo, no text, no frame, no logo. Square image.\nMatch the painting style, palette, brushwork, medallion shape and framing of the attached reference images exactly. References are for style only.",
   "coverStyle": "Style: a hand-painted book cover illustration matching the attached reference portraits exactly: simplified, slightly stylized forms built from bold flat-to-soft painted planes with only 3-4 tone steps per color, no photographic detail; strong clean silhouettes; rich warm saturated palette of ochre, terracotta, olive and gold with {ACCENT} as the single dominant accent; soft directional light. Composition: a tall portrait-format cover. One clear, iconic image of the book fills the whole frame, with every part of the main subject (figures, animals, boats, tails, buildings) kept in the upper 70 percent; the lower 30 percent continues the scene as simple ground, water or field, because a title plate will cover it later. Full bleed to all four edges, no border, no vignette. Any people are small in the scene, seen from a distance or from behind, historically grounded in the ancient Near East. Dignified, reverent, not cartoonish. Never show God as a figure: only light, cloud or symbols. No halo, no text, no letters, no title, no logo, no frame. Portrait 2:3 image.\nMatch the painting style, palette and brushwork of the attached reference images. References are for style only: do not copy their people or composition.",
   "coverStandInStyle": "Style: the SAME hand-painted style as the attached references, and like them UNFINISHED, as if the painter is still at work on it: loose blocked-in underpainting in warm sepia and ochre, visible charcoal drawing lines and construction marks, broad flat masses not yet refined, some areas of bare primed canvas left showing, edges sketchy. Muted, with {ACCENT} only as a faint first wash. Composition: a tall portrait-format book cover, full bleed to all four edges (no round medallion, no circle, no border, no vignette). One calm, generic scene of the period fills the frame, kept in the upper 70 percent; the lower 30 percent continues as simple ground, because a title plate will cover it later. Generic and anonymous: no particular person or event. Any people are very small, seen from a distance or from behind, with no face details. Never show God as a figure. No halo, no text, no letters, no title, no logo, no frame. Portrait 2:3 image.\nReferences are for style only: do not copy their composition.",
-  "spineSketchStyle": "Style: the SAME hand-painted style as the attached references, and like them UNFINISHED, as if the painter is still at work on it: loose blocked-in underpainting, visible charcoal drawing lines and construction marks, broad flat masses, edges sketchy. Composition: ONLY the spine of one old book, seen straight on and filling the whole frame edge to edge (no background, no shelf, no other books, no perspective, no shadow around it). Tall and very narrow. A few raised horizontal bands near the top and bottom, a small worn ornament between them; the long middle stays plain and calm, because a title will be set on it later. No text, no letters, no numbers, no title, no logo. Very tall narrow 1:4 image."
+  "spineSketchStyle": "Style: the SAME hand-painted style as the attached references, and like them UNFINISHED, as if the painter is still at work on it: loose blocked-in underpainting, visible charcoal drawing lines and construction marks, broad flat masses, edges sketchy. Composition: ONLY the spine of one old book, seen straight on and filling the whole frame edge to edge (no background, no shelf, no other books, no perspective, no shadow around it). Tall and very narrow. A few raised horizontal bands near the top and bottom, a small worn ornament between them; the long middle stays plain and calm, because a title will be set on it later. No text, no letters, no numbers, no title, no logo. Very tall narrow 1:4 image.",
+  "atlasBandStyle": "Style: the SAME unfinished hand-painted look as the attached reference (loose blocked-in underpainting in warm sepia and ochre, visible charcoal drawing lines, broad flat masses, soft light from the left, a warm ochre, terracotta, olive and gold palette with {ACCENT} only as a faint wash). Composition: a very wide panorama made to sit along the BOTTOM edge of a screen, under a map. All the land, water, buildings and trees sit in the lower third of the picture and rise a little higher at the far left and far right corners, like a theatre's wings, so the scene frames the bottom and the lower sides. The middle and upper parts of the picture are left as plain bare off-white paper, completely empty. The painting fades softly into that bare paper at its top edge; no hard horizon line across the top, no sky painted in. Seen from a little above, small in scale, calm and quiet. No people in focus, no faces, no figures larger than a tiny distant speck. No halo, no text, no frame, no border, no logo, no ring."
 }

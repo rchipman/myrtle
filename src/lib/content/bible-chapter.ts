@@ -225,6 +225,57 @@ export type Speaker = {
  * medallion of his own (no picture of God); everyone else has theirs or the
  * stand-in for their kind, never a letter.
  */
+/**
+ * Who says what in a chapter, without building its view: each verse's
+ * speech and the speakers it names, for the mini reader (api/voices).
+ */
+export function chapterVoices(
+  translation: Translation,
+  book: string,
+  chapter: number,
+): {
+  speech: Record<number, VerseSpeech[]>;
+  speakers: Record<string, Speaker>;
+} {
+  const speech = chapterSpeech(
+    translation,
+    book,
+    chapter,
+    getChapter(translation, book, chapter).verses,
+  );
+  // our own card only for those who speak: building every one is slow
+  const links = nameLinks();
+  const own = (nid: string) => {
+    const e = getContent().entities.find(
+      (e) =>
+        links[e.id] === nid &&
+        isVisible(e) &&
+        (e.kind === "person" || e.kind === "place"),
+    );
+    return e ? { ...toEntityView(e), key: `${e.kind}-${e.id}` } : undefined;
+  };
+  const speakers: Record<string, Speaker> = {};
+  for (const list of speech.values())
+    for (const s of list) {
+      if (!s.who || speakers[s.who]) continue;
+      if (s.who === "lord") {
+        speakers.lord = { name: "God", kind: "person", divine: true };
+        continue;
+      }
+      const e = nameEntry(s.who);
+      if (!e) continue;
+      const mine = own(s.who);
+      const view = mine ?? viewFor(e, new Map());
+      speakers[s.who] = {
+        name: view.name,
+        kind: view.kind,
+        ...(view.portrait && { portrait: view.portrait }),
+        ...(s.divine && { divine: true }),
+      };
+    }
+  return { speech: Object.fromEntries(speech), speakers };
+}
+
 export function chapterSpeakers(
   blocks: ChapterBlock[],
 ): Record<string, Speaker> {

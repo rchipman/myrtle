@@ -1,10 +1,11 @@
 "use client";
 
 import "maplibre-gl/dist/maplibre-gl.css";
-import type { Map as MlMap } from "maplibre-gl";
+import type { Map as MlMap, Marker } from "maplibre-gl";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import {
   ArrowRight,
   ChevronDown,
@@ -20,6 +21,8 @@ import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { shownPicture } from "@/components/myrtle/art-swap";
 import { useHideNudity } from "@/lib/prefs";
 import { useReaderPanel } from "./reader-shell";
+import { READ_SCENE, type ReadScene } from "./reading-scene";
+import { Portrait } from "@/components/myrtle/portrait";
 import {
   addBookLayers,
   chapterBounds,
@@ -71,6 +74,7 @@ export function ChapterMap({
   chapter,
   title,
   era,
+  medals = {},
 }: {
   /** Myrtle's id for the book ("genesis"). */
   book: string;
@@ -79,6 +83,9 @@ export function ChapterMap({
   title: string;
   /** The chapter's era (src/lib/content/name-reach.ts), for its powers. */
   era?: EraId;
+  /** Each named place's medallion (lib/content/chapter-scenes.ts), shown
+   * while the verse naming it is read aloud, as on the Atlas. */
+  medals?: Record<string, string>;
 }) {
   const panel = useReaderPanel();
   const ask = panel?.map ?? null;
@@ -101,6 +108,129 @@ export function ChapterMap({
   >([]);
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<MlMap | null>(null);
+  const [live, setLive] = useState<MlMap | null>(null);
+  // the powers key, kept clear when the map closes in on a place
+  const key = useRef<HTMLDetailsElement>(null);
+  // whether the map has closed in on a place read of
+  const closed = useRef(false);
+  // the places drawn as medallions just now, left off the map's own dots
+  const hidden = useRef<string[]>([]);
+  // the verse being read aloud, 0 when the reading is still
+  const [verse, setVerse] = useState(0);
+  useEffect(() => {
+    const on = (e: Event) => {
+      const d = (e as CustomEvent<ReadScene>).detail;
+      setVerse(d.playing ? d.verse : 0);
+    };
+    window.addEventListener(READ_SCENE, on);
+    return () => window.removeEventListener(READ_SCENE, on);
+  }, []);
+  // the places that verse names: each a medallion on the map, grown in with
+  // the Atlas's spring (globals.css .chapter-medal)
+  const named = (verse && data ? data.places : [])
+    .filter((p) => medals[p.id] && p.verses[chapter]?.includes(verse))
+    .map((p) => p.id);
+  const namedKey = named.join(" ");
+  const still = verse === 0;
+  // once the powers key is up, the chapter is framed again below it: the
+  // middle of the map is between the key's foot and the map's (Rob,
+  // 2026-12-08)
+  const keyed = legend.length > 0;
+  useEffect(() => {
+    if (!live || !data || !keyed || closed.current) return;
+    const whole = chapterBounds(data, chapter);
+    if (!whole) return;
+    live.fitBounds(whole, {
+      duration: 0,
+      maxZoom: 8,
+      padding: {
+        top: (key.current?.offsetHeight ?? 0) + 16,
+        bottom: 36,
+        left: 36,
+        right: 36,
+      },
+    });
+  }, [live, data, keyed, chapter]);
+  const [medalPins, setMedalPins] = useState<{ id: string; el: HTMLElement }[]>(
+    [],
+  );
+  useEffect(() => {
+    if (!live || !data) return;
+    const ids = namedKey ? namedKey.split(" ") : [];
+    const made: Marker[] = [];
+    let alive = true;
+    import("maplibre-gl").then((ml) => {
+      if (!alive) return;
+      const pins = ids.flatMap((id) => {
+        const p = data.places.find((x) => x.id === id);
+        if (!p) return [];
+        // the marker's own element carries MapLibre's placing transform, so
+        // the pop runs on the medallion inside it; the medallion sits on the
+        // place, in place of its dot, with its own name beside it
+        const el = document.createElement("div");
+        made.push(
+          new ml.Marker({ element: el, anchor: "left", offset: [-24, 0] })
+            .setLngLat([p.lon, p.lat])
+            .addTo(live),
+        );
+        return [{ id, el }];
+      });
+      setMedalPins(pins);
+      hidden.current = ids;
+      showChapter(live, chapter, ids);
+      // the map closes in on the places read of (Rob, 2026-12-08: "it should
+      // pan and zoom to the medallion"), clear of the powers key on top and
+      // with room for the medallion on the left; when the reading stops it
+      // goes back to the whole chapter
+      const at = ids.flatMap((id) => {
+        const p = data.places.find((x) => x.id === id);
+        return p ? [[p.lon, p.lat] as [number, number]] : [];
+      });
+      const top = (key.current?.offsetHeight ?? 0) + 16;
+      const calm = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+      const move = { duration: calm ? 0 : 1400, essential: false };
+      // room on the right for the longest name beside its medallion
+      const name = Math.max(
+        0,
+        ...ids.map(
+          (id) => data.places.find((x) => x.id === id)?.name.length ?? 0,
+        ),
+      );
+      if (at.length) {
+        closed.current = true;
+        const lon = at.map((a) => a[0]);
+        const lat = at.map((a) => a[1]);
+        live.fitBounds(
+          [
+            [Math.min(...lon), Math.min(...lat)],
+            [Math.max(...lon), Math.max(...lat)],
+          ],
+          {
+            ...move,
+            maxZoom: 6.5,
+            padding: { top, bottom: 36, left: 36, right: 48 + name * 10 },
+          },
+        );
+      } else if (still && closed.current) {
+        closed.current = false;
+        const whole = chapterBounds(data, chapter);
+        if (whole)
+          live.fitBounds(whole, {
+            ...move,
+            padding: { top, bottom: 36, left: 36, right: 36 },
+            maxZoom: 8,
+          });
+      }
+    });
+    return () => {
+      alive = false;
+      for (const mk of made) mk.remove();
+      hidden.current = [];
+      if (live.getLayer("book-now")) showChapter(live, chapter);
+    };
+  }, [live, data, namedKey, still, chapter]);
 
   useEffect(() => {
     if (!open) return;
@@ -179,12 +309,14 @@ export function ChapterMap({
         attributeFilter: ["data-theme", "data-contrast"],
       });
       map.current = m;
+      setLive(m);
     })();
     return () => {
       alive = false;
       theme?.disconnect();
       m?.remove();
       map.current = null;
+      setLive(null);
     };
   }, [open, data, chapter, era]);
 
@@ -193,7 +325,7 @@ export function ChapterMap({
     const m = map.current;
     if (!m || !data) return;
     const mark = () => {
-      showChapter(m, chapter);
+      showChapter(m, chapter, hidden.current);
       focusOn(m, data, focus);
       const p =
         data.places.find((x) => x.id === focus) ??
@@ -247,10 +379,32 @@ export function ChapterMap({
       <div className="relative h-64 bg-map-land">
         {/* MapLibre makes its container position: relative, so it fills a box */}
         <div ref={box} className="size-full" />
+        {medalPins.map(
+          ({ id, el }) =>
+            named.includes(id) &&
+            createPortal(
+              <span className="flex items-center gap-1.5">
+                <span className="chapter-medal block">
+                  <Portrait
+                    id={medals[id]}
+                    alt=""
+                    size={48}
+                    variant="medallion"
+                  />
+                </span>
+                <span className="chapter-medal-name rounded-sm bg-surface-raised px-2 py-0.5 font-display text-base whitespace-nowrap text-ink shadow-raised">
+                  {data?.places.find((p) => p.id === id)?.name}
+                </span>
+              </span>,
+              el,
+              id,
+            ),
+        )}
         {year !== undefined &&
           (legend.length > 0 ? (
             // the dock is short: the legend folds into its heading
             <details
+              ref={key}
               open
               className="group absolute top-2 left-2 max-w-[calc(100%-1rem)] rounded-xl bg-surface-raised/90 type-ui-caption text-ink-muted shadow-raised"
             >

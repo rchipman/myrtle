@@ -55,6 +55,11 @@ export function atlasBook(id: string): AtlasBook | null {
   const book = bookById(id);
   if (!book) return null;
   const ours = ownPlaces();
+  const mine = new Map(
+    getContent().entities.flatMap((e) =>
+      e.kind === "place" ? [[e.id, e] as const] : [],
+    ),
+  );
   const places = new Map<string, AtlasBookPlace>();
   const heads: string[] = [];
   for (let ch = 1; ch <= book.chapters; ch++) {
@@ -62,16 +67,21 @@ export function atlasBook(id: string): AtlasBook | null {
     for (const [v, ids] of Object.entries(chapterNames(book.osis, ch)))
       for (const nid of ids) {
         const e = nameEntry(nid);
-        if (e?.kind !== "place" || !e.location) continue;
-        if (e.location.confidence === "unknown") continue;
+        if (e?.kind !== "place") continue;
+        // a place we have written up pins where its entry says, as on the
+        // Atlas, or not at all (Rob, 2026-12-08, of Tarshish on one map and
+        // not the other: "id think it would be the same")
+        const own = ours.has(nid) ? mine.get(ours.get(nid)!) : undefined;
+        const at = ours.has(nid) ? own?.location : e.location;
+        if (!at || at.confidence === "unknown") continue;
         let p = places.get(nid);
         if (!p) {
           p = {
             id: nid,
             name: e.name,
-            lat: e.location.lat,
-            lon: e.location.lon,
-            confidence: e.location.confidence,
+            lat: at.lat,
+            lon: at.lon,
+            confidence: at.confidence,
             ...(e.brief && { brief: e.brief }),
             ...(ours.has(nid) && { ours: ours.get(nid) }),
             verses: {},

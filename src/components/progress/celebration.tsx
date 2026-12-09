@@ -22,6 +22,7 @@ import { usePath, usePathProgress } from "@/components/path/path-context";
 import { ERAS, type EraId } from "@/lib/story";
 import {
   useJourney,
+  useJourneyData,
   useProgress,
   type JourneyData,
 } from "@/lib/progress/hooks";
@@ -47,13 +48,18 @@ import { nextMoment, type Moment } from "./moments";
  * furthest. After the first award, once, it asks Explorer or Scholar and
  * what to call the reader (ChoiceCard); the name then greets them on awards.
  */
-export function Celebrations({ data }: { data: JourneyData }) {
+export function Celebrations({ data: given }: { data?: JourneyData }) {
+  const data = useJourneyData(given);
   const j = useJourney(data);
   const name = useReaderName();
-  const moment = j
-    ? nextMoment(j, j.progress.seen, data, { saved: progressIsSaved(), name })
-    : null;
-  const era = useHereEra(data.bookEras);
+  const moment =
+    j && data
+      ? nextMoment(j, j.progress.seen, data, {
+          saved: progressIsSaved(),
+          name,
+        })
+      : null;
+  const era = useHereEra(data?.bookEras);
   return (
     <div
       aria-live="polite"
@@ -190,6 +196,71 @@ function MomentCard({
         >
           {moment.linkLabel ?? "See your journey"}
         </Link>
+      </span>
+      <button
+        type="button"
+        onClick={t.leave}
+        aria-label="Dismiss"
+        className="absolute top-2 right-2 inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+      >
+        <X aria-hidden className="size-4" />
+      </button>
+    </section>
+  );
+}
+
+/**
+ * A plain note in the award toasts' style, with nothing earned: the same
+ * card, rise, timer and fade, an icon medallion, a line, and one thing to do
+ * (Rob, 2026-12-08: "no award, just acknowledgement that the chapter was
+ * re-read ... put the review option in that popup"). Placed by the caller.
+ */
+export function NoteToast({
+  icon,
+  overline,
+  title,
+  action,
+  onGone,
+}: {
+  icon: typeof Award;
+  overline: string;
+  title: string;
+  action?: { label: string; onClick: () => void };
+  onGone: () => void;
+}) {
+  const t = useToast([], onGone);
+  return (
+    <section
+      aria-label={overline}
+      {...t.hold}
+      className={cn(
+        CARD,
+        "pointer-events-auto relative flex w-full max-w-sm items-center gap-4 overflow-hidden pr-12 shadow-lift",
+        TOAST_MOTION,
+        t.shown ? "translate-y-0 opacity-100" : "translate-y-1.5 opacity-0",
+      )}
+    >
+      <ToastTimer paused={t.paused} onDone={t.leave} />
+      <Medallion icon={icon} size={48} className="shrink-0" />
+      <span className="min-w-0">
+        <span className="block type-ui-overline text-ink-muted">
+          {overline}
+        </span>
+        <span className="mt-0.5 block font-reading text-lg leading-tight">
+          {title}
+        </span>
+        {action && (
+          <button
+            type="button"
+            onClick={() => {
+              action.onClick();
+              t.leave();
+            }}
+            className="mt-1.5 inline-block cursor-pointer font-ui text-sm underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            {action.label}
+          </button>
+        )}
       </span>
       <button
         type="button"

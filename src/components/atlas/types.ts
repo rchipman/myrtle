@@ -3,8 +3,27 @@ import type { SwapFields } from "@/components/myrtle/art-swap";
 import type { LocationConfidence } from "@/lib/content/schema";
 import type { EraId } from "@/lib/story";
 
+/** The land around a place (data/atlas/landscapes.json): the paper
+ * scene at the foot of the map while a chapter is read aloud. */
+export type Landscape =
+  | "sea"
+  | "coast"
+  | "river"
+  | "spring"
+  | "plain"
+  | "hills"
+  | "mountain"
+  | "wilderness";
+/** What stands there, by size, and where it is not the Levant, whose look. */
+export type Settlement = {
+  size: "camp" | "small" | "medium" | "large";
+  region?: "egyptian" | "mesopotamian" | "greco-roman";
+};
+
 export type AtlasPlace = EntityView & {
   kind: "place";
+  land?: Landscape;
+  settlement?: Settlement;
   /** Absent when no one knows where it was (Eden). */
   at?: { lat: number; lon: number; confidence: LocationConfidence };
   appears: { href: string; title: string; book: string; era: EraId }[];

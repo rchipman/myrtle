@@ -205,6 +205,7 @@ export function ReaderShell({
       }}
     >
       <div
+        data-panel={open || undefined}
         className={cn(
           "tr-pair flex min-h-dvh flex-col transition-[padding] lg:duration-200",
           open && "lg:pr-[22rem] xl:pr-[24rem]",
@@ -309,7 +310,7 @@ export function PanelToggle({ className }: { className?: string }) {
       )}
     >
       <Icon aria-hidden className="size-4" />
-      In this chapter
+      <span className="panel-toggle-label">In this chapter</span>
     </button>
   );
 }

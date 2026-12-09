@@ -59,11 +59,48 @@ export type JourneyData = {
  * Everything derived from progress (XP, station with the review gates applied,
  * streaks, reviews, awards, cards and milestones), or null before hydration.
  */
-export function useJourney(data: JourneyData) {
+/** The journey data from /api/journey, once per tab, shared by every user. */
+let journeyData: JourneyData | null = null;
+let journeyLoad: Promise<void> | null = null;
+const journeyWaiting = new Set<() => void>();
+
+function loadJourneyData() {
+  journeyLoad ??= fetch("/api/journey")
+    .then((r) => (r.ok ? (r.json() as Promise<JourneyData>) : null))
+    .then((d) => {
+      journeyData = d;
+      journeyWaiting.forEach((f) => f());
+    })
+    .catch(() => {
+      // offline or a failed deploy: try again next time something asks
+      journeyLoad = null;
+    });
+}
+
+/**
+ * The journey data: what the page handed over (the My Journey pages, which
+ * need it to draw at all), or else fetched once for the badge and the
+ * celebrations. Null until it arrives, as progress is null until hydration.
+ */
+export function useJourneyData(given?: JourneyData): JourneyData | null {
+  const fetched = useSyncExternalStore(
+    (f) => {
+      if (given) return () => {};
+      journeyWaiting.add(f);
+      loadJourneyData();
+      return () => journeyWaiting.delete(f);
+    },
+    () => journeyData,
+    () => null,
+  );
+  return given ?? fetched;
+}
+
+export function useJourney(data: JourneyData | null) {
   const progress = useProgress();
   const today = useToday();
   return useMemo(() => {
-    if (!progress || !today) return null;
+    if (!progress || !today || !data) return null;
     return {
       progress,
       today,

@@ -21,7 +21,15 @@
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { GeoJSONSource, Map as MlMap, Marker } from "maplibre-gl";
-import { ChevronDown, ChevronUp, Globe2, List, X } from "lucide-react";
+import {
+  ChevronDown,
+  ChevronUp,
+  Clapperboard,
+  Globe2,
+  List,
+  X,
+} from "lucide-react";
+import { GodMark } from "@/components/myrtle/god-mark";
 import Link from "next/link";
 import {
   useCallback,
@@ -53,12 +61,22 @@ import {
   watchTheme,
 } from "./map-style";
 import { AtlasTimeline, EraArt } from "./atlas-timeline";
+import { MapLand, type LandView } from "./map-land";
+import {
+  SCENE_BANDS,
+  SEA_SOUNDS,
+  bandOf,
+  sceneKind,
+  seaKind,
+} from "@/lib/scene-kind";
+import { useSceneLook } from "@/lib/scene-look";
 import type {
   AtlasJourney,
   AtlasMoment,
   AtlasPlace,
   AtlasPower,
   AtlasWorldEvent,
+  Landscape,
 } from "./types";
 import { CONFIDENCE_LABEL } from "./types";
 import { Portrait } from "@/components/myrtle/portrait";
@@ -68,7 +86,9 @@ import {
   MINI_ERA,
   MINI_PLACES,
   MINI_POP,
+  MINI_SCENE,
   type MiniPop,
+  type MiniScene,
 } from "@/lib/mini-reader";
 import { ERA_YEARS, ERAS, type EraId } from "@/lib/story";
 import {
@@ -123,6 +143,7 @@ export function AtlasMap({
   moments,
   events,
   powers,
+  sketches,
 }: {
   places: AtlasPlace[];
   journeys: AtlasJourney[];
@@ -131,6 +152,8 @@ export function AtlasMap({
   events: AtlasWorldEvent[];
   /** The powers' cards, by Cliopatria name (content/powers.json). */
   powers: Record<string, AtlasPower>;
+  /** The place sketches there are to show, by kind (lib/atlas.ts). */
+  sketches: Record<string, string>;
 }) {
   // the tile hosts, reached while the library loads
   preconnect("https://tiles.openfreemap.org", { crossOrigin: "anonymous" });
@@ -142,6 +165,7 @@ export function AtlasMap({
     [places],
   );
   const box = useRef<HTMLDivElement>(null);
+  const [boxEl, setBoxEl] = useState<HTMLDivElement | null>(null);
   const map = useRef<MlMap | null>(null);
   /** Each marker's own element (MapLibre places it, not React), by place. */
   const pinEls = useRef(new Map<string, HTMLElement>());
@@ -263,15 +287,42 @@ export function AtlasMap({
 
   const wide = () => matchMedia("(min-width: 768px)").matches;
   // What covers the map, for framing: read when the camera moves.
-  const cover = useRef({ list: false, detail: false, dock: 96 });
+  const cover = useRef({
+    list: false,
+    detail: false,
+    dock: 96,
+    /** Watch mode: the panels are gone, the letterbox and verse cover instead. */
+    watch: false,
+    /** The paper scene along the foot of the map. */
+    scene: false,
+  });
   const padding = useCallback(() => {
     const c = cover.current;
     // the dock grows when an era opens its own timeline: measure it now
     if (dock.current) c.dock = dock.current.offsetHeight;
+    // the scene's painted land along the foot hides what is under it: the
+    // places shown sit in the open map above it, centred there (Rob,
+    // 2026-12-08: "the center should be the central point from the
+    // locations that are relevant to the text")
+    const land = c.scene ? Math.round(innerHeight * 0.28) : 0;
+    if (c.watch) {
+      // under the verse hanging from the top bar, over the bottom bar
+      const verse = document.querySelector(".atlas-cinema-line");
+      const top = verse
+        ? verse.getBoundingClientRect().bottom + 32
+        : innerHeight * 0.09 + 120;
+      const side = wide() ? 64 : 24;
+      return {
+        top: Math.round(top),
+        bottom: Math.round(innerHeight * 0.09) + Math.max(land, 24),
+        left: side,
+        right: side,
+      };
+    }
     return wide()
       ? {
           top: 80,
-          bottom: c.dock + 40,
+          bottom: Math.max(c.dock + 40, land),
           left: c.list ? 400 : 48,
           right: c.detail ? 440 : 64,
         }
@@ -301,7 +352,9 @@ export function AtlasMap({
       if (!p || !m) return;
       const to = {
         center: [p.at.lon, p.at.lat] as [number, number],
-        zoom: Math.min(zoomFor(p), maxZoom),
+        // in close, never back out from nearer (Rob, 2026-12-08: "when i
+        // click a pin on the map, lets raise it to the medallion and zoom in")
+        zoom: Math.min(Math.max(zoomFor(p), 7, m.getZoom()), maxZoom),
         padding: padding(),
       };
       if (reduceMotion()) m.jumpTo(to);
@@ -339,7 +392,10 @@ export function AtlasMap({
             ],
             {
               // a little more on the right: labels run that way
-              padding: { ...padding(), right: padding().right + 72 },
+              padding: fitPadding(m, {
+                ...padding(),
+                right: padding().right + 72,
+              }),
               maxZoom: 10,
               duration: jump || reduceMotion() ? 0 : 1200,
             },
@@ -356,20 +412,63 @@ export function AtlasMap({
   /** The place the reading took the map to, and the powers told of so far. */
   const followedTo = useRef<string | null>(null);
   const toldPowers = useRef(new Set<string>());
+  /** The places the verse being read names: drawn as medallions, above the
+   * rest, while the mini player is up (Rob, 2026-12-08: "expand it to the
+   * medallion so its clear, since there is a lot on the map"). */
+  const [named, setNamed] = useState<string[]>([]);
+  /** More than one of them: the drift keeps to the frame (below). */
+  const several = useRef(false);
   const followReading = useEffectEvent((e: Event) => {
     const ids = (e as CustomEvent<string[]>).detail;
+    const shown = ids.filter((id) => pinned.some((p) => p.id === id));
+    setNamed(shown);
+    several.current = shown.length > 1;
     const fresh = ids.filter((id) => !lastRead.current.includes(id));
     lastRead.current = ids;
     const to = fresh.findLast((id) => pinned.some((p) => p.id === id));
     if (!to) return;
     followedTo.current = to;
     choose(to, 7.5);
+    // a verse naming several (Joppa and Tarshish): all of them in view, as
+    // the chapter's small map shows them (Rob, 2026-12-08: "i would assume
+    // they would be the same")
+    const all = pinned.filter((p) => ids.includes(p.id));
+    if (all.length > 1) frame(all);
   });
   useEffect(() => {
     const on = (e: Event) => followReading(e);
     window.addEventListener(MINI_PLACES, on);
     return () => window.removeEventListener(MINI_PLACES, on);
   }, []);
+
+  // the scene around the reading (lib/mini-reader.ts, MINI_SCENE): its
+  // weather over the map, and while the place stays the same, a slow drift
+  const [scene, setScene] = useState<MiniScene>({ on: false, clip: null });
+  // what of it shows (the waves menu: weather, scenes)
+  const look = useSceneLook();
+  useEffect(() => {
+    const on = (e: Event) => setScene((e as CustomEvent<MiniScene>).detail);
+    window.addEventListener(MINI_SCENE, on);
+    return () => window.removeEventListener(MINI_SCENE, on);
+  }, []);
+  // watch mode: everything else fades away, the map plays under letterbox
+  // bars, and the verse read runs along the top as a subtitle, with the one
+  // speaking beside it (Rob, 2026-12-08: "a hide everything option on the
+  // atlas, and have a subtitles like verse at the top ... very cinematic").
+  // Only while the reading plays: a pause brings everything back.
+  const [cinema, setCinema] = useState(false);
+  const watching = cinema && scene.on;
+  useEffect(() => {
+    if (!watching) return;
+    const html = document.documentElement;
+    html.dataset.atlasCinema = "";
+    const key = (e: KeyboardEvent) => e.key === "Escape" && setCinema(false);
+    window.addEventListener("keydown", key);
+    return () => {
+      delete html.dataset.atlasCinema;
+      window.removeEventListener("keydown", key);
+    };
+  }, [watching]);
 
   const chooseEra = useCallback(
     (e: EraId | null) => {
@@ -532,7 +631,7 @@ export function AtlasMap({
         box[1][1] > view.getSouth();
       if (!seen)
         m.fitBounds(box, {
-          padding: padding(),
+          padding: fitPadding(m, padding()),
           maxZoom: 6,
           duration: reduceMotion() ? 0 : 1200,
         });
@@ -606,7 +705,10 @@ export function AtlasMap({
             [Math.max(a.lon, b.lon), Math.max(a.lat, b.lat)],
           ],
           {
-            padding: { ...padding(), right: padding().right + 72 },
+            padding: fitPadding(m, {
+              ...padding(),
+              right: padding().right + 72,
+            }),
             maxZoom: 8,
             duration,
           },
@@ -1050,6 +1152,98 @@ export function AtlasMap({
   }, []);
 
   const chosen = places.find((p) => p.id === focus) ?? null;
+  // the paper scene at the foot of the map (map-land.tsx): the sea while the
+  // sea is heard, else the land of the place the reading is at, with its
+  // sketch: a settlement by its size, in its region's look, a Levant town
+  // turned Greco-Roman from the time of Jesus
+  const atSea = SEA_SOUNDS.has(scene.clip ?? "");
+  const kindOf = (place: AtlasPlace | null) => sceneKind(place, era);
+  const landView: LandView | null =
+    !scene.on || !look.scenes || (!atSea && !chosen)
+      ? null
+      : (() => {
+          const ground: Landscape = atSea ? "sea" : (chosen?.land ?? "hills");
+          const kind = atSea ? seaKind(scene.clip) : kindOf(chosen);
+          return {
+            land: ground,
+            sketch: sketches[kind],
+            name: chosen?.name,
+            // the place's own of the three paintings, steady per place
+            band: SCENE_BANDS.has(kind)
+              ? bandOf(kind, chosen?.id ?? "sea")
+              : undefined,
+          };
+        })();
+  // what covers the map changes (Watch mode in or out, the scene up or
+  // down): the places shown, the verse's own medallions, centred again in
+  // what is left open
+  const sceneUp = landView != null;
+  const reframe = useEffectEvent(() => {
+    const ids = new Set(named);
+    if (focus) ids.add(focus);
+    const set = pinned.filter((p) => ids.has(p.id));
+    if (set.length) frame(set);
+  });
+  useEffect(() => {
+    const c = cover.current;
+    if (c.watch === watching && c.scene === sceneUp) return;
+    c.watch = watching;
+    c.scene = sceneUp;
+    // after the verse has come down, so its foot can be measured
+    const t = setTimeout(() => reframe(), watching ? 950 : 0);
+    return () => clearTimeout(t);
+  }, [watching, sceneUp]);
+  // the reading staying in one place: the map wanders slowly around it,
+  // never far, and comes back (Rob, 2026-12-08: "should kinda meander
+  // around a centeral point (the medallion) so it doesnt just pan out")
+  const hereLon = chosen?.at?.lon;
+  const hereLat = chosen?.at?.lat;
+  useEffect(() => {
+    const m = map.current;
+    if (!scene.on || hereLon == null || hereLat == null || !m) return;
+    if (reduceMotion()) return;
+    let stop = false;
+    let t: ReturnType<typeof setTimeout>;
+    // a hand on the map ends it, as any move of the reader's does
+    const mine = (e: { originalEvent?: unknown }) => {
+      if (e.originalEvent) stop = true;
+    };
+    m.on("movestart", mine);
+    const LEG = 20000;
+    let k = 0;
+    let base = 0;
+    let mid = m.getCenter();
+    const leg = () => {
+      if (stop) return;
+      // a loose loop of six legs, a little wider than tall, about where the
+      // flight there came to rest (the place, or the places named together)
+      const a = (k * Math.PI) / 3;
+      m.easeTo({
+        center: mid,
+        offset: [Math.cos(a) * 46, Math.sin(a) * 28],
+        // several places framed together: never in past the frame, or
+        // they drift off the edges
+        zoom: several.current
+          ? base - 0.1 + Math.sin(a) * 0.1
+          : base + 0.25 + Math.sin(a) * 0.15,
+        duration: LEG,
+        easing: (x) => 0.5 - Math.cos(Math.PI * x) / 2,
+      });
+      k++;
+      t = setTimeout(leg, LEG);
+    };
+    // after the flight there
+    t = setTimeout(() => {
+      base = m.getZoom();
+      mid = m.getCenter();
+      leg();
+    }, 9000);
+    return () => {
+      stop = true;
+      clearTimeout(t);
+      m.off("movestart", mine);
+    };
+  }, [scene.on, hereLon, hereLat, padding]);
   const ruled =
     chosen?.at && realm && realm.era === era
       ? {
@@ -1110,8 +1304,8 @@ export function AtlasMap({
   }, [opened, chosen, trip, beat, happening]);
   // The hovered pin rides above its neighbours.
   useEffect(() => {
-    stack(pinEls.current, hover, focus);
-  }, [hosts, hover, focus]);
+    stack(pinEls.current, hover, focus, named);
+  }, [hosts, hover, focus, named]);
 
   /** Elsewhere in the world on or off: frames the era with its events. */
   const toggleWorld = () => {
@@ -1178,11 +1372,25 @@ export function AtlasMap({
       {/* MapLibre makes its container position: relative, so it fills a box */}
       <div className="absolute inset-0">
         <div
-          ref={box}
+          ref={(el) => {
+            box.current = el;
+            setBoxEl(el);
+          }}
           className="size-full"
           role="region"
           aria-label="Map of the places in the books so far"
         />
+        {/* inside the map's own layer, which isolates its stacking, so the
+            scene can lie over the pins while a pointed-at pin's card still
+            comes above it (globals.css, .atlas-sketches) */}
+        {boxEl &&
+          createPortal(
+            <>
+              <MapScene clip={scene.on && look.weather ? scene.clip : null} />
+              <MapLand view={landView} />
+            </>,
+            boxEl,
+          )}
       </div>
       {power && realm?.era === era && !hover && (
         // the era's power under the pointer: a mouse-only aid, the places'
@@ -1230,13 +1438,33 @@ export function AtlasMap({
         createPortal(
           <Pin
             place={place}
-            label={shown.has(place.id)}
+            // while listening, the few left on the map all keep their names
+            // (Rob, 2026-12-08: Nineveh "is on there but its not clear what
+            // it is because there is no label")
+            label={shown.has(place.id) || !!scene.places?.includes(place.id)}
             chosen={place.id === focus}
             here={place.id === current}
-            faded={!lit(place.id) && place.id !== focus}
+            faded={
+              !lit(place.id) &&
+              place.id !== focus &&
+              !scene.places?.includes(place.id)
+            }
+            away={
+              !!scene.places?.length &&
+              !scene.places.includes(place.id) &&
+              place.id !== focus
+            }
             steps={stepsOf.get(place.id)}
             stops={trip?.stops.filter((st) => st.place === place.id)}
             hovered={place.id === hover}
+            // the chosen place too: a pin clicked rises to its medallion,
+            // as the reading's places do (Rob, 2026-12-08)
+            named={named.includes(place.id)}
+            medal={
+              named.includes(place.id) || place.id === focus
+                ? (place.portrait ?? sketches[kindOf(place)])
+                : undefined
+            }
             held={
               place.id === hover && power && realm?.era === era
                 ? {
@@ -1280,7 +1508,7 @@ export function AtlasMap({
       )}
 
       {/* top left: the way out, the title, and the list */}
-      <div className="absolute top-3 left-3 z-30 flex items-center gap-1.5 rounded-full border border-rule bg-surface-raised/95 p-1 shadow-raised backdrop-blur-sm">
+      <div className="cinema-hide absolute top-3 left-3 z-30 flex items-center gap-1.5 rounded-full border border-rule bg-surface-raised/95 p-1 shadow-raised backdrop-blur-sm">
         <Link
           href="/"
           aria-label="Leave the Atlas: back to Myrtle"
@@ -1323,9 +1551,22 @@ export function AtlasMap({
             <span className="max-sm:sr-only">Elsewhere in the world</span>
           </button>
         )}
+        {scene.on && (
+          <button
+            type="button"
+            onClick={() => setCinema(true)}
+            className="inline-flex h-9 items-center gap-1.5 rounded-full border border-rule-strong px-3 type-ui-caption text-ink hover:bg-surface-sunken focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            <Clapperboard aria-hidden className="size-4" />
+            <span className="max-sm:sr-only">Watch</span>
+            <span className="sr-only">
+              : hide everything but the map and the words
+            </span>
+          </button>
+        )}
       </div>
       {/* top right: My Journey and its menu (Rob, 2026-12-06) */}
-      <div className="absolute top-3 right-3 z-30 flex items-center gap-2">
+      <div className="cinema-hide absolute top-3 right-3 z-30 flex items-center gap-2">
         <FocusJourneyBadge className="shadow-raised" />
       </div>
 
@@ -1411,9 +1652,11 @@ export function AtlasMap({
         ) : null}
       </Slide>
 
+      {watching && <Cinema scene={scene} onLeave={() => setCinema(false)} />}
+
       <div
         ref={dock}
-        className="absolute inset-x-2 bottom-2 z-20 md:inset-x-3 md:bottom-3"
+        className="cinema-hide absolute inset-x-2 bottom-2 z-20 md:inset-x-3 md:bottom-3"
       >
         {small && (
           <button
@@ -1461,6 +1704,24 @@ export function AtlasMap({
   );
 }
 
+/** The weather of the scene being read, over the map (globals.css). */
+function MapScene({ clip }: { clip: string | null }) {
+  return (
+    <div
+      aria-hidden
+      className="atlas-scene pointer-events-none absolute inset-0"
+    >
+      {["storm", "underwater", "waves", "crowd"].map((k) => (
+        <div
+          key={k}
+          className={`atlas-scene-${k}`}
+          data-on={clip === k || undefined}
+        />
+      ))}
+    </div>
+  );
+}
+
 const wideNow = () =>
   typeof window !== "undefined" && matchMedia("(min-width: 768px)").matches;
 
@@ -1493,7 +1754,7 @@ function Slide({
       aria-label={label}
       hidden={!open}
       className={cn(
-        "atlas-slide absolute inset-x-0 bottom-0 z-40 max-h-[55%] overflow-y-auto rounded-t-xl border-t border-rule bg-surface-raised/97 p-(--space-4) pt-(--space-3) shadow-raised backdrop-blur-sm",
+        "atlas-slide cinema-hide absolute inset-x-0 bottom-0 z-40 max-h-[55%] overflow-y-auto rounded-t-xl border-t border-rule bg-surface-raised/97 p-(--space-4) pt-(--space-3) shadow-raised backdrop-blur-sm",
         "md:top-[4.25rem] md:bottom-[calc(var(--dock)+1.5rem)] md:z-30 md:max-h-none md:w-[23rem] md:rounded-xl md:border",
         side === "left" ? "md:right-auto md:left-3" : "md:right-3 md:left-auto",
         side === "left" ? "atlas-slide-left" : "atlas-slide-right",
@@ -1528,19 +1789,31 @@ function Pin({
   chosen,
   here,
   faded,
+  away,
   steps,
   stops,
   hovered,
+  named,
+  medal,
   held,
   onHover,
   onChoose,
 }: {
   place: Pinned;
+  /** Named by the verse being read: a medallion, with its name. */
+  named: boolean;
+  /** The medallion's portrait: the place's own, or its kind's sketch. */
+  medal?: string;
   label: boolean;
   chosen: boolean;
   /** The journey's current stop. */
   here: boolean;
   faded: boolean;
+  /** Not in the chapter read aloud: faint while it is followed, still there
+   * to point at (Rob, 2026-12-08: "keep the other dots maybe but fade them
+   * out? incase the user wants to hover over them"); of the era only, the
+   * rest off the map ("other dots for the era"). */
+  away: boolean;
   /** Its stop numbers on the journey shown. */
   steps?: number[];
   /** Its stops on the journey shown, for the card. */
@@ -1553,6 +1826,7 @@ function Pin({
 }) {
   /** Where the card opens: below a pin near the top, leftward near the right. */
   const [at, setAt] = useState({ below: false, left: false });
+  const gone = away && faded;
   const show = (el: HTMLElement) => {
     const r = el.getBoundingClientRect();
     setAt({ below: r.top < 260, left: r.left > innerWidth - 320 });
@@ -1575,12 +1849,24 @@ function Pin({
         onFocus={(e) => show(e.currentTarget)}
         onBlur={() => onHover(false)}
         aria-pressed={chosen}
+        tabIndex={gone ? -1 : undefined}
+        aria-hidden={gone || undefined}
         className={cn(
           "atlas-pin group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
-          faded && !hovered && "opacity-30",
+          "transition-opacity duration-500",
+          faded && !hovered && !named && !chosen && "opacity-30",
+          away && !hovered && "opacity-20",
+          gone && "pointer-events-none opacity-0",
         )}
         data-confidence={place.at.confidence}
+        data-named={named || undefined}
+        data-away={away || undefined}
       >
+        {(named || chosen) && medal && (
+          <span aria-hidden className="atlas-medal">
+            <Portrait id={medal} alt="" size={56} variant="medallion" />
+          </span>
+        )}
         <span
           aria-hidden
           className={cn(
@@ -1591,8 +1877,10 @@ function Pin({
         />
         <span
           className={cn(
-            "rounded-sm bg-map-land/85 px-1 font-ui text-xs leading-5 font-semibold whitespace-nowrap text-ink transition-opacity",
-            label || chosen || here || hovered ? "opacity-100" : "sr-only",
+            "atlas-name rounded-sm bg-map-land/85 px-1 font-ui text-xs leading-5 font-semibold whitespace-nowrap text-ink transition-opacity",
+            label || chosen || here || hovered || named
+              ? "opacity-100"
+              : "sr-only",
           )}
         >
           {steps?.map((n) => (
@@ -1684,9 +1972,17 @@ function stack(
   els: Map<string, HTMLElement>,
   hover: string | null,
   focus: string | null,
+  named: string[],
 ) {
   for (const [id, el] of els)
-    el.style.zIndex = id === hover ? "30" : id === focus ? "20" : "";
+    el.style.zIndex =
+      id === hover
+        ? "40"
+        : named.includes(id)
+          ? "30"
+          : id === focus
+            ? "20"
+            : "";
 }
 
 /** Sets a map marker's place in the stack. */
@@ -1829,4 +2125,186 @@ function EventPin({
       )}
     </div>
   );
+}
+
+/** Watch mode's letterbox: the verse read as a subtitle along the top, the
+ * one speaking beside it, and the way back out along the bottom. */
+/** A verse with what is said in it drawn as the reader draws dialogue:
+ * bold by default, as Reading Settings choose, God's and Jesus' in gold.
+ * Each word is its own box, so the one being read can swell and settle
+ * again (`.atlas-cinema-word`) without moving the words around it. */
+function Spoken({
+  text,
+  speech = [],
+  word,
+}: {
+  text: string;
+  speech?: { start: number; end: number; divine?: boolean }[];
+  word?: [number, number];
+}) {
+  const cls = (at: number) => {
+    const r = speech.find((r) => at >= r.start && at < r.end);
+    return r ? (r.divine ? "speech-divine" : "dialogue") : undefined;
+  };
+  const parts: ReactNode[] = [];
+  let last = 0;
+  for (const m of text.matchAll(/\S+/g)) {
+    const from = m.index;
+    const to = from + m[0].length;
+    if (from > last) parts.push(text.slice(last, from));
+    // a speech range can begin or end inside a word (“Get): cut it there
+    const cuts = [
+      from,
+      ...speech
+        .flatMap((r) => [r.start, r.end])
+        .filter((c) => c > from && c < to),
+      to,
+    ].sort((a, b) => a - b);
+    const now = word && word[0] < to && word[1] > from;
+    parts.push(
+      <span
+        key={from}
+        className="atlas-cinema-word"
+        data-now={now ? "" : undefined}
+      >
+        {cuts.slice(0, -1).map((c, k) => {
+          const piece = text.slice(c, cuts[k + 1]);
+          const kind = cls(c);
+          return kind ? (
+            <span key={c} className={kind}>
+              {piece}
+            </span>
+          ) : (
+            piece
+          );
+        })}
+      </span>,
+    );
+    last = to;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return <>{parts}</>;
+}
+
+function Cinema({ scene, onLeave }: { scene: MiniScene; onLeave: () => void }) {
+  const line = scene.line;
+  const voice = scene.voice;
+  return (
+    <div className="atlas-cinema pointer-events-none absolute inset-0 z-40">
+      <div className="atlas-cinema-bar absolute inset-x-0 top-0 h-[9vh]" />
+      {/* the verse hangs from the bar over the map, the one speaking out
+          past its edge, for depth (Rob, 2026-12-08: "the speaker and the
+          verse bubble can overlay out of the letterboxing") */}
+      {line && (
+        <div className="absolute inset-x-0 top-[max(1rem,calc(9vh-2.5rem))] flex justify-center px-4 md:px-10">
+          <div
+            key={line.v}
+            aria-live="polite"
+            className={cn(
+              "atlas-cinema-line relative max-w-3xl rounded-2xl px-5 py-3.5 transition-[opacity,translate] duration-700 ease-out motion-reduce:transition-none starting:-translate-y-2 starting:opacity-0 md:px-7 md:py-4",
+              voice && "ml-10 pl-12 md:pl-14",
+            )}
+          >
+            {voice && (
+              <span
+                key={voice.name}
+                className="absolute top-1/2 -left-10 flex -translate-y-1/2 flex-col items-center gap-1.5 transition-[opacity,scale] duration-500 starting:scale-90 starting:opacity-0"
+              >
+                <span
+                  data-speaking={voice.speaking ? "" : undefined}
+                  className={cn("atlas-cinema-medal flex rounded-full")}
+                >
+                  {voice.god ? (
+                    <GodMark size={72} />
+                  ) : (
+                    <Portrait
+                      id={voice.portrait ?? ""}
+                      alt=""
+                      size={72}
+                      kind={voice.kind}
+                      variant="bust"
+                    />
+                  )}
+                  <svg
+                    aria-hidden
+                    viewBox="0 0 40 32"
+                    className="atlas-cinema-says w-10"
+                  >
+                    <path
+                      d="M8 2h24a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H15l-8 6 1.5-6H8a6 6 0 0 1-6-6V8a6 6 0 0 1 6-6Z"
+                      fill="oklch(0.95 0.02 82)"
+                      stroke="oklch(0.4 0.03 70 / 0.35)"
+                      strokeWidth="1.2"
+                    />
+                    <circle
+                      cx="13"
+                      cy="13"
+                      r="2.2"
+                      fill="oklch(0.3 0.012 60)"
+                    />
+                    <circle
+                      cx="20"
+                      cy="13"
+                      r="2.2"
+                      fill="oklch(0.3 0.012 60)"
+                    />
+                    <circle
+                      cx="27"
+                      cy="13"
+                      r="2.2"
+                      fill="oklch(0.3 0.012 60)"
+                    />
+                  </svg>
+                </span>
+                <span className="max-w-28 truncate rounded-full bg-[oklch(0.14_0.005_60/0.9)] px-2 py-0.5 font-ui text-[0.625rem] tracking-[0.12em] text-white/80 uppercase">
+                  <span className="sr-only">
+                    {voice.speaking ? "Speaking: " : "In this verse: "}
+                  </span>
+                  {voice.name}
+                </span>
+              </span>
+            )}
+            <p className="font-reading text-lg leading-snug [word-spacing:0.08em] text-pretty md:text-[1.375rem]">
+              <span className="sr-only">Verse {line.v}: </span>
+              <Spoken text={line.text} speech={line.speech} word={line.word} />
+            </p>
+          </div>
+        </div>
+      )}
+      <div className="atlas-cinema-bar atlas-cinema-foot absolute inset-x-0 bottom-0 flex h-[9vh] items-center justify-end px-4 md:px-6">
+        <button
+          type="button"
+          onClick={onLeave}
+          className="pointer-events-auto inline-flex h-8 items-center gap-1.5 rounded-full px-3 font-ui text-xs text-white/60 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-white"
+        >
+          <X aria-hidden className="size-3.5" />
+          Show everything
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/**
+ * The padding to give fitBounds for the map to end padded by `want`.
+ * MapLibre adds the padding a camera move left on the map to the one a fit
+ * is given, so a fit after a padded flight was padded twice, and in Watch
+ * mode, between the verse and the scene, could not fit at all and stayed
+ * on one place ("Map cannot fit within canvas"). The map takes `want` as
+ * its own first, with what is on screen kept where it is, and the fit is
+ * given none of its own.
+ */
+function fitPadding(
+  m: MlMap,
+  want: { top: number; bottom: number; left: number; right: number },
+) {
+  const { clientWidth: w, clientHeight: h } = m.getContainer();
+  m.jumpTo({
+    center: m.unproject([
+      (want.left + w - want.right) / 2,
+      (want.top + h - want.bottom) / 2,
+    ]),
+    padding: want,
+  });
+  return { top: 0, bottom: 0, left: 0, right: 0 };
 }

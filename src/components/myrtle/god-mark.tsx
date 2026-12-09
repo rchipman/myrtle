@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { cn } from "@/lib/cn";
+import { DivineSeal, divineRing } from "@/components/myrtle/divine-seal";
 
 /**
  * God's mark where a person would have a portrait (Rob, 2026-12-07: "a
@@ -7,35 +8,36 @@ import { cn } from "@/lib/cn";
  * Jewish and Christian art showed God without showing a face (the
  * Dura-Europos synagogue, about AD 245), after the reaching hand of
  * Michelangelo's Creation of Adam. Never a face or a figure. Ringed in the
- * gold of God's words.
+ * gold of God's words, with the myrtle flower (divine-seal.tsx).
  */
 export function GodMark({
   size,
-  ring = true,
   className,
 }: {
   /** Pixels across. */
   size: number;
-  ring?: boolean;
   className?: string;
 }) {
   return (
     <span
       aria-hidden
-      className={cn(
-        "relative block shrink-0 overflow-hidden rounded-full bg-surface-sunken",
-        ring && "ring-1 ring-(--speech)/60",
-        className,
-      )}
-      style={{ width: size, height: size }}
+      className={cn("relative block shrink-0 rounded-full", className)}
+      style={{
+        width: size,
+        height: size,
+        boxShadow: `0 0 0 ${divineRing(size)}px var(--speech)`,
+      }}
     >
-      <Image
-        src="/art/marks/god-hand.webp"
-        alt=""
-        fill
-        sizes={`${size}px`}
-        className="object-cover"
-      />
+      <span className="absolute inset-0 overflow-hidden rounded-full bg-surface-sunken">
+        <Image
+          src="/art/marks/god-hand.webp"
+          alt=""
+          fill
+          sizes={`${size}px`}
+          className="object-cover"
+        />
+      </span>
+      <DivineSeal size={size} />
     </span>
   );
 }

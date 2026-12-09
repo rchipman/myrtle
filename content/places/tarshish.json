@@ -34,5 +34,11 @@
     "passages": ["Jonah 1:3", "Jonah 4:2", "Ezek 27:12", "1Kgs 10:22"],
     "people": ["jonah"]
   },
+  "location": {
+    "lat": 37.271944,
+    "lon": -6.944167,
+    "confidence": "uncertain",
+    "sources": ["openbible-geocoding"]
+  },
   "status": "draft"
 }

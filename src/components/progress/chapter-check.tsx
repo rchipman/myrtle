@@ -8,6 +8,8 @@
  */
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { Button } from "@/components/myrtle/button";
+import { CARD } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 import { useProgress } from "@/lib/progress/hooks";
 import { latestRight, quizScore, readerMode } from "@/lib/progress/rules";
 import { OPEN_CHECK } from "@/lib/chapter-finish";
@@ -81,7 +83,7 @@ export function ChapterCheck({
     <section
       ref={box}
       aria-labelledby="chapter-check"
-      className="mt-10 scroll-mt-20 rounded-xl border border-rule bg-surface p-5 font-ui"
+      className={cn(CARD, "mt-4 scroll-mt-20 font-ui")}
     >
       <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <h2 id="chapter-check" className="type-headline-s">

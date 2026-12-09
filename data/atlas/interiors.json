@@ -1,0 +1,19 @@
+{
+  "$comment": "Stretches of verses set indoors, for the painted scene at the foot of the chapter page (lib/content/chapter-scenes.ts): in place of the place named, the room or court (lib/scene-kind.ts INTERIORS). Chapter as \"Jonah 1\" (OSIS book), at as \"4-16\". Draft: each book run adds its own as it goes, next to its sounds in data/audio/beds.json.",
+  "status": "draft",
+  "chapters": {
+    "Gen 18": [{ "at": "1-15", "scene": "interior-tent" }],
+    "Gen 41": [{ "at": "14-45", "scene": "interior-egyptian-court" }],
+    "Exod 40": [{ "at": "17-38", "scene": "interior-tabernacle" }],
+    "Josh 2": [{ "at": "1-21", "scene": "interior-house" }],
+    "1Kgs 8": [{ "at": "1-66", "scene": "interior-temple-solomon" }],
+    "Jer 38": [{ "at": "6-13", "scene": "interior-prison" }],
+    "Esth 5": [{ "at": "1-8", "scene": "interior-palace" }],
+    "Dan 5": [{ "at": "1-30", "scene": "interior-palace" }],
+    "Mark 14": [{ "at": "17-26", "scene": "interior-upper-room" }],
+    "Luke 2": [{ "at": "41-51", "scene": "interior-temple-herod" }],
+    "Luke 4": [{ "at": "16-28", "scene": "interior-synagogue" }],
+    "Acts 2": [{ "at": "1-4", "scene": "interior-upper-room" }],
+    "Acts 16": [{ "at": "23-30", "scene": "interior-prison" }]
+  }
+}
