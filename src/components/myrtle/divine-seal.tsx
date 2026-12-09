@@ -18,7 +18,7 @@ export function DivineSeal({ size }: { size: number }) {
   return (
     <svg
       aria-hidden
-      viewBox="-26 -26 52 52"
+      viewBox="-23 -23 46 46"
       className="pointer-events-none absolute"
       style={{
         width: s,
@@ -30,8 +30,7 @@ export function DivineSeal({ size }: { size: number }) {
         filter: "drop-shadow(0 1px 1.5px oklch(0 0 0 / 0.35))",
       }}
     >
-      <circle r={25} fill="var(--medallion-canvas, var(--surface-raised))" />
-      <circle r={25} fill="none" stroke="var(--speech)" strokeWidth={2.5} />
+      {/* the flower alone, no disc behind it (Rob, 2026-12-08) */}
       <Flower detail={size >= 48} />
     </svg>
   );
