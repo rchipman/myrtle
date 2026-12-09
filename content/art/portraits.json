@@ -2207,6 +2207,411 @@
       "placeholder": true,
       "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A first-century beggar at a gate with a bowl: the blind, the lame, lepers.",
       "scale": 1.55
+    },
+    {
+      "id": "stage-adam-eden",
+      "entity": "person:adam",
+      "kind": "person",
+      "source": "docs/art/reference/stage-adam-eden-v1.png",
+      "accent": "#5E7A3A",
+      "accentName": "garden green",
+      "focus": [
+        0.51,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Adam in Eden (Genesis 2 to 3:20).",
+      "stages": [
+        {
+          "book": "Gen",
+          "from": [
+            2,
+            1
+          ],
+          "to": [
+            3,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-adam-after",
+      "entity": "person:adam",
+      "kind": "person",
+      "source": "docs/art/reference/stage-adam-after-v1.png",
+      "accent": "#8A5A32",
+      "accentName": "skin-cloak brown",
+      "focus": [
+        0.49,
+        0.4
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Adam after Eden, in the garments God made (Genesis 3:21 on). His default."
+    },
+    {
+      "id": "stage-eve-eden",
+      "entity": "person:eve",
+      "kind": "person",
+      "source": "docs/art/reference/stage-eve-eden-v1.png",
+      "accent": "#5E7A3A",
+      "accentName": "garden green",
+      "focus": [
+        0.5,
+        0.37
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Eve in Eden (Genesis 2 to 3:20).",
+      "stages": [
+        {
+          "book": "Gen",
+          "from": [
+            2,
+            1
+          ],
+          "to": [
+            3,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-eve-after",
+      "entity": "person:eve",
+      "kind": "person",
+      "source": "docs/art/reference/stage-eve-after-v1.png",
+      "accent": "#8A5A32",
+      "accentName": "skin-cloak brown",
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Eve after Eden (Genesis 3:21 on). Her default."
+    },
+    {
+      "id": "stage-jacob-young",
+      "entity": "person:jacob",
+      "kind": "person",
+      "source": "docs/art/reference/stage-jacob-young-v1.png",
+      "accent": "#7A4E2A",
+      "accentName": "staff brown",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Jacob the younger twin and wanderer. His default."
+    },
+    {
+      "id": "stage-jacob-old",
+      "entity": "person:jacob",
+      "kind": "person",
+      "source": "docs/art/reference/stage-jacob-old-v1.png",
+      "accent": "#A0522D",
+      "accentName": "striped-robe rust",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Jacob as the old father, from Joseph's story on (Genesis 37 to 50).",
+      "stages": [
+        {
+          "book": "Gen",
+          "from": [
+            37,
+            1
+          ],
+          "to": [
+            50,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-samuel-boy",
+      "entity": "person:samuel",
+      "kind": "person",
+      "source": "docs/art/reference/stage-samuel-boy-v1.png",
+      "accent": "#C08A3E",
+      "accentName": "lamp amber",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Samuel as the boy in the temple at Shiloh (1 Samuel 1 to 3).",
+      "stages": [
+        {
+          "book": "1Sam",
+          "from": [
+            1,
+            1
+          ],
+          "to": [
+            3,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-samuel-old",
+      "entity": "person:samuel",
+      "kind": "person",
+      "source": "docs/art/reference/stage-samuel-old-v1.png",
+      "accent": "#8C6A3F",
+      "accentName": "horn-of-oil ochre",
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Samuel the old prophet with the horn of oil. His default."
+    },
+    {
+      "id": "stage-moses-prince",
+      "entity": "person:moses",
+      "kind": "person",
+      "source": "docs/art/reference/stage-moses-prince-v1.png",
+      "accent": "#2F6E8E",
+      "accentName": "Egyptian blue",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Moses as a prince of Egypt (Exodus 2:10 to 25).",
+      "stages": [
+        {
+          "book": "Exod",
+          "from": [
+            2,
+            10
+          ],
+          "to": [
+            2,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-moses-old",
+      "entity": "person:moses",
+      "kind": "person",
+      "source": "docs/art/reference/stage-moses-old-v1.png",
+      "accent": "#A8482A",
+      "accentName": "burnt terracotta",
+      "focus": [
+        0.5,
+        0.37
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Moses at 120, his last words (Deuteronomy).",
+      "stages": [
+        {
+          "book": "Deut",
+          "from": [
+            1,
+            1
+          ],
+          "to": [
+            34,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-joseph-vizier",
+      "entity": "person:joseph",
+      "kind": "person",
+      "source": "docs/art/reference/stage-joseph-vizier-v1.png",
+      "accent": "#B8902E",
+      "accentName": "Egyptian gold",
+      "focus": [
+        0.5,
+        0.37
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Joseph as Pharaoh's second (Genesis 41:14 on).",
+      "stages": [
+        {
+          "book": "Gen",
+          "from": [
+            41,
+            14
+          ],
+          "to": [
+            50,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-david-youth",
+      "entity": "person:david",
+      "kind": "person",
+      "source": "docs/art/reference/stage-david-youth-v1.png",
+      "accent": "#6E7F3A",
+      "accentName": "shepherd olive",
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "David the shepherd boy (1 Samuel 16 to 20).",
+      "stages": [
+        {
+          "book": "1Sam",
+          "from": [
+            16,
+            1
+          ],
+          "to": [
+            20,
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-david-old",
+      "entity": "person:david",
+      "kind": "person",
+      "source": "docs/art/reference/stage-david-old-v1.png",
+      "accent": "#9E1B2C",
+      "accentName": "crimson",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "David as the old king (1 Kings 1 to 2, 1 Chronicles 28 to 29).",
+      "stages": [
+        {
+          "book": "1Kgs",
+          "from": [
+            1,
+            1
+          ],
+          "to": [
+            2,
+            11
+          ]
+        },
+        {
+          "book": "1Chr",
+          "from": [
+            28,
+            1
+          ],
+          "to": [
+            29,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-jesus-baby",
+      "entity": "person:jesus",
+      "kind": "person",
+      "source": "docs/art/reference/stage-jesus-baby-v1.png",
+      "accent": "#3B4A8C",
+      "accentName": "indigo",
+      "focus": [
+        0.4,
+        0.45
+      ],
+      "scale": 1.6,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Jesus as a baby (Matthew 1 to 2, Luke 1 to 2:40).",
+      "stages": [
+        {
+          "book": "Matt",
+          "from": [
+            1,
+            1
+          ],
+          "to": [
+            2,
+            23
+          ]
+        },
+        {
+          "book": "Luke",
+          "from": [
+            1,
+            1
+          ],
+          "to": [
+            2,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-jesus-boy",
+      "entity": "person:jesus",
+      "kind": "person",
+      "source": "docs/art/reference/stage-jesus-boy-v1.png",
+      "accent": "#3B4A8C",
+      "accentName": "indigo",
+      "focus": [
+        0.48,
+        0.37
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Jesus at twelve in the temple (Luke 2:41 to 52).",
+      "stages": [
+        {
+          "book": "Luke",
+          "from": [
+            2,
+            41
+          ],
+          "to": [
+            2,
+            52
+          ]
+        }
+      ]
     }
   ]
 }

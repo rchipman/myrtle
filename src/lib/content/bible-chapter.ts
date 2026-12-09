@@ -24,7 +24,12 @@ import { isVisible } from "./load";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { atlasBookHref } from "@/lib/atlas-href";
 import { getContent, toEntityView } from "./site-content";
-import { nameStandInKind, speakerStandInKind, standIn } from "@/lib/art";
+import {
+  nameStandInKind,
+  speakerStandInKind,
+  stagePortrait,
+  standIn,
+} from "@/lib/art";
 import { chapterEra, featuredIn, nameWhere } from "./name-reach";
 import type { EraId } from "@/lib/story";
 import {
@@ -66,6 +71,18 @@ function viewFor(e: NameEntry, ours: Map<string, MentionView>): MentionView {
     // no art of its own: the stand-in for its kind and time, never a letter
     portrait: standIn(nameStandInKind(e)),
   };
+}
+
+/** One of ours at a verse wears its life-stage portrait there, if it has one. */
+function staged(
+  view: MentionView,
+  book: string,
+  chapter: number,
+  verse: number,
+): MentionView {
+  if (view.key.startsWith("name-")) return view;
+  const stage = stagePortrait(`${view.kind}:${view.id}`, book, chapter, verse);
+  return stage ? { ...view, portrait: stage } : view;
 }
 
 /** Our visible people and places, keyed by the index id they link to. */
@@ -184,7 +201,7 @@ export function chapterView(
       const e = nameEntry(p.id);
       if (!e) continue;
       const own = ours.has(e.id);
-      const base = viewFor(e, ours);
+      const base = staged(viewFor(e, ours), book, chapter, verse.v);
       const featured = own ? featuredIn(base.kind, base.id) : [];
       const where = nameWhere(e.id, book, chapter);
       const view: MentionView = {
@@ -265,7 +282,7 @@ export function chapterVoices(
     return e ? { ...toEntityView(e), key: `${e.kind}-${e.id}` } : undefined;
   };
   const speakers: Record<string, Speaker> = {};
-  for (const list of speech.values())
+  for (const [v, list] of speech)
     for (const s of list) {
       if (!s.who || speakers[s.who]) continue;
       if (s.who === "lord") {
@@ -275,7 +292,7 @@ export function chapterVoices(
       const e = nameEntry(s.who);
       if (!e) continue;
       const mine = own(s.who);
-      const view = mine ?? viewFor(e, new Map());
+      const view = staged(mine ?? viewFor(e, new Map()), book, chapter, v);
       speakers[s.who] = {
         name: view.name,
         kind: view.kind,
@@ -288,6 +305,8 @@ export function chapterVoices(
 
 export function chapterSpeakers(
   blocks: ChapterBlock[],
+  book: string,
+  chapter: number,
 ): Record<string, Speaker> {
   const ours = ownViews();
   const out: Record<string, Speaker> = {};
@@ -302,7 +321,7 @@ export function chapterSpeakers(
           }
           const e = nameEntry(s.who);
           if (!e) continue;
-          const view = viewFor(e, ours);
+          const view = staged(viewFor(e, ours), book, chapter, v.v);
           out[s.who] = {
             name: view.name,
             kind: view.kind,

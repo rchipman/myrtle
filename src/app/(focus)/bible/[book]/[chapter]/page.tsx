@@ -288,7 +288,7 @@ export default async function Page({
                             : [],
                         ),
                       )}
-                      speakers={chapterSpeakers(blocks)}
+                      speakers={chapterSpeakers(blocks, book.osis, chapter)}
                       cues={links.cues}
                       beds={beds}
                       bedCredits={bedCredits}

@@ -239,6 +239,18 @@ export function portraitUses(): Map<string, ArtUses> {
         label: "A row on the Journey page",
         href: "/journey",
       });
+    // a life-stage portrait shows beside its person's name in its passages
+    for (const s of p.stages ?? []) {
+      const book = BOOK_BY_OSIS.get(s.book)?.name ?? s.book;
+      const range =
+        s.from[0] === s.to[0]
+          ? `${s.from[0]}:${s.from[1]}-${s.to[1]}`
+          : `${s.from[0]}:${s.from[1]} to ${s.to[0]}:${s.to[1]}`;
+      of(id).links.push({
+        label: `Beside ${nameOfPortrait({ ...p, id: "" })}'s name and words in ${book} ${range}`,
+        href: chapterHref(s.book, s.from[0], s.from[1]),
+      });
+    }
     // a painting's stand-in shows in its place when AI art is set to sketches
     const twin = p.standIn && standIn(p.standIn);
     if (twin)
@@ -265,10 +277,11 @@ export function portraitUses(): Map<string, ArtUses> {
 export function nameOfPortrait(p: PortraitAsset): string {
   if (!p.placeholder) {
     const [kind, id] = p.entity.split(":");
-    return (
+    const name =
       getContent().entities.find((e) => e.kind === kind && e.id === id)?.name ??
-      id
-    );
+      id;
+    const stage = /^stage-[a-z]+-(.+)$/.exec(p.id)?.[1];
+    return stage ? `${name}, ${STAGE_NAMES[stage] ?? stage}` : name;
   }
   const kind = p.id.replace(/^placeholder-/, "");
   const theme = /^theme-(.+)$/.exec(kind)?.[1];
@@ -289,6 +302,18 @@ export function nameOfPortrait(p: PortraitAsset): string {
     )
   );
 }
+/** The life stages a stage portrait's id ends with, in plain words. */
+const STAGE_NAMES: Record<string, string> = {
+  eden: "in Eden",
+  after: "after Eden",
+  young: "young",
+  old: "old",
+  youth: "the shepherd boy",
+  boy: "the boy",
+  baby: "the baby",
+  prince: "prince of Egypt",
+  vizier: "Pharaoh's second",
+};
 const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /** Kinds whose plain words need help. */

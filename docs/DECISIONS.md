@@ -645,3 +645,6 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Path stops get an optional sketch slot next to the CC picture; the status page tracks stops with both (0 of 75 today).
 - 2026-12-09: Role stand-in medallions (priest, prophet, king and the rest) get the 1.55 bust zoom the first stand-ins had (groups 2); focus raised on Sanhedrin, city woman, wisdom and beggar.
 - 2026-12-09: Theme, canon and hub stand-in medallions get the 1.5 zoom the artifacts have, so each shows its whole object.
+- 2026-12-09: Life-stage portraits (15 Flash sketches, draft): Adam, Eve, Jacob and Samuel get one as their own portrait; Moses, David, Joseph and Jesus keep theirs, and the reader swaps in the stage that fits the verse (stagePortrait: Moses the prince in Exodus 2, Jesus at twelve in Luke 2:41-52).
+- 2026-12-09: The generated art page gains a Life stages section, and validate fails on any portrait the page has no section for (portraitShelf), so the page keeps up with the art.
+- 2026-12-09: The generated art page shows a few of each kind and folds the rest; closed folds load no images, and a link to a folded picture opens its fold.

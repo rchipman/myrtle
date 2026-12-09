@@ -36,6 +36,7 @@ import {
   type Tags,
 } from "../../src/lib/content/schema";
 import { lintProse } from "../../src/lib/content/style";
+import { portraitShelf } from "../../src/lib/art";
 import {
   SHEETS,
   THEN,
@@ -231,6 +232,19 @@ export function validate(
         `kind "${p.kind}" doesn't match entity "${p.entity}"`,
       );
     void id; // portraits may be drawn ahead of the entity's content file
+    // every portrait has a section on the generated art page (Rob, 2026-12-09)
+    if (!portraitShelf(p))
+      err(
+        p.file,
+        `${p.id}`,
+        "no section of the generated art page shows it: give it one in portraitShelf (src/lib/art.ts)",
+      );
+    for (const [i, s] of (p.stages ?? []).entries()) {
+      if (!BOOK_BY_OSIS.has(s.book))
+        err(p.file, `${p.id}.stages[${i}].book`, `unknown book "${s.book}"`);
+      if (s.from[0] * 1000 + s.from[1] > s.to[0] * 1000 + s.to[1])
+        err(p.file, `${p.id}.stages[${i}]`, "ends before it starts");
+    }
   }
   // A theme's sketch medallion (placeholder-theme-<theme>, Rob 2026-12-08)
   // is a stand-in too, for a theme that exists.

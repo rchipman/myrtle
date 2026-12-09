@@ -641,6 +641,20 @@ export const PortraitAsset = z.object({
   review: z.enum(["pending", "approved", "rejected"]),
   /** A stand-in medallion, not anyone's portrait (see PLACEHOLDER_KINDS). */
   placeholder: z.boolean().optional(),
+  /**
+   * A life-stage portrait: the passages (OSIS book, [chapter, verse] from and
+   * to) where the reader sees this one in place of the entity's own (Rob,
+   * 2026-12-09). See stagePortrait in src/lib/art.ts.
+   */
+  stages: z
+    .array(
+      z.object({
+        book: z.string(),
+        from: z.tuple([z.number().int().min(1), z.number().int().min(1)]),
+        to: z.tuple([z.number().int().min(1), z.number().int().min(1)]),
+      }),
+    )
+    .optional(),
   notes: z.string().optional(),
 });
 export type PortraitAsset = z.infer<typeof PortraitAsset>;

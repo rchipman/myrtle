@@ -34,6 +34,57 @@ export function standIn(kind: PlaceholderKind | undefined): string | undefined {
   return p && (p.review === "approved" || SHOW_DRAFTS) ? p.id : undefined;
 }
 
+/** The sections of the generated art page a portrait can sit in. */
+export type PortraitShelf =
+  | "portraits"
+  | "pro-stand-ins"
+  | "people"
+  | "stages"
+  | "place"
+  | "theme"
+  | "canon"
+  | "hub";
+
+/**
+ * Which section of the generated art page shows a portrait, or undefined if
+ * none does: validate fails on that, so the page keeps up with the art (Rob,
+ * 2026-12-09).
+ */
+export function portraitShelf(p: PortraitAsset): PortraitShelf | undefined {
+  if (p.model === "pro") return p.placeholder ? "pro-stand-ins" : "portraits";
+  if (p.model !== "flash") return undefined;
+  if (p.id.startsWith("stage-")) return "stages";
+  if (!p.placeholder) return undefined;
+  const kind = /^placeholder-(place|theme|canon|hub)-/.exec(p.id)?.[1];
+  return (kind as PortraitShelf | undefined) ?? "people";
+}
+
+/**
+ * The life-stage portrait for an entity at a verse (Moses the prince in
+ * Exodus 2, Jesus at twelve in Luke 2:41-52), or undefined where its own
+ * portrait stands. Entity is "person:moses".
+ */
+export function stagePortrait(
+  entity: string,
+  book: string,
+  chapter: number,
+  verse = 1,
+): string | undefined {
+  const at = chapter * 1000 + verse;
+  for (const p of portraits.values())
+    if (
+      p.entity === entity &&
+      p.stages?.some(
+        (s) =>
+          s.book === book &&
+          at >= s.from[0] * 1000 + s.from[1] &&
+          at <= s.to[0] * 1000 + s.to[1],
+      )
+    )
+      return p.review === "approved" || SHOW_DRAFTS ? p.id : undefined;
+  return undefined;
+}
+
 /** A journey era's setting, for a place with no portrait of its own. */
 export const ERA_PLACE: Record<string, PlaceholderKind> = {
   creation: "place-patriarchs",

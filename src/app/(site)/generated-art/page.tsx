@@ -3,11 +3,12 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Portrait } from "@/components/myrtle/portrait";
+import { OpenOnHash } from "@/components/myrtle/open-on-hash";
 import { ScenePreview } from "@/components/myrtle/scene-preview";
-import { allPortraits } from "@/lib/art";
+import { allPortraits, portraitShelf, type PortraitShelf } from "@/lib/art";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { sceneUses } from "@/lib/content/chapter-scenes";
-import type { ImageModel, PortraitAsset } from "@/lib/content/schema";
+import type { ImageModel } from "@/lib/content/schema";
 import { getContent } from "@/lib/content/site-content";
 import {
   BAND_MODEL,
@@ -176,9 +177,10 @@ export default async function Page() {
   // the portraits and stand-in medallions (content/art/portraits.json)
   const portraitWhere = portraitUses();
   const portraits = allPortraits();
-  const by = (model: ImageModel, test: (p: PortraitAsset) => boolean) =>
+  // the section each sits in is portraitShelf's call, which validate checks
+  const by = (shelf: PortraitShelf) =>
     portraits
-      .filter((p) => p.model === model && test(p))
+      .filter((p) => portraitShelf(p) === shelf)
       .map((p) => ({
         id: p.id,
         name: nameOfPortrait(p),
@@ -186,15 +188,14 @@ export default async function Page() {
         uses: portraitWhere.get(p.id) ?? { links: [], counts: [] },
       }))
       .sort((a, b) => a.name.localeCompare(b.name));
-  const kindOf = (p: PortraitAsset) =>
-    /^placeholder-(place|theme|canon|hub)-/.exec(p.id)?.[1];
-  const named = by("pro", (p) => !p.placeholder);
-  const proStandIns = by("pro", (p) => !!p.placeholder);
-  const people = by("flash", (p) => !!p.placeholder && !kindOf(p));
-  const placeSketches = by("flash", (p) => kindOf(p) === "place");
-  const themes = by("flash", (p) => kindOf(p) === "theme");
-  const canon = by("flash", (p) => kindOf(p) === "canon");
-  const hubs = by("flash", (p) => kindOf(p) === "hub");
+  const named = by("portraits");
+  const proStandIns = by("pro-stand-ins");
+  const people = by("people");
+  const stages = by("stages");
+  const placeSketches = by("place");
+  const themes = by("theme");
+  const canon = by("canon");
+  const hubs = by("hub");
 
   // the hero scenes (content/art/scenes.json)
   const heroWhere = heroSceneUses();
@@ -333,6 +334,19 @@ export default async function Page() {
     },
     {
       model: "flash",
+      images: stages.length,
+      node: (
+        <Group
+          id="flash-stages"
+          title="Life stages"
+          note="One person at different times of life, faceless like the stand-ins: Moses the prince and Moses at 120, Jesus as a baby and at twelve. The reader shows the stage that fits the passage; elsewhere the person's own portrait stands."
+        >
+          <Medallions items={stages} />
+        </Group>
+      ),
+    },
+    {
+      model: "flash",
       images: placeSketches.length,
       node: (
         <Group
@@ -445,14 +459,15 @@ export default async function Page() {
 
   return (
     <article className="max-w-4xl space-y-16 py-6 pb-16">
+      <OpenOnHash />
       <header>
         <h1 className="font-reading text-4xl font-medium">Generated art</h1>
         <p className="mt-4 font-reading text-xl text-ink-muted">
           Some of the pictures on Myrtle were made with an AI image model, from
           briefs we wrote ourselves, and each one was picked by hand. Here is
-          every one of them, sorted by the model that made it, with the pages
-          where it shows. Paintings from museums and open collections are listed
-          on the{" "}
+          every one of them, a few from each kind first, sorted by the model
+          that made it, with the pages where it shows. Paintings from museums
+          and open collections are listed on the{" "}
           <Link href="/sources" className="underline underline-offset-2">
             sources page
           </Link>{" "}
@@ -532,12 +547,45 @@ function Draft({ draft }: { draft: boolean }) {
   ) : null;
 }
 
+/**
+ * A few examples, the rest folded away (Rob, 2026-12-09): the page holds
+ * hundreds of pictures, and a closed fold's lazy images never load.
+ */
+function Fold<T>({
+  items,
+  shown,
+  list,
+}: {
+  items: T[];
+  shown: number;
+  list: (items: T[]) => ReactNode;
+}) {
+  if (items.length <= shown + 2) return list(items);
+  return (
+    <div>
+      {list(items.slice(0, shown))}
+      <details className="mt-8">
+        <summary className="cursor-pointer font-ui text-sm text-ink-muted">
+          Show the other {items.length - shown}
+        </summary>
+        <div className="mt-8">{list(items.slice(shown))}</div>
+      </details>
+    </div>
+  );
+}
+
 /** Portraits and stand-ins, each a small medallion with its uses. */
 function Medallions({
   items,
 }: {
   items: { id: string; name: string; draft: boolean; uses: ArtUses }[];
 }) {
+  return <Fold items={items} shown={6} list={MedallionList} />;
+}
+
+function MedallionList(
+  items: { id: string; name: string; draft: boolean; uses: ArtUses }[],
+) {
   return (
     <ul className="grid gap-x-8 gap-y-8 sm:grid-cols-2">
       {items.map((p) => (
@@ -572,23 +620,29 @@ function Pictures({
   cols?: string;
 }) {
   return (
-    <ul className={`grid gap-x-6 gap-y-8 ${cols}`}>
-      {items.map((s) => (
-        <li key={s.id} id={s.id} className="scroll-mt-24">
-          <ScenePreview
-            name={s.name}
-            images={[s.src]}
-            thumb={thumb}
-            size={size}
-          />
-          <h4 className="mt-2 font-reading text-lg font-medium">
-            {s.name}
-            <Draft draft={!!s.draft} />
-          </h4>
-          <Uses uses={{ links: s.uses, counts: [] }} />
-        </li>
-      ))}
-    </ul>
+    <Fold
+      items={items}
+      shown={cols.includes("grid-cols-6") ? 6 : 4}
+      list={(shown) => (
+        <ul className={`grid gap-x-6 gap-y-8 ${cols}`}>
+          {shown.map((s) => (
+            <li key={s.id} id={s.id} className="scroll-mt-24">
+              <ScenePreview
+                name={s.name}
+                images={[s.src]}
+                thumb={thumb}
+                size={size}
+              />
+              <h4 className="mt-2 font-reading text-lg font-medium">
+                {s.name}
+                <Draft draft={!!s.draft} />
+              </h4>
+              <Uses uses={{ links: s.uses, counts: [] }} />
+            </li>
+          ))}
+        </ul>
+      )}
+    />
   );
 }
 
@@ -663,15 +717,23 @@ function BandSection({
         <h3 className="font-reading text-2xl font-medium">{title}</h3>
         <p className="mt-1 font-ui text-sm text-ink-muted">{note}</p>
       </div>
-      <ul className="grid gap-x-8 gap-y-10 sm:grid-cols-2">
-        {scenes.map((s) => (
-          <li key={s.kind} id={s.kind} className="scroll-mt-24">
-            <ScenePreview name={s.name} bands={s.bands} />
-            <h4 className="mt-2 font-reading text-lg font-medium">{s.name}</h4>
-            <Where uses={s.where} />
-          </li>
-        ))}
-      </ul>
+      <Fold
+        items={scenes}
+        shown={4}
+        list={(shown) => (
+          <ul className="grid gap-x-8 gap-y-10 sm:grid-cols-2">
+            {shown.map((s) => (
+              <li key={s.kind} id={s.kind} className="scroll-mt-24">
+                <ScenePreview name={s.name} bands={s.bands} />
+                <h4 className="mt-2 font-reading text-lg font-medium">
+                  {s.name}
+                </h4>
+                <Where uses={s.where} />
+              </li>
+            ))}
+          </ul>
+        )}
+      />
     </section>
   );
 }
