@@ -1,0 +1,130 @@
+{
+  "id": "2-john",
+  "osis": "2John",
+  "title": "2 John",
+  "bigIdea": "The elder writes a short note to a chosen lady and her children. Keep walking in truth and love, he says. Do not let in teachers who deny that Jesus Christ came in a real human body.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The writer calls himself only “the elder.” His words and ideas are very close to 1 John, and most scholars think one person wrote all three letters of John. Christian tradition named him John the apostle, but early readers already disagreed about which John he was.",
+      "certainty": "debated",
+      "refs": ["2John 1:1", "3John 1:1"],
+      "sources": [
+        "wikipedia-second-epistle-of-john",
+        "wikipedia-johannine-epistles",
+        "jerome-lives-of-illustrious-men"
+      ],
+      "positions": [
+        {
+          "label": "John the apostle",
+          "text": "Irenaeus, about 180, quoted 2 John as the words of John, the disciple of the Lord. By the 300s the Western church held that all three letters came from the apostle, and the Eastern church followed.",
+          "sources": [
+            "irenaeus-against-heresies-1-16",
+            "wikipedia-johannine-epistles"
+          ]
+        },
+        {
+          "label": "John the elder",
+          "text": "Eusebius, about 325, listed 2 and 3 John as disputed and wondered whether they were by the evangelist or another man of the same name. Jerome wrote that many credited them to John the presbyter, whose tomb was shown at Ephesus.",
+          "sources": [
+            "eusebius-church-history-3",
+            "jerome-lives-of-illustrious-men"
+          ]
+        },
+        {
+          "label": "A leader in John's circle",
+          "text": "Many modern scholars think “the elder” was a respected leader of a group of churches that looked back to John, writing near the end of the first century. Who he was is not settled.",
+          "sources": [
+            "wikipedia-second-epistle-of-john",
+            "wikipedia-johannine-epistles"
+          ]
+        }
+      ]
+    },
+    "audience": {
+      "text": "The letter is to “the chosen lady and her children,” and it ends with greetings from the children of her “elect sister.” Readers have long asked whether the lady is a real woman or a picture of a church and its members.",
+      "certainty": "debated",
+      "refs": ["2John 1:1", "2John 1:13"],
+      "sources": ["wikipedia-second-epistle-of-john"],
+      "positions": [
+        {
+          "label": "A church",
+          "text": "Many readers take the lady as a local church and her children as its members, with her sister as another church sending greetings. Amos Wilder argued the content fits a church better than one person.",
+          "sources": ["wikipedia-second-epistle-of-john"]
+        },
+        {
+          "label": "A real woman",
+          "text": "Others read it as a letter to a believing woman who hosted the church. Athanasius took Kyria, the Greek word for lady, as her name. Albert Barnes, in the 1800s, argued that the mention of her children fits a person, not a church.",
+          "sources": ["wikipedia-second-epistle-of-john", "barnes-notes-2-john"]
+        },
+        {
+          "label": "Both at once",
+          "text": "Clement of Alexandria, about 200, wrote that it was sent to a lady named Electa and also stood for the election of the church.",
+          "sources": ["clement-of-alexandria-fragments"]
+        }
+      ]
+    },
+    "setting": {
+      "text": "Teachers who will not confess Jesus Christ coming in the flesh are traveling among the churches. The elder warns the lady not to take them into her home, and hopes to visit soon and talk face to face.",
+      "certainty": "scripture",
+      "refs": ["2John 1:7", "2John 1:10", "2John 1:12"],
+      "sources": ["wikipedia-second-epistle-of-john"]
+    },
+    "date": {
+      "text": "The letter gives no date. It is usually placed near 1 John, about 95 to 110, because it fights the same teaching in the same words.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-second-epistle-of-john",
+        "wikipedia-first-epistle-of-john"
+      ],
+      "positions": [
+        {
+          "label": "Near the end of the first century",
+          "text": "Most scholars date all three letters of John to about 95 to 110, after the Gospel of John.",
+          "sources": ["wikipedia-first-epistle-of-john"]
+        },
+        {
+          "label": "Later",
+          "text": "Some have argued that its fight with teachers who deny Jesus' body points to the second century, when such teaching was more common. The letter alone cannot settle it.",
+          "sources": ["wikipedia-second-epistle-of-john"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "The oldest complete copies are in Codex Vaticanus and Codex Sinaiticus, from the 300s. The letter was slow to be accepted everywhere: Eusebius, about 325, still counted it among the books some disputed.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-codex-vaticanus",
+        "wikipedia-codex-sinaiticus",
+        "eusebius-church-history-3"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 2,
+  "arcs": [
+    {
+      "id": "truth-and-love",
+      "title": "Truth and love",
+      "range": "2John 1:1-13",
+      "summary": "The elder greets the chosen lady, glad that some of her children walk in the truth, and urges them all to love one another. Then he warns against deceivers who deny that Jesus came in the flesh: do not welcome them into the house."
+    }
+  ],
+  "tags": {
+    "passages": ["2John 1:1-13"],
+    "people": ["john-son-of-zebedee", "jesus"],
+    "places": ["ephesus"],
+    "themes": ["love", "faith", "discipleship"],
+    "time": {
+      "from": 95,
+      "to": 110,
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-second-epistle-of-john",
+        "wikipedia-first-epistle-of-john"
+      ],
+      "note": "The letter gives no date; it is usually placed near 1 John, near the end of the first century."
+    }
+  },
+  "status": "draft"
+}

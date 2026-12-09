@@ -1,0 +1,50 @@
+{
+  "id": "the-chosen-lady-and-her-children-quiz",
+  "idea": "the-chosen-lady-and-her-children",
+  "book": "2-john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom does the elder write this letter?",
+      "choices": [
+        "The chosen lady and her children",
+        "Gaius the beloved",
+        "The seven churches of Asia",
+        "Timothy, his true son"
+      ],
+      "answer": 0,
+      "explanation": "“To the chosen lady and her children”",
+      "ref": "2John 1:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was the elder overjoyed to find?",
+      "choices": [
+        "Her house full of guests",
+        "A letter from her sister",
+        "Some of her children walking in the truth",
+        "That the deceivers had gone away"
+      ],
+      "answer": 2,
+      "explanation": "“I was overjoyed to find some of your children walking in the truth”",
+      "ref": "2John 1:4",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "How long will the truth that abides in us be with us?",
+      "choices": [
+        "Until the Lord comes",
+        "Forever",
+        "As long as we remember it",
+        "Until the elder visits"
+      ],
+      "answer": 1,
+      "explanation": "“the truth that abides in us and will be with us forever”",
+      "ref": "2John 1:2",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}

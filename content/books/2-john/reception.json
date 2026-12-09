@@ -1,0 +1,124 @@
+{
+  "book": "2-john",
+  "status": "draft",
+  "intro": "2 John is the shortest book in the Bible by verse count, and for centuries some churches were unsure it belonged. Readers have argued over who the elder was, who the lady was, and how far its hard command about false teachers reaches.",
+  "entries": [
+    {
+      "id": "ignatius-not-even-meet",
+      "era": "Apostolic fathers",
+      "date": "about 110",
+      "who": "Ignatius of Antioch",
+      "tradition": "Other",
+      "text": "On his way to die in Rome, Ignatius warned the church at Smyrna about teachers who said Christ only seemed to suffer. His advice sounds much like 2 John 10, though he does not name the letter.",
+      "quote": {
+        "text": "whom you must not only not receive, but, if it be possible, not even meet with",
+        "source": "ignatius-to-the-smyrnaeans",
+        "where": "Epistle to the Smyrnaeans, chapter 4"
+      },
+      "sources": ["ignatius-to-the-smyrnaeans"]
+    },
+    {
+      "id": "muratorian-two-letters",
+      "era": "Church fathers",
+      "date": "about 170 to 200",
+      "who": "The Muratorian fragment",
+      "tradition": "Other",
+      "text": "This early list of the books read in church counts two letters of John. Most take these as 1 John and probably 2 John, which would make it one of the first signs that the short letter was read in church.",
+      "sources": [
+        "wikipedia-muratorian-fragment",
+        "wikipedia-johannine-epistles"
+      ]
+    },
+    {
+      "id": "irenaeus-good-speed",
+      "era": "Church fathers",
+      "date": "about 180",
+      "who": "Irenaeus of Lyon",
+      "tradition": "Other",
+      "text": "Irenaeus quoted 2 John twice and named its writer as John, the disciple of the Lord. He read verse 11 strictly: believers should not even wish false teachers well.",
+      "quote": {
+        "text": "John, the disciple of the Lord, has intensified their condemnation, when he desires us not even to address to them the salutation of good-speed",
+        "source": "irenaeus-against-heresies-1-16",
+        "where": "Against Heresies, book 1, chapter 16"
+      },
+      "sources": [
+        "irenaeus-against-heresies-1-16",
+        "irenaeus-against-heresies-3-16"
+      ]
+    },
+    {
+      "id": "clement-electa",
+      "era": "Church fathers",
+      "date": "about 200",
+      "who": "Clement of Alexandria",
+      "tradition": "Other",
+      "text": "In notes on the letter, Clement said it was written to a woman named Electa, and that her name also pointed to the church God had chosen. He summed up its message: faith must not go without love.",
+      "quote": {
+        "text": "It was written to a Babylonian lady, by name Electa, and indicates the election of the holy Church.",
+        "source": "clement-of-alexandria-fragments",
+        "where": "Fragments, comments on the Second Epistle of John"
+      },
+      "sources": ["clement-of-alexandria-fragments"]
+    },
+    {
+      "id": "origen-not-all-agree",
+      "era": "Church fathers",
+      "date": "about 230",
+      "who": "Origen",
+      "tradition": "Other",
+      "text": "Origen accepted 1 John as genuine but was unsure of the two short letters, noting that not everyone held them to be John's.",
+      "sources": ["wikipedia-johannine-epistles"]
+    },
+    {
+      "id": "eusebius-disputed",
+      "era": "Church fathers",
+      "date": "about 325",
+      "who": "Eusebius of Caesarea",
+      "tradition": "Other",
+      "text": "In his list of the New Testament books, Eusebius put 2 and 3 John among the disputed books: known to many, but not accepted by all. He left open which John wrote them.",
+      "quote": {
+        "text": "those that are called the second and third of John, whether they belong to the evangelist or to another person of the same name",
+        "source": "eusebius-church-history-3",
+        "where": "Church History, book 3, chapter 25"
+      },
+      "sources": ["eusebius-church-history-3"]
+    },
+    {
+      "id": "jerome-two-tombs",
+      "era": "Late antiquity",
+      "date": "about 392",
+      "who": "Jerome",
+      "tradition": "Catholic",
+      "text": "Jerome reported that 2 and 3 John were said to be by John the presbyter, whose tomb was shown at Ephesus beside the evangelist's. Others, he added, thought both memorials belonged to the one John.",
+      "quote": {
+        "text": "are said to be the work of John the presbyter to the memory of whom another sepulchre is shown at Ephesus",
+        "source": "jerome-lives-of-illustrious-men",
+        "where": "Lives of Illustrious Men, chapter 9"
+      },
+      "sources": ["jerome-lives-of-illustrious-men"]
+    },
+    {
+      "id": "barnes-kindness-not-welcome",
+      "era": "Revival",
+      "date": "about 1850",
+      "who": "Albert Barnes",
+      "tradition": "Protestant",
+      "text": "The American Presbyterian Albert Barnes argued that the letter went to a real woman, perhaps named Kyria. He read verse 10 as a ban on hosting false teachers as teachers, not on ordinary kindness to them as neighbors.",
+      "quote": {
+        "text": "This cannot mean that no acts of kindness, in any circumstances, were to be shown to such persons",
+        "source": "barnes-notes-2-john",
+        "where": "Barnes' Notes, on 2 John 1:10"
+      },
+      "sources": ["barnes-notes-2-john"]
+    },
+    {
+      "id": "wilder-a-church",
+      "era": "Modern",
+      "date": "about 1950",
+      "who": "Amos Wilder",
+      "tradition": "Critical",
+      "text": "The American scholar Amos Wilder argued that the letter's content fits a whole church better than one woman. Many modern readers take the same view, though the question is still open.",
+      "sources": ["wikipedia-second-epistle-of-john"]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2-john-chapter-1",
+  "book": "2-john",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the writer call himself?",
+      "choices": [
+        "Paul, an apostle",
+        "The elder",
+        "James, a servant",
+        "Simon Peter"
+      ],
+      "answer": 1,
+      "explanation": "“The elder”",
+      "ref": "2John 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Why does the elder stop writing?",
+      "choices": [
+        "He has run out of paper",
+        "He is in prison",
+        "He hopes to come and speak face to face",
+        "He is too old to write"
+      ],
+      "answer": 2,
+      "explanation": "“I hope to come and speak with you face to face”",
+      "ref": "2John 1:12"
+    },
+    {
+      "id": "q3",
+      "prompt": "Who sends greetings at the end of the letter?",
+      "choices": [
+        "The church in Rome",
+        "Gaius and Demetrius",
+        "All the saints in Ephesus",
+        "The children of her elect sister"
+      ],
+      "answer": 3,
+      "explanation": "“The children of your elect sister send you greetings.”",
+      "ref": "2John 1:13"
+    }
+  ],
+  "status": "draft"
+}

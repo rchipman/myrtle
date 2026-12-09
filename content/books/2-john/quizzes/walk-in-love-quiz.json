@@ -1,0 +1,50 @@
+{
+  "id": "walk-in-love-quiz",
+  "idea": "walk-in-love",
+  "book": "2-john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does the elder urge the lady to do?",
+      "choices": [
+        "Keep the Sabbath",
+        "Sell her property",
+        "Fast and pray",
+        "Love one another"
+      ],
+      "answer": 3,
+      "explanation": "“that we love one another”",
+      "ref": "2John 1:5",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Is this a new commandment?",
+      "choices": [
+        "No, they have had it from the beginning",
+        "Yes, an angel gave it",
+        "Yes, the elder made it up",
+        "No, it comes from the law of Moses"
+      ],
+      "answer": 0,
+      "explanation": "“not as a new commandment to you, but one we have had from the beginning”",
+      "ref": "2John 1:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "How does the elder define love?",
+      "choices": [
+        "A feeling no one can explain",
+        "Giving all you have to the poor",
+        "Walking according to God's commandments",
+        "Forgiving seven times"
+      ],
+      "answer": 2,
+      "explanation": "“this is love, that we walk according to His commandments”",
+      "ref": "2John 1:6",
+      "page": 2
+    }
+  ],
+  "status": "draft"
+}
