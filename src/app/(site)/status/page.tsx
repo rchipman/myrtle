@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import {
   AUDIT,
+  atlasStatus,
   BUILT,
   COLUMNS,
   NEEDS_ROB,
@@ -10,6 +11,7 @@ import {
   type Cell,
   type ColumnId,
 } from "@/lib/content/mvp-status";
+import { ERAS } from "@/lib/story";
 
 export const metadata: Metadata = {
   title: "MVP status",
@@ -75,6 +77,7 @@ function cellHref(id: ColumnId, r: { osis: string; slug: string }) {
 
 export default function Page() {
   const rows = bookMatrix();
+  const atlas = atlasStatus();
   const goals = mvpGoals(rows);
   const groups = [...new Set(COLUMNS.map((c) => c.group))];
 
@@ -155,6 +158,81 @@ export default function Page() {
       <section className="grid gap-(--space-5) sm:grid-cols-2">
         <List title="Built" items={BUILT} />
         <List title="Needs Rob" items={NEEDS_ROB} />
+      </section>
+
+      <section className="space-y-3">
+        <h2 className="text-sm font-semibold tracking-wide text-ink-muted uppercase">
+          <Link href="/atlas" className="hover:underline">
+            Atlas
+          </Link>
+        </h2>
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {atlas.layers.map((l) => (
+            <li
+              key={l.id}
+              className="space-y-2 rounded-lg border border-rule bg-surface-raised p-4"
+            >
+              <div className="flex items-baseline justify-between gap-3">
+                <h3 className="font-medium">{l.title}</h3>
+                <span className="shrink-0 tabular-nums">
+                  {l.total.toLocaleString()}
+                </span>
+              </div>
+              <p className="text-sm text-ink-muted">{l.what}</p>
+              <dl className="space-y-1 text-xs">
+                {l.measures.map((m) => (
+                  <div key={m.label} className="flex items-center gap-2">
+                    <dt className="w-32 shrink-0 text-ink-muted">{m.label}</dt>
+                    <dd className="flex flex-1 items-center gap-2">
+                      <Bar cell={m.cell} label={m.label} />
+                      <span className="w-16 shrink-0 text-right tabular-nums">
+                        {m.cell.n}
+                        <span className="text-ink-muted">/{m.cell.of}</span>
+                      </span>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+              {l.note && <p className="text-xs text-ink-muted">{l.note}</p>}
+            </li>
+          ))}
+        </ul>
+        <div className="overflow-x-auto rounded-lg border border-rule">
+          <table className="w-full border-collapse text-xs">
+            <caption className="p-2 text-left text-ink-muted">
+              Journeys, in story order: each opens on the Atlas.
+            </caption>
+            <thead className="bg-surface-raised text-left">
+              <tr>
+                <th className="p-2">Journey</th>
+                <th className="p-2">Era</th>
+                <th className="p-2">Who travels</th>
+                <th className="p-2 text-center">Stops located</th>
+                <th className="p-2">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              {atlas.journeys.map((j) => (
+                <tr key={j.id} className="border-t border-rule">
+                  <th scope="row" className="p-2 text-left font-medium">
+                    <Link
+                      href={`/atlas?journey=${j.id}`}
+                      className="hover:underline"
+                    >
+                      {j.title}
+                    </Link>
+                  </th>
+                  <td className="p-2 text-ink-muted">
+                    {ERAS.find((e) => e.id === j.era)?.label ?? j.era}
+                  </td>
+                  <td className="p-2 text-ink-muted">{j.people.join(", ")}</td>
+                  <CellView cell={{ n: j.located, of: j.stops }} edge={false} />
+                  <td className="p-2 text-ink-muted">{j.status}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section className="max-w-3xl space-y-3">
@@ -328,6 +406,22 @@ function List({ title, items }: { title: string; items: readonly string[] }) {
           <li key={t}>{t}</li>
         ))}
       </ul>
+    </div>
+  );
+}
+
+function Bar({ cell, label }: { cell: Cell; label: string }) {
+  const share = cell.of ? Math.min(1, cell.n / cell.of) : 0;
+  return (
+    <div
+      className="h-1.5 flex-1 overflow-hidden rounded-full bg-surface-sunken"
+      role="img"
+      aria-label={`${label}: ${Math.round(share * 100)}%`}
+    >
+      <div
+        className={`h-full rounded-full ${share >= 1 ? "bg-ink" : "bg-gilt"}`}
+        style={{ width: `${share * 100}%` }}
+      />
     </div>
   );
 }

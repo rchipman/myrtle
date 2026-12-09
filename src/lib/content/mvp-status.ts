@@ -638,6 +638,12 @@ export const AUDIT: readonly {
     summary:
       "Every image and audio path the content names has its file (1,504 checked; the 6 without one are examples in code comments and tests).",
   },
+  {
+    date: "2026-12-09",
+    title: "Atlas on this page",
+    summary:
+      "The Atlas now has its own section here. It showed one gap: the 94 powers in the era borders have no cards (content/powers.json was planned on 2026-12-07 but never written), so clicking a power opens nothing. To bring to Rob after the audit.",
+  },
 ];
 
 export const NEEDS_ROB = [
@@ -646,3 +652,267 @@ export const NEEDS_ROB = [
   "Spend: the quiz checker (about $110 for 3,600 questions) and art",
   "Whether entity paths (goal 3) mean what we took them to mean",
 ];
+
+/**
+ * The Atlas on /status (Rob, 2026-12-09: "the atlas is not represented in the
+ * status page ... places, powers, journeys, eras... whatever else we add"):
+ * each layer the map draws, counted from the content, and every journey on
+ * its own row for review.
+ */
+export type AtlasLayer = {
+  id: string;
+  title: string;
+  /** What the layer is, in a line. */
+  what: string;
+  total: number;
+  /** Measures against the total (or their own `of`). */
+  measures: { label: string; cell: Cell }[];
+  note?: string;
+};
+
+export type JourneyRow = {
+  id: string;
+  title: string;
+  era: string;
+  people: string[];
+  stops: number;
+  located: number;
+  status: string;
+};
+
+type RawPlace = {
+  id: string;
+  name: string;
+  portrait?: string;
+  say?: unknown;
+  claims?: unknown[];
+  location?: unknown;
+  status?: string;
+};
+
+const approved = (s?: string) => s === "approved";
+
+export function atlasStatus(): {
+  layers: AtlasLayer[];
+  journeys: JourneyRow[];
+} {
+  const places = folder<RawPlace>("places");
+  const located = new Set(places.filter((p) => p.location).map((p) => p.id));
+  const people = new Map(
+    folder<{ id: string; name: string }>("people").map((p) => [p.id, p.name]),
+  );
+  const journeys = folder<{
+    id: string;
+    title: string;
+    era: string;
+    people: string[];
+    stops: { place: string }[];
+    status?: string;
+  }>("journeys");
+  const events =
+    json<{ events: { status?: string; image?: unknown; detail?: string }[] }>(
+      "content/world-events.json",
+    )?.events ?? [];
+  const powerCards =
+    json<{ powers: { name: string; status?: string }[] }>("content/powers.json")
+      ?.powers ?? [];
+  const doors =
+    json<{ eras: Record<string, unknown> }>("content/era-doors.json")?.eras ??
+    {};
+  const maps = BOOKS.flatMap((b) => {
+    const m = json<{
+      events: { place?: string; location?: unknown; status?: string }[];
+    }>("content/books", bookSlug(b), "map.json");
+    return m ? [m.events] : [];
+  });
+  const mapEvents = maps.flat();
+
+  // the powers the map draws: every realm in the era borders and the event shapes
+  const drawn = new Set<string>();
+  for (const f of files("public/atlas/borders")) {
+    const d = json<{
+      features?: { properties?: { name?: string } }[];
+      shapes?: Record<string, unknown>;
+    }>("public/atlas/borders", f);
+    for (const ft of d?.features ?? [])
+      if (ft.properties?.name) drawn.add(ft.properties.name);
+    for (const k of Object.keys(d?.shapes ?? {})) drawn.add(k.split("@")[0]);
+  }
+  const cards = new Set(powerCards.map((p) => p.name));
+
+  const of = (n: number, total: number): Cell => ({ n, of: total });
+  const eraIds = [
+    "creation",
+    "patriarchs",
+    "exodus",
+    "conquest-judges",
+    "kingdom",
+    "divided-kingdom",
+    "exile",
+    "return",
+    "jesus",
+    "early-church",
+    "after-the-bible",
+  ];
+  const withBorders = eraIds.filter((e) =>
+    existsSync(at("public/atlas/borders", `${e}.json`)),
+  ).length;
+
+  const journeyRows: JourneyRow[] = journeys
+    .map((j) => ({
+      id: j.id,
+      title: j.title,
+      era: j.era,
+      people: j.people.map((id) => people.get(id) ?? id),
+      stops: j.stops.length,
+      located: j.stops.filter((s) => located.has(s.place)).length,
+      status: j.status ?? "draft",
+    }))
+    .sort(
+      (a, b) =>
+        eraIds.indexOf(a.era) - eraIds.indexOf(b.era) ||
+        a.title.localeCompare(b.title),
+    );
+
+  return {
+    layers: [
+      {
+        id: "places",
+        title: "Places",
+        what: "Pins with a sheet: where it was and how sure we are",
+        total: places.length,
+        measures: [
+          { label: "Located", cell: of(located.size, places.length) },
+          {
+            label: "Pronunciation",
+            cell: of(places.filter((p) => p.say).length, places.length),
+          },
+          {
+            label: "Sourced claims",
+            cell: of(
+              places.filter((p) => (p.claims?.length ?? 0) > 0).length,
+              places.length,
+            ),
+          },
+          {
+            label: "Picture",
+            cell: of(places.filter((p) => p.portrait).length, places.length),
+          },
+          {
+            label: "Approved",
+            cell: of(
+              places.filter((p) => approved(p.status)).length,
+              places.length,
+            ),
+          },
+        ],
+        note: "Some can't be located by anyone (Eden); they stay off the map.",
+      },
+      {
+        id: "powers",
+        title: "Powers",
+        what: "Empires and kingdoms in the era borders, each with a card",
+        total: drawn.size,
+        measures: [
+          {
+            label: "Card written",
+            cell: of([...drawn].filter((n) => cards.has(n)).length, drawn.size),
+          },
+          {
+            label: "Approved",
+            cell: of(
+              powerCards.filter((p) => approved(p.status)).length,
+              drawn.size,
+            ),
+          },
+        ],
+        note: powerCards.length
+          ? undefined
+          : "Planned 2026-12-07 (content/powers.json); no cards written yet, so a click on a power has nothing to open.",
+      },
+      {
+        id: "journeys",
+        title: "Journeys",
+        what: "Routes drawn stop by stop through located places",
+        total: journeys.length,
+        measures: [
+          {
+            label: "Every stop located",
+            cell: of(
+              journeyRows.filter((j) => j.located === j.stops).length,
+              journeys.length,
+            ),
+          },
+          {
+            label: "Approved",
+            cell: of(
+              journeys.filter((j) => approved(j.status)).length,
+              journeys.length,
+            ),
+          },
+        ],
+        note: "Rob wants to review how journeys work and animate.",
+      },
+      {
+        id: "eras",
+        title: "Eras",
+        what: "The timeline along the bottom, each with a front door",
+        total: eraIds.length,
+        measures: [
+          {
+            label: "Front door",
+            cell: of(eraIds.filter((e) => e in doors).length, eraIds.length),
+          },
+          { label: "Borders", cell: of(withBorders, eraIds.length) },
+        ],
+      },
+      {
+        id: "world-events",
+        title: "World events",
+        what: "What else was happening, pinned where it happened",
+        total: events.length,
+        measures: [
+          {
+            label: "Picture",
+            cell: of(events.filter((e) => e.image).length, events.length),
+          },
+          {
+            label: "Detail",
+            cell: of(events.filter((e) => e.detail).length, events.length),
+          },
+          {
+            label: "Approved",
+            cell: of(
+              events.filter((e) => approved(e.status)).length,
+              events.length,
+            ),
+          },
+        ],
+      },
+      {
+        id: "map-events",
+        title: "Book map events",
+        what: "Each book's own story events, pinned to their verses",
+        total: mapEvents.length,
+        measures: [
+          { label: "Books with a map", cell: of(maps.length, BOOKS.length) },
+          {
+            label: "Pinned",
+            cell: of(
+              mapEvents.filter((e) => e.place || e.location).length,
+              mapEvents.length,
+            ),
+          },
+          {
+            label: "Approved",
+            cell: of(
+              mapEvents.filter((e) => approved(e.status)).length,
+              mapEvents.length,
+            ),
+          },
+        ],
+      },
+    ],
+    journeys: journeyRows,
+  };
+}
