@@ -1,0 +1,76 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "idea:like-a-nursing-mother"
+    },
+    {
+      "at": "2",
+      "to": "event:shamefully-treated-in-philippi"
+    },
+    {
+      "at": "9",
+      "to": "word:tentmaker"
+    },
+    {
+      "at": "13-16",
+      "to": "idea:suffering-like-the-churches-of-judea"
+    },
+    {
+      "at": "14",
+      "to": "event:the-riot-at-jasons-house"
+    },
+    {
+      "at": "14",
+      "to": "word:politarch"
+    },
+    {
+      "at": "17-20",
+      "to": "idea:timothys-good-news"
+    },
+    {
+      "at": "17",
+      "to": "event:sent-away-by-night"
+    },
+    {
+      "at": "18",
+      "to": "name:satan"
+    },
+    {
+      "at": "19",
+      "to": "word:parousia"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "How we lived among you",
+      "place": "thessalonica",
+      "cast": ["paul", "silas", "timothy"],
+      "notes": [
+        {
+          "at": "9",
+          "text": "Acts says Paul was a tentmaker by trade, so he could earn his keep wherever he went."
+        }
+      ]
+    },
+    {
+      "at": "13-16",
+      "title": "Suffering at home",
+      "place": "thessalonica",
+      "cast": ["paul", "jason"],
+      "notes": [
+        {
+          "at": "14",
+          "text": "Acts tells how a mob dragged Jason and other believers before the city officials."
+        }
+      ]
+    },
+    {
+      "at": "17-20",
+      "title": "Torn away",
+      "place": "corinth",
+      "cast": ["paul"]
+    }
+  ]
+}

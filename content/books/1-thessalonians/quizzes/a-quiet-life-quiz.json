@@ -1,0 +1,45 @@
+{
+  "id": "a-quiet-life-quiz",
+  "idea": "a-quiet-life",
+  "book": "1-thessalonians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who has taught the Thessalonians to love one another?",
+      "choices": [
+        "God",
+        "Paul's letters",
+        "Their parents",
+        "The city's teachers"
+      ],
+      "answer": 0,
+      "explanation": "“you yourselves have been taught by God to love one another.”",
+      "ref": "1Thess 4:9",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "What does Paul tell them to aspire to?",
+      "choices": [
+        "To become famous",
+        "To travel widely",
+        "To live quietly",
+        "To win debates"
+      ],
+      "answer": 2,
+      "explanation": "“and to aspire to live quietly, to attend to your own matters.”",
+      "ref": "1Thess 4:11",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "Paul says it is God's will that they should be what?",
+      "choices": ["Rich", "Holy", "Wise", "Strong"],
+      "answer": 1,
+      "explanation": "“For it is God’s will that you should be holy.”",
+      "ref": "1Thess 4:3",
+      "page": 1
+    }
+  ],
+  "status": "draft"
+}

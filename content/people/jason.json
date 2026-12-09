@@ -1,0 +1,38 @@
+{
+  "kind": "person",
+  "id": "jason",
+  "name": "Jason",
+  "say": {
+    "respell": "JAY-sun"
+  },
+  "original": {
+    "lang": "greek",
+    "text": "Ἰάσων",
+    "translit": "Iasōn"
+  },
+  "placeholder": "man-first-century",
+  "summary": "A believer in Thessalonica who took Paul and Silas into his home. A mob dragged him before the city officials, and he had to post bond before he was let go.",
+  "claims": [
+    {
+      "text": "A mob raided Jason's house looking for Paul and Silas, then dragged Jason and some other brothers before the city officials, who took bond from them and released them.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:5-9"]
+    },
+    {
+      "text": "Paul passes on greetings from a Jason, one of his countrymen, in Romans. He may be the same man.",
+      "certainty": "scripture",
+      "refs": ["Rom 16:21"]
+    },
+    {
+      "text": "Tradition counts Jason among the Seventy and tells of him preaching on Corfu with Sosipater. His feast is kept on 12 July in the Catholic Church and in late April in Slavic and Greek churches.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-jason-of-thessalonica"]
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 17:5-9", "Rom 16:21"],
+    "people": ["paul", "silas"],
+    "places": ["thessalonica"]
+  },
+  "status": "draft"
+}

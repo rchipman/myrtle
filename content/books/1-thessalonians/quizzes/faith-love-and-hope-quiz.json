@@ -1,0 +1,40 @@
+{
+  "id": "faith-love-and-hope-quiz",
+  "idea": "faith-love-and-hope",
+  "book": "1-thessalonians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Paul remembers their work of faith and their labor of love. What does he remember next?",
+      "choices": [
+        "Their great wealth",
+        "Their enduring hope",
+        "Their strong walls",
+        "Their fine temple"
+      ],
+      "answer": 1,
+      "explanation": "“your work of faith, your labor of love, and your enduring hope in our Lord Jesus Christ.”",
+      "ref": "1Thess 1:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "From what did the Thessalonians turn to serve the living and true God?",
+      "choices": ["The sea", "The army", "Idols", "The law"],
+      "answer": 2,
+      "explanation": "“you turned to God from idols to serve the living and true God.”",
+      "ref": "1Thess 1:9",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Whom are the Thessalonians waiting for from heaven?",
+      "choices": ["God's Son", "Elijah", "An angel army", "Paul himself"],
+      "answer": 0,
+      "explanation": "“and to await His Son from heaven, whom He raised from the dead.”",
+      "ref": "1Thess 1:10",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

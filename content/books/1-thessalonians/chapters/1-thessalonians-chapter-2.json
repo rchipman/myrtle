@@ -1,0 +1,37 @@
+{
+  "id": "1-thessalonians-chapter-2",
+  "book": "1-thessalonians",
+  "chapter": 2,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "In which city had Paul suffered shameful treatment before coming?",
+      "choices": ["Athens", "Philippi", "Corinth", "Ephesus"],
+      "answer": 1,
+      "explanation": "“we had already endured suffering and shameful treatment in Philippi.”",
+      "ref": "1Thess 2:2"
+    },
+    {
+      "id": "q2",
+      "prompt": "Paul says he treated each of them as who treats his own children?",
+      "choices": ["A master", "A father", "A judge", "A shepherd"],
+      "answer": 1,
+      "explanation": "“we treated each of you as a father treats his own children.”",
+      "ref": "1Thess 2:11"
+    },
+    {
+      "id": "q3",
+      "prompt": "What does Paul call the Thessalonians in the last verse of chapter 2?",
+      "choices": [
+        "Our glory and our joy",
+        "Our servants",
+        "Our judges",
+        "Our teachers"
+      ],
+      "answer": 0,
+      "explanation": "“You are indeed our glory and our joy.”",
+      "ref": "1Thess 2:20"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "politarch",
+  "kind": "custom",
+  "term": "politarch",
+  "forms": ["politarchs", "city officials", "city rulers"],
+  "summary": "The title of the leading officials of Thessalonica and other Macedonian cities. Acts uses it when a mob drags Jason before them.",
+  "body": [
+    "When the mob in Thessalonica dragged Jason before the “city officials” (Acts 17:6), Luke used the Greek word politarchs. It was a local title, used in Macedonian towns and rare elsewhere. A stone from Thessalonica's old Vardar Gate, carved in the 100s, names the city's politarchs. The gate was torn down in 1876, and the stone is now in the British Museum.",
+    "Inscriptions show that Thessalonica had five politarchs under Augustus and six a century and a half later. They kept order and could take bond, as they did from Jason. Today the word is a reminder that Acts gets small local details right."
+  ],
+  "refs": ["Acts 17:6", "Acts 17:8"],
+  "claims": [
+    {
+      "text": "In Thessalonica the mob dragged Jason and other believers before the city officials.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:6"]
+    },
+    {
+      "text": "The politarchs were officials of Hellenistic and Roman Macedonia. An inscription from the Vardar Gate of Thessaloniki, dating to the 2nd century AD, names them and is now in the British Museum; Thessalonica had five politarchs under Augustus and six under Antoninus and Marcus Aurelius.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-politarch"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "timothys-good-news-quiz",
+  "idea": "timothys-good-news",
+  "book": "1-thessalonians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who does Paul say obstructed his return to Thessalonica?",
+      "choices": ["The emperor", "Silas", "The sea", "Satan"],
+      "answer": 3,
+      "explanation": "“indeed I, Paul, tried again and again—but Satan obstructed us.”",
+      "ref": "1Thess 2:18",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was Paul willing to be left on his own?",
+      "choices": ["Rome", "Jerusalem", "Athens", "Philippi"],
+      "answer": 2,
+      "explanation": "“we were willing to be left on our own in Athens.”",
+      "ref": "1Thess 3:1",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "After Timothy's report, what does Paul say he can now do?",
+      "choices": [
+        "Go on living",
+        "Go home to Tarsus",
+        "Stop writing letters",
+        "Sail to Spain"
+      ],
+      "answer": 0,
+      "explanation": "“For now we can go on living, as long as you are standing firm in the Lord.”",
+      "ref": "1Thess 3:8",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

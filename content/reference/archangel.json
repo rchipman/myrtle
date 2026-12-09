@@ -1,0 +1,25 @@
+{
+  "id": "archangel",
+  "kind": "custom",
+  "term": "archangel",
+  "forms": ["archangels", "chief angel"],
+  "summary": "A chief angel. The New Testament uses the word only twice: for the voice at the Lord's coming and for Michael.",
+  "body": [
+    "Archangel comes from the Greek arch-, chief, and angelos, messenger. The New Testament speaks of angels more than a hundred times but uses “archangel” only twice. Paul says the Lord will come “with the voice of an archangel” (1 Thessalonians 4:16), and Jude names “the archangel Michael” (Jude 9).",
+    "Later Jewish and Christian writings name more. The Book of Enoch lists seven holy angels, and Catholic, Orthodox and many other churches honor Michael, Gabriel and Raphael together. Paul does not say which archangel he means."
+  ],
+  "refs": ["1Thess 4:16", "Jude 1:9", "Dan 12:1"],
+  "claims": [
+    {
+      "text": "The New Testament uses the word archangel only in 1 Thessalonians 4:16 and Jude 9, where it names Michael.",
+      "certainty": "scripture",
+      "refs": ["1Thess 4:16", "Jude 1:9"]
+    },
+    {
+      "text": "Archangel comes from the Greek archangelos, chief angel. Michael, Gabriel and Raphael are honored together by the Catholic, Orthodox and Lutheran churches, and the Book of Enoch names seven holy angels.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-archangel"]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,48 @@
+{
+  "cues": [
+    {
+      "at": "1-12",
+      "to": "idea:a-quiet-life"
+    },
+    {
+      "at": "13-18",
+      "to": "idea:caught-up-in-the-clouds"
+    },
+    {
+      "at": "13",
+      "to": "word:fallen-asleep"
+    },
+    {
+      "at": "15",
+      "to": "word:parousia"
+    },
+    {
+      "at": "16",
+      "to": "word:archangel"
+    },
+    {
+      "at": "16",
+      "to": "thing",
+      "title": "The trumpet of God",
+      "text": "Trumpets and rams' horns called armies, opened feasts and announced kings. The prophets spoke of a great horn sounding on the day God gathers his people."
+    },
+    {
+      "at": "17",
+      "to": "word:caught-up"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-12",
+      "title": "A quiet life",
+      "place": "thessalonica",
+      "cast": ["paul"]
+    },
+    {
+      "at": "13-18",
+      "title": "Those who have fallen asleep",
+      "place": "thessalonica",
+      "cast": ["paul", "jesus"]
+    }
+  ]
+}

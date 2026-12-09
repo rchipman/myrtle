@@ -1,0 +1,45 @@
+{
+  "id": "pray-without-ceasing-quiz",
+  "idea": "pray-without-ceasing",
+  "book": "1-thessalonians",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How should they pray?",
+      "choices": [
+        "Without ceasing",
+        "Only on feast days",
+        "Only in the synagogue",
+        "Once a week"
+      ],
+      "answer": 0,
+      "explanation": "“Pray without ceasing.”",
+      "ref": "1Thess 5:17",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "After testing all things, what should they hold fast to?",
+      "choices": ["What is old", "What is new", "What is easy", "What is good"],
+      "answer": 3,
+      "explanation": "“but test all things. Hold fast to what is good.”",
+      "ref": "1Thess 5:21",
+      "page": 3
+    },
+    {
+      "id": "q3",
+      "prompt": "How should they greet all the brothers?",
+      "choices": [
+        "With a bow",
+        "With a gift",
+        "With a holy kiss",
+        "With a song"
+      ],
+      "answer": 2,
+      "explanation": "“Greet all the brothers with a holy kiss.”",
+      "ref": "1Thess 5:26",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "1-thessalonians-chapter-1",
+  "book": "1-thessalonians",
+  "chapter": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who sends the letter along with Paul?",
+      "choices": [
+        "Silvanus and Timothy",
+        "Barnabas and Mark",
+        "Peter and John",
+        "Luke and Titus"
+      ],
+      "answer": 0,
+      "explanation": "“Paul, Silvanus, and Timothy, To the church of the Thessalonians.”",
+      "ref": "1Thess 1:1"
+    },
+    {
+      "id": "q2",
+      "prompt": "Through which two regions did the message ring out from Thessalonica?",
+      "choices": [
+        "Galatia and Asia",
+        "Macedonia and Achaia",
+        "Judea and Samaria",
+        "Egypt and Libya"
+      ],
+      "answer": 1,
+      "explanation": "“the message of the Lord ring out from you to Macedonia and Achaia.”",
+      "ref": "1Thess 1:8"
+    },
+    {
+      "id": "q3",
+      "prompt": "Jesus is called our deliverer from what?",
+      "choices": [
+        "Roman taxes",
+        "The stormy sea",
+        "The coming wrath",
+        "Hunger"
+      ],
+      "answer": 2,
+      "explanation": "“Jesus our deliverer from the coming wrath.”",
+      "ref": "1Thess 1:10"
+    }
+  ],
+  "status": "draft"
+}

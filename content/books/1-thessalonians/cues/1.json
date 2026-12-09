@@ -1,0 +1,46 @@
+{
+  "cues": [
+    {
+      "at": "1",
+      "to": "name:silas"
+    },
+    {
+      "at": "1-10",
+      "to": "idea:faith-love-and-hope"
+    },
+    {
+      "at": "5",
+      "to": "event:paul-preaches-in-thessalonica"
+    },
+    {
+      "at": "7-8",
+      "to": "event:the-word-rings-out"
+    },
+    {
+      "at": "9",
+      "to": "thing",
+      "title": "Idols",
+      "text": "Thessalonica had temples and altars to many gods, among them the Egyptian gods Serapis and Isis. Turning from them meant leaving festivals, guild meals and family customs behind."
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Faith, love and hope",
+      "place": "corinth",
+      "cast": ["paul", "silas", "timothy"],
+      "notes": [
+        {
+          "at": "1",
+          "text": "Silvanus is the Silas of Acts, who traveled with Paul through Macedonia."
+        }
+      ]
+    },
+    {
+      "at": "6-10",
+      "title": "Turned from idols",
+      "place": "thessalonica",
+      "cast": ["paul"]
+    }
+  ]
+}

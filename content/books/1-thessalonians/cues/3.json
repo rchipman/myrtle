@@ -1,0 +1,48 @@
+{
+  "cues": [
+    {
+      "at": "1-13",
+      "to": "idea:timothys-good-news"
+    },
+    {
+      "at": "1",
+      "to": "event:paul-waits-in-athens"
+    },
+    {
+      "at": "2",
+      "to": "event:timothy-sent-back"
+    },
+    {
+      "at": "2",
+      "to": "name:timothy"
+    },
+    {
+      "at": "6",
+      "to": "event:timothy-returns-with-good-news"
+    },
+    {
+      "at": "13",
+      "to": "word:parousia"
+    }
+  ],
+  "scenes": [
+    {
+      "at": "1-5",
+      "title": "Alone in Athens",
+      "place": "athens",
+      "cast": ["paul", "timothy"]
+    },
+    {
+      "at": "6-13",
+      "title": "Good news",
+      "place": "corinth",
+      "cast": ["paul", "timothy", "silas"],
+      "notes": [
+        {
+          "at": "6",
+          "text": "Acts says Silas and Timothy came down from Macedonia to join Paul in Corinth."
+        }
+      ]
+    }
+  ]
+}

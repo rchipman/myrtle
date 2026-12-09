@@ -9780,6 +9780,189 @@
         "status": "draft"
       },
       "about": true
+    },
+    {
+      "id": "rome-founds-cologne",
+      "title": "Rome founds Cologne",
+      "year": {
+        "from": 50,
+        "to": 50,
+        "certainty": "consensus",
+        "sources": ["wikipedia-cologne"]
+      },
+      "region": "Germany",
+      "location": {
+        "place": "Cologne, on the Rhine",
+        "lat": 50.94,
+        "lon": 6.96,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In the year 50 the Romans founded a colony on the Rhine named Colonia Claudia Ara Agrippinensium, after the emperor Claudius and his wife Agrippina, who was born there. It became the city of Cologne.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-cologne"]
+      },
+      "detail": "Its long Latin name was later cut down to Colonia, “the colony,” which became Köln in German. A round corner tower from its Roman walls still stands. That same year or close to it, Paul was preaching in Thessalonica, another city on a Roman road.",
+      "status": "draft",
+      "image": {
+        "alt": "A round stone tower decorated with patterns of light and dark stones set into its wall.",
+        "title": "The Roman Tower, a corner of Cologne's Roman wall",
+        "credit": "Photo: VollwertBIT, CC BY-SA 2.5, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roemerturm_Koeln2007.jpg",
+        "src": "/art/world/rome-founds-cologne.webp",
+        "status": "draft"
+      },
+      "about": true
+    },
+    {
+      "id": "londinium-is-founded",
+      "title": "Londinium is founded",
+      "year": {
+        "from": 47,
+        "to": 50,
+        "certainty": "debated",
+        "sources": ["wikipedia-londinium"]
+      },
+      "region": "Britain",
+      "location": {
+        "place": "London, on the Thames",
+        "lat": 51.51,
+        "lon": -0.09,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Most archaeologists think Londinium was founded as a settlement on the Thames around 47 to 50, a few years after Claudius invaded Britain. Some argue it began as a fort in 43.",
+        "certainty": "debated",
+        "sources": ["wikipedia-londinium"],
+        "positions": [
+          {
+            "label": "A town from about 47",
+            "text": "Most archaeologists think a civilian settlement was laid out around 47 to 50, a few years after the invasion. A timber drain beside its main road has been dated to 47.",
+            "sources": ["wikipedia-londinium"]
+          },
+          {
+            "label": "A fort from 43",
+            "text": "Some defend an older view that the city began in a defensive camp built during Claudius's invasion of Britain in 43.",
+            "sources": ["wikipedia-londinium"]
+          }
+        ]
+      },
+      "detail": "It grew fast as a trading town, but in 60 or 61 Boudica's revolt burned it to the ground. The Romans rebuilt it, and it became the capital of Roman Britain. London grew up on the same spot. Its stone wall came later, around 200.",
+      "status": "draft",
+      "image": {
+        "alt": "An old wall of rough gray stone with bands of thin red Roman tiles near the bottom.",
+        "title": "Part of the Roman wall at Tower Hill, London (built about 200)",
+        "credit": "Photo: Mx. Granger, CC0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roman_Wall_at_Tower_Hill_1.jpg",
+        "src": "/art/world/londinium-is-founded.webp",
+        "status": "draft"
+      },
+      "about": true
+    },
+    {
+      "id": "dioscorides-writes-on-medicines",
+      "title": "Dioscorides writes on medicines",
+      "year": {
+        "from": 50,
+        "to": 70,
+        "certainty": "consensus",
+        "sources": [
+          "wikipedia-de-materia-medica",
+          "wikipedia-pedanius-dioscorides"
+        ]
+      },
+      "region": "Turkey",
+      "location": {
+        "place": "Anazarbus, Cilicia (his hometown)",
+        "lat": 37.26,
+        "lon": 35.9,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Between 50 and 70, Pedanius Dioscorides, a Greek doctor in the Roman army, wrote De materia medica. It describes about 600 plants and around 1,000 medicines made from them.",
+        "certainty": "consensus",
+        "sources": [
+          "wikipedia-de-materia-medica",
+          "wikipedia-pedanius-dioscorides"
+        ]
+      },
+      "detail": "Dioscorides came from Anazarbus in Cilicia, not far from Paul's home city of Tarsus. His book was copied, translated and read for more than 1,500 years, longer than almost any other science book. Doctors still used it in the Renaissance.",
+      "status": "draft",
+      "image": {
+        "alt": "The worn title page of an old printed book in Latin, with a small woodcut at the bottom.",
+        "title": "Title page of De materia medica in Mattioli's edition, Lyon, 1554",
+        "credit": "Public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1554Arnoullet.jpg",
+        "src": "/art/world/dioscorides-writes-on-medicines.webp",
+        "status": "draft"
+      },
+      "about": true
+    },
+    {
+      "id": "ma-yuan-dies-on-campaign",
+      "title": "China's general Ma Yuan dies on campaign",
+      "year": {
+        "from": 49,
+        "to": 49,
+        "certainty": "consensus",
+        "sources": ["wikipedia-ma-yuan"]
+      },
+      "region": "China",
+      "location": {
+        "place": "Eastern Guizhou and northwestern Hunan",
+        "lat": 28.4,
+        "lon": 109.6,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "Ma Yuan, the Han general known as “General who Calms the Waves,” died of plague in 49 while leading an army against the Wulin tribes in what is now Hunan. A few years earlier he had put down the revolt of the Trưng sisters in what is now Vietnam.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-ma-yuan"]
+      },
+      "detail": "The plague that killed him also killed many of his soldiers. In Vietnam the Trưng sisters he defeated are remembered as heroes, while some temples there came to honor Ma Yuan too. He died around the time Paul was crossing into Macedonia.",
+      "status": "draft",
+      "image": {
+        "alt": "An ink drawing of a Chinese official in a tall crown and robe, with a thin beard.",
+        "title": "Ma Yuan, from the Sancai Tuhui, an encyclopedia of the Ming dynasty",
+        "credit": "Wang Qi, public domain, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MaYuanSancaiTuhui.png",
+        "src": "/art/world/ma-yuan-dies-on-campaign.webp",
+        "status": "draft"
+      },
+      "about": true
+    },
+    {
+      "id": "hegra-the-nabataean-tomb-city",
+      "title": "Hegra, the Nabataean tomb city",
+      "year": {
+        "from": 1,
+        "to": 100,
+        "certainty": "consensus",
+        "sources": ["wikipedia-hegra"]
+      },
+      "region": "Saudi Arabia",
+      "location": {
+        "place": "Hegra (Mada'in Salih), Al-Ula",
+        "lat": 26.79,
+        "lon": 37.95,
+        "confidence": "approximate"
+      },
+      "claim": {
+        "text": "In the 1st century AD the Nabataean king Aretas IV made Hegra his kingdom's second city after Petra. More than 110 tombs carved into its sandstone rocks survive.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-hegra"]
+      },
+      "detail": "Hegra sat on the incense road between southern Arabia and the Mediterranean. The same king Aretas once had a governor in Damascus who tried to arrest Paul (2 Corinthians 11:32). In 2008 Hegra became Saudi Arabia's first World Heritage Site.",
+      "status": "draft",
+      "image": {
+        "alt": "A tall tomb front carved into a lone sandstone rock in the desert, under a blue sky.",
+        "title": "Qasr al-Farid, a Nabataean tomb at Hegra, 1st century",
+        "credit": "Photo: Richard Mortel, CC BY 2.0, via Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_al-Farid,_Hegra_(Madain_Salih),_1st_cent._CE,_Saudi_Arabia_(12).jpg",
+        "src": "/art/world/hegra-the-nabataean-tomb-city.webp",
+        "status": "draft"
+      },
+      "about": true
     }
   ]
 }

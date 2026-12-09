@@ -1,0 +1,102 @@
+{
+  "id": "1-thessalonians",
+  "osis": "1Thess",
+  "title": "1 Thessalonians",
+  "bigIdea": "Paul writes to a young church he had to leave in a hurry. He thanks God for their faith, tells them to live quiet, holy lives, and promises that believers who have died will rise when the Lord comes.",
+  "genre": "letters",
+  "context": {
+    "author": {
+      "text": "The letter is from Paul, Silvanus (Silas) and Timothy, and nearly all scholars accept it as Paul's own. A few in the 1800s doubted it, and some have asked whether a few verses, above all 2:13-16, were added later.",
+      "certainty": "consensus",
+      "refs": ["1Thess 1:1", "1Thess 2:18"],
+      "sources": [
+        "wikipedia-first-thessalonians",
+        "wikipedia-authorship-of-the-pauline-epistles"
+      ]
+    },
+    "audience": {
+      "text": "The church at Thessalonica, the chief city of the Roman province of Macedonia, on the great road called the Via Egnatia. Acts says Paul first preached in the synagogue there. The letter itself says they had turned from idols, so many were probably Gentiles.",
+      "certainty": "scripture",
+      "refs": ["1Thess 1:1", "1Thess 1:9", "Acts 17:1-4"],
+      "sources": ["wikipedia-thessaloniki", "wikipedia-via-egnatia"]
+    },
+    "setting": {
+      "text": "Paul, Silas and Timothy founded the church, but a riot forced them out after a short stay. Paul went on through Berea to Athens, where he sent Timothy back to see how the church was doing. Timothy has now returned with good news, and Paul writes back at once.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:5-15", "Acts 18:5", "1Thess 2:17-18", "1Thess 3:1-6"],
+      "sources": ["wikipedia-first-thessalonians"]
+    },
+    "date": {
+      "text": "Most scholars date it to about 49 to 51, written from Corinth only months after Paul left Thessalonica. That likely makes it the oldest Christian writing that survives, older than any Gospel.",
+      "certainty": "consensus",
+      "refs": ["Acts 18:1-5", "Acts 18:12"],
+      "sources": [
+        "wikipedia-first-thessalonians",
+        "wikipedia-gallio-inscription"
+      ],
+      "positions": [
+        {
+          "label": "From Corinth, about 50",
+          "text": "Most scholars place it during Paul's 18 months in Corinth, soon after Silas and Timothy joined him there. An inscription naming the governor Gallio helps date that stay to around 50 to 52.",
+          "sources": [
+            "wikipedia-first-thessalonians",
+            "wikipedia-gallio-inscription"
+          ]
+        },
+        {
+          "label": "From Athens",
+          "text": "Notes added at the end of the letter in some old manuscripts, such as Codex Alexandrinus, say Paul wrote it from Athens after Timothy came back.",
+          "sources": ["wikipedia-first-thessalonians"]
+        }
+      ]
+    },
+    "manuscripts": {
+      "text": "The oldest copies of 1 Thessalonians are in Papyrus 46, from about 200, and in small third-century scraps such as Papyrus 30 and Papyrus 65. The oldest complete copies are in Codex Vaticanus and Codex Sinaiticus, from the fourth century.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-first-thessalonians",
+        "wikipedia-papyrus-30",
+        "wikipedia-papyrus-46",
+        "wikipedia-codex-sinaiticus",
+        "wikipedia-codex-vaticanus"
+      ]
+    }
+  },
+  "storyPlace": "early-church",
+  "readingMinutes": 15,
+  "arcs": [
+    {
+      "id": "thanks-and-memories",
+      "title": "Thanks and memories",
+      "range": "1Thess 1-3",
+      "summary": "Paul thanks God for the church's faith, love and hope and remembers how gently he and his friends lived among them. He grieves that he was torn away, tells how he sent Timothy back, and rejoices at Timothy's good news."
+    },
+    {
+      "id": "how-to-live-and-what-to-hope",
+      "title": "How to live and what to hope",
+      "range": "1Thess 4-5",
+      "summary": "Paul urges them to live holy, quiet, working lives. He comforts them about friends who have died, promising that the dead in Christ will rise when the Lord comes, and tells them to stay awake for the day of the Lord. He ends with short charges: pray without ceasing, test everything."
+    }
+  ],
+  "tags": {
+    "passages": ["1Thess 1-5"],
+    "people": ["paul", "silas", "timothy", "jesus", "satan"],
+    "places": ["thessalonica", "macedonia", "achaia", "athens", "philippi"],
+    "themes": [
+      "faith",
+      "love",
+      "hope",
+      "resurrection",
+      "discipleship",
+      "kingdom-of-god"
+    ],
+    "time": {
+      "from": 49,
+      "to": 51,
+      "certainty": "consensus",
+      "sources": ["wikipedia-first-thessalonians"],
+      "note": "Most date it to about 50, from Corinth."
+    }
+  },
+  "status": "draft"
+}
