@@ -100,7 +100,7 @@ function eraSketch(book: string): BookArtImage | undefined {
     alt: e.alt,
     title: `A sketch of ${e.what}, standing in until a painting is chosen`,
     credit: "Myrtle, AI-assisted sketch (Gemini)",
-    sourceUrl: "https://myrtle.tinyforestlabs.com/about/how-we-built-this",
+    sourceUrl: "https://myrtlebible.org/about/how-we-built-this",
     focus: [0.5, 0.35],
     status: "draft",
   };

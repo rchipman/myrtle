@@ -9,11 +9,13 @@ import { fontVariables } from "@/lib/fonts";
 import { readingBootScript } from "@/lib/reading-settings";
 import { themeBootScript } from "@/lib/theme";
 import "./globals.css";
+import { SITE_URL } from "@/lib/site";
 import { CameFromRecorder } from "@/components/shell/came-from";
 import { ListenTour } from "@/components/bible/listen-tour";
 import { MiniReader } from "@/components/bible/mini-reader";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: { default: "Myrtle", template: "%s · Myrtle" },
   description:
     "Step into the world of the Bible: the text itself, read aloud and set among its people, places, maps, art and history, with every claim showing its sources.",
