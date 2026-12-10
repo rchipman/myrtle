@@ -1,5 +1,6 @@
 "use client";
 
+import { speechLegend } from "./speech-text";
 import {
   useId,
   useRef,
@@ -325,7 +326,7 @@ export function ReadingSettingsControls() {
       />
       <Segmented
         label="Dialogue"
-        hint="How what people say is set. Words of God and of Jesus stay in gold."
+        hint={`How what people say is set. ${speechLegend()}`}
         value={s.dialogue}
         valueLabel={cap(s.dialogue)}
         onChange={(dialogue) => set({ dialogue })}

@@ -16,7 +16,7 @@ import { ChapterMentions, ChapterText } from "@/components/myrtle/chapter-text";
 import { EscapeTo } from "@/components/shell/escape-to";
 import { FocusBar } from "@/components/shell/focus-bar";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
-import { SPEECH_LEGEND } from "@/components/myrtle/speech-text";
+import { speechLegend } from "@/components/myrtle/speech-text";
 import {
   BOOK_BY_OSIS,
   BOOKS,
@@ -197,6 +197,14 @@ export default async function Page({
     ),
   );
   const scenes = chapterScenes(book.osis, chapter, lastVerse);
+  // the key names only who speaks here, in either translation
+  const speaks = texts.flatMap((x) =>
+    x.blocks.flatMap((b) =>
+      b.type === "verses"
+        ? b.verses.flatMap((v) => v.speech?.map((s) => s.divine) ?? [])
+        : [],
+    ),
+  );
   // Every chapter checked: the bookmark is earned by the questions and the test.
   const all = chapterQuizzes(id);
   const test =
@@ -261,8 +269,8 @@ export default async function Page({
               popover="auto"
               className="reading-hint m-0 max-w-72 rounded-lg border border-rule bg-surface-raised px-3 py-2 type-ui-caption text-ink shadow-raised"
             >
-              {SPEECH_LEGEND} Point at what someone says to see who says it. Tap
-              an underlined name to see who or where it is.
+              {speechLegend(speaks)} Point at what someone says to see who says
+              it. Tap an underlined name to see who or where it is.
             </p>
             <ChapterJump osis={book.osis} chapter={chapter} name={book.name} />
           </div>

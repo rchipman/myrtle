@@ -1,4 +1,4 @@
-import type { SpeechSegment } from "@/lib/speech";
+import { SPEAKERS, type Speaker, type SpeechSegment } from "@/lib/speech";
 
 /**
  * Scripture text with the words of God and of Jesus in gold (`.speech-divine`).
@@ -29,5 +29,29 @@ export function SpeechText({
   );
 }
 
-/** The one-line key to the gold, shown wherever speech is marked. */
-export const SPEECH_LEGEND = "Words of God and of Jesus are in gold.";
+/**
+ * The colour each speaker's words are set in, by name, to match the
+ * `--speech-god` and `--speech-jesus` tokens (globals.css). One place to
+ * change when the reader can pick the colours (Rob, 2026-12-09).
+ */
+export const SPEECH_INK: Record<Speaker, string> = {
+  god: "gold",
+  jesus: "gold",
+};
+
+const NAME: Record<Speaker, string> = { god: "God", jesus: "Jesus" };
+
+/**
+ * The one-line key to the coloured words, said of the speakers actually
+ * present: "Words of Jesus are in gold.", or both, or each in its own colour.
+ */
+export function speechLegend(who: Iterable<Speaker | undefined> = SPEAKERS) {
+  const here = SPEAKERS.filter((s) => new Set(who).has(s));
+  if (!here.length) return "";
+  if (here.length === 2 && SPEECH_INK.god === SPEECH_INK.jesus)
+    return `Words of God and of Jesus are in ${SPEECH_INK.god}.`;
+  const [first, ...rest] = here.map(
+    (s) => `words of ${NAME[s]} are in ${SPEECH_INK[s]}`,
+  );
+  return [first[0].toUpperCase() + first.slice(1), ...rest].join("; ") + ".";
+}

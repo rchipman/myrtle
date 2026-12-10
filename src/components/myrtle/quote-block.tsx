@@ -7,7 +7,7 @@ import { readMix, type Mix } from "@/components/bible/sound-mix";
 import type { Translation } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { hasDivine, type SpeechSegment } from "@/lib/speech";
-import { SPEECH_LEGEND, SpeechText } from "./speech-text";
+import { speechLegend, SpeechText } from "./speech-text";
 import { VerseLink, VerseRule } from "./verse-rule";
 import { TranslationSwitch, useTranslation } from "./translation-switch";
 import { TextNoteMark } from "./text-note";
@@ -175,7 +175,11 @@ function Passage({ quote }: { quote: QuoteView }) {
           />
         )}
         {versions.some((v) => hasDivine(v.segments)) && (
-          <span className="basis-full">{SPEECH_LEGEND}</span>
+          <span className="basis-full">
+            {speechLegend(
+              versions.flatMap((v) => v.segments ?? []).map((s) => s.who),
+            )}
+          </span>
         )}
       </div>
     </div>

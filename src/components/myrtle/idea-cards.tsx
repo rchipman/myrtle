@@ -27,7 +27,7 @@ import { QuoteBlock, QuoteStack } from "./quote-block";
 import { WorkQuoteBlock } from "./work-quote";
 import { ReadingSurface } from "./reading-surface";
 import { SourcesList } from "./sources-list";
-import { SPEECH_LEGEND } from "./speech-text";
+import { speechLegend } from "./speech-text";
 
 export type IdeaCardsProps = {
   /** A book's idea, or a Beyond idea whose quotes may come from outside the Bible. */
@@ -331,7 +331,7 @@ function GoFurther({
           <PassageReader refs={idea.whereToRead} idPrefix={idPrefix} />
           {legend && (
             <p className="mt-2 font-ui text-xs text-ink-muted">
-              {SPEECH_LEGEND}
+              {speechLegend(["jesus"])}
             </p>
           )}
         </section>
