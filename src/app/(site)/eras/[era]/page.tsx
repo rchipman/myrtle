@@ -538,7 +538,7 @@ function CoverPlate({ title, era }: { title: string; era: string }) {
         <span className="h-px w-10 bg-gilt" />
       </span>
       <p className="type-ui-overline text-ink-muted">{era}</p>
-      <h1 className="mt-(--space-1) font-read text-read-4 leading-read-tight font-medium">
+      <h1 className="mt-(--space-1) font-read text-read-3 leading-read-tight font-medium text-balance sm:text-read-4">
         {title}
       </h1>
     </div>
