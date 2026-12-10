@@ -703,3 +703,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Where scholars disagree joins the MVP (row 13): an overview and a page per debate, each side at its strongest, no winner named, linked from the Did you know? notes with "Learn more". Outline in docs/plans/debates.md; target 10.
 - 2026-12-09: Scene summaries backfilled for 2 Corinthians (43 scenes).
 - 2026-12-09: Scene summaries backfilled for 1 Samuel (92 scenes).
+- 2026-12-09: Where scholars disagree moves into Beyond (Rob), folded into MVP row 7 and planned in the Beyond session.

@@ -515,12 +515,12 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
     },
     {
       id: "debates",
-      title: "Where scholars disagree",
+      title: "Beyond: Where scholars disagree",
       done: "An overview page and a page per debate that talks through each side and lets the reader decide, linked from the Did you know? notes.",
       n: files("content", "debates").length,
       of: 10,
       detail:
-        "First 5: the text debates the notes flag (Mark's ending, John 7:53-8:11, Luke 22:43-44, 1 John 5:7-8, the KJV-only verses). Outline: docs/plans/debates.md",
+        "Part of Beyond, planned with it. First 5: the text debates the notes flag (Mark's ending, John 7:53-8:11, Luke 22:43-44, 1 John 5:7-8, the KJV-only verses). Outline: docs/plans/debates.md",
     },
     (() => {
       // data/names/clips.json: content id → the narrator's span (scripts/audio/name-clips.ts)

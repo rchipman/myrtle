@@ -7,6 +7,8 @@ from the did you know tooltip with a 'learn more' link".
 
 The status of this doc is an outline for Rob, not locked.
 
+**Where it lives: Beyond.** Rob, 2026-12-09: "Could be part of the beyond content". So it sits beside How We Got the Bible and the books outside the 66, and it is shaped in the Beyond planning session (after the non-Beyond MVP). The URLs below become /beyond/debates and /beyond/debates/[id].
+
 ## What it is
 
 - **An overview page, /debates.** It is the front door for every debate, grouped by kind (below). Each debate gets a row with its question, its passages and a one-line "what's at stake".
