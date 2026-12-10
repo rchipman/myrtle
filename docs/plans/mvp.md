@@ -166,6 +166,12 @@ with feedback asked for, since Rob can't review everything.
   ask Vercel support in writing, or simply launch on Pro ($20 a month,
   includes $20 of usage, and image resizing comes back on).
   One gentle mention at a good moment, such as finishing a book; no banners.
+  A "Want to sponsor Myrtle?" section (Rob, 2026-12-10): one sponsor at a
+  time, chosen by Rob (for example a Bible society or a publisher). They get
+  one plain credit line, such as "Narration this year supported by ...",
+  with no tracking. Sponsors have no say over what Myrtle says. No ad
+  network: ads would break the reading, bring tracking and a cookie banner,
+  and put ads Myrtle can't choose next to Scripture.
   The account is Rob's to set up.
 
 ## Needs Rob

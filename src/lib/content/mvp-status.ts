@@ -549,7 +549,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
     {
       id: "keep-free",
       title: "Keep Myrtle free page",
-      done: "A page asking for gifts, one-time or monthly, that says they pay for running Myrtle and building the roadmap, shows the monthly cost beside what came in, and says gifts are not tax-deductible. One gentle mention after finishing a book.",
+      done: 'A page asking for gifts, one-time or monthly, that says they pay for running Myrtle and building the roadmap, shows the monthly cost beside what came in, and says gifts are not tax-deductible. One gentle mention after finishing a book. A "Want to sponsor Myrtle?" section: one sponsor at a time, a plain credit line, no tracking, no say over content.',
       n: 0,
       of: 1,
       detail:
