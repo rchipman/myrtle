@@ -674,3 +674,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for Genesis (196 scenes).
 - 2026-12-09: Scene summaries backfilled for Exodus (162 scenes).
 - 2026-12-09: Scene summaries backfilled for Leviticus (114 scenes).
+- 2026-12-09: Scene summaries backfilled for Numbers (172 scenes).
