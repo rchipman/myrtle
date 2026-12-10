@@ -36,6 +36,7 @@ no non-commercial (NC) data.
 | zod, clsx, tailwind-merge, server-only | MIT |
 | lucide-react | ISC |
 | maplibre-gl (the Atlas map) | BSD-3-Clause |
+| @vercel/analytics (cookieless page counts) | MIT |
 
 Development tooling (TypeScript, ESLint, Tailwind, Vitest, Playwright, sharp, tsx) is not shipped and is
 covered by the automated license check in CI (`npm run check:licenses`).

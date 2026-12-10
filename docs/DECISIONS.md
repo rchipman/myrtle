@@ -770,3 +770,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-10: Myrtle goes online quietly at myrtlebible.org (indexed, no announcement): site address in src/lib/site.ts, metadataBase, sitemap of every public page, robots.txt keeping out journey, status, design and api.
 - 2026-12-10: The Vercel build makes only 3 pages of each kind ahead of time (src/lib/prerender.ts); every other page is made on first visit and cached. Server functions leave out public art and audio, docs and scripts (next.config.ts), since whole-project tracing pulled in 511 MB.
 - 2026-12-10: Vercel Web Analytics (free tier, cookieless) on for myrtlebible.org: @vercel/analytics in the root layout.
+- 2026-12-10: Vercel build: one page of each kind made ahead of time, and 600 seconds per page (pages are heavy and the free build has one worker).

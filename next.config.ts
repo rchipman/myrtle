@@ -3,6 +3,9 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
+  // Vercel's free build has one worker, and our pages are heavy to make,
+  // so give each one longer than the 60-second default (2026-12-10).
+  staticPageGenerationTimeout: 600,
   // The server reads content/ and data/ with paths built at run time, so the
   // build traces the whole project into every function. Leave out what no
   // server code needs: art and audio are served from the CDN (2026-12-10).
