@@ -718,3 +718,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for 1 Chronicles (113 scenes).
 - 2026-12-09: Scene summaries backfilled for Hosea (27 scenes).
 - 2026-12-09: Scene summaries backfilled for 2 Chronicles (128 scenes).
+- 2026-12-09: Every Commons picture shown on its own (book heroes and facts, idea heroes, era world cards, Did you know cards) opens full size in the lightbox (Rob); pictures inside a link card stay plain, since a button cannot sit in a link. Idea previous/next cards read as links: underlined title and a round arrow on the outer edge.

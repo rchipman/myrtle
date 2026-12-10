@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SectionNav } from "@/components/myrtle/section-nav";
 import Image from "next/image";
+import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ScrollText } from "lucide-react";
@@ -254,6 +255,7 @@ export default async function BookOverviewPage({
                   );
                 }}
               </ArtSwap>
+              <PictureLightbox img={img} />
             </div>
             <figcaption className="mt-(--space-2) type-ui-caption text-ink-muted">
               <ArtSwap img={img}>{(pic) => pic.title}</ArtSwap>
@@ -571,6 +573,10 @@ function FactPicture({
             );
           }}
         </ArtSwap>
+        <PictureLightbox
+          img={img}
+          className={wide ? undefined : "top-1 right-1 size-7 [&>svg]:size-3.5"}
+        />
       </div>
       <figcaption
         className={cn(

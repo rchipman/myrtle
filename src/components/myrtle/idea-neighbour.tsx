@@ -36,6 +36,20 @@ export function IdeaNeighbour({
         dir === "next" && "flex-row-reverse text-right",
       )}
     >
+      {/* The way to go, on the outer edge, as a button would show it. */}
+      <span
+        aria-hidden
+        className="grid size-10 shrink-0 place-items-center rounded-full border border-rule-strong text-ink transition-colors group-hover:border-ink group-hover:bg-ink group-hover:text-page motion-reduce:transition-none"
+      >
+        <Arrow
+          className={cn(
+            "size-4 transition-transform motion-reduce:transition-none",
+            dir === "prev"
+              ? "group-hover:-translate-x-0.5"
+              : "group-hover:translate-x-0.5",
+          )}
+        />
+      </span>
       <span
         aria-hidden
         className="relative aspect-[4/5] w-16 shrink-0 self-start overflow-hidden rounded-sm border border-rule bg-surface-sunken sm:w-20"
@@ -59,27 +73,10 @@ export function IdeaNeighbour({
         )}
       </span>
       <span className="flex min-w-0 flex-1 flex-col justify-center gap-1">
-        <span
-          className={cn(
-            "flex items-center gap-1.5 type-ui-overline text-ink-muted",
-            dir === "next" && "justify-end",
-          )}
-        >
-          {dir === "prev" && (
-            <Arrow
-              aria-hidden
-              className="size-3.5 transition-transform group-hover:-translate-x-0.5 motion-reduce:transition-none"
-            />
-          )}
-          {overline}
-          {dir === "next" && (
-            <Arrow
-              aria-hidden
-              className="size-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none"
-            />
-          )}
-        </span>
-        <span className="font-read text-read-1 leading-read-tight font-medium text-balance text-ink">
+        <span className="type-ui-overline text-ink-muted">{overline}</span>
+        {/* Underlined like every link in the text, so the card reads as one
+            (Rob, 2026-12-09: the plain card didn't "feel like links"). */}
+        <span className="font-read text-read-1 leading-read-tight font-medium text-balance text-ink underline decoration-rule-strong decoration-1 underline-offset-4 transition-colors group-hover:decoration-ink motion-reduce:transition-none">
           {title}
         </span>
         {summary && (

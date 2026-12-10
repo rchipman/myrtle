@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { ImageIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import type { ArtSlot } from "@/lib/book-art";
@@ -103,6 +104,7 @@ export function PagePicture({
               );
             }}
           </ArtSwap>
+          <PictureLightbox img={img} />
         </div>
         <figcaption className="mt-1.5 type-ui-caption text-pretty text-ink-muted">
           <ArtSwap img={img}>

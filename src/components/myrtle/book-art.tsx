@@ -4,6 +4,10 @@ import { ImageIcon } from "lucide-react";
 import type { ArtSlot } from "@/lib/book-art";
 import { cn } from "@/lib/cn";
 import { ArtSwap } from "./art-swap";
+import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
+
+/** The expand button on a picture only a few rem wide. */
+const SMALL_ZOOM = "top-1 right-1 size-7 [&>svg]:size-3.5";
 
 const caption = (shape: "hero" | "banner") =>
   cn(
@@ -93,6 +97,11 @@ export function BookArt({
             {children}
           </div>
         )}
+        {/* Every Commons picture opens full size (Rob, 2026-12-09). */}
+        <PictureLightbox
+          img={img}
+          className={shape === "portrait" ? SMALL_ZOOM : undefined}
+        />
       </div>
       {(shape === "hero" || shape === "banner") && (
         <figcaption className={caption(shape)}>

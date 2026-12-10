@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import Link from "next/link";
 import { useState } from "react";
 import {
@@ -190,6 +191,7 @@ export function DidYouKnowCard({
               );
             }}
           </ArtSwap>
+          <PictureLightbox img={fact.image} />
         </div>
         {/* One line, like the path card's: the title gives way, the credit (which the licence requires) never does. */}
         <figcaption className="mt-1 flex justify-center gap-1 font-ui text-xs text-ink-muted">
