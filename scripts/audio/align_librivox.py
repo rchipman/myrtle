@@ -55,18 +55,37 @@ PARTS = """
 13 Num 1 9; 14 Num 10 20; 15 Num 21 30; 16 Num 31 36
 17 Deut 1 11; 18 Deut 12 25; 19 Deut 26 34
 26 Ruth 1 4
+20 Josh 1 10; 21 Josh 11 21; 22 Josh 22 24
+23 Judg 1 8; 24 Judg 9 18; 25 Judg 19 21
+27 1Sam 1 9; 28 1Sam 10 17; 29 1Sam 18 25; 30 1Sam 26 31
 31 2Sam 1 11; 32 2Sam 12 18; 33 2Sam 19 24
+34 1Kgs 1 7; 35 1Kgs 8 14; 36 1Kgs 15 21; 37 1Kgs 22 22
+38 2Kgs 1 8; 39 2Kgs 9 17; 40 2Kgs 18 25
+41 1Chr 1 9; 42 1Chr 10 22; 43 1Chr 23 29
+44 2Chr 1 16; 45 2Chr 17 28; 46 2Chr 29 36
+47 Ezra 1 10; 48 Neh 1 13; 49 Esth 1 10; 50 Job 1 22; 51 Job 23 42
 52 Ps 1 32; 53 Ps 33 57; 54 Ps 58 80; 55 Ps 81 106; 56 Ps 107 137; 57 Ps 138 150
+58 Prov 1 18; 59 Prov 19 31; 60 Eccl 1 12; 61 Song 1 8
 62 Isa 1 15; 63 Isa 16 32; 64 Isa 33 44; 65 Isa 45 59; 66 Isa 60 66
 67 Jer 1 11; 68 Jer 12 24; 69 Jer 25 35; 70 Jer 36 48; 71 Jer 49 52
+72 Lam 1 5
+73 Ezek 1 14; 74 Ezek 15 24; 75 Ezek 25 36; 76 Ezek 37 48
 77 Dan 1 8; 78 Dan 9 12
+79 Hos 1 14; 80 Joel 1 3; 81 Amos 1 9; 82 Obad 1 1
 83 Jonah 1 4
+84 Mic 1 7; 85 Nah 1 3; 86 Hab 1 3; 87 Zeph 1 3; 88 Hag 1 2
 89 Zech 1 14
+90 Mal 1 4
 91 Matt 1 12; 92 Matt 13 22; 93 Matt 23 28
 94 Mark 1 9; 95 Mark 10 16
 96 Luke 1 8; 97 Luke 9 16; 98 Luke 17 24
 99 John 1 8; 100 John 9 18; 101 John 19 21
+102 Acts 1 10; 103 Acts 10 20; 104 Acts 21 28
 105 Rom 1 16
+106 1Cor 1 16; 107 2Cor 1 13; 108 Gal 1 6; 109 Eph 1 6; 110 Phil 1 4; 111 Col 1 4
+112 1Thess 1 5; 113 2Thess 1 3; 114 1Tim 1 6; 115 2Tim 1 4; 116 Titus 1 3; 117 Phlm 1 1
+118 Heb 1 13; 119 Jas 1 5; 120 1Pet 1 5; 121 2Pet 1 3; 122 1John 1 5; 123 2John 1 1; 124 3John 1 1
+125 Jude 1 1; 126 Rev 1 17; 127 Rev 18 22
 """
 parts = []
 for p in re.split(r"[;\n]", PARTS):
