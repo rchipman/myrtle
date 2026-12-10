@@ -730,3 +730,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for Nahum (8 scenes).
 - 2026-12-09: Scene summaries backfilled for Habakkuk (10 scenes).
 - 2026-12-09: Scene summaries backfilled for Zephaniah (12 scenes).
+- 2026-12-09: Scene summaries backfilled for Job (113 scenes).
