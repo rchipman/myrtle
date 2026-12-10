@@ -104,10 +104,13 @@ question in its first two sentences, plainly.
 - [ ] **Google Search Console and Bing Webmaster Tools.** Rob verifies the
       domain, then we submit the sitemap. It's free, and it shows what
       people searched to find us.
-- [ ] **Analytics.** Vercel Web Analytics once on Pro: no cookies, no
-      consent banner, page views and where visitors came from. Reading
-      progress stays in the visitor's browser, and How we built this says
-      so in one line. Plausible (about $9 a month) is the fallback.
+- [x] **Analytics.** Vercel Web Analytics on the free tier, on since
+      2026-12-10: no cookies, no consent banner, page views and where
+      visitors came from. The free tier caps monthly events and keeps a
+      short history; Pro raises both. Plausible (about $9 a month) is the
+      fallback.
+- [ ] **Say so on How we built this.** One line: we count page visits
+      without cookies, and reading progress stays in your browser.
 - [ ] **A "Using Myrtle with a group" page.** One page a leader can
       forward: a suggested path for 6 to 8 weeks, how the quizzes and
       awards work, and no accounts needed. Doubles as a homeschool page.

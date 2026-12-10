@@ -9,6 +9,7 @@ import { fontVariables } from "@/lib/fonts";
 import { readingBootScript } from "@/lib/reading-settings";
 import { themeBootScript } from "@/lib/theme";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import { SITE_URL } from "@/lib/site";
 import { CameFromRecorder } from "@/components/shell/came-from";
 import { ListenTour } from "@/components/bible/listen-tour";
@@ -60,6 +61,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <MiniReader />
         <ListenTour />
+        {/* Cookieless page counts, free tier (Rob, 2026-12-10). */}
+        <Analytics />
       </body>
     </html>
   );

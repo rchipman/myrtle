@@ -34,6 +34,7 @@
     "audio:name-clips": "tsx scripts/audio/name-clips.ts"
   },
   "dependencies": {
+    "@vercel/analytics": "2.0.1",
     "bible-passage-reference-parser": "^4.0.0",
     "clsx": "^2.1.1",
     "lucide-react": "^1.88.0",
