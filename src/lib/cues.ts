@@ -30,7 +30,8 @@ export type CueFile = {
      * sentences, 40 to 280 characters. Shown on quote tooltips and the
      * sound review. Hard passages: name it, don't show it (Rob, 2026-12-09):
      * say plainly what happened, once, with no physical detail and no vague
-     * cover phrase; "sexual assault", never "rape" (docs/DECISIONS.md).
+     * cover phrase; never "rape": "forced himself on her" in a story,
+     * "violated" in a list or oracle (docs/DECISIONS.md).
      */
     summary?: string;
     /** Where it happens: a place in the index of names. */
