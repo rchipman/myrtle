@@ -16,6 +16,9 @@ import { factView, verseViews, visibleFacts } from "@/lib/content/site-content";
 import { JOURNEY } from "@/lib/story";
 import { cn } from "@/lib/cn";
 import { verseHref } from "@/lib/bible/bible-href";
+import { passageText } from "@/lib/bible/text-core";
+import { quoteExtras } from "@/lib/content/quote-listen";
+import { QuoteBlock, type QuoteView } from "@/components/myrtle/quote-block";
 
 /** Myrtle in flower, from Thomé's Flora (1885), on Commons. */
 const MYRTLE_PLATE = {
@@ -27,6 +30,16 @@ const MYRTLE_PLATE = {
   sourceUrl:
     "https://commons.wikimedia.org/wiki/File:Illustration_Myrtus_communis0.jpg",
 } as const;
+
+/** Isaiah 55:13 whole, in the quote block, so it can be heard (Rob). */
+function myrtleVerse(): QuoteView {
+  const q = {
+    ref: "Isaiah 55:13",
+    translation: "BSB" as const,
+    text: passageText("BSB", "Isa 55:13"),
+  };
+  return { ...q, ...quoteExtras(q) };
+}
 
 /** A verse reference that opens the reader at that verse. */
 function VerseLink({ r, children }: { r: string; children: string }) {
@@ -126,20 +139,12 @@ export default function Home() {
                 Esther&rsquo;s Hebrew name, Hadassah, means myrtle (
                 <VerseLink r="Esth 2:7">Esther 2:7</VerseLink>). Myrtle branches
                 were cut to build the shelters for the Festival of Booths (
-                <VerseLink r="Neh 8:15">Nehemiah 8:15</VerseLink>). And in
-                Isaiah&rsquo;s picture of a world made new, it grows where
-                thorns once did. A small plant that stays green and lasts: a
-                good thing for a site like this to be, and a fitting tree for
-                Tiny Forest Labs.
+                <VerseLink r="Neh 8:15">Nehemiah 8:15</VerseLink>). And Isaiah
+                uses it in his picture of a world made new (below). A small
+                plant that stays green and lasts: a good thing for a site like
+                this to be, and a fitting tree for Tiny Forest Labs.
               </p>
-              <figure className="mt-(--space-3)">
-                <blockquote className="font-reading text-lg leading-snug text-ink italic">
-                  &ldquo;Instead of the brier, the myrtle will spring up.&rdquo;
-                </blockquote>
-                <figcaption className="mt-(--space-1) type-ui-caption text-ink-muted">
-                  <VerseLink r="Isa 55:13">Isaiah 55:13</VerseLink> (BSB)
-                </figcaption>
-              </figure>
+              <QuoteBlock quote={myrtleVerse()} className="mt-(--space-4)" />
             </div>
           </div>
           {/* We launch with drafts showing (lib/drafts.ts): say so up front. */}
