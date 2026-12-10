@@ -523,6 +523,22 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         "Rob, 2026-12-09: address it for today's audience, but let the reader decide",
     },
     {
+      id: "gospels-differ",
+      title: "Where and why the Gospels differ",
+      done: 'The Jesus era front door has a short "Four Gospels, one life" section, and a full page sets the four accounts side by side where they differ (order, wording, who was there), with what scholars say about why, each view at its strongest. The "Did you know?" notes and the four Gospel book pages link to it.',
+      n: 0,
+      of: 1,
+      detail: "Rob, 2026-12-10: yes, on the plan and here",
+    },
+    {
+      id: "hard-sweep",
+      title: "Hard passages: key ideas and quizzes swept",
+      done: "The key-idea pages and the quizzes follow the hard-passages rule the reader copy already does: name it once in plain words, no graphic detail, nothing pushed under the rug.",
+      n: 0,
+      of: 1,
+      detail: "Rob, 2026-12-10: extend the sweep beyond the reader copy",
+    },
+    {
       id: "kjv-speech",
       title: "KJV: words of God and Jesus in gold, LORD set right",
       done: "Reading the KJV, the words of God and of Jesus show in gold and LORD in small capitals as reliably as in the BSB. The KJV has no quotation marks, so the BSB's tagged dialogue can't be found by its marks; each tagged chapter needs its speech carried across to the KJV wording and checked, and the KJV's own red-letter words of Jesus imported.",

@@ -187,6 +187,17 @@ export default function Page() {
           asked to think, how every page is checked, and where everything comes
           from.
         </p>
+        <p className="mt-4 font-ui text-sm leading-relaxed text-ink-muted">
+          <span className="font-medium text-ink">Why Myrtle?</span> The myrtle
+          is a small evergreen of the Bible lands: Queen Esther&rsquo;s Hebrew
+          name means myrtle, and Isaiah grows it in his picture of a world made
+          new. A small plant that stays green and lasts seemed a good thing for
+          a site like this to be.{" "}
+          <Link href="/#about" className="underline underline-offset-2">
+            More on the name
+          </Link>
+          .
+        </p>
       </header>
 
       <Section id="people" title="People decide; models help">

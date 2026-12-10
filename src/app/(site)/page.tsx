@@ -102,6 +102,7 @@ export default function Home() {
         </div>
 
         <section
+          id="about"
           aria-label="About Myrtle"
           className="mx-auto max-w-measure-reading"
         >
