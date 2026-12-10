@@ -689,3 +689,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for Isaiah (118 scenes).
 - 2026-12-09: Scene summaries backfilled for Jeremiah (131 scenes).
 - 2026-12-09: Scene summaries backfilled for Psalms 1-41 (64 scenes).
+- 2026-12-09: Scene summaries backfilled for Psalms 42-72 (43 scenes).
