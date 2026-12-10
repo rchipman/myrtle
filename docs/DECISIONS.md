@@ -708,3 +708,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for 1 Kings (80 scenes).
 - 2026-12-09: Scene summaries backfilled for Ephesians (13 scenes).
 - 2026-12-09: Idea pages' previous/next cards follow the card spec (Rob: they stood out): surface-raised, radius-md, shadow-raised with a lift on hover, the painting a small framed picture instead of a full-bleed edge.
+- 2026-12-09: Scene summaries backfilled for Philippians (11 scenes).
