@@ -680,3 +680,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for Jonah (16 scenes).
 - 2026-12-09: Scene summaries backfilled for Daniel (54 scenes).
 - 2026-12-09: Scene summaries backfilled for Zechariah (45 scenes).
+- 2026-12-09: Scene summaries backfilled for 2 Samuel (96 scenes).
