@@ -514,6 +514,15 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       detail: `${folder("people").length} people, ${places.length} places, ${folder("reference").length} words; whole means a summary and a sourced claim`,
     },
     {
+      id: "world",
+      title: "Elsewhere in the world, in one shape",
+      done: "Each era front door shows the wider world the same way, not a scatter of facts: perhaps a map with points of interest and medallions that open hover cards. Format to workshop with Rob.",
+      n: 0,
+      of: 1,
+      detail:
+        "Rob, 2026-12-09: rework the rest-of-the-world part into a format we can use consistently",
+    },
+    {
       id: "debates",
       title: "Beyond: Where scholars disagree",
       done: "An overview page and a page per debate that talks through each side and lets the reader decide, linked from the Did you know? notes.",
