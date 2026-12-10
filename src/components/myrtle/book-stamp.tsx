@@ -117,12 +117,19 @@ export function BookStamp({
           >
             {name}
           </text>
-          {/* and where the sprig reaches out over it */}
-          {emblem === "globe" && (
-            <g style={BLACK}>
-              <SprigPaths transform={GLOBE_SPRIG} />
-            </g>
-          )}
+        </mask>
+        {/* The sprig stops short of the name. */}
+        <mask id={`${id}-words`} maskUnits="userSpaceOnUse">
+          <rect width="120" height="120" fill="white" />
+          <text
+            {...textProps}
+            fill="black"
+            stroke="black"
+            strokeWidth={12}
+            strokeLinejoin="round"
+          >
+            {name}
+          </text>
         </mask>
       </defs>
       {disc && (
@@ -164,7 +171,9 @@ export function BookStamp({
         {name}
       </text>
       {emblem === "globe" ? (
-        <Globe id={id} m={m} />
+        <g mask={`url(#${id}-words)`}>
+          <Globe id={id} m={m} />
+        </g>
       ) : (
         <g
           transform="translate(60 58) scale(1.4)"
@@ -183,16 +192,9 @@ export function BookStamp({
   );
 }
 
-/** Where the sprig lies across the globe, in the stamp's 120×120 space: its flower pokes out past the circle. */
+/** Where the sprig lies across the globe, in the stamp's 120×120 space, inside the circle. */
 const GLOBE_SPRIG =
-  "translate(61 57) rotate(28) scale(0.28) translate(-128 -200)";
-const BLACK = {
-  "--ink": "black",
-  "--page": "black",
-  "--gilt": "black",
-  "--flower-line": "black",
-  "--flower-heart": "black",
-} as CSSProperties;
+  "translate(60 58) rotate(28) scale(0.225) translate(-128 -205)";
 
 /**
  * The Explorer's emblem (Rob, 2026-12-10): a globe, the whole world of the

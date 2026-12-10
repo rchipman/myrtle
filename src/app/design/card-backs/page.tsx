@@ -134,7 +134,9 @@ function Option({
       {children}
       <figcaption className="max-w-56 text-center">
         <span className="type-ui-label">{label}</span>
-        <span className="mt-1 block type-ui-caption text-ink-muted">{note}</span>
+        <span className="mt-1 block type-ui-caption text-ink-muted">
+          {note}
+        </span>
       </figcaption>
     </figure>
   );
