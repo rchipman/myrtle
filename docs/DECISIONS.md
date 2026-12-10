@@ -724,3 +724,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for Ezra (24 scenes).
 - 2026-12-09: Scene summaries backfilled for Amos (20 scenes).
 - 2026-12-09: Scene summaries backfilled for Nehemiah (36 scenes).
+- 2026-12-09: Scene summaries backfilled for Obadiah (5 scenes).
