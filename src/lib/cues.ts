@@ -28,7 +28,9 @@ export type CueFile = {
      * of the context of the scene"): it answers the 5 Ws (Rob, 2026-12-09):
      * who, what, when, where and why, folded into one or two plain
      * sentences, 40 to 280 characters. Shown on quote tooltips and the
-     * sound review.
+     * sound review. Hard passages: name it, don't show it (Rob, 2026-12-09):
+     * say plainly what happened, once, with no physical detail and no vague
+     * cover phrase; "sexual assault", never "rape" (docs/DECISIONS.md).
      */
     summary?: string;
     /** Where it happens: a place in the index of names. */
