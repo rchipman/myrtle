@@ -686,3 +686,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for Luke (125 scenes).
 - 2026-12-09: Scene summaries backfilled for John (95 scenes).
 - 2026-12-09: Scene summaries backfilled for Romans (62 scenes).
+- 2026-12-09: Scene summaries backfilled for Isaiah (118 scenes).
