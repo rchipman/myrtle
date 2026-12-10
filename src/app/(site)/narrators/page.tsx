@@ -38,8 +38,8 @@ export default function NarratorsPage() {
           Some LibriVox books are group readings, shared out among volunteers:
           those readers cover only the chapters listed under their name, and a
           book&rsquo;s default can be the group as a whole. Voices marked
-          &ldquo;may be a computer voice&rdquo; are guesses from the folder
-          names, to check by ear.
+          &ldquo;AI voice&rdquo; are computer voices, the same quality from
+          start to finish; the player will say so wherever one is used.
         </p>
       </header>
       <NarratorPicker books={books} />

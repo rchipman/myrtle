@@ -33,14 +33,14 @@ BSB = [
     ("souer", "", "Bob Souer", "what we use now"),
     ("hays", "_H", "Hays", ""),
     ("gilbert", "_G", "Gilbert", ""),
-    ("david", "_D", "David", "may be a computer voice"),
-    ("arabella", "_A", "Arabella", "may be a computer voice"),
-    ("sophia", "_S", "Sophia", "may be a computer voice"),
-    ("bsb_frederick_surrey", "_FS", "Frederick Surrey", "may be a computer voice"),
+    ("david", "_D", "David", "AI voice"),
+    ("arabella", "_A", "Arabella", "AI voice"),
+    ("sophia", "_S", "Sophia", "AI voice"),
+    ("bsb_frederick_surrey", "_FS", "Frederick Surrey", "AI voice"),
 ]
 OB_KJV = [
-    ("kjv", "", "openbible.com KJV", "passed over 2026-12-07: very dramatic, may be a computer voice"),
-    ("kjv_sophia", "_S", "Sophia (KJV)", "may be a computer voice"),
+    ("kjv", "", "openbible.com KJV", "AI voice. Passed over 2026-12-07 as very dramatic"),
+    ("kjv_sophia", "_S", "Sophia (KJV)", "AI voice"),
 ]
 
 # LibriVox KJV recordings (archive.org item -> catalog slug), from a search of
