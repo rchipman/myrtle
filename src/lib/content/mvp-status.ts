@@ -8,6 +8,7 @@
  * every number is read off disk when the page renders.
  */
 import "server-only";
+import CARD_GLASS from "../../../content/art/card-back-glass.json";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { BOOKS, bookSlug, type BookInfo } from "@/lib/bible/books";
@@ -154,7 +155,7 @@ export const COLUMNS = [
     id: "cardBack",
     group: "Pictures",
     label: "Card back",
-    hint: "The deck's own back (card-back.webp): the book's scene and its cast medallions, no new art; uncollected cards show it face down (Rob, 2026-12-09). Until then a stand-in shows: the era sketch or the book's painting",
+    hint: "The deck's own back, drawn from the book's painting: the era's mark in a glass diamond, the era's frame line, the cast medallions and the sprig, no new art; uncollected cards show it face down (Rob, 2026-12-10). Done when the painting has its glass picked (npm run art:card-glass)",
   },
   {
     id: "ideaArt",
@@ -385,7 +386,7 @@ export function bookMatrix(): BookRow[] {
       },
       overviewArt: { n: overview, of: 4 },
       cardBack: {
-        n: existsSync(at("public/art/books", slug, "card-back.webp")) ? 1 : 0,
+        n: slug in CARD_GLASS ? 1 : 0,
         of: 1,
       },
       ideaArt: {

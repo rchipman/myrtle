@@ -32,7 +32,8 @@
     "art:borders": "tsx scripts/assets/borders.ts",
     "speech:extract": "tsx scripts/speech/extract-quotes.ts",
     "audio:name-clips": "tsx scripts/audio/name-clips.ts",
-    "build:main": "sh scripts/build-main.sh"
+    "build:main": "sh scripts/build-main.sh",
+    "art:card-glass": "tsx --conditions=react-server scripts/art/card-back-glass.ts"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",

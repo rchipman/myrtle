@@ -6,13 +6,21 @@ import { DoorCards } from "@/components/home/door-cards";
 import { Hero } from "@/components/home/hero";
 import { PathCard } from "@/components/home/path-card";
 import { pathPlain } from "@/lib/path-art";
+import { pathAward } from "@/components/path/path-choice-card";
+import { pathDeck } from "@/lib/content/card-back";
+import { pathIndex } from "@/lib/content/paths";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { FirstVisit } from "@/components/path/first-visit";
 import { Portrait } from "@/components/myrtle/portrait";
 import { RuledHeading, SprigDivider } from "@/components/myrtle/ornament";
 import { shelfGroups } from "@/lib/content/shelf";
-import { factView, verseViews, visibleFacts } from "@/lib/content/site-content";
+import {
+  factView,
+  journeyAwards,
+  verseViews,
+  visibleFacts,
+} from "@/lib/content/site-content";
 import { JOURNEY } from "@/lib/story";
 import { cn } from "@/lib/cn";
 import { verseHref } from "@/lib/bible/bible-href";
@@ -58,6 +66,10 @@ export default function Home() {
   const facts = visibleFacts().map(factView);
   const verses = verseViews();
   const card = facts.length > 0 || verses.length > 0;
+  // the path's cards, face up once earned and face down until then, and its award
+  const path = pathIndex();
+  const deck = path ? pathDeck(path.sessions) : {};
+  const award = path ? pathAward(journeyAwards(), path.id)?.title : undefined;
   return (
     <>
       {/* fixed in the corner, so it sits outside the stacked spacing */}
@@ -102,7 +114,11 @@ export default function Home() {
             card && "lg:grid-cols-2",
           )}
         >
-          <PathCard painting={pathPlain("whole-story")} />
+          <PathCard
+            painting={pathPlain("whole-story")}
+            deck={deck}
+            award={award}
+          />
           {card && <DidYouKnowCard facts={facts} verses={verses} />}
         </div>
 
