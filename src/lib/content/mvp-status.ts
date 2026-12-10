@@ -444,7 +444,12 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
   }>("paths");
   const entityKinds = ["person", "place", "concept", "artifact"];
   const places = folder<{ location?: unknown }>("places");
-  type Entry = { summary?: string; say?: unknown; claims?: unknown[] };
+  type Entry = {
+    id?: string;
+    summary?: string;
+    say?: unknown;
+    claims?: unknown[];
+  };
   const glossary = [
     ...folder<Entry>("people"),
     ...places,
@@ -508,6 +513,21 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       of: glossary.length,
       detail: `${folder("people").length} people, ${places.length} places, ${folder("reference").length} words; whole means a summary and a sourced claim`,
     },
+    (() => {
+      // data/names/clips.json: content id → the narrator's span (scripts/audio/name-clips.ts)
+      const clips =
+        json<Record<string, unknown>>("data/names/clips.json") ?? {};
+      const said = glossary.filter((e) => e.say);
+      return {
+        id: "names-heard",
+        title: "Every name said in the narrator's voice",
+        done: "Each glossary entry with a pronunciation plays the narrator saying it (BSB, or the KJV reading where the BSB has no clean clip), not the browser's voice.",
+        n: said.filter((e) => e.id && e.id in clips).length,
+        of: said.length,
+        detail:
+          "Rerun npm run audio:name-clips once every book's words are timed; then add the KJV narrator as a fallback (Rob, 2026-12-09)",
+      };
+    })(),
     (() => {
       const all = sheetEntries();
       const need = all.filter((e) => e.needsFull);
