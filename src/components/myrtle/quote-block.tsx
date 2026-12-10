@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { Headphones, Pause } from "lucide-react";
 import { useSoundBed, type Bed } from "@/components/bible/sound-bed";
 import { readMix, type Mix } from "@/components/bible/sound-mix";
@@ -10,6 +10,7 @@ import { hasDivine, type SpeechSegment } from "@/lib/speech";
 import { SPEECH_LEGEND, SpeechText } from "./speech-text";
 import { VerseLink, VerseRule } from "./verse-rule";
 import { TranslationSwitch, useTranslation } from "./translation-switch";
+import { TextNoteMark } from "./text-note";
 
 export type QuoteView = {
   ref: string;
@@ -19,6 +20,8 @@ export type QuoteView = {
   segments?: SpeechSegment[];
   /** The verses read aloud, where the book is narrated (quoteListen, server-side). */
   listen?: Listen;
+  /** A "Did you know?" note on a debated passage (textNoteFor, server-side). */
+  note?: string;
   /**
    * The same verses in the other translation (quoteAlternate, server-side),
    * shown instead when the reader has chosen it in the My Journey menu.
@@ -28,6 +31,7 @@ export type QuoteView = {
     text: string;
     segments?: SpeechSegment[];
     listen?: Listen;
+    note?: string;
   };
 };
 
@@ -121,7 +125,9 @@ function Passage({ quote }: { quote: QuoteView }) {
   // This quote's own choice, once the reader flips it; until then the site's.
   const [pick, setPick] = useState<Translation | null>(null);
   const shown = alt ? (pick ?? global) : quote.translation;
-  const listen = versions.find((v) => v.translation === shown)?.listen;
+  const current = versions.find((v) => v.translation === shown);
+  const listen = current?.listen;
+  const noteId = `note-${useId().replace(/:/g, "")}`;
   return (
     <div
       className={cn(alt && "tr-pair")}
@@ -146,6 +152,14 @@ function Passage({ quote }: { quote: QuoteView }) {
         {/* With a switch, the switch names the translation. */}
         {!alt && (
           <span title={CREDIT[quote.translation]}>{quote.translation}</span>
+        )}
+        {current?.note && (
+          <TextNoteMark
+            key={shown}
+            id={noteId}
+            text={current.note}
+            className="leading-none"
+          />
         )}
         <VerseLink reference={quote.ref} />
         {listen && (

@@ -25,6 +25,7 @@ import { verseHref } from "@/lib/bible/bible-href";
 import type { VerseView } from "@/components/home/did-you-know-card";
 import { siteTarget } from "./targets";
 import { quoteAlternate, quoteSegments } from "@/lib/bible/text-core";
+import { textNoteFor } from "@/lib/bible/text-notes";
 import { describeModern, entryCertainty, type Mention } from "@/lib/then-now";
 import { isVisible, loadContentOrThrow } from "./load";
 import { arcsWithIdeas, canonicalOrder, ideasInReadingOrder } from "./read";
@@ -598,7 +599,17 @@ function withAlt<T extends { quote?: Quote }>(x: T): T {
   if (!x.quote) return x;
   return {
     ...x,
-    quote: Object.assign({ alt: quoteAlternate(x.quote) }, x.quote),
+    quote: Object.assign(withNote(x.quote, quoteAlternate(x.quote)), x.quote),
+  };
+}
+
+/** The quote's "Did you know?" note and its other translation's, if any. */
+function withNote(q: Quote, alt: ReturnType<typeof quoteAlternate>) {
+  const note = textNoteFor(q.translation, q.ref);
+  const altNote = alt && textNoteFor(alt.translation, q.ref);
+  return {
+    ...(note && { note }),
+    alt: alt && { ...alt, ...(altNote && { note: altNote }) },
   };
 }
 

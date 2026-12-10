@@ -10,6 +10,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { MentionView } from "@/components/myrtle/mention-chip";
 import { getChapter } from "@/lib/bible/text";
+import { textNoteAt } from "@/lib/bible/text-notes";
 import {
   chapterNames,
   markNames,
@@ -44,6 +45,8 @@ export type ChapterVerse = {
   /** What is said in it, as [start, end) offsets into the verse's text:
    * tagged dialogue (content/speech/) and the BSB's words of Jesus. */
   speech?: VerseSpeech[];
+  /** A "Did you know?" note on a debated passage (src/lib/bible/text-notes.ts). */
+  note?: string;
 };
 export type ChapterBlock =
   | { type: "heading"; text: string }
@@ -234,7 +237,13 @@ export function chapterView(
       blocks.push({ type: "verses", verses: current });
     }
     const said = speech.get(verse.v);
-    current.push({ v: verse.v, pieces, ...(said && { speech: said }) });
+    const note = textNoteAt(translation, { book, chapter, verse: verse.v });
+    current.push({
+      v: verse.v,
+      pieces,
+      ...(said && { speech: said }),
+      ...(note && { note }),
+    });
   }
   return { blocks, views };
 }

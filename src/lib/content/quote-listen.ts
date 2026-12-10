@@ -10,6 +10,7 @@ import "server-only";
 import type { Bed } from "@/components/bible/sound-bed";
 import { parseRef } from "@/lib/bible/reference";
 import { quoteAlternate, quoteSegments } from "@/lib/bible/text-core";
+import { textNoteFor } from "@/lib/bible/text-notes";
 import type { SpeechSpan } from "@/lib/speech";
 import type { Translation } from "@/lib/content/schema";
 import { chapterAudio } from "./chapter-audio";
@@ -64,9 +65,16 @@ export function quoteExtras(q: {
   speech?: SpeechSpan[];
 }) {
   const alt = quoteAlternate(q);
+  const note = textNoteFor(q.translation, q.ref);
+  const altNote = alt && textNoteFor(alt.translation, q.ref);
   return {
     segments: quoteSegments(q),
     listen: quoteListen(q.ref, q.translation),
-    alt: alt && { ...alt, listen: quoteListen(q.ref, alt.translation) },
+    ...(note && { note }),
+    alt: alt && {
+      ...alt,
+      listen: quoteListen(q.ref, alt.translation),
+      ...(altNote && { note: altNote }),
+    },
   };
 }

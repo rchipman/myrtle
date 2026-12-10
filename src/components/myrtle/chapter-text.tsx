@@ -5,6 +5,7 @@ import { MentionCards, type MentionView } from "./mention-chip";
 import { MentionButton, MentionEntries } from "./mention-button";
 import { GlossChip } from "./gloss-chip";
 import { MentionEntry } from "./mention-entry";
+import { TextNoteMark } from "./text-note";
 
 type Said = NonNullable<ChapterVerse["speech"]>[number];
 
@@ -223,7 +224,14 @@ export function ChapterText({
                     views={views}
                     scope={scope}
                     lead={lead?.lead.length}
-                  />{" "}
+                  />
+                  {v.note && (
+                    <TextNoteMark
+                      id={`${idPrefix}-note-${v.v}`}
+                      verse={v.v}
+                      text={v.note}
+                    />
+                  )}{" "}
                 </span>
               );
             })}
