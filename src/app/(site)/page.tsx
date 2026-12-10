@@ -166,9 +166,17 @@ export default function Home() {
                 plant that stays green and lasts: a good thing for a site like
                 this to be.
               </p>
-              <QuoteBlock quote={myrtleVerse()} className="mt-(--space-4)" />
+              <QuoteBlock
+                quote={myrtleVerse()}
+                className="mt-(--space-4) hidden sm:block"
+              />
             </div>
           </div>
+          {/* On phones the verse gets the full width, not the column beside the plate. */}
+          <QuoteBlock
+            quote={myrtleVerse()}
+            className="mt-(--space-4) sm:hidden"
+          />
           {/* We launch with drafts showing (lib/drafts.ts): say so up front. */}
           <aside
             aria-label="A note on how Myrtle is made"
