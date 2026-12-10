@@ -27,6 +27,8 @@ const ERA_BOOKS = [
   "esther",
   "john",
   "1-corinthians",
+  "1-thessalonians",
+  "song-of-songs",
 ];
 
 const DEEP = {
@@ -87,6 +89,13 @@ export default function PathCardMock() {
                 </figure>
               );
             })}
+          </div>
+          <h2 className="mt-8 type-ui-overline text-ink-muted">
+            Longest name at the smallest size that shows it (140px)
+          </h2>
+          <div className="mt-4 flex gap-6">
+            <CardBack back={cardBack("1-thessalonians")} width={140} />
+            <CardBack back={cardBack("2-thessalonians")} width={140} />
           </div>
         </section>
       ))}
