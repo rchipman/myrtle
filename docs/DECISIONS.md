@@ -739,3 +739,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for Lamentations (17 scenes).
 - 2026-12-09: Scene summaries backfilled for Ezekiel (165 scenes).
 - 2026-12-09: Hard passages in reader copy: name it, don't show it (Rob: "i dont want to dwell on it, i also dont want the site to push it under the rug"). Say plainly what happened, once (killed, beaten, enslaved, mothers ate their children), with no physical or sensory detail and no vague cover phrase like "met rough treatment"; give the text's own verdict where it has one (Judges 19's "no king", Lamentations as grief); keep numbers only when they carry the story. Say "sexual assault", never "rape" (Rob). This is how "no gore" is read from now on: no graphic detail, not leaving events out.
+- 2026-12-09: Scene summaries brought to the hard-passages rule (Genesis through Esther, 45 summaries).
