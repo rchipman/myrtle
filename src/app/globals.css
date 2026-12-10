@@ -110,10 +110,16 @@
   font-weight: var(--dialogue-weight);
   font-style: var(--dialogue-style);
 }
+/* God's words and Jesus's words have their own tokens (Rob, 2026-12-09:
+ * split them, a reader colour choice later). Both default to the theme's
+ * --speech gold; set --speech-god or --speech-jesus to tell them apart. */
 .speech-divine {
   font-weight: 600;
   font-style: var(--dialogue-style);
-  color: var(--speech);
+  color: var(--speech-god, var(--speech));
+}
+.speech-divine[data-who="jesus"] {
+  color: var(--speech-jesus, var(--speech));
 }
 /* who says it, on hover: quick, unlike a native title */
 [data-speaker] {

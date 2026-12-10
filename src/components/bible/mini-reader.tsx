@@ -434,7 +434,7 @@ export function MiniReader() {
     ? vo?.speech[v]?.map(({ start, end, divine }) => ({
         start,
         end,
-        ...(divine && { divine: true }),
+        ...(divine && { divine }),
       }))
     : undefined;
   const spokenKey = JSON.stringify(spoken ?? null);

@@ -144,7 +144,11 @@ export type MiniScene = {
     /** What is said in it, as offsets into `text`: drawn as the reader
      * draws dialogue (Rob, 2026-12-08: "the dialogue should be bold like in
      * reading mode"). */
-    speech?: { start: number; end: number; divine?: boolean }[];
+    speech?: {
+      start: number;
+      end: number;
+      divine?: "god" | "jesus";
+    }[];
     /** The word being read now, as offsets into `text`: it swells a little
      * while it is said (Rob, 2026-12-08: "make the current spoken word
      * scale slightly and then go back down when the word ends"). */

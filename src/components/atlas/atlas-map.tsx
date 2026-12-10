@@ -2189,13 +2189,10 @@ function Spoken({
   word,
 }: {
   text: string;
-  speech?: { start: number; end: number; divine?: boolean }[];
+  speech?: { start: number; end: number; divine?: "god" | "jesus" }[];
   word?: [number, number];
 }) {
-  const cls = (at: number) => {
-    const r = speech.find((r) => at >= r.start && at < r.end);
-    return r ? (r.divine ? "speech-divine" : "dialogue") : undefined;
-  };
+  const said = (at: number) => speech.find((r) => at >= r.start && at < r.end);
   const parts: ReactNode[] = [];
   let last = 0;
   for (const m of text.matchAll(/\S+/g)) {
@@ -2219,9 +2216,13 @@ function Spoken({
       >
         {cuts.slice(0, -1).map((c, k) => {
           const piece = text.slice(c, cuts[k + 1]);
-          const kind = cls(c);
-          return kind ? (
-            <span key={c} className={kind}>
+          const r = said(c);
+          return r ? (
+            <span
+              key={c}
+              className={r.divine ? "speech-divine" : "dialogue"}
+              data-who={r.divine}
+            >
               {piece}
             </span>
           ) : (
