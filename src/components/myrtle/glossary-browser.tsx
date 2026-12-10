@@ -6,7 +6,7 @@
  * (/glossary#person-adam) is outlined, and the filters clear so it can show.
  */
 import Link from "next/link";
-import { ArrowRight, Search, X } from "lucide-react";
+import { ArrowRight, ArrowUp, Search, X } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Portrait } from "./portrait";
 import { OriginalName, SayName } from "./say-name";
@@ -113,7 +113,7 @@ export function GlossaryBrowser({
         <div
           role="group"
           aria-label="Show only"
-          className="mt-(--space-3) flex flex-wrap gap-2"
+          className="pill-row mt-(--space-3) flex flex-wrap gap-2"
         >
           {groups
             .filter((g) => counts.get(g))
@@ -198,6 +198,7 @@ export function GlossaryBrowser({
           </ul>
         </section>
       ))}
+      <BackToTop />
     </div>
   );
 }
@@ -298,5 +299,42 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
         />
       )}
     </article>
+  );
+}
+
+/**
+ * The way out of a long list (Rob, 2026-12-10: "you have to either hit the A
+ * or scroll for an hour"): once the reader is a screen and a half down, a
+ * round button at the foot of the screen, right, opposite the Continue pill.
+ */
+function BackToTop() {
+  const [shown, setShown] = useState(false);
+  useEffect(() => {
+    const on = () => setShown(scrollY > innerHeight * 1.5);
+    on();
+    addEventListener("scroll", on, { passive: true });
+    return () => removeEventListener("scroll", on);
+  }, []);
+  return (
+    <button
+      type="button"
+      onClick={() =>
+        scrollTo({
+          top: 0,
+          behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+            ? "auto"
+            : "smooth",
+        })
+      }
+      tabIndex={shown ? 0 : -1}
+      aria-hidden={!shown}
+      className={cn(
+        "fixed right-(--space-4) bottom-(--space-4) z-40 inline-flex size-11 items-center justify-center rounded-full border border-rule-strong bg-surface-raised text-ink shadow-lift transition-opacity hover:border-ink focus-visible:outline-2 focus-visible:outline-focus print:hidden",
+        shown ? "opacity-100" : "pointer-events-none opacity-0",
+      )}
+    >
+      <ArrowUp aria-hidden className="size-5" />
+      <span className="sr-only">Back to top</span>
+    </button>
   );
 }

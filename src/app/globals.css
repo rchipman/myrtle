@@ -2425,3 +2425,23 @@ html[data-player-docked] .panel-toggle-label {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+/* Filter pills (glossary, sources): wrapped on wide screens; on phones one
+   row that swipes sideways, running to the screen's edges, so the list
+   starts sooner (Rob, 2026-12-10). The main column pads 1.5rem a side. */
+@media (max-width: 39.99rem) {
+  .pill-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-inline: -1.5rem;
+    padding-inline: 1.5rem;
+    scroll-padding-inline: 1.5rem;
+  }
+  .pill-row::-webkit-scrollbar {
+    display: none;
+  }
+  .pill-row > * {
+    flex-shrink: 0;
+  }
+}

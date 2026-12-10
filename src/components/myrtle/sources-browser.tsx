@@ -127,7 +127,7 @@ export function SourcesBrowser({
         <div
           role="group"
           aria-label="Show only"
-          className="mt-(--space-3) flex flex-wrap gap-2"
+          className="pill-row mt-(--space-3) flex flex-wrap gap-2"
         >
           {kinds
             .filter((k) => counts.get(k.type))
