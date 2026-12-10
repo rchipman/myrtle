@@ -10,6 +10,7 @@ import { readingBootScript } from "@/lib/reading-settings";
 import { themeBootScript } from "@/lib/theme";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { SITE_URL } from "@/lib/site";
 import { CameFromRecorder } from "@/components/shell/came-from";
 import { ListenTour } from "@/components/bible/listen-tour";
@@ -66,6 +67,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <ListenTour />
         {/* Cookieless page counts, free tier (Rob, 2026-12-10). */}
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
