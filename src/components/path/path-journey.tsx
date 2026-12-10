@@ -663,6 +663,19 @@ function Controls({
   const stop = stops[sel];
   const state = states[sel];
   const prev = states[sel - 1];
+  // On a phone the dots can outrun the strip (Rob, 2026-12-10: the first
+  // was cut off): "safe center" starts it at the left when it overflows,
+  // and the chosen dot is scrolled into view within the strip.
+  const strip = useRef<HTMLOListElement>(null);
+  useEffect(() => {
+    const ol = strip.current;
+    const dot = ol?.children[sel] as HTMLElement | undefined;
+    if (!ol || !dot) return;
+    ol.scrollTo({
+      left: dot.offsetLeft - ol.clientWidth / 2 + dot.offsetWidth / 2,
+      behavior: "smooth",
+    });
+  }, [sel]);
   const arrow =
     "grid size-10 shrink-0 place-items-center rounded-full border border-rule-strong bg-surface-raised text-ink transition-colors hover:border-ink disabled:opacity-40 disabled:hover:border-rule-strong";
   return (
@@ -677,7 +690,10 @@ function Controls({
         >
           <ChevronLeft className="size-5" />
         </button>
-        <ol className="flex min-w-0 flex-1 items-center justify-center gap-1 overflow-x-auto py-1 sm:gap-1.5">
+        <ol
+          ref={strip}
+          className="relative flex min-w-0 flex-1 items-center justify-[safe_center] gap-1 overflow-x-auto px-1.5 py-1.5 [scrollbar-width:none] sm:gap-1.5"
+        >
           {stops.map((s, i) => {
             const st = states[i];
             return (
