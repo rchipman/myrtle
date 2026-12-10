@@ -70,7 +70,7 @@ export function ReadingDesk({ books }: { books: ShelfBook[] }) {
         <h2 id="desk" className="type-headline-s">
           Not sure where to start?
         </h2>
-        <ul className="grid gap-(--space-4) sm:grid-cols-2">
+        <ul className="grid grid-cols-1 gap-(--space-4) sm:grid-cols-2">
           {start.map(({ b, why }) => (
             <li key={b.slug}>
               <Link
@@ -109,7 +109,7 @@ export function ReadingDesk({ books }: { books: ShelfBook[] }) {
       <h2 id="desk" className="type-headline-s">
         Your reading desk
       </h2>
-      <div className="grid gap-(--space-4) md:grid-cols-[3fr_2fr]">
+      <div className="grid grid-cols-1 gap-(--space-4) md:grid-cols-[3fr_2fr]">
         <Current b={current} progress={progress} />
         {others.length > 0 && (
           <div className={cn(CARD, "font-ui text-sm")}>
@@ -162,7 +162,7 @@ function Current({ b, progress }: { b: ShelfBook; progress: ProgressState }) {
         >
           {b.name}
         </Link>
-        <div className="mt-(--space-3) grid gap-(--space-3) sm:grid-cols-2">
+        <div className="mt-(--space-3) grid grid-cols-1 gap-(--space-3) sm:grid-cols-2">
           <Meter label="Chapters read" n={done.size} of={b.chapters} />
           {b.ideas.length > 0 && (
             <Meter label="Cards read" n={cards} of={b.ideas.length} />

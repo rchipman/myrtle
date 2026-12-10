@@ -303,7 +303,7 @@ export default async function BookOverviewPage({
       )}
 
       {/* The stories under the book's parts; who and where beside them. */}
-      <div className="mt-(--space-8) grid gap-(--space-7) lg:grid-cols-[minmax(0,1fr)_20rem]">
+      <div className="mt-(--space-8) grid grid-cols-1 gap-(--space-7) lg:grid-cols-[minmax(0,1fr)_20rem]">
         {book.parts.length > 0 && (
           <section
             id="stories"
@@ -505,7 +505,7 @@ function AboutBook({
           </div>
         )}
         {rest.length > 0 && (
-          <dl className="mt-(--space-6) grid gap-x-(--space-6) gap-y-(--space-5) md:grid-cols-2">
+          <dl className="mt-(--space-6) grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-5) md:grid-cols-2">
             {rest.map((c) => (
               <div
                 key={c.label}

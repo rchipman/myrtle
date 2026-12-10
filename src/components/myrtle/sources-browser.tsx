@@ -183,7 +183,7 @@ export function SourcesBrowser({
             >
               {k.label}
             </h2>
-            <ul className="mt-(--space-3) grid gap-x-(--space-6) gap-y-(--space-5) md:grid-cols-2">
+            <ul className="mt-(--space-3) grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-5) md:grid-cols-2">
               {list.map((e) => (
                 <li key={e.id}>
                   <Entry entry={e} where={where} />

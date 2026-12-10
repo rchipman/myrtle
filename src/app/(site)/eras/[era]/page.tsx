@@ -196,7 +196,7 @@ export default async function EraDoorPage({
         className="mt-(--space-8) scroll-mt-28"
       >
         {/* the era's books beside In short (Rob, 2026-12-08) */}
-        <div className="grid gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:gap-(--space-7)">
+        <div className="grid grid-cols-1 gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:gap-(--space-7)">
           <div>
             <SectionHead id="short-title" title="In short" />
             <div className="mt-(--space-3) max-w-3xl space-y-(--space-3) font-read text-read-0 leading-read text-ink">
@@ -215,7 +215,7 @@ export default async function EraDoorPage({
           )}
         </div>
         {door.stats.length > 0 && (
-          <dl className="mt-(--space-5) grid gap-(--space-4) sm:grid-cols-2 lg:grid-cols-4">
+          <dl className="mt-(--space-5) grid grid-cols-1 gap-(--space-4) sm:grid-cols-2 lg:grid-cols-4">
             {door.stats.map((s) => (
               <div key={s.value} className={`${CARD} p-(--space-4)`}>
                 <dt className="font-read text-read-2 leading-read-tight font-medium text-ink">
@@ -250,7 +250,7 @@ export default async function EraDoorPage({
       {/* The story in order, in the book page's idea rows; the prophets
           heard along the way beside it. */}
       {(door.story.length > 0 || door.voices.length > 0) && (
-        <div className="mt-(--space-8) grid gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-(--space-7)">
+        <div className="mt-(--space-8) grid grid-cols-1 gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-(--space-7)">
           {door.story.length > 0 && (
             <section
               id="story"
@@ -342,7 +342,7 @@ export default async function EraDoorPage({
           className="mt-(--space-8) scroll-mt-28"
         >
           <SectionHead id="people-title" title="Who was there" />
-          <ul className="mt-(--space-3) grid gap-(--space-3) sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-(--space-3) grid grid-cols-1 gap-(--space-3) sm:grid-cols-2 lg:grid-cols-3">
             {door.people.map((p) => (
               <li key={p.id}>
                 <Link
@@ -405,7 +405,7 @@ export default async function EraDoorPage({
           {/* As the cast above (Rob, 2026-12-09: the full-bleed photo
               cards "don't fit the Myrtle look"): a small framed picture
               beside the date, place, title and a few lines. */}
-          <ul className="mt-(--space-3) grid gap-(--space-3) md:grid-cols-2">
+          <ul className="mt-(--space-3) grid grid-cols-1 gap-(--space-3) md:grid-cols-2">
             {door.world.map((w) => (
               <li
                 key={w.id}

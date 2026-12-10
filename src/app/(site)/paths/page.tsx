@@ -40,7 +40,7 @@ export default function Page() {
           .
         </p>
       ) : (
-        <ul className="grid gap-(--space-5) md:grid-cols-2">
+        <ul className="grid grid-cols-1 gap-(--space-5) md:grid-cols-2">
           {paths.map((p) => (
             <li key={p.id}>
               <PathChoiceCard path={p} award={pathAward(awards, p.id)} />

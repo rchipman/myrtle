@@ -13,7 +13,7 @@ export function DiveViews({
       <p className="font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase">
         How traditions read it
       </p>
-      <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {views.map((v) => (
           <li
             key={v.tradition}

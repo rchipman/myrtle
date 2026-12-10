@@ -91,7 +91,7 @@ export function BookNumbers({
         of the book; a word used often isn&rsquo;t always what a book is about.
       </p>
 
-      <dl className="mt-(--space-4) grid gap-(--space-4) sm:grid-cols-2 lg:grid-cols-4">
+      <dl className="mt-(--space-4) grid grid-cols-1 gap-(--space-4) sm:grid-cols-2 lg:grid-cols-4">
         {facts.map(([label, value, note]) => (
           <div key={label}>
             <dt className="type-ui-caption text-ink-muted">{label}</dt>
@@ -132,7 +132,7 @@ export function BookNumbers({
         </figure>
       )}
 
-      <div className="mt-(--space-6) grid gap-(--space-6) md:grid-cols-3">
+      <div className="mt-(--space-6) grid grid-cols-1 gap-(--space-6) md:grid-cols-3">
         {lists.map((l) => (
           <div key={l.title}>
             <h3 className="font-sans text-sm font-semibold text-ink">
@@ -162,7 +162,7 @@ export function BookNumbers({
         <h3 className="font-sans text-sm font-semibold text-ink">
           How it names God
         </h3>
-        <dl className="mt-2 grid gap-x-(--space-5) gap-y-2 sm:grid-cols-2 lg:grid-cols-4">
+        <dl className="mt-2 grid grid-cols-1 gap-x-(--space-5) gap-y-2 sm:grid-cols-2 lg:grid-cols-4">
           {divine.map(([word, count, note]) => (
             <div key={word}>
               <dt className="font-read text-read--1">

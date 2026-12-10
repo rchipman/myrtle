@@ -63,7 +63,7 @@ export function ReadingPreview({
   const [s, set] = useState<Settings>(DEFAULTS);
   return (
     <div>
-      <div className="mb-6 grid gap-x-6 gap-y-3 rounded-xl border border-rule bg-surface-raised p-4 font-ui text-xs sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mb-6 grid grid-cols-1 gap-x-6 gap-y-3 rounded-xl border border-rule bg-surface-raised p-4 font-ui text-xs sm:grid-cols-2 lg:grid-cols-4">
         {CONTROLS.map((c) => (
           <fieldset key={c.key}>
             <legend className="mb-1 font-semibold text-ink-muted">

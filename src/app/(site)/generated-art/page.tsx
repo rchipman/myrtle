@@ -636,7 +636,7 @@ function MedallionList(
   items: { id: string; name: string; draft: boolean; uses: ArtUses }[],
 ) {
   return (
-    <ul className="grid gap-x-8 gap-y-8 sm:grid-cols-2">
+    <ul className="grid grid-cols-1 gap-x-8 gap-y-8 sm:grid-cols-2">
       {items.map((p) => (
         <li key={p.id} id={p.id} className="flex scroll-mt-24 gap-4">
           <Portrait id={p.id} size={72} variant="bust" alt="" />
@@ -770,7 +770,7 @@ function BandSection({
         items={scenes}
         shown={4}
         list={(shown) => (
-          <ul className="grid gap-x-8 gap-y-10 sm:grid-cols-2">
+          <ul className="grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2">
             {shown.map((s) => (
               <li key={s.kind} id={s.kind} className="scroll-mt-24">
                 <ScenePreview name={s.name} bands={s.bands} />

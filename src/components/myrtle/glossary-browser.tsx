@@ -189,7 +189,7 @@ export function GlossaryBrowser({
           >
             {l}
           </h2>
-          <ul className="mt-(--space-3) grid gap-x-(--space-6) gap-y-(--space-4) md:grid-cols-2">
+          <ul className="mt-(--space-3) grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-4) md:grid-cols-2">
             {list.map((e) => (
               <li key={e.key}>
                 <Entry entry={e} />

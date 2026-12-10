@@ -194,7 +194,7 @@ export default function Page() {
           instead: each book sits in the age it tells of, or the age it was
           written in.
         </p>
-        <ol className="grid gap-(--space-4) sm:grid-cols-2 lg:grid-cols-3">
+        <ol className="grid grid-cols-1 gap-(--space-4) sm:grid-cols-2 lg:grid-cols-3">
           {arc.map((era, i) => {
             const pic = eraPlain(era.id);
             return (
@@ -271,7 +271,7 @@ export default function Page() {
           <p className="max-w-prose type-ui-body text-ink-muted">
             The ideas and people that turn up again and again across the books.
           </p>
-          <div className="grid gap-(--space-5) md:grid-cols-2">
+          <div className="grid grid-cols-1 gap-(--space-5) md:grid-cols-2">
             <ThreadList title="Themes" items={themes} />
             <ThreadList title="People" items={people} portraits />
           </div>
@@ -280,7 +280,7 @@ export default function Page() {
 
       <section aria-labelledby="versions" className="space-y-(--space-5)">
         <RuledHeading id="versions">The Bibles we read from</RuledHeading>
-        <ul className="grid gap-(--space-4) md:grid-cols-2">
+        <ul className="grid grid-cols-1 gap-(--space-4) md:grid-cols-2">
           {VERSIONS.map((v) => (
             <li key={v.id} className={cn(CARD, "font-ui text-sm")}>
               <p className="type-ui-overline text-ink-muted">{v.id}</p>
@@ -335,7 +335,7 @@ export default function Page() {
           How the Bible came to be
           <Draft />
         </RuledHeading>
-        <div className="grid gap-(--space-6) lg:grid-cols-[3fr_2fr] lg:items-start">
+        <div className="grid grid-cols-1 gap-(--space-6) lg:grid-cols-[3fr_2fr] lg:items-start">
           <div className="max-w-prose">
             <p className="font-ui leading-relaxed">
               The Bible is not one book but a library, written by many hands

@@ -225,7 +225,7 @@ export default function Page() {
           {MODELS.map((m) => (
             <div
               key={m.name}
-              className="grid gap-x-6 gap-y-2 py-5 sm:grid-cols-[13rem_1fr]"
+              className="grid grid-cols-1 gap-x-6 gap-y-2 py-5 sm:grid-cols-[13rem_1fr]"
             >
               <dt className="font-ui">
                 <span className="font-medium text-ink">{m.name}</span>

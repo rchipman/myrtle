@@ -13,7 +13,7 @@ import { HeroPaintings, type HeroPainting } from "./hero-paintings";
  */
 export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
   return (
-    <section className="hero-painted relative isolate grid items-center gap-x-(--space-6) gap-y-(--space-6) lg:grid-cols-12">
+    <section className="hero-painted relative isolate grid grid-cols-1 items-center gap-x-(--space-6) gap-y-(--space-6) lg:grid-cols-12">
       {/* the books' paintings behind it all, the whole width of the screen,
           from under the header to the cards */}
       <div className="absolute -top-(--space-6) -bottom-(--space-6) left-1/2 -z-10 w-screen -translate-x-1/2 lg:-top-(--space-7)">

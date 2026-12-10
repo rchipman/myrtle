@@ -101,7 +101,7 @@ export default function Page() {
         <h2 className="text-sm font-semibold tracking-wide text-ink-muted uppercase">
           Goals
         </h2>
-        <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ol className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {goals.map((g, i) => {
             const share = g.of ? Math.min(1, g.n / g.of) : undefined;
             return (
@@ -155,7 +155,7 @@ export default function Page() {
         </ol>
       </section>
 
-      <section className="grid gap-(--space-5) sm:grid-cols-2">
+      <section className="grid grid-cols-1 gap-(--space-5) sm:grid-cols-2">
         <List title="Built" items={BUILT} />
         <List title="Needs Rob" items={NEEDS_ROB} />
       </section>
@@ -166,7 +166,7 @@ export default function Page() {
             Atlas
           </Link>
         </h2>
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {atlas.layers.map((l) => (
             <li
               key={l.id}

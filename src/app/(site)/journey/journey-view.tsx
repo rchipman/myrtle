@@ -831,7 +831,7 @@ function Where({ j }: { j: Journey }) {
   return (
     <section
       aria-labelledby="where"
-      className="grid gap-6 lg:grid-cols-[1fr_20rem]"
+      className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_20rem]"
     >
       <div className={cn(CARD, "flex flex-col gap-6 sm:flex-row")}>
         <div className="flex justify-center sm:block">
@@ -1119,7 +1119,7 @@ function Cards({ j, faces }: { j: Journey; faces: CardFaceDisplay[] }) {
       <h3 id={`cards-${b.id}`} className="font-reading text-2xl leading-tight">
         {b.title}
       </h3>
-      <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+      <ul className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
         {b.faces.map((f) => {
           const c = standing.get(f.idea);
           return (
@@ -1173,7 +1173,7 @@ function Books({ j }: { j: Journey }) {
   return (
     <section aria-labelledby="books">
       <RuledHeading id="books">Key ideas by book</RuledHeading>
-      <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <ul className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {j.books.map((b) => (
           <li key={b.id} className={CARD}>
             <a

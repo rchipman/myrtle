@@ -349,7 +349,7 @@ function SessionCards({
             : `${capital(count(s.questionsLeft, "question", "questions"))} left to collect ${faces.length === 1 ? "this step's card" : "this step's cards"}. Go through them again whenever you like.`
           : "Answer every question about an idea right to collect its card."}
       </p>
-      <ul className="mt-(--space-4) grid gap-(--space-4) sm:grid-cols-2">
+      <ul className="mt-(--space-4) grid grid-cols-1 gap-(--space-4) sm:grid-cols-2">
         {faces.map((f) => (
           <li key={f.idea}>
             <CollectibleCard

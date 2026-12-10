@@ -173,7 +173,7 @@ export default async function Page({
         href={`${base}/${idea.id}`}
       />
       <article className="mt-6">
-        <div className="grid gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_22rem] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-(--space-7)">
+        <div className="grid grid-cols-1 gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_22rem] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-(--space-7)">
           <div className="min-w-0">
             <p className="type-ui-overline text-ink-muted">
               {book.title}
@@ -190,7 +190,7 @@ export default async function Page({
             <PathBridge idea={idea.id} />
           </div>
 
-          <div className="grid min-w-0 gap-(--space-5) md:grid-cols-2 md:gap-x-(--space-6) lg:col-start-1">
+          <div className="grid grid-cols-1 min-w-0 gap-(--space-5) md:grid-cols-2 md:gap-x-(--space-6) lg:col-start-1">
             {highlights.length > 0 && (
               <section aria-labelledby="highlights">
                 <h2 id="highlights" className="type-ui-overline text-ink-muted">
@@ -308,7 +308,7 @@ export default async function Page({
               <h2 id="tagged" className="type-ui-overline text-ink-muted">
                 In this idea
               </h2>
-              <div className="mt-(--space-3) grid gap-x-(--space-6) gap-y-(--space-5) sm:grid-cols-2">
+              <div className="mt-(--space-3) grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-5) sm:grid-cols-2">
                 {GROUPS.map(([kind, label]) => {
                   const here = entities.filter((e) => e.kind === kind);
                   if (here.length === 0) return null;
@@ -337,7 +337,7 @@ export default async function Page({
 
       <nav
         aria-label="Ideas in this book"
-        className="mt-(--space-8) grid gap-(--space-3) border-t border-rule pt-(--space-5) sm:grid-cols-2"
+        className="mt-(--space-8) grid grid-cols-1 gap-(--space-3) border-t border-rule pt-(--space-5) sm:grid-cols-2"
       >
         {prev ? (
           <IdeaNeighbour

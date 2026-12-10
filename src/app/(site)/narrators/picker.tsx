@@ -180,7 +180,7 @@ export function NarratorPicker({ books }: { books: BookSamples[] }) {
           <h2 id="nar-title" className="font-reading text-2xl font-medium">
             {current.name}
           </h2>
-          <div className="grid gap-8 md:grid-cols-2">
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
             {(["bsb", "kjv"] as const).map((tr) => (
               <div key={tr} className="min-w-0">
                 <h3 className="font-reading text-lg font-medium">

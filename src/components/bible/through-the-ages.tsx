@@ -45,7 +45,7 @@ export function ThroughTheAges({
         {reception.entries.map((e, i) => (
           <li
             key={e.id}
-            className="relative grid gap-x-(--space-4) border-l border-rule pb-(--space-5) pl-(--space-4) last:pb-0 sm:grid-cols-[9rem_minmax(0,1fr)] sm:border-l-0 sm:pl-0"
+            className="relative grid grid-cols-1 gap-x-(--space-4) border-l border-rule pb-(--space-5) pl-(--space-4) last:pb-0 sm:grid-cols-[9rem_minmax(0,1fr)] sm:border-l-0 sm:pl-0"
           >
             <span
               aria-hidden

@@ -105,7 +105,7 @@ export default function Page() {
             {CERTAINTY_LEVELS.map((level) => (
               <div
                 key={level}
-                className="grid gap-x-6 gap-y-2 py-5 sm:grid-cols-[11rem_1fr]"
+                className="grid grid-cols-1 gap-x-6 gap-y-2 py-5 sm:grid-cols-[11rem_1fr]"
               >
                 <dt>
                   <CertaintyBadge level={level} />

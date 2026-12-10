@@ -31,7 +31,7 @@ export default function Page() {
           <h2 id={`t-${t.id}`} className="type-headline-s">
             {t.title}
           </h2>
-          <ul className="mt-4 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-4 grid grid-cols-1 gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
             {BOOKS.filter((b) => b.testament === t.id).map((b) => (
               <li key={b.osis} id={`book-${b.osis.toLowerCase()}`}>
                 <Link

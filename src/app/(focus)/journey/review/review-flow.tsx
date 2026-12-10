@@ -523,7 +523,7 @@ function ResultStep({
             whenever you&apos;re ready.
           </p>
         </div>
-        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {missed.map((f) => {
             const c = standing.get(f.idea);
             return (

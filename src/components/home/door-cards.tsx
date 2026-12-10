@@ -7,7 +7,7 @@ import { DoorPreview } from "./door-previews";
 /** The four doors, each with a preview of what is behind it. */
 export function DoorCards() {
   return (
-    <ul className="grid gap-(--space-5) sm:grid-cols-2 lg:grid-cols-4">
+    <ul className="grid grid-cols-1 gap-(--space-5) sm:grid-cols-2 lg:grid-cols-4">
       {NAV.map((n) => {
         return (
           <li key={n.href}>

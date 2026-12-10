@@ -73,7 +73,7 @@ function Both({
   className?: string;
 }) {
   return (
-    <div className="grid gap-px overflow-hidden rounded-2xl border border-rule bg-rule xl:grid-cols-2">
+    <div className="grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-rule bg-rule xl:grid-cols-2">
       {THEMES.map((t) => (
         <div
           key={t}
@@ -310,7 +310,7 @@ export default function DesignPage() {
           note="Plain (IM Fell French Canon) for content openers; illuminated, with the myrtle sprig and gilded flower, for chapter-level openers only."
         >
           <Both>
-            <div className="grid gap-10 lg:grid-cols-2">
+            <div className="grid grid-cols-1 gap-10 lg:grid-cols-2">
               <div className="prose-myrtle">
                 <p className="mb-2 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
                   Plain
@@ -451,7 +451,7 @@ export default function DesignPage() {
             All scenes ({scenes.length})
           </h3>
           <Both>
-            <div className="grid gap-x-4 gap-y-6 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-x-4 gap-y-6 sm:grid-cols-2">
               {scenes.map((s) => (
                 <div key={s.id}>
                   <SceneVignette
@@ -735,7 +735,7 @@ function CardSpecimens() {
   const other = faces.find((f) => f !== withArt && f !== plain) ?? faces[2];
   if (!withArt) return <p className="font-ui text-sm">No card faces yet.</p>;
   return (
-    <div className="grid gap-4 md:grid-cols-2">
+    <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
       <CollectibleCard face={withArt} collected strength={0} heading="h4" />
       {plain && (
         <CollectibleCard face={plain} collected strength={1} heading="h4" />

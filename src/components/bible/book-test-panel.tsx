@@ -59,7 +59,7 @@ export function BookTestPanel({
           style={{ backgroundImage: `url(${sketch})` }}
         />
       )}
-      <div className="grid items-center gap-(--space-5) md:grid-cols-[minmax(0,1fr)_auto]">
+      <div className="grid grid-cols-1 items-center gap-(--space-5) md:grid-cols-[minmax(0,1fr)_auto]">
         <div>
           <p className="font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase">
             {s?.open ? "Ready when you are" : "The last step"}

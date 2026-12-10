@@ -25,7 +25,7 @@ export function EraDecks({ decks }: { decks: EraDeck[] }) {
     progress ? bookSide(progress).reads.map((r) => r.idea) : [],
   );
   return (
-    <ul className="mt-(--space-4) grid gap-x-(--space-5) gap-y-(--space-6) sm:grid-cols-2 lg:grid-cols-4">
+    <ul className="mt-(--space-4) grid grid-cols-1 gap-x-(--space-5) gap-y-(--space-6) sm:grid-cols-2 lg:grid-cols-4">
       {decks.map((d) => {
         const n = d.ideas.filter((i) => read.has(i.id)).length;
         const next = d.ideas.find((i) => !read.has(i.id)) ?? d.ideas[0];

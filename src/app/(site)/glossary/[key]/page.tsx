@@ -589,7 +589,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
                   <h3 className="mt-6 mb-3 font-sans text-sm font-medium text-ink-muted">
                     Key ideas that meet {e.name}
                   </h3>
-                  <ul className="grid gap-3 sm:grid-cols-2">
+                  <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                     {ideas.map((i) => (
                       <li key={i.href}>
                         <Link

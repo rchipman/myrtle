@@ -267,7 +267,7 @@ export function SheetAtlas({
 
   return (
     <div className="overflow-hidden rounded-lg border border-rule bg-surface-raised">
-      <div className="grid md:grid-cols-[minmax(0,1fr)_16rem]">
+      <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_16rem]">
         <div className="relative aspect-[4/3] bg-map-land md:aspect-auto md:min-h-96">
           {/* MapLibre makes its container position: relative, so it fills a box */}
           <div className="absolute inset-0">
