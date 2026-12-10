@@ -790,3 +790,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-10: the glossary's A–Z is one row that swipes on phones, each letter a 40px target, so the pinned search block takes one line for it, not three (Rob).
 - 2026-12-10: Beyond's tab shows what's coming (books outside the 66, debates, original languages, history paths, the world around the Bible) and what's open now, in place of the bare coming-soon line (Rob).
 - 2026-12-10: the sitemap drops pages that redirect (/scenes, /credits), the missing /reference index, and back-office pages (/report, /generated-art), before submitting it to Google (Rob).
+- 2026-12-10: the home page's path and Did you know cards stay inside a phone screen: their grid gets grid-cols-1 (the earlier sweep missed it because the class is built in cn()), and a long photo credit wraps under the title instead of widening the card (Rob).

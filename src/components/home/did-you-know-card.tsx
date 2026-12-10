@@ -232,8 +232,10 @@ export function DidYouKnowCard({
           </ArtSwap>
           <PictureLightbox img={fact.image} />
         </div>
-        {/* One line, like the path card's: the title gives way, the credit (which the licence requires) never does. */}
-        <figcaption className="mt-1 flex justify-center gap-1 font-ui text-xs text-ink-muted">
+        {/* One line, like the path card's: the title gives way to the credit
+            (which the licence requires). A credit too long for the line wraps
+            under the title rather than pushing the card past a phone screen. */}
+        <figcaption className="mt-1 flex flex-wrap justify-center gap-x-1 font-ui text-xs text-ink-muted">
           <ArtSwap img={fact.image}>
             {(pic) => (
               <>
@@ -246,7 +248,7 @@ export function DidYouKnowCard({
                 >
                   {pic.title}
                 </a>
-                <span className="shrink-0">· {pic.credit}</span>
+                <span className="min-w-0 break-words">· {pic.credit}</span>
               </>
             )}
           </ArtSwap>

@@ -96,7 +96,12 @@ export default function Home() {
       <div className="space-y-(--space-7) lg:space-y-(--space-8)">
         <Hero />
 
-        <div className={cn("grid gap-(--space-5)", card && "lg:grid-cols-2")}>
+        <div
+          className={cn(
+            "grid grid-cols-1 gap-(--space-5)",
+            card && "lg:grid-cols-2",
+          )}
+        >
           <PathCard painting={pathPlain("whole-story")} />
           {card && <DidYouKnowCard facts={facts} verses={verses} />}
         </div>
