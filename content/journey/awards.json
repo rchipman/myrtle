@@ -2840,6 +2840,26 @@
     "status": "draft"
   },
   {
+    "id": "path-whole-story",
+    "title": "He has risen",
+    "kind": "path",
+    "rule": {
+      "type": "path-complete",
+      "path": "whole-story"
+    },
+    "summary": "You walked the whole story, from a good world in the garden to an empty tomb in another garden.",
+    "meaning": [
+      "The Bible opens with people made in God's image, and the story you walked ends with a stone rolled away. You followed the thread from one to the other.",
+      "In between come promises, kings, exile, return, and a child born in Bethlehem. Every step stays open to walk again."
+    ],
+    "quote": {
+      "ref": "Luke 24:6",
+      "translation": "BSB",
+      "text": "He is not here; He has risen!"
+    },
+    "status": "draft"
+  },
+  {
     "id": "margin-notes-1",
     "title": "A note in the margin",
     "kind": "marks",
