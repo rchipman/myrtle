@@ -728,3 +728,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for Micah (21 scenes).
 - 2026-12-09: Scene summaries backfilled for Esther (27 scenes).
 - 2026-12-09: Scene summaries backfilled for Nahum (8 scenes).
+- 2026-12-09: Scene summaries backfilled for Habakkuk (10 scenes).
