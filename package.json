@@ -31,7 +31,8 @@
     "art:world": "tsx scripts/assets/chart-world.ts",
     "art:borders": "tsx scripts/assets/borders.ts",
     "speech:extract": "tsx scripts/speech/extract-quotes.ts",
-    "audio:name-clips": "tsx scripts/audio/name-clips.ts"
+    "audio:name-clips": "tsx scripts/audio/name-clips.ts",
+    "build:main": "sh scripts/build-main.sh"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",

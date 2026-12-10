@@ -1,6 +1,22 @@
 #!/bin/sh
 # Runs CI's checks locally before every push, in place of GitHub Actions
-# (disabled 2026-12-06: one developer, free GitHub). The production build
-# (npm run build) is slower; run it before changes to routes, config or deps.
+# (disabled 2026-12-06: one developer, free GitHub).
+#
+# main is the live site: Vercel deploys every push to it. Everyday work goes
+# to the dev branch; main only moves to a commit whose production build
+# passed here first (Rob, 2026-12-10, after a build that failed on Vercel for
+# an hour). Build and mark a commit with: npm run build:main
 # Skip once in an emergency with: git push --no-verify
-exec npm run check --silent
+npm run check --silent || exit 1
+
+built=$(cat "$(git rev-parse --git-dir)/myrtle-built" 2>/dev/null)
+while read -r _local_ref local_sha remote_ref _remote_sha; do
+  [ "$remote_ref" = "refs/heads/main" ] || continue
+  case "$local_sha" in 0000000000000000000000000000000000000000) continue ;; esac
+  if [ "$local_sha" != "$built" ]; then
+    echo "pre-push: main is the live site. Build this commit first:" >&2
+    echo "  npm run build:main   (then push again)" >&2
+    exit 1
+  fi
+done
+exit 0

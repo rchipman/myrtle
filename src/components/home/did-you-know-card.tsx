@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -109,7 +109,7 @@ export function DidYouKnowCard({
   // Where the facts start: a new place each visit, so the card is not the
   // same every time (Rob, 2026-12-10). Only used once progress is known,
   // after hydration, so server and client never disagree.
-  const [seed] = useState(() => Math.floor(Math.random() * 1_000_000));
+  const seed = useSyncExternalStore(noop, clientSeed, () => 0);
   const pending = progress === null;
   // A turn of a list: the same order, started at a different place each visit.
   const rotate = <T,>(list: T[]) =>
@@ -279,6 +279,12 @@ export function DidYouKnowCard({
     </aside>
   );
 }
+
+/** One random start per page load, picked in the browser only: the server
+ * render may not call Math.random (it fails the build). */
+let picked: number | undefined;
+const clientSeed = () => (picked ??= Math.floor(Math.random() * 1_000_000));
+const noop = () => () => {};
 
 type Item =
   { kind: "fact"; fact: DidYouKnowView } | { kind: "verse"; verse: VerseView };
