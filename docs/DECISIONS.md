@@ -704,3 +704,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for 2 Corinthians (43 scenes).
 - 2026-12-09: Scene summaries backfilled for 1 Samuel (92 scenes).
 - 2026-12-09: Where scholars disagree moves into Beyond (Rob), folded into MVP row 7 and planned in the Beyond session.
+- 2026-12-09: Scene summaries backfilled for Galatians (13 scenes).
