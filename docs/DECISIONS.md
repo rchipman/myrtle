@@ -787,3 +787,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-10: an era's cover title is one type step smaller on phones and balanced, so a long name (The Conquest and the Judges) stays inside the plate above the portraits (Rob).
 - 2026-12-10: filter pills (glossary, sources) are one row that swipes sideways on phones, edge to edge, so the list starts sooner; the glossary has a round Back to top button at the screen's foot, right, once a screen and a half down (Rob).
 - 2026-12-10: a path's strip of stop dots starts at the left when it outruns a phone (safe center) with room for the larger current dot, and scrolls the chosen stop into view (Rob: stop 1 was cut off).
+- 2026-12-10: the glossary's A–Z is one row that swipes on phones, each letter a 40px target, so the pinned search block takes one line for it, not three (Rob).

@@ -141,20 +141,20 @@ export function GlossaryBrowser({
         </div>
 
         <nav aria-label="Jump to a letter" className="mt-(--space-3)">
-          <ul className="flex flex-wrap gap-0.5">
+          <ul className="pill-row flex flex-wrap gap-0.5">
             {[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((l) => (
               <li key={l}>
                 {letters.has(l) ? (
                   <a
                     href={`#letter-${l}`}
-                    className="inline-flex size-7 items-center justify-center rounded-sm type-ui-label text-ink hover:bg-surface-sunken"
+                    className="inline-flex size-10 items-center justify-center rounded-sm type-ui-label sm:size-7 text-ink hover:bg-surface-sunken"
                   >
                     {l}
                   </a>
                 ) : (
                   <span
                     aria-hidden
-                    className="inline-flex size-7 items-center justify-center type-ui-label text-rule-strong"
+                    className="inline-flex size-10 items-center justify-center type-ui-label text-rule-strong sm:size-7"
                   >
                     {l}
                   </span>
