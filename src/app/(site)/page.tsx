@@ -118,20 +118,29 @@ export default function Home() {
                 className="top-1 right-1 size-7 [&>svg]:size-3.5"
               />
             </figure>
-            <p className="font-ui text-sm leading-relaxed text-ink-muted">
-              <span className="font-medium text-ink">Why Myrtle?</span> The
-              myrtle is a small evergreen that grows wild in the Bible lands,
-              and it turns up at good moments in the story. Queen Esther&rsquo;s
-              Hebrew name, Hadassah, means myrtle (
-              <VerseLink r="Esth 2:7">Esther 2:7</VerseLink>). Myrtle branches
-              were cut to build the shelters for the Festival of Booths (
-              <VerseLink r="Neh 8:15">Nehemiah 8:15</VerseLink>). And
-              Isaiah&rsquo;s picture of a world made new says &ldquo;instead of
-              the brier, the myrtle will spring up&rdquo; (
-              <VerseLink r="Isa 55:13">Isaiah 55:13</VerseLink>). A small plant
-              that stays green and lasts: a good thing for a site like this to
-              be, and a fitting tree for Tiny Forest Labs.
-            </p>
+            <div>
+              <p className="font-ui text-sm leading-relaxed text-ink-muted">
+                <span className="font-medium text-ink">Why Myrtle?</span> The
+                myrtle is a small evergreen that grows wild in the Bible lands,
+                and it turns up at good moments in the story. Queen
+                Esther&rsquo;s Hebrew name, Hadassah, means myrtle (
+                <VerseLink r="Esth 2:7">Esther 2:7</VerseLink>). Myrtle branches
+                were cut to build the shelters for the Festival of Booths (
+                <VerseLink r="Neh 8:15">Nehemiah 8:15</VerseLink>). And in
+                Isaiah&rsquo;s picture of a world made new, it grows where
+                thorns once did. A small plant that stays green and lasts: a
+                good thing for a site like this to be, and a fitting tree for
+                Tiny Forest Labs.
+              </p>
+              <figure className="mt-(--space-3)">
+                <blockquote className="font-reading text-lg leading-snug text-ink italic">
+                  &ldquo;Instead of the brier, the myrtle will spring up.&rdquo;
+                </blockquote>
+                <figcaption className="mt-(--space-1) type-ui-caption text-ink-muted">
+                  <VerseLink r="Isa 55:13">Isaiah 55:13</VerseLink> (BSB)
+                </figcaption>
+              </figure>
+            </div>
           </div>
           {/* We launch with drafts showing (lib/drafts.ts): say so up front. */}
           <aside
