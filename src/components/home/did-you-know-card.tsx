@@ -17,8 +17,7 @@ import type { Certainty } from "@/lib/content/schema";
 import { bookFromSlug } from "@/lib/bible/bible-href";
 import { bookSlug } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
-import { dayNumber } from "@/lib/progress/dates";
-import { useProgress, useToday } from "@/lib/progress/hooks";
+import { useProgress } from "@/lib/progress/hooks";
 import type { ProgressState } from "@/lib/progress/model";
 import { CARD } from "@/lib/ui";
 
@@ -87,10 +86,10 @@ const started = (p: ProgressState) =>
   p.reads.length + p.answers.length + p.chapters.length > 0 || !!p.lastViewed;
 
 /**
- * One card, never more than one per screen. A reader who has started
- * something gets the facts as a carousel: those about the book they were in
- * last first, then the rest, each list starting at a different fact each
- * visit. A reader who has not started gets a verse of the day.
+ * One card, never more than one per screen: a carousel of facts, those
+ * about the book the reader was in last first, with a well-known verse
+ * after every two (content/verses.json). It starts somewhere new each visit;
+ * a reader who has not started anything opens on a verse.
  *
  * Until progress is known (server render, first paint)
  * the card keeps its space but stays invisible, so nothing flashes.
@@ -101,40 +100,44 @@ export function DidYouKnowCard({
   className,
 }: {
   facts: DidYouKnowView[];
-  /** Verses for a reader who has not started. Left out (an idea page), it always shows a fact. */
+  /** Well-known verses to mix in. Left out (an idea page), only facts. */
   verses?: VerseView[];
   className?: string;
 }) {
   const progress = useProgress();
-  const today = useToday();
   const [step, setStep] = useState(0);
   // Where the facts start: a new place each visit, so the card is not the
   // same every time (Rob, 2026-12-10). Only used once progress is known,
   // after hydration, so server and client never disagree.
   const [seed] = useState(() => Math.floor(Math.random() * 1_000_000));
-  const pending = progress === null || today === null;
-  const n = today ? dayNumber(today) : 0;
-  const pick = <T,>(list: T[]) => list[n % list.length];
+  const pending = progress === null;
   // A turn of a list: the same order, started at a different place each visit.
   const rotate = <T,>(list: T[]) =>
     list.map((_, i) => list[(i + seed) % list.length]);
 
-  // Facts about the book the reader is in come first, then the rest.
-  let order: DidYouKnowView[] = [];
-  if (!pending && (!verses || started(progress))) {
-    const book = currentBook(progress);
+  // Facts about the book the reader is in come first, then the rest, with
+  // a well-known verse after every two facts (Rob, 2026-12-10). A reader
+  // who has not started anything opens on a verse.
+  let order: Item[] = [];
+  if (!pending) {
+    const book = started(progress) ? currentBook(progress) : null;
     const near = book ? facts.filter((f) => f.books.includes(book)) : [];
-    order = [
+    const factItems: Item[] = [
       ...rotate(near),
       ...rotate(facts.filter((f) => !near.includes(f))),
-    ];
+    ].map((f) => ({ kind: "fact", fact: f }));
+    const verseItems: Item[] = rotate(verses ?? []).map((v) => ({
+      kind: "verse",
+      verse: v,
+    }));
+    const fresh = !!verses && !started(progress);
+    order = interleave(factItems, verseItems, fresh);
   }
   const at = order.length
     ? ((step % order.length) + order.length) % order.length
     : 0;
-  const fact: DidYouKnowView | undefined = order[at];
-  const verse = fact || !verses?.length ? undefined : pick(verses);
-  if (!pending && !fact && !verse) return null;
+  const item: Item | undefined = order[at];
+  if (!pending && !item) return null;
 
   const frame = cn(
     CARD,
@@ -146,22 +149,52 @@ export function DidYouKnowCard({
     ? { "aria-hidden": true as const, inert: true as const }
     : {};
 
-  if (!fact)
+  const head = (overline: React.ReactNode) => (
+    <div className="flex items-center justify-between gap-(--space-2)">
+      <p className="flex items-center gap-(--space-1) type-ui-overline text-ink-muted">
+        {overline}
+      </p>
+      {order.length > 1 && (
+        <div className="-mr-2 flex items-center type-ui-caption text-ink-muted">
+          <button
+            type="button"
+            onClick={() => setStep(at - 1)}
+            aria-label="Previous"
+            className="inline-flex size-11 items-center justify-center rounded-pill hover:bg-surface-sunken hover:text-ink"
+          >
+            <ChevronLeft aria-hidden className="size-4" />
+          </button>
+          <span aria-live="polite" className="tabular-nums">
+            {at + 1} of {order.length}
+          </span>
+          <button
+            type="button"
+            onClick={() => setStep(at + 1)}
+            aria-label="Next"
+            className="inline-flex size-11 items-center justify-center rounded-pill hover:bg-surface-sunken hover:text-ink"
+          >
+            <ChevronRight aria-hidden className="size-4" />
+          </button>
+        </div>
+      )}
+    </div>
+  );
+
+  if (!item || item.kind === "verse") {
+    const verse = item?.verse;
     return (
-      <aside
-        aria-labelledby="dyk-verse"
-        className={cn(frame, "justify-center")}
-        {...hide}
-      >
-        <p className="flex items-center gap-(--space-1) type-ui-overline text-ink-muted">
-          <BookOpen aria-hidden className="size-3.5" />
-          Verse for today
-        </p>
-        {verse && (
+      <aside aria-labelledby="dyk-verse" className={frame} {...hide}>
+        {head(
           <>
+            <BookOpen aria-hidden className="size-3.5" />
+            Verse
+          </>,
+        )}
+        {verse && (
+          <div className="flex flex-1 flex-col justify-center py-(--space-4)">
             <blockquote
               id="dyk-verse"
-              className="mt-(--space-3) font-reading text-xl leading-snug text-ink"
+              className="font-reading text-2xl leading-snug text-ink"
             >
               &ldquo;{verse.text}&rdquo;
             </blockquote>
@@ -169,10 +202,12 @@ export function DidYouKnowCard({
               {verse.ref} (BSB)
             </p>
             <FromLink href={verse.href}>Read {verse.chapter}</FromLink>
-          </>
+          </div>
         )}
       </aside>
     );
+  }
+  const fact = item.fact;
 
   return (
     <aside aria-labelledby={`dyk-${fact.id}`} className={frame} {...hide}>
@@ -217,33 +252,12 @@ export function DidYouKnowCard({
           </ArtSwap>
         </figcaption>
       </figure>
-      <div className="mt-(--space-2) flex items-center justify-between gap-(--space-2)">
-        <p className="flex items-center gap-(--space-1) type-ui-overline text-ink-muted">
-          <Lightbulb aria-hidden className="size-3.5" />
-          Did you know?
-        </p>
-        {order.length > 1 && (
-          <div className="-mr-2 flex items-center type-ui-caption text-ink-muted">
-            <button
-              type="button"
-              onClick={() => setStep(at - 1)}
-              aria-label="Previous fact"
-              className="inline-flex size-11 items-center justify-center rounded-pill hover:bg-surface-sunken hover:text-ink"
-            >
-              <ChevronLeft aria-hidden className="size-4" />
-            </button>
-            <span aria-live="polite" className="tabular-nums">
-              {at + 1} of {order.length}
-            </span>
-            <button
-              type="button"
-              onClick={() => setStep(at + 1)}
-              aria-label="Next fact"
-              className="inline-flex size-11 items-center justify-center rounded-pill hover:bg-surface-sunken hover:text-ink"
-            >
-              <ChevronRight aria-hidden className="size-4" />
-            </button>
-          </div>
+      <div className="mt-(--space-2)">
+        {head(
+          <>
+            <Lightbulb aria-hidden className="size-3.5" />
+            Did you know?
+          </>,
         )}
       </div>
       <h2 id={`dyk-${fact.id}`} className="mt-(--space-1) type-headline-s">
@@ -264,6 +278,22 @@ export function DidYouKnowCard({
       </div>
     </aside>
   );
+}
+
+type Item =
+  { kind: "fact"; fact: DidYouKnowView } | { kind: "verse"; verse: VerseView };
+
+/** Two facts, then a verse, while both last; a fresh reader starts on a verse. */
+function interleave(facts: Item[], verses: Item[], verseFirst: boolean) {
+  const out: Item[] = [];
+  let f = 0;
+  let v = 0;
+  if (verseFirst && verses.length) out.push(verses[v++]);
+  while (f < facts.length || v < verses.length) {
+    for (let k = 0; k < 2 && f < facts.length; k++) out.push(facts[f++]);
+    if (v < verses.length) out.push(verses[v++]);
+  }
+  return out;
 }
 
 function FromLink({
