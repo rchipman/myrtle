@@ -514,6 +514,15 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       detail: `${folder("people").length} people, ${places.length} places, ${folder("reference").length} words; whole means a summary and a sourced claim`,
     },
     {
+      id: "hard",
+      title: "Hard chapters: a note, then the reader decides",
+      done: "About 40 to 60 hand-picked chapters carry a one-line note above the text saying what happens and why the Bible tells it, linked to a short page on why the Bible tells hard stories. A Settings switch turns the notes off. In autoplay the narration pauses before a noted chapter, music and sound keep playing, and a card offers I understand or Skip to the next chapter.",
+      n: 0,
+      of: 1,
+      detail:
+        "Rob, 2026-12-09: address it for today's audience, but let the reader decide",
+    },
+    {
       id: "world",
       title: "Elsewhere in the world, in one shape",
       done: "Each era front door shows the wider world the same way, not a scatter of facts: perhaps a map with points of interest and medallions that open hover cards. Format to workshop with Rob.",
