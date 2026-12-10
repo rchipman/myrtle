@@ -14,6 +14,9 @@ export type ChapterAudio = {
   narrator: string;
   /** Where it comes from, when not openbible.com ("LibriVox (public domain)"). */
   source?: string;
+  /** Said under the player: why this chapter has another reader (the
+   * LibriVox KJV reading skips it, so another LibriVox reader stands in). */
+  note?: string;
   /** The chapter's window in the file, in ms, when the file holds more. */
   start?: number;
   end?: number;

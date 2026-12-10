@@ -1209,6 +1209,7 @@ export function ReadAlong({
           {audio.source
             ? `, from ${audio.source}.`
             : " (public domain), from openbible.com."}{" "}
+          {audio.note && <>{audio.note} </>}
           Tap a verse number to hear it.
           {credited.length > 0 && (
             <>

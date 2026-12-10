@@ -95,7 +95,8 @@ for p in re.split(r"[;\n]", PARTS):
         n, osis, a, b = p.split()
         parts.append((int(n), osis, int(a), int(b)))
 # chapters the reader skipped (heard 2026-12-10 by decoding the speech at
-# each chapter start): no KJV timings, the text shows without its player
+# each chapter start): Armenta's reading has none of them, so OTHER below
+# times another LibriVox reader's reading of each, with a note saying so
 missing = {("2Chr", 4), ("2Chr", 8), ("Job", 14)}
 # a chapter begun at the end of one part and finished in the next
 split = {
@@ -347,6 +348,64 @@ def align_part(n: int, osis: str, first: int, last: int):
             )
         at = times[-1][1]
 
+
+# Stand-ins for the chapters Armenta skips: another public-domain LibriVox
+# KJV reading of just that chapter (Rob, 2026-12-10: "lets put a note on those
+# chapters indicating that we had to swap in a different reader"). The file
+# may hold more than the chapter (Exodus 17-22): the "*" at either end of the
+# alignment takes the rest.
+OTHER = {
+    ("Exod", 22): ("https://archive.org/download/bible_kjv_01_02_03_0908_librivox/bible_02d_kjv_64kb.mp3", "Darren L. Slider"),
+    ("2Chr", 4): ("https://archive.org/download/2chronicleskjv_1403_librivox/2chronicles_04_kjv_64kb.mp3", "Joy Chan"),
+    ("2Chr", 8): ("https://archive.org/download/2chronicleskjv_1403_librivox/2chronicles_08_kjv_64kb.mp3", "Joy Chan"),
+    ("Job", 14): ("https://archive.org/download/bible_kjv_18_job_version_2_1507_librivox/bookofjob_14_kjv_64kb.mp3", "Peter Tucker"),
+}
+
+
+def align_other(osis: str, ch: int):
+    url, narrator = OTHER[(osis, ch)]
+    with tempfile.TemporaryDirectory() as tmp:
+        mp3, wav = os.path.join(tmp, "p.mp3"), os.path.join(tmp, "p.wav")
+        req = urllib.request.Request(url, headers={"User-Agent": "myrtle-align"})
+        with urllib.request.urlopen(req) as r, open(mp3, "wb") as f:
+            while block := r.read(1 << 20):
+                f.write(block)
+        subprocess.run(
+            ["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ac", "1", "-ar", str(RATE), wav],
+            check=True,
+        )
+        data, _ = sf.read(wav, dtype="float32")
+    waveform = torch.from_numpy(data).unsqueeze(0)
+    emission = emissions(waveform)
+    ms = 1000 * waveform.size(1) / emission.size(1) / RATE
+    words = chapter_words(osis, ch)
+    times = align(emission, words)
+    if times and (times[0][1] - times[0][0]) * ms > 1000:
+        times[0] = (times[0][1] - round(400 / ms), times[0][1])
+    times = [(s * ms, e * ms) for s, e in times]
+    verses = by_verse(words, times)
+    start = max(0, verses[0]["start"] - 400)
+    end = min(round(waveform.size(1) * 1000 / RATE), verses[-1]["end"] + 600)
+    write(
+        osis,
+        ch,
+        {
+            "src": url,
+            "narrator": narrator,
+            "source": "LibriVox (public domain)",
+            "note": f"Michael Armenta's reading skips this chapter, so {narrator} reads it here.",
+            "start": start,
+            "end": end,
+            "duration": end - start,
+            "verses": verses,
+        },
+    )
+    report(osis, ch, len(words), verses, f"{start / 1000:.0f}–{end / 1000:.0f}s, {narrator}")
+
+
+for osis, ch in OTHER:
+    if osis in sys.argv[1:] and not done(osis, ch):
+        align_other(osis, ch)
 
 for osis in sys.argv[1:]:
     for n, o, a, b in parts:
