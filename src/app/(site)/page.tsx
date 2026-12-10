@@ -13,6 +13,19 @@ import { shelfGroups } from "@/lib/content/shelf";
 import { factView, verseViews, visibleFacts } from "@/lib/content/site-content";
 import { JOURNEY } from "@/lib/story";
 import { cn } from "@/lib/cn";
+import { verseHref } from "@/lib/bible/bible-href";
+
+/** A verse reference that opens the reader at that verse. */
+function VerseLink({ r, children }: { r: string; children: string }) {
+  return (
+    <Link
+      href={verseHref(r)?.href ?? "/bible"}
+      className="whitespace-nowrap text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+    >
+      {children}
+    </Link>
+  );
+}
 
 export default function Home() {
   // One card at a time: a fact tied to what the reader is in, or a verse.
@@ -76,6 +89,21 @@ export default function Home() {
               tradition.
             </DropCapParagraph>
           </div>
+          {/* Why the name (Rob, 2026-12-09); the story is in GOAL_PROMPT. */}
+          <p className="mt-(--space-5) font-ui text-sm leading-relaxed text-ink-muted">
+            <span className="font-medium text-ink">Why Myrtle?</span> The myrtle
+            is a small evergreen that grows wild in the Bible lands, and it
+            turns up at good moments in the story. Queen Esther&rsquo;s Hebrew
+            name, Hadassah, means myrtle (
+            <VerseLink r="Esth 2:7">Esther 2:7</VerseLink>). Myrtle branches
+            were cut to build the shelters for the Festival of Booths (
+            <VerseLink r="Neh 8:15">Nehemiah 8:15</VerseLink>). And
+            Isaiah&rsquo;s picture of a world made new says &ldquo;instead of
+            the brier, the myrtle will spring up&rdquo; (
+            <VerseLink r="Isa 55:13">Isaiah 55:13</VerseLink>). A small plant
+            that stays green and lasts: a good thing for a site like this to be,
+            and a fitting tree for Tiny Forest Labs.
+          </p>
           {/* We launch with drafts showing (lib/drafts.ts): say so up front. */}
           <aside
             aria-label="A note on how Myrtle is made"
