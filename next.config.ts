@@ -32,6 +32,20 @@ const nextConfig: NextConfig = {
       { source: "/about/sources", destination: "/sources", permanent: true },
     ];
   },
+  // Standard safety headers on every response (2026-12-10). HSTS comes
+  // from Vercel already; a full Content Security Policy can come later.
+  headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+        ],
+      },
+    ];
+  },
   partialPrefetching: true,
   images: {
     // Resized again since the move to Vercel Pro (2026-12-10). On the free

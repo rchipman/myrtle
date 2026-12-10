@@ -796,3 +796,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-10: Home "Why Myrtle?" on phones: the Isaiah verse runs full width under the plate, not in the narrow column beside it (Rob).
 - 2026-12-10: Feedback email is rob@tinyforestlabs.com for now (Rob): myrtle-feedback@ was never set up. Moves to feedback@myrtlebible.org once forwarding is set up after the reset.
 - 2026-12-10: Vercel Speed Insights added (Rob), free tier only (10,000 events per 30 days, collection pauses at the limit); no Speed Insights Plus.
+- 2026-12-10: Housekeeping before going live (Rob): our own 404 page (Home, The books, Paths) and error page (Try again, please tell us); X-Content-Type-Options, Referrer-Policy and X-Frame-Options headers (a full CSP waits); __pycache__ ignored.
