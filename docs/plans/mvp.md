@@ -133,6 +133,8 @@ Research uses no more than 2 sub-agents at a time (Rob).
 
 ## Launch: its own name and domain, free, and a roadmap
 
+Getting found and the launch itself: docs/plans/seo-and-launch.md.
+
 Rob, 2026-12-10: Myrtle stands apart from Tiny Forest Labs, free, "i want
 people to use it and get enjoyment or spiritual growth from it". His name
 is a byline on How we built this, nothing more. Drafts ship marked draft,
