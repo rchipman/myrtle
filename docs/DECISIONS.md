@@ -772,3 +772,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-10: Vercel Web Analytics (free tier, cookieless) on for myrtlebible.org: @vercel/analytics in the root layout.
 - 2026-12-10: Vercel build: one page of each kind made ahead of time, and 600 seconds per page (pages are heavy and the free build has one worker).
 - 2026-12-10: Standard icon set: web manifest (src/app/manifest.ts) with 192, 512 and maskable M icons in public/favicon/, alongside the existing favicon.ico, icon.svg and apple-icon.
+- 2026-12-10: /status gets a launch goal, Ready to be found (5 of 7: address, sitemap, robots, analytics, icons; share cards and Search Console to go).

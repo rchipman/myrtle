@@ -564,6 +564,15 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       detail: "Built 2026-12-10, marked draft",
     },
     {
+      id: "launch-basics",
+      title: "Ready to be found",
+      done: "The basics from docs/plans/seo-and-launch.md: the site address set (metadataBase), a sitemap of every public page, robots.txt, cookieless analytics, the standard icons and web manifest, share cards for links, and the domain verified in Google Search Console.",
+      n: 5,
+      of: 7,
+      detail:
+        "2026-12-10: address, sitemap, robots, analytics and icons done; share cards to build; Search Console needs Rob's Google sign-in",
+    },
+    {
       id: "kjv-speech",
       title: "KJV: words of God and Jesus in gold, LORD set right",
       done: "Reading the KJV, the words of God and of Jesus show in gold and LORD in small capitals as reliably as in the BSB. The KJV has no quotation marks, so the BSB's tagged dialogue can't be found by its marks; each tagged chapter needs its speech carried across to the KJV wording and checked, and the KJV's own red-letter words of Jesus imported.",
