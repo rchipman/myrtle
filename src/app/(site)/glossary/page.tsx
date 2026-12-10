@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import { GlossaryBrowser } from "@/components/myrtle/glossary-browser";
-import { GLOSSARY_GROUPS, glossaryEntries } from "@/lib/glossary";
+import {
+  GLOSSARY_GROUPS,
+  GLOSSARY_SHOWN,
+  glossaryEntries,
+} from "@/lib/glossary";
 
 export const metadata: Metadata = {
   title: "Glossary",
@@ -14,7 +18,13 @@ export const metadata: Metadata = {
  * (/glossary#person-adam).
  */
 export default function Page() {
-  const entries = glossaryEntries();
+  // only the "Read in" links an entry shows travel to the browser: the full
+  // lists were 454 KB of the page (the audit, 2026-12-09)
+  const entries = glossaryEntries().map((e) => ({
+    ...e,
+    appears: e.appears.slice(0, GLOSSARY_SHOWN),
+    appearsTotal: e.appears.length,
+  }));
   return (
     <div className="pb-16">
       <header className="max-w-2xl py-6">

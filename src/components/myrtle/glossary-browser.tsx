@@ -212,7 +212,8 @@ export function GlossaryBrowser({
  * deep-dive links sit above it and keep their own clicks.
  */
 function Entry({ entry: e }: { entry: GlossaryEntry }) {
-  const rest = e.appears.length - SHOWN;
+  const rest =
+    (e.appearsTotal ?? e.appears.length) - Math.min(SHOWN, e.appears.length);
   const above = "relative z-10";
   return (
     <article

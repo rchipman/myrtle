@@ -48,7 +48,14 @@ export type GlossaryEntry = {
   dive?: string;
   /** Ideas that tag it, in book then reading order. */
   appears: { href: string; title: string; book: string }[];
+  /** How many `appears` there were before the page cut the list to the
+   * few it shows. */
+  appearsTotal?: number;
 };
+
+/** How many "Read in" links an entry on the glossary page shows (SHOWN in
+ * glossary-browser.tsx, which is client code and can't import this). */
+export const GLOSSARY_SHOWN = 3;
 
 const ENTITY = {
   person: { group: "People", label: "Person", tag: "people" },

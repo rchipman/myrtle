@@ -676,7 +676,7 @@ export const AUDIT: readonly {
     date: "2026-12-09",
     title: "Still open from the audit",
     summary:
-      "The glossary page is 4.1 MB of HTML with 802 images and wants splitting or lazy sections; the Atlas page carries 717 KB of place data; about 330 KB of script loads on every page; the hero images could be re-encoded smaller. A full link and console crawl of every page is still to run. None of these breaks a page.",
+      "The glossary page was 4.1 MB; it now sends only the links each entry shows (3.3 MB, about 320 KB compressed, images lazy). the Atlas page carries 717 KB of place data; about 330 KB of script loads on every page; the hero images could be re-encoded smaller. A full link and console crawl of every page is still to run. None of these breaks a page.",
   },
 ];
 
