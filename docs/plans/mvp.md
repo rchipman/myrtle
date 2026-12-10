@@ -157,8 +157,12 @@ with feedback asked for, since Rob can't review everything.
   roadmap, and nothing else: no promise to give a surplus away (Rob: "then we
   become a charity, im not sure i want that pressure"). What Myrtle costs
   each month beside what came in. Gifts to a person are not tax-deductible;
-  the page says so. Rob hopes for about $50 a month: Vercel Pro (a donation
-  link likely means leaving the non-commercial Hobby plan) and Supabase Pro.
+  the page says so. Rob hopes for about $50 a month: Vercel Pro and Supabase Pro. Hobby is
+  "personal or non-commercial use" only (Vercel terms, section 4); checked
+  2026-12-10, no Vercel page says whether a donation link counts, and a
+  community question on exactly this (October 2026) has no staff answer. So:
+  ask Vercel support in writing, or simply launch on Pro ($20 a month,
+  includes $20 of usage, and image resizing comes back on).
   One gentle mention at a good moment, such as finishing a book; no banners.
   The account is Rob's to set up.
 
