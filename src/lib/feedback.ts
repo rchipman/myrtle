@@ -4,7 +4,7 @@
  * .github/ISSUE_TEMPLATE; a field's id can be filled from the URL.
  */
 export const FEEDBACK_REPO = "rchipman/myrtle";
-export const FEEDBACK_EMAIL = "myrtle-feedback@tinyforestlabs.com";
+export const FEEDBACK_EMAIL = "rob@tinyforestlabs.com";
 
 /** An email to us with the same prompts as the content form. */
 export function feedbackMailto(): string {
