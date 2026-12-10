@@ -82,7 +82,7 @@ PARTS = """
 94 Mark 1 9; 95 Mark 10 16
 96 Luke 1 8; 97 Luke 9 16; 98 Luke 17 24
 99 John 1 8; 100 John 9 18; 101 John 19 21
-102 Acts 1 10; 103 Acts 10 20; 104 Acts 21 28
+102 Acts 1 10; 103 Acts 11 20; 104 Acts 21 28
 105 Rom 1 16
 106 1Cor 1 16; 107 2Cor 1 13; 108 Gal 1 6; 109 Eph 1 6; 110 Phil 1 4; 111 Col 1 4
 112 1Thess 1 5; 113 2Thess 1 3; 114 1Tim 1 6; 115 2Tim 1 4; 116 Titus 1 3; 117 Phlm 1 1
