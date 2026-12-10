@@ -541,7 +541,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
     {
       id: "own-domain",
       title: "Its own domain",
-      done: "Myrtle lives on its own domain, apart from Tiny Forest Labs, and the site's links and feedback address use it. First choice myrtlebible.org; the other options are in docs/plans/mvp.md.",
+      done: "Myrtle lives on its own domain, apart from Tiny Forest Labs, and the site's links and feedback address use it. myrtlebible.org and myrtlebible.com bought 2026-12-10; the site goes live on them next.",
       n: 0,
       of: 1,
       detail: "Rob, 2026-12-10: the domain is his to buy",
@@ -778,7 +778,7 @@ export const AUDIT: readonly {
 ];
 
 export const NEEDS_ROB = [
-  "Pick and buy the domain (first choice myrtlebible.org), then the Vercel project and DNS",
+  "Click the confirmation link the registry emails for myrtlebible.org and .com",
   "A feedback mailbox on the new domain",
   "The donation account (Ko-fi or GitHub Sponsors)",
   "Before the donation button goes live: a Myrtle team on Vercel Pro, paid personally; then the project and domains move into it",

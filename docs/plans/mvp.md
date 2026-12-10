@@ -140,7 +140,9 @@ people to use it and get enjoyment or spiritual growth from it". His name
 is a byline on How we built this, nothing more. Drafts ship marked draft,
 with feedback asked for, since Rob can't review everything.
 
-- **Domain.** Unregistered on 2026-12-10 (public RDAP lookup): myrtlebible.org
+- **Domain.** Bought 2026-12-10 through Vercel: **myrtlebible.org** (the address)
+  and myrtlebible.com (to point at it), auto-renewing, contact details
+  hidden from public lookup. Options checked before buying: unregistered on 2026-12-10 (public RDAP lookup): myrtlebible.org
   (first choice), myrtlebible.com (to point at it), myrtlebible.app,
   readmyrtle.org, readmyrtle.com, readmyrtle.app, getmyrtle.org,
   getmyrtle.app, meetmyrtle.org, themyrtle.org, myrtlereader.com. Taken:
@@ -176,7 +178,7 @@ with feedback asked for, since Rob can't review everything.
 
 ## Needs Rob
 
-- Pick and buy the domain (options above), then the Vercel project and DNS.
+- Click the confirmation link the registry emails for the domains.
 - A feedback mailbox on the new domain.
 - The donation account (Ko-fi or GitHub Sponsors).
 - Before the donation button goes live: a separate "Myrtle" Vercel team on
