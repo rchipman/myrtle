@@ -169,7 +169,9 @@ with feedback asked for, since Rob can't review everything.
   2026-12-10, no Vercel page says whether a donation link counts, and a
   community question on exactly this (October 2026) has no staff answer. So:
   ask Vercel support in writing, or simply launch on Pro ($20 a month,
-  includes $20 of usage, and image resizing comes back on).
+  includes $20 of usage, and image resizing comes back on). Done
+  2026-12-10: Rob moved the team to Pro ($21.56 a month with tax), with a
+  $40 spend alert that only notifies, and image resizing is back on.
   One gentle mention at a good moment, such as finishing a book; no banners.
   A "Want to sponsor Myrtle?" section (Rob, 2026-12-10): one sponsor at a
   time, chosen by Rob (for example a Bible society or a publisher). They get
@@ -184,10 +186,9 @@ with feedback asked for, since Rob can't review everything.
 - Click the confirmation link the registry emails for the domains.
 - A feedback mailbox on the new domain.
 - The donation account (Ko-fi or GitHub Sponsors).
-- Before the donation button goes live: a separate "Myrtle" Vercel team on
-  Pro, paid personally. Then move the Myrtle project and both domains into it
-  (`vercel domains move`). Until then Myrtle sits on the current Hobby
-  account (Rob, 2026-12-10).
+- Optional: a separate "Myrtle" Vercel team, paid personally, to keep
+  Myrtle apart from TFL (`vercel domains move`). Not needed for donations any
+  more: the current team moved to Pro on 2026-12-10, and Pro allows them.
 - Spend: the quiz checker, now about 3 cents a question, so about $110 for
   3,600 questions, and art.
 - Whether item 3 means what I took it to mean.

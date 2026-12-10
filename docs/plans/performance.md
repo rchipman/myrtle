@@ -10,6 +10,8 @@ off here as they ship.
   plan includes 4 hours of server time (Active CPU) a month for everything on
   the account. If a limit is reached, our understanding is that Vercel pauses
   the sites until the 30-day window resets rather than charging (to confirm).
+  The same day Rob moved the team to Pro: limits are now paid for from a $20
+  monthly credit, with a $40 spend alert, so slowness costs money instead.
 - To make the build fit, only one page of each kind is made ahead of time
   (src/lib/prerender.ts, PRERENDER_EACH = 1) and each page may take up to 10
   minutes (next.config.ts, staticPageGenerationTimeout). Every other page is
@@ -62,8 +64,8 @@ off here as they ship.
       functions are small and start fast, then drop the workaround.
 - [ ] **6. Lighten what the reader downloads.** Check the JavaScript sent with
       the chapter reader and the home page, load the Atlas map, audio and
-      quizzes only when opened, and check image sizes (image resizing is off
-      on the free plan; docs/plans/mvp.md).
+      quizzes only when opened, and check image sizes (image resizing is
+      back on since the move to Pro, and billed per 1,000 resizes).
 - [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,
       raise PRERENDER_EACH (or list the pages people open most: the book
       pages, first chapters, era front doors) and remove the 10-minute
@@ -73,6 +75,6 @@ off here as they ship.
 
 ## Not in this plan
 
-- Moving to Vercel Pro ($20 a month). It raises the limits but doesn't make
-  pages faster; it is decided with the Keep Myrtle free page
-  (docs/plans/mvp.md).
+- Moving to Vercel Pro. Done 2026-12-10, with a $40 spend alert. It raises
+  the limits but doesn't make pages faster, and on Pro slow pages and long
+  builds cost money instead of hitting a wall, so this plan still matters.
