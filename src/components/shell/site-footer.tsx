@@ -24,7 +24,7 @@ export function SiteFooter() {
         <div className="flex items-center gap-3">
           <MyrtleMarkSmall size={24} />
           <span>
-            Myrtle, a Tiny Forest Labs project. Code MIT; original writing{" "}
+            Myrtle, free for everyone. Code MIT; original writing{" "}
             <a
               className="underline underline-offset-2 hover:text-ink"
               href="https://creativecommons.org/licenses/by/4.0/"

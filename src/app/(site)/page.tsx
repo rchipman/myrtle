@@ -143,7 +143,7 @@ export default function Home() {
                 <VerseLink r="Neh 8:15">Nehemiah 8:15</VerseLink>). And Isaiah
                 uses it in his picture of a world made new (below). A small
                 plant that stays green and lasts: a good thing for a site like
-                this to be, and a fitting tree for Tiny Forest Labs.
+                this to be.
               </p>
               <QuoteBlock quote={myrtleVerse()} className="mt-(--space-4)" />
             </div>

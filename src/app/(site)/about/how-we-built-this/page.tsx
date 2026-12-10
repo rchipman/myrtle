@@ -182,10 +182,9 @@ export default function Page() {
       <header>
         <h1 className="font-reading text-4xl font-medium">How we built this</h1>
         <p className="mt-4 font-reading text-xl text-ink-muted">
-          Myrtle is made at Tiny Forest Labs by people working with AI models.
-          It is an experiment: here is who does what, how hard the machines were
-          asked to think, how every page is checked, and where everything comes
-          from.
+          Myrtle is made by Rob Chipman, working with AI models. It is an
+          experiment: here is who does what, how hard the machines were asked to
+          think, how every page is checked, and where everything comes from.
         </p>
         <p className="mt-4 font-ui text-sm leading-relaxed text-ink-muted">
           <span className="font-medium text-ink">Why Myrtle?</span> The myrtle
