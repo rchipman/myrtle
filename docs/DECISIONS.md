@@ -690,5 +690,5 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for Jeremiah (131 scenes).
 - 2026-12-09: Scene summaries backfilled for Psalms 1-41 (64 scenes).
 - 2026-12-09: Scene summaries backfilled for Psalms 42-72 (43 scenes).
-- 2026-12-09: Passages scholars debate as later additions (Mark 16:9-20, John 7:53-8:11) say so in their scene summary, so the reader can weigh it.
+- 2026-12-09: Passages scholars debate as later additions (Mark 16:9-20, John 7:53-8:11, Luke 22:43-44) say so in their scene summary, so the reader can weigh it.
 - 2026-12-09: Scene summaries backfilled for Psalms 73-89 (25 scenes).
