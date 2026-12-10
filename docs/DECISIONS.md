@@ -698,3 +698,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: /status tracks glossary names said in the narrator's voice (data/names/clips.json against entries with a pronunciation); rerun the clips when the timing finishes, then add the KJV narrator as a fallback.
 - 2026-12-09: Scene summaries backfilled for Joshua (85 scenes).
 - 2026-12-09: Scene summaries backfilled for Acts (115 scenes).
+- 2026-12-09: Scene summaries backfilled for Judges (74 scenes).
