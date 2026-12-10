@@ -523,6 +523,15 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         "Rob, 2026-12-09: address it for today's audience, but let the reader decide",
     },
     {
+      id: "kjv-speech",
+      title: "KJV: words of God and Jesus in gold, LORD set right",
+      done: "Reading the KJV, the words of God and of Jesus show in gold and LORD in small capitals as reliably as in the BSB. The KJV has no quotation marks, so the BSB's tagged dialogue can't be found by its marks; each tagged chapter needs its speech carried across to the KJV wording and checked, and the KJV's own red-letter words of Jesus imported.",
+      n: 0,
+      of: rows.reduce((s, r) => s + r.cells.speech.n, 0),
+      detail:
+        "Rob, 2026-12-09. Today the KJV shows no gold at all (no words-of-Jesus ranges, and the dialogue tags are BSB-only); LORD is in capitals in 5,548 KJV verses against 5,571 BSB, to check. Counted against the BSB's tagged chapters.",
+    },
+    {
       id: "world",
       title: "Elsewhere in the world, in one shape",
       done: "Each era front door shows the wider world the same way, not a scatter of facts: perhaps a map with points of interest and medallions that open hover cards. Format to workshop with Rob.",
