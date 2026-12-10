@@ -19,12 +19,12 @@ const GILT = "color-mix(in srgb, var(--gilt) 85%, transparent)";
 
 const GLASS: Record<"smoke" | "frost", CSSProperties> = {
   smoke: {
-    background: "rgba(24, 17, 12, 0.55)",
+    background: "rgba(24, 17, 12, 0.49)",
     backdropFilter: "blur(8px) saturate(1.1)",
     WebkitBackdropFilter: "blur(8px) saturate(1.1)",
   },
   frost: {
-    background: "rgba(250, 245, 236, 0.6)",
+    background: "rgba(250, 245, 236, 0.53)",
     backdropFilter: "blur(10px) saturate(1.2)",
     WebkitBackdropFilter: "blur(10px) saturate(1.2)",
   },
