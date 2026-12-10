@@ -781,6 +781,7 @@ export const NEEDS_ROB = [
   "Pick and buy the domain (first choice myrtlebible.org), then the Vercel project and DNS",
   "A feedback mailbox on the new domain",
   "The donation account (Ko-fi or GitHub Sponsors)",
+  "Before the donation button goes live: a Myrtle team on Vercel Pro, paid personally; then the project and domains move into it",
   "Spend: the quiz checker (about $110 for 3,600 questions) and art",
   "Whether entity paths (goal 3) mean what we took them to mean",
   "Card backs: the look of one deck's back (book scene and cast medallions), mocked up for you before the other 65. Cards not yet collected lie face down, collected ones face up, so progress shows at a glance",

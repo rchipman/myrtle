@@ -179,6 +179,10 @@ with feedback asked for, since Rob can't review everything.
 - Pick and buy the domain (options above), then the Vercel project and DNS.
 - A feedback mailbox on the new domain.
 - The donation account (Ko-fi or GitHub Sponsors).
+- Before the donation button goes live: a separate "Myrtle" Vercel team on
+  Pro, paid personally. Then move the Myrtle project and both domains into it
+  (`vercel domains move`). Until then Myrtle sits on the current Hobby
+  account (Rob, 2026-12-10).
 - Spend: the quiz checker, now about 3 cents a question, so about $110 for
   3,600 questions, and art.
 - Whether item 3 means what I took it to mean.
