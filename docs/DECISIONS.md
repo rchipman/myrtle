@@ -736,3 +736,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for Ecclesiastes (28 scenes).
 - 2026-12-09: Scene summaries backfilled for Malachi (11 scenes).
 - 2026-12-09: Scene summaries backfilled for Song of Songs (20 scenes).
+- 2026-12-09: Scene summaries backfilled for Lamentations (17 scenes).
