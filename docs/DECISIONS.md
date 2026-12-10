@@ -672,3 +672,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: A power on the Atlas opens a card built from its glossary entry of sheet type "power" (summary, short lines, a link to the full sheet), matched by name or through BORDER_SHEET in src/lib/atlas.ts for Cliopatria names that differ (Neo-Assyrian Empire to assyria). A hand-written content/powers card still wins where both exist.
 - 2026-12-09: The glossary page sends each entry's first three "Read in" links and a count (appearsTotal) instead of the full list, which was 454 KB of the page; the page fell from 4.1 MB to 3.3 MB (about 320 KB compressed). Its 791 portraits already load lazily.
 - 2026-12-09: Scene summaries backfilled for Genesis (196 scenes).
+- 2026-12-09: Scene summaries backfilled for Exodus (162 scenes).
