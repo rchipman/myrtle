@@ -27,7 +27,9 @@ them, and the reader hands over from one file to the next.
 Exodus 22 is not in the recording: part 7, titled "Ch. 11 - 22", ends
 with 21:36 and part 8 opens with 23:1 (heard 2026-12-07), so it has no KJV
 timings: there the KJV text shows without its player (the BSB still
-plays).
+plays). 2 Chronicles 4 and 8 and Job 14 are skipped the same way
+(part 44 runs 3:17 straight into 5:1 and 7:22 into 9:1; part 50 runs
+13:28 into 15:1, heard 2026-12-10).
 
 Needs torch, torchaudio and soundfile (a scratch venv) and ffmpeg.
 """
@@ -92,6 +94,9 @@ for p in re.split(r"[;\n]", PARTS):
     if p.strip():
         n, osis, a, b = p.split()
         parts.append((int(n), osis, int(a), int(b)))
+# chapters the reader skipped (heard 2026-12-10 by decoding the speech at
+# each chapter start): no KJV timings, the text shows without its player
+missing = {("2Chr", 4), ("2Chr", 8), ("Job", 14)}
 # a chapter begun at the end of one part and finished in the next
 split = {
     (osis, ch)
@@ -234,6 +239,8 @@ def align_part(n: int, osis: str, first: int, last: int):
     at = 0  # frame where the next chapter's search starts
     extra = 60  # seconds of what is not this chapter's text: notices
     for ch in range(first, last + 1):
+        if (osis, ch) in missing:
+            continue
         words = chapter_words(osis, ch)
         if ch == last and (osis, ch) in split:
             # begun here, finished in the next part: keep what is left
