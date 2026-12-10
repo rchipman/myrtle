@@ -54,6 +54,10 @@ const FIRST: Item[] = [
     more: "The 10 most important people, events and ideas, in depth.",
   },
   {
+    what: "Fast pages",
+    more: "Every page opens quickly, even on a phone with a weak signal.",
+  },
+  {
     what: "Explorer and Scholar modes, and a Journal",
     more: "Read freely, or earn your way through. Keep your notes and highlights in one place.",
   },

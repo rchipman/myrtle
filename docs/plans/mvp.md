@@ -151,6 +151,9 @@ with feedback asked for, since Rob can't review everything.
   (has its own registration rules), myrtle.faith, myrtle.study. Buying it is
   Rob's. Then: the site's links to myrtle.tinyforestlabs.com (book-art.ts,
   era-door.ts) and the feedback address (feedback.ts) move to it.
+- **Fast pages.** Rob, 2026-12-10: "put optimization on the roadmap for mvp".
+  Pages made quickly on the server and light for the reader, so the free
+  plan's server time lasts and nobody waits: docs/plans/performance.md.
 - **Roadmap page.** Built 2026-12-10 at /roadmap, marked draft: the first full
   release (target early 2027, the only date) and, after it, accounts and
   sync, home-screen install, iPhone and Android apps, ratings, accessibility

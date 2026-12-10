@@ -775,3 +775,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-10: /status gets a launch goal, Ready to be found (5 of 7: address, sitemap, robots, analytics, icons; share cards and Search Console to go).
 - 2026-12-10: Google Search Console verified for myrtlebible.org (DNS CNAME on Vercel); Ready to be found at 6 of 7.
 - 2026-12-10: Share cards: a default card (the M and name beside Cole's Garden of Eden) and each book, chapter and era page shows its own picture; people and places keep the default until portraits are bigger. Ready to be found, 7 of 7.
+- 2026-12-10: Fast pages is an MVP goal (Rob): plan in docs/plans/performance.md, on /status (0 of 8) and /roadmap.

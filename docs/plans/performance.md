@@ -1,0 +1,78 @@
+# Speed plan: fast pages, a light server
+
+Rob, 2026-12-10: "put optimization on the roadmap for mvp and build a plan for
+it". Part of the first full release (docs/plans/mvp.md, "Launch"). Tick items
+off here as they ship.
+
+## Why now
+
+- Myrtle went online on 2026-12-10 on Vercel's free plan (Hobby). The free
+  plan includes 4 hours of server time (Active CPU) a month for everything on
+  the account. If a limit is reached, our understanding is that Vercel pauses
+  the sites until the 30-day window resets rather than charging (to confirm).
+- To make the build fit, only one page of each kind is made ahead of time
+  (src/lib/prerender.ts, PRERENDER_EACH = 1) and each page may take up to 10
+  minutes (next.config.ts, staticPageGenerationTimeout). Every other page is
+  made on its first visit, then cached.
+- Pages are slow to make. In a local build with 9 workers (2026-12-10), the
+  era front doors (/eras/exile, /return, /jesus, /early-church,
+  /after-the-bible), /generated-art and a glossary person page
+  (/glossary/person-aaron) each took over 60 seconds. On Vercel's one worker
+  the chapter pages timed out too.
+- So the first crawl by Google (about 2,800 pages in the sitemap) could use a
+  real share of the 4 hours, and a first-time reader may wait seconds for a
+  page nobody has opened yet.
+
+## Targets
+
+- Any page made from scratch in under 2 seconds of server time, most under 1.
+- A page already made opens from the cache (CDN) in under half a second.
+- The Vercel build finishes in under 10 minutes, with the 60-second default
+  timeout back in place.
+- Normal traffic uses under half of the free plan's monthly server time.
+- On a mid-range phone, the home page, a chapter and a book page score 90 or
+  more for performance in Lighthouse, and the reader can start reading within
+  2.5 seconds (Largest Contentful Paint).
+
+## Steps
+
+- [ ] **1. Measure.** Time a first visit and a repeat visit for one page of
+      each kind on myrtlebible.org, and note the slowest. Check Vercel usage
+      (`vercel billing usage`) every few days while Google crawls. Record the
+      numbers here so later steps show their gain.
+- [ ] **2. Find where the time goes.** Profile the slowest pages locally (a
+      production build with `next start` and Node's profiler). Likely causes:
+      - parsing the big content and data files on every page instead of once;
+      - scanning every chapter or every name to build one page's lists
+        (people in an era, verses for a person, art for a page);
+      - pages that do work for sections the reader may never open.
+- [ ] **3. Do the heavy work once, at build time.** Where a page scans
+      everything, have a script write a small index file instead (for example
+      era to people, person to verses), checked by `npm run validate`, so a
+      page reads only what it shows.
+- [ ] **4. Cache what doesn't change.** Content changes only when we deploy,
+      so mark the content loaders with `"use cache"` and a long cache life
+      (Next's Cache Components), and keep each page's static shell as large
+      as possible.
+- [ ] **5. Stop tracing the whole project.** Four file reads built from
+      `process.cwd()` (status-index.ts, mvp-status.ts, text-core.ts,
+      load.ts) make Vercel copy the whole project into every server
+      function; next.config.ts works around it with
+      outputFileTracingExcludes. Point those reads at fixed folders so
+      functions are small and start fast, then drop the workaround.
+- [ ] **6. Lighten what the reader downloads.** Check the JavaScript sent with
+      the chapter reader and the home page, load the Atlas map, audio and
+      quizzes only when opened, and check image sizes (image resizing is off
+      on the free plan; docs/plans/mvp.md).
+- [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,
+      raise PRERENDER_EACH (or list the pages people open most: the book
+      pages, first chapters, era front doors) and remove the 10-minute
+      timeout.
+- [ ] **8. Keep it fast.** Note the build time and the slowest page in each
+      deploy, and add a check that fails if a page kind gets much slower.
+
+## Not in this plan
+
+- Moving to Vercel Pro ($20 a month). It raises the limits but doesn't make
+  pages faster; it is decided with the Keep Myrtle free page
+  (docs/plans/mvp.md).

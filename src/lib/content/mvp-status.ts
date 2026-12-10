@@ -564,6 +564,15 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       detail: "Built 2026-12-10, marked draft",
     },
     {
+      id: "fast-pages",
+      title: "Fast pages",
+      done: "Every page is made in under 2 seconds of server time and opens from the cache after that; the build takes under 10 minutes; normal traffic uses under half of the free plan's server time; the home page, a chapter and a book page score 90 or more for speed on a phone. Steps in docs/plans/performance.md.",
+      n: 0,
+      of: 8,
+      detail:
+        "Rob, 2026-12-10. Today some pages take over a minute to make, so only one page of each kind is made ahead of time",
+    },
+    {
       id: "launch-basics",
       title: "Ready to be found",
       done: "The basics from docs/plans/seo-and-launch.md: the site address set (metadataBase), a sitemap of every public page, robots.txt, cookieless analytics, the standard icons and web manifest, share cards for links, and the domain verified in Google Search Console.",
