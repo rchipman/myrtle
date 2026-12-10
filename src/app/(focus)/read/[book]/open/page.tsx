@@ -1,11 +1,12 @@
 import { redirect } from "next/navigation";
 import { visibleBooks } from "@/lib/content/site-content";
+import { prerenderFew } from "@/lib/prerender";
 
 /** With Cache Components a dynamic route needs at least one param. */
 export function generateStaticParams() {
   const books = visibleBooks();
   return books.length > 0
-    ? books.map((b) => ({ book: b.id }))
+    ? prerenderFew(books.map((b) => ({ book: b.id })))
     : [{ book: "__none__" }];
 }
 

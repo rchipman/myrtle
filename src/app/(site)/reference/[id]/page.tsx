@@ -17,11 +17,12 @@ import {
   rangeSentence,
   THEN_NOW_KIND_LABEL,
 } from "@/lib/then-now";
+import { prerenderFew } from "@/lib/prerender";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
   const params = visibleReference().map((t) => ({ id: t.id }));
-  return params.length > 0 ? params : [{ id: "__none__" }];
+  return params.length > 0 ? prerenderFew(params) : [{ id: "__none__" }];
 }
 
 export async function generateMetadata({

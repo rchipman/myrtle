@@ -3,6 +3,23 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
+  // The server reads content/ and data/ with paths built at run time, so the
+  // build traces the whole project into every function. Leave out what no
+  // server code needs: art and audio are served from the CDN (2026-12-10).
+  outputFileTracingExcludes: {
+    "*": [
+      "public/art/**",
+      "public/audio/**",
+      "docs/**",
+      "scripts/**",
+      ".github/**",
+      ".claude/**",
+    ],
+  },
+  // The art page lists the sketch covers by reading their folder.
+  outputFileTracingIncludes: {
+    "/generated-art": ["public/art/covers/sketch/**"],
+  },
   // Threads became Paths (Rob, 2026-12-06): one theme, person or place
   // through the Bible, walked step by step.
   redirects() {

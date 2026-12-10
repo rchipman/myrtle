@@ -57,13 +57,14 @@ import { ERAS } from "@/lib/story";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { backdropOf } from "@/components/myrtle/art-swap";
+import { prerenderFew } from "@/lib/prerender";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
   const params = visiblePaths().flatMap((p) =>
     p.sessions.map((s) => ({ session: s.id })),
   );
-  return params.length > 0 ? params : [{ session: "__none__" }];
+  return params.length > 0 ? prerenderFew(params) : [{ session: "__none__" }];
 }
 
 /** Session ids are unique across paths, so the session names its path. */

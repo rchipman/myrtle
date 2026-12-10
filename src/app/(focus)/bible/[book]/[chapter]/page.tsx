@@ -47,6 +47,7 @@ import { ChapterFinish } from "@/components/bible/chapter-finish";
 import { ChapterJump } from "@/components/bible/chapter-jump";
 import { chapterWords } from "@/lib/content/bible-chapter";
 import { FOCUS_QUIET } from "@/lib/ui";
+import { prerenderFew } from "@/lib/prerender";
 
 const TRANSLATIONS: Array<{ id: Translation; credit: string }> = [
   { id: "BSB", credit: "Berean Standard Bible" },
@@ -55,7 +56,9 @@ const TRANSLATIONS: Array<{ id: Translation; credit: string }> = [
 
 /** The first chapter of every book is built ahead; the rest on first visit. */
 export function generateStaticParams() {
-  return BOOKS.map((b) => ({ book: b.osis.toLowerCase(), chapter: "1" }));
+  return prerenderFew(
+    BOOKS.map((b) => ({ book: b.osis.toLowerCase(), chapter: "1" })),
+  );
 }
 
 /** notFound() must return a real 404 (see read/[book]). */

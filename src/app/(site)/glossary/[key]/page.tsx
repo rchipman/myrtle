@@ -39,6 +39,7 @@ import {
 import { chipParagraphs } from "@/lib/then-now";
 import { ProseText } from "@/components/myrtle/prose-text";
 import { glossaryKey } from "@/lib/glossary";
+import { prerenderFew } from "@/lib/prerender";
 
 /**
  * An entry's one sheet (docs/plans/one-sheets.md, Rob, 2026-12-08: "a glossary
@@ -55,7 +56,7 @@ const byKey = (key: string) =>
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
   const params = visible().map((e) => ({ key: glossaryKey(e.kind, e.id) }));
-  return params.length > 0 ? params : [{ key: "__none__" }];
+  return params.length > 0 ? prerenderFew(params) : [{ key: "__none__" }];
 }
 
 export async function generateMetadata({

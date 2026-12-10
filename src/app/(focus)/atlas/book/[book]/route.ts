@@ -1,10 +1,11 @@
 import { notFound } from "next/navigation";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { atlasBook } from "@/lib/atlas-book";
+import { prerenderFew } from "@/lib/prerender";
 
 /** Every book's places and key events, built ahead as JSON (src/lib/atlas-book.ts). */
 export function generateStaticParams() {
-  return BOOKS.map((b) => ({ book: bookSlug(b) }));
+  return prerenderFew(BOOKS.map((b) => ({ book: bookSlug(b) })));
 }
 
 export async function GET(

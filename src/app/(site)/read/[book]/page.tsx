@@ -40,12 +40,13 @@ import {
 import { ideaPageArt } from "@/lib/idea-art";
 import { ERAS, type EraId } from "@/lib/story";
 import { FOCUS_QUIET } from "@/lib/ui";
+import { prerenderFew } from "@/lib/prerender";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
   const books = visibleBooks();
   return books.length > 0
-    ? books.map((b) => ({ book: b.id }))
+    ? prerenderFew(books.map((b) => ({ book: b.id })))
     : [{ book: "__none__" }];
 }
 

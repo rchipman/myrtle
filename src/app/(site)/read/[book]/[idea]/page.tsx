@@ -32,6 +32,7 @@ import { ideaPageArt } from "@/lib/idea-art";
 import { IdeaNeighbour } from "@/components/myrtle/idea-neighbour";
 import { bookArt } from "@/lib/book-art";
 import { bookSketchSrc } from "@/components/myrtle/era-sketch";
+import { prerenderFew } from "@/lib/prerender";
 
 /** "In this idea", grouped as on the opened book's people-and-places page. */
 const GROUPS = [
@@ -49,7 +50,9 @@ export function generateStaticParams() {
   const params = visibleBooks().flatMap((b) =>
     visibleIdeas(b.id).map((i) => ({ book: b.id, idea: i.id })),
   );
-  return params.length > 0 ? params : [{ book: "__none__", idea: "__none__" }];
+  return params.length > 0
+    ? prerenderFew(params)
+    : [{ book: "__none__", idea: "__none__" }];
 }
 
 function find(bookId: string, ideaId: string) {

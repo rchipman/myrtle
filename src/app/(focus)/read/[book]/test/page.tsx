@@ -9,12 +9,13 @@ import {
   visibleBooks,
 } from "@/lib/content/site-content";
 import { BookTest } from "./book-test";
+import { prerenderFew } from "@/lib/prerender";
 
 /** Books with chapter quizzes; a placeholder 404s when there are none. */
 export function generateStaticParams() {
   const books = visibleBooks().filter((b) => chapterQuizzes(b.id).length > 0);
   return books.length > 0
-    ? books.map((b) => ({ book: b.id }))
+    ? prerenderFew(books.map((b) => ({ book: b.id })))
     : [{ book: "__none__" }];
 }
 

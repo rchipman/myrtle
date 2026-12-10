@@ -26,13 +26,16 @@ import { stripEmphasis } from "@/lib/emphasis";
 import { ideaPageArt } from "@/lib/idea-art";
 import { backdropOf } from "@/components/myrtle/art-swap";
 import { quoteSlot } from "@/lib/idea-cards";
+import { prerenderFew } from "@/lib/prerender";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
   const params = visibleBooks().flatMap((b) =>
     visibleIdeas(b.id).map((i) => ({ book: b.id, idea: i.id })),
   );
-  return params.length > 0 ? params : [{ book: "__none__", idea: "__none__" }];
+  return params.length > 0
+    ? prerenderFew(params)
+    : [{ book: "__none__", idea: "__none__" }];
 }
 
 function find(bookId: string, ideaId: string) {
