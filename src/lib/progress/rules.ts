@@ -872,7 +872,11 @@ export type CelebrationSource = {
   /** Milestone review ids passed at least once (journeySummary's `passed`). */
   passed?: string[];
   /** journeySummary's facts: Path sessions done, for the note on saving. */
-  facts?: { paths?: Map<string, { done: number }> };
+  facts?: {
+    paths?: Map<string, { done: number }>;
+    /** Tested books' standing: a book award there is a seal of that tier. */
+    bookTests?: Map<string, { tier: BookTestStanding["tier"] }>;
+  };
 };
 
 /** The one-time note on how saving works, after the first card or Path step. */

@@ -777,3 +777,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-10: Share cards: a default card (the M and name beside Cole's Garden of Eden) and each book, chapter and era page shows its own picture; people and places keep the default until portraits are bigger. Ready to be found, 7 of 7.
 - 2026-12-10: Fast pages is an MVP goal (Rob): plan in docs/plans/performance.md, on /status (0 of 8) and /roadmap.
 - 2026-12-10: Vercel team moved to Pro (Rob); $40 notify-only budget set; image resizing back on (images.unoptimized removed).
+- 2026-12-10: Book awards replace the ribbon (Rob): the Explorer stamp is a muted green globe with the myrtle sprig across it, on a cream disc, tilted 15 to 25°; Scholar seals step up by ring, bronze dashed, silver solid, on the cream disc; gold (every answer right) is solid and dashed, pressed in red wax (Flash, on /generated-art). Name in IM Fell. The home "Did you know?" card starts at a new fact each visit.

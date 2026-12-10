@@ -9,6 +9,9 @@ import {
   SAVING_NOTE_KEY,
   type CelebrationSource,
 } from "@/lib/progress/rules";
+import type { BookmarkTier } from "@/lib/progress/chapters";
+import type { Award } from "@/lib/content/schema";
+import { BOOKS, bookSlug } from "@/lib/bible/books";
 
 export type Moment = {
   keys: string[];
@@ -16,8 +19,11 @@ export type Moment = {
   title: string;
   text: string;
   portrait?: string;
-  /** Drawn as a bookmark ribbon (a book of the Bible read), not a portrait. */
-  bookmark?: { art?: { src: string; focus: number } };
+  /**
+   * Drawn as the book's stamp, or its red wax seal for a tested book (a book
+   * of the Bible, or one arc of it, read), not a portrait.
+   */
+  bookmark?: { book: string; label: string; tier?: BookmarkTier | null };
   /** Drawn as an icon in place of a portrait. */
   icon?: "device";
   /** The one-time Explorer-or-Scholar and name question, drawn as a form. */
@@ -47,6 +53,8 @@ export type MomentData = {
     summary: string;
     kind?: string;
     art?: { src: string; focus: number };
+    /** What earns it: a book's or an arc's, drawn as its stamp or seal. */
+    rule?: Award["rule"];
     /** A progressive badge's series, and what the tier means. */
     series?: string;
     meaning?: string[];
@@ -234,10 +242,12 @@ export function nextMoment(
         placeholder: a.title,
         href: "/journey/awards",
       };
+    const look =
+      a.kind === "bookmark" ? bookmarkLook(a.rule, summary) : undefined;
     return {
       keys: [`award:${a.id}`],
-      overline: a.kind === "bookmark" ? "New stamp" : "New award",
-      bookmark: a.kind === "bookmark" ? { art: a.art } : undefined,
+      overline: look ? (look.tier ? "New seal" : "New stamp") : "New award",
+      bookmark: look,
       title: a.title,
       text: a.summary,
       greeting,
@@ -251,4 +261,21 @@ export function nextMoment(
 
   if (pending.choice) return choiceMoment();
   return null;
+}
+
+/** What a book's (or an arc's) award looks like in the celebration. */
+function bookmarkLook(
+  rule: Award["rule"] | undefined,
+  summary: CelebrationSource,
+): Moment["bookmark"] {
+  if (rule?.type !== "bible-book" && rule?.type !== "bible-arc")
+    return undefined;
+  const name = BOOKS.find((b) => bookSlug(b) === rule.book)?.name ?? rule.book;
+  return rule.type === "bible-arc"
+    ? { book: `${name} ${rule.from}`, label: `${rule.from}–${rule.to}` }
+    : {
+        book: name,
+        label: name,
+        tier: summary.facts?.bookTests?.get(rule.book)?.tier,
+      };
 }

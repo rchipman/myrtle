@@ -1,4 +1,5 @@
 {
+  "waxSealStyleSuffix": "Style: photographic product shot, top-down view, a single blank round sealing-wax seal lying flat, wax pooled into an irregular organic edge with soft drips and folds, a smooth flat circular pressed area in the centre left completely blank and empty (no emblem, no letters, no pattern), soft even studio light from the upper left, gentle realistic sheen on the wax. Isolated on a plain flat pure white background, no shadow beyond a faint contact shadow, nothing else in frame. No text, no logo, no ribbon, no paper. Square image, the seal centred and filling about 80% of the frame.",
   "styleSuffix": "Style: hand-painted illustration with simplified, slightly stylized proportions and features; faces and clothing built from bold flat-to-soft painted planes with only 3–4 tone steps per color (no photographic skin detail or pores); strong clean silhouette with softened edges; rich warm saturated palette of ochre, terracotta, olive and gold with {ACCENT} as the single accent; soft directional light from the left. Bust framing, centered, background loosely painted inside a round circular medallion whose brushed edge fades into a plain off-white canvas, with the figure contained inside the circle. Dignified, reverent, not cartoonish. Historically grounded ancient Near Eastern clothing and features. No halo, no text, no frame, no logo. Square image.\nMatch the painting style, lighting, color palette, medallion shape and framing of the attached reference images exactly. References are for style only: give this figure their own distinct face, age, build, expression and pose, clearly different from every reference image.",
   "references": [
     "docs/art/reference/mary-v1.jpeg",
@@ -6,6 +7,16 @@
     "docs/art/reference/paul-v1.jpeg"
   ],
   "figures": {
+    "wax-seal-gold": {
+      "style": "waxSealStyleSuffix",
+      "subject": "A blank sealing-wax seal in warm metallic gold wax, rich honey-gold with subtle darker gold in the folds.",
+      "refs": []
+    },
+    "wax-seal-red": {
+      "style": "waxSealStyleSuffix",
+      "subject": "A blank sealing-wax seal in deep oxblood red wax, classic letter-seal red with darker crimson in the folds.",
+      "refs": []
+    },
     "placeholder-jesus": {
       "accent": "indigo",
       "style": "namedSketchStyleSuffix",

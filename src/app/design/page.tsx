@@ -54,7 +54,6 @@ import { ReadingPreview } from "./reading-preview";
 import { Swatches } from "./swatches";
 import { UnlockDemo } from "./unlock-demo";
 import { ToastDemo } from "./toast-demo";
-import { bookArt } from "@/lib/book-art";
 import { journeyStations } from "@/lib/content/site-content";
 
 export const metadata: Metadata = {
@@ -611,7 +610,6 @@ export default function DesignPage() {
 /** One of each kind of award toast, from real stations and art where there is some. */
 function ToastSpecimens() {
   const station = journeyStations().find((s) => s.portrait);
-  const book = bookArt("genesis", "hero")?.image;
   const base = { placeholder: "", href: "/journey" };
   const moments = [
     {
@@ -633,9 +631,18 @@ function ToastSpecimens() {
         overline: "New award",
         title: "Genesis",
         text: "You read every chapter of Genesis.",
-        bookmark: {
-          art: book && { src: book.src, focus: (book.focus?.[0] ?? 0.5) * 100 },
-        },
+        bookmark: { book: "Genesis", label: "Genesis" },
+      },
+    },
+    {
+      label: "Book seal",
+      moment: {
+        ...base,
+        keys: ["demo:seal"],
+        overline: "New seal",
+        title: "Ruth",
+        text: "Gold on the Ruth test.",
+        bookmark: { book: "Ruth", label: "Ruth", tier: "gold" as const },
       },
     },
     {

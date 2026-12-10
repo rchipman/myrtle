@@ -21,7 +21,8 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
-import { Bookmark } from "@/components/myrtle/bookmark";
+import { BookAward } from "@/components/myrtle/book-stamp";
+import { TIER_LABEL } from "@/lib/progress/chapters";
 import { Carousel, SLIDE } from "@/components/myrtle/carousel";
 import { Deck, type DeckArt } from "@/components/myrtle/deck";
 import { Button, ButtonLink } from "@/components/myrtle/button";
@@ -1638,6 +1639,8 @@ function BookAwardCard({
     ) ?? 1;
   const begun = book.have > 0 || (cards?.ideasRead ?? 0) > 0;
   const lead = deck ?? award;
+  // A book with a quiz for every chapter earns a seal by its test, not a stamp.
+  const test = j.facts.bookTests?.get(book.id);
   return (
     <li
       className={cn(
@@ -1667,7 +1670,8 @@ function BookAwardCard({
             bookmark={{
               fill: book.chaptersRead / book.chaptersTotal,
               earned: gotMark,
-              art: award?.art,
+              tier: test?.tier,
+              tested: !!test,
             }}
           />
         </Link>
@@ -1698,26 +1702,30 @@ function BookAwardCard({
           }
         />
         <Step
-          label="Stamp"
+          label={test ? "Seal" : "Stamp"}
           got={gotMark}
-          text={gotMark ? "the whole book read" : stretchSteps(book)}
+          text={
+            gotMark
+              ? test?.tier
+                ? `${TIER_LABEL[test.tier].toLowerCase()}, the book test passed`
+                : "the whole book read"
+              : stretchSteps(book)
+          }
         />
       </dl>
       {arcs.length > 0 && (
         <ul aria-label={`Arcs of ${info.name}`} className="mt-4 space-y-2">
           {arcs.map((a) => {
             if (a.rule.type !== "bible-arc") return null;
-            const p = awardProgress(a.rule, j.facts);
             const gotArc = earned.has(a.id);
             const { from, to } = a.rule;
             return (
               <li key={a.id} className="flex items-center gap-3">
-                <Bookmark
-                  size="xs"
-                  label=""
-                  fill={p.have / p.need}
+                <BookAward
+                  book={`${info.name} ${from}`}
+                  label={`${from}–${to}`}
                   earned={gotArc}
-                  art={a.art}
+                  size={40}
                 />
                 <Link
                   href={bibleHref(info.osis, from)}

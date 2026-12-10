@@ -1,4 +1,4 @@
-import { Bookmark } from "./bookmark";
+import { BookAward, type SealTier } from "./book-stamp";
 import { cn } from "@/lib/cn";
 
 type Art = { src: string; focus: number };
@@ -18,7 +18,9 @@ const AI_ART = /\/art\/(portraits|scenes|marks|covers)\/(?!sketch\/)/;
  * A book's award: its deck of key-idea cards, seen from the back, with a back
  * of the book's own. The cards come into colour one by one as the book's key
  * ideas are read, and the whole deck is in colour once every one is. Reading
- * the whole book tucks its bookmark into the deck: the award, enhanced.
+ * the whole book sets its stamp (or, for a tested book, its wax seal) on the
+ * deck's corner: the award, enhanced. Once the book is begun a faint stamp
+ * shows there, to show what is there to earn.
  *
  * Until each book has its own painted back, a back shows a painting already
  * tied to the book (its bookmark's scene, else one of its cards), or the
@@ -35,12 +37,17 @@ export function Deck({
   art?: DeckArt;
   /** Share of the deck earned, 0–1; undefined while the book has no cards yet. */
   share?: number;
-  /** Chapters read (0–1) and whether the bookmark is earned. */
-  bookmark?: { fill: number; earned: boolean; art?: Art };
+  /** Chapters read (0–1), whether the stamp or seal is earned, and the seal's tier. */
+  bookmark?: {
+    fill: number;
+    earned: boolean;
+    tier?: SealTier | null;
+    tested?: boolean;
+  };
   className?: string;
 }) {
   const lit = share === undefined ? 0 : share >= 1 ? 3 : Math.floor(share * 3);
-  const ribbon = bookmark && (bookmark.earned || bookmark.fill > 0);
+  const stamp = bookmark && (bookmark.earned || bookmark.fill > 0);
   return (
     <span
       aria-hidden
@@ -63,15 +70,16 @@ export function Deck({
           <Back name={name} art={art} lit={i < lit} />
         </span>
       ))}
-      {ribbon && (
-        <Bookmark
-          size="toast"
-          label=""
-          fill={bookmark.fill}
-          earned={bookmark.earned}
-          art={bookmark.art}
-          className="absolute top-0 right-0 drop-shadow-sm"
-        />
+      {stamp && (
+        <span className="absolute -right-3 -bottom-2 grid size-[60px] place-items-center">
+          <BookAward
+            book={name}
+            earned={bookmark.earned}
+            tier={bookmark.tier}
+            tested={bookmark.tested}
+            size={52}
+          />
+        </span>
       )}
     </span>
   );

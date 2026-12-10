@@ -15,6 +15,9 @@ import {
   coverSketches,
   GOD_MARK_MODEL,
   GOD_MARK_USES,
+  WAX_SEAL_MODEL,
+  WAX_SEAL_USES,
+  WAX_SEALS,
   heroSceneUses,
   MODELS,
   nameOfPortrait,
@@ -292,6 +295,36 @@ export default async function Page() {
               <div className="min-w-0">
                 <h4 className="font-reading text-lg font-medium">The hand</h4>
                 <Uses uses={{ links: GOD_MARK_USES, counts: [] }} />
+              </div>
+            </li>
+          </ul>
+        </Group>
+      ),
+    },
+    {
+      model: WAX_SEAL_MODEL,
+      images: WAX_SEALS.length,
+      node: (
+        <Group
+          id="wax-seals"
+          title="Wax for seals"
+          note="Blank red sealing wax, three of them. The gold Scholar seal for a book is pressed into one."
+        >
+          <ul>
+            <li id="wax-red" className="flex scroll-mt-24 flex-wrap gap-4">
+              {WAX_SEALS.map((src) => (
+                <Image
+                  key={src}
+                  src={src}
+                  alt=""
+                  width={72}
+                  height={72}
+                  className="size-18 shrink-0"
+                />
+              ))}
+              <div className="min-w-0">
+                <h4 className="font-reading text-lg font-medium">Red wax</h4>
+                <Uses uses={{ links: WAX_SEAL_USES, counts: [] }} />
               </div>
             </li>
           </ul>

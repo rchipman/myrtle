@@ -13,7 +13,7 @@ import {
   type ReactNode,
 } from "react";
 import { Button } from "@/components/myrtle/button";
-import { Bookmark } from "@/components/myrtle/bookmark";
+import { BookAward } from "@/components/myrtle/book-stamp";
 import { Portrait } from "@/components/myrtle/portrait";
 import { Flower } from "@/components/myrtle/brand";
 import { Medallion } from "@/components/myrtle/theme-medallion";
@@ -161,7 +161,13 @@ function MomentCard({
         {moment.icon === "device" ? (
           <Medallion icon={MonitorSmartphone} size={64} />
         ) : moment.bookmark ? (
-          <Bookmark size="toast" label="" earned art={moment.bookmark.art} />
+          <BookAward
+            book={moment.bookmark.book}
+            label={moment.bookmark.label}
+            tier={moment.bookmark.tier}
+            earned
+            size={64}
+          />
         ) : moment.portrait ? (
           <MasterySeal shown={t.shown}>
             <Portrait

@@ -530,6 +530,17 @@ export function coverSketches(): {
 }
 
 /** Where God's mark shows (components/myrtle/god-mark.tsx). */
+/** The blank red wax the gold Scholar seal is pressed into (Flash, 2026-12-10). */
+export const WAX_SEAL_MODEL: ImageModel = "flash";
+export const WAX_SEALS = [1, 2, 3].map((n) => `/art/seals/wax-red-${n}.webp`);
+export const WAX_SEAL_USES: ArtUse[] = [
+  {
+    label: "A gold seal, a book test with every answer right",
+    href: "/journey/books",
+  },
+  { label: "At the end of a book's last chapter, and when a seal is won" },
+];
+
 export const GOD_MARK_USES: ArtUse[] = [
   { label: "Where God speaks, in the chapter panel", href: "/bible/genesis/1" },
   { label: "Where God speaks, in Follow along and Read along" },

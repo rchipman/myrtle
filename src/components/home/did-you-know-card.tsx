@@ -90,7 +90,7 @@ const started = (p: ProgressState) =>
  * One card, never more than one per screen. A reader who has started
  * something gets the facts as a carousel: those about the book they were in
  * last first, then the rest, each list starting at a different fact each
- * day. A reader who has not started gets a verse of the day.
+ * visit. A reader who has not started gets a verse of the day.
  *
  * Until progress is known (server render, first paint)
  * the card keeps its space but stays invisible, so nothing flashes.
@@ -108,12 +108,16 @@ export function DidYouKnowCard({
   const progress = useProgress();
   const today = useToday();
   const [step, setStep] = useState(0);
+  // Where the facts start: a new place each visit, so the card is not the
+  // same every time (Rob, 2026-12-10). Only used once progress is known,
+  // after hydration, so server and client never disagree.
+  const [seed] = useState(() => Math.floor(Math.random() * 1_000_000));
   const pending = progress === null || today === null;
   const n = today ? dayNumber(today) : 0;
   const pick = <T,>(list: T[]) => list[n % list.length];
-  // Today's turn of a list: the same order, started at a different place each day.
+  // A turn of a list: the same order, started at a different place each visit.
   const rotate = <T,>(list: T[]) =>
-    list.map((_, i) => list[(i + n) % list.length]);
+    list.map((_, i) => list[(i + seed) % list.length]);
 
   // Facts about the book the reader is in come first, then the rest.
   let order: DidYouKnowView[] = [];

@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { BookOpenCheck, Check, Headphones } from "lucide-react";
-import { Bookmark } from "@/components/myrtle/bookmark";
+import { BookAward, type SealTier } from "@/components/myrtle/book-stamp";
 import { Button } from "@/components/myrtle/button";
 import { Flower } from "@/components/myrtle/brand";
 import { Reflection } from "@/components/path/session-parts";
@@ -188,6 +188,7 @@ export function ChapterDone({
           }
           title={arc.title}
           art={arc.art}
+          book={`${p.name} ${arc.from}`}
           label={`${arc.from}–${arc.to}`}
           earned={notes.has(arcKey)}
           session={arcKey}
@@ -205,7 +206,10 @@ export function ChapterDone({
           }
           title={p.mark.title}
           art={p.mark.art}
+          book={p.name}
           label={p.name}
+          tier={standing.tier}
+          tested
           earned={!!standing.tier && notes.has(bookKey)}
           session={bookKey}
           reflect={p.mark.reflect}
@@ -237,6 +241,7 @@ export function ChapterDone({
           overline={notes.has(bookKey) ? "Stamp earned" : `Finishing ${p.name}`}
           title={p.mark.title}
           art={p.mark.art}
+          book={p.name}
           label={p.name}
           earned={notes.has(bookKey)}
           session={bookKey}
@@ -255,6 +260,11 @@ export function ChapterDone({
 
 function MarkCard(c: {
   art?: Art;
+  /** The stamp's seed: the same book always sits at the same angle. */
+  book: string;
+  /** For a tested book, the seal's tier once earned. */
+  tier?: SealTier | null;
+  tested?: boolean;
   overline: string;
   title: string;
   label: string;
@@ -266,12 +276,14 @@ function MarkCard(c: {
 }) {
   return (
     <div className={cn(CARD, "mt-4 flex gap-4 sm:gap-5")}>
-      <Bookmark
-        size="md"
+      <BookAward
+        book={c.book}
         label={c.label}
-        fill={1}
         earned={c.earned}
-        art={c.art}
+        tier={c.tier}
+        tested={c.tested}
+        size={88}
+        className="shrink-0"
       />
       <div className="min-w-0 flex-1">
         <p className="type-ui-overline text-ink-muted">{c.overline}</p>
