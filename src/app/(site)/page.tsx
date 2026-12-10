@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { DidYouKnowCard } from "@/components/home/did-you-know-card";
 import { DoorCards } from "@/components/home/door-cards";
 import { Hero } from "@/components/home/hero";
@@ -14,6 +16,17 @@ import { factView, verseViews, visibleFacts } from "@/lib/content/site-content";
 import { JOURNEY } from "@/lib/story";
 import { cn } from "@/lib/cn";
 import { verseHref } from "@/lib/bible/bible-href";
+
+/** Myrtle in flower, from Thomé's Flora (1885), on Commons. */
+const MYRTLE_PLATE = {
+  src: "/art/site/myrtle-thome.webp",
+  alt: "A botanical plate of a myrtle branch with glossy paired leaves and white flowers, with the flower parts and fruit drawn alongside.",
+  title:
+    "Myrtle (Myrtus communis), from Thomé's Flora von Deutschland, Österreich und der Schweiz, 1885",
+  credit: "Otto Wilhelm Thomé, 1885. Public domain",
+  sourceUrl:
+    "https://commons.wikimedia.org/wiki/File:Illustration_Myrtus_communis0.jpg",
+} as const;
 
 /** A verse reference that opens the reader at that verse. */
 function VerseLink({ r, children }: { r: string; children: string }) {
@@ -89,21 +102,37 @@ export default function Home() {
               tradition.
             </DropCapParagraph>
           </div>
-          {/* Why the name (Rob, 2026-12-09); the story is in GOAL_PROMPT. */}
-          <p className="mt-(--space-5) font-ui text-sm leading-relaxed text-ink-muted">
-            <span className="font-medium text-ink">Why Myrtle?</span> The myrtle
-            is a small evergreen that grows wild in the Bible lands, and it
-            turns up at good moments in the story. Queen Esther&rsquo;s Hebrew
-            name, Hadassah, means myrtle (
-            <VerseLink r="Esth 2:7">Esther 2:7</VerseLink>). Myrtle branches
-            were cut to build the shelters for the Festival of Booths (
-            <VerseLink r="Neh 8:15">Nehemiah 8:15</VerseLink>). And
-            Isaiah&rsquo;s picture of a world made new says &ldquo;instead of
-            the brier, the myrtle will spring up&rdquo; (
-            <VerseLink r="Isa 55:13">Isaiah 55:13</VerseLink>). A small plant
-            that stays green and lasts: a good thing for a site like this to be,
-            and a fitting tree for Tiny Forest Labs.
-          </p>
+          {/* Why the name (Rob, 2026-12-09); the story is in GOAL_PROMPT.
+              Thomé's plate: its star flowers are the ones in the mark. */}
+          <div className="mt-(--space-5) flex items-start gap-(--space-4)">
+            <figure className="relative w-20 shrink-0 sm:w-24">
+              <Image
+                src={MYRTLE_PLATE.src}
+                alt={MYRTLE_PLATE.alt}
+                width={640}
+                height={1072}
+                className="h-auto w-full rounded-sm border border-rule"
+              />
+              <PictureLightbox
+                img={MYRTLE_PLATE}
+                className="top-1 right-1 size-7 [&>svg]:size-3.5"
+              />
+            </figure>
+            <p className="font-ui text-sm leading-relaxed text-ink-muted">
+              <span className="font-medium text-ink">Why Myrtle?</span> The
+              myrtle is a small evergreen that grows wild in the Bible lands,
+              and it turns up at good moments in the story. Queen Esther&rsquo;s
+              Hebrew name, Hadassah, means myrtle (
+              <VerseLink r="Esth 2:7">Esther 2:7</VerseLink>). Myrtle branches
+              were cut to build the shelters for the Festival of Booths (
+              <VerseLink r="Neh 8:15">Nehemiah 8:15</VerseLink>). And
+              Isaiah&rsquo;s picture of a world made new says &ldquo;instead of
+              the brier, the myrtle will spring up&rdquo; (
+              <VerseLink r="Isa 55:13">Isaiah 55:13</VerseLink>). A small plant
+              that stays green and lasts: a good thing for a site like this to
+              be, and a fitting tree for Tiny Forest Labs.
+            </p>
+          </div>
           {/* We launch with drafts showing (lib/drafts.ts): say so up front. */}
           <aside
             aria-label="A note on how Myrtle is made"
