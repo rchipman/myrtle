@@ -165,7 +165,7 @@ export default async function BookOverviewPage({
           on the right, its caption and the books either side under it (an
           era's door runs its sketch across the whole width instead). No
           breadcrumb: one way back to the shelf (Rob, 2026-12-08). */}
-      <header className="grid pt-(--space-5) lg:grid-cols-[minmax(0,1fr)_minmax(0,36rem)] lg:gap-x-(--space-7)">
+      <header className="grid grid-cols-1 pt-(--space-5) lg:grid-cols-[minmax(0,1fr)_minmax(0,36rem)] lg:gap-x-(--space-7)">
         <div className="order-1 self-center max-lg:mb-(--space-6) lg:col-start-1 lg:row-start-1">
           <div className="mb-(--space-5) flex flex-wrap items-center justify-between gap-x-(--space-4) gap-y-(--space-2)">
             <Link

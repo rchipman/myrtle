@@ -35,9 +35,11 @@ export function FocusStart({
   return (
     <Link
       href={`/read/${book}/open/${target.id}`}
-      className={`${FOCUS_PRIMARY} max-w-full`}
+      // min-w-0: a flex item will not shrink below its text without it, so a
+      // long first idea pushed the button past a phone's edge.
+      className={`${FOCUS_PRIMARY} max-w-full min-w-0`}
     >
-      <span className="truncate">{label}</span>
+      <span className="min-w-0 truncate">{label}</span>
       <ArrowRight aria-hidden className="size-4 shrink-0" />
     </Link>
   );
