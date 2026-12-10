@@ -788,3 +788,5 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-10: filter pills (glossary, sources) are one row that swipes sideways on phones, edge to edge, so the list starts sooner; the glossary has a round Back to top button at the screen's foot, right, once a screen and a half down (Rob).
 - 2026-12-10: a path's strip of stop dots starts at the left when it outruns a phone (safe center) with room for the larger current dot, and scrolls the chosen stop into view (Rob: stop 1 was cut off).
 - 2026-12-10: the glossary's A–Z is one row that swipes on phones, each letter a 40px target, so the pinned search block takes one line for it, not three (Rob).
+- 2026-12-10: Beyond's tab shows what's coming (books outside the 66, debates, original languages, history paths, the world around the Bible) and what's open now, in place of the bare coming-soon line (Rob).
+- 2026-12-10: the sitemap drops pages that redirect (/scenes, /credits), the missing /reference index, and back-office pages (/report, /generated-art), before submitting it to Google (Rob).

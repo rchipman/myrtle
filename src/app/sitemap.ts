@@ -15,26 +15,25 @@ import { glossaryKey } from "@/lib/glossary";
 import { pathHref } from "@/lib/path-href";
 import { SITE_URL } from "@/lib/site";
 
-/** Public pages only: no journey (personal), status, design or test pages. */
+/**
+ * Public reading pages only: no journey (personal), status, design or test
+ * pages, no redirects (/scenes, /credits) and no back-office pages (/report,
+ * /generated-art). /reference has no index page, only /reference/<id>.
+ */
 const STATIC = [
   "/",
   "/bible",
   "/read",
   "/deep-dives",
   "/glossary",
-  "/reference",
   "/paths",
   "/path",
   "/atlas",
-  "/scenes",
   "/sounds",
   "/sources",
-  "/credits",
   "/beyond",
   "/roadmap",
-  "/report",
   "/about/how-we-built-this",
-  "/generated-art",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
