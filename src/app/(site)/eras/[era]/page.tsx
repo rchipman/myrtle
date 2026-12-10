@@ -396,9 +396,15 @@ export default async function EraDoorPage({
           className="mt-(--space-8) scroll-mt-28"
         >
           <SectionHead id="world-title" title="Elsewhere in the world" />
-          <ul className="mt-(--space-3) grid gap-(--space-4) sm:grid-cols-2 lg:grid-cols-4">
+          {/* As the cast above (Rob, 2026-12-09: the full-bleed photo
+              cards "don't fit the Myrtle look"): a small framed picture
+              beside the date, place, title and a few lines. */}
+          <ul className="mt-(--space-3) grid gap-(--space-3) md:grid-cols-2">
             {door.world.map((w) => (
-              <li key={w.id} className={CARD}>
+              <li
+                key={w.id}
+                className="flex items-start gap-(--space-4) rounded-md border border-rule bg-surface-raised p-(--space-4) shadow-raised"
+              >
                 {w.image && (
                   <BookArt
                     slot={{
@@ -406,18 +412,19 @@ export default async function EraDoorPage({
                       // world pictures are vetted when the event is
                       image: { status: "approved", ...w.image } as BookArtImage,
                     }}
-                    shape="card"
-                    sizes="(min-width: 64rem) 18rem, (min-width: 40rem) 50vw, 100vw"
+                    shape="portrait"
+                    sizes="6rem"
+                    className="w-20 shrink-0 overflow-hidden rounded-sm border border-rule sm:w-24"
                   />
                 )}
-                <div className="p-(--space-4)">
+                <div className="min-w-0">
                   <p className={OVERLINE}>
                     {w.when} · {w.place}
                   </p>
-                  <h3 className="mt-1 font-read text-read-1 leading-read-tight font-medium text-ink">
+                  <h3 className="mt-1 font-read text-read-1 leading-read-tight font-medium text-balance text-ink">
                     {w.title}
                   </h3>
-                  <p className="mt-1 line-clamp-4 font-read text-read--1 leading-snug text-ink-muted">
+                  <p className="mt-1 line-clamp-3 font-read text-read--1 leading-snug text-pretty text-ink-muted">
                     {w.text}
                   </p>
                 </div>
