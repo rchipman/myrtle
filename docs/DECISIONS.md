@@ -781,3 +781,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-10: Did you know card mixes a well-known verse (content/verses.json) after every two facts for every reader; a reader who has not started opens on a verse. Replaces the verse of the day.
 - 2026-12-10: Read-along word highlight on Chrome for iOS (Rob: works in Safari, not iOS Chrome): where the Highlight API is missing or the browser is iOS Chrome/Firefox/Edge, the word and verse washes are boxes drawn behind the text from the same range (read-along.tsx litBoxes).
 - 2026-12-10: Phones, chapter panel open (Rob): the scene sits on top of the sheet and the typewriter line centres in the screen above it, via --sheet-h set by reader-shell.tsx.
+- 2026-12-10: Read page: all 66 books are written up, so the "Books in bold are written up" and "so far" lines are gone (Rob).

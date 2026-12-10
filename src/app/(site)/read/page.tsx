@@ -192,7 +192,7 @@ export default function Page() {
         <p className="max-w-prose type-ui-body text-ink-muted">
           The shelf keeps the books in Bible order. Here they are in story order
           instead: each book sits in the age it tells of, or the age it was
-          written in. Books in bold are written up on Myrtle.
+          written in.
         </p>
         <ol className="grid gap-(--space-4) sm:grid-cols-2 lg:grid-cols-3">
           {arc.map((era, i) => {
@@ -269,8 +269,7 @@ export default function Page() {
         <section aria-labelledby="threads" className="space-y-(--space-5)">
           <RuledHeading id="threads">Threads through the books</RuledHeading>
           <p className="max-w-prose type-ui-body text-ink-muted">
-            The ideas and people that turn up again and again across the books
-            Myrtle has written up so far.
+            The ideas and people that turn up again and again across the books.
           </p>
           <div className="grid gap-(--space-5) md:grid-cols-2">
             <ThreadList title="Themes" items={themes} />
