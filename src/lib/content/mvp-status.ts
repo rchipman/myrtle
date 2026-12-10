@@ -567,10 +567,10 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       id: "launch-basics",
       title: "Ready to be found",
       done: "The basics from docs/plans/seo-and-launch.md: the site address set (metadataBase), a sitemap of every public page, robots.txt, cookieless analytics, the standard icons and web manifest, share cards for links, and the domain verified in Google Search Console.",
-      n: 6,
+      n: 7,
       of: 7,
       detail:
-        "2026-12-10: address, sitemap, robots, analytics, icons and Search Console done; share cards to build",
+        "Done 2026-12-10. Share cards: a default card, and books, chapters and eras show their own picture",
     },
     {
       id: "kjv-speech",

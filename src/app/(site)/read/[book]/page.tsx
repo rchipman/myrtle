@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { shareCard } from "@/lib/share";
 import { SectionNav } from "@/components/myrtle/section-nav";
 import Image from "next/image";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
@@ -56,7 +57,12 @@ export async function generateMetadata({
   params: Promise<{ book: string }>;
 }): Promise<Metadata> {
   const book = visibleBook((await params).book);
-  return book ? { title: book.title, description: book.bigIdea } : {};
+  if (!book) return {};
+  return {
+    title: book.title,
+    description: book.bigIdea,
+    ...shareCard(bookArt(book.id, "hero")?.image),
+  };
 }
 
 /** Lets notFound() return a real 404, as on the book pages. */

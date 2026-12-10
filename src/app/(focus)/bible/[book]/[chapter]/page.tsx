@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { shareCard } from "@/lib/share";
+import { bookArt } from "@/lib/book-art";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Info } from "lucide-react";
@@ -77,7 +79,11 @@ export async function generateMetadata({
 }: PageProps<"/bible/[book]/[chapter]">): Promise<Metadata> {
   const { book, chapter } = await params;
   const at = resolve(book, chapter);
-  return at ? { title: `${at[0].name} ${at[1]}` } : {};
+  if (!at) return {};
+  return {
+    title: `${at[0].name} ${at[1]}`,
+    ...shareCard(bookArt(bookSlug(at[0]), "hero")?.image),
+  };
 }
 
 /**

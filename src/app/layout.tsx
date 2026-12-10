@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   title: { default: "Myrtle", template: "%s · Myrtle" },
   description:
     "Step into the world of the Bible: the text itself, read aloud and set among its people, places, maps, art and history, with every claim showing its sources.",
+  // Share cards: the default image is opengraph-image.jpg beside this file.
+  twitter: { card: "summary_large_image" },
+  // Share cards: the default image is opengraph-image.jpg beside this file.
 };
 
 export const viewport: Viewport = {

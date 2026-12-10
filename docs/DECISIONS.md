@@ -774,3 +774,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-10: Standard icon set: web manifest (src/app/manifest.ts) with 192, 512 and maskable M icons in public/favicon/, alongside the existing favicon.ico, icon.svg and apple-icon.
 - 2026-12-10: /status gets a launch goal, Ready to be found (5 of 7: address, sitemap, robots, analytics, icons; share cards and Search Console to go).
 - 2026-12-10: Google Search Console verified for myrtlebible.org (DNS CNAME on Vercel); Ready to be found at 6 of 7.
+- 2026-12-10: Share cards: a default card (the M and name beside Cole's Garden of Eden) and each book, chapter and era page shows its own picture; people and places keep the default until portraits are bigger. Ready to be found, 7 of 7.

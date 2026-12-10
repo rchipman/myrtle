@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { shareCard } from "@/lib/share";
 import { SectionNav } from "@/components/myrtle/section-nav";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -35,7 +36,12 @@ export async function generateMetadata({
   params,
 }: PageProps<"/eras/[era]">): Promise<Metadata> {
   const door = doorFor((await params).era);
-  return door ? { title: door.title, description: door.dek } : {};
+  if (!door) return {};
+  return {
+    title: door.title,
+    description: door.dek,
+    ...shareCard(door.cover?.image),
+  };
 }
 
 /** Lets notFound() return a real 404, as on the book pages. */

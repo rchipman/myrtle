@@ -50,8 +50,10 @@ early 2027. Myrtle is free, has no ads and needs no account
       URL, so the domain move is a one-line change. The same constant
       replaces the myrtle.tinyforestlabs.com links in book-art.ts and
       era-door.ts.
-- [ ] Share cards. A default card (the wordmark over a book scene), then one
-      per page type:
+- [x] Share cards (2026-12-10). The default card is the M and the name beside
+      Thomas Cole's Garden of Eden (src/app/opengraph-image.jpg); books,
+      chapters and eras show their own picture (src/lib/share.ts). People and
+      places wait for bigger portraits. The plan was:
   - books and chapters use the book's painting;
   - people and places use their medallion or picture;
   - eras use the era sketch.
