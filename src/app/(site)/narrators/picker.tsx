@@ -87,22 +87,26 @@ export function NarratorPicker({ books }: { books: BookSamples[] }) {
     save({ ...picks, [osis]: { ...picks[osis], [tr]: { def, offer } } });
   }
 
-  /** a BSB narrator as default (and offered) in every book */
-  function everywhere(id: string) {
+  /** a voice that reads every book: offered in all of them, or the default too */
+  function everywhere(tr: Tr, id: string, asDefault: boolean) {
     const next: Picks = { ...picks };
     for (const b of books) {
-      if (!b.bsb.some((s) => s.id === id)) continue;
-      const cur = next[b.osis]?.bsb ?? { offer: [] };
+      if (!b[tr].some((s) => s.id === id)) continue;
+      const cur = next[b.osis]?.[tr] ?? { offer: [] };
       next[b.osis] = {
         ...next[b.osis],
-        bsb: {
-          def: id,
+        [tr]: {
+          def: asDefault ? id : cur.def,
           offer: cur.offer.includes(id) ? cur.offer : [...cur.offer, id],
         },
       };
     }
     save(next);
   }
+
+  /** voices with a reading of every book (openbible.com's, and Armenta) */
+  const whole = (tr: Tr, id: string) =>
+    books.every((b) => b[tr].some((s) => s.id === id));
 
   async function copy() {
     try {
@@ -241,14 +245,23 @@ export function NarratorPicker({ books }: { books: BookSamples[] }) {
                               />
                               Offer
                             </label>
-                            {tr === "bsb" && (
-                              <button
-                                type="button"
-                                className="min-h-11 text-ink-muted underline underline-offset-2"
-                                onClick={() => everywhere(s.id)}
-                              >
-                                Default in every book
-                              </button>
+                            {whole(tr, s.id) && (
+                              <>
+                                <button
+                                  type="button"
+                                  className="min-h-11 text-ink-muted underline underline-offset-2"
+                                  onClick={() => everywhere(tr, s.id, false)}
+                                >
+                                  Offer in every book
+                                </button>
+                                <button
+                                  type="button"
+                                  className="min-h-11 text-ink-muted underline underline-offset-2"
+                                  onClick={() => everywhere(tr, s.id, true)}
+                                >
+                                  Default in every book
+                                </button>
+                              </>
                             )}
                           </div>
                         </div>
