@@ -721,3 +721,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Every Commons picture shown on its own (book heroes and facts, idea heroes, era world cards, Did you know cards) opens full size in the lightbox (Rob); pictures inside a link card stay plain, since a button cannot sit in a link. Idea previous/next cards read as links: underlined title and a round arrow on the outer edge.
 - 2026-12-09: Scene summaries backfilled for Joel (9 scenes).
 - 2026-12-09: /status goal "Elsewhere in the world, in one shape" (Rob): rework the era world section into one consistent format, perhaps an SVG map with points of interest and medallion hover cards; workshop with Rob first.
+- 2026-12-09: Scene summaries backfilled for Ezra (24 scenes).
