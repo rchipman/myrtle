@@ -99,3 +99,28 @@ The status of this doc is an outline for Rob, not locked.
 - Should the name be "Debates", "Where scholars disagree", or something else?
 - Should "You decide" save the reader's answer in the Journal, or stay a plain prompt?
 - Which 5 non-text debates go first?
+
+## A companion page: the original languages
+
+Rob, 2026-12-09: "a page dedicated to the Greek and Hebrew original text and how the translations were decided and why scholars learn their original languages and how it impacts how passages can be read - also in beyond".
+
+It sits beside the debates in Beyond, and the text debates link to it. A first outline:
+
+1. **In short.** The Old Testament is mostly Hebrew, with some Aramaic; the New Testament is Greek. Every English Bible is a translation.
+2. **The languages.** What each one is, who spoke it and when, with the alphabet and a sample verse in each, read aloud where we can source it.
+3. **From manuscripts to a printed text.** The Masoretic text, the Dead Sea Scrolls, the Septuagint, the Greek manuscripts, and how editors compare them. The Textus Receptus behind the KJV, and the critical text behind the BSB.
+4. **How translators decide.** Word for word or thought for thought, with the same verse in several Bibles side by side. Why the BSB and the KJV choose as they do.
+5. **Why scholars learn the languages.** What a reader of the original can see that a translation has to choose for them.
+6. **Where the original changes the reading.** About 8 short case studies:
+   - "Elohim", a plural form used for the one God
+   - "hesed": steadfast love, kindness or mercy
+   - "nephesh": soul, life or throat
+   - "virgin" or "young woman" in Isaiah 7:14
+   - the "Word" (logos) in John 1
+   - "agape" and "phileo" in John 21
+   - Hebrew wordplay that English loses (Adam and adamah)
+   - verb tenses in Greek that English flattens
+7. **Try it.** Tap a word in the reader to see the original. This is a later feature, and the page links to it once it exists.
+8. **Sources.**
+
+The rules are the same as for the debates: sourced, grade 8 to 10, the reader decides where the meaning is disputed.

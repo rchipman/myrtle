@@ -714,3 +714,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Era front doors' "Elsewhere in the world" cards drop the full-bleed photo top (Rob: it did not fit the Myrtle look) for the cast card shape: a small framed picture beside date, place, title and three lines, two columns.
 - 2026-12-09: Scene summaries backfilled for 1 Thessalonians (11 scenes).
 - 2026-12-09: Scene summaries backfilled for 2 Thessalonians (7 scenes).
+- 2026-12-09: Beyond gains an original-languages page (Rob): the Hebrew, Aramaic and Greek, how translators decide, why scholars learn them, and passages the original changes; outline in docs/plans/debates.md.
