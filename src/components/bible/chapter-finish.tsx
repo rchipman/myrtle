@@ -15,8 +15,8 @@
  */
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { BookOpenCheck, Headphones, X } from "lucide-react";
-import { Button, ButtonLink } from "@/components/myrtle/button";
+import { BookOpenCheck, Headphones } from "lucide-react";
+import { ButtonLink } from "@/components/myrtle/button";
 import { cn } from "@/lib/cn";
 import { NoteToast } from "@/components/progress/celebration";
 import {
@@ -172,149 +172,98 @@ export function ChapterFinish({
     router.push(next.href);
   }
 
-  useEffect(() => {
-    if (!finish) return;
-    const key = (e: KeyboardEvent) => {
-      // while the player counts down, Escape is its to stop
-      if (e.key === "Escape" && !finish.carrying) setFinish(null);
-    };
-    window.addEventListener("keydown", key);
-    return () => window.removeEventListener("keydown", key);
-  }, [finish]);
-
   const Icon = finish?.how === "listened" ? Headphones : BookOpenCheck;
   const award = finish?.how === "listened" ? "Listened" : "Read through";
   return (
     <>
       <div ref={end} aria-hidden className="h-px" />
-      {finish && !finish.fresh && finish.offer.length === 0 ? (
-        // heard or read again: no award, a quiet word in the corner
+      {finish && (
+        // in the award toasts' style, earned or not (Rob, 2026-12-10)
         <div
           aria-live="polite"
-          className="chapter-note pointer-events-none fixed inset-x-0 bottom-14 z-50 flex justify-center p-4 sm:justify-end sm:p-6"
+          className={cn(
+            "chapter-note pointer-events-none fixed inset-x-0 z-50 flex justify-center p-4 sm:justify-end sm:p-6",
+            finish.carrying ? "bottom-28" : "bottom-14",
+          )}
         >
           <NoteToast
             icon={Icon}
-            overline={finish.how === "listened" ? "Heard again" : "Read again"}
+            earned={finish.fresh}
+            overline={
+              finish.fresh ? (
+                <>
+                  Chapter award: {award}
+                  {finish.xp && (
+                    <span className="ml-2 text-ink tabular-nums">
+                      +{XP.chapter} XP
+                    </span>
+                  )}
+                </>
+              ) : finish.how === "listened" ? (
+                "Heard again"
+              ) : (
+                "Read again"
+              )
+            }
             title={title}
-            action={
-              finish.ask
-                ? {
-                    label: "Try a question",
-                    onClick: () => window.dispatchEvent(new Event(OPEN_CHECK)),
-                  }
+            text={
+              finish.fresh
+                ? finish.how === "listened"
+                  ? `You listened to ${title}.`
+                  : `You read ${title} through.`
                 : undefined
             }
+            actions={[
+              ...(finish.ask
+                ? [
+                    {
+                      label: "Try a question",
+                      onClick: () =>
+                        window.dispatchEvent(new Event(OPEN_CHECK)),
+                    },
+                  ]
+                : []),
+              ...(next && !finish.carrying
+                ? [{ label: `Go to ${next.label}`, onClick: goNext }]
+                : []),
+            ]}
             onGone={() => setFinish(null)}
-          />
-        </div>
-      ) : finish ? (
-        <div
-          role="region"
-          aria-label={`${title} finished`}
-          className={cn(
-            "fixed inset-x-0 z-40 mx-auto w-[min(100%-2rem,32rem)] rounded-xl border border-rule-strong bg-surface-raised p-4 font-ui text-ink shadow-raised",
-            finish.carrying ? "bottom-36" : "bottom-20",
-          )}
-        >
-          <div className="flex items-start gap-3">
-            <span
-              aria-hidden
-              className="grid size-10 shrink-0 place-items-center rounded-full bg-surface-sunken"
-            >
-              <Icon className="size-5" />
-            </span>
-            <div className="flex-1" role="status">
-              {finish.fresh ? (
-                <>
-                  <p className="type-ui-label text-ink-muted">
-                    Chapter award: {award}
-                    {finish.xp && (
-                      <span className="ml-2 text-ink tabular-nums">
-                        +{XP.chapter} XP
-                      </span>
-                    )}
-                  </p>
-                  <p className="text-base font-semibold">
-                    {finish.how === "listened"
-                      ? `You listened to ${title}.`
-                      : `You read ${title} through.`}
-                  </p>
-                </>
-              ) : (
-                <p className="text-base">
-                  {finish.how === "listened"
-                    ? `You've heard ${title} before.`
-                    : `You've read ${title} before.`}
+          >
+            {finish.offer.length > 0 && (
+              <>
+                <p className="text-sm text-ink">
+                  {finish.offer.length === 1 ? (
+                    <>
+                      That finishes the chapters for{" "}
+                      <strong>{finish.offer[0].title}</strong>. Read the idea,
+                      then collect its card?
+                    </>
+                  ) : (
+                    <>
+                      That finishes the chapters for {finish.offer.length} key
+                      ideas. Read one, then collect its card?
+                    </>
+                  )}
                 </p>
-              )}
-            </div>
-            <button
-              type="button"
-              onClick={() => setFinish(null)}
-              className="-m-1 grid size-9 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-            >
-              <X aria-hidden className="size-4" />
-              <span className="sr-only">Close</span>
-            </button>
-          </div>
-          {finish.offer.length > 0 && (
-            <div className="mt-3 border-t border-rule pt-3">
-              <p className="text-sm text-ink">
-                {finish.offer.length === 1 ? (
-                  <>
-                    That finishes the chapters for{" "}
-                    <strong>{finish.offer[0].title}</strong>. Read the idea,
-                    then collect its card?
-                  </>
-                ) : (
-                  <>
-                    That finishes the chapters for {finish.offer.length} key
-                    ideas. Read one, then collect its card?
-                  </>
-                )}
-              </p>
-              <div className="mt-2 flex flex-wrap gap-2">
-                {finish.offer.map((c) => (
-                  <ButtonLink
-                    key={c.idea}
-                    variant="secondary"
-                    href={`/read/${book}/open/${c.idea}`}
-                    onClick={() => setFinish(null)}
-                  >
-                    {finish.offer.length === 1
-                      ? "Read it and collect"
-                      : c.title}
-                  </ButtonLink>
-                ))}
-                <button
-                  type="button"
-                  onClick={() => setFinish((f) => f && { ...f, offer: [] })}
-                  className="rounded-full px-3 text-sm text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-                >
-                  Not now
-                </button>
-              </div>
-            </div>
-          )}
-          <div className="mt-3 flex flex-wrap justify-end gap-2">
-            {finish.ask && (
-              <Button
-                variant="secondary"
-                onClick={() => {
-                  setFinish(null);
-                  window.dispatchEvent(new Event(OPEN_CHECK));
-                }}
-              >
-                Try a question
-              </Button>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {finish.offer.map((c) => (
+                    <ButtonLink
+                      key={c.idea}
+                      variant="secondary"
+                      href={`/read/${book}/open/${c.idea}`}
+                      onClick={() => setFinish(null)}
+                    >
+                      {finish.offer.length === 1
+                        ? "Read it and collect"
+                        : c.title}
+                    </ButtonLink>
+                  ))}
+                </div>
+              </>
             )}
-            {next && !finish.carrying && (
-              <Button onClick={goNext}>Go to {next.label}</Button>
-            )}
-          </div>
+          </NoteToast>
         </div>
-      ) : null}
+      )}
     </>
   );
 }

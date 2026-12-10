@@ -210,58 +210,110 @@ function MomentCard({
 }
 
 /**
- * A plain note in the award toasts' style, with nothing earned: the same
- * card, rise, timer and fade, an icon medallion, a line, and one thing to do
- * (Rob, 2026-12-08: "no award, just acknowledgement that the chapter was
- * re-read ... put the review option in that popup"). Placed by the caller.
+ * A note in the award toasts' style, placed by the caller: the same card,
+ * rise, timer and fade, an icon medallion, a line, and things to do. Plain
+ * when nothing is earned (Rob, 2026-12-08: "no award, just acknowledgement
+ * that the chapter was re-read ... put the review option in that popup");
+ * with `earned`, a chapter award in the full award look, gilt seal and the
+ * era's sketch behind (Rob, 2026-12-10: "the pop up you get when you finish
+ * reading the chapter doesnt use the new award toast style").
  */
 export function NoteToast({
   icon,
   overline,
   title,
+  text,
   action,
+  actions = action ? [action] : [],
+  earned,
+  children,
   onGone,
 }: {
   icon: typeof Award;
-  overline: string;
+  overline: ReactNode;
   title: string;
+  text?: ReactNode;
   action?: { label: string; onClick: () => void };
+  actions?: { label: string; onClick: () => void }[];
+  /** An award just earned: the gilt seal and the era sketch. */
+  earned?: boolean;
+  /** More below the line, such as a key idea's card to collect. */
+  children?: ReactNode;
   onGone: () => void;
 }) {
   const t = useToast([], onGone);
+  const data = useJourneyData();
+  const here = useHereEra(data?.bookEras);
+  const [era] = useState(here);
   return (
     <section
-      aria-label={overline}
+      aria-label={typeof overline === "string" ? overline : title}
       {...t.hold}
       className={cn(
         CARD,
-        "pointer-events-auto relative flex w-full max-w-sm items-center gap-4 overflow-hidden pr-12 shadow-lift",
+        "pointer-events-auto relative w-full max-w-sm overflow-hidden pr-12 shadow-lift",
         TOAST_MOTION,
         t.shown ? "translate-y-0 opacity-100" : "translate-y-1.5 opacity-0",
       )}
     >
+      {earned && (
+        <EraSketch
+          era={era}
+          className="h-36 opacity-50 mask-b-from-30% dark:opacity-35"
+        />
+      )}
       <ToastTimer paused={t.paused} onDone={t.leave} />
-      <Medallion icon={icon} size={48} className="shrink-0" />
-      <span className="min-w-0">
-        <span className="block type-ui-overline text-ink-muted">
-          {overline}
-        </span>
-        <span className="mt-0.5 block font-reading text-lg leading-tight">
-          {title}
-        </span>
-        {action && (
-          <button
-            type="button"
-            onClick={() => {
-              action.onClick();
-              t.leave();
-            }}
-            className="mt-1.5 inline-block cursor-pointer font-ui text-sm underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-focus"
-          >
-            {action.label}
-          </button>
+      <div className="relative flex items-center gap-4">
+        {earned ? (
+          <span className="flex w-16 shrink-0 justify-center">
+            <MasterySeal shown={t.shown}>
+              <Medallion icon={icon} size={64} className="border-0" />
+            </MasterySeal>
+          </span>
+        ) : (
+          <Medallion icon={icon} size={48} className="shrink-0" />
         )}
-      </span>
+        <span className="min-w-0">
+          <span className="block type-ui-overline text-ink-muted">
+            {overline}
+          </span>
+          <span
+            className={cn(
+              "mt-0.5 block font-reading leading-tight",
+              earned ? "text-xl" : "text-lg",
+            )}
+          >
+            {title}
+          </span>
+          {text && (
+            <span className="mt-1 block font-ui text-sm text-ink-muted">
+              {text}
+            </span>
+          )}
+          {actions.length > 0 && (
+            <span className="mt-1.5 flex flex-wrap gap-x-4">
+              {actions.map((a) => (
+                <button
+                  key={a.label}
+                  type="button"
+                  onClick={() => {
+                    a.onClick();
+                    t.leave();
+                  }}
+                  className="inline-block min-h-6 cursor-pointer font-ui text-sm underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-focus"
+                >
+                  {a.label}
+                </button>
+              ))}
+            </span>
+          )}
+        </span>
+      </div>
+      {children && (
+        <div className="relative mt-3 border-t border-rule pt-3 font-ui">
+          {children}
+        </div>
+      )}
       <button
         type="button"
         onClick={t.leave}

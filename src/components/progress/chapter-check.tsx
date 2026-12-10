@@ -8,8 +8,6 @@
  */
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { Button } from "@/components/myrtle/button";
-import { CARD } from "@/lib/ui";
-import { cn } from "@/lib/cn";
 import { useProgress } from "@/lib/progress/hooks";
 import { latestRight, quizScore, readerMode } from "@/lib/progress/rules";
 import { OPEN_CHECK } from "@/lib/chapter-finish";
@@ -61,7 +59,7 @@ export function ChapterCheck({
 
   if (progress && readerMode(progress) === "scholar")
     return (
-      <div className="mt-10 border-t border-rule pt-8">
+      <div className="mt-6 border-t border-rule pt-6">
         <Quiz
           quiz={quiz}
           title={`Check ${title}`}
@@ -83,7 +81,8 @@ export function ChapterCheck({
     <section
       ref={box}
       aria-labelledby="chapter-check"
-      className={cn(CARD, "mt-4 scroll-mt-20 font-ui")}
+      // inside the chapter's end card (chapter-done.tsx), below a rule
+      className="mt-6 scroll-mt-20 border-t border-rule pt-6 font-ui"
     >
       <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <h2 id="chapter-check" className="type-headline-s">

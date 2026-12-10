@@ -42,6 +42,7 @@ import {
   quizView,
 } from "@/lib/content/site-content";
 import { ChapterCheck } from "@/components/progress/chapter-check";
+import { bookSketchSrc } from "@/components/myrtle/era-sketch";
 import { ChapterFinish } from "@/components/bible/chapter-finish";
 import { ChapterJump } from "@/components/bible/chapter-jump";
 import { chapterWords } from "@/lib/content/bible-chapter";
@@ -349,8 +350,10 @@ export default async function Page({
           chapters={book.chapters}
           mark={mark}
           arcs={arcs}
-        />
-        {quiz && <ChapterCheck quiz={quizView(quiz)} title={title} />}
+          sketch={bookSketchSrc(id)}
+        >
+          {quiz && <ChapterCheck quiz={quizView(quiz)} title={title} />}
+        </ChapterDone>
       </article>
       <ChapterNav osis={book.osis} chapter={chapter} />
     </ReaderShell>

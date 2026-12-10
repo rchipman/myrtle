@@ -49,6 +49,10 @@ export type ChapterDoneProps = {
    * then earned by the chapter questions and the book test (chapters.ts).
    */
   test?: ChapterQuizRef[];
+  /** The book's sketch, faint behind the card; gone with AI art off. */
+  sketch?: string;
+  /** The chapter's questions, in the same card (Rob, 2026-12-10: "lets combine these cards"). */
+  children?: ReactNode;
 };
 
 const plural = (n: number, one: string, many = `${one}s`) =>
@@ -64,7 +68,13 @@ const LINK =
  * when the whole book is read, the book's bookmark asks for a closing one.
  * Nothing shows until the browser's progress has loaded.
  */
-export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
+export function ChapterDone({
+  arcs = [],
+  test,
+  sketch,
+  children,
+  ...p
+}: ChapterDoneProps) {
   const progress = useProgress();
   const { book, chapter } = p;
   useEffect(() => markOpened(book, chapter), [book, chapter]);
@@ -104,7 +114,18 @@ export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
         </svg>
         <span className="h-px flex-1 bg-rule" />
       </div>
-      <div className={cn(CARD, "mt-8 font-ui")}>
+      {/* one card, over the book's sketch like the book test on its overview
+          page (Rob, 2026-12-10) */}
+      <div
+        className={cn(CARD, "relative isolate mt-8 overflow-hidden font-ui")}
+      >
+        {sketch && (
+          <div
+            aria-hidden
+            className="absolute inset-0 -z-10 bg-cover bg-[center_40%] opacity-45 mask-l-from-20% mask-l-to-75% max-md:mask-t-from-10% max-md:mask-l-from-0% dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
+            style={{ backgroundImage: `url(${sketch})` }}
+          />
+        )}
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-4">
           <div className="min-w-0">
             <p className="type-ui-overline text-ink-muted">
@@ -156,6 +177,7 @@ export function ChapterDone({ arcs = [], test, ...p }: ChapterDoneProps) {
             )}
           </ul>
         )}
+        {children}
       </div>
       {showArc && (
         <MarkCard
