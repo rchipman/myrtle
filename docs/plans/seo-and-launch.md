@@ -101,9 +101,10 @@ question in its first two sentences, plainly.
 
 ## Before launch: places to be
 
-- [ ] **Google Search Console and Bing Webmaster Tools.** Rob verifies the
-      domain, then we submit the sitemap. It's free, and it shows what
-      people searched to find us.
+- [x] **Google Search Console.** Domain verified 2026-12-10 by a DNS
+      CNAME on Vercel. Submit the sitemap once the site is live. It's free,
+      and it shows what people searched to find us.
+- [ ] **Bing Webmaster Tools.** Can import the site from Search Console.
 - [x] **Analytics.** Vercel Web Analytics on the free tier, on since
       2026-12-10: no cookies, no consent banner, page views and where
       visitors came from. The free tier caps monthly events and keeps a
