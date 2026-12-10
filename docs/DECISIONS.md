@@ -683,3 +683,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for 2 Samuel (96 scenes).
 - 2026-12-09: Scene summaries backfilled for Matthew (143 scenes).
 - 2026-12-09: Scene summaries backfilled for Mark (94 scenes).
+- 2026-12-09: Scene summaries backfilled for Luke (125 scenes).
