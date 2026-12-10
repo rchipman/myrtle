@@ -43,6 +43,7 @@ Already built, and in the MVP as it stands:
 
 - the Bible reader (BSB and KJV)
   - done 2026-12-10: the four chapters the LibriVox KJV reader skips (Exodus 22, 2 Chronicles 4 and 8, Job 14) get another public-domain LibriVox KJV reading, timed the same way, with a note on the chapter that a different reader reads it (Rob, 2026-12-10)
+  - to do: listeners pick their narrator book by book, with a default per book (Rob, 2026-12-10). Rob sets defaults and offered voices on /narrators; each picked reading is then timed, and the player gets a reader choice.
 - Then & Now
 - the journey, cards and reviews
 - reading settings
