@@ -32,13 +32,13 @@ export function IdeaNeighbour({
       href={href}
       rel={dir}
       className={cn(
-        "group flex min-h-28 items-stretch overflow-hidden rounded-xl border border-rule bg-surface-raised/70 transition-colors hover:border-ink-muted hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+        "group flex items-center gap-(--space-4) rounded-md border border-rule bg-surface-raised p-(--space-4) shadow-raised transition duration-200 hover:shadow-lift focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-safe:hover:-translate-y-0.5 motion-reduce:transition-none sm:p-(--space-5)",
         dir === "next" && "flex-row-reverse text-right",
       )}
     >
       <span
         aria-hidden
-        className="relative w-24 shrink-0 overflow-hidden bg-surface-sunken sm:w-32"
+        className="relative aspect-[4/5] w-16 shrink-0 self-start overflow-hidden rounded-sm border border-rule bg-surface-sunken sm:w-20"
       >
         {art && (
           <ArtSwap img={art}>
@@ -49,16 +49,16 @@ export function IdeaNeighbour({
                   src={pic.src}
                   alt=""
                   fill
-                  sizes="8rem"
+                  sizes="5rem"
                   style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
-                  className="object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none"
+                  className="object-cover"
                 />
               );
             }}
           </ArtSwap>
         )}
       </span>
-      <span className="flex min-w-0 flex-1 flex-col justify-center gap-1 px-4 py-3">
+      <span className="flex min-w-0 flex-1 flex-col justify-center gap-1">
         <span
           className={cn(
             "flex items-center gap-1.5 type-ui-overline text-ink-muted",
