@@ -696,3 +696,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-09: Scene summaries backfilled for Psalms 107-150 (52 scenes).
 - 2026-12-09: "Did you know?" notes on debated passages (src/lib/bible/text-notes.ts): a lightbulb superscript in the reader opens the note, and a quote that takes in a noted verse carries it beside its reference. Covers Mark 16:9-20, John 7:53-8:11, Luke 22:43-44, and in the KJV the 1 John 5:7-8 addition and the 16 verses most early copies lack.
 - 2026-12-09: /status tracks glossary names said in the narrator's voice (data/names/clips.json against entries with a pronunciation); rerun the clips when the timing finishes, then add the KJV narrator as a fallback.
+- 2026-12-09: Scene summaries backfilled for Joshua (85 scenes).
