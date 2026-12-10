@@ -5,8 +5,6 @@ import { Check } from "lucide-react";
 export const metadata: Metadata = {
   title: "Roadmap",
   description: "What Myrtle is working on, and what comes after.",
-  // a draft until Rob sets the first release's target and reads it through
-  robots: { index: false },
 };
 
 type Item = { what: string; more?: string; done?: boolean };
@@ -121,7 +119,7 @@ export default function RoadmapPage() {
           The first full release
         </h2>
         <p className="font-ui text-ink-muted">
-          {done} of {FIRST.length} done.
+          Target: early 2027. {done} of {FIRST.length} done.
         </p>
         <List items={FIRST} />
       </section>
@@ -135,7 +133,9 @@ export default function RoadmapPage() {
       </section>
 
       <p className="font-ui text-sm text-ink-muted">
-        Something you would like to see?{" "}
+        This page is a draft, like much of Myrtle: we would rather share it now
+        and hear from you. Something missing, or something you would like to see
+        first?{" "}
         <Link href="/report" className="underline underline-offset-2">
           Tell us
         </Link>

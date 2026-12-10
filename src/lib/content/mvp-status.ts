@@ -539,6 +539,31 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       detail: "Rob, 2026-12-10: extend the sweep beyond the reader copy",
     },
     {
+      id: "own-domain",
+      title: "Its own domain",
+      done: "Myrtle lives on its own domain, apart from Tiny Forest Labs, and the site's links and feedback address use it. First choice myrtlebible.org; the other options are in docs/plans/mvp.md.",
+      n: 0,
+      of: 1,
+      detail: "Rob, 2026-12-10: the domain is his to buy",
+    },
+    {
+      id: "keep-free",
+      title: "Keep Myrtle free page",
+      done: "A page asking for gifts, one-time or monthly, that says they pay for running Myrtle and building the roadmap, shows the monthly cost beside what came in, and says gifts are not tax-deductible. One gentle mention after finishing a book.",
+      n: 0,
+      of: 1,
+      detail:
+        "Rob, 2026-12-10: about $50 a month would cover hosting and Supabase",
+    },
+    {
+      id: "roadmap",
+      title: "Roadmap page",
+      done: "A public /roadmap: the first full release (target early 2027) and what comes after, with no other dates.",
+      n: 1,
+      of: 1,
+      detail: "Built 2026-12-10, marked draft",
+    },
+    {
       id: "kjv-speech",
       title: "KJV: words of God and Jesus in gold, LORD set right",
       done: "Reading the KJV, the words of God and of Jesus show in gold and LORD in small capitals as reliably as in the BSB. The KJV has no quotation marks, so the BSB's tagged dialogue can't be found by its marks; each tagged chapter needs its speech carried across to the KJV wording and checked, and the KJV's own red-letter words of Jesus imported.",
@@ -753,8 +778,9 @@ export const AUDIT: readonly {
 ];
 
 export const NEEDS_ROB = [
-  "Vercel project and DNS for myrtle.tinyforestlabs.com",
-  "Check the myrtle-feedback@tinyforestlabs.com mailbox exists",
+  "Pick and buy the domain (first choice myrtlebible.org), then the Vercel project and DNS",
+  "A feedback mailbox on the new domain",
+  "The donation account (Ko-fi or GitHub Sponsors)",
   "Spend: the quiz checker (about $110 for 3,600 questions) and art",
   "Whether entity paths (goal 3) mean what we took them to mean",
   "Card backs: the look of one deck's back (book scene and cast medallions), mocked up for you before the other 65. Cards not yet collected lie face down, collected ones face up, so progress shows at a glance",

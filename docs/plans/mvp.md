@@ -131,21 +131,42 @@ Research uses no more than 2 sub-agents at a time (Rob).
 - Culture and music (M6)
 - A history panel on My Journey: past reviews and quiz scores over time (Rob, 2026-12-08)
 
-## After the MVP: a roadmap page
+## Launch: its own name and domain, free, and a roadmap
 
-Rob, 2026-12-07: "when we finish the MVP lets plan to add a roadmap page where
-we can put the donation/ko-fi button that maps the things we cut from MVP"
+Rob, 2026-12-10: Myrtle stands apart from Tiny Forest Labs, free, "i want
+people to use it and get enjoyment or spiritual growth from it". His name
+is a byline on How we built this, nothing more. Drafts ship marked draft,
+with feedback asked for, since Rob can't review everything.
 
-Once the MVP is done, a public /roadmap page lists what comes next: the
-list above, plus Worlds in Beyond (docs/plans/worlds.md). Each item has a
-line or two on what it is and why it waits. The page carries the Ko-fi
-(donation) button, so support is tied to what it pays for. The button's
-account is Rob's to set up. The page states no dates or prices.
+- **Domain.** Unregistered on 2026-12-10 (public RDAP lookup): myrtlebible.org
+  (first choice), myrtlebible.com (to point at it), myrtlebible.app,
+  readmyrtle.org, readmyrtle.com, readmyrtle.app, getmyrtle.org,
+  getmyrtle.app, meetmyrtle.org, themyrtle.org, myrtlereader.com. Taken:
+  myrtle.com, myrtle.org, myrtle.app, myrtleapp.com, myrtletree.org. Not
+  confirmed either way (the lookup may not cover the ending): myrtle.bible
+  (has its own registration rules), myrtle.faith, myrtle.study. Buying it is
+  Rob's. Then: the site's links to myrtle.tinyforestlabs.com (book-art.ts,
+  era-door.ts) and the feedback address (feedback.ts) move to it.
+- **Roadmap page.** Built 2026-12-10 at /roadmap, marked draft: the first full
+  release (target early 2027, the only date) and, after it, accounts and
+  sync, home-screen install, iPhone and Android apps, ratings, accessibility
+  and reading together, with no dates (Rob: "lets leave timing out of it
+  other than MVP"). Keep its first list in step with this plan.
+- **Keep Myrtle free page.** Donations (Ko-fi or GitHub Sponsors, one-time and
+  monthly) that say plainly they pay for running Myrtle and building the
+  roadmap, and nothing else: no promise to give a surplus away (Rob: "then we
+  become a charity, im not sure i want that pressure"). What Myrtle costs
+  each month beside what came in. Gifts to a person are not tax-deductible;
+  the page says so. Rob hopes for about $50 a month: Vercel Pro (a donation
+  link likely means leaving the non-commercial Hobby plan) and Supabase Pro.
+  One gentle mention at a good moment, such as finishing a book; no banners.
+  The account is Rob's to set up.
 
 ## Needs Rob
 
-- The Vercel project and DNS for myrtle.tinyforestlabs.com.
-- Check that the mailbox myrtle-feedback@tinyforestlabs.com exists.
+- Pick and buy the domain (options above), then the Vercel project and DNS.
+- A feedback mailbox on the new domain.
+- The donation account (Ko-fi or GitHub Sponsors).
 - Spend: the quiz checker, now about 3 cents a question, so about $110 for
   3,600 questions, and art.
 - Whether item 3 means what I took it to mean.
