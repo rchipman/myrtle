@@ -2064,6 +2064,25 @@ html[data-ai-art="off"] .atlas-sketches {
 ::highlight(read-verse) {
   background-color: color-mix(in oklab, var(--surface-sunken) 70%, transparent);
 }
+/* The same washes as boxes behind the text, where the browser would not
+   paint the highlights (Apple's engine; read-along.tsx, litBoxes). */
+.read-lit-host {
+  position: relative;
+  isolation: isolate;
+}
+.read-lit {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+.read-lit-read-word {
+  z-index: -1;
+  background-color: color-mix(in oklab, var(--speech) 30%, transparent);
+}
+.read-lit-read-verse {
+  z-index: -2;
+  background-color: color-mix(in oklab, var(--surface-sunken) 70%, transparent);
+}
 /* Every panel row carries the same inset, pulled out into the panel's own
  * padding, so the bar never touches the words and nothing shifts when a
  * row lights (Rob, 2026-12-07: "the border is crowding the words"). */
@@ -2320,6 +2339,16 @@ html[data-ai-art="off"] .atlas-sketches {
  * than on the Atlas (components/bible/reading-scene.tsx). */
 .read-weather {
   opacity: 0.45;
+}
+/* phones: the panel is a sheet from the foot, and the scene sits on top of
+ * it (--sheet-h, reader-shell.tsx) */
+@media (max-width: 63.99rem) {
+  [data-panel] .read-scene-box {
+    bottom: var(--sheet-h, 0px);
+    transition:
+      bottom 0.28s cubic-bezier(0.2, 0.8, 0.2, 1),
+      opacity 0.7s;
+  }
 }
 /* with the panel open, the scene spans the reading, not the panel too
  * (reader-shell.tsx) */

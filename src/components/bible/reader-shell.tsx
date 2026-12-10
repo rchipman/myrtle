@@ -104,6 +104,7 @@ export function ReaderShell({
   const heading = useRef<HTMLHeadingElement>(null);
   const opener = useRef<HTMLElement | null>(null);
   const aside = useRef<HTMLDivElement>(null);
+  const sheetBox = useRef<HTMLElement>(null);
   const entryBox = useRef<HTMLDivElement>(null);
   const [entry, setEntry] = useState<PanelEntry | null>(null);
   const [map, setMap] = useState<{ focus: string | null } | null>(null);
@@ -113,6 +114,24 @@ export function ReaderShell({
   const [tools, setTools] = useState<ReactNode>(null);
   /** The reader closed the map: the read-along doesn't open it again. */
   const shut = useRef(false);
+
+  // Phones: the sheet's height as --sheet-h, so the scene sits on top of it
+  // and the read-along's typewriter line centres in the screen still showing
+  // (Rob, 2026-12-10).
+  useEffect(() => {
+    const box = sheetBox.current;
+    if (!open || wide || !box) return;
+    const root = document.documentElement;
+    const mark = () =>
+      root.style.setProperty("--sheet-h", `${box.offsetHeight}px`);
+    mark();
+    const watch = new ResizeObserver(mark);
+    watch.observe(box);
+    return () => {
+      watch.disconnect();
+      root.style.removeProperty("--sheet-h");
+    };
+  }, [open, wide]);
 
   /** Set while the panel opens on an entry: the entry takes the focus. */
   const quiet = useRef(false);
@@ -222,6 +241,7 @@ export function ReaderShell({
         />
       )}
       <aside
+        ref={sheetBox}
         id={id}
         aria-labelledby={`${id}-title`}
         hidden={!open}

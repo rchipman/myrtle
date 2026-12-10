@@ -75,6 +75,39 @@ const PANEL_KEY = "myrtle:read-panel";
 const TUNE_MS = 7000;
 /** The piece last named, across chapters. */
 let namedTune: string | undefined;
+/**
+ * The Highlight API paints the word being read in Safari, but not in Chrome
+ * on iOS (Rob, 2026-12-10), whose web view may leave it out; there, and
+ * wherever the API is missing, the washes are boxes drawn behind the text
+ * instead, measured from the same range.
+ */
+function paintsBoxes() {
+  return (
+    !("highlights" in CSS) || /CriOS|FxiOS|EdgiOS/.test(navigator.userAgent)
+  );
+}
+
+function litBoxes(name: string, range?: Range) {
+  for (const old of document.querySelectorAll(`[data-lit="${name}"]`))
+    old.remove();
+  const host = range?.startContainer.parentElement?.closest(".read-scripture");
+  if (!range || !(host instanceof HTMLElement)) return;
+  host.classList.add("read-lit-host");
+  const at = host.getBoundingClientRect();
+  for (const r of range.getClientRects()) {
+    if (!r.width) continue;
+    const box = document.createElement("span");
+    box.dataset.lit = name;
+    box.setAttribute("aria-hidden", "true");
+    box.className = `read-lit read-lit-${name}`;
+    box.style.left = `${r.left - at.left + host.scrollLeft}px`;
+    box.style.top = `${r.top - at.top + host.scrollTop}px`;
+    box.style.width = `${r.width}px`;
+    box.style.height = `${r.height}px`;
+    host.append(box);
+  }
+}
+
 /** Text inside a verse that is not the verse's words. */
 const NOT_TEXT =
   'sup, svg, [popover], [aria-hidden="true"], [role="tooltip"], .sr-only';
@@ -466,7 +499,7 @@ export function ReadAlong({
   const handsOff = useRef(0);
 
   const lit = (name: string, range?: Range) => {
-    if (!("highlights" in CSS)) return;
+    if (paintsBoxes()) return litBoxes(name, range);
     if (range) CSS.highlights.set(name, new Highlight(range));
     else CSS.highlights.delete(name);
   };
@@ -591,19 +624,27 @@ export function ReadAlong({
       const smooth = matchMedia("(prefers-reduced-motion: reduce)").matches
         ? "auto"
         : "smooth";
+      // a phone's open panel covers the foot of the screen: work in what's left
+      const sheet =
+        parseFloat(
+          getComputedStyle(document.documentElement).getPropertyValue(
+            "--sheet-h",
+          ),
+        ) || 0;
+      const seen = window.innerHeight - sheet;
       // typewriter: each new line glides to the same height on the screen
       if (focus.current && moved)
         window.scrollTo({
-          top: line - window.innerHeight * 0.4,
+          top: line - seen * 0.4,
           behavior: smooth,
         });
       // otherwise only when the line nears an edge
       else if (
         !focus.current &&
-        (r.top < 120 || r.bottom > window.innerHeight - 200)
+        (r.top < 120 || r.bottom > seen - (sheet ? 40 : 200))
       )
         window.scrollBy({
-          top: r.top - window.innerHeight * 0.3,
+          top: r.top - seen * 0.3,
           behavior: smooth,
         });
     }
