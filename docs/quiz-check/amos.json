@@ -1,0 +1,969 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "amos",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 63,
+    "needsFix": 11,
+    "small": 0,
+    "pass": 52
+  },
+  "questions": [
+    {
+      "quiz": "amos-chapter-1",
+      "question": "q1",
+      "file": "content/books/amos/chapters/amos-chapter-1.json",
+      "ref": "Amos 1:2",
+      "contentHash": "27f124ba2056018e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-1",
+      "question": "q2",
+      "file": "content/books/amos/chapters/amos-chapter-1.json",
+      "ref": "Amos 1:5",
+      "contentHash": "ec6ecb83ea523488",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-1",
+      "question": "q3",
+      "file": "content/books/amos/chapters/amos-chapter-1.json",
+      "ref": "Amos 1:9",
+      "contentHash": "a1009bf2d8c0bd70",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-2",
+      "question": "q1",
+      "file": "content/books/amos/chapters/amos-chapter-2.json",
+      "ref": "Amos 2:1",
+      "contentHash": "e5d7babd5408d473",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-2",
+      "question": "q2",
+      "file": "content/books/amos/chapters/amos-chapter-2.json",
+      "ref": "Amos 2:4",
+      "contentHash": "e11975908eaf3064",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-2",
+      "question": "q3",
+      "file": "content/books/amos/chapters/amos-chapter-2.json",
+      "ref": "Amos 2:9",
+      "contentHash": "0276e93d0da97224",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-3",
+      "question": "q1",
+      "file": "content/books/amos/chapters/amos-chapter-3.json",
+      "ref": "Amos 3:3",
+      "contentHash": "8f7bc29f9d6c7e41",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-3",
+      "question": "q2",
+      "file": "content/books/amos/chapters/amos-chapter-3.json",
+      "ref": "Amos 3:7",
+      "contentHash": "ff2db19ee2926b6b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-3",
+      "question": "q3",
+      "file": "content/books/amos/chapters/amos-chapter-3.json",
+      "ref": "Amos 3:15",
+      "contentHash": "94b978b9e23ae167",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-4",
+      "question": "q1",
+      "file": "content/books/amos/chapters/amos-chapter-4.json",
+      "ref": "Amos 4:4",
+      "contentHash": "de582854cc930a63",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-4",
+      "question": "q2",
+      "file": "content/books/amos/chapters/amos-chapter-4.json",
+      "ref": "Amos 4:9",
+      "contentHash": "fe14b61a4de0e8ed",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-4",
+      "question": "q3",
+      "file": "content/books/amos/chapters/amos-chapter-4.json",
+      "ref": "Amos 4:11",
+      "contentHash": "973f67a63a273f69",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-5",
+      "question": "q1",
+      "file": "content/books/amos/chapters/amos-chapter-5.json",
+      "ref": "Amos 5:8",
+      "contentHash": "ad718f84e66fde7f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-5",
+      "question": "q2",
+      "file": "content/books/amos/chapters/amos-chapter-5.json",
+      "ref": "Amos 5:15",
+      "contentHash": "1d013d96020b2095",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-5",
+      "question": "q3",
+      "file": "content/books/amos/chapters/amos-chapter-5.json",
+      "ref": "Amos 5:19",
+      "contentHash": "14f2866d18c05f59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-6",
+      "question": "q1",
+      "file": "content/books/amos/chapters/amos-chapter-6.json",
+      "ref": "Amos 6:2",
+      "contentHash": "c6001bc2167f283f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-6",
+      "question": "q2",
+      "file": "content/books/amos/chapters/amos-chapter-6.json",
+      "ref": "Amos 6:6",
+      "contentHash": "874259ab90e438aa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-6",
+      "question": "q3",
+      "file": "content/books/amos/chapters/amos-chapter-6.json",
+      "ref": "Amos 6:14",
+      "contentHash": "85a8a78f6ccdd10d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-7",
+      "question": "q1",
+      "file": "content/books/amos/chapters/amos-chapter-7.json",
+      "ref": "Amos 7:9",
+      "contentHash": "a008267d4dd53a8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-7",
+      "question": "q2",
+      "file": "content/books/amos/chapters/amos-chapter-7.json",
+      "ref": "Amos 7:10",
+      "contentHash": "d5f58381a597a20a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-7",
+      "question": "q3",
+      "file": "content/books/amos/chapters/amos-chapter-7.json",
+      "ref": "Amos 7:17",
+      "contentHash": "705fd9d933009edd",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "7:17 says 'your land' but never names the addressee; that it is Amaziah is only clear from 7:16.",
+        "suggestedFix": "ref: \"Amos 7:16-17\""
+      }
+    },
+    {
+      "quiz": "amos-chapter-8",
+      "question": "q1",
+      "file": "content/books/amos/chapters/amos-chapter-8.json",
+      "ref": "Amos 8:3",
+      "contentHash": "96a85129c7a15ef9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-8",
+      "question": "q2",
+      "file": "content/books/amos/chapters/amos-chapter-8.json",
+      "ref": "Amos 8:10",
+      "contentHash": "bf8ccb6fc6b2b65b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-8",
+      "question": "q3",
+      "file": "content/books/amos/chapters/amos-chapter-8.json",
+      "ref": "Amos 8:12",
+      "contentHash": "1ffc09ae04813b8d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-9",
+      "question": "q1",
+      "file": "content/books/amos/chapters/amos-chapter-9.json",
+      "ref": "Amos 9:3",
+      "contentHash": "5d84496d48bb88f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-9",
+      "question": "q2",
+      "file": "content/books/amos/chapters/amos-chapter-9.json",
+      "ref": "Amos 9:7",
+      "contentHash": "e9b858d984d0fbf7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "amos-chapter-9",
+      "question": "q3",
+      "file": "content/books/amos/chapters/amos-chapter-9.json",
+      "ref": "Amos 9:13",
+      "contentHash": "9754f12cf49773b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-basket-of-summer-fruit-quiz",
+      "question": "q1",
+      "file": "content/books/amos/quizzes/a-basket-of-summer-fruit-quiz.json",
+      "ref": "Amos 8:1",
+      "contentHash": "32ad1ddbe8a91cbe",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "8:1 gives the basket vision but nothing in it makes it the 'fourth' vision; the count needs 7:1-9.",
+        "suggestedFix": "Prompt: 'What did the Lord GOD show Amos in Amos 8:1?' (or ref: \"Amos 7:1; 7:4; 7:7; 8:1\")"
+      }
+    },
+    {
+      "quiz": "a-basket-of-summer-fruit-quiz",
+      "question": "q2",
+      "file": "content/books/amos/quizzes/a-basket-of-summer-fruit-quiz.json",
+      "ref": "Amos 8:2",
+      "contentHash": "7917d628821061cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-basket-of-summer-fruit-quiz",
+      "question": "q3",
+      "file": "content/books/amos/quizzes/a-basket-of-summer-fruit-quiz.json",
+      "ref": "Amos 8:5",
+      "contentHash": "62afc174b66154d4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-basket-of-summer-fruit-quiz",
+      "question": "q4",
+      "file": "content/books/amos/quizzes/a-basket-of-summer-fruit-quiz.json",
+      "ref": "Amos 8:11",
+      "contentHash": "043df401deeb345a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "at-ease-in-zion-quiz",
+      "question": "q1",
+      "file": "content/books/amos/quizzes/at-ease-in-zion-quiz.json",
+      "ref": "Amos 6:1",
+      "contentHash": "ebe0b6d58f291d63",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "at-ease-in-zion-quiz",
+      "question": "q2",
+      "file": "content/books/amos/quizzes/at-ease-in-zion-quiz.json",
+      "ref": "Amos 6:4",
+      "contentHash": "3e2c220738eff4ba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "at-ease-in-zion-quiz",
+      "question": "q3",
+      "file": "content/books/amos/quizzes/at-ease-in-zion-quiz.json",
+      "ref": "Amos 6:6",
+      "contentHash": "7a0cb7308271a200",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "at-ease-in-zion-quiz",
+      "question": "q4",
+      "file": "content/books/amos/quizzes/at-ease-in-zion-quiz.json",
+      "ref": "Amos 6:12",
+      "contentHash": "f97157aac79ae563",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "for-three-transgressions-quiz",
+      "question": "q1",
+      "file": "content/books/amos/quizzes/for-three-transgressions-quiz.json",
+      "ref": "Amos 1:1",
+      "contentHash": "d6ce97f60a37a38b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "for-three-transgressions-quiz",
+      "question": "q2",
+      "file": "content/books/amos/quizzes/for-three-transgressions-quiz.json",
+      "ref": "Amos 1:3",
+      "contentHash": "1525d545a50b4ce0",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:3 shows only the Damascus oracle, so 'each oracle' is not established; it also opens with 'This is what the LORD says', not the marked phrase.",
+        "suggestedFix": "ref: \"Amos 1:3; 1:6; 1:9; 2:1\"; prompt: 'What charge formula is repeated in each oracle against the nations?'"
+      }
+    },
+    {
+      "quiz": "for-three-transgressions-quiz",
+      "question": "q3",
+      "file": "content/books/amos/quizzes/for-three-transgressions-quiz.json",
+      "ref": "Amos 2:6",
+      "contentHash": "3ff0807ecf875f30",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "for-three-transgressions-quiz",
+      "question": "q4",
+      "file": "content/books/amos/quizzes/for-three-transgressions-quiz.json",
+      "ref": "Amos 2:12",
+      "contentHash": "a993b3fb96f4c2b9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "i-am-not-a-prophet-quiz",
+      "question": "q1",
+      "file": "content/books/amos/quizzes/i-am-not-a-prophet-quiz.json",
+      "ref": "Amos 7:10",
+      "contentHash": "5d53fbc04c23dcbb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "i-am-not-a-prophet-quiz",
+      "question": "q2",
+      "file": "content/books/amos/quizzes/i-am-not-a-prophet-quiz.json",
+      "ref": "Amos 7:12",
+      "contentHash": "17d1e68b26cd2dbf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "i-am-not-a-prophet-quiz",
+      "question": "q3",
+      "file": "content/books/amos/quizzes/i-am-not-a-prophet-quiz.json",
+      "ref": "Amos 7:13",
+      "contentHash": "c8b487fb15a8d11f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "i-am-not-a-prophet-quiz",
+      "question": "q4",
+      "file": "content/books/amos/quizzes/i-am-not-a-prophet-quiz.json",
+      "ref": "Amos 7:14",
+      "contentHash": "14f2d39817cdafc0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-justice-roll-down-quiz",
+      "question": "q1",
+      "file": "content/books/amos/quizzes/let-justice-roll-down-quiz.json",
+      "ref": "Amos 5:4",
+      "contentHash": "7e29d16de6ed14cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-justice-roll-down-quiz",
+      "question": "q2",
+      "file": "content/books/amos/quizzes/let-justice-roll-down-quiz.json",
+      "ref": "Amos 5:18",
+      "contentHash": "e428dc3933994ae5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-justice-roll-down-quiz",
+      "question": "q3",
+      "file": "content/books/amos/quizzes/let-justice-roll-down-quiz.json",
+      "ref": "Amos 5:24",
+      "contentHash": "69269189f146b763",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-justice-roll-down-quiz",
+      "question": "q4",
+      "file": "content/books/amos/quizzes/let-justice-roll-down-quiz.json",
+      "ref": "Amos 5:24",
+      "contentHash": "baff51c4de9b5fa3",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "5:24 says nothing about Martin Luther King Jr. or 1963; the passage cannot back that historical claim.",
+        "suggestedFix": "Rewrite prompt as 'Which line from Amos 5:24 is often quoted in calls for justice?' or drop the question."
+      }
+    },
+    {
+      "quiz": "prepare-to-meet-your-god-quiz",
+      "question": "q1",
+      "file": "content/books/amos/quizzes/prepare-to-meet-your-god-quiz.json",
+      "ref": "Amos 3:2",
+      "contentHash": "b68540cbe791b1f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "prepare-to-meet-your-god-quiz",
+      "question": "q2",
+      "file": "content/books/amos/quizzes/prepare-to-meet-your-god-quiz.json",
+      "ref": "Amos 3:8",
+      "contentHash": "64aeea37cfb84f2c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "prepare-to-meet-your-god-quiz",
+      "question": "q3",
+      "file": "content/books/amos/quizzes/prepare-to-meet-your-god-quiz.json",
+      "ref": "Amos 4:1",
+      "contentHash": "d9c037cd7515c3da",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "prepare-to-meet-your-god-quiz",
+      "question": "q4",
+      "file": "content/books/amos/quizzes/prepare-to-meet-your-god-quiz.json",
+      "ref": "Amos 4:6",
+      "contentHash": "367bebfe8f1af0c7",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:6 shows the line once; that it repeats after each disaster needs 4:8-11.",
+        "suggestedFix": "ref: \"Amos 4:6-11\""
+      }
+    },
+    {
+      "quiz": "the-fallen-tent-of-david-quiz",
+      "question": "q1",
+      "file": "content/books/amos/quizzes/the-fallen-tent-of-david-quiz.json",
+      "ref": "Amos 9:11",
+      "contentHash": "a723b7f17c1eb04e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-fallen-tent-of-david-quiz",
+      "question": "q2",
+      "file": "content/books/amos/quizzes/the-fallen-tent-of-david-quiz.json",
+      "ref": "Amos 9:13",
+      "contentHash": "35cb872369ff9aa6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-fallen-tent-of-david-quiz",
+      "question": "q3",
+      "file": "content/books/amos/quizzes/the-fallen-tent-of-david-quiz.json",
+      "ref": "Amos 9:15",
+      "contentHash": "e025099eff96c4f7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-fallen-tent-of-david-quiz",
+      "question": "q4",
+      "file": "content/books/amos/quizzes/the-fallen-tent-of-david-quiz.json",
+      "ref": "Acts 15:13",
+      "contentHash": "04fdada6042e4aaa",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Acts 15:13 names James speaking but mentions no council in Jerusalem and no quotation of Amos.",
+        "suggestedFix": "ref: \"Acts 15:13-17\""
+      }
+    },
+    {
+      "quiz": "the-plumb-line-quiz",
+      "question": "q1",
+      "file": "content/books/amos/quizzes/the-plumb-line-quiz.json",
+      "ref": "Amos 7:1",
+      "contentHash": "083aa068a9a0fc69",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "7:1 gives the locust vision but does not establish it is the 'first' vision. Minor; the answer is otherwise clear.",
+        "suggestedFix": "Prompt: 'What did the Lord GOD show Amos in Amos 7:1?'"
+      }
+    },
+    {
+      "quiz": "the-plumb-line-quiz",
+      "question": "q2",
+      "file": "content/books/amos/quizzes/the-plumb-line-quiz.json",
+      "ref": "Amos 7:2",
+      "contentHash": "05dd85378009c568",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-plumb-line-quiz",
+      "question": "q3",
+      "file": "content/books/amos/quizzes/the-plumb-line-quiz.json",
+      "ref": "Amos 7:4",
+      "contentHash": "3f097913320afa89",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "7:4 gives the fire vision but nothing in it makes it the 'second' vision.",
+        "suggestedFix": "ref: \"Amos 7:1; 7:4\" (or prompt: 'What did the Lord GOD show Amos in Amos 7:4?')"
+      }
+    },
+    {
+      "quiz": "the-plumb-line-quiz",
+      "question": "q4",
+      "file": "content/books/amos/quizzes/the-plumb-line-quiz.json",
+      "ref": "Amos 7:7",
+      "contentHash": "7c2c25f4d5203048",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "7:7 gives the plumb line vision but does not establish it is the 'third' vision.",
+        "suggestedFix": "ref: \"Amos 7:1; 7:4; 7:7\" (or prompt: 'What was in the Lord's hand in Amos 7:7?')"
+      }
+    },
+    {
+      "quiz": "two-years-before-the-earthquake-quiz",
+      "question": "q1",
+      "file": "content/books/amos/quizzes/two-years-before-the-earthquake-quiz.json",
+      "ref": "Amos 9:1",
+      "contentHash": "2d15167582e9ffaa",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "9:1 shows the Lord beside the altar but does not make this the 'fifth' vision.",
+        "suggestedFix": "Prompt: 'Where did Amos see the Lord standing in Amos 9:1?'"
+      }
+    },
+    {
+      "quiz": "two-years-before-the-earthquake-quiz",
+      "question": "q2",
+      "file": "content/books/amos/quizzes/two-years-before-the-earthquake-quiz.json",
+      "ref": "Amos 1:1",
+      "contentHash": "7a0c2beab758334e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "two-years-before-the-earthquake-quiz",
+      "question": "q3",
+      "file": "content/books/amos/quizzes/two-years-before-the-earthquake-quiz.json",
+      "ref": "Zech 14:5",
+      "contentHash": "dd91ddcc24f7c915",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Zech 14:5 recalls the earthquake in Uzziah's days but never names Zechariah as the prophet speaking.",
+        "suggestedFix": "ref: \"Zech 1:1; 14:5\""
+      }
+    },
+    {
+      "quiz": "two-years-before-the-earthquake-quiz",
+      "question": "q4",
+      "file": "content/books/amos/quizzes/two-years-before-the-earthquake-quiz.json",
+      "ref": "Amos 9:9",
+      "contentHash": "229f4ca1fc77a42b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    }
+  ]
+}

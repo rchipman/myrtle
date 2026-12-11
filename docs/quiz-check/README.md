@@ -5,7 +5,7 @@ Findings are advice only. Nothing here edits a quiz or approves a question; deci
 
 Each book has a `.md` for reading and a `.json` with one entry per question (verdict fields as in quiz-llm.ts, plus `status`: fix, small or pass, and the question's `contentHash`).
 
-Progress: 29 of 66 books, 4209 of 6410 questions. So far 227 need a fix and 66 are small.
+Progress: 30 of 66 books, 4272 of 6410 questions. So far 238 need a fix and 66 are small.
 
 | Book | Status | Questions | Need a fix | Small |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ Progress: 29 of 66 books, 4209 of 6410 questions. So far 227 need a fix and 66 a
 | [daniel](daniel.md) | done | 88 | 2 | 2 |
 | [hosea](hosea.md) | done | 81 | 2 | 1 |
 | [joel](joel.md) | done | 41 | 1 | 2 |
-| amos | not started | 63 | | |
+| [amos](amos.md) | done | 63 | 11 | 0 |
 | obadiah | not started | 22 | | |
 | jonah | not started | 32 | | |
 | micah | not started | 53 | | |
