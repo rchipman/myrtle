@@ -20,10 +20,7 @@ function Passage({ blocks }: { blocks: PassageBlock[] }) {
     <div className="space-y-3">
       {blocks.map((b, i) =>
         b.type === "heading" ? (
-          <h4
-            key={i}
-            className="pt-2 font-sans text-xs font-semibold tracking-[0.12em] text-ink-muted uppercase"
-          >
+          <h4 key={i} className="pt-2 type-passage-heading text-ink-muted">
             {b.text}
           </h4>
         ) : (

@@ -70,7 +70,7 @@ export function BookJump({
             {parts.map((part) => (
               <section key={part.title} className="mb-1 last:mb-0">
                 {parts.length > 1 && (
-                  <h3 className="px-2 pt-2 pb-1 type-ui-caption tracking-[0.12em] text-ink-muted uppercase">
+                  <h3 className="px-2 pt-2 pb-1 type-ui-heading text-ink">
                     {part.title}
                   </h3>
                 )}

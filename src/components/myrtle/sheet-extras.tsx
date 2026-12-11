@@ -58,11 +58,16 @@ export function SheetCallout({
   const Icon = ICON[kind];
   return (
     <aside className="my-5 rounded-md border-l-4 border-gilt bg-surface-sunken px-4 py-3">
-      <p className="flex items-center gap-1.5 font-sans text-xs font-semibold tracking-[0.12em] text-ink-muted uppercase">
-        <Icon aria-hidden className="size-3.5" />
-        {CALLOUT_TITLE[kind]}
+      <p className="flex items-start gap-2 font-read text-read-0 leading-read">
+        <Icon
+          aria-hidden
+          className="mt-[0.35em] size-4 shrink-0 text-ink-muted"
+        />
+        <span className="min-w-0 flex-1">
+          <span className="sr-only">{CALLOUT_TITLE[kind]}: </span>
+          {children}
+        </span>
       </p>
-      <p className="mt-1.5 font-read text-read-0 leading-read">{children}</p>
     </aside>
   );
 }

@@ -151,7 +151,7 @@ export function DidYouKnowCard({
 
   const head = (overline: React.ReactNode) => (
     <div className="flex items-center justify-between gap-(--space-2)">
-      <p className="flex items-center gap-(--space-1) type-ui-overline text-ink-muted">
+      <p className="flex items-center gap-(--space-1) type-kicker text-ink-muted">
         {overline}
       </p>
       {order.length > 1 && (

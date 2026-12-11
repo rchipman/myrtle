@@ -47,9 +47,7 @@ export function SheetRail({
   return (
     <div className="sticky top-24 max-h-[calc(100vh-7rem)] space-y-8 overflow-y-auto pb-4">
       <nav aria-label="On this sheet">
-        <p className="mb-2 font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase">
-          On this sheet
-        </p>
+        <p className="mb-2 type-ui-heading text-ink">On this sheet</p>
         <ol className="border-l border-rule font-sans text-sm">
           {toc.map((t) => (
             <li key={t.id}>
@@ -71,9 +69,7 @@ export function SheetRail({
       </nav>
       {related.map((g) => (
         <section key={g.title} aria-label={g.title}>
-          <p className="mb-2 font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase">
-            {g.title}
-          </p>
+          <p className="mb-2 type-ui-heading text-ink">{g.title}</p>
           <ul className="space-y-1.5 font-sans text-sm">
             {g.items.map((x) => (
               <li key={x.href}>

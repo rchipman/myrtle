@@ -41,7 +41,7 @@ const SHOWN = 12;
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="mt-6 first:mt-0">
-      <h3 className="type-ui-overline text-ink-muted">{title}</h3>
+      <h3 className="type-ui-heading text-ink">{title}</h3>
       <div className="mt-2">{children}</div>
     </section>
   );

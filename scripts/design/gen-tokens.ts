@@ -7,7 +7,8 @@
  *     max-w-container-max, font-reading …
  *   - spacing as --space-1…9 (use p-(--space-5), gap-(--space-6) …)
  *   - one utility per type style: type-headline-xl, type-lead, type-ui-label …
- *     (family, rem size, unitless leading, weight, style, tracking, case)
+ *     (family, rem size, unitless leading, weight, style, tracking, case,
+ *     small caps)
  *
  *   npm run tokens          write the file
  *   npm run tokens:check    fail if the file is out of date (CI)
@@ -29,6 +30,7 @@ const TypeStyle = z.object({
   fontStyle: z.string().optional(),
   letterSpacing: z.string().optional(),
   textTransform: z.string().optional(),
+  fontVariantCaps: z.string().optional(),
 });
 const Tokens = z.object({
   color: z.object({
@@ -126,6 +128,8 @@ export function generate(json: unknown): string {
       out.push(`  font-style: ${s.fontStyle ?? "normal"};`);
       if (s.letterSpacing) out.push(`  letter-spacing: ${s.letterSpacing};`);
       if (s.textTransform) out.push(`  text-transform: ${s.textTransform};`);
+      if (s.fontVariantCaps)
+        out.push(`  font-variant-caps: ${s.fontVariantCaps};`);
       out.push("}");
     }
   return out.join("\n") + "\n";

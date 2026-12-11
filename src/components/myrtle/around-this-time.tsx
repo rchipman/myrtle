@@ -21,33 +21,33 @@ export function AroundThisTime({
   const e = events[at % events.length];
   if (!e) return null;
   return (
-    <span className="mt-3 block border-t border-rule pt-3">
-      <span className="flex items-center justify-between gap-2">
-        <span className="flex items-center gap-1.5 text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-          <Globe2 aria-hidden className="size-3.5" strokeWidth={1.75} />
-          Around the same time
-        </span>
-        {events.length > 1 && (
-          <button
-            type="button"
-            tabIndex={preview ? -1 : undefined}
-            onClick={() => setAt(at + 1)}
-            className="-my-2 inline-flex min-h-9 items-center rounded-pill px-2 text-xs text-ink-muted underline decoration-rule underline-offset-2 hover:text-ink hover:decoration-ink"
-          >
-            Another
-            <span className="sr-only"> event from around this time</span>
-          </button>
-        )}
-      </span>
-      <span aria-live="polite" className="block">
-        <span className="mt-1 block text-xs text-ink-muted">
-          {e.when} · {e.region}
-        </span>
-        <span className="mt-0.5 block font-reading text-base leading-snug font-medium text-ink">
+    <span className="mt-3 flex items-start gap-1.5 border-t border-rule pt-3">
+      <Globe2
+        aria-hidden
+        className="mt-0.5 size-4 shrink-0 text-ink-muted"
+        strokeWidth={1.75}
+      />
+      <span className="sr-only">Around the same time: </span>
+      <span aria-live="polite" className="block min-w-0 flex-1">
+        <span className="block font-reading text-base leading-snug font-medium text-ink">
           {e.title}
+        </span>
+        <span className="mt-0.5 block text-xs text-ink-muted">
+          {e.when} · {e.region}
         </span>
         <span className="mt-1 block leading-snug text-ink-muted">{e.text}</span>
       </span>
+      {events.length > 1 && (
+        <button
+          type="button"
+          tabIndex={preview ? -1 : undefined}
+          onClick={() => setAt(at + 1)}
+          className="-my-2 inline-flex min-h-9 items-center rounded-pill px-2 text-xs text-ink-muted underline decoration-rule underline-offset-2 hover:text-ink hover:decoration-ink"
+        >
+          Another
+          <span className="sr-only"> event from around this time</span>
+        </button>
+      )}
     </span>
   );
 }

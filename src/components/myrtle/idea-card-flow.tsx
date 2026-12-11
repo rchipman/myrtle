@@ -349,9 +349,7 @@ function QuestionPage({
     <div ref={root} className="mx-auto max-w-[36rem] pt-2">
       <div className="flex items-start gap-4">
         <div className="min-w-0 flex-1">
-          <p className="type-ui-overline text-ink-muted">
-            Check your understanding
-          </p>
+          <p className="type-kicker text-ink-muted">Check your understanding</p>
           <p className="mt-2 font-reading text-[1.3125rem] leading-snug text-ink text-pretty">
             {question.prompt}
           </p>
@@ -453,7 +451,7 @@ function DonePage({
         bloom={bloom}
         size={112}
       />
-      <p className="mt-3 type-ui-overline text-ink-muted">
+      <p className="mt-3 type-kicker text-ink-muted">
         {face ? "Card collected" : "Idea finished"}
       </p>
       <p className="mt-1 font-reading text-[1.375rem] leading-snug text-ink">

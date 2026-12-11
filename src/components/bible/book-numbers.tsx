@@ -2,8 +2,7 @@ import Link from "next/link";
 import { bibleHref } from "@/lib/bible/bible-href";
 import type { BookStats } from "@/lib/bible/stats";
 
-const OVERLINE =
-  "font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase";
+const HEADING = "type-ui-heading text-ink";
 const n = (x: number) => x.toLocaleString("en-US");
 const ordinal = (x: number) => {
   const s = ["th", "st", "nd", "rd"];
@@ -83,7 +82,7 @@ export function BookNumbers({
       aria-labelledby="numbers"
       className="mt-(--space-7) scroll-mt-28 border-t border-rule pt-(--space-5)"
     >
-      <h2 id="numbers" className={OVERLINE}>
+      <h2 id="numbers" className={HEADING}>
         {title} by the numbers
       </h2>
       <p className="mt-2 max-w-prose font-sans text-sm text-ink-muted">

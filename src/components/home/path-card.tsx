@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { ButtonLink } from "@/components/myrtle/button";
 import { Flower } from "@/components/myrtle/brand";
+import { MetaBar } from "@/components/myrtle/meta-bar";
 import { CardBack } from "@/components/myrtle/card-back";
 import type { PathDeckCard } from "@/lib/content/card-back";
 
@@ -107,9 +108,7 @@ export function PathCard({
           </figcaption>
         </figure>
       )}
-      <p className="mt-(--space-3) type-ui-overline text-ink-muted">
-        {overline}
-      </p>
+      <p className="mt-(--space-3) type-kicker text-ink-muted">{overline}</p>
       <h2 id="path-title" className="mt-(--space-1) type-headline-s">
         {title}
       </h2>
@@ -120,10 +119,14 @@ export function PathCard({
       )}
       {cards.length > 0 && (
         <>
-          <p className="mt-(--space-4) type-ui-overline text-ink-muted">
+          <p className="mt-(--space-4) type-ui-caption text-ink-muted tabular-nums">
             Cards on this step ·{" "}
             {cards.filter((c) => earned.has(c.idea)).length} of {cards.length}
           </p>
+          <MetaBar
+            value={cards.filter((c) => earned.has(c.idea)).length}
+            max={cards.length}
+          />
           <ul className="mt-(--space-2) flex gap-(--space-3) overflow-x-auto pb-1">
             {cards.map((c) => (
               <li key={c.idea} className="shrink-0">

@@ -188,10 +188,7 @@ export function ChapterText({
     <div className="space-y-4">
       {blocks.map((b, i) =>
         b.type === "heading" ? (
-          <h2
-            key={i}
-            className="pt-4 font-sans text-xs font-semibold tracking-[0.12em] text-ink-muted uppercase"
-          >
+          <h2 key={i} className="pt-4 type-passage-heading text-ink-muted">
             {b.text}
           </h2>
         ) : (

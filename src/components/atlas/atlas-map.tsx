@@ -1987,7 +1987,7 @@ function Pin({
               variant="bust"
             />
             <div className="min-w-0">
-              <p className="type-ui-overline text-ink-muted">
+              <p className="type-ui-label-s text-ink-muted">
                 {CONFIDENCE_LABEL[place.at.confidence]}
               </p>
               <p className="font-reading text-lg leading-tight text-ink">
@@ -2170,7 +2170,7 @@ function EventPin({
               </span>
             )}
             <div className="min-w-0">
-              <p className="type-ui-overline text-ink-muted">
+              <p className="type-kicker text-ink-muted">
                 {event.when} · {event.region}
               </p>
               <p className="font-reading text-lg leading-tight text-ink">
@@ -2353,7 +2353,7 @@ function Cinema({ scene, onLeave }: { scene: MiniScene; onLeave: () => void }) {
                     />
                   </svg>
                 </span>
-                <span className="max-w-28 truncate rounded-full bg-[oklch(0.14_0.005_60/0.9)] px-2 py-0.5 font-ui text-[0.625rem] tracking-[0.12em] text-white/80 uppercase">
+                <span className="max-w-28 truncate rounded-full bg-[oklch(0.14_0.005_60/0.9)] px-2 py-0.5 type-ui-label-s text-white/80">
                   <span className="sr-only">
                     {voice.speaking ? "Speaking: " : "In this verse: "}
                   </span>

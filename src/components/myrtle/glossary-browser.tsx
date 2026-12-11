@@ -228,13 +228,10 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
         size={56}
       />
       <div className="min-w-0 flex-1">
-        <p className="type-ui-overline pr-6 text-ink-muted">
+        <p className="pr-6 type-ui-caption text-ink-muted tabular-nums">
           {e.label}
           {e.aliases.length > 0 && e.group !== "Measures and money" && (
-            <span className="tracking-normal normal-case">
-              {" "}
-              · also {e.aliases.join(", ")}
-            </span>
+            <span> · also {e.aliases.join(", ")}</span>
           )}
         </p>
         <h3 className="font-reading text-[1.1875rem] leading-snug text-ink">

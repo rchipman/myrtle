@@ -89,9 +89,7 @@ export function ChapterJump({
         {books ? (
           TESTAMENTS.map((t) => (
             <section key={t.id} className="mb-3">
-              <h3 className="mb-1 type-ui-caption tracking-[0.12em] text-ink-muted uppercase">
-                {t.title}
-              </h3>
+              <h3 className="mb-1 type-ui-heading text-ink">{t.title}</h3>
               <ul className="flex flex-wrap gap-1">
                 {BOOKS.filter((b) => b.testament === t.id).map((b) => (
                   <li key={b.osis}>

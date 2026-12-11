@@ -79,16 +79,22 @@ export function ThenNowChip({
   const Icon = KIND_ICON[view.kind];
   const card = (h?: string) => (
     <>
-      <span className="flex items-center gap-1.5 text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-        <Icon aria-hidden className="size-3.5" strokeWidth={1.75} />
-        Then &amp; Now · {THEN_NOW_KIND_LABEL[view.kind]}
+      <span className="flex items-start gap-1.5">
+        <Icon
+          aria-hidden
+          className="mt-0.5 size-4 shrink-0 text-ink-muted"
+          strokeWidth={1.75}
+        />
+        <span className="sr-only">
+          Then &amp; Now · {THEN_NOW_KIND_LABEL[view.kind]}:{" "}
+        </span>
+        <span
+          id={h}
+          className="block min-w-0 flex-1 font-reading text-base leading-tight font-medium first-letter:uppercase"
+        >
+          {text}
+        </span>
         <SheetClose popId={popId} />
-      </span>
-      <span
-        id={h}
-        className="mt-1 block font-reading text-base leading-tight font-medium first-letter:uppercase"
-      >
-        {text}
       </span>
       {view.modern && <ModernLines modern={view.modern} />}
       <span className="mt-2 block leading-snug text-ink-muted">

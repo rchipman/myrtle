@@ -223,7 +223,7 @@ export default function Page() {
                   <CoverFan books={fanOf(era.books, written)} />
                 </div>
                 <div className="p-(--space-5)">
-                  <p className="type-ui-overline text-ink-muted">
+                  <p className="type-kicker text-ink-muted">
                     {i + 1}
                     {era.when && <> · {era.when}</>}
                   </p>
@@ -283,7 +283,7 @@ export default function Page() {
         <ul className="grid grid-cols-1 gap-(--space-4) md:grid-cols-2">
           {VERSIONS.map((v) => (
             <li key={v.id} className={cn(CARD, "font-ui text-sm")}>
-              <p className="type-ui-overline text-ink-muted">{v.id}</p>
+              <p className="type-kicker text-ink-muted">{v.id}</p>
               <h3 className="mt-1 font-reading text-xl font-medium">
                 {v.name}
               </h3>
@@ -298,10 +298,8 @@ export default function Page() {
                   <Mic className="size-5" strokeWidth={1.5} />
                 </span>
                 <div>
-                  <p className="type-ui-overline text-ink-muted">
-                    Read aloud by
-                  </p>
                   <p className="font-reading text-lg font-medium">
+                    <span className="sr-only">Read aloud by </span>
                     {v.narrator.name}
                   </p>
                   <p className="mt-1 leading-relaxed text-ink-muted">
@@ -347,9 +345,7 @@ export default function Page() {
                 <li key={step.title} className="relative flex gap-(--space-4)">
                   <StepMedallion step={step} />
                   <div className="min-w-0 pt-0.5 font-ui text-sm">
-                    <p className="type-ui-overline text-ink-muted">
-                      {step.when}
-                    </p>
+                    <p className="type-kicker text-ink-muted">{step.when}</p>
                     <h3 className="mt-0.5 font-reading text-lg font-medium">
                       {step.title}
                     </h3>
@@ -388,7 +384,7 @@ function ThreadList({
   if (items.length === 0) return null;
   return (
     <div>
-      <h3 className="type-ui-overline text-ink-muted">{title}</h3>
+      <h3 className="type-ui-heading text-ink">{title}</h3>
       <ul className="mt-(--space-2) divide-y divide-rule border-t border-rule">
         {items.map((t) => (
           <li

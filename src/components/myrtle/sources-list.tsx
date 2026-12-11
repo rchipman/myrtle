@@ -26,11 +26,7 @@ export function SourcesList({
   if (sources.length === 0) return null;
   return (
     <section aria-label={heading ?? "Sources"} className="font-ui text-sm">
-      {heading && (
-        <h3 className="mb-2 text-xs font-semibold tracking-[0.12em] text-ink-muted uppercase">
-          {heading}
-        </h3>
-      )}
+      {heading && <h3 className="mb-2 type-ui-heading text-ink">{heading}</h3>}
       <ol className="space-y-2">
         {sources.map((s, i) => (
           <li

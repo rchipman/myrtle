@@ -192,7 +192,7 @@ function Shelf({
         if (!group.length) return null;
         return (
           <div key={g.title} className="mt-6">
-            <h3 className="font-ui text-xs font-medium tracking-wide text-ink-muted uppercase">
+            <h3 className="type-ui-heading text-ink">
               {g.title} <span className="font-normal">· {group.length}</span>
             </h3>
             <p className="mt-1 font-ui text-sm text-ink-muted">{g.blurb}</p>
@@ -265,9 +265,7 @@ function ClipList({
             <div className="min-w-0 flex-1 font-ui">
               <p className="font-reading text-lg leading-snug">{c.title}</p>
               {c.mood ? (
-                <p className="text-xs tracking-wide text-ink-muted uppercase">
-                  {c.mood}
-                </p>
+                <p className="type-ui-label-s text-ink-muted">{c.mood}</p>
               ) : null}
               <p className="text-sm text-ink-muted">
                 {c.credit}

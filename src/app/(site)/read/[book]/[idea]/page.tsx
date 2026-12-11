@@ -175,7 +175,7 @@ export default async function Page({
       <article className="mt-6">
         <div className="grid grid-cols-1 gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_22rem] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-(--space-7)">
           <div className="min-w-0">
-            <p className="type-ui-overline text-ink-muted">
+            <p className="type-kicker text-ink-muted">
               {book.title}
               {arc && ` · ${arc.title}`} · idea {at} of {ideas.length}
             </p>
@@ -193,7 +193,7 @@ export default async function Page({
           <div className="grid grid-cols-1 min-w-0 gap-(--space-5) md:grid-cols-2 md:gap-x-(--space-6) lg:col-start-1">
             {highlights.length > 0 && (
               <section aria-labelledby="highlights">
-                <h2 id="highlights" className="type-ui-overline text-ink-muted">
+                <h2 id="highlights" className="type-ui-heading text-ink">
                   Highlights
                 </h2>
                 <ol className="mt-(--space-2) space-y-(--space-1) font-read text-lg leading-snug">
@@ -212,7 +212,7 @@ export default async function Page({
 
             {key && (
               <section aria-labelledby="key-verse">
-                <h2 id="key-verse" className="type-ui-overline text-ink-muted">
+                <h2 id="key-verse" className="type-ui-heading text-ink">
                   The key verse
                 </h2>
                 <QuoteBlock
@@ -228,7 +228,7 @@ export default async function Page({
             )}
 
             <section aria-labelledby="where">
-              <h2 id="where" className="type-ui-overline text-ink-muted">
+              <h2 id="where" className="type-ui-heading text-ink">
                 Read it in the Bible
               </h2>
               <ul className="mt-(--space-2) flex flex-wrap gap-2 font-ui text-sm">
@@ -270,9 +270,7 @@ export default async function Page({
               />
             )}
             <div className="p-4 pt-3">
-              <h2 className="type-ui-overline text-ink-muted">
-                What to expect
-              </h2>
+              <h2 className="type-ui-heading text-ink">What to expect</h2>
               <dl className="mt-2 grid grid-cols-4 gap-1.5 font-ui">
                 <Stat n={pages} label={pages === 1 ? "page" : "pages"} />
                 <Stat n={minutes} label="minutes" />
@@ -305,7 +303,7 @@ export default async function Page({
         <div className="mt-(--space-7) grid max-w-3xl gap-(--space-6)">
           {entities.length > 0 && (
             <section aria-labelledby="tagged">
-              <h2 id="tagged" className="type-ui-overline text-ink-muted">
+              <h2 id="tagged" className="type-ui-heading text-ink">
                 In this idea
               </h2>
               <div className="mt-(--space-3) grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-5) sm:grid-cols-2">

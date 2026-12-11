@@ -171,9 +171,7 @@ export function AtlasPops({
                 </ArtSwap>
               )}
               <div className="px-3.5 py-2.5">
-                <p className="type-ui-overline text-ink-muted">
-                  {KIND[p.kind]}
-                </p>
+                <p className="type-ui-label-s text-ink-muted">{KIND[p.kind]}</p>
                 {p.title && (
                   <p
                     className={cn(
