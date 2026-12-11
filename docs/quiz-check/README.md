@@ -84,5 +84,5 @@ Path quizzes are not separate: each path session lists idea quizzes from the boo
 
 | Set | Status | Questions |
 |---|---|---|
-| Beyond quizzes (11 quizzes; some questions have no Bible ref) | not started | 33 |
+| Beyond quizzes (11 quizzes; some questions have no Bible ref) | done | 33 |
 | Deep dive: abraham | not started | 20 |
