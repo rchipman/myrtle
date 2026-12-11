@@ -8,6 +8,13 @@
     "small": 7,
     "pass": 158
   },
+  "coverage": {
+    "ideaQuestions": 53,
+    "notCovered": 1,
+    "partlyCovered": 2,
+    "wrongPage": 4,
+    "missingPage": 8
+  },
   "questions": [
     {
       "quiz": "exodus-chapter-1",
@@ -1827,6 +1834,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 1 says the king sees the Israelites as a threat and that Jacob's family has grown into a people, and page 2 hints at it ('fails to shrink them'), but the idea never says outright that he fears how numerous they have become.",
+        "suggestedFix": "add to page 1: 'He fears how numerous they have become, and that they might join Egypt's enemies in a war.'",
+        "page": 1
       }
     },
     {
@@ -1842,6 +1856,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1857,6 +1876,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1872,6 +1896,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1887,6 +1916,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1902,6 +1936,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1917,6 +1956,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1932,6 +1976,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1947,6 +1996,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1962,6 +2016,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1977,6 +2036,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1992,6 +2056,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -2008,6 +2077,13 @@
         "explanationConsistent": false,
         "notes": "2:15 says Pharaoh 'heard about this matter' and sought to kill Moses; the killing of the Egyptian named in the answer and explanation is 2:12.",
         "suggestedFix": "ref: \"Exod 2:11-15\""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 3 says Moses kills an Egyptian and flees to Midian, but never says Pharaoh heard of it and sought to kill him, which is the marked answer.",
+        "suggestedFix": "add to page 3: 'When Pharaoh hears of it and seeks to kill him, Moses flees to Midian.'",
+        "page": 3
       }
     },
     {
@@ -2023,6 +2099,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -2039,6 +2120,11 @@
         "explanationConsistent": false,
         "notes": "25:16 says only 'the Testimony'; nothing printed equates it with the tablets of the law.",
         "suggestedFix": "ref: \"Exod 25:16; 31:18\" (31:18 'the two tablets of the Testimony')"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -2054,6 +2140,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -2070,6 +2161,13 @@
         "explanationConsistent": false,
         "notes": "Explanation's 'work in gold, silver and bronze' is 31:4, outside the ref.",
         "suggestedFix": "ref: \"Exod 31:2-4\""
+      },
+      "coverage": {
+        "covered": "no",
+        "pageOk": false,
+        "notes": "Page 3 says craftsmen filled with God's Spirit are named to build it, but the idea never gives the name Bezalel.",
+        "suggestedFix": "add to page 3: 'chief among them Bezalel, whom God fills with his Spirit', or replace the question with one about what the Spirit-filled craftsmen are named to do.",
+        "page": 3
       }
     },
     {
@@ -2085,6 +2183,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -2100,6 +2203,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -2115,6 +2223,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -2130,6 +2243,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -2145,6 +2263,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -2160,6 +2283,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -2175,6 +2303,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -2190,6 +2323,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -2205,6 +2343,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -2220,6 +2363,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -2235,6 +2383,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -2250,6 +2403,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -2265,6 +2423,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -2280,6 +2443,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -2295,6 +2463,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 1 says they called the bread from heaven manna.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2310,6 +2485,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 1 says at Horeb Moses struck a rock and water poured out.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2325,6 +2507,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 2 (and the Num 21:8 quote) says anyone bitten who looked at it lived.",
+        "suggestedFix": "page: 2",
+        "page": null
       }
     },
     {
@@ -2341,6 +2530,13 @@
         "explanationConsistent": true,
         "notes": "2Kgs 18:4 says only 'He'; Hezekiah is not named in the printed verse.",
         "suggestedFix": "ref: \"2Kgs 18:1-4\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 4 says King Hezekiah broke it in pieces.",
+        "suggestedFix": "page: 4",
+        "page": null
       }
     },
     {
@@ -2357,6 +2553,11 @@
         "explanationConsistent": false,
         "notes": "Explanation's 'the priest of Midian' is 18:1, not in 18:5.",
         "suggestedFix": "ref: \"Exod 18:1, 5\" (or drop 'the priest of Midian')"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -2372,6 +2573,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -2387,6 +2593,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The kind of leaders (capable, trustworthy men who fear God) is given on page 2, not page 3; page 3 only gives the levels of leaders.",
+        "suggestedFix": "page: 2",
+        "page": 3
       }
     },
     {
@@ -2402,6 +2615,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -2417,6 +2635,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -2433,6 +2656,11 @@
         "explanationConsistent": true,
         "notes": "7:20 describes the Nile turning to blood but nothing in it says this was the first plague, so the ordinal the question turns on is not in the passage.",
         "suggestedFix": "Reword prompt: 'What happens when Aaron strikes the Nile with his staff?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -2448,6 +2676,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -2463,6 +2696,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 1 says they painted its blood on the doorposts.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2479,6 +2719,13 @@
         "explanationConsistent": false,
         "notes": "Explanation 'John sees this fulfilled at the cross' is not in 12:46 (it is John 19:36).",
         "suggestedFix": "ref: \"Exod 12:46; John 19:36\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 3 says none of Jesus' bones were broken, as with the Passover lamb.",
+        "suggestedFix": "page: 3",
+        "page": null
       }
     },
     {
@@ -2494,6 +2741,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 3 says John the Baptist calls him the Lamb of God.",
+        "suggestedFix": "page: 3",
+        "page": null
       }
     },
     {
@@ -2510,6 +2764,13 @@
         "explanationConsistent": false,
         "notes": "1Cor 5:7 does not name its author; Paul and the Corinthian church are not in the printed verse.",
         "suggestedFix": "ref: \"1Cor 1:1-2; 5:7\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 3 says Paul writes 'Christ, our Passover lamb, has been sacrificed' (also in the 1Cor 5:7 quote, which does not name Paul).",
+        "suggestedFix": "page: 3",
+        "page": null
       }
     },
     {
@@ -2525,6 +2786,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -2540,6 +2806,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Page 2 lists 'honor your parents' but not its promise of long life in the land; only the Exod 20:12 quote states the promise, so no page explains the answer.",
+        "suggestedFix": "add to page 2: 'honor your parents, the one command with a promise of long life in the land'",
+        "page": 2
       }
     },
     {
@@ -2556,6 +2829,11 @@
         "explanationConsistent": false,
         "notes": "Explanation's 'the people tremble' is 20:18, outside the ref.",
         "suggestedFix": "ref: \"Exod 20:18-19\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -2572,6 +2850,13 @@
         "explanationConsistent": false,
         "notes": "20:1-17 lists the commands but says nothing about Jewish or Christian traditions or how they number them; the answer rests on outside knowledge.",
         "suggestedFix": "Rewrite to a text-based prompt, e.g. 'What does 20:4 forbid making?', or move this item to a non-passage note."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 4 (traditions count the sentences into ten differently), not page 3.",
+        "suggestedFix": "page: 4",
+        "page": 3
       }
     },
     {
@@ -2587,6 +2872,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -2602,6 +2892,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -2617,6 +2912,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     }
   ]

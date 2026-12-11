@@ -28,3 +28,18 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | jethros-advice-quiz/q1 | Exod 18:5 | supported | Explanation's 'the priest of Midian' is 18:1, not in 18:5. | ref: "Exod 18:1, 5" (or drop 'the priest of Midian') |
 | passover-lamb-quiz/q2 | Exod 12:46 | supported | Explanation 'John sees this fulfilled at the cross' is not in 12:46 (it is John 19:36). | ref: "Exod 12:46; John 19:36" |
 | ten-words-quiz/q3 | Exod 20:19 | supported | Explanation's 'the people tremble' is 20:18, outside the ref. | ref: "Exod 20:18-19" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 53 questions, 1 not covered, 2 partly covered, 4 with a page that doesn't point to the answer, 8 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| a-new-king-quiz/q1 | partly | yes | Page 1 says the king sees the Israelites as a threat and that Jacob's family has grown into a people, and page 2 hints at it ('fails to shrink them'), but the idea never says outright that he fears how numerous they have become. | add to page 1: 'He fears how numerous they have become, and that they might join Egypt's enemies in a war.' |
+| drawn-from-the-water-quiz/q3 | partly | yes | Page 3 says Moses kills an Egyptian and flees to Midian, but never says Pharaoh heard of it and sought to kill him, which is the marked answer. | add to page 3: 'When Pharaoh hears of it and seeks to kill him, Moses flees to Midian.' |
+| dwelling-among-them-quiz/q4 | no | no | Page 3 says craftsmen filled with God's Spirit are named to build it, but the idea never gives the name Bezalel. | add to page 3: 'chief among them Bezalel, whom God fills with his Spirit', or replace the question with one about what the Spirit-filled craftsmen are named to do. |
+| jethros-advice-quiz/q3 | yes | no | The kind of leaders (capable, trustworthy men who fear God) is given on page 2, not page 3; page 3 only gives the levels of leaders. | page: 2 |
+| ten-words-quiz/q2 | yes | no | Page 2 lists 'honor your parents' but not its promise of long life in the land; only the Exod 20:12 quote states the promise, so no page explains the answer. | add to page 2: 'honor your parents, the one command with a promise of long life in the land' |
+| ten-words-quiz/q4 | yes | no | The answer is on page 4 (traditions count the sentences into ten differently), not page 3. | page: 4 |
+
+Covered, but no page set (suggested page, so a wrong answer can send the reader back): in-the-wilderness-quiz/q1 (page: 1), in-the-wilderness-quiz/q2 (page: 1), in-the-wilderness-quiz/q3 (page: 2), in-the-wilderness-quiz/q4 (page: 4), passover-lamb-quiz/q1 (page: 1), passover-lamb-quiz/q2 (page: 3), passover-lamb-quiz/q3 (page: 3), passover-lamb-quiz/q4 (page: 3)
