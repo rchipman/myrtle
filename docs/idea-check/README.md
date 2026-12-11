@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-33 of 66 books checked so far (430 ideas).
+34 of 66 books checked so far (436 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 430 ideas checked; scripture 16 fix and 178 small; 1493 statements beyond the Bible, of which 513 have no source, 29 are inaccurate, 64 are labelled wrongly and 248 rest on a weak or wrong source.
+**So far:** 436 ideas checked; scripture 16 fix and 180 small; 1517 statements beyond the Bible, of which 520 have no source, 29 are inaccurate, 65 are labelled wrongly and 250 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -73,7 +73,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Obadiah](obadiah.md) | done | 5 | 1 / 2 | 19 | 4 | 0 | 0 | 2 |
 | [Jonah](jonah.md) | done | 5 | 0 / 1 | 13 | 2 | 0 | 0 | 0 |
 | [Micah](micah.md) | done | 8 | 0 / 3 | 38 | 8 | 2 | 1 | 2 |
-| Nahum | to do | 6 | | | | | | |
+| [Nahum](nahum.md) | done | 6 | 0 / 2 | 24 | 7 | 0 | 1 | 2 |
 | Habakkuk | to do | 7 | | | | | | |
 | Zephaniah | to do | 6 | | | | | | |
 | Haggai | to do | 5 | | | | | | |

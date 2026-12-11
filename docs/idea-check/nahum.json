@@ -1,0 +1,487 @@
+{
+  "book": "nahum",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 6,
+    "scriptureFix": 0,
+    "scriptureSmall": 2,
+    "outside": 24,
+    "unsourced": 7,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 2,
+    "cleanIdeas": 2
+  },
+  "ideas": [
+    {
+      "id": "slow-to-anger-great-in-power",
+      "title": "Slow to anger, great in power",
+      "fingerprint": "c9eb4756dfb6",
+      "summary": "Accurate to Nahum 1:1-8 and Exodus 34; the historical framing of Nineveh and the meaning of 'burden' carry no claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Nineveh was Assyria's capital; Assyria destroyed northern Israel and pressed Judah for about a century.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical framing with no covering claim.",
+          "suggestedSource": {
+            "existing": "wikipedia-nineveh"
+          },
+          "suggestedSourceExistingId": "wikipedia-nineveh"
+        },
+        {
+          "where": "body[0]",
+          "statement": "The Hebrew 'burden' (massa) means a heavy message.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Many scholars take massa as 'oracle' or 'pronouncement' (from 'lifting up' the voice) rather than a weight, so 'a heavy message' is one reading stated as fact and unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Hebrew lexicon or Anchor Yale Bible Dictionary entry on 'oracle' (massa)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Exodus 34:6-7 is echoed across the Bible, and Jewish tradition calls it the Thirteen Attributes of Mercy.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Calvin said Nahum drew his picture of God from Exodus 34, after the tablets were broken.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Nahum 1:2-8 follows the Hebrew alphabet partway; whether it was once a full acrostic psalm added by an editor is debated.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-jonah-micah-nahum",
+        "eb1911-nahum",
+        "wikipedia-acrostic",
+        "wikipedia-nahum",
+        "wikipedia-thirteen-attributes-of-mercy"
+      ]
+    },
+    {
+      "id": "feet-on-the-mountains",
+      "title": "Feet on the mountains",
+      "fingerprint": "da04edf8b207",
+      "summary": "Accurate to Nah 1:9-15; the addressees in 1:9-14 are named by the translation, not the Hebrew, which the body could note.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "To Nineveh God says",
+          "issue": "In Hebrew, Nah 1:9-14 does not name Nineveh or Judah; BSB supplies 'O Nineveh' (1:11, 1:14) and 'O Judah' (1:12). Only 1:1 and 1:15 name them, so who is addressed is interpretation (claims[4] says scholars discuss this).",
+          "suggestedFix": "Most translations and readers take some lines as spoken to Nineveh and others to Judah. To Nineveh, it seems, God says..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "A yoke was a wooden beam on an ox's shoulders; Judah had served Assyria as a vassal for years.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background on Judah's vassalage to Assyria has no covering claim.",
+          "suggestedSource": {
+            "title": "II Kings (Anchor Bible 11)",
+            "author": "Mordechai Cogan and Hayim Tadmor",
+            "publisher": "Doubleday",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "In the Hebrew Bible, Nahum 1:15 is 2:1, so chapter 2 has 14 verses.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate versification note with no claim.",
+          "suggestedSource": {
+            "title": "Biblia Hebraica Stuttgartensia",
+            "author": "K. Elliger and W. Rudolph (eds.)",
+            "publisher": "Deutsche Bibelgesellschaft",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Chapter 1 seems to address Nineveh and Judah by turns, and scholars have long discussed how it fits together.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["eb1911-nahum"]
+    },
+    {
+      "id": "the-river-gates-open",
+      "title": "The river gates open",
+      "fingerprint": "2e5f31750bec",
+      "summary": "Accurate and well sourced; 2:5 is read as Nineveh's nobles though the verse is ambiguous, and the 18 canals lack a claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "Inside, Nineveh's nobles stumble as they hurry to the wall",
+          "issue": "Nah 2:5 does not say whose nobles these are; many readers take them as the attacker's officers storming the wall, with the 'protective shield' as a siege covering.",
+          "suggestedFix": "Nobles are summoned and stumble as they race to the wall (whether defenders or attackers, the verse does not say)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Nineveh's treasure was wealth Assyria had taken from other nations for centuries.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "General historical framing with no claim.",
+          "suggestedSource": {
+            "existing": "wikipedia-nineveh"
+          },
+          "suggestedSourceExistingId": "wikipedia-nineveh"
+        },
+        {
+          "where": "body[3]",
+          "statement": "Nineveh fell about 612 BC to Babylonians and Medes after about a three-month siege; the palace was burned.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Ancient writers and modern scholars link water with Nineveh's fall, but how is argued (flood, dammed Khosr, or poetry).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Diodorus, centuries later, tells of an oracle that the city would fall only when the river became its enemy.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Nineveh stood where the Khosr meets the Tigris, with the Khosr running through the city.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Eighteen canals brought water down from the hills.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "From Sennacherib's Bavian inscription, but no claim covers it; it was Sennacherib's work, which the text could say.",
+          "suggestedSource": {
+            "title": "Sennacherib's Aqueduct at Jerwan",
+            "author": "Thorkild Jacobsen and Seton Lloyd",
+            "publisher": "University of Chicago Press (Oriental Institute Publications 24)",
+            "year": 1935
+          },
+          "suggestedSourceExistingId": "wikipedia-sennacherib"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The fire that burned Nineveh may have helped preserve its library by baking the clay tablets.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged and mainstream, but no claim covers it; the Fall of Nineveh page already cited says the burning may have helped preserve clay texts.",
+          "suggestedSource": {
+            "existing": "wikipedia-fall-of-nineveh"
+          },
+          "suggestedSourceExistingId": "wikipedia-fall-of-nineveh"
+        }
+      ],
+      "sourcesCited": [
+        "diodorus-library-2",
+        "jewish-encyclopedia-nahum-book",
+        "wikipedia-fall-of-nineveh",
+        "wikipedia-nineveh"
+      ]
+    },
+    {
+      "id": "where-is-the-lions-lair",
+      "title": "Where is the lions' lair?",
+      "fingerprint": "59d0235da628",
+      "summary": "Accurate to Nah 2:11-13; Assyrian lion-hunt background is mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Assyrian kings hunted lions for show and carved the hunts on palace walls, displaying royal power.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Ashurbanipal's lion-hunt reliefs from Nineveh, now in the British Museum, show caged lions released to be killed; often called the high point of Assyrian art.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Calvin said Nineveh was a den of lions as well as a home for robbers.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-jonah-micah-nahum",
+        "wikipedia-ashurbanipal",
+        "wikipedia-lion-hunt-of-ashurbanipal"
+      ]
+    },
+    {
+      "id": "better-than-thebes",
+      "title": "Are you better than Thebes?",
+      "fingerprint": "f017d5f2efa3",
+      "summary": "Accurate to Nah 3:1-11; the Thebes history is right but rests on Wikipedia alone for a contested archaeological point.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Assyria under Ashurbanipal took Thebes in about 663 BC and deported its people.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Assyrian records boast of a great sack, but digs show little damage and officials stayed in office.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The cited Wikipedia page says this, but a contested archaeological point should rest on a specialist work.",
+          "suggestedSource": {
+            "title": "The Third Intermediate Period in Egypt (1100-650 BC)",
+            "author": "Kenneth A. Kitchen",
+            "publisher": "Aris & Phillips",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Many modern readers find the shamed-woman image troubling because it draws on real violence against women.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Attributed fairly, but a general Wikipedia article stands in for the feminist scholarship.",
+          "suggestedSource": {
+            "title": "Battered Love: Marriage, Sex, and Violence in the Hebrew Prophets",
+            "author": "Renita J. Weems",
+            "publisher": "Fortress Press",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": "weems-battered-love"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Hebrew No-Amon means the city of Amon; Calvin took it as Alexandria, founded about three centuries after Nahum.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-jonah-micah-nahum",
+        "wikipedia-ashurbanipal",
+        "wikipedia-rape-in-the-hebrew-bible",
+        "wikipedia-sack-of-thebes",
+        "wikipedia-thebes-egypt"
+      ]
+    },
+    {
+      "id": "your-constant-cruelty",
+      "title": "Your constant cruelty",
+      "fingerprint": "2aba1a9876c1",
+      "summary": "Accurate to Nah 3:12-19 and Jonah; the debate over Nahum's tone is fairly laid out and the EB1911 view checks out.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Tobit, written centuries later, has Tobit warn his son to leave Nineveh; some copies name Nahum, others Jonah.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "How to read Nahum's joy is debated: comfort for the oppressed (Calvin), human anger (EB1911), or justice against empire.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-jonah-micah-nahum",
+        "eb1911-nahum",
+        "wikipedia-book-of-nahum",
+        "wikipedia-nahum"
+      ]
+    }
+  ]
+}
