@@ -1,0 +1,1247 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "nehemiah",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 82,
+    "needsFix": 4,
+    "small": 0,
+    "pass": 78
+  },
+  "questions": [
+    {
+      "quiz": "nehemiah-chapter-1",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-1.json",
+      "ref": "Neh 1:1",
+      "contentHash": "fc2d186ac36bede1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-1",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-1.json",
+      "ref": "Neh 1:3",
+      "contentHash": "a57842d0878fb176",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-1",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-1.json",
+      "ref": "Neh 1:11",
+      "contentHash": "0c97d9d9f869a1a2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-2",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-2.json",
+      "ref": "Neh 2:2",
+      "contentHash": "b51576653f728150",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-2",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-2.json",
+      "ref": "Neh 2:8",
+      "contentHash": "f9755967f342965a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-2",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-2.json",
+      "ref": "Neh 2:12",
+      "contentHash": "cb1bbc47a6193445",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:12 says only that he set out at night with a few men; looking over the broken walls is in 2:13, outside the ref.",
+        "suggestedFix": "ref: \"Neh 2:12-13\""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-3",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-3.json",
+      "ref": "Neh 3:1",
+      "contentHash": "0b3a825445ed8238",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-3",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-3.json",
+      "ref": "Neh 3:5",
+      "contentHash": "2f6cf88386f8d0e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-3",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-3.json",
+      "ref": "Neh 3:12",
+      "contentHash": "16829c635d4aa2f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-4",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-4.json",
+      "ref": "Neh 4:3",
+      "contentHash": "ede3f5f1af657202",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-4",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-4.json",
+      "ref": "Neh 4:6",
+      "contentHash": "8656e613699795f2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-4",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-4.json",
+      "ref": "Neh 4:18",
+      "contentHash": "adcd2ec3c38bbeb1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-5",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-5.json",
+      "ref": "Neh 5:4",
+      "contentHash": "22309ce39d1f3fbf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-5",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-5.json",
+      "ref": "Neh 5:13",
+      "contentHash": "c733fbcc6a1dc7ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-5",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-5.json",
+      "ref": "Neh 5:14",
+      "contentHash": "02c50bde1de5ddeb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-6",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-6.json",
+      "ref": "Neh 6:2",
+      "contentHash": "be467550a04453b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-6",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-6.json",
+      "ref": "Neh 6:10",
+      "contentHash": "8dd00eb72d085929",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-6",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-6.json",
+      "ref": "Neh 6:15",
+      "contentHash": "0f8c065025e272e3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-7",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-7.json",
+      "ref": "Neh 7:3",
+      "contentHash": "f0d7520a55c73978",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-7",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-7.json",
+      "ref": "Neh 7:2",
+      "contentHash": "af141ec0096577c3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-7",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-7.json",
+      "ref": "Neh 7:4",
+      "contentHash": "abb432c9b3981aae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-8",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-8.json",
+      "ref": "Neh 8:4",
+      "contentHash": "f9ab431c8948773c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-8",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-8.json",
+      "ref": "Neh 8:10",
+      "contentHash": "c5ace3b4080d445a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-8",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-8.json",
+      "ref": "Neh 8:16",
+      "contentHash": "f3fb76a3d577d1bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-9",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-9.json",
+      "ref": "Neh 9:1",
+      "contentHash": "18b0f2e4ac5c13f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-9",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-9.json",
+      "ref": "Neh 9:21",
+      "contentHash": "3ebe102bd226a59d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-9",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-9.json",
+      "ref": "Neh 9:38",
+      "contentHash": "f5ae2f0e58c99834",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-10",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-10.json",
+      "ref": "Neh 10:1",
+      "contentHash": "86b7a40b5730f27d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-10",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-10.json",
+      "ref": "Neh 10:31",
+      "contentHash": "3b4eca70cbbac441",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-10",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-10.json",
+      "ref": "Neh 10:32",
+      "contentHash": "7c2241fae489e6b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-11",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-11.json",
+      "ref": "Neh 11:1",
+      "contentHash": "6f2cc8dfad957bfd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-11",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-11.json",
+      "ref": "Neh 11:2",
+      "contentHash": "ecea647e926c7de8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-11",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-11.json",
+      "ref": "Neh 11:21",
+      "contentHash": "7f10697f4066e67e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-12",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-12.json",
+      "ref": "Neh 12:31",
+      "contentHash": "96c7b470b5a56675",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-12",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-12.json",
+      "ref": "Neh 12:31",
+      "contentHash": "7685fd2358264db9",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt asks where 'the choirs' marched, but 12:31 describes the route of only one choir; the second choir's route is 12:38.",
+        "suggestedFix": "ref: \"Neh 12:31; 12:38\", or prompt: 'Where was the first choir to proceed?'"
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-12",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-12.json",
+      "ref": "Neh 12:43",
+      "contentHash": "b41b05f9847e4b33",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-13",
+      "question": "q1",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-13.json",
+      "ref": "Neh 13:5",
+      "contentHash": "e90d72a328a03e32",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "13:5 never names Eliashib (13:4) and does not say the room was in the house of God (13:4, 13:7); it only says a large room was prepared for Tobiah.",
+        "suggestedFix": "ref: \"Neh 13:4-5\""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-13",
+      "question": "q2",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-13.json",
+      "ref": "Neh 13:19",
+      "contentHash": "b5408d605248cec3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-chapter-13",
+      "question": "q3",
+      "file": "content/books/nehemiah/chapters/nehemiah-chapter-13.json",
+      "ref": "Neh 13:24",
+      "contentHash": "0b8f378d0639ed6c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-forgiving-god-quiz",
+      "question": "q1",
+      "file": "content/books/nehemiah/quizzes/a-forgiving-god-quiz.json",
+      "ref": "Neh 9:1",
+      "contentHash": "f71b14ab5ba12d6b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-forgiving-god-quiz",
+      "question": "q2",
+      "file": "content/books/nehemiah/quizzes/a-forgiving-god-quiz.json",
+      "ref": "Neh 9:15",
+      "contentHash": "4fbe0b3fe0ce67c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-forgiving-god-quiz",
+      "question": "q3",
+      "file": "content/books/nehemiah/quizzes/a-forgiving-god-quiz.json",
+      "ref": "Neh 9:17",
+      "contentHash": "d5fa9e4ea8a1eab1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-forgiving-god-quiz",
+      "question": "q4",
+      "file": "content/books/nehemiah/quizzes/a-forgiving-god-quiz.json",
+      "ref": "Neh 10:39",
+      "contentHash": "284f9fba7214ceef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-sword-at-their-side-quiz",
+      "question": "q1",
+      "file": "content/books/nehemiah/quizzes/a-sword-at-their-side-quiz.json",
+      "ref": "Neh 4:3",
+      "contentHash": "564ef6673ee085af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-sword-at-their-side-quiz",
+      "question": "q2",
+      "file": "content/books/nehemiah/quizzes/a-sword-at-their-side-quiz.json",
+      "ref": "Neh 4:6",
+      "contentHash": "a6a5c2787e261b7c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-sword-at-their-side-quiz",
+      "question": "q3",
+      "file": "content/books/nehemiah/quizzes/a-sword-at-their-side-quiz.json",
+      "ref": "Neh 4:14",
+      "contentHash": "a0616348941ae4e2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-sword-at-their-side-quiz",
+      "question": "q4",
+      "file": "content/books/nehemiah/quizzes/a-sword-at-their-side-quiz.json",
+      "ref": "Neh 4:18",
+      "contentHash": "4c5f84d9aff097c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "fifty-two-days-quiz",
+      "question": "q1",
+      "file": "content/books/nehemiah/quizzes/fifty-two-days-quiz.json",
+      "ref": "Neh 6:2",
+      "contentHash": "b141d398b87b45a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "fifty-two-days-quiz",
+      "question": "q2",
+      "file": "content/books/nehemiah/quizzes/fifty-two-days-quiz.json",
+      "ref": "Neh 6:5",
+      "contentHash": "6959eae030b2e83d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "fifty-two-days-quiz",
+      "question": "q3",
+      "file": "content/books/nehemiah/quizzes/fifty-two-days-quiz.json",
+      "ref": "Neh 6:12",
+      "contentHash": "f2b7be6364efd0e2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "fifty-two-days-quiz",
+      "question": "q4",
+      "file": "content/books/nehemiah/quizzes/fifty-two-days-quiz.json",
+      "ref": "Neh 6:15",
+      "contentHash": "707ebdc12572a29e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-us-start-rebuilding-quiz",
+      "question": "q1",
+      "file": "content/books/nehemiah/quizzes/let-us-start-rebuilding-quiz.json",
+      "ref": "Neh 2:12",
+      "contentHash": "317fd19ff814b892",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:12 says he set out at night with a few men but never says he inspected the walls; that is 2:13.",
+        "suggestedFix": "ref: \"Neh 2:12-13\""
+      }
+    },
+    {
+      "quiz": "let-us-start-rebuilding-quiz",
+      "question": "q2",
+      "file": "content/books/nehemiah/quizzes/let-us-start-rebuilding-quiz.json",
+      "ref": "Neh 2:18",
+      "contentHash": "c009ca978f6bd899",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-us-start-rebuilding-quiz",
+      "question": "q3",
+      "file": "content/books/nehemiah/quizzes/let-us-start-rebuilding-quiz.json",
+      "ref": "Neh 3:5",
+      "contentHash": "04bb45f55a5dbca5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-us-start-rebuilding-quiz",
+      "question": "q4",
+      "file": "content/books/nehemiah/quizzes/let-us-start-rebuilding-quiz.json",
+      "ref": "Neh 3:12",
+      "contentHash": "8780d24fb08f65c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-comes-back-quiz",
+      "question": "q1",
+      "file": "content/books/nehemiah/quizzes/nehemiah-comes-back-quiz.json",
+      "ref": "Neh 13:7",
+      "contentHash": "170aca35d85c3237",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-comes-back-quiz",
+      "question": "q2",
+      "file": "content/books/nehemiah/quizzes/nehemiah-comes-back-quiz.json",
+      "ref": "Neh 13:8",
+      "contentHash": "464f87742032ec89",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-comes-back-quiz",
+      "question": "q3",
+      "file": "content/books/nehemiah/quizzes/nehemiah-comes-back-quiz.json",
+      "ref": "Neh 13:10",
+      "contentHash": "f4f389c05c3b1713",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "nehemiah-comes-back-quiz",
+      "question": "q4",
+      "file": "content/books/nehemiah/quizzes/nehemiah-comes-back-quiz.json",
+      "ref": "Neh 13:19",
+      "contentHash": "9a82c841bc5b82bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-cupbearer-speaks-quiz",
+      "question": "q1",
+      "file": "content/books/nehemiah/quizzes/the-cupbearer-speaks-quiz.json",
+      "ref": "Neh 2:2",
+      "contentHash": "f3a405bb215d0f27",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-cupbearer-speaks-quiz",
+      "question": "q2",
+      "file": "content/books/nehemiah/quizzes/the-cupbearer-speaks-quiz.json",
+      "ref": "Neh 2:4",
+      "contentHash": "3f9ae1c39b1eaa5f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-cupbearer-speaks-quiz",
+      "question": "q3",
+      "file": "content/books/nehemiah/quizzes/the-cupbearer-speaks-quiz.json",
+      "ref": "Neh 2:8",
+      "contentHash": "0a41385acd5ad76b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-cupbearer-speaks-quiz",
+      "question": "q4",
+      "file": "content/books/nehemiah/quizzes/the-cupbearer-speaks-quiz.json",
+      "ref": "Neh 2:10",
+      "contentHash": "49fac574962c86ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-joy-of-the-lord-quiz",
+      "question": "q1",
+      "file": "content/books/nehemiah/quizzes/the-joy-of-the-lord-quiz.json",
+      "ref": "Neh 8:3",
+      "contentHash": "751e85c77a100d26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-joy-of-the-lord-quiz",
+      "question": "q2",
+      "file": "content/books/nehemiah/quizzes/the-joy-of-the-lord-quiz.json",
+      "ref": "Neh 8:8",
+      "contentHash": "bb80c1ed31bd3c8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-joy-of-the-lord-quiz",
+      "question": "q3",
+      "file": "content/books/nehemiah/quizzes/the-joy-of-the-lord-quiz.json",
+      "ref": "Neh 8:10",
+      "contentHash": "455d098c1ae30648",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-joy-of-the-lord-quiz",
+      "question": "q4",
+      "file": "content/books/nehemiah/quizzes/the-joy-of-the-lord-quiz.json",
+      "ref": "Neh 8:16",
+      "contentHash": "249371de92981722",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-language-of-judah-quiz",
+      "question": "q1",
+      "file": "content/books/nehemiah/quizzes/the-language-of-judah-quiz.json",
+      "ref": "Neh 13:24",
+      "contentHash": "cfa838a2d9c61522",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-language-of-judah-quiz",
+      "question": "q2",
+      "file": "content/books/nehemiah/quizzes/the-language-of-judah-quiz.json",
+      "ref": "Neh 13:26",
+      "contentHash": "c7ecf80466ed705a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-language-of-judah-quiz",
+      "question": "q3",
+      "file": "content/books/nehemiah/quizzes/the-language-of-judah-quiz.json",
+      "ref": "Neh 13:28",
+      "contentHash": "2e0630a560f311c2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-outcry-of-the-poor-quiz",
+      "question": "q1",
+      "file": "content/books/nehemiah/quizzes/the-outcry-of-the-poor-quiz.json",
+      "ref": "Neh 5:4",
+      "contentHash": "232cb610546eeea0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-outcry-of-the-poor-quiz",
+      "question": "q2",
+      "file": "content/books/nehemiah/quizzes/the-outcry-of-the-poor-quiz.json",
+      "ref": "Neh 5:7",
+      "contentHash": "f919920316500154",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-outcry-of-the-poor-quiz",
+      "question": "q3",
+      "file": "content/books/nehemiah/quizzes/the-outcry-of-the-poor-quiz.json",
+      "ref": "Neh 5:13",
+      "contentHash": "11b9ff70e5909e7c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-outcry-of-the-poor-quiz",
+      "question": "q4",
+      "file": "content/books/nehemiah/quizzes/the-outcry-of-the-poor-quiz.json",
+      "ref": "Neh 5:14",
+      "contentHash": "f5dd303fc6d9a8ce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-wall-is-broken-down-quiz",
+      "question": "q1",
+      "file": "content/books/nehemiah/quizzes/the-wall-is-broken-down-quiz.json",
+      "ref": "Neh 1:3",
+      "contentHash": "0d4e6aa91667927b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-wall-is-broken-down-quiz",
+      "question": "q2",
+      "file": "content/books/nehemiah/quizzes/the-wall-is-broken-down-quiz.json",
+      "ref": "Neh 1:4",
+      "contentHash": "b66df94ed5c60137",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-wall-is-broken-down-quiz",
+      "question": "q3",
+      "file": "content/books/nehemiah/quizzes/the-wall-is-broken-down-quiz.json",
+      "ref": "Neh 1:6",
+      "contentHash": "f4769f60157c6d39",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-wall-is-broken-down-quiz",
+      "question": "q4",
+      "file": "content/books/nehemiah/quizzes/the-wall-is-broken-down-quiz.json",
+      "ref": "Neh 1:11",
+      "contentHash": "a91b98ceb81d1e34",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "two-great-choirs-quiz",
+      "question": "q1",
+      "file": "content/books/nehemiah/quizzes/two-great-choirs-quiz.json",
+      "ref": "Neh 11:1",
+      "contentHash": "f59203549f506318",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "two-great-choirs-quiz",
+      "question": "q2",
+      "file": "content/books/nehemiah/quizzes/two-great-choirs-quiz.json",
+      "ref": "Neh 12:27",
+      "contentHash": "ffe19d0d30211797",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "two-great-choirs-quiz",
+      "question": "q3",
+      "file": "content/books/nehemiah/quizzes/two-great-choirs-quiz.json",
+      "ref": "Neh 12:36",
+      "contentHash": "637f360cfaed9762",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "two-great-choirs-quiz",
+      "question": "q4",
+      "file": "content/books/nehemiah/quizzes/two-great-choirs-quiz.json",
+      "ref": "Neh 12:43",
+      "contentHash": "96e3dce9c74d9c40",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    }
+  ]
+}
