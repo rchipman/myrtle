@@ -1,0 +1,3936 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "isaiah",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 261,
+    "needsFix": 7,
+    "small": 1,
+    "pass": 253
+  },
+  "questions": [
+    {
+      "quiz": "isaiah-chapter-1",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-1.json",
+      "ref": "Isa 1:3",
+      "contentHash": "2a515e68d989d1f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-1",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-1.json",
+      "ref": "Isa 1:18",
+      "contentHash": "e92f58afd18204a5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-1",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-1.json",
+      "ref": "Isa 1:10",
+      "contentHash": "3cac042df36f7483",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-2",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-2.json",
+      "ref": "Isa 2:4",
+      "contentHash": "106b07656486ef42",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-2",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-2.json",
+      "ref": "Isa 2:3",
+      "contentHash": "0ce444b70404a9de",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-2",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-2.json",
+      "ref": "Isa 2:20",
+      "contentHash": "85aec44aefd542c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-3",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-3.json",
+      "ref": "Isa 3:4",
+      "contentHash": "57151d08622d9abb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-3",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-3.json",
+      "ref": "Isa 3:15",
+      "contentHash": "248b186997149414",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-3",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-3.json",
+      "ref": "Isa 3:24",
+      "contentHash": "89e134db52e06477",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-4",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-4.json",
+      "ref": "Isa 4:1",
+      "contentHash": "23ddfc0393b59082",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-4",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-4.json",
+      "ref": "Isa 4:3",
+      "contentHash": "595005d73dc32b2c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-4",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-4.json",
+      "ref": "Isa 4:5",
+      "contentHash": "d25ce01dbeaf17a5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-5",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-5.json",
+      "ref": "Isa 5:2",
+      "contentHash": "1fdbda2454f5f9fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-5",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-5.json",
+      "ref": "Isa 5:7",
+      "contentHash": "0fb570636ce7b047",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-5",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-5.json",
+      "ref": "Isa 5:20",
+      "contentHash": "e2ec398006b06f1d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-6",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-6.json",
+      "ref": "Isa 6:1",
+      "contentHash": "470567393f70c4bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-6",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-6.json",
+      "ref": "Isa 6:2",
+      "contentHash": "17ee0d5e93e80012",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-6",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-6.json",
+      "ref": "Isa 6:6",
+      "contentHash": "d3e8ff6a5292197f",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "6:6 only says the seraph held a glowing coal taken from the altar; touching Isaiah's mouth is in 6:7, outside the ref.",
+        "suggestedFix": "ref: \"Isa 6:6-7\""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-7",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-7.json",
+      "ref": "Isa 7:1",
+      "contentHash": "00ede1f3a4215b3f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-7",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-7.json",
+      "ref": "Isa 7:3",
+      "contentHash": "03487b52a78d2d9f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-7",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-7.json",
+      "ref": "Isa 7:4",
+      "contentHash": "8c991b02eecd7ed3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-8",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-8.json",
+      "ref": "Isa 8:1",
+      "contentHash": "0460d91442d15e84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-8",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-8.json",
+      "ref": "Isa 8:6",
+      "contentHash": "5bb93fc05f130231",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-8",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-8.json",
+      "ref": "Isa 8:14",
+      "contentHash": "b46a600d3e1b0cd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-9",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-9.json",
+      "ref": "Isa 9:1",
+      "contentHash": "0f696cdc98dcedbb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-9",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-9.json",
+      "ref": "Isa 9:7",
+      "contentHash": "e87fc8507e99653e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-9",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-9.json",
+      "ref": "Isa 9:10",
+      "contentHash": "9300ba40a8f43dbd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-10",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-10.json",
+      "ref": "Isa 10:5",
+      "contentHash": "c22d175f7bf91339",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-10",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-10.json",
+      "ref": "Isa 10:15",
+      "contentHash": "ef61bc2e2a489795",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-10",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-10.json",
+      "ref": "Isa 10:32",
+      "contentHash": "e9e726b997003677",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-11",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-11.json",
+      "ref": "Isa 11:1",
+      "contentHash": "ead5a4b209d8f72f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-11",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-11.json",
+      "ref": "Isa 11:6",
+      "contentHash": "6396817e5b738be9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-11",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-11.json",
+      "ref": "Isa 11:9",
+      "contentHash": "92478084b4530d87",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-12",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-12.json",
+      "ref": "Isa 12:2",
+      "contentHash": "61057ca19e525f57",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-12",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-12.json",
+      "ref": "Isa 12:3",
+      "contentHash": "bc9d79f702a1f785",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-12",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-12.json",
+      "ref": "Isa 12:6",
+      "contentHash": "8e78e2d5304db3b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-13",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-13.json",
+      "ref": "Isa 13:1",
+      "contentHash": "b4e17442864eaf76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-13",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-13.json",
+      "ref": "Isa 13:17",
+      "contentHash": "defcb8956dc7398a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-13",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-13.json",
+      "ref": "Isa 13:19",
+      "contentHash": "22a30e917181da77",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-14",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-14.json",
+      "ref": "Isa 14:4",
+      "contentHash": "ee595ad8b1f7ec7c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-14",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-14.json",
+      "ref": "Isa 14:13",
+      "contentHash": "05ebb7fe3a94219d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-14",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-14.json",
+      "ref": "Isa 14:28",
+      "contentHash": "5640aef885a8c75c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-15",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-15.json",
+      "ref": "Isa 15:1",
+      "contentHash": "35fe8c77b67ac421",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-15",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-15.json",
+      "ref": "Isa 15:2",
+      "contentHash": "dba60f4c96d72e0e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-15",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-15.json",
+      "ref": "Isa 15:7",
+      "contentHash": "cb62dceaa7524003",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-16",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-16.json",
+      "ref": "Isa 16:1",
+      "contentHash": "0a6fe8ceba3d577e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-16",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-16.json",
+      "ref": "Isa 16:5",
+      "contentHash": "ba23fe29e57cbea5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-16",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-16.json",
+      "ref": "Isa 16:14",
+      "contentHash": "7a5c71162e66122f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-17",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-17.json",
+      "ref": "Isa 17:1",
+      "contentHash": "0354bd58af1a69ff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-17",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-17.json",
+      "ref": "Isa 17:6",
+      "contentHash": "8c769b89a80f7f22",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-17",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-17.json",
+      "ref": "Isa 17:13",
+      "contentHash": "2546c84cb7736de0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-18",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-18.json",
+      "ref": "Isa 18:1",
+      "contentHash": "0cf774dc80e1cc0d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-18",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-18.json",
+      "ref": "Isa 18:2",
+      "contentHash": "2dc7ba9ca86eeb13",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-18",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-18.json",
+      "ref": "Isa 18:7",
+      "contentHash": "523e80c187df26dc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-19",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-19.json",
+      "ref": "Isa 19:1",
+      "contentHash": "0f70ae8a2e054912",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-19",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-19.json",
+      "ref": "Isa 19:5",
+      "contentHash": "be8e64bb34e2959b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-19",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-19.json",
+      "ref": "Isa 19:23",
+      "contentHash": "37ef7cf03334e925",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-20",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-20.json",
+      "ref": "Isa 20:1",
+      "contentHash": "74563e91dedf37e1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-20",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-20.json",
+      "ref": "Isa 20:3",
+      "contentHash": "2a7b7a6ef4f2dd84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-20",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-20.json",
+      "ref": "Isa 20:3",
+      "contentHash": "9b0a534d3678e3b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-21",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-21.json",
+      "ref": "Isa 21:9",
+      "contentHash": "084d110e4cb7f94b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-21",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-21.json",
+      "ref": "Isa 21:11",
+      "contentHash": "f53856d53065a56b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-21",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-21.json",
+      "ref": "Isa 21:16",
+      "contentHash": "373a3a05eca372d0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-22",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-22.json",
+      "ref": "Isa 22:13",
+      "contentHash": "cc7583e4f44947b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-22",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-22.json",
+      "ref": "Isa 22:16",
+      "contentHash": "06346bd3a1d12f10",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-22",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-22.json",
+      "ref": "Isa 22:22",
+      "contentHash": "86294688b55a8d79",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-23",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-23.json",
+      "ref": "Isa 23:1",
+      "contentHash": "49180de7c1385b19",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-23",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-23.json",
+      "ref": "Isa 23:15",
+      "contentHash": "9abdcb9a8952db45",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-23",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-23.json",
+      "ref": "Isa 23:18",
+      "contentHash": "a93b62f2e5ef4543",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-24",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-24.json",
+      "ref": "Isa 24:2",
+      "contentHash": "20b90bf238e02df9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-24",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-24.json",
+      "ref": "Isa 24:20",
+      "contentHash": "9ac581db3498800b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-24",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-24.json",
+      "ref": "Isa 24:23",
+      "contentHash": "f52a473071895ab7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-25",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-25.json",
+      "ref": "Isa 25:6",
+      "contentHash": "934ce57f8c27d2ff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-25",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-25.json",
+      "ref": "Isa 25:8",
+      "contentHash": "b6382d22105d5f45",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-25",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-25.json",
+      "ref": "Isa 25:8",
+      "contentHash": "0ee0066fc9a028d0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-26",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-26.json",
+      "ref": "Isa 26:3",
+      "contentHash": "e59618d8aa183aad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-26",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-26.json",
+      "ref": "Isa 26:4",
+      "contentHash": "8b81ac88e66d7042",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-26",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-26.json",
+      "ref": "Isa 26:19",
+      "contentHash": "50263a0b4da4a835",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-27",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-27.json",
+      "ref": "Isa 27:1",
+      "contentHash": "0758cb272b125858",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-27",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-27.json",
+      "ref": "Isa 27:6",
+      "contentHash": "b51b4de7964dd335",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-27",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-27.json",
+      "ref": "Isa 27:13",
+      "contentHash": "b693a3c5fba055e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-28",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-28.json",
+      "ref": "Isa 28:1",
+      "contentHash": "4a80e5e36113152b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-28",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-28.json",
+      "ref": "Isa 28:16",
+      "contentHash": "f5b19d11f86f5f54",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-28",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-28.json",
+      "ref": "Isa 28:20",
+      "contentHash": "1466af4d2ec7d605",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-29",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-29.json",
+      "ref": "Isa 29:1",
+      "contentHash": "85a71e0ae01f0817",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-29",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-29.json",
+      "ref": "Isa 29:13",
+      "contentHash": "e5fe3bea442e40bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-29",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-29.json",
+      "ref": "Isa 29:16",
+      "contentHash": "035fcc9a61bd5258",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-30",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-30.json",
+      "ref": "Isa 30:2",
+      "contentHash": "b15157183d583557",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-30",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-30.json",
+      "ref": "Isa 30:15",
+      "contentHash": "24a54ed71b853de1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-30",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-30.json",
+      "ref": "Isa 30:21",
+      "contentHash": "dc6123ebea1d3b9f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-31",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-31.json",
+      "ref": "Isa 31:1",
+      "contentHash": "f06d5de70b5aa37b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-31",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-31.json",
+      "ref": "Isa 31:3",
+      "contentHash": "76fafcb0a0309e04",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-31",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-31.json",
+      "ref": "Isa 31:5",
+      "contentHash": "0ab22778b83aaded",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-32",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-32.json",
+      "ref": "Isa 32:1",
+      "contentHash": "14568dd5c05c65e8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-32",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-32.json",
+      "ref": "Isa 32:15",
+      "contentHash": "e7bb345d2233ef08",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-32",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-32.json",
+      "ref": "Isa 32:17",
+      "contentHash": "7812c36e6d4a0e64",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-33",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-33.json",
+      "ref": "Isa 33:6",
+      "contentHash": "3799322720609266",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-33",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-33.json",
+      "ref": "Isa 33:17",
+      "contentHash": "68e941435477613e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-33",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-33.json",
+      "ref": "Isa 33:24",
+      "contentHash": "8aba443dad426d89",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-34",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-34.json",
+      "ref": "Isa 34:4",
+      "contentHash": "14932cf39009f58c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-34",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-34.json",
+      "ref": "Isa 34:5",
+      "contentHash": "c65cfb5f9b853400",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-34",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-34.json",
+      "ref": "Isa 34:16",
+      "contentHash": "c976f517b620fc9f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-35",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-35.json",
+      "ref": "Isa 35:1",
+      "contentHash": "34efaa0e0d06bd13",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-35",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-35.json",
+      "ref": "Isa 35:6",
+      "contentHash": "4804665763642f6b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-35",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-35.json",
+      "ref": "Isa 35:8",
+      "contentHash": "d13dc313d871e4fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-36",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-36.json",
+      "ref": "Isa 36:1",
+      "contentHash": "764a63baae13ba07",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-36",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-36.json",
+      "ref": "Isa 36:6",
+      "contentHash": "ef64f3c7225f4e80",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-36",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-36.json",
+      "ref": "Isa 36:11",
+      "contentHash": "d4ec7699a72f0e7c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-37",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-37.json",
+      "ref": "Isa 37:14",
+      "contentHash": "f735285e769c535c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-37",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-37.json",
+      "ref": "Isa 37:29",
+      "contentHash": "eafdda114f64f011",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-37",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-37.json",
+      "ref": "Isa 37:38",
+      "contentHash": "183329842364b059",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-38",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-38.json",
+      "ref": "Isa 38:5",
+      "contentHash": "1b6c6bd9643d020d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-38",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-38.json",
+      "ref": "Isa 38:8",
+      "contentHash": "835dfc62d964d34d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-38",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-38.json",
+      "ref": "Isa 38:21",
+      "contentHash": "0af15913aeadd173",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-39",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-39.json",
+      "ref": "Isa 39:1",
+      "contentHash": "34950f3ea10735d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-39",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-39.json",
+      "ref": "Isa 39:2",
+      "contentHash": "93ed3d700d3610ff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-39",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-39.json",
+      "ref": "Isa 39:6",
+      "contentHash": "b23b713a0f543dc7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-40",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-40.json",
+      "ref": "Isa 40:1",
+      "contentHash": "ddaba2a96d4e7601",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-40",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-40.json",
+      "ref": "Isa 40:3",
+      "contentHash": "1f480ad4a2228aec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-40",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-40.json",
+      "ref": "Isa 40:31",
+      "contentHash": "d30b5d9136061323",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-41",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-41.json",
+      "ref": "Isa 41:2",
+      "contentHash": "08fe88074b7a2afb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-41",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-41.json",
+      "ref": "Isa 41:8",
+      "contentHash": "3fa911a5d27744d1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-41",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-41.json",
+      "ref": "Isa 41:15",
+      "contentHash": "32708b40fc353e89",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-42",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-42.json",
+      "ref": "Isa 42:3",
+      "contentHash": "58d2ba1ec498aa06",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-42",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-42.json",
+      "ref": "Isa 42:6",
+      "contentHash": "aa2732aebd2ae1ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-42",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-42.json",
+      "ref": "Isa 42:8",
+      "contentHash": "148bdebe79238efc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-43",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-43.json",
+      "ref": "Isa 43:2",
+      "contentHash": "19a663b9e95e33d9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-43",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-43.json",
+      "ref": "Isa 43:10",
+      "contentHash": "d0d5be7fd3ce5745",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-43",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-43.json",
+      "ref": "Isa 43:19",
+      "contentHash": "55e97ba330af7593",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-44",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-44.json",
+      "ref": "Isa 44:5",
+      "contentHash": "031ba3bbcd28cf3e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-44",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-44.json",
+      "ref": "Isa 44:17",
+      "contentHash": "1eedc19dc57c65db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-44",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-44.json",
+      "ref": "Isa 44:28",
+      "contentHash": "3d7ec7b60b42f5e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-45",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-45.json",
+      "ref": "Isa 45:1",
+      "contentHash": "c188ab283a60b4fd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-45",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-45.json",
+      "ref": "Isa 45:9",
+      "contentHash": "d35fcaefe1b00564",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-45",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-45.json",
+      "ref": "Isa 45:23",
+      "contentHash": "d210c1256469a54a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-46",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-46.json",
+      "ref": "Isa 46:1",
+      "contentHash": "9fda760002e3fa7c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-46",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-46.json",
+      "ref": "Isa 46:4",
+      "contentHash": "0ac3cdd6d95948a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-46",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-46.json",
+      "ref": "Isa 46:11",
+      "contentHash": "1b5f837ff003c994",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-47",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-47.json",
+      "ref": "Isa 47:1",
+      "contentHash": "d371872d6fe26f1a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-47",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-47.json",
+      "ref": "Isa 47:7",
+      "contentHash": "c2195677e1c635ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-47",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-47.json",
+      "ref": "Isa 47:13",
+      "contentHash": "025d3ec249292c86",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-48",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-48.json",
+      "ref": "Isa 48:4",
+      "contentHash": "e1eb687b50dab2e8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-48",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-48.json",
+      "ref": "Isa 48:10",
+      "contentHash": "605cb6cba48c9dcc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-48",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-48.json",
+      "ref": "Isa 48:20",
+      "contentHash": "f29e9dbf7f0f83a1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-49",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-49.json",
+      "ref": "Isa 49:2",
+      "contentHash": "990be7bbf78b97ad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-49",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-49.json",
+      "ref": "Isa 49:6",
+      "contentHash": "246d415a9d4c91ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-49",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-49.json",
+      "ref": "Isa 49:16",
+      "contentHash": "736c2b8c7255fadc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-50",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-50.json",
+      "ref": "Isa 50:4",
+      "contentHash": "67b0f23dc2671ff7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-50",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-50.json",
+      "ref": "Isa 50:6",
+      "contentHash": "d330810b6f21b0f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-50",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-50.json",
+      "ref": "Isa 50:7",
+      "contentHash": "c54fa6389fbe6cdf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-51",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-51.json",
+      "ref": "Isa 51:2",
+      "contentHash": "2e4a760ed07df6b6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-51",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-51.json",
+      "ref": "Isa 51:3",
+      "contentHash": "37be80842d1be167",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-51",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-51.json",
+      "ref": "Isa 51:22",
+      "contentHash": "c3872436ab3e963f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-52",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-52.json",
+      "ref": "Isa 52:7",
+      "contentHash": "6d828da4bbd5a1c9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-52",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-52.json",
+      "ref": "Isa 52:7",
+      "contentHash": "9d99181e21deb0b9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-52",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-52.json",
+      "ref": "Isa 52:13",
+      "contentHash": "9f35e74b452359cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-53",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-53.json",
+      "ref": "Isa 53:3",
+      "contentHash": "61bbf67d16d995d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-53",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-53.json",
+      "ref": "Isa 53:5",
+      "contentHash": "a60c46ebe81488c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-53",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-53.json",
+      "ref": "Isa 53:7",
+      "contentHash": "d07f99d768c238ce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-54",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-54.json",
+      "ref": "Isa 54:1",
+      "contentHash": "b7c37f164c7ec46d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-54",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-54.json",
+      "ref": "Isa 54:9",
+      "contentHash": "1be813bf10aa3a7a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-54",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-54.json",
+      "ref": "Isa 54:17",
+      "contentHash": "30162d6d65709143",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-55",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-55.json",
+      "ref": "Isa 55:1",
+      "contentHash": "19979ca5cc06d98b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-55",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-55.json",
+      "ref": "Isa 55:9",
+      "contentHash": "d977855f195a6eda",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-55",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-55.json",
+      "ref": "Isa 55:12",
+      "contentHash": "b2adc26d1c0b41d3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-56",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-56.json",
+      "ref": "Isa 56:3",
+      "contentHash": "cbea16f720e57d17",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-56",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-56.json",
+      "ref": "Isa 56:7",
+      "contentHash": "2353c63d4bb98049",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-56",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-56.json",
+      "ref": "Isa 56:10",
+      "contentHash": "b4cd63bc3c45dcfe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-57",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-57.json",
+      "ref": "Isa 57:2",
+      "contentHash": "2fbc92e96c3a2765",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-57",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-57.json",
+      "ref": "Isa 57:15",
+      "contentHash": "d8287d3da060c20f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-57",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-57.json",
+      "ref": "Isa 57:20",
+      "contentHash": "41357d3cebfc8344",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-58",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-58.json",
+      "ref": "Isa 58:3",
+      "contentHash": "682349eec3cee14a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-58",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-58.json",
+      "ref": "Isa 58:7",
+      "contentHash": "cf09da06036d85b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-58",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-58.json",
+      "ref": "Isa 58:12",
+      "contentHash": "b7eaea76daac089a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-59",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-59.json",
+      "ref": "Isa 59:1",
+      "contentHash": "a165bfa8a0d171f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-59",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-59.json",
+      "ref": "Isa 59:14",
+      "contentHash": "566c6f2d75420d7f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-59",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-59.json",
+      "ref": "Isa 59:17",
+      "contentHash": "76ddfb054b12d73b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-60",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-60.json",
+      "ref": "Isa 60:1",
+      "contentHash": "0aed3629522461c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-60",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-60.json",
+      "ref": "Isa 60:6",
+      "contentHash": "3b55bf6c60ace616",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-60",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-60.json",
+      "ref": "Isa 60:18",
+      "contentHash": "2fa110764d5f711d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-61",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-61.json",
+      "ref": "Isa 61:1",
+      "contentHash": "0bd97aeafe5201de",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-61",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-61.json",
+      "ref": "Isa 61:2",
+      "contentHash": "15dd0a5254189c0e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-61",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-61.json",
+      "ref": "Isa 61:3",
+      "contentHash": "e8d455637f6ccb63",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-62",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-62.json",
+      "ref": "Isa 62:4",
+      "contentHash": "2c4fdda787203575",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-62",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-62.json",
+      "ref": "Isa 62:6",
+      "contentHash": "60adcd4807e7e58a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-62",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-62.json",
+      "ref": "Isa 62:12",
+      "contentHash": "09d7c096094a1b34",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-63",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-63.json",
+      "ref": "Isa 63:1",
+      "contentHash": "e8c7ae7a376f7431",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-63",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-63.json",
+      "ref": "Isa 63:3",
+      "contentHash": "643b3c0a9267455e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-63",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-63.json",
+      "ref": "Isa 63:16",
+      "contentHash": "698aafc7afee762e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-64",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-64.json",
+      "ref": "Isa 64:1",
+      "contentHash": "b664a391ca7eb238",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-64",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-64.json",
+      "ref": "Isa 64:6",
+      "contentHash": "f80319150230ea84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-64",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-64.json",
+      "ref": "Isa 64:8",
+      "contentHash": "3e86501714df0240",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-65",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-65.json",
+      "ref": "Isa 65:1",
+      "contentHash": "7f4ba1b148172322",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-65",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-65.json",
+      "ref": "Isa 65:17",
+      "contentHash": "fd5ca96ddcdba27f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-65",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-65.json",
+      "ref": "Isa 65:25",
+      "contentHash": "d25b808c9fedb4cd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-66",
+      "question": "q1",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-66.json",
+      "ref": "Isa 66:1",
+      "contentHash": "5719bf9ab923ecd6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-66",
+      "question": "q2",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-66.json",
+      "ref": "Isa 66:2",
+      "contentHash": "7b61c1ec0a7bdec5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "isaiah-chapter-66",
+      "question": "q3",
+      "file": "content/books/isaiah/chapters/isaiah-chapter-66.json",
+      "ref": "Isa 66:13",
+      "contentHash": "feb54850da949da1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "come-let-us-reason-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/come-let-us-reason-quiz.json",
+      "ref": "Isa 1:3",
+      "contentHash": "10dd5a75731fb6a1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "come-let-us-reason-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/come-let-us-reason-quiz.json",
+      "ref": "Isa 1:17",
+      "contentHash": "566fd57fe3af3a9e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "come-let-us-reason-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/come-let-us-reason-quiz.json",
+      "ref": "Isa 1:18",
+      "contentHash": "926eb9b655aaf84a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "come-let-us-reason-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/come-let-us-reason-quiz.json",
+      "ref": "Isa 5:2",
+      "contentHash": "af7ba1672f08fc2f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "come-to-the-waters-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/come-to-the-waters-quiz.json",
+      "ref": "Isa 55:1",
+      "contentHash": "e34c7538f54bda76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "come-to-the-waters-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/come-to-the-waters-quiz.json",
+      "ref": "Isa 55:1",
+      "contentHash": "cff43e1b613f2076",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "come-to-the-waters-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/come-to-the-waters-quiz.json",
+      "ref": "Isa 55:9",
+      "contentHash": "7ecc462540ea7feb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "come-to-the-waters-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/come-to-the-waters-quiz.json",
+      "ref": "Isa 55:12",
+      "contentHash": "0bbcd92c5ea9ea76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "comfort-my-people-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/comfort-my-people-quiz.json",
+      "ref": "Isa 40:1",
+      "contentHash": "86ed3c5675a6d5b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "comfort-my-people-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/comfort-my-people-quiz.json",
+      "ref": "Isa 40:3",
+      "contentHash": "bf27b6baf30edea9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "comfort-my-people-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/comfort-my-people-quiz.json",
+      "ref": "Isa 40:8",
+      "contentHash": "70daa8622828f94a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "comfort-my-people-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/comfort-my-people-quiz.json",
+      "ref": "Isa 40:31",
+      "contentHash": "3b9a710796ed8767",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "cyrus-my-anointed-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/cyrus-my-anointed-quiz.json",
+      "ref": "Isa 45:1",
+      "contentHash": "91a49f478c779a92",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "cyrus-my-anointed-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/cyrus-my-anointed-quiz.json",
+      "ref": "Isa 44:28",
+      "contentHash": "936600b92a16d030",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "In 44:28 the LORD is the one 'who says of Jerusalem, She will be rebuilt'; the prompt attributes the saying to Cyrus.",
+        "suggestedFix": "Prompt: 'What does God say of Jerusalem in Isaiah 44:28?'"
+      }
+    },
+    {
+      "quiz": "cyrus-my-anointed-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/cyrus-my-anointed-quiz.json",
+      "ref": "Isa 45:4",
+      "contentHash": "bf84a8eef6eaa6aa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "cyrus-my-anointed-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/cyrus-my-anointed-quiz.json",
+      "ref": "Ezra 1:2",
+      "contentHash": "a1085f6d4696749b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "here-am-i-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/here-am-i-quiz.json",
+      "ref": "Isa 6:1",
+      "contentHash": "91ae7e1501f7fea0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "here-am-i-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/here-am-i-quiz.json",
+      "ref": "Isa 6:2",
+      "contentHash": "3110e46577b62456",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "here-am-i-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/here-am-i-quiz.json",
+      "ref": "Isa 6:6",
+      "contentHash": "2e14f85911b5daf6",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "6:6 shows the coal in the seraph's hand but never says it touched Isaiah's lips; that is 6:7.",
+        "suggestedFix": "ref: \"Isa 6:6-7\""
+      }
+    },
+    {
+      "quiz": "here-am-i-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/here-am-i-quiz.json",
+      "ref": "Isa 6:8",
+      "contentHash": "2f06bba54afec98d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hezekiahs-fifteen-years-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/hezekiahs-fifteen-years-quiz.json",
+      "ref": "Isa 38:5",
+      "contentHash": "888ef0d75d68a1c3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hezekiahs-fifteen-years-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/hezekiahs-fifteen-years-quiz.json",
+      "ref": "Isa 38:8",
+      "contentHash": "116ced2fa618e3f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hezekiahs-fifteen-years-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/hezekiahs-fifteen-years-quiz.json",
+      "ref": "Isa 38:19",
+      "contentHash": "32b104718fa7fd10",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hezekiahs-fifteen-years-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/hezekiahs-fifteen-years-quiz.json",
+      "ref": "Isa 39:3",
+      "contentHash": "195b9aa0db983ba7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "light-to-the-nations-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/light-to-the-nations-quiz.json",
+      "ref": "Isa 42:3",
+      "contentHash": "cd15f7c73d564071",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "light-to-the-nations-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/light-to-the-nations-quiz.json",
+      "ref": "Isa 49:6",
+      "contentHash": "612f3e60f4fc110b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "light-to-the-nations-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/light-to-the-nations-quiz.json",
+      "ref": "Isa 49:3",
+      "contentHash": "3b6b970df05d70df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "light-to-the-nations-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/light-to-the-nations-quiz.json",
+      "ref": "Luke 2:32",
+      "contentHash": "c7724e5f2e678db4",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Luke 2:32 does not name the speaker; Simeon is named in 2:25 and 2:28.",
+        "suggestedFix": "ref: \"Luke 2:25-32\" (or \"Luke 2:28-32\")"
+      }
+    },
+    {
+      "quiz": "morning-star-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/morning-star-quiz.json",
+      "ref": "Isa 14:4",
+      "contentHash": "76f21a4e5995a8b0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "morning-star-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/morning-star-quiz.json",
+      "ref": "Isa 14:12",
+      "contentHash": "fc19323419715ae1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "morning-star-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/morning-star-quiz.json",
+      "ref": "Isa 14:14",
+      "contentHash": "9d5ce966446a3e02",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "morning-star-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/morning-star-quiz.json",
+      "ref": "Isa 14:15",
+      "contentHash": "947b530e52f900da",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "new-heavens-new-earth-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/new-heavens-new-earth-quiz.json",
+      "ref": "Isa 65:17",
+      "contentHash": "0116e8fcfc3e2cb6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "new-heavens-new-earth-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/new-heavens-new-earth-quiz.json",
+      "ref": "Isa 65:21",
+      "contentHash": "5eb375a06a0b4d5b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "new-heavens-new-earth-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/new-heavens-new-earth-quiz.json",
+      "ref": "Isa 66:13",
+      "contentHash": "cb735f5a3c4365b8",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "66:13 says God will comfort 'you', who will be consoled over Jerusalem; it does not say God comforts Jerusalem itself.",
+        "suggestedFix": "Prompt: 'How will God comfort His people?'"
+      }
+    },
+    {
+      "quiz": "new-heavens-new-earth-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/new-heavens-new-earth-quiz.json",
+      "ref": "Rev 21:1",
+      "contentHash": "069525910b5b7bb2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "shoot-of-jesse-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/shoot-of-jesse-quiz.json",
+      "ref": "Isa 11:1",
+      "contentHash": "d0ee1facf3365918",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "shoot-of-jesse-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/shoot-of-jesse-quiz.json",
+      "ref": "Isa 11:2",
+      "contentHash": "c90347089d5042a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "shoot-of-jesse-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/shoot-of-jesse-quiz.json",
+      "ref": "Isa 11:6",
+      "contentHash": "5a6f546f68e2127e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "shoot-of-jesse-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/shoot-of-jesse-quiz.json",
+      "ref": "Isa 11:6",
+      "contentHash": "3d2318dd13498346",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "sign-of-immanuel-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/sign-of-immanuel-quiz.json",
+      "ref": "Isa 7:10-12",
+      "contentHash": "c070757539900a6f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "sign-of-immanuel-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/sign-of-immanuel-quiz.json",
+      "ref": "Matt 1:23",
+      "contentHash": "cbfbaa43c5a6e1bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "sign-of-immanuel-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/sign-of-immanuel-quiz.json",
+      "ref": "Isa 7:12",
+      "contentHash": "899c613acdc61089",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "sign-of-immanuel-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/sign-of-immanuel-quiz.json",
+      "ref": "Mic 5:2",
+      "contentHash": "86ba89a5aed71881",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "suffering-servant-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/suffering-servant-quiz.json",
+      "ref": "Isa 52:13",
+      "contentHash": "dadef1646f1188d2",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "52:13 says nothing about how many servant songs there are; 'four' is a scholarly convention, and the explanation's 52:13-53:12 span is not in the ref.",
+        "suggestedFix": "Replace with a question the text answers, e.g. 'What does God say His Servant will do in 52:13?' (Prosper), or drop the question."
+      }
+    },
+    {
+      "quiz": "suffering-servant-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/suffering-servant-quiz.json",
+      "ref": "Isa 53:5",
+      "contentHash": "bdb7c5f477dc446f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "suffering-servant-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/suffering-servant-quiz.json",
+      "ref": "Acts 8:27-32",
+      "contentHash": "23c2fddb55f428c5",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Answer fits 8:27-32, but the explanation's 'on the road to Gaza' is from 8:26, outside the ref.",
+        "suggestedFix": "ref: \"Acts 8:26-32\""
+      }
+    },
+    {
+      "quiz": "suffering-servant-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/suffering-servant-quiz.json",
+      "ref": "Isa 49:3",
+      "contentHash": "b226acb16ce02f06",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "49:3 calls Israel the servant but says nothing about Jewish tradition or the Middle Ages, which is what the prompt asks.",
+        "suggestedFix": "Prompt: 'In Isaiah 49:3, whom does God call My Servant?' (keep choices), or move the tradition point into the explanation only."
+      }
+    },
+    {
+      "quiz": "the-assyrian-came-down-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/the-assyrian-came-down-quiz.json",
+      "ref": "Isa 10:5",
+      "contentHash": "6cecbcc56564b836",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-assyrian-came-down-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/the-assyrian-came-down-quiz.json",
+      "ref": "Isa 36:2",
+      "contentHash": "4384eb82b6f63cb6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-assyrian-came-down-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/the-assyrian-came-down-quiz.json",
+      "ref": "Isa 37:14",
+      "contentHash": "47dca5836f545570",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-assyrian-came-down-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/the-assyrian-came-down-quiz.json",
+      "ref": "Isa 37:37",
+      "contentHash": "899abcba4a154c2d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-fast-i-choose-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/the-fast-i-choose-quiz.json",
+      "ref": "Isa 58:3",
+      "contentHash": "ea8c80d077752843",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-fast-i-choose-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/the-fast-i-choose-quiz.json",
+      "ref": "Isa 58:7",
+      "contentHash": "5094341ae2177701",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-fast-i-choose-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/the-fast-i-choose-quiz.json",
+      "ref": "Isa 58:8",
+      "contentHash": "7a87087aa4763dac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-year-of-the-lords-favor-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/the-year-of-the-lords-favor-quiz.json",
+      "ref": "Isa 61:1",
+      "contentHash": "102c9ec1e90cb889",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-year-of-the-lords-favor-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/the-year-of-the-lords-favor-quiz.json",
+      "ref": "Isa 61:3",
+      "contentHash": "745d20e3f716a491",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-year-of-the-lords-favor-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/the-year-of-the-lords-favor-quiz.json",
+      "ref": "Luke 4:16",
+      "contentHash": "a829d43db370e479",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-year-of-the-lords-favor-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/the-year-of-the-lords-favor-quiz.json",
+      "ref": "Luke 4:21",
+      "contentHash": "074af7fc827c82f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "unto-us-a-child-quiz",
+      "question": "q1",
+      "file": "content/books/isaiah/quizzes/unto-us-a-child-quiz.json",
+      "ref": "Isa 9:2",
+      "contentHash": "80173e1610be3c5c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "unto-us-a-child-quiz",
+      "question": "q2",
+      "file": "content/books/isaiah/quizzes/unto-us-a-child-quiz.json",
+      "ref": "Isa 9:6",
+      "contentHash": "4f29da5cda87a8b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "unto-us-a-child-quiz",
+      "question": "q3",
+      "file": "content/books/isaiah/quizzes/unto-us-a-child-quiz.json",
+      "ref": "Isa 9:7",
+      "contentHash": "e8f73908b4f107ba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "unto-us-a-child-quiz",
+      "question": "q4",
+      "file": "content/books/isaiah/quizzes/unto-us-a-child-quiz.json",
+      "ref": "2 Sam 7:12-16",
+      "contentHash": "4d8a01c650a2fcfa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    }
+  ]
+}
