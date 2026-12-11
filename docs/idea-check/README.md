@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-18 of 66 books checked so far (262 ideas).
+19 of 66 books checked so far (279 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 262 ideas checked; scripture 11 fix and 99 small; 791 statements beyond the Bible, of which 315 have no source, 16 are inaccurate, 30 are labelled wrongly and 139 rest on a weak or wrong source.
+**So far:** 279 ideas checked; scripture 12 fix and 105 small; 870 statements beyond the Bible, of which 353 have no source, 18 are inaccurate, 36 are labelled wrongly and 153 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -58,7 +58,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Nehemiah](nehemiah.md) | done | 11 | 0 / 3 | 27 | 15 | 0 | 0 | 6 |
 | [Esther](esther.md) | done | 11 | 0 / 1 | 43 | 15 | 0 | 1 | 7 |
 | [Job](job.md) | done | 16 | 1 / 3 | 53 | 31 | 4 | 4 | 6 |
-| Psalms | to do | 17 | | | | | | |
+| [Psalms](psalms.md) | done | 17 | 1 / 6 | 79 | 38 | 2 | 6 | 14 |
 | Proverbs | to do | 15 | | | | | | |
 | Ecclesiastes | to do | 13 | | | | | | |
 | Song of Songs | to do | 9 | | | | | | |
