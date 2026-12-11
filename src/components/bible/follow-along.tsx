@@ -55,7 +55,7 @@ export type FollowData = {
 };
 
 const HEADING = "type-ui-heading text-ink";
-const KICKER = "type-kicker text-ink-muted";
+const KICKER = "type-kicker text-ink";
 
 /**
  * The panel as the story goes (Rob, 2026-12-07: "a 'follow along' panel,

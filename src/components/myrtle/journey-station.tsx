@@ -53,9 +53,7 @@ export function JourneyStation({
         )}
       </span>
       <figcaption className="mt-3 font-ui">
-        <span className="block type-kicker text-ink-muted">
-          Station {number}
-        </span>
+        <span className="block type-kicker text-ink">Station {number}</span>
         <span
           className={cn(
             "block font-reading text-lg leading-tight",

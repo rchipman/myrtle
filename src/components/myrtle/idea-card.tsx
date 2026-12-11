@@ -52,7 +52,7 @@ export function IdeaCard({
     <article className="relative overflow-visible rounded-2xl border border-rule bg-surface-raised shadow-raised">
       <header className="flex items-start gap-5 px-7 pt-7">
         <div className="min-w-0 flex-1">
-          <p className="type-kicker text-ink-muted">
+          <p className="type-kicker text-ink">
             {idea.eyebrow}
             {idea.draft && (
               <span className="ml-2 rounded-sm border border-dashed border-ink-muted px-1 tracking-normal normal-case">

@@ -175,7 +175,7 @@ export default async function Page({
       <article className="mt-6">
         <div className="grid grid-cols-1 gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_22rem] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-(--space-7)">
           <div className="min-w-0">
-            <p className="type-kicker text-ink-muted">
+            <p className="type-kicker text-ink">
               {book.title}
               {arc && ` · ${arc.title}`} · idea {at} of {ideas.length}
             </p>

@@ -68,7 +68,7 @@ export async function generateMetadata({
 /** Lets notFound() return a real 404, as on the book pages. */
 export const instant = false;
 
-const KICKER = "type-kicker text-ink-muted";
+const KICKER = "type-kicker text-ink";
 const HEADING = "type-ui-heading text-ink";
 const LABEL = "type-ui-label-s text-ink-muted";
 

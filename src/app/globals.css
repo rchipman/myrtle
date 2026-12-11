@@ -52,6 +52,12 @@
 
 /* ---------- Reading typography ---------- */
 /* Every reading surface uses these; Reading Settings changes only the variables. */
+/* Eyebrows are small caps, whose middle sits about 0.12em below the
+   line's middle. Nudge their icons down to match (Rob, 2026-12-11). */
+.type-kicker > svg {
+  translate: 0 0.12em;
+}
+
 .prose-myrtle {
   font-family: var(--read-font);
   font-size: var(--read-size);

@@ -74,7 +74,7 @@ export function PathChoiceCard({
           <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
         </div>
       )}
-      <p className="type-kicker text-ink-muted">
+      <p className="type-kicker text-ink">
         {path.id === "whole-story" ? "The whole Bible" : "One thread"} · about{" "}
         {Math.round(minutes / 5) * 5} minutes in all
       </p>

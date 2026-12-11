@@ -47,7 +47,7 @@ export async function generateMetadata({
 /** Lets notFound() return a real 404, as on the book pages. */
 export const instant = false;
 
-const KICKER = "type-kicker text-ink-muted";
+const KICKER = "type-kicker text-ink";
 const CARD =
   "flex h-full flex-col overflow-hidden rounded-md border border-rule bg-surface-raised shadow-raised";
 
@@ -536,7 +536,7 @@ function CoverPlate({ title, era }: { title: string; era: string }) {
         </svg>
         <span className="h-px w-10 bg-gilt" />
       </span>
-      <p className="type-kicker text-ink-muted">{era}</p>
+      <p className="type-kicker text-ink">{era}</p>
       <h1 className="mt-(--space-1) font-read text-read-3 leading-read-tight font-medium text-balance sm:text-read-4">
         {title}
       </h1>

@@ -130,7 +130,7 @@ export function BookDetail({
         e.preventDefault();
       }}
     >
-      <p className="flex items-center gap-1.5 type-kicker text-ink-muted">
+      <p className="flex items-center gap-1.5 type-kicker text-ink">
         <BookOpen aria-hidden className="size-3.5" />
         Following {book.name}
       </p>

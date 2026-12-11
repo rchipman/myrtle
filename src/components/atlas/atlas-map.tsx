@@ -2170,7 +2170,7 @@ function EventPin({
               </span>
             )}
             <div className="min-w-0">
-              <p className="type-kicker text-ink-muted">
+              <p className="type-kicker text-ink">
                 {event.when} · {event.region}
               </p>
               <p className="font-reading text-lg leading-tight text-ink">
