@@ -1,5 +1,5 @@
 {
-  "$comment": "Stretches of verses set indoors, for the painted scene at the foot of the chapter page (lib/content/chapter-scenes.ts): in place of the place named, the room or court (lib/scene-kind.ts INTERIORS), the day of creation in Genesis 1 (CREATION), or a great moment with its own painting (STORIES). Shown on the Atlas too, while the reading plays. Chapter as \"Jonah 1\" (OSIS book), at as \"4-16\". Draft: each book run adds its own as it goes, next to its sounds in data/audio/beds.json.",
+  "$comment": "Stretches of verses set indoors, for the painted scene at the foot of the chapter page (lib/content/chapter-scenes.ts): in place of the place named, the room or court (lib/scene-kind.ts INTERIORS), the day of creation in Genesis 1 (CREATION), or a great moment with its own painting (STORIES). Shown on the Atlas too, while the reading plays. Also the setting of a chapter, or of verses before its first place, that names no painted place: where it is spoken, sung or read (a psalm in the temple, a letter in its readers' city), so every chapter has a scene. Chapter as \"Jonah 1\" (OSIS book), at as \"4-16\". Draft: each book run adds its own as it goes, next to its sounds in data/audio/beds.json.",
   "status": "draft",
   "chapters": {
     "Gen 1": [
@@ -32,96 +32,6 @@
         "scene": "creation-people"
       }
     ],
-    "Gen 18": [
-      {
-        "at": "1-15",
-        "scene": "interior-tent"
-      }
-    ],
-    "Gen 41": [
-      {
-        "at": "14-45",
-        "scene": "interior-egyptian-court"
-      }
-    ],
-    "Exod 40": [
-      {
-        "at": "17-38",
-        "scene": "interior-tabernacle"
-      }
-    ],
-    "Josh 2": [
-      {
-        "at": "1-21",
-        "scene": "interior-house"
-      }
-    ],
-    "1Kgs 8": [
-      {
-        "at": "1-66",
-        "scene": "interior-temple-solomon"
-      }
-    ],
-    "Jer 38": [
-      {
-        "at": "6-13",
-        "scene": "interior-prison"
-      }
-    ],
-    "Esth 5": [
-      {
-        "at": "1-8",
-        "scene": "interior-palace"
-      }
-    ],
-    "Dan 5": [
-      {
-        "at": "1-30",
-        "scene": "interior-palace"
-      }
-    ],
-    "Mark 14": [
-      {
-        "at": "17-26",
-        "scene": "interior-upper-room"
-      },
-      {
-        "at": "32-52",
-        "scene": "story-gethsemane"
-      }
-    ],
-    "Luke 2": [
-      {
-        "at": "8-20",
-        "scene": "story-bethlehem"
-      },
-      {
-        "at": "41-51",
-        "scene": "interior-temple-herod"
-      }
-    ],
-    "Luke 4": [
-      {
-        "at": "16-28",
-        "scene": "interior-synagogue"
-      }
-    ],
-    "Acts 2": [
-      {
-        "at": "1-4",
-        "scene": "interior-upper-room"
-      },
-      {
-        "at": "5-41",
-        "scene": "story-pentecost"
-      }
-    ],
-    "Acts 16": [
-      {
-        "at": "23-30",
-        "scene": "interior-prison"
-      }
-    ],
     "Gen 2": [
       {
         "at": "4-6",
@@ -142,6 +52,18 @@
         "scene": "story-eden"
       }
     ],
+    "Gen 5": [
+      {
+        "at": "1-32",
+        "scene": "place-plain"
+      }
+    ],
+    "Gen 6": [
+      {
+        "at": "1-22",
+        "scene": "place-plain"
+      }
+    ],
     "Gen 7": [
       {
         "at": "1-24",
@@ -160,6 +82,10 @@
     ],
     "Gen 9": [
       {
+        "at": "1-7",
+        "scene": "story-ark-rest"
+      },
+      {
         "at": "8-17",
         "scene": "story-ark-rest"
       }
@@ -168,6 +94,12 @@
       {
         "at": "1-9",
         "scene": "story-babel"
+      }
+    ],
+    "Gen 18": [
+      {
+        "at": "1-15",
+        "scene": "interior-tent"
       }
     ],
     "Gen 22": [
@@ -194,6 +126,40 @@
         "scene": "story-well"
       }
     ],
+    "Gen 30": [
+      {
+        "at": "1-24",
+        "scene": "place-mesopotamian-medium"
+      },
+      {
+        "at": "25-43",
+        "scene": "place-camp"
+      }
+    ],
+    "Gen 39": [
+      {
+        "at": "21-23",
+        "scene": "interior-prison"
+      }
+    ],
+    "Gen 40": [
+      {
+        "at": "1-19",
+        "scene": "interior-prison"
+      }
+    ],
+    "Gen 41": [
+      {
+        "at": "14-45",
+        "scene": "interior-egyptian-court"
+      }
+    ],
+    "Gen 47": [
+      {
+        "at": "1-12",
+        "scene": "interior-egyptian-court"
+      }
+    ],
     "Exod 3": [
       {
         "at": "1-22",
@@ -204,6 +170,12 @@
       {
         "at": "1-17",
         "scene": "story-bush"
+      }
+    ],
+    "Exod 7": [
+      {
+        "at": "8-13",
+        "scene": "interior-egyptian-court"
       }
     ],
     "Exod 12": [
@@ -230,10 +202,328 @@
         "scene": "story-sinai"
       }
     ],
+    "Exod 21": [
+      {
+        "at": "1-36",
+        "scene": "place-camp"
+      }
+    ],
     "Exod 24": [
       {
         "at": "15-18",
         "scene": "story-sinai"
+      }
+    ],
+    "Exod 25": [
+      {
+        "at": "1-40",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 26": [
+      {
+        "at": "1-37",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 27": [
+      {
+        "at": "1-21",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 28": [
+      {
+        "at": "1-43",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 29": [
+      {
+        "at": "1-46",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 30": [
+      {
+        "at": "1-38",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 31": [
+      {
+        "at": "1-11",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 35": [
+      {
+        "at": "4-35",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 36": [
+      {
+        "at": "1-38",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 37": [
+      {
+        "at": "1-29",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 38": [
+      {
+        "at": "1-31",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 39": [
+      {
+        "at": "1-43",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Exod 40": [
+      {
+        "at": "1-16",
+        "scene": "interior-tabernacle"
+      },
+      {
+        "at": "17-38",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 1": [
+      {
+        "at": "1-17",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 2": [
+      {
+        "at": "1-16",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 3": [
+      {
+        "at": "1-17",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 4": [
+      {
+        "at": "1-35",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 5": [
+      {
+        "at": "1-19",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 6": [
+      {
+        "at": "1-30",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 7": [
+      {
+        "at": "1-38",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 8": [
+      {
+        "at": "1-36",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 9": [
+      {
+        "at": "1-24",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 10": [
+      {
+        "at": "1-20",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 12": [
+      {
+        "at": "1-8",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 13": [
+      {
+        "at": "1-59",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 15": [
+      {
+        "at": "1-33",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 16": [
+      {
+        "at": "1-34",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 17": [
+      {
+        "at": "1-16",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 20": [
+      {
+        "at": "1-27",
+        "scene": "place-camp"
+      }
+    ],
+    "Lev 21": [
+      {
+        "at": "1-24",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 22": [
+      {
+        "at": "1-33",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Lev 24": [
+      {
+        "at": "1-9",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Num 4": [
+      {
+        "at": "1-49",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Num 5": [
+      {
+        "at": "1-10",
+        "scene": "place-camp"
+      },
+      {
+        "at": "11-31",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Num 6": [
+      {
+        "at": "1-27",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Num 7": [
+      {
+        "at": "1-89",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Num 8": [
+      {
+        "at": "1-26",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Num 16": [
+      {
+        "at": "1-15",
+        "scene": "place-camp"
+      },
+      {
+        "at": "16-24",
+        "scene": "interior-tabernacle"
+      },
+      {
+        "at": "25-35",
+        "scene": "place-camp"
+      },
+      {
+        "at": "36-40",
+        "scene": "interior-tabernacle"
+      },
+      {
+        "at": "41-50",
+        "scene": "place-camp"
+      }
+    ],
+    "Num 17": [
+      {
+        "at": "1-13",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Num 18": [
+      {
+        "at": "1-32",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Num 19": [
+      {
+        "at": "1-22",
+        "scene": "place-camp"
+      }
+    ],
+    "Num 29": [
+      {
+        "at": "1-40",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Num 30": [
+      {
+        "at": "1-16",
+        "scene": "place-camp"
+      }
+    ],
+    "Deut 14": [
+      {
+        "at": "1-29",
+        "scene": "place-camp"
+      }
+    ],
+    "Deut 19": [
+      {
+        "at": "1-21",
+        "scene": "place-camp"
+      }
+    ],
+    "Deut 21": [
+      {
+        "at": "1-23",
+        "scene": "place-camp"
+      }
+    ],
+    "Deut 22": [
+      {
+        "at": "1-30",
+        "scene": "place-camp"
+      }
+    ],
+    "Josh 2": [
+      {
+        "at": "1-21",
+        "scene": "interior-house"
       }
     ],
     "Josh 6": [
@@ -242,10 +532,170 @@
         "scene": "story-jericho"
       }
     ],
+    "Josh 7": [
+      {
+        "at": "22-23",
+        "scene": "interior-tent"
+      }
+    ],
+    "Josh 18": [
+      {
+        "at": "1-10",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "Judg 3": [
+      {
+        "at": "20-25",
+        "scene": "interior-house"
+      }
+    ],
+    "Judg 4": [
+      {
+        "at": "17-22",
+        "scene": "interior-tent"
+      }
+    ],
+    "Judg 5": [
+      {
+        "at": "24-27",
+        "scene": "interior-tent"
+      },
+      {
+        "at": "28-31",
+        "scene": "interior-house"
+      }
+    ],
+    "Judg 16": [
+      {
+        "at": "4-20",
+        "scene": "interior-house"
+      },
+      {
+        "at": "21-22",
+        "scene": "interior-prison"
+      }
+    ],
+    "Judg 17": [
+      {
+        "at": "1-13",
+        "scene": "interior-house"
+      }
+    ],
+    "Ruth 3": [
+      {
+        "at": "1-5",
+        "scene": "interior-house"
+      },
+      {
+        "at": "6-15",
+        "scene": "place-levant-small"
+      },
+      {
+        "at": "16-18",
+        "scene": "interior-house"
+      }
+    ],
+    "1Sam 1": [
+      {
+        "at": "9-18",
+        "scene": "interior-tabernacle"
+      },
+      {
+        "at": "24-28",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "1Sam 2": [
+      {
+        "at": "1-36",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "1Sam 3": [
+      {
+        "at": "1-21",
+        "scene": "interior-tabernacle"
+      }
+    ],
     "1Sam 17": [
       {
         "at": "1-54",
         "scene": "story-elah"
+      },
+      {
+        "at": "55-58",
+        "scene": "story-elah"
+      }
+    ],
+    "1Sam 19": [
+      {
+        "at": "8-17",
+        "scene": "interior-house"
+      }
+    ],
+    "1Sam 20": [
+      {
+        "at": "24-34",
+        "scene": "interior-house"
+      }
+    ],
+    "1Sam 21": [
+      {
+        "at": "1-9",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "1Sam 28": [
+      {
+        "at": "7-25",
+        "scene": "interior-house"
+      }
+    ],
+    "2Sam 22": [
+      {
+        "at": "1-51",
+        "scene": "place-mountain"
+      }
+    ],
+    "1Kgs 1": [
+      {
+        "at": "1-4",
+        "scene": "interior-house"
+      },
+      {
+        "at": "11-27",
+        "scene": "interior-house"
+      }
+    ],
+    "1Kgs 2": [
+      {
+        "at": "28-35",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "1Kgs 6": [
+      {
+        "at": "1-38",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "1Kgs 7": [
+      {
+        "at": "13-51",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "1Kgs 8": [
+      {
+        "at": "1-66",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "1Kgs 17": [
+      {
+        "at": "17-24",
+        "scene": "interior-house"
       }
     ],
     "1Kgs 18": [
@@ -254,16 +704,658 @@
         "scene": "story-carmel"
       }
     ],
-    "Dan 3": [
+    "2Kgs 4": [
       {
-        "at": "8-30",
-        "scene": "story-furnace"
+        "at": "1-7",
+        "scene": "interior-house"
+      },
+      {
+        "at": "8-17",
+        "scene": "interior-house"
+      },
+      {
+        "at": "32-37",
+        "scene": "interior-house"
       }
     ],
-    "Dan 6": [
+    "2Kgs 9": [
       {
-        "at": "16-24",
-        "scene": "story-lions"
+        "at": "1-13",
+        "scene": "interior-house"
+      }
+    ],
+    "2Kgs 11": [
+      {
+        "at": "1-16",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Kgs 12": [
+      {
+        "at": "4-16",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Kgs 13": [
+      {
+        "at": "14-19",
+        "scene": "interior-house"
+      }
+    ],
+    "2Kgs 16": [
+      {
+        "at": "10-20",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Kgs 19": [
+      {
+        "at": "14-19",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Kgs 20": [
+      {
+        "at": "1-11",
+        "scene": "interior-house"
+      }
+    ],
+    "2Kgs 22": [
+      {
+        "at": "1-13",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Kgs 23": [
+      {
+        "at": "1-3",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Kgs 25": [
+      {
+        "at": "27-30",
+        "scene": "interior-palace"
+      }
+    ],
+    "1Chr 6": [
+      {
+        "at": "31-53",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "1Chr 9": [
+      {
+        "at": "17-34",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "1Chr 16": [
+      {
+        "at": "1-43",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "1Chr 17": [
+      {
+        "at": "16-27",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "1Chr 24": [
+      {
+        "at": "1-31",
+        "scene": "place-levant-large"
+      }
+    ],
+    "1Chr 25": [
+      {
+        "at": "1-31",
+        "scene": "place-levant-large"
+      }
+    ],
+    "1Chr 26": [
+      {
+        "at": "1-28",
+        "scene": "place-levant-large"
+      }
+    ],
+    "2Chr 1": [
+      {
+        "at": "1-6",
+        "scene": "interior-tabernacle"
+      }
+    ],
+    "2Chr 3": [
+      {
+        "at": "1-17",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 4": [
+      {
+        "at": "1-22",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 5": [
+      {
+        "at": "1-14",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 6": [
+      {
+        "at": "1-42",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 7": [
+      {
+        "at": "1-10",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 8": [
+      {
+        "at": "12-16",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 20": [
+      {
+        "at": "1-19",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 22": [
+      {
+        "at": "10-12",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 23": [
+      {
+        "at": "1-15",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 24": [
+      {
+        "at": "4-14",
+        "scene": "interior-temple-solomon"
+      },
+      {
+        "at": "17-22",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 26": [
+      {
+        "at": "16-21",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 29": [
+      {
+        "at": "1-36",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 31": [
+      {
+        "at": "11-21",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 34": [
+      {
+        "at": "8-21",
+        "scene": "interior-temple-solomon"
+      },
+      {
+        "at": "29-33",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "2Chr 35": [
+      {
+        "at": "1-19",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezra 6": [
+      {
+        "at": "1-12",
+        "scene": "interior-palace"
+      },
+      {
+        "at": "13-22",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezra 9": [
+      {
+        "at": "6-15",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezra 10": [
+      {
+        "at": "1-17",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Neh 1": [
+      {
+        "at": "1-11",
+        "scene": "interior-palace"
+      }
+    ],
+    "Neh 2": [
+      {
+        "at": "1-8",
+        "scene": "interior-palace"
+      }
+    ],
+    "Neh 5": [
+      {
+        "at": "1-19",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Neh 10": [
+      {
+        "at": "1-39",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Neh 13": [
+      {
+        "at": "4-14",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Esth 1": [
+      {
+        "at": "1-22",
+        "scene": "interior-palace"
+      }
+    ],
+    "Esth 2": [
+      {
+        "at": "8-18",
+        "scene": "interior-palace"
+      }
+    ],
+    "Esth 3": [
+      {
+        "at": "7-11",
+        "scene": "interior-palace"
+      }
+    ],
+    "Esth 5": [
+      {
+        "at": "1-8",
+        "scene": "interior-palace"
+      }
+    ],
+    "Esth 6": [
+      {
+        "at": "1-11",
+        "scene": "interior-palace"
+      },
+      {
+        "at": "12-14",
+        "scene": "place-mesopotamian-large"
+      }
+    ],
+    "Esth 7": [
+      {
+        "at": "1-10",
+        "scene": "interior-palace"
+      }
+    ],
+    "Esth 8": [
+      {
+        "at": "1-14",
+        "scene": "interior-palace"
+      }
+    ],
+    "Job 2": [
+      {
+        "at": "1-13",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 3": [
+      {
+        "at": "1-26",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 4": [
+      {
+        "at": "1-21",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 5": [
+      {
+        "at": "1-27",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 7": [
+      {
+        "at": "1-21",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 8": [
+      {
+        "at": "1-22",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 9": [
+      {
+        "at": "1-35",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 10": [
+      {
+        "at": "1-22",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 11": [
+      {
+        "at": "1-20",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 12": [
+      {
+        "at": "1-25",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 13": [
+      {
+        "at": "1-28",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 14": [
+      {
+        "at": "1-22",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 15": [
+      {
+        "at": "1-35",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 16": [
+      {
+        "at": "1-22",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 17": [
+      {
+        "at": "1-16",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 18": [
+      {
+        "at": "1-21",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 19": [
+      {
+        "at": "1-29",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 20": [
+      {
+        "at": "1-29",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 21": [
+      {
+        "at": "1-34",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 23": [
+      {
+        "at": "1-17",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 24": [
+      {
+        "at": "1-25",
+        "scene": "place-plain"
+      }
+    ],
+    "Job 25": [
+      {
+        "at": "1-6",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 26": [
+      {
+        "at": "1-14",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 27": [
+      {
+        "at": "1-23",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 29": [
+      {
+        "at": "1-25",
+        "scene": "place-plain"
+      }
+    ],
+    "Job 30": [
+      {
+        "at": "1-31",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 31": [
+      {
+        "at": "1-40",
+        "scene": "place-plain"
+      }
+    ],
+    "Job 32": [
+      {
+        "at": "1-22",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 33": [
+      {
+        "at": "1-33",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 34": [
+      {
+        "at": "1-37",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 35": [
+      {
+        "at": "1-16",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 36": [
+      {
+        "at": "1-33",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 37": [
+      {
+        "at": "1-24",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 38": [
+      {
+        "at": "1-41",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 39": [
+      {
+        "at": "1-30",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 41": [
+      {
+        "at": "1-34",
+        "scene": "place-desert"
+      }
+    ],
+    "Job 42": [
+      {
+        "at": "1-9",
+        "scene": "place-desert"
+      },
+      {
+        "at": "10-17",
+        "scene": "place-plain"
+      }
+    ],
+    "Ps 1": [
+      {
+        "at": "1-3",
+        "scene": "place-river"
+      },
+      {
+        "at": "4-6",
+        "scene": "place-plain"
+      }
+    ],
+    "Ps 3": [
+      {
+        "at": "1-8",
+        "scene": "place-camp"
+      }
+    ],
+    "Ps 4": [
+      {
+        "at": "1-8",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 5": [
+      {
+        "at": "1-12",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 6": [
+      {
+        "at": "1-10",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 7": [
+      {
+        "at": "1-17",
+        "scene": "place-desert"
+      }
+    ],
+    "Ps 8": [
+      {
+        "at": "1-9",
+        "scene": "place-plain"
+      }
+    ],
+    "Ps 10": [
+      {
+        "at": "1-18",
+        "scene": "place-levant-small"
+      }
+    ],
+    "Ps 11": [
+      {
+        "at": "1-7",
+        "scene": "place-mountain"
+      }
+    ],
+    "Ps 12": [
+      {
+        "at": "1-8",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 13": [
+      {
+        "at": "1-6",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 15": [
+      {
+        "at": "1-5",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 16": [
+      {
+        "at": "1-11",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 17": [
+      {
+        "at": "1-15",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 18": [
+      {
+        "at": "1-50",
+        "scene": "place-mountain"
+      }
+    ],
+    "Ps 19": [
+      {
+        "at": "1-6",
+        "scene": "place-plain"
+      },
+      {
+        "at": "7-14",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 21": [
+      {
+        "at": "1-13",
+        "scene": "place-levant-large"
       }
     ],
     "Ps 23": [
@@ -272,43 +1364,1089 @@
         "scene": "story-pasture"
       }
     ],
+    "Ps 24": [
+      {
+        "at": "1-10",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 25": [
+      {
+        "at": "1-22",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 26": [
+      {
+        "at": "1-12",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 27": [
+      {
+        "at": "1-14",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 28": [
+      {
+        "at": "1-9",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 30": [
+      {
+        "at": "1-12",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 31": [
+      {
+        "at": "1-24",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 32": [
+      {
+        "at": "1-11",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 33": [
+      {
+        "at": "1-22",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 34": [
+      {
+        "at": "1-22",
+        "scene": "place-levant-medium"
+      }
+    ],
+    "Ps 35": [
+      {
+        "at": "1-28",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 36": [
+      {
+        "at": "1-12",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 37": [
+      {
+        "at": "1-40",
+        "scene": "place-plain"
+      }
+    ],
+    "Ps 38": [
+      {
+        "at": "1-22",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 39": [
+      {
+        "at": "1-13",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 40": [
+      {
+        "at": "1-17",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 41": [
+      {
+        "at": "1-13",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 43": [
+      {
+        "at": "1-5",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 44": [
+      {
+        "at": "1-26",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 46": [
+      {
+        "at": "1",
+        "scene": "place-water"
+      }
+    ],
+    "Ps 47": [
+      {
+        "at": "1-9",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 49": [
+      {
+        "at": "1-20",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 55": [
+      {
+        "at": "1-23",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 57": [
+      {
+        "at": "1-11",
+        "scene": "place-desert"
+      }
+    ],
+    "Ps 58": [
+      {
+        "at": "1-11",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 59": [
+      {
+        "at": "1-17",
+        "scene": "place-levant-small"
+      }
+    ],
+    "Ps 61": [
+      {
+        "at": "1-8",
+        "scene": "place-mountain"
+      }
+    ],
+    "Ps 62": [
+      {
+        "at": "1-12",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 63": [
+      {
+        "at": "1-11",
+        "scene": "place-desert"
+      }
+    ],
+    "Ps 64": [
+      {
+        "at": "1-10",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 66": [
+      {
+        "at": "1-12",
+        "scene": "place-plain"
+      },
+      {
+        "at": "13-20",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 67": [
+      {
+        "at": "1-7",
+        "scene": "place-plain"
+      }
+    ],
+    "Ps 70": [
+      {
+        "at": "1-5",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 71": [
+      {
+        "at": "1-24",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 73": [
+      {
+        "at": "1-16",
+        "scene": "place-levant-large"
+      },
+      {
+        "at": "17-28",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 75": [
+      {
+        "at": "1-10",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 77": [
+      {
+        "at": "1-9",
+        "scene": "interior-temple-solomon"
+      },
+      {
+        "at": "10-20",
+        "scene": "story-red-sea"
+      }
+    ],
+    "Ps 82": [
+      {
+        "at": "1-8",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 85": [
+      {
+        "at": "1-13",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 86": [
+      {
+        "at": "1-17",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 88": [
+      {
+        "at": "1-18",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 90": [
+      {
+        "at": "1-17",
+        "scene": "place-desert"
+      }
+    ],
+    "Ps 91": [
+      {
+        "at": "1-16",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 93": [
+      {
+        "at": "1-2",
+        "scene": "place-mountain"
+      }
+    ],
+    "Ps 94": [
+      {
+        "at": "1-23",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 96": [
+      {
+        "at": "1-13",
+        "scene": "place-plain"
+      }
+    ],
+    "Ps 98": [
+      {
+        "at": "1-9",
+        "scene": "place-mountain"
+      }
+    ],
+    "Ps 100": [
+      {
+        "at": "1-5",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 101": [
+      {
+        "at": "1-8",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 103": [
+      {
+        "at": "1-22",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 107": [
+      {
+        "at": "1-22",
+        "scene": "place-desert"
+      }
+    ],
+    "Ps 109": [
+      {
+        "at": "1-31",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 111": [
+      {
+        "at": "1-10",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 112": [
+      {
+        "at": "1-10",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 113": [
+      {
+        "at": "1-9",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 115": [
+      {
+        "at": "1-18",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 117": [
+      {
+        "at": "1-2",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 118": [
+      {
+        "at": "1-18",
+        "scene": "place-levant-large"
+      },
+      {
+        "at": "19-29",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 119": [
+      {
+        "at": "1-176",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 121": [
+      {
+        "at": "1-8",
+        "scene": "place-plain"
+      }
+    ],
+    "Ps 123": [
+      {
+        "at": "1-4",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 124": [
+      {
+        "at": "1-8",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 127": [
+      {
+        "at": "1-5",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 130": [
+      {
+        "at": "1-8",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 131": [
+      {
+        "at": "1-3",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 134": [
+      {
+        "at": "1-3",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 138": [
+      {
+        "at": "1-8",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 139": [
+      {
+        "at": "1-24",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 140": [
+      {
+        "at": "1-13",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 141": [
+      {
+        "at": "1-10",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ps 142": [
+      {
+        "at": "1-7",
+        "scene": "place-desert"
+      }
+    ],
+    "Ps 143": [
+      {
+        "at": "1-12",
+        "scene": "place-desert"
+      }
+    ],
+    "Ps 144": [
+      {
+        "at": "1-15",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 145": [
+      {
+        "at": "1-21",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ps 148": [
+      {
+        "at": "1-14",
+        "scene": "place-mountain"
+      }
+    ],
+    "Ps 150": [
+      {
+        "at": "1-6",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Prov 1": [
+      {
+        "at": "1-33",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 2": [
+      {
+        "at": "1-22",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 3": [
+      {
+        "at": "1-35",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 4": [
+      {
+        "at": "1-27",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 5": [
+      {
+        "at": "1-23",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 6": [
+      {
+        "at": "1-35",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 8": [
+      {
+        "at": "1-36",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 9": [
+      {
+        "at": "1-18",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 10": [
+      {
+        "at": "1-32",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 11": [
+      {
+        "at": "1-31",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 12": [
+      {
+        "at": "1-28",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 13": [
+      {
+        "at": "1-25",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 14": [
+      {
+        "at": "1-35",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 15": [
+      {
+        "at": "1-33",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 16": [
+      {
+        "at": "1-33",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 17": [
+      {
+        "at": "1-28",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 18": [
+      {
+        "at": "1-24",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 19": [
+      {
+        "at": "1-29",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 20": [
+      {
+        "at": "1-30",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 21": [
+      {
+        "at": "1-31",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 22": [
+      {
+        "at": "1-29",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 23": [
+      {
+        "at": "1-35",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 24": [
+      {
+        "at": "1-29",
+        "scene": "place-levant-large"
+      },
+      {
+        "at": "30-34",
+        "scene": "place-plain"
+      }
+    ],
+    "Prov 25": [
+      {
+        "at": "1-28",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 26": [
+      {
+        "at": "1-28",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 27": [
+      {
+        "at": "1-27",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 28": [
+      {
+        "at": "1-28",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 29": [
+      {
+        "at": "1-27",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 30": [
+      {
+        "at": "1-33",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Prov 31": [
+      {
+        "at": "1-9",
+        "scene": "place-levant-large"
+      },
+      {
+        "at": "10-31",
+        "scene": "interior-house"
+      }
+    ],
+    "Eccl 3": [
+      {
+        "at": "1-22",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Eccl 4": [
+      {
+        "at": "1-16",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Eccl 5": [
+      {
+        "at": "1-7",
+        "scene": "interior-temple-solomon"
+      },
+      {
+        "at": "8-20",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Eccl 6": [
+      {
+        "at": "1-12",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Eccl 7": [
+      {
+        "at": "1-29",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Eccl 8": [
+      {
+        "at": "1-17",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Eccl 9": [
+      {
+        "at": "1-18",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Eccl 10": [
+      {
+        "at": "1-20",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Eccl 11": [
+      {
+        "at": "1-10",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Eccl 12": [
+      {
+        "at": "1-14",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Isa 6": [
+      {
+        "at": "1-13",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Isa 26": [
+      {
+        "at": "1-21",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Isa 32": [
+      {
+        "at": "1-20",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Isa 37": [
+      {
+        "at": "14-20",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Isa 50": [
+      {
+        "at": "1-11",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Isa 53": [
+      {
+        "at": "1-12",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Isa 54": [
+      {
+        "at": "1-17",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Isa 55": [
+      {
+        "at": "1-13",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Isa 56": [
+      {
+        "at": "1-12",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Isa 57": [
+      {
+        "at": "1-19",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Isa 58": [
+      {
+        "at": "1-14",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Jer 7": [
+      {
+        "at": "1-15",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Jer 19": [
+      {
+        "at": "14-15",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Jer 20": [
+      {
+        "at": "1-6",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Jer 26": [
+      {
+        "at": "1-19",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Jer 28": [
+      {
+        "at": "1-11",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Jer 32": [
+      {
+        "at": "1-25",
+        "scene": "interior-prison"
+      }
+    ],
+    "Jer 35": [
+      {
+        "at": "1-11",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Jer 37": [
+      {
+        "at": "11-21",
+        "scene": "interior-prison"
+      }
+    ],
+    "Jer 38": [
+      {
+        "at": "6-13",
+        "scene": "interior-prison"
+      }
+    ],
+    "Jer 45": [
+      {
+        "at": "1-5",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Lam 3": [
+      {
+        "at": "1-66",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Ezek 2": [
+      {
+        "at": "1-10",
+        "scene": "place-river"
+      }
+    ],
+    "Ezek 7": [
+      {
+        "at": "1-27",
+        "scene": "place-mesopotamian-medium"
+      }
+    ],
+    "Ezek 8": [
+      {
+        "at": "1-4",
+        "scene": "interior-house"
+      },
+      {
+        "at": "5-18",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezek 9": [
+      {
+        "at": "1-11",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezek 10": [
+      {
+        "at": "1-22",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezek 11": [
+      {
+        "at": "1-13",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezek 18": [
+      {
+        "at": "1-32",
+        "scene": "place-mesopotamian-medium"
+      }
+    ],
+    "Ezek 27": [
+      {
+        "at": "26-36",
+        "scene": "sea-storm"
+      }
+    ],
+    "Ezek 34": [
+      {
+        "at": "1-10",
+        "scene": "place-mesopotamian-medium"
+      },
+      {
+        "at": "11-31",
+        "scene": "place-plain"
+      }
+    ],
+    "Ezek 37": [
+      {
+        "at": "1-14",
+        "scene": "place-desert"
+      },
+      {
+        "at": "15-28",
+        "scene": "place-mesopotamian-medium"
+      }
+    ],
+    "Ezek 40": [
+      {
+        "at": "1-4",
+        "scene": "place-mountain"
+      },
+      {
+        "at": "5-49",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezek 41": [
+      {
+        "at": "1-26",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezek 42": [
+      {
+        "at": "1-20",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezek 43": [
+      {
+        "at": "1-27",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezek 44": [
+      {
+        "at": "1-31",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezek 45": [
+      {
+        "at": "18-25",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezek 46": [
+      {
+        "at": "1-24",
+        "scene": "interior-temple-solomon"
+      }
+    ],
+    "Ezek 47": [
+      {
+        "at": "1-12",
+        "scene": "place-river"
+      }
+    ],
+    "Dan 1": [
+      {
+        "at": "8-21",
+        "scene": "interior-palace"
+      }
+    ],
+    "Dan 2": [
+      {
+        "at": "1-13",
+        "scene": "interior-palace"
+      },
+      {
+        "at": "24-49",
+        "scene": "interior-palace"
+      }
+    ],
+    "Dan 3": [
+      {
+        "at": "8-30",
+        "scene": "story-furnace"
+      }
+    ],
+    "Dan 4": [
+      {
+        "at": "4-27",
+        "scene": "interior-palace"
+      }
+    ],
+    "Dan 5": [
+      {
+        "at": "1-30",
+        "scene": "interior-palace"
+      }
+    ],
+    "Dan 6": [
+      {
+        "at": "1-9",
+        "scene": "interior-palace"
+      },
+      {
+        "at": "16-24",
+        "scene": "story-lions"
+      },
+      {
+        "at": "25-28",
+        "scene": "interior-palace"
+      }
+    ],
+    "Dan 12": [
+      {
+        "at": "1-13",
+        "scene": "place-river"
+      }
+    ],
+    "Hos 3": [
+      {
+        "at": "1-5",
+        "scene": "place-levant-medium"
+      }
+    ],
+    "Joel 1": [
+      {
+        "at": "1-20",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Mic 2": [
+      {
+        "at": "1-11",
+        "scene": "place-levant-small"
+      },
+      {
+        "at": "12-13",
+        "scene": "place-plain"
+      }
+    ],
+    "Hag 1": [
+      {
+        "at": "1-15",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Zech 4": [
+      {
+        "at": "1-14",
+        "scene": "place-levant-large"
+      }
+    ],
+    "Mal 1": [
+      {
+        "at": "6-14",
+        "scene": "interior-temple-solomon"
+      }
+    ],
     "Matt 3": [
       {
         "at": "13-17",
         "scene": "story-jordan"
       }
     ],
-    "Mark 1": [
-      {
-        "at": "9-11",
-        "scene": "story-jordan"
-      },
-      {
-        "at": "16-20",
-        "scene": "story-galilee"
-      }
-    ],
-    "Luke 3": [
-      {
-        "at": "21-22",
-        "scene": "story-jordan"
-      }
-    ],
     "Matt 4": [
       {
         "at": "18-22",
-        "scene": "story-galilee"
-      }
-    ],
-    "Luke 5": [
-      {
-        "at": "1-11",
-        "scene": "story-galilee"
-      }
-    ],
-    "John 21": [
-      {
-        "at": "1-14",
         "scene": "story-galilee"
       }
     ],
@@ -330,45 +2468,69 @@
         "scene": "story-mount"
       }
     ],
+    "Matt 9": [
+      {
+        "at": "1-8",
+        "scene": "place-greco-roman-small"
+      },
+      {
+        "at": "9-17",
+        "scene": "interior-house"
+      },
+      {
+        "at": "18-38",
+        "scene": "place-greco-roman-small"
+      }
+    ],
+    "Matt 18": [
+      {
+        "at": "1-35",
+        "scene": "interior-house"
+      }
+    ],
     "Matt 21": [
       {
         "at": "1-11",
         "scene": "story-entry"
+      },
+      {
+        "at": "12-17",
+        "scene": "interior-temple-herod"
+      },
+      {
+        "at": "23-46",
+        "scene": "interior-temple-herod"
       }
     ],
-    "Mark 11": [
+    "Matt 22": [
       {
-        "at": "1-11",
-        "scene": "story-entry"
+        "at": "1-46",
+        "scene": "interior-temple-herod"
       }
     ],
-    "Luke 19": [
+    "Matt 23": [
       {
-        "at": "28-40",
-        "scene": "story-entry"
+        "at": "1-39",
+        "scene": "interior-temple-herod"
       }
     ],
-    "John 12": [
+    "Matt 25": [
       {
-        "at": "12-19",
-        "scene": "story-entry"
+        "at": "1-46",
+        "scene": "place-mountain"
       }
     ],
     "Matt 26": [
       {
+        "at": "6-13",
+        "scene": "interior-house"
+      },
+      {
+        "at": "20-30",
+        "scene": "interior-upper-room"
+      },
+      {
         "at": "36-56",
-        "scene": "story-gethsemane"
-      }
-    ],
-    "Luke 22": [
-      {
-        "at": "39-53",
-        "scene": "story-gethsemane"
-      }
-    ],
-    "John 18": [
-      {
-        "at": "1-11",
         "scene": "story-gethsemane"
       }
     ],
@@ -378,28 +2540,60 @@
         "scene": "story-golgotha"
       }
     ],
-    "Mark 15": [
-      {
-        "at": "22-41",
-        "scene": "story-golgotha"
-      }
-    ],
-    "Luke 23": [
-      {
-        "at": "33-49",
-        "scene": "story-golgotha"
-      }
-    ],
-    "John 19": [
-      {
-        "at": "17-37",
-        "scene": "story-golgotha"
-      }
-    ],
     "Matt 28": [
       {
         "at": "1-10",
         "scene": "story-tomb"
+      }
+    ],
+    "Mark 1": [
+      {
+        "at": "9-11",
+        "scene": "story-jordan"
+      },
+      {
+        "at": "16-20",
+        "scene": "story-galilee"
+      }
+    ],
+    "Mark 11": [
+      {
+        "at": "1-11",
+        "scene": "story-entry"
+      },
+      {
+        "at": "15-19",
+        "scene": "interior-temple-herod"
+      },
+      {
+        "at": "27-33",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "Mark 12": [
+      {
+        "at": "1-44",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "Mark 14": [
+      {
+        "at": "3-9",
+        "scene": "interior-house"
+      },
+      {
+        "at": "17-26",
+        "scene": "interior-upper-room"
+      },
+      {
+        "at": "32-52",
+        "scene": "story-gethsemane"
+      }
+    ],
+    "Mark 15": [
+      {
+        "at": "22-41",
+        "scene": "story-golgotha"
       }
     ],
     "Mark 16": [
@@ -408,10 +2602,208 @@
         "scene": "story-tomb"
       }
     ],
+    "Luke 1": [
+      {
+        "at": "5-25",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "Luke 2": [
+      {
+        "at": "8-20",
+        "scene": "story-bethlehem"
+      },
+      {
+        "at": "22-38",
+        "scene": "interior-temple-herod"
+      },
+      {
+        "at": "41-51",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "Luke 3": [
+      {
+        "at": "21-22",
+        "scene": "story-jordan"
+      }
+    ],
+    "Luke 4": [
+      {
+        "at": "16-28",
+        "scene": "interior-synagogue"
+      }
+    ],
+    "Luke 5": [
+      {
+        "at": "1-11",
+        "scene": "story-galilee"
+      }
+    ],
+    "Luke 7": [
+      {
+        "at": "36-50",
+        "scene": "interior-house"
+      }
+    ],
+    "Luke 10": [
+      {
+        "at": "38-42",
+        "scene": "interior-house"
+      }
+    ],
+    "Luke 11": [
+      {
+        "at": "37-54",
+        "scene": "interior-house"
+      }
+    ],
+    "Luke 12": [
+      {
+        "at": "1-59",
+        "scene": "place-plain"
+      }
+    ],
+    "Luke 14": [
+      {
+        "at": "1-24",
+        "scene": "interior-house"
+      },
+      {
+        "at": "25-35",
+        "scene": "place-plain"
+      }
+    ],
+    "Luke 15": [
+      {
+        "at": "1-32",
+        "scene": "place-plain"
+      }
+    ],
+    "Luke 16": [
+      {
+        "at": "1-31",
+        "scene": "place-plain"
+      }
+    ],
+    "Luke 19": [
+      {
+        "at": "28-40",
+        "scene": "story-entry"
+      },
+      {
+        "at": "45-48",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "Luke 20": [
+      {
+        "at": "1-47",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "Luke 21": [
+      {
+        "at": "1-4",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "Luke 22": [
+      {
+        "at": "14-38",
+        "scene": "interior-upper-room"
+      },
+      {
+        "at": "39-53",
+        "scene": "story-gethsemane"
+      }
+    ],
+    "Luke 23": [
+      {
+        "at": "33-49",
+        "scene": "story-golgotha"
+      }
+    ],
     "Luke 24": [
       {
         "at": "1-12",
         "scene": "story-tomb"
+      }
+    ],
+    "John 2": [
+      {
+        "at": "13-22",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "John 7": [
+      {
+        "at": "14-44",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "John 8": [
+      {
+        "at": "1-59",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "John 10": [
+      {
+        "at": "22-39",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "John 12": [
+      {
+        "at": "1-11",
+        "scene": "interior-house"
+      },
+      {
+        "at": "12-19",
+        "scene": "story-entry"
+      }
+    ],
+    "John 13": [
+      {
+        "at": "1-38",
+        "scene": "interior-upper-room"
+      }
+    ],
+    "John 14": [
+      {
+        "at": "1-31",
+        "scene": "interior-upper-room"
+      }
+    ],
+    "John 15": [
+      {
+        "at": "1-27",
+        "scene": "interior-upper-room"
+      }
+    ],
+    "John 16": [
+      {
+        "at": "1-33",
+        "scene": "interior-upper-room"
+      }
+    ],
+    "John 17": [
+      {
+        "at": "1-26",
+        "scene": "interior-upper-room"
+      }
+    ],
+    "John 18": [
+      {
+        "at": "1-11",
+        "scene": "story-gethsemane"
+      }
+    ],
+    "John 19": [
+      {
+        "at": "17-37",
+        "scene": "story-golgotha"
       }
     ],
     "John 20": [
@@ -420,16 +2812,128 @@
         "scene": "story-tomb"
       }
     ],
+    "John 21": [
+      {
+        "at": "1-14",
+        "scene": "story-galilee"
+      }
+    ],
+    "Acts 1": [
+      {
+        "at": "12-14",
+        "scene": "interior-upper-room"
+      }
+    ],
+    "Acts 2": [
+      {
+        "at": "1-4",
+        "scene": "interior-upper-room"
+      },
+      {
+        "at": "5-41",
+        "scene": "story-pentecost"
+      }
+    ],
+    "Acts 3": [
+      {
+        "at": "1-26",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "Acts 4": [
+      {
+        "at": "1-4",
+        "scene": "interior-temple-herod"
+      }
+    ],
+    "Acts 5": [
+      {
+        "at": "12-16",
+        "scene": "interior-temple-herod"
+      },
+      {
+        "at": "17-26",
+        "scene": "interior-prison"
+      }
+    ],
     "Acts 9": [
       {
         "at": "1-9",
         "scene": "story-damascus"
+      },
+      {
+        "at": "10-19",
+        "scene": "interior-house"
+      },
+      {
+        "at": "36-43",
+        "scene": "interior-house"
+      }
+    ],
+    "Acts 10": [
+      {
+        "at": "1-8",
+        "scene": "interior-house"
+      },
+      {
+        "at": "24-48",
+        "scene": "interior-house"
+      }
+    ],
+    "Acts 12": [
+      {
+        "at": "5-11",
+        "scene": "interior-prison"
+      },
+      {
+        "at": "12-19",
+        "scene": "interior-house"
+      }
+    ],
+    "Acts 13": [
+      {
+        "at": "14-41",
+        "scene": "interior-synagogue"
+      }
+    ],
+    "Acts 16": [
+      {
+        "at": "23-30",
+        "scene": "interior-prison"
+      }
+    ],
+    "Acts 20": [
+      {
+        "at": "7-12",
+        "scene": "interior-upper-room"
+      }
+    ],
+    "Acts 21": [
+      {
+        "at": "8-14",
+        "scene": "interior-house"
+      },
+      {
+        "at": "27-36",
+        "scene": "interior-temple-herod"
       }
     ],
     "Acts 22": [
       {
         "at": "6-11",
         "scene": "story-damascus"
+      }
+    ],
+    "Acts 23": [
+      {
+        "at": "11",
+        "scene": "interior-prison"
+      }
+    ],
+    "Acts 24": [
+      {
+        "at": "22-27",
+        "scene": "interior-prison"
       }
     ],
     "Acts 26": [
@@ -442,6 +2946,782 @@
       {
         "at": "27-44",
         "scene": "story-shipwreck"
+      }
+    ],
+    "Acts 28": [
+      {
+        "at": "16-31",
+        "scene": "interior-house"
+      }
+    ],
+    "Rom 2": [
+      {
+        "at": "1-29",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 3": [
+      {
+        "at": "1-31",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 4": [
+      {
+        "at": "1-25",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 5": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 6": [
+      {
+        "at": "1-23",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 7": [
+      {
+        "at": "1-25",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 8": [
+      {
+        "at": "1-39",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 9": [
+      {
+        "at": "1-33",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 10": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 12": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 13": [
+      {
+        "at": "1-14",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 14": [
+      {
+        "at": "1-23",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 15": [
+      {
+        "at": "1-33",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Rom 16": [
+      {
+        "at": "1-27",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 2": [
+      {
+        "at": "1-16",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 3": [
+      {
+        "at": "1-23",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 4": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 5": [
+      {
+        "at": "1-13",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 6": [
+      {
+        "at": "1-20",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 7": [
+      {
+        "at": "1-40",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 8": [
+      {
+        "at": "1-13",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 9": [
+      {
+        "at": "1-27",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 10": [
+      {
+        "at": "1-33",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 11": [
+      {
+        "at": "1-34",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 12": [
+      {
+        "at": "1-31",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 13": [
+      {
+        "at": "1-13",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 14": [
+      {
+        "at": "1-40",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 15": [
+      {
+        "at": "1-58",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Cor 16": [
+      {
+        "at": "1-24",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Cor 1": [
+      {
+        "at": "1-24",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Cor 2": [
+      {
+        "at": "1-17",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Cor 3": [
+      {
+        "at": "1-18",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Cor 4": [
+      {
+        "at": "1-18",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Cor 5": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Cor 7": [
+      {
+        "at": "1-16",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Cor 8": [
+      {
+        "at": "1-24",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Cor 9": [
+      {
+        "at": "1-15",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Cor 10": [
+      {
+        "at": "1-18",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Cor 11": [
+      {
+        "at": "1-33",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Cor 12": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Gal 1": [
+      {
+        "at": "1-24",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Gal 2": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Gal 3": [
+      {
+        "at": "1-29",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Gal 4": [
+      {
+        "at": "1-31",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Gal 5": [
+      {
+        "at": "1-26",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Gal 6": [
+      {
+        "at": "1-18",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Eph 1": [
+      {
+        "at": "1-23",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Eph 2": [
+      {
+        "at": "1-22",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Eph 3": [
+      {
+        "at": "1-13",
+        "scene": "interior-prison"
+      },
+      {
+        "at": "14-21",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Eph 4": [
+      {
+        "at": "1-32",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Eph 5": [
+      {
+        "at": "1-33",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Eph 6": [
+      {
+        "at": "1-24",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Phil 1": [
+      {
+        "at": "1-11",
+        "scene": "place-greco-roman-medium"
+      },
+      {
+        "at": "12-26",
+        "scene": "interior-prison"
+      },
+      {
+        "at": "27-30",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Phil 2": [
+      {
+        "at": "1-30",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Phil 3": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Phil 4": [
+      {
+        "at": "1-23",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Col 1": [
+      {
+        "at": "1-29",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Col 2": [
+      {
+        "at": "1-23",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Col 3": [
+      {
+        "at": "1-25",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Col 4": [
+      {
+        "at": "1-18",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "1Thess 1": [
+      {
+        "at": "1-10",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Thess 2": [
+      {
+        "at": "1-20",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Thess 3": [
+      {
+        "at": "1-13",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Thess 4": [
+      {
+        "at": "1-18",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Thess 5": [
+      {
+        "at": "1-28",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Thess 1": [
+      {
+        "at": "1-12",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Thess 2": [
+      {
+        "at": "1-17",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Thess 3": [
+      {
+        "at": "1-18",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Tim 1": [
+      {
+        "at": "1-20",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Tim 2": [
+      {
+        "at": "1-15",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Tim 3": [
+      {
+        "at": "1-16",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Tim 4": [
+      {
+        "at": "1-16",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Tim 5": [
+      {
+        "at": "1-25",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1Tim 6": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Tim 1": [
+      {
+        "at": "1-7",
+        "scene": "place-greco-roman-large"
+      },
+      {
+        "at": "8-18",
+        "scene": "interior-prison"
+      }
+    ],
+    "2Tim 2": [
+      {
+        "at": "1-7",
+        "scene": "place-greco-roman-large"
+      },
+      {
+        "at": "8-13",
+        "scene": "interior-prison"
+      },
+      {
+        "at": "14-26",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Tim 3": [
+      {
+        "at": "1-17",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2Tim 4": [
+      {
+        "at": "1-5",
+        "scene": "place-greco-roman-large"
+      },
+      {
+        "at": "6-18",
+        "scene": "interior-prison"
+      },
+      {
+        "at": "19-22",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Titus 1": [
+      {
+        "at": "1-16",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Titus 2": [
+      {
+        "at": "1-15",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Titus 3": [
+      {
+        "at": "1-15",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Phlm 1": [
+      {
+        "at": "1-25",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Heb 1": [
+      {
+        "at": "1-14",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Heb 2": [
+      {
+        "at": "1-18",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Heb 3": [
+      {
+        "at": "1-19",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Heb 4": [
+      {
+        "at": "1-16",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Heb 5": [
+      {
+        "at": "1-14",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Heb 6": [
+      {
+        "at": "1-20",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Heb 8": [
+      {
+        "at": "1-13",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Heb 9": [
+      {
+        "at": "1-28",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Heb 10": [
+      {
+        "at": "1-39",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Heb 11": [
+      {
+        "at": "1-40",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Heb 13": [
+      {
+        "at": "1-25",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Jas 1": [
+      {
+        "at": "1-27",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Jas 2": [
+      {
+        "at": "1-26",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Jas 3": [
+      {
+        "at": "1-18",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Jas 4": [
+      {
+        "at": "1-17",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Jas 5": [
+      {
+        "at": "1-20",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "1Pet 1": [
+      {
+        "at": "1-25",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "1Pet 2": [
+      {
+        "at": "1-25",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "1Pet 3": [
+      {
+        "at": "1-22",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "1Pet 4": [
+      {
+        "at": "1-19",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "1Pet 5": [
+      {
+        "at": "1-14",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "2Pet 1": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "2Pet 2": [
+      {
+        "at": "1-22",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "2Pet 3": [
+      {
+        "at": "1-18",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "1John 1": [
+      {
+        "at": "1-10",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1John 2": [
+      {
+        "at": "1-29",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1John 3": [
+      {
+        "at": "1-24",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1John 4": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "1John 5": [
+      {
+        "at": "1-21",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "2John 1": [
+      {
+        "at": "1-13",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "3John 1": [
+      {
+        "at": "1-14",
+        "scene": "place-greco-roman-large"
+      }
+    ],
+    "Jude 1": [
+      {
+        "at": "1-25",
+        "scene": "place-greco-roman-medium"
+      }
+    ],
+    "Rev 4": [
+      {
+        "at": "1-11",
+        "scene": "place-water"
+      }
+    ],
+    "Rev 5": [
+      {
+        "at": "1-14",
+        "scene": "place-water"
+      }
+    ],
+    "Rev 6": [
+      {
+        "at": "1-17",
+        "scene": "place-water"
+      }
+    ],
+    "Rev 7": [
+      {
+        "at": "1-17",
+        "scene": "place-water"
+      }
+    ],
+    "Rev 8": [
+      {
+        "at": "1-13",
+        "scene": "place-water"
+      }
+    ],
+    "Rev 10": [
+      {
+        "at": "1-11",
+        "scene": "place-water"
+      }
+    ],
+    "Rev 12": [
+      {
+        "at": "1-17",
+        "scene": "place-water"
+      }
+    ],
+    "Rev 15": [
+      {
+        "at": "1-8",
+        "scene": "place-water"
+      }
+    ],
+    "Rev 19": [
+      {
+        "at": "1-21",
+        "scene": "place-water"
       }
     ],
     "Rev 21": [
