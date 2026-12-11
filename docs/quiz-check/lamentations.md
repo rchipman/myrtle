@@ -18,3 +18,11 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | is-this-nothing-to-you-quiz/q4 | Lam 1:12 | unsupported | 1:12 does not mention any oratorio or composer; Handel's Messiah cannot be established from the verse. | Replace with a passage-based question (e.g. 'On what day did the LORD make the city suffer, according to 1:12?' - The day of His fierce anger), or keep the Messiah link in the explanation only. |
 | new-every-morning-quiz/q4 | Lam 3:23 | unsupported | 3:23 contains the words 'great is Your faithfulness' but says nothing about a hymn taking its title from it. | Ask 'What does the poet say is great in 3:23?' (Your faithfulness), and mention the hymn in the explanation. |
 | restore-us-to-yourself-quiz/q4 | Lam 5:21 | unsupported | 5:21 is a prayer for restoration; it says nothing about synagogue reading practice or repeating it after 5:22. | Replace with a passage-based question (e.g. 'What do the people ask the LORD to renew in 5:21?' - Our days as of old), or carry the synagogue practice in the explanation only. |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 30 questions, 0 not covered, 1 partly covered, 0 with a page that doesn't point to the answer, 0 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| restore-us-to-yourself-quiz/q1 | partly | yes | Page 1 says 'water bought for money' but never mentions wood, so the marked answer 'Their water and wood' is only half stated. | change page 1 to read 'water and wood bought for money', or reword the question to ask only what they must buy to drink (answer: water) |
