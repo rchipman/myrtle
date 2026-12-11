@@ -7,74 +7,76 @@ Each book has a `.md` for reading and a `.json` with one entry per question (ver
 
 Progress: 30 of 66 books, 4272 of 6410 questions. So far 238 need a fix and 66 are small.
 
-| Book | Status | Questions | Need a fix | Small |
-|---|---|---|---|---|
-| [genesis](genesis.md) | done | 222 | 11 | 4 |
-| [exodus](exodus.md) | done | 173 | 8 | 7 |
-| [leviticus](leviticus.md) | done | 127 | 13 | 4 |
-| [numbers](numbers.md) | done | 168 | 15 | 2 |
-| [deuteronomy](deuteronomy.md) | done | 162 | 10 | 2 |
-| [joshua](joshua.md) | done | 136 | 14 | 0 |
-| [judges](judges.md) | done | 127 | 7 | 0 |
-| [ruth](ruth.md) | done | 48 | 9 | 4 |
-| [1-samuel](1-samuel.md) | done | 161 | 5 | 1 |
-| [2-samuel](2-samuel.md) | done | 132 | 5 | 1 |
-| [1-kings](1-kings.md) | done | 129 | 6 | 0 |
-| [2-kings](2-kings.md) | done | 141 | 6 | 0 |
-| [1-chronicles](1-chronicles.md) | done | 151 | 2 | 0 |
-| [2-chronicles](2-chronicles.md) | done | 168 | 7 | 0 |
-| [ezra](ezra.md) | done | 69 | 2 | 0 |
-| [nehemiah](nehemiah.md) | done | 82 | 4 | 0 |
-| [esther](esther.md) | done | 73 | 5 | 0 |
-| [job](job.md) | done | 181 | 10 | 0 |
-| [psalms](psalms.md) | done | 519 | 36 | 4 |
-| [proverbs](proverbs.md) | done | 152 | 5 | 0 |
-| [ecclesiastes](ecclesiastes.md) | done | 85 | 7 | 3 |
-| [song-of-songs](song-of-songs.md) | done | 59 | 4 | 2 |
-| [isaiah](isaiah.md) | done | 261 | 7 | 1 |
-| [jeremiah](jeremiah.md) | done | 220 | 7 | 21 |
-| [lamentations](lamentations.md) | done | 45 | 10 | 0 |
-| [ezekiel](ezekiel.md) | done | 208 | 7 | 5 |
-| [daniel](daniel.md) | done | 88 | 2 | 2 |
-| [hosea](hosea.md) | done | 81 | 2 | 1 |
-| [joel](joel.md) | done | 41 | 1 | 2 |
-| [amos](amos.md) | done | 63 | 11 | 0 |
-| obadiah | not started | 22 | | |
-| jonah | not started | 32 | | |
-| micah | not started | 53 | | |
-| nahum | not started | 33 | | |
-| habakkuk | not started | 37 | | |
-| zephaniah | not started | 33 | | |
-| haggai | not started | 25 | | |
-| zechariah | not started | 89 | | |
-| malachi | not started | 36 | | |
-| matthew | not started | 147 | | |
-| mark | not started | 121 | | |
-| luke | not started | 136 | | |
-| john | not started | 127 | | |
-| acts | not started | 152 | | |
-| romans | not started | 123 | | |
-| 1-corinthians | not started | 108 | | |
-| 2-corinthians | not started | 95 | | |
-| galatians | not started | 54 | | |
-| ephesians | not started | 54 | | |
-| philippians | not started | 37 | | |
-| colossians | not started | 36 | | |
-| 1-thessalonians | not started | 39 | | |
-| 2-thessalonians | not started | 27 | | |
-| 1-timothy | not started | 42 | | |
-| 2-timothy | not started | 30 | | |
-| titus | not started | 27 | | |
-| philemon | not started | 15 | | |
-| hebrews | not started | 87 | | |
-| james | not started | 46 | | |
-| 1-peter | not started | 46 | | |
-| 2-peter | not started | 29 | | |
-| 1-john | not started | 39 | | |
-| 2-john | not started | 12 | | |
-| 3-john | not started | 12 | | |
-| jude | not started | 15 | | |
-| revelation | not started | 122 | | |
+Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 0 of 66 books. Chapter and book review quizzes are checked against the passage only.
+
+| Book | Status | Questions | Need a fix | Small | Idea coverage |
+|---|---|---|---|---|---|
+| [genesis](genesis.md) | done | 222 | 11 | 4 | not yet |
+| [exodus](exodus.md) | done | 173 | 8 | 7 | not yet |
+| [leviticus](leviticus.md) | done | 127 | 13 | 4 | not yet |
+| [numbers](numbers.md) | done | 168 | 15 | 2 | not yet |
+| [deuteronomy](deuteronomy.md) | done | 162 | 10 | 2 | not yet |
+| [joshua](joshua.md) | done | 136 | 14 | 0 | not yet |
+| [judges](judges.md) | done | 127 | 7 | 0 | not yet |
+| [ruth](ruth.md) | done | 48 | 9 | 4 | not yet |
+| [1-samuel](1-samuel.md) | done | 161 | 5 | 1 | not yet |
+| [2-samuel](2-samuel.md) | done | 132 | 5 | 1 | not yet |
+| [1-kings](1-kings.md) | done | 129 | 6 | 0 | not yet |
+| [2-kings](2-kings.md) | done | 141 | 6 | 0 | not yet |
+| [1-chronicles](1-chronicles.md) | done | 151 | 2 | 0 | not yet |
+| [2-chronicles](2-chronicles.md) | done | 168 | 7 | 0 | not yet |
+| [ezra](ezra.md) | done | 69 | 2 | 0 | not yet |
+| [nehemiah](nehemiah.md) | done | 82 | 4 | 0 | not yet |
+| [esther](esther.md) | done | 73 | 5 | 0 | not yet |
+| [job](job.md) | done | 181 | 10 | 0 | not yet |
+| [psalms](psalms.md) | done | 519 | 36 | 4 | not yet |
+| [proverbs](proverbs.md) | done | 152 | 5 | 0 | not yet |
+| [ecclesiastes](ecclesiastes.md) | done | 85 | 7 | 3 | not yet |
+| [song-of-songs](song-of-songs.md) | done | 59 | 4 | 2 | not yet |
+| [isaiah](isaiah.md) | done | 261 | 7 | 1 | not yet |
+| [jeremiah](jeremiah.md) | done | 220 | 7 | 21 | not yet |
+| [lamentations](lamentations.md) | done | 45 | 10 | 0 | not yet |
+| [ezekiel](ezekiel.md) | done | 208 | 7 | 5 | not yet |
+| [daniel](daniel.md) | done | 88 | 2 | 2 | not yet |
+| [hosea](hosea.md) | done | 81 | 2 | 1 | not yet |
+| [joel](joel.md) | done | 41 | 1 | 2 | not yet |
+| [amos](amos.md) | done | 63 | 11 | 0 | not yet |
+| obadiah | not started | 22 | | | not yet |
+| jonah | not started | 32 | | | not yet |
+| micah | not started | 53 | | | not yet |
+| nahum | not started | 33 | | | not yet |
+| habakkuk | not started | 37 | | | not yet |
+| zephaniah | not started | 33 | | | not yet |
+| haggai | not started | 25 | | | not yet |
+| zechariah | not started | 89 | | | not yet |
+| malachi | not started | 36 | | | not yet |
+| matthew | not started | 147 | | | not yet |
+| mark | not started | 121 | | | not yet |
+| luke | not started | 136 | | | not yet |
+| john | not started | 127 | | | not yet |
+| acts | not started | 152 | | | not yet |
+| romans | not started | 123 | | | not yet |
+| 1-corinthians | not started | 108 | | | not yet |
+| 2-corinthians | not started | 95 | | | not yet |
+| galatians | not started | 54 | | | not yet |
+| ephesians | not started | 54 | | | not yet |
+| philippians | not started | 37 | | | not yet |
+| colossians | not started | 36 | | | not yet |
+| 1-thessalonians | not started | 39 | | | not yet |
+| 2-thessalonians | not started | 27 | | | not yet |
+| 1-timothy | not started | 42 | | | not yet |
+| 2-timothy | not started | 30 | | | not yet |
+| titus | not started | 27 | | | not yet |
+| philemon | not started | 15 | | | not yet |
+| hebrews | not started | 87 | | | not yet |
+| james | not started | 46 | | | not yet |
+| 1-peter | not started | 46 | | | not yet |
+| 2-peter | not started | 29 | | | not yet |
+| 1-john | not started | 39 | | | not yet |
+| 2-john | not started | 12 | | | not yet |
+| 3-john | not started | 12 | | | not yet |
+| jude | not started | 15 | | | not yet |
+| revelation | not started | 122 | | | not yet |
 
 ## Other quizzes (after the 66 books)
 

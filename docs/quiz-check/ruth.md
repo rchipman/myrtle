@@ -26,3 +26,5 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | ruth-chapter-4/q1 | Ruth 4:3-4 | supported | Explanation's 'must also take Ruth' is 4:5, outside the ref. | ref: "Ruth 4:3-5" |
 | ruth-chapter-4/q2 | Ruth 4:11 | supported | Explanation's 'Tamar comes next' is 4:12, outside the ref. | ref: "Ruth 4:11-12" |
 | ruth-chapter-4/q3 | Ruth 4:21 | supported | Explanation lists the line from Perez (4:18-20), outside the ref. | ref: "Ruth 4:18-21" |
+
+Idea coverage (could a reader of the idea answer it?) not checked yet.
