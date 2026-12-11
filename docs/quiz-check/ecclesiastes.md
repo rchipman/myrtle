@@ -23,3 +23,11 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | ecclesiastes-chapter-4/q1 | Eccl 4:3 | supported | The prompt's 'both the dead and the living' comes from 4:2; 4:3 says only 'better than both'. | ref: "Eccl 4:2-3" |
 | cast-your-bread-on-the-waters-quiz/q1 | Eccl 9:15 | supported | The prompt's 'small city under siege' comes from 9:14; 9:15 only says 'the city'. | ref: "Eccl 9:14-15" |
 | the-kings-experiment-quiz/q2 | Eccl 2:4-5 | supported | The prompt's 'to test pleasure' is from 2:1, outside the printed 2:4-5. | ref: "Eccl 2:1; 2:4-5" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 49 questions, 0 not covered, 0 partly covered, 1 with a page that doesn't point to the answer, 0 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| a-time-for-everything-quiz/q3 | yes | no | The answer is on page 1, whose list of pairs ends with 'for war and for peace'. Page 2 only mentions 'a time to kill, a time to hate' and does not give the last pair. | page: 1 |
