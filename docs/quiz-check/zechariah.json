@@ -1,0 +1,1687 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "zechariah",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 89,
+    "needsFix": 2,
+    "small": 1,
+    "pass": 86
+  },
+  "coverage": {
+    "ideaQuestions": 47,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 47
+  },
+  "questions": [
+    {
+      "quiz": "zechariah-chapter-1",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-1.json",
+      "ref": "Zech 1:12",
+      "contentHash": "bd2f3d565799fb96",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "In 1:12 it is the angel of the LORD who speaks of seventy years of anger, asking the LORD; the prompt says the LORD said it.",
+        "suggestedFix": "prompt: 'According to the angel of the LORD, how long had God been angry with Jerusalem and Judah's cities?'"
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-1",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-1.json",
+      "ref": "Zech 1:8",
+      "contentHash": "c7e96abf07d1aa0d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-1",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-1.json",
+      "ref": "Zech 1:19",
+      "contentHash": "7245cf4f401b6532",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-2",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-2.json",
+      "ref": "Zech 2:2",
+      "contentHash": "4bfaf60100d60f93",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-2",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-2.json",
+      "ref": "Zech 2:6",
+      "contentHash": "36caa80e0c0e67a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-2",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-2.json",
+      "ref": "Zech 2:8",
+      "contentHash": "13390bc9bcd2f090",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-3",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-3.json",
+      "ref": "Zech 3:2",
+      "contentHash": "dd3c7e3d59137591",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-3",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-3.json",
+      "ref": "Zech 3:9",
+      "contentHash": "02b878db4f83d6bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-3",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-3.json",
+      "ref": "Zech 3:10",
+      "contentHash": "9f2e18c0682cef4a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-4",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-4.json",
+      "ref": "Zech 4:2",
+      "contentHash": "db8d29c979225705",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-4",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-4.json",
+      "ref": "Zech 4:7",
+      "contentHash": "ca9a095df05027c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-4",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-4.json",
+      "ref": "Zech 4:7",
+      "contentHash": "cb2be15120736beb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-5",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-5.json",
+      "ref": "Zech 5:2",
+      "contentHash": "09e06a18042d8a66",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-5",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-5.json",
+      "ref": "Zech 5:7",
+      "contentHash": "1e9f1349618fc63f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-5",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-5.json",
+      "ref": "Zech 5:9",
+      "contentHash": "ec51bbe97f99c511",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-6",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-6.json",
+      "ref": "Zech 6:2",
+      "contentHash": "db13a23c5cdad550",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-6",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-6.json",
+      "ref": "Zech 6:11",
+      "contentHash": "f75f045a643ae2b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-6",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-6.json",
+      "ref": "Zech 6:14",
+      "contentHash": "ea934e361eb00925",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-7",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-7.json",
+      "ref": "Zech 7:1",
+      "contentHash": "b55d1dc9f76bdd97",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "7:1 dates the word to Zechariah in Darius' fourth year but never mentions Bethel or a question; the Bethel delegation is in 7:2-3.",
+        "suggestedFix": "ref: \"Zech 7:1-3\""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-7",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-7.json",
+      "ref": "Zech 7:3",
+      "contentHash": "4705c96523f667fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-7",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-7.json",
+      "ref": "Zech 7:11",
+      "contentHash": "ac510f1eb466f76f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-8",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-8.json",
+      "ref": "Zech 8:3",
+      "contentHash": "33be4f652f95724e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-8",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-8.json",
+      "ref": "Zech 8:7",
+      "contentHash": "2abb799dc5ef5879",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-8",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-8.json",
+      "ref": "Zech 8:19",
+      "contentHash": "046a25bb3919ff52",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-9",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-9.json",
+      "ref": "Zech 9:5",
+      "contentHash": "5edf3d29c9ebe7d4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-9",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-9.json",
+      "ref": "Zech 9:9",
+      "contentHash": "954cc1b739044a0e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-9",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-9.json",
+      "ref": "Zech 9:10",
+      "contentHash": "dded9528848bde52",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-10",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-10.json",
+      "ref": "Zech 10:1",
+      "contentHash": "f227a62354bbc424",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-10",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-10.json",
+      "ref": "Zech 10:8",
+      "contentHash": "75c8a4a9dded65d9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-10",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-10.json",
+      "ref": "Zech 10:10",
+      "contentHash": "fe0592372295e5b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-11",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-11.json",
+      "ref": "Zech 11:12",
+      "contentHash": "97806a87e07a4a8c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-11",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-11.json",
+      "ref": "Zech 11:13",
+      "contentHash": "657b20e7a9b72fdd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-11",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-11.json",
+      "ref": "Zech 11:8",
+      "contentHash": "d0b0f3da73782952",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-12",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-12.json",
+      "ref": "Zech 12:2",
+      "contentHash": "2e5d3ac4c9d4b4fc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-12",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-12.json",
+      "ref": "Zech 12:10",
+      "contentHash": "f00c636a92fc061c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-12",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-12.json",
+      "ref": "Zech 12:11",
+      "contentHash": "8b3099a20d76bd97",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-13",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-13.json",
+      "ref": "Zech 13:1",
+      "contentHash": "31664c9c3a7994b0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-13",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-13.json",
+      "ref": "Zech 13:5",
+      "contentHash": "f8429bdfe3248004",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-13",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-13.json",
+      "ref": "Zech 13:9",
+      "contentHash": "28df8b251ca48f03",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-14",
+      "question": "q1",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-14.json",
+      "ref": "Zech 14:4",
+      "contentHash": "b08048f878543b66",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-14",
+      "question": "q2",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-14.json",
+      "ref": "Zech 14:7",
+      "contentHash": "0769f1eab7deabd3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zechariah-chapter-14",
+      "question": "q3",
+      "file": "content/books/zechariah/chapters/zechariah-chapter-14.json",
+      "ref": "Zech 14:17",
+      "contentHash": "31f3fd37f6c136e8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-crown-for-joshua-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/a-crown-for-joshua-quiz.json",
+      "ref": "Zech 6:1",
+      "contentHash": "04a350debd1ecfd7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-crown-for-joshua-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/a-crown-for-joshua-quiz.json",
+      "ref": "Zech 6:11",
+      "contentHash": "8bf25f67edff173a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-crown-for-joshua-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/a-crown-for-joshua-quiz.json",
+      "ref": "Zech 6:12",
+      "contentHash": "14066429c9dd82d0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-fountain-opened-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/a-fountain-opened-quiz.json",
+      "ref": "Zech 13:1",
+      "contentHash": "93e1cdb63bc8c5bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-fountain-opened-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/a-fountain-opened-quiz.json",
+      "ref": "Zech 13:7",
+      "contentHash": "05009fc37be4a468",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-fountain-opened-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/a-fountain-opened-quiz.json",
+      "ref": "Zech 13:9",
+      "contentHash": "c1ebb227e8ebbcd8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-fountain-opened-quiz",
+      "question": "q4",
+      "file": "content/books/zechariah/quizzes/a-fountain-opened-quiz.json",
+      "ref": "Mark 14:27",
+      "contentHash": "e0e2d2285730fa0f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 4.",
+        "suggestedFix": "page: 4",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-wall-of-fire-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/a-wall-of-fire-quiz.json",
+      "ref": "Zech 2:1",
+      "contentHash": "06e38155e4dbf823",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-wall-of-fire-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/a-wall-of-fire-quiz.json",
+      "ref": "Zech 2:4",
+      "contentHash": "0dc4a1564685bf0c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-wall-of-fire-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/a-wall-of-fire-quiz.json",
+      "ref": "Zech 2:5",
+      "contentHash": "049e92db8c030aa9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "children-in-the-streets-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/children-in-the-streets-quiz.json",
+      "ref": "Zech 8:3",
+      "contentHash": "5bf906f3a8981631",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "children-in-the-streets-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/children-in-the-streets-quiz.json",
+      "ref": "Zech 8:5",
+      "contentHash": "0fd1aa42e1ad7b24",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "children-in-the-streets-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/children-in-the-streets-quiz.json",
+      "ref": "Zech 8:23",
+      "contentHash": "83f179adf2d9b79b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "clean-clothes-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/clean-clothes-quiz.json",
+      "ref": "Zech 3:1",
+      "contentHash": "470e86f03cbe4615",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "clean-clothes-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/clean-clothes-quiz.json",
+      "ref": "Zech 3:3",
+      "contentHash": "40ccd649cc59d841",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "clean-clothes-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/clean-clothes-quiz.json",
+      "ref": "Zech 3:5",
+      "contentHash": "3515b37002cb180a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "clean-clothes-quiz",
+      "question": "q4",
+      "file": "content/books/zechariah/quizzes/clean-clothes-quiz.json",
+      "ref": "Zech 3:8",
+      "contentHash": "d5631f37717898c2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "fasts-into-feasts-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/fasts-into-feasts-quiz.json",
+      "ref": "Zech 7:2",
+      "contentHash": "b34aba019617af12",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "fasts-into-feasts-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/fasts-into-feasts-quiz.json",
+      "ref": "Zech 7:5",
+      "contentHash": "891826b41c0f75ef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "fasts-into-feasts-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/fasts-into-feasts-quiz.json",
+      "ref": "Zech 7:10",
+      "contentHash": "7bc49f1a5f52ce14",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "fasts-into-feasts-quiz",
+      "question": "q4",
+      "file": "content/books/zechariah/quizzes/fasts-into-feasts-quiz.json",
+      "ref": "Zech 8:19",
+      "contentHash": "b467eca03e19f789",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "king-on-a-donkey-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/king-on-a-donkey-quiz.json",
+      "ref": "Zech 9:9",
+      "contentHash": "bd68604baf2f6ff8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "king-on-a-donkey-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/king-on-a-donkey-quiz.json",
+      "ref": "Zech 11:13",
+      "contentHash": "be0daa4cbbf299ad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "king-on-a-donkey-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/king-on-a-donkey-quiz.json",
+      "ref": "Matt 27:7",
+      "contentHash": "125ce60e873ae812",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "king-on-a-donkey-quiz",
+      "question": "q4",
+      "file": "content/books/zechariah/quizzes/king-on-a-donkey-quiz.json",
+      "ref": "John 19:37",
+      "contentHash": "a6c1bac3aa57fc30",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'after the soldier's spear' is from John 19:34, outside the ref.",
+        "suggestedFix": "ref: \"John 19:34-37\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "living-waters-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/living-waters-quiz.json",
+      "ref": "Zech 14:4",
+      "contentHash": "0f3408a8246d0293",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "living-waters-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/living-waters-quiz.json",
+      "ref": "Zech 14:8",
+      "contentHash": "2a23d06ca6a17a87",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "living-waters-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/living-waters-quiz.json",
+      "ref": "Zech 14:16",
+      "contentHash": "e3a03f661474e3cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "living-waters-quiz",
+      "question": "q4",
+      "file": "content/books/zechariah/quizzes/living-waters-quiz.json",
+      "ref": "Zech 14:20",
+      "contentHash": "6ed216e33e4cb883",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "not-by-might-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/not-by-might-quiz.json",
+      "ref": "Zech 4:3",
+      "contentHash": "af0d1d04f818ccaf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "not-by-might-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/not-by-might-quiz.json",
+      "ref": "Zech 4:6",
+      "contentHash": "5e7cf4e4c759d474",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "not-by-might-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/not-by-might-quiz.json",
+      "ref": "Zech 4:9",
+      "contentHash": "1f4be986e26fe22b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "not-by-might-quiz",
+      "question": "q4",
+      "file": "content/books/zechariah/quizzes/not-by-might-quiz.json",
+      "ref": "Zech 4:10",
+      "contentHash": "8f6d006a0f7a9672",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "return-to-me-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/return-to-me-quiz.json",
+      "ref": "Zech 1:3",
+      "contentHash": "6326faad35274579",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "return-to-me-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/return-to-me-quiz.json",
+      "ref": "Zech 1:1",
+      "contentHash": "b49522abd65848ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "return-to-me-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/return-to-me-quiz.json",
+      "ref": "Ezra 6:14",
+      "contentHash": "27077193f975e251",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "rider-among-the-myrtles-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/rider-among-the-myrtles-quiz.json",
+      "ref": "Zech 1:8",
+      "contentHash": "80e3b55a8a755cd2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "rider-among-the-myrtles-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/rider-among-the-myrtles-quiz.json",
+      "ref": "Zech 1:11",
+      "contentHash": "a1ff387d4e809fc9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "rider-among-the-myrtles-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/rider-among-the-myrtles-quiz.json",
+      "ref": "Zech 1:16",
+      "contentHash": "787d30f4a276ccc9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "rider-among-the-myrtles-quiz",
+      "question": "q4",
+      "file": "content/books/zechariah/quizzes/rider-among-the-myrtles-quiz.json",
+      "ref": "Zech 1:21",
+      "contentHash": "d3eb51ecdab7ed0f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-flying-scroll-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/the-flying-scroll-quiz.json",
+      "ref": "Zech 5:2",
+      "contentHash": "de9ef0bd408dbf46",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-flying-scroll-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/the-flying-scroll-quiz.json",
+      "ref": "Zech 5:3",
+      "contentHash": "e5c7cb944e83ceee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-flying-scroll-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/the-flying-scroll-quiz.json",
+      "ref": "Zech 5:8",
+      "contentHash": "995ca8a04b9e022b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-flying-scroll-quiz",
+      "question": "q4",
+      "file": "content/books/zechariah/quizzes/the-flying-scroll-quiz.json",
+      "ref": "Zech 5:11",
+      "contentHash": "9991964ab6883a77",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-two-staffs-quiz",
+      "question": "q1",
+      "file": "content/books/zechariah/quizzes/the-two-staffs-quiz.json",
+      "ref": "Zech 10:2",
+      "contentHash": "9b3b9c4d281386e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-two-staffs-quiz",
+      "question": "q2",
+      "file": "content/books/zechariah/quizzes/the-two-staffs-quiz.json",
+      "ref": "Zech 11:7",
+      "contentHash": "84c7873f4043f4cd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-two-staffs-quiz",
+      "question": "q3",
+      "file": "content/books/zechariah/quizzes/the-two-staffs-quiz.json",
+      "ref": "Zech 11:14",
+      "contentHash": "ea150c985f5f5639",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    }
+  ]
+}
