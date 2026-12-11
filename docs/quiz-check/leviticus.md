@@ -30,3 +30,23 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | offerings-within-reach-quiz/q3 | Luke 2:24 | supported | Luke 2:24 gives the offering, but presenting Jesus is 2:22 and the explanation's 'the offering Leviticus allows for those who cannot afford a lamb' is Lev 12:8, neither printed. | ref: "Luke 2:22-24; Lev 12:8" |
 | outside-the-camp-quiz/q3 | Lev 14:7 | supported | Explanation's 'the priest dipped the live bird in the blood' is 14:6, outside the ref (14:7 only says it is released). | ref: "Lev 14:6-7" |
 | strange-fire-quiz/q3 | Lev 10:9 | supported | Explanation says God told Aaron; that the LORD spoke to Aaron is 10:8, outside the ref. | ref: "Lev 10:8-9" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 46 questions, 0 not covered, 0 partly covered, 11 with a page that doesn't point to the answer, 4 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| appointed-feasts-quiz/q2 | yes | no | The seven days in booths is on page 3 (also page 4), not page 2. Page 2 only lists the fall feasts. | page: 3 |
+| appointed-feasts-quiz/q3 | yes | no | The reason for the booths (to remember God housed them in booths after Egypt) is on page 3 and in the Lev 23:43 quote, not page 2. | page: 3 |
+| appointed-feasts-quiz/q4 | yes | no | The Spirit poured out at Pentecost, the Feast of Weeks, is on page 5, not page 1. | page: 5 |
+| be-holy-quiz/q2 | yes | no | Leaving the edges of the field for the poor and the foreigner is on page 2, not page 1. | page: 2 |
+| clean-and-unclean-quiz/q4 | yes | no | Mark saying Jesus declared all foods clean is on page 6, not page 3. | page: 6 |
+| life-in-the-blood-quiz/q2 | yes | no | The reason (the life is in the blood) is on page 3 and in the Lev 17:11 quote, not page 1. Page 1 is about bringing sacrifices to the tent. | page: 3 |
+| making-it-right-quiz/q3 | yes | no | Jesus' teaching to be reconciled first, then offer the gift, is on page 4 and in the Matt 5:23-24 quote. Page 3 only states the principle from Leviticus. | page: 4 |
+| offerings-within-reach-quiz/q1 | yes | no | Laying a hand on the animal's head is on page 2 (and the Lev 1:4 quote), not page 1. | page: 2 |
+| offerings-within-reach-quiz/q2 | yes | no | Two turtledoves or two young pigeons for someone who cannot afford a lamb is on page 3 (and the Lev 5:7 quote), not page 1. | page: 3 |
+| offerings-within-reach-quiz/q3 | yes | no | Mary and Joseph's offering at the temple is on page 5, not page 1. | page: 5 |
+| outside-the-camp-quiz/q4 | yes | no | Jesus touching and healing the man is on page 5 (and the Mark 1:41 quote), not page 3. Page 3 is about the healed person returning to the camp. | page: 5 |
+
+Covered, but no page set (suggested page, so a wrong answer can send the reader back): day-of-atonement-quiz/q1 (page: 1), day-of-atonement-quiz/q2 (page: 2), day-of-atonement-quiz/q3 (page: 3), day-of-atonement-quiz/q4 (page: 4)
