@@ -917,23 +917,27 @@ html[data-ai-art="off"] .spine[data-sketch] .spine-mark {
   position: relative;
   z-index: 1;
 }
+/* The spine sketches through the image resizer, as next/image would send
+   them (speed pass, 2026-12-11): 128 wide, against about 400 by 1850 for the
+   files, is still twice the widest spine (3.75rem by 15rem) on a 2x screen.
+   128 is one of Next's image sizes and 75 the quality next.config allows. */
 .spine[data-sketch^="dark-1"] {
-  --spine-art: url(/art/covers/sketch/spines/dark-1.webp);
+  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fdark-1.webp&w=128&q=75");
 }
 .spine[data-sketch^="dark-2"] {
-  --spine-art: url(/art/covers/sketch/spines/dark-2.webp);
+  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fdark-2.webp&w=128&q=75");
 }
 .spine[data-sketch^="dark-3"] {
-  --spine-art: url(/art/covers/sketch/spines/dark-3.webp);
+  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fdark-3.webp&w=128&q=75");
 }
 .spine[data-sketch^="pale-1"] {
-  --spine-art: url(/art/covers/sketch/spines/pale-1.webp);
+  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fpale-1.webp&w=128&q=75");
 }
 .spine[data-sketch^="pale-2"] {
-  --spine-art: url(/art/covers/sketch/spines/pale-2.webp);
+  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fpale-2.webp&w=128&q=75");
 }
 .spine[data-sketch^="pale-3"] {
-  --spine-art: url(/art/covers/sketch/spines/pale-3.webp);
+  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fpale-3.webp&w=128&q=75");
 }
 .spine[data-sketch]:not([data-sketch$="-flip"]) {
   background-image: var(--spine-art);
@@ -1135,12 +1139,16 @@ html[data-ai-art="off"]
 }
 /* AI art drawn as a CSS background (the deck backs and the book award,
    deck.tsx and bookmark.tsx) hides the same way: the hatched slot paints
-   over it. !important beats the inline background-image. */
+   over it. !important beats the inline background-image. Those are sent
+   through the image resizer now (lib/art-bg.ts), so the path is encoded. */
 html[data-ai-art="off"]
   [style*="background-image"]:is(
     [style*="/art/portraits/"],
+    [style*="art%2Fportraits%2F"],
     [style*="/art/marks/"],
-    [style*="/art/covers/"]
+    [style*="art%2Fmarks%2F"],
+    [style*="/art/covers/"],
+    [style*="art%2Fcovers%2F"]
   ) {
   background:
     repeating-linear-gradient(

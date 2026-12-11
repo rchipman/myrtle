@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DidYouKnowCard } from "@/components/home/did-you-know-card";
@@ -133,9 +134,17 @@ export default async function Page({
           faint, fading out before the highlights; gone with AI art off */}
       <div
         aria-hidden
-        className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[30rem] w-screen -translate-x-1/2 bg-cover bg-[center_40%] opacity-30 mask-b-from-30% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
-        style={{ backgroundImage: `url(${bookSketchSrc(book.id)})` }}
-      />
+        className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[30rem] w-screen -translate-x-1/2 opacity-30 mask-b-from-30% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
+      >
+        {/* cropped to cover 30rem of height, so wider than a phone */}
+        <Image
+          src={bookSketchSrc(book.id)}
+          alt=""
+          fill
+          sizes="max(100vw, 54rem)"
+          className="object-cover object-[center_40%]"
+        />
+      </div>
       {/* No breadcrumb, as on the book's page: one way back, to this idea's
           place in the book, and the book's chapters and ideas to jump to */}
       <div className="flex flex-wrap items-center justify-between gap-x-(--space-4) gap-y-(--space-2) pt-(--space-5)">

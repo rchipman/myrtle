@@ -17,6 +17,7 @@
  * (lib/content/path-stops.ts). Under reduced motion everything still moves
  * between states, just without travel, float or parallax.
  */
+import Image from "next/image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import {
   useCallback,
@@ -437,12 +438,14 @@ function StopToken({
       >
         {stop.image.src && (
           <ArtSwap img={stop.image}>
-            {(pic, paired) => (
-              // eslint-disable-next-line @next/next/no-img-element -- scaled by transform; next/image would refetch per size
-              <img
+            {(pic) => (
+              // scaled by transform, so one file serves the token and the
+              // grown medallion: the grown size
+              <Image
                 src={pic.src}
                 alt=""
-                loading={paired ? "lazy" : undefined}
+                fill
+                sizes={`${size}px`}
                 style={
                   pic.focus && {
                     objectPosition: `${pic.focus[0] * 100}% ${pic.focus[1] * 100}%`,
@@ -601,8 +604,13 @@ function CloudToken({
             style={{ width: size, height: size }}
           >
             {item.src ? (
-              // eslint-disable-next-line @next/next/no-img-element -- small decorative crop
-              <img src={item.src} alt="" className="size-full object-cover" />
+              <Image
+                src={item.src}
+                alt=""
+                width={size}
+                height={size}
+                className="size-full object-cover"
+              />
             ) : (
               <Icon aria-hidden className="size-[42%] text-ink-muted" />
             )}

@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Check, Lock } from "lucide-react";
 import { useProgress } from "@/lib/progress/hooks";
@@ -55,9 +56,17 @@ export function BookTestPanel({
       {sketch && (
         <div
           aria-hidden
-          className="absolute inset-0 -z-10 bg-cover bg-[center_40%] opacity-45 mask-l-from-20% mask-l-to-75% max-md:mask-t-from-10% max-md:mask-l-from-0% dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
-          style={{ backgroundImage: `url(${sketch})` }}
-        />
+          className="absolute inset-0 -z-10 opacity-45 mask-l-from-20% mask-l-to-75% max-md:mask-t-from-10% max-md:mask-l-from-0% dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
+        >
+          {/* the panel spans the page's 1200px container; on a phone it is tall, so the crop is wider than the screen */}
+          <Image
+            src={sketch}
+            alt=""
+            fill
+            sizes="(min-width: 75rem) 75rem, max(100vw, 45rem)"
+            className="object-cover object-[center_40%]"
+          />
+        </div>
       )}
       <div className="grid grid-cols-1 items-center gap-(--space-5) md:grid-cols-[minmax(0,1fr)_auto]">
         <div>

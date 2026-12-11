@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { CSSProperties } from "react";
 import { Flower } from "@/components/myrtle/brand";
 import { Sprig } from "@/components/myrtle/ornament";
@@ -111,11 +112,11 @@ export function CardBack({
       style={{ width, fontSize: width / 16 }}
     >
       {back.painting && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
+        <Image
           src={back.painting.src}
           alt=""
-          loading="lazy"
+          fill
+          sizes={`${width}px`}
           className="absolute inset-0 size-full object-cover"
           style={{
             objectPosition: `${back.painting.focus[0]}% ${back.painting.focus[1]}%`,
@@ -177,12 +178,12 @@ export function CardBack({
           {back.cast.length > 0 && (
             <span className="flex" style={{ gap: 0 }}>
               {back.cast.map((c, i) => (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
+                <Image
                   key={c.src}
                   src={c.src}
                   alt=""
-                  loading="lazy"
+                  width={Math.ceil((width / 16) * 2.1)}
+                  height={Math.ceil((width / 16) * 2.1)}
                   className="rounded-full object-cover ring-2 ring-surface-raised"
                   style={{
                     width: "2.1em",

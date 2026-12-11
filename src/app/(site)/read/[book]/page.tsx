@@ -157,11 +157,17 @@ export default async function BookOverviewPage({
           Gone with AI art off, as the other sketches are. */}
       <div
         aria-hidden
-        className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[36rem] w-screen -translate-x-1/2 bg-cover bg-[center_35%] opacity-35 mask-b-from-40% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
-        style={{
-          backgroundImage: `url(${bookSketchSrc(book.id)})`,
-        }}
-      />
+        className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[36rem] w-screen -translate-x-1/2 opacity-35 mask-b-from-40% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
+      >
+        {/* cropped to cover 36rem of height, so wider than a phone */}
+        <Image
+          src={bookSketchSrc(book.id)}
+          alt=""
+          fill
+          sizes="max(100vw, 64rem)"
+          className="object-cover object-[center_35%]"
+        />
+      </div>
       {/* The cover: the words on the left, centred on the painting framed
           on the right, its caption and the books either side under it (an
           era's door runs its sketch across the whole width instead). No

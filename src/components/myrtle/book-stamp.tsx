@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useId } from "react";
 import type { CSSProperties } from "react";
 import { Flower, SprigPaths } from "@/components/myrtle/brand";
@@ -297,8 +298,7 @@ export function WaxSeal({
         height: size,
       }}
     >
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
+      <Image
         src={`/art/seals/wax-red-${n}.webp`}
         alt=""
         width={size}

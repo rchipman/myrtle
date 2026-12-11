@@ -9,8 +9,10 @@
  * fades from one scene to the next. The waves menu turns either off
  * (lib/scene-look.ts); the art switch off hides the painted scenes too.
  */
+import Image from "next/image";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { X } from "lucide-react";
+import { artBg } from "@/lib/art-bg";
 import { setAiArt, useAiArt } from "@/lib/prefs";
 import { useSceneLook } from "@/lib/scene-look";
 import type { SceneRun } from "@/lib/content/chapter-scenes";
@@ -160,12 +162,18 @@ export function ReadingScene({ runs }: { runs: SceneRun[] }) {
         {look.scenes && bands.length > 0 && (
           <div className="read-scene">
             {bands.map((k) => (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
+              // the strip is min(18rem, 34vh) tall and cropped to cover, so
+              // on a phone it is drawn wider than the screen (the paintings
+              // are 1584 by 672): ask for whichever is wider. The scene
+              // showing is often the page's LCP, so it goes first.
+              <Image
                 key={k}
                 src={`/art/atlas/band-${k}.webp`}
                 alt=""
-                decoding="async"
+                fill
+                sizes="max(100vw, min(42.5rem, 81vh))"
+                loading={k === now ? "eager" : undefined}
+                fetchPriority={k === now ? "high" : undefined}
                 data-on={k === now || undefined}
               />
             ))}
@@ -191,7 +199,9 @@ function ScenesInvite({ band }: { band?: string }) {
         <span
           aria-hidden
           className="scene-peek pointer-events-none -mx-3 -mt-3 mb-1 block h-24 bg-cover bg-[center_85%] opacity-70 mask-b-from-40% mask-b-to-100% dark:opacity-60"
-          style={{ backgroundImage: `url(/art/atlas/band-${band}.webp)` }}
+          style={{
+            backgroundImage: artBg(`/art/atlas/band-${band}.webp`, 352),
+          }}
         />
       )}
       <p className="relative text-ink">

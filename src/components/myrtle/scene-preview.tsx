@@ -9,6 +9,7 @@
  * or the arrow keys. Escape, the close button or a click on the paper
  * closes it.
  */
+import Image from "next/image";
 import { useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { cn } from "@/lib/cn";
@@ -57,13 +58,17 @@ export function ScenePreview({
             aria-label={`See ${label(i)} whole`}
             className="block w-full cursor-zoom-in focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <Image
               src={src(i)}
               alt=""
-              loading="lazy"
               width={size[0]}
               height={size[1]}
+              // a column of the two-up grid in the page's 56rem, or a third of one
+              sizes={
+                many
+                  ? "(min-width: 56rem) 9rem, (min-width: 40rem) 17vw, 34vw"
+                  : "(min-width: 56rem) 28rem, (min-width: 40rem) 50vw, 100vw"
+              }
               // the painted strip along the foot, not the bare paper above it
               className={cn(
                 "w-full object-cover transition-opacity hover:opacity-85",
@@ -91,12 +96,13 @@ export function ScenePreview({
       >
         <div className="relative flex min-h-0 flex-1 cursor-zoom-out items-center justify-center p-4 sm:p-10">
           {open && (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
+            <Image
               src={src(at)}
               alt={label(at)}
               width={size[0]}
               height={size[1]}
+              sizes="100vw"
+              loading="eager"
               className={cn(
                 "max-h-full w-auto max-w-full object-contain",
                 !images && "mix-blend-multiply",

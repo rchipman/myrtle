@@ -1,4 +1,5 @@
 import type { EraId } from "@/lib/story";
+import { artBg } from "@/lib/art-bg";
 import { cn } from "@/lib/cn";
 
 /**
@@ -51,7 +52,8 @@ export function EraSketch({
         "pointer-events-none absolute inset-x-0 top-0 h-40 bg-size-[150%] bg-[center_42%] opacity-30 mask-b-from-15% mask-b-to-100% mask-x-from-70% mask-x-to-100% dark:opacity-20",
         className,
       )}
-      style={{ backgroundImage: `url(${eraSketchSrc(era)})` }}
+      // drawn at 150% of a card; the sketches are 848 wide
+      style={{ backgroundImage: artBg(eraSketchSrc(era), 480) }}
     />
   );
 }

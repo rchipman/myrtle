@@ -1,4 +1,5 @@
 import { useId } from "react";
+import { artBg } from "@/lib/art-bg";
 import { cn } from "@/lib/cn";
 
 const SIZES = {
@@ -45,7 +46,8 @@ export function Bookmark({
   const level = earned ? 1 : Math.max(0, Math.min(1, fill));
   const painted = art && {
     clipPath: `polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - ${notch}px), 0 100%)`,
-    backgroundImage: `url(${art.src})`,
+    // a slice of the painting, at most 150px tall
+    backgroundImage: artBg(art.src, 160),
     backgroundSize: "auto 125%",
     backgroundPosition: `${art.focus}% 50%`,
   };

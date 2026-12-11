@@ -1,4 +1,5 @@
 import { BookAward, type SealTier } from "./book-stamp";
+import { artBg } from "@/lib/art-bg";
 import { cn } from "@/lib/cn";
 
 type Art = { src: string; focus: number };
@@ -103,7 +104,7 @@ function Back({
         !lit && "opacity-45 grayscale",
       )}
       style={{
-        backgroundImage: `url(${a.src})`,
+        backgroundImage: artBg(a.src, 160),
         backgroundPosition: `${a.focus}% 50%`,
       }}
     />
@@ -119,7 +120,7 @@ function Back({
             !lit && "opacity-45 grayscale",
           )}
           style={{
-            backgroundImage: `url(${art.src})`,
+            backgroundImage: artBg(art.src, 160),
             backgroundPosition: `${art.focus}% 50%`,
           }}
         />

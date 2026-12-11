@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { BookOpenCheck, Check, Headphones } from "lucide-react";
 import { BookAward, type SealTier } from "@/components/myrtle/book-stamp";
@@ -122,9 +123,17 @@ export function ChapterDone({
         {sketch && (
           <div
             aria-hidden
-            className="absolute inset-0 -z-10 bg-cover bg-[center_40%] opacity-45 mask-l-from-20% mask-l-to-75% max-md:mask-t-from-10% max-md:mask-l-from-0% dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
-            style={{ backgroundImage: `url(${sketch})` }}
-          />
+            className="absolute inset-0 -z-10 opacity-45 mask-l-from-20% mask-l-to-75% max-md:mask-t-from-10% max-md:mask-l-from-0% dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
+          >
+            {/* the card is as wide as the reading column; on a phone the crop is a little wider than the screen */}
+            <Image
+              src={sketch}
+              alt=""
+              fill
+              sizes="(min-width: 48rem) 48rem, max(100vw, 30rem)"
+              className="object-cover object-[center_40%]"
+            />
+          </div>
         )}
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-4">
           <div className="min-w-0">

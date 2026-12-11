@@ -133,11 +133,12 @@ export function PathCard({
                 {earned.has(c.idea) ? (
                   <span className="flex aspect-[5/7] w-28 flex-col overflow-hidden rounded-md border border-gilt/70 bg-surface-raised p-1.5 shadow-raised">
                     {c.image && (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
+                      // w-28 less the p-1.5 either side
+                      <Image
                         src={c.image}
                         alt=""
-                        loading="lazy"
+                        width={100}
+                        height={100}
                         className="aspect-square w-full rounded-sm object-cover"
                       />
                     )}

@@ -6,6 +6,7 @@
  * the reading carries on. What the verse being read names is lit, and shown
  * first under "Now".
  */
+import Image from "next/image";
 import Link from "next/link";
 import {
   Compass,
@@ -184,10 +185,11 @@ function Names({
               )}
             >
               {n.img ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
+                <Image
                   src={n.img}
                   alt=""
+                  width={28}
+                  height={28}
                   className="size-7 shrink-0 rounded-full object-cover"
                 />
               ) : (
