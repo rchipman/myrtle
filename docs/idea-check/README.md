@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-63 of 66 books checked so far (715 ideas).
+64 of 66 books checked so far (718 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 715 ideas checked; scripture 19 fix and 258 small; 2597 statements beyond the Bible, of which 876 have no source, 45 are inaccurate, 101 are labelled wrongly and 386 rest on a weak or wrong source.
+**So far:** 718 ideas checked; scripture 19 fix and 258 small; 2607 statements beyond the Bible, of which 879 have no source, 45 are inaccurate, 101 are labelled wrongly and 386 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -103,6 +103,6 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [2 Peter](2-peter.md) | done | 5 | 0 / 1 | 22 | 8 | 1 | 2 | 3 |
 | [1 John](1-john.md) | done | 8 | 0 / 2 | 19 | 6 | 1 | 0 | 2 |
 | [2 John](2-john.md) | done | 3 | 0 / 1 | 10 | 4 | 0 | 0 | 1 |
-| 3 John | to do | 3 | | | | | | |
+| [3 John](3-john.md) | done | 3 | 0 / 0 | 10 | 3 | 0 | 0 | 0 |
 | Jude | to do | 4 | | | | | | |
 | Revelation | to do | 14 | | | | | | |
