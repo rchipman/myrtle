@@ -183,6 +183,14 @@ export default function DesignPage() {
               Eyebrows: inventory and alternatives →
             </Link>
           </p>
+          <p className="mt-1 font-ui text-sm">
+            <Link
+              href="/design/sound-beds"
+              className="text-ink-muted underline underline-offset-4 hover:text-ink"
+            >
+              Sound beds: hear, swap and sort →
+            </Link>
+          </p>
         </div>
         <ThemeToggle />
       </header>
