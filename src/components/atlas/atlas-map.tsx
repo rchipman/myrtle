@@ -262,8 +262,7 @@ export function AtlasMap({
 
   // The eras each place appears in, and how many mapped places each era has.
   const erasOf = useMemo(
-    () =>
-      new Map(places.map((p) => [p.id, new Set(p.eras)])),
+    () => new Map(places.map((p) => [p.id, new Set(p.eras)])),
     [places],
   );
   const counts = useMemo(() => {
@@ -1907,9 +1906,7 @@ function Pin({
     onHover(true);
   };
   const eras = [
-    ...new Set(
-      place.eras.map((era) => ERAS.find((e) => e.id === era)?.label),
-    ),
+    ...new Set(place.eras.map((era) => ERAS.find((e) => e.id === era)?.label)),
   ].filter(Boolean);
   return (
     <div className="relative">

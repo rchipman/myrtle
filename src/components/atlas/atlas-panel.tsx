@@ -65,9 +65,7 @@ export function PlaceList({
   onJourney: (id: string) => void;
 }) {
   const trips = journeys.filter((j) => !era || j.era === era);
-  const here = era
-    ? places.filter((p) => p.eras.includes(era))
-    : places;
+  const here = era ? places.filter((p) => p.eras.includes(era)) : places;
   const mapped = here.filter((p) => p.at);
   const lost = here.filter((p) => !p.at);
   const label = ERAS.find((e) => e.id === era)?.label;
