@@ -53,3 +53,19 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | forsaken-and-pierced-quiz/q1 | Ps 22:1 | supported | Answer is in 22:1, but the explanation's claim that Jesus cried these words on the cross is not in the passage. | ref: "Ps 22:1; Matt 27:46" |
 | the-gateway-quiz/q4 | Ps 2:12 | supported | Answer is in 2:12, but the explanation's link to how Psalm 1 began is from 1:1, outside the ref. | ref: "Ps 1:1; 2:12" |
 | the-heavens-declare-quiz/q1 | Ps 8:4 | supported | Answer is in 8:4, but the prompt and explanation's 'after looking at the stars/heavens' is 8:3. | ref: "Ps 8:3-4" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 68 questions, 2 not covered, 1 partly covered, 6 with a page that doesn't point to the answer, 8 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| a-lamp-to-my-feet-quiz/q4 | yes | no | The answer (hidden in his heart) appears only in the Ps 119:11 quote; no page, including page 2, says it. | add a sentence to page 2: 'He has hidden God's word in his heart so that he might not sin.' |
+| a-psalm-of-david-quiz/q2 | yes | no | The ending of Psalm 72 is given on page 3, not page 2. | page: 3 |
+| by-the-rivers-of-babylon-quiz/q1 | no | no | Page 1 says the captives hang up their harps but never says where; willows are not mentioned anywhere in the idea or its quotes. | add to page 1: 'The captives hang their harps on the willows instead', or replace the question with one about why they would not sing. |
+| by-the-rivers-of-babylon-quiz/q4 | yes | no | Peter quoting Psalm 109:8 about Judas is on page 5, not page 3. | page: 5 |
+| how-long-o-lord-quiz/q3 | partly | yes | Page 2 says laments end in trust and quotes Ps 13:5, but the idea never gives Psalm 13's last line, I will sing to the LORD; the reader can only guess by elimination. | add to page 2: 'Psalm 13 ends, I will sing to the LORD, for He has been good to me.', or ask what Psalm 13 says the psalmist has trusted in (His loving devotion). |
+| songs-of-ascents-quiz/q3 | no | no | The idea never mentions Ps 121:4 or that the Protector of Israel neither slumbers nor sleeps. | add to page 2: 'The Protector of Israel, it says, will neither slumber nor sleep.', or replace the question with one about where the psalmist lifts up his eyes (to the hills). |
+| the-gateway-quiz/q4 | yes | no | The ending of Psalm 2 (Blessed are all who take refuge in Him) is on page 2, not page 3. | page: 2 |
+
+Covered, but no page set (suggested page, so a wrong answer can send the reader back): forsaken-and-pierced-quiz/q1 (page: 3), forsaken-and-pierced-quiz/q2 (page: 1), forsaken-and-pierced-quiz/q3 (page: 2), forsaken-and-pierced-quiz/q4 (page: 3), priest-and-king-quiz/q1 (page: 1), priest-and-king-quiz/q2 (page: 2), priest-and-king-quiz/q3 (page: 2), priest-and-king-quiz/q4 (page: 3)

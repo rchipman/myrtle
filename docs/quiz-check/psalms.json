@@ -8,6 +8,13 @@
     "small": 4,
     "pass": 479
   },
+  "coverage": {
+    "ideaQuestions": 68,
+    "notCovered": 2,
+    "partlyCovered": 1,
+    "wrongPage": 6,
+    "missingPage": 8
+  },
   "questions": [
     {
       "quiz": "psalms-chapter-1",
@@ -6805,6 +6812,11 @@
         "explanationConsistent": false,
         "notes": "119:1 says nothing about the psalm's length; 176 verses and 22 stanzas are outside knowledge.",
         "suggestedFix": "ref: \"Ps 119:1; 119:176\" and drop the stanza claim, or retire the question"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -6821,6 +6833,11 @@
         "explanationConsistent": false,
         "notes": "The acrostic pattern is not visible in 119:1 (BSB text shows no letters).",
         "suggestedFix": "Retire, or base on a verse/heading that shows it; otherwise rewrite to a fact in 119:1"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -6836,6 +6853,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -6851,6 +6873,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer (hidden in his heart) appears only in the Ps 119:11 quote; no page, including page 2, says it.",
+        "suggestedFix": "add a sentence to page 2: 'He has hidden God's word in his heart so that he might not sin.'",
+        "page": 2
       }
     },
     {
@@ -6866,6 +6895,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -6882,6 +6916,13 @@
         "explanationConsistent": false,
         "notes": "Answer is 72:20, but the explanation's 'closes Book Two' is not in the printed verse.",
         "suggestedFix": "Explanation: 'Thus conclude the prayers of David son of Jesse.'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The ending of Psalm 72 is given on page 3, not page 2.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -6898,6 +6939,11 @@
         "explanationConsistent": false,
         "notes": "3:2 only shows 'Selah'; its meaning and the count of 39 psalms are not in the passage.",
         "suggestedFix": "Retire, or rewrite to 'What word ends 3:2?' with 'Selah' as the answer"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -6914,6 +6960,11 @@
         "explanationConsistent": false,
         "notes": "23:1 says nothing about Greek or Latin numbering or Psalms 9 and 10.",
         "suggestedFix": "Retire, or ask about 23:1 itself"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
       }
     },
     {
@@ -6929,6 +6980,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "no",
+        "pageOk": false,
+        "notes": "Page 1 says the captives hang up their harps but never says where; willows are not mentioned anywhere in the idea or its quotes.",
+        "suggestedFix": "add to page 1: 'The captives hang their harps on the willows instead', or replace the question with one about why they would not sing.",
+        "page": 1
       }
     },
     {
@@ -6944,6 +7002,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -6959,6 +7022,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -6975,6 +7043,13 @@
         "explanationConsistent": false,
         "notes": "Acts 1:20 names neither Peter, Judas nor Psalm 109; those are in Acts 1:15-17.",
         "suggestedFix": "ref: \"Acts 1:15-17; 1:20\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Peter quoting Psalm 109:8 about Judas is on page 5, not page 3.",
+        "suggestedFix": "page: 5",
+        "page": 3
       }
     },
     {
@@ -6990,6 +7065,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7005,6 +7085,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7020,6 +7105,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7035,6 +7125,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -7051,6 +7146,11 @@
         "explanationConsistent": false,
         "notes": "Only 41:13 is printed; the endings of the other three books are not shown.",
         "suggestedFix": "ref: \"Ps 41:13; 72:18-19; 89:52; 106:48\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7067,6 +7167,11 @@
         "explanationConsistent": false,
         "notes": "41:13 says nothing about the Psalms being five books or the link to Moses.",
         "suggestedFix": "Retire, or rewrite to what 41:13 says"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7082,6 +7187,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7097,6 +7207,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -7113,6 +7228,13 @@
         "explanationConsistent": false,
         "notes": "Answer is in 22:1, but the explanation's claim that Jesus cried these words on the cross is not in the passage.",
         "suggestedFix": "ref: \"Ps 22:1; Matt 27:46\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. The opening words are given on page 3 and in the Ps 22:1 quote.",
+        "suggestedFix": "page: 3",
+        "page": null
       }
     },
     {
@@ -7128,6 +7250,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. Page 1 says they cast lots for his clothing.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -7143,6 +7272,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. Page 2 says the psalm ends with the ends of the earth turning to the LORD.",
+        "suggestedFix": "page: 2",
+        "page": null
       }
     },
     {
@@ -7158,6 +7294,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. Page 3 says John quotes the psalm as fulfilled.",
+        "suggestedFix": "page: 3",
+        "page": null
       }
     },
     {
@@ -7173,6 +7316,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7188,6 +7336,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7203,6 +7356,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7218,6 +7376,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -7234,6 +7397,11 @@
         "explanationConsistent": false,
         "notes": "Only 13:1 is printed and it has 'How long' twice; the four times need 13:2. Explanation quotes two but claims four.",
         "suggestedFix": "ref: \"Ps 13:1-2\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7250,6 +7418,11 @@
         "explanationConsistent": false,
         "notes": "13:1 cannot show which kind of psalm is most common.",
         "suggestedFix": "Retire, or rewrite to 'What does the psalmist ask in 13:1?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7265,6 +7438,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 2 says laments end in trust and quotes Ps 13:5, but the idea never gives Psalm 13's last line, I will sing to the LORD; the reader can only guess by elimination.",
+        "suggestedFix": "add to page 2: 'Psalm 13 ends, I will sing to the LORD, for He has been good to me.', or ask what Psalm 13 says the psalmist has trusted in (His loving devotion).",
+        "page": 2
       }
     },
     {
@@ -7280,6 +7460,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -7296,6 +7481,11 @@
         "explanationConsistent": true,
         "notes": "146:1 sets 'Hallelujah!' beside 'Praise the LORD' but does not define the word.",
         "suggestedFix": "Rewrite prompt: 'What does the psalmist tell his soul to do in 146:1?' or retire"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7312,6 +7502,11 @@
         "explanationConsistent": false,
         "notes": "Only 150:3 (horn, harp, lyre) is printed, so 'Flute' is also not named in the passage; explanation lists instruments from 150:4-5.",
         "suggestedFix": "ref: \"Ps 150:3-5\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7327,6 +7522,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7343,6 +7543,11 @@
         "explanationConsistent": false,
         "notes": "1:1 says nothing about the shape of the whole book.",
         "suggestedFix": "Retire, or ref \"Ps 1:1; 150:6\" with a question the verses answer"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -7358,6 +7563,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. Page 1 says God invites the king to sit at his right hand.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -7373,6 +7585,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. Page 2 gives the order of Melchizedek.",
+        "suggestedFix": "page: 2",
+        "page": null
       }
     },
     {
@@ -7388,6 +7607,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. Page 2 says Melchizedek brought out bread and wine.",
+        "suggestedFix": "page: 2",
+        "page": null
       }
     },
     {
@@ -7403,6 +7629,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. Page 3 says Jesus asks how the Christ can be David's son.",
+        "suggestedFix": "page: 3",
+        "page": null
       }
     },
     {
@@ -7419,6 +7652,11 @@
         "explanationConsistent": false,
         "notes": "120:1 shows one heading; the count of fifteen (Psalms 120-134) is not in the passage.",
         "suggestedFix": "Retire, or ref \"Ps 120:1; 134:1\" and ask what the heading calls the psalm"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7434,6 +7672,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7449,6 +7692,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "no",
+        "pageOk": false,
+        "notes": "The idea never mentions Ps 121:4 or that the Protector of Israel neither slumbers nor sleeps.",
+        "suggestedFix": "add to page 2: 'The Protector of Israel, it says, will neither slumber nor sleep.', or replace the question with one about where the psalmist lifts up his eyes (to the hills).",
+        "page": 2
       }
     },
     {
@@ -7464,6 +7714,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -7479,6 +7734,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7494,6 +7754,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7509,6 +7774,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7524,6 +7794,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -7539,6 +7814,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7554,6 +7834,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7569,6 +7854,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7585,6 +7875,13 @@
         "explanationConsistent": false,
         "notes": "Answer is in 2:12, but the explanation's link to how Psalm 1 began is from 1:1, outside the ref.",
         "suggestedFix": "ref: \"Ps 1:1; 2:12\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The ending of Psalm 2 (Blessed are all who take refuge in Him) is on page 2, not page 3.",
+        "suggestedFix": "page: 2",
+        "page": 3
       }
     },
     {
@@ -7601,6 +7898,11 @@
         "explanationConsistent": false,
         "notes": "Answer is in 8:4, but the prompt and explanation's 'after looking at the stars/heavens' is 8:3.",
         "suggestedFix": "ref: \"Ps 8:3-4\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7616,6 +7918,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7631,6 +7938,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7646,6 +7958,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -7661,6 +7978,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7676,6 +7998,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7691,6 +8018,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7707,6 +8039,11 @@
         "explanationConsistent": false,
         "notes": "Matt 4:6 says only 'he said'; the devil, the temple and Psalm 91 are not named in the verse (devil is 4:5).",
         "suggestedFix": "ref: \"Matt 4:5-6\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -7723,6 +8060,11 @@
         "explanationConsistent": false,
         "notes": "114:1 says nothing about the Hallel or its name.",
         "suggestedFix": "Retire, or ask 'What did Israel depart from?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7738,6 +8080,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7754,6 +8101,11 @@
         "explanationConsistent": false,
         "notes": "118:26 has the words but nothing about crowds or Jesus entering Jerusalem.",
         "suggestedFix": "ref: \"Ps 118:26; Matt 21:9\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7770,6 +8122,11 @@
         "explanationConsistent": false,
         "notes": "Matt 22:43-44 quotes a psalm but cannot show which OT book is quoted most.",
         "suggestedFix": "Retire, or ask what Jesus quotes in 22:44"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -7786,6 +8143,11 @@
         "explanationConsistent": true,
         "notes": "73:3 gives the envy, but 'almost stumble' is 73:2 and Asaph is named in the 73:1 heading.",
         "suggestedFix": "ref: \"Ps 73:1-3\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7801,6 +8163,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -7816,6 +8183,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -7832,6 +8204,11 @@
         "explanationConsistent": false,
         "notes": "Acts 2:27 names neither Peter, Psalm 16 nor Pentecost.",
         "suggestedFix": "ref: \"Acts 2:14; 2:25-27\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     }
   ]
