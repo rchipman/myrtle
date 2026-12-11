@@ -1,0 +1,3358 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "genesis",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 222,
+    "needsFix": 11,
+    "small": 4,
+    "pass": 207
+  },
+  "questions": [
+    {
+      "quiz": "genesis-chapter-1",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-1.json",
+      "ref": "Gen 1:3-5",
+      "contentHash": "aa538220fa38ab96",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-1",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-1.json",
+      "ref": "Gen 1:27",
+      "contentHash": "366609e49a83e0d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-1",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-1.json",
+      "ref": "Gen 1:31",
+      "contentHash": "dd3e1707918d514e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-2",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-2.json",
+      "ref": "Gen 2:2-3",
+      "contentHash": "fe37a3d62e1137d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-2",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-2.json",
+      "ref": "Gen 2:16-17",
+      "contentHash": "1d4c33d79e684aa7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-2",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-2.json",
+      "ref": "Gen 2:21-22",
+      "contentHash": "877e722304bcef84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-3",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-3.json",
+      "ref": "Gen 3:4-5",
+      "contentHash": "6f932d619db84844",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-3",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-3.json",
+      "ref": "Gen 3:8",
+      "contentHash": "463f34beb9917836",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-3",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-3.json",
+      "ref": "Gen 3:24",
+      "contentHash": "27f793dc9d013537",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-4",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-4.json",
+      "ref": "Gen 4:4-5",
+      "contentHash": "0bd446ae3c4ce05a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-4",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-4.json",
+      "ref": "Gen 4:9",
+      "contentHash": "70c65463390dbd0a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-4",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-4.json",
+      "ref": "Gen 4:15",
+      "contentHash": "cdd92172f563fdeb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-5",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-5.json",
+      "ref": "Gen 5:24",
+      "contentHash": "4f76da0e90301e7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-5",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-5.json",
+      "ref": "Gen 5:27",
+      "contentHash": "f557136e32d3fdd2",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "5:27 gives 969 years, but the explanation's 'the longest age given in Genesis' is a comparison the printed verse does not make.",
+        "suggestedFix": "Explanation: 'Methuselah lives 969 years in all, and then he dies.'"
+      }
+    },
+    {
+      "quiz": "genesis-chapter-5",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-5.json",
+      "ref": "Gen 5:3",
+      "contentHash": "e1780a6ac1ed3203",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-6",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-6.json",
+      "ref": "Gen 6:5-6",
+      "contentHash": "c55613aa88d9f9c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-6",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-6.json",
+      "ref": "Gen 6:9",
+      "contentHash": "491c1265fc3dadd4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-6",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-6.json",
+      "ref": "Gen 6:14",
+      "contentHash": "33e64ce94470adc1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-7",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-7.json",
+      "ref": "Gen 7:2",
+      "contentHash": "e4bba110c0ac8a25",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-7",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-7.json",
+      "ref": "Gen 7:12",
+      "contentHash": "fcd102f6779e73bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-7",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-7.json",
+      "ref": "Gen 7:16",
+      "contentHash": "4a05b424b4e693c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-8",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-8.json",
+      "ref": "Gen 8:4",
+      "contentHash": "09e019cb0dee7cc3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-8",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-8.json",
+      "ref": "Gen 8:11",
+      "contentHash": "4076d9e7c13dc5ef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-8",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-8.json",
+      "ref": "Gen 8:20",
+      "contentHash": "1edf561c46d69461",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "8:20 says Noah built an altar, but nothing in the printed verse mentions leaving the ark or that this was the first thing he did.",
+        "suggestedFix": "ref: \"Gen 8:18-20\" (or prompt: 'What does Noah build to the LORD in Genesis 8:20?')"
+      }
+    },
+    {
+      "quiz": "genesis-chapter-9",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-9.json",
+      "ref": "Gen 9:13",
+      "contentHash": "162202ec98561f2e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-9",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-9.json",
+      "ref": "Gen 9:6",
+      "contentHash": "f71331ed19c9fb87",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-9",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-9.json",
+      "ref": "Gen 9:20",
+      "contentHash": "fe1ab3f7b1e8eb0c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-10",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-10.json",
+      "ref": "Gen 10:9",
+      "contentHash": "f81b5588c8fc5b00",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-10",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-10.json",
+      "ref": "Gen 10:1",
+      "contentHash": "e30528a6c9f723f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-10",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-10.json",
+      "ref": "Gen 10:32",
+      "contentHash": "47fc9a2f25028b51",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-11",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-11.json",
+      "ref": "Gen 11:4",
+      "contentHash": "cf82d02450f96527",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-11",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-11.json",
+      "ref": "Gen 11:9",
+      "contentHash": "6ad554381150d3de",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-11",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-11.json",
+      "ref": "Gen 11:30",
+      "contentHash": "aaccdb6f615852f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-12",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-12.json",
+      "ref": "Gen 12:1",
+      "contentHash": "a7f363f268a5c90d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-12",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-12.json",
+      "ref": "Gen 12:3",
+      "contentHash": "bbf94b47c808918f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-12",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-12.json",
+      "ref": "Gen 12:13",
+      "contentHash": "ee7d9821f70eaf13",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-13",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-13.json",
+      "ref": "Gen 13:6",
+      "contentHash": "ee7c27960873371f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-13",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-13.json",
+      "ref": "Gen 13:11-12",
+      "contentHash": "c8bfb738482d3fe7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-13",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-13.json",
+      "ref": "Gen 13:16",
+      "contentHash": "2448861fcb6d0f15",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-14",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-14.json",
+      "ref": "Gen 14:14",
+      "contentHash": "c99048fc3994a1d2",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "14:14 says only that 'his relative had been captured'; Lot is not named in the printed verse, so the marked answer's 'Lot' is not established.",
+        "suggestedFix": "ref: \"Gen 14:12-14\""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-14",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-14.json",
+      "ref": "Gen 14:18",
+      "contentHash": "26c44d7d20838e26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-14",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-14.json",
+      "ref": "Gen 14:20",
+      "contentHash": "24ce40ff009f1080",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-15",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-15.json",
+      "ref": "Gen 15:5",
+      "contentHash": "e8cccd7c1f41335d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-15",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-15.json",
+      "ref": "Gen 15:6",
+      "contentHash": "1e5efa68c8fbef05",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-15",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-15.json",
+      "ref": "Gen 15:17",
+      "contentHash": "ad1ae47fe8b67104",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-16",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-16.json",
+      "ref": "Gen 16:1",
+      "contentHash": "2d78c52a499ccc3b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-16",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-16.json",
+      "ref": "Gen 16:13",
+      "contentHash": "494aee90aea9c6bf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-16",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-16.json",
+      "ref": "Gen 16:11",
+      "contentHash": "3cf07f8828232b5d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-17",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-17.json",
+      "ref": "Gen 17:5",
+      "contentHash": "a2172035dd06097c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-17",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-17.json",
+      "ref": "Gen 17:10-11",
+      "contentHash": "a74fca3cc2264022",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-17",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-17.json",
+      "ref": "Gen 17:17",
+      "contentHash": "02dd5ab4f534ceb0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-18",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-18.json",
+      "ref": "Gen 18:1",
+      "contentHash": "16ba75709708a864",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-18",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-18.json",
+      "ref": "Gen 18:14",
+      "contentHash": "25bbd16a585ea7fd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-18",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-18.json",
+      "ref": "Gen 18:32",
+      "contentHash": "329fdfd52c607e0a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-19",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-19.json",
+      "ref": "Gen 19:1",
+      "contentHash": "6c19c17a951d0844",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-19",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-19.json",
+      "ref": "Gen 19:26",
+      "contentHash": "88d840df46000922",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-19",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-19.json",
+      "ref": "Gen 19:20-22",
+      "contentHash": "cd9c167125680a6a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-20",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-20.json",
+      "ref": "Gen 20:2",
+      "contentHash": "1d7a32789eba6ac8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-20",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-20.json",
+      "ref": "Gen 20:3",
+      "contentHash": "7eb3e31044de522d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-20",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-20.json",
+      "ref": "Gen 20:7",
+      "contentHash": "79e180b0906ca7f2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-21",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-21.json",
+      "ref": "Gen 21:5",
+      "contentHash": "6c95c672e0abfedb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-21",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-21.json",
+      "ref": "Gen 21:19",
+      "contentHash": "51a66cc58a933d74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-21",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-21.json",
+      "ref": "Gen 21:6",
+      "contentHash": "303341372e6d9692",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-22",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-22.json",
+      "ref": "Gen 22:2",
+      "contentHash": "53df8a57c1df70d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-22",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-22.json",
+      "ref": "Gen 22:8",
+      "contentHash": "1af00b5856652c01",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-22",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-22.json",
+      "ref": "Gen 22:13",
+      "contentHash": "feddce10246f6452",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-23",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-23.json",
+      "ref": "Gen 23:2",
+      "contentHash": "15bc203c63d5d19f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-23",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-23.json",
+      "ref": "Gen 23:17-19",
+      "contentHash": "78f982f5567fa659",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-23",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-23.json",
+      "ref": "Gen 23:10-16",
+      "contentHash": "e32ba0cfbe91cb49",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-24",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-24.json",
+      "ref": "Gen 24:4",
+      "contentHash": "12a74cb686429ab5",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "24:4 supports 'my country and my kindred', but the explanation's 'makes his servant swear' is in 24:3, outside the ref.",
+        "suggestedFix": "ref: \"Gen 24:3-4\""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-24",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-24.json",
+      "ref": "Gen 24:14",
+      "contentHash": "e538dfb8c7ce7f1b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-24",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-24.json",
+      "ref": "Gen 24:58",
+      "contentHash": "6881399eb58c1516",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-25",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-25.json",
+      "ref": "Gen 25:33-34",
+      "contentHash": "8e33dec91aa0cdea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-25",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-25.json",
+      "ref": "Gen 25:23",
+      "contentHash": "ad909aded14efb71",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-25",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-25.json",
+      "ref": "Gen 25:9",
+      "contentHash": "2c4d5f252041a435",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-26",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-26.json",
+      "ref": "Gen 26:1",
+      "contentHash": "c48d1f4251baf7dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-26",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-26.json",
+      "ref": "Gen 26:20-21",
+      "contentHash": "e0bce14c6aa7020f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-26",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-26.json",
+      "ref": "Gen 26:22",
+      "contentHash": "cd8bbf905c6cfcd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-27",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-27.json",
+      "ref": "Gen 27:15-16",
+      "contentHash": "6b12e309ca8360ae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-27",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-27.json",
+      "ref": "Gen 27:22",
+      "contentHash": "70fed76e63f88620",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-27",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-27.json",
+      "ref": "Gen 27:43",
+      "contentHash": "e219dcf7c02809f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-28",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-28.json",
+      "ref": "Gen 28:12",
+      "contentHash": "2dc2b51959c497d1",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "The printed BSB text of 28:12 says 'ladder', but the marked answer and explanation say 'stairway', while the only choice using the passage's word 'ladder' is a distractor; 'at Bethel' is also not in the verse.",
+        "suggestedFix": "Marked choice: 'A ladder to heaven with angels going up and down'; explanation 'He dreams of a ladder resting on the earth...'; prompt 'What does Jacob see in his dream?'"
+      }
+    },
+    {
+      "quiz": "genesis-chapter-28",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-28.json",
+      "ref": "Gen 28:19",
+      "contentHash": "00241169e8c7be78",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-28",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-28.json",
+      "ref": "Gen 28:22",
+      "contentHash": "e074d1135d5ba6e7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-29",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-29.json",
+      "ref": "Gen 29:9",
+      "contentHash": "7d371e92e5b36820",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-29",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-29.json",
+      "ref": "Gen 29:20",
+      "contentHash": "f1386e47bd32b2e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-29",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-29.json",
+      "ref": "Gen 29:23",
+      "contentHash": "cd6cfdc96ffbc418",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-30",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-30.json",
+      "ref": "Gen 30:23",
+      "contentHash": "bd910aa4a9d703a0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-30",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-30.json",
+      "ref": "Gen 30:32",
+      "contentHash": "b03d3186d0078699",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-30",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-30.json",
+      "ref": "Gen 30:14",
+      "contentHash": "6a5db756788e8ef2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-31",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-31.json",
+      "ref": "Gen 31:19",
+      "contentHash": "762059ac13fcf169",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-31",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-31.json",
+      "ref": "Gen 31:41",
+      "contentHash": "38dd21bb58646bad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-31",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-31.json",
+      "ref": "Gen 31:46-48",
+      "contentHash": "ee430a47d990d934",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-32",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-32.json",
+      "ref": "Gen 32:6-7",
+      "contentHash": "279bb0e46c80e7e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-32",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-32.json",
+      "ref": "Gen 32:28",
+      "contentHash": "f0f237ebf6b5e640",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-32",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-32.json",
+      "ref": "Gen 32:30",
+      "contentHash": "6b633a55eb7d48a0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-33",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-33.json",
+      "ref": "Gen 33:4",
+      "contentHash": "f0d8b86665c6c0a0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-33",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-33.json",
+      "ref": "Gen 33:10",
+      "contentHash": "9fc7c250501f3354",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-33",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-33.json",
+      "ref": "Gen 33:18-19",
+      "contentHash": "cfd6c90d65bf2889",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-34",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-34.json",
+      "ref": "Gen 34:1",
+      "contentHash": "68cc9b2c96bbd984",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-34",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-34.json",
+      "ref": "Gen 34:25",
+      "contentHash": "0322c0846814e003",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-34",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-34.json",
+      "ref": "Gen 34:30",
+      "contentHash": "9e116a4f42620f77",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-35",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-35.json",
+      "ref": "Gen 35:2",
+      "contentHash": "8a1fb12c88b00e6b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-35",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-35.json",
+      "ref": "Gen 35:19",
+      "contentHash": "1b52df2150c1de1c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-35",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-35.json",
+      "ref": "Gen 35:18",
+      "contentHash": "b7484aefbcf999ff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-36",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-36.json",
+      "ref": "Gen 36:1",
+      "contentHash": "9fde2c170d376aa4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-36",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-36.json",
+      "ref": "Gen 36:7",
+      "contentHash": "f1abb459b9bdcfce",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "36:7 gives the reason ('their possessions were too great') but names neither Esau nor Jacob; the explanation's 'so Esau moves away' is in 36:6.",
+        "suggestedFix": "ref: \"Gen 36:6-7\""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-36",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-36.json",
+      "ref": "Gen 36:8",
+      "contentHash": "2d158f287aef41ce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-37",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-37.json",
+      "ref": "Gen 37:3",
+      "contentHash": "e7924eced567386e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-37",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-37.json",
+      "ref": "Gen 37:7-9",
+      "contentHash": "26979109514b2e66",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-37",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-37.json",
+      "ref": "Gen 37:26-27",
+      "contentHash": "cab6509fe7af0ecb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-38",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-38.json",
+      "ref": "Gen 38:6",
+      "contentHash": "64fcd81db6d0e10a",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "38:6 says only that Judah got Tamar as a wife for Er; that she is Er's widow needs 38:7 (Er's death).",
+        "suggestedFix": "ref: \"Gen 38:6-7\" (or marked choice: 'The wife Judah gets for his son Er')"
+      }
+    },
+    {
+      "quiz": "genesis-chapter-38",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-38.json",
+      "ref": "Gen 38:18",
+      "contentHash": "a4a8f1855ed38646",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-38",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-38.json",
+      "ref": "Gen 38:26",
+      "contentHash": "36128b5ce160834f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-39",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-39.json",
+      "ref": "Gen 39:1",
+      "contentHash": "b2fbd6354e0b64b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-39",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-39.json",
+      "ref": "Gen 39:5",
+      "contentHash": "c1ad81d0c73056af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-39",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-39.json",
+      "ref": "Gen 39:9",
+      "contentHash": "bfd79bfe1179840c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-40",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-40.json",
+      "ref": "Gen 40:5",
+      "contentHash": "4179f962b0f46317",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-40",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-40.json",
+      "ref": "Gen 40:8",
+      "contentHash": "e1af86f3a2b00342",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-40",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-40.json",
+      "ref": "Gen 40:23",
+      "contentHash": "41b0130aac829e9a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-41",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-41.json",
+      "ref": "Gen 41:29-30",
+      "contentHash": "de00ed4dbf935499",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-41",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-41.json",
+      "ref": "Gen 41:41",
+      "contentHash": "35da1aaf0586c368",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-41",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-41.json",
+      "ref": "Gen 41:51-52",
+      "contentHash": "6857f0a574a59632",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-42",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-42.json",
+      "ref": "Gen 42:2-3",
+      "contentHash": "60a9408f9576e9c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-42",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-42.json",
+      "ref": "Gen 42:4",
+      "contentHash": "fd589b742f0673b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-42",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-42.json",
+      "ref": "Gen 42:24",
+      "contentHash": "5da14426891bb7e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-43",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-43.json",
+      "ref": "Gen 43:9",
+      "contentHash": "b389ae64450453e2",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "43:9 does not name the speaker or Benjamin, so 'Judah' is not established; the explanation's 'Judah tells his father' comes from 43:8.",
+        "suggestedFix": "ref: \"Gen 43:8-9\""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-43",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-43.json",
+      "ref": "Gen 43:30",
+      "contentHash": "4c0c4878547a32a1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-43",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-43.json",
+      "ref": "Gen 43:34",
+      "contentHash": "c7f967ff266b695d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-44",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-44.json",
+      "ref": "Gen 44:2",
+      "contentHash": "ecf12a6a414d5992",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-44",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-44.json",
+      "ref": "Gen 44:33",
+      "contentHash": "6a31347df9915868",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-44",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-44.json",
+      "ref": "Gen 44:31",
+      "contentHash": "5395f10a8b566eaf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-45",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-45.json",
+      "ref": "Gen 45:5",
+      "contentHash": "378006516a432215",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-45",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-45.json",
+      "ref": "Gen 45:21",
+      "contentHash": "f0356605ae8cc4d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-45",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-45.json",
+      "ref": "Gen 45:26",
+      "contentHash": "549beae848e49c62",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-46",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-46.json",
+      "ref": "Gen 46:1-2",
+      "contentHash": "5b6a733ecd4f390a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-46",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-46.json",
+      "ref": "Gen 46:27",
+      "contentHash": "e486b71cb78ceb16",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-46",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-46.json",
+      "ref": "Gen 46:34",
+      "contentHash": "bd0cbb04ff342bae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-47",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-47.json",
+      "ref": "Gen 47:9",
+      "contentHash": "a5ed68a06c0facd7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-47",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-47.json",
+      "ref": "Gen 47:17-19",
+      "contentHash": "1e4525545519bda3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-47",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-47.json",
+      "ref": "Gen 47:29-30",
+      "contentHash": "da7c253bf9d9cd1a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-48",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-48.json",
+      "ref": "Gen 48:5",
+      "contentHash": "89a1949cb8d8f97c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-48",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-48.json",
+      "ref": "Gen 48:14",
+      "contentHash": "5c834c8fa501efdd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-48",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-48.json",
+      "ref": "Gen 48:15",
+      "contentHash": "a6946ee1f55e3163",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-49",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-49.json",
+      "ref": "Gen 49:10",
+      "contentHash": "a47886460ea43893",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-49",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-49.json",
+      "ref": "Gen 49:9",
+      "contentHash": "0f4a499d9b25fd65",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-49",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-49.json",
+      "ref": "Gen 49:29-30",
+      "contentHash": "22f0dd7dd82a2638",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-50",
+      "question": "q1",
+      "file": "content/books/genesis/chapters/genesis-chapter-50.json",
+      "ref": "Gen 50:15",
+      "contentHash": "e192b4eea75cef14",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-50",
+      "question": "q2",
+      "file": "content/books/genesis/chapters/genesis-chapter-50.json",
+      "ref": "Gen 50:26",
+      "contentHash": "b15a9b20d9135391",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-chapter-50",
+      "question": "q3",
+      "file": "content/books/genesis/chapters/genesis-chapter-50.json",
+      "ref": "Gen 50:25",
+      "contentHash": "0a2bf3182163f92c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "babel-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/babel-quiz.json",
+      "ref": "Gen 11:4",
+      "contentHash": "88f1f82d34956511",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "babel-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/babel-quiz.json",
+      "ref": "Gen 11:4",
+      "contentHash": "f426c04944fde978",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "babel-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/babel-quiz.json",
+      "ref": "Gen 11:7-9",
+      "contentHash": "5da2fad2ea458d2e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "binding-of-isaac-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/binding-of-isaac-quiz.json",
+      "ref": "Gen 22:1",
+      "contentHash": "33fda3b85596b19b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "binding-of-isaac-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/binding-of-isaac-quiz.json",
+      "ref": "Gen 22:11-12",
+      "contentHash": "8e114480cbf78e27",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "binding-of-isaac-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/binding-of-isaac-quiz.json",
+      "ref": "Gen 22:13",
+      "contentHash": "c585ff5def434baf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "binding-of-isaac-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/binding-of-isaac-quiz.json",
+      "ref": "Gen 22:14",
+      "contentHash": "b0a0f1629f50dfe9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "birthright-and-blessing-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/birthright-and-blessing-quiz.json",
+      "ref": "Gen 25:23",
+      "contentHash": "c1fca00c54db2ca4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "birthright-and-blessing-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/birthright-and-blessing-quiz.json",
+      "ref": "Gen 25:33",
+      "contentHash": "b225fca2cf41c1ad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "birthright-and-blessing-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/birthright-and-blessing-quiz.json",
+      "ref": "Gen 27:36",
+      "contentHash": "298f0c4bf59fcf5d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "birthright-and-blessing-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/birthright-and-blessing-quiz.json",
+      "ref": "Gen 25:34",
+      "contentHash": "6f1fe65a132c130a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "coat-and-the-pit-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/coat-and-the-pit-quiz.json",
+      "ref": "Gen 37:4",
+      "contentHash": "837d461e19381f11",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "coat-and-the-pit-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/coat-and-the-pit-quiz.json",
+      "ref": "Gen 37:26-27",
+      "contentHash": "9f50ee7da1ca3089",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "coat-and-the-pit-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/coat-and-the-pit-quiz.json",
+      "ref": "Gen 37:28",
+      "contentHash": "c5abc36e2abc5eaf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "counted-as-righteous-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/counted-as-righteous-quiz.json",
+      "ref": "Gen 15:5",
+      "contentHash": "5c84fa3a45fa6df2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "counted-as-righteous-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/counted-as-righteous-quiz.json",
+      "ref": "Gen 15:6",
+      "contentHash": "9f16360dab7884e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "counted-as-righteous-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/counted-as-righteous-quiz.json",
+      "ref": "Gen 17:5",
+      "contentHash": "06acd035966aaa45",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "counted-as-righteous-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/counted-as-righteous-quiz.json",
+      "ref": "Jas 2:23",
+      "contentHash": "e0e76e82bfb201a6",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Only Jas 2:23 is printed; nothing shows that Paul uses Abraham or Genesis 15:6, and the explanation cites Romans 4:3, which is not in the ref.",
+        "suggestedFix": "ref: \"Rom 4:3; Jas 2:23\""
+      }
+    },
+    {
+      "quiz": "first-promise-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/first-promise-quiz.json",
+      "ref": "Gen 3:14-15",
+      "contentHash": "64f0d9408ddcf769",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "first-promise-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/first-promise-quiz.json",
+      "ref": "Gen 3:15",
+      "contentHash": "a474dee5f3b2c5cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "first-promise-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/first-promise-quiz.json",
+      "ref": "Gen 3:21",
+      "contentHash": "fae23870f341dc02",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "3:21 supports garments of skin, but leaving Eden ('on the way out', and the prompt's 'before they leave Eden') is in 3:23-24, outside the ref.",
+        "suggestedFix": "ref: \"Gen 3:21-23\""
+      }
+    },
+    {
+      "quiz": "first-promise-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/first-promise-quiz.json",
+      "ref": "Gen 3:15",
+      "contentHash": "0cf4b1f7ff9bb84c",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "The name 'first gospel' (protevangelium) is church tradition; 3:15 itself says nothing about what the verse is called.",
+        "suggestedFix": "Replace with a passage-based question, e.g. 'In Genesis 3:15, what does God put between the serpent and the woman?' (marked: 'Enmity')"
+      }
+    },
+    {
+      "quiz": "flood-and-covenant-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/flood-and-covenant-quiz.json",
+      "ref": "Gen 6:5-7",
+      "contentHash": "0bbd581df9ca93be",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "6:5-7 supports great wickedness, but the marked answer's 'earth was full of violence' is 6:11-13, which the explanation itself cites but the ref does not include.",
+        "suggestedFix": "ref: \"Gen 6:5-7; 6:11-13\" (or drop 'and the earth was full of violence' from the choice)"
+      }
+    },
+    {
+      "quiz": "flood-and-covenant-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/flood-and-covenant-quiz.json",
+      "ref": "Gen 9:12-16",
+      "contentHash": "62f3a0e35208c656",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "flood-and-covenant-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/flood-and-covenant-quiz.json",
+      "ref": "Gen 9:8-11",
+      "contentHash": "c6f4dd3539be5d28",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "flood-and-covenant-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/flood-and-covenant-quiz.json",
+      "ref": "Gen 9:15",
+      "contentHash": "9745912004434d17",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "garden-and-the-choice-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/garden-and-the-choice-quiz.json",
+      "ref": "Gen 2:16-17",
+      "contentHash": "673e63360d0f0476",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "garden-and-the-choice-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/garden-and-the-choice-quiz.json",
+      "ref": "Gen 3:8-9",
+      "contentHash": "3ff5b2001a842c8e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "garden-and-the-choice-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/garden-and-the-choice-quiz.json",
+      "ref": "Gen 3:24",
+      "contentHash": "1ba1732c62e68892",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "garden-and-the-choice-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/garden-and-the-choice-quiz.json",
+      "ref": "Gen 3:17-19",
+      "contentHash": "4b7f39f7c5d5c517",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-review",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/genesis-review.json",
+      "ref": "Gen 1:31",
+      "contentHash": "e45e572c361a1dfc",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:31 supports 'a good world', but 'made people in his own image' is 1:27, which the explanation cites but the ref omits.",
+        "suggestedFix": "ref: \"Gen 1:27; 1:31\""
+      }
+    },
+    {
+      "quiz": "genesis-review",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/genesis-review.json",
+      "ref": "Gen 2:16-17",
+      "contentHash": "a6a122822169a9f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-review",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/genesis-review.json",
+      "ref": "Gen 9:13",
+      "contentHash": "f463067cbb005054",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-review",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/genesis-review.json",
+      "ref": "Gen 12:2",
+      "contentHash": "8d949adfeff1596b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-review",
+      "question": "q5",
+      "file": "content/books/genesis/quizzes/genesis-review.json",
+      "ref": "Gen 15:6",
+      "contentHash": "3fa52eaf13b6ed3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-review",
+      "question": "q6",
+      "file": "content/books/genesis/quizzes/genesis-review.json",
+      "ref": "Gen 32:24-28",
+      "contentHash": "5bb383eadccd4028",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-review",
+      "question": "q7",
+      "file": "content/books/genesis/quizzes/genesis-review.json",
+      "ref": "Gen 50:20",
+      "contentHash": "fffe461e9d517907",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "genesis-review",
+      "question": "q8",
+      "file": "content/books/genesis/quizzes/genesis-review.json",
+      "ref": "Gen 50:26",
+      "contentHash": "619487283be9583c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "good-world-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/good-world-quiz.json",
+      "ref": "Gen 1:31",
+      "contentHash": "1398d28fe56461e3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "good-world-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/good-world-quiz.json",
+      "ref": "Gen 1:27",
+      "contentHash": "f7bdce6623fe22bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "good-world-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/good-world-quiz.json",
+      "ref": "Gen 2:2-3",
+      "contentHash": "e72130b702ac834f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "good-world-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/good-world-quiz.json",
+      "ref": "Gen 1:3",
+      "contentHash": "d1ac686c8641957f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jacobs-ladder-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/jacobs-ladder-quiz.json",
+      "ref": "Gen 28:10",
+      "contentHash": "78f138acb15b89ad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jacobs-ladder-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/jacobs-ladder-quiz.json",
+      "ref": "Gen 28:12",
+      "contentHash": "d6ccf72c7d347f5f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jacobs-ladder-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/jacobs-ladder-quiz.json",
+      "ref": "Gen 28:15",
+      "contentHash": "dbde3efc95c120ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jacobs-ladder-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/jacobs-ladder-quiz.json",
+      "ref": "Gen 28:19",
+      "contentHash": "a18f325ee91e2041",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judah-steps-forward-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/judah-steps-forward-quiz.json",
+      "ref": "Gen 44:33",
+      "contentHash": "fe71e522ce1def15",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judah-steps-forward-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/judah-steps-forward-quiz.json",
+      "ref": "Gen 44:34",
+      "contentHash": "8ea27f260c5435ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judah-steps-forward-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/judah-steps-forward-quiz.json",
+      "ref": "Gen 45:5",
+      "contentHash": "1253bb45163dd112",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "laban-leah-rachel-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/laban-leah-rachel-quiz.json",
+      "ref": "Gen 29:20",
+      "contentHash": "91d1d208ede6dcad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "laban-leah-rachel-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/laban-leah-rachel-quiz.json",
+      "ref": "Gen 29:25",
+      "contentHash": "987170ceed037730",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "laban-leah-rachel-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/laban-leah-rachel-quiz.json",
+      "ref": "Gen 29:31",
+      "contentHash": "1c76039af98cc542",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "laban-leah-rachel-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/laban-leah-rachel-quiz.json",
+      "ref": "Ruth 4:11",
+      "contentHash": "8d85806c360c192c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "laughter-in-the-tent-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/laughter-in-the-tent-quiz.json",
+      "ref": "Gen 18:12",
+      "contentHash": "e763390b3cda9696",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "18:12 shows Sarah laughing at 'this pleasure' in old age but never says she heard she would have a son (18:10); the explanation cites 18:11-12.",
+        "suggestedFix": "ref: \"Gen 18:10-12\""
+      }
+    },
+    {
+      "quiz": "laughter-in-the-tent-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/laughter-in-the-tent-quiz.json",
+      "ref": "Gen 18:14",
+      "contentHash": "21854580b9d13dd8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "laughter-in-the-tent-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/laughter-in-the-tent-quiz.json",
+      "ref": "Gen 16:1",
+      "contentHash": "4bb406a8052ad899",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "laughter-in-the-tent-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/laughter-in-the-tent-quiz.json",
+      "ref": "Gen 21:17-18",
+      "contentHash": "33f790d701f2ae43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leave-your-country-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/leave-your-country-quiz.json",
+      "ref": "Gen 12:1",
+      "contentHash": "fa13766b504ee6a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leave-your-country-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/leave-your-country-quiz.json",
+      "ref": "Gen 12:3",
+      "contentHash": "5347758bfc5b8109",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leave-your-country-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/leave-your-country-quiz.json",
+      "ref": "Gen 12:4",
+      "contentHash": "abe4fd1e2baf2e84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leave-your-country-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/leave-your-country-quiz.json",
+      "ref": "Gen 12:3",
+      "contentHash": "efbf2029ca9c924e",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "12:3 shows all families blessed through Abram, but the claim that the story 'moves from all nations to one family' needs the earlier nations narrative, which is not printed.",
+        "suggestedFix": "ref: \"Gen 11:8-9; 12:1-3\" (or reword prompt: 'According to Genesis 12:3, how far does the blessing through Abram reach?')"
+      }
+    },
+    {
+      "quiz": "meant-for-good-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/meant-for-good-quiz.json",
+      "ref": "Gen 50:20",
+      "contentHash": "c838aa9f9878b473",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "meant-for-good-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/meant-for-good-quiz.json",
+      "ref": "Gen 46:3-4",
+      "contentHash": "3810f25b26167d2c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "meant-for-good-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/meant-for-good-quiz.json",
+      "ref": "Gen 50:25",
+      "contentHash": "7875b6eeb9ef27fc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "meant-for-good-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/meant-for-good-quiz.json",
+      "ref": "Gen 50:24-26",
+      "contentHash": "e7a1500ae01cf4c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "prison-to-palace-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/prison-to-palace-quiz.json",
+      "ref": "Gen 39:2",
+      "contentHash": "879ab25e6c510d4d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "prison-to-palace-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/prison-to-palace-quiz.json",
+      "ref": "Gen 39:20",
+      "contentHash": "f12cb8611428d921",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "prison-to-palace-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/prison-to-palace-quiz.json",
+      "ref": "Gen 41:41",
+      "contentHash": "1cf44638fd2c117c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "prison-to-palace-quiz",
+      "question": "q4",
+      "file": "content/books/genesis/quizzes/prison-to-palace-quiz.json",
+      "ref": "Gen 41:39",
+      "contentHash": "2085aeb22bbaf5cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "wrestling-at-the-jabbok-quiz",
+      "question": "q1",
+      "file": "content/books/genesis/quizzes/wrestling-at-the-jabbok-quiz.json",
+      "ref": "Gen 32:26",
+      "contentHash": "10386c5b8da76e81",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "wrestling-at-the-jabbok-quiz",
+      "question": "q2",
+      "file": "content/books/genesis/quizzes/wrestling-at-the-jabbok-quiz.json",
+      "ref": "Gen 32:28",
+      "contentHash": "b4deb8b0f6d651c3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "wrestling-at-the-jabbok-quiz",
+      "question": "q3",
+      "file": "content/books/genesis/quizzes/wrestling-at-the-jabbok-quiz.json",
+      "ref": "Gen 33:4",
+      "contentHash": "e39c1154a08876c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    }
+  ]
+}
