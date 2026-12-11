@@ -22,3 +22,11 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | the-altar-of-witness-quiz/q3 | Josh 22:28 | ambiguous | 22:28 says 'a witness between us and you'; the choice's 'that they belonged to the LORD' is not in 22:28 (it reflects 22:27). | ref: "Josh 22:27-28"; or choice: 'A witness between them and the other tribes' |
 | the-gibeonite-ruse-quiz/q1 | Josh 9:5 | ambiguous | 9:5 has the dry, moldy bread, but the cracked wineskins in the marked choice and explanation are 9:4. | ref: "Josh 9:4-5" |
 | the-walls-of-jericho-quiz/q3 | Josh 6:20 | unsupported | 6:20 describes the wall collapsing; Kathleen Kenyon and any dating are not in the passage. | Replace with a passage question, e.g. 'What happened when the people gave a great shout?' (the wall collapsed, 6:20) |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 64 questions, 0 not covered, 0 partly covered, 1 with a page that doesn't point to the answer, 0 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| not-one-promise-failed-quiz/q2 | yes | no | Page 1 says refugees are safe until a fair trial but never says when they may go home. The answer (after the death of the high priest) is on page 4: 'A refugee could go home once the high priest died (Josh 20:6).' | page: 4 |
