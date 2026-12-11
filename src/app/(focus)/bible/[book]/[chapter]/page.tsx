@@ -27,8 +27,8 @@ import {
 } from "@/lib/bible/books";
 import { bibleHref, bookFromSlug, neighbours } from "@/lib/bible/bible-href";
 import { chapterSpeakers, chapterView } from "@/lib/content/bible-chapter";
-import { chapterAudio } from "@/lib/content/chapter-audio";
-import { ReadAlong } from "@/components/bible/read-along";
+import { chapterAudio, chapterVoices } from "@/lib/content/chapter-audio";
+import { ReadAlongVoices } from "@/components/bible/read-along-voices";
 import { chapterBeds } from "@/lib/content/sound-beds";
 import { chapterMedals, chapterScenes } from "@/lib/content/chapter-scenes";
 import { ReadingScene } from "@/components/bible/reading-scene";
@@ -297,7 +297,10 @@ export default async function Page({
                   className="read-scripture text-read-0 leading-read"
                 >
                   {audio && (
-                    <ReadAlong
+                    <ReadAlongVoices
+                      book={book.osis.toLowerCase()}
+                      chapter={chapter}
+                      voices={chapterVoices(book.osis, chapter, t.id)}
                       audio={audio}
                       speech={Object.fromEntries(
                         blocks.flatMap((b) =>

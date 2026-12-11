@@ -47,6 +47,7 @@ import {
 } from "@/lib/translation";
 import { SoundMix, readMix, saveMix, type Mix } from "./sound-mix";
 import { useSoundBed } from "./sound-bed";
+import { readNarrator } from "@/lib/narrator-pref";
 import { AtlasPops } from "./atlas-pops";
 import { MiniContextPanel } from "./mini-context";
 
@@ -60,10 +61,17 @@ function piecesOf(c: MiniChapter): Piece[] {
 }
 
 async function fetchChapter(version: string, href: string) {
-  const r = await fetch(
-    `/api/listen/${version.toLowerCase()}${href.replace(/^\/bible/, "")}`,
-  );
-  return r.ok ? ((await r.json()) as MiniChapter) : undefined;
+  const base = `/api/listen/${version.toLowerCase()}${href.replace(/^\/bible/, "")}`;
+  const r = await fetch(base);
+  if (!r.ok) return undefined;
+  const c = (await r.json()) as MiniChapter;
+  // the voice the listener picked, where it reads this chapter
+  const voice = readNarrator(c.version);
+  if (voice) {
+    const v = await fetch(`${base}/${voice}`);
+    if (v.ok) c.audio = (await v.json()) as MiniChapter["audio"];
+  }
+  return c;
 }
 
 export function MiniReader() {
@@ -787,7 +795,7 @@ export function MiniReader() {
               <span className="block truncate text-xs text-ink-muted">
                 {failed
                   ? "The reading wouldn’t play"
-                  : `Verse ${verse?.v ?? 1} · ${chapter.audio.narrator}`}
+                  : `Verse ${verse?.v ?? 1} · ${chapter.audio.narrator}${chapter.audio.ai ? " (AI voice)" : ""}`}
               </span>
               <span
                 aria-hidden
