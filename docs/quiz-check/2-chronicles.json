@@ -1,0 +1,2540 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "2-chronicles",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 168,
+    "needsFix": 7,
+    "small": 0,
+    "pass": 161
+  },
+  "questions": [
+    {
+      "quiz": "2-chronicles-chapter-1",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-1.json",
+      "ref": "2Chr 1:6",
+      "contentHash": "234343e03ab21cc5",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:6 says only that Solomon offered sacrifices 'there'; Gibeon is never named in the printed verse.",
+        "suggestedFix": "ref: \"2Chr 1:3-6\""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-1",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-1.json",
+      "ref": "2Chr 1:11",
+      "contentHash": "3939729d6698f6ff",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:11 is only the 'since...' clause; the promise of riches, wealth and honor comes in 1:12, so the passage never says God gave riches.",
+        "suggestedFix": "ref: \"2Chr 1:11-12\""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-1",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-1.json",
+      "ref": "2Chr 1:16",
+      "contentHash": "55152f89a56bfd70",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-2",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-2.json",
+      "ref": "2Chr 2:3",
+      "contentHash": "2c9057dc44554915",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:3 implies a request for cedars but says nothing about a skilled craftsman, which the prompt includes.",
+        "suggestedFix": "ref: \"2Chr 2:3; 2:7-8\", or drop 'and a skilled craftsman' from the prompt"
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-2",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-2.json",
+      "ref": "2Chr 2:5",
+      "contentHash": "8f89e9dfa85a20f2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-2",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-2.json",
+      "ref": "2Chr 2:16",
+      "contentHash": "22ea665ef341e55c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-3",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-3.json",
+      "ref": "2Chr 3:1",
+      "contentHash": "bbcf9b1f5db949e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-3",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-3.json",
+      "ref": "2Chr 3:10",
+      "contentHash": "274dcc895e3c45ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-3",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-3.json",
+      "ref": "2Chr 3:17",
+      "contentHash": "e10d4f641ef717f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-4",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-4.json",
+      "ref": "2Chr 4:4",
+      "contentHash": "11160cd9ce6b049f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-4",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-4.json",
+      "ref": "2Chr 4:6",
+      "contentHash": "d0c9e0136602c1f9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-4",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-4.json",
+      "ref": "2Chr 4:17",
+      "contentHash": "eddf289c00a97705",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-5",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-5.json",
+      "ref": "2Chr 5:10",
+      "contentHash": "c4771e3dc6f61050",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-5",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-5.json",
+      "ref": "2Chr 5:12",
+      "contentHash": "953c0e1b4aac2dad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-5",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-5.json",
+      "ref": "2Chr 5:13",
+      "contentHash": "82113b8fed2b4416",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-6",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-6.json",
+      "ref": "2Chr 6:13",
+      "contentHash": "618a43d4ee119c1c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-6",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-6.json",
+      "ref": "2Chr 6:20",
+      "contentHash": "f3da6b62055c891a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-6",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-6.json",
+      "ref": "2Chr 6:36",
+      "contentHash": "39d75495f0d7a137",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-7",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-7.json",
+      "ref": "2Chr 7:1",
+      "contentHash": "a9c1257fa88c6cde",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-7",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-7.json",
+      "ref": "2Chr 7:9",
+      "contentHash": "4a86191007fe7b89",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-7",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-7.json",
+      "ref": "2Chr 7:14",
+      "contentHash": "0c2fa0db7f8cc899",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-8",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-8.json",
+      "ref": "2Chr 8:4",
+      "contentHash": "fc727c1e23f6d11f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-8",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-8.json",
+      "ref": "2Chr 8:11",
+      "contentHash": "3ed398c8d6851a17",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-8",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-8.json",
+      "ref": "2Chr 8:18",
+      "contentHash": "ba1975cd0c8b6e23",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-9",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-9.json",
+      "ref": "2Chr 9:1",
+      "contentHash": "2d4c3bae83b79090",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-9",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-9.json",
+      "ref": "2Chr 9:6",
+      "contentHash": "f4a50432a4d13dd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-9",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-9.json",
+      "ref": "2Chr 9:30",
+      "contentHash": "55f6b9d67033c37d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-10",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-10.json",
+      "ref": "2Chr 10:1",
+      "contentHash": "0659881d9bea8e9e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-10",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-10.json",
+      "ref": "2Chr 10:10",
+      "contentHash": "ad977dbfca302f69",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-10",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-10.json",
+      "ref": "2Chr 10:16",
+      "contentHash": "edf046a02c34be80",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-11",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-11.json",
+      "ref": "2Chr 11:4",
+      "contentHash": "0da4b722beb35fa6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-11",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-11.json",
+      "ref": "2Chr 11:14",
+      "contentHash": "9e6a7956e60fd69f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-11",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-11.json",
+      "ref": "2Chr 11:17",
+      "contentHash": "ae3f6e1af22b6708",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-12",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-12.json",
+      "ref": "2Chr 12:2",
+      "contentHash": "50a02ab54a234916",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-12",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-12.json",
+      "ref": "2Chr 12:10",
+      "contentHash": "f3b13e431ad03a32",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-12",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-12.json",
+      "ref": "2Chr 12:14",
+      "contentHash": "3143b4205b47050d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-13",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-13.json",
+      "ref": "2Chr 13:3",
+      "contentHash": "00aae57c3a47dcf6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-13",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-13.json",
+      "ref": "2Chr 13:8",
+      "contentHash": "84e95ecf2d79c022",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-13",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-13.json",
+      "ref": "2Chr 13:14",
+      "contentHash": "ddf469314b0ecc38",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-14",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-14.json",
+      "ref": "2Chr 14:1",
+      "contentHash": "f8e7154fcc9e50c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-14",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-14.json",
+      "ref": "2Chr 14:9",
+      "contentHash": "d161b8d5a3189f07",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-14",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-14.json",
+      "ref": "2Chr 14:13",
+      "contentHash": "f0b3232d9857cb53",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-15",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-15.json",
+      "ref": "2Chr 15:1",
+      "contentHash": "eb3f8029dc5c0398",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-15",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-15.json",
+      "ref": "2Chr 15:9",
+      "contentHash": "ef3df0b1a6d331e3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-15",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-15.json",
+      "ref": "2Chr 15:16",
+      "contentHash": "2d963d3553eee8ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-16",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-16.json",
+      "ref": "2Chr 16:1",
+      "contentHash": "3f5af0f2372cddc9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-16",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-16.json",
+      "ref": "2Chr 16:10",
+      "contentHash": "b1b2e05bead6b212",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-16",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-16.json",
+      "ref": "2Chr 16:12",
+      "contentHash": "050ac9991b290e6a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-17",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-17.json",
+      "ref": "2Chr 17:3",
+      "contentHash": "a52615ceb3034eac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-17",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-17.json",
+      "ref": "2Chr 17:9",
+      "contentHash": "91e8c68f476a898c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-17",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-17.json",
+      "ref": "2Chr 17:11",
+      "contentHash": "245fac88c702a58c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-18",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-18.json",
+      "ref": "2Chr 18:3",
+      "contentHash": "a2b6f2446292a385",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-18",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-18.json",
+      "ref": "2Chr 18:13",
+      "contentHash": "2faca9aed4cb2252",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-18",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-18.json",
+      "ref": "2Chr 18:33",
+      "contentHash": "7335bff3c3b66feb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-19",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-19.json",
+      "ref": "2Chr 19:2",
+      "contentHash": "9703791c35b36ec5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-19",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-19.json",
+      "ref": "2Chr 19:6",
+      "contentHash": "6aa8b542664b45cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-19",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-19.json",
+      "ref": "2Chr 19:7",
+      "contentHash": "98e90cb7c0f83934",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-20",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-20.json",
+      "ref": "2Chr 20:2",
+      "contentHash": "167cfb7b0ed0d05a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-20",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-20.json",
+      "ref": "2Chr 20:14",
+      "contentHash": "5023c8bcf37e369f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-20",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-20.json",
+      "ref": "2Chr 20:37",
+      "contentHash": "76cb809142963d66",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-21",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-21.json",
+      "ref": "2Chr 21:4",
+      "contentHash": "0b823d7d3cb02786",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-21",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-21.json",
+      "ref": "2Chr 21:12",
+      "contentHash": "be62cbd5e1263486",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-21",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-21.json",
+      "ref": "2Chr 21:20",
+      "contentHash": "f234d9ce63689891",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-22",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-22.json",
+      "ref": "2Chr 22:3",
+      "contentHash": "972092f5eac0726d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-22",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-22.json",
+      "ref": "2Chr 22:10",
+      "contentHash": "76c7760f97d8d9a1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-22",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-22.json",
+      "ref": "2Chr 22:12",
+      "contentHash": "cc5805cf3ed8974f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-23",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-23.json",
+      "ref": "2Chr 23:1",
+      "contentHash": "c96dc92a18eb6fb4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-23",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-23.json",
+      "ref": "2Chr 23:11",
+      "contentHash": "35d2633ad85870d3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-23",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-23.json",
+      "ref": "2Chr 23:17",
+      "contentHash": "81f2319ea1be82b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-24",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-24.json",
+      "ref": "2Chr 24:2",
+      "contentHash": "915f78d4f2e3c0a8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-24",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-24.json",
+      "ref": "2Chr 24:8",
+      "contentHash": "e0e7144859259fb9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-24",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-24.json",
+      "ref": "2Chr 24:21",
+      "contentHash": "588ae584660cf6d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-25",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-25.json",
+      "ref": "2Chr 25:6",
+      "contentHash": "99141c02dfd2976d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-25",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-25.json",
+      "ref": "2Chr 25:11",
+      "contentHash": "774c6aea83e34d8e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-25",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-25.json",
+      "ref": "2Chr 25:14",
+      "contentHash": "09b34d0dec8c1d91",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-26",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-26.json",
+      "ref": "2Chr 26:3",
+      "contentHash": "eeae376ad0306467",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-26",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-26.json",
+      "ref": "2Chr 26:5",
+      "contentHash": "ad2fefd4e601de82",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-26",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-26.json",
+      "ref": "2Chr 26:19",
+      "contentHash": "2163fef27404601a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-27",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-27.json",
+      "ref": "2Chr 27:6",
+      "contentHash": "31d32c223e89bf7d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-27",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-27.json",
+      "ref": "2Chr 27:3",
+      "contentHash": "7e80b782627ca4d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-27",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-27.json",
+      "ref": "2Chr 27:5",
+      "contentHash": "fcc4c5276f41adce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-28",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-28.json",
+      "ref": "2Chr 28:3",
+      "contentHash": "bd5c5d42a12990ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-28",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-28.json",
+      "ref": "2Chr 28:9",
+      "contentHash": "24a8f6e2c87f13c9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-28",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-28.json",
+      "ref": "2Chr 28:15",
+      "contentHash": "ed6a4c2236538cd3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-29",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-29.json",
+      "ref": "2Chr 29:3",
+      "contentHash": "24cf7b5b8ebdc75e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-29",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-29.json",
+      "ref": "2Chr 29:17",
+      "contentHash": "387f78468c3bf72d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-29",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-29.json",
+      "ref": "2Chr 29:34",
+      "contentHash": "643951e8395c105c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-30",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-30.json",
+      "ref": "2Chr 30:3",
+      "contentHash": "bd9e3951cea49f12",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "30:3 is a fragment about keeping 'it' late; neither the Passover nor the second month is named (that is 30:2), and the verse gives a second reason (people not gathered).",
+        "suggestedFix": "ref: \"2Chr 30:2-3\""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-30",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-30.json",
+      "ref": "2Chr 30:10",
+      "contentHash": "4ff928d727f3a2f2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-30",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-30.json",
+      "ref": "2Chr 30:26",
+      "contentHash": "fd7c2dd372063dc1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-31",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-31.json",
+      "ref": "2Chr 31:6",
+      "contentHash": "4dd52f165dd1dc1a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-31",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-31.json",
+      "ref": "2Chr 31:11",
+      "contentHash": "a735ef00ac5b7a14",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-31",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-31.json",
+      "ref": "2Chr 31:21",
+      "contentHash": "06650411b0efff0d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-32",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-32.json",
+      "ref": "2Chr 32:3",
+      "contentHash": "ee99f4e34e2d8ca3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-32",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-32.json",
+      "ref": "2Chr 32:8",
+      "contentHash": "4fd5bcdc9a9416a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-32",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-32.json",
+      "ref": "2Chr 32:30",
+      "contentHash": "52d034aa35e514dc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-33",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-33.json",
+      "ref": "2Chr 33:1",
+      "contentHash": "9c08050ae041e63b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-33",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-33.json",
+      "ref": "2Chr 33:11",
+      "contentHash": "327ae6961b80678f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-33",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-33.json",
+      "ref": "2Chr 33:13",
+      "contentHash": "460dd7fe079aa289",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-34",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-34.json",
+      "ref": "2Chr 34:3",
+      "contentHash": "cd8f411f9d3eaeae",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "34:3 gives 'the eighth year of his reign, while he was still young' but no age; 'Sixteen' needs his accession age from 34:1.",
+        "suggestedFix": "ref: \"2Chr 34:1-3\""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-34",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-34.json",
+      "ref": "2Chr 34:19",
+      "contentHash": "0946e63c736242f7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-34",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-34.json",
+      "ref": "2Chr 34:22",
+      "contentHash": "f6a86f563c5312b8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-35",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-35.json",
+      "ref": "2Chr 35:1",
+      "contentHash": "1a57dacfb22cea91",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-35",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-35.json",
+      "ref": "2Chr 35:22",
+      "contentHash": "28e7a5ecfacfa52e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-35",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-35.json",
+      "ref": "2Chr 35:25",
+      "contentHash": "bead71b170ef58d2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-36",
+      "question": "q1",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-36.json",
+      "ref": "2Chr 36:12",
+      "contentHash": "85dc21fbf4c0564a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-36",
+      "question": "q2",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-36.json",
+      "ref": "2Chr 36:15",
+      "contentHash": "d7964e321f55e4a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-chronicles-chapter-36",
+      "question": "q3",
+      "file": "content/books/2-chronicles/chapters/2-chronicles-chapter-36.json",
+      "ref": "2Chr 36:22",
+      "contentHash": "dbb224545dd9060f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-house-on-moriah-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/a-house-on-moriah-quiz.json",
+      "ref": "2Chr 1:10",
+      "contentHash": "8c4eb0a6e86f70f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-house-on-moriah-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/a-house-on-moriah-quiz.json",
+      "ref": "2Chr 2:6",
+      "contentHash": "8364707a9ed49c38",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-house-on-moriah-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/a-house-on-moriah-quiz.json",
+      "ref": "2Chr 3:1",
+      "contentHash": "af54fae7b7fe1f2a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-house-on-moriah-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/a-house-on-moriah-quiz.json",
+      "ref": "2Chr 4:4",
+      "contentHash": "01890c097bc40411",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "abijah-on-mount-zemaraim-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/abijah-on-mount-zemaraim-quiz.json",
+      "ref": "2Chr 13:4",
+      "contentHash": "32d540407da74395",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "abijah-on-mount-zemaraim-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/abijah-on-mount-zemaraim-quiz.json",
+      "ref": "2Chr 13:5",
+      "contentHash": "0c8fc1afbd8aad44",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "abijah-on-mount-zemaraim-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/abijah-on-mount-zemaraim-quiz.json",
+      "ref": "2Chr 13:12",
+      "contentHash": "76689a91f7955187",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "abijah-on-mount-zemaraim-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/abijah-on-mount-zemaraim-quiz.json",
+      "ref": "2Chr 13:18",
+      "contentHash": "72b56233b4b876f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "clothing-the-captives-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/clothing-the-captives-quiz.json",
+      "ref": "2Chr 28:9",
+      "contentHash": "9339a4a61cf642bf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "clothing-the-captives-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/clothing-the-captives-quiz.json",
+      "ref": "2Chr 28:10",
+      "contentHash": "0e953e1aa6a729fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "clothing-the-captives-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/clothing-the-captives-quiz.json",
+      "ref": "2Chr 28:15",
+      "contentHash": "a9f0bdf5818254b2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "clothing-the-captives-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/clothing-the-captives-quiz.json",
+      "ref": "2Chr 28:24",
+      "contentHash": "cfaf849347f5d68e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hear-and-forgive-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/hear-and-forgive-quiz.json",
+      "ref": "2Chr 6:13",
+      "contentHash": "60159675bc777b67",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hear-and-forgive-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/hear-and-forgive-quiz.json",
+      "ref": "2Chr 6:21",
+      "contentHash": "c977bfe8552893b9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hear-and-forgive-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/hear-and-forgive-quiz.json",
+      "ref": "2Chr 6:32",
+      "contentHash": "10167d03b6bd8153",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hear-and-forgive-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/hear-and-forgive-quiz.json",
+      "ref": "2Chr 6:36",
+      "contentHash": "acd989a85a58642d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hezekiah-opens-the-doors-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/hezekiah-opens-the-doors-quiz.json",
+      "ref": "2Chr 29:3",
+      "contentHash": "12b86751ece0c6b6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hezekiah-opens-the-doors-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/hezekiah-opens-the-doors-quiz.json",
+      "ref": "2Chr 30:1",
+      "contentHash": "a4421eb88552ec27",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hezekiah-opens-the-doors-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/hezekiah-opens-the-doors-quiz.json",
+      "ref": "2Chr 30:18-19",
+      "contentHash": "690ba19c484cbc5f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hezekiah-opens-the-doors-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/hezekiah-opens-the-doors-quiz.json",
+      "ref": "2Chr 32:8",
+      "contentHash": "219ebc96a174a592",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "if-my-people-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/if-my-people-quiz.json",
+      "ref": "2Chr 7:12",
+      "contentHash": "81f0d9069a4143e5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "if-my-people-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/if-my-people-quiz.json",
+      "ref": "2Chr 7:14",
+      "contentHash": "e3baac5f71b9a590",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "if-my-people-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/if-my-people-quiz.json",
+      "ref": "2Chr 30:9",
+      "contentHash": "d4cb9a5bcd00b567",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "if-my-people-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/if-my-people-quiz.json",
+      "ref": "2Chr 7:21",
+      "contentHash": "80fb41345da03dd6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "if-you-seek-him-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/if-you-seek-him-quiz.json",
+      "ref": "2Chr 14:11",
+      "contentHash": "e4d56e96767799d3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "if-you-seek-him-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/if-you-seek-him-quiz.json",
+      "ref": "2Chr 15:2",
+      "contentHash": "6668aa4ccd1d7c2e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "if-you-seek-him-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/if-you-seek-him-quiz.json",
+      "ref": "2Chr 16:9",
+      "contentHash": "de769069cc539bb9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "if-you-seek-him-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/if-you-seek-him-quiz.json",
+      "ref": "2Chr 16:12",
+      "contentHash": "55db064c5e3053b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "josiah-finds-the-book-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/josiah-finds-the-book-quiz.json",
+      "ref": "2Chr 34:14",
+      "contentHash": "057e82ad3be3a52c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "josiah-finds-the-book-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/josiah-finds-the-book-quiz.json",
+      "ref": "2Chr 34:19",
+      "contentHash": "bf0dbafa1b425156",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "josiah-finds-the-book-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/josiah-finds-the-book-quiz.json",
+      "ref": "2Chr 35:18",
+      "contentHash": "7d7863d1b54b0889",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "josiah-finds-the-book-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/josiah-finds-the-book-quiz.json",
+      "ref": "2Chr 35:22",
+      "contentHash": "abd9965745ae9571",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-him-go-up-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/let-him-go-up-quiz.json",
+      "ref": "2Chr 36:12",
+      "contentHash": "57f67958714dafe0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-him-go-up-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/let-him-go-up-quiz.json",
+      "ref": "2Chr 36:15",
+      "contentHash": "d4a5f7970216230f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-him-go-up-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/let-him-go-up-quiz.json",
+      "ref": "2Chr 36:21",
+      "contentHash": "fcdb80bcb7677f05",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-him-go-up-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/let-him-go-up-quiz.json",
+      "ref": "2Chr 36:23",
+      "contentHash": "9db864df5c1e44de",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "36:23 shows Cyrus's proclamation ending 'may he go up', but nothing in the printed verse establishes that these are the last words of the book.",
+        "suggestedFix": "prompt: \"How does Cyrus's proclamation end?\""
+      }
+    },
+    {
+      "quiz": "manasseh-humbles-himself-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/manasseh-humbles-himself-quiz.json",
+      "ref": "2Chr 33:1",
+      "contentHash": "7c3b5c557c1f3d6c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "manasseh-humbles-himself-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/manasseh-humbles-himself-quiz.json",
+      "ref": "2Chr 33:11",
+      "contentHash": "9540eb93ff94656d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "manasseh-humbles-himself-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/manasseh-humbles-himself-quiz.json",
+      "ref": "2Chr 33:13",
+      "contentHash": "5257c185b0b75e19",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "manasseh-humbles-himself-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/manasseh-humbles-himself-quiz.json",
+      "ref": "2Chr 33:23",
+      "contentHash": "33136ba23c4e2e39",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "rehoboam-humbles-himself-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/rehoboam-humbles-himself-quiz.json",
+      "ref": "2Chr 10:14",
+      "contentHash": "3d60aaf47017ca01",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "rehoboam-humbles-himself-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/rehoboam-humbles-himself-quiz.json",
+      "ref": "2Chr 11:4",
+      "contentHash": "b6f2ecf33c6cf4fe",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "11:4 gives the LORD's word and that they turned back, but the marked answer names Shemaiah, who appears only in 11:2.",
+        "suggestedFix": "ref: \"2Chr 11:2-4\""
+      }
+    },
+    {
+      "quiz": "rehoboam-humbles-himself-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/rehoboam-humbles-himself-quiz.json",
+      "ref": "2Chr 12:5",
+      "contentHash": "64ffa7718d6878d9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "rehoboam-humbles-himself-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/rehoboam-humbles-himself-quiz.json",
+      "ref": "2Chr 12:6",
+      "contentHash": "72a44fc8e19d9e98",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-battle-is-gods-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/the-battle-is-gods-quiz.json",
+      "ref": "2Chr 19:6",
+      "contentHash": "f371aa895cfc224f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-battle-is-gods-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/the-battle-is-gods-quiz.json",
+      "ref": "2Chr 20:12",
+      "contentHash": "0295507ba3d1270f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-battle-is-gods-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/the-battle-is-gods-quiz.json",
+      "ref": "2Chr 20:15",
+      "contentHash": "52bf87891b699a2e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-battle-is-gods-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/the-battle-is-gods-quiz.json",
+      "ref": "2Chr 20:21",
+      "contentHash": "599150ded92c9dc7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-cloud-fills-the-temple-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/the-cloud-fills-the-temple-quiz.json",
+      "ref": "2Chr 5:10",
+      "contentHash": "81b35e43b89f1002",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-cloud-fills-the-temple-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/the-cloud-fills-the-temple-quiz.json",
+      "ref": "2Chr 5:13",
+      "contentHash": "0901947418cacf73",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-cloud-fills-the-temple-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/the-cloud-fills-the-temple-quiz.json",
+      "ref": "2Chr 5:14",
+      "contentHash": "d4d86d806babc315",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-cloud-fills-the-temple-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/the-cloud-fills-the-temple-quiz.json",
+      "ref": "2Chr 7:1",
+      "contentHash": "fb3135920bc1e85f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-hidden-king-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/the-hidden-king-quiz.json",
+      "ref": "2Chr 21:7",
+      "contentHash": "191126e6cc44d642",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-hidden-king-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/the-hidden-king-quiz.json",
+      "ref": "2Chr 22:12",
+      "contentHash": "7181b2d14de4853f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-hidden-king-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/the-hidden-king-quiz.json",
+      "ref": "2Chr 24:2",
+      "contentHash": "36c97824534da236",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-hidden-king-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/the-hidden-king-quiz.json",
+      "ref": "2Chr 24:20",
+      "contentHash": "9ac8f538ba631323",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "when-he-became-powerful-quiz",
+      "question": "q1",
+      "file": "content/books/2-chronicles/quizzes/when-he-became-powerful-quiz.json",
+      "ref": "2Chr 25:2",
+      "contentHash": "32dbfa641bb4c99f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "when-he-became-powerful-quiz",
+      "question": "q2",
+      "file": "content/books/2-chronicles/quizzes/when-he-became-powerful-quiz.json",
+      "ref": "2Chr 25:14",
+      "contentHash": "46c331309ad7d876",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "when-he-became-powerful-quiz",
+      "question": "q3",
+      "file": "content/books/2-chronicles/quizzes/when-he-became-powerful-quiz.json",
+      "ref": "2Chr 26:5",
+      "contentHash": "aa3b3a7ffbbe519c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "when-he-became-powerful-quiz",
+      "question": "q4",
+      "file": "content/books/2-chronicles/quizzes/when-he-became-powerful-quiz.json",
+      "ref": "2Chr 26:19",
+      "contentHash": "d2c273aef07a2a65",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    }
+  ]
+}
