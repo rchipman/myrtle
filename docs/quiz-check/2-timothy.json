@@ -1,0 +1,574 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "2-timothy",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 30,
+    "needsFix": 2,
+    "small": 0,
+    "pass": 28
+  },
+  "coverage": {
+    "ideaQuestions": 18,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 6,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "2-timothy-chapter-1",
+      "question": "q1",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-1.json",
+      "ref": "2Tim 1:2",
+      "contentHash": "df66a764cd0f8ff7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-timothy-chapter-1",
+      "question": "q2",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-1.json",
+      "ref": "2Tim 1:6",
+      "contentHash": "0dbc2fc41c0065ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-timothy-chapter-1",
+      "question": "q3",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-1.json",
+      "ref": "2Tim 1:18",
+      "contentHash": "24f9c67e15837023",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-timothy-chapter-2",
+      "question": "q1",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-2.json",
+      "ref": "2Tim 2:6",
+      "contentHash": "b489e1cf9a7561aa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-timothy-chapter-2",
+      "question": "q2",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-2.json",
+      "ref": "2Tim 2:8",
+      "contentHash": "7c9cebcdb7891e99",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-timothy-chapter-2",
+      "question": "q3",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-2.json",
+      "ref": "2Tim 2:22",
+      "contentHash": "234c52cef0bca9c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-timothy-chapter-3",
+      "question": "q1",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-3.json",
+      "ref": "2Tim 3:4",
+      "contentHash": "0ed3b6b3414a211c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-timothy-chapter-3",
+      "question": "q2",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-3.json",
+      "ref": "2Tim 3:15",
+      "contentHash": "f1c66938c6f6ea26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-timothy-chapter-3",
+      "question": "q3",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-3.json",
+      "ref": "2Tim 3:12",
+      "contentHash": "16b1e7565d6e1576",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-timothy-chapter-4",
+      "question": "q1",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-4.json",
+      "ref": "2Tim 4:13",
+      "contentHash": "83c49fe5aafcad02",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-timothy-chapter-4",
+      "question": "q2",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-4.json",
+      "ref": "2Tim 4:14",
+      "contentHash": "d08fd97444a78df1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-timothy-chapter-4",
+      "question": "q3",
+      "file": "content/books/2-timothy/chapters/2-timothy-chapter-4.json",
+      "ref": "2Tim 4:21",
+      "contentHash": "a9e5632ca10d5fb8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-good-soldier-quiz",
+      "question": "q1",
+      "file": "content/books/2-timothy/quizzes/a-good-soldier-quiz.json",
+      "ref": "2Tim 2:2",
+      "contentHash": "a5649d4eab8e7290",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-good-soldier-quiz",
+      "question": "q2",
+      "file": "content/books/2-timothy/quizzes/a-good-soldier-quiz.json",
+      "ref": "2Tim 2:5",
+      "contentHash": "860fd5453c1a4e87",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The athlete who wins the crown only if he keeps the rules is on page 1, not 2.",
+        "suggestedFix": "page: 1",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-good-soldier-quiz",
+      "question": "q3",
+      "file": "content/books/2-timothy/quizzes/a-good-soldier-quiz.json",
+      "ref": "2Tim 2:9",
+      "contentHash": "3b101fcb054024fa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "'The word of God cannot be chained' is on page 2 (and the 2:9 quote), not page 3.",
+        "suggestedFix": "page: 2",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "all-scripture-is-god-breathed-quiz",
+      "question": "q1",
+      "file": "content/books/2-timothy/quizzes/all-scripture-is-god-breathed-quiz.json",
+      "ref": "2Tim 3:8",
+      "contentHash": "30660b1b17ba8ad2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "all-scripture-is-god-breathed-quiz",
+      "question": "q2",
+      "file": "content/books/2-timothy/quizzes/all-scripture-is-god-breathed-quiz.json",
+      "ref": "2Tim 3:11",
+      "contentHash": "af8c79b29bd4bef7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "all-scripture-is-god-breathed-quiz",
+      "question": "q3",
+      "file": "content/books/2-timothy/quizzes/all-scripture-is-god-breathed-quiz.json",
+      "ref": "2Tim 3:16",
+      "contentHash": "3a81b778fa70d3cd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "an-unashamed-workman-quiz",
+      "question": "q1",
+      "file": "content/books/2-timothy/quizzes/an-unashamed-workman-quiz.json",
+      "ref": "2Tim 2:15",
+      "contentHash": "a9d6a09c4fbdc360",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "an-unashamed-workman-quiz",
+      "question": "q2",
+      "file": "content/books/2-timothy/quizzes/an-unashamed-workman-quiz.json",
+      "ref": "2Tim 2:18",
+      "contentHash": "a03443d6ad19ca88",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:18 says only 'they' say the resurrection has already occurred; the names Hymenaeus and Philetus are in 2:17, outside the ref, so the printed passage does not tie the claim to them.",
+        "suggestedFix": "ref: \"2Tim 2:17-18\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "an-unashamed-workman-quiz",
+      "question": "q3",
+      "file": "content/books/2-timothy/quizzes/an-unashamed-workman-quiz.json",
+      "ref": "2Tim 2:24",
+      "contentHash": "ec67fb5d7e669c69",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": false,
+        "notes": "The idea never says the Lord's servant must not be quarrelsome; page 5 says he must be kind and patient and page 3 says avoid foolish arguments, so the reader must infer it. Page 5 is the paraphrase of 2:24.",
+        "suggestedFix": "page: 5, and add to page 5: 'The Lord's servant must not be quarrelsome.'",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "guard-the-treasure-quiz",
+      "question": "q1",
+      "file": "content/books/2-timothy/quizzes/guard-the-treasure-quiz.json",
+      "ref": "2Tim 1:8",
+      "contentHash": "0e086b8eff9ebc9d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "guard-the-treasure-quiz",
+      "question": "q2",
+      "file": "content/books/2-timothy/quizzes/guard-the-treasure-quiz.json",
+      "ref": "2Tim 1:15",
+      "contentHash": "c3f8963fe03b7d05",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Phygelus and Hermogenes deserting Paul is on page 3, not 2.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "guard-the-treasure-quiz",
+      "question": "q3",
+      "file": "content/books/2-timothy/quizzes/guard-the-treasure-quiz.json",
+      "ref": "2Tim 1:17",
+      "contentHash": "4c0012974b18ed7b",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:17 says only 'he' searched diligently in Rome; Onesiphorus is named in 1:16, outside the ref.",
+        "suggestedFix": "ref: \"2Tim 1:16-17\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "i-have-finished-the-race-quiz",
+      "question": "q1",
+      "file": "content/books/2-timothy/quizzes/i-have-finished-the-race-quiz.json",
+      "ref": "2Tim 4:3",
+      "contentHash": "35b7d7ea46bb90f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "i-have-finished-the-race-quiz",
+      "question": "q2",
+      "file": "content/books/2-timothy/quizzes/i-have-finished-the-race-quiz.json",
+      "ref": "2Tim 4:7",
+      "contentHash": "8c9db8698d55213d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "i-have-finished-the-race-quiz",
+      "question": "q3",
+      "file": "content/books/2-timothy/quizzes/i-have-finished-the-race-quiz.json",
+      "ref": "2Tim 4:11",
+      "contentHash": "dd1e3fa5073e43b1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "sincere-faith-quiz",
+      "question": "q1",
+      "file": "content/books/2-timothy/quizzes/sincere-faith-quiz.json",
+      "ref": "2Tim 1:5",
+      "contentHash": "cbb8ff1940742ac0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Faith first dwelling in Lois and Eunice is on page 2 (and the 1:5 quote), not page 1.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "sincere-faith-quiz",
+      "question": "q2",
+      "file": "content/books/2-timothy/quizzes/sincere-faith-quiz.json",
+      "ref": "2Tim 1:6",
+      "contentHash": "22e6c0afe3460780",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "'Fan into flame the gift of God' is on page 3, not page 2.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "sincere-faith-quiz",
+      "question": "q3",
+      "file": "content/books/2-timothy/quizzes/sincere-faith-quiz.json",
+      "ref": "2Tim 1:7",
+      "contentHash": "33fe9dbf745183c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}
