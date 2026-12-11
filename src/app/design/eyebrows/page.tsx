@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { BookOpen, CalendarDays, Check, MapPin } from "lucide-react";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { EYEBROW_USES, type EyebrowKind } from "./inventory";
+import { ExportBar, PickRadio, RequestBox, type PickKind } from "./picker";
 
 export const metadata: Metadata = {
   title: "Eyebrows · Design system",
@@ -28,8 +29,9 @@ type Kind = {
   id: EyebrowKind;
   title: string;
   what: string;
-  /** Not offered alternatives (kept on purpose), or offered with a lean. */
-  lean?: string;
+  /** The option I would pick, and why. */
+  recommend: string;
+  why: string;
   options: Option[];
   sample: (opt: string) => ReactNode;
 };
@@ -77,6 +79,8 @@ function eyebrow(opt: string, text: string, current = OVERLINE) {
 const KINDS: Kind[] = [
   {
     id: "section",
+    recommend: "ui",
+    why: "Most of these sit in dense panels and sheets, where a plain sentence-case heading in full ink is easiest to scan and reads as a heading rather than a tag.",
     title: "Section headings",
     what: "An h2, h3 or h4 that names a block of content: “Key events” in the Atlas panel, “In short” on a glossary entry, “Who” in Follow along, “Highlights” on an idea page, list group titles in sheets.",
     options: [
@@ -134,6 +138,8 @@ const KINDS: Kind[] = [
   },
   {
     id: "kicker",
+    recommend: "smallcaps",
+    why: "Kickers sit right above Garamond titles; small caps keep the quiet rhythm of the caps you have now while matching the title’s face.",
     title: "Kickers above a title",
     what: "The line that sits right above a title and says where you are or what it is: “Ruth · Loyalty in a foreign land” on idea cards, “Deep dive · Person”, “Where you left off”, “Book test · Question 3 of 10”, “Stop 2 of 7 · The Judges”.",
     options: [
@@ -176,6 +182,8 @@ const KINDS: Kind[] = [
   },
   {
     id: "label",
+    recommend: "sentence",
+    why: "The icon already carries the kind; a short sentence-case word beside it is enough and stays legible at 12px.",
     title: "Chip and card labels",
     what: "The small label at the top of a pop-up card or fact row that names what kind of thing it is: “Date”, “Then & Now · Place”, “Person”, “Speaking”, the callout titles in sheets, hover fact labels.",
     options: [
@@ -255,6 +263,8 @@ const KINDS: Kind[] = [
   },
   {
     id: "meta",
+    recommend: "sentence",
+    why: "These are facts, not headings, so a plain caption with tabular numbers is clearest. The bar is worth it only where the count is progress.",
     title: "Counts and meta lines",
     what: "A line of facts or progress that is not a title: “3 of 12 cards read” on era decks, “Cards on this step · 1 of 4” on the path card, “The Judges · 3 books” on an era page, “How listening works · 2 of 5”.",
     options: [
@@ -315,6 +325,8 @@ const KINDS: Kind[] = [
   },
   {
     id: "badge",
+    recommend: "sentence",
+    why: "Keeps the pill the reader already knows, without the shout.",
     title: "Badges and pills",
     what: "Status pills: the “Read” pill under an idea card, the speaker’s name pill on the Atlas, “Draft” on the road map.",
     options: [
@@ -377,6 +389,8 @@ const KINDS: Kind[] = [
   },
   {
     id: "scripture",
+    recommend: "italic",
+    why: "Printed Bibles set passage headings in italic; it separates the editor’s words from scripture without pulling the eye away from the text.",
     title: "Section headings inside Bible text",
     what: "The passage headings in the chapter reader and passage reader, set between paragraphs of scripture.",
     options: [
@@ -435,9 +449,10 @@ const KINDS: Kind[] = [
   },
   {
     id: "map",
+    recommend: "current",
+    why: "Spaced capitals are how maps label places and regions; they read as map type, not interface.",
     title: "Map labels",
-    what: "Place and region names drawn on the small place maps. Spaced capitals are a mapmaking convention, so the lean is to keep these.",
-    lean: "Lean: keep as is.",
+    what: "Place and region names drawn on the small place maps. Spaced capitals are a mapmaking convention.",
     options: [
       CURRENT,
       {
@@ -482,9 +497,10 @@ const KINDS: Kind[] = [
   },
   {
     id: "brand",
+    recommend: "current",
+    why: "Part of the marks; changing them is a brand decision, not a type-system one.",
     title: "Brand",
     what: "The wordmark’s tagline (“Explore God’s Word in context”), the spaced MYRTLE lockup and the book name on collectible card backs. These are part of the marks.",
-    lean: "Lean: keep as is; one alternative shown for completeness.",
     options: [
       CURRENT,
       {
@@ -519,6 +535,14 @@ const KIND_TITLE: Record<EyebrowKind, string> = {
   >),
   internal: "Internal pages (/design, /status)",
 };
+
+/** What the picker needs from each kind; plain data for the client. */
+const PICK_KINDS: PickKind[] = KINDS.map((k) => ({
+  id: k.id,
+  title: k.title,
+  options: k.options.map(({ id, name }) => ({ id, name })),
+  recommended: k.recommend,
+}));
 
 const ORDER: EyebrowKind[] = [...KINDS.map((k) => k.id), "internal"];
 
@@ -575,7 +599,7 @@ export default function EyebrowsMock() {
       recipes.set(u.recipe, (recipes.get(u.recipe) ?? 0) + 1);
   const topRecipes = [...recipes.entries()].sort((a, b) => b[1] - a[1]);
   return (
-    <main className="mx-auto max-w-[96rem] px-5 py-10 sm:px-8">
+    <main className="mx-auto max-w-[96rem] px-5 pt-10 pb-56 sm:px-8">
       <header className="mb-10 flex flex-wrap items-start justify-between gap-6 border-b border-rule pb-8">
         <div>
           <Link
@@ -591,7 +615,10 @@ export default function EyebrowsMock() {
             Development only. Every small all-caps label in the app, grouped by
             what it does, with the current treatment beside alternatives in a
             realistic setting. Nothing here changes the live components. Toggle
-            the theme to see each option in Ink.
+            the theme to see each option in Ink. Pick one option per kind, or
+            choose “Something else” and describe it; my pick is marked on each.
+            Your picks stay on this device. When you are done, copy or download
+            the JSON from the box at the bottom right and hand it back.
           </p>
         </div>
         <ThemeToggle />
@@ -678,7 +705,6 @@ export default function EyebrowsMock() {
             </h2>
             <p className="mt-1 max-w-3xl font-ui text-sm text-ink-muted">
               {k.what}
-              {k.lean && <> {k.lean}</>}
             </p>
             <div className="mt-5 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
               {k.options.map((o) => (
@@ -692,9 +718,24 @@ export default function EyebrowsMock() {
                       {o.note}
                     </span>
                   </figcaption>
+                  <PickRadio
+                    kind={k.id}
+                    option={o.id}
+                    label={o.name}
+                    recommended={o.id === k.recommend}
+                  />
                 </figure>
               ))}
             </div>
+            <p className="mt-4 max-w-3xl font-ui text-sm">
+              <span className="font-semibold">
+                My pick:{" "}
+                {k.options.find((o) => o.id === k.recommend)?.name ?? "Current"}
+                .
+              </span>{" "}
+              <span className="text-ink-muted">{k.why}</span>
+            </p>
+            <RequestBox kind={k.id} />
             <UseList kind={k.id} />
           </section>
         ))}
@@ -717,6 +758,8 @@ export default function EyebrowsMock() {
           <UseList kind="internal" />
         </section>
       </div>
+
+      <ExportBar kinds={PICK_KINDS} />
 
       <p className="mt-16 flex items-center gap-2 font-ui text-xs text-ink-muted">
         <BookOpen aria-hidden className="size-3.5" />
