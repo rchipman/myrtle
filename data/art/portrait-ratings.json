@@ -1,0 +1,1643 @@
+{
+  "$comment": "Claude's confidence (0-100) that each person's portrait fits their name and their part in the Bible, for the /design/portraits picker (Rob, 2026-12-11). Judged from the medallion images and the entity summaries. `wears` is the portrait rated; the picker marks a rating stale when the person now wears another. `suggest` is an existing stand-in that might fit better. Review aid only: nothing here changes the site.",
+  "rated": "2026-12-11",
+  "ratings": {
+    "aaron": {
+      "wears": "placeholder-priest-b",
+      "confidence": 60,
+      "why": "Aaron was over 80 and high priest in the breastplate; this is a young dark-bearded priest in plain linen.",
+      "suggest": "placeholder-elder-b"
+    },
+    "abednego": {
+      "wears": "placeholder-young-man",
+      "confidence": 75,
+      "why": "A young man of Judah fits, but he served as a Babylonian court official, and the sling says shepherd.",
+      "suggest": "placeholder-official-b"
+    },
+    "abel": {
+      "wears": "placeholder-young-man",
+      "confidence": 88,
+      "why": "A young shepherd; the young man with a sling fits."
+    },
+    "abiathar": {
+      "wears": "placeholder-priest-b",
+      "confidence": 85,
+      "why": "A priest in linen and turban fits the priest who carried the ephod."
+    },
+    "abigail": {
+      "wears": "placeholder-woman",
+      "confidence": 85,
+      "why": "A woman of Israel in a head covering fits; nothing marks her wealth."
+    },
+    "abijah": {
+      "wears": "placeholder-king-young",
+      "confidence": 85,
+      "why": "A young king of Judah fits his short reign."
+    },
+    "abimelech": {
+      "wears": "placeholder-king",
+      "confidence": 72,
+      "why": "Shown as a crowned king of Israel; he was a usurper ruling Shechem in the judges' time, before Israel had kings."
+    },
+    "abishag": {
+      "wears": "placeholder-woman-young-b",
+      "confidence": 90,
+      "why": "A young woman of Israel fits the girl from Shunem."
+    },
+    "abner": {
+      "wears": "placeholder-commander-b",
+      "confidence": 90,
+      "why": "An older army commander in bronze fits Saul's general."
+    },
+    "abraham": {
+      "wears": "sketch-abraham",
+      "confidence": 95,
+      "why": "His own sketch: an old patriarch with staff and striped wool."
+    },
+    "absalom": {
+      "wears": "placeholder-young-man",
+      "confidence": 78,
+      "why": "A young man fits, but he was a prince famed for his long hair, and this is a plain tunic with a sling."
+    },
+    "achan": {
+      "wears": "placeholder-farmer-b",
+      "confidence": 75,
+      "why": "A farmer of Judah is plausible; nothing in the text says what he did."
+    },
+    "achish": {
+      "wears": "placeholder-king-foreign-b",
+      "confidence": 62,
+      "why": "A Philistine king of Gath shown as a Moabite or Aramean king; the Philistine headdress would fit better.",
+      "suggest": "placeholder-champion-foreign"
+    },
+    "achsah": {
+      "wears": "placeholder-woman-young",
+      "confidence": 90,
+      "why": "A young woman of Israel with a water jar fits; she asked for springs."
+    },
+    "adam": {
+      "wears": "stage-adam-after",
+      "confidence": 95,
+      "why": "His own stage sketch, in the skin garments of Genesis 3:21."
+    },
+    "adoni-zedek": {
+      "wears": "placeholder-king-foreign-b",
+      "confidence": 80,
+      "why": "A Canaanite king of Jerusalem; the foreign king fits well enough."
+    },
+    "adonijah": {
+      "wears": "placeholder-young-man-b",
+      "confidence": 78,
+      "why": "A young man fits, but he was a prince in his thirties claiming the throne."
+    },
+    "agag": {
+      "wears": "placeholder-king-foreign",
+      "confidence": 62,
+      "why": "The Amalekites were desert raiders; this is a settled king of Moab or Aram."
+    },
+    "agur": {
+      "wears": "placeholder-man-b",
+      "confidence": 75,
+      "why": "A generic man for an unknown wise man; nothing wrong, nothing specific."
+    },
+    "ahab": {
+      "wears": "placeholder-king",
+      "confidence": 90,
+      "why": "A king of Israel in purple fits."
+    },
+    "ahasuerus": {
+      "wears": "placeholder-babylonian-b",
+      "confidence": 82,
+      "why": "A Persian king in a fluted cap; the court-man stand-in fits, but it shows no crown."
+    },
+    "ahaz": {
+      "wears": "placeholder-king-young",
+      "confidence": 82,
+      "why": "A young king of Judah fits; he became king at twenty."
+    },
+    "ahaziah": {
+      "wears": "placeholder-king-young",
+      "confidence": 88,
+      "why": "A young king of Judah fits; he reigned at twenty-two for one year."
+    },
+    "ahaziah-of-israel": {
+      "wears": "placeholder-king-young-b",
+      "confidence": 85,
+      "why": "A young king of Israel fits his short reign."
+    },
+    "ahijah": {
+      "wears": "placeholder-prophet",
+      "confidence": 88,
+      "why": "A prophet in a hair mantle fits the prophet of Shiloh."
+    },
+    "ahimelech": {
+      "wears": "placeholder-priest",
+      "confidence": 88,
+      "why": "A priest in linen fits the chief priest at Nob."
+    },
+    "ahithophel": {
+      "wears": "placeholder-official-b",
+      "confidence": 90,
+      "why": "An older official with scroll fits David's counselor."
+    },
+    "amaziah": {
+      "wears": "placeholder-king",
+      "confidence": 85,
+      "why": "A king of Israel or Judah fits."
+    },
+    "amaziah-amos-7-10": {
+      "wears": "placeholder-priest",
+      "confidence": 85,
+      "why": "A priest fits the priest of Bethel."
+    },
+    "amnon": {
+      "wears": "placeholder-young-man-b",
+      "confidence": 85,
+      "why": "A young man fits David's firstborn."
+    },
+    "amon": {
+      "wears": "placeholder-king-young-b",
+      "confidence": 88,
+      "why": "A young king fits; he reigned at twenty-two."
+    },
+    "amos": {
+      "wears": "placeholder-prophet",
+      "confidence": 85,
+      "why": "A prophet fits, though Amos said he was a herdsman and not a prophet's son."
+    },
+    "ananias-of-damascus": {
+      "wears": "placeholder-disciple-old-b",
+      "confidence": 82,
+      "why": "An older first-century believer fits; his age is not given."
+    },
+    "andrew": {
+      "wears": "sketch-andrew",
+      "confidence": 80,
+      "why": "His own sketch with nets fits the fisherman; the X-shaped cross is later legend about his death."
+    },
+    "antonius-felix": {
+      "wears": "placeholder-roman",
+      "confidence": 80,
+      "why": "A Roman in a toga fits the governor."
+    },
+    "apollos": {
+      "wears": "placeholder-greek",
+      "confidence": 70,
+      "why": "A Greek of a Roman city; he was a Jew from Alexandria, a learned teacher of the Scriptures."
+    },
+    "apphia": {
+      "wears": "placeholder-woman-first-century",
+      "confidence": 72,
+      "why": "A Jewish woman of Judea; she lived in Colossae and was likely a Gentile.",
+      "suggest": "placeholder-woman-wealthy"
+    },
+    "aquila": {
+      "wears": "placeholder-man-first-century-d",
+      "confidence": 88,
+      "why": "A first-century Jewish man fits the tentmaker from Pontus."
+    },
+    "archippus": {
+      "wears": "placeholder-disciple-young",
+      "confidence": 85,
+      "why": "A young first-century believer fits."
+    },
+    "aretas": {
+      "wears": "placeholder-king-foreign",
+      "confidence": 68,
+      "why": "A king of Moab or Aram; Aretas IV ruled the Nabataean Arabs from Petra."
+    },
+    "aristarchus": {
+      "wears": "placeholder-greek",
+      "confidence": 90,
+      "why": "A Greek of a Roman city fits the Macedonian from Thessalonica."
+    },
+    "artaxerxes": {
+      "wears": "placeholder-babylonian-b",
+      "confidence": 82,
+      "why": "A Persian court man fits, but shows no crown for a king."
+    },
+    "artemas": {
+      "wears": "placeholder-disciple-young-b",
+      "confidence": 85,
+      "why": "A young first-century believer fits."
+    },
+    "asa": {
+      "wears": "placeholder-king-old-b",
+      "confidence": 85,
+      "why": "An aged king fits; he reigned forty-one years."
+    },
+    "asaph": {
+      "wears": "placeholder-man",
+      "confidence": 62,
+      "why": "A generic man; he was a Levite singer and leader of David's music.",
+      "suggest": "placeholder-priest"
+    },
+    "athaliah": {
+      "wears": "placeholder-queen",
+      "confidence": 90,
+      "why": "A queen fits; she ruled Judah six years."
+    },
+    "azariah-2chr-15-1": {
+      "wears": "placeholder-prophet",
+      "confidence": 88,
+      "why": "A prophet fits."
+    },
+    "baal": {
+      "wears": "placeholder-idol-canaanite",
+      "confidence": 92,
+      "why": "A bronze storm-god idol fits Baal."
+    },
+    "balaam": {
+      "wears": "placeholder-prophet",
+      "confidence": 65,
+      "why": "An Israelite prophet in a hair mantle; Balaam was a paid foreign seer from Mesopotamia."
+    },
+    "balak": {
+      "wears": "placeholder-king-foreign-b",
+      "confidence": 90,
+      "why": "A king of Moab, which is what this stand-in shows."
+    },
+    "barabbas": {
+      "wears": "placeholder-man-first-century-e",
+      "confidence": 50,
+      "why": "A mild, balding older man; the Gospels make him a rebel and murderer.",
+      "suggest": "placeholder-man-first-century-f"
+    },
+    "barak": {
+      "wears": "placeholder-commander-b",
+      "confidence": 75,
+      "why": "An older greying commander; his age is not given and he was a younger man led by Deborah."
+    },
+    "barnabas": {
+      "wears": "sketch-barnabas",
+      "confidence": 85,
+      "why": "His own sketch, an older believer with a scroll; his age is not given."
+    },
+    "baruch": {
+      "wears": "placeholder-official",
+      "confidence": 95,
+      "why": "A scribe with reed pens and a sealed scroll is exactly Jeremiah's scribe."
+    },
+    "bathsheba": {
+      "wears": "placeholder-woman",
+      "confidence": 72,
+      "why": "A generic woman of Israel; she was a young wife who became queen mother."
+    },
+    "belshazzar": {
+      "wears": "placeholder-babylonian-b",
+      "confidence": 85,
+      "why": "A Babylonian court man fits, though he is the ruler of Babylon."
+    },
+    "ben-hadad": {
+      "wears": "placeholder-king-foreign",
+      "confidence": 90,
+      "why": "A king of Aram, which is what this stand-in shows."
+    },
+    "benaiah": {
+      "wears": "placeholder-soldier",
+      "confidence": 88,
+      "why": "An Israelite warrior fits the captain of David's guard."
+    },
+    "bildad": {
+      "wears": "placeholder-man-patriarchs",
+      "confidence": 80,
+      "why": "A man of the patriarchs' time fits Job's world."
+    },
+    "boaz": {
+      "wears": "placeholder-farmer",
+      "confidence": 75,
+      "why": "A farmer fits the harvest, but Boaz was an older, well-off landowner."
+    },
+    "caiaphas": {
+      "wears": "placeholder-priest-first-century",
+      "confidence": 88,
+      "why": "A priest of Herod's Temple fits the high priest."
+    },
+    "cain": {
+      "wears": "placeholder-farmer-b",
+      "confidence": 85,
+      "why": "A farmer fits the first farmer."
+    },
+    "caleb": {
+      "wears": "placeholder-elder",
+      "confidence": 85,
+      "why": "An old man of Israel fits; he was eighty-five when he took Hebron."
+    },
+    "chloe": {
+      "wears": "placeholder-woman-wealthy",
+      "confidence": 85,
+      "why": "A well-to-do woman of a Greek city fits Corinth."
+    },
+    "cleopas": {
+      "wears": "placeholder-disciple-old-b",
+      "confidence": 80,
+      "why": "An older follower fits; his age is not given."
+    },
+    "cornelius": {
+      "wears": "placeholder-roman",
+      "confidence": 45,
+      "why": "A Roman in a civilian toga; Cornelius was a centurion, a soldier.",
+      "suggest": "placeholder-soldier-roman"
+    },
+    "crispus": {
+      "wears": "placeholder-pharisee-b",
+      "confidence": 75,
+      "why": "A teacher of the law fits a synagogue leader, but he was in Corinth, not Judea."
+    },
+    "cyrus": {
+      "wears": "placeholder-babylonian-b",
+      "confidence": 85,
+      "why": "A Persian court man fits, though he was the king who took Babylon."
+    },
+    "daniel": {
+      "wears": "placeholder-young-man-b",
+      "confidence": 58,
+      "why": "A young shepherd with a sling; Daniel was a court official and wise man who lived into old age.",
+      "suggest": "placeholder-official"
+    },
+    "darius": {
+      "wears": "placeholder-babylonian",
+      "confidence": 85,
+      "why": "A Persian court man fits Darius I."
+    },
+    "darius-the-mede": {
+      "wears": "placeholder-babylonian-b",
+      "confidence": 80,
+      "why": "A court man of Babylon or Persia fits."
+    },
+    "david": {
+      "wears": "sketch-david",
+      "confidence": 95,
+      "why": "His own sketch: crown and lyre."
+    },
+    "deborah": {
+      "wears": "placeholder-prophetess-b",
+      "confidence": 95,
+      "why": "A prophetess of Israel with a palm tree behind her."
+    },
+    "delilah": {
+      "wears": "placeholder-woman-patriarchs",
+      "confidence": 58,
+      "why": "A woman in Beni Hasan patriarchal dress; Delilah lived in the judges' time in the Philistine borderland.",
+      "suggest": "placeholder-woman-young"
+    },
+    "demas": {
+      "wears": "placeholder-disciple-young-b",
+      "confidence": 80,
+      "why": "A young first-century believer fits."
+    },
+    "diotrephes": {
+      "wears": "placeholder-man-first-century-f",
+      "confidence": 50,
+      "why": "Wild hair and a fleece read as a desert prophet; he was a proud church leader.",
+      "suggest": "placeholder-man-first-century"
+    },
+    "doeg": {
+      "wears": "placeholder-man-b",
+      "confidence": 65,
+      "why": "A generic man; he was an Edomite, Saul's chief herdsman, and a killer."
+    },
+    "ebed-melech": {
+      "wears": "placeholder-official-b",
+      "confidence": 40,
+      "why": "A bald, pale official; Ebed-melech was a Cushite, from Africa south of Egypt."
+    },
+    "ehud": {
+      "wears": "placeholder-soldier",
+      "confidence": 65,
+      "why": "An armoured soldier; Ehud went unarmoured as a tribute bearer, hiding a short sword."
+    },
+    "eleazar": {
+      "wears": "placeholder-priest-b",
+      "confidence": 85,
+      "why": "A priest fits Aaron's son, the high priest."
+    },
+    "eli": {
+      "wears": "placeholder-priest",
+      "confidence": 58,
+      "why": "A young dark-bearded priest; Eli was very old, heavy and nearly blind.",
+      "suggest": "placeholder-elder"
+    },
+    "eliakim": {
+      "wears": "placeholder-official",
+      "confidence": 90,
+      "why": "A royal official fits the palace administrator."
+    },
+    "eliashib-neh-3-1": {
+      "wears": "placeholder-priest-b",
+      "confidence": 85,
+      "why": "A priest fits the high priest."
+    },
+    "elihu": {
+      "wears": "placeholder-young-man-b",
+      "confidence": 90,
+      "why": "A young man fits; the text stresses he is younger than the others."
+    },
+    "elijah": {
+      "wears": "placeholder-prophet",
+      "confidence": 95,
+      "why": "A prophet in a hair mantle with a leather belt, as 2 Kings 1:8 describes him."
+    },
+    "elimelech": {
+      "wears": "placeholder-man-b",
+      "confidence": 80,
+      "why": "A generic man of Bethlehem fits."
+    },
+    "eliphaz-job-2-11": {
+      "wears": "placeholder-elder",
+      "confidence": 85,
+      "why": "An old man fits the oldest of Job's friends."
+    },
+    "elisha": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 78,
+      "why": "A prophet fits; the stand-in is younger and covered, and Elisha was mocked as bald."
+    },
+    "elizabeth": {
+      "wears": "placeholder-woman-old",
+      "confidence": 95,
+      "why": "An elderly woman fits; she bore John in old age."
+    },
+    "elkanah": {
+      "wears": "placeholder-man",
+      "confidence": 85,
+      "why": "A man of Israel fits."
+    },
+    "enoch": {
+      "wears": "placeholder-elder-b",
+      "confidence": 85,
+      "why": "An old man of Israel fits."
+    },
+    "epaphras": {
+      "wears": "placeholder-man-first-century-g",
+      "confidence": 75,
+      "why": "A first-century man fits; he was likely a Gentile from Colossae."
+    },
+    "epaphroditus": {
+      "wears": "placeholder-disciple-young",
+      "confidence": 85,
+      "why": "A young first-century believer fits."
+    },
+    "esau": {
+      "wears": "placeholder-man-patriarchs",
+      "confidence": 72,
+      "why": "A man of the patriarchs' time; nothing shows the hairy, red hunter of Genesis 25."
+    },
+    "esther": {
+      "wears": "placeholder-queen",
+      "confidence": 95,
+      "why": "A queen fits."
+    },
+    "ethan": {
+      "wears": "placeholder-man",
+      "confidence": 75,
+      "why": "A generic man; he was a wise man and psalm writer."
+    },
+    "eunice": {
+      "wears": "placeholder-woman-first-century-d",
+      "confidence": 85,
+      "why": "A first-century Jewish woman fits Timothy's mother."
+    },
+    "euodia": {
+      "wears": "placeholder-woman-first-century-e",
+      "confidence": 75,
+      "why": "A Jewish woman of Judea; she lived in Philippi, a Roman colony.",
+      "suggest": "placeholder-woman-wealthy"
+    },
+    "eve": {
+      "wears": "stage-eve-after",
+      "confidence": 95,
+      "why": "Her own stage sketch in skin garments."
+    },
+    "evil-merodach": {
+      "wears": "placeholder-babylonian",
+      "confidence": 90,
+      "why": "A Babylonian court man fits a king of Babylon."
+    },
+    "ezekiel": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 80,
+      "why": "A prophet fits; he was also a priest."
+    },
+    "ezra": {
+      "wears": "placeholder-priest",
+      "confidence": 85,
+      "why": "A priest fits the priest and scribe."
+    },
+    "gabriel": {
+      "wears": "placeholder-angel",
+      "confidence": 88,
+      "why": "An angel in white; Daniel says he looked like a man, so the wings are tradition."
+    },
+    "gaius-3john-1-1": {
+      "wears": "placeholder-disciple-old-b",
+      "confidence": 80,
+      "why": "An older believer fits."
+    },
+    "gallio": {
+      "wears": "placeholder-roman",
+      "confidence": 95,
+      "why": "A Roman in a toga fits the proconsul."
+    },
+    "gamaliel": {
+      "wears": "placeholder-pharisee",
+      "confidence": 95,
+      "why": "A Pharisee with phylactery and scroll fits."
+    },
+    "gedaliah": {
+      "wears": "placeholder-official",
+      "confidence": 90,
+      "why": "An official fits the governor."
+    },
+    "gehazi": {
+      "wears": "placeholder-young-man",
+      "confidence": 85,
+      "why": "A young man fits Elisha's servant."
+    },
+    "geshem": {
+      "wears": "placeholder-group-desert",
+      "confidence": 40,
+      "why": "Three figures of a desert people for one man; Geshem was a single Arab chief.",
+      "suggest": "placeholder-king-foreign"
+    },
+    "gideon": {
+      "wears": "placeholder-farmer-b",
+      "confidence": 90,
+      "why": "A farmer with a winnowing fork fits the man threshing wheat."
+    },
+    "goliath": {
+      "wears": "placeholder-champion-foreign",
+      "confidence": 95,
+      "why": "A Philistine warrior with feathered headdress, bronze armour, spear and shield."
+    },
+    "gomer-hos-1-3": {
+      "wears": "placeholder-woman",
+      "confidence": 75,
+      "why": "A generic woman of Israel; nothing wrong, nothing specific."
+    },
+    "habakkuk": {
+      "wears": "placeholder-prophet",
+      "confidence": 88,
+      "why": "A prophet fits."
+    },
+    "hagar": {
+      "wears": "placeholder-woman-patriarchs",
+      "confidence": 58,
+      "why": "A woman in Semitic patriarchal dress; Hagar was an Egyptian servant."
+    },
+    "haggai": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 82,
+      "why": "A prophet fits; he was likely an older man who remembered the first temple."
+    },
+    "haman": {
+      "wears": "placeholder-official-b",
+      "confidence": 60,
+      "why": "An Israelite-looking scribe; Haman was a Persian court grandee, raised above all the princes.",
+      "suggest": "placeholder-babylonian"
+    },
+    "hanani-neh-1-2": {
+      "wears": "placeholder-man",
+      "confidence": 80,
+      "why": "A generic man fits Nehemiah's brother."
+    },
+    "hananiah-jer-28-1": {
+      "wears": "placeholder-prophet",
+      "confidence": 85,
+      "why": "A prophet fits, though he was a false prophet."
+    },
+    "hannah": {
+      "wears": "placeholder-woman",
+      "confidence": 90,
+      "why": "A woman of Israel fits."
+    },
+    "hazael": {
+      "wears": "placeholder-king-foreign-b",
+      "confidence": 85,
+      "why": "A king of Aram fits."
+    },
+    "heman": {
+      "wears": "placeholder-man-b",
+      "confidence": 62,
+      "why": "A generic man; he was a Levite singer and the king's seer.",
+      "suggest": "placeholder-priest-b"
+    },
+    "herod-agrippa-i": {
+      "wears": "placeholder-roman",
+      "confidence": 52,
+      "why": "A beardless Roman in a toga; he was a Jewish client king of Judea, not a Roman citizen-official.",
+      "suggest": "placeholder-king"
+    },
+    "herod-agrippa-ii": {
+      "wears": "placeholder-roman",
+      "confidence": 55,
+      "why": "A Roman in a toga; he was the last Herodian king, a Jewish client king."
+    },
+    "herod-antipas": {
+      "wears": "placeholder-roman",
+      "confidence": 50,
+      "why": "A Roman in a toga; he was a Jewish tetrarch of Galilee, Herod's son."
+    },
+    "herod-the-great": {
+      "wears": "placeholder-roman",
+      "confidence": 50,
+      "why": "A plain Roman in a toga; Herod was an Idumean-Jewish king under Rome, not a Roman.",
+      "suggest": "placeholder-king-old"
+    },
+    "hezekiah": {
+      "wears": "placeholder-king-old-b",
+      "confidence": 72,
+      "why": "An aged white-bearded king; Hezekiah died at fifty-four and is known for his illness and recovery mid-reign.",
+      "suggest": "placeholder-king"
+    },
+    "hilkiah": {
+      "wears": "placeholder-priest",
+      "confidence": 90,
+      "why": "A priest fits the high priest."
+    },
+    "hiram": {
+      "wears": "placeholder-king-foreign-b",
+      "confidence": 75,
+      "why": "A Moabite or Aramean king; Hiram was a Phoenician king of Tyre."
+    },
+    "hosea": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 85,
+      "why": "A prophet fits."
+    },
+    "hoshea": {
+      "wears": "placeholder-king",
+      "confidence": 88,
+      "why": "A king of Israel fits."
+    },
+    "huldah": {
+      "wears": "placeholder-prophetess",
+      "confidence": 95,
+      "why": "A prophetess fits."
+    },
+    "hushai": {
+      "wears": "placeholder-official",
+      "confidence": 85,
+      "why": "An official fits David's friend and counselor."
+    },
+    "hymenaeus": {
+      "wears": "placeholder-greek",
+      "confidence": 80,
+      "why": "A Greek of a Roman city fits a believer at Ephesus."
+    },
+    "isaac": {
+      "wears": "placeholder-elder",
+      "confidence": 75,
+      "why": "An old man fits most of his life, but his best-known scene is the young man bound on Moriah."
+    },
+    "isaiah": {
+      "wears": "placeholder-prophet",
+      "confidence": 90,
+      "why": "A prophet fits."
+    },
+    "jabez": {
+      "wears": "placeholder-man",
+      "confidence": 80,
+      "why": "A generic man of Judah fits."
+    },
+    "jabin-josh-11-1": {
+      "wears": "placeholder-king-foreign",
+      "confidence": 85,
+      "why": "A Canaanite king fits the king of Hazor."
+    },
+    "jacob": {
+      "wears": "stage-jacob-young",
+      "confidence": 95,
+      "why": "His own stage sketch, the young wanderer."
+    },
+    "jael": {
+      "wears": "placeholder-woman-patriarchs",
+      "confidence": 70,
+      "why": "A woman in patriarchal dress; Jael was a Kenite tent-dweller in the judges' time."
+    },
+    "jahaziel-2chr-20-14": {
+      "wears": "placeholder-man-b",
+      "confidence": 62,
+      "why": "A generic man; he was a Levite singer who prophesied.",
+      "suggest": "placeholder-priest-b"
+    },
+    "james-brother-of-jesus": {
+      "wears": "placeholder-disciple-old-b",
+      "confidence": 82,
+      "why": "An older first-century believer fits the leader in Jerusalem."
+    },
+    "james-son-of-alphaeus": {
+      "wears": "sketch-james-son-of-alphaeus",
+      "confidence": 90,
+      "why": "His own sketch fits an apostle."
+    },
+    "james-son-of-zebedee": {
+      "wears": "sketch-james-son-of-zebedee",
+      "confidence": 80,
+      "why": "His own sketch fits the fisherman; the pilgrim shell is later Spanish tradition."
+    },
+    "jason": {
+      "wears": "placeholder-greek-b",
+      "confidence": 85,
+      "why": "A Greek of a Roman city fits a believer in Thessalonica."
+    },
+    "jeduthun": {
+      "wears": "placeholder-man-b",
+      "confidence": 62,
+      "why": "A generic man; he was a Levite singer and harpist.",
+      "suggest": "placeholder-priest"
+    },
+    "jehoiachin": {
+      "wears": "placeholder-king-young",
+      "confidence": 90,
+      "why": "A young king fits; he was eighteen."
+    },
+    "jehoiada": {
+      "wears": "placeholder-priest-b",
+      "confidence": 62,
+      "why": "A young dark-bearded priest; Jehoiada died at a hundred and thirty.",
+      "suggest": "placeholder-elder"
+    },
+    "jehoiakim": {
+      "wears": "placeholder-king",
+      "confidence": 90,
+      "why": "A king of Judah fits."
+    },
+    "jehonadab": {
+      "wears": "placeholder-man",
+      "confidence": 75,
+      "why": "A generic man; nothing marks the austere Rechabite."
+    },
+    "jehoram": {
+      "wears": "placeholder-king-young",
+      "confidence": 88,
+      "why": "A young king of Judah fits."
+    },
+    "jehoshaphat": {
+      "wears": "placeholder-king-old-b",
+      "confidence": 80,
+      "why": "An aged king fits a long reign."
+    },
+    "jehosheba": {
+      "wears": "placeholder-woman",
+      "confidence": 82,
+      "why": "A woman of Israel fits; she was a king's daughter."
+    },
+    "jehu": {
+      "wears": "placeholder-king",
+      "confidence": 85,
+      "why": "A king fits; he was also an army commander."
+    },
+    "jemimah": {
+      "wears": "placeholder-woman-young-b",
+      "confidence": 90,
+      "why": "A beautiful young woman fits."
+    },
+    "jephthah": {
+      "wears": "placeholder-soldier",
+      "confidence": 82,
+      "why": "An Israelite warrior fits."
+    },
+    "jeremiah": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 85,
+      "why": "A prophet fits; he was called young."
+    },
+    "jeroboam": {
+      "wears": "placeholder-king-young-b",
+      "confidence": 85,
+      "why": "A young king fits the first king of the north."
+    },
+    "jeroboam-ii": {
+      "wears": "placeholder-king",
+      "confidence": 90,
+      "why": "A king of Israel fits."
+    },
+    "jesse": {
+      "wears": "placeholder-elder",
+      "confidence": 90,
+      "why": "An old man of Israel fits David's father."
+    },
+    "jesus": {
+      "wears": "placeholder-jesus",
+      "confidence": 95,
+      "why": "His own sketch: curly hair and indigo mantle, as agreed."
+    },
+    "jethro": {
+      "wears": "placeholder-elder-b",
+      "confidence": 75,
+      "why": "An old man of Israel; Jethro was a priest of Midian, a desert people."
+    },
+    "jezebel": {
+      "wears": "placeholder-queen",
+      "confidence": 90,
+      "why": "A queen fits the princess of Sidon."
+    },
+    "jezreel-hos-1-4": {
+      "wears": "placeholder-boy",
+      "confidence": 90,
+      "why": "A boy fits Hosea's son."
+    },
+    "joab": {
+      "wears": "placeholder-commander",
+      "confidence": 90,
+      "why": "An older commander fits David's general."
+    },
+    "joanna": {
+      "wears": "placeholder-woman-wealthy",
+      "confidence": 80,
+      "why": "A well-to-do woman fits; she was Jewish, wife of Herod's steward, and the stand-in reads Greek city."
+    },
+    "joash": {
+      "wears": "placeholder-boy",
+      "confidence": 70,
+      "why": "A boy fits the crowning at seven, but he reigned forty years."
+    },
+    "job": {
+      "wears": "placeholder-elder-b",
+      "confidence": 90,
+      "why": "An old man of the east fits."
+    },
+    "joel-joel-1-1": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 85,
+      "why": "A prophet fits."
+    },
+    "johanan": {
+      "wears": "placeholder-soldier-b",
+      "confidence": 85,
+      "why": "A soldier fits the army officer."
+    },
+    "john-mark": {
+      "wears": "sketch-john-mark",
+      "confidence": 85,
+      "why": "His own sketch with the lion of the evangelist Mark."
+    },
+    "john-son-of-zebedee": {
+      "wears": "sketch-john-son-of-zebedee",
+      "confidence": 80,
+      "why": "His own sketch fits; the eagle and bound book are later evangelist symbols."
+    },
+    "john-the-baptist": {
+      "wears": "sketch-john-the-baptist",
+      "confidence": 78,
+      "why": "His own sketch shows the camel-hair garment and leather belt, but also a cross staff from later art."
+    },
+    "jonah": {
+      "wears": "placeholder-prophet",
+      "confidence": 85,
+      "why": "A prophet fits."
+    },
+    "jonathan": {
+      "wears": "placeholder-young-man-b",
+      "confidence": 80,
+      "why": "A young man fits; the sling is David's weapon, Jonathan's was the bow."
+    },
+    "joram": {
+      "wears": "placeholder-king-young-b",
+      "confidence": 85,
+      "why": "A young king fits."
+    },
+    "joseph": {
+      "wears": "sketch-joseph",
+      "confidence": 95,
+      "why": "His own sketch in the striped coat."
+    },
+    "joseph-of-arimathea": {
+      "wears": "placeholder-disciple-old",
+      "confidence": 70,
+      "why": "An older believer in plain brown; he was a rich council member.",
+      "suggest": "placeholder-pharisee"
+    },
+    "joseph-of-nazareth": {
+      "wears": "placeholder-man-first-century-h",
+      "confidence": 70,
+      "why": "An old white-bearded man; his age is not given, and the old Joseph is later tradition."
+    },
+    "josephus": {
+      "wears": "placeholder-pharisee-b",
+      "confidence": 65,
+      "why": "A Pharisee with phylactery; Josephus was a priest-historian living in Rome."
+    },
+    "joshua": {
+      "wears": "placeholder-commander",
+      "confidence": 85,
+      "why": "A commander fits Israel's war leader."
+    },
+    "joshua-the-high-priest": {
+      "wears": "placeholder-priest-b",
+      "confidence": 88,
+      "why": "A priest fits the high priest."
+    },
+    "josiah": {
+      "wears": "placeholder-king-young",
+      "confidence": 92,
+      "why": "A young king fits."
+    },
+    "jotham": {
+      "wears": "placeholder-king-young-b",
+      "confidence": 88,
+      "why": "A young king fits."
+    },
+    "judah": {
+      "wears": "placeholder-man-patriarchs",
+      "confidence": 88,
+      "why": "A man of the patriarchs' time fits Jacob's son."
+    },
+    "judas-iscariot": {
+      "wears": "sketch-judas-iscariot",
+      "confidence": 90,
+      "why": "His own sketch with the money bag."
+    },
+    "jude": {
+      "wears": "placeholder-disciple-old",
+      "confidence": 85,
+      "why": "An older first-century believer fits."
+    },
+    "king-manasseh": {
+      "wears": "placeholder-king-old",
+      "confidence": 80,
+      "why": "An aged king fits a fifty-five-year reign."
+    },
+    "korah": {
+      "wears": "placeholder-man-patriarchs",
+      "confidence": 70,
+      "why": "A man in patriarchal dress; Korah was a Levite of the wilderness years.",
+      "suggest": "placeholder-priest"
+    },
+    "laban": {
+      "wears": "placeholder-elder-b",
+      "confidence": 72,
+      "why": "An old man of Israel; Laban was an Aramean of Haran."
+    },
+    "lazarus": {
+      "wears": "sketch-lazarus",
+      "confidence": 88,
+      "why": "His own sketch fits."
+    },
+    "leah": {
+      "wears": "placeholder-woman-patriarchs",
+      "confidence": 90,
+      "why": "A woman of the patriarchs' time fits."
+    },
+    "lemuel": {
+      "wears": "placeholder-king",
+      "confidence": 60,
+      "why": "A king of Israel or Judah; Lemuel was likely a foreign king of Massa.",
+      "suggest": "placeholder-king-foreign"
+    },
+    "lo-ammi": {
+      "wears": "placeholder-boy",
+      "confidence": 90,
+      "why": "A boy fits."
+    },
+    "lo-ruhamah": {
+      "wears": "placeholder-woman-young",
+      "confidence": 65,
+      "why": "A young woman with a water jar; she was a small child when named.",
+      "suggest": "placeholder-girl"
+    },
+    "lois": {
+      "wears": "placeholder-woman-old",
+      "confidence": 95,
+      "why": "An elderly woman fits Timothy's grandmother."
+    },
+    "lord": {
+      "wears": "placeholder-concept",
+      "confidence": 70,
+      "why": "An abstract landscape, not a person; fitting, since God is not pictured, but it reads as a stand-in."
+    },
+    "luke": {
+      "wears": "sketch-luke",
+      "confidence": 90,
+      "why": "His own sketch: a writer with a tablet."
+    },
+    "lydia": {
+      "wears": "placeholder-woman-wealthy-b",
+      "confidence": 95,
+      "why": "A well-to-do woman in purple fits the seller of purple cloth."
+    },
+    "maher-shalal-hash-baz": {
+      "wears": "placeholder-boy",
+      "confidence": 90,
+      "why": "A boy fits Isaiah's son."
+    },
+    "malachi": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 85,
+      "why": "A prophet fits."
+    },
+    "martha": {
+      "wears": "sketch-martha",
+      "confidence": 92,
+      "why": "Her own sketch: keys and a water jar for the host."
+    },
+    "mary-magdalene": {
+      "wears": "sketch-mary-magdalene",
+      "confidence": 85,
+      "why": "Her own sketch with an ointment jar; the jar comes from later art merging her with Mary of Bethany."
+    },
+    "mary-mother-of-jesus": {
+      "wears": "sketch-mary",
+      "confidence": 95,
+      "why": "Her own sketch."
+    },
+    "mary-of-bethany": {
+      "wears": "placeholder-woman-first-century-f",
+      "confidence": 85,
+      "why": "A first-century Jewish woman fits."
+    },
+    "matthew-the-apostle": {
+      "wears": "sketch-matthew-the-apostle",
+      "confidence": 85,
+      "why": "His own sketch with money bag fits; the bound book is later art."
+    },
+    "matthias": {
+      "wears": "sketch-matthias",
+      "confidence": 88,
+      "why": "His own sketch fits."
+    },
+    "melchizedek": {
+      "wears": "placeholder-king-old",
+      "confidence": 62,
+      "why": "An aged king of Israel; he was a Canaanite priest-king of Salem in Abraham's time.",
+      "suggest": "placeholder-king-foreign-b"
+    },
+    "mephibosheth": {
+      "wears": "placeholder-man",
+      "confidence": 68,
+      "why": "A generic man; nothing shows he was lame in both feet."
+    },
+    "merodach-baladan": {
+      "wears": "placeholder-babylonian",
+      "confidence": 90,
+      "why": "A Babylonian court man fits a king of Babylon."
+    },
+    "mesha": {
+      "wears": "placeholder-king-foreign",
+      "confidence": 95,
+      "why": "A king of Moab, exactly what this stand-in shows."
+    },
+    "meshach": {
+      "wears": "placeholder-young-man-b",
+      "confidence": 75,
+      "why": "A young man of Judah fits, but he was a court official, and the sling says shepherd.",
+      "suggest": "placeholder-official"
+    },
+    "micah": {
+      "wears": "placeholder-man-patriarchs",
+      "confidence": 62,
+      "why": "A man in patriarchal dress; Micah of Ephraim lived in the judges' time.",
+      "suggest": "placeholder-man"
+    },
+    "micah-jer-26-18": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 85,
+      "why": "A prophet fits."
+    },
+    "micaiah": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 88,
+      "why": "A prophet fits."
+    },
+    "michael-the-archangel": {
+      "wears": "placeholder-angel",
+      "confidence": 80,
+      "why": "An angel fits; Michael is a warrior prince, and this one is gentle."
+    },
+    "michal": {
+      "wears": "placeholder-woman-young",
+      "confidence": 88,
+      "why": "A young woman of Israel fits; she was a king's daughter."
+    },
+    "miriam": {
+      "wears": "placeholder-prophetess-b",
+      "confidence": 85,
+      "why": "A prophetess fits; she was older than Moses, and the stand-in is young."
+    },
+    "mordecai": {
+      "wears": "placeholder-official",
+      "confidence": 85,
+      "why": "A royal official fits the man at the king's gate in Susa."
+    },
+    "moses": {
+      "wears": "sketch-moses",
+      "confidence": 95,
+      "why": "His own sketch: staff and red mantle."
+    },
+    "naaman": {
+      "wears": "placeholder-commander",
+      "confidence": 95,
+      "why": "An older army commander fits Aram's general."
+    },
+    "nabal": {
+      "wears": "placeholder-man",
+      "confidence": 75,
+      "why": "A generic man; Nabal was a rich sheep owner."
+    },
+    "naboth": {
+      "wears": "placeholder-farmer",
+      "confidence": 90,
+      "why": "A farmer fits the vineyard owner."
+    },
+    "nahum-nah-1-1": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 85,
+      "why": "A prophet fits."
+    },
+    "naomi": {
+      "wears": "placeholder-woman-old",
+      "confidence": 92,
+      "why": "An elderly woman fits."
+    },
+    "nathan": {
+      "wears": "placeholder-prophet",
+      "confidence": 92,
+      "why": "A prophet fits."
+    },
+    "nathanael": {
+      "wears": "sketch-nathanael",
+      "confidence": 92,
+      "why": "His own sketch, with the fig tree of John 1."
+    },
+    "nebuchadnezzar": {
+      "wears": "placeholder-babylonian",
+      "confidence": 90,
+      "why": "A Babylonian court man fits; it shows no crown for the king."
+    },
+    "nebuzaradan": {
+      "wears": "placeholder-babylonian-b",
+      "confidence": 75,
+      "why": "A court man; he was captain of the guard, a soldier.",
+      "suggest": "placeholder-commander"
+    },
+    "neco": {
+      "wears": "placeholder-egyptian",
+      "confidence": 78,
+      "why": "An Egyptian man fits, but it shows no crown for a pharaoh."
+    },
+    "nehemiah": {
+      "wears": "placeholder-official-b",
+      "confidence": 85,
+      "why": "An official fits the cupbearer and governor."
+    },
+    "nicodemus": {
+      "wears": "placeholder-pharisee-b",
+      "confidence": 95,
+      "why": "A Pharisee fits."
+    },
+    "nimrod": {
+      "wears": "placeholder-man-b",
+      "confidence": 50,
+      "why": "A generic man; Nimrod was a mighty hunter and a builder of Mesopotamian cities."
+    },
+    "noah": {
+      "wears": "sketch-noah",
+      "confidence": 95,
+      "why": "His own sketch with the ark and dove."
+    },
+    "nympha": {
+      "wears": "placeholder-woman-wealthy-b",
+      "confidence": 92,
+      "why": "A well-to-do woman of a Greek city fits a house-church host near Colossae."
+    },
+    "obadiah": {
+      "wears": "placeholder-official",
+      "confidence": 90,
+      "why": "A palace official fits Ahab's steward."
+    },
+    "obadiah-obad-1-1": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 85,
+      "why": "A prophet fits."
+    },
+    "obed": {
+      "wears": "placeholder-boy",
+      "confidence": 90,
+      "why": "A boy fits the baby in Naomi's arms."
+    },
+    "obed-edom": {
+      "wears": "placeholder-farmer-b",
+      "confidence": 72,
+      "why": "A farmer; he was a Gittite, later counted among the Levite gatekeepers."
+    },
+    "oded-2chr-28-9": {
+      "wears": "placeholder-prophet-b",
+      "confidence": 88,
+      "why": "A prophet fits."
+    },
+    "omri": {
+      "wears": "placeholder-king-old-b",
+      "confidence": 85,
+      "why": "An aged king fits; he was also a commander."
+    },
+    "onesimus": {
+      "wears": "placeholder-disciple-young-b",
+      "confidence": 80,
+      "why": "A young believer fits; he was a runaway slave."
+    },
+    "onesiphorus": {
+      "wears": "placeholder-disciple-old",
+      "confidence": 85,
+      "why": "An older believer fits."
+    },
+    "ornan": {
+      "wears": "placeholder-farmer",
+      "confidence": 80,
+      "why": "A farmer fits the man threshing wheat; he was a Jebusite."
+    },
+    "orpah": {
+      "wears": "placeholder-woman-young",
+      "confidence": 80,
+      "why": "A young woman fits; she was a Moabite."
+    },
+    "osnappar": {
+      "wears": "placeholder-babylonian",
+      "confidence": 68,
+      "why": "A Babylonian-Persian court man; Ashurbanipal was a king of Assyria."
+    },
+    "othniel": {
+      "wears": "placeholder-soldier-b",
+      "confidence": 88,
+      "why": "A warrior fits the first judge."
+    },
+    "paul": {
+      "wears": "sketch-paul",
+      "confidence": 88,
+      "why": "His own sketch: balding, with scroll and sword of later art."
+    },
+    "pekah": {
+      "wears": "placeholder-king",
+      "confidence": 90,
+      "why": "A king of Israel fits."
+    },
+    "peter": {
+      "wears": "sketch-peter",
+      "confidence": 92,
+      "why": "His own sketch with keys and boat."
+    },
+    "pethuel": {
+      "wears": "placeholder-elder-b",
+      "confidence": 85,
+      "why": "An old man of Israel fits."
+    },
+    "philemon": {
+      "wears": "placeholder-man-first-century",
+      "confidence": 65,
+      "why": "A Jewish man of Judea; Philemon was a well-off Gentile householder in Colossae.",
+      "suggest": "placeholder-greek"
+    },
+    "philip": {
+      "wears": "sketch-philip",
+      "confidence": 82,
+      "why": "His own sketch with bread fits John 6; the cross staff is later art."
+    },
+    "philip-the-evangelist": {
+      "wears": "placeholder-disciple-young-b",
+      "confidence": 85,
+      "why": "A young first-century believer fits."
+    },
+    "philistines": {
+      "wears": "placeholder-group-sea-peoples",
+      "confidence": 92,
+      "why": "A group of Philistines in feathered headdresses fits."
+    },
+    "phinehas": {
+      "wears": "placeholder-priest",
+      "confidence": 90,
+      "why": "A priest fits."
+    },
+    "phoebe": {
+      "wears": "placeholder-woman-wealthy-b",
+      "confidence": 90,
+      "why": "A well-to-do woman of a Greek city fits Cenchrea."
+    },
+    "pontius-pilate": {
+      "wears": "placeholder-roman",
+      "confidence": 90,
+      "why": "A Roman in a toga fits the prefect."
+    },
+    "porcius-festus": {
+      "wears": "placeholder-roman",
+      "confidence": 90,
+      "why": "A Roman in a toga fits the governor."
+    },
+    "priscilla": {
+      "wears": "placeholder-woman-first-century-g",
+      "confidence": 85,
+      "why": "A first-century Jewish woman fits."
+    },
+    "queen-of-sheba": {
+      "wears": "placeholder-queen",
+      "confidence": 80,
+      "why": "A queen fits; she came from Arabia or East Africa, and the dress is Near Eastern."
+    },
+    "rabshakeh": {
+      "wears": "placeholder-babylonian-b",
+      "confidence": 70,
+      "why": "A Babylonian-Persian court man; he was an Assyrian official."
+    },
+    "rachel": {
+      "wears": "placeholder-woman-young-b",
+      "confidence": 85,
+      "why": "A young woman with a water jar fits the shepherdess at the well."
+    },
+    "rahab": {
+      "wears": "placeholder-woman-patriarchs",
+      "confidence": 65,
+      "why": "A woman in patriarchal dress; Rahab was a Canaanite of Jericho in Joshua's day.",
+      "suggest": "placeholder-woman"
+    },
+    "rebekah": {
+      "wears": "placeholder-woman-young",
+      "confidence": 85,
+      "why": "A young woman with a water jar fits the well in Genesis 24."
+    },
+    "rehoboam": {
+      "wears": "placeholder-king-young-b",
+      "confidence": 75,
+      "why": "A young king; Rehoboam was forty-one when he became king.",
+      "suggest": "placeholder-king"
+    },
+    "rezin": {
+      "wears": "placeholder-king-foreign",
+      "confidence": 90,
+      "why": "A king of Aram fits."
+    },
+    "rizpah": {
+      "wears": "placeholder-woman-old",
+      "confidence": 75,
+      "why": "An elderly woman; Rizpah's age is not given, and she kept a hard vigil."
+    },
+    "ruth": {
+      "wears": "sketch-ruth",
+      "confidence": 95,
+      "why": "Her own sketch with barley sheaves."
+    },
+    "samson": {
+      "wears": "placeholder-man-patriarchs",
+      "confidence": 48,
+      "why": "A generic man of the patriarchs' time; Samson was a Nazirite strongman with seven locks of uncut hair."
+    },
+    "samuel": {
+      "wears": "stage-samuel-old",
+      "confidence": 92,
+      "why": "His own stage sketch, the old prophet with the horn of oil."
+    },
+    "sanballat": {
+      "wears": "placeholder-official",
+      "confidence": 75,
+      "why": "An official fits a governor; he was Samaria's governor and Nehemiah's enemy."
+    },
+    "sarah": {
+      "wears": "placeholder-woman-old",
+      "confidence": 75,
+      "why": "An elderly woman fits her old age, but she was a famous beauty earlier in Genesis."
+    },
+    "satan": {
+      "wears": "placeholder-adversary",
+      "confidence": 85,
+      "why": "A hooded figure with a serpent fits the adversary."
+    },
+    "saul": {
+      "wears": "placeholder-king",
+      "confidence": 85,
+      "why": "A king of Israel fits; he was taller than anyone."
+    },
+    "sennacherib": {
+      "wears": "placeholder-babylonian",
+      "confidence": 70,
+      "why": "A Babylonian-Persian court man; Sennacherib was a king of Assyria."
+    },
+    "shadrach": {
+      "wears": "placeholder-young-man",
+      "confidence": 75,
+      "why": "A young man of Judah fits, but he was a court official, and the sling says shepherd.",
+      "suggest": "placeholder-official-b"
+    },
+    "shalmaneser": {
+      "wears": "placeholder-babylonian-b",
+      "confidence": 70,
+      "why": "A Babylonian-Persian court man; Shalmaneser was a king of Assyria."
+    },
+    "shaphan": {
+      "wears": "placeholder-official-b",
+      "confidence": 92,
+      "why": "A scribe with pens and scroll fits the king's secretary."
+    },
+    "shear-jashub": {
+      "wears": "placeholder-boy",
+      "confidence": 90,
+      "why": "A boy fits Isaiah's son."
+    },
+    "shebna": {
+      "wears": "placeholder-official-b",
+      "confidence": 90,
+      "why": "An official fits the palace steward."
+    },
+    "shimei": {
+      "wears": "placeholder-man-b",
+      "confidence": 80,
+      "why": "A generic man fits."
+    },
+    "shishak": {
+      "wears": "placeholder-egyptian",
+      "confidence": 78,
+      "why": "An Egyptian man fits, but it shows no crown for a pharaoh."
+    },
+    "silas": {
+      "wears": "placeholder-disciple-old",
+      "confidence": 82,
+      "why": "An older believer fits; his age is not given."
+    },
+    "simon-of-cyrene": {
+      "wears": "placeholder-man-first-century-c",
+      "confidence": 75,
+      "why": "A first-century Jewish man; he came from Cyrene in North Africa."
+    },
+    "simon-the-zealot": {
+      "wears": "sketch-simon-the-zealot",
+      "confidence": 85,
+      "why": "His own sketch fits; the bound book is later art."
+    },
+    "sisera": {
+      "wears": "placeholder-champion-foreign",
+      "confidence": 82,
+      "why": "A Philistine-style warrior; Sisera commanded a Canaanite chariot army."
+    },
+    "solomon": {
+      "wears": "placeholder-king-old",
+      "confidence": 70,
+      "why": "An aged king; Solomon is best known as the young king who asked for wisdom and built the temple.",
+      "suggest": "placeholder-king"
+    },
+    "sosthenes": {
+      "wears": "placeholder-pharisee",
+      "confidence": 75,
+      "why": "A teacher of the law fits a synagogue leader in Corinth."
+    },
+    "stephanas": {
+      "wears": "placeholder-greek-b",
+      "confidence": 88,
+      "why": "A Greek of a Roman city fits a believer in Achaia."
+    },
+    "stephen": {
+      "wears": "sketch-stephen",
+      "confidence": 90,
+      "why": "His own sketch with the martyr's palm."
+    },
+    "syntyche": {
+      "wears": "placeholder-woman-first-century-c",
+      "confidence": 75,
+      "why": "A Jewish woman of Judea; she lived in Philippi, a Roman colony.",
+      "suggest": "placeholder-woman-wealthy-b"
+    },
+    "tabitha": {
+      "wears": "placeholder-woman-first-century-c",
+      "confidence": 85,
+      "why": "A first-century Jewish woman fits."
+    },
+    "tamar-daughter-of-david": {
+      "wears": "placeholder-woman-young-b",
+      "confidence": 90,
+      "why": "A young woman fits David's daughter."
+    },
+    "tattenai": {
+      "wears": "placeholder-babylonian",
+      "confidence": 88,
+      "why": "A Persian court man fits the governor."
+    },
+    "tertius": {
+      "wears": "placeholder-disciple-young",
+      "confidence": 85,
+      "why": "A young believer fits the scribe who wrote Romans."
+    },
+    "thaddaeus": {
+      "wears": "sketch-thaddaeus",
+      "confidence": 88,
+      "why": "His own sketch fits an apostle."
+    },
+    "thomas": {
+      "wears": "sketch-thomas",
+      "confidence": 85,
+      "why": "His own sketch; the builder's square is later legend."
+    },
+    "tiglath-pileser": {
+      "wears": "placeholder-babylonian",
+      "confidence": 70,
+      "why": "A Babylonian-Persian court man; Tiglath-pileser was a king of Assyria."
+    },
+    "timothy": {
+      "wears": "sketch-timothy",
+      "confidence": 92,
+      "why": "His own sketch with scrolls fits the young believer."
+    },
+    "tirhakah": {
+      "wears": "placeholder-egyptian",
+      "confidence": 58,
+      "why": "An Egyptian man; Tirhakah was a Cushite king from Nubia."
+    },
+    "titus": {
+      "wears": "placeholder-greek-b",
+      "confidence": 95,
+      "why": "A Greek of a Roman city fits the Greek believer."
+    },
+    "tobiah": {
+      "wears": "placeholder-official-b",
+      "confidence": 72,
+      "why": "An Israelite official; Tobiah was an Ammonite official.",
+      "suggest": "placeholder-official"
+    },
+    "tychicus": {
+      "wears": "placeholder-disciple-young",
+      "confidence": 85,
+      "why": "A young believer fits Paul's letter carrier."
+    },
+    "uriah": {
+      "wears": "placeholder-soldier-b",
+      "confidence": 80,
+      "why": "An Israelite warrior fits; he was a Hittite in David's army."
+    },
+    "uzzah": {
+      "wears": "placeholder-young-man",
+      "confidence": 85,
+      "why": "A young man fits the cart driver."
+    },
+    "uzziah": {
+      "wears": "placeholder-king-old",
+      "confidence": 80,
+      "why": "An aged king fits a fifty-two-year reign; nothing shows his skin disease."
+    },
+    "vashti": {
+      "wears": "placeholder-queen",
+      "confidence": 92,
+      "why": "A queen fits."
+    },
+    "zacchaeus": {
+      "wears": "placeholder-tax-collector-b",
+      "confidence": 95,
+      "why": "A tax collector with coins fits."
+    },
+    "zadok": {
+      "wears": "placeholder-priest",
+      "confidence": 90,
+      "why": "A priest fits."
+    },
+    "zechariah-2chr-24-20": {
+      "wears": "placeholder-priest-b",
+      "confidence": 85,
+      "why": "A priest fits."
+    },
+    "zechariah-father-of-john": {
+      "wears": "placeholder-priest-first-century",
+      "confidence": 68,
+      "why": "A young dark-bearded priest; Zechariah was elderly.",
+      "suggest": "placeholder-man-first-century-h"
+    },
+    "zechariah-the-prophet": {
+      "wears": "placeholder-prophet",
+      "confidence": 88,
+      "why": "A prophet fits."
+    },
+    "zedekiah": {
+      "wears": "placeholder-king-young-b",
+      "confidence": 88,
+      "why": "A young king fits; he was twenty-one."
+    },
+    "zelophehad": {
+      "wears": "placeholder-farmer",
+      "confidence": 80,
+      "why": "A farmer fits a man of Manasseh."
+    },
+    "zenas": {
+      "wears": "placeholder-greek-b",
+      "confidence": 85,
+      "why": "A Greek of a Roman city fits; he was a lawyer."
+    },
+    "zephaniah-zeph-1-1": {
+      "wears": "placeholder-prophet",
+      "confidence": 88,
+      "why": "A prophet fits."
+    },
+    "zerah-2chr-14-9": {
+      "wears": "placeholder-egyptian",
+      "confidence": 58,
+      "why": "An Egyptian man; Zerah was a Cushite army leader."
+    },
+    "zeresh": {
+      "wears": "placeholder-woman",
+      "confidence": 60,
+      "why": "A woman of Israel; Zeresh was Haman's Persian wife."
+    },
+    "zerubbabel": {
+      "wears": "placeholder-official",
+      "confidence": 85,
+      "why": "An official fits the governor."
+    },
+    "zophar": {
+      "wears": "placeholder-man-patriarchs",
+      "confidence": 80,
+      "why": "A man of the patriarchs' time fits Job's world."
+    }
+  }
+}
