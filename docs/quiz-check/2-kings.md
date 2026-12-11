@@ -14,3 +14,11 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | elisha-and-the-bears-quiz/q4 | 2Kgs 3:22 | ambiguous | 3:22 only says the water looked red as blood to the Moabites; it does not say they attacked the camp or why (3:23-24). | ref: "2Kgs 3:22-24" |
 | is-there-no-god-in-israel-quiz/q2 | 2Kgs 1:10 | ambiguous | Prompt asks about the first two captains, but 1:10 covers only the first; the second captain's fate is in 1:12. | ref: "2Kgs 1:10-12" |
 | naaman-is-healed-quiz/q1 | 2Kgs 5:3 | unsupported | 5:3 says only 'She said to her mistress'; that she was a young girl captured from Israel is in 5:2. | ref: "2Kgs 5:2-3" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 66 questions, 0 not covered, 1 partly covered, 1 with a page that doesn't point to the answer, 0 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| jerusalem-falls-quiz/q2 | partly | no | Page 2 (not page 1) says Nebuchadnezzar makes Jehoiachin's uncle king and renames him Zedekiah, but the idea never gives the uncle's original name Mattaniah, so the reader must guess that Mattaniah is the uncle. | page: 2; and on page 2 change 'makes Jehoiachin's uncle king and renames him Zedekiah' to 'makes Jehoiachin's uncle Mattaniah king and renames him Zedekiah' |
