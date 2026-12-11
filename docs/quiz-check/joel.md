@@ -16,3 +16,7 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 |---|---|---|---|---|
 | joel-chapter-3/q1 | Joel 3:8 | supported | Sabeans is in 3:8, but the prompt's 'Tyre and Sidon' is from 3:4; 3:8 says only 'your sons and daughters'. | ref: "Joel 3:4; 3:8" |
 | the-valley-of-decision-quiz/q2 | Joel 3:6 | supported | Greeks is in 3:6, but the prompt's 'Tyre and Sidon' comes from 3:4; 3:6 says only 'You sold'. | ref: "Joel 3:4-6" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 32 questions, 0 not covered, 0 partly covered, 0 with a page that doesn't point to the answer, 0 with no page set.
