@@ -1,0 +1,2266 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "john",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 127,
+    "needsFix": 12,
+    "small": 1,
+    "pass": 114
+  },
+  "coverage": {
+    "ideaQuestions": 64,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 4
+  },
+  "questions": [
+    {
+      "quiz": "john-chapter-1",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-1.json",
+      "ref": "John 1:1",
+      "contentHash": "fb1d2c719febc397",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-1",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-1.json",
+      "ref": "John 1:32",
+      "contentHash": "79239199bbae71cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-1",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-1.json",
+      "ref": "John 1:41",
+      "contentHash": "b9e6e0470a3ebfaa",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:41 says only 'He first found his brother Simon'; Andrew is named in 1:40, and bringing Simon to Jesus is 1:42.",
+        "suggestedFix": "ref: \"John 1:40-42\""
+      }
+    },
+    {
+      "quiz": "john-chapter-2",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-2.json",
+      "ref": "John 2:3",
+      "contentHash": "0b4811441c9a1b45",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-2",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-2.json",
+      "ref": "John 2:15",
+      "contentHash": "5258fb58956c8947",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-2",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-2.json",
+      "ref": "John 2:19",
+      "contentHash": "f6a925573f304823",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-3",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-3.json",
+      "ref": "John 3:1",
+      "contentHash": "ff64127b2d2ede75",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-3",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-3.json",
+      "ref": "John 3:17",
+      "contentHash": "91e3c95d53306636",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-3",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-3.json",
+      "ref": "John 3:30",
+      "contentHash": "4615bba6d2454181",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-4",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-4.json",
+      "ref": "John 4:8",
+      "contentHash": "eba38cb39143825e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-4",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-4.json",
+      "ref": "John 4:34",
+      "contentHash": "36ac112765d6be2e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-4",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-4.json",
+      "ref": "John 4:50",
+      "contentHash": "7e2a4e83654d01e2",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:50 shows Jesus speaking and the man leaving, but not that the son was healed, that it was at a distance, or Capernaum (4:46, 4:51-53).",
+        "suggestedFix": "ref: \"John 4:46-53\""
+      }
+    },
+    {
+      "quiz": "john-chapter-5",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-5.json",
+      "ref": "John 5:5",
+      "contentHash": "afa1100be8441629",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-5",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-5.json",
+      "ref": "John 5:8",
+      "contentHash": "ea03e859a1359561",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-5",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-5.json",
+      "ref": "John 5:10",
+      "contentHash": "c5820e03fcba6324",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-6",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-6.json",
+      "ref": "John 6:15",
+      "contentHash": "802ccc336650a617",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-6",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-6.json",
+      "ref": "John 6:20",
+      "contentHash": "f67701b2f6235346",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-6",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-6.json",
+      "ref": "John 6:70-71",
+      "contentHash": "ca6099898e347539",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-7",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-7.json",
+      "ref": "John 7:2",
+      "contentHash": "888f51c23f557e59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-7",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-7.json",
+      "ref": "John 7:5",
+      "contentHash": "7fe0b88cc7f5310e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-7",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-7.json",
+      "ref": "John 7:37",
+      "contentHash": "b970bb4764670e9e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-8",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-8.json",
+      "ref": "John 8:32",
+      "contentHash": "5a3fd96a53ad4c7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-8",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-8.json",
+      "ref": "John 8:39",
+      "contentHash": "88af27b251e4ce91",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-8",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-8.json",
+      "ref": "John 8:59",
+      "contentHash": "609135a5aa6bd5c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-9",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-9.json",
+      "ref": "John 9:22",
+      "contentHash": "84c4accbe8cbe99b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-9",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-9.json",
+      "ref": "John 9:21",
+      "contentHash": "4756eb369d844ce2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-9",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-9.json",
+      "ref": "John 9:38",
+      "contentHash": "b4ab8b984f7a2b16",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-10",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-10.json",
+      "ref": "John 10:10",
+      "contentHash": "4a1cf7c0d3847af2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-10",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-10.json",
+      "ref": "John 10:23",
+      "contentHash": "5dc78578aa3d6553",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-10",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-10.json",
+      "ref": "John 10:40",
+      "contentHash": "b9014c6d7597cd7c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-11",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-11.json",
+      "ref": "John 11:3",
+      "contentHash": "bd864f43b707ba37",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-11",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-11.json",
+      "ref": "John 11:16",
+      "contentHash": "23034c3fc2515e9d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-11",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-11.json",
+      "ref": "John 11:39",
+      "contentHash": "b6f7d9ca5878bcd4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-12",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-12.json",
+      "ref": "John 12:3",
+      "contentHash": "25f18fd5a7fef417",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-12",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-12.json",
+      "ref": "John 12:13",
+      "contentHash": "53fde94b5fc96ec5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-12",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-12.json",
+      "ref": "John 12:14",
+      "contentHash": "47e8edffe3fad050",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-13",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-13.json",
+      "ref": "John 13:23-25",
+      "contentHash": "cc7c11eaff2ecd93",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-13",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-13.json",
+      "ref": "John 13:26",
+      "contentHash": "b7f8e652567cf5d5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-13",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-13.json",
+      "ref": "John 13:38",
+      "contentHash": "e9be4af340822502",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-14",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-14.json",
+      "ref": "John 14:2",
+      "contentHash": "c0e493bffe6823c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-14",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-14.json",
+      "ref": "John 14:8",
+      "contentHash": "4f937c0c52cdb943",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-14",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-14.json",
+      "ref": "John 14:26",
+      "contentHash": "7c440cdc12fade26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-15",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-15.json",
+      "ref": "John 15:1",
+      "contentHash": "e14a51bbca5a27d9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-15",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-15.json",
+      "ref": "John 15:13",
+      "contentHash": "61826c84ded6b5c2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-15",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-15.json",
+      "ref": "John 15:15",
+      "contentHash": "8f4d4662a2612578",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-16",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-16.json",
+      "ref": "John 16:7",
+      "contentHash": "442f636bab6766fd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-16",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-16.json",
+      "ref": "John 16:21",
+      "contentHash": "60416b3bad271d8e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-16",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-16.json",
+      "ref": "John 16:33",
+      "contentHash": "92757e4881f57cc6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-17",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-17.json",
+      "ref": "John 17:3",
+      "contentHash": "29be24362afbad61",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-17",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-17.json",
+      "ref": "John 17:12",
+      "contentHash": "5debed9e53890a55",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-17",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-17.json",
+      "ref": "John 17:20",
+      "contentHash": "a7817a26ce161129",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-18",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-18.json",
+      "ref": "John 18:1",
+      "contentHash": "057c530c1c68b9d0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-18",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-18.json",
+      "ref": "John 18:10",
+      "contentHash": "8750abaa49f54e9e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-18",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-18.json",
+      "ref": "John 18:40",
+      "contentHash": "60bda8a77e0f7f0b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-19",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-19.json",
+      "ref": "John 19:6",
+      "contentHash": "2dda37ae90687fc7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-19",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-19.json",
+      "ref": "John 19:24",
+      "contentHash": "b89311c27fe761c9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-19",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-19.json",
+      "ref": "John 19:34",
+      "contentHash": "a10affe792f816e7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-20",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-20.json",
+      "ref": "John 20:4",
+      "contentHash": "1450439031d8aea5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-20",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-20.json",
+      "ref": "John 20:12",
+      "contentHash": "217003d4bc2c27ae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-20",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-20.json",
+      "ref": "John 20:22",
+      "contentHash": "c1079c95f646b3b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-21",
+      "question": "q1",
+      "file": "content/books/john/chapters/john-chapter-21.json",
+      "ref": "John 21:3",
+      "contentHash": "5e2849be125c9858",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-21",
+      "question": "q2",
+      "file": "content/books/john/chapters/john-chapter-21.json",
+      "ref": "John 21:7",
+      "contentHash": "0536a13ab7fae042",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "john-chapter-21",
+      "question": "q3",
+      "file": "content/books/john/chapters/john-chapter-21.json",
+      "ref": "John 21:25",
+      "contentHash": "1a51d5050e0cee1f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "blind-but-now-i-see-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/blind-but-now-i-see-quiz.json",
+      "ref": "John 9:2",
+      "contentHash": "97c4d4cf4a657179",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "blind-but-now-i-see-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/blind-but-now-i-see-quiz.json",
+      "ref": "John 9:7",
+      "contentHash": "f2dd73e52e9e77d4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "blind-but-now-i-see-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/blind-but-now-i-see-quiz.json",
+      "ref": "John 9:25",
+      "contentHash": "d3561cabaf1e22b1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "blind-but-now-i-see-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/blind-but-now-i-see-quiz.json",
+      "ref": "John 9:7",
+      "contentHash": "9cba7c2681ef5494",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Tests the idea's background page 4 (Siloam found in 2004); 9:7 says nothing about it.",
+        "suggestedFix": "Background-fact question: exempt it from the scripture check (source: idea page 4), or replace with a question answerable from John 9."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "born-from-above-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/born-from-above-quiz.json",
+      "ref": "John 3:2",
+      "contentHash": "a216fea34f135f84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "born-from-above-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/born-from-above-quiz.json",
+      "ref": "John 3:8",
+      "contentHash": "702c27b6aa6c1947",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "born-from-above-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/born-from-above-quiz.json",
+      "ref": "John 3:14",
+      "contentHash": "81c5578f3c2fdba3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "born-from-above-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/born-from-above-quiz.json",
+      "ref": "John 3:3",
+      "contentHash": "1f83307a46c7ca0f",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Tests the Greek meaning 'from above' (idea page 4); 3:3 in English says only 'born again'.",
+        "suggestedFix": "Background-fact question: exempt it from the scripture check (source: idea page 4), or replace with a question answerable from John 3."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "bread-of-life-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/bread-of-life-quiz.json",
+      "ref": "John 6:9",
+      "contentHash": "de27b388fc76653e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "bread-of-life-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/bread-of-life-quiz.json",
+      "ref": "John 6:13",
+      "contentHash": "f0a4d14e6b9e4d93",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "bread-of-life-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/bread-of-life-quiz.json",
+      "ref": "John 6:31",
+      "contentHash": "bf515ac1fcb9ff91",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "bread-of-life-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/bread-of-life-quiz.json",
+      "ref": "John 6:68",
+      "contentHash": "dee2cdacebcd0ea0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "come-and-see-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/come-and-see-quiz.json",
+      "ref": "John 1:29",
+      "contentHash": "b977822f590df18c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "come-and-see-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/come-and-see-quiz.json",
+      "ref": "John 1:39",
+      "contentHash": "baed22e670da26ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "come-and-see-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/come-and-see-quiz.json",
+      "ref": "John 1:42",
+      "contentHash": "1b9e5b77952cbf76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "come-and-see-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/come-and-see-quiz.json",
+      "ref": "John 1:46",
+      "contentHash": "3fc36f1ced28e054",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "feed-my-sheep-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/feed-my-sheep-quiz.json",
+      "ref": "John 21:6",
+      "contentHash": "7896e0d805fb8fb8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "feed-my-sheep-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/feed-my-sheep-quiz.json",
+      "ref": "John 21:11",
+      "contentHash": "e9bd556f0d4f99b8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "feed-my-sheep-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/feed-my-sheep-quiz.json",
+      "ref": "John 21:17",
+      "contentHash": "1a4187d8f3512a93",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "feed-my-sheep-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/feed-my-sheep-quiz.json",
+      "ref": "John 21:18-19",
+      "contentHash": "a6bf8b64479a227b",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "21:18-19 hints at Peter's death but says nothing of Rome, Nero or crucifixion; that is tradition (idea page 5).",
+        "suggestedFix": "Background-fact question: exempt it from the scripture check (source: idea page 5), or ask 'What did Jesus say Peter would do when old?' (stretch out his hands, 21:18)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "he-washed-their-feet-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/he-washed-their-feet-quiz.json",
+      "ref": "John 13:4",
+      "contentHash": "0edec23015d918e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "he-washed-their-feet-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/he-washed-their-feet-quiz.json",
+      "ref": "John 13:9",
+      "contentHash": "9f64cd67ff4d57b0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "he-washed-their-feet-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/he-washed-their-feet-quiz.json",
+      "ref": "John 13:34",
+      "contentHash": "fdb65181b1257406",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "he-washed-their-feet-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/he-washed-their-feet-quiz.json",
+      "ref": "John 13:34",
+      "contentHash": "3dd482a0ed818513",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "13:34 gives the new commandment but nothing about the name Maundy Thursday or Latin mandatum (idea page 4).",
+        "suggestedFix": "Background-fact question: exempt it from the scripture check (source: idea page 4), or replace with a question answerable from John 13."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "i-have-seen-the-lord-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/i-have-seen-the-lord-quiz.json",
+      "ref": "John 20:1",
+      "contentHash": "8dcb6c8054f0be2d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "i-have-seen-the-lord-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/i-have-seen-the-lord-quiz.json",
+      "ref": "John 20:15",
+      "contentHash": "b4a73d63cda118d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "i-have-seen-the-lord-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/i-have-seen-the-lord-quiz.json",
+      "ref": "John 20:16",
+      "contentHash": "6b0573831cda041e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "i-have-seen-the-lord-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/i-have-seen-the-lord-quiz.json",
+      "ref": "John 20:18",
+      "contentHash": "782a97ced96cdda8",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "20:18 shows Mary announcing to the disciples but not the medieval title 'apostle to the apostles' (idea page 4).",
+        "suggestedFix": "Background-fact question: exempt it from the scripture check (source: idea page 4), or ask 'What did Mary announce to the disciples?' (20:18)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "it-is-finished-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/it-is-finished-quiz.json",
+      "ref": "John 19:20",
+      "contentHash": "7b8e10bdc33f4439",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "it-is-finished-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/it-is-finished-quiz.json",
+      "ref": "John 19:26",
+      "contentHash": "14ef1a6e6c40607f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "it-is-finished-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/it-is-finished-quiz.json",
+      "ref": "John 19:30",
+      "contentHash": "207c78a520e2b713",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "it-is-finished-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/it-is-finished-quiz.json",
+      "ref": "John 19:39",
+      "contentHash": "3f78babb912797f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "lazarus-come-out-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/lazarus-come-out-quiz.json",
+      "ref": "John 11:17",
+      "contentHash": "24d9bec707400cdb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "lazarus-come-out-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/lazarus-come-out-quiz.json",
+      "ref": "John 11:25",
+      "contentHash": "3603e63bf2cbb974",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "lazarus-come-out-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/lazarus-come-out-quiz.json",
+      "ref": "John 11:44",
+      "contentHash": "86d0283b53e54dec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "lazarus-come-out-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/lazarus-come-out-quiz.json",
+      "ref": "John 11:53",
+      "contentHash": "339a9125abc03f62",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "living-water-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/living-water-quiz.json",
+      "ref": "John 4:6",
+      "contentHash": "3d68d734c4d6a2f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "living-water-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/living-water-quiz.json",
+      "ref": "John 4:14",
+      "contentHash": "655db5472e116559",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "living-water-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/living-water-quiz.json",
+      "ref": "John 4:28",
+      "contentHash": "9ce4e5aac0e5c498",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation quotes 'Come, see a man...', which is 4:29, outside the ref.",
+        "suggestedFix": "ref: \"John 4:28-29\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "living-water-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/living-water-quiz.json",
+      "ref": "John 4:39",
+      "contentHash": "23ed38ebe8556a00",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "4:39 never names the woman; 'Saint Photini' is Orthodox tradition (idea page 6).",
+        "suggestedFix": "Background-fact question: exempt it from the scripture check (source: idea page 6), or ask why many Samaritans believed (4:39)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 6
+      }
+    },
+    {
+      "quiz": "my-lord-and-my-god-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/my-lord-and-my-god-quiz.json",
+      "ref": "John 20:19",
+      "contentHash": "a753279edbb94e44",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "my-lord-and-my-god-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/my-lord-and-my-god-quiz.json",
+      "ref": "John 20:25",
+      "contentHash": "b446fa9833d214bf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "my-lord-and-my-god-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/my-lord-and-my-god-quiz.json",
+      "ref": "John 20:28",
+      "contentHash": "756fe9ae20d48306",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "my-lord-and-my-god-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/my-lord-and-my-god-quiz.json",
+      "ref": "John 20:31",
+      "contentHash": "dff114d861906865",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-good-shepherd-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/the-good-shepherd-quiz.json",
+      "ref": "John 10:4",
+      "contentHash": "a9b8585fa903068a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-good-shepherd-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/the-good-shepherd-quiz.json",
+      "ref": "John 10:12",
+      "contentHash": "a2667bd7db998210",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-good-shepherd-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/the-good-shepherd-quiz.json",
+      "ref": "John 10:22",
+      "contentHash": "1152acd956513dde",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-good-shepherd-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/the-good-shepherd-quiz.json",
+      "ref": "John 10:11",
+      "contentHash": "749b0357bab9a29a",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "10:11 says nothing about catacomb art (idea page 5).",
+        "suggestedFix": "Background-fact question: exempt it from the scripture check (source: idea page 5), or replace with a question answerable from John 10."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "the-way-the-truth-and-the-life-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/the-way-the-truth-and-the-life-quiz.json",
+      "ref": "John 14:5",
+      "contentHash": "4f7efe5b229b52f9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-way-the-truth-and-the-life-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/the-way-the-truth-and-the-life-quiz.json",
+      "ref": "John 14:6",
+      "contentHash": "fc8139d035485edb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-way-the-truth-and-the-life-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/the-way-the-truth-and-the-life-quiz.json",
+      "ref": "John 14:16-17",
+      "contentHash": "9f44be0c189bce57",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-way-the-truth-and-the-life-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/the-way-the-truth-and-the-life-quiz.json",
+      "ref": "John 15:5",
+      "contentHash": "2a73f54e2232dbad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-word-became-flesh-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/the-word-became-flesh-quiz.json",
+      "ref": "John 1:1",
+      "contentHash": "0efd30224260da04",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 1 and the John 1:1 quote give the opening words.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-word-became-flesh-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/the-word-became-flesh-quiz.json",
+      "ref": "John 1:5",
+      "contentHash": "218ba5a801e672cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 2 and the John 1:5 quote say the darkness has not overcome the light.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-word-became-flesh-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/the-word-became-flesh-quiz.json",
+      "ref": "John 1:14",
+      "contentHash": "e328bb47cd0ae53c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 3 and the John 1:14 quote say the Word became flesh.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-word-became-flesh-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/the-word-became-flesh-quiz.json",
+      "ref": "John 1:1-14",
+      "contentHash": "17d230b62087bb4c",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:1-14 shows the opening has no birth scenes and starts 'in the beginning' (1:1-3), but the prompt asks about the whole Gospel, which the passage cannot show.",
+        "suggestedFix": "prompt: 'Which birth details does John's opening tell?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 1 says John has no shepherds, angels or Magi and goes back before creation.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "water-into-wine-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/water-into-wine-quiz.json",
+      "ref": "John 2:5",
+      "contentHash": "ecd4f104ce10fe25",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "water-into-wine-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/water-into-wine-quiz.json",
+      "ref": "John 2:6",
+      "contentHash": "fa95ebad24be1eef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "water-into-wine-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/water-into-wine-quiz.json",
+      "ref": "John 2:10",
+      "contentHash": "84aee38ee14f9f14",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:10 names neither the speaker nor the 'you'; the master of the banquet calling the bridegroom is 2:9.",
+        "suggestedFix": "ref: \"John 2:9-10\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "water-into-wine-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/water-into-wine-quiz.json",
+      "ref": "John 2:11",
+      "contentHash": "a2551a21592c08cd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "what-is-truth-quiz",
+      "question": "q1",
+      "file": "content/books/john/quizzes/what-is-truth-quiz.json",
+      "ref": "John 18:6",
+      "contentHash": "84498f00598dd381",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "what-is-truth-quiz",
+      "question": "q2",
+      "file": "content/books/john/quizzes/what-is-truth-quiz.json",
+      "ref": "John 18:27",
+      "contentHash": "ea5617042a62e480",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "what-is-truth-quiz",
+      "question": "q3",
+      "file": "content/books/john/quizzes/what-is-truth-quiz.json",
+      "ref": "John 18:36",
+      "contentHash": "2bd067d7371fcee6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "what-is-truth-quiz",
+      "question": "q4",
+      "file": "content/books/john/quizzes/what-is-truth-quiz.json",
+      "ref": "John 18:31-38",
+      "contentHash": "d1abca9072009862",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "18:31-38 is the Pilate scene but says nothing about the P52 fragment (idea page 6).",
+        "suggestedFix": "Background-fact question: exempt it from the scripture check (source: idea page 6), or replace with a question answerable from John 18:31-38."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 6
+      }
+    }
+  ]
+}
