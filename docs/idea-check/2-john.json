@@ -1,0 +1,234 @@
+{
+  "book": "2-john",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 3,
+    "scriptureFix": 0,
+    "scriptureSmall": 1,
+    "outside": 10,
+    "unsourced": 4,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 1,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "the-chosen-lady-and-her-children",
+      "title": "The chosen lady and her children",
+      "fingerprint": "02eb5e2a3abe",
+      "summary": "Accurate to 2 John 1-4 and 13; lady-or-church debate fairly laid out and sourced; Mary suggestion and Greek note on 1 Pet 5:13 unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "2 John is short enough to fit a single papyrus sheet.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background on ancient letter length with no claim or source.",
+          "suggestedSource": {
+            "title": "The Epistles of John (Anchor Bible 30)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Greek eklekte kyria; readers split between a church and a real woman; Athanasius read Kyria and Clement Electa as her name.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "In Greek, 1 Pet 5:13 says 'she who is in Babylon'; the BSB supplies 'church'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek wording point with no claim or source; accurate.",
+          "suggestedSource": {
+            "title": "1 Peter (Anchor Bible 37B)",
+            "author": "John H. Elliott",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some have suggested the lady was Mary the mother of Jesus; few hold this.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Fringe proposal correctly flagged as minor, but no claim or source names who held it.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a major commentary's survey of identifications of the Elect Lady"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "barnes-notes-2-john",
+        "clement-of-alexandria-fragments",
+        "wikipedia-second-epistle-of-john"
+      ]
+    },
+    {
+      "id": "walk-in-love",
+      "title": "Walk in love",
+      "fingerprint": "16bdc51ab87f",
+      "summary": "Accurate to 2 John 5-6 and the parallels in 1 John and John; 'a single household' quietly assumes the debated real-woman reading.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "to a single household",
+          "issue": "Whether the 'chosen lady' is a household or a church is debated (see the chosen-lady idea and 2 John 13); this phrase settles it silently.",
+          "suggestedFix": "The short letter seems to carry the heart of the long one to a single church or household."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Halakha, the name for Jewish law, comes from the Hebrew root 'to walk'.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Jerome credits the aged John with the saying 'Little children, love one another.'",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly labelled tradition, but sourced to a popular blog quoting the Breviary.",
+          "suggestedSource": {
+            "title": "St. Jerome: Commentary on Galatians (Fathers of the Church 121)",
+            "author": "Andrew Cain (trans.)",
+            "publisher": "Catholic University of America Press",
+            "year": 2010
+          },
+          "suggestedSourceExistingId": "wikipedia-jerome"
+        }
+      ],
+      "sourcesCited": ["jerome-galatians-love-one-another", "wikipedia-halakha"]
+    },
+    {
+      "id": "do-not-welcome-the-deceiver",
+      "title": "Do not welcome the deceiver",
+      "fingerprint": "22bf76d8b583",
+      "summary": "Accurate to 2 John 7-13; Irenaeus, Ignatius, Barnes and Didache well sourced; the 'advanced teachers' reading is attributed but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Many think the false teachers saw themselves as advanced, 'running ahead' of the first message.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading with no claim or source.",
+          "suggestedSource": {
+            "title": "The Epistles of John (Anchor Bible 30)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Travelling teachers lived on believers' hospitality, and hosting one gave him a church to address.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Irenaeus (c. 180) and Ignatius urged no contact; Barnes read it as no hosting or endorsing, but still kindness.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Didache: receive a visiting teacher as the Lord, reject other doctrine; an apostle staying three days or asking money is false.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "barnes-notes-2-john",
+        "didache-riddle",
+        "ignatius-to-the-smyrnaeans",
+        "irenaeus-against-heresies-1-16",
+        "wikipedia-didache"
+      ]
+    }
+  ]
+}

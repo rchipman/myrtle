@@ -1,0 +1,1117 @@
+{
+  "book": "1-corinthians",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 15,
+    "scriptureFix": 0,
+    "scriptureSmall": 7,
+    "outside": 52,
+    "unsourced": 21,
+    "inaccurate": 1,
+    "labelIssues": 2,
+    "weakSources": 3,
+    "cleanIdeas": 2
+  },
+  "ideas": [
+    {
+      "id": "i-follow-paul",
+      "title": "“I follow Paul”: a church in pieces",
+      "fingerprint": "0760ba8c6214",
+      "summary": "Accurate to the text; two background facts (Corinth's location, arrival c. AD 50) are unsourced but mainstream.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Corinth was a busy Roman city on the isthmus joining southern Greece (Peloponnese) to the mainland.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced geography and history.",
+          "suggestedSource": {
+            "title": "Corinth",
+            "author": "Jerome Murphy-O'Connor",
+            "publisher": "Anchor Yale Bible Dictionary, Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Paul arrived in Corinth in about the year 50.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced date. It rests on the Gallio inscription (Acts 18:12) and is mainstream.",
+          "suggestedSource": {
+            "existing": "wikipedia-first-corinthians"
+          },
+          "suggestedSourceExistingId": "wikipedia-first-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "1 Clement, sent from Rome to Corinth about AD 96 after elders were ousted, recalls the Paul/Cephas/Apollos factions.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "clement-1-clement-47",
+        "wikipedia-first-epistle-of-clement"
+      ]
+    },
+    {
+      "id": "the-message-of-the-cross",
+      "title": "The message of the cross",
+      "fingerprint": "30aa1146d9ae",
+      "summary": "Accurate. One small quotation of 2:9 departs from the BSB wording. Background on rhetoric and funerals is unsourced but mainstream.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "\"What no eye has seen,\"",
+          "issue": "Quoted as if from the text, but this is NIV wording. BSB 1Cor 2:9 reads 'No eye has seen'.",
+          "suggestedFix": "Verse 2:9, 'No eye has seen, no ear has heard,' is often read..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Corinth admired clever speakers, and Greek cities paid teachers (sophists) who argued brilliantly.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced cultural background.",
+          "suggestedSource": {
+            "title": "Philo and Paul among the Sophists",
+            "author": "Bruce W. Winter",
+            "publisher": "Cambridge University Press",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-philo"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "A crucified god seemed absurd to Romans. The Alexamenos graffito (found 1857, Palatine Museum, c. late 2nd-early 3rd century) mocks a Christian.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "1 Corinthians 2:9 is often read at funerals as a picture of heaven.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced reception-history remark. It is minor and plausible.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a liturgical or reception-history reference"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-alexamenos-graffito"]
+    },
+    {
+      "id": "a-little-leaven",
+      "title": "A little leaven: a church that shrugs at wrong",
+      "fingerprint": "9f76fe6cd2b0",
+      "summary": "Mostly accurate. 'Proud of how tolerant it is' reads one interpretation into 5:2. Two outside remarks are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "the church is proud of how tolerant it is",
+          "issue": "1Cor 5:2 and 5:6 say only that they are proud or boasting. Whether they were proud because of the case (as tolerance) or proud in spite of it is an interpretation.",
+          "suggestedFix": "Worse, the church is proud instead of grieved (5:2)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Before Passover, Jewish families swept every crumb of old yeast out of their homes.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The removal of leaven is in Exod 12:15, but the crumb-by-crumb search (bedikat chametz) is later Jewish practice and is unsourced.",
+          "suggestedSource": {
+            "title": "Mishnah Pesachim 1",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-mishnah"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Paul's earlier letter mentioned in 5:9 has not survived.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced. Some partition theorists think fragments survive (cf. stand-firm claims[3]).",
+          "suggestedSource": {
+            "existing": "wikipedia-first-corinthians"
+          },
+          "suggestedSourceExistingId": "wikipedia-first-corinthians"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "you-were-washed",
+      "title": "“You were washed”: the body matters",
+      "fingerprint": "5e61c1c8012d",
+      "summary": "Debates are fairly labelled and sourced. deeper[1]'s summary of 'Paul's own point' drops the warning in 6:9-10. Slogan and slave-market readings are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "Paul's own point in the passage is that God washes and welcomes people from every kind of past",
+          "issue": "This reduces the passage to one side. 6:9-10 warns that such people will not inherit the kingdom, and 6:11 says some were washed. Paul's point holds both together.",
+          "suggestedFix": "Paul's own point holds a warning (6:9-10) together with the news that God washed people with every kind of past (6:11)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "'Everything is permissible' and 'food for the stomach' were Corinthian slogans that Paul quotes and answers.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "This is a scholarly reading (most modern translations put these lines in quotation marks) and it is unsourced.",
+          "suggestedSource": {
+            "title": "The First Epistle to the Corinthians (NIGTC)",
+            "author": "Anthony C. Thiselton",
+            "publisher": "Eerdmans",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-first-corinthians"
+        },
+        {
+          "where": "body[2]",
+          "statement": "'Bought at a price' uses language from the slave market.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced background reading. It is common, and Paul's slave language in 7:22-23 supports it.",
+          "suggestedSource": {
+            "title": "The First Epistle to the Corinthians (NICNT)",
+            "author": "Gordon D. Fee",
+            "publisher": "Eerdmans",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": "wikipedia-first-corinthians"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "arsenokoitai is first attested in 1 Cor 6:9. KJV and modern Bibles (BSB) translate it differently.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Scholars disagree on what malakoi and arsenokoitai meant: same-sex acts in general (Gagnon, Wright) or narrower exploitative practices (Boswell, Scroggs, Martin).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested lexical point rests only on Wikipedia. Cite the scholars' own works.",
+          "suggestedSource": {
+            "title": "The Bible and Homosexual Practice: Texts and Hermeneutics",
+            "author": "Robert A. J. Gagnon",
+            "publisher": "Abingdon Press",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Catholic, Orthodox and many Protestant churches limit sex to man-woman marriage. The Episcopal Church and ELCA bless same-sex unions.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-arsenokoites",
+        "wikipedia-homosexuality-and-christianity"
+      ]
+    },
+    {
+      "id": "married-or-single",
+      "title": "Married or single",
+      "fingerprint": "297e797b38a5",
+      "summary": "Accurate overall. Calling marriage itself a 'gift' in 7:7 is an interpretation. The 7:1 slogan reading and the Reformers' marriages are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "he calls both marriage and singleness gifts from God",
+          "issue": "1Cor 7:7 says 'each man has his own gift from God; one has this gift, another has that.' It does not name marriage as a gift, and readers differ on whether 'that' gift is marriage. The card repeats this.",
+          "suggestedFix": "But he says each person has their own gift from God (7:7), and that getting married is no sin."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "7:1b ('It is good to abstain') voices a Corinthian view that married couples should stop sleeping together.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "This majority scholarly reading (7:1b as a Corinthian slogan) is unsourced. BSB prints it as Paul's own words.",
+          "suggestedSource": {
+            "title": "The First Epistle to the Corinthians (NICNT)",
+            "author": "Gordon D. Fee",
+            "publisher": "Eerdmans",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": "wikipedia-first-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Catholic canon law's Pauline privilege, based on 7:12-15, dissolves a marriage of two unbaptized people so the convert may remarry.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some Protestant churches read 7:15 similarly, allowing divorce for desertion.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "title": "Westminster Confession of Faith, chapter 24.6",
+            "author": "Westminster Assembly",
+            "publisher": "",
+            "year": 1646
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Latin Catholic priestly celibacy is a discipline, not doctrine. Orthodox ordain married priests but choose bishops from the unmarried. Protestants let ministers marry.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Reformers Luther, Zwingli and Calvin married.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though accurate.",
+          "suggestedSource": {
+            "existing": "wikipedia-clerical-celibacy"
+          },
+          "suggestedSourceExistingId": "wikipedia-clerical-celibacy"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-clerical-celibacy",
+        "wikipedia-pauline-privilege"
+      ]
+    },
+    {
+      "id": "love-builds-up",
+      "title": "Knowledge puffs up, love builds up",
+      "fingerprint": "b0dfb42479a8",
+      "summary": "Mostly accurate. 'A friend's house is fine' drops the exception in 10:28. 'Much of the meat' was sacrificial is overstated and unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "or served at a friend's house, is fine",
+          "issue": "1Cor 10:27-29 speaks of an unbeliever's invitation and adds an exception: if someone says the food was offered to idols, do not eat it, for that person's conscience.",
+          "suggestedFix": "But meat bought in the market, or served at an unbeliever's table, is fine, unless someone points out it was offered to an idol (10:25-29)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Much of the meat sold in Corinth had first been offered to a god in a temple.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "How much market meat came from sacrifices is debated (e.g. Gooch, Meggitt argue less than often assumed). Soften to 'Some of the meat...' and source it.",
+          "suggestedSource": {
+            "title": "Dangerous Food: 1 Corinthians 8-10 in Its Context",
+            "author": "Peter D. Gooch",
+            "publisher": "Wilfrid Laurier University Press",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "A macellum was a Roman market building, and Paul uses its Greek form (makellon) in 10:25.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "1 Cor 8:6 is one of the earliest Christian statements of faith, echoing the Shema (Deut 6:4).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "This scholarly reading (Wright, Bauckham) is unsourced.",
+          "suggestedSource": {
+            "title": "Jesus and the God of Israel",
+            "author": "Richard Bauckham",
+            "publisher": "Eerdmans",
+            "year": 2008
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-macellum"]
+    },
+    {
+      "id": "run-to-win",
+      "title": "Run to win the prize",
+      "fingerprint": "e4c9941358d3",
+      "summary": "Accurate to the text. The Isthmian Games facts are sourced and correct.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The Isthmian Games near Corinth were held every two years. Winners got a wreath of wild celery or pine.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-isthmian-games"]
+    },
+    {
+      "id": "because-of-the-angels",
+      "title": "Head coverings in worship",
+      "fingerprint": "16924f0d5145",
+      "summary": "Accurate and well balanced. Debates are labelled, and the Tertullian and canon-law facts are sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "In the ancient world, clothing and hair sent strong signals about honor and shame.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced cultural background.",
+          "suggestedSource": {
+            "existing": "wikipedia-christian-headcovering"
+          },
+          "suggestedSourceExistingId": "wikipedia-christian-headcovering"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Readers differ on what 'because of the angels' means: angels at worship, the fallen angels of Gen 6, or human messengers.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Women covered their heads for most of church history. Tertullian (c. 200) urged even virgins to veil.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Catholic law required head coverings until the 1983 Code dropped it.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many Orthodox, Anabaptist and conservative Protestant women still cover. Most churches see a principle in a cultural form.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "tertullian-veiling-of-virgins",
+        "wikipedia-christian-headcovering",
+        "wikipedia-paul-the-apostle-and-women"
+      ]
+    },
+    {
+      "id": "the-lords-supper",
+      "title": "The Lord's Supper",
+      "fingerprint": "29271bfffb52",
+      "summary": "Accurate. Church positions are well sourced. The house-church and class reconstruction is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The church met in homes, and the meal mirrored the city's class divisions between rich and poor members.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "This social-historical reconstruction (Theissen, Murphy-O'Connor) is unsourced. The text itself says only 'those who have nothing' (11:22).",
+          "suggestedSource": {
+            "title": "The Social Setting of Pauline Christianity",
+            "author": "Gerd Theissen",
+            "publisher": "Fortress Press",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "1 Corinthians dates to the mid-50s, before the Gospels, so 11:23-26 is the oldest written Last Supper account.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Churches differ on Christ's presence: Catholic transubstantiation, Orthodox mystery, Lutheran 'in, with and under', Calvin's spiritual presence, Zwinglian memorial.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "ccc-eucharist",
+        "oca-holy-eucharist",
+        "thirty-nine-articles",
+        "wikipedia-eucharistic-theology",
+        "wikipedia-first-corinthians"
+      ]
+    },
+    {
+      "id": "one-body-many-parts",
+      "title": "One body, many parts",
+      "fingerprint": "373c95e24608",
+      "summary": "Accurate to the text. The Livy fable and its political use are unsourced, and this idea cites no sources at all.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Livy tells a fable in which the limbs refuse to feed the stomach and the body weakens.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though accurate (Livy 2.32, Menenius Agrippa).",
+          "suggestedSource": {
+            "title": "History of Rome, Books I-II (Loeb Classical Library)",
+            "author": "Livy, tr. B. O. Foster",
+            "publisher": "Harvard University Press",
+            "year": 1919
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Body metaphors were often used to tell common people to accept their place. Paul reverses this.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "This scholarly point is unsourced.",
+          "suggestedSource": {
+            "title": "The Corinthian Body",
+            "author": "Dale B. Martin",
+            "publisher": "Yale University Press",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "love-is-patient",
+      "title": "Love is patient, love is kind",
+      "fingerprint": "40760254f9c1",
+      "summary": "Accurate, apart from a KJV-style quote of 12:31. The 'perfect' debate misattributes the continuationist inference to Calvin. The mirror remark is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "\"a more excellent way.\"",
+          "issue": "Quoted as text, but BSB 1Cor 12:31 reads 'the most excellent way' ('a more excellent way' is the KJV).",
+          "suggestedFix": "Paul stops to show 'the most excellent way.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Ancient mirrors were polished metal that gave a blurry image.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced. Some commentators stress that Corinthian bronze mirrors were good and that the point is indirectness ('in a riddle').",
+          "suggestedSource": {
+            "title": "The First Epistle to the Corinthians (NIGTC)",
+            "author": "Anthony C. Thiselton",
+            "publisher": "Eerdmans",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-first-corinthians"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "KJV renders agape 'charity' after Latin caritas. 'Through a glass, darkly' comes from the Geneva Bible (1560). The chapter is common at weddings.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Calvin and D. A. Carson read 'the perfect' as Christ's return, so gifts like prophecy continue until then.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Calvin (and cessationists like Gaffin) read 'the perfect' as the end yet held that miraculous gifts ceased. claims[2].position[0] wrongly ties his name to the continuationist inference. Separate the reading from the conclusion.",
+          "suggestedSource": {
+            "title": "Showing the Spirit: A Theological Exposition of 1 Corinthians 12-14",
+            "author": "D. A. Carson",
+            "publisher": "Baker Books",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some cessationists (Robert Thomas) read 'the perfect' as the completed canon. Others read it as the church's maturity.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-1-corinthians-13",
+        "wikipedia-cessationism-versus-continuationism"
+      ]
+    },
+    {
+      "id": "tongues-and-prophecy",
+      "title": "Tongues, prophecy and order in worship",
+      "fingerprint": "63112700dcd1",
+      "summary": "Accurate and well balanced. The debates over gifts, 14:34-35 and women's ordination are labelled and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Cessationists (Warfield, MacArthur), continuationists (Grudem), Pentecostals (Azusa Street 1906) and the Catholic charismatic renewal differ on tongues and prophecy today.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "In some Western Greek and Latin manuscripts, 14:34-35 comes after verse 40.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Fee and Payne see 14:34-35 as a later addition. Others read it narrowly or as a lasting limit (with 1 Tim 2:12).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested text-critical point rests only on Wikipedia. Cite Fee or Payne directly.",
+          "suggestedSource": {
+            "title": "The First Epistle to the Corinthians (NICNT)",
+            "author": "Gordon D. Fee",
+            "publisher": "Eerdmans",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": "wikipedia-first-corinthians"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Catholic, Orthodox, LCMS and Southern Baptists ordain only men. UMC and ELCA ordain women.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-1-corinthians-14",
+        "wikipedia-azusa-street-revival",
+        "wikipedia-cessationism-versus-continuationism",
+        "wikipedia-ordination-of-women",
+        "wikipedia-paul-the-apostle-and-women",
+        "wikipedia-pentecostalism",
+        "wikipedia-speaking-in-tongues"
+      ]
+    },
+    {
+      "id": "raised-on-the-third-day",
+      "title": "Raised on the third day",
+      "fingerprint": "36203eb3ac1f",
+      "summary": "Accurate to the text. Creed, baptism-for-the-dead and Carthage claims are sourced. The LDS date is slightly imprecise.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "15:3-5 is an early creed, probably received within a few years of Jesus' death.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The meaning of 'baptized for the dead' is unclear (40+ readings). Many think it was proxy baptism that Paul neither approves nor condemns.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Council of Carthage (397) forbade baptizing the dead.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Since 1840, Latter-day Saints have performed baptisms for the dead in their temples.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Slightly imprecise: proxy baptism began in 1840 (at first in rivers) and was confined to temples from 1841. Consider 'introduced in 1840, now performed in temples'.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "carson-baptism-for-the-dead",
+        "wikipedia-1-corinthians-15",
+        "wikipedia-baptism-for-the-dead"
+      ]
+    },
+    {
+      "id": "death-swallowed-up",
+      "title": "Death swallowed up in victory",
+      "fingerprint": "d10047bbb044",
+      "summary": "Accurate. The spiritual-body debate is labelled and sourced. The Catholic teaching and funeral-use remarks are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Scholars debate the 'spiritual body': a Spirit-animated real body (Thiselton, Fee, Wright) or a body of heavenly pneuma (Engberg-Pedersen, Martin).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Catholic Church teaches that the same body will rise, glorified.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced church teaching.",
+          "suggestedSource": {
+            "title": "Catechism of the Catholic Church, paragraphs 997-1001",
+            "author": "Catholic Church",
+            "publisher": "Libreria Editrice Vaticana",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Handel's Messiah (1741) Part III sets these verses ('The trumpet shall sound', 'O death, where is thy sting?').",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Readings from 1 Corinthians 15 are common at Christian funerals.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced reception remark. It is minor and accurate (e.g. the Book of Common Prayer burial office).",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a liturgical reference such as the Book of Common Prayer burial service"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "engberg-pedersen-material-spirit",
+        "wikipedia-messiah-part-iii",
+        "wikipedia-spiritual-body"
+      ]
+    },
+    {
+      "id": "stand-firm",
+      "title": "Stand firm, and do everything in love",
+      "fingerprint": "e44d2130c4a3",
+      "summary": "Accurate. A quotation of 2 Cor 2:4 departs from the BSB. 'Beginning with Weiss' may overstate. The holy kiss and Justin Martyr claim is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "written \"with many tears.\"",
+          "issue": "Quoted as text, but BSB 2Cor 2:4 reads 'through many tears'.",
+          "suggestedFix": "a painful letter written 'through many tears.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "'Maranatha' is an Aramaic prayer meaning 'Come, O Lord!'",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Paul may have written four letters to Corinth. Partition of 1 Corinthians (from Weiss 1910) versus unity (Barrett, Collins) is debated.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "'Beginning with Johannes Weiss' may overstate (earlier partition proposals may exist). 'Notably Johannes Weiss (1910)' is safer, and most commentators defend unity.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'Maranatha' appears in the Didache's prayer after the Lord's Supper.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The holy kiss became the kiss of peace, described by Justin Martyr. Many churches now share a sign of peace.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though accurate (Justin, First Apology 65).",
+          "suggestedSource": {
+            "title": "First Apology, chapter 65 (Ante-Nicene Fathers vol. 1)",
+            "author": "Justin Martyr",
+            "publisher": "New Advent",
+            "year": 1885
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "didache-riddle",
+        "wikipedia-first-corinthians",
+        "wikipedia-maranatha",
+        "wikipedia-second-epistle-to-the-corinthians"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1144 @@
+{
+  "book": "matthew",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 0,
+    "scriptureSmall": 2,
+    "outside": 61,
+    "unsourced": 17,
+    "inaccurate": 1,
+    "labelIssues": 1,
+    "weakSources": 5,
+    "cleanIdeas": 2
+  },
+  "ideas": [
+    {
+      "id": "blood-of-the-covenant",
+      "title": "The blood of the covenant",
+      "fingerprint": "954561becd04",
+      "summary": "Accurate; one small timing slip in body[0]; outside claims well covered except the Lord's Supper line.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "That evening Jesus reclined",
+          "issue": "Follows Judas's deal 'two days before Passover' (26:2-16), so 'That evening' implies the same day; the meal is on the first day of Unleavened Bread (26:17-20).",
+          "suggestedFix": "On the evening of the Passover, Jesus reclined at the table with the Twelve..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Synoptics present the meal as Passover; John seems to place it before Passover; long debated.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christians remember the meal in the Lord's Supper, Communion or Eucharist.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; no claim covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-last-supper"
+          },
+          "suggestedSourceExistingId": "wikipedia-last-supper"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Leonardo da Vinci painted the Last Supper mural about 1495-1498.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Gethsemane means 'oil press'; its exact location is unknown.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Church of All Nations beside an olive grove; some trees dated to about 1090s-1190s.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-gethsemane", "wikipedia-last-supper"]
+    },
+    {
+      "id": "josephs-dream",
+      "title": "Joseph's dream",
+      "fingerprint": "7e671192e911",
+      "summary": "Accurate to Matthew 1; several word-meaning and custom statements are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "By naming the child Joseph legally made him his son and placed him in David's line.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Standard scholarly reading stated as fact, but unsourced.",
+          "suggestedSource": {
+            "title": "The Birth of the Messiah",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Betrothal was legally binding and ending it required a divorce.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; no claim covers Jewish betrothal custom.",
+          "suggestedSource": {
+            "title": "The Birth of the Messiah",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jesus is the Greek form of Hebrew Yeshua/Joshua, meaning 'the LORD saves'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced word-meaning claim.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Naming women in a genealogy is unusual.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced observation about ancient genealogies.",
+          "suggestedSource": {
+            "title": "The Birth of the Messiah",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Matthew's and Luke's genealogies differ; how they fit is an old, debated question (legal vs natural line, or Mary's line).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly point sourced only to a general encyclopedia.",
+          "suggestedSource": {
+            "title": "The Birth of the Messiah",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah"
+        }
+      ],
+      "sourcesCited": ["wikipedia-genealogy-of-jesus"]
+    },
+    {
+      "id": "this-is-my-beloved-son",
+      "title": "This is my beloved Son",
+      "fingerprint": "4f7710471bfe",
+      "summary": "Accurate; Theophany date could note Julian-calendar churches; claim on Luke's order lacks refs.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[5]",
+          "text": "Luke gives the second and third temptations in the reverse order",
+          "issue": "Plain fact of the text but given no refs; readers cannot check it.",
+          "suggestedFix": "Add refs Luke 4:1-13 (and Matt 4:1-11)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers link Jesus' forty days to Israel's forty years in the wilderness.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Eastern Orthodox keep the baptism as Theophany on 6 January, a feast of the Trinity revealed.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Churches on the Julian calendar keep 6 January, which falls on 19 January in the civil calendar; consider saying so.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Al-Maghtas (Jordan) and Qasr el Yahud (West Bank) are both honored as the baptism site.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-baptism-of-jesus",
+        "wikipedia-temptation-of-christ"
+      ]
+    },
+    {
+      "id": "but-i-tell-you",
+      "title": "You have heard, but I tell you",
+      "fingerprint": "0c1e1d79328a",
+      "summary": "Accurate; Ratzinger and Gandhi lines unsourced; Talmud citation better sourced to the Talmud itself.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The name Sermon on the Mount comes from Augustine's Latin commentary.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Joseph Ratzinger (Benedict XVI) read Jesus here as a new Moses.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Named author's view with no claim or source.",
+          "suggestedSource": {
+            "title": "Jesus of Nazareth: From the Baptism in the Jordan to the Transfiguration",
+            "author": "Joseph Ratzinger (Pope Benedict XVI)",
+            "publisher": "Doubleday",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Ways of living the sermon: medieval counsels, Luther's two realms, Anabaptist literalism, Tolstoy's nonviolence.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Gandhi was deeply moved by the sermon.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Not in claim 5 or its positions.",
+          "suggestedSource": {
+            "existing": "wikipedia-sermon-on-the-mount"
+          },
+          "suggestedSourceExistingId": "wikipedia-sermon-on-the-mount"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Hillel taught a negative golden rule, recorded in Talmud Shabbat 31a.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A rabbinic citation is better sourced to the text itself than to the Sermon on the Mount article.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Shabbat 31a",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        }
+      ],
+      "sourcesCited": ["wikipedia-sermon-on-the-mount"]
+    },
+    {
+      "id": "truly-this-was-the-son-of-god",
+      "title": "Truly this was the Son of God",
+      "fingerprint": "660853ed9fce",
+      "summary": "Accurate; Wright/Williams line not covered by a claim; 'his own language' slightly loose for Matthew's 'Eli'.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Jesus spoke the Psalm 22 cry in his own language (Aramaic).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; Matthew's 'Eli' is closer to Hebrew while Mark's 'Eloi' is Aramaic, so 'in Hebrew and Aramaic words' would be more exact.",
+          "suggestedSource": {
+            "existing": "wikipedia-sayings-of-jesus-on-the-cross"
+          },
+          "suggestedSourceExistingId": "wikipedia-sayings-of-jesus-on-the-cross"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Readers differ: pure abandonment, or the first line recalls the whole psalm ending in trust.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Matt 27:25 was used for centuries to blame all Jews; Vatican II's Nostra Aetate rejected this.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "N. T. Wright and Rowan Williams called that use a distortion of the text.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (the cited Blood curse article quotes both) but claim 7 does not mention them.",
+          "suggestedSource": {
+            "existing": "wikipedia-blood-curse"
+          },
+          "suggestedSourceExistingId": "wikipedia-blood-curse"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Benedict XVI wrote in 2011 that Jesus' blood does not cry for vengeance like Abel's.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-blood-curse",
+        "wikipedia-sayings-of-jesus-on-the-cross"
+      ]
+    },
+    {
+      "id": "wise-men-and-a-star",
+      "title": "Wise men and a star",
+      "fingerprint": "6cdf076ca012",
+      "summary": "Accurate; the identity of the Magi is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Three Magi, kingship and the names Caspar, Melchior, Balthazar come from later tradition.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Magi were probably priestly star-watching scholars from Persia or Babylon.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; no claim covers who the Magi were.",
+          "suggestedSource": {
+            "existing": "wikipedia-biblical-magi"
+          },
+          "suggestedSourceExistingId": "wikipedia-biblical-magi"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The star is debated: miracle, comet, nova, or Jupiter-Saturn conjunction in 7 BC.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Many churches remember the Magi at Epiphany on 6 January.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-biblical-magi",
+        "wikipedia-epiphany",
+        "wikipedia-star-of-bethlehem"
+      ]
+    },
+    {
+      "id": "go-and-make-disciples",
+      "title": "Go and make disciples",
+      "fingerprint": "9e979435f306",
+      "summary": "Accurate; Nolland's view better sourced to his commentary.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "John Nolland and others see Immanuel and 'with you always' framing the book.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Named scholar's view sourced only to a general encyclopedia.",
+          "suggestedSource": {
+            "title": "The Gospel of Matthew (NIGTC)",
+            "author": "John Nolland",
+            "publisher": "Eerdmans",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel-of-matthew"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Name Great Commission may go back to Justinian von Welz; popularized by Hudson Taylor.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Only place in the Gospels with the threefold formula; Eusebius sometimes quoted 'in my name'.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-great-commission"]
+    },
+    {
+      "id": "our-father",
+      "title": "Our Father in heaven",
+      "fingerprint": "ec49e69331a5",
+      "summary": "Accurate; two lines (Protestant use of doxology, Catechism quote) lack claims.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Luke has a shorter form; Matthew's is the one most churches use.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Didache gives a version very close to Matthew's.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The closing doxology is missing from the earliest manuscripts; modern translations put it in a note.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Protestant churches usually say the doxology.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; no claim covers liturgical use.",
+          "suggestedSource": {
+            "existing": "wikipedia-lords-prayer"
+          },
+          "suggestedSourceExistingId": "wikipedia-lords-prayer"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Epiousios is almost unique and its meaning debated.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Catechism calls the prayer truly the summary of the whole gospel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; the Catechism (para 2761) is quoting Tertullian.",
+          "suggestedSource": {
+            "title": "Catechism of the Catholic Church, para 2761",
+            "author": "",
+            "publisher": "Libreria Editrice Vaticana",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": ["wikipedia-lords-prayer"]
+    },
+    {
+      "id": "out-of-egypt",
+      "title": "Egypt, then Nazareth",
+      "fingerprint": "a9acf71ad2eb",
+      "summary": "Accurate; 'no other ancient source' slightly overstated; Nazarene/netzer line unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "No other ancient source mentions the Bethlehem killing; some doubt it, others find it plausible given Herod's cruelty (Josephus).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Macrobius (about AD 400) alludes to it, so 'no source from the time, not even Josephus' is more exact.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Coptic Christians keep traditions of places the holy family stayed in Egypt.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "'Nazarene' may link to Hebrew netzer (Branch) of Isa 11:1 or to the despised servant.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced word-meaning and interpretive claim, though fairly attributed.",
+          "suggestedSource": {
+            "title": "The Gospel of Matthew (NICNT)",
+            "author": "R. T. France",
+            "publisher": "Eerdmans",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel-of-matthew"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-flight-into-egypt",
+        "wikipedia-massacre-of-the-innocents"
+      ]
+    },
+    {
+      "id": "a-tax-collector-called-matthew",
+      "title": "A tax collector called Matthew",
+      "fingerprint": "46b74d2bd0ab",
+      "summary": "Accurate; authorship tradition line has no claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Christian tradition holds Matthew wrote this Gospel; the book does not say so.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; no claim covers authorship.",
+          "suggestedSource": {
+            "existing": "wikipedia-gospel-of-matthew"
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel-of-matthew"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Tax collectors were disliked; some bought rights from Rome, in Galilee many collected tolls for Antipas.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Caravaggio painted The Calling of Saint Matthew about 1599-1600 for the Contarelli Chapel, San Luigi dei Francesi.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-calling-of-matthew"]
+    },
+    {
+      "id": "treasure-hidden-in-a-field",
+      "title": "Treasure hidden in a field",
+      "fingerprint": "0a78640b48cd",
+      "summary": "Accurate; outside claims all covered and labelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Some link Matthew's five discourses to the five books of Moses; others see another plan.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Most read the finder as the disciple; a minority read Christ as the buyer.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "A similar story is saying 109 of the Gospel of Thomas.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-gospel-of-matthew",
+        "wikipedia-parable-of-the-hidden-treasure"
+      ]
+    },
+    {
+      "id": "take-courage-it-is-i",
+      "title": "Take courage, it is I",
+      "fingerprint": "396696e6746f",
+      "summary": "Accurate; the Aivazovsky painting is not in the cited source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Schweitzer and others offered natural explanations; Christians traditionally read a miracle.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Ivan Aivazovsky painted the scene in 1888.",
+          "claim": 8,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "wrong",
+          "note": "The cited 'Jesus walking on water' article does not mention Aivazovsky (checked).",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a museum or catalogue page for Aivazovsky's 'Walking on Water' (1888)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-jesus-walking-on-water"]
+    },
+    {
+      "id": "upon-this-rock",
+      "title": "Upon this rock",
+      "fingerprint": "2a2f0712123b",
+      "summary": "Accurate and balanced; named patristic and Protestant views lack specific sources.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Petros/petra wordplay; in Aramaic both would be Kepha.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Catholic (Vatican I), Orthodox and Protestant readings of the rock differ.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Chrysostom and Augustine linked the rock to Peter's faith.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; no claim names them.",
+          "suggestedSource": {
+            "existing": "wikipedia-primacy-of-peter"
+          },
+          "suggestedSourceExistingId": "wikipedia-primacy-of-peter"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Blomberg, Carson and Cullmann read the rock as Peter; Cullmann denied succession.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Named scholars sourced only to a general encyclopedia.",
+          "suggestedSource": {
+            "title": "Peter: Disciple, Apostle, Martyr",
+            "author": "Oscar Cullmann",
+            "publisher": "SCM Press",
+            "year": 1953
+          },
+          "suggestedSourceExistingId": "wikipedia-apostle"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-pastor-aeternus",
+        "wikipedia-primacy-of-peter"
+      ]
+    },
+    {
+      "id": "listen-to-him",
+      "title": "Listen to him",
+      "fingerprint": "88388cb5950c",
+      "summary": "Accurate; Raphael line unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Moses and Elijah are read as the Law and the Prophets.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Mount Tabor since about the 3rd century (Origen); Mount Hermon also proposed.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Many churches keep the Transfiguration on 6 August.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Raphael painted the Transfiguration about 1520.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; no claim covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-transfiguration-of-jesus"
+          },
+          "suggestedSourceExistingId": "wikipedia-transfiguration-of-jesus"
+        }
+      ],
+      "sourcesCited": ["wikipedia-transfiguration-of-jesus"]
+    },
+    {
+      "id": "your-king-is-coming",
+      "title": "Your king is coming",
+      "fingerprint": "50200eacf534",
+      "summary": "Accurate; outside claims covered and labelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Ehrman says Matthew misread Zechariah's parallelism; others disagree.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Hosanna comes from Hebrew 'save us'; Psalm 118 is a Hallel psalm.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Christians remember the entry on Palm Sunday, start of Holy Week.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-hosanna",
+        "wikipedia-triumphal-entry-into-jerusalem"
+      ]
+    },
+    {
+      "id": "the-least-of-these",
+      "title": "The least of these",
+      "fingerprint": "f2e868e72805",
+      "summary": "Scripture accurate; the Cornelius a Lapide line misleads on who added burying the dead.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The passage ends the Olivet Discourse just before the passion.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The list became the works of mercy; later writers such as Cornelius a Lapide added burying the dead.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "Burying the dead (from Tobit) was counted as the seventh work long before Lapide (d. 1637), e.g. in Lactantius and medieval lists; Lapide only repeats it, so say 'Later tradition added burying the dead, from Tobit'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'The least' are the needy, or (Reginald Fuller and others) Jesus' followers on mission.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-the-sheep-and-the-goats"]
+    }
+  ]
+}

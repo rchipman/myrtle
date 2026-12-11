@@ -1,0 +1,623 @@
+{
+  "book": "1-thessalonians",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 8,
+    "scriptureFix": 0,
+    "scriptureSmall": 0,
+    "outside": 33,
+    "unsourced": 7,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 5,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "faith-love-and-hope",
+      "title": "Faith, love and hope",
+      "fingerprint": "06a367172c39",
+      "summary": "Accurate to 1 Thess 1 and Acts 17. The earliest-writing claim is sourced; the 'months old' and Greek civic-religion background is not.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "1 Thessalonians is probably the oldest surviving Christian writing.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[0]",
+          "statement": "The church was only months old, and 1 Corinthians came a few years later.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced dating, though mainstream.",
+          "suggestedSource": {
+            "existing": "wikipedia-first-thessalonians"
+          },
+          "suggestedSourceExistingId": "wikipedia-first-thessalonians"
+        },
+        {
+          "where": "body[1]",
+          "statement": "In a Greek city the gods were part of every festival, trade guild and family meal, so leaving them was costly.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced social background, though mainstream.",
+          "suggestedSource": {
+            "title": "The Letters to the Thessalonians (Anchor Yale Bible 32B)",
+            "author": "Abraham J. Malherbe",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The letter suggests a mostly Gentile church, which readers fit with Acts' synagogue start in different ways.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-first-thessalonians"]
+    },
+    {
+      "id": "like-a-nursing-mother",
+      "title": "Like a nursing mother",
+      "fingerprint": "e8fae5aa03dc",
+      "summary": "Accurate to 1 Thess 2:1-12. The 'traveling speakers' and manual-labor background is unsourced, and the 'little ones' variant is more than a Latin reading.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Many think Paul answers charges that he was one more traveling speaker out for money; Greek cities had many such.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced. It is fairly attributed ('many readers think'), but Malherbe and others read the passage as moral example rather than defense.",
+          "suggestedSource": {
+            "title": "The Letters to the Thessalonians (Anchor Yale Bible 32B)",
+            "author": "Abraham J. Malherbe",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Working with his hands set Paul apart from teachers who lived off their listeners.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced social background, though mainstream.",
+          "suggestedSource": {
+            "title": "The Social Context of Paul's Ministry: Tentmaking and Apostleship",
+            "author": "Ronald F. Hock",
+            "publisher": "Fortress Press",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-apostle"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Calvin (c. 1550): the nursing mother shows no power or rank and spares no labor for her child.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The old Latin Bible reads 'we were little ones' instead of 'gentle', and Calvin noted the copies differ.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The 'infants' reading (nepioi) is not only Latin. It is in the earliest Greek manuscripts and is printed in NA28, so which reading is original is genuinely debated.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["calvin-commentary-1-thessalonians"]
+    },
+    {
+      "id": "suffering-like-the-churches-of-judea",
+      "title": "Hard words about suffering",
+      "fingerprint": "0581d18a19bf",
+      "summary": "Accurate and carefully balanced. The authorship and reading debates are labelled, but the named scholars' views are cited only through Wikipedia (checked: it does say this).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Most scholars today accept 1 Thess 2:13-16 as Paul's own; others see a post-70 interpolation.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "For centuries Christians used such lines to blame all Jews for Jesus' death and justify cruelty.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Bruce: 'indiscriminate anti-Jewish polemic'. Van der Horst: antisemitic. Luckensmeyer: not meant against all Jews.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia does report these views (checked), but contested scholarly readings are best cited to the scholars themselves.",
+          "suggestedSource": {
+            "title": "1 & 2 Thessalonians (Word Biblical Commentary 45)",
+            "author": "F. F. Bruce",
+            "publisher": "Word Books",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Green, Best and Downey hear an argument within Judaism in the debating style of the time.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Cited only through Wikipedia (checked: it groups these names). Cite a commentary directly.",
+          "suggestedSource": {
+            "title": "The Letters to the Thessalonians (Pillar New Testament Commentary)",
+            "author": "Gene L. Green",
+            "publisher": "Eerdmans",
+            "year": 2002
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The deicide charge fed pogroms, Crusade massacres and expulsions from England, France and Spain.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Roman Catechism (1566) taught that the sins of all people caused Jesus' death; Nostra Aetate (1965) rejected collective Jewish guilt.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "john-wikipedia-antisemitism-and-the-new-testament",
+        "nostra-aetate",
+        "wikipedia-first-thessalonians",
+        "wikipedia-jewish-deicide"
+      ]
+    },
+    {
+      "id": "timothys-good-news",
+      "title": "Timothy's good news",
+      "fingerprint": "e91cf20d11a6",
+      "summary": "Accurate to 1 Thess 2:17-3:13. The Acts harmonization is fairly framed, and the Corinth origin is sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Paul wrote the letter from Corinth soon after Timothy's return.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-first-thessalonians"]
+    },
+    {
+      "id": "a-quiet-life",
+      "title": "A quiet life",
+      "fingerprint": "4e78f7b6e5a0",
+      "summary": "Accurate to 1 Thess 4:1-12; Calvin's reading is sourced; one unsourced background line.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "For believers in a Greek port city, holiness meant a sharp change in sexual life.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced social background, though mainstream.",
+          "suggestedSource": {
+            "title": "The Letters to the Thessalonians (Anchor Yale Bible 32B)",
+            "author": "Abraham J. Malherbe",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Calvin read 'live quietly' as living peaceably in one's own calling, with 'work with your hands' covering all useful work.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["calvin-commentary-1-thessalonians"]
+    },
+    {
+      "id": "caught-up-in-the-clouds",
+      "title": "Caught up in the clouds",
+      "fingerprint": "9e751cbf08d5",
+      "summary": "Accurate to 1 Thess 4:13-18 and the rapture views are fairly labelled. Wright's view is unsourced, and the Augustine and Hays lines rest on general sources.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 10,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Catholic, Orthodox, Lutheran, Anglican and Reformed churches read the meeting as part of the one final coming.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Darby taught a pretribulation rapture in the 1800s, spread by Scofield and Left Behind, held by many evangelicals.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[1].position[2]",
+          "statement": "Midtribulation, prewrath and posttribulation views (Ladd, Gundry, Moo).",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Parousia was used for the visit of a king or official to a city.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom (c. 400) compared it to citizens going out to meet a king while the condemned wait inside.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "N. T. Wright: believers meet the Lord in the air to welcome him back to earth.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced attributed view. No claim names Wright.",
+          "suggestedSource": {
+            "title": "Surprised by Hope",
+            "author": "N. T. Wright",
+            "publisher": "HarperOne",
+            "year": 2008
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many scholars think Paul expected to be alive at the Lord's coming; later letters face his death.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2].position[0]",
+          "statement": "Richard Hays describes the timing in Paul as contingent, God delaying judgment for repentance.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "I cannot confirm that the cited Wikipedia article reports Hays this way. Cite Hays directly or drop the line.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Hays's own work on New Testament eschatology"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Calvin: Paul's 'we' keeps all believers watchful; Hebrew style uses the present for the future.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Augustine wondered whether those caught up would die and rise again in a moment.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "deeper[1] says Augustine 'wondered', but claims[1].position[0] says he 'held' it. He was tentative (City of God 20.20), so align the claim, and cite the primary text, not Wikipedia.",
+          "suggestedSource": {
+            "title": "The City of God, Book 20, ch. 20 (NPNF series 1, vol. 2)",
+            "author": "Augustine of Hippo",
+            "publisher": "Christian Literature Publishing Co.",
+            "year": 1887
+          },
+          "suggestedSourceExistingId": "wikipedia-the-city-of-god"
+        }
+      ],
+      "sourcesCited": [
+        "calvin-commentary-1-thessalonians",
+        "chrysostom-homily-8-1-thessalonians",
+        "wikipedia-first-thessalonians",
+        "wikipedia-john-nelson-darby",
+        "wikipedia-rapture",
+        "wikipedia-second-coming"
+      ]
+    },
+    {
+      "id": "a-thief-in-the-night",
+      "title": "A thief in the night",
+      "fingerprint": "bd5c181fa908",
+      "summary": "Accurate to 1 Thess 5:1-11 with sound cross-references. The film claim is sourced, and the interpolation view is a labelled minority.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "claims[1]",
+          "statement": "A few scholars think 5:1-11 is a later insertion in Lukan language; most hold it is Paul's.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A minority scholarly theory, cited only to a general encyclopedia.",
+          "suggestedSource": {
+            "title": "The Letters to the Thessalonians (Anchor Yale Bible 32B)",
+            "author": "Abraham J. Malherbe",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The 1972 film A Thief in the Night took its title from 5:2 and helped spread rapture belief.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-first-thessalonians", "wikipedia-rapture"]
+    },
+    {
+      "id": "pray-without-ceasing",
+      "title": "Pray without ceasing",
+      "fingerprint": "0bc7d2baca76",
+      "summary": "Accurate to 1 Thess 5:12-28. Calvin, The Way of a Pilgrim and Palamas are sourced; the 'shortest verses' line is unsourced trivia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "5:16-18 are three of the shortest verses in the Bible.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced verse-length trivia. In Greek, 5:16 is often called the NT's shortest verse.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Greek New Testament concordance or reference"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Calvin read constant prayer as the way to rejoice always.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In The Way of a Pilgrim (19th-century Russia) the pilgrim hears 5:17 and learns the Jesus Prayer.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Orthodox monks practiced hesychasm, whose defender Gregory Palamas became archbishop of Thessalonica.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-commentary-1-thessalonians",
+        "wikipedia-hesychasm",
+        "wikipedia-jesus-prayer",
+        "wikipedia-the-way-of-a-pilgrim"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "book": "1-john",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 8,
+    "scriptureFix": 0,
+    "scriptureSmall": 2,
+    "outside": 19,
+    "unsourced": 6,
+    "inaccurate": 1,
+    "labelIssues": 0,
+    "weakSources": 2,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "children-of-god",
+      "title": "Children of God",
+      "fingerprint": "a71cde73ebed",
+      "summary": "Accurate to 1 John 2:28-3:10; perfection debate fairly sourced; the present-tense reading is attributed but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Many translators resolve 1:8 vs 3:9 by the Greek present tense: habitual sin, not every sin.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Grammar-based reading attributed to 'many' but no claim or source; some grammarians question how much the tense alone settles.",
+          "suggestedSource": {
+            "title": "The Epistles of John (Anchor Bible 30)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Wesley used 3:9 for Christian perfection but avoided 'sinless perfection'; Lutheran and Reformed teach no one is sinless in this life.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-christian-perfection"]
+    },
+    {
+      "id": "many-antichrists",
+      "title": "Many antichrists",
+      "fingerprint": "e28a1844d40a",
+      "summary": "Accurate to 1 John 2; opponents fairly presented as debated; 'not one figure at the end' overstates, and Irenaeus and chrisma notes are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "not one figure at the end of time",
+          "issue": "1 John 2:18 itself says the readers 'have heard that the antichrist is coming'; the letter applies the word to present people without denying a coming figure.",
+          "suggestedFix": "Here it names people already present, though the readers had also heard of one who was coming (2:18)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'Antichrist' occurs in the Bible only in John's letters.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Irenaeus and later writers joined antichrist to Paul's man of lawlessness and Revelation's beast.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception history with no claim.",
+          "suggestedSource": {
+            "existing": "wikipedia-antichrist"
+          },
+          "suggestedSourceExistingId": "wikipedia-antichrist"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many scholars see docetists behind the opponents; Irenaeus describes Cerinthus's teaching.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Greek chrisma (anointing) shares its root with Christos, the Anointed One.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek word point with no claim or source; accurate.",
+          "suggestedSource": {
+            "title": "The Epistles of John (Anchor Bible 30)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "irenaeus-against-heresies-3-3",
+        "wikipedia-antichrist",
+        "wikipedia-cerinthus",
+        "wikipedia-docetism",
+        "wikipedia-first-epistle-of-john"
+      ]
+    },
+    {
+      "id": "test-the-spirits",
+      "title": "Test the spirits",
+      "fingerprint": "d67b9ab38d2d",
+      "summary": "Accurate to 1 John 4:1-6; docetism and Polycarp notes well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Docetism, from dokein 'to seem', held Jesus' body only an appearance; the name is first found about 200; 4:2 seems to answer it.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Polycarp's letter to the Philippians (early 100s) echoes 4:2-3, an early use of 1 John.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["polycarp-to-the-philippians", "wikipedia-docetism"]
+    },
+    {
+      "id": "the-water-and-the-blood",
+      "title": "The water and the blood",
+      "fingerprint": "9d1a11625395",
+      "summary": "Accurate to 1 John 5 with readings fairly labelled; claims[1] dates the first Greek Comma copy a century too late.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Johannine Comma is in no early Greek copy, began in Latin, and Erasmus added it in 1522; most modern Bibles omit it.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The deeper text is right, but claims[1] says 'no Greek manuscript before the 1400s'; its own source gives the earliest as 14th century, so write 'before the 1300s' or 'before the 14th century'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some scholars read 'not by water alone' against Cerinthus, who said the Christ left Jesus before the cross.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed to 'some scholars' but no claim or source in this idea.",
+          "suggestedSource": {
+            "existing": "wikipedia-cerinthus"
+          },
+          "suggestedSourceExistingId": "wikipedia-cerinthus"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Catholics cite 5:16-17 for mortal and venial sin; Calvin read it as apostasy; others link it to the sin against the Spirit.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-commentary-1-john-5",
+        "ccc-1854",
+        "wikipedia-eternal-sin",
+        "wikipedia-johannine-comma"
+      ]
+    },
+    {
+      "id": "what-we-have-seen",
+      "title": "What we have seen and touched",
+      "fingerprint": "c0b56bdd7453",
+      "summary": "Accurate to 1 John 1:1-4; Muratorian and 'we' debate sourced; the anti-docetic reading is attributed but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many think the stress on seeing and touching answers those who said Jesus only seemed to have a body.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading with no claim or source in this idea.",
+          "suggestedSource": {
+            "existing": "wikipedia-docetism"
+          },
+          "suggestedSourceExistingId": "wikipedia-docetism"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Muratorian fragment quotes 1 John 1:1; its date is argued from about 170 to the 300s.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Tradition hears John and the apostles in the 'we'; scholars who doubt apostolic authorship read a church voice.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-first-epistle-of-john",
+        "wikipedia-johannine-authorship",
+        "wikipedia-muratorian-fragment"
+      ]
+    },
+    {
+      "id": "god-is-light",
+      "title": "God is light",
+      "fingerprint": "883e85283228",
+      "summary": "Accurate to 1 John 1:5-2:11; parakletos note sourced; the hilasmos debate is fairly labelled but cited only to Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Parakletos means one called alongside, used of court helpers; John's Gospel uses it four times for the Spirit.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Hilasmos: KJV 'propitiation'; Dodd (1935) argued 'expiation'; Leon Morris replied; translations differ.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly point cited only to a general encyclopedia.",
+          "suggestedSource": {
+            "title": "The Epistles of John (Anchor Bible 30)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-paraclete", "wikipedia-propitiation"]
+    },
+    {
+      "id": "god-is-love",
+      "title": "God is love",
+      "fingerprint": "bc442d572ab1",
+      "summary": "Accurate to 1 John 4:7-21; Augustine sourced; 'the Gospel leaves to the reader' overlooks John 13:34; love-feast note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "a turn the Gospel leaves to the reader",
+          "issue": "John's Gospel itself draws the same line from Jesus' love to mutual love (John 13:34; 15:12), though not at 3:16.",
+          "suggestedFix": "Where John 3:16 stops at God's gift, the letter adds the turn the Gospel makes later (John 13:34): if God loved like that, we must love one another."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Early Christians called their shared meals agape, 'love feasts'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Church-history point with no claim or source (Jude 12 shows the term).",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church ('Agape')",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Augustine preached ten homilies on 1 John in the early 400s; 'Love, and do what you will' is in Homily 7.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["augustine-homilies-first-john-7"]
+    },
+    {
+      "id": "love-one-another",
+      "title": "Love one another",
+      "fingerprint": "1d42affef751",
+      "summary": "Accurate to 1 John 3:11-24 and Genesis 4; the Jerome tradition is correctly labelled but sourced to a blog.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "claims[2]",
+          "statement": "Jerome tells that the aged John at Ephesus said only, 'My little children, love one another.'",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Tradition is correctly labelled, but the source is a popular blog quoting the Breviary rather than Jerome's commentary.",
+          "suggestedSource": {
+            "title": "St. Jerome: Commentary on Galatians (Fathers of the Church 121)",
+            "author": "Andrew Cain (trans.)",
+            "publisher": "Catholic University of America Press",
+            "year": 2010
+          },
+          "suggestedSourceExistingId": "wikipedia-jerome"
+        }
+      ],
+      "sourcesCited": ["jerome-galatians-love-one-another"]
+    }
+  ]
+}

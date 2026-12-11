@@ -1,0 +1,1142 @@
+{
+  "book": "mark",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 0,
+    "scriptureSmall": 4,
+    "outside": 50,
+    "unsourced": 21,
+    "inaccurate": 1,
+    "labelIssues": 1,
+    "weakSources": 11,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "baptized-and-named",
+      "title": "Baptized, named and tested",
+      "fingerprint": "7b01dd3cac93",
+      "summary": "Accurate; the one outside claim (Josephus on John) is labelled and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Josephus writes about John the Baptist, his call to justice and baptism, and his execution by Herod Antipas.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-john-the-baptist"]
+    },
+    {
+      "id": "king-on-a-colt",
+      "title": "A king rides into Jerusalem",
+      "fingerprint": "0a87b93a8a60",
+      "summary": "Accurate; Hosanna claim is sourced, but the Passover-hopes background is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "'Hosanna' began as a Hebrew plea 'save, please' (Ps 118:25) and became a cry of praise.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Pilgrims were arriving for Passover and hopes for a deliverer ran high.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical background with no claim or source behind it.",
+          "suggestedSource": {
+            "title": "Mark 8-16 (Anchor Yale Bible)",
+            "author": "Joel Marcus",
+            "publisher": "Yale University Press",
+            "year": 2009
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-hosanna"]
+    },
+    {
+      "id": "the-last-supper",
+      "title": "The last supper",
+      "fingerprint": "389502e3c3d1",
+      "summary": "Accurate and well sourced on the traditions; one small wording slip on Exodus 24; chronology debate rests on Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[1]",
+          "text": "After Moses sealed the covenant at Sinai he sprinkled",
+          "issue": "In Exod 24:6-8 the splattering of blood with the words 'the blood of the covenant' is itself the covenant-sealing act, not something done after it.",
+          "suggestedFix": "At Sinai Moses sealed the covenant by splattering the people with blood and calling it 'the blood of the covenant'."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Catholic, Orthodox, Lutheran, Reformed and memorial views of Christ's presence in the Eucharist.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Scholars debate how to reconcile Mark's Passover meal with John's dating; Pitre harmonizes, Saulnier sees disagreement.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested scholarly point backed only by Wikipedia (which does name Pitre and Saulnier this way).",
+          "suggestedSource": {
+            "title": "Jesus and the Last Supper",
+            "author": "Brant Pitre",
+            "publisher": "Eerdmans",
+            "year": 2015
+          },
+          "suggestedSourceExistingId": "wikipedia-last-supper"
+        }
+      ],
+      "sourcesCited": [
+        "augsburg-confession-10",
+        "ccc-eucharist",
+        "lifeway-bfm-article-7",
+        "oca-holy-eucharist",
+        "wcf-ch-29",
+        "wikipedia-eucharistic-theology",
+        "wikipedia-last-supper"
+      ]
+    },
+    {
+      "id": "who-do-you-say",
+      "title": "“Who do you say I am?”",
+      "fingerprint": "3905d7f25e33",
+      "summary": "Scripture accurate; one likely misattribution (Telford) in the messianic-secret positions, and Wrede is slightly simplified.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Caesarea Philippi was a city in the far north.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Uncontroversial geography but unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, entry 'Caesarea Philippi'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-philippi"
+        },
+        {
+          "where": "body[1]",
+          "statement": "'Christ' is Greek for Messiah, 'anointed one', the expected king from David's line.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Scholars call Mark's silence motif the messianic secret; Wrede named it in 1901 and said Mark invented it; others disagree.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia for a scholarly debate; also Wrede traced the secrecy idea largely to the tradition before Mark, so 'Mark invented it' simplifies him (consider 'Mark or the tradition before him').",
+          "suggestedSource": {
+            "title": "The Messianic Secret (trans. J. C. G. Greig)",
+            "author": "William Wrede",
+            "publisher": "James Clarke",
+            "year": 1971
+          },
+          "suggestedSourceExistingId": "wikipedia-messianic-secret"
+        },
+        {
+          "where": "claims[2].position[1]",
+          "statement": "W. R. Telford takes Mark as historical and thinks Jesus really gave the silence commands to avoid celebrity.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "The cited Wikipedia page names Telford only in a citation for describing the historical view; Telford is known as a redaction critic, not a defender of this view, so naming him as its holder is likely a misattribution.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; drop Telford's name or cite a Mark commentary that itself defends the historical reading"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Catholic, Orthodox and Protestant readings of Peter's primacy and the 'rock' of Matt 16:18.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "ccc-peter-primacy",
+        "oca-kishkovsky-primacy",
+        "treatise-power-primacy",
+        "wikipedia-messiah",
+        "wikipedia-messianic-secret",
+        "wikipedia-primacy-of-peter"
+      ]
+    },
+    {
+      "id": "follow-me",
+      "title": "“Follow me”: the first disciples",
+      "fingerprint": "3ef8737bfd7f",
+      "summary": "Accurate; small slip placing the call scenes in Capernaum; word meaning unsourced; Capernaum house debate rests on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "the fishing village where Mark sets these scenes",
+          "issue": "The calls in Mark 1:16-20 are set 'beside the Sea of Galilee'; Mark names Capernaum only from 1:21, for the synagogue and the house of Simon and Andrew (1:21-31).",
+          "suggestedFix": "Capernaum, the lakeside town where Mark sets the next scenes, including the home of Simon and Andrew (Mark 1:21-31), has been excavated."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "'Disciple' means student or follower.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek word meaning with no claim or source.",
+          "suggestedSource": {
+            "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (BDAG), 3rd ed.",
+            "author": "Frederick W. Danker (ed.)",
+            "publisher": "University of Chicago Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Capernaum, a fishing village, was excavated; a first-century house under a later church may have been Peter's; debated.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Archaeological debate backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "Has the House Where Jesus Stayed in Capernaum Been Found? (Biblical Archaeology Review, Nov/Dec)",
+            "author": "James F. Strange and Hershel Shanks",
+            "publisher": "Biblical Archaeology Society",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-capernaum"
+        }
+      ],
+      "sourcesCited": ["wikipedia-capernaum"]
+    },
+    {
+      "id": "gethsemane",
+      "title": "Gethsemane",
+      "fingerprint": "b431ab77d62c",
+      "summary": "Accurate; only the Abba gloss is outside and unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Abba is the Aramaic word for father.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word meaning with no claim or source.",
+          "suggestedSource": {
+            "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (BDAG), 3rd ed.",
+            "author": "Frederick W. Danker (ed.)",
+            "publisher": "University of Chicago Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "house-of-prayer",
+      "title": "The temple and the fig tree",
+      "fingerprint": "080e68718b32",
+      "summary": "Scripture accurate; several background statements (70 destruction, Mark's date, sandwich reading) unsourced; debate rests on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The temple was the center of Jewish worship, where pilgrims came to offer sacrifices.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background not covered by a claim.",
+          "suggestedSource": {
+            "existing": "wikipedia-second-temple"
+          },
+          "suggestedSourceExistingId": "wikipedia-second-temple"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Many readers take the fig tree and temple scenes together as judgment on the temple's leaders.",
+          "claim": 0,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Claim 0 covers only the structure (scripture); the judgment reading is a scholarly interpretation with no source.",
+          "suggestedSource": {
+            "title": "The Gospel of Mark (New International Greek Testament Commentary)",
+            "author": "R. T. France",
+            "publisher": "Eerdmans",
+            "year": 2002
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Meaning of the temple action debated: cleansing/protest, symbolic judgment (Witherington, Keener), protest against sacrifice (Crossan); most agree something dramatic happened.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia does attribute these views as stated, but a contested scholarly point should cite the scholars' own works.",
+          "suggestedSource": {
+            "title": "The Gospel of Mark: A Socio-Rhetorical Commentary",
+            "author": "Ben Witherington III",
+            "publisher": "Eerdmans",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The temple was Herod's rebuilding of the Second Temple, a project lasting decades.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Romans destroyed the temple in AD 70.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Claim 2 covers Herod's rebuilding but not the destruction date.",
+          "suggestedSource": {
+            "existing": "wikipedia-second-temple"
+          },
+          "suggestedSourceExistingId": "wikipedia-second-temple"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Mark was written either just after 70 or just before, during the war with Rome.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Dating of Mark is presented fairly as two options but has no claim or source.",
+          "suggestedSource": {
+            "title": "Mark: A Commentary (Hermeneia)",
+            "author": "Adela Yarbro Collins",
+            "publisher": "Fortress Press",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-cleansing-of-the-temple",
+        "wikipedia-second-temple"
+      ]
+    },
+    {
+      "id": "suffering-messiah",
+      "title": "A Messiah who must suffer",
+      "fingerprint": "2e75c91cfa55",
+      "summary": "Accurate; crucifixion background sourced; the 'hinge' reading is attributed but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "In Mark's world a cross meant Roman execution, meant to shame and deter.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers see Peter's confession and first passion prediction as the hinge of the Gospel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly structural reading, attributed but unsourced.",
+          "suggestedSource": {
+            "title": "The Gospel of Mark (New International Greek Testament Commentary)",
+            "author": "R. T. France",
+            "publisher": "Eerdmans",
+            "year": 2002
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        }
+      ],
+      "sourcesCited": ["wikipedia-crucifixion"]
+    },
+    {
+      "id": "crucified",
+      "title": "The crucifixion",
+      "fingerprint": "bbd5dfa26066",
+      "summary": "Mostly accurate and well sourced; small overstatement on who Mark holds responsible; Josephus, Aramaic and blame-history points unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 8,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "Mark names a small group, the chief priests and the council, not a whole people",
+          "issue": "Mark also has a crowd, stirred up by the chief priests, shout 'Crucify Him!' (Mark 15:11-14), so the line leaves out part of the account.",
+          "suggestedFix": "Mark names the chief priests and the council, who stir up a crowd, and a Roman governor who orders the execution, not a whole people."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Historians widely accept Jesus was crucified under Pilate, the Roman governor; Tacitus records it.",
+          "claim": 0,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Josephus mentions Jesus' execution, though his text was probably altered by later copyists.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the Josephus/Testimonium point.",
+          "suggestedSource": {
+            "title": "A Marginal Jew: Rethinking the Historical Jesus, vol. 1",
+            "author": "John P. Meier",
+            "publisher": "Doubleday",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-ink"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "A stone found at Caesarea in 1961 names Pilate prefect of Judea.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The year of the crucifixion is debated, usually AD 30 or 33.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Chronology debate backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "Dating the Crucifixion (Nature 306)",
+            "author": "Colin J. Humphreys and W. Graeme Waddington",
+            "publisher": "Nature",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Jesus' cry 'Eloi, Eloi, lema sabachthani' is in Aramaic.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Mark does not name the language; unsourced.",
+          "suggestedSource": {
+            "title": "Mark 8-16 (Anchor Yale Bible)",
+            "author": "Joel Marcus",
+            "publisher": "Yale University Press",
+            "year": 2009
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Crucifixion was used by the Romans, often for slaves and rebels.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Over the centuries Jews as a people were often blamed for Jesus' death.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history claim with no claim or source.",
+          "suggestedSource": {
+            "title": "The Jewish Annotated New Testament",
+            "author": "Amy-Jill Levine and Marc Zvi Brettler (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2011
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Nostra aetate says the Passion cannot be charged against all Jews then alive nor Jews today.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "nostra-aetate",
+        "tacitus-annals-15",
+        "wikipedia-crucifixion",
+        "wikipedia-crucifixion-of-jesus",
+        "wikipedia-pilate-stone",
+        "wikipedia-pontius-pilate"
+      ]
+    },
+    {
+      "id": "forgiveness-and-authority",
+      "title": "Forgiveness, healing and authority",
+      "fingerprint": "67f20a04b127",
+      "summary": "Accurate; Son of Man debate rests on Wikipedia and Bultmann is slightly simplified.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Scribes were experts in the law.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Uncontroversial gloss but unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, entry 'Scribes'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "je-scribes"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Son of Man' can mean a human being in Hebrew/Aramaic; scholars debate the Daniel 7 background and whether Jesus used it (Bultmann, Moule).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia for a major scholarly debate; also Bultmann accepted some future Son of Man sayings as Jesus' own (about a figure other than himself), so 'came from the early church' simplifies him.",
+          "suggestedSource": {
+            "title": "The Son of Man Debate: A History and Evaluation",
+            "author": "Delbert Burkett",
+            "publisher": "Cambridge University Press",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "wikipedia-son-of-man"
+        }
+      ],
+      "sourcesCited": ["wikipedia-son-of-man"]
+    },
+    {
+      "id": "greatest-commandment",
+      "title": "The greatest commandment",
+      "fingerprint": "2367c1bb0a07",
+      "summary": "Accurate; small slip attributing 'mind' to the Shema; Torah and reception statements unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "with its call to love God with heart, soul, mind and strength",
+          "issue": "Deut 6:5 lists heart, soul and strength; 'mind' appears in Jesus' quotation in Mark 12:30, not in the Shema itself.",
+          "suggestedFix": "The first is the Shema, 'Hear, O Israel...,' with its call to love God with all your heart, soul and strength; Mark's Jesus adds 'mind'."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The Torah is the first five books of the Bible.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Uncontroversial definition but unsourced.",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica, entry 'Torah'",
+            "author": "Fred Skolnik and Michael Berenbaum (eds.)",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Deut 6:4-5 begins the Shema, a central Jewish prayer built from Torah passages.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish and Christian readers have both heard these two commands as a summary of the law.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history claim with no source.",
+          "suggestedSource": {
+            "title": "Sifra, Kedoshim 4:12 (Rabbi Akiva: love your neighbor is a great principle of the Torah)",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": ["mjl-shema-love-story"]
+    },
+    {
+      "id": "on-the-mountain",
+      "title": "On the mountain",
+      "fingerprint": "de867337ed6f",
+      "summary": "Accurate; mountain-site debate rests on Wikipedia; law-and-prophets reading unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Many readers take Moses to stand for the law and Elijah for the prophets.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Traditional reading, attributed but unsourced.",
+          "suggestedSource": {
+            "title": "Mark 8-16 (Anchor Yale Bible)",
+            "author": "Joel Marcus",
+            "publisher": "Yale University Press",
+            "year": 2009
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Tradition (Origen, Cyril, Jerome) names Mount Tabor; some scholars suggest Mount Hermon; site unknown.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia for the patristic tradition and scholarly proposals.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, entry 'Tabor, Mount'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-mount-of-transfiguration"]
+    },
+    {
+      "id": "empty-tomb",
+      "title": "The empty tomb, and the ending of Mark",
+      "fingerprint": "7f293d8d8ccd",
+      "summary": "Accurate and carefully balanced; some manuscript details uncovered by claims; ending debate positions 0-1 rest on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The oldest manuscripts, Sinaiticus and Vaticanus (300s), end Mark at 16:8.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Vaticanus leaves a blank column; Eusebius says accurate copies end at 16:8; a short ending appears in a few manuscripts.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate details not covered by any claim.",
+          "suggestedSource": {
+            "existing": "wikipedia-mark-16"
+          },
+          "suggestedSourceExistingId": "wikipedia-mark-16"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Verses 9-20 appear in many later manuscripts, the Vulgate and Byzantine text; Irenaeus seems to know them; modern Bibles bracket them.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Catholic and Orthodox churches read Mark 16:9-20 as Scripture.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Whether Mark meant to end at 16:8 is debated: Burridge (deliberate), Turner and Gundry (lost or unfinished), Burgon and Lunn (verses original).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Positions 0 and 1 rest only on Wikipedia; the scholars' own works would be better.",
+          "suggestedSource": {
+            "title": "Mark: A Commentary on His Apology for the Cross",
+            "author": "Robert H. Gundry",
+            "publisher": "Eerdmans",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Christians confess the resurrection as the center of their faith.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Uncontroversial framing statement, unsourced.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church, entry 'Resurrection of Christ'",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": [
+        "burgon-last-twelve-verses",
+        "oca-mark-16-matins",
+        "trent-session-4",
+        "wikipedia-gospel-of-mark",
+        "wikipedia-mark-16"
+      ]
+    },
+    {
+      "id": "greatness-is-serving",
+      "title": "Greatness means serving",
+      "fingerprint": "286bfac4b2a5",
+      "summary": "Accurate; atonement views well sourced; ransom gloss and section structure unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "A ransom is a price paid to set a captive free.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek word meaning with no source.",
+          "suggestedSource": {
+            "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (BDAG), 3rd ed.",
+            "author": "Frederick W. Danker (ed.)",
+            "publisher": "University of Chicago Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Traditions read the ransom differently: victory over sin and death (Orthodox), satisfaction (Catholic), penal substitution (many Protestants).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Position[0]'s line that this view 'dominated the first thousand years' is Gustaf Aulen's contested thesis and could be softened to 'was prominent'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "This section of Mark ends at Jericho with Bartimaeus and sets up the entry into Jerusalem.",
+          "claim": 1,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Sectioning of Mark (8:22-10:52 framed by healings of the blind) is a scholarly structure; claim 1 is scripture-only.",
+          "suggestedSource": {
+            "title": "The Gospel of Mark (New International Greek Testament Commentary)",
+            "author": "R. T. France",
+            "publisher": "Eerdmans",
+            "year": 2002
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        }
+      ],
+      "sourcesCited": [
+        "ccc-redemptive-death",
+        "oca-redemption",
+        "wcf-ch-8",
+        "wikipedia-atonement-in-christianity"
+      ]
+    },
+    {
+      "id": "keep-watch",
+      "title": "“Keep watch”: the talk on the Mount of Olives",
+      "fingerprint": "286baa16655f",
+      "summary": "Accurate; four-views debate rests on Wikipedia; Mark's dating unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Preterist, futurist, historicist and idealist readings of Mark 13.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia; the four-schools scheme comes mostly from Revelation studies.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a major commentary on Mark 13 with a history-of-interpretation section"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rome destroyed the temple in AD 70 during a revolt that began in 66.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Mark was written just before or just after 70; first readers likely lived through war; whether Mark 13 was shaped by events is debated.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Dating debate is presented as open but has no claim or source.",
+          "suggestedSource": {
+            "title": "Mark: A Commentary (Hermeneia)",
+            "author": "Adela Yarbro Collins",
+            "publisher": "Fortress Press",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-olivet-discourse", "wikipedia-second-temple"]
+    },
+    {
+      "id": "stories-of-the-kingdom",
+      "title": "Stories about God's kingdom",
+      "fingerprint": "81855c7ca6f5",
+      "summary": "Accurate; parable-purpose debate rests on Wikipedia; traditions well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Readers differ on why Mark's Jesus speaks in parables: judgment on refusers or a teaching method (e.g. Stephen Harris).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia, and Harris is a textbook author rather than a parables specialist.",
+          "suggestedSource": {
+            "title": "Stories with Intent: A Comprehensive Guide to the Parables of Jesus",
+            "author": "Klyne R. Snodgrass",
+            "publisher": "Eerdmans",
+            "year": 2008
+          },
+          "suggestedSourceExistingId": "wikipedia-parables-of-jesus"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Catholic, Orthodox and Protestant views of the kingdom and the church differ.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "ccc-kingdom-and-return",
+        "dominus-iesus",
+        "oca-kingdom-of-god",
+        "wcf-ch-25",
+        "wikipedia-kingdom-of-god-christianity",
+        "wikipedia-parables-of-jesus"
+      ]
+    }
+  ]
+}

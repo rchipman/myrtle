@@ -1,0 +1,492 @@
+{
+  "book": "james",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 8,
+    "scriptureFix": 0,
+    "scriptureSmall": 0,
+    "outside": 22,
+    "unsourced": 8,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 2,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "count-it-all-joy",
+      "title": "Count it all joy",
+      "fingerprint": "737a39b8d074",
+      "summary": "Accurate to Jas 1:1-18; Joseph Smith and Kierkegaard notes sourced, but the 1946 English-translation date is doubtful and unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Joseph Smith's canonized account: in spring 1820, as a teenager in New York, he read Jas 1:5 and prayed in the woods; LDS see this as their start.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Kierkegaard published Two Upbuilding Discourses in 1843, three months after Either/Or; the second is on Jas 1:17; about 200 copies sold.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The discourses waited until 1946 for an English translation.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Not in claims[3]; the cited Wikipedia page gives both 1943 and 1946, and Swenson's Edifying Discourses vol. 1 (which holds these talks) is usually dated 1943; drop the year or check it.",
+          "suggestedSource": {
+            "title": "Eighteen Upbuilding Discourses (Kierkegaard's Writings 5)",
+            "author": "Soren Kierkegaard, tr. Howard V. Hong and Edna H. Hong",
+            "publisher": "Princeton University Press",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-first-vision",
+        "wikipedia-two-upbuilding-discourses-1843"
+      ]
+    },
+    {
+      "id": "doers-of-the-word",
+      "title": "Doers of the word",
+      "fingerprint": "21f7f9bbfef7",
+      "summary": "Accurate to Jas 1:19-27; Jesus-sayings and Painter points sourced; widows-and-orphans background unsourced but sound.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "James often sounds like sayings of Jesus in Matthew and Luke, though he never quotes them directly.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Orphans and widows were the people with no one to speak for them.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Sound social background, but unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary ('Widow'; 'Orphan')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "John Painter: James assumes observance of the whole law while focusing on its moral demands.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-epistle-of-james"]
+    },
+    {
+      "id": "no-favoritism",
+      "title": "No favoritism",
+      "fingerprint": "49a15292ffee",
+      "summary": "Accurate to Jas 2:1-13 and Lev 19; synagoge note unsourced but mainstream.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The word for 'meeting' in 2:2 is synagoge, a clue placing the letter close to its readers' Jewish world.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate and fairly hedged ('many readers'), but unsourced.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Epistle of James (ICC)",
+            "author": "Dale C. Allison Jr.",
+            "publisher": "Bloomsbury T&T Clark",
+            "year": 2013
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-of-james"
+        },
+        {
+          "where": "claims[2]",
+          "statement": "Poverty and wealth are key concerns throughout James, which writes strongly against the rich.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-epistle-of-james"]
+    },
+    {
+      "id": "faith-without-works-is-dead",
+      "title": "Faith without works is dead",
+      "fingerprint": "e5d63fecbfc9",
+      "summary": "Accurate to Jas 2:14-26; Paul-James debate labelled, Luther and Trent sourced; Shema link unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "'You believe that God is one' echoes Israel's daily prayer, the Shema.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (Deut 6:4, recited daily), but unsourced.",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica, 2nd ed. ('Shema')",
+            "author": "Fred Skolnik and Michael Berenbaum (eds.)",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-shema"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "How James and Paul fit is debated: different errors, faith with works (Catholic, Orthodox), or James answering Paul.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but the Protestant and 'reply to Paul' positions rest only on Wikipedia.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Epistle of James (ICC)",
+            "author": "Dale C. Allison Jr.",
+            "publisher": "Bloomsbury T&T Clark",
+            "year": 2013
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-of-james"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "In his 1522 preface Luther called James 'a right strawy epistle' compared with Romans, Galatians and 1 John.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Council of Trent (1547) quoted Jas 2:24 in its decree on justification.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "council-of-trent-session-6",
+        "wikipedia-epistle-of-james",
+        "wikipedia-luthers-canon",
+        "wikipedia-sola-fide"
+      ]
+    },
+    {
+      "id": "taming-the-tongue",
+      "title": "Taming the tongue",
+      "fingerprint": "59db066f4a8b",
+      "summary": "Accurate to Jas 3:1-12; Gehenna and rudder history sourced; Nemi oar length not matched by its source; Allison view weakly sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Roman ships used steering oars at the stern; a sternpost rudder was used in Han China about a thousand years before Europe.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Caligula's Nemi ships had steering oars about 11 meters long.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers it, and the Rudder page cited in claims[2] gives about 14 m for the Nemi rudders; excavation figures near 11 m exist, so check and cite or drop the number.",
+          "suggestedSource": {
+            "title": "Le navi di Nemi",
+            "author": "Guido Ucelli",
+            "publisher": "Libreria dello Stato",
+            "year": 1950
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'Hell' in 3:6 is Gehenna, the Valley of Hinnom, a site of child sacrifice that became a name for the place of judgment.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Allison links 3:9-10 to synagogues beginning to curse Jesus' followers (Birkat ha-minim); others read general wisdom on speech.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but Allison's view is cited only through Wikipedia.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Epistle of James (ICC)",
+            "author": "Dale C. Allison Jr.",
+            "publisher": "Bloomsbury T&T Clark",
+            "year": 2013
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-of-james"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-epistle-of-james",
+        "wikipedia-gehenna",
+        "wikipedia-rudder"
+      ]
+    },
+    {
+      "id": "wisdom-from-above",
+      "title": "Wisdom from above",
+      "fingerprint": "874bc4351dff",
+      "summary": "Accurate to Jas 3:13-4:12; wisdom-literature point sourced; Septuagint and shared-tradition note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Jas 4:6 quotes Prov 3:34 in its Septuagint form, as does 1 Pet 5:5; many see a shared store of early Christian teaching.",
+          "claim": 1,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate and fairly hedged, but claims[1] has no source for the Septuagint or shared-tradition points.",
+          "suggestedSource": {
+            "title": "Commentary on the New Testament Use of the Old Testament",
+            "author": "G. K. Beale and D. A. Carson (eds.)",
+            "publisher": "Baker Academic",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Like Proverbs and Sirach, James treats wisdom as a way of living, in moral commands and sayings.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-epistle-of-james"]
+    },
+    {
+      "id": "if-the-lord-is-willing",
+      "title": "If the Lord is willing",
+      "fingerprint": "a8dbc4edfe4a",
+      "summary": "Accurate to Jas 4:13-5:6, Deut 24 and Lev 19; 'Lord of Hosts' sourced; Greek sabaoth note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "'Lord of Hosts' is the title YHWH Sabaoth, God as commander of heaven's armies.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "James keeps the Hebrew word sabaoth in his Greek, as the prophets use it of God hearing the poor.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (cf. Isa 5:9 LXX), but unsourced.",
+          "suggestedSource": {
+            "title": "The Letter of James (Pillar New Testament Commentary)",
+            "author": "Douglas J. Moo",
+            "publisher": "Eerdmans",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-lord-of-hosts"]
+    },
+    {
+      "id": "the-prayer-of-a-righteous-man",
+      "title": "The prayer of a righteous man",
+      "fingerprint": "8dcec89c3517",
+      "summary": "Accurate to Jas 5:7-20, with the 1 Kings drought timing well handled; anointing history sourced and labelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The fall and spring rains framed the farming year in Israel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate background, but unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary ('Rain'; 'Agriculture')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Anointing became a rite: Extreme Unction from the late 1100s, renamed in 1972; a sacrament for Catholic and Orthodox, not for most Protestants; Trent 1551.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["trent-session-14", "wikipedia-anointing-of-the-sick"]
+    }
+  ]
+}

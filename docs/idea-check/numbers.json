@@ -1,0 +1,715 @@
+{
+  "book": "numbers",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 15,
+    "scriptureFix": 0,
+    "scriptureSmall": 4,
+    "outside": 28,
+    "unsourced": 10,
+    "inaccurate": 2,
+    "labelIssues": 4,
+    "weakSources": 4,
+    "cleanIdeas": 4
+  },
+  "ideas": [
+    {
+      "id": "counted-and-camped",
+      "title": "Counted and camped",
+      "fingerprint": "723e46de2f5d",
+      "summary": "Accurate to Num 1-2; census debate fairly labelled, but sourced only to Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "English name Numbers (via the Septuagint title) comes from the two censuses; Hebrew Bemidbar means 'in the wilderness'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "603,550 men implies 2+ million people; some scholars read 'thousand' (eleph) as clan or unit, others take it literally.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested scholarly point sourced only to a general encyclopedia.",
+          "suggestedSource": {
+            "title": "The Book of Numbers (NICOT)",
+            "author": "Timothy R. Ashley",
+            "publisher": "Eerdmans",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-numbers"
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-numbers"]
+    },
+    {
+      "id": "daughters-of-zelophehad",
+      "title": "Daughters of Zelophehad",
+      "fingerprint": "0927f07b770c",
+      "summary": "Accurate to Num 26-27 and 36; Talmud tradition labelled and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Talmud praises the daughters as wise, students of Torah and righteous, asking at the right time and way.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-daughters-of-zelophehad"]
+    },
+    {
+      "id": "who-will-feed-us-meat",
+      "title": "Who will feed us meat?",
+      "fingerprint": "e6101f15cac4",
+      "summary": "Accurate to Num 11; one unsourced but clearly attributed Christian reading.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many Christians read Joel 2 and Pentecost as the answer to Moses' wish in Num 11:29.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed Christian reading with no claim or source behind it.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Christian commentary on Num 11:29 (e.g. Tyndale OT Commentaries, Numbers)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "a-shepherd-for-the-people",
+      "title": "A shepherd for the people",
+      "fingerprint": "d28fe31c1631",
+      "summary": "Accurate to Num 27 and cross-references; Joshua/Jesus name link unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The name Joshua is usually read as 'the LORD is salvation'.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Joshua and Jesus come from the same Hebrew name, Yehoshua.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; strictly Jesus' name is the shorter form Yeshua, so 'forms of the same Hebrew name' is more precise.",
+          "suggestedSource": {
+            "existing": "wikipedia-joshua"
+          },
+          "suggestedSourceExistingId": "wikipedia-joshua"
+        }
+      ],
+      "sourcesCited": ["wikipedia-joshua"]
+    },
+    {
+      "id": "face-to-face",
+      "title": "Face to face",
+      "fingerprint": "17c9edc8b934",
+      "summary": "Accurate to Num 12, Deut 34:10 and Heb 3; no claims beyond the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "the-lord-bless-you",
+      "title": "The LORD bless you",
+      "fingerprint": "8cb25be23637",
+      "summary": "Scripture accurate; two unsourced deeper statements, one of them garbled (Ketef Hinnom rifles).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Silver amulets found in 1979 at Ketef Hinnom carry the blessing, date c. 600 BC, oldest known biblical text.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Kohanim still give the blessing in synagogue morning prayers with raised hands.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The rabbis taught the priests are only the means; God wills to bless and the raised hands are a sign.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The first half fits rabbinic comment on Num 6:27, but no claim covers it and the 'raised hands are a sign' gloss could not be traced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Sefaria for Sifrei Bamidbar on Num 6:27 and Chullin 49a"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Churches (Catholic, Lutheran, Anglican) close services with blessings based on these words.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The tomb was used until the Ottoman period to store rifles; a ceiling collapse preserved one chamber.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Garbled: the cited Wikipedia article says the tomb was last used, in the Ottoman period, for storing rifles; rewrite as 'had last been used, in the Ottoman period, to store rifles'.",
+          "suggestedSource": {
+            "existing": "wikipedia-ketef-hinnom"
+          },
+          "suggestedSourceExistingId": "wikipedia-ketef-hinnom"
+        }
+      ],
+      "sourcesCited": ["wikipedia-ketef-hinnom", "wikipedia-priestly-blessing"]
+    },
+    {
+      "id": "cities-of-refuge",
+      "title": "Cities of refuge",
+      "fingerprint": "c9e65b9f5b2f",
+      "summary": "Mostly accurate; murder definition slightly off and the Septuagint remark is wrong (it is about Joshua 20, not Numbers).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "a stone or a club in hatred is murder",
+          "issue": "Num 35:16-18 make a killing with an iron object, a deadly stone or a wooden weapon murder by the weapon alone; 'hatred/hostility' is the test for a push, a thrown object or a blow with the hand (35:20-21).",
+          "suggestedFix": "Striking someone down with an iron tool, a deadly stone or a wooden weapon is murder, and so is a push or blow given in hatred."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The avenger of blood is a relative of the dead person (go'el).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word-meaning point with no claim; mainstream but unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-cities-of-refuge"
+          },
+          "suggestedSourceExistingId": "wikipedia-cities-of-refuge"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Maimonides, following the Talmud, counted all 48 Levitical cities as places of refuge.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Septuagint's version of the law does not mention the death of the high priest.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "The Septuagint of Num 35:25,28 does mention the high priest's death; it is the Septuagint of Joshua 20 (lacking vv. 4-6) that omits it, as the cited Wikipedia article says. Rewrite: 'The Septuagint's version of Joshua 20 leaves out the death of the high priest.'",
+          "suggestedSource": {
+            "existing": "wikipedia-cities-of-refuge"
+          },
+          "suggestedSourceExistingId": "wikipedia-cities-of-refuge"
+        }
+      ],
+      "sourcesCited": ["wikipedia-cities-of-refuge"]
+    },
+    {
+      "id": "twelve-spies",
+      "title": "Twelve spies",
+      "fingerprint": "456341f2255d",
+      "summary": "Accurate apart from the order of Caleb's speech; Tisha B'Av attribution slightly imprecise.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Caleb quiets the people and says they can certainly take the land",
+          "issue": "In Num 13:30 Caleb quiets the people before the other spies give their bad report (13:31-33); the body places it after.",
+          "suggestedFix": "Put the Caleb sentence first: 'Caleb quiets the people and says they can certainly take the land. But ten of the spies spread a bad report...'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Rabbinic tradition (Mishnah) ties the night of weeping over the spies' report to Tisha B'Av.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Mishnah Taanit 4:6 dates the decree against entering the land to 9 Av; the link to the night of weeping (Num 14:1) is in the Talmud (Taanit 29a), so say 'the Mishnah and Talmud'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The name Joshua is usually read as 'the LORD is salvation'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim in this idea covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-joshua"
+          },
+          "suggestedSourceExistingId": "wikipedia-joshua"
+        }
+      ],
+      "sourcesCited": ["wikipedia-twelve-spies"]
+    },
+    {
+      "id": "when-the-cloud-lifted",
+      "title": "When the cloud lifted",
+      "fingerprint": "bae52ea42bfa",
+      "summary": "Accurate to Num 9-10; one unsourced reception-history line about Psalm 68.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Christians and Jews have both sung Psalm 68 as a song of God going ahead of his people.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history claim with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Psalms commentary with reception history"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "forty-years",
+      "title": "Forty years",
+      "fingerprint": "24e207513f01",
+      "summary": "Accurate to Num 14, Ps 95 and Heb 3; no claims beyond the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "korahs-rebellion",
+      "title": "Korah's rebellion",
+      "fingerprint": "35b901cebec4",
+      "summary": "Scripture accurate; needle legend unsourced, and claims[6] (staff kept in the ark) is unsupported and not in the text.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Later Jewish tradition says all Korah owned, even borrowed needles, rolled into the pit.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; the rabbinic story speaks of needles Korah's people had lent to others, so 'even needles lent to neighbours' is more exact.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Sefaria for Jerusalem Talmud Sanhedrin 10 and Numbers Rabbah 18, or Ginzberg, Legends of the Jews"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[6]",
+          "statement": "Jewish tradition holds the blossoming staff was kept inside the ark.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Not said anywhere in the idea; Num 17:10 puts the staff 'in front of the Testimony', 1 Kgs 8:9 says only the tablets were in the ark, and rabbinic texts (Yoma 52b) say it was hidden with the ark; 'inside' is Hebrews 9:4. Reword or drop.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Yoma 52b",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        }
+      ],
+      "sourcesCited": ["wikipedia-aarons-rod"]
+    },
+    {
+      "id": "water-from-the-rock",
+      "title": "Water from the rock",
+      "fingerprint": "453d21386a2a",
+      "summary": "Accurate to Num 20; 'Instead Moses gathers them' implies the gathering was disobedience; the debate source is weak.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Instead Moses gathers them, calls them rebels",
+          "issue": "God told Moses to assemble the congregation (Num 20:8), so gathering them was obedience; the departure is the words and the striking (20:10-11).",
+          "suggestedFix": "Moses gathers them as told, but calls them rebels and asks whether he and Aaron must bring water out of the rock for them."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Readers debate Moses' sin: striking the rock instead of speaking, or his rash words.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "An interpretive debate sourced only to a Wikipedia article about the place.",
+          "suggestedSource": {
+            "title": "Numbers (JPS Torah Commentary)",
+            "author": "Jacob Milgrom",
+            "publisher": "Jewish Publication Society",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-massah-and-meribah"]
+    },
+    {
+      "id": "the-bronze-snake",
+      "title": "The bronze snake",
+      "fingerprint": "8d7b929b81c2",
+      "summary": "Accurate to Num 21, 2 Kgs 18 and John 3; Midrash line unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The name Nehushtan plays on the Hebrew words for snake and for bronze.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Midrash read the snake plague as punishment for sins of the tongue.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (Tanhuma, cited by Rashi on Num 21:6) but no claim covers it.",
+          "suggestedSource": {
+            "title": "Rashi on Numbers 21:6",
+            "author": "Rashi",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-rashi"
+        }
+      ],
+      "sourcesCited": ["wikipedia-nehushtan"]
+    },
+    {
+      "id": "balaams-donkey",
+      "title": "Balaam's donkey",
+      "fingerprint": "b09125918698",
+      "summary": "Accurate to Num 22 and 2 Pet 2; Deir Alla inscription correctly described and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "A 1967 plaster inscription at Deir Alla tells of Balaam son of Beor, a seer; different story; Balaam remembered outside Israel.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-deir-alla-inscription"]
+    },
+    {
+      "id": "a-star-out-of-jacob",
+      "title": "A star out of Jacob",
+      "fingerprint": "157ddb518959",
+      "summary": "Mostly accurate; the star oracle is not Balaam's last, and the Ma Tovu 'only' claim and Bar Kokhba wording need softening.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "In his last oracle Balaam sees someone far off",
+          "issue": "The star oracle (Num 24:15-19) is the fourth; three short oracles on Amalek, the Kenites and Asshur follow (24:20-24). The card's 'Last of all' has the same issue.",
+          "suggestedFix": "In his fourth oracle Balaam sees someone far off (card: 'In his fourth oracle he sees a star...')."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Jewish groups in Jesus' time (Dead Sea Scrolls) read the star as a coming deliverer.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Early Christians read the star messianically; many see it behind Matthew's star of the wise men.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Simon bar Kokhba led a revolt c. AD 132 under a name meaning 'son of a star'.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "claims[4] says he 'took' the name; it was a title given by followers (tradition credits Rabbi Akiva, applying Num 24:17) to Simon ben Kosiba, so say 'was hailed as'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Ma Tovu, from Balaam's line, opens Jewish morning prayers and is said on entering a synagogue.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Ma Tovu is the only common Jewish prayer whose first line was written by a non-Jew.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "A popular superlative that Wikipedia repeats but that is hard to verify; also the words are Balaam's speech as recorded in the Torah. Soften to 'often said to be the only...' and attribute.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a siddur commentary (e.g. on Ma Tovu)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ma-tovu", "wikipedia-star-prophecy"]
+    }
+  ]
+}

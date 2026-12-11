@@ -1,0 +1,864 @@
+{
+  "book": "esther",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 11,
+    "scriptureFix": 0,
+    "scriptureSmall": 1,
+    "outside": 43,
+    "unsourced": 15,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 7,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "the-queen-who-said-no",
+      "title": "The queen who said no",
+      "fingerprint": "eff801a583fd",
+      "summary": "Accurate to Esther 1; Herodotus/Amestris and Xerxes' building works unsourced; rabbinic reading cited only via Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Herodotus names Xerxes' queen Amestris; some link her to Vashti, others find it hard as she outlived Xerxes in power.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the Amestris identification; the Vashti article already cited here discusses it.",
+          "suggestedSource": {
+            "existing": "wikipedia-vashti"
+          },
+          "suggestedSourceExistingId": "wikipedia-vashti"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Talmud Megillah 12b: Vashti refused because of a sudden skin disease; midrash: crown only, nothing else.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Rabbinic texts are cited only through Wikipedia; cite the Talmud directly.",
+          "suggestedSource": {
+            "title": "Megillah 12b",
+            "author": "Babylonian Talmud (William Davidson Edition)",
+            "publisher": "Sefaria",
+            "year": 2017
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Stowe called Vashti's refusal the first stand for woman's rights; Stanton's Woman's Bible (1895) praised her; Landsberg too.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Xerxes finished the Gate of All Nations and the audience hall at Persepolis and continued Darius's palace at Susa.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced building history; 'finished' fits the Apadana (begun by Darius) better than the Gate of All Nations, which Xerxes' own inscription says he built.",
+          "suggestedSource": {
+            "existing": "wikipedia-xerxes-i"
+          },
+          "suggestedSourceExistingId": "wikipedia-xerxes-i"
+        },
+        {
+          "where": "claims[2]",
+          "statement": "The king of Esther is most often identified with Xerxes I, who ruled 486-465 BC.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-esther",
+        "wikipedia-vashti",
+        "wikipedia-xerxes-i"
+      ]
+    },
+    {
+      "id": "an-orphan-becomes-queen",
+      "title": "An orphan becomes queen",
+      "fingerprint": "f86d88c82c0a",
+      "summary": "Accurate to Esther 2; Hayes contrast, 'Esther's children' and the Orthodox feast are unsourced; historicity debate rests on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Hadassah is Hebrew for myrtle; Esther probably from Ishtar or Persian 'star', some say 'woman' or 'myrtle'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christine Hayes contrasts Esther, solved by human action, with Daniel, where God rescues.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed to a named scholar but no claim in this idea covers it (claims[4] of for-such-a-time-as-this does, via Wikipedia).",
+          "suggestedSource": {
+            "title": "Introduction to the Bible",
+            "author": "Christine Hayes",
+            "publisher": "Yale University Press",
+            "year": 2012
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Persian kings reportedly married only within seven noble families, so some historians doubt a Jewish queen; others read it as history.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly labelled debated, but a scholarly dispute (incl. Longman, Dillard, Jobes, Baldwin) rests only on Wikipedia.",
+          "suggestedSource": {
+            "title": "Esther (Anchor Bible 7B)",
+            "author": "Carey A. Moore",
+            "publisher": "Doubleday",
+            "year": 1971
+          },
+          "suggestedSourceExistingId": "wikipedia-esther"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Iran's Jews have long been called 'Esther's children'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; the phrase is best known from the book title below, so 'long been called' may overstate.",
+          "suggestedSource": {
+            "title": "Esther's Children: A Portrait of Iranian Jews",
+            "author": "Houman Sarshar (ed.)",
+            "publisher": "Jewish Publication Society",
+            "year": 2002
+          },
+          "suggestedSourceExistingId": "wikipedia-esther"
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "The Eastern Orthodox Church honors Esther as a saint on the Sunday before Christmas.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced and not verified: Orthodox calendars commemorate Old Testament righteous on both the Sunday of the Forefathers and the Sunday before Nativity, so check which one names Esther.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check the Orthodox Church in America's calendar/lives of saints for the Sundays before Nativity"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-esther",
+        "wikipedia-esther",
+        "wikipedia-vashti"
+      ]
+    },
+    {
+      "id": "the-plot-at-the-gate",
+      "title": "A plot at the king's gate",
+      "fingerprint": "595fe6aefa08",
+      "summary": "Accurate to Esther 2:19-23; Persepolis tablet details have no covering claim; Marduka link fairly labelled debated.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Xerxes was murdered in August 465 BC by Artabanus, commander of his bodyguard, helped by the eunuch Aspamitres.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Tens of thousands of Persepolis tablets, found in the 1930s, record rations, travel and payments c. 509-457 BC.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the archive details, though the archive source is already cited under claims[3].",
+          "suggestedSource": {
+            "existing": "wikipedia-persepolis-administrative-archives"
+          },
+          "suggestedSourceExistingId": "wikipedia-persepolis-administrative-archives"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Sitting at the king's gate may mean Mordecai held a court post.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The name Marduka appears for officials in the Persepolis tablets; whether one is Mordecai is debated.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Fairly labelled debated, but sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a critical commentary on Esther 2:5 (e.g. Fox or Levenson) or the Anchor Yale Bible Dictionary entry 'Mordecai'"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-mordecai",
+        "wikipedia-persepolis-administrative-archives",
+        "wikipedia-xerxes-i"
+      ]
+    },
+    {
+      "id": "mordecai-will-not-bow",
+      "title": "Mordecai will not bow",
+      "fingerprint": "dbb077b7c779",
+      "summary": "Accurate to Esther 3:1-6; Talmud's Saul link and the Greek 'Macedonian' are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'Agagite' marks Haman as a descendant of Agag, king of Amalek.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Talmud treats Mordecai as of Saul's family.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced rabbinic claim; the Talmud's link of Esther's line to Saul is usually cited from Megillah 13b.",
+          "suggestedSource": {
+            "title": "Megillah 13b",
+            "author": "Babylonian Talmud (William Davidson Edition)",
+            "publisher": "Sefaria",
+            "year": 2017
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers see the old Israel-Amalek feud replayed in Mordecai and Haman.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "In the Greek Additions Mordecai prays he refused so as not to set man's glory above God's.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Greek Bible calls Haman a Macedonian in places, showing later retelling for its own day.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (LXX 9:24 and Addition E) but no claim covers it.",
+          "suggestedSource": {
+            "title": "Daniel, Esther and Jeremiah: The Additions (Anchor Bible 44)",
+            "author": "Carey A. Moore",
+            "publisher": "Doubleday",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": "wikipedia-esther"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-agag",
+        "wikipedia-book-of-esther",
+        "wikipedia-haman",
+        "wikipedia-mordecai",
+        "wikisource-kjv-additions-to-esther"
+      ]
+    },
+    {
+      "id": "the-lot-is-cast",
+      "title": "The lot is cast",
+      "fingerprint": "3ef2791cce72",
+      "summary": "Accurate to Esther 3:7-15; Yahalu lot well sourced; courier speed figure rests on a Wikipedia page unlikely to give it; signet note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Pur comes from Akkadian puru; Purim is its plural.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Yahalu lot, made for a treasurer of Shalmaneser III in the 800s BC, chose the official a year was named after.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A signet ring bore its owner's seal, pressed into clay or wax to sign documents.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "General background, unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Seals and Sealing')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Persian royal riders changed horses at stations a day apart; Susa to Sardis, about 2,700 km, in about nine days.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia's 'Angarium' page is cited, and the distance and nine-day figure are more likely found under the Royal Road or a history of Persia.",
+          "suggestedSource": {
+            "title": "From Cyrus to Alexander: A History of the Persian Empire",
+            "author": "Pierre Briant",
+            "publisher": "Eisenbrauns",
+            "year": 2002
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "cojs-yahalu-lot",
+        "wikipedia-angarium",
+        "wikipedia-purim"
+      ]
+    },
+    {
+      "id": "for-such-a-time-as-this",
+      "title": "For such a time as this",
+      "fingerprint": "21dc64810b73",
+      "summary": "Accurate to Esther 4; Chullin 139b well sourced; Fast of Esther stated as commemorating this fast though that fast fell in Nisan.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many Jewish (and Christian) readers hear God in 'another place'; others stress human action, as Christine Hayes does.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly labelled debated, but the human-action side and Hayes rest only on Wikipedia.",
+          "suggestedSource": {
+            "title": "Introduction to the Bible",
+            "author": "Christine Hayes",
+            "publisher": "Yale University Press",
+            "year": 2012
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Talmud Chullin 139b finds Esther hinted in 'I will hide My face' (Deut 31:18).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Greek version adds long prayers by Mordecai and Esther here.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Jews keep the Fast of Esther on 13 Adar, the day before Purim, in memory of this fast.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "The date is right, but Esther's three-day fast fell in Nisan (3:12; 4:16), and traditions differ on whether the 13 Adar fast recalls it or the Jews' fast before the fighting (9:31); say 'traditionally linked to'.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "talmud-chullin-139b",
+        "wikipedia-additions-to-esther",
+        "wikipedia-book-of-esther",
+        "wikipedia-purim"
+      ]
+    },
+    {
+      "id": "the-golden-scepter",
+      "title": "The golden scepter",
+      "fingerprint": "aac63f37053e",
+      "summary": "Accurate to Esther 5; Talmud well sourced but the trap view is probably Rabbi Eliezer, not Elazar; art and cubit notes unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Talmud Megillah 15b gives a dozen reasons for the two banquets; Elijah says she had all in mind.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[0]",
+          "statement": "Rabbi Elazar in the Talmud says she hid a snare for Haman.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The standard text of Megillah 15b attributes 'she hid snares for him' to Rabbi Eliezer, as far as I recall; I could not load the page to confirm, so check the name.",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "Rabbi Nehemya: so the Jews would not rely on a sister in the palace and stop praying.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "In the Greek Additions Esther faints and God changes the king's spirit; he leaps up and holds her.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Artemisia Gentileschi and Tintoretto painted the fainting Esther.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but unsourced.",
+          "suggestedSource": {
+            "title": "Esther before Ahasuerus (Artemisia Gentileschi), collection page",
+            "author": "",
+            "publisher": "The Metropolitan Museum of Art",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-esther"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Fifty cubits is about 22-26 m; the Hebrew word means a tree or pole.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced measurement and word meaning.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Weights and Measures')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": [
+        "talmud-megillah-15b",
+        "wikipedia-additions-to-esther",
+        "wikisource-kjv-additions-to-esther"
+      ]
+    },
+    {
+      "id": "the-sleepless-night",
+      "title": "The king cannot sleep",
+      "fingerprint": "bdce3644ed64",
+      "summary": "Accurate to Esther 6; Talmud debate well sourced; 'hinge' and Joseph echo are unsourced literary readings.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Talmud Megillah 15b: Rabbi Tanhum reads it as God's sleep disturbed; Rava says King Ahasuerus literally.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Chapter 6 is the story's turning point, and its honors echo Joseph's.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Literary reading with no covering claim.",
+          "suggestedSource": {
+            "title": "Esther: A Commentary (Old Testament Library)",
+            "author": "Jon D. Levenson",
+            "publisher": "Westminster John Knox",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-esther"
+        }
+      ],
+      "sourcesCited": ["talmud-megillah-15b"]
+    },
+    {
+      "id": "esther-names-her-enemy",
+      "title": "Esther names her enemy",
+      "fingerprint": "72acc390ed70",
+      "summary": "Accurate to Esther 7; Purim customs sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "At Purim listeners drown out Haman's name with rattles, and eat hamantaschen, 'Haman's pockets'.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-haman", "wikipedia-purim"]
+    },
+    {
+      "id": "the-day-turned-around",
+      "title": "The day turned around",
+      "fingerprint": "3e3cd7f0fc0f",
+      "summary": "Mostly accurate; body softens the second decree to plain self-defense; Sinensky source checks out; reversal theme unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "defend themselves against anyone who attacked them",
+          "issue": "Esth 8:11 lets the Jews 'destroy, kill, and annihilate all the forces of any people or province hostile to them, including women and children, and to plunder', and 8:13 speaks of avenging; the body states the self-defense reading as plain fact, though deeper[0] and claims[3] show it is debated.",
+          "suggestedFix": "the Jews could gather and defend themselves, and strike back at any force that was hostile to them."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Sinensky reports Ibn Ezra, Malbim, Berlin and others reading the decree as defense or deterrent; he sees retribution with restraint.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[2]",
+          "statement": "Scholars who read Esther as a novella see the large numbers as signs of storytelling.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Fairly attributed, but this scholarly view rests only on Wikipedia.",
+          "suggestedSource": {
+            "title": "Esther (Anchor Bible 7B)",
+            "author": "Carey A. Moore",
+            "publisher": "Doubleday",
+            "year": 1971
+          },
+          "suggestedSourceExistingId": "wikipedia-esther"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Hebrew word 'overturned' in 9:1 names the book's whole pattern of reversal.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Common literary reading, unsourced.",
+          "suggestedSource": {
+            "title": "Character and Ideology in the Book of Esther",
+            "author": "Michael V. Fox",
+            "publisher": "University of South Carolina Press",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-esther"
+        }
+      ],
+      "sourcesCited": ["lehrhaus-sinensky-2025", "wikipedia-book-of-esther"]
+    },
+    {
+      "id": "sorrow-turned-to-joy",
+      "title": "Sorrow turned to joy",
+      "fingerprint": "990d885dfd2f",
+      "summary": "Accurate to Esther 9-10; Purim dates sourced; four duties and Hamadan tomb unsourced; origin debate rests on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Purim is kept on 14 Adar, and 15 Adar (Shushan Purim) in Jerusalem and ancient walled cities.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Purim's four duties: hearing the scroll, gifts of food, gifts to the poor, a festive meal.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the four duties, though the Purim source cited under claims[3] does.",
+          "suggestedSource": {
+            "existing": "wikipedia-purim"
+          },
+          "suggestedSourceExistingId": "wikipedia-purim"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some scholars hear Marduk and Ishtar in the names and suspect an older festival; tradition holds it began as Esther tells.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly labelled debated, but a scholarly theory rests only on Wikipedia.",
+          "suggestedSource": {
+            "title": "Esther (Anchor Bible 7B)",
+            "author": "Carey A. Moore",
+            "publisher": "Doubleday",
+            "year": 1971
+          },
+          "suggestedSourceExistingId": "wikipedia-esther"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "A shrine in Hamadan (Ecbatana) is honored as Esther and Mordecai's tomb; some think it holds a later Jewish queen.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; the later-queen view (Shushandukht) and the Purim readings there need a source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Encyclopaedia Iranica on the tomb of Esther and Mordecai at Hamadan"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-esther", "wikipedia-purim"]
+    }
+  ]
+}

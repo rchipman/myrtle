@@ -1,0 +1,1358 @@
+{
+  "book": "revelation",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 14,
+    "scriptureFix": 0,
+    "scriptureSmall": 10,
+    "outside": 72,
+    "unsourced": 28,
+    "inaccurate": 1,
+    "labelIssues": 1,
+    "weakSources": 3,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "john-on-patmos",
+      "title": "John on Patmos",
+      "fingerprint": "c4a3186024d1",
+      "summary": "Accurate to the text; outside claims are mainstream, but the Eusebius source is labelled with the wrong chapter and several deeper statements are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 13,
+        "unsourced": 6,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The Greek word apokalypsis means an unveiling and gives the book its title.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[0]",
+          "statement": "The seven churches were in the Roman province of Asia.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced here, though another idea in this book cites a source for it.",
+          "suggestedSource": {
+            "existing": "wikipedia-seven-churches-of-asia"
+          },
+          "suggestedSourceExistingId": "wikipedia-seven-churches-of-asia"
+        },
+        {
+          "where": "body[1]",
+          "statement": "Patmos is a small island off the coast (of Asia Minor).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geography beyond the text, unsourced.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "How to read Revelation's pictures is one of the oldest debates in the church.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Most readers take 'the Lord's day' to mean Sunday, the day of the resurrection and of worship.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Revelation was written to be read aloud in worship gatherings.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced inference from 1:3.",
+          "suggestedSource": {
+            "title": "The Theology of the Book of Revelation",
+            "author": "Richard Bauckham",
+            "publisher": "Cambridge University Press",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-revelation"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Eusebius (c. 325) reported John was banished to Patmos under Domitian and returned to Ephesus after Domitian died (under Nerva).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The cited source is titled as Book III chapter 39 (on Papias), but the banishment and return are in III.18 and III.20; the URL covers all of Book III, so relabel the chapter.",
+          "suggestedSource": {
+            "existing": "eusebius-church-history-3"
+          },
+          "suggestedSourceExistingId": "eusebius-church-history-3"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Pilgrims visit a cave on Patmos, below the Monastery of Saint John, where tradition says John saw his visions.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced tradition and site detail.",
+          "suggestedSource": {
+            "title": "The Historic Centre (Chora) with the Monastery of Saint-John the Theologian and the Cave of the Apocalypse on the Island of Patmos",
+            "author": "",
+            "publisher": "UNESCO World Heritage Centre",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "wikipedia-patmos"
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Revelation belongs to the apocalyptic genre, like Daniel 7-12, using symbols to show God rules history for readers under pressure.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Genre claim is unsourced.",
+          "suggestedSource": {
+            "title": "The Apocalyptic Imagination",
+            "author": "John J. Collins",
+            "publisher": "Eerdmans",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[3].position[0]",
+          "statement": "Preterist reading: fulfilled in John's time; set out by Luis de Alcazar in 1614.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "Historicist reading held by Joachim of Fiore, many Reformers, Isaac Newton, Seventh-day Adventists.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[2]",
+          "statement": "Futurist reading argued by Francisco Ribera about 1590, later shaping dispensationalism.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[3]",
+          "statement": "Idealist reading: symbols of the struggle in every age, often linked with amillennialism.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "eusebius-church-history-3",
+        "wikipedia-book-of-revelation",
+        "wikipedia-futurism-christianity",
+        "wikipedia-historicism-christianity",
+        "wikipedia-idealism-christian-eschatology",
+        "wikipedia-preterism"
+      ]
+    },
+    {
+      "id": "the-seven-churches",
+      "title": "The seven churches",
+      "fingerprint": "e06d1c964835",
+      "summary": "Sound overall; the 'pattern' and 'each ending' wording overstates the uniformity of the seven messages, and local-history details are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 7,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "says 'I know your deeds,' praises what is good, warns about what is wrong",
+          "issue": "Not every message has all these parts: Smyrna is told 'I know your affliction' (2:9) and Pergamum 'I know where you live' (2:13); Smyrna and Philadelphia get no rebuke, and Laodicea gets no praise (3:15-17).",
+          "suggestedFix": "Most of the messages follow a pattern: Jesus names himself with a detail from John's vision, says what he knows of the church, usually praises and warns, and makes a promise to 'the one who overcomes.'"
+        },
+        {
+          "kind": "small",
+          "where": "claims[0]",
+          "text": "each ending, 'He who has an ear",
+          "issue": "In the first three messages the 'ear' call comes before the overcomer promise, not at the end (2:7, 2:11, 2:17); the cited 2:7 itself shows this. body[3] ('Every message ends by calling') has the same slip.",
+          "suggestedFix": "Change to 'each including' / 'Every message calls whoever has an ear...'."
+        }
+      ],
+      "outside": [
+        {
+          "where": "claims[1]",
+          "statement": "All seven cities lay in Roman Asia (western Turkey); four are excavated sites and Smyrna lies under Izmir.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Laodicea was a wealthy trading town known for black wool and a medical school.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Laodicea's water came by aqueduct; some link 'lukewarm' to Hierapolis' hot springs and Colossae's cold water, others doubt it.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though fairly presented as debated.",
+          "suggestedSource": {
+            "title": "The Letters to the Seven Churches of Asia in Their Local Setting",
+            "author": "Colin J. Hemer",
+            "publisher": "JSOT Press",
+            "year": 1986
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "claims[2]",
+          "statement": "An earthquake destroyed Laodicea in Nero's reign and its people rebuilt it with their own means.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Sardis was captured more than once by enemies who climbed its cliffs while the guards slept.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced historical claim (Cyrus 547 BC, Antiochus III 214 BC).",
+          "suggestedSource": {
+            "title": "The Letters to the Seven Churches of Asia in Their Local Setting",
+            "author": "Colin J. Hemer",
+            "publisher": "JSOT Press",
+            "year": 1986
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Who the Nicolaitans were is unknown; early writers linked them to Nicolas of Antioch (Acts 6:5).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Some historicist (and dispensational) readers since the Middle Ages read the churches as seven ages of church history.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-historicism-christianity",
+        "wikipedia-laodicea-on-the-lycus",
+        "wikipedia-seven-churches-of-asia",
+        "wikipedia-smyrna"
+      ]
+    },
+    {
+      "id": "the-throne-room",
+      "title": "The throne room",
+      "fingerprint": "1d98fcf2f6cd",
+      "summary": "Accurate; one garbled sentence in body[1]; the elders' identity rests on a general source and the Heber hymn detail is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "and spread out like a sea of glass, clear as crystal",
+          "issue": "The sentence has no subject; 4:6 says that before the throne was something like a sea of glass. 'Spread out' is not in the text.",
+          "suggestedFix": "Before it burn seven torches, and before the throne is something like a sea of glass, clear as crystal."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Christian tradition matched the four creatures to the Gospels; in Jerome's order man-Matthew, lion-Mark, ox-Luke, eagle-John.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The twenty-four elders are read as the tribes plus apostles, as heavenly beings, or as the 24 priestly courses.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only a general Wikipedia article on the whole book backs a contested exegetical point; the priestly-courses view in deeper[2] is not among the claim's positions.",
+          "suggestedSource": {
+            "title": "Revelation 1-5 (Word Biblical Commentary 52A)",
+            "author": "David E. Aune",
+            "publisher": "Word Books",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Heber's hymn 'Holy, Holy, Holy' (1826) takes its picture of crowns cast by the glassy sea from Revelation 4.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "title": "The Canterbury Dictionary of Hymnology",
+            "author": "J. R. Watson and Emma Hornby (eds.)",
+            "publisher": "Canterbury Press",
+            "year": 2013
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-revelation",
+        "wikipedia-four-evangelists"
+      ]
+    },
+    {
+      "id": "the-scroll-and-the-lamb",
+      "title": "The scroll and the Lamb",
+      "fingerprint": "e96706a3b1e4",
+      "summary": "Mostly accurate; small embellishment ('turns to see a lion'), and the Lamb count ('more than twenty-nine times') is wrong.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "John turns to see a lion, and sees a Lamb instead",
+          "issue": "5:5-6 says only that the elder spoke of the Lion and 'Then I saw a Lamb'; the text does not say John turned or looked for a lion.",
+          "suggestedFix": "John hears of a lion, but what he sees is a Lamb, standing, yet looking as if it had been slain."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Lion of Judah and the Root of David were names for the coming (messianic) king.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced claim about Jewish messianic usage.",
+          "suggestedSource": {
+            "title": "Revelation 1-5 (Word Biblical Commentary 52A)",
+            "author": "David E. Aune",
+            "publisher": "Word Books",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers see the turn from Lion to Lamb as the heart of the book.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced interpretive claim.",
+          "suggestedSource": {
+            "title": "The Theology of the Book of Revelation",
+            "author": "Richard Bauckham",
+            "publisher": "Cambridge University Press",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-revelation"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Lamb is Revelation's most used title for Jesus, 'more than twenty-nine times', 'slain but standing'.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "The Greek arnion occurs 29 times in Revelation, 28 of them for Christ (13:11 is the beast), so 'more than twenty-nine' is wrong; 'slain but standing' is in quotation marks but is not the text's wording; a general Wikipedia page is weak for a word count.",
+          "suggestedSource": {
+            "title": "The Theology of the Book of Revelation",
+            "author": "Richard Bauckham",
+            "publisher": "Cambridge University Press",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-revelation"
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Handel's Messiah, first performed in Dublin in 1742, ends with 'Worthy is the Lamb' and Amen from 5:12-14.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-lamb-of-god", "wikipedia-messiah-handel"]
+    },
+    {
+      "id": "the-seven-seals",
+      "title": "The seven seals",
+      "fingerprint": "a546c67823b1",
+      "summary": "Accurate to the text; outside claims are well attributed; only the Durer detail is unsourced and Oecumenius' date is loose.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "A denarius was a day's wage; a quart of wheat was one person's ration; the price is about ten times normal.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The white rider has been read as Christ or the gospel (e.g. Oecumenius) or as a false conqueror/Antichrist (e.g. Billy Graham), or by preterists as the Parthians.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Oecumenius is a sixth-century writer; 'about 600' is loose and clashes with 'in the 500s' in the woman-and-dragon idea.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Durer's woodcut of the four horsemen (about 1498) became one of the most famous prints and fixed later depictions.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "title": "The Four Horsemen, from The Apocalypse",
+            "author": "Albrecht Durer",
+            "publisher": "The Metropolitan Museum of Art (collection page)",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "claims[3]",
+          "statement": "The 144,000 read as all God's people, future Jewish believers (LaHaye), Jewish Christians in AD 70, or a literal elect (Jehovah's Witnesses).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-144000",
+        "wikipedia-four-horsemen-of-the-apocalypse"
+      ]
+    },
+    {
+      "id": "the-seven-trumpets",
+      "title": "The seven trumpets",
+      "fingerprint": "9fd3d5cc69c9",
+      "summary": "Accurate to the text; word meanings and the seals/trumpets/bowls structure debate are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Abaddon is Hebrew for destruction or the place of the dead, used in Job and Proverbs; Apollyon is Greek for Destroyer.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced word meanings.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "John Bunyan named the monster Christian fights in The Pilgrim's Progress Apollyon.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "title": "The Pilgrim's Progress",
+            "author": "John Bunyan",
+            "publisher": "Nathaniel Ponder",
+            "year": 1678
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Greek apsinthos appears only here in the NT; in the OT wormwood stands for bitterness.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Wormwood has been read as a heretic, an army (Huns under Attila), a symbol, or linked to Chernobyl (chornobyl, a kind of wormwood).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Readers disagree whether seals, trumpets and bowls are sequential or recapitulate the same span.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though correctly presented as a disagreement.",
+          "suggestedSource": {
+            "title": "The Book of Revelation (New International Greek Testament Commentary)",
+            "author": "G. K. Beale",
+            "publisher": "Eerdmans",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-revelation"
+        }
+      ],
+      "sourcesCited": ["wikipedia-wormwood-star"]
+    },
+    {
+      "id": "the-two-witnesses",
+      "title": "The little scroll and the two witnesses",
+      "fingerprint": "6afcf1fd3f65",
+      "summary": "Accurate on Revelation; the Zechariah link miscounts lampstands and a stray double period needs fixing; witness identifications check out.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "The two olive trees and two lampstands come from Zechariah 4",
+          "issue": "Zechariah 4:2-3 has one golden lampstand with two olive trees; the two lampstands are Revelation's own (11:4). The text calls the olive trees 'the two anointed ones' (4:14); naming them as leaders is interpretation.",
+          "suggestedFix": "The two olive trees come from Zechariah 4, where they stand beside a single golden lampstand and are called 'the two anointed ones' (4:14), usually taken as Zerubbabel and Joshua."
+        },
+        {
+          "kind": "small",
+          "where": "body[3]",
+          "text": "of His Christ.'.",
+          "issue": "Stray double punctuation after the quotation.",
+          "suggestedFix": "...the kingdom 'of our Lord and of His Christ.' God's temple..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The two anointed ones of Zechariah 4 were the leaders of the returned exiles (Zerubbabel and Joshua).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced identification.",
+          "suggestedSource": {
+            "title": "Haggai, Zechariah 1-8 (Anchor Bible 25B)",
+            "author": "Carol L. Meyers and Eric M. Meyers",
+            "publisher": "Doubleday",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": "je-haggai"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The three-and-a-half-year span is read by many as the whole church age, by others as a literal future period.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though correctly attributed.",
+          "suggestedSource": {
+            "title": "The Book of Revelation (New International Greek Testament Commentary)",
+            "author": "G. K. Beale",
+            "publisher": "Eerdmans",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-revelation"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Handel's Hallelujah chorus sets Rev 11:15 (KJV) with lines from Revelation 19.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "The witnesses read as Enoch and Elijah (Hippolytus), Moses and Elijah (Hilary of Poitiers), the church (Tyconius), or future prophets.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-messiah-handel", "wikipedia-two-witnesses"]
+    },
+    {
+      "id": "the-woman-and-the-dragon",
+      "title": "The woman and the dragon",
+      "fingerprint": "429dd986302e",
+      "summary": "Accurate except a count slip ('three ways' lists two); interpretations well attributed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "is given three ways",
+          "issue": "Only two forms are listed (1,260 days in 12:6 and 'a time, and times, and half a time' in 12:14).",
+          "suggestedFix": "The time in the wilderness is given two ways: 1,260 days, and 'a time, and times, and half a time'..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Chapter 12 is often called the center of Revelation.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced characterization.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on Rev 12 (e.g. NIGTC or WBC)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Art of the woman with moon and twelve stars shaped images of Mary, including the Virgin of Guadalupe.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "The woman read as Mary (Oecumenius, popes), the church (Hippolytus, many Protestants), or Israel (dispensationalists).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Some scholars compare the scene with the Greek myth of Python pursuing the pregnant Leto.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-woman-of-the-apocalypse"]
+    },
+    {
+      "id": "the-two-beasts",
+      "title": "The beast and its number",
+      "fingerprint": "8ea15b523165",
+      "summary": "Accurate; 666/616 and Nero material well sourced; a couple of interpretive lines unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "card",
+          "statement": "Some old copies read 616 (e.g. an Oxyrhynchus papyrus); Irenaeus knew 616 but kept 666.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers take the sea beast as a picture of empire set against God.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced interpretive claim.",
+          "suggestedSource": {
+            "title": "The Theology of the Book of Revelation",
+            "author": "Richard Bauckham",
+            "publisher": "Cambridge University Press",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-revelation"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Greek and Hebrew letters served as numbers, so names could be summed; Irenaeus about 180 tried to find the name behind 666.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "After Nero's death in 68 rumors said he would return, and several men claimed to be him.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2].position[0]",
+          "statement": "Nero Caesar in Hebrew letters sums to 666; the Latin spelling without final n gives 616.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "The beast has been named as emperors, popes and dictators; futurists expect a ruler still to come.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-number-of-the-beast", "wikipedia-pseudo-nero"]
+    },
+    {
+      "id": "babylon-the-great",
+      "title": "Babylon the great",
+      "fingerprint": "ed1824d6afde",
+      "summary": "Largely accurate; 'as in the plagues of Egypt' overreaches for the heat plague and 'grain' is read into 14:15; some history unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 6,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Sores, blood and scorching heat come, as in the plagues of Egypt",
+          "issue": "Sores and blood echo Egypt, but scorching heat (16:8-9) has no Egyptian counterpart; the closer echoes are darkness (16:10), frogs (16:13) and hail (16:21).",
+          "suggestedFix": "Sores, blood, scorching heat and darkness come, several of them echoing the plagues of Egypt."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[3]",
+          "text": "one like the Son of Man reaps the grain",
+          "issue": "14:15-16 speaks of 'the crop of the earth' and says 'the earth was harvested'; 'grain' is a common reading, not the text.",
+          "suggestedFix": "one like the Son of Man reaps the harvest of the earth"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Babylon destroyed Jerusalem and its temple in about 586 BC.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date is unsourced.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Later Jewish and Christian writers used 'Babylon' for Rome; 1 Peter 5:13 is widely read that way.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The cargo list of chapter 18 reads like the trade of a great imperial port.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "title": "The Climax of Prophecy: Studies on the Book of Revelation",
+            "author": "Richard Bauckham",
+            "publisher": "T&T Clark",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-revelation"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Armageddon is from Hebrew har Megiddo; Megiddo guarded a pass into the Jezreel Valley where armies often met; now used for any world's end.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Julia Ward Howe borrowed the winepress image for the Battle Hymn of the Republic in 1861.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a hymnology reference or the Library of Congress on the Battle Hymn"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Babylon read as Rome, as Jerusalem (Gentry), as the papacy (Luther, Calvin, Knox), or as every proud power (Augustine).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-armageddon", "wikipedia-whore-of-babylon"]
+    },
+    {
+      "id": "the-rider-on-the-white-horse",
+      "title": "The rider on the white horse",
+      "fingerprint": "dccdded1706e",
+      "summary": "Accurate to the text except an overstatement about 'the Word of God' as a title in John's Gospel; Handel material sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "Revelation is the only other book that gives Jesus the name the Word of God",
+          "issue": "John 1:1 calls Jesus 'the Word', not 'the Word of God', and 1 John 1:1 also speaks of 'the Word of life'; only Rev 19:13 has the full title.",
+          "suggestedFix": "John's Gospel opens, 'In the beginning was the Word' (John 1:1), and 1 John 1:1 speaks of 'the Word of life.' Only Revelation gives Jesus the full name 'the Word of God' (19:13)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Hallelujah is Hebrew for 'praise the LORD'; in the NT it appears only in Revelation 19, four times.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced word meaning.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The blood on the rider's robe is read as his own blood, or as enemies' blood from Isaiah 63's winepress.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though correctly attributed.",
+          "suggestedSource": {
+            "title": "The Book of Revelation (New International Greek Testament Commentary)",
+            "author": "G. K. Beale",
+            "publisher": "Eerdmans",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-revelation"
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Handel's Hallelujah chorus (Dublin 1742) sets words from Rev 19:6, 19:16 and 11:15.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "Standing for the Hallelujah chorus is traced to an uncertain report that George II stood.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-hallelujah-chorus"]
+    },
+    {
+      "id": "the-thousand-years",
+      "title": "The thousand years",
+      "fingerprint": "5138dcf30fb7",
+      "summary": "Accurate; millennial and rapture views well sourced; word-origin and Left Behind lines unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Latin 'millennium' and Greek 'chiliasm' gave the views about the thousand years their names.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced word origins.",
+          "suggestedSource": {
+            "existing": "wikipedia-millennialism"
+          },
+          "suggestedSourceExistingId": "wikipedia-millennialism"
+        },
+        {
+          "where": "claims[1]",
+          "statement": "Premillennial (Papias, Justin, Irenaeus), amillennial (Augustine; main Catholic, Orthodox, many Protestant view), postmillennial.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "'Rapture' comes from the Latin Bible's word in 1 Thess 4:17; pre-tribulation teachers place it variously in Revelation.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "Pre-tribulation rapture from Darby (1830s) and the Scofield Bible (1909); other timings; no separate rapture in Catholic, Orthodox, Lutheran, Anglican, Reformed teaching.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "The Left Behind novels, first published in 1995, popularized the pre-tribulation reading.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-rapture"
+          },
+          "suggestedSourceExistingId": "wikipedia-rapture"
+        }
+      ],
+      "sourcesCited": ["wikipedia-millennialism", "wikipedia-rapture"]
+    },
+    {
+      "id": "a-new-heaven-and-a-new-earth",
+      "title": "A new heaven and a new earth",
+      "fingerprint": "1435c0b5a74f",
+      "summary": "Accurate to the text; size conversion and readings sourced; the sea-as-chaos line unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "12,000 stadia is about 2,200 km; the cube recalls the Holy of Holies, so readers see the city as God's dwelling.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "The sea stood for chaos and danger, so 'the sea was no more' means the end of every threat.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced interpretive claim.",
+          "suggestedSource": {
+            "title": "The Book of Revelation (New International Greek Testament Commentary)",
+            "author": "G. K. Beale",
+            "publisher": "Eerdmans",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-revelation"
+        },
+        {
+          "where": "claims[2]",
+          "statement": "Readers differ: a renewed earth with the city as God's people, or a literal city of the given size.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-new-jerusalem"]
+    },
+    {
+      "id": "the-tree-of-life",
+      "title": "The river of life",
+      "fingerprint": "90d29bf739e2",
+      "summary": "Accurate to the text; canon history and Luther's prefaces are sourced and correct.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Revelation took longest of NT books to be accepted; Eastern churches doubted it; it is not read in the Orthodox Divine Liturgy.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[1].position[0]",
+          "statement": "Irenaeus (c. 180) accepted it as John's; Hippo and Carthage (c. 393-397) listed it in the canon.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[1].position[1]",
+          "statement": "The Council of Laodicea (c. 363) omitted it and Cyril of Jerusalem did not list it.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Luther in 1522 could not detect the Holy Spirit in it and left readers free; from 1530 a longer preface; Zwingli rejected it.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "bible-researcher-luther-disputed-books",
+        "wikipedia-book-of-revelation"
+      ]
+    }
+  ]
+}

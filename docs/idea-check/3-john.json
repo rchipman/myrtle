@@ -1,0 +1,218 @@
+{
+  "book": "3-john",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 3,
+    "scriptureFix": 0,
+    "scriptureSmall": 0,
+    "outside": 10,
+    "unsourced": 3,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 0,
+    "cleanIdeas": 2
+  },
+  "ideas": [
+    {
+      "id": "gaius-and-the-travelling-brothers",
+      "title": "Gaius and the travelling brothers",
+      "fingerprint": "1af1f6dd8a47",
+      "summary": "Accurate to 3 John 1-8; Didache and prosperity debate sourced; ancient hospitality background, Baucis link and 'send on' meaning unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "In a world with few safe inns, travelling believers relied on believers' homes; hospitality was a sacred duty.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Social-history background with no claim or source.",
+          "suggestedSource": {
+            "title": "Anchor Bible Dictionary ('Hospitality')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "'Send them on their way' meant providing food, money and help for the next stage.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Meaning of the Greek propempo given without a source; accurate.",
+          "suggestedSource": {
+            "title": "The Epistles of John (Anchor Bible 30)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Greek story of Philemon and Baucis hosting Zeus and Hermes, which the Lystra crowd seems to have remembered.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Classical background and a hedged scholarly link with no claim or source.",
+          "suggestedSource": {
+            "title": "The Book of the Acts (NICNT, rev. ed.)",
+            "author": "F. F. Bruce",
+            "publisher": "Eerdmans",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Didache let a travelling teacher stay a day or two and called one asking for money a false prophet.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The one-or-two-day rule in Didache 11 is for an 'apostle'; 'travelling apostle' would be more exact.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Prosperity teachers read v. 2 as promising wealth and health; critics call it an ordinary letter-opening wish.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "didache-riddle",
+        "wikipedia-didache",
+        "wikipedia-prosperity-theology",
+        "wikipedia-third-epistle-of-john"
+      ]
+    },
+    {
+      "id": "diotrephes-who-loves-to-be-first",
+      "title": "Diotrephes, who loves to be first",
+      "fingerprint": "d473a840e1bc",
+      "summary": "Accurate to 3 John 9-11 and Mark 10; scholarly views on Diotrephes well dated and sourced to a scholarly article.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Harnack (1897) saw the first named local bishop; Bauer a heretic; Kasemann the orthodox one; Malherbe a host shutting his door.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many scholars think the quarrel was over leadership, not doctrine.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "The name Diotrephes means 'nourished by Zeus'.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "van-der-watt-hospitality-3-john",
+        "wikipedia-diotrephes"
+      ]
+    },
+    {
+      "id": "demetrius-and-the-good-report",
+      "title": "Demetrius and the good report",
+      "fingerprint": "37072c4250f7",
+      "summary": "Accurate to 3 John 12-14 and Paul's commendations; recommendation-letter background and Apostolic Constitutions tradition sourced and labelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Demetrius may have carried the letter, making 3 John a letter of recommendation, common in house churches.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Apostolic Constitutions (c. 375-380) name Demetrius bishop of Philadelphia, ordained by John, and Gaius of Pergamum.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "apostolic-constitutions-7",
+        "wikipedia-apostolic-constitutions",
+        "wikipedia-third-epistle-of-john"
+      ]
+    }
+  ]
+}

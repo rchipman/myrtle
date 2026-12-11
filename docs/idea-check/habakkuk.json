@@ -1,0 +1,602 @@
+{
+  "book": "habakkuk",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 7,
+    "scriptureFix": 0,
+    "scriptureSmall": 3,
+    "outside": 30,
+    "unsourced": 15,
+    "inaccurate": 1,
+    "labelIssues": 2,
+    "weakSources": 0,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "how-long-must-i-call",
+      "title": "How long, O LORD?",
+      "fingerprint": "2dbbb8013b02",
+      "summary": "Accurate to Hab 1:1-4; 'in Judah' is stated as fact though deeper[1] calls it debated; claims[3] is mislabelled tradition (it is G. A. Smith's judgment via the JE); two unsourced deeper notes.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 2,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "Everywhere he looks in Judah",
+          "issue": "Hab 1:2-4 never names Judah; that the violence is inside Judah is the majority reading, but deeper[1] and claims[2] say it is debated (some took it as a foreign oppressor).",
+          "suggestedFix": "Everywhere he looks he sees violence, quarrels and fighting (most readers think he means Judah itself)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "An old encyclopedia says Habakkuk voices doubts to God, though not against God.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "The Jewish Encyclopedia does say this, crediting G. A. Smith; it is a modern scholar's reading, so claims[3] should be labelled consensus (or attributed), not tradition.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Habakkuk is the only prophet whose book is mostly a dialogue with God, with no speeches to the people at all.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Common observation that he speaks to God for the people, but 'only' and 'no speeches at all' are absolute (2:6-20 is a taunt addressed to the oppressor) and the cited Wikipedia page does not make this claim; soften to 'unusual among the prophets'.",
+          "suggestedSource": {
+            "existing": "wikipedia-book-of-habakkuk"
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-habakkuk"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Who the wicked of 1:4 are is debated: Judah's powerful vs a foreign oppressor (Budde: Assyria; G. A. Smith: Egypt 608-605 BC).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Later stories made Habakkuk a temple singer, the Shunammite's son raised by Elisha, and Daniel's food-bringer.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; the temple-singer/Levite idea is mostly a modern inference from the musical notes in ch. 3 (and the Levite line in Bel and the Dragon), not a later story like the other two.",
+          "suggestedSource": {
+            "existing": "wikipedia-book-of-habakkuk"
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-habakkuk"
+        }
+      ],
+      "sourcesCited": [
+        "eb1911-habakkuk",
+        "jewish-encyclopedia-habakkuk-book",
+        "wikipedia-book-of-habakkuk"
+      ]
+    },
+    {
+      "id": "raising-up-the-chaldeans",
+      "title": "I am raising up the Chaldeans",
+      "fingerprint": "39a0db4d8a09",
+      "summary": "Accurate to Hab 1:5-11; history fine but partly unsourced; claims[4].position[1] misstates Giesebrecht and Wellhausen (they called 1:5-11 a misplaced earlier prophecy).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 1,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[3]",
+          "text": "Paul quotes Habakkuk 1:5 at Pisidian Antioch",
+          "issue": "Ref Acts 13:41 has the quote but not the place; Pisidian Antioch and the synagogue are in Acts 13:14-16.",
+          "suggestedFix": "refs: Acts 13:14-16, Acts 13:40-41, Hab 1:5"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Nabopolassar freed Babylon from Assyria c. 626 BC; Nebuchadnezzar beat Egypt at Carchemish c. 605 BC.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Less than twenty years after Carchemish, Nebuchadnezzar's army burned Jerusalem (587/586 BC).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The burning is in 2 Kgs 25:8-9 but the interval rests on outside dating and no claim covers it.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Nebuchadnezzar'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chaldea was the marshy far south of Mesopotamia; its leaders took Babylon, so Chaldeans came to mean Babylonians.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Chaldea'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-chaldea"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some scholars c. 1900 (Giesebrecht, Wellhausen) thought 1:5-11 were out of place.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "EB1911 says they regarded 1:5-11 as a 'misplaced earlier prophecy'; position[1]'s 'once came before the complaint in verses 12 to 17' is muddled, since 1:5-11 already stand before 1:12-17.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Paul quotes 1:5 from the Greek version, which reads 'scoffers' where the Hebrew has 'among the nations'.",
+          "claim": 3,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "claims[3] is labelled scripture and covers only the quote; the point about the Septuagint wording is unsourced.",
+          "suggestedSource": {
+            "title": "Habakkuk 1, The Septuagint in English",
+            "author": "Lancelot C. L. Brenton",
+            "publisher": "eBible.org",
+            "year": 1844
+          },
+          "suggestedSourceExistingId": "jewish-encyclopedia-habakkuk"
+        }
+      ],
+      "sourcesCited": [
+        "eb1911-habakkuk",
+        "wikipedia-battle-of-carchemish",
+        "wikipedia-book-of-habakkuk",
+        "wikipedia-nabopolassar"
+      ]
+    },
+    {
+      "id": "watch-and-write",
+      "title": "Watch, wait and write it down",
+      "fingerprint": "e350a21a8914",
+      "summary": "Accurate to Hab 1:12-2:3; Qumran pesher claim well sourced; tablet note and the Isaiah-watchman tradition are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[3]",
+          "text": "Hebrews 10:37 echoes Habakkuk 2:3",
+          "issue": "Refs list only Heb 10:37; the claim is a comparison, so the Habakkuk verse belongs in refs too.",
+          "suggestedFix": "refs: Heb 10:37, Hab 2:3"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Qumran Habakkuk commentary, found in 1947, covers chs 1-2 and names the Teacher of Righteousness, Wicked Priest and Kittim.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Writing on a clay or wooden tablet let others read it and check it after the vision came true.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reasonable inference (compare Isa 30:8) but unsourced; the tablet material is not given in the text.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on Hab 2:2 (e.g. NICOT or Anchor Yale volume)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Later Jewish tradition identified Isaiah's watchman (Isa 21:6-8) with Habakkuk.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; the identification is known from rabbinic sources (e.g. Rashi on Isa 21:6), but should be cited.",
+          "suggestedSource": {
+            "title": "Rashi on Isaiah 21:6",
+            "author": "Rashi",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-isaiah"
+        }
+      ],
+      "sourcesCited": ["wikipedia-pesher-habakkuk"]
+    },
+    {
+      "id": "the-righteous-will-live-by-faith",
+      "title": "The righteous will live by faith",
+      "fingerprint": "098f44085732",
+      "summary": "Accurate to Hab 2:4-5 and the NT quotes; Luther and Talmud well sourced; Hebrew word count and G. A. Smith motto quote unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 7,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Emunah most often means faithfulness; whether 2:4 means faith or faithfulness is debated (Clendenen links it to Gen 15:6).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Luther said Romans 1:17 made him feel he entered paradise through open gates; it became a key Reformation verse.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "The Talmud says Habakkuk based all 613 commandments on this one line.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Paul omits 'his'; the Septuagint reads 'my faith' (God's faithfulness); Hebrews 10:38 reads 'my righteous one'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In Hebrew the second half of 2:4 is only three words long.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Correct (tsaddiq be'emunato yichyeh) but unsourced; also behind the card's 'Three Hebrew words'.",
+          "suggestedSource": {
+            "title": "Habakkuk 2:4 (Masoretic Text)",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "jewish-encyclopedia-habakkuk"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Targum reads 'the righteous live by the truth of these'; Rashi read the verse as about Jeconiah.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Both are stated on the Wikipedia page (Targum: 'live by the truth of them'), but no claim cites it.",
+          "suggestedSource": {
+            "existing": "wikipedia-book-of-habakkuk"
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-habakkuk"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "George Adam Smith said Paul's version became the evangelical motto and Habakkuk's own words the motto of Judaism.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced attributed quotation; not on the cited Wikipedia page and could not be verified within the fetch allowance.",
+          "suggestedSource": {
+            "title": "The Book of the Twelve Prophets, vol. 2",
+            "author": "George Adam Smith",
+            "publisher": "Hodder and Stoughton",
+            "year": 1898
+          },
+          "suggestedSourceExistingId": "wikipedia-prophet"
+        }
+      ],
+      "sourcesCited": [
+        "brenton-lxx-habakkuk-2",
+        "eb1911-habakkuk",
+        "romans-luther-1545-preface",
+        "talmud-makkot-24a",
+        "wikipedia-book-of-habakkuk"
+      ]
+    },
+    {
+      "id": "five-woes",
+      "title": "Five woes",
+      "fingerprint": "93d6b9b67d2b",
+      "summary": "Accurate to Hab 2:6-20; structure and target debate sourced; only the Hebrew 'taunt and riddle' note is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Hebrew calls the song a taunt and a riddle.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Fair reading of mashal and melitsah chidot in 2:6, but no claim covers it; Wikipedia calls it a 'taunting riddle'.",
+          "suggestedSource": {
+            "existing": "wikipedia-book-of-habakkuk"
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-habakkuk"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The taunt has five woes; the first four are three verses each.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Whether the woes target Babylon or any oppressor is read more than one way.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["eb1911-habakkuk", "wikipedia-book-of-habakkuk"]
+    },
+    {
+      "id": "god-came-from-teman",
+      "title": "God came from Teman",
+      "fingerprint": "2754a6bcd731",
+      "summary": "Accurate to Hab 3:1-15 and the Deut/Judges parallels; Kuntillet Ajrud and ch. 3 debate sourced; Shigionoth and Teman meaning/geography unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "No one fully understands the word Shigionoth.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but unsourced (claims[0] is labelled scripture and only covers the word's presence).",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Hebrew lexicon or commentary on Hab 3:1 (cf. Ps 7 heading Shiggaion)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Teman means south; it was a clan and district of Edom south-east of Judah, and Paran lies in the Sinai desert.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but no claim covers the meaning or geography (also deeper[0]); the Teman page already cited fits.",
+          "suggestedSource": {
+            "existing": "wikipedia-teman-edom"
+          },
+          "suggestedSourceExistingId": "wikipedia-teman-edom"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Inscriptions at Kuntillet Ajrud in Sinai, c. 800 BC, link the God of Israel with Teman.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Qumran commentary stops at ch. 2; whether ch. 3 was a separate psalm is debated; ch. 3 is in all Septuagint copies.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "eb1911-habakkuk",
+        "wikipedia-book-of-habakkuk",
+        "wikipedia-pesher-habakkuk",
+        "wikipedia-teman-edom"
+      ]
+    },
+    {
+      "id": "though-the-fig-tree",
+      "title": "Though the fig tree does not bud",
+      "fingerprint": "57d8f346334b",
+      "summary": "Accurate to Hab 3:16-19; Cowper and haftarah sourced (haftarah is diaspora-only and varies by rite); two small background remarks unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Fig, vine, olive, field, flock and herd were everything a Judean farm family lived on.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Fair general background but unsourced and absolute ('everything').",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible-background reference on agriculture in ancient Israel"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Wild animals in Judah's desert climb cliffs that look impossible.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced natural-history aside; the sure-footed cliff climbers of the Judean desert are ibex, whereas the text names a deer/hind.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible-animals reference on the hind/ayyalah"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "In 1779 William Cowper turned these lines into a hymn (Sometimes a light surprises, Olney Hymns).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Only the hymn's last stanza paraphrases 3:17-18; 'turned these lines into a hymn' slightly overstates.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Jews read Habakkuk 2:20-3:19 on the second day of Shavuot.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The second day is kept only outside Israel, and Ashkenazi custom starts at 3:1; say 'Jews outside Israel'.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "hymnary-sometimes-a-light-surprises",
+        "wikipedia-haftarah"
+      ]
+    }
+  ]
+}

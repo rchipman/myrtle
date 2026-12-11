@@ -1,0 +1,803 @@
+{
+  "book": "leviticus",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 13,
+    "scriptureFix": 0,
+    "scriptureSmall": 7,
+    "outside": 33,
+    "unsourced": 15,
+    "inaccurate": 1,
+    "labelIssues": 2,
+    "weakSources": 6,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "clean-and-unclean",
+      "title": "Clean and unclean",
+      "fingerprint": "592f6c8a9532",
+      "summary": "Accurate to the text; kashrut link unsourced by a claim and the rationale debate leans on Wikipedia alone.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Leviticus 11 is the root of kashrut, spelled out later by the rabbis and still kept by observant Jews",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers this; the kashrut source already in this idea would.",
+          "suggestedSource": {
+            "existing": "wikipedia-kashrut"
+          },
+          "suggestedSourceExistingId": "wikipedia-kashrut"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some Jewish teachers treat the food laws as decrees needing no reason",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only a general encyclopedia backs a contested scholarly point.",
+          "suggestedSource": {
+            "title": "Leviticus 1-16 (Anchor Bible 3)",
+            "author": "Jacob Milgrom",
+            "publisher": "Doubleday",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Letter of Aristeas read the animals as symbols of virtues and vices",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only a general encyclopedia; a commentary surveying rationales would be firmer.",
+          "suggestedSource": {
+            "title": "Leviticus 1-16 (Anchor Bible 3)",
+            "author": "Jacob Milgrom",
+            "publisher": "Doubleday",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Maimonides suggested health reasons; most scholars today reject the hygiene view (Grabbe)",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia does quote Grabbe (Oxford Bible Commentary), but a scholarly source should be cited directly.",
+          "suggestedSource": {
+            "title": "Leviticus 1-16 (Anchor Bible 3)",
+            "author": "Jacob Milgrom",
+            "publisher": "Doubleday",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-kashrut"]
+    },
+    {
+      "id": "day-of-atonement",
+      "title": "The Day of Atonement",
+      "fingerprint": "22b12bc107a6",
+      "summary": "Scripture accurate; the origin given for the English word 'scapegoat' is wrong.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew azazel behind 'scapegoat' has uncertain meaning; many modern Bibles leave it as a name",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Choosing the two goats by lot gave English the word scapegoat",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "The word comes from William Tyndale's 1530 rendering of azazel as '(e)scape goat', not from the casting of lots; rewrite as 'William Tyndale's 1530 rendering, the goat that escapes, gave English the word scapegoat.'",
+          "suggestedSource": {
+            "existing": "wikipedia-scapegoat"
+          },
+          "suggestedSourceExistingId": "wikipedia-scapegoat"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jews keep the day as Yom Kippur, the holiest day of the year, with fasting, prayer and confession",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-scapegoat", "wikipedia-yom-kippur"]
+    },
+    {
+      "id": "life-in-the-blood",
+      "title": "The life is in the blood",
+      "fingerprint": "85ab71071a20",
+      "summary": "Accurate; the structural claim about Leviticus 17 and the Christian reading are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Leviticus 17 begins the book's last section (the Holiness Code, chs 17-26/27)",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Structural scholarly view with no claim; the Holiness Code source cited elsewhere in this dump covers it (scholars debate whether ch 17 belongs to it).",
+          "suggestedSource": {
+            "existing": "wikipedia-holiness-code"
+          },
+          "suggestedSourceExistingId": "wikipedia-holiness-code"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish food law drains blood from meat, usually by soaking and salting",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christians often read Lev 17:11 alongside Heb 9:22",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception claim with no covering claim or source.",
+          "suggestedSource": {
+            "title": "The Book of Leviticus (NICOT)",
+            "author": "Gordon J. Wenham",
+            "publisher": "Eerdmans",
+            "year": 1979
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-leviticus"
+        }
+      ],
+      "sourcesCited": ["wikipedia-kashrut"]
+    },
+    {
+      "id": "offerings-within-reach",
+      "title": "Offerings within reach",
+      "fingerprint": "eb5257be2e1e",
+      "summary": "Mostly accurate; tighten 'handful of flour', the substitution reading, and name Lev 12:8 for Luke 2:24.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 3,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "card",
+          "text": "or a handful of flour",
+          "issue": "Lev 5:11 has the worshiper bring a tenth of an ephah of fine flour; only a handful is burned by the priest (Lev 5:12).",
+          "suggestedFix": "'or a little fine flour'"
+        },
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "The offering stands in his place before God.",
+          "issue": "Lev 1:4 says the animal is accepted on his behalf; whether hand-laying means substitution (rather than ownership or identification) is debated among interpreters.",
+          "suggestedFix": "'Many readers take this to mean the offering stands in his place before God.'"
+        },
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "That is the offering Leviticus allows for a family that cannot afford a lamb.",
+          "issue": "Luke 2:22-24 is the purification offering after childbirth, which is Lev 12:8, not the Lev 5:7 sin-offering provision quoted in this idea; the reader may link it to the wrong law.",
+          "suggestedFix": "'That is the offering Leviticus 12:8 allows a mother who cannot afford a lamb.' and add Lev 12:6-8 to whereToRead."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Korban comes from a root meaning to be near; many Jewish teachers read offerings as drawing close to God",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Sacrifices stopped after the Romans destroyed the Second Temple, the only place the law allowed them",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Judaism teaches atonement also comes through repentance, charity and prayer",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Christians read the offerings as pointing to the death of Christ",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reception claim with no covering claim; arguably supported by Hebrews itself.",
+          "suggestedSource": {
+            "title": "The Book of Leviticus (NICOT)",
+            "author": "Gordon J. Wenham",
+            "publisher": "Eerdmans",
+            "year": 1979
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-leviticus"
+        }
+      ],
+      "sourcesCited": ["wikipedia-korban"]
+    },
+    {
+      "id": "be-holy",
+      "title": "Be holy, for I am holy",
+      "fingerprint": "079849d1bf96",
+      "summary": "Accurate; the etymology of 'holy' is stated more firmly than scholarship allows.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Scholars call Leviticus 17-26 the Holiness Code, named for its repeated 'holy' and 'I am the LORD'",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Hebrew word for holy first meant set apart",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "The original etymology of qadosh is uncertain; 'set apart' is its common sense, not a settled first meaning; reword to 'The Hebrew word for holy carries the sense of set apart.'",
+          "suggestedSource": {
+            "title": "Theological Dictionary of the Old Testament, vol. 12 (entry qds)",
+            "author": "G. J. Botterweck, H. Ringgren, H.-J. Fabry (eds.)",
+            "publisher": "Eerdmans",
+            "year": 2003
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-holiness-code"]
+    },
+    {
+      "id": "making-it-right",
+      "title": "Making it right",
+      "fingerprint": "20375cbcb035",
+      "summary": "Accurate to Leviticus 4 and 6; rabbinic point sourced only to Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "The rabbis held the ordinary sin offering was only for unintentional sins; deliberate wrongs needed repentance and repair",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A general encyclopedia for a rabbinic ruling; cite the Mishnah directly.",
+          "suggestedSource": {
+            "title": "Mishnah Keritot 1:2 (Sefaria)",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-mishnah"
+        }
+      ],
+      "sourcesCited": ["wikipedia-korban"]
+    },
+    {
+      "id": "outside-the-camp",
+      "title": "Outside the camp",
+      "fingerprint": "3961eccf4018",
+      "summary": "Mostly accurate; the order of the return to camp is slightly off, and 'the law would make unclean' is stated as plain fact.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "After washing, shaving and waiting a week, the healed person comes back to the camp",
+          "issue": "Lev 14:8-10: after the first washing and shaving he enters the camp, stays outside his tent seven days, shaves again on day 7, and brings offerings on day 8.",
+          "suggestedFix": "'After washing and shaving he may enter the camp, but stays outside his tent for a week; on the eighth day he brings his offerings.'"
+        },
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "which the law would make unclean",
+          "issue": "Lev 13-14 do not say outright that touching a person with skin disease defiles; this is inferred from general rules like Lev 5:3 and later practice.",
+          "suggestedFix": "'which many readers understand the law to make unclean (compare Lev 5:3)'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Tzaraath, often translated leprosy, is not Hansen's disease; it covered several skin conditions",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-tzaraath"]
+    },
+    {
+      "id": "fire-from-the-lord",
+      "title": "Fire from the LORD",
+      "fingerprint": "a7ed1f67a909",
+      "summary": "Accurate; the ear-thumb-toe reading is attributed but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many teachers read blood on ear, thumb and toe as consecrating the whole person",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed interpretation with no covering claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard Leviticus commentary (e.g. Wenham NICOT or Milgrom AB) on Lev 8:23-24"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "love-your-neighbor",
+      "title": "Love your neighbor as yourself",
+      "fingerprint": "0b2cfdff2653",
+      "summary": "Accurate; Luke's lawyer is framed as a follow-up to Mark's scene.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "the lawyer asks Jesus a follow-up",
+          "issue": "In Luke 10:25-29 it is a separate scene: the lawyer asks about eternal life, he himself recites the two commands, then asks who his neighbor is. 'Follow-up' implies the scribe of Mark 12:28.",
+          "suggestedFix": "'In Luke, a lawyer who quotes these same two commands asks: who is my neighbor?'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Many readers see Lev 19:34 as stretching 'neighbor' to include the outsider",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed interpretation with no covering claim or source.",
+          "suggestedSource": {
+            "title": "Leviticus 17-22 (Anchor Bible 3A)",
+            "author": "Jacob Milgrom",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "The link Jesus draws between the two great commandments has been read in different ways",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-great-commandment"]
+    },
+    {
+      "id": "appointed-feasts",
+      "title": "The appointed feasts",
+      "fingerprint": "e211b65d3ad8",
+      "summary": "Accurate; a claim labelled scripture equates Pentecost with Weeks, which Acts 2 does not say.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[3]",
+          "text": "on the day of Pentecost, the Feast of Weeks",
+          "issue": "Acts 2:1-4 names Pentecost only; identifying it with the Feast of Weeks comes from outside Acts (the fiftieth day of Lev 23:16 and later Jewish usage).",
+          "suggestedFix": "Add Lev 23:15-16 to the refs, or relabel 'consensus' with a source."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The firstfruits sheaf is from the barley harvest",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Lev 23:10 does not name barley; the identification is standard but unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Bible Dictionary (entry 'Feasts and Festivals')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jews keep Sukkot seven days in a sukkah; it was one of three pilgrimage feasts",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christians see the feasts echoed in the gospel; Pentecost is the Feast of Weeks",
+          "claim": 3,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The Pentecost-Weeks equation and the typological reading rest on no cited source.",
+          "suggestedSource": {
+            "title": "Anchor Bible Dictionary (entry 'Pentecost')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-pentecost"
+        }
+      ],
+      "sourcesCited": ["wikipedia-sukkot"]
+    },
+    {
+      "id": "strange-fire",
+      "title": "Strange fire",
+      "fingerprint": "b5e83aa99588",
+      "summary": "Accurate; the alternative explanations for the sin are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Some Jewish interpreters suggest Nadab and Abihu were drunk, given the wine rule that follows",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Others say the fire came from the wrong place, or they acted without being told",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim or position covers these readings; the existing Nadab and Abihu source would.",
+          "suggestedSource": {
+            "existing": "wikipedia-nadab-and-abihu"
+          },
+          "suggestedSourceExistingId": "wikipedia-nadab-and-abihu"
+        }
+      ],
+      "sourcesCited": ["wikipedia-nadab-and-abihu"]
+    },
+    {
+      "id": "jubilee",
+      "title": "The Jubilee",
+      "fingerprint": "945dca02bd33",
+      "summary": "Accurate; debated history leans on Wikipedia, and the abolitionist naming and shmita points have no covering claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Liberty Bell, cast in the 1750s, carries the words of Lev 25:10",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Abolitionists gave the bell the name Liberty Bell",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but not in any claim; the existing Liberty Bell source covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-liberty-bell"
+          },
+          "suggestedSourceExistingId": "wikipedia-liberty-bell"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers hear the Jubilee in Jesus' Nazareth reading of Isaiah",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reception claim with no covering claim or source.",
+          "suggestedSource": {
+            "title": "Leviticus 23-27 (Anchor Bible 3B)",
+            "author": "Jacob Milgrom",
+            "publisher": "Doubleday",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Whether the Jubilee was ever kept nationwide is debated; ancient kings' debt releases make it plausible",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested historical question backed only by a general encyclopedia.",
+          "suggestedSource": {
+            "title": "Leviticus 23-27 (Anchor Bible 3B)",
+            "author": "Jacob Milgrom",
+            "publisher": "Doubleday",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Rabbinic Judaism holds Jubilee rules have not been in force for centuries",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only a general encyclopedia supports a rabbinic legal point.",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica, 2nd ed. (entry 'Sabbatical Year and Jubilee')",
+            "author": "Fred Skolnik, Michael Berenbaum (eds.)",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The seventh-year rest is still kept by many religious Jews in Israel",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Shmita observance today is not covered by any claim.",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica, 2nd ed. (entry 'Sabbatical Year and Jubilee')",
+            "author": "Fred Skolnik, Michael Berenbaum (eds.)",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-jubilee-biblical", "wikipedia-liberty-bell"]
+    },
+    {
+      "id": "walk-among-you",
+      "title": "I will walk among you",
+      "fingerprint": "28ed37a85a74",
+      "summary": "Accurate; the Eden echo is attributed but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers hear Eden in Lev 26:12, God walking among his people as in the garden",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed interpretation with no covering claim or source.",
+          "suggestedSource": {
+            "title": "Sanctuary Symbolism in the Garden of Eden Story",
+            "author": "Gordon J. Wenham",
+            "publisher": "Proceedings of the Ninth World Congress of Jewish Studies",
+            "year": 1986
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    }
+  ]
+}

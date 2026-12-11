@@ -1,0 +1,285 @@
+{
+  "book": "jonah",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 5,
+    "scriptureFix": 0,
+    "scriptureSmall": 1,
+    "outside": 13,
+    "unsourced": 2,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 0,
+    "cleanIdeas": 2
+  },
+  "ideas": [
+    {
+      "id": "running-from-god",
+      "title": "Running from God",
+      "fingerprint": "ed753b513036",
+      "summary": "Accurate to Jonah 1 and 2 Kgs 14:25; all four outside points are covered by sourced claims, Tarshish properly labelled debated.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Nineveh was a chief city of Assyria on the Tigris, in today's Mosul, later its largest city.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jeroboam II of Israel reigned in about the 8th century BC.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Hebrew name Jonah means dove.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Where Tarshish was is unknown: Tartessos in southern Spain, Tarsus (Josephus) or Sardinia.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-jonah",
+        "wikipedia-jonah",
+        "wikipedia-nineveh",
+        "wikipedia-tarshish"
+      ]
+    },
+    {
+      "id": "three-days-in-the-fish",
+      "title": "Three days in the fish",
+      "fingerprint": "5e26fecc028b",
+      "summary": "Accurate to Jonah 1-3 and Matt 12:38-41; the authorship/genre view in deeper[1] is fairly attributed but has no claim or source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Many scholars think the book was written long after Jonah as an ironic story; others read it as history.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Dating and genre are presented fairly as a disagreement, but no claim or source covers them.",
+          "suggestedSource": {
+            "existing": "wikipedia-book-of-jonah"
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-jonah"
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Matthew reads Jonah as a type of Jesus' three days in the tomb.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-jonah", "wikipedia-typology-theology"]
+    },
+    {
+      "id": "a-prayer-from-the-deep",
+      "title": "A prayer from the deep",
+      "fingerprint": "c08009374bd4",
+      "summary": "Accurate to Jonah 2 and the Psalm parallels; Sheol is sourced, the Christian reading in deeper[2] is attributed but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Sheol is the Hebrew name for the world of the dead.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Christians have read Jonah's descent to Sheol and return alongside Jesus' death and rising.",
+          "claim": 6,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "claims[6] covers only Jesus' words in Matt 12:40, not the later Christian reading; it cites no source.",
+          "suggestedSource": {
+            "existing": "wikipedia-typology-theology"
+          },
+          "suggestedSourceExistingId": "wikipedia-typology-theology"
+        }
+      ],
+      "sourcesCited": ["wikipedia-sheol"]
+    },
+    {
+      "id": "the-city-that-turned",
+      "title": "The city that turned",
+      "fingerprint": "b9b4d0f93d08",
+      "summary": "Accurate to Jonah 3, Jer 18:7-8 and Luke 11:32; sackcloth, Nineveh history and the Yom Kippur reading are all sourced and correct.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Sackcloth was a rough cloth worn as a sign of grief.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Nineveh, on the Tigris at today's Mosul, was Assyria's largest city and was sacked about 612 BC by Babylonians, Medes and allies.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Jonah is read in full at the Yom Kippur afternoon service, recalling God's readiness to forgive.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-jonah",
+        "wikipedia-jonah",
+        "wikipedia-nineveh",
+        "wikipedia-sackcloth"
+      ]
+    },
+    {
+      "id": "should-i-not-care",
+      "title": "Should I not care?",
+      "fingerprint": "0ae614a8ff8e",
+      "summary": "Accurate to Jonah 4 and Exod 34:6; one small slip: Joel 2:13 uses the formula to call for repentance, not 'in praise'. Outside points sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "The prophet Joel says the same in praise.",
+          "issue": "Joel 2:13 is not a praise setting: it gives the formula as the reason to 'rend your hearts... and return to the LORD'. It is also the only one of the two that, like Jonah 4:2, adds 'He relents from sending disaster'.",
+          "suggestedFix": "The prophet Joel uses the same words, relenting included, to call Israel to return (Joel 2:13)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "The plant is a kikayon in Hebrew, of unknown identity; translations give gourd (KJV), vine or castor-oil plant.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Jewish tradition reads Jonah on Yom Kippur afternoon to reflect on God's readiness to forgive.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-jonah"]
+    }
+  ]
+}

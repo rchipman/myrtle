@@ -1,0 +1,1076 @@
+{
+  "book": "ecclesiastes",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 13,
+    "scriptureFix": 0,
+    "scriptureSmall": 5,
+    "outside": 54,
+    "unsourced": 20,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 12,
+    "cleanIdeas": 2
+  },
+  "ideas": [
+    {
+      "id": "futility-of-futilities",
+      "title": "Futility of futilities",
+      "fingerprint": "3a51a5b67205",
+      "summary": "Accurate; hevel, 'under the sun' (29x, verified in BSB) and Hemingway all check out; Fox claim rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Hevel literally means breath or vapor; translators render it vanity, meaningless, futile, fleeting.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Michael Fox (Qohelet and His Contradictions, 1989) proposes 'absurd', after Camus.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia cites Fox for 'absurd' but does not itself state the Camus link; cite Fox directly.",
+          "suggestedSource": {
+            "title": "Qohelet and His Contradictions",
+            "author": "Michael V. Fox",
+            "publisher": "Almond Press (JSOT Supplement Series 71)",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Abel's name in Genesis 4 is the same Hebrew word, hevel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced lexical claim.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'Under the sun' appears 29 times in Ecclesiastes and nowhere else in the Bible.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers take 'under the sun' as life seen from the ground, heaven left out.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading, but unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Hemingway's The Sun Also Rises (1926), his first novel, takes its title from 1:5.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ecclesiastes"]
+    },
+    {
+      "id": "the-kings-experiment",
+      "title": "The king’s experiment",
+      "fingerprint": "49c4df559735",
+      "summary": "Sound; one small overstatement of 1:16; the Wisdom/Sirach 'push back' line is stated as fact and only encyclopedia-sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "He grows wiser than anyone before him",
+          "issue": "1:16 says 'beyond all those before me who were over Jerusalem', a narrower claim than 'anyone'.",
+          "suggestedFix": "He grows wiser than all who ruled in Jerusalem before him."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Pardes ('park') in 2:5 is a Persian loanword, one clue used in dating the book.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Gregory of Nyssa's fourth homily (on 2:7), 300s, condemned slave-owning outright, a rare ancient voice.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Readers differ on whether the book is one of despair or of joy.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[6].position[0]",
+          "statement": "Melville called Ecclesiastes 'the fine hammered steel of woe' (Moby-Dick ch. 96).",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[6].position[0]",
+          "statement": "Wisdom of Solomon and Sirach push back against Ecclesiastes' sense of futility.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Wikipedia says this, but whether Sirach (and Wisdom) respond to Qohelet is debated; attribute it ('Some scholars see...') and cite a scholarly work.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a scholarly introduction to Ecclesiastes' reception in Second Temple literature"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[6].position[1]",
+          "statement": "Luther took 2:24 as a key and rejected reading the book as contempt for the world.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[6].position[2]",
+          "statement": "Some read the clashing verdicts as stages in an unfinished search, settled only at the end.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia supports this position.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "gregory-nyssa-homily-4-ecclesiastes",
+        "gutenberg-moby-dick",
+        "hinlicky-luther-ecclesiastes",
+        "huffmaster-gregory-nyssa-slavery",
+        "wikipedia-ecclesiastes"
+      ]
+    },
+    {
+      "id": "a-time-for-everything",
+      "title": "A time for everything",
+      "fingerprint": "ca9e2f0f1d76",
+      "summary": "Accurate; Seeger/Byrds facts verified, but three trivia lines (oldest lyrics, Vietnam, 'six words') have no claim or source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Pete Seeger set 3:1-8 to music in the 1950s, KJV words plus refrain and closing line; Byrds hit No. 1 in Dec 1965.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "The Byrds' record is the No. 1 hit with the oldest lyrics.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers it, and the Wikipedia article itself marks this line 'citation needed'.",
+          "suggestedSource": {
+            "existing": "wikipedia-turn-turn-turn"
+          },
+          "suggestedSourceExistingId": "wikipedia-turn-turn-turn"
+        },
+        {
+          "where": "body[2]",
+          "statement": "As the Vietnam War grew, the song's plea for peace struck a nerve.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; the Turn! Turn! Turn! article quotes William Ruhlmann saying this.",
+          "suggestedSource": {
+            "existing": "wikipedia-turn-turn-turn"
+          },
+          "suggestedSourceExistingId": "wikipedia-turn-turn-turn"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Seeger said he wrote only 'six words and one more word repeated three times'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Quote is accurate but no claim or source covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-turn-turn-turn"
+          },
+          "suggestedSourceExistingId": "wikipedia-turn-turn-turn"
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Readers split on whether the poem of times is comfort in God's order or a sober note on times no one controls.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Debated interpretive point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "A Time to Tear Down and a Time to Build Up: A Rereading of Ecclesiastes",
+            "author": "Michael V. Fox",
+            "publisher": "Eerdmans",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "wikipedia-ecclesiastes"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-ecclesiastes",
+        "wikipedia-ecclesiastes-3",
+        "wikipedia-turn-turn-turn"
+      ]
+    },
+    {
+      "id": "eternity-in-their-hearts",
+      "title": "Eternity in their hearts",
+      "fingerprint": "bb664b92a027",
+      "summary": "Accurate; the 'In His Time' hymn line is unsourced and the afterlife debate rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Brahms set 3:19-22 as the first of his Four Serious Songs (1896), near the end of his life.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The hymn 'In His Time' (1978) takes its words from the first line of 3:11.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a hymnal companion or Hymnary.org entry for 'In His Time' (Diane Ball)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Readers differ on whether 3:21 is honest doubt or answered by 12:7 (spirit returns to God).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Debated interpretive point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-ecclesiastes",
+        "wikipedia-ecclesiastes-12",
+        "wikipedia-ecclesiastes-3"
+      ]
+    },
+    {
+      "id": "two-are-better-than-one",
+      "title": "Two are better than one",
+      "fingerprint": "72442f12f8e6",
+      "summary": "Mostly accurate; body[2] misstates the point of 4:13; wedding and 'old guesses' lines unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "Even a king, he adds, is no better off alone",
+          "issue": "4:13-16 is about an old, foolish king who no longer takes a warning being replaced by a poor wise youth, and the youth's fame fading in turn; it says nothing about the king being alone.",
+          "suggestedFix": "Even a king does not last: better a poor but wise youth than an old, foolish king who will no longer take advice, though the youth too will be forgotten."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Lines are read at weddings; Christians have long taken the third strand to be God.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced reception claim (properly framed as a reading).",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a reception-history commentary on Ecclesiastes 4:12"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Steinbeck's The Grapes of Wrath (1939) quotes 4:9-12 in chapter 28.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Joseph and David are old guesses for the poor youth of 4:13-14.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; proposed identifications vary (the Midrash names Abraham, modern scholars suggest Joseph, David, Jeroboam, Joash and others), so 'old guesses' cannot be checked as stated.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ecclesiastes"]
+    },
+    {
+      "id": "let-your-words-be-few",
+      "title": "Let your words be few",
+      "fingerprint": "3575c5a3d8d2",
+      "summary": "Clean: faithful retelling of ch. 5 with apt cross-references; no outside claims.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "the-house-of-mourning",
+      "title": "The house of mourning",
+      "fingerprint": "74e8edfcaa11",
+      "summary": "Clean; wordplay and Wharton title both sourced and correct.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "In Hebrew 7:1 plays on shem ('name') and shemen ('ointment').",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Wharton's The House of Mirth (1905) takes its title from 7:4 in the KJV.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ecclesiastes", "wikipedia-ecclesiastes-7"]
+    },
+    {
+      "id": "the-limits-of-wisdom",
+      "title": "The limits of wisdom",
+      "fingerprint": "59715c0c5247",
+      "summary": "Sound; Romans 3 link overstated as a quote of 7:20; both debates sourced only to Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "Paul quotes the thought of 7:20 in Romans 3",
+          "issue": "Rom 3:10-12 is usually traced mainly to Ps 14:1-3 (53:1-3); 7:20 is at most an echo in Rom 3:10, so 'quotes' overstates it.",
+          "suggestedFix": "Paul's words in Romans 3:10, 'There is no one righteous, not even one', echo the same thought (compare Ps 14:1-3)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Some read 7:26-28 as the Teacher's own bitter remark; others link the snare to Proverbs' forbidden woman.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed readings, but unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "'Do not be overly righteous' is read either as a middle way or as a warning against showy piety.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Debated interpretive point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[6]",
+          "statement": "Scholars differ on whether Ecclesiastes pushes back against Proverbs or tests it within one wisdom.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Debated scholarly point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ecclesiastes", "wikipedia-ecclesiastes-7"]
+    },
+    {
+      "id": "one-fate-for-all",
+      "title": "One fate for all",
+      "fingerprint": "533d3302cf31",
+      "summary": "Accurate text; Fox and Daniel 12:2 remarks unsourced, and the Targum 'world to come' line cites sources that do not cover it.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Sheol was the Hebrew name for the grave, the place of the dead.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Orwell's 'Politics and the English Language' (1946) praises 9:11 and rewrites it in jargon.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Michael Fox says of 9:11 that chance can cancel out the advantages of talent and effort.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed to Fox with no source, so the paraphrase cannot be checked.",
+          "suggestedSource": {
+            "title": "Ecclesiastes (The JPS Bible Commentary)",
+            "author": "Michael V. Fox",
+            "publisher": "Jewish Publication Society",
+            "year": 2004
+          },
+          "suggestedSourceExistingId": "wikipedia-ecclesiastes"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Daniel 12:2 is one of the few Old Testament verses to speak of resurrection.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly judgment, unsourced.",
+          "suggestedSource": {
+            "title": "Daniel (Hermeneia)",
+            "author": "John J. Collins",
+            "publisher": "Fortress Press",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[5].position[0]",
+          "statement": "Many modern readers take 9:5 and 9:10 to mean death ends all knowing.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Debated point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[5].position[1]",
+          "statement": "Tradition reads these verses as about life under the sun; the Targum speaks of reward in the world to come.",
+          "claim": 5,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "wrong",
+          "note": "Cited Rashi on 11:1 is about casting bread on water, and the Wikipedia article does not mention the Targum's world to come.",
+          "suggestedSource": {
+            "title": "The Targum of Qohelet (The Aramaic Bible 15)",
+            "author": "Peter S. Knobel",
+            "publisher": "Liturgical Press",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-targum"
+        }
+      ],
+      "sourcesCited": [
+        "rashi-on-ecclesiastes-11-1",
+        "wikipedia-ecclesiastes",
+        "wikipedia-ecclesiastes-9",
+        "wikipedia-sheol"
+      ]
+    },
+    {
+      "id": "eat-your-bread-with-joy",
+      "title": "Eat your bread with joy",
+      "fingerprint": "f69a89b5de2f",
+      "summary": "Accurate; Gilgamesh claims verified, but the Alster attribution and the hevel/feast-custom lines are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "In the Old Babylonian Gilgamesh, a tavern keeper (later named Siduri) urges him to accept death and enjoy life.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "The word for 'fleeting' in 9:9 is hevel, the book's word for 'futile'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Correct but unsourced in this idea.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Hebrew concordance or interlinear for hevel in Eccl 9:9"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Since Meissner (1902) some, like Nili Samet, think the Teacher drew on Gilgamesh; Andrew George and others doubt it.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly point sourced only to Wikipedia (which does support it).",
+          "suggestedSource": {
+            "title": "The Gilgamesh Epic and the Book of Qohelet: A New Look",
+            "author": "Nili Samet",
+            "publisher": "Biblica 96",
+            "year": 2015
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "White clothes and oil on the head were signs of a feast day; mourners did the opposite.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced custom claim; 2 Sam 12:20 shows anointing and changing clothes but not white garments.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers see the Teacher's joy as different from 'eat and drink, for tomorrow we die'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading, unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Bendt Alster called Siduri's advice the first written carpe diem.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers it; the Siduri article calls it 'the first recorded occurrence of the carpe diem theme' but does not clearly attribute this to Alster.",
+          "suggestedSource": {
+            "existing": "wikipedia-siduri"
+          },
+          "suggestedSourceExistingId": "wikipedia-siduri"
+        }
+      ],
+      "sourcesCited": ["wikipedia-siduri"]
+    },
+    {
+      "id": "cast-your-bread-on-the-waters",
+      "title": "Cast your bread upon the waters",
+      "fingerprint": "7e6cc4f6baa6",
+      "summary": "Mostly accurate; 10:20 slightly misquoted and Deut 8:3 a poor illustration of 'bread' as goods.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Do not curse the king even in your bedroom",
+          "issue": "10:20 says do not curse the king even in your thoughts, and do not curse the rich even in your bedroom.",
+          "suggestedFix": "Do not curse the king even in your thoughts, or the rich even in your bedroom, for a bird of the air may carry your words."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "as in Deuteronomy 8:3",
+          "issue": "Deut 8:3 uses bread for food or sustenance, not goods or trade, so it does not illustrate the trade reading.",
+          "suggestedFix": "Drop the Deut 8:3 reference, or use Prov 31:14 (merchant ships bringing food from afar) for the trade sense."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Rashi read 11:1 as kindness to someone you never expect to see again.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Egyptian Instruction of Ankhsheshonqy has a close saying about a good deed thrown in the water.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some read 11:1-2 as advice on trade or spreading risk, others as giving freely.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed readings, unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "rashi-on-ecclesiastes-11-1",
+        "wikipedia-ecclesiastes-11"
+      ]
+    },
+    {
+      "id": "remember-your-creator",
+      "title": "Remember your Creator",
+      "fingerprint": "4cfaa66acb68",
+      "summary": "Accurate and well sourced on the allegory debate; Rashi-on-12:5 line and 'single sentence' remark unsourced; odd citation of Wikipedia as a reading.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "Readers differ: aging body (Targum to Rashi, Delitzsch), house or storm (Ginsburg), funeral or end of the world (Seow).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "For Rashi the keepers are ribs, strong men legs, grinders teeth, windows eyes.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4].position[2]",
+          "statement": "Wikipedia's summary reads the chapter as old age told as the end of the world.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Naming Wikipedia's own summary as a position in the debate is not a scholarly reading; drop the sentence or attribute it to a scholar.",
+          "suggestedSource": {
+            "existing": "dunham-ecclesiastes-12-1-7"
+          },
+          "suggestedSourceExistingId": "dunham-ecclesiastes-12-1-7"
+        },
+        {
+          "where": "body[3]",
+          "statement": "In Hebrew 12:1-7 is a single long sentence.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Line 23 of Eliot's The Waste Land (1922) alludes to 12:5.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The almond blooms white early, before other trees; Rashi says old age springs on a man as the almond hurries to blossom.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers it and the cited Rashi source is on 12:3, not 12:5; the Talmud and Rashi usually read the almond as a bodily image, so this Rashi gloss needs checking.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Rashi on Ecclesiastes 12:5 on Sefaria"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "dunham-ecclesiastes-12-1-7",
+        "rashi-on-ecclesiastes-12-3",
+        "wikipedia-ecclesiastes",
+        "wikipedia-ecclesiastes-12"
+      ]
+    },
+    {
+      "id": "the-whole-duty-of-man",
+      "title": "The whole duty of man",
+      "fingerprint": "75382d643701",
+      "summary": "Accurate; rabbinic sources good; synagogue custom unsourced and epilogue debate only Wikipedia-sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Mishnah Yadayim 3:5 records a dispute over whether Kohelet 'defiles the hands'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Talmud (Shabbat 30b): sages wished to hide the book for its contradictions but kept it, as it begins and ends with Torah.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Since Samuel ibn Tibbon, many hear a second voice; most modern commentators think a later scribe added 12:9-14, others the author.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly point sourced only to Wikipedia (which does support it).",
+          "suggestedSource": {
+            "title": "Frame-Narrative and Composition in the Book of Qohelet",
+            "author": "Michael V. Fox",
+            "publisher": "Hebrew Union College Annual 48",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "In the synagogue 12:13 is repeated after 12:14 so the book does not end on judgment.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced custom.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Jewish liturgical reference or a Masoretic Hebrew Bible edition"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "mishnah-yadayim-3-5",
+        "talmud-shabbat-30b",
+        "wikipedia-ecclesiastes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+{
+  "book": "micah",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 8,
+    "scriptureFix": 0,
+    "scriptureSmall": 3,
+    "outside": 38,
+    "unsourced": 8,
+    "inaccurate": 2,
+    "labelIssues": 1,
+    "weakSources": 2,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "the-lord-comes-down",
+      "title": "The LORD comes down",
+      "fingerprint": "6f3617ebeaec",
+      "summary": "Accurate to Micah 1:1-9; outside points mainstream; the 722 BC date and Moresheth's location carry no claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Moresheth was a small town in the low hills southwest of Jerusalem.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Location of Moresheth is beyond the text and has no claim in this idea.",
+          "suggestedSource": {
+            "existing": "wikipedia-moresheth-gath"
+          },
+          "suggestedSourceExistingId": "wikipedia-moresheth-gath"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Assyria took Samaria in about 722 BC, within Micah's lifetime.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "claims[4] covers the capture from 2 Kgs 17:6 but no claim gives the 722 BC date.",
+          "suggestedSource": {
+            "title": "II Kings (Anchor Bible 11)",
+            "author": "Mordechai Cogan and Hayim Tadmor",
+            "publisher": "Doubleday",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Micah was active from about 740 to 700 BC.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The book has three parts (1-2, 3-5, 6-7), each opening with 'Hear'.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The name Micah means 'Who is like the LORD?'",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "No father's name is given for Micah; some take this to mean he came from ordinary people.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-micah", "wikipedia-micah-prophet"]
+    },
+    {
+      "id": "tell-it-not-in-gath",
+      "title": "Tell it not in Gath",
+      "fingerprint": "1c287aa0eba9",
+      "summary": "Accurate and well sourced; only 'small towns' undersells Lachish, and the Shephelah description has no claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "a string of small towns",
+          "issue": "Lachish (Mic 1:13) was a major fortified city of Judah, where Sennacherib himself camped (2 Kgs 18:14; cf. 2 Chr 11:5-9), not a small town.",
+          "suggestedFix": "a string of towns in the Shephelah, from villages to the fortress city of Lachish"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The Shephelah is the low hill country between Judah's mountains and the coast.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geography beyond the text with no covering claim.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary ('Shephelah')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[0]",
+          "statement": "Many readers link the lament to Sennacherib's capture of Judah's fortified towns in about 701 BC.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "The poem puns on each town's name (Beth-leaphrah = house of dust); Micah, like Isaiah, often plays on sounds (Jewish Encyclopedia).",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Achzib sounds like the Hebrew for 'lie'; Calvin noted this play.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Rashi, the 11th-century French Jewish teacher, said each cry of mourning follows the city's name.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Moresheth-gath tentatively placed at Tell ej-Judeideh near Beit Guvrin; Jerome said a church stood over Micah's tomb.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-jonah-micah-nahum",
+        "je-micah-book",
+        "rashi-micah-1-10",
+        "wikipedia-book-of-micah",
+        "wikipedia-moresheth-gath"
+      ]
+    },
+    {
+      "id": "woe-to-those-who-plot",
+      "title": "Plotting on their beds",
+      "fingerprint": "089886dcad9d",
+      "summary": "Accurate to Micah 2 and the cross-references; one attributed scholarly note, fairly presented.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "The 1906 Jewish Encyclopedia says critics who kept chapters 1-3 for Micah still set aside 2:12-13 as later.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["je-micah-book"]
+    },
+    {
+      "id": "zion-plowed-like-a-field",
+      "title": "Zion plowed like a field",
+      "fingerprint": "859615916478",
+      "summary": "Accurate; claims[6] cites Wikipedia for a date Jer 26:1 itself gives, and the Talmud's Uriah link has no claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[6]",
+          "text": "Jeremiah 26 takes place at the beginning of the reign of Jehoiakim",
+          "issue": "Labelled consensus with a Wikipedia source, but Jer 26:1 states this directly.",
+          "suggestedFix": "Relabel as scripture with refs ['Jer 26:1'] and drop the Wikipedia source."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "Talmud: after Rome destroyed the temple, Akiva laughed at a fox in the Holy of Holies, since Micah 3:12's fulfilment guaranteed Zech 8:4.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Talmud's story ties Micah 3:12 to the prophet Uriah, following rabbinic tradition.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim states the Uriah link, though the cited Makkot 24b passage contains it.",
+          "suggestedSource": {
+            "existing": "talmud-makkot-24b"
+          },
+          "suggestedSourceExistingId": "talmud-makkot-24b"
+        }
+      ],
+      "sourcesCited": ["talmud-makkot-24b", "wikipedia-jeremiah-26"]
+    },
+    {
+      "id": "swords-into-plowshares",
+      "title": "Swords into plowshares",
+      "fingerprint": "af666c562a00",
+      "summary": "Mostly accurate and well attributed; 'a line found only in Micah' overstates, and Calvin's view could not be confirmed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 8,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "a line found only in Micah",
+          "issue": "Mic 4:4 is absent from Isaiah 2, but the image of each man under his own vine and fig tree also appears in 1 Kgs 4:25 and Zech 3:10.",
+          "suggestedFix": "Then comes a line that Isaiah's version lacks: each man will sit under his own vine and fig tree..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "A plowshare is the iron blade of a plow.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word explanation with no claim; harmless but unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary ('Agriculture')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "body[2]",
+          "statement": "John Calvin (and Bishop Lowth) thought Micah borrowed the passage from Isaiah.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The fetched CCEL text stopped before Calvin's comment on Mic 4:1, and the translator's preface there argues against either prophet borrowing, so the attribution to Calvin should be checked against his comment on Mic 4:1.",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Britannica 1911 (and Newcome) suggest both prophets copied an older poem.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "The Jewish Encyclopedia and some modern scholars see Micah 4:1-5 as a later addition.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia stands in for 'modern scholars'; a critical commentary would support this better.",
+          "suggestedSource": {
+            "title": "Micah: A Commentary",
+            "author": "Hans Walter Wolff",
+            "publisher": "Augsburg",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": "eb1911-micah"
+        },
+        {
+          "where": "body[3]",
+          "statement": "Isaiah Wall across from the UN, built 1948; 'Isaiah' added 1975 after a campaign led by Sam Brown.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "In 1959 the Soviet Union gave the UN Vuchetich's bronze statue of a man beating a sword into a plowshare.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi compared the peoples streaming to the mountain with rivers flowing to the sea.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Justin Martyr (100s) said Christians once full of war had changed swords into plowshares.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-jonah-micah-nahum",
+        "eb1911-micah",
+        "je-micah-book",
+        "justin-dialogue-trypho",
+        "rashi-micah-4-1",
+        "wikipedia-book-of-micah",
+        "wikipedia-ralph-bunche-park",
+        "wikipedia-united-nations-art-collection"
+      ]
+    },
+    {
+      "id": "bethlehem-ephrathah",
+      "title": "Bethlehem Ephrathah",
+      "fingerprint": "1a1ad96d454e",
+      "summary": "Accurate to Mic 5 and Matt 2; Rashi's Ruth remark has no claim, and claims[7] labels a disputed scholarly view as consensus.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Rashi read the ruler from Bethlehem as the Messiah, son of David.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Matthew reverses 'small' to 'by no means least' because something great has now happened there.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Christian writers from Justin Martyr on read the verse as fulfilled in Jesus; Justin put Bethlehem 35 stadia from Jerusalem.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "The Orthodox Church reads from Micah on Christmas Eve.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi says Bethlehem might be counted lowest because David's family came from Ruth the Moabite.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers this, though the cited Rashi on Micah 5:1 says it.",
+          "suggestedSource": {
+            "existing": "rashi-micah-5-1"
+          },
+          "suggestedSourceExistingId": "rashi-micah-5-1"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some scholars say the belief that the Messiah must be born in Bethlehem was not widespread in Jesus' day.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "The deeper text attributes it to 'some scholars', but claims[7] is labelled consensus for a contested point and rests only on Wikipedia; relabel debated.",
+          "suggestedSource": {
+            "title": "The Birth of the Messiah",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah"
+        }
+      ],
+      "sourcesCited": [
+        "justin-first-apology",
+        "rashi-micah-5-1",
+        "wikipedia-matthew-2-6",
+        "wikipedia-micah-prophet"
+      ]
+    },
+    {
+      "id": "what-does-the-lord-require",
+      "title": "What does the LORD require?",
+      "fingerprint": "81d1cf88546a",
+      "summary": "Accurate to Mic 6:1-8; the Talmud retelling adds 'the poor', and the haftarah range uses Hebrew verse numbers.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 2,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Talmud: Moses received 613 commands, later figures reduced them, Micah to three; walking humbly means burying the dead and escorting a bride without show.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Makkot 24a (and Sukkah 49b) speak of taking out the dead for burial and bringing a bride to the canopy, not specifically the poor, so drop 'the poor' and 'a poor bride' as claims[4] already does.",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Calvin wrote that people think God can be pacified by outward rites, and Micah says otherwise.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Jimmy Carter took the oath in 1977 on a family Bible open at Micah 6:8 and quoted it in his address.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Micah 5:6-6:8 is the haftarah for the Torah portion Balak.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Right in Hebrew numbering, but in the app's English (BSB) numbering the haftarah starts at Mic 5:7, so write 'Micah 5:7-6:8 (5:6-6:8 in Hebrew Bibles)'.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-jonah-micah-nahum",
+        "carter-inaugural-address",
+        "talmud-makkot-24a",
+        "wikipedia-haftarah",
+        "wikipedia-inauguration-of-jimmy-carter"
+      ]
+    },
+    {
+      "id": "who-is-a-god-like-you",
+      "title": "Who is a God like You?",
+      "fingerprint": "e625aaeec75d",
+      "summary": "Accurate to Mic 7 and the NT echoes; two liturgical/name notes in deeper lack claims here.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "On Yom Kippur afternoon Jonah is read, then Micah 7:18-20, which some communities omit.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Tashlikh, at a river or sea on Rosh Hashanah, is named for 'cast' in Micah 7:19.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Most Jewish sources trace Tashlikh to the Maharil, who died in Worms in 1427.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some communities add Micah 7:18-20 to the Hosea haftarah on the Sabbath before Yom Kippur.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the Shabbat Shuvah reading.",
+          "suggestedSource": {
+            "existing": "wikipedia-haftarah"
+          },
+          "suggestedSourceExistingId": "wikipedia-haftarah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Micah's name means 'Who is like the LORD?', echoed in 7:18.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The name meaning has no claim in this idea (it does in the-lord-comes-down).",
+          "suggestedSource": {
+            "existing": "wikipedia-micah-prophet"
+          },
+          "suggestedSourceExistingId": "wikipedia-micah-prophet"
+        }
+      ],
+      "sourcesCited": ["wikipedia-haftarah", "wikipedia-tashlikh"]
+    }
+  ]
+}

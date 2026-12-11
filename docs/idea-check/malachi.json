@@ -1,0 +1,743 @@
+{
+  "book": "malachi",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 6,
+    "scriptureFix": 1,
+    "scriptureSmall": 2,
+    "outside": 40,
+    "unsourced": 17,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 6,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "i-have-loved-you",
+      "title": "I have loved you",
+      "fingerprint": "23e4860089b8",
+      "summary": "Accurate to Mal 1:1-5; Edom history leans on Wikipedia; six-disputation count, Edom's location and the JE/Cornill note lack a claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 7,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Readers usually count six disputations in Malachi.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Common scholarly outline, but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "Malachi (Anchor Bible 25D)",
+            "author": "Andrew E. Hill",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-malachi"
+        },
+        {
+          "where": "body[1]",
+          "statement": "Edom was the nation to the southeast of Judah.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geography beyond the text, unsourced; minor.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "In the Bible 'love' and 'hate' can mean choosing one over another.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Attributed ('Many readers note'), but the only source for this is Wikipedia's Esau article.",
+          "suggestedSource": {
+            "title": "Malachi (Anchor Bible 25D)",
+            "author": "Andrew E. Hill",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-malachi"
+        },
+        {
+          "where": "body[2]",
+          "statement": "The Babylonians ended Edom's kingdom in the 500s BC and Edomites moved west into southern Judah (Idumea).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Broadly accepted (often tied to Nabonidus c. 552 BC) though the details are debated; sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Edom and the Edomites",
+            "author": "John R. Bartlett",
+            "publisher": "Sheffield Academic Press",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": "wikipedia-edom"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi explains the love as the good land given to Jacob's children and Edom's land laid waste.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Calvin read the verse as God's free choice of Israel, not on the ground of merit.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The 1906 Jewish Encyclopedia describes Malachi's point-objection-answer method; Cornill called it 'casuistic-dialectic'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (checked on the JE page) but no claim covers it; the JE article is already cited elsewhere in this book.",
+          "suggestedSource": {
+            "existing": "je-malachi-book"
+          },
+          "suggestedSourceExistingId": "je-malachi-book"
+        }
+      ],
+      "sourcesCited": [
+        "calvin-malachi-1-2",
+        "rashi-on-malachi",
+        "wikipedia-edom",
+        "wikipedia-esau"
+      ]
+    },
+    {
+      "id": "where-is-my-honor",
+      "title": "Where is my honor?",
+      "fingerprint": "45a50d52d628",
+      "summary": "Accurate to Mal 1:6-2:9; the 1:11 debate is well sourced; the Targum reading and the mal'akh word note are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Didache (c. AD 100) quotes 1:11 on confessing sins before breaking bread on the Lord's Day.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The Didache's date is commonly given as late first century but ranges c. 50-120; 'about' covers it.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Council of Trent in 1562 taught that the Mass is the clean oblation Malachi foretold.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi reads 1:11 as Torah study of the offerings and Israel's prayers counted as pure offerings.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Aramaic Targum reads 1:11 in a similar way (prayer as pure offering).",
+          "claim": 3,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The claim names the Targum but cites only Rashi.",
+          "suggestedSource": {
+            "title": "The Targum of the Minor Prophets (The Aramaic Bible 14)",
+            "author": "Kevin J. Cathcart and Robert P. Gordon",
+            "publisher": "Michael Glazier",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": "wikipedia-targum"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The word for 'messenger' in 2:7 is mal'akh, the same word that gives the book its name and returns in 3:1.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word note with no claim or source.",
+          "suggestedSource": {
+            "title": "Malachi (Anchor Bible 25D)",
+            "author": "Andrew E. Hill",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-malachi"
+        }
+      ],
+      "sourcesCited": ["didache-riddle", "rashi-on-malachi", "trent-session-22"]
+    },
+    {
+      "id": "the-wife-of-your-youth",
+      "title": "The wife of your youth",
+      "fingerprint": "c59acd1efb07",
+      "summary": "Mostly accurate to Mal 2:10-16, but body[3] says all translations read 2:16 as a warning when its own claim cites Douay-Rheims and Rabbi Yehuda reading it as permission; 2:15 reading stated as plain.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 2,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "body[3]",
+          "text": "But all of them read it as a warning",
+          "issue": "claims[3].position[2] and deeper[0] themselves report readings of 2:16 ('if you hate her, send her away': Rabbi Yehuda, Douay-Rheims) that permit divorce rather than warn against it.",
+          "suggestedFix": "Most modern translations read it as a warning that a husband who abandons his wife wrongs her before God, though some older readings took it as permission to divorce."
+        },
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "God made the two one, Malachi says, because he seeks godly children.",
+          "issue": "Mal 2:15 is one of the most obscure verses in the book and translations differ widely; the BSB's reading is given as plain fact while only 2:16 is flagged as hard.",
+          "suggestedFix": "In the BSB's reading of a difficult verse, God made the two one because he seeks godly children (2:15)."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "Older and newer English Bibles part ways",
+          "issue": "The split is not old versus new: the BSB and NASB are recent and side with the KJV, while the ESV and NIV take the other reading.",
+          "suggestedFix": "English Bibles part ways on verse 16."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Malachi, Ezra and Nehemiah addressed mixed marriages in the same (fifth) century.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Dating Malachi to the fifth century is mainstream but rests on scholarship and is unsourced.",
+          "suggestedSource": {
+            "title": "Malachi (Anchor Bible 25D)",
+            "author": "Andrew E. Hill",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-malachi"
+        },
+        {
+          "where": "body[3]",
+          "statement": "The Hebrew of 2:16 is hard and translations differ on who does the hating (KJV, JPS 1917, NASB, BSB vs ESV, NIV, CSB; Douay-Rheims).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Gittin 90b records Rabbi Yehuda's and Rabbi Yohanan's readings and fits them to second and first marriages.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Rabbi Elazar taught that the altar sheds tears over a man who divorces his first wife.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many Christian readers set Mal 2:15 beside Jesus' teaching on divorce in Matt 19.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history remark with no claim or source; minor.",
+          "suggestedSource": {
+            "title": "Malachi (Anchor Bible 25D)",
+            "author": "Andrew E. Hill",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-malachi"
+        }
+      ],
+      "sourcesCited": ["biblehub-malachi-2-16", "talmud-gittin-90b"]
+    },
+    {
+      "id": "my-messenger",
+      "title": "I will send my messenger",
+      "fingerprint": "c1b907e9bd10",
+      "summary": "Accurate to Mal 2:17-3:5; messenger debate well sourced (JE Elijah reading checked); Hebrew name note and Handel note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The Hebrew for 'my messenger' is mal'akhi, the same as the prophet's name.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate Hebrew note with no claim or source; many scholars also think 'Malachi' in 1:1 may be a title rather than a name.",
+          "suggestedSource": {
+            "title": "Malachi (Anchor Bible 25D)",
+            "author": "Andrew E. Hill",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-malachi"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Christian readers follow the Gospels in applying 3:1 to John the Baptist and the coming Lord to Jesus.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi reads the messenger as an angel sent to clear away the wicked.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The 1906 Jewish Encyclopedia identifies the messenger with Elijah of 4:5.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Handel set 3:2-3 in Messiah (1742): 'But who may abide' and the chorus 'And He shall purify'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history fact with no claim or source.",
+          "suggestedSource": {
+            "title": "Handel: Messiah (Cambridge Music Handbooks)",
+            "author": "Donald Burrows",
+            "publisher": "Cambridge University Press",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah"
+        }
+      ],
+      "sourcesCited": [
+        "calvin-malachi-4-5",
+        "je-malachi-book",
+        "rashi-on-malachi",
+        "wikipedia-book-of-malachi"
+      ]
+    },
+    {
+      "id": "will-a-man-rob-god",
+      "title": "Will a man rob God?",
+      "fingerprint": "051dd72350ff",
+      "summary": "Accurate to Mal 3:6-12; church-practice claims rest on Wikipedia, which does not show the Free Will Baptist quote or the Greek Orthodox position; SBC 2013 and land-of-Israel rule lack a claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 9,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "The 'devourer' is often taken to be locusts or other pests.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading, unsourced; minor.",
+          "suggestedSource": {
+            "title": "Malachi (Anchor Bible 25D)",
+            "author": "Andrew E. Hill",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-malachi"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many scholars read Malachi against the tithing struggle of Nehemiah's time.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly dating and setting with no claim or source.",
+          "suggestedSource": {
+            "title": "Malachi (Anchor Bible 25D)",
+            "author": "Andrew E. Hill",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-malachi"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Mal 3:10 is among the passages Christians quote most about tithing.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Southern Baptist Convention in 2013 urged members to 'tithe cheerfully'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Confirmed on the Wikipedia Tithe page, but no claim covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-tithe"
+          },
+          "suggestedSourceExistingId": "wikipedia-tithe"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Latter-day Saints require tithing for entering their temples.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4].position[0]",
+          "statement": "Free Will Baptists' statement says both Testaments teach tithing as God's financial plan; Nazarenes ask a tenth.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "wrong",
+          "note": "The Wikipedia Tithe page supports the Nazarene point but does not mention the Free Will Baptist quote; cite the denomination's own statement.",
+          "suggestedSource": {
+            "title": "A Treatise of the Faith and Practices of the National Association of Free Will Baptists",
+            "author": "National Association of Free Will Baptists",
+            "publisher": "Randall House"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4].position[1]",
+          "statement": "Missouri Synod Lutherans and the Greek Orthodox Archdiocese of America teach proportionate giving including the tithe.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia supports the LCMS 'proportionate' wording but has nothing on the Greek Orthodox Archdiocese.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check the Greek Orthodox Archdiocese of America's own stewardship pages"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Jews today commonly give a tenth of income to charity (ma'aser kesafim).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia calls it a customary practice; a Jewish reference work would fit better.",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica (2nd ed.), 'Tithe'",
+            "author": "Michael Berenbaum and Fred Skolnik (eds.)",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-tithe"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The rabbis held that the biblical farm tithes apply only to produce of the Land of Israel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate in outline but no claim covers it.",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica (2nd ed.), 'Tithe'",
+            "author": "Michael Berenbaum and Fred Skolnik (eds.)",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-tithe"
+        }
+      ],
+      "sourcesCited": ["wikipedia-tithe"]
+    },
+    {
+      "id": "elijah-before-the-day",
+      "title": "Elijah before the day",
+      "fingerprint": "20dc75f823be",
+      "summary": "Accurate to Mal 3:13-4:6; Elijah debate well sourced; Shabbat HaGadol custom, chapter numbering, Wesley carol and 'last words of the OT' are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 9,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "In most Christian Bibles Malachi's closing words are the last of the Old Testament.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "True of Protestant and many modern Catholic Bibles; not of Bibles in Septuagint order, and the Hebrew Bible ends with Chronicles. Unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Mishnah says Elijah will come to make peace in the world.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "At the Passover Seder a cup is poured for Elijah and the door opened.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Sourced only to Wikipedia (listed in the position, not the claim's own sources).",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica (2nd ed.), 'Elijah' and 'Passover'",
+            "author": "Michael Berenbaum and Fred Skolnik (eds.)",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-elijah"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "On Shabbat HaGadol synagogues read Mal 3:4-24 and repeat the Elijah verse to end hopefully.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate liturgical custom, but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica (2nd ed.), 'Shabbat ha-Gadol'",
+            "author": "Michael Berenbaum and Fred Skolnik (eds.)",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Hebrew Bibles have three chapters; English 4:1-6 is Hebrew 3:19-24.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate versification note, unsourced; minor.",
+          "suggestedSource": {
+            "title": "Malachi (Anchor Bible 25D)",
+            "author": "Andrew E. Hill",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-malachi"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Charles Wesley's 'Hark! The Herald Angels Sing' (1739) draws 'Sun of Righteousness... healing in his wings' from 4:2.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history fact with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard hymnology reference such as the Canterbury Dictionary of Hymnology"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[3].position[0]",
+          "statement": "Calvin wrote that John was a true successor of Elijah, so the name passed to him.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[2]",
+          "statement": "Augustine held that Elijah will return before the final judgment and lead the Jews to Christ.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Many critics think the closing charges (4:4-6) were added later, perhaps to close the Prophets.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "augustine-city-of-god-20",
+        "calvin-malachi-4-5",
+        "catholic-encyclopedia-malachias",
+        "mishnah-eduyot-8-7",
+        "wikipedia-passover-seder"
+      ]
+    }
+  ]
+}
