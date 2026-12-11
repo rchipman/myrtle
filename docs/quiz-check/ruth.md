@@ -27,4 +27,10 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | ruth-chapter-4/q2 | Ruth 4:11 | supported | Explanation's 'Tamar comes next' is 4:12, outside the ref. | ref: "Ruth 4:11-12" |
 | ruth-chapter-4/q3 | Ruth 4:21 | supported | Explanation lists the line from Perez (4:18-20), outside the ref. | ref: "Ruth 4:18-21" |
 
-Idea coverage (could a reader of the idea answer it?) not checked yet.
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 30 questions, 0 not covered, 1 partly covered, 1 with a page that doesn't point to the answer, 0 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| call-me-mara-quiz/q2 | partly | no | Page 2 gives Naomi's words 'left full and come back empty' but never says what she meant. The loss of her husband and two sons is only on page 1, so the reader has to link the two pages themselves. | add a sentence to page 2: 'She had left Bethlehem with a husband and two sons and come back without them.' (or change the question to page: 1) |

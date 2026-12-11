@@ -7,7 +7,7 @@ Each book has a `.md` for reading and a `.json` with one entry per question (ver
 
 Progress: 66 of 66 books, 6410 of 6410 questions. So far 382 need a fix and 92 are small.
 
-Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 36 of 66 books. Chapter and book review quizzes are checked against the passage only.
+Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 37 of 66 books. Chapter and book review quizzes are checked against the passage only.
 
 | Book | Status | Questions | Need a fix | Small | Idea coverage |
 |---|---|---|---|---|---|
@@ -18,7 +18,7 @@ Idea coverage (could a reader who read the key idea answer its quiz, from the id
 | [deuteronomy](deuteronomy.md) | done | 162 | 10 | 2 | not yet |
 | [joshua](joshua.md) | done | 136 | 14 | 0 | not yet |
 | [judges](judges.md) | done | 127 | 7 | 0 | not yet |
-| [ruth](ruth.md) | done | 48 | 9 | 4 | not yet |
+| [ruth](ruth.md) | done | 48 | 9 | 4 | 0 not, 1 partly, 1 wrong page |
 | [1-samuel](1-samuel.md) | done | 161 | 5 | 1 | not yet |
 | [2-samuel](2-samuel.md) | done | 132 | 5 | 1 | not yet |
 | [1-kings](1-kings.md) | done | 129 | 6 | 0 | not yet |

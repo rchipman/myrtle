@@ -8,7 +8,13 @@
     "small": 4,
     "pass": 35
   },
-  "coverage": "not checked yet",
+  "coverage": {
+    "ideaQuestions": 30,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
   "questions": [
     {
       "quiz": "ruth-chapter-1",
@@ -207,6 +213,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -222,6 +233,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -237,6 +253,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -252,6 +273,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -267,6 +293,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -282,6 +313,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
       }
     },
     {
@@ -298,6 +334,13 @@
         "explanationConsistent": false,
         "notes": "Asks what 'went away full but came back empty' meant, but the ref (1:3-5) does not contain that saying (1:21). The explanation's 'only Ruth came back' is 1:22.",
         "suggestedFix": "ref: \"Ruth 1:3-5; 1:21-22\""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": false,
+        "notes": "Page 2 gives Naomi's words 'left full and come back empty' but never says what she meant. The loss of her husband and two sons is only on page 1, so the reader has to link the two pages themselves.",
+        "suggestedFix": "add a sentence to page 2: 'She had left Bethlehem with a husband and two sons and come back without them.' (or change the question to page: 1)",
+        "page": 2
       }
     },
     {
@@ -313,6 +356,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -328,6 +376,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
       }
     },
     {
@@ -343,6 +396,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -358,6 +416,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -374,6 +437,11 @@
         "explanationConsistent": false,
         "notes": "Deut 24:19 says nothing about Ruth; the explanation leans on Ruth 1:4-5, which is not cited.",
         "suggestedFix": "ref: \"Deut 24:19; Ruth 1:4-5\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -389,6 +457,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -404,6 +477,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -420,6 +498,11 @@
         "explanationConsistent": false,
         "notes": "'When she had nothing to gain' and 'at real cost to herself' are interpretation; 1:16-17 shows the vow, not the cost. The two wrong choices are not in the passage either.",
         "suggestedFix": "answer: 'Ruth binding herself to Naomi, her people and her God until death'; ref: \"Ruth 1:1-17\" if the distractors should be checkable"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -435,6 +518,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -450,6 +538,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -465,6 +558,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
       }
     },
     {
@@ -481,6 +579,11 @@
         "explanationConsistent": false,
         "notes": "Great-grandmother needs Ruth to be Obed's mother (4:13); 4:17 says only 'a son has been born to Naomi'.",
         "suggestedFix": "ref: \"Ruth 4:13-17\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -496,6 +599,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -512,6 +620,11 @@
         "explanationConsistent": false,
         "notes": "'Appears in Jesus's family tree' is not in Matt 1:5 (the genealogy is introduced in 1:1).",
         "suggestedFix": "ref: \"Matt 1:1-5\", or drop 'so she appears in Jesus's family tree' from the answer"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -527,6 +640,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -543,6 +661,11 @@
         "explanationConsistent": true,
         "notes": "'Cover her with his protection' is an interpretation; 3:9 gives only the request and its reason, and many readers take it as a marriage request.",
         "suggestedFix": "prompt: 'What reason did Ruth give when she asked Boaz to spread the corner of his garment over her?'; answer: 'He was a kinsman-redeemer'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -558,6 +681,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
       }
     },
     {
@@ -665,6 +793,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -680,6 +813,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -695,6 +833,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -710,6 +853,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -725,6 +873,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -741,6 +894,11 @@
         "explanationConsistent": false,
         "notes": "'Moab had a hard history with Israel' is not in Deut 23:3 (the reason is 23:4), and Ruth's welcome and line to David are not in the passage.",
         "suggestedFix": "ref: \"Deut 23:3-4; Ruth 4:17\"; or shorten the answer to 'Deuteronomy barred Moabites from the assembly of the LORD'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
       }
     }
   ]
