@@ -72,7 +72,11 @@ export const Claim = z
     refs: z.array(Ref).default([]),
     sources: z.array(Id).default([]),
     positions: z.array(Position).default([]),
-    /** The one-sheet section this fact belongs to (src/lib/one-sheet.ts). */
+    /**
+     * The one-sheet section this fact belongs to (src/lib/one-sheet.ts), or
+     * on a path session the field of the session it backs ("recap", "seeIt",
+     * "reflect").
+     */
     section: z.string().optional(),
   })
   .superRefine((c, ctx) => {
@@ -1152,6 +1156,16 @@ export const Session = z.object({
   quizzes: z.array(Id).default([]),
   /** "Reflect": one optional question; the answer stays in the browser. */
   reflect: z.string().min(10).max(200).optional(),
+  /**
+   * The session's own facts from outside the Bible: dates, places, history,
+   * archaeology, customs and word meanings told in its text. The same `Claim`
+   * key ideas carry, so a scripture claim cites passages and anything else
+   * cites sources (Rob, 2026-12-11: paths get the same sources rigor as key
+   * ideas). Each names the field it backs as its `section`; the validator
+   * flags a field that reads like it needs one (scripts/validate/outside-bible.ts).
+   * What the session's ideas say is sourced on the ideas.
+   */
+  claims: z.array(Claim).default([]),
   minutes: z.number().int().min(5).max(30),
   /**
    * Optional: a session takes its path's status unless it sets its own. A
