@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-2 of 66 books checked so far (27 ideas).
+3 of 66 books checked so far (42 ideas).
 
 ## How each idea was checked
 
@@ -36,12 +36,12 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 27 ideas checked; scripture 0 fix and 10 small; 92 statements beyond the Bible, of which 33 have no source, 3 are inaccurate, 1 are labelled wrongly and 22 rest on a weak or wrong source.
+**So far:** 42 ideas checked; scripture 1 fix and 17 small; 125 statements beyond the Bible, of which 50 have no source, 4 are inaccurate, 2 are labelled wrongly and 22 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
 | [Genesis](genesis.md) | done | 17 | 0 / 5 | 57 | 21 | 1 | 1 | 17 |
-| Exodus | to do | 15 | | | | | | |
+| [Exodus](exodus.md) | done | 15 | 1 / 7 | 33 | 17 | 1 | 1 | 0 |
 | Leviticus | to do | 13 | | | | | | |
 | Numbers | to do | 15 | | | | | | |
 | Deuteronomy | to do | 15 | | | | | | |
