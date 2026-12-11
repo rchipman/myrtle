@@ -17,3 +17,13 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 |---|---|---|---|---|
 | daniel-chapter-6/q1 | Dan 6:2 | supported | 6:2 gives three administrators including Daniel, but Darius (named in prompt and explanation) appears only in 6:1. | ref: "Dan 6:1-2" |
 | daniel-chapter-9/q3 | Dan 9:23 | supported | 9:23 supports 'for you are highly precious', but the speaker is not named there; the explanation's 'Gabriel came' is from 9:21. | ref: "Dan 9:21-23" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 52 questions, 1 not covered, 0 partly covered, 1 with a page that doesn't point to the answer, 4 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| not-with-the-kings-food-quiz/q4 | no | no | Page 1 only says the young men are given Babylonian names, and page 5 names only Abednego. The idea never says Daniel was named Belteshazzar. | add a sentence to page 1: 'Daniel is renamed Belteshazzar, and his friends become Shadrach, Meshach and Abednego.', or replace the question with one about why they were given new names (page 5) |
+
+Covered, but no page set (suggested page, so a wrong answer can send the reader back): one-like-a-son-of-man-quiz/q1 (page: 1), one-like-a-son-of-man-quiz/q2 (page: 2), one-like-a-son-of-man-quiz/q3 (page: 2), one-like-a-son-of-man-quiz/q4 (page: 3)
