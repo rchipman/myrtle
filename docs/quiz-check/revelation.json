@@ -1,0 +1,2148 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "revelation",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 122,
+    "needsFix": 6,
+    "small": 0,
+    "pass": 116
+  },
+  "coverage": {
+    "ideaQuestions": 56,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 6,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "revelation-chapter-1",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-1.json",
+      "ref": "Rev 1:8",
+      "contentHash": "67e7662b53a43dc7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-1",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-1.json",
+      "ref": "Rev 1:16",
+      "contentHash": "0f79e499b84c9d3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-1",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-1.json",
+      "ref": "Rev 1:18",
+      "contentHash": "77af13a665dacd42",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-2",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-2.json",
+      "ref": "Rev 2:7",
+      "contentHash": "0f82f7b74a77a483",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-2",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-2.json",
+      "ref": "Rev 2:13",
+      "contentHash": "de899e308fd17663",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-2",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-2.json",
+      "ref": "Rev 2:17",
+      "contentHash": "5d03cebbee4846ce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-3",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-3.json",
+      "ref": "Rev 3:1",
+      "contentHash": "b88aceceda7caebf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-3",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-3.json",
+      "ref": "Rev 3:3",
+      "contentHash": "a963eca84aa7f12e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-3",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-3.json",
+      "ref": "Rev 3:18",
+      "contentHash": "9cd1744dc5b894e3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-4",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-4.json",
+      "ref": "Rev 4:3",
+      "contentHash": "3a2cbe26db56ec09",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-4",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-4.json",
+      "ref": "Rev 4:7",
+      "contentHash": "049de0556c09b1ce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-4",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-4.json",
+      "ref": "Rev 4:8",
+      "contentHash": "8719cbbc1b8f58d4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-5",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-5.json",
+      "ref": "Rev 5:1",
+      "contentHash": "abadfe968e21d5e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-5",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-5.json",
+      "ref": "Rev 5:6",
+      "contentHash": "8cab8bfc072524b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-5",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-5.json",
+      "ref": "Rev 5:14",
+      "contentHash": "3f39f9e67322e458",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-6",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-6.json",
+      "ref": "Rev 6:4",
+      "contentHash": "491954310cf08d20",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "6:4 says only 'another horse' went forth; nothing in the printed verse makes it the second horse (the second seal is 6:3).",
+        "suggestedFix": "ref: \"Rev 6:3-4\""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-6",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-6.json",
+      "ref": "Rev 6:8",
+      "contentHash": "842e0e4ea5857979",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-6",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-6.json",
+      "ref": "Rev 6:16",
+      "contentHash": "8faa62f908348029",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-7",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-7.json",
+      "ref": "Rev 7:3",
+      "contentHash": "31a053efe0358fc3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-7",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-7.json",
+      "ref": "Rev 7:9",
+      "contentHash": "a7091531bc1a5239",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-7",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-7.json",
+      "ref": "Rev 7:14",
+      "contentHash": "00f5dd0af59a9c38",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-8",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-8.json",
+      "ref": "Rev 8:3",
+      "contentHash": "741e2e89c3ff9423",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-8",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-8.json",
+      "ref": "Rev 8:8",
+      "contentHash": "b9428ea25ad1dc83",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-8",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-8.json",
+      "ref": "Rev 8:13",
+      "contentHash": "11e16179bcf421a0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-9",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-9.json",
+      "ref": "Rev 9:1",
+      "contentHash": "cb338f25e0d28f09",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-9",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-9.json",
+      "ref": "Rev 9:5",
+      "contentHash": "73f7f5c87a93b5c9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-9",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-9.json",
+      "ref": "Rev 9:11",
+      "contentHash": "eb94a9b400c8be7e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-10",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-10.json",
+      "ref": "Rev 10:2",
+      "contentHash": "f88b0154a5e89557",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-10",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-10.json",
+      "ref": "Rev 10:4",
+      "contentHash": "3a5f6753575e292b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-10",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-10.json",
+      "ref": "Rev 10:10",
+      "contentHash": "615771f6cb11df80",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-11",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-11.json",
+      "ref": "Rev 11:2",
+      "contentHash": "4a913370b1bc51a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-11",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-11.json",
+      "ref": "Rev 11:4",
+      "contentHash": "6dc96560086eaa01",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-11",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-11.json",
+      "ref": "Rev 11:12",
+      "contentHash": "3e82ebd5a2c43e9a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-12",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-12.json",
+      "ref": "Rev 12:3",
+      "contentHash": "26de89e680b17f56",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-12",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-12.json",
+      "ref": "Rev 12:6",
+      "contentHash": "02a8ede794359243",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-12",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-12.json",
+      "ref": "Rev 12:14",
+      "contentHash": "60a70df78a32f07b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-13",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-13.json",
+      "ref": "Rev 13:1",
+      "contentHash": "59c80a86d1b31a8d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-13",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-13.json",
+      "ref": "Rev 13:4",
+      "contentHash": "3387dae69fbead50",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-13",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-13.json",
+      "ref": "Rev 13:17",
+      "contentHash": "37023391e5b28b3b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-14",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-14.json",
+      "ref": "Rev 14:1",
+      "contentHash": "dbb223594c400ef0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-14",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-14.json",
+      "ref": "Rev 14:6",
+      "contentHash": "e4bf7f6080320a49",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-14",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-14.json",
+      "ref": "Rev 14:14",
+      "contentHash": "6c1081d50c95a825",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-15",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-15.json",
+      "ref": "Rev 15:2",
+      "contentHash": "e8d9bd42d8a3b8bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-15",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-15.json",
+      "ref": "Rev 15:3",
+      "contentHash": "039d4fbbd6f5c4c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-15",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-15.json",
+      "ref": "Rev 15:8",
+      "contentHash": "609826fd7389c132",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-16",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-16.json",
+      "ref": "Rev 16:3",
+      "contentHash": "8a660ccc55df0e8b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-16",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-16.json",
+      "ref": "Rev 16:12",
+      "contentHash": "1a0b8bd006c94149",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-16",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-16.json",
+      "ref": "Rev 16:21",
+      "contentHash": "522aa5170c168126",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "16:21 describes the hailstones but never says this is the seventh bowl (that is 16:17).",
+        "suggestedFix": "ref: \"Rev 16:17; 16:21\""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-17",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-17.json",
+      "ref": "Rev 17:3",
+      "contentHash": "c900c0e0420e8905",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-17",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-17.json",
+      "ref": "Rev 17:9",
+      "contentHash": "d8952c902cdbbd5b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-17",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-17.json",
+      "ref": "Rev 17:14",
+      "contentHash": "aee8d13b1d88bbfc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-18",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-18.json",
+      "ref": "Rev 18:10",
+      "contentHash": "a67e9f6020d783de",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-18",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-18.json",
+      "ref": "Rev 18:11",
+      "contentHash": "65638b5e17af66de",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-18",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-18.json",
+      "ref": "Rev 18:24",
+      "contentHash": "487584e9cfc8d45e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-19",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-19.json",
+      "ref": "Rev 19:9",
+      "contentHash": "055318fe6d02e066",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-19",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-19.json",
+      "ref": "Rev 19:13",
+      "contentHash": "898779260d026a6c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-19",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-19.json",
+      "ref": "Rev 19:20",
+      "contentHash": "28e6b13085c8b302",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-20",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-20.json",
+      "ref": "Rev 20:2",
+      "contentHash": "07e302d98375e3db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-20",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-20.json",
+      "ref": "Rev 20:11",
+      "contentHash": "65e8aa7cdef6f67a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-20",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-20.json",
+      "ref": "Rev 20:13",
+      "contentHash": "fcf690e2cd42cd11",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-21",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-21.json",
+      "ref": "Rev 21:2",
+      "contentHash": "272796103f25e226",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-21",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-21.json",
+      "ref": "Rev 21:5",
+      "contentHash": "06c5eaf4022c2813",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-21",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-21.json",
+      "ref": "Rev 21:21",
+      "contentHash": "1c67ef1a9be67e74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-22",
+      "question": "q1",
+      "file": "content/books/revelation/chapters/revelation-chapter-22.json",
+      "ref": "Rev 22:2",
+      "contentHash": "6c4df954e2e59654",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-22",
+      "question": "q2",
+      "file": "content/books/revelation/chapters/revelation-chapter-22.json",
+      "ref": "Rev 22:16",
+      "contentHash": "09f74db65dbea6cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "revelation-chapter-22",
+      "question": "q3",
+      "file": "content/books/revelation/chapters/revelation-chapter-22.json",
+      "ref": "Rev 22:17",
+      "contentHash": "6f0db8ecaf3cf799",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-new-heaven-and-a-new-earth-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/a-new-heaven-and-a-new-earth-quiz.json",
+      "ref": "Rev 21:1",
+      "contentHash": "0071574842351aff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-new-heaven-and-a-new-earth-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/a-new-heaven-and-a-new-earth-quiz.json",
+      "ref": "Rev 21:21",
+      "contentHash": "6bf69dc93606a40e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-new-heaven-and-a-new-earth-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/a-new-heaven-and-a-new-earth-quiz.json",
+      "ref": "Rev 21:22",
+      "contentHash": "def99eb3d9e39d0b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "a-new-heaven-and-a-new-earth-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/a-new-heaven-and-a-new-earth-quiz.json",
+      "ref": "Rev 21:14",
+      "contentHash": "5b38d1a7bf5751ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "babylon-the-great-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/babylon-the-great-quiz.json",
+      "ref": "Rev 14:8",
+      "contentHash": "7ca539027caf454c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "babylon-the-great-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/babylon-the-great-quiz.json",
+      "ref": "Rev 16:16",
+      "contentHash": "c7e38bd624686e44",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "babylon-the-great-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/babylon-the-great-quiz.json",
+      "ref": "Rev 17:5",
+      "contentHash": "ea49ac99cecb363d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "babylon-the-great-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/babylon-the-great-quiz.json",
+      "ref": "Rev 18:21",
+      "contentHash": "05cb46c23857eb8a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "john-on-patmos-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/john-on-patmos-quiz.json",
+      "ref": "Rev 1:9",
+      "contentHash": "56e5dd484ef0ac43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "john-on-patmos-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/john-on-patmos-quiz.json",
+      "ref": "Rev 1:10",
+      "contentHash": "fb1885e8364ff8e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "john-on-patmos-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/john-on-patmos-quiz.json",
+      "ref": "Rev 1:13",
+      "contentHash": "ee7a326a45d1f4dd",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:13 says only 'among the lampstands'; 'seven golden' lampstands is stated in 1:12, outside the ref.",
+        "suggestedFix": "ref: \"Rev 1:12-13\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "john-on-patmos-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/john-on-patmos-quiz.json",
+      "ref": "Rev 1:20",
+      "contentHash": "f99ff1b2bfe67fd5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-rider-on-the-white-horse-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/the-rider-on-the-white-horse-quiz.json",
+      "ref": "Rev 19:10",
+      "contentHash": "14db76f2348f09cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The angel stopping John and saying 'Worship God!' is on page 2, not page 1.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-rider-on-the-white-horse-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/the-rider-on-the-white-horse-quiz.json",
+      "ref": "Rev 19:11",
+      "contentHash": "1c8f5a43eaa8e083",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-rider-on-the-white-horse-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/the-rider-on-the-white-horse-quiz.json",
+      "ref": "Rev 19:16",
+      "contentHash": "31452e5c30deaec0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-rider-on-the-white-horse-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/the-rider-on-the-white-horse-quiz.json",
+      "ref": "Rev 19:8",
+      "contentHash": "00429f21c54b9e00",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-scroll-and-the-lamb-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/the-scroll-and-the-lamb-quiz.json",
+      "ref": "Rev 5:4",
+      "contentHash": "10a90db8c5ecaeba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-scroll-and-the-lamb-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/the-scroll-and-the-lamb-quiz.json",
+      "ref": "Rev 5:5",
+      "contentHash": "07eeaeee9bedbafe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-scroll-and-the-lamb-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/the-scroll-and-the-lamb-quiz.json",
+      "ref": "Rev 5:8",
+      "contentHash": "7d0cc2ff81e0f107",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-scroll-and-the-lamb-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/the-scroll-and-the-lamb-quiz.json",
+      "ref": "Rev 5:9",
+      "contentHash": "149ec8dce7d4bf0a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-seven-churches-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/the-seven-churches-quiz.json",
+      "ref": "Rev 2:4",
+      "contentHash": "0551a775daaa8b48",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Ephesus 'abandoned your first love' is on page 2; page 1 only lists the churches and the pattern.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-seven-churches-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/the-seven-churches-quiz.json",
+      "ref": "Rev 2:10",
+      "contentHash": "8c725289ce129821",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The answer is the church's name, but 2:10 never names Smyrna (the address to Smyrna is 2:8).",
+        "suggestedFix": "ref: \"Rev 2:8-10\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-seven-churches-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/the-seven-churches-quiz.json",
+      "ref": "Rev 3:8",
+      "contentHash": "e647ad59d5f0c07f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-seven-churches-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/the-seven-churches-quiz.json",
+      "ref": "Rev 3:16",
+      "contentHash": "de82bc5c04f2fea1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-seven-seals-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/the-seven-seals-quiz.json",
+      "ref": "Rev 6:5",
+      "contentHash": "10a96bf8cdb24aac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-seven-seals-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/the-seven-seals-quiz.json",
+      "ref": "Rev 6:8",
+      "contentHash": "0f4b920b01c8bb2b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-seven-seals-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/the-seven-seals-quiz.json",
+      "ref": "Rev 6:11",
+      "contentHash": "625317a5e4bd9761",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-seven-seals-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/the-seven-seals-quiz.json",
+      "ref": "Rev 8:1",
+      "contentHash": "41b228ab3f6c7f7f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-seven-trumpets-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/the-seven-trumpets-quiz.json",
+      "ref": "Rev 8:11",
+      "contentHash": "a57cfdc08ff25e87",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-seven-trumpets-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/the-seven-trumpets-quiz.json",
+      "ref": "Rev 9:3",
+      "contentHash": "46a7462d83c3c5fa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-seven-trumpets-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/the-seven-trumpets-quiz.json",
+      "ref": "Rev 9:14",
+      "contentHash": "f7266882100964c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-seven-trumpets-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/the-seven-trumpets-quiz.json",
+      "ref": "Rev 9:20",
+      "contentHash": "2a0bc3d9f4848f9c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-thousand-years-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/the-thousand-years-quiz.json",
+      "ref": "Rev 20:1",
+      "contentHash": "e4d2e512e077e966",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-thousand-years-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/the-thousand-years-quiz.json",
+      "ref": "Rev 20:5",
+      "contentHash": "8e14a61382452bd8",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Printed alone, 20:5 attaches 'This is the first resurrection' to a sentence about the rest of the dead; those who come to life and reign with Christ are in 20:4.",
+        "suggestedFix": "ref: \"Rev 20:4-5\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-thousand-years-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/the-thousand-years-quiz.json",
+      "ref": "Rev 20:8",
+      "contentHash": "4c6ff463c7055a44",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-thousand-years-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/the-thousand-years-quiz.json",
+      "ref": "Rev 20:14",
+      "contentHash": "bd0add559d988f70",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-throne-room-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/the-throne-room-quiz.json",
+      "ref": "Rev 4:1",
+      "contentHash": "5faeca5bdfb2904a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-throne-room-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/the-throne-room-quiz.json",
+      "ref": "Rev 4:4",
+      "contentHash": "8858e716ef267a12",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The twenty-four elders are on page 2, not page 1.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-throne-room-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/the-throne-room-quiz.json",
+      "ref": "Rev 4:6",
+      "contentHash": "61fca1efcfb71cb5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The sea of glass before the throne is on page 2, not page 1.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-throne-room-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/the-throne-room-quiz.json",
+      "ref": "Rev 4:10",
+      "contentHash": "990674d554f34908",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The elders casting their crowns before the throne is on page 4, not page 3.",
+        "suggestedFix": "page: 4",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-tree-of-life-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/the-tree-of-life-quiz.json",
+      "ref": "Rev 22:1",
+      "contentHash": "f6413a88d30edd83",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-tree-of-life-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/the-tree-of-life-quiz.json",
+      "ref": "Rev 22:2",
+      "contentHash": "dcdef56a59ed64de",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The leaves 'for the healing of the nations' are on page 1; page 2 is about the curse and seeing God's face.",
+        "suggestedFix": "page: 1",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-tree-of-life-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/the-tree-of-life-quiz.json",
+      "ref": "Rev 22:16",
+      "contentHash": "ba79e78afc32d5cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-tree-of-life-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/the-tree-of-life-quiz.json",
+      "ref": "Rev 22:20",
+      "contentHash": "9f70907eacc754a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-two-beasts-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/the-two-beasts-quiz.json",
+      "ref": "Rev 13:2",
+      "contentHash": "bcc67e1b27fe2244",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-two-beasts-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/the-two-beasts-quiz.json",
+      "ref": "Rev 13:11",
+      "contentHash": "f77553b0f1e7d312",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-two-beasts-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/the-two-beasts-quiz.json",
+      "ref": "Rev 13:16",
+      "contentHash": "992b2013f8b24d6d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-two-beasts-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/the-two-beasts-quiz.json",
+      "ref": "Rev 13:18",
+      "contentHash": "27050cb55ad9f66d",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Asked 'what the number of the beast is', 13:18's direct answer is 666; 'the number of a man' answers a different question.",
+        "suggestedFix": "Reword prompt: 'Whose number does John say the number of the beast is?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-two-witnesses-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/the-two-witnesses-quiz.json",
+      "ref": "Rev 10:10",
+      "contentHash": "a2c92397a7254d6a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-two-witnesses-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/the-two-witnesses-quiz.json",
+      "ref": "Rev 11:3",
+      "contentHash": "a8d592b4e114fc7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-two-witnesses-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/the-two-witnesses-quiz.json",
+      "ref": "Rev 11:11",
+      "contentHash": "3175e0dabaeef177",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-two-witnesses-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/the-two-witnesses-quiz.json",
+      "ref": "Rev 11:19",
+      "contentHash": "190f3d43cfa54a4b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-woman-and-the-dragon-quiz",
+      "question": "q1",
+      "file": "content/books/revelation/quizzes/the-woman-and-the-dragon-quiz.json",
+      "ref": "Rev 12:1",
+      "contentHash": "734640303869b713",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-woman-and-the-dragon-quiz",
+      "question": "q2",
+      "file": "content/books/revelation/quizzes/the-woman-and-the-dragon-quiz.json",
+      "ref": "Rev 12:7",
+      "contentHash": "d5b1a6fe1cb4d86d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-woman-and-the-dragon-quiz",
+      "question": "q3",
+      "file": "content/books/revelation/quizzes/the-woman-and-the-dragon-quiz.json",
+      "ref": "Rev 12:11",
+      "contentHash": "674d6f9a11acfbec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-woman-and-the-dragon-quiz",
+      "question": "q4",
+      "file": "content/books/revelation/quizzes/the-woman-and-the-dragon-quiz.json",
+      "ref": "Rev 12:16",
+      "contentHash": "992e56d96967ac5c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    }
+  ]
+}
