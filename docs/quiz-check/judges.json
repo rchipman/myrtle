@@ -8,6 +8,13 @@
     "small": 0,
     "pass": 120
   },
+  "coverage": {
+    "ideaQuestions": 64,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
   "questions": [
     {
       "quiz": "judges-chapter-1",
@@ -967,6 +974,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -982,6 +994,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -997,6 +1014,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1012,6 +1034,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1027,6 +1054,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1042,6 +1074,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 1 says Deborah sits under a palm tree in the hills of Ephraim, but never says between Ramah and Bethel, which is part of the marked answer. The palm tree alone lets a reader pick it, so this is a small gap.",
+        "suggestedFix": "add to page 1: 'She sits under a palm tree between Ramah and Bethel in the hills of Ephraim', or shorten the answer to 'Under a palm tree'",
+        "page": 1
       }
     },
     {
@@ -1057,6 +1096,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1072,6 +1116,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1088,6 +1137,11 @@
         "explanationConsistent": true,
         "notes": "3:14 says only that Israel served Eglon 18 years; Ehud is not in the verse, and 'ruled over Israel before Ehud' could also describe Cushan-rishathaim (3:8).",
         "suggestedFix": "ref: \"Judg 3:14-15\"; prompt: 'Which king did Israel serve for eighteen years before the LORD raised up Ehud?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1103,6 +1157,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1118,6 +1177,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1133,6 +1197,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1148,6 +1217,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1163,6 +1237,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1178,6 +1257,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1193,6 +1277,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1208,6 +1297,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1224,6 +1318,11 @@
         "explanationConsistent": true,
         "notes": "7:6 gives the number who lapped (300) but does not say these were the men Gideon kept; that is 7:7.",
         "suggestedFix": "ref: \"Judg 7:6-7\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1239,6 +1338,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1254,6 +1358,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1270,6 +1379,11 @@
         "explanationConsistent": true,
         "notes": "10:8 begins 'who that very year...' and never names the oppressor; the Ammonites are not in the printed verse (10:7 would also name the Philistines).",
         "suggestedFix": "ref: \"Judg 11:4-5\"; prompt: 'Who was fighting Israel when the elders of Gilead went to get Jephthah?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1286,6 +1400,11 @@
         "explanationConsistent": true,
         "notes": "11:2 says only that Jephthah was 'the son of another woman'; that his mother was a prostitute is 11:1.",
         "suggestedFix": "ref: \"Judg 11:1-2\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1301,6 +1420,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1316,6 +1440,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
       }
     },
     {
@@ -1331,6 +1460,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1346,6 +1480,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1361,6 +1500,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1376,6 +1520,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1391,6 +1540,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1406,6 +1560,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1421,6 +1580,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1437,6 +1601,11 @@
         "explanationConsistent": true,
         "notes": "16:23 shows a sacrifice to Dagon but says nothing of a temple or of Samson bringing it down (16:29-30).",
         "suggestedFix": "ref: \"Judg 16:23; 16:29-30\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1452,6 +1621,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1467,6 +1641,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1482,6 +1661,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The six years of Jephthah's judging are on page 3 ('Jephthah judges six years and dies'), not page 2.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1497,6 +1683,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1512,6 +1703,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1527,6 +1723,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1542,6 +1743,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1558,6 +1764,11 @@
         "explanationConsistent": true,
         "notes": "3:11 says the land had rest forty years until Othniel died, i.e. during his life, not 'after Othniel' as the prompt says.",
         "suggestedFix": "prompt: 'How long did the land have rest until Othniel son of Kenaz died?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1573,6 +1784,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1588,6 +1804,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1603,6 +1824,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1618,6 +1844,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1633,6 +1864,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1648,6 +1884,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1663,6 +1904,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1678,6 +1924,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
       }
     },
     {
@@ -1693,6 +1944,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1708,6 +1964,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1723,6 +1984,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1738,6 +2004,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1753,6 +2024,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1768,6 +2044,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1783,6 +2064,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1798,6 +2084,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1813,6 +2104,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1829,6 +2125,11 @@
         "explanationConsistent": true,
         "notes": "9:14 shows only that the trees finally asked the thornbush; its acceptance is in 9:15.",
         "suggestedFix": "ref: \"Judg 9:14-15\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1844,6 +2145,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1859,6 +2165,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1874,6 +2185,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1889,6 +2205,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1904,6 +2225,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1919,6 +2245,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     }
   ]
