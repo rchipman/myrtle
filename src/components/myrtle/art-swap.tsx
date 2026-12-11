@@ -109,10 +109,13 @@ export function ArtSwap<T extends Swappable>({
   if (!img.swap) return <>{children(img, false)}</>;
   return (
     <>
-      <span data-art-nude="" className="contents">
+      {/* relative only for next/image's fill check, which looks at the img's
+          parent: a display: contents element has no box, so the picture is
+          still placed in the frame around it */}
+      <span data-art-nude="" className="relative contents">
         {children(img, true)}
       </span>
-      <span data-art-swap="" className="contents">
+      <span data-art-swap="" className="relative contents">
         {children(asSwap(img), true)}
       </span>
     </>

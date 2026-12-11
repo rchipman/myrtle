@@ -91,7 +91,10 @@ export function HeroPaintings({
               src={p.src}
               alt={on ? p.alt : ""}
               fill
-              priority={i === 0}
+              // the first painting is the home page's LCP: a preload link in
+              // the head fetches it before the client code runs (Next 16's
+              // preload; priority is deprecated)
+              preload={i === 0}
               sizes="100vw"
               className={cn(
                 "object-cover",
