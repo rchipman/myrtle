@@ -1,0 +1,761 @@
+{
+  "book": "lamentations",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 8,
+    "scriptureFix": 1,
+    "scriptureSmall": 4,
+    "outside": 39,
+    "unsourced": 15,
+    "inaccurate": 2,
+    "labelIssues": 3,
+    "weakSources": 4,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "how-lonely-lies-the-city",
+      "title": "How lonely lies the city",
+      "fingerprint": "e1880f8daf2e",
+      "summary": "Accurate; 'no one to comfort her' count (5x) checks out; outside claims well sourced except the meaning of eikhah.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The book's Hebrew name and first word is eikhah, meaning 'how'; Jews call the book Eikhah.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced Hebrew word meaning and book name.",
+          "suggestedSource": {
+            "existing": "je-lamentations"
+          },
+          "suggestedSourceExistingId": "je-lamentations"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Lamentations is read on Tisha B'Av; many sit on the floor or low stools and read by dim light.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Rashi (French rabbi, c. 1100), following the Talmud, read the widow as a wife whose husband went away meaning to return.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Eikhah Rabbah says three prophets cried 'how': Moses (Deut 1:12), Isaiah (Isa 1:21) and Jeremiah.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Septuagint adds an opening line that Jeremiah sat weeping and lamented; the Hebrew lacks it.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "brenton-lamentations-1",
+        "rashi-lamentations-1-1",
+        "sefaria-eikhah-rabbah-1-1",
+        "wikipedia-book-of-lamentations",
+        "wikipedia-tisha-bav"
+      ]
+    },
+    {
+      "id": "is-this-nothing-to-you",
+      "title": "Is this nothing to you?",
+      "fingerprint": "9566db892846",
+      "summary": "Mostly sound; deeper[1] wrongly says the city only speaks as 'I' from v12 (she already does in 1:9 and 1:11); small winepress conflation; Handel wording note.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "trampled her young warriors like grapes in a winepress",
+          "issue": "In 1:15 the army crushes the young warriors; what the Lord treads like grapes in the winepress is 'the Virgin Daughter of Judah' as a whole.",
+          "suggestedFix": "summoned an army to crush her young warriors, and trampled the Virgin Daughter of Judah like grapes in a winepress"
+        },
+        {
+          "kind": "fix",
+          "where": "deeper[1]",
+          "text": "In verses 12 to 22 the city speaks as I. Before that the poet describes her as she.",
+          "issue": "The city already speaks as 'I' in 1:9c ('Look, O LORD, on my affliction') and 1:11c, as the previous idea itself says; and 1:17 inside 12-22 is third person ('Zion stretches out her hands').",
+          "suggestedFix": "In verses 1 to 11 the poet mostly describes the city as she, though she breaks in twice (1:9, 1:11). From verse 12 she takes over and speaks as I, apart from verse 17."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Many churches read Lamentations in Holy Week, at Tenebrae services, sung in settings by Tallis and others.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Some readers hear Lamentations 1:12 as words for Jesus on the cross.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Christological reading of 1:12 is attributed but not covered by any claim.",
+          "suggestedSource": {
+            "existing": "wikipedia-structure-of-handels-messiah"
+          },
+          "suggestedSourceExistingId": "wikipedia-structure-of-handels-messiah"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Handel set verse 12 in Messiah (1741) in the King James words.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Messiah uses only the second half of the verse and changes KJV 'my sorrow' to 'his sorrow'; 'adapted from the King James words' would be more exact.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Tenebrae is Latin for darkness; candles were put out one by one until the church was dark.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In ancient winepresses grapes were crushed under bare feet.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Minor background fact, unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday / Yale University Press",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-lamentations",
+        "wikipedia-structure-of-handels-messiah",
+        "wikipedia-tenebrae",
+        "wikipedia-thomas-tallis"
+      ]
+    },
+    {
+      "id": "the-lord-like-an-enemy",
+      "title": "The Lord like an enemy",
+      "fingerprint": "dfe7b34ec9cf",
+      "summary": "Accurate; one small slip ('bread' for 'grain' in 2:12); authorship point properly attributed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "ask their mothers for bread and wine",
+          "issue": "Lam 2:12 has 'grain and wine' (as claims[4] correctly says).",
+          "suggestedFix": "ask their mothers for grain and wine"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Scholars who doubt Jeremiah wrote the book cite 2:9; defenders read it as grief over false prophets.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Both sides are attributed, fine; the Wikipedia article does not use 2:9 in its authorship discussion, so je-lamentations carries this, and the defenders' reading is unsourced.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["je-lamentations", "wikipedia-book-of-lamentations"]
+    },
+    {
+      "id": "an-alphabet-of-tears",
+      "title": "An alphabet of tears",
+      "fingerprint": "46d686f10fa7",
+      "summary": "Structure facts sound; the memory-aid view is misattributed to 'an early editor of Jerome's Latin Bible' (it is a 19th-century translator's footnote about the Psalms); a few unsourced details.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 11,
+        "unsourced": 4,
+        "inaccurate": 2,
+        "labelIssues": 2,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Chapters 1, 2, 4 are 22-verse acrostics; chapter 3 gives each letter three verses (66); chapter 5 has 22 non-alphabetic lines.",
+          "claim": 0,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[0]",
+          "statement": "English Bibles cannot show the acrostic.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Overstated: Douay-Rheims (following the Vulgate) prints Aleph, Beth etc. before the verses; say 'most English translations do not show this'.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source needed; soften the wording"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Many see the alphabet as a sign of completeness, grief from A to Z.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "An early editor of Jerome's Latin Bible thought alphabet poems helped people learn them by heart.",
+          "claim": 1,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "wrong",
+          "note": "The cited CCEL page has this only as a footnote by the 1893 NPNF translator, about the alphabetical Psalms; it is not an early editor of the Vulgate. Recast as 'Some scholars think the alphabet helped people learn the poems by heart.'",
+          "suggestedSource": {
+            "title": "Lamentations (Anchor Bible 7A), 2nd ed.",
+            "author": "Delbert R. Hillers",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "je-lamentations"
+        },
+        {
+          "where": "body[1]",
+          "statement": "Eikhah Rabbah: Israel broke the law from aleph to tav, so the lament runs through the alphabet.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Pe precedes ayin in chapters 2-4 and in a Dead Sea Scrolls copy of chapter 1; many scholars see an older alphabet order.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Rabbis explained pe (mouth) before ayin (eye): the people spoke with the mouth what eyes had not seen.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The primary source is the Talmud (Sanhedrin 104b, said of the spies); a 1906 encyclopedia article is only secondhand.",
+          "suggestedSource": {
+            "title": "Sanhedrin 104b",
+            "author": "Babylonian Talmud (William Davidson edition)",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Qinah, Hebrew for funeral song, is a 3+2 beat line; Karl Budde named it in 1882.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Chapter 5 drops the qinah beat.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced metrical claim.",
+          "suggestedSource": {
+            "title": "Lamentations (Anchor Bible 7A), 2nd ed.",
+            "author": "Delbert R. Hillers",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "je-lamentations"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Psalms 25, 34, 111, 112, 119, 145 and Proverbs 31:10-31 are alphabet poems; Psalm 119 has eight verses per letter.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Robert Alter's translation and the NABRE try to keep the qinah beat.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; plausible for Alter, who keeps compact stress rhythms, but I cannot confirm the NABRE does this.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check the translators' prefaces (Alter, The Hebrew Bible, 2018; NABRE introduction to Lamentations)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "je-kinah",
+        "je-lamentations",
+        "jerome-preface-samuel-kings",
+        "sefaria-eikhah-rabbah-1-1",
+        "wikipedia-acrostic",
+        "wikipedia-book-of-lamentations",
+        "wikipedia-karl-budde"
+      ]
+    },
+    {
+      "id": "new-every-morning",
+      "title": "New every morning",
+      "fingerprint": "c7811b108378",
+      "summary": "Accurate to the text; outside claims sound, a few word meanings and the multiple-poet view are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The Hebrew for 'loving devotion' is hesed.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced Hebrew word.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday / Yale University Press",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Rashi read the man of chapter 3 as Jeremiah, who saw the temple fall in his own days.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Chisholm wrote Great Is Thy Faithfulness in 1923, Runyan set it; it spread via Billy Graham crusades, sung by George Beverly Shea.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Portion' is the word for a share of land.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Minor word meaning, unsourced (Num 18:20 cross-reference supports the use).",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday / Yale University Press",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Many scholars see a different speaker in chapter 3; some infer a different poet, others one poet with several voices.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Properly attributed but no claim covers it.",
+          "suggestedSource": {
+            "existing": "je-lamentations"
+          },
+          "suggestedSourceExistingId": "je-lamentations"
+        }
+      ],
+      "sourcesCited": [
+        "rashi-lamentations-3-1",
+        "wikipedia-great-is-thy-faithfulness"
+      ]
+    },
+    {
+      "id": "out-of-the-pit",
+      "title": "Out of the pit",
+      "fingerprint": "afebf8f055a1",
+      "summary": "Accurate; only a small wording point on 'four words'; Coptic Good Friday use confirmed by its source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "These four words are the only words of God",
+          "issue": "Four words only in English; the Hebrew of 3:57 ('al tira') is two words. The 'only words of God quoted' point is right.",
+          "suggestedFix": "These words are the only words of God quoted in the whole book."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Many readers connect the pit of 3:53-55 with Jeremiah's cistern.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading; claims[4] only states Jer 38:6, not the link.",
+          "suggestedSource": {
+            "title": "Lamentations (Anchor Bible 7A), 2nd ed.",
+            "author": "Delbert R. Hillers",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "je-lamentations"
+        },
+        {
+          "where": "body[1]",
+          "statement": "Rashi said the stones were laid over the mouth of the pit, as with Daniel.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Coptic Orthodox Church chants chapter 3 at the twelfth hour of Good Friday, remembering Jesus' burial.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "rashi-lamentations-3-53",
+        "wikipedia-book-of-lamentations"
+      ]
+    },
+    {
+      "id": "the-gold-grown-dim",
+      "title": "The gold grown dim",
+      "fingerprint": "125c2c3b6406",
+      "summary": "Accurate to the text; Rashi's Josiah reading confirmed, but his alleged second answer (Zedekiah) could not be confirmed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Rashi identifies the LORD's anointed of 4:20 as Josiah, citing 2 Chronicles 35:25.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Rashi's other answer is Zedekiah; many readers think of Zedekiah, captured fleeing.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Rashi on 4:20 as fetched names Josiah only; I could not confirm a second Rashi answer of Zedekiah. The Zedekiah view is common among modern commentators, so attribute it to them unless Rashi's text is checked.",
+          "suggestedSource": {
+            "title": "Lamentations (Anchor Bible 7A), 2nd ed.",
+            "author": "Delbert R. Hillers",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "je-lamentations"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Anointed' is mashiach, the source of 'messiah'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced Hebrew word and etymology.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday / Yale University Press",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The nation that could not save them (4:17) is often read as Egypt.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed interpretation, unsourced.",
+          "suggestedSource": {
+            "title": "Lamentations (Anchor Bible 7A), 2nd ed.",
+            "author": "Delbert R. Hillers",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "je-lamentations"
+        }
+      ],
+      "sourcesCited": ["rashi-lamentations-4-20", "wikipedia-zedekiah"]
+    },
+    {
+      "id": "restore-us-to-yourself",
+      "title": "Restore us to Yourself",
+      "fingerprint": "95dd34b05e0e",
+      "summary": "Accurate; the reading of 5:22 as an open 'unless' should note it is debated; the Sumerian-lament comparison is unsourced and its example doubtful.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "the book's last line leaves the question open: unless",
+          "issue": "The Hebrew 'ki im' of 5:22 is read in several ways ('unless', 'but instead', 'even if'); KJV has 'But thou hast utterly rejected us', which closes rather than opens the question.",
+          "suggestedFix": "Add: 'In the BSB and many translations the last line leaves the question open; others read it as a flat statement that God has rejected them.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "In synagogue verse 21 is repeated after verse 22, as with the endings of Isaiah, Ecclesiastes and Malachi.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia supports the repetition of verse 21 but the Isaiah/Ecclesiastes/Malachi parallel needs a Jewish liturgical source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Jewish liturgical reference (Encyclopaedia Judaica 'Lamentations' or a halakhic work on reading the last verse)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Some Greek copies and the Vulgate head chapter 5 'The Prayer of Jeremiah'.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Sumerian city laments such as the Lament for Ur end with the temple rebuilt.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Unsourced; as I recall the Lament for Ur ends with prayers to Nanna for restoration rather than a rebuilt temple (the Nippur and Sumer-and-Ur laments describe restoration), so the example may be wrong.",
+          "suggestedSource": {
+            "title": "Weep, O Daughter of Zion: A Study of the City-Lament Genre in the Hebrew Bible",
+            "author": "F. W. Dobbs-Allsopp",
+            "publisher": "Pontifical Biblical Institute (Biblica et Orientalia 44)",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-tanakh"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Lamentations was written before any rebuilding of the temple.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Dating claim stated as fact without a source; mainstream (c. 586-520 BC).",
+          "suggestedSource": {
+            "existing": "wikipedia-book-of-lamentations"
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-lamentations"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Talmud tells of Akiva laughing at a fox in the ruined Holy of Holies while others wept.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["talmud-makkot-24b", "wikipedia-book-of-lamentations"]
+    }
+  ]
+}
