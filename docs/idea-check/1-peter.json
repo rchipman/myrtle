@@ -1,0 +1,528 @@
+{
+  "book": "1-peter",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 8,
+    "scriptureFix": 1,
+    "scriptureSmall": 0,
+    "outside": 24,
+    "unsourced": 8,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 3,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "a-living-hope",
+      "title": "A living hope",
+      "fingerprint": "d1f9216738c9",
+      "summary": "Accurate to 1 Pet 1; one slip: James 1 does not use fire imagery for trials.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "deeper[0]",
+          "text": "Both letters also compare trials to a fire",
+          "issue": "James speaks of the testing of faith producing perseverance (Jas 1:2-4, 12) but never uses fire or refining imagery; only 1 Pet 1:7 (and 4:12) does.",
+          "suggestedFix": "Both letters also speak of trials as a test that proves what faith is made of (Jas 1:2-4; 1 Pet 1:6-7)."
+        }
+      ],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "exiles-and-strangers",
+      "title": "Exiles and strangers",
+      "fingerprint": "00ca17d921f8",
+      "summary": "Accurate to 1 Pet 1-2 and Leviticus; background on the Dispersion, Turkey and a Gentile audience is unsourced but sound; Pliny well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The five named regions lie in what is now Turkey.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geography beyond the text, unsourced; accurate.",
+          "suggestedSource": {
+            "existing": "wikipedia-first-epistle-of-peter"
+          },
+          "suggestedSourceExistingId": "wikipedia-first-epistle-of-peter"
+        },
+        {
+          "where": "body[0]",
+          "statement": "'Dispersion' (diaspora) was the term for Jews scattered outside their homeland.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word background given without a source; accurate.",
+          "suggestedSource": {
+            "title": "1 Peter (Anchor Bible 37B)",
+            "author": "John H. Elliott",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Peter's readers were a mostly Gentile church.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Majority scholarly view (cf. 1 Pet 1:18; 4:3-4), though some have argued for Jewish-Christian readers; unsourced.",
+          "suggestedSource": {
+            "title": "1 Peter (Hermeneia)",
+            "author": "Paul J. Achtemeier",
+            "publisher": "Fortress Press",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "About 112 Pliny the Younger, governor of Bithynia, wrote to Trajan about how to treat accused Christians.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-first-epistle-of-peter",
+        "wikipedia-pliny-the-younger-on-christians"
+      ]
+    },
+    {
+      "id": "living-stones",
+      "title": "Living stones",
+      "fingerprint": "cb3c62317bf9",
+      "summary": "Accurate: stone verses, Acts 4:11, Rom 9:33, Exod 19:6 and Hosea all check out; no outside claims.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "doing-good-among-outsiders",
+      "title": "Doing good among outsiders",
+      "fingerprint": "965a35782445",
+      "summary": "Accurate to 1 Pet 2:13-3:12; household-code and Musonius background sourced; the wives-and-gods custom rests on a general source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Household codes also appear in Colossians and Ephesians and go back to Greek (Aristotle) and Jewish household teaching.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Peter's code, unlike Greek models, addresses slaves and wives directly as moral agents before God.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Common scholarly observation, but no claim covers it.",
+          "suggestedSource": {
+            "title": "1 Peter (Anchor Bible 37B)",
+            "author": "John H. Elliott",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A wife in Peter's world was expected to worship her husband's gods.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Rests on Plutarch's advice to brides; only Wikipedia's household-code page is cited.",
+          "suggestedSource": {
+            "title": "1 Peter (Hermeneia)",
+            "author": "Paul J. Achtemeier",
+            "publisher": "Fortress Press",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Readers differ: witness to outsiders, lasting complementarian pattern, or egalitarian fitted-to-its-time reading.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Musonius Rufus taught that women should study philosophy, honored marriage, and was exiled to Gyaros in 65.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-christian-egalitarianism",
+        "wikipedia-complementarianism",
+        "wikipedia-gyaros",
+        "wikipedia-household-code",
+        "wikipedia-musonius-rufus"
+      ]
+    },
+    {
+      "id": "suffering-like-christ",
+      "title": "Suffering like Christ",
+      "fingerprint": "8bef506127e5",
+      "summary": "Accurate to 1 Pet 2-4 and Isaiah 53; Christian-name and Polycarp notes sourced; the scholarly debate on the persecution rests on Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Early Christians read Isaiah 53's suffering servant as Jesus.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history statement without a claim (Acts 8:32-35 shows it within the NT).",
+          "suggestedSource": {
+            "existing": "polycarp-to-the-philippians"
+          },
+          "suggestedSourceExistingId": "polycarp-to-the-philippians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'Christian' occurs three times in the NT and was used by Roman writers such as Tacitus and Pliny.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Polycarp's letter to the Philippians (early 100s) echoes 1 Pet 2:22, 24, showing early use of the letter.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Scholars debate whether the suffering was social slander (Elliott) or official Roman action (John Knox, Pliny link).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested scholarly point cited only to a general encyclopedia.",
+          "suggestedSource": {
+            "title": "1 Peter (Anchor Bible 37B)",
+            "author": "John H. Elliott",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "polycarp-to-the-philippians",
+        "wikipedia-christians",
+        "wikipedia-first-epistle-of-peter",
+        "wikipedia-pliny-the-younger-on-christians"
+      ]
+    },
+    {
+      "id": "the-spirits-in-prison",
+      "title": "The spirits in prison",
+      "fingerprint": "9303e9dc5543",
+      "summary": "Accurate to 1 Pet 3:18-4:6 and fairly presented as debated; Augustine and creed history check out; the fallen-angel scholarship rests on Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Augustine, writing to Evodius in 414, held that Christ preached through Noah to Noah's generation; Aquinas followed.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The creedal 'descended to the dead' first appears in Rufinus's creed of Aquileia (c. 400) and entered the Apostles' Creed.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Eastern churches depict the descent in the Anastasis icon, Christ raising Adam and Eve.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some scholars (Spitta 1890, Selwyn) read the spirits as fallen angels bound before the flood, as in 1 Enoch, well known in Peter's day.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Labelled as one view; the scholarly position is cited only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Christ's Proclamation to the Spirits: A Study of 1 Peter 3:18-4:6",
+            "author": "William J. Dalton",
+            "publisher": "Pontifical Biblical Institute",
+            "year": 1965
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "Catholic, Orthodox and Lutheran teaching holds baptism gives new birth; Zwingli and many Protestants read 3:21 as a pledge.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "augustine-letter-164",
+        "wikipedia-apostles-creed",
+        "wikipedia-baptism",
+        "wikipedia-baptismal-regeneration",
+        "wikipedia-book-of-enoch",
+        "wikipedia-harrowing-of-hell",
+        "wikipedia-spirits-in-prison"
+      ]
+    },
+    {
+      "id": "love-covers-a-multitude-of-sins",
+      "title": "Love covers a multitude of sins",
+      "fingerprint": "f39fe7046c98",
+      "summary": "Accurate to 1 Pet 4:7-11, Prov 10:12 and Jas 5:20; the note on travel and inns is unsourced background.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Christians traveled often, safe inns were few, and hospitality to strangers was a mark of the early church.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Social-history background with no claim or source.",
+          "suggestedSource": {
+            "title": "Anchor Bible Dictionary ('Hospitality')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "clothed-in-humility",
+      "title": "Clothed in humility",
+      "fingerprint": "fe1f40fc6480",
+      "summary": "Accurate to 1 Pet 5; Babylon debate well handled; Silas and Mark identifications unsourced though labelled 'probably'.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Silvanus is probably Paul's companion Silas.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged identification with no claim or source.",
+          "suggestedSource": {
+            "existing": "wikipedia-first-epistle-of-peter"
+          },
+          "suggestedSourceExistingId": "wikipedia-first-epistle-of-peter"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Mark is probably John Mark, whom early tradition says wrote down Peter's memories in his Gospel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Tradition (Papias via Eusebius) is attributed but no claim covers it.",
+          "suggestedSource": {
+            "existing": "eusebius-church-history-2"
+          },
+          "suggestedSourceExistingId": "eusebius-church-history-2"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Babylon had long been in ruins; Eusebius (c. 325) reported Peter wrote from Rome, calling it Babylon figuratively; most scholars agree.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Many readers take Revelation's Babylon to mean Rome too.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "Some point to Babylon in Egypt near Cairo, linked to Mark as founder of the church at Alexandria.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "eusebius-church-history-2",
+        "wikipedia-first-epistle-of-peter",
+        "wikipedia-saint-peter"
+      ]
+    }
+  ]
+}
