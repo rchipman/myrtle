@@ -27,6 +27,4 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 
 ## Idea coverage
 
-Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 20 questions, 0 not covered, 0 partly covered, 0 with a page that doesn't point to the answer, 20 with no page set.
-
-Covered, but no page set (suggested page, so a wrong answer can send the reader back): the-call/call-three-things (), the-call/call-age (), the-road/road-ur-today (), the-road/road-famine (), covenant/covenant-stars (), covenant/covenant-credited (), covenant/covenant-name (), two-sons/sons-ishmael (), two-sons/sons-laugh (), moriah/moriah-provide (), moriah/moriah-temple (), history/history-evidence (), history/history-chaldeans (), through-time/time-nehemiah (), through-time/time-herod (), hebron/hebron-cave (), hebron/hebron-buried (), father-of-many/impact-friend (), father-of-many/impact-father (), father-of-many/impact-families ()
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 20 questions, 0 not covered, 0 partly covered, 0 with a page that doesn't point to the answer, 0 with no page set.
