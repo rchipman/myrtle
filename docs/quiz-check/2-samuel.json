@@ -8,6 +8,13 @@
     "small": 1,
     "pass": 126
   },
+  "coverage": {
+    "ideaQuestions": 60,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 42,
+    "missingPage": 18
+  },
   "questions": [
     {
       "quiz": "2-samuel-chapter-1",
@@ -1105,6 +1112,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says David asks to show kindness for Jonathan's sake.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1120,6 +1134,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The fall when the nurse fled is told on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1135,6 +1156,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Giving back Saul's land is on page 3 (and in the 2Sam 9:7 quote).",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1150,6 +1178,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Eating at the king's table is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1165,6 +1200,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 tells how Absalom offered to be judge for those seeking justice.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1180,6 +1222,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Weeping, barefoot, head covered is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1195,6 +1244,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. David sending the ark back is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1210,6 +1266,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Hushai's advice winning out is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1225,6 +1288,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says the Jebusites held Jerusalem.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1240,6 +1310,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Naming it the City of David is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1255,6 +1332,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Hiram king of Tyre is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1270,6 +1354,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. The LORD God of Hosts being with him is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1285,6 +1376,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says David saw her from the palace roof.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1300,6 +1398,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Uriah's refusal (ark and army in tents) is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1315,6 +1420,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. The letter to Joab is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1330,6 +1442,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'Evil in the sight of the LORD' is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1346,6 +1465,13 @@
         "explanationConsistent": true,
         "notes": "7:1-2 only has David contrast his cedar house with the ark's tent; it never says he wanted to build a house for God (that comes in 7:5).",
         "suggestedFix": "ref: \"2Sam 7:1-5\", or reword prompt to 'What troubled David when he spoke to Nathan?' with answer 'The ark of God remained in a tent'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says David wanted to build a house for God.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1361,6 +1487,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 names the prophet Nathan.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1376,6 +1509,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 2 says David's throne would last forever.",
+        "suggestedFix": "page: 2",
+        "page": null
       }
     },
     {
@@ -1391,6 +1531,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 3 says Gabriel tells Mary.",
+        "suggestedFix": "page: 3",
+        "page": null
       }
     },
     {
@@ -1406,6 +1553,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says David tore his clothes, wept and fasted.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1422,6 +1576,13 @@
         "explanationConsistent": false,
         "notes": "1:19 shows 'How the mighty have fallen' only once, so the passage cannot show it is repeated three times; distractor 'Tell it not in Gath' (1:20) is also not in the printed text.",
         "suggestedFix": "ref: \"2Sam 1:19; 1:25; 1:27\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The threefold 'How the mighty have fallen' is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1437,6 +1598,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Eagles and lions are on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1452,6 +1620,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'My brother' is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1467,6 +1642,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says he was anointed in Hebron.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1482,6 +1664,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Ish-bosheth made king by Abner is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1497,6 +1686,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'Shepherd his people' is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1512,6 +1708,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Reigning forty years is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1527,6 +1730,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 gives the order to treat Absalom gently.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1542,6 +1752,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The head caught in the oak is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1557,6 +1774,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Joab and his armor-bearers killing him is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1572,6 +1796,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. The cry 'If only I had died instead of you' is only in the 2Sam 18:33 quote; page 3 (weeping in the room over the gate) is the page that tells this moment, not page 2.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1587,6 +1818,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 (and the 2Sam 21:1 quote) gives Saul's killing of the Gibeonites as the cause.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1602,6 +1840,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Sparing Mephibosheth for his oath is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1617,6 +1862,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Rizpah guarding the bodies is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1632,6 +1884,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. David gathering and burying the bones is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1647,6 +1906,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says the ark was loaded on a new cart.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1662,6 +1928,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Uzzah's death is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1677,6 +1950,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The house of Obed-edom is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1692,6 +1972,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Michal despising him is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1707,6 +1994,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says when he sang it.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1722,6 +2016,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 lists rock among the names for God.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1737,6 +2038,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'Because he delighted in me' is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1752,6 +2060,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Loving devotion to David and his descendants forever is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1767,6 +2082,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Tamar's words are quoted on page 4.",
+        "suggestedFix": "page: 4",
+        "page": null
       }
     },
     {
@@ -1782,6 +2104,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. David being furious is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1798,6 +2127,13 @@
         "explanationConsistent": true,
         "notes": "13:23 gives 'two years later' for Absalom's invitation to the king's sons, but says nothing about Amnon being killed (13:28-29).",
         "suggestedFix": "ref: \"2Sam 13:23; 13:28-29\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The two-year wait is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1813,6 +2149,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. The king kissing Absalom is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1828,6 +2171,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 tells of the count and 'I have sinned greatly'.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1843,6 +2193,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'His mercies are great' is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1858,6 +2215,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 1. Page 3 says the angel had stopped by Araunah's threshing floor; page 1 is about the census.",
+        "suggestedFix": "page: 3",
+        "page": 1
       }
     },
     {
@@ -1873,6 +2237,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'Cost me nothing' is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1888,6 +2259,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The longing for water from the well by the gate is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1903,6 +2281,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Pouring it out to the LORD is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1918,6 +2303,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Uriah ending the list is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1933,6 +2325,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Morning light after rain is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1948,6 +2347,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says the poor man had one small lamb.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1963,6 +2369,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'You are that man' is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1978,6 +2391,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The sword never leaving his house is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1993,6 +2413,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'I have sinned against the LORD' is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     }
   ]
