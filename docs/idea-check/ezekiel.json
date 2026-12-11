@@ -1,0 +1,1325 @@
+{
+  "book": "ezekiel",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 1,
+    "scriptureSmall": 9,
+    "outside": 60,
+    "unsourced": 38,
+    "inaccurate": 1,
+    "labelIssues": 4,
+    "weakSources": 7,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "wheels-within-wheels",
+      "title": "Wheels within wheels",
+      "fingerprint": "9648efb82093",
+      "summary": "Sound; Revelation 4 comparison misstates the creatures, a small overstatement on movement, date and 'young' unsourced.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "deeper[1]",
+          "text": "with the same four faces",
+          "issue": "In Rev 4:7 each of the four creatures resembles one thing (lion, calf, man, eagle) and has six wings (4:8); they do not each have the four faces of Ezek 1:10.",
+          "suggestedFix": "Revelation 4 shows four living creatures around God's throne, one like a lion, one like a calf, one like a man and one like an eagle."
+        },
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "moves in every direction at once",
+          "issue": "Ezek 1:17 says they could go in any of the four directions without turning, not in every direction at once.",
+          "suggestedFix": "The whole vision can move in any of the four directions without turning."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The vision is dated about 593 BC",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date conversion is standard but unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "body[0]",
+          "statement": "Ezekiel was a young priest",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "The text gives no age; 'young' rests on reading the 'thirtieth year' (1:1) as his age, which is one view among several; say 'a priest, perhaps about thirty'.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "body[0]",
+          "statement": "The Jerusalem temple was hundreds of miles from the River Kebar",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geography beyond the text, unsourced (minor).",
+          "suggestedSource": {
+            "title": "Oxford Bible Atlas",
+            "author": "Adrian Curtis (ed.)",
+            "publisher": "Oxford University Press",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish tradition calls the vision the merkabah; Mishnah Hagigah 2:1 restricts teaching it; merkabah mysticism grew from it",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christian tradition linked man, lion, ox and eagle to Matthew, Mark, Luke and John",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The spiritual 'Ezekiel Saw the Wheel' sings of the vision",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Not covered by any claim.",
+          "suggestedSource": {
+            "existing": "wikipedia-ezekiels-wheel"
+          },
+          "suggestedSourceExistingId": "wikipedia-ezekiels-wheel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Josef Blumrich (1974) read the vision as a spaceship; scholars treat this as fringe",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-ezekiels-wheel",
+        "wikipedia-merkabah-mysticism"
+      ]
+    },
+    {
+      "id": "eat-this-scroll",
+      "title": "Eat this scroll",
+      "fingerprint": "ba3913c1fcba",
+      "summary": "Accurate retelling; the 93-times source does not say it, and the Tel-abib meaning is stated as settled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "even if they are like briers and scorpions",
+          "issue": "Ezek 2:6 says briers and thorns surround him and he dwells among scorpions; it does not liken their words to briers and scorpions.",
+          "suggestedFix": "warns him not to be afraid of them or their words, though he lives among briers, thorns and scorpions."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "'Son of man' addresses Ezekiel more than 90 (93) times in the book",
+          "claim": 4,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "wrong",
+          "note": "The cited Wikipedia 'Ezekiel 37' page does not give this count (checked); cite a commentary.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "body[0]",
+          "statement": "Hebrew 'son of man' means a mortal, a human being, stressing humanity before God",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word meaning unsourced (restated in deeper[1]).",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Tel-abib means 'mound of the barley ear'",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Most scholars derive the name from Akkadian til abubi, 'mound of the flood' (an old ruin mound); the Hebrew 'hill of ripe grain/spring' is a later reading, so 'means' should be hedged.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Tel-abib'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Sokolow titled his 1902 Hebrew Altneuland 'Tel Aviv' from Ezek 3:15; the city took its name from it",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ezekiel-37", "wikipedia-tel-aviv"]
+    },
+    {
+      "id": "the-watchman",
+      "title": "The watchman",
+      "fingerprint": "8603c2b4ea26",
+      "summary": "Accurate; one claim overstates Ezekiel's muteness; scholarly views on the silence unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[3]",
+          "text": "was unable to speak until the evening before",
+          "issue": "Ezek 3:27 (and 24:27) make an exception: he speaks when God opens his mouth, and he delivers oracles throughout chs 4-32. As worded the claim says he could not speak at all.",
+          "suggestedFix": "Ezekiel was mute except when God gave him a word, until the evening before a fugitive brought news that Jerusalem had been taken. Add ref Ezek 24:27."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Ezekiel's silence is read as real inability, a ban on acting as go-between, or a sign of editing",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Presented fairly as differing views but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Christian preachers have long applied the watchman's charge to pastors",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history statement, unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a reception-history commentary on Ezekiel"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "signs-in-the-street",
+      "title": "Signs in the street",
+      "fingerprint": "fa9a6be3f537",
+      "summary": "Accurate; Zedekiah's escape route slightly misstated; scholarly points on sign acts unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "fled by night through a gap in the wall",
+          "issue": "2 Kgs 25:4 (also Jer 39:4, 52:7) says the city was breached and they fled by night by the gate between the two walls near the king's garden. claims[4] repeats 'through a gap in the wall'.",
+          "suggestedFix": "fled by night through the gate between the two walls, was caught, and was blinded (same change in claims[4])."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The exiles hoped Jerusalem would stand and they would soon go home",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical background (cf. Jer 28-29), unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Ezekiel performs more sign acts than any other prophet",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly generalisation, unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Whether the 390 days were literal, part of each day, visionary or symbolic is debated",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Labelled as open, but unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "the-glory-departs",
+      "title": "The glory departs",
+      "fingerprint": "6efcab4351c9",
+      "summary": "Accurate; Tammuz sourced; date, taw, Mount of Olives and the rabbinic tradition unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The vision is dated about 592 BC",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date conversion of 8:1, unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Tammuz/Dumuzi, Mesopotamian god mourned each summer by women; the Jewish month Tammuz bears his name",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The mark of 9:4 is the letter taw, shaped like an X or cross in old script",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew and palaeography point, unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The mountain east of the city is the Mount of Olives",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Identification beyond the text, unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Later Jewish tradition said the Presence waited on the Mount of Olives before leaving",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Rabbinic tradition, attributed but unsourced.",
+          "suggestedSource": {
+            "title": "Eichah Rabbah, Petichta 25",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-tammuz"]
+    },
+    {
+      "id": "the-soul-who-sins",
+      "title": "The soul who sins",
+      "fingerprint": "7ee2c31e0deb",
+      "summary": "Scripture accurate; the Ellen Davis attribution is not supported by its source and is labelled consensus.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Ellen Davis argues Ezekiel 18 breaks with generational punishment (Exod 20:5); others say it answers a different question",
+          "claim": 5,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": false,
+          "sourceFit": "wrong",
+          "note": "The cited Wikipedia page names Davis only as author of a 1994 review of Matties's book and does not state this view (checked); a single scholar's contested reading is also labelled 'consensus'. Attribute to scholars generally and mark debated.",
+          "suggestedSource": {
+            "title": "Ezekiel 18 and the Rhetoric of Moral Discourse",
+            "author": "Gordon H. Matties",
+            "publisher": "Scholars Press",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": ["wikipedia-ezekiel-18"]
+    },
+    {
+      "id": "the-faithless-bride",
+      "title": "The faithless bride",
+      "fingerprint": "cdfdd0c274de",
+      "summary": "Accurate and careful; Hosea priority, the critique of the imagery and the name meanings are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The husband/unfaithful-wife picture of God and Israel first appears in Hosea",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Literary-historical claim, unsourced; 'is first developed in Hosea' is safer given earlier 'prostituting after gods' language (Exod 34:15-16).",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Modern, especially women, scholars criticise the harsh imagery; others say the shock was aimed at leaders",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Both sides presented, but unsourced.",
+          "suggestedSource": {
+            "title": "Battered Love: Marriage, Sex, and Violence in the Hebrew Prophets",
+            "author": "Renita J. Weems",
+            "publisher": "Fortress Press",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": "weems-battered-love"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Oholah means 'her tent', Oholibah 'my tent is in her'",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew name meanings, unsourced.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "the-delight-of-your-eyes",
+      "title": "The desire of your eyes",
+      "fingerprint": "891506c2f849",
+      "summary": "Mostly accurate; card implies same-day timing, mourning rites and 'only public mourning' slightly misstated.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 3,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "card",
+          "text": "The day the siege begins, God tells Ezekiel his wife will die",
+          "issue": "Ezek 24:15 introduces a separate word ('Then the word of the LORD came'); the text does not say it came on the day of 24:1-2.",
+          "suggestedFix": "As the siege begins, God tells Ezekiel his wife will die..."
+        },
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "He does not tear his clothes, uncover his head",
+          "issue": "Ezek 24:17, 22-23 mention keeping turban and sandals on, not covering the lips and not eating the bread of mourners; tearing clothes is not mentioned, and 'that neighbors brought' is interpretation.",
+          "suggestedFix": "He keeps his turban and sandals on, does not cover his lips, and does not eat the bread of mourners."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "God does not forbid his grief, only public mourning",
+          "issue": "Ezek 24:16 forbids mourning, weeping and tears; only quiet groaning is allowed (24:17).",
+          "suggestedFix": "Many note that God still lets him groan quietly; what is forbidden is weeping and the outward rites of mourning."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The siege began in January of about 588 BC",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date conversion unsourced (some date it 589 or 587).",
+          "suggestedSource": {
+            "existing": "wikipedia-tenth-of-tevet"
+          },
+          "suggestedSourceExistingId": "wikipedia-tenth-of-tevet"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition keeps the Tenth of Tevet as a fast for the start of the siege",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-tenth-of-tevet"]
+    },
+    {
+      "id": "the-fall-of-tyre",
+      "title": "The fall of Tyre",
+      "fingerprint": "d7cad2763cd7",
+      "summary": "Accurate and balanced; history well sourced, debated king-in-Eden rests only on Wikipedia, bare-rock views unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Tyre was the richest port of its day, a Phoenician city partly on an island off Lebanon",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; 'richest port of its day' is a superlative, 'one of the richest' is safer.",
+          "suggestedSource": {
+            "existing": "wikipedia-siege-of-tyre-586-573-bc"
+          },
+          "suggestedSourceExistingId": "wikipedia-siege-of-tyre-586-573-bc"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Per Josephus, Nebuchadnezzar besieged Tyre 13 years (c. 586-573 BC); it came to terms",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Alexander built a causeway and took Tyre in 332 BC after seven months",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Readers differ on how the bare-rock prophecy fits Tyre's history",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Views fairly set out but unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 25-48 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "King in Eden: Satan's fall (early church on) vs the human king, perhaps Ittobaal III",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for a contested scholarly point that names Joyce and Clements.",
+          "suggestedSource": {
+            "title": "Ezekiel: A Commentary",
+            "author": "Paul M. Joyce",
+            "publisher": "T&T Clark",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "je-ezekiel"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-ezekiel-28",
+        "wikipedia-siege-of-tyre-332-bc",
+        "wikipedia-siege-of-tyre-586-573-bc"
+      ]
+    },
+    {
+      "id": "pharaoh-of-the-nile",
+      "title": "Pharaoh of the Nile",
+      "fingerprint": "4478becf7b23",
+      "summary": "Accurate; the cedar is Assyria used as a comparison, and dates and the Babylonian tablet are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "Pharaoh is a mighty cedar of Lebanon that is cut down",
+          "issue": "In Ezek 31:3 the cedar is Assyria, held up as a warning to Pharaoh; only 31:18 applies it to him (the idea's own quote names Assyria).",
+          "suggestedFix": "Pharaoh is compared to Assyria, a mighty cedar of Lebanon that was cut down..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The 'great monster' in the Nile is like a crocodile",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Interpretation of Hebrew tannin, unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 25-48 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Egypt oracles date c. 587-585 BC; 29:17 is the book's latest, c. 571 BC, 20+ years after his call",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date conversions (also body[1] 'about 587 BC') unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 25-48 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Hophra = Apries, ruled c. 589-570, sent a force in 588 that withdrew, overthrown by Amasis, died c. 567",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "A Babylonian tablet records a campaign against Egypt c. 568 BC; extent of conquest is debated",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; the uncertainty is properly labelled.",
+          "suggestedSource": {
+            "existing": "wikipedia-apries"
+          },
+          "suggestedSourceExistingId": "wikipedia-apries"
+        }
+      ],
+      "sourcesCited": ["wikipedia-apries"]
+    },
+    {
+      "id": "i-will-shepherd-my-sheep",
+      "title": "I will shepherd My sheep",
+      "fingerprint": "133908a3123e",
+      "summary": "Accurate; shepherd-king background sourced, the David chronology and hymn fact unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "In the ancient world kings were called shepherds of their people",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "David had been dead about 400 years, so 'My servant David' means a future Davidic king",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Chronology and interpretation unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 25-48 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jesus' good-shepherd words in John 10 echo Ezekiel 34",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "34:26 named Daniel Whittle's 1883 hymn 'There Shall Be Showers of Blessing'",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hymn history unsourced.",
+          "suggestedSource": {
+            "title": "There Shall Be Showers of Blessing (hymn entry)",
+            "author": "",
+            "publisher": "Hymnary.org",
+            "year": null
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ezekiel-34"]
+    },
+    {
+      "id": "a-new-heart",
+      "title": "A new heart",
+      "fingerprint": "51c90797b8ac",
+      "summary": "Accurate; ruach claim cites a page that does not define the word, John 3:5 reading unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Christians read John 3:5 (water and Spirit) as echoing Ezek 36:25-27",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading, unsourced.",
+          "suggestedSource": {
+            "title": "The Gospel According to John (Pillar New Testament Commentary)",
+            "author": "D. A. Carson",
+            "publisher": "Eerdmans",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Hebrew ruach means spirit, wind and breath, and Ezekiel uses all three",
+          "claim": 5,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The cited Wikipedia 'Ezekiel 37' page only lists lexicon references and does not define ruach (checked); cite a lexicon.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ezekiel-37"]
+    },
+    {
+      "id": "dry-bones",
+      "title": "The valley of dry bones",
+      "fingerprint": "e64e78cfaf22",
+      "summary": "Accurate; reception facts sourced, ruach and the nation-vs-resurrection debate unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew ruach means breath, wind and spirit; Ezekiel 37 uses all three",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word meaning unsourced in this idea.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Read first as national revival; Jewish and Christian traditions also see bodily resurrection",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Presented as a question with both readings, but unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-vision-of-the-valley-of-dry-bones"
+          },
+          "suggestedSourceExistingId": "wikipedia-vision-of-the-valley-of-dry-bones"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Ezekiel 37 is read in synagogues at Passover and in many churches at Easter",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Dem Bones was written by James Weldon and J. Rosamond Johnson, first recorded 1928",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "A Masada scroll from about AD 1-50 preserves part of Ezekiel 37",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-dem-bones",
+        "wikipedia-ezekiel-37",
+        "wikipedia-vision-of-the-valley-of-dry-bones"
+      ]
+    },
+    {
+      "id": "gog-and-magog",
+      "title": "Gog and Magog",
+      "fingerprint": "4be0593a0351",
+      "summary": "Accurate and balanced; identity of Gog properly labelled debated but rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Gog may be Gyges of Lydia (doubted), Magog a code for Babylon, or Gog a symbol of every foe",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly identifications backed only by a general encyclopedia.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 25-48 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition expects a war of Gog and Magog before the messianic age",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Qur'an speaks of Yajuj and Majuj held behind a wall until the last days",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Cold War prophecy teachers linked Gog to Russia via 'prince of Rosh'; most scholars reject it",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-gog-and-magog"]
+    },
+    {
+      "id": "the-glory-comes-home",
+      "title": "The glory comes home",
+      "fingerprint": "13781e5f8575",
+      "summary": "Accurate; Golden Gate facts verified, temple-reading positions lean on Wikipedia, date and cubit unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The last vision is dated about 573 BC",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date conversion of 40:1, unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 25-48 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The long cubit was about 20.5 inches",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Metrology unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Weights and Measures'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Qumran Temple Scroll draws on Ezekiel's plan",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only the general 'Book of Ezekiel' article is cited for a specialist point.",
+          "suggestedSource": {
+            "title": "The Temple Scroll",
+            "author": "Yigael Yadin",
+            "publisher": "Israel Exploration Society",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Suleiman walled up the Golden Gate in 1541, likely for defence; Jewish and Christian traditions link it to 44:1-3",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Jewish, dispensationalist and symbolic Christian readings of the temple vision",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The 'Third Temple' article is a thin source for the Christian positions.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 25-48 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The returning exiles did not build the Second Temple to Ezekiel's plan",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical statement, unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 25-48 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-ezekiel",
+        "wikipedia-golden-gate-jerusalem",
+        "wikipedia-third-temple"
+      ]
+    },
+    {
+      "id": "the-river-of-life",
+      "title": "The river of life",
+      "fingerprint": "9d9d06925c07",
+      "summary": "Accurate on the text; 'saltiest lake on earth' is wrong and the book's opening is misdescribed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 3,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "The book that began with God's glory leaving Jerusalem",
+          "issue": "The book begins with the glory appearing to the exiles in Babylon (Ezek 1); it leaves Jerusalem in chs 10-11.",
+          "suggestedFix": "The book that showed God's glory leaving Jerusalem (chapters 10-11) ends by naming the whole city for his presence."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The Dead Sea is the saltiest lake on earth",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Several lakes and ponds (e.g. Lake Assal, Don Juan Pond) are saltier; say 'one of the saltiest lakes on earth'.",
+          "suggestedSource": {
+            "title": "Dead Sea",
+            "author": "",
+            "publisher": "Encyclopaedia Britannica",
+            "year": null
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Dead Sea is nearly ten times saltier than the ocean, too salty for fish",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Science fact, unsourced.",
+          "suggestedSource": {
+            "title": "Dead Sea",
+            "author": "",
+            "publisher": "Encyclopaedia Britannica",
+            "year": null
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "In Hebrew the city's name is YHWH Shammah",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew rendering unsourced.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel: Chapters 25-48 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        }
+      ],
+      "sourcesCited": []
+    }
+  ]
+}
