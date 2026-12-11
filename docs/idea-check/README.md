@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-16 of 66 books checked so far (235 ideas).
+17 of 66 books checked so far (246 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 235 ideas checked; scripture 10 fix and 95 small; 695 statements beyond the Bible, of which 269 have no source, 12 are inaccurate, 25 are labelled wrongly and 126 rest on a weak or wrong source.
+**So far:** 246 ideas checked; scripture 10 fix and 96 small; 738 statements beyond the Bible, of which 284 have no source, 12 are inaccurate, 26 are labelled wrongly and 133 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -56,7 +56,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [2 Chronicles](2-chronicles.md) | done | 15 | 1 / 7 | 43 | 15 | 0 | 1 | 4 |
 | [Ezra](ezra.md) | done | 10 | 0 / 10 | 41 | 17 | 0 | 4 | 4 |
 | [Nehemiah](nehemiah.md) | done | 11 | 0 / 3 | 27 | 15 | 0 | 0 | 6 |
-| Esther | to do | 11 | | | | | | |
+| [Esther](esther.md) | done | 11 | 0 / 1 | 43 | 15 | 0 | 1 | 7 |
 | Job | to do | 16 | | | | | | |
 | Psalms | to do | 17 | | | | | | |
 | Proverbs | to do | 15 | | | | | | |
