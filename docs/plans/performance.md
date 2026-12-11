@@ -66,6 +66,20 @@ off here as they ship.
       the chapter reader and the home page, load the Atlas map, audio and
       quizzes only when opened, and check image sizes (image resizing is
       back on since the move to Pro, and billed per 1,000 resizes).
+      - 2026-12-11, measured on myrtlebible.org (cached pages, HTML as
+        sent): /atlas 1,096 KB, of which 734 KB was the map's data in the
+        page (342 world events 422 KB, 236 places 286 KB); home 548 KB,
+        with 188 KB of it every "Did you know" fact for the carousel;
+        /bible/gen/1 309 KB. Every page preloads 7 font files. Lighthouse
+        on mobile gave /atlas 36 (Rob's note).
+      - Done (branch perf/atlas-light-payload): the Atlas page sends only
+        what the map draws; each place's ideas, its say-it and original
+        names, and each event's picture, detail and sources come from
+        /atlas/details (built with the site) when the browser is idle or a
+        card opens. Geist Mono is no longer preloaded (only /design uses
+        it).
+      - Still to do: the home page facts, the chapter page's hidden second
+        translation, and the JavaScript sizes from a local build.
 - [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,
       raise PRERENDER_EACH (or list the pages people open most: the book
       pages, first chapters, era front doors) and remove the 10-minute
