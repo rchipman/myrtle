@@ -1,0 +1,1395 @@
+{
+  "book": "2-corinthians",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 14,
+    "scriptureFix": 0,
+    "scriptureSmall": 6,
+    "outside": 69,
+    "unsourced": 35,
+    "inaccurate": 0,
+    "labelIssues": 3,
+    "weakSources": 9,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "god-of-all-comfort",
+      "title": "The God of all comfort",
+      "fingerprint": "947c390f50b8",
+      "summary": "Accurate to 2 Cor 1:1-11 and Acts 19; outside points are mainstream but mostly unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 7,
+        "unsourced": 6,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "2 Corinthians is Paul's most personal letter.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Common scholarly characterization, but unsourced.",
+          "suggestedSource": {
+            "title": "The Second Epistle to the Corinthians (NIGTC)",
+            "author": "Murray J. Harris",
+            "publisher": "Eerdmans",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Ephesus was in the Roman province of Asia.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Basic historical geography, unsourced.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Proposals for the Asian affliction: Ephesian riot, serious illness, or an Ephesian imprisonment Acts omits.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly proposals are fairly attributed ('Some readers...', 'Others...') but no claim or source covers them.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Most read 'fought wild beasts' (1 Cor 15:32) as a figure of speech.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Majority reading, correctly hedged, but unsourced.",
+          "suggestedSource": {
+            "title": "The First Epistle to the Corinthians (NICNT), rev. ed.",
+            "author": "Gordon D. Fee",
+            "publisher": "Eerdmans",
+            "year": 2014
+          },
+          "suggestedSourceExistingId": "wikipedia-first-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'Father of mercies' is a Jewish way of addressing God in prayer.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The opening follows the form of a Jewish blessing (berakah): 'Blessed be God, who...'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Standard observation, but claims[1] covers only the 'Father of mercies' phrase.",
+          "suggestedSource": {
+            "title": "II Corinthians (Anchor Bible 32A)",
+            "author": "Victor Paul Furnish",
+            "publisher": "Doubleday",
+            "year": 1984
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christians have long turned to these verses in times of grief.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "General reception-history remark, unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a reception-history commentary on 2 Corinthians"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-2-corinthians-1"]
+    },
+    {
+      "id": "yes-in-christ",
+      "title": "Yes in Christ",
+      "fingerprint": "b2f76d749f26",
+      "summary": "Faithful to 2 Cor 1:12-2:11; the offender's identity is labelled consensus though it is a debated question.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Reconstructed Corinthian correspondence: earlier letter, 1 Cor, painful visit, tearful letter (not 1 Cor), 2 Cor, third visit.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Whether the tearful letter is lost or partly preserved in chapters 10-13 is argued.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly question backed only by a general Wikipedia article.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Early church writers identified the offender with the man of 1 Cor 5; many moderns think of someone who insulted Paul.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Body presents both views fairly, but claims[2] is labelled 'consensus' and gives only one side; it should be 'debated' with both positions, and Wikipedia chapter pages are thin support.",
+          "suggestedSource": {
+            "title": "II Corinthians (Anchor Bible 32A)",
+            "author": "Victor Paul Furnish",
+            "publisher": "Doubleday",
+            "year": 1984
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-2-corinthians-2",
+        "wikipedia-2-corinthians-7",
+        "wikipedia-second-epistle-to-the-corinthians"
+      ]
+    },
+    {
+      "id": "aroma-of-christ",
+      "title": "The aroma of Christ",
+      "fingerprint": "b89acf9e3794",
+      "summary": "Accurate to 2 Cor 2:12-3:6; triumph background sourced, a few reception and background remarks unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The image is a Roman triumph: general leading captives through Rome amid incense; captives in chains, some executed afterward.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Readers differ: Paul as humbled captive on display vs. KJV-style 'causeth us to triumph' sharing Christ's victory.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Interpretive debate is fairly labelled ('Readers differ') but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Traveling teachers often carried letters of recommendation between churches.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Ancient practice of commendatory letters, unsourced.",
+          "suggestedSource": {
+            "title": "II Corinthians (Anchor Bible 32A)",
+            "author": "Victor Paul Furnish",
+            "publisher": "Doubleday",
+            "year": 1984
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'The letter kills' has sometimes been read as a warning against literal reading of Scripture.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history point, unsourced.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        }
+      ],
+      "sourcesCited": ["wikipedia-2-corinthians-3", "wikipedia-roman-triumph"]
+    },
+    {
+      "id": "the-veil-removed",
+      "title": "The veil is taken away",
+      "fingerprint": "f2ae488eacb3",
+      "summary": "Sound; one small slip attributes Paul's 'could not gaze' to Exodus 34, which says the people were afraid to approach.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "could not look at it (Exodus 34)",
+          "issue": "Exod 34:30 says the Israelites 'were afraid to approach him'; it does not say they could not look at his face. 'Could not gaze' is Paul's own wording in 2 Cor 3:7.",
+          "suggestedFix": "...his face shone so that the Israelites were afraid to come near him (Exodus 34:30). Paul says they could not gaze at it (2 Corinthians 3:7)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Medieval art showed Synagoga blindfolded beside crowned Ecclesia; the blindfold drew on this veil.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Such images fed replacement theology (supersessionism), held by Justin Martyr, Augustine and the medieval church.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Since Nostra aetate (1965) many churches have stepped back from replacement teaching.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2].position[1]",
+          "statement": "Position 'the covenant still stands' is described as dual-covenant theology, alongside Nostra aetate.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "Dual-covenant theology is one minority view; the Catholic Church affirms the covenant with Israel is unrevoked (CCC 121) without holding dual covenants, so the position should not equate the two.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jerome's Vulgate called Moses' face 'horned', so artists, including Michelangelo in Rome, gave him horns.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-ecclesia-and-synagoga",
+        "wikipedia-horns-of-moses",
+        "wikipedia-supersessionism"
+      ]
+    },
+    {
+      "id": "jars-of-clay",
+      "title": "Treasure in jars of clay",
+      "fingerprint": "ac0982dad01b",
+      "summary": "Accurate to 2 Cor 4; Gill and Philo points check out against the cited page; some background unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "2 Cor 4:13 quotes Psalm 116:10 in its Greek (Septuagint) form.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The cited Wikipedia page gives only a bare cross-reference and says nothing of the Septuagint form.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Most readers take 'the god of this age' to be Satan, not a second god.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Majority reading, hedged, but unsourced (some Fathers read it of God himself).",
+          "suggestedSource": {
+            "title": "The Second Epistle to the Corinthians (NIGTC)",
+            "author": "Murray J. Harris",
+            "publisher": "Eerdmans",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Clay jars in the Roman world held oil, wine, grain and even coins.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background on ancient pottery, unsourced.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The KJV renders the phrase 'earthen vessels'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate translation fact; no source needed beyond the KJV itself.",
+          "suggestedSource": {
+            "title": "The Holy Bible, King James Version (2 Corinthians 4:7)",
+            "author": "",
+            "publisher": "",
+            "year": 1611
+          },
+          "suggestedSourceExistingId": "wikipedia-2-corinthians-4"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "John Gill (18th c.) linked the clay jars to Gideon's pitchers in Judges 7.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Greek word can also mean a sea creature's shell; Philo compared the body to a shell.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Confirmed on the Wikipedia '2 Corinthians 4' page (already cited for claims[2]), but no claim covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-2-corinthians-4"
+          },
+          "suggestedSourceExistingId": "wikipedia-2-corinthians-4"
+        }
+      ],
+      "sourcesCited": ["wikipedia-2-corinthians-4"]
+    },
+    {
+      "id": "the-earthly-tent",
+      "title": "The earthly tent",
+      "fingerprint": "b13b57dab162",
+      "summary": "Accurate to 2 Cor 5:1-10 apart from a miscount; the Plato 'earthly tabernacle' attribution looks doubtful.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 6,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "in seven words",
+          "issue": "The quoted line 'For we walk by faith, not by sight' (2 Cor 5:7) is eight words in the BSB as quoted.",
+          "suggestedFix": "He sums up the Christian life in one short line: 'For we walk by faith, not by sight.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Corinth had a judgment seat (bema), a raised platform where the governor heard cases.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Archaeological background (the Corinth bema), unsourced.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Intermediate state: conscious with Christ (Catholic, Orthodox, most Protestants), purgatory (Catholic), soul sleep (Tyndale, Adventists).",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Calvin wrote a tract against soul sleep in 1534 (Psychopannychia).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Plato called the body an 'earthly tabernacle'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Doubtful as stated: 'earthly tent' (geodes skenos) is the wording of Wisdom of Solomon 9:15, a Jewish text; Plato calls the body 'earthy' (Phaedo 81c), and 'tent' for body is in the pseudo-Platonic Axiochus. Suggest 'Greek writers in Plato's tradition, and the Jewish Wisdom of Solomon (9:15), called the body an earthly tent'.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish writers spoke of the body as the house or tent of the soul.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (e.g. Wisdom 9:15) but unsourced.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers think Paul is looking ahead to the resurrection body.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Mainstream reading, attributed, unsourced.",
+          "suggestedSource": {
+            "title": "The Second Epistle to the Corinthians (NIGTC)",
+            "author": "Murray J. Harris",
+            "publisher": "Eerdmans",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-christian-mortalism",
+        "wikipedia-intermediate-state"
+      ]
+    },
+    {
+      "id": "ambassadors-for-christ",
+      "title": "Ambassadors for Christ",
+      "fingerprint": "008e8d7a1625",
+      "summary": "Accurate to 2 Cor 5:11-6:13; readings of 5:21 fairly attributed but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Readings of 5:21: Protestant exchange/imputation, 'sin offering' (Hebrew word for sin also means sin offering), Catholic/Orthodox made righteous.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Traditions are fairly attributed, but no claim or source covers this debate.",
+          "suggestedSource": {
+            "title": "The Second Epistle to the Corinthians (NIGTC)",
+            "author": "Murray J. Harris",
+            "publisher": "Eerdmans",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A Roman-world ambassador spoke for the emperor, not for himself.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background on Roman envoys, unsourced.",
+          "suggestedSource": {
+            "title": "II Corinthians (Anchor Bible 32A)",
+            "author": "Victor Paul Furnish",
+            "publisher": "Doubleday",
+            "year": 1984
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "6:2 quotes Isaiah 49:8 in its Greek (Septuagint) form.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-2-corinthians-6"]
+    },
+    {
+      "id": "do-not-be-yoked",
+      "title": "Do not be unequally yoked",
+      "fingerprint": "cc0f6880067d",
+      "summary": "Accurate to 2 Cor 6:14-7:1; integrity and application debates properly labelled; Calvin source fits.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Belial is a name for Satan.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (Jewish usage, e.g. Dead Sea Scrolls), unsourced.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Temples and idol feasts were part of daily life in Corinth.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical background, unsourced.",
+          "suggestedSource": {
+            "title": "II Corinthians (Anchor Bible 32A)",
+            "author": "Victor Paul Furnish",
+            "publisher": "Doubleday",
+            "year": 1984
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "6:14-7:1 may be a fragment of another letter (perhaps the warning letter); Goulder argues it belongs.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Labelled debated, but a contested scholarly question backed only by Wikipedia; the idea also omits the common view that the passage is non-Pauline.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Churches have long applied the verse to marriage; others to business partnerships.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Calvin held the verse too broad to limit to marriage, and about sharing in idol worship.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-2-corinthians-6",
+        "wikipedia-2-corinthians-6",
+        "wikipedia-interfaith-marriage",
+        "wikipedia-second-epistle-to-the-corinthians"
+      ]
+    },
+    {
+      "id": "godly-sorrow",
+      "title": "Godly sorrow",
+      "fingerprint": "be0fa2a7d8e7",
+      "summary": "Accurate to 2 Cor 7; place and date of writing and reception notes are mainstream, partly unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The warm tone of ch. 7 is one reason some think chs 10-13 are another letter.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed ('some readers'), but no claim in this idea covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-second-epistle-to-the-corinthians"
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Easton's Bible Dictionary suggests Philippi, or perhaps Thessalonica, as the place.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Cited via a Wikipedia chapter page rather than Easton's itself.",
+          "suggestedSource": {
+            "title": "Easton's Bible Dictionary, s.v. 'Corinthians, Second Epistle to the'",
+            "author": "M. G. Easton",
+            "publisher": "T. Nelson and Sons",
+            "year": 1897
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many think chs 1-9 were written on the Acts 20 journey, mid 50s AD.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Mainstream dating, unsourced.",
+          "suggestedSource": {
+            "title": "The Second Epistle to the Corinthians (NIGTC)",
+            "author": "Murray J. Harris",
+            "publisher": "Eerdmans",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Teachers use 7:10 to contrast repentance and regret, often with Peter and Judas.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception point, unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a reception-history or homiletic commentary on 2 Cor 7:10"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Papyrus 117, found in Egypt, preserves 2 Cor 7:6-11 in Greek.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-2-corinthians-1", "wikipedia-2-corinthians-7"]
+    },
+    {
+      "id": "the-cheerful-giver",
+      "title": "God loves a cheerful giver",
+      "fingerprint": "60cfba5c2c54",
+      "summary": "Accurate to 2 Cor 8-9; Galatians 2:10 is a bit too firmly called a mention of the collection.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "and in Galatians 2:10",
+          "issue": "Gal 2:10 records the Jerusalem leaders' request to 'remember the poor'; it does not mention the collection itself, and whether it refers to it is debated.",
+          "suggestedFix": "He mentions it in 1 Corinthians 16 and Romans 15, and many link it to Galatians 2:10, where the leaders in Jerusalem asked him to 'remember the poor.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The collection expressed the unity of Gentile and Jewish believers, more than charity.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Mainstream scholarly interpretation, unsourced.",
+          "suggestedSource": {
+            "title": "The Second Epistle to the Corinthians (NIGTC)",
+            "author": "Murray J. Harris",
+            "publisher": "Eerdmans",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Chrysostom, Jerome and others took the unnamed brother of 8:18 to be Luke; others suggest Silas, Barnabas or Titus's brother.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Luke wrote Acts.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Traditional authorship, stated as fact in passing; acceptable but unsourced.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "9:7 echoes the Septuagint of Proverbs 22:8 ('God blesses a cheerful man and a giver').",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-2-corinthians-8", "wikipedia-2-corinthians-9"]
+    },
+    {
+      "id": "super-apostles",
+      "title": "The super-apostles",
+      "fingerprint": "b8de12a3909e",
+      "summary": "Accurate to 2 Cor 10-11; body equates super-apostles with false apostles though deeper[0] rightly says this is debated.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "Paul calls them, with irony, 'super-apostles.'",
+          "issue": "Body treats the newcomers, the 'super-apostles' (11:5) and the 'false apostles' (11:13) as one group, but deeper[0] and claims[1] note that some identify the super-apostles with the Jerusalem apostles.",
+          "suggestedFix": "Paul says he is not inferior to 'those super-apostles' (11:5). The newcomers he calls false apostles..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Identity of super-apostles: Jerusalem apostles (Chrysostom, Baur) vs. rival Jewish Christian teachers (Beza, Meyer).",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled debated, but a contested scholarly question backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Chapters 10-13 may be a separate letter (part of tearful letter or later); others see one letter.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but backed only by a general Wikipedia article.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Papyrus 46, the oldest copy, already has all thirteen chapters together.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (P46, c. 200), but no claim covers it.",
+          "suggestedSource": {
+            "title": "The Text of the New Testament",
+            "author": "Bruce M. Metzger and Bart D. Ehrman",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-2-corinthians-11",
+        "wikipedia-ferdinand-christian-baur",
+        "wikipedia-judaizers",
+        "wikipedia-second-epistle-to-the-corinthians"
+      ]
+    },
+    {
+      "id": "a-basket-over-the-wall",
+      "title": "A basket over the wall",
+      "fingerprint": "8bdae77a5a2a",
+      "summary": "Accurate to 2 Cor 11:16-33 and Acts; background on lashes, Aretas and Bab Kisan checks out (chapel consecrated 1939).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 7,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The 39 lashes were synagogue-court punishment, one less than the forty allowed.",
+          "claim": 0,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate; the practice of stopping at 39 is rabbinic (Mishnah Makkot 3:10), not in Deut 25:3 itself, so the scripture claim does not cover it.",
+          "suggestedSource": {
+            "title": "The Mishnah (tractate Makkot 3:10-11)",
+            "author": "Herbert Danby (trans.)",
+            "publisher": "Oxford University Press",
+            "year": 1933
+          },
+          "suggestedSourceExistingId": "wikipedia-mishnah"
+        },
+        {
+          "where": "body[1]",
+          "statement": "Beating with rods was a Roman punishment.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (cf. Acts 16:22-23, 37), unsourced.",
+          "suggestedSource": {
+            "title": "II Corinthians (Anchor Bible 32A)",
+            "author": "Victor Paul Furnish",
+            "publisher": "Doubleday",
+            "year": 1984
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Malta shipwreck came after this letter.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Standard chronology, unsourced.",
+          "suggestedSource": {
+            "title": "The Second Epistle to the Corinthians (NIGTC)",
+            "author": "Murray J. Harris",
+            "publisher": "Eerdmans",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Paula Fredriksen notes Paul's troubles came from many sides.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Aretas IV ruled the Nabataean kingdom from Petra c. 9 BC to c. AD 40.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate; no claim states it, though a cited source covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-aretas-iv"
+          },
+          "suggestedSourceExistingId": "wikipedia-aretas-iv"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Why Aretas's officer had power in Damascus: Aretas held the city, or the officer led the Nabataean community.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christians point to Bab Kisan as the escape site; a chapel to St Paul was built into it in 1939.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-2-corinthians-11",
+        "wikipedia-aretas-iv",
+        "wikipedia-bab-kisan",
+        "wikipedia-chapel-of-saint-paul",
+        "wikipedia-nabataean-kingdom"
+      ]
+    },
+    {
+      "id": "my-grace-is-sufficient",
+      "title": "My grace is sufficient",
+      "fingerprint": "f0d68c60d97e",
+      "summary": "Accurate to 2 Cor 12:1-10 except 'healing' assumes the thorn was an illness; views on the thorn well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "not the healing he asked for",
+          "issue": "2 Cor 12:8 says Paul asked the Lord to 'take it away'; 'healing' assumes the thorn was an illness, which deeper[1] rightly says is only one view.",
+          "suggestedFix": "The answer was not the removal he asked for."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Fourteen years before the letter is about the early 40s AD.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Follows from a mid-50s date for the letter; unsourced.",
+          "suggestedSource": {
+            "title": "The Second Epistle to the Corinthians (NIGTC)",
+            "author": "Murray J. Harris",
+            "publisher": "Eerdmans",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Third heaven' reflects a Jewish picture of several heavens; 2 Enoch puts Paradise in the third heaven.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Alan Segal and others see the earliest first-person account of a Jewish mystic's ascent.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Chrysostom read the thorn as opponents and rejected headaches; Calvin, every temptation.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Others suggest poor eyesight or lasting illness; Bruce and others say it cannot be known.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[1].position[0]",
+          "statement": "Persecution and hardship is the most common reading of the thorn.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Which reading is 'most common' is hard to verify and surveys differ (many modern readers favour illness); better to drop the ranking.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'Thorn in the flesh' lives on in English for a lasting trouble.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Idiom fact, unsourced.",
+          "suggestedSource": {
+            "title": "Oxford English Dictionary, s.v. 'thorn'",
+            "author": "",
+            "publisher": "Oxford University Press",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-2-corinthians-12",
+        "chrysostom-homily-26-2-corinthians",
+        "wikipedia-epistle-to-the-galatians",
+        "wikipedia-paul-the-apostle",
+        "wikipedia-third-heaven",
+        "wikipedia-thorn-in-the-flesh"
+      ]
+    },
+    {
+      "id": "examine-yourselves",
+      "title": "Examine yourselves",
+      "fingerprint": "f080487195e7",
+      "summary": "Accurate to 2 Cor 12:11-13:14; 13:14 names 'God', not 'Father'; Wesley quote and Trinity link unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "names Father, Son and Spirit side by side",
+          "issue": "2 Cor 13:14 names 'the Lord Jesus Christ', 'God' and 'the Holy Spirit'; it does not use the word Father.",
+          "suggestedFix": "...one of the clearest places where the New Testament names God, the Lord Jesus Christ and the Holy Spirit side by side..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Later Christians drew on 13:14 in teaching the Trinity.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate reception point, unsourced.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "body[2]",
+          "statement": "'The Grace' is said at the end of worship, especially by Methodists.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "John Wesley called it a 'comprehensive and instructive blessing'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Quotation from Wesley's notes; not covered by a claim or source.",
+          "suggestedSource": {
+            "title": "Explanatory Notes upon the New Testament (note on 2 Cor 13:13)",
+            "author": "John Wesley",
+            "publisher": "London; many reprints",
+            "year": 1755
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "At least four letters to Corinth; Semler (1700s) argued ch. 9 was separate; some split it into up to five parts.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled debated, but partition theories are backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Second Epistle to the Corinthians (ICC), 2 vols",
+            "author": "Margaret E. Thrall",
+            "publisher": "T&T Clark",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-2-corinthians-13",
+        "wikipedia-2-corinthians-8",
+        "wikipedia-johann-salomo-semler",
+        "wikipedia-second-epistle-to-the-corinthians"
+      ]
+    }
+  ]
+}

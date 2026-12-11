@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-46 of 66 books checked so far (585 ideas).
+47 of 66 books checked so far (599 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 585 ideas checked; scripture 18 fix and 232 small; 2077 statements beyond the Bible, of which 703 have no source, 34 are inaccurate, 82 are labelled wrongly and 306 rest on a weak or wrong source.
+**So far:** 599 ideas checked; scripture 18 fix and 238 small; 2146 statements beyond the Bible, of which 738 have no source, 34 are inaccurate, 85 are labelled wrongly and 315 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -86,7 +86,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Acts](acts.md) | done | 17 | 1 / 10 | 66 | 33 | 0 | 2 | 8 |
 | [Romans](romans.md) | done | 16 | 0 / 4 | 81 | 22 | 0 | 1 | 9 |
 | [1 Corinthians](1-corinthians.md) | done | 15 | 0 / 7 | 52 | 21 | 1 | 2 | 3 |
-| 2 Corinthians | to do | 14 | | | | | | |
+| [2 Corinthians](2-corinthians.md) | done | 14 | 0 / 6 | 69 | 35 | 0 | 3 | 9 |
 | Galatians | to do | 9 | | | | | | |
 | Ephesians | to do | 9 | | | | | | |
 | Philippians | to do | 8 | | | | | | |
