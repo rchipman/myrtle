@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import {
@@ -173,6 +174,14 @@ export default function DesignPage() {
             Development only — this route 404s in production. Every specimen
             renders in both themes from the same tokens. The interface is
             monochrome; color comes only from the illustrations.
+          </p>
+          <p className="mt-2 font-ui text-sm">
+            <Link
+              href="/design/eyebrows"
+              className="text-ink-muted underline underline-offset-4 hover:text-ink"
+            >
+              Eyebrows: inventory and alternatives →
+            </Link>
           </p>
         </div>
         <ThemeToggle />
