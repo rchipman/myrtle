@@ -1,0 +1,1298 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "ecclesiastes",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 85,
+    "needsFix": 7,
+    "small": 3,
+    "pass": 75
+  },
+  "questions": [
+    {
+      "quiz": "ecclesiastes-chapter-1",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-1.json",
+      "ref": "Eccl 1:7",
+      "contentHash": "6992fe09805b94cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-1",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-1.json",
+      "ref": "Eccl 1:8",
+      "contentHash": "6ea47b04244fe8bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-1",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-1.json",
+      "ref": "Eccl 1:12",
+      "contentHash": "2a572935a3a1b93a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-2",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-2.json",
+      "ref": "Eccl 2:1",
+      "contentHash": "fcca3e0cc5194c44",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Eccl 2:1 says he tested himself with pleasure but nothing in the verse says this was 'first'.",
+        "suggestedFix": "Rewrite prompt: 'What did the Teacher test himself with in 2:1?'"
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-2",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-2.json",
+      "ref": "Eccl 2:6",
+      "contentHash": "06d4a0bf7f2d0335",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-2",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-2.json",
+      "ref": "Eccl 2:18",
+      "contentHash": "1eaf8128c9bb663e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-3",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-3.json",
+      "ref": "Eccl 3:2",
+      "contentHash": "b83cb332879e7c2f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-3",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-3.json",
+      "ref": "Eccl 3:16",
+      "contentHash": "9ee520ace3823430",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-3",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-3.json",
+      "ref": "Eccl 3:19",
+      "contentHash": "5086a61436414cd2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-4",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-4.json",
+      "ref": "Eccl 4:3",
+      "contentHash": "d450c4995dda53da",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The prompt's 'both the dead and the living' comes from 4:2; 4:3 says only 'better than both'.",
+        "suggestedFix": "ref: \"Eccl 4:2-3\""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-4",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-4.json",
+      "ref": "Eccl 4:5",
+      "contentHash": "52683bb5a14d330d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-4",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-4.json",
+      "ref": "Eccl 4:13",
+      "contentHash": "692e4aa7f9431aba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-5",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-5.json",
+      "ref": "Eccl 5:1",
+      "contentHash": "f915ccc0f10e531d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-5",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-5.json",
+      "ref": "Eccl 5:7",
+      "contentHash": "78eda256e5d3a00f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-5",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-5.json",
+      "ref": "Eccl 5:15",
+      "contentHash": "01f07bb314a90098",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-6",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-6.json",
+      "ref": "Eccl 6:2",
+      "contentHash": "3dc8607353ec54f9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-6",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-6.json",
+      "ref": "Eccl 6:7",
+      "contentHash": "f65897db7f25fe1e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-6",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-6.json",
+      "ref": "Eccl 6:12",
+      "contentHash": "fe25b87448641161",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-7",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-7.json",
+      "ref": "Eccl 7:10",
+      "contentHash": "98c1b5a63d39d953",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-7",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-7.json",
+      "ref": "Eccl 7:19",
+      "contentHash": "56d37bb5c569fd18",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-7",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-7.json",
+      "ref": "Eccl 7:21",
+      "contentHash": "636f50c246e603ad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-8",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-8.json",
+      "ref": "Eccl 8:1",
+      "contentHash": "864febc4ea3e6ace",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-8",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-8.json",
+      "ref": "Eccl 8:2",
+      "contentHash": "4371f31efdfb8b21",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-8",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-8.json",
+      "ref": "Eccl 8:11",
+      "contentHash": "b0285437875216af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-9",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-9.json",
+      "ref": "Eccl 9:1",
+      "contentHash": "1d491a250c2ed0db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-9",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-9.json",
+      "ref": "Eccl 9:12",
+      "contentHash": "ddbc10fa04b81b63",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-9",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-9.json",
+      "ref": "Eccl 9:14",
+      "contentHash": "3435f2d7e18e8b82",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-10",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-10.json",
+      "ref": "Eccl 10:7",
+      "contentHash": "f8ea52cc5fcd3739",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-10",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-10.json",
+      "ref": "Eccl 10:10",
+      "contentHash": "57c42a599c8ed137",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-10",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-10.json",
+      "ref": "Eccl 10:18",
+      "contentHash": "79d5ba245adceddb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-11",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-11.json",
+      "ref": "Eccl 11:2",
+      "contentHash": "4ed022086aacad09",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-11",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-11.json",
+      "ref": "Eccl 11:3",
+      "contentHash": "373eecf28155a6b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-11",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-11.json",
+      "ref": "Eccl 11:7",
+      "contentHash": "388f450fd89a78cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-12",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-12.json",
+      "ref": "Eccl 12:6",
+      "contentHash": "0d170f30008de871",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-12",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-12.json",
+      "ref": "Eccl 12:9",
+      "contentHash": "b07cb969d5157919",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ecclesiastes-chapter-12",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/chapters/ecclesiastes-chapter-12.json",
+      "ref": "Eccl 12:12",
+      "contentHash": "ee37f9730b0da9c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-time-for-everything-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/a-time-for-everything-quiz.json",
+      "ref": "Eccl 3:1",
+      "contentHash": "ee52648f374fe837",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-time-for-everything-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/a-time-for-everything-quiz.json",
+      "ref": "Eccl 3:4",
+      "contentHash": "9800c8d96ac6d8f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-time-for-everything-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/a-time-for-everything-quiz.json",
+      "ref": "Eccl 3:8",
+      "contentHash": "40dac2381cc5ae35",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "With only 3:8 printed, the passage cannot show that this line ends the poem, and 3:8 also opens with 'a time to love and a time to hate'.",
+        "suggestedFix": "ref: \"Eccl 3:1-8\""
+      }
+    },
+    {
+      "quiz": "a-time-for-everything-quiz",
+      "question": "q4",
+      "file": "content/books/ecclesiastes/quizzes/a-time-for-everything-quiz.json",
+      "ref": "Eccl 3:1-8",
+      "contentHash": "d22507fc0b73f02a",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Eccl 3:1-8 says nothing about the Byrds, 1965 or any song; the question and explanation rely entirely on outside knowledge.",
+        "suggestedFix": "Replace with a passage-based question, e.g. 'What is there a time to gather together, according to 3:5?' -> 'Stones'."
+      }
+    },
+    {
+      "quiz": "cast-your-bread-on-the-waters-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/cast-your-bread-on-the-waters-quiz.json",
+      "ref": "Eccl 9:15",
+      "contentHash": "34148dc6e936f0d3",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The prompt's 'small city under siege' comes from 9:14; 9:15 only says 'the city'.",
+        "suggestedFix": "ref: \"Eccl 9:14-15\""
+      }
+    },
+    {
+      "quiz": "cast-your-bread-on-the-waters-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/cast-your-bread-on-the-waters-quiz.json",
+      "ref": "Eccl 10:1",
+      "contentHash": "c7a09522a8ac94a1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "cast-your-bread-on-the-waters-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/cast-your-bread-on-the-waters-quiz.json",
+      "ref": "Eccl 11:1",
+      "contentHash": "799565fa2f3c7706",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "cast-your-bread-on-the-waters-quiz",
+      "question": "q4",
+      "file": "content/books/ecclesiastes/quizzes/cast-your-bread-on-the-waters-quiz.json",
+      "ref": "Eccl 11:4",
+      "contentHash": "0d00e91b80e310ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "eat-your-bread-with-joy-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/eat-your-bread-with-joy-quiz.json",
+      "ref": "Eccl 9:7",
+      "contentHash": "d14c0e37b8fab448",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "eat-your-bread-with-joy-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/eat-your-bread-with-joy-quiz.json",
+      "ref": "Eccl 9:8",
+      "contentHash": "b4c74433f64dc790",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "eat-your-bread-with-joy-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/eat-your-bread-with-joy-quiz.json",
+      "ref": "Eccl 9:9",
+      "contentHash": "82e37cf41e7327da",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "eat-your-bread-with-joy-quiz",
+      "question": "q4",
+      "file": "content/books/ecclesiastes/quizzes/eat-your-bread-with-joy-quiz.json",
+      "ref": "Eccl 9:7-9",
+      "contentHash": "5e3221bceed36d80",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Eccl 9:7-9 never mentions Gilgamesh, a tavern keeper or Siduri; the answer and explanation come from outside the passage.",
+        "suggestedFix": "Replace with a passage-based question, e.g. 'What should you never spare for your head (9:8)?' -> 'Oil'."
+      }
+    },
+    {
+      "quiz": "eternity-in-their-hearts-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/eternity-in-their-hearts-quiz.json",
+      "ref": "Eccl 3:11",
+      "contentHash": "55b6152703fa5fdd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "eternity-in-their-hearts-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/eternity-in-their-hearts-quiz.json",
+      "ref": "Eccl 3:13",
+      "contentHash": "eba61b7454f9457c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "eternity-in-their-hearts-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/eternity-in-their-hearts-quiz.json",
+      "ref": "Eccl 3:20",
+      "contentHash": "9a6ea06f39ded150",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "futility-of-futilities-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/futility-of-futilities-quiz.json",
+      "ref": "Eccl 1:1",
+      "contentHash": "7e18cad6d4242398",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "futility-of-futilities-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/futility-of-futilities-quiz.json",
+      "ref": "Eccl 1:2",
+      "contentHash": "70d51be0463cfb31",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "futility-of-futilities-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/futility-of-futilities-quiz.json",
+      "ref": "Eccl 1:2",
+      "contentHash": "1b7e905c38b8d4c1",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Eccl 1:2 in the BSB says only 'futile'; the Hebrew word hevel and its sense 'breath or vapor' are not in the printed text.",
+        "suggestedFix": "Replace with 'How many times does the Teacher say futility in 1:2?' or another question answerable from the verse, or drop it."
+      }
+    },
+    {
+      "quiz": "futility-of-futilities-quiz",
+      "question": "q4",
+      "file": "content/books/ecclesiastes/quizzes/futility-of-futilities-quiz.json",
+      "ref": "Eccl 1:9",
+      "contentHash": "2e2895b64cff5da9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-your-words-be-few-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/let-your-words-be-few-quiz.json",
+      "ref": "Eccl 5:2",
+      "contentHash": "ef41fbedfe261e49",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-your-words-be-few-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/let-your-words-be-few-quiz.json",
+      "ref": "Eccl 5:5",
+      "contentHash": "95748b7c9583bbc1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-your-words-be-few-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/let-your-words-be-few-quiz.json",
+      "ref": "Eccl 5:10",
+      "contentHash": "ad7c638d61ff74de",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "let-your-words-be-few-quiz",
+      "question": "q4",
+      "file": "content/books/ecclesiastes/quizzes/let-your-words-be-few-quiz.json",
+      "ref": "Eccl 5:12",
+      "contentHash": "fa0a3cd505f4d4b0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "one-fate-for-all-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/one-fate-for-all-quiz.json",
+      "ref": "Eccl 9:2",
+      "contentHash": "079d603691e223b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "one-fate-for-all-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/one-fate-for-all-quiz.json",
+      "ref": "Eccl 9:4",
+      "contentHash": "d4992baa379e3c38",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "one-fate-for-all-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/one-fate-for-all-quiz.json",
+      "ref": "Eccl 9:10",
+      "contentHash": "299ed79ccf8320a0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "one-fate-for-all-quiz",
+      "question": "q4",
+      "file": "content/books/ecclesiastes/quizzes/one-fate-for-all-quiz.json",
+      "ref": "Eccl 9:11",
+      "contentHash": "9a96e4e2e2942808",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "remember-your-creator-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/remember-your-creator-quiz.json",
+      "ref": "Eccl 12:1",
+      "contentHash": "11467724c7664fa8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "remember-your-creator-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/remember-your-creator-quiz.json",
+      "ref": "Eccl 12:5",
+      "contentHash": "055ed9c0d5855b45",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "remember-your-creator-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/remember-your-creator-quiz.json",
+      "ref": "Eccl 12:7",
+      "contentHash": "96b966427bf4946b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "remember-your-creator-quiz",
+      "question": "q4",
+      "file": "content/books/ecclesiastes/quizzes/remember-your-creator-quiz.json",
+      "ref": "Eccl 12:3",
+      "contentHash": "c475b5d8b3b92c35",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Eccl 12:3 does not say what the grinders stand for, and Rashi is not mentioned; the answer rests on a commentary.",
+        "suggestedFix": "Replace with 'Why do those grinding cease in 12:3?' -> 'Because they are few'."
+      }
+    },
+    {
+      "quiz": "the-house-of-mourning-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/the-house-of-mourning-quiz.json",
+      "ref": "Eccl 7:1",
+      "contentHash": "d07c99a2d12df4df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-house-of-mourning-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/the-house-of-mourning-quiz.json",
+      "ref": "Eccl 7:2",
+      "contentHash": "793183db9d0e4f72",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-house-of-mourning-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/the-house-of-mourning-quiz.json",
+      "ref": "Eccl 7:6",
+      "contentHash": "df6f41a85f199d1e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-kings-experiment-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/the-kings-experiment-quiz.json",
+      "ref": "Eccl 1:18",
+      "contentHash": "2c2be7a21aac3935",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-kings-experiment-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/the-kings-experiment-quiz.json",
+      "ref": "Eccl 2:4-5",
+      "contentHash": "3b023efdc66d04eb",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The prompt's 'to test pleasure' is from 2:1, outside the printed 2:4-5.",
+        "suggestedFix": "ref: \"Eccl 2:1; 2:4-5\""
+      }
+    },
+    {
+      "quiz": "the-kings-experiment-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/the-kings-experiment-quiz.json",
+      "ref": "Eccl 2:16",
+      "contentHash": "02fb90d3257a1944",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-kings-experiment-quiz",
+      "question": "q4",
+      "file": "content/books/ecclesiastes/quizzes/the-kings-experiment-quiz.json",
+      "ref": "Eccl 2:24",
+      "contentHash": "25dbcb610c53da66",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-limits-of-wisdom-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/the-limits-of-wisdom-quiz.json",
+      "ref": "Eccl 7:15",
+      "contentHash": "0679264bb9f12f3a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-limits-of-wisdom-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/the-limits-of-wisdom-quiz.json",
+      "ref": "Eccl 7:20",
+      "contentHash": "f5afd5d048445ab7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-limits-of-wisdom-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/the-limits-of-wisdom-quiz.json",
+      "ref": "Eccl 7:29",
+      "contentHash": "893f923cfebef94d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-limits-of-wisdom-quiz",
+      "question": "q4",
+      "file": "content/books/ecclesiastes/quizzes/the-limits-of-wisdom-quiz.json",
+      "ref": "Eccl 8:17",
+      "contentHash": "3b96885d86760b0e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-whole-duty-of-man-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/the-whole-duty-of-man-quiz.json",
+      "ref": "Eccl 12:11",
+      "contentHash": "1a4efc5e5e4bffec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-whole-duty-of-man-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/the-whole-duty-of-man-quiz.json",
+      "ref": "Eccl 12:12",
+      "contentHash": "41ccc2dd8d118823",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-whole-duty-of-man-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/the-whole-duty-of-man-quiz.json",
+      "ref": "Eccl 12:13",
+      "contentHash": "f8a635f4ebf0f378",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-whole-duty-of-man-quiz",
+      "question": "q4",
+      "file": "content/books/ecclesiastes/quizzes/the-whole-duty-of-man-quiz.json",
+      "ref": "Eccl 12:14",
+      "contentHash": "d62fd82f5436df16",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "two-are-better-than-one-quiz",
+      "question": "q1",
+      "file": "content/books/ecclesiastes/quizzes/two-are-better-than-one-quiz.json",
+      "ref": "Eccl 4:1",
+      "contentHash": "948a31aa2bce59a2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "two-are-better-than-one-quiz",
+      "question": "q2",
+      "file": "content/books/ecclesiastes/quizzes/two-are-better-than-one-quiz.json",
+      "ref": "Eccl 4:8",
+      "contentHash": "b352175ea1523e0e",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Eccl 4:8 as printed quotes the man's question 'For whom do I toil...?' and never says he 'never asks' it, so the prompt contradicts the passage.",
+        "suggestedFix": "Rewrite prompt: 'What question does the man who is all alone ask in 4:8?'"
+      }
+    },
+    {
+      "quiz": "two-are-better-than-one-quiz",
+      "question": "q3",
+      "file": "content/books/ecclesiastes/quizzes/two-are-better-than-one-quiz.json",
+      "ref": "Eccl 4:12",
+      "contentHash": "aed1ea42a731a46e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    }
+  ]
+}
