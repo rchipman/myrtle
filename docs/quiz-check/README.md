@@ -5,9 +5,9 @@ Findings are advice only. Nothing here edits a quiz or approves a question; deci
 
 Each book has a `.md` for reading and a `.json` with one entry per question (verdict fields as in quiz-llm.ts, plus `status`: fix, small or pass, and the question's `contentHash`).
 
-Progress: 52 of 66 books, 5861 of 6410 questions. So far 337 need a fix and 91 are small.
+Progress: 53 of 66 books, 5888 of 6410 questions. So far 342 need a fix and 91 are small.
 
-Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 22 of 66 books. Chapter and book review quizzes are checked against the passage only.
+Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 23 of 66 books. Chapter and book review quizzes are checked against the passage only.
 
 | Book | Status | Questions | Need a fix | Small | Idea coverage |
 |---|---|---|---|---|---|
@@ -63,7 +63,7 @@ Idea coverage (could a reader who read the key idea answer its quiz, from the id
 | [philippians](philippians.md) | done | 37 | 0 | 0 | 0 not, 0 partly, 0 wrong page |
 | [colossians](colossians.md) | done | 36 | 2 | 2 | 0 not, 0 partly, 0 wrong page |
 | [1-thessalonians](1-thessalonians.md) | done | 39 | 2 | 0 | 0 not, 0 partly, 0 wrong page |
-| 2-thessalonians | not started | 27 | | | not yet |
+| [2-thessalonians](2-thessalonians.md) | done | 27 | 5 | 0 | 0 not, 0 partly, 0 wrong page |
 | 1-timothy | not started | 42 | | | not yet |
 | 2-timothy | not started | 30 | | | not yet |
 | titus | not started | 27 | | | not yet |
