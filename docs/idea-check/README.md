@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-9 of 66 books checked so far (134 ideas).
+10 of 66 books checked so far (149 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 134 ideas checked; scripture 5 fix and 58 small; 371 statements beyond the Bible, of which 140 have no source, 10 are inaccurate, 13 are labelled wrongly and 78 rest on a weak or wrong source.
+**So far:** 149 ideas checked; scripture 6 fix and 62 small; 393 statements beyond the Bible, of which 143 have no source, 10 are inaccurate, 14 are labelled wrongly and 84 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -49,7 +49,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Judges](judges.md) | done | 16 | 0 / 9 | 52 | 28 | 0 | 1 | 13 |
 | [Ruth](ruth.md) | done | 10 | 0 / 5 | 35 | 12 | 2 | 0 | 5 |
 | [1 Samuel](1-samuel.md) | done | 17 | 2 / 7 | 55 | 18 | 1 | 3 | 14 |
-| 2 Samuel | to do | 15 | | | | | | |
+| [2 Samuel](2-samuel.md) | done | 15 | 1 / 4 | 22 | 3 | 0 | 1 | 6 |
 | 1 Kings | to do | 17 | | | | | | |
 | 2 Kings | to do | 17 | | | | | | |
 | 1 Chronicles | to do | 16 | | | | | | |
