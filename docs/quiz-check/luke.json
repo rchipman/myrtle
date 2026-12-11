@@ -1,0 +1,2447 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "luke",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 136,
+    "needsFix": 1,
+    "small": 2,
+    "pass": 133
+  },
+  "coverage": {
+    "ideaQuestions": 64,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 32
+  },
+  "questions": [
+    {
+      "quiz": "luke-chapter-1",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-1.json",
+      "ref": "Luke 1:5",
+      "contentHash": "e97828bbcab7be72",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-1",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-1.json",
+      "ref": "Luke 1:20",
+      "contentHash": "10710075430ecbe6",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Answer is in 1:20, but the explanation names Gabriel, who is named only in 1:19; the prompt's 'after he left the temple' is 1:21-22.",
+        "suggestedFix": "ref: \"Luke 1:19-22\""
+      }
+    },
+    {
+      "quiz": "luke-chapter-1",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-1.json",
+      "ref": "Luke 1:56",
+      "contentHash": "55bf4af9575f7843",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-2",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-2.json",
+      "ref": "Luke 2:2",
+      "contentHash": "54b67b6e7856b9b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-2",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-2.json",
+      "ref": "Luke 2:24",
+      "contentHash": "632fd531a130917f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-2",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-2.json",
+      "ref": "Luke 2:42",
+      "contentHash": "7ea5494f44840f93",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-3",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-3.json",
+      "ref": "Luke 3:1-2",
+      "contentHash": "b764e0c39c308343",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-3",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-3.json",
+      "ref": "Luke 3:13",
+      "contentHash": "c740d4d31446643c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-3",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-3.json",
+      "ref": "Luke 3:23",
+      "contentHash": "59a97e904a29e681",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-4",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-4.json",
+      "ref": "Luke 4:2",
+      "contentHash": "f2e65c9a3b85a051",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-4",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-4.json",
+      "ref": "Luke 4:17",
+      "contentHash": "450266010a1f114d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-4",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-4.json",
+      "ref": "Luke 4:38",
+      "contentHash": "ac7ce45922fe7d13",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-5",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-5.json",
+      "ref": "Luke 5:8",
+      "contentHash": "b8063dd196597edf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-5",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-5.json",
+      "ref": "Luke 5:19",
+      "contentHash": "f9a08088a4aa6503",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-5",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-5.json",
+      "ref": "Luke 5:27",
+      "contentHash": "5acee25e3b3b3d66",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-6",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-6.json",
+      "ref": "Luke 6:12-13",
+      "contentHash": "5cbdf3c2baaa976b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-6",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-6.json",
+      "ref": "Luke 6:17",
+      "contentHash": "92008a04e2734c9c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-6",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-6.json",
+      "ref": "Luke 6:48",
+      "contentHash": "503856de42b8fc37",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-7",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-7.json",
+      "ref": "Luke 7:5",
+      "contentHash": "7b669f1034bf1492",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-7",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-7.json",
+      "ref": "Luke 7:12-15",
+      "contentHash": "9c02ca5491eea34f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-7",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-7.json",
+      "ref": "Luke 7:41",
+      "contentHash": "bd2a7837e027bea2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-8",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-8.json",
+      "ref": "Luke 8:3",
+      "contentHash": "fa7ea7d2d19aafd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-8",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-8.json",
+      "ref": "Luke 8:33",
+      "contentHash": "4bedff6ac0c6d762",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-8",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-8.json",
+      "ref": "Luke 8:42",
+      "contentHash": "492023fa9d7c4e4c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-9",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-9.json",
+      "ref": "Luke 9:13",
+      "contentHash": "1a64167591d00c83",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-9",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-9.json",
+      "ref": "Luke 9:20",
+      "contentHash": "1d8b3355fff62765",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-9",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-9.json",
+      "ref": "Luke 9:30",
+      "contentHash": "ed1857051862a3f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-10",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-10.json",
+      "ref": "Luke 10:1",
+      "contentHash": "28f02b509a644206",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-10",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-10.json",
+      "ref": "Luke 10:35",
+      "contentHash": "7ea9e6eb1caf89f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-10",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-10.json",
+      "ref": "Luke 10:39",
+      "contentHash": "81288ac4923a9626",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-11",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-11.json",
+      "ref": "Luke 11:1",
+      "contentHash": "16f831df9abe5f8e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-11",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-11.json",
+      "ref": "Luke 11:5",
+      "contentHash": "e9158d93c7bc3153",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-11",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-11.json",
+      "ref": "Luke 11:29",
+      "contentHash": "d4777b8f0d5c5fac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-12",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-12.json",
+      "ref": "Luke 12:18",
+      "contentHash": "9a39715ad0be8623",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-12",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-12.json",
+      "ref": "Luke 12:6",
+      "contentHash": "f12df9b36d9dd5c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-12",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-12.json",
+      "ref": "Luke 12:27",
+      "contentHash": "07f1b3409ba584f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-13",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-13.json",
+      "ref": "Luke 13:7",
+      "contentHash": "3850541a841376df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-13",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-13.json",
+      "ref": "Luke 13:11",
+      "contentHash": "4885dc7374474eb3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-13",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-13.json",
+      "ref": "Luke 13:32",
+      "contentHash": "17210f75c9e1e708",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-14",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-14.json",
+      "ref": "Luke 14:10",
+      "contentHash": "f29c54a00d2be2f7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-14",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-14.json",
+      "ref": "Luke 14:19",
+      "contentHash": "191bfb07ee2883bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-14",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-14.json",
+      "ref": "Luke 14:13",
+      "contentHash": "650ff0cea8bdd71e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-15",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-15.json",
+      "ref": "Luke 15:8",
+      "contentHash": "4d892d19a615b466",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-15",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-15.json",
+      "ref": "Luke 15:15",
+      "contentHash": "af36e12921be6800",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-15",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-15.json",
+      "ref": "Luke 15:25",
+      "contentHash": "372cbff97602b7c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-16",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-16.json",
+      "ref": "Luke 16:6",
+      "contentHash": "2b48133f0872e170",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-16",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-16.json",
+      "ref": "Luke 16:20",
+      "contentHash": "9dbf3a88b669760a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-16",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-16.json",
+      "ref": "Luke 16:29",
+      "contentHash": "ec94733f65e42258",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-17",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-17.json",
+      "ref": "Luke 17:4",
+      "contentHash": "b417ba38f69de41a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-17",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-17.json",
+      "ref": "Luke 17:6",
+      "contentHash": "30aca1298ba700bf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-17",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-17.json",
+      "ref": "Luke 17:15-16",
+      "contentHash": "e1d0848396565746",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-18",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-18.json",
+      "ref": "Luke 18:12",
+      "contentHash": "5bdd96b724f631c5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-18",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-18.json",
+      "ref": "Luke 18:25",
+      "contentHash": "f1478bb2de859aa2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-18",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-18.json",
+      "ref": "Luke 18:38",
+      "contentHash": "14aaae09e895002c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-19",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-19.json",
+      "ref": "Luke 19:3-4",
+      "contentHash": "aa8e6be71962c457",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-19",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-19.json",
+      "ref": "Luke 19:8",
+      "contentHash": "712b6c7bb27b8a06",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-19",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-19.json",
+      "ref": "Luke 19:40",
+      "contentHash": "62561d92c03e6581",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-20",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-20.json",
+      "ref": "Luke 20:13",
+      "contentHash": "7d40ef131e6d252a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-20",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-20.json",
+      "ref": "Luke 20:24",
+      "contentHash": "f5645c5853dab201",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-20",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-20.json",
+      "ref": "Luke 20:29-31",
+      "contentHash": "d5c3dd5b84cdda3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-21",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-21.json",
+      "ref": "Luke 21:2",
+      "contentHash": "743d35ed7917106a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-21",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-21.json",
+      "ref": "Luke 21:5-6",
+      "contentHash": "9a747f52a6effb24",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-21",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-21.json",
+      "ref": "Luke 21:37",
+      "contentHash": "2db208a5cfef0734",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-22",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-22.json",
+      "ref": "Luke 22:10",
+      "contentHash": "22dc744895517d3b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-22",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-22.json",
+      "ref": "Luke 22:51",
+      "contentHash": "e57314ca907c980f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-22",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-22.json",
+      "ref": "Luke 22:56",
+      "contentHash": "c1d85958912e3f62",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-23",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-23.json",
+      "ref": "Luke 23:6-7",
+      "contentHash": "22a8073888c3e91e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-23",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-23.json",
+      "ref": "Luke 23:26",
+      "contentHash": "a49086b2a66e2f74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-23",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-23.json",
+      "ref": "Luke 23:50-53",
+      "contentHash": "f325e4e568958d93",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-24",
+      "question": "q1",
+      "file": "content/books/luke/chapters/luke-chapter-24.json",
+      "ref": "Luke 24:13",
+      "contentHash": "9c6edded4bca5c04",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-24",
+      "question": "q2",
+      "file": "content/books/luke/chapters/luke-chapter-24.json",
+      "ref": "Luke 24:42-43",
+      "contentHash": "3ef431df8c5a5058",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "luke-chapter-24",
+      "question": "q3",
+      "file": "content/books/luke/chapters/luke-chapter-24.json",
+      "ref": "Luke 24:50-51",
+      "contentHash": "3fcfc2dba0d1fa13",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "beginning-with-moses-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/beginning-with-moses-quiz.json",
+      "ref": "Luke 24:13",
+      "contentHash": "d042b63b348c2146",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 1, but the question has no page set.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "beginning-with-moses-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/beginning-with-moses-quiz.json",
+      "ref": "Luke 24:18",
+      "contentHash": "312ccb39ed7b35c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 4, but the question has no page set.",
+        "suggestedFix": "page: 4",
+        "page": null
+      }
+    },
+    {
+      "quiz": "beginning-with-moses-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/beginning-with-moses-quiz.json",
+      "ref": "Luke 24:30-31",
+      "contentHash": "716a46f48e174e0b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "beginning-with-moses-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/beginning-with-moses-quiz.json",
+      "ref": "Luke 24:44",
+      "contentHash": "f0c1cade1c826d3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on pages 3 and 5 (and the 24:44 quote), but the question has no page set.",
+        "suggestedFix": "page: 5",
+        "page": null
+      }
+    },
+    {
+      "quiz": "blessed-are-you-who-are-poor-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/blessed-are-you-who-are-poor-quiz.json",
+      "ref": "Luke 6:17",
+      "contentHash": "be85bd15b2e28968",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "blessed-are-you-who-are-poor-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/blessed-are-you-who-are-poor-quiz.json",
+      "ref": "Luke 6:20",
+      "contentHash": "cb636a20b3c43be8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "blessed-are-you-who-are-poor-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/blessed-are-you-who-are-poor-quiz.json",
+      "ref": "Luke 6:24",
+      "contentHash": "5f931a063f215b7a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "blessed-are-you-who-are-poor-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/blessed-are-you-who-are-poor-quiz.json",
+      "ref": "Luke 6:36",
+      "contentHash": "bec6b15826ef0ce0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "deep-water-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/deep-water-quiz.json",
+      "ref": "Luke 5:3",
+      "contentHash": "84b31d6435c1cc2b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "deep-water-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/deep-water-quiz.json",
+      "ref": "Luke 5:5",
+      "contentHash": "52557de0f7fc507c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "deep-water-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/deep-water-quiz.json",
+      "ref": "Luke 5:8",
+      "contentHash": "e6ddb686d572f727",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "deep-water-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/deep-water-quiz.json",
+      "ref": "Luke 5:10",
+      "contentHash": "29afa0d40e944a36",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "father-forgive-them-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/father-forgive-them-quiz.json",
+      "ref": "Luke 23:26",
+      "contentHash": "3f48ed5377990c12",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "father-forgive-them-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/father-forgive-them-quiz.json",
+      "ref": "Luke 23:34",
+      "contentHash": "3adaba826e2e3cc8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "father-forgive-them-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/father-forgive-them-quiz.json",
+      "ref": "Luke 23:42",
+      "contentHash": "07945618d71b20e7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "father-forgive-them-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/father-forgive-them-quiz.json",
+      "ref": "Luke 23:46",
+      "contentHash": "7bbeb8776789a674",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "gabriel-and-mary-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/gabriel-and-mary-quiz.json",
+      "ref": "Luke 1:26-27",
+      "contentHash": "c7084f5b54bd8810",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 1, but the question has no page set.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "gabriel-and-mary-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/gabriel-and-mary-quiz.json",
+      "ref": "Luke 1:32",
+      "contentHash": "f9e65172f66b5aa7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "gabriel-and-mary-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/gabriel-and-mary-quiz.json",
+      "ref": "Luke 1:34",
+      "contentHash": "623608191ad16096",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "gabriel-and-mary-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/gabriel-and-mary-quiz.json",
+      "ref": "Luke 1:38",
+      "contentHash": "7b8a259911d577ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 3, but the question has no page set.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "good-news-to-the-poor-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/good-news-to-the-poor-quiz.json",
+      "ref": "Luke 4:17",
+      "contentHash": "6823eaa74ff3bb00",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "good-news-to-the-poor-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/good-news-to-the-poor-quiz.json",
+      "ref": "Luke 4:21",
+      "contentHash": "2dec5e6feee6a3e3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "good-news-to-the-poor-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/good-news-to-the-poor-quiz.json",
+      "ref": "Luke 4:25-27",
+      "contentHash": "8a95a009bfec2a2f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "good-news-to-the-poor-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/good-news-to-the-poor-quiz.json",
+      "ref": "Luke 4:29",
+      "contentHash": "fec1827862f04f57",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "he-has-risen-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/he-has-risen-quiz.json",
+      "ref": "Luke 24:1",
+      "contentHash": "07abb9d8de8f4994",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "he-has-risen-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/he-has-risen-quiz.json",
+      "ref": "Luke 24:5-6",
+      "contentHash": "19f78b9948583766",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "he-has-risen-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/he-has-risen-quiz.json",
+      "ref": "Luke 24:11",
+      "contentHash": "ec3f5225ae80bff6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "he-has-risen-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/he-has-risen-quiz.json",
+      "ref": "Luke 24:12",
+      "contentHash": "673193966c0813b8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "his-name-is-john-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/his-name-is-john-quiz.json",
+      "ref": "Luke 1:59",
+      "contentHash": "b5792bbc11262090",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 1, but the question has no page set.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "his-name-is-john-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/his-name-is-john-quiz.json",
+      "ref": "Luke 1:63",
+      "contentHash": "fb50502eb62f7f44",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "his-name-is-john-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/his-name-is-john-quiz.json",
+      "ref": "Luke 1:64",
+      "contentHash": "fcbe84e21b7c0e36",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "his-name-is-john-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/his-name-is-john-quiz.json",
+      "ref": "Luke 1:80",
+      "contentHash": "ecb6dee14769590f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 5, but the question has no page set.",
+        "suggestedFix": "page: 5",
+        "page": null
+      }
+    },
+    {
+      "quiz": "lost-and-found-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/lost-and-found-quiz.json",
+      "ref": "Luke 15:2",
+      "contentHash": "b15fdec9c0292a48",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "lost-and-found-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/lost-and-found-quiz.json",
+      "ref": "Luke 15:15",
+      "contentHash": "fa7808fd608a59ed",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "lost-and-found-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/lost-and-found-quiz.json",
+      "ref": "Luke 15:20",
+      "contentHash": "1971d7210d19edcd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "lost-and-found-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/lost-and-found-quiz.json",
+      "ref": "Luke 15:28",
+      "contentHash": "d56e6fd077dfa418",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "marys-song-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/marys-song-quiz.json",
+      "ref": "Luke 1:41",
+      "contentHash": "b0e6aacea2148a4a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 1, but the question has no page set.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "marys-song-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/marys-song-quiz.json",
+      "ref": "Luke 1:46",
+      "contentHash": "e7af014e12e56f1f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "marys-song-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/marys-song-quiz.json",
+      "ref": "Luke 1:53",
+      "contentHash": "eaa01966aff7aefd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "marys-song-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/marys-song-quiz.json",
+      "ref": "Luke 1:56",
+      "contentHash": "b80debbb12bfa3e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 5, but the question has no page set.",
+        "suggestedFix": "page: 5",
+        "page": null
+      }
+    },
+    {
+      "quiz": "no-room-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/no-room-quiz.json",
+      "ref": "Luke 2:1",
+      "contentHash": "ec7c067d67107a90",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 1, but the question has no page set.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "no-room-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/no-room-quiz.json",
+      "ref": "Luke 2:4",
+      "contentHash": "308c59123d323881",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 1, but the question has no page set.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "no-room-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/no-room-quiz.json",
+      "ref": "Luke 2:7",
+      "contentHash": "161a63471c8df744",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "no-room-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/no-room-quiz.json",
+      "ref": "Luke 2:1-7",
+      "contentHash": "c060bcf20fed1a94",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Luke 2:1-7 shows only that Luke 2 gives no date; it cannot establish that no Gospel gives one (Matthew 2 is a choice) or the 4th-century origin the explanation states.",
+        "suggestedFix": "Rewrite as 'Does Luke's birth account give a date?' with answer 'No, Luke gives no date' (ref Luke 2:1-7), and drop the 4th-century claim from the explanation, or keep it as idea-only trivia outside the scripture check."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Page 6 says the Gospels give no date and 25 December comes from the 4th century; no page set.",
+        "suggestedFix": "page: 6",
+        "page": null
+      }
+    },
+    {
+      "quiz": "shepherds-and-angels-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/shepherds-and-angels-quiz.json",
+      "ref": "Luke 2:8",
+      "contentHash": "f12213e867c70f01",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 1, but the question has no page set.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "shepherds-and-angels-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/shepherds-and-angels-quiz.json",
+      "ref": "Luke 2:12",
+      "contentHash": "a32ab7acff0cd406",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "shepherds-and-angels-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/shepherds-and-angels-quiz.json",
+      "ref": "Luke 2:14",
+      "contentHash": "fc8245b938b2d747",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "shepherds-and-angels-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/shepherds-and-angels-quiz.json",
+      "ref": "Luke 2:19",
+      "contentHash": "8e45aacec6060e4a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 3, but the question has no page set.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "simeon-and-anna-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/simeon-and-anna-quiz.json",
+      "ref": "Luke 2:24",
+      "contentHash": "457e446e33b536ba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 1, but the question has no page set.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "simeon-and-anna-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/simeon-and-anna-quiz.json",
+      "ref": "Luke 2:26",
+      "contentHash": "99d19a121d7244d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "simeon-and-anna-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/simeon-and-anna-quiz.json",
+      "ref": "Luke 2:32",
+      "contentHash": "3c7fcad51b29876a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "simeon-and-anna-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/simeon-and-anna-quiz.json",
+      "ref": "Luke 2:36-37",
+      "contentHash": "fa3266bebf4aafff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Page 3 gives widow, eighty-four, never left the temple; 'prophetess' is in the card summary. No page set.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-good-samaritan-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/the-good-samaritan-quiz.json",
+      "ref": "Luke 10:29",
+      "contentHash": "d5721db78dfed484",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-good-samaritan-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/the-good-samaritan-quiz.json",
+      "ref": "Luke 10:31-32",
+      "contentHash": "ee8a49f8d8d94d8e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-good-samaritan-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/the-good-samaritan-quiz.json",
+      "ref": "Luke 10:35",
+      "contentHash": "3a0630f3fc9d6d51",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-good-samaritan-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/the-good-samaritan-quiz.json",
+      "ref": "Luke 10:37",
+      "contentHash": "6464267192d67c19",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "zacchaeus-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/zacchaeus-quiz.json",
+      "ref": "Luke 19:3-4",
+      "contentHash": "46acad56ff2f90bf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "zacchaeus-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/zacchaeus-quiz.json",
+      "ref": "Luke 19:5",
+      "contentHash": "4909c8af295b66af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "zacchaeus-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/zacchaeus-quiz.json",
+      "ref": "Luke 19:8",
+      "contentHash": "e6952f4e25e47a76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "zacchaeus-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/zacchaeus-quiz.json",
+      "ref": "Luke 19:10",
+      "contentHash": "2925a19ebe7f6284",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "zechariah-in-the-temple-quiz",
+      "question": "q1",
+      "file": "content/books/luke/quizzes/zechariah-in-the-temple-quiz.json",
+      "ref": "Luke 1:9-11",
+      "contentHash": "04ab80b47cf1be2d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 1, but the question has no page set.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "zechariah-in-the-temple-quiz",
+      "question": "q2",
+      "file": "content/books/luke/quizzes/zechariah-in-the-temple-quiz.json",
+      "ref": "Luke 1:13",
+      "contentHash": "1e0262eefd6cae1b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "zechariah-in-the-temple-quiz",
+      "question": "q3",
+      "file": "content/books/luke/quizzes/zechariah-in-the-temple-quiz.json",
+      "ref": "Luke 1:17",
+      "contentHash": "b60cedd7bdb6eccb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "zechariah-in-the-temple-quiz",
+      "question": "q4",
+      "file": "content/books/luke/quizzes/zechariah-in-the-temple-quiz.json",
+      "ref": "Luke 1:20",
+      "contentHash": "3e96fd742036846d",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:20 supports the answer, but the explanation's 'Gabriel said' relies on 1:19, outside the ref.",
+        "suggestedFix": "ref: \"Luke 1:19-20\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Answer is covered on page 2, but the question has no page set.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    }
+  ]
+}
