@@ -7,7 +7,7 @@ Each book has a `.md` for reading and a `.json` with one entry per question (ver
 
 Progress: 66 of 66 books, 6410 of 6410 questions. So far 382 need a fix and 92 are small.
 
-Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 53 of 66 books. Chapter and book review quizzes are checked against the passage only.
+Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 54 of 66 books. Chapter and book review quizzes are checked against the passage only.
 
 | Book | Status | Questions | Need a fix | Small | Idea coverage |
 |---|---|---|---|---|---|
@@ -28,7 +28,7 @@ Idea coverage (could a reader who read the key idea answer its quiz, from the id
 | [ezra](ezra.md) | done | 69 | 2 | 0 | 0 not, 0 partly, 1 wrong page |
 | [nehemiah](nehemiah.md) | done | 82 | 4 | 0 | 0 not, 1 partly, 0 wrong page |
 | [esther](esther.md) | done | 73 | 5 | 0 | 0 not, 0 partly, 1 wrong page |
-| [job](job.md) | done | 181 | 10 | 0 | not yet |
+| [job](job.md) | done | 181 | 10 | 0 | 0 not, 1 partly, 3 wrong page |
 | [psalms](psalms.md) | done | 519 | 36 | 4 | not yet |
 | [proverbs](proverbs.md) | done | 152 | 5 | 0 | not yet |
 | [ecclesiastes](ecclesiastes.md) | done | 85 | 7 | 3 | not yet |

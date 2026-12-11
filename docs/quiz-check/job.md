@@ -18,3 +18,14 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | here-is-my-signature-quiz/q2 | Job 31:15 | ambiguous | 31:15 never mentions servants or fair treatment; 'them' refers back to the servants of 31:13-14, outside the ref. | ref: "Job 31:13-15" |
 | i-know-that-my-redeemer-lives-quiz/q3 | Job 19:25 | unsupported | 19:25 uses 'Redeemer' but does not define the Hebrew 'goel' or say it is a family member who buys back land or defends. | Add a ref that shows the role, e.g. "Job 19:25; Ruth 4:4-6" or "Lev 25:25", or turn the definition into lesson text. |
 | out-of-the-whirlwind-quiz/q2 | Job 38:4 | ambiguous | 38:4 has the foundations question but cannot show it was God's first; 38:2 ('Who is this who obscures My counsel...') comes before it. | Change the prompt to 'What did God ask Job about the foundations of the earth?' or widen ref to "Job 38:2-4" and drop 'first'. |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 55 questions, 0 not covered, 1 partly covered, 3 with a page that doesn't point to the answer, 0 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| a-man-in-uz-quiz/q4 | yes | no | Ezekiel naming Job beside Noah and Daniel is on page 6 (and in the Ezek 14:14 quote); page 3 only says Ezekiel and James speak of Job as a real man, without Noah or Daniel. | page: 6 |
+| my-servant-job-will-pray-quiz/q4 | yes | no | James 5:11 and 'you have heard of Job's perseverance' are on page 6 (and in the Jas 5:11 quote); page 3 is about whether the ending answers suffering and does not mention James. | page: 6 |
+| now-my-eyes-have-seen-you-quiz/q1 | yes | no | Only the Job 42:2 quote says 'no plan of Yours can be thwarted'; page 1 quotes just 'I know that You can do all things', so no page explains the marked answer. | add to page 1 after 'I know that You can do all things,': 'and no plan of Yours can be thwarted,' (keep page 1) |
+| where-wisdom-is-found-quiz/q1 | partly | yes | Page 1 shows people mining and bringing up sapphires and gold, but never mentions silver, which is part of the marked answer. | change page 1 to 'bring silver, sapphires and gold up into the light', or change the answer to 'Mine for gold and precious stones' |
