@@ -1,0 +1,786 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "1-timothy",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 42,
+    "needsFix": 2,
+    "small": 0,
+    "pass": 40
+  },
+  "coverage": {
+    "ideaQuestions": 24,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 7,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "1-timothy-chapter-1",
+      "question": "q1",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-1.json",
+      "ref": "1Tim 1:2",
+      "contentHash": "8b972b0b6cb7948d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-1",
+      "question": "q2",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-1.json",
+      "ref": "1Tim 1:9",
+      "contentHash": "5a05afbc0ec30afd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-1",
+      "question": "q3",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-1.json",
+      "ref": "1Tim 1:17",
+      "contentHash": "1aaadb12dd94dca4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-2",
+      "question": "q1",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-2.json",
+      "ref": "1Tim 2:2",
+      "contentHash": "9255f7cbe9a9ef54",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-2",
+      "question": "q2",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-2.json",
+      "ref": "1Tim 2:7",
+      "contentHash": "06acb2a134550034",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-2",
+      "question": "q3",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-2.json",
+      "ref": "1Tim 2:14",
+      "contentHash": "3c03db7bd83ce46f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-3",
+      "question": "q1",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-3.json",
+      "ref": "1Tim 3:3",
+      "contentHash": "ef1e2fb67f971ea4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-3",
+      "question": "q2",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-3.json",
+      "ref": "1Tim 3:6",
+      "contentHash": "77f42602826510c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-3",
+      "question": "q3",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-3.json",
+      "ref": "1Tim 3:16",
+      "contentHash": "2c8c813915caee19",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-4",
+      "question": "q1",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-4.json",
+      "ref": "1Tim 4:8",
+      "contentHash": "9fd5a75d43c7cc79",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-4",
+      "question": "q2",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-4.json",
+      "ref": "1Tim 4:12",
+      "contentHash": "c9cb13120571ffa1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-4",
+      "question": "q3",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-4.json",
+      "ref": "1Tim 4:13",
+      "contentHash": "2b81356adfcba41b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-5",
+      "question": "q1",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-5.json",
+      "ref": "1Tim 5:2",
+      "contentHash": "105b2a134a24e7af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-5",
+      "question": "q2",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-5.json",
+      "ref": "1Tim 5:19",
+      "contentHash": "753c1f813c1fa27e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-5",
+      "question": "q3",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-5.json",
+      "ref": "1Tim 5:23",
+      "contentHash": "03ffad091cd78c16",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-6",
+      "question": "q1",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-6.json",
+      "ref": "1Tim 6:7",
+      "contentHash": "0afb26110ad0a826",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-6",
+      "question": "q2",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-6.json",
+      "ref": "1Tim 6:13",
+      "contentHash": "f624eabe350c49d4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-timothy-chapter-6",
+      "question": "q3",
+      "file": "content/books/1-timothy/chapters/1-timothy-chapter-6.json",
+      "ref": "1Tim 6:20",
+      "contentHash": "8615f39d3ceb9bde",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "myths-and-endless-genealogies-quiz",
+      "question": "q1",
+      "file": "content/books/1-timothy/quizzes/myths-and-endless-genealogies-quiz.json",
+      "ref": "1Tim 1:3",
+      "contentHash": "0d7b1cbec5603d1e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "myths-and-endless-genealogies-quiz",
+      "question": "q2",
+      "file": "content/books/1-timothy/quizzes/myths-and-endless-genealogies-quiz.json",
+      "ref": "1Tim 1:5",
+      "contentHash": "3450d668158de90c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "myths-and-endless-genealogies-quiz",
+      "question": "q3",
+      "file": "content/books/1-timothy/quizzes/myths-and-endless-genealogies-quiz.json",
+      "ref": "1Tim 1:8",
+      "contentHash": "d222cbc7831d2f28",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "'The law is good ... when it is used the right way' is on page 2; page 3 is the vice list.",
+        "suggestedFix": "page: 2",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "one-mediator-quiz",
+      "question": "q1",
+      "file": "content/books/1-timothy/quizzes/one-mediator-quiz.json",
+      "ref": "1Tim 2:2",
+      "contentHash": "6e56b1393a4a74c7",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:2 is a fragment: it never mentions prayer or 'everyone', so the prompt's contrast ('besides everyone in general ... for prayer') rests on 2:1, outside the ref.",
+        "suggestedFix": "ref: \"1Tim 2:1-2\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "one-mediator-quiz",
+      "question": "q2",
+      "file": "content/books/1-timothy/quizzes/one-mediator-quiz.json",
+      "ref": "1Tim 2:4",
+      "contentHash": "176fd4f3cd24d9fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "one-mediator-quiz",
+      "question": "q3",
+      "file": "content/books/1-timothy/quizzes/one-mediator-quiz.json",
+      "ref": "1Tim 2:5",
+      "contentHash": "7e7c22f4d49f68f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "overseers-and-deacons-quiz",
+      "question": "q1",
+      "file": "content/books/1-timothy/quizzes/overseers-and-deacons-quiz.json",
+      "ref": "1Tim 3:1",
+      "contentHash": "4f4ab9ffc0d6ff76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "overseers-and-deacons-quiz",
+      "question": "q2",
+      "file": "content/books/1-timothy/quizzes/overseers-and-deacons-quiz.json",
+      "ref": "1Tim 3:5",
+      "contentHash": "8f1b299bbea4e658",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "overseers-and-deacons-quiz",
+      "question": "q3",
+      "file": "content/books/1-timothy/quizzes/overseers-and-deacons-quiz.json",
+      "ref": "1Tim 3:10",
+      "contentHash": "b3d71e2705d6e721",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-love-of-money-quiz",
+      "question": "q1",
+      "file": "content/books/1-timothy/quizzes/the-love-of-money-quiz.json",
+      "ref": "1Tim 6:6",
+      "contentHash": "c7061888786570d4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-love-of-money-quiz",
+      "question": "q2",
+      "file": "content/books/1-timothy/quizzes/the-love-of-money-quiz.json",
+      "ref": "1Tim 6:10",
+      "contentHash": "e1d23a5853088c7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-love-of-money-quiz",
+      "question": "q3",
+      "file": "content/books/1-timothy/quizzes/the-love-of-money-quiz.json",
+      "ref": "1Tim 6:18",
+      "contentHash": "279ad57aeefb089a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The rich being told to be 'rich in good works' is on page 4, not 3.",
+        "suggestedFix": "page: 4",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-worst-of-sinners-quiz",
+      "question": "q1",
+      "file": "content/books/1-timothy/quizzes/the-worst-of-sinners-quiz.json",
+      "ref": "1Tim 1:13",
+      "contentHash": "afe8809ab94ea4f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-worst-of-sinners-quiz",
+      "question": "q2",
+      "file": "content/books/1-timothy/quizzes/the-worst-of-sinners-quiz.json",
+      "ref": "1Tim 1:15",
+      "contentHash": "09bd16ad02e11f1f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-worst-of-sinners-quiz",
+      "question": "q3",
+      "file": "content/books/1-timothy/quizzes/the-worst-of-sinners-quiz.json",
+      "ref": "1Tim 1:20",
+      "contentHash": "b410a91d368479e2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Page 3 names Hymenaeus and Alexander but only as having shipwrecked their faith; being handed over to Satan is on page 5.",
+        "suggestedFix": "page: 5",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "train-yourself-for-godliness-quiz",
+      "question": "q1",
+      "file": "content/books/1-timothy/quizzes/train-yourself-for-godliness-quiz.json",
+      "ref": "1Tim 3:15",
+      "contentHash": "2e41ecd77de7fac9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "train-yourself-for-godliness-quiz",
+      "question": "q2",
+      "file": "content/books/1-timothy/quizzes/train-yourself-for-godliness-quiz.json",
+      "ref": "1Tim 4:4",
+      "contentHash": "430e920591236e05",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "train-yourself-for-godliness-quiz",
+      "question": "q3",
+      "file": "content/books/1-timothy/quizzes/train-yourself-for-godliness-quiz.json",
+      "ref": "1Tim 4:12",
+      "contentHash": "fdb61033488fd229",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "widows-and-elders-quiz",
+      "question": "q1",
+      "file": "content/books/1-timothy/quizzes/widows-and-elders-quiz.json",
+      "ref": "1Tim 5:1",
+      "contentHash": "ff104855e1bb1752",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "widows-and-elders-quiz",
+      "question": "q2",
+      "file": "content/books/1-timothy/quizzes/widows-and-elders-quiz.json",
+      "ref": "1Tim 5:9",
+      "contentHash": "a3a7a1398c65fc1a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Enrollment at sixty or older is on page 3, not 2.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "widows-and-elders-quiz",
+      "question": "q3",
+      "file": "content/books/1-timothy/quizzes/widows-and-elders-quiz.json",
+      "ref": "1Tim 5:18",
+      "contentHash": "8fee7374996d197e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "'The worker is worthy of his wages' is on page 4 (and in the 5:18 quote), not page 3.",
+        "suggestedFix": "page: 4",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "women-in-worship-quiz",
+      "question": "q1",
+      "file": "content/books/1-timothy/quizzes/women-in-worship-quiz.json",
+      "ref": "1Tim 2:8",
+      "contentHash": "c5e579c428f6b035",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "women-in-worship-quiz",
+      "question": "q2",
+      "file": "content/books/1-timothy/quizzes/women-in-worship-quiz.json",
+      "ref": "1Tim 2:10",
+      "contentHash": "f84514c35797d4dd",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:10 says only 'but with good deeds'; adorning and 'gold and pearls' are in 2:9, so the printed verse does not show what good deeds replace.",
+        "suggestedFix": "ref: \"1Tim 2:9-10\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "'Their beauty should be their good deeds' instead of gold and pearls is on page 1, not 2.",
+        "suggestedFix": "page: 1",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "women-in-worship-quiz",
+      "question": "q3",
+      "file": "content/books/1-timothy/quizzes/women-in-worship-quiz.json",
+      "ref": "1Tim 2:13",
+      "contentHash": "739f9cdde143335e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "'Adam was formed first' is on page 2; page 3 is about modern readings.",
+        "suggestedFix": "page: 2",
+        "page": 3
+      }
+    }
+  ]
+}
