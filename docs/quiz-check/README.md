@@ -5,9 +5,9 @@ Findings are advice only. Nothing here edits a quiz or approves a question; deci
 
 Each book has a `.md` for reading and a `.json` with one entry per question (verdict fields as in quiz-llm.ts, plus `status`: fix, small or pass, and the question's `contentHash`).
 
-Progress: 61 of 66 books, 6210 of 6410 questions. So far 373 need a fix and 91 are small.
+Progress: 62 of 66 books, 6249 of 6410 questions. So far 375 need a fix and 91 are small.
 
-Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 31 of 66 books. Chapter and book review quizzes are checked against the passage only.
+Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 32 of 66 books. Chapter and book review quizzes are checked against the passage only.
 
 | Book | Status | Questions | Need a fix | Small | Idea coverage |
 |---|---|---|---|---|---|
@@ -72,7 +72,7 @@ Idea coverage (could a reader who read the key idea answer its quiz, from the id
 | [james](james.md) | done | 46 | 3 | 0 | 0 not, 0 partly, 0 wrong page |
 | [1-peter](1-peter.md) | done | 46 | 1 | 0 | 1 not, 0 partly, 2 wrong page |
 | [2-peter](2-peter.md) | done | 29 | 4 | 0 | 0 not, 0 partly, 0 wrong page |
-| 1-john | not started | 39 | | | not yet |
+| [1-john](1-john.md) | done | 39 | 2 | 0 | 0 not, 0 partly, 0 wrong page |
 | 2-john | not started | 12 | | | not yet |
 | 3-john | not started | 12 | | | not yet |
 | jude | not started | 15 | | | not yet |
