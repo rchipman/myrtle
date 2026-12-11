@@ -41,3 +41,13 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | jeremiah-chapter-52/q2 | Jer 52:13 | supported | Prompt names Nebuzaradan, but 52:13 only says 'He'; Nebuzaradan is named in 52:12. | ref: "Jer 52:12-13" |
 | babylon-will-fall-quiz/q3 | Jer 51:63 | supported | Prompt names Seraiah, but 51:63 only says 'When you finish'; Seraiah is named in 51:61. | ref: "Jer 51:61-63" |
 | the-yoke-quiz/q3 | Jer 28:3 | supported | Prompt attributes the words to Hananiah, but 28:3 has no speaker; Hananiah is named in 28:1-2. | ref: "Jer 28:2-3" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 64 questions, 0 not covered, 1 partly covered, 1 with a page that doesn't point to the answer, 4 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| the-confessions-quiz/q3 | partly | no | Page 2 says Pashhur had Jeremiah beaten and put in the stocks, and page 4 says that when Jeremiah came out of the stocks he renamed Pashhur, but the idea never says Pashhur released him; the reader has to infer it. The release scene is on page 4, not page 2. | add to page 4: 'The next day Pashhur released him from the stocks, and Jeremiah gave him a new name, Magor-missabib.'; then page: 4 |
+
+Covered, but no page set (suggested page, so a wrong answer can send the reader back): new-covenant-quiz/q1 (page: 2), new-covenant-quiz/q2 (page: 2), new-covenant-quiz/q3 (page: 3), new-covenant-quiz/q4 (page: 3)
