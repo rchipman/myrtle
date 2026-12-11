@@ -1,0 +1,1019 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "galatians",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 54,
+    "needsFix": 5,
+    "small": 0,
+    "pass": 49
+  },
+  "coverage": {
+    "ideaQuestions": 36,
+    "notCovered": 1,
+    "partlyCovered": 1,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "galatians-chapter-1",
+      "question": "q1",
+      "file": "content/books/galatians/chapters/galatians-chapter-1.json",
+      "ref": "Gal 1:2",
+      "contentHash": "12f790365fd15033",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-1",
+      "question": "q2",
+      "file": "content/books/galatians/chapters/galatians-chapter-1.json",
+      "ref": "Gal 1:13",
+      "contentHash": "096e66cdbf34d9f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-1",
+      "question": "q3",
+      "file": "content/books/galatians/chapters/galatians-chapter-1.json",
+      "ref": "Gal 1:19",
+      "contentHash": "2af99f0b390209e8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-2",
+      "question": "q1",
+      "file": "content/books/galatians/chapters/galatians-chapter-2.json",
+      "ref": "Gal 2:1",
+      "contentHash": "cd24670ae2e2a2cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-2",
+      "question": "q2",
+      "file": "content/books/galatians/chapters/galatians-chapter-2.json",
+      "ref": "Gal 2:7-9",
+      "contentHash": "07a2981b0b3e8352",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-2",
+      "question": "q3",
+      "file": "content/books/galatians/chapters/galatians-chapter-2.json",
+      "ref": "Gal 2:11",
+      "contentHash": "4867e7c7566624b8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-3",
+      "question": "q1",
+      "file": "content/books/galatians/chapters/galatians-chapter-3.json",
+      "ref": "Gal 3:1",
+      "contentHash": "dc52b21ba3649353",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-3",
+      "question": "q2",
+      "file": "content/books/galatians/chapters/galatians-chapter-3.json",
+      "ref": "Gal 3:8",
+      "contentHash": "dc10354f7aa91226",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-3",
+      "question": "q3",
+      "file": "content/books/galatians/chapters/galatians-chapter-3.json",
+      "ref": "Gal 3:27",
+      "contentHash": "01c67afdd88b23bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-4",
+      "question": "q1",
+      "file": "content/books/galatians/chapters/galatians-chapter-4.json",
+      "ref": "Gal 4:4",
+      "contentHash": "109ec003d337495e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-4",
+      "question": "q2",
+      "file": "content/books/galatians/chapters/galatians-chapter-4.json",
+      "ref": "Gal 4:10",
+      "contentHash": "0456066293c624e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-4",
+      "question": "q3",
+      "file": "content/books/galatians/chapters/galatians-chapter-4.json",
+      "ref": "Gal 4:28",
+      "contentHash": "860489eeab10d3ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-5",
+      "question": "q1",
+      "file": "content/books/galatians/chapters/galatians-chapter-5.json",
+      "ref": "Gal 5:9",
+      "contentHash": "851519347da5cabf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-5",
+      "question": "q2",
+      "file": "content/books/galatians/chapters/galatians-chapter-5.json",
+      "ref": "Gal 5:7",
+      "contentHash": "455a1397dffdc1bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-5",
+      "question": "q3",
+      "file": "content/books/galatians/chapters/galatians-chapter-5.json",
+      "ref": "Gal 5:18",
+      "contentHash": "daed32f66b9d097c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-6",
+      "question": "q1",
+      "file": "content/books/galatians/chapters/galatians-chapter-6.json",
+      "ref": "Gal 6:1",
+      "contentHash": "3686cc0961bc6774",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-6",
+      "question": "q2",
+      "file": "content/books/galatians/chapters/galatians-chapter-6.json",
+      "ref": "Gal 6:14",
+      "contentHash": "d6c68ee8079e76bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "galatians-chapter-6",
+      "question": "q3",
+      "file": "content/books/galatians/chapters/galatians-chapter-6.json",
+      "ref": "Gal 6:17",
+      "contentHash": "3b0c94d418093075",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-new-creation-quiz",
+      "question": "q1",
+      "file": "content/books/galatians/quizzes/a-new-creation-quiz.json",
+      "ref": "Gal 6:2",
+      "contentHash": "f7dafac524835363",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-new-creation-quiz",
+      "question": "q2",
+      "file": "content/books/galatians/quizzes/a-new-creation-quiz.json",
+      "ref": "Gal 6:7",
+      "contentHash": "ad514e892ebafda3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-new-creation-quiz",
+      "question": "q3",
+      "file": "content/books/galatians/quizzes/a-new-creation-quiz.json",
+      "ref": "Gal 6:11",
+      "contentHash": "6054aae4302fea40",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-new-creation-quiz",
+      "question": "q4",
+      "file": "content/books/galatians/quizzes/a-new-creation-quiz.json",
+      "ref": "Gal 6:15",
+      "contentHash": "601a0194dd2a905b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "abraham-and-the-curse-quiz",
+      "question": "q1",
+      "file": "content/books/galatians/quizzes/abraham-and-the-curse-quiz.json",
+      "ref": "Gal 3:1",
+      "contentHash": "ca4df35f41fd99e0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "abraham-and-the-curse-quiz",
+      "question": "q2",
+      "file": "content/books/galatians/quizzes/abraham-and-the-curse-quiz.json",
+      "ref": "Gal 3:6",
+      "contentHash": "1b5f2fbfd121b0ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "abraham-and-the-curse-quiz",
+      "question": "q3",
+      "file": "content/books/galatians/quizzes/abraham-and-the-curse-quiz.json",
+      "ref": "Gal 3:11",
+      "contentHash": "e6512146973ab4e5",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Gal 3:11 quotes 'The righteous will live by faith' but never names Habakkuk; the explanation's 'Habakkuk 2:4' is not in the printed verse.",
+        "suggestedFix": "ref: \"Hab 2:4; Gal 3:11\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "abraham-and-the-curse-quiz",
+      "question": "q4",
+      "file": "content/books/galatians/quizzes/abraham-and-the-curse-quiz.json",
+      "ref": "Gal 3:13",
+      "contentHash": "55d22be04dffd4a5",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [1],
+        "explanationConsistent": true,
+        "notes": "Wrong answer is marked: 3:13 says Christ redeemed us 'by becoming a curse for us' (choice 1), but choice 2 'By rebuilding the temple' is marked. The explanation matches choice 1.",
+        "suggestedFix": "Mark choice [1] 'By becoming a curse for us' as the answer."
+      },
+      "coverage": {
+        "covered": "no",
+        "pageOk": false,
+        "notes": "As marked, the answer 'By rebuilding the temple' is nowhere in the idea. The correct answer 'By becoming a curse for us' (choice 1) is on page 2 and in the 3:13 quote.",
+        "suggestedFix": "Mark choice [1] as the answer; page 2 then fits.",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "crucified-with-christ-quiz",
+      "question": "q1",
+      "file": "content/books/galatians/quizzes/crucified-with-christ-quiz.json",
+      "ref": "Gal 2:16",
+      "contentHash": "bb026a09650677e1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "crucified-with-christ-quiz",
+      "question": "q2",
+      "file": "content/books/galatians/quizzes/crucified-with-christ-quiz.json",
+      "ref": "Gal 2:21",
+      "contentHash": "ef7fec00abba56e5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "crucified-with-christ-quiz",
+      "question": "q3",
+      "file": "content/books/galatians/quizzes/crucified-with-christ-quiz.json",
+      "ref": "Gal 2:20",
+      "contentHash": "966474af749994be",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "crucified-with-christ-quiz",
+      "question": "q4",
+      "file": "content/books/galatians/quizzes/crucified-with-christ-quiz.json",
+      "ref": "Gal 2:16",
+      "contentHash": "aa50c8f71aa208cc",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Gal 2:16 says nothing about what New Perspective scholars think; the answer and the names Sanders, Dunn and Wright come only from the idea text (page 3).",
+        "suggestedFix": "Replace with a passage-based question, e.g. 'By what does Paul say no one will be justified?' (By works of the law, 2:16); or flag it as an idea-text question exempt from the scripture check."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "fruit-of-the-spirit-quiz",
+      "question": "q1",
+      "file": "content/books/galatians/quizzes/fruit-of-the-spirit-quiz.json",
+      "ref": "Gal 5:1",
+      "contentHash": "1b1eb4134b6b14f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "fruit-of-the-spirit-quiz",
+      "question": "q2",
+      "file": "content/books/galatians/quizzes/fruit-of-the-spirit-quiz.json",
+      "ref": "Gal 5:6",
+      "contentHash": "17cf5da5d57a2109",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "fruit-of-the-spirit-quiz",
+      "question": "q3",
+      "file": "content/books/galatians/quizzes/fruit-of-the-spirit-quiz.json",
+      "ref": "Gal 5:14",
+      "contentHash": "35caabb949190315",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "fruit-of-the-spirit-quiz",
+      "question": "q4",
+      "file": "content/books/galatians/quizzes/fruit-of-the-spirit-quiz.json",
+      "ref": "Gal 5:22-23",
+      "contentHash": "4bceab0c0f439c86",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "hagar-and-sarah-quiz",
+      "question": "q1",
+      "file": "content/books/galatians/quizzes/hagar-and-sarah-quiz.json",
+      "ref": "Gal 4:13",
+      "contentHash": "8dbe1d4dd0222773",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 1 says Paul was ill when he first came to Galatia, but not that the illness was why he first preached there.",
+        "suggestedFix": "add to page 1: 'It was because of an illness that he first preached the gospel to them.'",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "hagar-and-sarah-quiz",
+      "question": "q2",
+      "file": "content/books/galatians/quizzes/hagar-and-sarah-quiz.json",
+      "ref": "Gal 4:15",
+      "contentHash": "ddae23727c4df295",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "hagar-and-sarah-quiz",
+      "question": "q3",
+      "file": "content/books/galatians/quizzes/hagar-and-sarah-quiz.json",
+      "ref": "Gal 4:25",
+      "contentHash": "7bb6bf7f004a71fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "hagar-and-sarah-quiz",
+      "question": "q4",
+      "file": "content/books/galatians/quizzes/hagar-and-sarah-quiz.json",
+      "ref": "Gal 4:31",
+      "contentHash": "0676c727e9aeefe4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "no-other-gospel-quiz",
+      "question": "q1",
+      "file": "content/books/galatians/quizzes/no-other-gospel-quiz.json",
+      "ref": "Gal 1:8-9",
+      "contentHash": "ab3aae65bcb5545a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "no-other-gospel-quiz",
+      "question": "q2",
+      "file": "content/books/galatians/quizzes/no-other-gospel-quiz.json",
+      "ref": "Gal 1:12",
+      "contentHash": "61aa34b71d101647",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "no-other-gospel-quiz",
+      "question": "q3",
+      "file": "content/books/galatians/quizzes/no-other-gospel-quiz.json",
+      "ref": "Gal 1:17",
+      "contentHash": "3679aaafb3f03f8d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "no-other-gospel-quiz",
+      "question": "q4",
+      "file": "content/books/galatians/quizzes/no-other-gospel-quiz.json",
+      "ref": "Gal 1:18",
+      "contentHash": "177765b6ed20401a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "one-in-christ-quiz",
+      "question": "q1",
+      "file": "content/books/galatians/quizzes/one-in-christ-quiz.json",
+      "ref": "Gal 3:17",
+      "contentHash": "edc96a588d66ee0a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "one-in-christ-quiz",
+      "question": "q2",
+      "file": "content/books/galatians/quizzes/one-in-christ-quiz.json",
+      "ref": "Gal 3:24",
+      "contentHash": "5870d54c61804f7e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "one-in-christ-quiz",
+      "question": "q3",
+      "file": "content/books/galatians/quizzes/one-in-christ-quiz.json",
+      "ref": "Gal 3:28",
+      "contentHash": "8384a38d084e5f9c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "one-in-christ-quiz",
+      "question": "q4",
+      "file": "content/books/galatians/quizzes/one-in-christ-quiz.json",
+      "ref": "Gal 4:6",
+      "contentHash": "ae58f1515831e438",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "right-hand-of-fellowship-quiz",
+      "question": "q1",
+      "file": "content/books/galatians/quizzes/right-hand-of-fellowship-quiz.json",
+      "ref": "Gal 2:1-3",
+      "contentHash": "6f2e7c0f8ba43988",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "right-hand-of-fellowship-quiz",
+      "question": "q2",
+      "file": "content/books/galatians/quizzes/right-hand-of-fellowship-quiz.json",
+      "ref": "Gal 2:9",
+      "contentHash": "affa5bb2b3fe3f1a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "right-hand-of-fellowship-quiz",
+      "question": "q3",
+      "file": "content/books/galatians/quizzes/right-hand-of-fellowship-quiz.json",
+      "ref": "Gal 2:10",
+      "contentHash": "ddcb61fa9e4a0697",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "right-hand-of-fellowship-quiz",
+      "question": "q4",
+      "file": "content/books/galatians/quizzes/right-hand-of-fellowship-quiz.json",
+      "ref": "Acts 11:27-30",
+      "contentHash": "b91caf86d5e647dc",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Acts 11:27-30 describes the famine relief trip but says nothing about scholars matching it with Galatians 2 or about when the letter was written.",
+        "suggestedFix": "Replace with a passage-based question, e.g. 'Who carried the famine gifts to the elders?' (Barnabas and Saul, Acts 11:30); or flag it as an idea-text question exempt from the scripture check."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "to-his-face-quiz",
+      "question": "q1",
+      "file": "content/books/galatians/quizzes/to-his-face-quiz.json",
+      "ref": "Gal 2:12",
+      "contentHash": "3c5696a492717b80",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "to-his-face-quiz",
+      "question": "q2",
+      "file": "content/books/galatians/quizzes/to-his-face-quiz.json",
+      "ref": "Gal 2:13",
+      "contentHash": "b290cc42a07d06c9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "to-his-face-quiz",
+      "question": "q3",
+      "file": "content/books/galatians/quizzes/to-his-face-quiz.json",
+      "ref": "Gal 2:11-14",
+      "contentHash": "d09573efdd2f234b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "to-his-face-quiz",
+      "question": "q4",
+      "file": "content/books/galatians/quizzes/to-his-face-quiz.json",
+      "ref": "Gal 2:11",
+      "contentHash": "e37960d37f258fbf",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Gal 2:11 says nothing about Augustine, Jerome or a staged clash; this comes only from the idea text (page 4).",
+        "suggestedFix": "Replace with a passage-based question, e.g. 'Why does Paul say he opposed Cephas?' (Because he stood condemned, 2:11); or flag it as an idea-text question exempt from the scripture check."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    }
+  ]
+}
