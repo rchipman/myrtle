@@ -1,0 +1,516 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "titus",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 27,
+    "needsFix": 1,
+    "small": 0,
+    "pass": 26
+  },
+  "coverage": {
+    "ideaQuestions": 18,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "titus-chapter-1",
+      "question": "q1",
+      "file": "content/books/titus/chapters/titus-chapter-1.json",
+      "ref": "Titus 1:4",
+      "contentHash": "06d5db20c1df746c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "titus-chapter-1",
+      "question": "q2",
+      "file": "content/books/titus/chapters/titus-chapter-1.json",
+      "ref": "Titus 1:6",
+      "contentHash": "2cd1758516218a97",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "titus-chapter-1",
+      "question": "q3",
+      "file": "content/books/titus/chapters/titus-chapter-1.json",
+      "ref": "Titus 1:16",
+      "contentHash": "b055c6b7802a34c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "titus-chapter-2",
+      "question": "q1",
+      "file": "content/books/titus/chapters/titus-chapter-2.json",
+      "ref": "Titus 2:4",
+      "contentHash": "0b8a9f4dd5a93779",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:4 says only 'they can train the young women'; that 'they' are the older women is in 2:3, outside the ref, so the passage alone does not tie the trainers to older women.",
+        "suggestedFix": "ref: \"Titus 2:3-4\""
+      }
+    },
+    {
+      "quiz": "titus-chapter-2",
+      "question": "q2",
+      "file": "content/books/titus/chapters/titus-chapter-2.json",
+      "ref": "Titus 2:6",
+      "contentHash": "100b56c256479c4f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "titus-chapter-2",
+      "question": "q3",
+      "file": "content/books/titus/chapters/titus-chapter-2.json",
+      "ref": "Titus 2:13",
+      "contentHash": "8221e0dca3915ab6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "titus-chapter-3",
+      "question": "q1",
+      "file": "content/books/titus/chapters/titus-chapter-3.json",
+      "ref": "Titus 3:1",
+      "contentHash": "5b3c091507c5cf9a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "titus-chapter-3",
+      "question": "q2",
+      "file": "content/books/titus/chapters/titus-chapter-3.json",
+      "ref": "Titus 3:12",
+      "contentHash": "e5855943043d61fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "titus-chapter-3",
+      "question": "q3",
+      "file": "content/books/titus/chapters/titus-chapter-3.json",
+      "ref": "Titus 3:13",
+      "contentHash": "b4d18107594a31ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "appoint-elders-in-every-town-quiz",
+      "question": "q1",
+      "file": "content/books/titus/quizzes/appoint-elders-in-every-town-quiz.json",
+      "ref": "Titus 1:5",
+      "contentHash": "6e706a488f05754e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "appoint-elders-in-every-town-quiz",
+      "question": "q2",
+      "file": "content/books/titus/quizzes/appoint-elders-in-every-town-quiz.json",
+      "ref": "Titus 1:7",
+      "contentHash": "eb7fc43a7a991e25",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "appoint-elders-in-every-town-quiz",
+      "question": "q3",
+      "file": "content/books/titus/quizzes/appoint-elders-in-every-town-quiz.json",
+      "ref": "Titus 1:9",
+      "contentHash": "eb44ab7abd0558d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "cretans-are-always-liars-quiz",
+      "question": "q1",
+      "file": "content/books/titus/quizzes/cretans-are-always-liars-quiz.json",
+      "ref": "Titus 1:11",
+      "contentHash": "479f779045cfb2f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "cretans-are-always-liars-quiz",
+      "question": "q2",
+      "file": "content/books/titus/quizzes/cretans-are-always-liars-quiz.json",
+      "ref": "Titus 1:12",
+      "contentHash": "7f7b7267122572d3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "cretans-are-always-liars-quiz",
+      "question": "q3",
+      "file": "content/books/titus/quizzes/cretans-are-always-liars-quiz.json",
+      "ref": "Titus 1:15",
+      "contentHash": "62007746d417ae83",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "devote-yourselves-to-good-works-quiz",
+      "question": "q1",
+      "file": "content/books/titus/quizzes/devote-yourselves-to-good-works-quiz.json",
+      "ref": "Titus 3:9",
+      "contentHash": "37db5e798ca7c836",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "devote-yourselves-to-good-works-quiz",
+      "question": "q2",
+      "file": "content/books/titus/quizzes/devote-yourselves-to-good-works-quiz.json",
+      "ref": "Titus 3:10",
+      "contentHash": "284c9cb72f59a36a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "devote-yourselves-to-good-works-quiz",
+      "question": "q3",
+      "file": "content/books/titus/quizzes/devote-yourselves-to-good-works-quiz.json",
+      "ref": "Titus 3:12",
+      "contentHash": "a535cecb16426d2a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "sound-teaching-for-every-household-quiz",
+      "question": "q1",
+      "file": "content/books/titus/quizzes/sound-teaching-for-every-household-quiz.json",
+      "ref": "Titus 2:3",
+      "contentHash": "c6cb0f94c92d81f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "sound-teaching-for-every-household-quiz",
+      "question": "q2",
+      "file": "content/books/titus/quizzes/sound-teaching-for-every-household-quiz.json",
+      "ref": "Titus 2:8",
+      "contentHash": "6d6bed7748980945",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "sound-teaching-for-every-household-quiz",
+      "question": "q3",
+      "file": "content/books/titus/quizzes/sound-teaching-for-every-household-quiz.json",
+      "ref": "Titus 2:10",
+      "contentHash": "c08f97021c22da83",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-grace-of-god-has-appeared-quiz",
+      "question": "q1",
+      "file": "content/books/titus/quizzes/the-grace-of-god-has-appeared-quiz.json",
+      "ref": "Titus 2:11",
+      "contentHash": "f4fd727b07831793",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-grace-of-god-has-appeared-quiz",
+      "question": "q2",
+      "file": "content/books/titus/quizzes/the-grace-of-god-has-appeared-quiz.json",
+      "ref": "Titus 2:14",
+      "contentHash": "7d6ec2ad27f50464",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-grace-of-god-has-appeared-quiz",
+      "question": "q3",
+      "file": "content/books/titus/quizzes/the-grace-of-god-has-appeared-quiz.json",
+      "ref": "Titus 2:15",
+      "contentHash": "7a661a211f5fc4b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-washing-of-new-birth-quiz",
+      "question": "q1",
+      "file": "content/books/titus/quizzes/the-washing-of-new-birth-quiz.json",
+      "ref": "Titus 3:3",
+      "contentHash": "d10e67624f107019",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-washing-of-new-birth-quiz",
+      "question": "q2",
+      "file": "content/books/titus/quizzes/the-washing-of-new-birth-quiz.json",
+      "ref": "Titus 3:5",
+      "contentHash": "6f61b66b631623b8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-washing-of-new-birth-quiz",
+      "question": "q3",
+      "file": "content/books/titus/quizzes/the-washing-of-new-birth-quiz.json",
+      "ref": "Titus 3:8",
+      "contentHash": "0bab87e5a9603300",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}
