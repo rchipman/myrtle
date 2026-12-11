@@ -5,12 +5,14 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
+import { CREATION, INTERIORS, SCENE_BANDS, STORIES } from "@/lib/scene-kind";
 import verseIndex from "../../../../data/bible/bsb/index.json";
 import {
   SoundBedBoard,
   type BoardBook,
   type BoardClip,
   type BoardMood,
+  type BoardSceneKind,
 } from "./board";
 
 export const metadata: Metadata = {
@@ -32,7 +34,13 @@ type BedsFile = {
   approved?: string[];
   clips: Record<
     string,
-    { kind: "music" | "sound"; src: string; title: string; credit: string }
+    {
+      kind: "music" | "sound";
+      src: string;
+      title: string;
+      credit: string;
+      gain?: number;
+    }
   >;
   chapters: Record<string, Array<{ at: string; clip: string }>>;
 };
@@ -88,6 +96,7 @@ function load() {
     title: c.title,
     credit: c.credit,
     mood: moodOf.get(id),
+    gain: c.gain ?? 1,
   }));
   const moodRows: BoardMood[] = Object.entries(moods).map(([id, m]) => ({
     id,
@@ -117,12 +126,56 @@ function load() {
       }),
     };
   });
-  return { clips, moods: moodRows, books };
+  return { clips, moods: moodRows, books, sceneKinds: sceneKinds() };
+}
+
+/** Every kind of scene with a painting, for the scene menus: grouped, and
+ * named in plain words ("place-levant-large" as "Levant: large"). */
+function sceneKinds(): BoardSceneKind[] {
+  const rooms = new Set<string>(INTERIORS);
+  const days = new Set<string>(CREATION);
+  const stories = new Set<string>(STORIES);
+  const words = (id: string) =>
+    id
+      .replace(/^(place|interior|creation|story|sea)-/, "")
+      .replace(/^(levant|greco-roman|mesopotamian|egyptian)-/, "$1: ")
+      .replaceAll("-", " ")
+      .replace(/^./, (c) => c.toUpperCase());
+  const group = (id: string) =>
+    rooms.has(id)
+      ? "Rooms and courts"
+      : stories.has(id)
+        ? "Great moments"
+        : days.has(id)
+          ? "Days of creation"
+          : /^place-(levant|greco-roman|mesopotamian|egyptian)/.test(id)
+            ? "Towns and cities"
+            : "Land and sea";
+  const order = [
+    "Land and sea",
+    "Towns and cities",
+    "Rooms and courts",
+    "Great moments",
+    "Days of creation",
+  ];
+  return [...SCENE_BANDS]
+    .map((id) => ({
+      id,
+      label: id.startsWith("sea-")
+        ? `Sea: ${words(id).toLowerCase()}`
+        : words(id),
+      group: group(id),
+    }))
+    .sort(
+      (a, b) =>
+        order.indexOf(a.group) - order.indexOf(b.group) ||
+        a.label.localeCompare(b.label),
+    );
 }
 
 export default function SoundBedsPage() {
   if (process.env.NODE_ENV === "production") notFound();
-  const { clips, moods, books } = load();
+  const { clips, moods, books, sceneKinds } = load();
   const placed = books.reduce(
     (n, b) => n + b.chapters.filter((c) => c.stretches.length > 0).length,
     0,
@@ -144,19 +197,27 @@ export default function SoundBedsPage() {
           <p className="mt-2 max-w-3xl font-ui text-sm text-ink-muted">
             Development only. Every chapter’s music and scene sound, stretch by
             stretch ({placed} of {total} chapters placed, all chosen without
-            listening). Pick a book, play a piece, and swap it from the menu;
-            the piece placed now is my pick and is marked. Tick “Heard, keep”
-            when a chapter sounds right, and leave a note where it needs
-            something else. Below the books you can move a piece to another mood
-            playlist and ask for new pieces. Your changes stay on this device.
-            When you are done, copy or download the JSON from the box at the
-            bottom right and hand it back. Nothing here changes the reader until
-            the JSON is applied.
+            listening). Pick a book, play a piece, and swap it from the menu
+            (the new piece plays at once); the piece placed now is my pick and
+            is marked. Tick “Heard, keep” when a chapter sounds right, and leave
+            a note where it needs something else. Below the books you can move a
+            piece to another mood playlist, set its level in dB by ear, and ask
+            for new pieces. Under each chapter is the painted scene at the foot
+            of its page: swap it, or mark it wrong for me to pick again (“Set by
+            hand” scenes are my picks; the rest come from the place the verses
+            name). Your changes stay on this device. When you are done, copy or
+            download the JSON from the box at the bottom right and hand it back.
+            Nothing here changes the reader until the JSON is applied.
           </p>
         </div>
         <ThemeToggle />
       </header>
-      <SoundBedBoard clips={clips} moods={moods} books={books} />
+      <SoundBedBoard
+        clips={clips}
+        moods={moods}
+        books={books}
+        sceneKinds={sceneKinds}
+      />
     </main>
   );
 }
