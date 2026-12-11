@@ -1,0 +1,108 @@
+# Key-idea check
+
+Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
+
+1 of 66 books checked so far (10 ideas).
+
+## How each idea was checked
+
+1. **Mechanically, all 736 ideas at once.** Every quote was compared with the BSB text of its reference, and every reference in quotes, `whereToRead` and `claims` was parsed and checked to exist. Every claim's source id was looked up in the sources list. Result: all quotes match, all references are valid, every source id exists, and every non-scripture claim has at least one source.
+2. **By reading, one book at a time.** Claude read each idea's card, body, deeper paragraphs and claims against the passages they cite (and others they name), then listed every statement that rests on something outside the Bible: history, archaeology, dates, authorship, Hebrew and Greek word meanings, tradition, scholarship, later theology. For each it records whether a claim with a source covers it, whether it is accurate and widely held or disputed, whether the idea labels it fairly, and whether the cited source is the right kind of source. Where a source is missing or weak it suggests one: an id already on the sources page where one fits, otherwise a named, well-known reference work. No citation was made up; where no source came to mind with confidence, the finding says so.
+
+Each book has a readable `<book>.md` (flags and suggested fixes; sound, sourced statements are counted, not listed) and a `<book>.json` with every idea, its fingerprint (a hash of its current text, so a later edit shows which findings may be stale), every outside-the-Bible statement found and every flag.
+
+Severity: **fix** means a reader would be misinformed; **small** means imprecise, a too-narrow reference, or wording an editor would tighten. Suggested sources are leads to check, not citations to paste in: open each one before adding it, as `docs/CONTENT_BRIEF.md` asks.
+
+## Are sources linked to each idea?
+
+**In the data, yes.** Ideas have no separate sources field, but every entry in an idea's `claims` lists the ids of its sources (`"sources": ["talmud-yevamot-76b"]`), and those ids are the same entries the site's Sources page (`/sources`) lists (`content/sources.json` plus `content/sources/*.json`). Every non-scripture claim has at least one. So each idea's sources can already be read straight off its claims, with no format change.
+
+**On screen, only partly.**
+
+- The idea's own page (`/read/<book>/<idea>`) shows its claims under "Evidence" and, below them, one combined Sources list linking out to each source's website. The claims show no mark saying which source backs which claim, and the list does not link to the source's entry on the Sources page.
+- The card reader (`/read/<book>/open/<idea>`), the main way ideas are read, shows no sources at all; it links to the idea's page as "read more".
+- The Sources page gives every source an anchor (`#source-<id>`) and lists the pages that cite it, so the link from a source back to its ideas exists; the link from an idea to its sources' entries does not.
+- What the data cannot show: statements in `body` and `deeper` that rest on outside facts but have no claim behind them. These are the "No source" counts below.
+
+**Proposed change (not made):**
+
+1. **Cite inline in the prose with the existing footnote format.** One-sheets, people, places and themes already cite sources in their text as `[^source-id]` right after the words a source supports (`src/lib/content/footnotes.ts`), and the page numbers them as superscripts. Allowing the same in an idea's `body` and `deeper` paragraphs covers the unsourced statements without a new field, and the ids still point at the Sources page entries. Each "no source" finding here names the paragraph and, where one exists, the source id to cite.
+2. **Number the Evidence list.** On the idea's page, pass footnote numbers to each claim (`ClaimLine` already accepts `notes`, as one-sheets use it) so every claim and debated position shows which sources back it, and number the Sources list to match.
+3. **Link each source to its Sources page entry** (`/sources#source-<id>`) as well as to its website, so a reader can see what else cites it.
+4. **Add a short "Sources" page at the end of the card reader**, listing the idea's sources, so readers who never open the full page still see them.
+5. Have `npm run validate` warn when an idea's `body` or `deeper` names a date, a scholar, a tradition or a Hebrew or Greek word without either an inline cite or a matching claim. This is a heuristic and would need tuning.
+
+New sources suggested in these findings are marked "new source"; ones already on the Sources page are given by id.
+
+## Books
+
+**So far:** 10 ideas checked; scripture 0 fix and 5 small; 35 statements beyond the Bible, of which 12 have no source, 2 are inaccurate, 0 are labelled wrongly and 5 rest on a weak or wrong source.
+
+| Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
+|---|---|---|---|---|---|---|---|---|
+| Genesis | to do | 17 | | | | | | |
+| Exodus | to do | 15 | | | | | | |
+| Leviticus | to do | 13 | | | | | | |
+| Numbers | to do | 15 | | | | | | |
+| Deuteronomy | to do | 15 | | | | | | |
+| Joshua | to do | 16 | | | | | | |
+| Judges | to do | 16 | | | | | | |
+| [Ruth](ruth.md) | done | 10 | 0 / 5 | 35 | 12 | 2 | 0 | 5 |
+| 1 Samuel | to do | 17 | | | | | | |
+| 2 Samuel | to do | 15 | | | | | | |
+| 1 Kings | to do | 17 | | | | | | |
+| 2 Kings | to do | 17 | | | | | | |
+| 1 Chronicles | to do | 16 | | | | | | |
+| 2 Chronicles | to do | 15 | | | | | | |
+| Ezra | to do | 10 | | | | | | |
+| Nehemiah | to do | 11 | | | | | | |
+| Esther | to do | 11 | | | | | | |
+| Job | to do | 16 | | | | | | |
+| Psalms | to do | 17 | | | | | | |
+| Proverbs | to do | 15 | | | | | | |
+| Ecclesiastes | to do | 13 | | | | | | |
+| Song of Songs | to do | 9 | | | | | | |
+| Isaiah | to do | 16 | | | | | | |
+| Jeremiah | to do | 16 | | | | | | |
+| Lamentations | to do | 8 | | | | | | |
+| Ezekiel | to do | 16 | | | | | | |
+| Daniel | to do | 13 | | | | | | |
+| Hosea | to do | 10 | | | | | | |
+| Joel | to do | 8 | | | | | | |
+| Amos | to do | 9 | | | | | | |
+| Obadiah | to do | 5 | | | | | | |
+| Jonah | to do | 5 | | | | | | |
+| Micah | to do | 8 | | | | | | |
+| Nahum | to do | 6 | | | | | | |
+| Habakkuk | to do | 7 | | | | | | |
+| Zephaniah | to do | 6 | | | | | | |
+| Haggai | to do | 5 | | | | | | |
+| Zechariah | to do | 13 | | | | | | |
+| Malachi | to do | 6 | | | | | | |
+| Matthew | to do | 16 | | | | | | |
+| Mark | to do | 16 | | | | | | |
+| Luke | to do | 16 | | | | | | |
+| John | to do | 16 | | | | | | |
+| Acts | to do | 17 | | | | | | |
+| Romans | to do | 16 | | | | | | |
+| 1 Corinthians | to do | 15 | | | | | | |
+| 2 Corinthians | to do | 14 | | | | | | |
+| Galatians | to do | 9 | | | | | | |
+| Ephesians | to do | 9 | | | | | | |
+| Philippians | to do | 8 | | | | | | |
+| Colossians | to do | 8 | | | | | | |
+| 1 Thessalonians | to do | 8 | | | | | | |
+| 2 Thessalonians | to do | 6 | | | | | | |
+| 1 Timothy | to do | 8 | | | | | | |
+| 2 Timothy | to do | 6 | | | | | | |
+| Titus | to do | 6 | | | | | | |
+| Philemon | to do | 4 | | | | | | |
+| Hebrews | to do | 12 | | | | | | |
+| James | to do | 8 | | | | | | |
+| 1 Peter | to do | 8 | | | | | | |
+| 2 Peter | to do | 5 | | | | | | |
+| 1 John | to do | 8 | | | | | | |
+| 2 John | to do | 3 | | | | | | |
+| 3 John | to do | 3 | | | | | | |
+| Jude | to do | 4 | | | | | | |
+| Revelation | to do | 14 | | | | | | |
