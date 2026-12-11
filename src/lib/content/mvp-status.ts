@@ -816,6 +816,7 @@ export const AUDIT: readonly {
 export const NEEDS_ROB = [
   "Click the confirmation link the registry emails for myrtlebible.org and .com",
   "Hear the music under each chapter on /design/sound-beds and mark what to keep (1,189 chapters placed, all draft)",
+  "Flag the cast portraits that look wrong on /design/portraits",
   "The donation account (Ko-fi or GitHub Sponsors)",
   "Before the donation button goes live: a Myrtle team on Vercel Pro, paid personally; then the project and domains move into it",
   "Spend: art (the quizzes were checked by hand on 2026-12-11, so the paid quiz checker isn't needed)",
@@ -843,7 +844,7 @@ export const RECENT: readonly {
     date: "2026-12-11",
     title: "Music under every chapter",
     summary:
-      "All 1,189 chapters have a music layer (618 had one), placed by mood from the pieces we have, with scene sound only where a scene plainly has one; parallel passages share picks. All draft until Rob hears it. /design/sound-beds plays each stretch, swaps pieces, marks a chapter heard and exports the changes.",
+      "All 1,189 chapters have a music layer (618 had one), placed by mood from the pieces we have, with scene sound only where a scene plainly has one; parallel passages share picks. All draft until Rob hears it. /design/sound-beds plays each stretch, swaps pieces (the new one plays at once), levels each piece in dB, swaps or flags each chapter's painted scenes, marks a chapter heard and exports the changes.",
   },
   {
     date: "2026-12-11",
@@ -867,7 +868,13 @@ export const RECENT: readonly {
     date: "2026-12-11",
     title: "Eyebrow labels, picked and applied",
     summary:
-      "/design/eyebrows laid out the 178 small all-caps labels (about 24 different styles) beside two or three alternatives each, and Rob's picks are now applied through four new type styles: sentence-case section headings, small-caps kickers, icons in place of chip labels, sentence-case counts and badges, and italic headings inside the Bible text. Map labels and the brand are unchanged.",
+      "/design/eyebrows laid out the 178 small all-caps labels (about 24 different styles) beside two or three alternatives each, and Rob's picks are now applied through four new type styles: sentence-case section headings, small-caps kickers, icons in place of chip labels, sentence-case counts and badges, and italic headings inside the Bible text. Map labels and the brand are unchanged. Then, at Rob's word, the kickers grew larger, heavier and full ink, with their icons centred.",
+  },
+  {
+    date: "2026-12-11",
+    title: "Portraits, to check",
+    summary:
+      "/design/portraits shows all 320 people in the cast with the AI sketch and the AI-off stand-in side by side, how sure we are the portrait fits (17 under 60 of 100, the least sure first), and a flag, pick and note for each, exported as JSON.",
   },
   {
     date: "2026-12-11",
