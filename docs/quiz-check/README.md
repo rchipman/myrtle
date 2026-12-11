@@ -1,0 +1,77 @@
+# Quiz check by hand
+
+Each book's quiz questions (chapter, idea and book quizzes) checked by Claude against the rubric in `scripts/validate/quiz-llm.ts`, judging each question only from the BSB text of its own ref, without the paid API run.
+Findings are advice only. Nothing here edits a quiz or approves a question; decisions stay in `reports/quiz-llm/decisions.json` via `npm run quiz:decide`.
+
+Each book has a `.md` for reading and a `.json` with one entry per question (verdict fields as in quiz-llm.ts, plus `status`: fix, small or pass, and the question's `contentHash`).
+
+Progress: 1 of 66 books, 48 of 6410 questions. So far 9 need a fix and 4 are small.
+
+| Book | Status | Questions | Need a fix | Small |
+|---|---|---|---|---|
+| genesis | not started | 222 | | |
+| exodus | not started | 173 | | |
+| leviticus | not started | 127 | | |
+| numbers | not started | 168 | | |
+| deuteronomy | not started | 162 | | |
+| joshua | not started | 136 | | |
+| judges | not started | 127 | | |
+| [ruth](ruth.md) | done | 48 | 9 | 4 |
+| 1-samuel | not started | 161 | | |
+| 2-samuel | not started | 132 | | |
+| 1-kings | not started | 129 | | |
+| 2-kings | not started | 141 | | |
+| 1-chronicles | not started | 151 | | |
+| 2-chronicles | not started | 168 | | |
+| ezra | not started | 69 | | |
+| nehemiah | not started | 82 | | |
+| esther | not started | 73 | | |
+| job | not started | 181 | | |
+| psalms | not started | 519 | | |
+| proverbs | not started | 152 | | |
+| ecclesiastes | not started | 85 | | |
+| song-of-songs | not started | 59 | | |
+| isaiah | not started | 261 | | |
+| jeremiah | not started | 220 | | |
+| lamentations | not started | 45 | | |
+| ezekiel | not started | 208 | | |
+| daniel | not started | 88 | | |
+| hosea | not started | 81 | | |
+| joel | not started | 41 | | |
+| amos | not started | 63 | | |
+| obadiah | not started | 22 | | |
+| jonah | not started | 32 | | |
+| micah | not started | 53 | | |
+| nahum | not started | 33 | | |
+| habakkuk | not started | 37 | | |
+| zephaniah | not started | 33 | | |
+| haggai | not started | 25 | | |
+| zechariah | not started | 89 | | |
+| malachi | not started | 36 | | |
+| matthew | not started | 147 | | |
+| mark | not started | 121 | | |
+| luke | not started | 136 | | |
+| john | not started | 127 | | |
+| acts | not started | 152 | | |
+| romans | not started | 123 | | |
+| 1-corinthians | not started | 108 | | |
+| 2-corinthians | not started | 95 | | |
+| galatians | not started | 54 | | |
+| ephesians | not started | 54 | | |
+| philippians | not started | 37 | | |
+| colossians | not started | 36 | | |
+| 1-thessalonians | not started | 39 | | |
+| 2-thessalonians | not started | 27 | | |
+| 1-timothy | not started | 42 | | |
+| 2-timothy | not started | 30 | | |
+| titus | not started | 27 | | |
+| philemon | not started | 15 | | |
+| hebrews | not started | 87 | | |
+| james | not started | 46 | | |
+| 1-peter | not started | 46 | | |
+| 2-peter | not started | 29 | | |
+| 1-john | not started | 39 | | |
+| 2-john | not started | 12 | | |
+| 3-john | not started | 12 | | |
+| jude | not started | 15 | | |
+| revelation | not started | 122 | | |

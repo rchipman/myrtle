@@ -1,0 +1,746 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "ruth",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 48,
+    "needsFix": 9,
+    "small": 4,
+    "pass": 35
+  },
+  "questions": [
+    {
+      "quiz": "ruth-chapter-1",
+      "question": "q1",
+      "file": "content/books/ruth/chapters/ruth-chapter-1.json",
+      "ref": "Ruth 1:6",
+      "contentHash": "dfe915214b022b44",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-chapter-1",
+      "question": "q2",
+      "file": "content/books/ruth/chapters/ruth-chapter-1.json",
+      "ref": "Ruth 1:17",
+      "contentHash": "9e19fa27391d1dcc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-chapter-1",
+      "question": "q3",
+      "file": "content/books/ruth/chapters/ruth-chapter-1.json",
+      "ref": "Ruth 1:22",
+      "contentHash": "2d4f7d77fad01989",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-chapter-2",
+      "question": "q1",
+      "file": "content/books/ruth/chapters/ruth-chapter-2.json",
+      "ref": "Ruth 2:6-7",
+      "contentHash": "36d95448f61c2172",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-chapter-2",
+      "question": "q2",
+      "file": "content/books/ruth/chapters/ruth-chapter-2.json",
+      "ref": "Ruth 2:14",
+      "contentHash": "4923c5a0e249f8e5",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'which she took home to Naomi' is 2:18, outside the ref.",
+        "suggestedFix": "drop the clause, or ref: \"Ruth 2:14-18\""
+      }
+    },
+    {
+      "quiz": "ruth-chapter-2",
+      "question": "q3",
+      "file": "content/books/ruth/chapters/ruth-chapter-2.json",
+      "ref": "Ruth 2:17",
+      "contentHash": "27a2a622565e8f6f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-chapter-3",
+      "question": "q1",
+      "file": "content/books/ruth/chapters/ruth-chapter-3.json",
+      "ref": "Ruth 3:3",
+      "contentHash": "d7cee449e14472ae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-chapter-3",
+      "question": "q2",
+      "file": "content/books/ruth/chapters/ruth-chapter-3.json",
+      "ref": "Ruth 3:11",
+      "contentHash": "1424eb95eac5fc82",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-chapter-3",
+      "question": "q3",
+      "file": "content/books/ruth/chapters/ruth-chapter-3.json",
+      "ref": "Ruth 3:15-17",
+      "contentHash": "a3f2e20f6932bd64",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-chapter-4",
+      "question": "q1",
+      "file": "content/books/ruth/chapters/ruth-chapter-4.json",
+      "ref": "Ruth 4:3-4",
+      "contentHash": "d5760bcfaf2e5503",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'must also take Ruth' is 4:5, outside the ref.",
+        "suggestedFix": "ref: \"Ruth 4:3-5\""
+      }
+    },
+    {
+      "quiz": "ruth-chapter-4",
+      "question": "q2",
+      "file": "content/books/ruth/chapters/ruth-chapter-4.json",
+      "ref": "Ruth 4:11",
+      "contentHash": "f5838b6aafbec625",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'Tamar comes next' is 4:12, outside the ref.",
+        "suggestedFix": "ref: \"Ruth 4:11-12\""
+      }
+    },
+    {
+      "quiz": "ruth-chapter-4",
+      "question": "q3",
+      "file": "content/books/ruth/chapters/ruth-chapter-4.json",
+      "ref": "Ruth 4:21",
+      "contentHash": "c795e74860a517ff",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation lists the line from Perez (4:18-20), outside the ref.",
+        "suggestedFix": "ref: \"Ruth 4:18-21\""
+      }
+    },
+    {
+      "quiz": "a-son-for-naomi-quiz",
+      "question": "q1",
+      "file": "content/books/ruth/quizzes/a-son-for-naomi-quiz.json",
+      "ref": "Ruth 4:11-12",
+      "contentHash": "09389605b37d78c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-son-for-naomi-quiz",
+      "question": "q2",
+      "file": "content/books/ruth/quizzes/a-son-for-naomi-quiz.json",
+      "ref": "Ruth 4:14",
+      "contentHash": "6abe7cd9b50a44c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-son-for-naomi-quiz",
+      "question": "q4",
+      "file": "content/books/ruth/quizzes/a-son-for-naomi-quiz.json",
+      "ref": "Ruth 4:17",
+      "contentHash": "5ebfc7b2eda6a0f2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "boaz-notices-quiz",
+      "question": "q2",
+      "file": "content/books/ruth/quizzes/boaz-notices-quiz.json",
+      "ref": "Ruth 2:11",
+      "contentHash": "eebf8f6d7cd3bdae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "boaz-notices-quiz",
+      "question": "q1",
+      "file": "content/books/ruth/quizzes/boaz-notices-quiz.json",
+      "ref": "Ruth 2:15-16",
+      "contentHash": "22fc2fbe38c2b341",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "boaz-notices-quiz",
+      "question": "q4",
+      "file": "content/books/ruth/quizzes/boaz-notices-quiz.json",
+      "ref": "Ruth 2:12",
+      "contentHash": "a05e4f31e8831c97",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "call-me-mara-quiz",
+      "question": "q2",
+      "file": "content/books/ruth/quizzes/call-me-mara-quiz.json",
+      "ref": "Ruth 1:3-5",
+      "contentHash": "d01a1480e6d30a39",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Asks what 'went away full but came back empty' meant, but the ref (1:3-5) does not contain that saying (1:21). The explanation's 'only Ruth came back' is 1:22.",
+        "suggestedFix": "ref: \"Ruth 1:3-5; 1:21-22\""
+      }
+    },
+    {
+      "quiz": "call-me-mara-quiz",
+      "question": "q1",
+      "file": "content/books/ruth/quizzes/call-me-mara-quiz.json",
+      "ref": "Ruth 1:20",
+      "contentHash": "5a73cf52e23be81d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "call-me-mara-quiz",
+      "question": "q4",
+      "file": "content/books/ruth/quizzes/call-me-mara-quiz.json",
+      "ref": "Ruth 3:15-17",
+      "contentHash": "04d1b3bf715ff2e8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "edges-of-the-field-quiz",
+      "question": "q1",
+      "file": "content/books/ruth/quizzes/edges-of-the-field-quiz.json",
+      "ref": "Lev 19:9-10",
+      "contentHash": "219e246812af561d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "edges-of-the-field-quiz",
+      "question": "q2",
+      "file": "content/books/ruth/quizzes/edges-of-the-field-quiz.json",
+      "ref": "Deut 24:19",
+      "contentHash": "987f08321de6768a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "edges-of-the-field-quiz",
+      "question": "q3",
+      "file": "content/books/ruth/quizzes/edges-of-the-field-quiz.json",
+      "ref": "Deut 24:19",
+      "contentHash": "2cbacf03b17db303",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Deut 24:19 says nothing about Ruth; the explanation leans on Ruth 1:4-5, which is not cited.",
+        "suggestedFix": "ref: \"Deut 24:19; Ruth 1:4-5\""
+      }
+    },
+    {
+      "quiz": "hesed-quiz",
+      "question": "q1",
+      "file": "content/books/ruth/quizzes/hesed-quiz.json",
+      "ref": "Ruth 1:8",
+      "contentHash": "4a303659df7aa675",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hesed-quiz",
+      "question": "q2",
+      "file": "content/books/ruth/quizzes/hesed-quiz.json",
+      "ref": "Ruth 2:20",
+      "contentHash": "796fee3b271b1b17",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hesed-quiz",
+      "question": "q4",
+      "file": "content/books/ruth/quizzes/hesed-quiz.json",
+      "ref": "Ruth 1:16-17",
+      "contentHash": "6224871bedf22c0f",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "'When she had nothing to gain' and 'at real cost to herself' are interpretation; 1:16-17 shows the vow, not the cost. The two wrong choices are not in the passage either.",
+        "suggestedFix": "answer: 'Ruth binding herself to Naomi, her people and her God until death'; ref: \"Ruth 1:1-17\" if the distractors should be checkable"
+      }
+    },
+    {
+      "quiz": "kinsman-redeemer-quiz",
+      "question": "q1",
+      "file": "content/books/ruth/quizzes/kinsman-redeemer-quiz.json",
+      "ref": "Lev 25:25",
+      "contentHash": "9cfcde596361aa6d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "kinsman-redeemer-quiz",
+      "question": "q2",
+      "file": "content/books/ruth/quizzes/kinsman-redeemer-quiz.json",
+      "ref": "Ruth 3:12",
+      "contentHash": "7e09ddea6d401c65",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "kinsman-redeemer-quiz",
+      "question": "q4",
+      "file": "content/books/ruth/quizzes/kinsman-redeemer-quiz.json",
+      "ref": "Deut 25:5-6",
+      "contentHash": "8b07092b301ed182",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "line-to-david-quiz",
+      "question": "q1",
+      "file": "content/books/ruth/quizzes/line-to-david-quiz.json",
+      "ref": "Ruth 4:17",
+      "contentHash": "cb9dc4af2ac39017",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Great-grandmother needs Ruth to be Obed's mother (4:13); 4:17 says only 'a son has been born to Naomi'.",
+        "suggestedFix": "ref: \"Ruth 4:13-17\""
+      }
+    },
+    {
+      "quiz": "line-to-david-quiz",
+      "question": "q2",
+      "file": "content/books/ruth/quizzes/line-to-david-quiz.json",
+      "ref": "Ruth 4:21-22",
+      "contentHash": "0f5f8754a09d20c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "line-to-david-quiz",
+      "question": "q3",
+      "file": "content/books/ruth/quizzes/line-to-david-quiz.json",
+      "ref": "Matt 1:5",
+      "contentHash": "4996db9f72f6c111",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "'Appears in Jesus's family tree' is not in Matt 1:5 (the genealogy is introduced in 1:1).",
+        "suggestedFix": "ref: \"Matt 1:1-5\", or drop 'so she appears in Jesus's family tree' from the answer"
+      }
+    },
+    {
+      "quiz": "night-at-the-threshing-floor-quiz",
+      "question": "q1",
+      "file": "content/books/ruth/quizzes/night-at-the-threshing-floor-quiz.json",
+      "ref": "Ruth 3:3-4",
+      "contentHash": "edd6c843c20e5c41",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "night-at-the-threshing-floor-quiz",
+      "question": "q2",
+      "file": "content/books/ruth/quizzes/night-at-the-threshing-floor-quiz.json",
+      "ref": "Ruth 3:9",
+      "contentHash": "67f4500ae3e6a74e",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "'Cover her with his protection' is an interpretation; 3:9 gives only the request and its reason, and many readers take it as a marriage request.",
+        "suggestedFix": "prompt: 'What reason did Ruth give when she asked Boaz to spread the corner of his garment over her?'; answer: 'He was a kinsman-redeemer'"
+      }
+    },
+    {
+      "quiz": "night-at-the-threshing-floor-quiz",
+      "question": "q4",
+      "file": "content/books/ruth/quizzes/night-at-the-threshing-floor-quiz.json",
+      "ref": "Ruth 3:14",
+      "contentHash": "1e4502dba32b441e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-review",
+      "question": "q1",
+      "file": "content/books/ruth/quizzes/ruth-review.json",
+      "ref": "Ruth 1:20",
+      "contentHash": "034113cc70a65cb6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-review",
+      "question": "q2",
+      "file": "content/books/ruth/quizzes/ruth-review.json",
+      "ref": "Lev 19:9-10",
+      "contentHash": "e6291ba5535882c8",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Lev 19:9-10 names neither Ruth nor Boaz; the explanation cites Ruth 2:3, which is not in the ref.",
+        "suggestedFix": "ref: \"Lev 19:9-10; Ruth 2:2-3\""
+      }
+    },
+    {
+      "quiz": "ruth-review",
+      "question": "q3",
+      "file": "content/books/ruth/quizzes/ruth-review.json",
+      "ref": "Ruth 4:3-5",
+      "contentHash": "67fb3d80dac8db3b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-review",
+      "question": "q4",
+      "file": "content/books/ruth/quizzes/ruth-review.json",
+      "ref": "Ruth 4:7-8",
+      "contentHash": "45d0e1064c0dcc30",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ruth-review",
+      "question": "q5",
+      "file": "content/books/ruth/quizzes/ruth-review.json",
+      "ref": "Ruth 2:8-12",
+      "contentHash": "1665b27a5f08db2b",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "The answer says Boaz 'fed her' and the explanation 'gave her food'; the meal is 2:14 and the ref stops at 2:12 (only water, 2:9).",
+        "suggestedFix": "ref: \"Ruth 2:8-14\""
+      }
+    },
+    {
+      "quiz": "ruth-review",
+      "question": "q6",
+      "file": "content/books/ruth/quizzes/ruth-review.json",
+      "ref": "Ruth 4:18-22",
+      "contentHash": "29d200dec54366ad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "sandal-at-the-gate-quiz",
+      "question": "q1",
+      "file": "content/books/ruth/quizzes/sandal-at-the-gate-quiz.json",
+      "ref": "Ruth 4:1-2",
+      "contentHash": "cd69375614344361",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "sandal-at-the-gate-quiz",
+      "question": "q2",
+      "file": "content/books/ruth/quizzes/sandal-at-the-gate-quiz.json",
+      "ref": "Ruth 4:4-6",
+      "contentHash": "43fe60bb7f6b8d54",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "sandal-at-the-gate-quiz",
+      "question": "q3",
+      "file": "content/books/ruth/quizzes/sandal-at-the-gate-quiz.json",
+      "ref": "Ruth 4:7",
+      "contentHash": "4ded3d7b8538c517",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "where-you-go-quiz",
+      "question": "q4",
+      "file": "content/books/ruth/quizzes/where-you-go-quiz.json",
+      "ref": "Ruth 1:8-9",
+      "contentHash": "b50f7f89cd49a6be",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "where-you-go-quiz",
+      "question": "q2",
+      "file": "content/books/ruth/quizzes/where-you-go-quiz.json",
+      "ref": "Ruth 1:16-17",
+      "contentHash": "b924fb1077d79294",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "where-you-go-quiz",
+      "question": "q5",
+      "file": "content/books/ruth/quizzes/where-you-go-quiz.json",
+      "ref": "Deut 23:3",
+      "contentHash": "5151b5314d330900",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "'Moab had a hard history with Israel' is not in Deut 23:3 (the reason is 23:4), and Ruth's welcome and line to David are not in the passage.",
+        "suggestedFix": "ref: \"Deut 23:3-4; Ruth 4:17\"; or shorten the answer to 'Deuteronomy barred Moabites from the assembly of the LORD'"
+      }
+    }
+  ]
+}
