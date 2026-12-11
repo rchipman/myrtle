@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import {
   Check,
   Copy,
@@ -26,7 +26,20 @@ export type BoardClip = {
   title: string;
   credit: string;
   mood?: string;
+  /** Loudness against the others in the reader, 1 as a rule
+   * (data/audio/beds.json). */
+  gain: number;
 };
+/** A stretch of a chapter and its painting (public/art/atlas/band-{band}.webp),
+ * set by hand (data/atlas/interiors.json) or from the place a verse names. */
+export type BoardScene = {
+  from: number;
+  to: number;
+  band: string;
+  hand: boolean;
+};
+/** A kind of scene that can be picked, and its group in the menu. */
+export type BoardSceneKind = { id: string; label: string; group: string };
 export type BoardMood = { id: string; label: string; clips: string[] };
 export type BoardStretch = { at: string; clip: string; scene?: string };
 export type BoardChapter = {
@@ -41,9 +54,17 @@ export type BoardBook = {
   chapters: BoardChapter[];
 };
 
-/** "" removes a scene sound. */
+/** "" removes a scene sound. levels: a piece's loudness in dB against the
+ * levelled file, where Rob has moved it. */
 type Picks = {
   swaps: Record<string, string>;
+  levels: Record<string, number>;
+  /** "<chapter>@<from verse>": the kind of scene wanted ("" for wrong, pick
+   * another), with the stretch and what it was, for the export. */
+  scenes: Record<
+    string,
+    { to: string; was: string; at: string; hand: boolean }
+  >;
   heard: Record<string, boolean>;
   notes: Record<string, string>;
   moods: Record<string, string>;
@@ -54,6 +75,8 @@ const KEY = "myrtle:design:sound-bed-picks";
 const NO_MOOD = "none";
 const EMPTY: Picks = {
   swaps: {},
+  levels: {},
+  scenes: {},
   heard: {},
   notes: {},
   moods: {},
@@ -122,27 +145,74 @@ function set<K extends keyof Picks>(
 
 /* ---------- one player for the page ---------- */
 
+/** The leveller's reach, in dB against the levelled file. */
+const DB_MIN = -18;
+const DB_MAX = 6;
+const DB_STEP = 0.5;
+/** dB from a gain and back. */
+const toDb = (gain: number) =>
+  Math.round((20 * Math.log10(gain)) / DB_STEP) * DB_STEP;
+const toGain = (db: number) => Math.round(10 ** (db / 20) * 100) / 100;
+/** A piece's level now: Rob's, else its gain in beds.json. */
+const levelOf = (clip: BoardClip, levels = read().levels) =>
+  levels[clip.id] ?? toDb(clip.gain);
+/** Music sits under the scene sound in the reader's mix (sound-mix.tsx:
+ * music 0.7, sound 1), so it does here too. */
+const LAYER = { music: 0.7, sound: 1 } as const;
+
 let audio: HTMLAudioElement | null = null;
-let playing: string | null = null;
+let ctx: AudioContext | null = null;
+let amp: GainNode | null = null;
+let playing: BoardClip | null = null;
 const playListeners = new Set<() => void>();
 const emitPlay = () => playListeners.forEach((l) => l());
 
-function toggle(clip: BoardClip) {
-  audio ??= new Audio();
-  if (playing === clip.id) {
-    audio.pause();
-    playing = null;
-  } else {
-    audio.src = clip.src;
-    audio.volume = 0.8;
-    audio.onended = () => {
-      playing = null;
-      emitPlay();
-    };
-    void audio.play().catch(() => {});
-    playing = clip.id;
-  }
+/** How loud a piece plays here: as in the reader, with the leveller on top
+ * (through Web Audio, so a piece can go above full). */
+function loudness(clip: BoardClip) {
+  return LAYER[clip.kind] * 10 ** (levelOf(clip) / 20);
+}
+
+function setLoudness() {
+  if (!audio || !playing) return;
+  const v = loudness(playing);
+  if (amp) amp.gain.value = v;
+  else audio.volume = Math.min(1, v);
+}
+
+function stop() {
+  audio?.pause();
+  playing = null;
   emitPlay();
+}
+
+function start(clip: BoardClip) {
+  if (!audio) {
+    audio = new Audio();
+    try {
+      ctx = new AudioContext();
+      amp = ctx.createGain();
+      ctx.createMediaElementSource(audio).connect(amp);
+      amp.connect(ctx.destination);
+    } catch {
+      amp = null;
+    }
+  }
+  void ctx?.resume();
+  audio.src = clip.src;
+  audio.onended = () => {
+    playing = null;
+    emitPlay();
+  };
+  playing = clip;
+  setLoudness();
+  void audio.play().catch(() => {});
+  emitPlay();
+}
+
+function toggle(clip: BoardClip) {
+  if (playing?.id === clip.id) stop();
+  else start(clip);
 }
 
 function usePlaying() {
@@ -151,7 +221,7 @@ function usePlaying() {
       playListeners.add(l);
       return () => playListeners.delete(l);
     },
-    () => playing,
+    () => playing?.id ?? null,
     () => null,
   );
 }
@@ -181,6 +251,66 @@ function PlayButton({ clip }: { clip?: BoardClip }) {
   );
 }
 
+/** A piece's level in dB, for Rob to set by ear: the same piece
+ * everywhere, played at once at the new level if it is playing. */
+function Leveller({ clip }: { clip?: BoardClip }) {
+  const picks = usePicks();
+  if (!clip) return null;
+  const db = levelOf(clip, picks.levels);
+  const moved = clip.id in picks.levels;
+  const change = (next: number) => {
+    const v = Math.min(
+      DB_MAX,
+      Math.max(DB_MIN, Math.round(next / DB_STEP) * DB_STEP),
+    );
+    set("levels", clip.id, v === toDb(clip.gain) ? undefined : v);
+    setLoudness();
+  };
+  return (
+    <span
+      className={cn(
+        "inline-flex shrink-0 items-center rounded-md border font-ui text-xs tabular-nums",
+        moved ? "border-ink" : "border-rule",
+      )}
+    >
+      <button
+        type="button"
+        onClick={() => change(db - DB_STEP)}
+        aria-label={`Quieter: ${clip.title}`}
+        className="px-1.5 py-1 text-ink-muted hover:text-ink"
+      >
+        −
+      </button>
+      <input
+        type="number"
+        inputMode="decimal"
+        step={DB_STEP}
+        min={DB_MIN}
+        max={DB_MAX}
+        value={db}
+        onChange={(e) => {
+          const v = Number(e.target.value);
+          if (Number.isFinite(v)) change(v);
+        }}
+        aria-label={`Level of ${clip.title} in dB`}
+        title={
+          moved ? `Was ${toDb(clip.gain)} dB` : "dB against the levelled file"
+        }
+        className="w-12 [appearance:textfield] bg-transparent py-1 text-center text-ink focus:outline-none [&::-webkit-inner-spin-button]:appearance-none"
+      />
+      <span className="pr-1 text-ink-muted">dB</span>
+      <button
+        type="button"
+        onClick={() => change(db + DB_STEP)}
+        aria-label={`Louder: ${clip.title}`}
+        className="px-1.5 py-1 text-ink-muted hover:text-ink"
+      >
+        +
+      </button>
+    </span>
+  );
+}
+
 /* ---------- the board ---------- */
 
 const swapKey = (chapter: string, i: number) => `${chapter}#${i}`;
@@ -202,10 +332,12 @@ export function SoundBedBoard({
   clips,
   moods,
   books,
+  sceneKinds,
 }: {
   clips: BoardClip[];
   moods: BoardMood[];
   books: BoardBook[];
+  sceneKinds: BoardSceneKind[];
 }) {
   const picks = usePicks();
   const hash = useBook();
@@ -215,6 +347,7 @@ export function SoundBedBoard({
     b.chapters.filter(
       (c) =>
         c.stretches.some((_, i) => swapKey(c.key, i) in picks.swaps) ||
+        Object.keys(picks.scenes).some((k) => k.startsWith(`${c.key}@`)) ||
         picks.notes[c.key]?.trim() ||
         picks.heard[c.key] !== undefined,
     ).length;
@@ -259,6 +392,7 @@ export function SoundBedBoard({
           byId={byId}
           clips={clips}
           moods={moods}
+          sceneKinds={sceneKinds}
         />
       </section>
 
@@ -323,13 +457,16 @@ function BookPanel({
   byId,
   clips,
   moods,
+  sceneKinds,
 }: {
   book: BoardBook;
   byId: Map<string, BoardClip>;
   clips: BoardClip[];
   moods: BoardMood[];
+  sceneKinds: BoardSceneKind[];
 }) {
   const picks = usePicks();
+  const scenes = useScenes(book.osis);
   const moodLabel = (id?: string) => moods.find((m) => m.id === id)?.label;
   return (
     <div className="mt-8">
@@ -411,15 +548,14 @@ function BookPanel({
                         <select
                           aria-label={`${kind} for ${ch.key}:${s.at}`}
                           value={now}
-                          onChange={(e) =>
-                            set(
-                              "swaps",
-                              k,
-                              e.target.value === s.clip
-                                ? undefined
-                                : e.target.value,
-                            )
-                          }
+                          onChange={(e) => {
+                            const to = e.target.value;
+                            set("swaps", k, to === s.clip ? undefined : to);
+                            // hear the new pick at once
+                            const next = to ? byId.get(to) : undefined;
+                            if (next) start(next);
+                            else if (playing?.id === now) stop();
+                          }}
                           className="min-w-0 flex-1 rounded-md border border-rule bg-page px-2 py-1.5 text-ink focus:border-ink focus:outline-none"
                         >
                           {kind === "sound" && (
@@ -431,6 +567,7 @@ function BookPanel({
                             moods={moods}
                           />
                         </select>
+                        <Leveller clip={clip} />
                       </span>
                       <span className="col-span-2 flex items-center gap-2 md:col-span-1">
                         {swapped ? (
@@ -464,6 +601,11 @@ function BookPanel({
                   );
                 })}
               </ul>
+              <SceneRows
+                chapter={ch.key}
+                scenes={scenes === "loading" ? scenes : scenes?.[ch.key]}
+                kinds={sceneKinds}
+              />
               <label className="mt-3 block">
                 <span className="sr-only">Note on {ch.key}</span>
                 <textarea
@@ -484,6 +626,149 @@ function BookPanel({
   );
 }
 
+/* ---------- the painted scenes ---------- */
+
+const kindOf = (band: string) => band.replace(/-\d+$/, "");
+const sceneKey = (chapter: string, from: number) => `${chapter}@${from}`;
+const WRONG = "";
+
+/** One book's scenes, asked of the server when the book is opened. */
+function useScenes(osis: string) {
+  const [got, setGot] = useState<{
+    osis: string;
+    scenes: Record<string, BoardScene[]> | null;
+  }>({ osis: "", scenes: null });
+  useEffect(() => {
+    let live = true;
+    fetch(`/design/sound-beds/scenes?book=${encodeURIComponent(osis)}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((scenes: Record<string, BoardScene[]> | null) => {
+        if (live) setGot({ osis, scenes: scenes ?? {} });
+      })
+      .catch(() => live && setGot({ osis, scenes: {} }));
+    return () => {
+      live = false;
+    };
+  }, [osis]);
+  return got.osis === osis ? got.scenes : ("loading" as const);
+}
+
+function SceneRows({
+  chapter,
+  scenes,
+  kinds,
+}: {
+  chapter: string;
+  scenes: BoardScene[] | "loading" | undefined;
+  kinds: BoardSceneKind[];
+}) {
+  const picks = usePicks();
+  const groups = [...new Set(kinds.map((k) => k.group))];
+  const label = (id: string) => kinds.find((k) => k.id === id)?.label ?? id;
+  return (
+    <div className="mt-4 border-t border-rule pt-3">
+      <p className="font-ui text-xs font-medium tracking-wide text-ink-muted uppercase">
+        Scene at the foot of the page
+      </p>
+      {scenes === "loading" ? (
+        <p className="mt-2 font-ui text-sm text-ink-muted">
+          Working out the scenes…
+        </p>
+      ) : !scenes?.length ? (
+        <p className="mt-2 font-ui text-sm text-ink-muted">No scene.</p>
+      ) : (
+        <ul className="mt-2 divide-y divide-rule">
+          {scenes.map((sc) => {
+            const k = sceneKey(chapter, sc.from);
+            const was = kindOf(sc.band);
+            const changed = k in picks.scenes;
+            const now = changed ? picks.scenes[k].to : was;
+            const at = sc.from === sc.to ? `${sc.from}` : `${sc.from}-${sc.to}`;
+            return (
+              <li
+                key={k}
+                className="grid grid-cols-[4.5rem_1fr] items-center gap-x-3 gap-y-2 py-2.5 font-ui text-sm md:grid-cols-[4.5rem_8rem_minmax(0,1.2fr)_auto]"
+              >
+                <span className="text-ink-muted tabular-nums">{at}</span>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={`/art/atlas/band-${now && now !== was ? `${now}-1` : sc.band}.webp`}
+                  alt={label(now || was)}
+                  loading="lazy"
+                  className={cn(
+                    "h-12 w-32 rounded object-cover",
+                    now === WRONG && "opacity-40 grayscale",
+                  )}
+                />
+                <select
+                  aria-label={`Scene for ${chapter}:${at}`}
+                  value={now}
+                  onChange={(e) =>
+                    set(
+                      "scenes",
+                      k,
+                      e.target.value === was
+                        ? undefined
+                        : { to: e.target.value, was, at, hand: sc.hand },
+                    )
+                  }
+                  className={cn(
+                    "col-span-2 min-w-0 rounded-md border bg-page px-2 py-1.5 text-ink focus:border-ink focus:outline-none md:col-span-1",
+                    changed ? "border-ink" : "border-rule",
+                  )}
+                >
+                  <option value={WRONG}>Wrong: pick another for me</option>
+                  {groups.map((g) => (
+                    <optgroup key={g} label={g}>
+                      {kinds
+                        .filter((x) => x.group === g)
+                        .map((x) => (
+                          <option key={x.id} value={x.id}>
+                            {x.label}
+                          </option>
+                        ))}
+                    </optgroup>
+                  ))}
+                </select>
+                <span className="col-span-2 flex items-center gap-2 md:col-span-1">
+                  {changed ? (
+                    <>
+                      <span className="text-ink-muted">was {label(was)}</span>
+                      <button
+                        type="button"
+                        onClick={() => set("scenes", k, undefined)}
+                        className="text-ink-muted underline underline-offset-4 hover:text-ink"
+                      >
+                        Undo
+                      </button>
+                    </>
+                  ) : (
+                    <span
+                      className={cn(
+                        "rounded-full border px-2 py-0.5 text-xs",
+                        sc.hand
+                          ? "border-rule-strong font-medium"
+                          : "border-rule text-ink-muted",
+                      )}
+                      title={
+                        sc.hand
+                          ? "Picked by hand: worth a look"
+                          : "From the place the verses name"
+                      }
+                    >
+                      {sc.hand ? "Set by hand" : "From the place"}
+                    </span>
+                  )}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </div>
+  );
+}
+
 function MoodPanel({
   clips,
   moods,
@@ -499,7 +784,7 @@ function MoodPanel({
     <section aria-labelledby="moods-h" className="mt-16">
       <div className="flex items-baseline justify-between gap-4">
         <h2 id="moods-h" className="font-reading text-2xl font-medium">
-          Moods: the music playlists
+          Moods and levels
         </h2>
         <button
           type="button"
@@ -512,7 +797,11 @@ function MoodPanel({
       <p className="mt-1 max-w-3xl font-ui text-sm text-ink-muted">
         When a piece has played long enough, the reader fades to the next piece
         in its mood. Move a piece to the mood it belongs in, or take it out of
-        rotation. The scene sounds are listed last, to hear on their own.
+        rotation. The scene sounds are listed last, to hear on their own. Each
+        piece has a level in dB against its levelled file (every file sits at
+        -16 LUFS; 0 dB plays it as it is): turn a piece up or down by ear and it
+        changes everywhere it plays. Music plays a little under the scene
+        sounds, as in the reader.
       </p>
       {open && (
         <div className="mt-6 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
@@ -539,6 +828,7 @@ function MoodPanel({
                           {id} · {c.credit}
                         </span>
                       </span>
+                      <Leveller clip={c} />
                       <select
                         aria-label={`Mood for ${c.title}`}
                         value={moved ?? m.id}
@@ -586,6 +876,7 @@ function MoodPanel({
                         {c.id} · {c.credit}
                       </span>
                     </span>
+                    <Leveller clip={c} />
                   </li>
                 ))}
             </ul>
@@ -631,6 +922,10 @@ function exportJson(
       if (h === false) unheard.push(c.key);
     }
   const moodOf = (id: string) => moods.find((m) => m.clips.includes(id))?.id;
+  const levels = Object.entries(picks.levels).flatMap(([clip, db]) => {
+    const c = byId.get(clip);
+    return c ? [{ clip, from: toDb(c.gain), to: db, gain: toGain(db) }] : [];
+  });
   return {
     page: "/design/sound-beds",
     exported: new Date().toISOString(),
@@ -642,6 +937,14 @@ function exportJson(
         .map(([k, v]) => [k, v.trim()] as const)
         .filter(([, v]) => v),
     ),
+    levels,
+    scenes: Object.entries(picks.scenes).map(([k, v]) => ({
+      chapter: k.split("@")[0],
+      at: v.at,
+      from: v.was,
+      to: v.to || null,
+      setByHand: v.hand,
+    })),
     moods: Object.entries(picks.moods).map(([clip, to]) => ({
       clip,
       from: moodOf(clip) ?? null,
@@ -673,6 +976,8 @@ function ExportBar({
   const heard = Object.values(picks.heard).filter(Boolean).length;
   const notes = Object.values(picks.notes).filter((v) => v.trim()).length;
   const moved = Object.keys(picks.moods).length;
+  const levelled = Object.keys(picks.levels).length;
+  const sceneChanges = Object.keys(picks.scenes).length;
 
   const copy = async () => {
     try {
@@ -709,7 +1014,11 @@ function ExportBar({
           <span className="font-semibold">{notes}</span>{" "}
           <span className="text-ink-muted">notes ·</span>{" "}
           <span className="font-semibold">{moved}</span>{" "}
-          <span className="text-ink-muted">moved</span>
+          <span className="text-ink-muted">moved ·</span>{" "}
+          <span className="font-semibold">{levelled}</span>{" "}
+          <span className="text-ink-muted">levels ·</span>{" "}
+          <span className="font-semibold">{sceneChanges}</span>{" "}
+          <span className="text-ink-muted">scenes</span>
         </p>
         <button
           type="button"
