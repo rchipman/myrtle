@@ -1,0 +1,726 @@
+{
+  "book": "song-of-songs",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 9,
+    "scriptureFix": 0,
+    "scriptureSmall": 6,
+    "outside": 33,
+    "unsourced": 11,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 4,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "the-song-of-songs",
+      "title": "The Song of Songs",
+      "fingerprint": "50cbca99b97f",
+      "summary": "Sound overview; one small overstatement about who speaks, and three unsourced deeper notes (Canticles title, Rashi on 'Solomon', Akiva on taverns).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 8,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "we hear from watchmen and the woman's brothers",
+          "issue": "The watchmen never speak in the Song; in 3:3 and 5:7 the woman reports what they did, and the question in 3:3 is hers. Only the brothers (8:8-9, by the usual reading) get lines.",
+          "suggestedFix": "'...answer like a chorus, the woman's brothers have a few lines, and watchmen appear in her story.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "'Song of Songs' is a Hebrew superlative meaning 'the greatest song', like 'Holy of Holies'.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Jews long read it as God and Israel, Christians as Christ and church/soul; most scholars now read the plain sense.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Some rabbis questioned its place; Rabbi Akiva called it the holy of holies among the Writings (Mishnah Yadayim 3:5).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Greek and Latin titles gave 'Canticle of Canticles', hence 'Canticles' in older Bibles.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; strictly 'Canticles' comes from the Latin Canticum Canticorum (the Greek is Asma Asmaton), so 'Greek and Latin titles became' could be tightened.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Origen, in the 200s AD, read it as Christ and the church, or the Word and the soul.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi (1000s) read every 'Solomon' in the Song as God, 'the King to whom peace belongs'.",
+          "claim": 3,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Claim 3 position 1 cites Rashi only for the God-and-Israel reading, not this; the 'King to whom peace belongs' rule is rabbinic (Talmud Shevuot 35b, Song Rabbah) and the Talmud excepts 8:12, so 'every' may overstate; could not confirm Rashi's wording.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Shevuot 35b",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Rabbi Akiva warned against singing the Song in taverns as a party song.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; the saying is in Tosefta Sanhedrin 12:10 (cf. an unattributed baraita in Sanhedrin 101a).",
+          "suggestedSource": {
+            "title": "Tosefta Sanhedrin 12:10",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Scholars debate whether the Song is one poem or a collection; an 1800s theory saw village wedding-week songs.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "churchlife-bernard-song",
+        "isbe-song-of-songs",
+        "mishnah-yadayim-3-5",
+        "posen-targum-song-of-songs",
+        "sefaria-rashi-song-1-1",
+        "wikipedia-origen",
+        "wikipedia-song-of-songs"
+      ]
+    },
+    {
+      "id": "dark-and-lovely",
+      "title": "Dark and lovely",
+      "fingerprint": "322034ff1fe9",
+      "summary": "Accurate; two small points where an interpretation of the parallelism and of who speaks 1:8 is given as fact, and Kedar/En-gedi geography unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "Both are dark, and both are fine to look at.",
+          "issue": "1:5 does not say Solomon's curtains are dark; many read the line as a pairing: dark like Kedar's tents, lovely like Solomon's curtains.",
+          "suggestedFix": "'The tents of Kedar were dark; the curtains of Solomon were fine. She is both.'"
+        },
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "the man she loves calls her 'fairest of women.'",
+          "issue": "1:8 has no named speaker. The same Hebrew phrase is used by the daughters of Jerusalem in 5:9 and 6:1, and several translations give 1:8 to the friends, not the man.",
+          "suggestedFix": "'...she is called \"fairest of women\" (by him, or by her friends; the text does not say). Then she asks where he grazes his flock at noon, and the answer is to follow the tracks of the flock.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Kedar was a desert tribe of Arabia whose tents were dark (Gen 25:13 names Kedar as Ishmael's son).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; Gen 25:13 supports the son of Ishmael, but 'desert tribe of Arabia' needs a reference.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (art. 'Kedar')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "The Hebrew in 1:5 is shehora, 'black', and its feminine form shows the speaker is a woman.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "KJV reads 'I am black, but comely'; modern translations differ on 'but' or 'and'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "En-gedi was an oasis by the Dead Sea.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced geography.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (art. 'En-gedi')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-song-of-songs-1"]
+    },
+    {
+      "id": "do-not-stir-up-love",
+      "title": "Do not stir up love",
+      "fingerprint": "c22d43c3516f",
+      "summary": "Accurate on the refrain; the meaning is stated as 'plain' though readers differ, and the gazelle wordplay rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "The point is plain",
+          "issue": "The sense of the refrain is debated: the Hebrew 'until it pleases' is read by some as 'do not wake love too soon' and by others as 'do not disturb our love until it is done'. The idea states one reading as plain.",
+          "suggestedFix": "'Many readers take the point this way: love is powerful, and it has its right time...'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The Hebrew 'gazelles' and 'does of the field' sound like 'hosts' (tsevaot) and El Shaddai, a veiled oath by God.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A scholarly suggestion (fairly hedged with 'may') sourced only to Wikipedia chapter pages.",
+          "suggestedSource": {
+            "title": "Song of Songs (Anchor Bible 7C)",
+            "author": "Marvin H. Pope",
+            "publisher": "Doubleday",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": "isbe-song-of-songs"
+        }
+      ],
+      "sourcesCited": ["wikipedia-song-of-songs-2", "wikipedia-song-of-songs-3"]
+    },
+    {
+      "id": "arise-my-love",
+      "title": "Arise, my love",
+      "fingerprint": "acafc30aa873",
+      "summary": "Accurate and well sourced; only the note on Israel's winter rains is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "In Israel the rains fall in winter and spring turns the hills green.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced climate statement.",
+          "suggestedSource": {
+            "title": "The Land of the Bible: A Historical Geography",
+            "author": "Yohanan Aharoni",
+            "publisher": "Westminster Press",
+            "year": 1979
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Turtledoves winter in Africa and return north to breed.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Lillian Hellman's 1939 play The Little Foxes takes its title from Song 2:15 (KJV).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "The Hebrew word for 'foxes' can also mean jackals; they stand for what spoils young love.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-european-turtle-dove",
+        "wikipedia-song-of-songs-2",
+        "wikipedia-the-little-foxes"
+      ]
+    },
+    {
+      "id": "the-night-search",
+      "title": "The night search",
+      "fingerprint": "b67bea7d82f8",
+      "summary": "Accurate retelling; the dream debate is labelled but Wikipedia-only, and the medieval allegory note is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers take one or both night searches as dreams; others as real nights.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested interpretive question sourced only to Wikipedia pages.",
+          "suggestedSource": {
+            "title": "Song of Songs (Anchor Bible 7C)",
+            "author": "Marvin H. Pope",
+            "publisher": "Doubleday",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": "isbe-song-of-songs"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Allegorically the lost beloved is God seeming far off; medieval Christians used it for the soul's search for God.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced reception-history statement.",
+          "suggestedSource": {
+            "title": "On the Song of Songs IV (Sermons 67-86)",
+            "author": "Bernard of Clairvaux",
+            "publisher": "Cistercian Publications",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "isbe-song-of-songs"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-song-of-songs",
+        "wikipedia-song-of-songs-3",
+        "wikipedia-song-of-songs-5"
+      ]
+    },
+    {
+      "id": "solomons-procession",
+      "title": "Solomon’s procession",
+      "fingerprint": "c2eecb74afee",
+      "summary": "Accurate; the Wetzstein wedding-week note is unsourced here though ISBE (cited in this dump) covers it.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Readers disagree whether Solomon is the groom, a figure for him, or a rival (Ewald's shepherd theory).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Purple dye came from sea snails, was costly, and the most famous came from Tyre in Phoenicia.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "An 1800s German consul in Damascus described Syrian village weddings with a week of 'king and queen' songs.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced in this idea; ISBE describes Wetzstein's 'king's week' (he was the Prussian consul).",
+          "suggestedSource": {
+            "existing": "isbe-song-of-songs"
+          },
+          "suggestedSourceExistingId": "isbe-song-of-songs"
+        }
+      ],
+      "sourcesCited": [
+        "isbe-song-of-songs",
+        "wikipedia-song-of-songs",
+        "wikipedia-tyrian-purple"
+      ]
+    },
+    {
+      "id": "a-garden-locked",
+      "title": "A garden locked",
+      "fingerprint": "ad1708571310",
+      "summary": "Good; one small point presents 4:16-5:1 as the wedding night as plain fact, and two background statements are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "the wedding night told in gentle pictures",
+          "issue": "4:16-5:1 do not mention a wedding night, and whether the Song follows a story (procession, then wedding night) is itself debated (see claims[4] of the opening idea). This is a common reading stated as fact.",
+          "suggestedFix": "'Many readers see here the wedding night, told in gentle pictures, not in detail.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "In the ancient world a walled garden was private and precious, with fruit, spices and water, belonging to its owner alone.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced background.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible dictionary entry on 'Garden' (e.g. Anchor Yale Bible Dictionary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "4:16-5:1 is the center of the Song.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced structural claim; often noted by commentators, but some see no such structure.",
+          "suggestedSource": {
+            "title": "Proverbs, Ecclesiastes, Song of Songs (New American Commentary 14)",
+            "author": "Duane A. Garrett",
+            "publisher": "Broadman Press",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-ecclesiastes"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Sister' (with 'bride') is a word of affection for the beloved, not a family tie.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Pardes in 4:13 is a Persian word for a walled park; via Greek paradeisos it gives 'paradise'.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Medieval art and poetry called Mary the hortus conclusus, from the Latin of 4:12 (claim: from about 1330).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The 1330 date fits the art motif; applying the phrase to Mary is much older (Ambrose, Jerome), so 'painters and poets... from about 1330' in claims[3] could be narrowed to painters.",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Date debated: most scholars put it about the 200s BC on language (pardes); others argue earlier, citing Tirzah (6:4).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "isbe-song-of-songs",
+        "wikipedia-hortus-conclusus",
+        "wikipedia-song-of-songs",
+        "wikipedia-song-of-songs-4"
+      ]
+    },
+    {
+      "id": "my-beloved-is-mine",
+      "title": "My beloved is mine",
+      "fingerprint": "171107863ba0",
+      "summary": "Accurate on the three refrains; 'only place she has a name, or a title' overstates (7:1, 'my bride'); Shulammite debate is Wikipedia-only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "It is the only place she has a name, or a title, in the whole book.",
+          "issue": "'Shulammite' is the only name-like word, but she is given titles elsewhere: 'O daughter of the prince' (7:1), 'my bride' (4:8-5:1).",
+          "suggestedFix": "'It is the only place she is given anything like a name in the whole book.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish writers from the 1300s read Ani l'dodi v'dodi li (6:3) as an acronym of Elul.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "'Shulammite' may mean a woman of Shunem, of Salem/Jerusalem, or a feminine of Solomon ('the peaceful one').",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Song of Songs (Anchor Bible 7C)",
+            "author": "Marvin H. Pope",
+            "publisher": "Doubleday",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": "isbe-song-of-songs"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-elul",
+        "wikipedia-shulammite",
+        "wikipedia-song-of-songs-6"
+      ]
+    },
+    {
+      "id": "love-is-strong-as-death",
+      "title": "Love is strong as death",
+      "fingerprint": "a4b73e2fb325",
+      "summary": "Accurate; seal background unsourced, and the 'flame of Yah' position cites ISBE, which does not discuss it.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "A seal was a carved stone pressed into clay as a signature, worn on a cord or ring.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced background (Gen 38:18 shows a seal and cord, but the description of use is outside the text).",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (art. on seals)",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Shalhevetyah may mean 'flame of Yah', the Song's only possible naming of God; others take -yah as a superlative.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Position 0 cites ISBE, whose Song of Songs article does not discuss shalhevetyah, leaving only a Wikipedia chapter page for a contested Hebrew point.",
+          "suggestedSource": {
+            "title": "Song of Songs (Anchor Bible 7C)",
+            "author": "Marvin H. Pope",
+            "publisher": "Doubleday",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": "isbe-song-of-songs"
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Readers differ on whether Solomon in 8:11-12 is a rival (shepherd theory) or the groom.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "isbe-song-of-songs",
+        "kjv-ebible",
+        "wikipedia-song-of-songs-8"
+      ]
+    }
+  ]
+}
