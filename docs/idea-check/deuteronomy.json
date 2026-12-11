@@ -1,0 +1,729 @@
+{
+  "book": "deuteronomy",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 15,
+    "scriptureFix": 2,
+    "scriptureSmall": 5,
+    "outside": 28,
+    "unsourced": 6,
+    "inaccurate": 1,
+    "labelIssues": 1,
+    "weakSources": 2,
+    "cleanIdeas": 7
+  },
+  "ideas": [
+    {
+      "id": "alive-here-today",
+      "title": "With all of us alive today",
+      "fingerprint": "356fd12490a2",
+      "summary": "Sound overall; claims[0] garbles Deut 5:3, and the coveting word-order line is wrong for Lutherans.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "claims[0]",
+          "text": "with those alive that day, not with their fathers",
+          "issue": "Deut 5:3 says the covenant was made 'with all of us who are alive here today', meaning the hearers on the plains of Moab. 'Alive that day' reads as the day at Horeb, when the fathers were alive, so the claim turns the point around.",
+          "suggestedFix": "Moses said the covenant made at Horeb was made not with their fathers only but with all of us who are alive here today."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "The Bible's own name for the ten is the ten words (Deut 4:13)",
+          "issue": "The BSB at Deut 4:13 reads 'the Ten Commandments'. 'Ten words' is the Hebrew wording, not what an English reader will find at the ref. claims[3] also says 'The Bible calls them the Ten Commandments', which contradicts deeper[0].",
+          "suggestedFix": "In Hebrew the Bible calls them the ten words (Deut 4:13; 10:4). Align claims[3]: 'Deuteronomy calls them the ten words, usually translated Ten Commandments, written on two tablets of stone.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Hebrew of Deut 4:13 literally says 'ten words'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word meaning with no claim or source.",
+          "suggestedSource": {
+            "existing": "wikipedia-ten-commandments"
+          },
+          "suggestedSourceExistingId": "wikipedia-ten-commandments"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish tradition counts 'I am the LORD' as the first; Catholics and Lutherans, following Augustine, split the coveting command.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Catholics and Lutherans split coveting using Deuteronomy's word order (wife first).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "True of the Catholic count, but Luther's Small Catechism follows the Exodus 20:17 order (house first, then wife), so 'using the word order found here' does not fit Lutherans; say 'Catholics use the word order found here in Deuteronomy'.",
+          "suggestedSource": {
+            "title": "Catechism of the Catholic Church",
+            "author": "",
+            "publisher": "Libreria Editrice Vaticana",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "ccc-1854"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Nash Papyrus, bought in Egypt 1902, c. 150-100 BC, holds Decalogue and Shema; oldest Hebrew manuscript before the Dead Sea Scrolls.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-nash-papyrus", "wikipedia-ten-commandments"]
+    },
+    {
+      "id": "eleven-days-forty-years",
+      "title": "Eleven days, forty years",
+      "fingerprint": "395a4e8f5b35",
+      "summary": "Accurate; outside points are mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Greek name Deuteronomy means 'second law'; Hebrew name Devarim means 'words', from the opening line.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Most of the book is made up of three speeches Moses gives on the plains of Moab.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-deuteronomy"]
+    },
+    {
+      "id": "two-mountains",
+      "title": "Two mountains",
+      "fingerprint": "9c4ea5ee4222",
+      "summary": "Accurate; the Ebal altar debate is fairly labelled but rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Mounts Gerizim and Ebal face each other across the valley where Nablus lies.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Zertal found a structure on Ebal in 1980 and suggested it was Joshua's altar; many archaeologists dispute this.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly labelled as debated (the Wikipedia article supports both positions, including that most accept a cultic site), but a contested archaeological point is cited only to a general encyclopedia.",
+          "suggestedSource": {
+            "title": "Has Joshua's Altar Been Found on Mt. Ebal?",
+            "author": "Adam Zertal",
+            "publisher": "Biblical Archaeology Review 11:1",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "wikipedia-joshua"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Samaritans hold Gerizim is God's chosen place, go up it three times a year; their Torah reads Gerizim in Deut 27:4.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The mountain the Samaritan woman points to in John 4:20 is Gerizim.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "John 4:20 says only 'this mountain'; the identification with Gerizim is standard but has no claim or source.",
+          "suggestedSource": {
+            "existing": "wikipedia-mount-gerizim"
+          },
+          "suggestedSourceExistingId": "wikipedia-mount-gerizim"
+        }
+      ],
+      "sourcesCited": ["wikipedia-mount-ebal", "wikipedia-mount-gerizim"]
+    },
+    {
+      "id": "choose-life",
+      "title": "Choose life",
+      "fingerprint": "68f961824474",
+      "summary": "Accurate; the Talmud tradition is labelled and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "In a Talmud debate Rabbi Joshua cites 'not in heaven' against Rabbi Eliezer; it grounds human authority to interpret Torah.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-not-in-heaven"]
+    },
+    {
+      "id": "hear-o-israel",
+      "title": "Hear, O Israel",
+      "fingerprint": "e2ff5902d290",
+      "summary": "Accurate; Jewish practice points are mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Called the Shema from its first Hebrew word; central to morning and evening prayer, said at bedtime, traditionally last words.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Talmud says Rabbi Akiva died under torture reciting the Shema.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A mezuzah is a handwritten parchment of these verses fixed in a case on the doorpost.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Tefillin are black leather boxes worn at weekday morning prayer; the New Testament's 'phylacteries'.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-mezuzah",
+        "wikipedia-shema",
+        "wikipedia-tefillin"
+      ]
+    },
+    {
+      "id": "only-a-voice",
+      "title": "Only a voice",
+      "fingerprint": "ddb5cbd2b3a1",
+      "summary": "Accurate; numbering of the image ban is correct and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Catholics and Lutherans count the image ban with 'no other gods'; Reformed, Anglican and Orthodox count it separately.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ten-commandments"]
+    },
+    {
+      "id": "be-strong-and-courageous",
+      "title": "Be strong and courageous",
+      "fingerprint": "83403dbaddd5",
+      "summary": "Accurate; Hakhel tradition labelled and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition calls the seventh-year reading Hakhel ('assemble'); the king read the Torah to the people.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-hakhel"]
+    },
+    {
+      "id": "the-fewest-of-all-peoples",
+      "title": "The fewest of all peoples",
+      "fingerprint": "20a479d97fbf",
+      "summary": "Accurate; no statements beyond the text.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "not-by-bread-alone",
+      "title": "Not by bread alone",
+      "fingerprint": "e0027af7f6e8",
+      "summary": "Accurate apart from 'the Gospels' for a detail found only in Matthew and Luke; the typology reading is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "The Gospels say Jesus fasted forty days in the wilderness and was tempted by the devil three times",
+          "issue": "Only Matthew (4:1-11) and Luke (4:1-13) give the three temptations and Jesus' answers; Mark 1:12-13 mentions the forty days of temptation without them, and John has no account.",
+          "suggestedFix": "Matthew and Luke say Jesus fasted forty days in the wilderness and was tempted by the devil three times."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many Christians read the temptation as Jesus re-living Israel's wilderness testing, forty days for forty years.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed fairly but has no claim or source.",
+          "suggestedSource": {
+            "title": "The Gospel of Matthew (NICNT)",
+            "author": "R. T. France",
+            "publisher": "Eerdmans",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel-of-matthew"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Deut 8:10 is the source of Birkat Hamazon, the grace after a meal with bread.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-birkat-hamazon"]
+    },
+    {
+      "id": "the-view-from-nebo",
+      "title": "The view from Mount Nebo",
+      "fingerprint": "016e70d12ea0",
+      "summary": "One fix: Deuteronomy's repeated reason for Moses' exclusion is 'on account of you', not Meribah; outside points are sound.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "body[1]",
+          "text": "Deuteronomy gives the reason more than once. At the waters of Meribah",
+          "issue": "Deuteronomy names Meribah only once (Deut 32:51). Its repeated reason is different: the LORD was angry with Moses 'on your account' (Deut 1:37; 3:26; 4:21). As written, readers will think Deuteronomy repeatedly cites Meribah.",
+          "suggestedFix": "Deuteronomy gives the reason in two ways. Moses tells the people that God was angry with him because of them (Deut 1:37; 3:26; 4:21). Later God names the waters of Meribah, where Moses and Aaron broke faith and did not treat him as holy (Deut 32:51). Add Deut 1:37 and 4:21 to claims[1] or a new claim."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Mount Nebo is a ridge in Jordan about 700 m high, with views to Jericho and Jerusalem; church first built late 4th century.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Talmud: Joshua wrote the last eight verses; Rabbi Shimon says Moses wrote them in tears.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "On Simchat Torah the yearly reading ends with these verses and restarts at Genesis.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Martin Luther King Jr.'s last speech, Memphis, April 3, 1968, drew on this scene; killed the next day.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-ive-been-to-the-mountaintop",
+        "wikipedia-mosaic-authorship",
+        "wikipedia-mount-nebo",
+        "wikipedia-simchat-torah"
+      ]
+    },
+    {
+      "id": "what-the-lord-asks",
+      "title": "What the LORD asks",
+      "fingerprint": "4897d2170ff0",
+      "summary": "Accurate; no statements beyond the text.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "open-your-hand",
+      "title": "Open your hand",
+      "fingerprint": "c39bc047fce7",
+      "summary": "Mostly accurate; card and body merge the fixed seventh year with a servant's own seventh year of service.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "card",
+          "text": "Every seventh year debts were canceled and servants freed",
+          "issue": "Debt release falls in the fixed seventh year (Deut 15:1-2), but a Hebrew servant goes free after six years of his own service (Deut 15:12), not in a common seventh year for all.",
+          "suggestedFix": "Every seventh year debts were canceled, and Hebrew servants went free after six years of service."
+        },
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "Hebrew servants go free in the seventh year too",
+          "issue": "Deut 15:12 counts from the start of each servant's service ('serves you six years, then in the seventh year'), so this is not the same year as the debt release in 15:1.",
+          "suggestedFix": "A Hebrew servant goes free too, in the seventh year of service, and not with empty hands."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Hillel instituted the prozbul, handing loans to a court so the year of release did not cancel them, because the rich stopped lending.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Deeper[0]'s 'in the last years of the Second Temple' overstates; Hillel worked about a century before 70 AD, so use the claim's 'late in the Second Temple period'.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-prozbul"]
+    },
+    {
+      "id": "a-king-with-a-scroll",
+      "title": "A king with a scroll",
+      "fingerprint": "2736d302d2aa",
+      "summary": "Accurate; the Josiah scroll debate is fairly labelled but cited only to Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Many modern scholars think Josiah's scroll was Deut 12-26; tradition holds it was an old Mosaic book found again.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Fairly presented as debated, but a contested scholarly point rests only on a general encyclopedia.",
+          "suggestedSource": {
+            "title": "Deuteronomy 1-11 (Anchor Bible 5)",
+            "author": "Moshe Weinfeld",
+            "publisher": "Doubleday",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-deuteronomy"]
+    },
+    {
+      "id": "prophet-like-moses",
+      "title": "A prophet like Moses",
+      "fingerprint": "a68074ead4cf",
+      "summary": "Accurate; the contextual reading in deeper[0] is reasonable but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "In context the promise answers how God will speak to Israel after Moses, a line of true prophets.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Mainstream reading of Deut 18:9-22 (and the usual Jewish one) with no claim or source.",
+          "suggestedSource": {
+            "title": "Deuteronomy (JPS Torah Commentary)",
+            "author": "Jeffrey H. Tigay",
+            "publisher": "Jewish Publication Society",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "a-wandering-aramean",
+      "title": "My father was a wandering Aramean",
+      "fingerprint": "62e00d31134f",
+      "summary": "Accurate except a 'meal' the text does not state; the Jacob identification is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "The gift ends in a meal.",
+          "issue": "Deut 26:11 commands rejoicing with the Levite and the foreigner in all the good things God has given; it does not mention a meal or feast (the card's 'shares the feast' has the same issue). A feast is a reasonable inference from Deut 12:7 and 14:26, not what 26:11 says.",
+          "suggestedFix": "The gift ends in rejoicing. The farmer is to rejoice in every good thing God has given... Card: 'then rejoices with the Levite and the foreigner.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The unnamed wandering Aramean is Jacob.",
+          "claim": 5,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged fairly, but unsourced; the Haggadah used in deeper[1] (following the rabbis) reads the verse as 'an Aramean (Laban) sought to destroy my father', so mentioning that would help.",
+          "suggestedSource": {
+            "title": "Deuteronomy (JPS Torah Commentary)",
+            "author": "Jeffrey H. Tigay",
+            "publisher": "Jewish Publication Society",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Passover Haggadah expounds Deut 26:5-8 line by line with traditional commentary.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-passover-haggadah"]
+    }
+  ]
+}
