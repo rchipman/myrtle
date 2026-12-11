@@ -1,0 +1,517 @@
+{
+  "book": "haggai",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 5,
+    "scriptureFix": 0,
+    "scriptureSmall": 4,
+    "outside": 26,
+    "unsourced": 8,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 3,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "consider-your-ways",
+      "title": "Consider your ways",
+      "fingerprint": "72e30c92b6d5",
+      "summary": "Accurate to Hag 1:1-11; the Ezra 4 letter detail is loosely put; return-date, paneling note and the 520 BC calendar date are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[3].position[0]",
+          "text": "wrote to the Persian court, so the work stopped",
+          "issue": "The refs (Ezra 4:4-5, 4:24) speak of discouragement and hired counselors; the letters in Ezra 4:6-23 are addressed to Xerxes and Artaxerxes, later kings, and concern the city walls. deeper[0] ('wrote to the Persian king') has the same looseness.",
+          "suggestedFix": "Ezra 4 says the people of the land discouraged the builders and hired counselors against them, so the work stopped until the second year of Darius (Ezra 4:4-5, 24)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The people had been home from Babylon for nearly twenty years (return c. 538 BC).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical dating with no claim or source.",
+          "suggestedSource": {
+            "title": "Haggai, Zechariah 1-8 (Anchor Bible 25B)",
+            "author": "Carol L. Meyers and Eric M. Meyers",
+            "publisher": "Doubleday",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": "je-haggai"
+        },
+        {
+          "where": "body[1]",
+          "statement": "Paneling meant boards fitted over the walls and was a mark of comfort.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word sense and social reading with no claim or source; some take the word as 'roofed'.",
+          "suggestedSource": {
+            "title": "Haggai, Zechariah 1-8 (Anchor Bible 25B)",
+            "author": "Carol L. Meyers and Eric M. Meyers",
+            "publisher": "Doubleday",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": "je-haggai"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Why the work stopped is debated; John Barker thinks the delay was mostly internal hardship and doubt.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "The 1906 Jewish Encyclopedia doubts serious building began before Darius.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi says the people thought Jeremiah's seventy years were not yet over.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi reads 'paneled' as covered with boards of cedar.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers this Rashi reading, though the Rashi source already cited would.",
+          "suggestedSource": {
+            "existing": "rashi-on-haggai"
+          },
+          "suggestedSourceExistingId": "rashi-on-haggai"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Haggai's first message falls on about August 29, 520 BC, the new moon of the sixth month.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Standard Parker-Dubberstein date but unsourced.",
+          "suggestedSource": {
+            "title": "Babylonian Chronology 626 B.C.-A.D. 75",
+            "author": "Richard A. Parker and Waldo H. Dubberstein",
+            "publisher": "Brown University Press",
+            "year": 1956
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        }
+      ],
+      "sourcesCited": [
+        "barker-haggai-rebuilding",
+        "je-temple-the-second",
+        "je-zerubbabel",
+        "rashi-on-haggai"
+      ]
+    },
+    {
+      "id": "i-am-with-you",
+      "title": "I am with you",
+      "fingerprint": "a16bef32772b",
+      "summary": "Accurate to Hag 1:12-15 and Ezra 5:1-2; the 'these people' to 'remnant' contrast is slightly overdrawn; mal'akh meaning unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "After, the book calls them \"the remnant,\"",
+          "issue": "True of 1:12, 1:14 and 2:2, but Hag 2:14 again says 'this people and this nation', so the book does not drop the phrase after the people obey.",
+          "suggestedFix": "After they obey, Haggai calls them 'the remnant of the people' (1:12, 14; 2:2), the word the earlier prophets used for the faithful few who would survive and return."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "The Hebrew word mal'akh means messenger and also angel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word meaning with no claim or source.",
+          "suggestedSource": {
+            "title": "The Hebrew and Aramaic Lexicon of the Old Testament",
+            "author": "Ludwig Koehler and Walter Baumgartner",
+            "publisher": "Brill",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some once took Hag 1:13 to mean Haggai was an angel; most read 'messenger' as a prophet's title.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["je-haggai"]
+    },
+    {
+      "id": "the-latter-glory",
+      "title": "The latter glory",
+      "fingerprint": "18af88061da8",
+      "summary": "Accurate to Hag 2:1-9; 2:7 and 'greater glory' debates well sourced; temple-burning date and Handel note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Solomon's temple had burned sixty-six years before (586 BC).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date-based count with no source; with 587 BC it is sixty-seven.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "KJV reads 2:7 'the desire of all nations'; Augustine heard the Messiah, Calvin preferred the nations' riches, modern versions read treasures.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Talmud (Bava Batra 3a) says the second temple was greater in building or in years.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi counts 420 years for the second temple against 410 for the first.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Accurate as Rashi's rabbinic chronology; modern dating gives the second temple about 586 years (516 BC to AD 70), so it should stay attributed.",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[5].position[1]",
+          "statement": "Augustine says the promise was fulfilled in the church, not the rebuilt temple.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Handel set Hag 2:6-7 in Messiah (1742) in the bass solo 'Thus saith the Lord.'",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history fact with no claim or source.",
+          "suggestedSource": {
+            "title": "Handel: Messiah (Cambridge Music Handbooks)",
+            "author": "Donald Burrows",
+            "publisher": "Cambridge University Press",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah"
+        }
+      ],
+      "sourcesCited": [
+        "augustine-city-of-god-18",
+        "calvin-haggai",
+        "je-haggai-book",
+        "rashi-on-haggai",
+        "talmud-bava-batra-3a"
+      ]
+    },
+    {
+      "id": "holy-and-unclean",
+      "title": "Holy and unclean",
+      "fingerprint": "63fcb0b9ba0d",
+      "summary": "Accurate to Hag 2:10-19; one lesson sentence goes beyond the text; Rothstein attribution rests on a source that does not name him.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Living beside the holy place had not made them holy.",
+          "issue": "Hag 2:14 speaks of what they offer 'there' (their sacrifices), not of living near the holy place; the temple still lay in ruins. One reading among several, stated as the lesson.",
+          "suggestedFix": "Many readers take it to mean that offering sacrifices at the altar had not made them holy while God's house lay neglected."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi reports Rav said the priests erred and Shmuel said they did not.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Not verified against the Sefaria text (page did not load); the Rav and Shmuel dispute is in Pesachim 16a-17a.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "J. W. Rothstein argued in 1908 that 'this people' meant the Samaritans.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The cited TIPS page mentions a Samaritan reading only for 'this nation' and does not name Rothstein or 1908.",
+          "suggestedSource": {
+            "title": "Juden und Samaritaner: Die grundlegende Scheidung von Judentum und Heidentum",
+            "author": "J. W. Rothstein",
+            "publisher": "J. C. Hinrichs",
+            "year": 1908
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Most commentators since, such as Carol and Eric Meyers, take 'this people' as the Judeans themselves.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["rashi-on-haggai", "tips-commentary-haggai-2-14"]
+    },
+    {
+      "id": "my-signet-ring",
+      "title": "My signet ring",
+      "fingerprint": "513de420032c",
+      "summary": "Accurate to Hag 2:20-23 and Jer 22:24; Zerubbabel's disappearance is slightly misplaced; scholarly positions lean on Wikipedia; signet-ring note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 8,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "After the temple work he disappears from the record",
+          "issue": "Zerubbabel is not named when the temple is finished and dedicated (Ezra 6:14-16), though Zech 4:9 promised his hands would complete it; he vanishes before the work ends.",
+          "suggestedFix": "He is not mentioned when the temple is finished (Ezra 6:14-15), and no one knows what became of him."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "A signet ring carried its owner's seal and was pressed into clay or wax to sign letters and laws.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Ancient-practice background with no claim or source.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Nothing certain is known of Zerubbabel later; a Jewish tradition says he returned to Babylon and died there.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Darius had just put down revolts recorded at Behistun; Eduard Meyer linked Haggai's hopes to them, Nowack read the end of days.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Calvin argued that since Zerubbabel never wore a crown, the promise points to Christ.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Sirach, about 180 BC, praised Zerubbabel as 'a signet on the right hand.'",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The c. 180 BC date is not given by the KJV Wikisource text; minor.",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[6].position[0]",
+          "statement": "Sara Japhet and others read the signet promise as hope that Zerubbabel would be king.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly positions sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Zemah and Zerubbabel: Messianic Expectations in the Early Postexilic Period",
+            "author": "Wolter H. Rose",
+            "publisher": "Sheffield Academic Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-zerubbabel"
+        },
+        {
+          "where": "claims[6].position[1]",
+          "statement": "Lemaire and Kessler see an honored Persian vassal governor; Wolter Rose notes no kingship is claimed.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly positions sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "The Book of Haggai: Prophecy and Society in Early Persian Yehud",
+            "author": "John Kessler",
+            "publisher": "Brill",
+            "year": 2002
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-haggai"
+        },
+        {
+          "where": "claims[6].position[2]",
+          "statement": "Rashi reads the ring as restored to Jeconiah's grandson because Jeconiah repented.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Not verified against the Sefaria text (page did not load); the repentance motif is rabbinic (e.g. Pesikta), check Rashi's wording.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-haggai",
+        "je-haggai-book",
+        "je-zerubbabel",
+        "rashi-on-haggai",
+        "wikipedia-zerubbabel",
+        "wikisource-kjv-sirach-49"
+      ]
+    }
+  ]
+}
