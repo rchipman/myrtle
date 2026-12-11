@@ -1,0 +1,674 @@
+{
+  "book": "zechariah",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 13,
+    "scriptureFix": 0,
+    "scriptureSmall": 4,
+    "outside": 29,
+    "unsourced": 3,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 3,
+    "cleanIdeas": 7
+  },
+  "ideas": [
+    {
+      "id": "return-to-me",
+      "title": "Return to Me, and I will return to you",
+      "fingerprint": "cf6eceb36558",
+      "summary": "Accurate; one small point on who 'repented' in 1:6; outside points mainstream and sourced except the Nehemiah identification.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "In the end even the fathers admitted it",
+          "issue": "Zech 1:6b says only 'They repented and said...'; whether 'they' are the fathers (in exile) or Zechariah's own hearers responding to his call is read both ways by commentators. claims[3] repeats the same reading.",
+          "suggestedFix": "In the end they admitted it: God had done just what He said He would. (Or add: 'Readers differ on whether this means the fathers or Zechariah's own hearers.')"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Zechariah began prophesying in about 520 BC, Darius I's second year.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The name Zechariah means 'the LORD remembers'.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Zechariah heading Iddo's priestly family in Nehemiah 12 is often taken to be the prophet (so the prophet was a priest).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "claims[7] only reports the Nehemiah list (scripture); the identification with the prophet is a scholarly inference with no claim or source.",
+          "suggestedSource": {
+            "title": "Haggai, Zechariah 1-8 (Anchor Bible 25B)",
+            "author": "Carol L. Meyers and Eric M. Meyers",
+            "publisher": "Doubleday",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": "je-haggai"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Orthodox feast of Zechariah is 8 February, Catholic 6 September.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-zechariah-prophet"]
+    },
+    {
+      "id": "rider-among-the-myrtles",
+      "title": "The rider among the myrtles",
+      "fingerprint": "5961223f8ca1",
+      "summary": "Accurate to Zech 1:7-21; outside points (vision count, Shebat, Talmud, Revelation) mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The visions of chapters 1-6 are usually counted as eight in one night; Keil and Delitzsch counted seven.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The month of Shebat falls in about January-February.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Talmud (Sukkah 52b) reads the four craftsmen as messianic figures, one the Messiah son of Joseph.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Revelation's imagery owes much to Zechariah; Christians compare his horses with Revelation 6's horsemen.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-zechariah",
+        "wikipedia-hebrew-calendar",
+        "wikipedia-messiah-ben-joseph"
+      ]
+    },
+    {
+      "id": "a-wall-of-fire",
+      "title": "A city without walls",
+      "fingerprint": "7f27db85f91c",
+      "summary": "Accurate to Zech 2; only the meaning of 'apple of the eye' goes beyond the text, unsourced but uncontroversial.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "'Apple of the eye' is an old phrase for something precious and well guarded.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Idiom meaning (Hebrew: the pupil of the eye) has no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Hebrew lexicon or Bible dictionary entry on 'apple of the eye' (pupil)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "clean-clothes",
+      "title": "Filthy clothes taken away",
+      "fingerprint": "20677872a85b",
+      "summary": "Accurate to Zech 3; outside points (meaning of satan, Joshua, Christian typology) mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew satan means accuser/adversary; with the article it is read as a heavenly accuser, as in Job 1-2.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Joshua son of Jehozadak was the first high priest of the rebuilt temple.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Joshua's name is the same name as Jesus.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some Christians read Joshua as a picture of Jesus the priest who takes away sin.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-joshua-the-high-priest", "wikipedia-satan"]
+    },
+    {
+      "id": "not-by-might",
+      "title": "Not by might nor by power",
+      "fingerprint": "e39d724baf3a",
+      "summary": "Accurate to Zech 4; one small wording on when Zerubbabel drops out; outside points sourced and mainstream.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "He drops out of the record after the temple work",
+          "issue": "Ezra 6:14-18 describes the temple's completion and dedication without naming Zerubbabel, so he disappears before the work is finished, not after it (claims[5] has the same wording).",
+          "suggestedFix": "He drops out of the record before the temple is finished; Ezra's account of its completion does not name him."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Zerubbabel was Jeconiah's grandson and governor of Yehud for Persia.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Zerubbabel disappears from the historical record.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Zech 2:14-4:7 is the haftarah for the first Sabbath of Hanukkah.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Israel's 1949 state emblem, a menorah between olive branches, may draw on Zechariah 4.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-emblem-of-israel",
+        "wikipedia-hanukkah",
+        "wikipedia-zerubbabel"
+      ]
+    },
+    {
+      "id": "the-flying-scroll",
+      "title": "A flying scroll and a woman in a basket",
+      "fingerprint": "a8a645e3bfb1",
+      "summary": "Accurate to Zech 5; cubit conversion sourced; Shinar-as-Babylonia unsourced but standard.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Twenty by ten cubits is about 9 by 4.5 meters (common cubit about 45 cm).",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Shinar is the plain of Babylonia.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geographic identification (also implied by Gen 10:10 and Dan 1:2) has no claim; card says 'Babylonia'.",
+          "suggestedSource": {
+            "title": "Anchor Bible Dictionary (entry 'Shinar')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-shinar"
+        }
+      ],
+      "sourcesCited": ["bas-barkay-cubit"]
+    },
+    {
+      "id": "a-crown-for-joshua",
+      "title": "Four chariots and a crown",
+      "fingerprint": "b192af629fd8",
+      "summary": "Mostly accurate; 'in daylight' is not in the text, and the single priest-king reading of 6:13 is stated without noting the debate; signet-ring debate rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "a task to do in daylight",
+          "issue": "Zech 6:9-10 gives a word of the LORD and says 'go that same day'; daylight is never mentioned.",
+          "suggestedFix": "Then Zechariah is given a task to do that same day."
+        },
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "He will be a priest on his throne, with peaceful counsel between the two",
+          "issue": "Zech 6:13 can also be read 'there will be a priest on (or by) his throne' (the Greek has 'at his right hand'), and 'between the two' suggests two figures; many scholars take the Branch who builds the temple to be Zerubbabel (cf. Zech 4:9) beside Joshua the priest. The card and body present the one priest-king reading as plain fact.",
+          "suggestedFix": "Keep the BSB wording, and add to deeper: 'The Hebrew can also mean a priest will sit beside his throne, and many readers see two figures here, a royal Branch (perhaps Zerubbabel) and a priest, in harmony.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Scholars differ whether Haggai's signet ring meant kingship for Zerubbabel or only his governorship.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly point supported only by a general encyclopedia.",
+          "suggestedSource": {
+            "title": "Haggai, Zechariah 1-8 (Anchor Bible 25B)",
+            "author": "Carol L. Meyers and Eric M. Meyers",
+            "publisher": "Doubleday",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": "je-haggai"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some Christians read the crowned Joshua as a picture of Jesus.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-joshua-the-high-priest",
+        "wikipedia-zerubbabel"
+      ]
+    },
+    {
+      "id": "fasts-into-feasts",
+      "title": "Fasts that become feasts",
+      "fingerprint": "5c0dc9650ef0",
+      "summary": "Accurate to Zech 7-8; Jewish fast-day points mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Jews still keep these fasts; the Tenth of Tevet mourns the siege's start, Tisha B'Av the temple's destruction.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The seventh-month fast became the Fast of Gedaliah, for Judah's murdered last governor.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-fast-of-gedaliah", "wikipedia-tenth-of-tevet"]
+    },
+    {
+      "id": "children-in-the-streets",
+      "title": "Old men and children in the streets",
+      "fingerprint": "a6dc425658a0",
+      "summary": "Accurate to Zech 8; no claims beyond the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "king-on-a-donkey",
+      "title": "Your king comes, riding on a donkey",
+      "fingerprint": "361851cbc7df",
+      "summary": "Accurate; Matthew/Jeremiah debate fairly labelled but rests only on Wikipedia; claims[7]'s 5th-century date is narrower than the consensus.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Why Matthew credits Zech 11 to Jeremiah: a slip, or a blend with Jeremiah's field purchase.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested exegetical point supported only by a general encyclopedia.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Gospel According to Saint Matthew, vol. 3 (ICC)",
+            "author": "W. D. Davies and Dale C. Allison",
+            "publisher": "T&T Clark",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Most scholars think chapters 9-14 come from a later writer than Zechariah of chapters 1-8.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[7]",
+          "statement": "Most scholars date Zechariah 9-14 to the 5th century BC.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Proposed dates for chapters 9-14 range from the Persian to the Hellenistic period (Wikipedia itself says '5th century, during the late Persian or early Ptolemaic period'), so a single century is not consensus.",
+          "suggestedSource": {
+            "title": "Zechariah 9-14 (Anchor Bible 25C)",
+            "author": "Carol L. Meyers and Eric M. Meyers",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-zechariah",
+        "wikipedia-thirty-pieces-of-silver"
+      ]
+    },
+    {
+      "id": "the-two-staffs",
+      "title": "The shepherd with two staffs",
+      "fingerprint": "3f9f874f92d3",
+      "summary": "Accurate to Zech 10-11; cross-references only, no claims beyond the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "a-fountain-opened",
+      "title": "A fountain opened, a shepherd struck",
+      "fingerprint": "ae0fd8588ea2",
+      "summary": "Accurate to Zech 12-13; the Talmud debate is correctly reported and sourced to Sefaria.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Talmud Sukkah 52a: the mourning of 12:10 is for the Messiah son of Joseph, or for the evil inclination.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["talmud-sukkah-52a", "wikipedia-messiah-ben-joseph"]
+    },
+    {
+      "id": "living-waters",
+      "title": "The LORD will be King over all the earth",
+      "fingerprint": "2c80f6a7c0ee",
+      "summary": "Accurate to Zech 14; Mount of Olives cemetery and resurrection tradition mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Jews have buried their dead on the Mount of Olives for thousands of years; about 150,000 graves.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "A tradition drawn from Zech 14 holds the resurrection will begin there when the Messiah comes.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-mount-of-olives", "wikipedia-sukkot"]
+    }
+  ]
+}
