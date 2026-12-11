@@ -75,3 +75,12 @@ Progress: 22 of 66 books, 3265 of 6410 questions. So far 191 need a fix and 34 a
 | 3-john | not started | 12 | | |
 | jude | not started | 15 | | |
 | revelation | not started | 122 | | |
+
+## Other quizzes (after the 66 books)
+
+Path quizzes are not separate: each path session lists idea quizzes from the books above, so they are covered there. The paid checker in quiz-llm.ts covers only the book quizzes, so these are not part of the count above either.
+
+| Set | Status | Questions |
+|---|---|---|
+| Beyond quizzes (11 quizzes; some questions have no Bible ref) | not started | 33 |
+| Deep dive: abraham | not started | 20 |
