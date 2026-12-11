@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-66 of 66 books checked so far (736 ideas).
+All 66 books are checked (736 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 736 ideas checked; scripture 20 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 46 are inaccurate, 102 are labelled wrongly and 390 rest on a weak or wrong source.
+**Totals:** 736 ideas checked; scripture 20 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 46 are inaccurate, 102 are labelled wrongly and 390 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
