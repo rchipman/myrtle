@@ -35,22 +35,33 @@ export function ReadAlongVoices({
   }>({ audio: props.audio, key: "page" });
   const current = shown.audio.voice ?? defaultNarrator(version).id;
 
+  const url = (id: string) =>
+    `/api/listen/${version.toLowerCase()}/${book}/${chapter}/${id}`;
+
   async function load(id: string, startAt?: number) {
-    const r = await fetch(
-      `/api/listen/${version.toLowerCase()}/${book}/${chapter}/${id}`,
-    );
-    if (!r.ok) return;
-    const audio = (await r.json()) as ChapterAudio;
-    setShown({ audio, key: `${id}:${Date.now()}`, startAt });
+    const audio = await fetchVoice(url(id));
+    if (audio) setShown({ audio, key: `${id}:${Date.now()}`, startAt });
   }
 
   // the voice picked on an earlier visit, where it reads this chapter
-  const restore = useEffectEvent(() => {
+  const wanted = useEffectEvent(() => {
     const pick = readNarrator(version);
-    if (pick && pick !== current && voices.some((v) => v.id === pick))
-      void load(pick);
+    return pick && pick !== current && voices.some((v) => v.id === pick)
+      ? pick
+      : undefined;
   });
-  useEffect(() => restore(), []);
+  useEffect(() => {
+    const pick = wanted();
+    if (!pick) return;
+    let live = true;
+    void fetchVoice(url(pick)).then((audio) => {
+      if (live && audio) setShown({ audio, key: pick });
+    });
+    return () => {
+      live = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- once, on arrival
+  }, []);
 
   return (
     <ReadAlong
@@ -65,4 +76,9 @@ export function ReadAlongVoices({
       }}
     />
   );
+}
+
+async function fetchVoice(url: string) {
+  const r = await fetch(url);
+  return r.ok ? ((await r.json()) as ChapterAudio) : undefined;
 }
