@@ -115,7 +115,7 @@ export function CollectibleCard({
           />
         </div>
       )}
-      <p className="type-kicker text-ink-muted">
+      <p className="type-kicker text-ink">
         {face.bookTitle}
         {face.arcTitle && ` · ${face.arcTitle}`}
       </p>

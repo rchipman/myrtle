@@ -226,7 +226,7 @@ export function JourneyDetail({
         e.preventDefault();
       }}
     >
-      <p className="flex items-center gap-1.5 type-kicker text-ink-muted">
+      <p className="flex items-center gap-1.5 type-kicker text-ink">
         <Route aria-hidden className="size-3.5" />
         Journey · {j.people.join(" and ")}
       </p>
@@ -399,7 +399,7 @@ export function PlaceDetail({
           variant="bust"
         />
         <div className="min-w-0">
-          <p className="flex items-center gap-1.5 type-kicker text-ink-muted">
+          <p className="flex items-center gap-1.5 type-kicker text-ink">
             {p.at ? (
               <>
                 <Ring confidence={p.at.confidence} />
@@ -680,7 +680,7 @@ export function MomentDetail({
   const here = m.places.flatMap((id) => places.find((p) => p.id === id) ?? []);
   return (
     <>
-      <p className="type-kicker text-ink-muted">{era} · The Whole Story</p>
+      <p className="type-kicker text-ink">{era} · The Whole Story</p>
       <h2
         ref={heading}
         tabIndex={-1}
@@ -785,7 +785,7 @@ export function EventDetail({
           </figcaption>
         </figure>
       )}
-      <p className="type-kicker text-ink-muted">Elsewhere in the world</p>
+      <p className="type-kicker text-ink">Elsewhere in the world</p>
       <h2
         ref={heading}
         tabIndex={-1}

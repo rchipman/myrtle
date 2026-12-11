@@ -514,7 +514,7 @@ export function NextStep({
 
       {next && (
         <div className={cn(CARD, "max-w-xl")}>
-          <p className="type-kicker text-ink-muted">
+          <p className="type-kicker text-ink">
             Next · Step {next.n} · {next.era}
           </p>
           <p className="mt-(--space-1) type-headline-s">{next.title}</p>

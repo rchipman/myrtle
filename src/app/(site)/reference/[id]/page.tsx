@@ -58,7 +58,7 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
       <article className="mt-6 max-w-3xl">
         <ReadingSurface>
           <header>
-            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-kicker text-ink-muted">
+            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-kicker text-ink">
               <span>Then &amp; Now · {THEN_NOW_KIND_LABEL[entry.kind]}</span>
             </p>
             <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance first-letter:uppercase">

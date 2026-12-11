@@ -108,7 +108,7 @@ export function PathCard({
           </figcaption>
         </figure>
       )}
-      <p className="mt-(--space-3) type-kicker text-ink-muted">{overline}</p>
+      <p className="mt-(--space-3) type-kicker text-ink">{overline}</p>
       <h2 id="path-title" className="mt-(--space-1) type-headline-s">
         {title}
       </h2>

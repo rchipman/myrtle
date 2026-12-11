@@ -380,7 +380,7 @@ function Hub({
           )}
         >
           <div className="min-w-0">
-            <p className="type-kicker text-ink-muted">
+            <p className="type-kicker text-ink">
               {last ? "Pick up where you left off" : "Ready for you"}
             </p>
             <p className="mt-1 font-reading text-lg leading-snug">
@@ -894,9 +894,7 @@ function Where({ j }: { j: Journey }) {
         </div>
         {last && (
           <div className={CARD}>
-            <p className="type-kicker text-ink-muted">
-              Pick up where you left off
-            </p>
+            <p className="type-kicker text-ink">Pick up where you left off</p>
             <p className="mt-1 font-reading text-lg leading-snug">
               {last.title}
             </p>
@@ -1676,7 +1674,7 @@ function BookAwardCard({
           />
         </Link>
         <div className="min-w-0 pt-2">
-          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-kicker text-ink-muted">
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-kicker text-ink">
             {info.name}
           </p>
           <h4

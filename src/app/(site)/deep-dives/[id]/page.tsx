@@ -103,7 +103,7 @@ export async function generateMetadata({
 export const instant = false;
 
 const KICKER =
-  "flex flex-wrap items-center gap-x-2 gap-y-1 type-kicker text-ink-muted";
+  "flex flex-wrap items-center gap-x-2 gap-y-1 type-kicker text-ink";
 
 export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
   const found = find((await params).id);

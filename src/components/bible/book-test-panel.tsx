@@ -61,7 +61,7 @@ export function BookTestPanel({
       )}
       <div className="grid grid-cols-1 items-center gap-(--space-5) md:grid-cols-[minmax(0,1fr)_auto]">
         <div>
-          <p className="type-kicker text-ink-muted">
+          <p className="type-kicker text-ink">
             {s?.open ? "Ready when you are" : "The last step"}
           </p>
           <h2

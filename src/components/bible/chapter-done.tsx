@@ -128,7 +128,7 @@ export function ChapterDone({
         )}
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-4">
           <div className="min-w-0">
-            <p className="type-kicker text-ink-muted">End of the chapter</p>
+            <p className="type-kicker text-ink">End of the chapter</p>
             <p className="mt-1 font-reading text-xl leading-tight">{title}</p>
           </div>
           <Button
@@ -284,7 +284,7 @@ function MarkCard(c: {
         className="shrink-0"
       />
       <div className="min-w-0 flex-1">
-        <p className="type-kicker text-ink-muted">{c.overline}</p>
+        <p className="type-kicker text-ink">{c.overline}</p>
         <h2 className="mt-1 font-reading text-xl leading-tight">{c.title}</h2>
         <p className="mt-2 font-ui text-sm">
           {c.earned ? (

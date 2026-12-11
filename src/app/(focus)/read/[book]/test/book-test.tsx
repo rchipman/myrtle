@@ -117,7 +117,7 @@ export function BookTest({
     const n = phase.items.length;
     return (
       <section aria-label={`${title} test`} className="mt-8 max-w-2xl">
-        <p className="type-kicker text-ink-muted">
+        <p className="type-kicker text-ink">
           {title} test · Question {phase.index + 1} of {n}
         </p>
         <div
@@ -278,7 +278,7 @@ function Result({
   const passed = isPass({ right, total });
   return (
     <section aria-labelledby="result-title" className="mt-8 max-w-2xl">
-      <p className="type-kicker text-ink-muted">{title} test</p>
+      <p className="type-kicker text-ink">{title} test</p>
       <h1
         ref={heading}
         id="result-title"
@@ -333,7 +333,7 @@ function Result({
 function Intro({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section aria-labelledby="test-title" className="mt-8 max-w-2xl">
-      <p className="type-kicker text-ink-muted">Book test</p>
+      <p className="type-kicker text-ink">Book test</p>
       <h1 id="test-title" className="mt-1 type-headline-l">
         {title}
       </h1>

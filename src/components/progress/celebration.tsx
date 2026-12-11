@@ -185,9 +185,7 @@ function MomentCard({
         )}
       </span>
       <span className="relative min-w-0">
-        <span className="block type-kicker text-ink-muted">
-          {moment.overline}
-        </span>
+        <span className="block type-kicker text-ink">{moment.overline}</span>
         <span className="mt-0.5 block font-reading text-xl leading-tight">
           {moment.title}
         </span>
@@ -280,7 +278,7 @@ export function NoteToast({
           <Medallion icon={icon} size={48} className="shrink-0" />
         )}
         <span className="min-w-0">
-          <span className="block type-kicker text-ink-muted">{overline}</span>
+          <span className="block type-kicker text-ink">{overline}</span>
           <span
             className={cn(
               "mt-0.5 block font-reading leading-tight",
@@ -483,9 +481,7 @@ function ChoiceCard({
       <div className="relative flex items-center gap-4">
         <Medallion icon={UserRound} size={64} />
         <div className="min-w-0">
-          <span className="block type-kicker text-ink-muted">
-            {moment.overline}
-          </span>
+          <span className="block type-kicker text-ink">{moment.overline}</span>
           <h2 className="mt-0.5 font-reading text-xl leading-tight">
             {moment.title}
           </h2>

@@ -123,7 +123,7 @@ export function DiveFinish({
       aria-labelledby="dive-finish"
       className="rounded-xl border border-rule-strong bg-surface-raised p-6"
     >
-      <p className="type-kicker text-ink-muted">
+      <p className="type-kicker text-ink">
         {complete ? "Award earned" : "The award for going deeper"}
       </p>
       <h2 id="dive-finish" className="mt-1 type-headline-s">

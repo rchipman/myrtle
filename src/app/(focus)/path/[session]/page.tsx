@@ -402,7 +402,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               <FactSpotlight view={factView(fact)} />
             ) : (
               <div className={CARD}>
-                <p className="type-kicker text-ink-muted">
+                <p className="type-kicker text-ink">
                   {entityView!.kind === "theme"
                     ? "A theme to follow"
                     : `A ${entityView!.kind} to know`}
@@ -507,7 +507,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
 function FactSpotlight({ view }: { view: ReturnType<typeof factView> }) {
   return (
     <div className={CARD}>
-      <p className="flex flex-wrap items-center gap-2 type-kicker text-ink-muted">
+      <p className="flex flex-wrap items-center gap-2 type-kicker text-ink">
         {view.title} <CertaintyBadge level={view.certainty} compact />
       </p>
       <p className="mt-(--space-2) font-reading text-lg leading-relaxed">

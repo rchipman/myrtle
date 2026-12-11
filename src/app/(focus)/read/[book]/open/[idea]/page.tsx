@@ -127,9 +127,7 @@ export default async function Page({
     )),
     ...prose.deeper.map((text, i) => (
       <IdeaPage key={`d${i}`} picture={picture(idea.body.length + i + 1)}>
-        {i === 0 && (
-          <p className="mb-2 type-kicker text-ink-muted">Go deeper</p>
-        )}
+        {i === 0 && <p className="mb-2 type-kicker text-ink">Go deeper</p>}
         <div className="prose-myrtle">
           <p>{text}</p>
         </div>
@@ -146,7 +144,7 @@ export default async function Page({
 
   const opening = (
     <IdeaPage picture={picture(0, true, true)} stacked>
-      <p className="type-kicker text-ink-muted">
+      <p className="type-kicker text-ink">
         Idea {at} of {ideas.length} in {book.title}
       </p>
       <h1 className="mt-1 type-headline-l text-balance">{idea.title}</h1>

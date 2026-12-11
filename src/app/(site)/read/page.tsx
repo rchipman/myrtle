@@ -223,7 +223,7 @@ export default function Page() {
                   <CoverFan books={fanOf(era.books, written)} />
                 </div>
                 <div className="p-(--space-5)">
-                  <p className="type-kicker text-ink-muted">
+                  <p className="type-kicker text-ink">
                     {i + 1}
                     {era.when && <> · {era.when}</>}
                   </p>
@@ -283,7 +283,7 @@ export default function Page() {
         <ul className="grid grid-cols-1 gap-(--space-4) md:grid-cols-2">
           {VERSIONS.map((v) => (
             <li key={v.id} className={cn(CARD, "font-ui text-sm")}>
-              <p className="type-kicker text-ink-muted">{v.id}</p>
+              <p className="type-kicker text-ink">{v.id}</p>
               <h3 className="mt-1 font-reading text-xl font-medium">
                 {v.name}
               </h3>
@@ -345,7 +345,7 @@ export default function Page() {
                 <li key={step.title} className="relative flex gap-(--space-4)">
                   <StepMedallion step={step} />
                   <div className="min-w-0 pt-0.5 font-ui text-sm">
-                    <p className="type-kicker text-ink-muted">{step.when}</p>
+                    <p className="type-kicker text-ink">{step.when}</p>
                     <h3 className="mt-0.5 font-reading text-lg font-medium">
                       {step.title}
                     </h3>

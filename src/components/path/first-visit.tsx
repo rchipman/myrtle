@@ -177,7 +177,7 @@ export function WelcomeCard({
             {art.welcome}
           </span>
           <div className="min-w-0">
-            <p className="type-kicker text-ink-muted">Welcome to Myrtle</p>
+            <p className="type-kicker text-ink">Welcome to Myrtle</p>
             <h2
               id={headingId}
               className="mt-0.5 font-reading text-xl leading-tight text-pretty"
