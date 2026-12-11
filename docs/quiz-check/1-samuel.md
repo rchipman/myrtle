@@ -19,3 +19,13 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | Question | Ref | Verdict | Issue | Suggested fix |
 |---|---|---|---|---|
 | 1-samuel-chapter-30/q2 | 1Sam 30:10 | supported | The printed 30:10 does not name the brook; the explanation's 'brook of Besor' comes from outside the printed text. | ref: "1Sam 30:9-10" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 68 questions, 0 not covered, 1 partly covered, 2 with a page that doesn't point to the answer, 0 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| abigail-quiz/q4 | partly | yes | Page 1 says all Israel mourns Samuel at Ramah, but the idea never says he was buried there; the reader has to infer the burial place from where he was mourned. | add to page 1: 'Samuel dies, and all Israel mourns him and buries him at his home in Ramah.' |
+| speak-lord-quiz/q2 | yes | no | The answer (three times, then Eli understands) is on page 2, not page 1. Page 1 describes only the first call. | page: 2 |
+| the-glory-has-departed-quiz/q4 | yes | no | Page 2 says Eli's sons Hophni and Phinehas are killed (also in the 1Sam 4:11 quote); page 1 does not mention them. | page: 2 |
