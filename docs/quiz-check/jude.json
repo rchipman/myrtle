@@ -1,0 +1,310 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "jude",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 15,
+    "needsFix": 0,
+    "small": 1,
+    "pass": 14
+  },
+  "coverage": {
+    "ideaQuestions": 12,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 2,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "jude-chapter-1",
+      "question": "q1",
+      "file": "content/books/jude/chapters/jude-chapter-1.json",
+      "ref": "Jude 1:4",
+      "contentHash": "3ea01c6c9c7d94ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jude-chapter-1",
+      "question": "q2",
+      "file": "content/books/jude/chapters/jude-chapter-1.json",
+      "ref": "Jude 1:11",
+      "contentHash": "7da3d45fe0616ae0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jude-chapter-1",
+      "question": "q3",
+      "file": "content/books/jude/chapters/jude-chapter-1.json",
+      "ref": "Jude 1:18",
+      "contentHash": "4dc85f0a2cbdc84c",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:18 supports 'scoffers', but it says only 'they said to you'; the prompt's 'the apostles' comes from 1:17, outside the ref.",
+        "suggestedFix": "ref: \"Jude 1:17-18\""
+      }
+    },
+    {
+      "quiz": "contend-for-the-faith-quiz",
+      "question": "q1",
+      "file": "content/books/jude/quizzes/contend-for-the-faith-quiz.json",
+      "ref": "Jude 1:1",
+      "contentHash": "b6086183d0d38a94",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "contend-for-the-faith-quiz",
+      "question": "q2",
+      "file": "content/books/jude/quizzes/contend-for-the-faith-quiz.json",
+      "ref": "Jude 1:3",
+      "contentHash": "c02f03ee63f469a3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "contend-for-the-faith-quiz",
+      "question": "q3",
+      "file": "content/books/jude/quizzes/contend-for-the-faith-quiz.json",
+      "ref": "Jude 1:4",
+      "contentHash": "e303aae3db256238",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "keep-yourselves-in-gods-love-quiz",
+      "question": "q1",
+      "file": "content/books/jude/quizzes/keep-yourselves-in-gods-love-quiz.json",
+      "ref": "Jude 1:21",
+      "contentHash": "990edec177c2d8c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "keep-yourselves-in-gods-love-quiz",
+      "question": "q2",
+      "file": "content/books/jude/quizzes/keep-yourselves-in-gods-love-quiz.json",
+      "ref": "Jude 1:22",
+      "contentHash": "f7eefa566acf6655",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "'Have mercy on those who doubt' is on page 3, not page 2 (page 2 lists the four things to do for yourselves).",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "keep-yourselves-in-gods-love-quiz",
+      "question": "q3",
+      "file": "content/books/jude/quizzes/keep-yourselves-in-gods-love-quiz.json",
+      "ref": "Jude 1:24",
+      "contentHash": "935e01ec11940be6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "michael-and-enoch-quiz",
+      "question": "q1",
+      "file": "content/books/jude/quizzes/michael-and-enoch-quiz.json",
+      "ref": "Jude 1:9",
+      "contentHash": "c8a9a264f80b7b56",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "michael-and-enoch-quiz",
+      "question": "q2",
+      "file": "content/books/jude/quizzes/michael-and-enoch-quiz.json",
+      "ref": "Jude 1:9",
+      "contentHash": "c0c9270f192edd84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "michael-and-enoch-quiz",
+      "question": "q3",
+      "file": "content/books/jude/quizzes/michael-and-enoch-quiz.json",
+      "ref": "Jude 1:14",
+      "contentHash": "f7bf140439679cbe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Enoch as 'the seventh from Adam' is on page 2 (and the Jude 1:14 quote), not page 3.",
+        "suggestedFix": "page: 2",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "remember-the-warnings-quiz",
+      "question": "q1",
+      "file": "content/books/jude/quizzes/remember-the-warnings-quiz.json",
+      "ref": "Jude 1:7",
+      "contentHash": "1e602cbb18e538b2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "remember-the-warnings-quiz",
+      "question": "q2",
+      "file": "content/books/jude/quizzes/remember-the-warnings-quiz.json",
+      "ref": "Jude 1:11",
+      "contentHash": "0a96242a45ece166",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "remember-the-warnings-quiz",
+      "question": "q3",
+      "file": "content/books/jude/quizzes/remember-the-warnings-quiz.json",
+      "ref": "Jude 1:12",
+      "contentHash": "ededd54459592c97",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}
