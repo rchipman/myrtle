@@ -1,0 +1,586 @@
+{
+  "book": "2-thessalonians",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 6,
+    "scriptureFix": 0,
+    "scriptureSmall": 0,
+    "outside": 34,
+    "unsourced": 4,
+    "inaccurate": 1,
+    "labelIssues": 1,
+    "weakSources": 5,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "in-blazing-fire",
+      "title": "In blazing fire",
+      "fingerprint": "2cda4572486b",
+      "summary": "Accurate to 2 Thess 1, Isa 66 and Exod 3. The authorship aside in deeper[0] has no claim, and the letter-order minority view rests on blogs.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Some scholars see the sterner tone as a sign Paul did not write it; others cite heavier persecution.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "This idea has no claim for the authorship debate, though it is fairly labelled.",
+          "suggestedSource": {
+            "existing": "wikipedia-second-epistle-to-the-thessalonians"
+          },
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-thessalonians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Most readers take 2 Thessalonians as written a few months after the first, from Corinth.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Grotius (1600s) and Wanamaker (1990) held that 2 Thessalonians came first and the canonical order reflects length.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Cited only to a blog translation of a 17th-century handbook and a publisher's blog post (Wikipedia does not mention Grotius or Wanamaker, checked). Cite Wanamaker's commentary directly.",
+          "suggestedSource": {
+            "title": "The Epistles to the Thessalonians (New International Greek Testament Commentary)",
+            "author": "Charles A. Wanamaker",
+            "publisher": "Eerdmans",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "gupta-best-commentaries-thessalonians",
+        "heidegger-bible-handbook-1-thessalonians",
+        "wikipedia-second-epistle-to-the-thessalonians"
+      ]
+    },
+    {
+      "id": "the-man-of-lawlessness",
+      "title": "The man of lawlessness",
+      "fingerprint": "299e100536fa",
+      "summary": "Accurate to 2 Thess 2 and fairly balanced on identifications. Small slip: Vaticanus is not a complete copy. Two lines are unsourced or rest on a blog.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 8,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Grotius identified the man of lawlessness with Caligula, who c. 40 ordered his statue set up in the Temple.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The Caligula history is well sourced (claims[3]), but the Grotius attribution rests on a blog post.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a history-of-interpretation survey in a major 2 Thessalonians commentary"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Some early Christians thought of Nero; Chrysostom saw Nero as a type of Antichrist.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Reformers like Calvin saw the papacy; Calvin said Paul meant a kingdom, not one person.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Catholic, Orthodox and many Protestants expect one final Antichrist; dispensationalists add a treaty and a Third Temple.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Some scholars read the figure as drawn from Daniel's proud king.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Christians later joined John's 'antichrist' to Paul's figure, Daniel's king and Revelation's beast.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Most Greek copies read 'man of sin', but the two oldest complete copies, Sinaiticus and Vaticanus, read 'man of lawlessness'.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "Vaticanus is not complete: it lacks the end of Hebrews, the Pastorals, Philemon and Revelation. Say 'the two oldest major codices'. The readings themselves are right.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Augustine wondered whether 'the temple of God' meant the church.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, but City of God 20.19 is already cited in this dump.",
+          "suggestedSource": {
+            "existing": "augustine-city-of-god-20"
+          },
+          "suggestedSourceExistingId": "augustine-city-of-god-20"
+        }
+      ],
+      "sourcesCited": [
+        "calvin-commentary-2-thessalonians",
+        "chrysostom-homily-4-2-thessalonians",
+        "heidegger-bible-handbook-1-thessalonians",
+        "wikipedia-antichrist",
+        "wikipedia-caligula",
+        "wikipedia-dispensationalism",
+        "wikipedia-man-of-sin"
+      ]
+    },
+    {
+      "id": "what-restrains",
+      "title": "What restrains him",
+      "fingerprint": "5a51993b6c56",
+      "summary": "Accurate to 2 Thess 2:5-8; the readings of Chrysostom, Augustine, Calvin and Schmitt are well attributed; the NAB note is cited via Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "In Greek the restrainer is neuter in 2:6 and masculine in 2:7.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Augustine (c. 420) admitted he did not know what Paul meant and listed guesses, including Rome and a returning Nero.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Chrysostom and many early Christians took the restrainer as the Roman Empire and emperor.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Others see the Holy Spirit or the church; Calvin saw the spread of the gospel.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Carl Schmitt used katechon for the power holding back chaos and wrote 'I believe in the Katechon' (Dec 1947).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The New American Bible notes that tradition applied 2:6 to the empire and 2:7 to the emperor.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Cited only through Wikipedia. The NAB's own note is the primary source.",
+          "suggestedSource": {
+            "title": "New American Bible, Revised Edition (notes on 2 Thessalonians 2:6-7)",
+            "author": "United States Conference of Catholic Bishops",
+            "publisher": "USCCB",
+            "year": 2011
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "augustine-city-of-god-20",
+        "calvin-commentary-2-thessalonians",
+        "chrysostom-homily-4-2-thessalonians",
+        "wikipedia-katechon"
+      ]
+    },
+    {
+      "id": "hold-to-the-traditions",
+      "title": "Stand firm and hold on",
+      "fingerprint": "739812022dee",
+      "summary": "Accurate to 2 Thess 2:13-3:5. The tradition debate is fairly labelled and attributed; Basil's view rests on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Chrysostom: the apostles handed on many things unwritten, so tradition deserves trust.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Basil, in On the Holy Spirit, said some apostolic teaching was passed on unwritten.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Cited only through Wikipedia articles. Cite Basil's text.",
+          "suggestedSource": {
+            "title": "On the Holy Spirit, ch. 27 and 29 (NPNF series 2, vol. 8)",
+            "author": "Basil the Great",
+            "publisher": "Christian Literature Publishing Co.",
+            "year": 1895
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Catholic and Orthodox Christians read the verse as supporting Scripture plus Sacred Tradition.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Calvin: the traditions are Paul's whole teaching, and it is foolish to use the verse for later customs.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Lutheran and Reformed churches hold that the Bible alone is the sure rule.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-commentary-2-thessalonians",
+        "chrysostom-homily-4-2-thessalonians",
+        "wikipedia-sacred-tradition",
+        "wikipedia-second-epistle-to-the-thessalonians"
+      ]
+    },
+    {
+      "id": "if-anyone-will-not-work",
+      "title": "If anyone will not work",
+      "fingerprint": "f3ccc7106197",
+      "summary": "Accurate to 2 Thess 3:6-15. The reception history is sourced; the ataktos word meaning leans on Wikipedia and Calvin.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Many think the idle expected the Lord any day; others see plain unruliness.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Ataktos means 'out of order'; Calvin and the KJV say 'disorderly', the NRSV 'in idleness'.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The word meaning and translation choices are better sourced to a lexicon.",
+          "suggestedSource": {
+            "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (BDAG), 3rd ed.",
+            "author": "Walter Bauer, Frederick W. Danker",
+            "publisher": "University of Chicago Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "John Smith (Jamestown 1609), Lenin (1917) and the 1936 Soviet Constitution used the saying.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Chrysostom: keep away from the idle but do not let them perish with hunger.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-commentary-2-thessalonians",
+        "chrysostom-homily-5-2-thessalonians",
+        "wikipedia-he-who-does-not-work-neither-shall-he-eat"
+      ]
+    },
+    {
+      "id": "in-my-own-hand",
+      "title": "In my own hand",
+      "fingerprint": "64bb93ce99c6",
+      "summary": "Accurate to 2 Thess 3:16-18. The authorship debate is fairly labelled and its figures check out against Wikipedia (checked); the secretary and Calvin lines are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 8,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "A secretary likely wrote the letter down, and Paul wrote the last lines himself.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced claim about ancient letter-writing practice, though mainstream.",
+          "suggestedSource": {
+            "title": "Paul and First-Century Letter Writing: Secretaries, Composition and Collection",
+            "author": "E. Randolph Richards",
+            "publisher": "IVP Academic",
+            "year": 2004
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "body[2]",
+          "statement": "2011 poll of 111 British NT scholars: 63 for Paul, 13 against, 35 unsure.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Doubters cite style and eschatology; some see the signature as imitation. Defenders cite Paul's other signatures.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom said some forged letters in Paul's name, so Paul added his greeting as a token.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Cyprian, about 200 years after Paul, asked a church to check both writing and signature.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Calvin called fake letters in an apostle's name 'an old artifice of Satan'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the Calvin quote, though his commentary is already cited in this dump.",
+          "suggestedSource": {
+            "existing": "calvin-commentary-2-thessalonians"
+          },
+          "suggestedSourceExistingId": "calvin-commentary-2-thessalonians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Doubters (Wrede 1903, Ehrman's Forged) date it c. 80-115 because its eschatology clashes with 1 Thessalonians.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Morris, Witherington and N. T. Wright hold Paul wrote it about 51-52; Murphy-O'Connor saw two genuine letters joined.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "chrysostom-homily-1-2-thessalonians",
+        "chrysostom-homily-5-2-thessalonians",
+        "wikipedia-authorship-of-the-pauline-epistles",
+        "wikipedia-second-epistle-to-the-thessalonians"
+      ]
+    }
+  ]
+}

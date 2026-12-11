@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-52 of 66 books checked so far (641 ideas).
+53 of 66 books checked so far (647 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 641 ideas checked; scripture 18 fix and 245 small; 2318 statements beyond the Bible, of which 788 have no source, 38 are inaccurate, 92 are labelled wrongly and 341 rest on a weak or wrong source.
+**So far:** 647 ideas checked; scripture 18 fix and 245 small; 2352 statements beyond the Bible, of which 792 have no source, 39 are inaccurate, 93 are labelled wrongly and 346 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -92,7 +92,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Philippians](philippians.md) | done | 8 | 0 / 1 | 31 | 8 | 3 | 2 | 6 |
 | [Colossians](colossians.md) | done | 8 | 0 / 2 | 37 | 15 | 1 | 1 | 7 |
 | [1 Thessalonians](1-thessalonians.md) | done | 8 | 0 / 0 | 33 | 7 | 0 | 1 | 5 |
-| 2 Thessalonians | to do | 6 | | | | | | |
+| [2 Thessalonians](2-thessalonians.md) | done | 6 | 0 / 0 | 34 | 4 | 1 | 1 | 5 |
 | 1 Timothy | to do | 8 | | | | | | |
 | 2 Timothy | to do | 6 | | | | | | |
 | Titus | to do | 6 | | | | | | |
