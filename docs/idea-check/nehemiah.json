@@ -1,0 +1,690 @@
+{
+  "book": "nehemiah",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 11,
+    "scriptureFix": 0,
+    "scriptureSmall": 3,
+    "outside": 27,
+    "unsourced": 15,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 6,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "the-wall-is-broken-down",
+      "title": "The wall is broken down",
+      "fingerprint": "103f11d0ada9",
+      "summary": "Accurate to Neh 1; calendar note unsourced but standard.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "A royal cupbearer guarded the king's wine against poison, held complete trust and could have real influence.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[0]",
+          "statement": "Chislev falls in late autumn/early winter and Nisan in spring, so about four months passed before Nehemiah spoke.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Calendar equivalences and the four-month gap are standard but unsourced.",
+          "suggestedSource": {
+            "title": "Ezra, Nehemiah (Word Biblical Commentary 16)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Word Books",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        }
+      ],
+      "sourcesCited": ["wikipedia-cupbearer"]
+    },
+    {
+      "id": "the-cupbearer-speaks",
+      "title": "The cupbearer's request",
+      "fingerprint": "c30c18e4fd2b",
+      "summary": "Accurate to Neh 2; Tobiah-as-governor is hedged but sits in a consensus claim; Ezra 4 king identification unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Nisan is a spring month.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Uncontroversial calendar fact, unsourced.",
+          "suggestedSource": {
+            "title": "Ezra, Nehemiah (Word Biblical Commentary 16)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Word Books",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Most scholars take the king as Artaxerxes I, dating the scene to about 445 BC.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Elephantine letters (c. 407 BC) call Sanballat governor of Samaria.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Tobiah was an official, perhaps governor, over Ammon for Persia.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Hedged ('seems', 'may have') in the text, but bundled into a claim labelled consensus; better split into its own debated or hedged claim with a commentary source.",
+          "suggestedSource": {
+            "title": "Ezra-Nehemiah (Old Testament Library)",
+            "author": "Joseph Blenkinsopp",
+            "publisher": "Westminster Press",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Artaxerxes who halted the rebuilding in Ezra 4:21 is the same king who sends Nehemiah.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Identification of the two Artaxerxes is a scholarly inference, stated as fact without a source.",
+          "suggestedSource": {
+            "title": "Ezra, Nehemiah (Word Biblical Commentary 16)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Word Books",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-artaxerxes-i",
+        "wikipedia-elephantine-papyri",
+        "wikipedia-nehemiah",
+        "wikipedia-sanballat",
+        "wikipedia-tobiah"
+      ]
+    },
+    {
+      "id": "let-us-start-rebuilding",
+      "title": "Let us start rebuilding",
+      "fingerprint": "0b80429dfb68",
+      "summary": "Accurate retelling; one awkward 'agrees' with Neh 7:4; city-size claim relies on Wikipedia though a better source is already cited.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "Nehemiah 7:4 agrees that the city was large",
+          "issue": "The paragraph says archaeologists think the city was small, then says Neh 7:4 'agrees' while quoting it as calling the city large. Neh 7:4 only matches on the low population; on size it is in tension with the archaeology.",
+          "suggestedFix": "Nehemiah 7:4 also says there were few people in it, though it calls the city 'large and spacious.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Persian-period Jerusalem was small, on the City of David ridge, with a few hundred to about three thousand people.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Population estimates are an archaeological debate; Wikipedia alone is thin when a scholarly source is already in the dump.",
+          "suggestedSource": {
+            "existing": "finkelstein-2008-persian-jerusalem"
+          },
+          "suggestedSourceExistingId": "finkelstein-2008-persian-jerusalem"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Eilat Mazar (2007) said a City of David tower and wall were Nehemiah's; others said the finds cannot date it.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "ap-nehemiah-wall-2007",
+        "ct-wall-eyed-2008",
+        "finkelstein-2008-persian-jerusalem",
+        "wikipedia-yehud-medinata"
+      ]
+    },
+    {
+      "id": "a-sword-at-their-side",
+      "title": "A tool in one hand, a weapon in the other",
+      "fingerprint": "c018360c9182",
+      "summary": "Accurate to Neh 4; three light outside remarks are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Such prayers are called curses or imprecations; some read them as anger handed to God instead of acted out.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading of imprecatory prayer, unsourced.",
+          "suggestedSource": {
+            "title": "A God of Vengeance? Understanding the Psalms of Divine Wrath",
+            "author": "Erich Zenger",
+            "publisher": "Westminster John Knox Press",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": "je-psalms"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Enemies surround Jerusalem: Samaria north, Arabs south, Ammonites east, Ashdod west.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geography beyond the text, unsourced.",
+          "suggestedSource": {
+            "title": "Ezra, Nehemiah (Word Biblical Commentary 16)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Word Books",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Building with one hand and holding a weapon in the other is often used as a picture of faith that works and watches.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception history, unsourced; Spurgeon's magazine title is a well-known example.",
+          "suggestedSource": {
+            "title": "The Sword and the Trowel",
+            "author": "C. H. Spurgeon",
+            "publisher": "Passmore & Alabaster",
+            "year": 1865
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "the-outcry-of-the-poor",
+      "title": "An outcry from the poor",
+      "fingerprint": "d9f1dc88c467",
+      "summary": "Accurate to Neh 5 and the Law; one unsourced reception note.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Some readers hear a humble servant in the 'Remember me' prayers; others a man keen to record his good deeds.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading, unsourced.",
+          "suggestedSource": {
+            "title": "Ezra-Nehemiah (Old Testament Library)",
+            "author": "Joseph Blenkinsopp",
+            "publisher": "Westminster Press",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "fifty-two-days",
+      "title": "Finished in fifty-two days",
+      "fingerprint": "b76cc9ba78f3",
+      "summary": "Accurate to Neh 6-7; Josephus figure correctly reported and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Josephus, writing about 500 years later, says the walls took two years and four months.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikisource-whiston-antiquities-11"]
+    },
+    {
+      "id": "the-joy-of-the-lord",
+      "title": "The joy of the Lord is your strength",
+      "fingerprint": "817bf87c8a5a",
+      "summary": "Accurate to Neh 8; scholarly points are attributed but rest only on Wikipedia, and two remarks are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Some think the Levites' 'explaining' meant translating the Hebrew into Aramaic, the empire's common language.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed, but unsourced; the reading goes back to the Talmud.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Megillah 3a (Sefaria)",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chapters 8-10 break Nehemiah's first-person memoir and may first have belonged to an account of Ezra.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Mainly Neh 8 is assigned to an Ezra source (cf. 1 Esdras); chapter 10 is often linked to Neh 13 instead. A commentary would source this better than Wikipedia.",
+          "suggestedSource": {
+            "title": "Ezra, Nehemiah (Word Biblical Commentary 16)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Word Books",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Scholars disagree whether Ezra (458 or 398 BC) and Nehemiah (445 BC) were in Jerusalem together.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested chronology sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Ezra-Nehemiah (Old Testament Library)",
+            "author": "Joseph Blenkinsopp",
+            "publisher": "Westminster Press",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Jewish families still build booths, called sukkot, each autumn.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Uncontroversial modern practice, unsourced.",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica, 'Sukkot'",
+            "author": "",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-sukkot"
+        }
+      ],
+      "sourcesCited": [
+        "ezra-rec-wikipedia-ezra-nehemiah",
+        "wikipedia-artaxerxes-i",
+        "wikipedia-book-of-nehemiah"
+      ]
+    },
+    {
+      "id": "a-forgiving-god",
+      "title": "A forgiving God",
+      "fingerprint": "1ab297f0a528",
+      "summary": "Accurate to Neh 9-10; 'within a few years' overstates how soon chapter 13 follows.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "Within a few years",
+          "issue": "The covenant is in Artaxerxes' 20th year (Neh 8-10 follow the wall). Neh 13:6-7 puts the lapses during Nehemiah's absence after the 32nd year, so at least twelve years later. The text never says 'a few years'.",
+          "suggestedFix": "By the time Nehemiah came back, more than twelve years later, ..."
+        }
+      ],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "two-great-choirs",
+      "title": "Two great choirs on the wall",
+      "fingerprint": "60df11ba128b",
+      "summary": "Accurate to Neh 11-12; the dating claim is fine, and the 'answer to the sneer' reading is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers see the choirs on the wall as the book's answer to Tobiah's fox jibe.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "A plausible literary reading, but I cannot confirm it is held by 'many'; consider 'Some readers'.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a literary commentary on Neh 12:31-43"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The high-priest list to Jaddua is one reason the book is thought finished after Nehemiah, c. 400 BC or later.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-nehemiah"]
+    },
+    {
+      "id": "nehemiah-comes-back",
+      "title": "Nehemiah comes back",
+      "fingerprint": "a7c2c9328bfb",
+      "summary": "Accurate to Neh 13:1-22; the 'king of Babylon' note is unsourced and slightly loose.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Persian kings ruled Babylon and used the title 'king of Babylon'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; true of Cyrus and Darius (cf. Ezra 5:13), but Babylonian documents seem to drop the title from Xerxes onward. Consider 'Persian kings ruled Babylon, and earlier ones such as Cyrus took that title.'",
+          "suggestedSource": {
+            "title": "Ezra, Nehemiah (Word Biblical Commentary 16)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Word Books",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some readers find the last 'Remember me' prayers like score-keeping; others hear him asking God to judge.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading, unsourced.",
+          "suggestedSource": {
+            "title": "Ezra-Nehemiah (Old Testament Library)",
+            "author": "Joseph Blenkinsopp",
+            "publisher": "Westminster Press",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "the-language-of-judah",
+      "title": "The language of Judah",
+      "fingerprint": "76d6f1d60e7f",
+      "summary": "Careful and balanced; the oath wording is slightly narrowed, and the historical notes in deeper[1] lack sources.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "not to marry their children to foreigners",
+          "issue": "The oath in Neh 13:25 also covers the men themselves: 'or take their daughters as wives for your sons or for yourselves'.",
+          "suggestedFix": "made them swear before God that neither they nor their children would marry foreigners."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Elephantine letters show Sanballat's family still powerful in Samaria about 407 BC.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers it, though a fitting source is already cited for this point in the dump.",
+          "suggestedSource": {
+            "existing": "wikipedia-elephantine-papyri"
+          },
+          "suggestedSourceExistingId": "wikipedia-elephantine-papyri"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Yitzhak Magen links the banished priest to the later temple on Mount Gerizim.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed to one archaeologist but unsourced.",
+          "suggestedSource": {
+            "title": "Mount Gerizim Excavations, Volume II: A Temple City",
+            "author": "Yitzhak Magen",
+            "publisher": "Israel Antiquities Authority (Judea and Samaria Publications 10)",
+            "year": 2008
+          },
+          "suggestedSourceExistingId": "wikipedia-mount-gerizim"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Josephus tells a similar story a century later; scholars debate how the two accounts relate.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Josephus' Antiquities XI is already cited in this dump and contains the story.",
+          "suggestedSource": {
+            "existing": "wikisource-whiston-antiquities-11"
+          },
+          "suggestedSourceExistingId": "wikisource-whiston-antiquities-11"
+        },
+        {
+          "where": "body[3]",
+          "statement": "Scholars read the stand against foreign marriages as survival of a small people, faithfulness, politics, or real harm.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A real scholarly debate sourced only to Wikipedia articles.",
+          "suggestedSource": {
+            "title": "Ezra, Nehemiah (Word Biblical Commentary 16)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Word Books",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Jewish and Christian readers have long read this passage alongside Ruth and Jonah.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Reception claim covered only loosely by claim 5 position[3] and a general encyclopedia; 'long' is loose.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a reception-history commentary on Ruth or Ezra-Nehemiah"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "ezra-rec-wikipedia-ezra-nehemiah",
+        "wikipedia-sanballat",
+        "wikipedia-tobiah"
+      ]
+    }
+  ]
+}
