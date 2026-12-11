@@ -1,0 +1,308 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "philemon",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 15,
+    "needsFix": 3,
+    "small": 0,
+    "pass": 12
+  },
+  "coverage": {
+    "ideaQuestions": 12,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "philemon-chapter-1",
+      "question": "q1",
+      "file": "content/books/philemon/chapters/philemon-chapter-1.json",
+      "ref": "Phlm 1:2",
+      "contentHash": "127e4c652e793ee3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philemon-chapter-1",
+      "question": "q2",
+      "file": "content/books/philemon/chapters/philemon-chapter-1.json",
+      "ref": "Phlm 1:11",
+      "contentHash": "588ba87bc33977d4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philemon-chapter-1",
+      "question": "q3",
+      "file": "content/books/philemon/chapters/philemon-chapter-1.json",
+      "ref": "Phlm 1:23",
+      "contentHash": "492a2cc36984b3bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "charge-it-to-me-quiz",
+      "question": "q1",
+      "file": "content/books/philemon/quizzes/charge-it-to-me-quiz.json",
+      "ref": "Phlm 1:18",
+      "contentHash": "f3ebb0c08ac967de",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "charge-it-to-me-quiz",
+      "question": "q2",
+      "file": "content/books/philemon/quizzes/charge-it-to-me-quiz.json",
+      "ref": "Phlm 1:19",
+      "contentHash": "c97d3fac77411aae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "charge-it-to-me-quiz",
+      "question": "q3",
+      "file": "content/books/philemon/quizzes/charge-it-to-me-quiz.json",
+      "ref": "Phlm 1:22",
+      "contentHash": "bc6a857499dde438",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "i-appeal-on-the-basis-of-love-quiz",
+      "question": "q1",
+      "file": "content/books/philemon/quizzes/i-appeal-on-the-basis-of-love-quiz.json",
+      "ref": "Phlm 1:9",
+      "contentHash": "e7f36dbab050ed46",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The prompt's premise (Paul could order Philemon) is in 1:8, not 1:9; 1:9 alone states his preference but not that it replaces an order, and does not rule out choice 0.",
+        "suggestedFix": "ref: \"Phlm 1:8-9\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "i-appeal-on-the-basis-of-love-quiz",
+      "question": "q2",
+      "file": "content/books/philemon/quizzes/i-appeal-on-the-basis-of-love-quiz.json",
+      "ref": "Phlm 1:11",
+      "contentHash": "7f1117ad81a80ff0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "i-appeal-on-the-basis-of-love-quiz",
+      "question": "q3",
+      "file": "content/books/philemon/quizzes/i-appeal-on-the-basis-of-love-quiz.json",
+      "ref": "Phlm 1:14",
+      "contentHash": "f1aa3130a4da847a",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:14 gives the consent reason but never mentions keeping Onesimus; Paul's wish to keep him is in 1:13.",
+        "suggestedFix": "ref: \"Phlm 1:13-14\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "no-longer-as-a-slave-quiz",
+      "question": "q1",
+      "file": "content/books/philemon/quizzes/no-longer-as-a-slave-quiz.json",
+      "ref": "Phlm 1:15",
+      "contentHash": "f6da2b9081a643d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "no-longer-as-a-slave-quiz",
+      "question": "q2",
+      "file": "content/books/philemon/quizzes/no-longer-as-a-slave-quiz.json",
+      "ref": "Phlm 1:16",
+      "contentHash": "0bf0d35c1d21fbd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "no-longer-as-a-slave-quiz",
+      "question": "q3",
+      "file": "content/books/philemon/quizzes/no-longer-as-a-slave-quiz.json",
+      "ref": "Phlm 1:21",
+      "contentHash": "fc4240a9469593fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "you-refresh-the-hearts-of-the-saints-quiz",
+      "question": "q1",
+      "file": "content/books/philemon/quizzes/you-refresh-the-hearts-of-the-saints-quiz.json",
+      "ref": "Phlm 1:2",
+      "contentHash": "b239a087595a7495",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:2 says 'your house' but never names Philemon; the only names printed are Apphia and Archippus. Philemon is addressed in 1:1.",
+        "suggestedFix": "ref: \"Phlm 1:1-2\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "you-refresh-the-hearts-of-the-saints-quiz",
+      "question": "q2",
+      "file": "content/books/philemon/quizzes/you-refresh-the-hearts-of-the-saints-quiz.json",
+      "ref": "Phlm 1:5",
+      "contentHash": "e1d8be9dd609ef46",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "you-refresh-the-hearts-of-the-saints-quiz",
+      "question": "q3",
+      "file": "content/books/philemon/quizzes/you-refresh-the-hearts-of-the-saints-quiz.json",
+      "ref": "Phlm 1:7",
+      "contentHash": "b52901926171ec61",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}
