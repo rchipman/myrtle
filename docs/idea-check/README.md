@@ -2,11 +2,11 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-1 of 66 books checked so far (10 ideas).
+2 of 66 books checked so far (27 ideas).
 
 ## How each idea was checked
 
-1. **Mechanically, all 736 ideas at once.** Every quote was compared with the BSB text of its reference, and every reference in quotes, `whereToRead` and `claims` was parsed and checked to exist. Every claim's source id was looked up in the sources list. Result: all quotes match, all references are valid, every source id exists, and every non-scripture claim has at least one source.
+1. **Mechanically, all 736 ideas at once.** Every quote was compared with the BSB text of its reference, and every reference in quotes, `whereToRead` and `claims` was parsed and checked to exist. Every claim's source id was looked up in the sources list. Result: all quotes match, all references are valid, every source id exists, and every non-scripture claim has at least one source. One thing to look at, likely deliberate: 14 ideas quote a verse a second time, as part of a longer quote on another page (Gen: binding-of-isaac, flood-and-covenant, babel; Mark: baptized-and-named, king-on-a-colt, who-do-you-say, follow-me, gethsemane, house-of-prayer, suffering-messiah, greatness-is-serving; Rom: not-ashamed, love-and-authorities; Ruth: night-at-the-threshing-floor). These are not counted as flags.
 2. **By reading, one book at a time.** Claude read each idea's card, body, deeper paragraphs and claims against the passages they cite (and others they name), then listed every statement that rests on something outside the Bible: history, archaeology, dates, authorship, Hebrew and Greek word meanings, tradition, scholarship, later theology. For each it records whether a claim with a source covers it, whether it is accurate and widely held or disputed, whether the idea labels it fairly, and whether the cited source is the right kind of source. Where a source is missing or weak it suggests one: an id already on the sources page where one fits, otherwise a named, well-known reference work. No citation was made up; where no source came to mind with confidence, the finding says so.
 
 Each book has a readable `<book>.md` (flags and suggested fixes; sound, sourced statements are counted, not listed) and a `<book>.json` with every idea, its fingerprint (a hash of its current text, so a later edit shows which findings may be stale), every outside-the-Bible statement found and every flag.
@@ -36,11 +36,11 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 10 ideas checked; scripture 0 fix and 5 small; 35 statements beyond the Bible, of which 12 have no source, 2 are inaccurate, 0 are labelled wrongly and 5 rest on a weak or wrong source.
+**So far:** 27 ideas checked; scripture 0 fix and 10 small; 92 statements beyond the Bible, of which 33 have no source, 3 are inaccurate, 1 are labelled wrongly and 22 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
-| Genesis | to do | 17 | | | | | | |
+| [Genesis](genesis.md) | done | 17 | 0 / 5 | 57 | 21 | 1 | 1 | 17 |
 | Exodus | to do | 15 | | | | | | |
 | Leviticus | to do | 13 | | | | | | |
 | Numbers | to do | 15 | | | | | | |
