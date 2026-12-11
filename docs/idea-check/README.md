@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-13 of 66 books checked so far (199 ideas).
+14 of 66 books checked so far (214 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 199 ideas checked; scripture 9 fix and 75 small; 584 statements beyond the Bible, of which 222 have no source, 12 are inaccurate, 20 are labelled wrongly and 112 rest on a weak or wrong source.
+**So far:** 214 ideas checked; scripture 10 fix and 82 small; 627 statements beyond the Bible, of which 237 have no source, 12 are inaccurate, 21 are labelled wrongly and 116 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -53,7 +53,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [1 Kings](1-kings.md) | done | 17 | 1 / 3 | 65 | 20 | 0 | 1 | 12 |
 | [2 Kings](2-kings.md) | done | 17 | 2 / 3 | 74 | 26 | 1 | 3 | 11 |
 | [1 Chronicles](1-chronicles.md) | done | 16 | 0 / 7 | 52 | 33 | 1 | 2 | 5 |
-| 2 Chronicles | to do | 15 | | | | | | |
+| [2 Chronicles](2-chronicles.md) | done | 15 | 1 / 7 | 43 | 15 | 0 | 1 | 4 |
 | Ezra | to do | 10 | | | | | | |
 | Nehemiah | to do | 11 | | | | | | |
 | Esther | to do | 11 | | | | | | |
