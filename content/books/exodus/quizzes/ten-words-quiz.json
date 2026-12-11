@@ -47,17 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Why do Jewish and Christian lists of the Ten Commandments differ?",
+      "prompt": "What does God forbid his people to make and bow down to?",
       "choices": [
-        "Some Bibles leave out commandments",
-        "Traditions divide the same verses into ten in different ways",
-        "Deuteronomy has twelve",
-        "Christians added new ones"
+        "An idol shaped like anything in creation",
+        "A king like the other nations",
+        "A treaty with their neighbors",
+        "A road back to Egypt"
       ],
-      "answer": 1,
-      "explanation": "The text has more than ten sentences, and traditions group them into ten differently.",
-      "ref": "Exod 20:1-17",
-      "page": 4
+      "answer": 0,
+      "explanation": "“You shall not make for yourself an idol in the form of anything in the heavens above, on the earth below, or in the waters beneath.”",
+      "ref": "Exod 20:4-5",
+      "page": 2
     }
   ],
   "status": "draft"

@@ -42,12 +42,17 @@
     },
     {
       "id": "q4",
-      "prompt": "What else can the Greek word for “again” mean in “born again”?",
-      "choices": ["From water", "From above", "Twice", "In secret"],
+      "prompt": "How did Nicodemus first take Jesus' words about being born again?",
+      "choices": [
+        "As a call to be baptized in the Jordan",
+        "Literally, as going back into his mother's womb",
+        "As a promise about the next life",
+        "As a riddle he had heard before"
+      ],
       "answer": 1,
-      "explanation": "The Greek word can mean “again” or “from above.”",
-      "ref": "John 3:3",
-      "page": 4
+      "explanation": "Nicodemus asked, “Can he enter his mother’s womb a second time to be born?”",
+      "ref": "John 3:4",
+      "page": 1
     }
   ],
   "status": "draft"

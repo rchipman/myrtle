@@ -37,12 +37,17 @@
     },
     {
       "id": "q4",
-      "prompt": "On which day do Jews read Lamentations?",
-      "choices": ["Passover", "Tisha B'Av", "Yom Kippur", "Purim"],
+      "prompt": "What has the princess of the provinces become?",
+      "choices": [
+        "A ruler of the nations",
+        "A slave",
+        "A guest at the feasts",
+        "A prophet"
+      ],
       "answer": 1,
-      "explanation": "How lonely lies the city, once so full of people!",
+      "explanation": "“The princess of the provinces has become a slave.”",
       "ref": "Lam 1:1",
-      "page": 3
+      "page": 1
     }
   ],
   "status": "draft"

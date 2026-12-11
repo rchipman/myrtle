@@ -132,11 +132,16 @@
       "questions": [
         {
           "id": "road-ur-today",
-          "prompt": "In which modern country are the ruins of Ur?",
-          "choices": ["Egypt", "Turkey", "Iraq", "Israel"],
+          "prompt": "When Abram reaches Canaan from Haran, which two places does Genesis follow him to?",
+          "choices": [
+            "Hebron and Beersheba",
+            "Damascus and Gaza",
+            "Shechem and Bethel",
+            "Jericho and Jerusalem"
+          ],
           "answer": 2,
-          "explanation": "Ur's ruins are at Tell el-Muqayyar in southern Iraq. Haran, the family's stop on the way, is in southern Turkey.",
-          "ref": "Gen 11:31"
+          "explanation": "Abram “traveled through the land as far as the site of the Oak of Moreh at Shechem,” then moved on to the hill country east of Bethel and pitched his tent there.",
+          "ref": "Gen 12:5-8"
         },
         {
           "id": "road-famine",
@@ -429,28 +434,28 @@
       "questions": [
         {
           "id": "history-evidence",
-          "prompt": "Has an inscription from the ancient world been found that names Abraham?",
+          "prompt": "When Genesis introduces Abram's family, what kind of time markers does it give?",
           "choices": [
-            "Yes, at Ur",
-            "Yes, in Egypt",
-            "No, none is known",
-            "Yes, at Haran"
+            "The years of the kings who ruled Ur",
+            "Ages and family trees",
+            "A date in Egypt's calendar",
+            "The year of a famous battle"
           ],
-          "answer": 2,
-          "explanation": "No ancient inscription or document outside the Bible names him, which is one reason dating him is debated.",
-          "ref": "Gen 11:27"
+          "answer": 1,
+          "explanation": "Genesis says “When Terah was 70 years old, he became the father of Abram, Nahor, and Haran,” and that “Terah lived 205 years.” It names no king or event that outside history can check.",
+          "ref": "Gen 11:26-32"
         },
         {
           "id": "history-chaldeans",
-          "prompt": "Why does the phrase 'Ur of the Chaldeans' matter to historians?",
+          "prompt": "What does Genesis call the city Abram's family set out from, a name historians use in the dating debate?",
           "choices": [
-            "The Chaldeans appear in the region only in the first millennium BC",
-            "Chaldea was in Egypt",
-            "The Chaldeans built Haran",
-            "It proves Abraham's date"
+            "Ur of the Sumerians",
+            "Haran of the Arameans",
+            "Ur of the Chaldeans",
+            "Babylon"
           ],
-          "answer": 0,
-          "explanation": "The Chaldeans are not found there until the first millennium BC. Some read the name as updated, others as a clue to when Genesis was written.",
+          "answer": 2,
+          "explanation": "Genesis 11:31 says they “set out from Ur of the Chaldeans.” The Chaldeans only appear in the region in the first millennium BC, so some read the name as updated and others as a clue to when Genesis was written.",
           "ref": "Gen 11:31"
         }
       ]
@@ -564,10 +569,10 @@
         },
         {
           "id": "time-herod",
-          "prompt": "Who built the great stone enclosure that still stands over the cave at Hebron?",
-          "choices": ["Solomon", "Herod the Great", "Saladin", "The Crusaders"],
-          "answer": 1,
-          "explanation": "Herod the Great built it, between 31 and 4 BC. The Crusaders and Saladin later changed how it was used, but the walls are his.",
+          "prompt": "At which town was the cave Abraham bought, the site that was later built over?",
+          "choices": ["Bethel", "Shechem", "Ur", "Hebron"],
+          "answer": 3,
+          "explanation": "Genesis places the cave of Machpelah “near Mamre (that is, Hebron).” Herod the Great later raised a stone enclosure over the traditional site.",
           "ref": "Gen 23:19"
         }
       ]

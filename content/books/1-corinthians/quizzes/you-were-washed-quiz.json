@@ -47,12 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Which word in Paul's list is first found here in surviving Greek writing?",
-      "choices": ["Agape", "Ekklesia", "Arsenokoitai", "Apostolos"],
-      "answer": 2,
-      "explanation": "Because the word is so rare, translators and scholars disagree about its exact meaning.",
-      "ref": "1Cor 6:9",
-      "page": 4
+      "prompt": "What reason does Paul give that believers should honor God with their bodies?",
+      "choices": [
+        "Their bodies will last forever as they are",
+        "They were bought at a price",
+        "The law of Moses requires it",
+        "Their neighbors are watching them"
+      ],
+      "answer": 1,
+      "explanation": "Paul writes, “you were bought at a price. Therefore glorify God with your body.”",
+      "ref": "1Cor 6:20",
+      "page": 3
     }
   ],
   "status": "draft"

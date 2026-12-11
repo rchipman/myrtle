@@ -37,16 +37,16 @@
     },
     {
       "id": "q4",
-      "prompt": "How does the shape of the whole book run?",
+      "prompt": "How do the first and last verses of the Psalms compare?",
       "choices": [
-        "From praise to silence",
-        "From lament and trouble to praise",
-        "From law to curse",
-        "From Egypt to Babylon"
+        "Both are laments for Jerusalem",
+        "The first blesses one man; the last calls everything that has breath to praise",
+        "The first praises a king; the last mourns his death",
+        "Both are prayers of Moses"
       ],
       "answer": 1,
-      "explanation": "The Psalms pass through tears and anger, but end in praise.",
-      "ref": "Ps 1:1",
+      "explanation": "Psalm 1:1 begins, “Blessed is the man,” and Psalm 150:6 ends, “Let everything that has breath praise the LORD!”",
+      "ref": "Ps 1:1; 150:6",
       "page": 3
     }
   ],

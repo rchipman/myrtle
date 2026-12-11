@@ -5,10 +5,14 @@
   "questions": [
     {
       "id": "q1",
-      "prompt": "How many servant songs are there in Isaiah?",
-      "choices": ["Two", "Four", "Seven"],
+      "prompt": "How does the last servant song first describe the servant?",
+      "choices": [
+        "Born in Bethlehem",
+        "Raised, lifted up and highly exalted",
+        "Sold for thirty pieces of silver"
+      ],
       "answer": 1,
-      "explanation": "The last is Isaiah 52:13 to 53:12.",
+      "explanation": "“Behold, My Servant will prosper; He will be raised and lifted up and highly exalted.”",
       "ref": "Isa 52:13",
       "page": 1
     },

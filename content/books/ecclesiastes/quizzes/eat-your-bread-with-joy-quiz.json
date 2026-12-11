@@ -37,12 +37,17 @@
     },
     {
       "id": "q4",
-      "prompt": "In the Gilgamesh epic, who gives the hero similar advice?",
-      "choices": ["A king", "A prophet", "A shepherd", "A tavern keeper"],
+      "prompt": "Why does the Teacher say you can eat your bread with joy?",
+      "choices": [
+        "The harvest has been good",
+        "Tomorrow you will die",
+        "The king has ordered a feast",
+        "God has already approved your works"
+      ],
       "answer": 3,
-      "explanation": "A tavern keeper, later named Siduri, tells him to accept death and enjoy his life.",
-      "ref": "Eccl 9:7-9",
-      "page": 3
+      "explanation": "Eat your bread with joy, “for God has already approved your works.”",
+      "ref": "Eccl 9:7",
+      "page": 1
     }
   ],
   "status": "draft"

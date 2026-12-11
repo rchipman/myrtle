@@ -47,17 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "The closing line “for yours is the kingdom and the power and the glory” is...",
+      "prompt": "From whom does the prayer ask to be delivered?",
       "choices": [
-        "Missing from the earliest manuscripts of Matthew",
-        "In every ancient copy of Matthew",
-        "Only in Luke",
-        "Written by Augustine"
+        "Our enemies in battle",
+        "The evil one",
+        "Hunger and thirst",
+        "The Roman rulers"
       ],
-      "answer": 0,
-      "explanation": "The doxology is absent from the earliest manuscripts, so many modern translations put it in a note.",
+      "answer": 1,
+      "explanation": "“And lead us not into temptation, but deliver us from the evil one.”",
       "ref": "Matt 6:13",
-      "page": 5
+      "page": 2
     }
   ],
   "status": "draft"

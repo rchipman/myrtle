@@ -21,10 +21,15 @@
     },
     {
       "id": "q3",
-      "prompt": "Which book does Ephesians 5:31 quote about two becoming one flesh?",
-      "choices": ["Exodus", "Psalms", "Isaiah", "Genesis"],
+      "prompt": "In 5:31, what will the man and his wife become?",
+      "choices": [
+        "Two nations",
+        "Strangers and exiles",
+        "Servants of the household",
+        "One flesh"
+      ],
       "answer": 3,
-      "explanation": "“The two will become one flesh,” from Genesis 2:24.",
+      "explanation": "Ephesians 5:31 says a man will be united to his wife, “and the two will become one flesh.”",
       "ref": "Eph 5:31"
     }
   ],

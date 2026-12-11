@@ -28,12 +28,17 @@
     },
     {
       "id": "q3",
-      "prompt": "What does the Hebrew word hevel mean in its plain sense?",
-      "choices": ["A stone", "A breath or vapor", "A king", "A river"],
+      "prompt": "What question does the Teacher ask right after his first cry?",
+      "choices": [
+        "Why do the wicked prosper?",
+        "What does a man gain from all his labor?",
+        "Who will rule after me?",
+        "Where can wisdom be found?"
+      ],
       "answer": 1,
-      "explanation": "Hevel means a breath or vapor; the BSB translates it “futile.”",
-      "ref": "Eccl 1:2",
-      "page": 2
+      "explanation": "He asks, “What does a man gain from all his labor, at which he toils under the sun?”",
+      "ref": "Eccl 1:3",
+      "page": 1
     },
     {
       "id": "q4",

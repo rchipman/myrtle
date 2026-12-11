@@ -47,12 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Which word did the King James Version use for love in this chapter?",
-      "choices": ["Kindness", "Charity", "Mercy", "Friendship"],
-      "answer": 1,
-      "explanation": "The KJV followed the Latin caritas.",
-      "ref": "1Cor 13:13",
-      "page": 4
+      "prompt": "How does Paul compare the way we see now with the way we will see later?",
+      "choices": [
+        "Clearly now, but dimly later",
+        "In dreams now, in visions later",
+        "A dim reflection in a mirror now, face to face then",
+        "Through the prophets now, through the angels later"
+      ],
+      "answer": 2,
+      "explanation": "“Now we see but a dim reflection as in a mirror; then we shall see face to face.”",
+      "ref": "1Cor 13:12",
+      "page": 3
     }
   ],
   "status": "draft"

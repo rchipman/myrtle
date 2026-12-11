@@ -19,12 +19,17 @@
     },
     {
       "id": "q2",
-      "prompt": "How many books are the Psalms divided into?",
-      "choices": ["Three", "Five", "Seven", "Twelve"],
+      "prompt": "What cry rings out in Psalms 93 to 99, when no king sits on David’s throne?",
+      "choices": [
+        "Long live the king!",
+        "The LORD reigns!",
+        "Return to Egypt!",
+        "Hosanna to the son of David!"
+      ],
       "answer": 1,
-      "explanation": "The Psalms are a book of five books, like the five books of Moses.",
-      "ref": "Ps 41:13",
-      "page": 1
+      "explanation": "The LORD reigns! He is robed in majesty",
+      "ref": "Ps 93:1; 97:1; 99:1",
+      "page": 3
     },
     {
       "id": "q3",

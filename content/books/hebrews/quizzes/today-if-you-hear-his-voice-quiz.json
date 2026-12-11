@@ -19,10 +19,15 @@
     },
     {
       "id": "q2",
-      "prompt": "Which psalm does the writer quote about hardening hearts?",
-      "choices": ["Psalm 23", "Psalm 95", "Psalm 51", "Psalm 119"],
+      "prompt": "What does the psalm warn those who hear God's voice today not to do?",
+      "choices": [
+        "Build a new altar",
+        "Harden their hearts",
+        "Leave the city",
+        "Speak his name aloud"
+      ],
       "answer": 1,
-      "explanation": "“Today, if you hear His voice, do not harden your hearts”",
+      "explanation": "“Today, if you hear His voice, do not harden your hearts, as you did in the rebellion.”",
       "ref": "Heb 3:7-8",
       "page": 2
     },

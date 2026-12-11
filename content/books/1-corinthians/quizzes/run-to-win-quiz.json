@@ -19,16 +19,16 @@
     },
     {
       "id": "q2",
-      "prompt": "Which games near Corinth fit Paul's picture of athletes?",
+      "prompt": "Paul says he does not fight like a boxer who is doing what?",
       "choices": [
-        "The Olympic Games in Rome",
-        "The chariot races in Jerusalem",
-        "The games of Ephesus",
-        "The Isthmian Games"
+        "Beating the air",
+        "Fighting for money",
+        "Hiding from the crowd",
+        "Breaking the rules"
       ],
-      "answer": 3,
-      "explanation": "The Isthmian Games were held near Corinth every two years.",
-      "ref": "1Cor 9:24",
+      "answer": 0,
+      "explanation": "“I do not run aimlessly; I do not fight like I am beating the air.”",
+      "ref": "1Cor 9:26",
       "page": 2
     },
     {
@@ -47,17 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "What did winners at the Isthmian Games receive?",
+      "prompt": "What kind of crown does Paul say believers compete for?",
       "choices": [
-        "A bag of gold",
-        "A wreath of plants such as celery or pine",
-        "Roman citizenship",
-        "A statue in Rome"
+        "A crown that soon withers",
+        "A crown that is imperishable",
+        "A gold crown from the governor",
+        "A crown of olive leaves"
       ],
       "answer": 1,
-      "explanation": "Paul calls it “a crown that is perishable.”",
+      "explanation": "Athletes compete “for a crown that is perishable, but we do it for a crown that is imperishable.”",
       "ref": "1Cor 9:25",
-      "page": 4
+      "page": 2
     }
   ],
   "status": "draft"

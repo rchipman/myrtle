@@ -47,12 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "When did Catholic church law stop requiring women to cover their heads in church?",
-      "choices": ["1517", "1870", "1945", "1983"],
-      "answer": 3,
-      "explanation": "The 1917 Code of Canon Law required it; the 1983 Code left it out.",
-      "ref": "1Cor 11:5",
-      "page": 5
+      "prompt": "In verse 15, what does Paul say is given to a woman as a covering?",
+      "choices": [
+        "Her long hair",
+        "A priest's turban",
+        "A crown of leaves",
+        "Her husband's cloak"
+      ],
+      "answer": 0,
+      "explanation": "“For long hair is given to her as a covering.”",
+      "ref": "1Cor 11:15",
+      "page": 4
     }
   ],
   "status": "draft"

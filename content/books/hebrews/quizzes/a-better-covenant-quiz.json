@@ -19,11 +19,16 @@
     },
     {
       "id": "q2",
-      "prompt": "Which prophet's words about a new covenant are quoted in chapter 8?",
-      "choices": ["Isaiah", "Jeremiah", "Jonah", "Malachi"],
+      "prompt": "The new covenant will not be like which earlier covenant?",
+      "choices": [
+        "The one God made with Noah after the flood",
+        "The one God made when he led their fathers out of Egypt",
+        "The one God made with David about his throne",
+        "The one God made with Adam in the garden"
+      ],
       "answer": 1,
-      "explanation": "“Behold, the days are coming, declares the Lord, when I will make a new covenant”",
-      "ref": "Heb 8:8",
+      "explanation": "God says the new covenant “will not be like the covenant I made with their fathers when I took them by the hand to lead them out of the land of Egypt.”",
+      "ref": "Heb 8:8-9",
       "page": 2
     },
     {
@@ -42,17 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "What did the Catholic Church teach in 1965 about the Jewish people?",
+      "prompt": "By speaking of a new covenant, what does God do to the first one?",
       "choices": [
-        "They must keep the temple sacrifices",
-        "They should all move to Rome",
-        "They wrote the letter to the Hebrews",
-        "They should not be presented as rejected or accursed"
+        "He makes it stronger than before",
+        "He joins it to the new one",
+        "He hands it back to Moses",
+        "He makes it old and obsolete"
       ],
       "answer": 3,
-      "explanation": "Nostra aetate taught that Jews should not be presented as rejected or accursed.",
+      "explanation": "“By speaking of a new covenant, He has made the first one obsolete; and what is obsolete and aging will soon disappear.”",
       "ref": "Heb 8:13",
-      "page": 5
+      "page": 3
     }
   ],
   "status": "draft"

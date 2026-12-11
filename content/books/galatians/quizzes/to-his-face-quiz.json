@@ -42,12 +42,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Who argued in letters to Jerome that the clash was real?",
-      "choices": ["Augustine", "Origen", "Tertullian", "Ambrose"],
+      "prompt": "What did Paul say Peter's example was doing to the Gentile believers?",
+      "choices": [
+        "Pressing them to live like Jews",
+        "Teaching them to skip the Sabbath",
+        "Turning them against James",
+        "Keeping them out of the temple"
+      ],
       "answer": 0,
-      "explanation": "Augustine said that if the rebuke were staged, Scripture would contain a falsehood.",
-      "ref": "Gal 2:11",
-      "page": 4
+      "explanation": "Paul asked Cephas, “If you, who are a Jew, live like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?”",
+      "ref": "Gal 2:14",
+      "page": 2
     }
   ],
   "status": "draft"

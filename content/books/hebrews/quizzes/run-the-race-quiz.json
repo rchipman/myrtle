@@ -47,12 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Which English word comes from the Greek word for witness?",
-      "choices": ["Marathon", "Mystery", "Monument", "Martyr"],
+      "prompt": "How does 12:1 tell the readers to run their race?",
+      "choices": [
+        "As fast as they can, to win a crown",
+        "Alone, without looking at anyone else",
+        "Only once their hardships are over",
+        "With endurance, after throwing off what weighs them down"
+      ],
       "answer": 3,
-      "explanation": "The Greek word for witness, martys, gave English the word martyr.",
+      "explanation": "“Let us throw off every encumbrance and the sin that so easily entangles, and let us run with endurance the race set out for us.”",
       "ref": "Heb 12:1",
-      "page": 4
+      "page": 1
     }
   ],
   "status": "draft"
