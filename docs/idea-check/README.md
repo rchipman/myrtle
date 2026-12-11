@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-60 of 66 books checked so far (699 ideas).
+61 of 66 books checked so far (704 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 699 ideas checked; scripture 19 fix and 254 small; 2546 statements beyond the Bible, of which 858 have no source, 43 are inaccurate, 99 are labelled wrongly and 380 rest on a weak or wrong source.
+**So far:** 704 ideas checked; scripture 19 fix and 255 small; 2568 statements beyond the Bible, of which 866 have no source, 44 are inaccurate, 101 are labelled wrongly and 383 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -100,7 +100,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Hebrews](hebrews.md) | done | 12 | 0 / 1 | 39 | 15 | 1 | 2 | 6 |
 | [James](james.md) | done | 8 | 0 / 0 | 22 | 8 | 0 | 0 | 2 |
 | [1 Peter](1-peter.md) | done | 8 | 1 / 0 | 24 | 8 | 0 | 0 | 3 |
-| 2 Peter | to do | 5 | | | | | | |
+| [2 Peter](2-peter.md) | done | 5 | 0 / 1 | 22 | 8 | 1 | 2 | 3 |
 | 1 John | to do | 8 | | | | | | |
 | 2 John | to do | 3 | | | | | | |
 | 3 John | to do | 3 | | | | | | |

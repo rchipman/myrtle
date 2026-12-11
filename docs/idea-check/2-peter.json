@@ -1,0 +1,455 @@
+{
+  "book": "2-peter",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 5,
+    "scriptureFix": 0,
+    "scriptureSmall": 1,
+    "outside": 22,
+    "unsourced": 8,
+    "inaccurate": 1,
+    "labelIssues": 2,
+    "weakSources": 3,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "a-day-like-a-thousand-years",
+      "title": "A day like a thousand years",
+      "fingerprint": "a4aa044e11ca",
+      "summary": "Accurate to 2 Pet 3 and Ps 90; Barnabas and the 3:10 textual note well sourced; Stoic ekpyrosis note unsourced but sound.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Epistle of Barnabas (c. 70-135) read a day as a thousand years and the world ending in six thousand years.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Oldest Greek copies of 3:10 read 'will be found'; later ones and the KJV 'burned up'; some versions add 'not'.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Stoics taught a cyclical cosmic conflagration (ekpyrosis) followed by rebirth.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Philosophical background with no claim or source; accurate.",
+          "suggestedSource": {
+            "title": "Stoicism (Stanford Encyclopedia of Philosophy)",
+            "author": "Dirk Baltzly",
+            "publisher": "Stanford University",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": "wikipedia-philo"
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Late-dating scholars read ch. 3 as answering disappointment after the first generation died; others as a warning for every age.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Scholarly dating debate cited only to general encyclopedia pages.",
+          "suggestedSource": {
+            "title": "Jude, 2 Peter (Word Biblical Commentary 50)",
+            "author": "Richard J. Bauckham",
+            "publisher": "Word Books",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "augustine-city-of-god-20",
+        "epistle-of-barnabas",
+        "net-bible-2-peter-3-10",
+        "wikipedia-epistle-of-barnabas",
+        "wikipedia-second-coming",
+        "wikipedia-second-epistle-of-peter",
+        "wikisource-kjv-2-peter"
+      ]
+    },
+    {
+      "id": "add-to-your-faith",
+      "title": "Add to your faith",
+      "fingerprint": "0ed74a1e0a77",
+      "summary": "Accurate to 2 Pet 1:1-11; theosis views fairly laid out and sourced, but 'more carefully' tilts the debate against the Orthodox reading.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "Other Christians read the verse more carefully.",
+          "issue": "Implies the Orthodox reading of 2 Pet 1:4 is careless; claims[2] rightly treats this as a debate among traditions.",
+          "suggestedFix": "Other Christians read the verse differently."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "2 Pet 1:4 became a key verse for Orthodox theosis; Athanasius: the Word became man that we might be made God.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Orthodox writers compare deification to iron in fire, taking on heat and light but staying iron.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Dirk Philips taught likeness in character, not becoming God; Robert Kolb warns theosis blurs Creator and creature.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "athanasius-on-the-incarnation",
+        "wikipedia-divinization-christian",
+        "wikipedia-theosis"
+      ]
+    },
+    {
+      "id": "false-teachers",
+      "title": "False teachers",
+      "fingerprint": "982408105e34",
+      "summary": "Accurate to 2 Pet 2, Numbers and Proverbs; Tartarus, the Jude parallels (80 shared words) and the dependence debate are sourced and fairly labelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The verb in 2:4 means 'cast into Tartarus', the Greek-myth pit where the Titans were chained; used only here.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jude's account of chained angels draws on the Book of Enoch.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the Enoch link here.",
+          "suggestedSource": {
+            "existing": "wikipedia-epistle-of-jude"
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-of-jude"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "One study counts 80 Greek words shared by 2 Pet 2:1-3:3 and Jude 4-18; most think 2 Peter reworked Jude.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-epistle-of-jude",
+        "wikipedia-second-epistle-of-peter",
+        "wikipedia-tartarus"
+      ]
+    },
+    {
+      "id": "eyewitnesses-of-his-majesty",
+      "title": "Eyewitnesses of his majesty",
+      "fingerprint": "6b7364523614",
+      "summary": "Accurate to 2 Pet 1:12-21 and the Gospels; Tabor and testament views sourced; 'Carried along is a sailing word' overstates.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Luke 9:31 and 2 Pet 1:15 use the same Greek word, exodos, for departure.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek word point with no claim or source; accurate.",
+          "suggestedSource": {
+            "title": "Jude, 2 Peter (Word Biblical Commentary 50)",
+            "author": "Richard J. Bauckham",
+            "publisher": "Word Books",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Since the 200s some, including Origen, named Mount Tabor as the site; a church stands there; others prefer Hermon.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Reicke (1964) and Bauckham read 2 Peter as a farewell testament; scholars disagree whether Peter or a later writer wrote it.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Authorship debate cited only to Wikipedia pages.",
+          "suggestedSource": {
+            "title": "Jude, 2 Peter (Word Biblical Commentary 50)",
+            "author": "Richard J. Bauckham",
+            "publisher": "Word Books",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The testament form goes back to Moses' last speeches in Deuteronomy.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Genre history with no claim or source.",
+          "suggestedSource": {
+            "title": "Jude, 2 Peter (Word Biblical Commentary 50)",
+            "author": "Richard J. Bauckham",
+            "publisher": "Word Books",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "'Carried along' (pherō) is a sailing word, used of Paul's ship in Acts 27:15.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Pherō is an everyday verb for carry or bring; Acts 27:15, 17 uses it of a ship, but it is not a technical sailing term.",
+          "suggestedSource": {
+            "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (BDAG), 3rd ed.",
+            "author": "Frederick W. Danker",
+            "publisher": "University of Chicago Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-bo-reicke",
+        "wikipedia-mount-of-transfiguration",
+        "wikipedia-second-epistle-of-peter",
+        "wikipedia-transfiguration-of-jesus"
+      ]
+    },
+    {
+      "id": "hard-to-understand",
+      "title": "Hard to understand",
+      "fingerprint": "30689a7a81b2",
+      "summary": "Accurate to 2 Pet 3; canon history sound but mostly unsourced; Marcion as the trigger for church canon lists is stated as settled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 7,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "2 Pet 3:16 is one of only two places a NT writing calls another NT writing Scripture.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Scholars suggest 2 Peter knew 1-2 Thessalonians, Romans, Galatians, perhaps Ephesians and Colossians.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed to 'scholars' but has no claim or source.",
+          "suggestedSource": {
+            "title": "Jude, 2 Peter (Word Biblical Commentary 50)",
+            "author": "Richard J. Bauckham",
+            "publisher": "Word Books",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Ignatius of Antioch (c. 108) gives the earliest likely outside reference to a collection of Paul's letters.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; Ignatius's date is itself debated.",
+          "suggestedSource": {
+            "title": "The Canon of the New Testament: Its Origin, Development, and Significance",
+            "author": "Bruce M. Metzger",
+            "publisher": "Clarendon Press",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "About 144 Marcion of Pontus made the first known canon (ten Paul letters, shortened Luke) and Rome expelled him.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Other churches began settling their own Scripture lists in reply to Marcion.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "How far Marcion prompted canon formation is debated; should be attributed ('many historians think').",
+          "suggestedSource": {
+            "title": "The Canon of the New Testament: Its Origin, Development, and Significance",
+            "author": "Bruce M. Metzger",
+            "publisher": "Clarendon Press",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Origen noted doubts about 2 Peter, Eusebius listed it as disputed, and Athanasius's 367 list of 27 books included it.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Canon history with no claim or source; accurate.",
+          "suggestedSource": {
+            "title": "The Canon of the New Testament: Its Origin, Development, and Significance",
+            "author": "Bruce M. Metzger",
+            "publisher": "Clarendon Press",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Paul's letters treated as Scripture point some to a late date; Picirilli and others defend an earlier one.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-marcion-of-sinope",
+        "wikipedia-second-epistle-of-peter"
+      ]
+    }
+  ]
+}
