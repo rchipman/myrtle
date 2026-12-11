@@ -1,0 +1,698 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "lamentations",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 45,
+    "needsFix": 10,
+    "small": 0,
+    "pass": 35
+  },
+  "questions": [
+    {
+      "quiz": "lamentations-chapter-1",
+      "question": "q1",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-1.json",
+      "ref": "Lam 1:1",
+      "contentHash": "c5e5609e58d07b25",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-1",
+      "question": "q2",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-1.json",
+      "ref": "Lam 1:2",
+      "contentHash": "a470fe14e98f1c67",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "In 1:2 the 'lovers' only fail to comfort her; it is her 'friends' who betray her and become enemies. The prompt attributes the friends' action to the lovers.",
+        "suggestedFix": "Prompt: \"What have the city's friends done?\" (or keep 'lovers' and make the answer 'None of them comforts her')."
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-1",
+      "question": "q3",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-1.json",
+      "ref": "Lam 1:11",
+      "contentHash": "52cec55e1a6d8267",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-2",
+      "question": "q1",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-2.json",
+      "ref": "Lam 2:7",
+      "contentHash": "7a880ff31cb5101a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-2",
+      "question": "q2",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-2.json",
+      "ref": "Lam 2:10",
+      "contentHash": "66dae331c1daf86a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-2",
+      "question": "q3",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-2.json",
+      "ref": "Lam 2:15",
+      "contentHash": "3b01e3d5e28492f2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-3",
+      "question": "q1",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-3.json",
+      "ref": "Lam 3:10",
+      "contentHash": "4d4f9675f32cf378",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-3",
+      "question": "q2",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-3.json",
+      "ref": "Lam 3:26",
+      "contentHash": "0d75f6d74ea0256a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-3",
+      "question": "q3",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-3.json",
+      "ref": "Lam 3:52",
+      "contentHash": "96cb8b693df7fedc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-4",
+      "question": "q1",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-4.json",
+      "ref": "Lam 4:2",
+      "contentHash": "d3b89ac3aa06cb24",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-4",
+      "question": "q2",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-4.json",
+      "ref": "Lam 4:3",
+      "contentHash": "c471bfebffde597e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-4",
+      "question": "q3",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-4.json",
+      "ref": "Lam 4:12",
+      "contentHash": "6f37b1ab38657a32",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-5",
+      "question": "q1",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-5.json",
+      "ref": "Lam 5:6",
+      "contentHash": "70a8155b138a40dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-5",
+      "question": "q2",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-5.json",
+      "ref": "Lam 5:14",
+      "contentHash": "e5813fb4b6e43c3e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "lamentations-chapter-5",
+      "question": "q3",
+      "file": "content/books/lamentations/chapters/lamentations-chapter-5.json",
+      "ref": "Lam 5:19",
+      "contentHash": "bf828e0012f16446",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "an-alphabet-of-tears-quiz",
+      "question": "q1",
+      "file": "content/books/lamentations/quizzes/an-alphabet-of-tears-quiz.json",
+      "ref": "Lam 3:1",
+      "contentHash": "e1193e686c978118",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:1 says nothing about verse counts, Hebrew letters or a three-line acrostic; the explanation just quotes 3:1 and does not explain the answer.",
+        "suggestedFix": "Replace with a passage-based question (e.g. 'What has the man seen under the rod of God's wrath?' - Affliction), or move the acrostic fact into explanation/intro text rather than a passage-checked question."
+      }
+    },
+    {
+      "quiz": "an-alphabet-of-tears-quiz",
+      "question": "q2",
+      "file": "content/books/lamentations/quizzes/an-alphabet-of-tears-quiz.json",
+      "ref": "Lam 5:1",
+      "contentHash": "dd01929984331c8c",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "5:1 does not mention line counts or the alphabet; nothing in the printed verse identifies chapter 5 as the non-acrostic chapter.",
+        "suggestedFix": "Replace with a passage-based question (e.g. 'What does the poet ask the LORD to remember and see in 5:1?' - What has happened to us; our disgrace), or carry the structure fact in the explanation only."
+      }
+    },
+    {
+      "quiz": "an-alphabet-of-tears-quiz",
+      "question": "q3",
+      "file": "content/books/lamentations/quizzes/an-alphabet-of-tears-quiz.json",
+      "ref": "Lam 2:16",
+      "contentHash": "f6cf08467cd52231",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:16 mentions open mouths but says nothing about rabbis, the letters pe and ayin, or their order.",
+        "suggestedFix": "Ask from the verse instead (e.g. 'What do the enemies say in 2:16?' - 'We have swallowed her up'), or put the rabbinic explanation in the explanation text of a passage-based question."
+      }
+    },
+    {
+      "quiz": "an-alphabet-of-tears-quiz",
+      "question": "q4",
+      "file": "content/books/lamentations/quizzes/an-alphabet-of-tears-quiz.json",
+      "ref": "Lam 1:22",
+      "contentHash": "da64a6ea827a0aaf",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:22 does not define the qinah meter; the English verse cannot show a three-beat/two-beat pattern.",
+        "suggestedFix": "Replace with a passage-based question (e.g. 'Why is the speaker's heart faint in 1:22?' - Her groans are many), or keep the qinah fact in explanation/intro text only."
+      }
+    },
+    {
+      "quiz": "how-lonely-lies-the-city-quiz",
+      "question": "q1",
+      "file": "content/books/lamentations/quizzes/how-lonely-lies-the-city-quiz.json",
+      "ref": "Lam 1:1",
+      "contentHash": "a027fd98bad63d66",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:1 begins 'How lonely...' in English but never mentions the Hebrew word eikhah or its meaning.",
+        "suggestedFix": "Ask 'What is the first word of Lamentations in this translation?' or 'How is the city described in 1:1?' (Lonely); mention eikhah in the explanation only."
+      }
+    },
+    {
+      "quiz": "how-lonely-lies-the-city-quiz",
+      "question": "q2",
+      "file": "content/books/lamentations/quizzes/how-lonely-lies-the-city-quiz.json",
+      "ref": "Lam 1:1",
+      "contentHash": "4fd43ce8c8c36996",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "how-lonely-lies-the-city-quiz",
+      "question": "q3",
+      "file": "content/books/lamentations/quizzes/how-lonely-lies-the-city-quiz.json",
+      "ref": "Lam 1:4",
+      "contentHash": "3645f55f44e7472a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "how-lonely-lies-the-city-quiz",
+      "question": "q4",
+      "file": "content/books/lamentations/quizzes/how-lonely-lies-the-city-quiz.json",
+      "ref": "Lam 1:1",
+      "contentHash": "974e583f83a637a5",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:1 says nothing about Jewish liturgical use or Tisha B'Av; the explanation just quotes 1:1.",
+        "suggestedFix": "Replace with a passage-based question (e.g. 'What has the princess of the provinces become in 1:1?' - A slave), or move the Tisha B'Av fact to explanation/intro text."
+      }
+    },
+    {
+      "quiz": "is-this-nothing-to-you-quiz",
+      "question": "q1",
+      "file": "content/books/lamentations/quizzes/is-this-nothing-to-you-quiz.json",
+      "ref": "Lam 1:12",
+      "contentHash": "fa383775d178b1a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "is-this-nothing-to-you-quiz",
+      "question": "q2",
+      "file": "content/books/lamentations/quizzes/is-this-nothing-to-you-quiz.json",
+      "ref": "Lam 1:18",
+      "contentHash": "cfbf9a284b9da94c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "is-this-nothing-to-you-quiz",
+      "question": "q3",
+      "file": "content/books/lamentations/quizzes/is-this-nothing-to-you-quiz.json",
+      "ref": "Lam 1:15",
+      "contentHash": "e434f94d5a1d6aee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "is-this-nothing-to-you-quiz",
+      "question": "q4",
+      "file": "content/books/lamentations/quizzes/is-this-nothing-to-you-quiz.json",
+      "ref": "Lam 1:12",
+      "contentHash": "ec68b995f73827d4",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:12 does not mention any oratorio or composer; Handel's Messiah cannot be established from the verse.",
+        "suggestedFix": "Replace with a passage-based question (e.g. 'On what day did the LORD make the city suffer, according to 1:12?' - The day of His fierce anger), or keep the Messiah link in the explanation only."
+      }
+    },
+    {
+      "quiz": "new-every-morning-quiz",
+      "question": "q1",
+      "file": "content/books/lamentations/quizzes/new-every-morning-quiz.json",
+      "ref": "Lam 3:18",
+      "contentHash": "5a2faeb5f9bd755a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "new-every-morning-quiz",
+      "question": "q2",
+      "file": "content/books/lamentations/quizzes/new-every-morning-quiz.json",
+      "ref": "Lam 3:23",
+      "contentHash": "817d63d77137b63a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "new-every-morning-quiz",
+      "question": "q3",
+      "file": "content/books/lamentations/quizzes/new-every-morning-quiz.json",
+      "ref": "Lam 3:24",
+      "contentHash": "34ee69ba3dd9ecfc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "new-every-morning-quiz",
+      "question": "q4",
+      "file": "content/books/lamentations/quizzes/new-every-morning-quiz.json",
+      "ref": "Lam 3:23",
+      "contentHash": "86c40e3a848a5a5f",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:23 contains the words 'great is Your faithfulness' but says nothing about a hymn taking its title from it.",
+        "suggestedFix": "Ask 'What does the poet say is great in 3:23?' (Your faithfulness), and mention the hymn in the explanation."
+      }
+    },
+    {
+      "quiz": "out-of-the-pit-quiz",
+      "question": "q1",
+      "file": "content/books/lamentations/quizzes/out-of-the-pit-quiz.json",
+      "ref": "Lam 3:42",
+      "contentHash": "c1332a5742bb0e9c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "out-of-the-pit-quiz",
+      "question": "q2",
+      "file": "content/books/lamentations/quizzes/out-of-the-pit-quiz.json",
+      "ref": "Lam 3:53",
+      "contentHash": "6ba55363c3fa3152",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "out-of-the-pit-quiz",
+      "question": "q3",
+      "file": "content/books/lamentations/quizzes/out-of-the-pit-quiz.json",
+      "ref": "Lam 3:57",
+      "contentHash": "d1b28726107c4e21",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "restore-us-to-yourself-quiz",
+      "question": "q1",
+      "file": "content/books/lamentations/quizzes/restore-us-to-yourself-quiz.json",
+      "ref": "Lam 5:4",
+      "contentHash": "4395819f056d88cd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "restore-us-to-yourself-quiz",
+      "question": "q2",
+      "file": "content/books/lamentations/quizzes/restore-us-to-yourself-quiz.json",
+      "ref": "Lam 5:7",
+      "contentHash": "dafd3f66e4c01c3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "restore-us-to-yourself-quiz",
+      "question": "q3",
+      "file": "content/books/lamentations/quizzes/restore-us-to-yourself-quiz.json",
+      "ref": "Lam 5:18",
+      "contentHash": "71873ef3a5696eff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "restore-us-to-yourself-quiz",
+      "question": "q4",
+      "file": "content/books/lamentations/quizzes/restore-us-to-yourself-quiz.json",
+      "ref": "Lam 5:21",
+      "contentHash": "afde7542b31454a5",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "5:21 is a prayer for restoration; it says nothing about synagogue reading practice or repeating it after 5:22.",
+        "suggestedFix": "Replace with a passage-based question (e.g. 'What do the people ask the LORD to renew in 5:21?' - Our days as of old), or carry the synagogue practice in the explanation only."
+      }
+    },
+    {
+      "quiz": "the-gold-grown-dim-quiz",
+      "question": "q1",
+      "file": "content/books/lamentations/quizzes/the-gold-grown-dim-quiz.json",
+      "ref": "Lam 4:1",
+      "contentHash": "e2eae77c710734d9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-gold-grown-dim-quiz",
+      "question": "q2",
+      "file": "content/books/lamentations/quizzes/the-gold-grown-dim-quiz.json",
+      "ref": "Lam 4:6",
+      "contentHash": "ec1c676cb14e0cca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-gold-grown-dim-quiz",
+      "question": "q3",
+      "file": "content/books/lamentations/quizzes/the-gold-grown-dim-quiz.json",
+      "ref": "Lam 4:20",
+      "contentHash": "d24b6fec5b3531d1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-gold-grown-dim-quiz",
+      "question": "q4",
+      "file": "content/books/lamentations/quizzes/the-gold-grown-dim-quiz.json",
+      "ref": "Lam 4:22",
+      "contentHash": "3257db0fc47ac2f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lord-like-an-enemy-quiz",
+      "question": "q1",
+      "file": "content/books/lamentations/quizzes/the-lord-like-an-enemy-quiz.json",
+      "ref": "Lam 2:5",
+      "contentHash": "9c28e30d8b29abec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lord-like-an-enemy-quiz",
+      "question": "q2",
+      "file": "content/books/lamentations/quizzes/the-lord-like-an-enemy-quiz.json",
+      "ref": "Lam 2:14",
+      "contentHash": "f6be94d5bfe97d4c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lord-like-an-enemy-quiz",
+      "question": "q3",
+      "file": "content/books/lamentations/quizzes/the-lord-like-an-enemy-quiz.json",
+      "ref": "Lam 2:19",
+      "contentHash": "ef25157e7c9ee0cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    }
+  ]
+}
