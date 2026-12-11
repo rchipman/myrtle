@@ -5,7 +5,7 @@
   "questions": [
     {
       "id": "q1",
-      "prompt": "How often did the high priest enter the Most Holy Place to make atonement?",
+      "prompt": "How often was atonement made for the Israelites?",
       "choices": ["Every Sabbath", "Once a year", "At every feast"],
       "answer": 1,
       "explanation": "It was a permanent statute, once a year.",
@@ -36,10 +36,10 @@
     },
     {
       "id": "q4",
-      "prompt": "What English word comes from the goat sent away?",
+      "prompt": "What does this passage call the goat sent into the wilderness?",
       "choices": ["Scapegoat", "Shepherd", "Sabbath"],
       "answer": 0,
-      "explanation": "Some Bibles call it the scapegoat; many modern ones say Azazel.",
+      "explanation": "The goat chosen by lot is called the scapegoat (16:8, 16:10).",
       "ref": "Lev 16:8-10",
       "page": 4
     }

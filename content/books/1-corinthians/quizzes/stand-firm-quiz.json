@@ -7,14 +7,14 @@
       "id": "q1",
       "prompt": "Who was the collection Paul organized for?",
       "choices": [
-        "The poor believers in Jerusalem",
+        "The believers in Jerusalem",
         "The temple of Apollo",
         "Paul's own travel costs",
         "The city rulers of Corinth"
       ],
       "answer": 0,
       "explanation": "Paul says the gift will be taken to Jerusalem.",
-      "ref": "1Cor 16:3",
+      "ref": "1Cor 16:1-3",
       "page": 1
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "id": "q3",
-      "prompt": "What does “Maranatha” mean?",
+      "prompt": "What short prayer does Paul write near the end of the letter?",
       "choices": [
         "Peace be with you",
         "Come, O Lord!",
@@ -41,7 +41,7 @@
         "Grace and truth"
       ],
       "answer": 1,
-      "explanation": "The BSB translates the Aramaic phrase as “Come, O Lord!”",
+      "explanation": "Near the end of the letter Paul writes, “Come, O Lord!”",
       "ref": "1Cor 16:22",
       "page": 3
     },
@@ -52,7 +52,7 @@
         "He wrote only one letter",
         "Corinth wrote to Rome first",
         "James wrote the first letter",
-        "He had written an earlier letter that has not survived"
+        "He had written them an earlier letter"
       ],
       "answer": 3,
       "explanation": "Paul says, “I wrote you in my letter not to associate with sexually immoral people.”",
