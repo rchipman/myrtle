@@ -1,0 +1,245 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "2-john",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 12,
+    "needsFix": 0,
+    "small": 0,
+    "pass": 12
+  },
+  "coverage": {
+    "ideaQuestions": 9,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "2-john-chapter-1",
+      "question": "q1",
+      "file": "content/books/2-john/chapters/2-john-chapter-1.json",
+      "ref": "2John 1:1",
+      "contentHash": "553dbf0587aa3f1c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-john-chapter-1",
+      "question": "q2",
+      "file": "content/books/2-john/chapters/2-john-chapter-1.json",
+      "ref": "2John 1:12",
+      "contentHash": "3918291689e472f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-john-chapter-1",
+      "question": "q3",
+      "file": "content/books/2-john/chapters/2-john-chapter-1.json",
+      "ref": "2John 1:13",
+      "contentHash": "ff24d4d31e05f78f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "do-not-welcome-the-deceiver-quiz",
+      "question": "q1",
+      "file": "content/books/2-john/quizzes/do-not-welcome-the-deceiver-quiz.json",
+      "ref": "2John 1:7",
+      "contentHash": "c5a65e88e1044e53",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "do-not-welcome-the-deceiver-quiz",
+      "question": "q2",
+      "file": "content/books/2-john/quizzes/do-not-welcome-the-deceiver-quiz.json",
+      "ref": "2John 1:9",
+      "contentHash": "378a8b6bbc303d0f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "do-not-welcome-the-deceiver-quiz",
+      "question": "q3",
+      "file": "content/books/2-john/quizzes/do-not-welcome-the-deceiver-quiz.json",
+      "ref": "2John 1:10",
+      "contentHash": "4e9044ffb01efd0e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-chosen-lady-and-her-children-quiz",
+      "question": "q1",
+      "file": "content/books/2-john/quizzes/the-chosen-lady-and-her-children-quiz.json",
+      "ref": "2John 1:1",
+      "contentHash": "b2eb6e66dd057335",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-chosen-lady-and-her-children-quiz",
+      "question": "q2",
+      "file": "content/books/2-john/quizzes/the-chosen-lady-and-her-children-quiz.json",
+      "ref": "2John 1:4",
+      "contentHash": "8b974d6e7327e8dc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-chosen-lady-and-her-children-quiz",
+      "question": "q3",
+      "file": "content/books/2-john/quizzes/the-chosen-lady-and-her-children-quiz.json",
+      "ref": "2John 1:2",
+      "contentHash": "d87f6839603404f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "walk-in-love-quiz",
+      "question": "q1",
+      "file": "content/books/2-john/quizzes/walk-in-love-quiz.json",
+      "ref": "2John 1:5",
+      "contentHash": "a4460befc3b50200",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "walk-in-love-quiz",
+      "question": "q2",
+      "file": "content/books/2-john/quizzes/walk-in-love-quiz.json",
+      "ref": "2John 1:5",
+      "contentHash": "6f5db47d3e7b598f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "walk-in-love-quiz",
+      "question": "q3",
+      "file": "content/books/2-john/quizzes/walk-in-love-quiz.json",
+      "ref": "2John 1:6",
+      "contentHash": "b1e420fdf737fe06",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    }
+  ]
+}
