@@ -1,0 +1,1247 @@
+{
+  "book": "1-samuel",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 17,
+    "scriptureFix": 2,
+    "scriptureSmall": 7,
+    "outside": 55,
+    "unsourced": 18,
+    "inaccurate": 1,
+    "labelIssues": 3,
+    "weakSources": 14,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "bread-of-the-presence",
+      "title": "The bread of the Presence",
+      "fingerprint": "ba4723534887",
+      "summary": "Accurate retelling; one consensus claim is really plain scripture (Lev 24); one vague unsourced scholarly aside.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[7]",
+          "text": "twelve loaves replaced every Sabbath and normally eaten only by priests",
+          "issue": "Labelled consensus and sourced to Wikipedia, but Lev 24:5-9 states all of it directly (twelve loaves v5, every Sabbath v8, belongs to Aaron and his sons v9); deeper[1] even cites Lev 24:5-9.",
+          "suggestedFix": "Relabel as scripture with refs ['Lev 24:5-9'] and drop the Wikipedia source."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Mark 2:26 names Abiathar where 1 Samuel has Ahimelech, and readers offer several explanations.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Ahimelech's question about ritual cleanness suggests to some scholars the bread was first a sacred meal.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced and unclear: no claim covers it, it is not obvious which scholars hold this or what 'first a sacred meal' means; consider cutting or rewording.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a critical commentary on 1 Samuel 21:4-6 such as McCarter, I Samuel (Anchor Bible)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Abimelech in the heading of Psalm 34 may have been a royal title for the king of Gath.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "bsb",
+        "wikipedia-abiathar",
+        "wikipedia-achish",
+        "wikipedia-psalm-34",
+        "wikipedia-showbread"
+      ]
+    },
+    {
+      "id": "give-us-a-king",
+      "title": "Give us a king",
+      "fingerprint": "7b96f955a1c3",
+      "summary": "Accurate; source-critical note fairly presented; one unsourced reception remark.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Readers have long asked why Samuel is upset when Deuteronomy seems to expect a king.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced reception-history remark; the classic rabbinic discussion is in the Talmud.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Sanhedrin 20b",
+            "author": "Babylonian Talmud (William Davidson Edition)",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many scholars see pro-monarchy and anti-monarchy sources in 1 Samuel 8-12; others read it as one mixed picture.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-books-of-samuel", "wikipedia-deuteronomist"]
+    },
+    {
+      "id": "hannahs-prayer",
+      "title": "Hannah's prayer",
+      "fingerprint": "88800214ba99",
+      "summary": "Accurate; Talmud 'LORD of Hosts' note lacks its own claim; one claim position implies Samuel was born at Shiloh.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[6].position[1]",
+          "text": "Shiloh, where Samuel was born to serve",
+          "issue": "Reads as if Samuel was born at Shiloh; 1 Sam 1:19-20 has Hannah conceive after the family returns home to Ramah, and she brings him to Shiloh only after weaning (1:24).",
+          "suggestedFix": "'...points instead to Shiloh, where Samuel was dedicated to serve.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Talmud draws rules for prayer from Hannah; the standing prayer is still said quietly.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Hannah's story is the haftarah reading for Rosh Hashanah.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Rabbi Elazar in the Talmud says Hannah was the first to call God LORD of Hosts.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers this; it is in Berakhot 31b, already cited for claims[4].",
+          "suggestedSource": {
+            "existing": "talmud-berakhot-31a-b"
+          },
+          "suggestedSourceExistingId": "talmud-berakhot-31a-b"
+        },
+        {
+          "where": "claims[6]",
+          "statement": "Some critics think the name wordplay fits Saul, so the birth story was once Saul's; Na'aman links it to Shiloh.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly point backed only by Wikipedia (which does report both views); not mentioned in body or deeper.",
+          "suggestedSource": {
+            "title": "I Samuel (Anchor Bible 8)",
+            "author": "P. Kyle McCarter Jr.",
+            "publisher": "Doubleday",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        }
+      ],
+      "sourcesCited": ["talmud-berakhot-31a-b", "wikipedia-hannah"]
+    },
+    {
+      "id": "the-lord-looks-at-the-heart",
+      "title": "The LORD looks at the heart",
+      "fingerprint": "8f742f53ba02",
+      "summary": "Accurate; Septuagint point sourced only to Wikipedia; 'spirit of distress' reception note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Tree of Jesse, Jesus' ancestry growing from Jesse after Isaiah 11:1, is a common subject of Christian art.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Readers read the 'spirit of distress from the LORD' either as God permitting Saul's darkening or as judgment.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced interpretive survey with no covering claim.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on 1 Samuel 16:14"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "1 Sam 17:55-58 is missing from the Septuagint; scholars disagree whether Hebrew added or Greek cut.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested text-critical point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "The Story of David and Goliath: Textual and Literary Criticism",
+            "author": "Dominique Barthelemy, D. W. Gooding, Johan Lust, Emanuel Tov",
+            "publisher": "Editions Universitaires / Vandenhoeck & Ruprecht (OBO 73)",
+            "year": 1986
+          },
+          "suggestedSourceExistingId": "wikipedia-goliath"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-goliath",
+        "wikipedia-jesse-biblical-figure",
+        "wikipedia-septuagint"
+      ]
+    },
+    {
+      "id": "the-medium-of-endor",
+      "title": "The medium of Endor",
+      "fingerprint": "7da7256e0db4",
+      "summary": "Accurate and well sourced; Blenkinsopp and Rashi notes lack covering claims though their sources are already cited.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew calls her mistress of an ob; Blenkinsopp says 'witch' is a later Christian label for a spirit-medium.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers this; the Witch of Endor Wikipedia article already cited reports Blenkinsopp's view (it says 'later medieval Christian preconceptions').",
+          "suggestedSource": {
+            "existing": "wikipedia-witch-of-endor"
+          },
+          "suggestedSourceExistingId": "wikipedia-witch-of-endor"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Josephus praised the woman's kindness; she gave Saul the only calf she had.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Rashi, citing midrash, says she screamed because Samuel rose upright, showing her guest was the king.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers this, though the Rashi source is already cited under claims[6].",
+          "suggestedSource": {
+            "existing": "sefaria-rashi-on-i-samuel-28-12"
+          },
+          "suggestedSourceExistingId": "sefaria-rashi-on-i-samuel-28-12"
+        },
+        {
+          "where": "claims[6]",
+          "statement": "Interpreters differ: real Samuel (Origen, Talmud, Baldwin), a demon (Eustathius, Luther, Calvin), or ventriloquism (LXX).",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "greer-mitchell-belly-myther",
+        "josephus-antiquities-6",
+        "sefaria-rashi-on-i-samuel-28-12",
+        "wikipedia-septuagint",
+        "wikipedia-witch-of-endor"
+      ]
+    },
+    {
+      "id": "david-and-goliath",
+      "title": "David and Goliath",
+      "fingerprint": "0aa00ff556f7",
+      "summary": "Mostly sound; small slips on Saul's armor and on how 2 Sam 21:19 reads; several archaeology/text notes in deeper have no claim or source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 7,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Saul's armor is too heavy",
+          "issue": "1 Sam 17:39 says David could not walk in it because he was not used to it; weight is not mentioned.",
+          "suggestedFix": "'David is not used to Saul's armor and cannot walk in it, so he takes it off.'"
+        },
+        {
+          "kind": "small",
+          "where": "claims[5]",
+          "text": "2 Samuel 21:19, says Goliath of Gath was killed by Elhanan",
+          "issue": "The BSB the app shows reads 'killed the brother of Goliath' in 2 Sam 21:19; only the Hebrew Masoretic text lacks 'the brother of'. As written the claim contradicts the verse the reader will open.",
+          "suggestedFix": "'In the Hebrew text, 2 Samuel 21:19 says Elhanan of Bethlehem killed Goliath the Gittite (the BSB adds the brother of, following 1 Chr 20:5)...'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Masoretic text gives Goliath six cubits and a span; 4QSam-a, Septuagint and Josephus give four cubits and a span.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many scholars think the larger height crept in during copying.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed but unsourced; some scholars defend the Masoretic figure.",
+          "suggestedSource": {
+            "title": "Reconsidering the Height of Goliath",
+            "author": "J. Daniel Hays",
+            "publisher": "Journal of the Evangelical Theological Society",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-goliath"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Septuagint tells a shorter Goliath story; scholars disagree which version is older.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim in this idea covers it (the same point is claimed in the-lord-looks-at-the-heart).",
+          "suggestedSource": {
+            "title": "The Story of David and Goliath: Textual and Literary Criticism",
+            "author": "Dominique Barthelemy, D. W. Gooding, Johan Lust, Emanuel Tov",
+            "publisher": "Editions Universitaires / Vandenhoeck & Ruprecht (OBO 73)",
+            "year": 1986
+          },
+          "suggestedSourceExistingId": "wikipedia-goliath"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "A slung stone could travel hundreds of meters; the sling was a serious weapon.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced military-history claim.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a reference on ancient warfare or slings"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "A 10th-9th century BC sherd from Tell es-Safi (Gath) bears names ALWT and WLT related to Goliath (Maeir).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Archaeological claim with no covering claim or source.",
+          "suggestedSource": {
+            "title": "A Late Iron Age I/Early Iron Age II Old Canaanite Inscription from Tell es-Safi/Gath, Israel",
+            "author": "Aren M. Maeir, Stefan J. Wimmer, Alexander Zukerman, Aaron Demsky",
+            "publisher": "Bulletin of the American Schools of Oriental Research",
+            "year": 2008
+          },
+          "suggestedSourceExistingId": "wikipedia-tell-es-safi"
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Elhanan and Goliath: Chronicles' brother reading, Rashi/Targum's Elhanan-is-David, or critics' older-tradition view.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[6]",
+          "statement": "Khirbet Qeiyafa and the size of the early kingdom: Garfinkel, Naaman, Finkelstein, Dever, Mazar differ.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested archaeological debate sourced only to Wikipedia; the claim is not reflected anywhere in body or deeper, and the 'Canaanite' label for Naaman's view could not be confirmed.",
+          "suggestedSource": {
+            "title": "The Quest for the Historical Israel: Debating Archaeology and the History of Early Israel",
+            "author": "Israel Finkelstein and Amihai Mazar",
+            "publisher": "Society of Biblical Literature",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "bsb",
+        "josephus-antiquities-6",
+        "sefaria-rashi-on-ii-samuel-21-19",
+        "sefaria-targum-jonathan-ii-samuel-21-19",
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-goliath",
+        "wikipedia-khirbet-qeiyafa",
+        "wikipedia-saul"
+      ]
+    },
+    {
+      "id": "hannahs-song",
+      "title": "Hannah's song",
+      "fingerprint": "62e571e76bce",
+      "summary": "Accurate apart from 'best meat'; Kirkpatrick attributions are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "They grab the best meat before it is offered to God",
+          "issue": "1 Sam 2:13-16 says their servant took whatever the fork brought up and demanded raw meat before the fat was burned; 'best meat' is not in the text.",
+          "suggestedFix": "'They seize meat for themselves, even before the fat has been burned to God, and treat the offering with contempt.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers compare Hannah's song with Mary's Magnificat in Luke 1.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "A. F. Kirkpatrick called Mary's song an echo of Hannah's rather than a copy.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Named attribution with no source of its own.",
+          "suggestedSource": {
+            "title": "The First Book of Samuel (Cambridge Bible for Schools and Colleges)",
+            "author": "A. F. Kirkpatrick",
+            "publisher": "Cambridge University Press",
+            "year": 1880
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Brueggemann: the song introduces the book's theme of God turning things around.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some scholars date the song later because of the king in v10; Kirkpatrick disagreed.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed and balanced, but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "The First Book of Samuel (Cambridge Bible for Schools and Colleges)",
+            "author": "A. F. Kirkpatrick",
+            "publisher": "Cambridge University Press",
+            "year": 1880
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-hannah",
+        "wikipedia-magnificat",
+        "wikipedia-song-of-hannah"
+      ]
+    },
+    {
+      "id": "saul-and-the-lost-donkeys",
+      "title": "Saul and the lost donkeys",
+      "fingerprint": "1392828131fc",
+      "summary": "One order-of-events slip (Saul's 'smallest tribe' reply placed after the anointing); deeper and claim disagree on Lemaire's view.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "body[1]",
+          "text": "the next morning he pours oil on his head. Saul is amazed. Am I not from the smallest tribe?",
+          "issue": "Saul says 'Am I not a Benjamite from the smallest tribe' in 1 Sam 9:21, when Samuel first hints at his destiny, before the feast (9:22-24) and before the anointing (10:1). The body puts it after the anointing.",
+          "suggestedFix": "Move it earlier: 'Samuel hints that all Israel's hopes rest on him. Am I not from the smallest tribe? Saul asks. Samuel seats him at the head of a feast, and the next morning he pours oil on his head.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Three accounts of Saul's rise; Lemaire thinks the Jabesh story oldest, others see one process.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Deeper says Lemaire thinks it the 'oldest' tradition but claims[5].position[0] says 'most reliable'; align them, and the contested point rests only on Wikipedia.",
+          "suggestedSource": {
+            "title": "I Samuel (Anchor Bible 8)",
+            "author": "P. Kyle McCarter Jr.",
+            "publisher": "Doubleday",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "4QSam-a has an extra paragraph before chapter 11 about Nahash gouging eyes east of the Jordan.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-dead-sea-scrolls",
+        "wikipedia-nahash-of-ammon",
+        "wikipedia-saul"
+      ]
+    },
+    {
+      "id": "sauls-last-battle",
+      "title": "Saul's last battle",
+      "fingerprint": "f58d51356fbc",
+      "summary": "Accurate retelling; the Beth-shan 'Philistine control' line overstates what archaeology shows.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Josephus combined the accounts: Saul could not finish himself and asked the Amalekite to kill him.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers think the Amalekite lied; some critics see two sources.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Archaeology shows Beth-shan was an Egyptian base in the Late Bronze Age and probably Philistine-controlled in Saul's day.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "The Egyptian garrison is well established, but excavations found little clear Philistine presence; the Philistine link rests mainly on 1 Sam 31, so 'archaeology shows' and the consensus label overstate it.",
+          "suggestedSource": {
+            "title": "Excavations at Tel Beth-Shean 1989-1996",
+            "author": "Amihai Mazar (ed.)",
+            "publisher": "Israel Exploration Society",
+            "year": 2006
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "josephus-antiquities-6",
+        "wikipedia-beit-shean",
+        "wikipedia-saul"
+      ]
+    },
+    {
+      "id": "the-lords-anointed",
+      "title": "The LORD's anointed",
+      "fingerprint": "3ccece86f75a",
+      "summary": "Accurate; the 'two tellings' claim is labelled speculative though it is a mainstream debated view.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Engedi lies by the Dead Sea.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Minor geography beyond the text, unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry En-gedi)",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew mashiach, anointed one, is the root of the word messiah.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Many scholars see chapters 24 and 26 as two tellings of one story; others as two events.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "A widely held critical view with a real counter-view; 'speculative' understates it, and it should be 'debated' with both positions as the deeper paragraph already gives.",
+          "suggestedSource": {
+            "title": "I Samuel (Anchor Bible 8)",
+            "author": "P. Kyle McCarter Jr.",
+            "publisher": "Doubleday",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-anointing",
+        "wikipedia-books-of-samuel",
+        "wikipedia-messiah"
+      ]
+    },
+    {
+      "id": "abigail",
+      "title": "Abigail",
+      "fingerprint": "432312b83098",
+      "summary": "One factual error: Abigail is not the first to say David will be king (Jonathan and Saul said it earlier).",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "deeper[3]",
+          "text": "the first person in the book to say out loud that David will rule over Israel",
+          "issue": "Jonathan already told David 'you will be king over Israel' (1 Sam 23:17) and Saul said 'you will be king' (24:20), both before chapter 25. What is new in Abigail's speech is the 'lasting dynasty' (25:28).",
+          "suggestedFix": "'Abigail is the first to say that the LORD will make David a lasting house (25:28), a promise God makes in 2 Samuel 7. Jonathan and Saul had already said he would be king (23:17; 24:20).'"
+        },
+        {
+          "kind": "small",
+          "where": "claims[7]",
+          "text": "Chileab in 2 Samuel and Daniel in 1 Chronicles",
+          "issue": "Labelled consensus and sourced to Wikipedia, but it is stated directly in 2 Sam 3:3 and 1 Chr 3:1.",
+          "suggestedFix": "Relabel as scripture with refs ['2Sam 3:3', '1Chr 3:1']."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Nabal means fool or scoundrel; some scholars think it was a nickname or narrator's wordplay.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Scholarly point about the name sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "1 Samuel 25 as Literature and as History",
+            "author": "Jon D. Levenson",
+            "publisher": "Catholic Biblical Quarterly",
+            "year": 1978
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        }
+      ],
+      "sourcesCited": ["wikipedia-abigail", "wikipedia-nabal"]
+    },
+    {
+      "id": "jonathan-and-david",
+      "title": "Jonathan and David",
+      "fingerprint": "afb0e72c8c9b",
+      "summary": "Accurate and fairly balanced; rabbinic and reception points rest only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Mishnah Avot 5:16 holds David and Jonathan's love up as love not dependent on gain, against Amnon's.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A rabbinic text cited only via Wikipedia; cite the Mishnah directly.",
+          "suggestedSource": {
+            "title": "Pirkei Avot 5:16",
+            "author": "Mishnah",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christian tradition read comradeship; since the late Middle Ages some see romantic or sexual elements.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested reception question sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "When Heroes Love: The Ambiguity of Eros in the Stories of Gilgamesh and David",
+            "author": "Susan Ackerman",
+            "publisher": "Columbia University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-david-and-jonathan"]
+    },
+    {
+      "id": "jonathan-at-michmash",
+      "title": "Jonathan at Michmash",
+      "fingerprint": "35045782465b",
+      "summary": "Accurate; pim and Mukhmas notes properly claimed and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Stone weights marked pym, about two thirds of a shekel, explain the pim of 1 Sam 13:21.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The village of Mukhmas northeast of Jerusalem preserves the name Michmash.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-battle-of-michmash",
+        "wikipedia-michmas",
+        "wikipedia-pim-weight"
+      ]
+    },
+    {
+      "id": "speak-lord",
+      "title": "Speak, LORD",
+      "fingerprint": "f8e42b96111e",
+      "summary": "Accurate; only minor outside points.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Dan in the far north and Beersheba in the far south marked the whole of Israel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Minor unsourced geography.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entries Dan, Beer-sheba)",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-sheba"
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Samuel is honored as a prophet in Judaism, Christianity and Islam.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-samuel"]
+    },
+    {
+      "id": "obedience-is-better-than-sacrifice",
+      "title": "Obedience is better than sacrifice",
+      "fingerprint": "3783121f9f8c",
+      "summary": "Accurate; Amalek reception claim is well balanced but rests only on Wikipedia; herem note unclaimed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 4
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Herem means setting wholly apart for God; Taggar-Cohen notes similar commands elsewhere in the ancient Near East.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the word meaning or the Taggar-Cohen attribution.",
+          "suggestedSource": {
+            "existing": "wikipedia-herem"
+          },
+          "suggestedSourceExistingId": "wikipedia-herem"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Talmud Yoma 22b: Saul objects the children and animals were innocent; a heavenly voice rebukes him.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[6].position[0]",
+          "statement": "Maimonides limits the command to a king or community; Hirsch, the Zohar; most rabbis say Amalek no longer exists.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurately reflects the cited article, but rabbinic positions are better cited from the texts themselves.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Maimonides, Mishneh Torah, Laws of Kings and Wars ch. 5-6 (Sefaria)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[6].position[1]",
+          "statement": "Hofreiter: almost all Christian authorities, including Augustine, Aquinas and Calvin, read it literally and defended it.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Cite Hofreiter's study directly rather than via Wikipedia.",
+          "suggestedSource": {
+            "title": "Making Sense of Old Testament Genocide: Christian Interpretations of Herem Passages",
+            "author": "Christian Hofreiter",
+            "publisher": "Oxford University Press",
+            "year": 2018
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[6].position[2]",
+          "statement": "Copan, Walton and Kitchen read total destruction as standard ancient war hyperbole.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested apologetic view sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Did God Really Command Genocide? Coming to Terms with the Justice of God",
+            "author": "Paul Copan and Matthew Flannagan",
+            "publisher": "Baker Books",
+            "year": 2014
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[6].position[3]",
+          "statement": "Naimark calls the command genocidal; Kugler says the hyperbole reading still normalizes violence.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested view sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Genocide: A World History",
+            "author": "Norman M. Naimark",
+            "publisher": "Oxford University Press",
+            "year": 2017
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["talmud-yoma-22b", "wikipedia-amalek", "wikipedia-herem"]
+    },
+    {
+      "id": "the-glory-has-departed",
+      "title": "The glory has departed",
+      "fingerprint": "828c866bf4ae",
+      "summary": "Accurate; Ichabod's meaning unsourced; Philistine origins sourced only to Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The name Ichabod means 'no glory' or 'where is the glory'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew name meaning with no claim or source.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry Ichabod)",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-ichabod"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Philistines settled the coast in the 12th century BC, likely from the Aegean; 2019 Ashkelon DNA; Maeir on rapid mixing.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Cite the 2019 DNA study itself rather than only Wikipedia.",
+          "suggestedSource": {
+            "title": "Ancient DNA sheds light on the genetic origins of early Iron Age Philistines",
+            "author": "Michal Feldman et al.",
+            "publisher": "Science Advances",
+            "year": 2019
+          },
+          "suggestedSourceExistingId": "wikipedia-philistines"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Scholars often call 1 Sam 4:1-7:1 the ark narrative, an older source woven in.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-books-of-samuel", "wikipedia-philistines"]
+    },
+    {
+      "id": "ebenezer",
+      "title": "Thus far the LORD has helped us",
+      "fingerprint": "d1dfa171d907",
+      "summary": "Mostly accurate; overstates that ch 4 and ch 7 Ebenezer are the same spot, and the 6:19 textual note is misleading.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "The battle in chapter 4 was fought near the same place, Ebenezer",
+          "issue": "The text gives the same name, but the ch 4 camp is opposite the Philistines at Aphek (4:1) while Samuel's stone stands between Mizpah and Shen (7:12); most readers take them as different places linked by the name (claims[6] itself says the site is uncertain).",
+          "suggestedFix": "'The Israelite camp before the defeat in chapter 4 was also called Ebenezer (1 Sam 4:1). The name turns a memory of defeat into a memory of help.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Ebenezer means 'stone of help'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew meaning with no covering claim; the Eben-Ezer article already cited gives it.",
+          "suggestedSource": {
+            "existing": "wikipedia-eben-ezer"
+          },
+          "suggestedSourceExistingId": "wikipedia-eben-ezer"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi and Kimhi pictured Dagon as half fish; modern scholars see Dagan as a Syrian grain god unrelated to fish.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Hebrew and Greek copies give different numbers for those killed at Beth-shemesh; some much larger.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Misleading: the standard Masoretic text itself reads 50,070 (seventy men, fifty thousand men); the BSB's seventy follows a few Hebrew manuscripts (and Josephus), so the larger figure is the main Hebrew text, not a stray copy; unsourced.",
+          "suggestedSource": {
+            "title": "I Samuel (Anchor Bible 8)",
+            "author": "P. Kyle McCarter Jr.",
+            "publisher": "Doubleday",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        },
+        {
+          "where": "claims[6]",
+          "statement": "The site of Ebenezer has not been identified with certainty.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-dagon", "wikipedia-eben-ezer"]
+    }
+  ]
+}
