@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-22 of 66 books checked so far (316 ideas).
+23 of 66 books checked so far (332 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 316 ideas checked; scripture 12 fix and 121 small; 1020 statements beyond the Bible, of which 411 have no source, 18 are inaccurate, 40 are labelled wrongly and 176 rest on a weak or wrong source.
+**So far:** 332 ideas checked; scripture 12 fix and 129 small; 1086 statements beyond the Bible, of which 417 have no source, 20 are inaccurate, 45 are labelled wrongly and 182 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -62,7 +62,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Proverbs](proverbs.md) | done | 15 | 0 / 5 | 63 | 27 | 0 | 3 | 7 |
 | [Ecclesiastes](ecclesiastes.md) | done | 13 | 0 / 5 | 54 | 20 | 0 | 1 | 12 |
 | [Song of Songs](song-of-songs.md) | done | 9 | 0 / 6 | 33 | 11 | 0 | 0 | 4 |
-| Isaiah | to do | 16 | | | | | | |
+| [Isaiah](isaiah.md) | done | 16 | 0 / 8 | 66 | 6 | 2 | 5 | 6 |
 | Jeremiah | to do | 16 | | | | | | |
 | Lamentations | to do | 8 | | | | | | |
 | Ezekiel | to do | 16 | | | | | | |
