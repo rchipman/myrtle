@@ -21,3 +21,12 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | Question | Ref | Verdict | Issue | Suggested fix |
 |---|---|---|---|---|
 | suffering-servant-quiz/q3 | Acts 8:27-32 | supported | Answer fits 8:27-32, but the explanation's 'on the road to Gaza' is from 8:26, outside the ref. | ref: "Acts 8:26-32" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 63 questions, 0 not covered, 2 partly covered, 0 with a page that doesn't point to the answer, 0 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| cyrus-my-anointed-quiz/q4 | partly | yes | Page 2 says only that the book of Ezra says Cyrus let the exiles go home and rebuild the temple. It never says Cyrus claimed the LORD appointed him to build a house for Him at Jerusalem, so the reader must equate 'rebuild the temple' with the answer, and 'took Babylon' on the same page makes 'Destroy Babylon' a tempting distractor. | add a sentence to page 2: 'In Ezra, Cyrus announces that the LORD, the God of heaven, has appointed him to build a house for Him at Jerusalem.' |
+| sign-of-immanuel-quiz/q3 | partly | yes | Page 2 says only that Ahaz refused, piously. The words the question asks for ('I will not ask; I will not test the LORD') appear nowhere in the idea text or its quotes; the reader can only pick the answer because it is the one option that is a refusal. | add to page 2: 'Ahaz refused, piously: I will not ask; I will not test the LORD.' (or add Isa 7:12 as a quote) |

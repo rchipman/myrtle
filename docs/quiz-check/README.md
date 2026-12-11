@@ -7,7 +7,7 @@ Each book has a `.md` for reading and a `.json` with one entry per question (ver
 
 Progress: 66 of 66 books, 6410 of 6410 questions. So far 382 need a fix and 92 are small.
 
-Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 58 of 66 books. Chapter and book review quizzes are checked against the passage only.
+Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 59 of 66 books. Chapter and book review quizzes are checked against the passage only.
 
 | Book | Status | Questions | Need a fix | Small | Idea coverage |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Idea coverage (could a reader who read the key idea answer its quiz, from the id
 | [proverbs](proverbs.md) | done | 152 | 5 | 0 | 0 not, 0 partly, 2 wrong page |
 | [ecclesiastes](ecclesiastes.md) | done | 85 | 7 | 3 | 0 not, 0 partly, 1 wrong page |
 | [song-of-songs](song-of-songs.md) | done | 59 | 4 | 2 | 1 not, 0 partly, 0 wrong page |
-| [isaiah](isaiah.md) | done | 261 | 7 | 1 | not yet |
+| [isaiah](isaiah.md) | done | 261 | 7 | 1 | 0 not, 2 partly, 0 wrong page |
 | [jeremiah](jeremiah.md) | done | 220 | 7 | 21 | not yet |
 | [lamentations](lamentations.md) | done | 45 | 10 | 0 | not yet |
 | [ezekiel](ezekiel.md) | done | 208 | 7 | 5 | not yet |
