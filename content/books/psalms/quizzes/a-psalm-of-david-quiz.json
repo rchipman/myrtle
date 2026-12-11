@@ -33,31 +33,26 @@
     },
     {
       "id": "q3",
-      "prompt": "What is Selah?",
-      "choices": [
-        "A city in Edom",
-        "The name of a singer",
-        "A word in the psalms whose meaning is uncertain",
-        "A kind of harp"
-      ],
+      "prompt": "Which word, never part of a sentence, stands at the end of Psalm 3:2?",
+      "choices": ["Amen", "Hallelujah", "Selah", "Hosanna"],
       "answer": 2,
-      "explanation": "Selah stands in 39 psalms. It may mean a pause, a lift in the music, or forever.",
+      "explanation": "Many say of me, “God will not deliver him.” Selah",
       "ref": "Ps 3:2",
       "page": 3
     },
     {
       "id": "q4",
-      "prompt": "Why might an older Catholic Bible call Psalm 23 “Psalm 22”?",
+      "prompt": "In the Berean Standard Bible, where is the heading “A Psalm of David” in Psalm 23?",
       "choices": [
-        "It is a different psalm",
-        "A page was lost",
-        "It counts the heading as a psalm",
-        "It follows the Greek and Latin numbering"
+        "After the last verse",
+        "In a footnote",
+        "In the margin",
+        "In verse 1, before “The LORD is my shepherd”"
       ],
       "answer": 3,
-      "explanation": "The Greek and Latin Bibles join Psalms 9 and 10, so most psalms after that are one number lower.",
+      "explanation": "A Psalm of David. The LORD is my shepherd; I shall not want.",
       "ref": "Ps 23:1",
-      "page": 4
+      "page": 1
     }
   ],
   "status": "draft"

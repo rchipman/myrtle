@@ -32,12 +32,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Which word best fits the Hebrew emunah besides faith?",
-      "choices": ["Wisdom", "Faithfulness", "Strength", "Silence"],
+      "prompt": "In 2:4, whose soul does God say is not upright?",
+      "choices": [
+        "The herald who runs with the vision",
+        "The proud one",
+        "The righteous one",
+        "The prophet Habakkuk"
+      ],
       "answer": 1,
-      "explanation": "the righteous will live by faith",
+      "explanation": "“Look at the proud one; his soul is not upright—but the righteous will live by faith.”",
       "ref": "Hab 2:4",
-      "page": 2
+      "page": 1
     }
   ],
   "status": "draft"

@@ -36,14 +36,14 @@
     },
     {
       "id": "q4",
-      "prompt": "Where do the Gospels give the date 25 December?",
+      "prompt": "What date does Luke's birth account give for Jesus' birth?",
       "choices": [
-        "In Luke 2",
-        "In Matthew 2",
-        "Nowhere: it comes from later tradition"
+        "25 December",
+        "The first day of Passover",
+        "None: it names no day or month"
       ],
       "answer": 2,
-      "explanation": "Luke's account gives no date. Keeping the birth on 25 December is first recorded in the 4th century.",
+      "explanation": "Luke says only that the birth came “in those days” when Caesar Augustus ordered a census; he names no day or month.",
       "ref": "Luke 2:1-7",
       "page": 6
     }

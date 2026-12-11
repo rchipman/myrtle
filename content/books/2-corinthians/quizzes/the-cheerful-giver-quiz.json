@@ -47,12 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Whom did Chrysostom and Jerome think “the brother” of 8:18 was?",
-      "choices": ["Peter", "Mark", "Luke", "Apollos"],
+      "prompt": "How does Paul describe what Jesus did, to encourage their giving?",
+      "choices": [
+        "He gave away the temple treasury",
+        "He commanded every church to give a tenth",
+        "Though he was rich, he became poor for their sake",
+        "He paid the Corinthians' taxes"
+      ],
       "answer": 2,
-      "explanation": "Several early writers guessed Luke, though Paul does not name him.",
-      "ref": "2Cor 8:18",
-      "page": 5
+      "explanation": "Paul writes that “though He was rich, yet for your sake He became poor.”",
+      "ref": "2Cor 8:9",
+      "page": 2
     }
   ],
   "status": "draft"

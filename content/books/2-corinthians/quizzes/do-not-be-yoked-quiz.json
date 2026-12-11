@@ -19,15 +19,10 @@
     },
     {
       "id": "q2",
-      "prompt": "Who is “Belial” in 6:15?",
-      "choices": [
-        "A Greek god of the sea",
-        "A king of Corinth",
-        "A name for Satan",
-        "One of Paul's rivals"
-      ],
-      "answer": 2,
-      "explanation": "Paul sets Christ against Belial, a Jewish name for the evil one.",
+      "prompt": "In 6:15, whom does Paul set against Christ, asking what harmony they could have?",
+      "choices": ["Moses", "Caesar", "Apollos", "Belial"],
+      "answer": 3,
+      "explanation": "“What harmony is there between Christ and Belial?”",
       "ref": "2Cor 6:15",
       "page": 1
     },
@@ -47,15 +42,15 @@
     },
     {
       "id": "q4",
-      "prompt": "Why do some readers think 6:14 to 7:1 was added later?",
+      "prompt": "When Paul goes back to his plea in 7:2, what does he ask the Corinthians?",
       "choices": [
-        "It is written in Latin",
-        "It is missing from every early manuscript",
-        "It names the emperor Nero",
-        "The verses on either side join smoothly without it"
+        "To send money for his journey",
+        "To choose new leaders",
+        "To make room for Paul and his coworkers in their hearts",
+        "To leave the city of Corinth"
       ],
-      "answer": 3,
-      "explanation": "Paul's plea in 6:13 picks up again in 7:2.",
+      "answer": 2,
+      "explanation": "“Make room for us in your hearts. We have wronged no one.”",
       "ref": "2Cor 7:2",
       "page": 3
     }

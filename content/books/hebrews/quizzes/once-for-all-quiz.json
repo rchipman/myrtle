@@ -47,11 +47,16 @@
     },
     {
       "id": "q4",
-      "prompt": "What can the Greek word diathēkē mean besides covenant?",
-      "choices": ["A temple", "A sacrifice", "A curtain", "A will"],
+      "prompt": "According to 9:16-17, what must happen before a will takes effect?",
+      "choices": [
+        "It must be read aloud in the temple",
+        "A priest must sign it",
+        "It must be kept for seven years",
+        "The one who made it must die"
+      ],
       "answer": 3,
-      "explanation": "“In the case of a will, it is necessary to establish the death of the one who made it”",
-      "ref": "Heb 9:16",
+      "explanation": "“A will does not take effect until the one who made it has died; it cannot be executed while he is still alive.”",
+      "ref": "Heb 9:16-17",
       "page": 4
     }
   ],

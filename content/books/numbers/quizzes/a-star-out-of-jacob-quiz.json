@@ -37,12 +37,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Which Jewish prayer begins with Balaam's words, How lovely are your tents?",
-      "choices": ["Ma Tovu", "The Shema", "The Kaddish", "The Amidah"],
-      "answer": 0,
-      "explanation": "Ma Tovu, said on entering a synagogue, begins with Numbers 24:5.",
+      "prompt": "What did Balaam call lovely when he looked out over the tribes?",
+      "choices": [
+        "The altars Balak built",
+        "The fields of Moab",
+        "The tents of Jacob",
+        "The gold Balak offered"
+      ],
+      "answer": 2,
+      "explanation": "Balaam said, “How lovely are your tents, O Jacob, your dwellings, O Israel!”",
       "ref": "Num 24:5",
-      "page": 4
+      "page": 2
     }
   ],
   "status": "draft"

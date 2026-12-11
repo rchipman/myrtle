@@ -47,17 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Why did the church in Rome write 1 Clement to Corinth around AD 96?",
+      "prompt": "What question does Paul ask to show that following him as a party leader makes no sense?",
       "choices": [
-        "The church had stopped meeting",
-        "Some members had pushed out the church's elders",
-        "Corinth had been destroyed",
-        "Paul's letter had been lost"
+        "“Was Paul crucified for you?”",
+        "“Has Apollos ever visited Rome?”",
+        "“Did Peter write you a letter?”",
+        "“Who is the best speaker in Corinth?”"
       ],
-      "answer": 1,
-      "explanation": "1 Clement deals with a new split in which church leaders were removed, and it points back to Paul's letter.",
-      "ref": "1Cor 1:10",
-      "page": 5
+      "answer": 0,
+      "explanation": "Paul asks, “Is Christ divided? Was Paul crucified for you? Were you baptized into the name of Paul?”",
+      "ref": "1Cor 1:13",
+      "page": 2
     }
   ],
   "status": "draft"

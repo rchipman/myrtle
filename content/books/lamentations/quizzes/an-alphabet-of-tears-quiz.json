@@ -5,52 +5,57 @@
   "questions": [
     {
       "id": "q1",
-      "prompt": "Why does chapter 3 have 66 verses?",
+      "prompt": "How does the speaker of chapter 3 describe himself in its first verse?",
       "choices": [
-        "Each Hebrew letter gets three lines",
-        "It joins three older poems",
-        "It counts the years of exile",
-        "A scribe added verses later"
+        "As the man who has seen affliction",
+        "As a king who has lost his throne",
+        "As a priest who serves in the temple",
+        "As a watchman standing on the wall"
       ],
       "answer": 0,
-      "explanation": "I am the man who has seen affliction",
+      "explanation": "Chapter 3 begins, “I am the man who has seen affliction under the rod of God’s wrath.”",
       "ref": "Lam 3:1",
       "page": 1
     },
     {
       "id": "q2",
-      "prompt": "Which chapter has 22 lines but does not follow the alphabet?",
-      "choices": ["Chapter 1", "Chapter 2", "Chapter 5", "Chapter 4"],
+      "prompt": "What does the people's prayer in 5:1 ask the LORD to do?",
+      "choices": [
+        "Send them a new king",
+        "Punish the nations at once",
+        "Remember what has happened to them",
+        "Bring rain on the land"
+      ],
       "answer": 2,
-      "explanation": "Remember, O LORD, what has happened to us.",
+      "explanation": "The last poem begins, “Remember, O LORD, what has happened to us. Look and see our disgrace!”",
       "ref": "Lam 5:1",
-      "page": 1
+      "page": 4
     },
     {
       "id": "q3",
-      "prompt": "How did the rabbis explain pe coming before ayin?",
+      "prompt": "What do the enemies say as they open their mouths against the city in 2:16?",
       "choices": [
-        "A scribe made a mistake",
-        "The poems were sung backward",
-        "Ayin was not yet invented",
-        "Pe means mouth and ayin means eye"
+        "Let us rebuild her walls",
+        "Her God will surely save her",
+        "We will leave her in peace",
+        "We have swallowed her up"
       ],
       "answer": 3,
-      "explanation": "All your enemies open their mouths against you.",
+      "explanation": "The enemies hiss and gnash their teeth, saying, “We have swallowed her up.”",
       "ref": "Lam 2:16",
       "page": 3
     },
     {
       "id": "q4",
-      "prompt": "What is the qinah beat?",
+      "prompt": "In the last verse of chapter 1, why is the speaker's heart faint?",
       "choices": [
-        "A drum played at feasts",
-        "A line of three beats answered by two",
-        "A line repeated twice",
-        "A rhyme at the end of each line"
+        "Her walls have been rebuilt",
+        "Her groans are many",
+        "Her king has come home",
+        "Her enemies have made peace"
       ],
       "answer": 1,
-      "explanation": "For my groans are many, and my heart is faint.",
+      "explanation": "Chapter 1 ends, “For my groans are many, and my heart is faint.”",
       "ref": "Lam 1:22",
       "page": 4
     }

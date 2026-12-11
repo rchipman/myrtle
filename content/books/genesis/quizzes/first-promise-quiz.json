@@ -36,16 +36,12 @@
     },
     {
       "id": "q4",
-      "prompt": "What do Christians call Genesis 3:15?",
-      "choices": [
-        "The great commission",
-        "The first gospel",
-        "The golden rule"
-      ],
+      "prompt": "What does God say he will put between the serpent and the woman?",
+      "choices": ["A cherub with a sword", "Enmity", "A covenant of peace"],
       "answer": 1,
-      "explanation": "Its old name, protevangelium, means first gospel.",
+      "explanation": "God tells the serpent, “I will put enmity between you and the woman.”",
       "ref": "Gen 3:15",
-      "page": 3
+      "page": 2
     }
   ],
   "status": "draft"

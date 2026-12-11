@@ -5,10 +5,15 @@
   "questions": [
     {
       "id": "q1",
-      "prompt": "What is the Hebrew word for something devoted to the LORD for destruction?",
-      "choices": ["Herem", "Shalom", "Hesed", "Torah"],
-      "answer": 0,
-      "explanation": "The city and everything in it must be devoted to the LORD for destruction, the Hebrew herem.",
+      "prompt": "What did Joshua say must be done with Jericho and everything in it?",
+      "choices": [
+        "It must be kept as Israel's new home",
+        "It must be devoted to the LORD for destruction",
+        "It must be handed over to Rahab's family",
+        "It must be left standing as a warning"
+      ],
+      "answer": 1,
+      "explanation": "“Now the city and everything in it must be devoted to the LORD for destruction.”",
       "ref": "Josh 6:17",
       "page": 1
     },
@@ -28,31 +33,26 @@
     },
     {
       "id": "q3",
-      "prompt": "Which ancient king also boasted of devoting a town to destruction?",
+      "prompt": "Besides the people, what else did Israel put to the sword in Jericho?",
       "choices": [
-        "Solomon",
-        "Hammurabi of Babylon",
-        "Cyrus of Persia",
-        "Mesha of Moab"
+        "Its oxen, sheep and donkeys",
+        "Only the animals used in pagan worship",
+        "Nothing else, since the animals were kept as plunder",
+        "Only the king's horses"
       ],
-      "answer": 3,
-      "explanation": "The Mesha Stele records that Mesha devoted the people of Nebo to destruction for his god.",
+      "answer": 0,
+      "explanation": "They devoted to destruction “everything in the city—man and woman, young and old, oxen, sheep, and donkeys.”",
       "ref": "Josh 6:21",
-      "page": 2
+      "page": 1
     },
     {
       "id": "q4",
-      "prompt": "What did Maimonides teach about Joshua and the Canaanites?",
-      "choices": [
-        "They were all killed without warning",
-        "Joshua first offered them the choice to flee, make peace or fight",
-        "Joshua never fought",
-        "Joshua became a Canaanite"
-      ],
-      "answer": 1,
-      "explanation": "Maimonides held that Joshua offered the Canaanites peace or the chance to leave before war.",
-      "ref": "Josh 11:19-20",
-      "page": 3
+      "prompt": "Which city made peace with Israel instead of fighting?",
+      "choices": ["Jericho", "Hazor", "Ai", "Gibeon"],
+      "answer": 3,
+      "explanation": "“No city made peace with the Israelites except the Hivites living in Gibeon; all others were taken in battle.”",
+      "ref": "Josh 11:19",
+      "page": 5
     }
   ],
   "status": "draft"

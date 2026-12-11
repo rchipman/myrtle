@@ -47,17 +47,12 @@
     },
     {
       "id": "q4",
-      "prompt": "Besides 1 Corinthians 12, where else does Paul list spiritual gifts?",
-      "choices": [
-        "Genesis 1 and Exodus 20",
-        "Psalm 23 and Isaiah 53",
-        "Romans 12 and Ephesians 4",
-        "Mark 1 and John 3"
-      ],
-      "answer": 2,
-      "explanation": "The lists differ, which suggests Paul was giving examples.",
+      "prompt": "Which of these roles does Paul name among those God has appointed in the church?",
+      "choices": ["Kings", "Temple priests", "Tax collectors", "Teachers"],
+      "answer": 3,
+      "explanation": "“And in the church God has appointed first of all apostles, second prophets, third teachers…”",
       "ref": "1Cor 12:28",
-      "page": 5
+      "page": 3
     }
   ],
   "status": "draft"

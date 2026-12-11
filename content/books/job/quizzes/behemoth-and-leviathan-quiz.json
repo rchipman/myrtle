@@ -42,12 +42,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Many scholars think Behemoth may be which animal?",
-      "choices": ["A lion", "A camel", "An eagle", "A hippopotamus"],
+      "prompt": "What does God say Behemoth and Job have in common?",
+      "choices": [
+        "They were born on the same day",
+        "They are both kings over the proud",
+        "They both live among the reeds",
+        "God made them both"
+      ],
       "answer": 3,
-      "explanation": "Many readers see a hippopotamus and a crocodile, painted in poetry.",
+      "explanation": "Look at Behemoth, which I made along with you.",
       "ref": "Job 40:15",
-      "page": 3
+      "page": 2
     }
   ],
   "status": "draft"

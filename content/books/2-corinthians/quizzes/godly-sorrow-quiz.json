@@ -42,12 +42,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Which city does Easton's Bible Dictionary suggest Paul wrote from?",
-      "choices": ["Rome", "Philippi", "Antioch", "Jerusalem"],
+      "prompt": "What does Paul say he faced when he arrived in Macedonia?",
+      "choices": [
+        "A warm welcome and rest",
+        "Conflicts on the outside, fears within",
+        "A storm at sea",
+        "A trial before the governor"
+      ],
       "answer": 1,
-      "explanation": "Easton suggests Philippi, or perhaps Thessalonica, both in Macedonia.",
+      "explanation": "Paul says “our bodies had no rest,” with “conflicts on the outside, fears within.”",
       "ref": "2Cor 7:5",
-      "page": 4
+      "page": 1
     }
   ],
   "status": "draft"

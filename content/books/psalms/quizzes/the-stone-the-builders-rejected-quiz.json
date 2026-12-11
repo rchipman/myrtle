@@ -5,15 +5,10 @@
   "questions": [
     {
       "id": "q1",
-      "prompt": "Why is the Hallel also called the Egyptian Hallel?",
-      "choices": [
-        "It was written in Egypt",
-        "It was sung by Pharaoh",
-        "It is in Egyptian",
-        "Psalm 114 remembers Israel leaving Egypt"
-      ],
+      "prompt": "Psalm 114, part of the Hallel, remembers Israel leaving which land?",
+      "choices": ["Babylon", "Assyria", "Moab", "Egypt"],
       "answer": 3,
-      "explanation": "When Israel departed from Egypt, the house of Jacob from a people of foreign tongue.",
+      "explanation": "When Israel departed from Egypt, the house of Jacob from a people of foreign tongue,",
       "ref": "Ps 114:1",
       "page": 1
     },
@@ -42,11 +37,11 @@
     },
     {
       "id": "q4",
-      "prompt": "Which Old Testament book does the New Testament quote most?",
+      "prompt": "On the cross, Jesus prayed words from which Old Testament book?",
       "choices": ["Leviticus", "Esther", "Psalms", "Ruth"],
       "answer": 2,
-      "explanation": "The Psalms are quoted more than any other book, with Isaiah close behind.",
-      "ref": "Matt 22:43-44",
+      "explanation": "Jesus cried, “My God, My God, why have You forsaken Me?” the words that open Psalm 22.",
+      "ref": "Ps 22:1; Matt 27:46",
       "page": 3
     }
   ],

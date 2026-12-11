@@ -37,17 +37,12 @@
     },
     {
       "id": "q4",
-      "prompt": "What does Rashi say the seven pillars may be?",
-      "choices": [
-        "Seven kings",
-        "The seven days of Creation",
-        "Seven cities",
-        "Seven stars"
-      ],
+      "prompt": "What has Wisdom built, according to 9:1?",
+      "choices": ["A tower", "Her house", "A city wall", "An altar"],
       "answer": 1,
-      "explanation": "Wisdom has built her house",
+      "explanation": "“Wisdom has built her house; she has carved out her seven pillars.”",
       "ref": "Prov 9:1",
-      "page": 3
+      "page": 1
     }
   ],
   "status": "draft"

@@ -42,12 +42,17 @@
     },
     {
       "id": "q4",
-      "prompt": "What does the book's Hebrew name, Bemidbar, mean?",
-      "choices": ["The numbers", "The journey", "In the wilderness", "The law"],
+      "prompt": "Where does the LORD speak to Moses as the book opens?",
+      "choices": [
+        "On the banks of the Nile",
+        "In the land of Canaan",
+        "In the Tent of Meeting in the Wilderness of Sinai",
+        "On the plains of Moab"
+      ],
       "answer": 2,
-      "explanation": "The Hebrew title comes from the first verse, where the LORD speaks to Moses in the Wilderness of Sinai.",
+      "explanation": "Numbers 1:1 says “the LORD spoke to Moses in the Tent of Meeting in the Wilderness of Sinai.”",
       "ref": "Num 1:1",
-      "page": 3
+      "page": 1
     }
   ],
   "status": "draft"

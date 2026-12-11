@@ -47,12 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Which prophet's line does verse 38 quote?",
-      "choices": ["Hosea", "Ezekiel", "Zechariah", "Habakkuk"],
+      "prompt": "According to 10:38, how will God's righteous one live?",
+      "choices": [
+        "By keeping every temple rule",
+        "By their own strength",
+        "By the sword",
+        "By faith"
+      ],
       "answer": 3,
-      "explanation": "“But My righteous one will live by faith”",
+      "explanation": "“But My righteous one will live by faith; and if he shrinks back, I will take no pleasure in him.”",
       "ref": "Heb 10:38",
-      "page": 5
+      "page": 3
     }
   ],
   "status": "draft"

@@ -47,17 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "Which composer set “The trumpet shall sound” from this chapter?",
+      "prompt": "When the perishable is clothed with the imperishable, which saying does Paul say will come true?",
       "choices": [
-        "Johann Sebastian Bach",
-        "George Frideric Handel",
-        "Wolfgang Amadeus Mozart",
-        "Ludwig van Beethoven"
+        "“Death has been swallowed up in victory”",
+        "“Dust you are, and to dust you will return”",
+        "“All flesh is like grass”",
+        "“There is a time to be born and a time to die”"
       ],
-      "answer": 1,
-      "explanation": "It is a bass aria in the third part of Messiah (1741).",
-      "ref": "1Cor 15:52",
-      "page": 5
+      "answer": 0,
+      "explanation": "Paul says that then the written saying will come true: “Death has been swallowed up in victory.”",
+      "ref": "1Cor 15:54",
+      "page": 3
     }
   ],
   "status": "draft"

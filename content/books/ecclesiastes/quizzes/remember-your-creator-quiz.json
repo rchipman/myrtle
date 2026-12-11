@@ -47,12 +47,17 @@
     },
     {
       "id": "q4",
-      "prompt": "For Rashi, what do the grinders stand for?",
-      "choices": ["The hands", "The eyes", "The teeth", "The ears"],
+      "prompt": "Why do the grinders stop, according to the poem?",
+      "choices": [
+        "The grain has run out",
+        "It is the Sabbath",
+        "Because they are few",
+        "The mill is broken"
+      ],
       "answer": 2,
-      "explanation": "Rashi read the poem as an old body, with the grinders as the teeth.",
+      "explanation": "The poem pictures a day “when those grinding cease because they are few.”",
       "ref": "Eccl 12:3",
-      "page": 4
+      "page": 2
     }
   ],
   "status": "draft"

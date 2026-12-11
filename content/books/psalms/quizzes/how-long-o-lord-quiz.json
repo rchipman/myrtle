@@ -14,10 +14,15 @@
     },
     {
       "id": "q2",
-      "prompt": "What is the most common kind of psalm?",
-      "choices": ["Lament", "Royal psalm", "History psalm", "Song of ascents"],
+      "prompt": "In Psalm 13:1, what does the psalmist fear God will do?",
+      "choices": [
+        "Forget him forever",
+        "Punish his children",
+        "Take away his kingdom",
+        "Send a flood"
+      ],
       "answer": 0,
-      "explanation": "Laments, complaints brought to God, are the most common kind.",
+      "explanation": "How long, O LORD? Will You forget me forever?",
       "ref": "Ps 13:1",
       "page": 1
     },
