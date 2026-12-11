@@ -49,7 +49,9 @@ Already built, and in the MVP as it stands:
 - reading settings
 - progress kept in the browser
 - feedback (/report)
-- going live at myrtle.tinyforestlabs.com (needs Rob's Vercel and DNS step)
+- live at myrtlebible.org
+- music under every chapter, with scene sound where a scene has one (all 1,189, draft until Rob hears them; 2026-12-11)
+- a painted scene at the foot of every chapter (2026-12-11, draft)
 
 My reading of item 3, open to change: a "path for" a person is a short path
 of 5 to 8 stops through their story, such as Moses from the basket to Nebo.
@@ -150,7 +152,9 @@ with feedback asked for, since Rob can't review everything.
   confirmed either way (the lookup may not cover the ending): myrtle.bible
   (has its own registration rules), myrtle.faith, myrtle.study. Buying it is
   Rob's. Then: the site's links to myrtle.tinyforestlabs.com (book-art.ts,
-  era-door.ts) and the feedback address (feedback.ts) move to it.
+  era-door.ts) and the feedback address (feedback.ts) move to it. Done: the
+  links use myrtlebible.org, and the feedback address is
+  support@myrtlebible.org, which Rob set up on 2026-12-11.
 - **Fast pages.** Rob, 2026-12-10: "put optimization on the roadmap for mvp".
   Pages made quickly on the server and light for the reader, so the free
   plan's server time lasts and nobody waits: docs/plans/performance.md.
@@ -184,13 +188,14 @@ with feedback asked for, since Rob can't review everything.
 ## Needs Rob
 
 - Click the confirmation link the registry emails for the domains.
-- A feedback mailbox on the new domain.
+- Hear the music placed under each chapter on /design/sound-beds and mark
+  what to keep.
 - The donation account (Ko-fi or GitHub Sponsors).
 - Optional: a separate "Myrtle" Vercel team, paid personally, to keep
   Myrtle apart from TFL (`vercel domains move`). Not needed for donations any
   more: the current team moved to Pro on 2026-12-10, and Pro allows them.
-- Spend: the quiz checker, now about 3 cents a question, so about $110 for
-  3,600 questions, and art.
+- Spend: art. (The quizzes were checked by hand on 2026-12-11, so the paid
+  quiz checker isn't needed.)
 - Whether item 3 means what I took it to mean.
 
 Progress is tracked at the top of docs/PROGRESS.md.

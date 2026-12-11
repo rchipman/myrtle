@@ -6,6 +6,7 @@ import {
   BUILT,
   COLUMNS,
   NEEDS_ROB,
+  RECENT,
   bookMatrix,
   mvpGoals,
   type Cell,
@@ -233,6 +234,26 @@ export default function Page() {
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section className="max-w-3xl space-y-3">
+        <h2 className="text-sm font-semibold tracking-wide text-ink-muted uppercase">
+          Recent work on dev
+        </h2>
+        <p className="text-sm text-ink-muted">
+          Merged to dev; on the live site once dev is merged to main.
+        </p>
+        <ol className="space-y-3 text-sm">
+          {RECENT.map((a) => (
+            <li key={a.title} className="space-y-1">
+              <p className="font-medium">
+                {a.title}{" "}
+                <span className="font-normal text-ink-muted">{a.date}</span>
+              </p>
+              <p className="text-ink-muted">{a.summary}</p>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section className="max-w-3xl space-y-3">

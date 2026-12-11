@@ -13,6 +13,8 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { BOOKS, bookSlug, type BookInfo } from "@/lib/bible/books";
 import { SHEET_TYPES, sheetTypeOf, type SheetType } from "@/lib/one-sheet";
+import { chapterScenes } from "@/lib/content/chapter-scenes";
+import verseIndex from "../../../data/bible/bsb/index.json";
 
 const ROOT = process.cwd();
 const at = (...p: string[]) => join(ROOT, ...p);
@@ -168,6 +170,12 @@ export const COLUMNS = [
     group: "Pictures",
     label: "Chapter pictures",
     hint: "Chapters with an outside picture for the panel",
+  },
+  {
+    id: "scenes",
+    group: "Pictures",
+    label: "Painted scenes",
+    hint: "Chapters whose foot shows a painted scene from verse 1: the room where a stretch is set indoors (data/atlas/interiors.json), else the place it names",
   },
   { id: "map", group: "Context", label: "Map", hint: "map.json" },
   {
@@ -398,6 +406,14 @@ export function bookMatrix(): BookRow[] {
           .length,
         of: ch,
       },
+      scenes: {
+        n: (
+          (verseIndex.chapters as Record<string, number[]>)[b.osis] ?? []
+        ).filter(
+          (verses, i) => chapterScenes(b.osis, i + 1, verses)[0]?.from === 1,
+        ).length,
+        of: ch,
+      },
       map: { n: existsSync(at(...dir, "map.json")) ? 1 : 0, of: 1 },
       reception: { n: existsSync(at(...dir, "reception.json")) ? 1 : 0, of: 1 },
       people: { n: people.filter((e) => touches(e, b.osis)).length },
@@ -542,10 +558,11 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
     {
       id: "own-domain",
       title: "Its own domain",
-      done: "Myrtle lives on its own domain, apart from Tiny Forest Labs, and the site's links and feedback address use it. myrtlebible.org and myrtlebible.com bought 2026-12-10; the site goes live on them next.",
-      n: 0,
+      done: "Myrtle lives on its own domain, apart from Tiny Forest Labs, and the site's links and feedback address use it. myrtlebible.org and myrtlebible.com bought 2026-12-10.",
+      n: 1,
       of: 1,
-      detail: "Rob, 2026-12-10: the domain is his to buy",
+      detail:
+        "Live on myrtlebible.org. Rob set up support@myrtlebible.org on 2026-12-11 and /report gives it (on dev; live with the next release)",
     },
     {
       id: "keep-free",
@@ -571,7 +588,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       n: 0,
       of: 8,
       detail:
-        "Rob, 2026-12-10. Today some pages take over a minute to make, so only one page of each kind is made ahead of time",
+        "Rob, 2026-12-10. Today some pages take over a minute to make, so only one page of each kind is made ahead of time. Step 6 begun 2026-12-11: the Atlas page sends 615 KB instead of 1,096 KB; the home page facts, the chapter page and the script sizes are next",
     },
     {
       id: "launch-basics",
@@ -798,12 +815,65 @@ export const AUDIT: readonly {
 
 export const NEEDS_ROB = [
   "Click the confirmation link the registry emails for myrtlebible.org and .com",
-  "A feedback mailbox on the new domain",
+  "Hear the music under each chapter on /design/sound-beds and mark what to keep (1,189 chapters placed, all draft)",
   "The donation account (Ko-fi or GitHub Sponsors)",
   "Before the donation button goes live: a Myrtle team on Vercel Pro, paid personally; then the project and domains move into it",
-  "Spend: the quiz checker (about $110 for 3,600 questions) and art",
+  "Spend: art (the quizzes were checked by hand on 2026-12-11, so the paid quiz checker isn't needed)",
   "Whether entity paths (goal 3) mean what we took them to mean",
   "Card backs: the look of one deck's back (book scene and cast medallions), mocked up for you before the other 65. Cards not yet collected lie face down, collected ones face up, so progress shows at a glance",
+];
+
+/**
+ * What landed on dev, a line per piece of work (summaries, not commits),
+ * newest day first. Rob, 2026-12-11: "update the status page from our work
+ * today in dev". Dev reaches the live site when it is merged to main.
+ */
+export const RECENT: readonly {
+  date: string;
+  title: string;
+  summary: string;
+}[] = [
+  {
+    date: "2026-12-11",
+    title: "Quiz check, applied",
+    summary:
+      "Every chapter and idea quiz in the 66 books, Beyond and the Abraham deep dive was checked by hand against the BSB (6,410 questions). All 485 questions that needed a fix are fixed: 380 corrected, 105 rewritten so their verse answers them. 45 key ideas got the sentence their quiz asks about, and 582 idea questions now point at the page that answers them, including the pages set one too low in Numbers, Deuteronomy and 2 Samuel. All still draft.",
+  },
+  {
+    date: "2026-12-11",
+    title: "Music under every chapter",
+    summary:
+      "All 1,189 chapters have a music layer (618 had one), placed by mood from the pieces we have, with scene sound only where a scene plainly has one; parallel passages share picks. All draft until Rob hears it. /design/sound-beds plays each stretch, swaps pieces, marks a chapter heard and exports the changes.",
+  },
+  {
+    date: "2026-12-11",
+    title: "A painted scene for every chapter",
+    summary:
+      "Every chapter now shows a painted scene from verse 1 (323 showed none, 6 more had none at the start): psalms in the temple, letters in their readers' cities, Leviticus at the tabernacle, Revelation on Patmos, and rooms and courts where a stretch is indoors. All draft. The Painted scenes column counts them.",
+  },
+  {
+    date: "2026-12-11",
+    title: "Sources for path stops",
+    summary:
+      "A path stop can now carry sourced claims for its recap, See it caption and reflect question, checked like a key idea's, and the validator flags wording that reads like a fact from outside the Bible with no claim behind it (16 fields in 4 draft paths today). This comes before the Whole Story rewrite.",
+  },
+  {
+    date: "2026-12-11",
+    title: "A lighter Atlas page",
+    summary:
+      "The Atlas page sent 1,096 KB, most of it card data; it now sends 615 KB and fetches the cards' details once the map is up. One font fewer is preloaded on every page. Step 6 of the speed plan, begun.",
+  },
+  {
+    date: "2026-12-11",
+    title: "Eyebrow labels, picked and applied",
+    summary:
+      "/design/eyebrows laid out the 178 small all-caps labels (about 24 different styles) beside two or three alternatives each, and Rob's picks are now applied through four new type styles: sentence-case section headings, small-caps kickers, icons in place of chip labels, sentence-case counts and badges, and italic headings inside the Bible text. Map labels and the brand are unchanged.",
+  },
+  {
+    date: "2026-12-11",
+    title: "Feedback goes to support@myrtlebible.org",
+    summary: "The /report page gives the address Rob set up on the new domain.",
+  },
 ];
 
 /**

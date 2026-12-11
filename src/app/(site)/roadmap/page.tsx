@@ -32,6 +32,8 @@ const FIRST: Item[] = [
   },
   {
     what: "Music and scene sound for every book",
+    more: "Music under every chapter, chosen for its mood, with the sound of the scene where there is one.",
+    done: true,
   },
   {
     what: "Paths",
