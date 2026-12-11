@@ -1,0 +1,2434 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "1-samuel",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 161,
+    "needsFix": 5,
+    "small": 1,
+    "pass": 155
+  },
+  "questions": [
+    {
+      "quiz": "1-samuel-chapter-1",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-1.json",
+      "ref": "1Sam 1:1",
+      "contentHash": "465b1a21bfe9c2af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-1",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-1.json",
+      "ref": "1Sam 1:5",
+      "contentHash": "187a3de0393032ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-1",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-1.json",
+      "ref": "1Sam 1:24",
+      "contentHash": "da85a48cd5a6bd06",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-2",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-2.json",
+      "ref": "1Sam 2:18",
+      "contentHash": "01bedec50a0f6d4e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-2",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-2.json",
+      "ref": "1Sam 2:19",
+      "contentHash": "10c1a134a55c6dfc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-2",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-2.json",
+      "ref": "1Sam 2:13-14",
+      "contentHash": "a55aa18e16c9fa42",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-3",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-3.json",
+      "ref": "1Sam 3:1",
+      "contentHash": "9e4163521d765d3e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-3",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-3.json",
+      "ref": "1Sam 3:3",
+      "contentHash": "16a95bb8de7bd5e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-3",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-3.json",
+      "ref": "1Sam 3:15",
+      "contentHash": "120fad48393d52c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-4",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-4.json",
+      "ref": "1Sam 4:1",
+      "contentHash": "f4ff66d16d9c30ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-4",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-4.json",
+      "ref": "1Sam 4:15",
+      "contentHash": "24b23f412aeb1806",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-4",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-4.json",
+      "ref": "1Sam 4:12",
+      "contentHash": "f965eb3ed5718fb5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-5",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-5.json",
+      "ref": "1Sam 5:1",
+      "contentHash": "3c3b943985c37e46",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-5",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-5.json",
+      "ref": "1Sam 5:4",
+      "contentHash": "20e0cc7055a04ea1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-5",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-5.json",
+      "ref": "1Sam 5:6",
+      "contentHash": "a5554f123ffccf01",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-6",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-6.json",
+      "ref": "1Sam 6:1",
+      "contentHash": "c2fa1d738f22dd4e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-6",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-6.json",
+      "ref": "1Sam 6:4",
+      "contentHash": "15039b8f1613ba2c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-6",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-6.json",
+      "ref": "1Sam 6:14",
+      "contentHash": "df226ef3fd0f0634",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-7",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-7.json",
+      "ref": "1Sam 7:1",
+      "contentHash": "c8ea28286d38a356",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-7",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-7.json",
+      "ref": "1Sam 7:6",
+      "contentHash": "021c01c45a0c145e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-7",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-7.json",
+      "ref": "1Sam 7:16",
+      "contentHash": "243ffb02e59adcbb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-8",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-8.json",
+      "ref": "1Sam 8:2",
+      "contentHash": "dc8c8e51e79fbe28",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-8",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-8.json",
+      "ref": "1Sam 8:2",
+      "contentHash": "30c47b3a55b5d4ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-8",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-8.json",
+      "ref": "1Sam 8:15",
+      "contentHash": "b7e0fefc178425ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-9",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-9.json",
+      "ref": "1Sam 9:9",
+      "contentHash": "a341a253a4912487",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-9",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-9.json",
+      "ref": "1Sam 9:8",
+      "contentHash": "36d2d745ee04a930",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-9",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-9.json",
+      "ref": "1Sam 9:24",
+      "contentHash": "f7603c384f1f2d90",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-10",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-10.json",
+      "ref": "1Sam 10:2",
+      "contentHash": "d81905db03f4cfb1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-10",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-10.json",
+      "ref": "1Sam 10:12",
+      "contentHash": "e44d52cffdbd95bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-10",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-10.json",
+      "ref": "1Sam 10:24",
+      "contentHash": "2bb64b71548a37cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-11",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-11.json",
+      "ref": "1Sam 11:7",
+      "contentHash": "355a6184ddbb22e5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-11",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-11.json",
+      "ref": "1Sam 11:11",
+      "contentHash": "e550d65e72ffc004",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-11",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-11.json",
+      "ref": "1Sam 11:3",
+      "contentHash": "6a243508609beb5b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-12",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-12.json",
+      "ref": "1Sam 12:3",
+      "contentHash": "b390b2ca1b3ca516",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-12",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-12.json",
+      "ref": "1Sam 12:18",
+      "contentHash": "72fe1912769998cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-12",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-12.json",
+      "ref": "1Sam 12:23",
+      "contentHash": "e2d78103972d86eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-13",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-13.json",
+      "ref": "1Sam 13:2",
+      "contentHash": "27149f5e665205f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-13",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-13.json",
+      "ref": "1Sam 13:8",
+      "contentHash": "2ca0b994bdf5509d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-13",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-13.json",
+      "ref": "1Sam 13:21",
+      "contentHash": "db77247f09d51261",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-14",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-14.json",
+      "ref": "1Sam 14:4",
+      "contentHash": "7118e19cb3e24b3b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-14",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-14.json",
+      "ref": "1Sam 14:10",
+      "contentHash": "5c74705f0e6d0809",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-14",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-14.json",
+      "ref": "1Sam 14:50",
+      "contentHash": "638455c641ddef7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-15",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-15.json",
+      "ref": "1Sam 15:6",
+      "contentHash": "8fe38b4e3b2c49e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-15",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-15.json",
+      "ref": "1Sam 15:12",
+      "contentHash": "eab46d2958d2651b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-15",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-15.json",
+      "ref": "1Sam 15:14",
+      "contentHash": "ac662905c79b87de",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-16",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-16.json",
+      "ref": "1Sam 16:2",
+      "contentHash": "eff46c1481847734",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-16",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-16.json",
+      "ref": "1Sam 16:10",
+      "contentHash": "20c506cd9dc2d149",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-16",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-16.json",
+      "ref": "1Sam 16:21",
+      "contentHash": "33b05ae2f21da38f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-17",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-17.json",
+      "ref": "1Sam 17:13",
+      "contentHash": "b0f10650edc970f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-17",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-17.json",
+      "ref": "1Sam 17:16",
+      "contentHash": "3c87e8b7ac6cb6f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-17",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-17.json",
+      "ref": "1Sam 17:38",
+      "contentHash": "ac82e020d42542a3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-18",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-18.json",
+      "ref": "1Sam 18:17",
+      "contentHash": "0a20088c5901be87",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-18",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-18.json",
+      "ref": "1Sam 18:12",
+      "contentHash": "56b37f7eec2d1b73",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-18",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-18.json",
+      "ref": "1Sam 18:27",
+      "contentHash": "93c939dcabd693ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-19",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-19.json",
+      "ref": "1Sam 19:18",
+      "contentHash": "9ffb8ea18cf6b109",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-19",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-19.json",
+      "ref": "1Sam 19:12",
+      "contentHash": "f04c1466f1c9e470",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-19",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-19.json",
+      "ref": "1Sam 19:20",
+      "contentHash": "a67aea3bb56e53a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-20",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-20.json",
+      "ref": "1Sam 20:5",
+      "contentHash": "928f7f155d8301c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-20",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-20.json",
+      "ref": "1Sam 20:33",
+      "contentHash": "ef3e14d5a4038195",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-20",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-20.json",
+      "ref": "1Sam 20:19",
+      "contentHash": "9144c19fa34220bd",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "20:19 is only Jonathan's instruction to remain beside the stone Ezel; the printed verse does not say David hid there.",
+        "suggestedFix": "prompt: \"Beside which stone did Jonathan tell David to wait?\""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-21",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-21.json",
+      "ref": "1Sam 21:4",
+      "contentHash": "70100e2cbd2f3830",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-21",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-21.json",
+      "ref": "1Sam 21:7",
+      "contentHash": "261d6ac5077dd318",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-21",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-21.json",
+      "ref": "1Sam 21:11",
+      "contentHash": "d8bb2c2a16b20146",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-22",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-22.json",
+      "ref": "1Sam 22:3",
+      "contentHash": "6fc53e04d05f06e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-22",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-22.json",
+      "ref": "1Sam 22:5",
+      "contentHash": "25c8307affe817f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-22",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-22.json",
+      "ref": "1Sam 22:6",
+      "contentHash": "346d1ec98da629b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-23",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-23.json",
+      "ref": "1Sam 23:2",
+      "contentHash": "8a7b977572c98c4b",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "23:2 has only the LORD's command to 'save Keilah'; that David actually saved it is not in the printed verse.",
+        "suggestedFix": "ref: \"1Sam 23:2-5\""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-23",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-23.json",
+      "ref": "1Sam 23:19",
+      "contentHash": "66356137ca4a920b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-23",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-23.json",
+      "ref": "1Sam 23:27",
+      "contentHash": "e33ef779c0b86257",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "23:27 gives only the messenger's report; that Saul broke off the chase (and that this was in the wilderness of Maon) is not in the printed verse.",
+        "suggestedFix": "ref: \"1Sam 23:26-28\""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-24",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-24.json",
+      "ref": "1Sam 24:2",
+      "contentHash": "690455a6c2ff9a2e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-24",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-24.json",
+      "ref": "1Sam 24:14",
+      "contentHash": "d650ee0278ed226d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-24",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-24.json",
+      "ref": "1Sam 24:21",
+      "contentHash": "95f9df7ed563f620",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-25",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-25.json",
+      "ref": "1Sam 25:2",
+      "contentHash": "765d3a823be46f91",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-25",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-25.json",
+      "ref": "1Sam 25:13",
+      "contentHash": "54c732ca38d4f2b8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-25",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-25.json",
+      "ref": "1Sam 25:37",
+      "contentHash": "1edb5dcf72b56d19",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-26",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-26.json",
+      "ref": "1Sam 26:6",
+      "contentHash": "9c659887c1a6907a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-26",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-26.json",
+      "ref": "1Sam 26:14",
+      "contentHash": "a8ec43eb9edbf2bb",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "26:14 shows David calling out to Abner, but the rebuke for not guarding the king is not in the printed verse.",
+        "suggestedFix": "ref: \"1Sam 26:14-16\""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-26",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-26.json",
+      "ref": "1Sam 26:12",
+      "contentHash": "78dab1f75cfa907f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-27",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-27.json",
+      "ref": "1Sam 27:2",
+      "contentHash": "8960484cd4603c6b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-27",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-27.json",
+      "ref": "1Sam 27:7",
+      "contentHash": "69f031576c832c47",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-27",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-27.json",
+      "ref": "1Sam 27:10",
+      "contentHash": "423be1fe1573af9b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-28",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-28.json",
+      "ref": "1Sam 28:4",
+      "contentHash": "60c528e468b88419",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-28",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-28.json",
+      "ref": "1Sam 28:8",
+      "contentHash": "e73b240a3e757c78",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-28",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-28.json",
+      "ref": "1Sam 28:3",
+      "contentHash": "9b6d0900da6d4040",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-29",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-29.json",
+      "ref": "1Sam 29:1",
+      "contentHash": "8348fe542990b6df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-29",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-29.json",
+      "ref": "1Sam 29:9",
+      "contentHash": "25a0268d9cca7c53",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-29",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-29.json",
+      "ref": "1Sam 29:4",
+      "contentHash": "ce83ec70bbf062ff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-30",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-30.json",
+      "ref": "1Sam 30:13",
+      "contentHash": "fc6186776b85bb2e",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "30:13 only identifies the man as an Egyptian slave of an Amalekite; that he guided David to the raiders is not in the verse. Explanation says 'young Egyptian'; the verse says 'an Egyptian'.",
+        "suggestedFix": "ref: \"1Sam 30:13-15\"; explanation: \"I am an Egyptian, the slave of an Amalekite.\""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-30",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-30.json",
+      "ref": "1Sam 30:10",
+      "contentHash": "261a818be2f71e37",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "The printed 30:10 does not name the brook; the explanation's 'brook of Besor' comes from outside the printed text.",
+        "suggestedFix": "ref: \"1Sam 30:9-10\""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-30",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-30.json",
+      "ref": "1Sam 30:7-8",
+      "contentHash": "0e98849382f9c4b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-31",
+      "question": "q1",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-31.json",
+      "ref": "1Sam 31:2",
+      "contentHash": "4a1ce1167a459dbc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-31",
+      "question": "q2",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-31.json",
+      "ref": "1Sam 31:10",
+      "contentHash": "75595cf73b816c4d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-samuel-chapter-31",
+      "question": "q3",
+      "file": "content/books/1-samuel/chapters/1-samuel-chapter-31.json",
+      "ref": "1Sam 31:13",
+      "contentHash": "384327428ce59b26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "abigail-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/abigail-quiz.json",
+      "ref": "1Sam 25:10",
+      "contentHash": "030d5706b9c757a7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "abigail-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/abigail-quiz.json",
+      "ref": "1Sam 25:25",
+      "contentHash": "fda2d6525c1caa47",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "abigail-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/abigail-quiz.json",
+      "ref": "1Sam 25:33",
+      "contentHash": "717a99b52134a66c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "abigail-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/abigail-quiz.json",
+      "ref": "1Sam 25:1",
+      "contentHash": "c03b6e188d0ade43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "bread-of-the-presence-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/bread-of-the-presence-quiz.json",
+      "ref": "1Sam 21:6",
+      "contentHash": "3e0bdfd5568930bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "bread-of-the-presence-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/bread-of-the-presence-quiz.json",
+      "ref": "1Sam 21:9",
+      "contentHash": "f35abb16a9b25176",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "bread-of-the-presence-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/bread-of-the-presence-quiz.json",
+      "ref": "1Sam 21:13",
+      "contentHash": "9ee76cc329cc254f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "bread-of-the-presence-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/bread-of-the-presence-quiz.json",
+      "ref": "1Sam 22:20",
+      "contentHash": "50c2cc2fa658a950",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "david-and-goliath-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/david-and-goliath-quiz.json",
+      "ref": "1Sam 17:4",
+      "contentHash": "29d6093809e36cae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "david-and-goliath-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/david-and-goliath-quiz.json",
+      "ref": "1Sam 17:37",
+      "contentHash": "7e95d36e05bb0f6d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "david-and-goliath-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/david-and-goliath-quiz.json",
+      "ref": "1Sam 17:40",
+      "contentHash": "7d78fd38472a1b62",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "david-and-goliath-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/david-and-goliath-quiz.json",
+      "ref": "1Sam 17:45",
+      "contentHash": "194d0e0304f87135",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ebenezer-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/ebenezer-quiz.json",
+      "ref": "1Sam 5:3",
+      "contentHash": "50d4b61d60d0eaeb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ebenezer-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/ebenezer-quiz.json",
+      "ref": "1Sam 6:10-11",
+      "contentHash": "2f1cbba8a4982ac4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ebenezer-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/ebenezer-quiz.json",
+      "ref": "1Sam 7:2",
+      "contentHash": "5811e4ae55f5e414",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ebenezer-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/ebenezer-quiz.json",
+      "ref": "1Sam 7:12",
+      "contentHash": "1fe7a5d4652e556b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "give-us-a-king-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/give-us-a-king-quiz.json",
+      "ref": "1Sam 8:3",
+      "contentHash": "c08d1516b4a2c56e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "give-us-a-king-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/give-us-a-king-quiz.json",
+      "ref": "1Sam 8:5",
+      "contentHash": "c3d22fa0bc43435d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "give-us-a-king-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/give-us-a-king-quiz.json",
+      "ref": "1Sam 8:7",
+      "contentHash": "ef1ab264fabe02ed",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "give-us-a-king-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/give-us-a-king-quiz.json",
+      "ref": "1Sam 8:11-14",
+      "contentHash": "c5ab48d05ba5bfd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hannahs-prayer-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/hannahs-prayer-quiz.json",
+      "ref": "1Sam 1:13",
+      "contentHash": "87fabdedbb4f93ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hannahs-prayer-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/hannahs-prayer-quiz.json",
+      "ref": "1Sam 1:11",
+      "contentHash": "174115bc70dd2020",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hannahs-prayer-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/hannahs-prayer-quiz.json",
+      "ref": "1Sam 1:2-6",
+      "contentHash": "96fc69d338dd8476",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hannahs-prayer-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/hannahs-prayer-quiz.json",
+      "ref": "1Sam 1:24",
+      "contentHash": "01d4cf42de2af729",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hannahs-song-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/hannahs-song-quiz.json",
+      "ref": "1Sam 2:2",
+      "contentHash": "d2d168935af63328",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hannahs-song-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/hannahs-song-quiz.json",
+      "ref": "1Sam 2:8",
+      "contentHash": "1fd58d48b2073c4f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hannahs-song-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/hannahs-song-quiz.json",
+      "ref": "1Sam 2:10",
+      "contentHash": "cc580df4fa6c793e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hannahs-song-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/hannahs-song-quiz.json",
+      "ref": "1Sam 2:17",
+      "contentHash": "42a2bbdf80f178e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonathan-and-david-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/jonathan-and-david-quiz.json",
+      "ref": "1Sam 18:4",
+      "contentHash": "34b14455833f5195",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonathan-and-david-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/jonathan-and-david-quiz.json",
+      "ref": "1Sam 18:7",
+      "contentHash": "9e5d9987e0c18c1e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonathan-and-david-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/jonathan-and-david-quiz.json",
+      "ref": "1Sam 19:13",
+      "contentHash": "2e6c4cd7e43a3d60",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonathan-and-david-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/jonathan-and-david-quiz.json",
+      "ref": "1Sam 20:20",
+      "contentHash": "b7eb6c2e9129d448",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonathan-at-michmash-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/jonathan-at-michmash-quiz.json",
+      "ref": "1Sam 13:14",
+      "contentHash": "16723165718ad586",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonathan-at-michmash-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/jonathan-at-michmash-quiz.json",
+      "ref": "1Sam 13:19",
+      "contentHash": "977f4600beb5fafb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonathan-at-michmash-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/jonathan-at-michmash-quiz.json",
+      "ref": "1Sam 14:6",
+      "contentHash": "f5cae67dfe7d3422",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonathan-at-michmash-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/jonathan-at-michmash-quiz.json",
+      "ref": "1Sam 14:27",
+      "contentHash": "b44231a97fdcabb8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "obedience-is-better-than-sacrifice-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/obedience-is-better-than-sacrifice-quiz.json",
+      "ref": "1Sam 15:9",
+      "contentHash": "e86262a20da27efc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "obedience-is-better-than-sacrifice-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/obedience-is-better-than-sacrifice-quiz.json",
+      "ref": "1Sam 15:15",
+      "contentHash": "ac506c12561c281c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "obedience-is-better-than-sacrifice-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/obedience-is-better-than-sacrifice-quiz.json",
+      "ref": "1Sam 15:22",
+      "contentHash": "50e968079b2d2019",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "obedience-is-better-than-sacrifice-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/obedience-is-better-than-sacrifice-quiz.json",
+      "ref": "1Sam 15:27",
+      "contentHash": "085968c7fec00c70",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "saul-and-the-lost-donkeys-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/saul-and-the-lost-donkeys-quiz.json",
+      "ref": "1Sam 9:3",
+      "contentHash": "78a5bded10024998",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "saul-and-the-lost-donkeys-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/saul-and-the-lost-donkeys-quiz.json",
+      "ref": "1Sam 10:22",
+      "contentHash": "599731eed0d9b6a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "saul-and-the-lost-donkeys-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/saul-and-the-lost-donkeys-quiz.json",
+      "ref": "1Sam 11:2",
+      "contentHash": "2996a2b605833af1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "saul-and-the-lost-donkeys-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/saul-and-the-lost-donkeys-quiz.json",
+      "ref": "1Sam 11:15",
+      "contentHash": "af97cac5cfabd2be",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "sauls-last-battle-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/sauls-last-battle-quiz.json",
+      "ref": "1Sam 27:6",
+      "contentHash": "b24d2065c89893b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "sauls-last-battle-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/sauls-last-battle-quiz.json",
+      "ref": "1Sam 30:1",
+      "contentHash": "b67f02423de23037",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "sauls-last-battle-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/sauls-last-battle-quiz.json",
+      "ref": "1Sam 30:24",
+      "contentHash": "0ebac0df805202a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "sauls-last-battle-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/sauls-last-battle-quiz.json",
+      "ref": "1Sam 31:11-13",
+      "contentHash": "d10fdd41c828441a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "speak-lord-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/speak-lord-quiz.json",
+      "ref": "1Sam 3:5",
+      "contentHash": "89e0bf6c76fde2d5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "speak-lord-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/speak-lord-quiz.json",
+      "ref": "1Sam 3:8",
+      "contentHash": "984442e767790845",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "speak-lord-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/speak-lord-quiz.json",
+      "ref": "1Sam 3:9",
+      "contentHash": "b72caf719f2bd7ef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "speak-lord-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/speak-lord-quiz.json",
+      "ref": "1Sam 3:18",
+      "contentHash": "0c2014fb350f810f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-glory-has-departed-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/the-glory-has-departed-quiz.json",
+      "ref": "1Sam 4:3",
+      "contentHash": "d46b0a63d12e5bf0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-glory-has-departed-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/the-glory-has-departed-quiz.json",
+      "ref": "1Sam 4:18",
+      "contentHash": "eb0b88527c79a78b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-glory-has-departed-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/the-glory-has-departed-quiz.json",
+      "ref": "1Sam 4:21",
+      "contentHash": "7173c3f581455b62",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-glory-has-departed-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/the-glory-has-departed-quiz.json",
+      "ref": "1Sam 4:11",
+      "contentHash": "c72e42ca0d1f4cf9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lord-looks-at-the-heart-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/the-lord-looks-at-the-heart-quiz.json",
+      "ref": "1Sam 16:7",
+      "contentHash": "b92d88b05a6bd740",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lord-looks-at-the-heart-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/the-lord-looks-at-the-heart-quiz.json",
+      "ref": "1Sam 16:11",
+      "contentHash": "a1779603ff53d6d9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lord-looks-at-the-heart-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/the-lord-looks-at-the-heart-quiz.json",
+      "ref": "1Sam 16:13",
+      "contentHash": "d844b07c9f6e0c2f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lord-looks-at-the-heart-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/the-lord-looks-at-the-heart-quiz.json",
+      "ref": "1Sam 16:23",
+      "contentHash": "73d9c6551698a59f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lords-anointed-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/the-lords-anointed-quiz.json",
+      "ref": "1Sam 24:4",
+      "contentHash": "518770199fdd6ecb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lords-anointed-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/the-lords-anointed-quiz.json",
+      "ref": "1Sam 24:6",
+      "contentHash": "9298980d79708d88",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lords-anointed-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/the-lords-anointed-quiz.json",
+      "ref": "1Sam 26:12",
+      "contentHash": "00618bf98d4a093a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lords-anointed-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/the-lords-anointed-quiz.json",
+      "ref": "1Sam 23:16",
+      "contentHash": "b090c39a6f5eb203",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-medium-of-endor-quiz",
+      "question": "q1",
+      "file": "content/books/1-samuel/quizzes/the-medium-of-endor-quiz.json",
+      "ref": "1Sam 28:6",
+      "contentHash": "2bf33194462072f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-medium-of-endor-quiz",
+      "question": "q2",
+      "file": "content/books/1-samuel/quizzes/the-medium-of-endor-quiz.json",
+      "ref": "1Sam 28:14",
+      "contentHash": "49ea130eb223642c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-medium-of-endor-quiz",
+      "question": "q3",
+      "file": "content/books/1-samuel/quizzes/the-medium-of-endor-quiz.json",
+      "ref": "1Sam 28:19",
+      "contentHash": "6fea3d2ba1e3c34a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-medium-of-endor-quiz",
+      "question": "q4",
+      "file": "content/books/1-samuel/quizzes/the-medium-of-endor-quiz.json",
+      "ref": "1Sam 28:24",
+      "contentHash": "c6fce471ab40bd21",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    }
+  ]
+}
