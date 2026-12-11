@@ -1,0 +1,1101 @@
+{
+  "book": "hosea",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 10,
+    "scriptureFix": 1,
+    "scriptureSmall": 10,
+    "outside": 49,
+    "unsourced": 10,
+    "inaccurate": 1,
+    "labelIssues": 2,
+    "weakSources": 26,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "hosea-and-gomer",
+      "title": "Hosea marries Gomer",
+      "fingerprint": "ec4badd3e26e",
+      "summary": "Accurate; one small naming imprecision; several background statements unsourced or Wikipedia-only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 9,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "Hosea was also the first name of Joshua",
+          "issue": "Num 13:16 names him 'Hoshea'; the point is that the Hebrew name is the same, which the English spellings hide.",
+          "suggestedFix": "Hosea's Hebrew name, Hoshea, was also the first name of Joshua son of Nun (Num 13:16), before Moses called him Joshua."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Hosea worked in the northern kingdom under Jeroboam II, a prosperous, confident time.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced historical background.",
+          "suggestedSource": {
+            "title": "Hosea: A Commentary",
+            "author": "James Luther Mays",
+            "publisher": "Westminster Press (Old Testament Library)",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "body[1]",
+          "statement": "Baal was the Canaanite storm god.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced background on Baal.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary, article 'Baal'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-baal"
+        },
+        {
+          "where": "body[1]",
+          "statement": "Hosea is often described as the first to picture God and Israel as a marriage.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "Hosea: A Commentary",
+            "author": "James Luther Mays",
+            "publisher": "Westminster Press (Old Testament Library)",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "body[2]",
+          "statement": "The Talmud (Pesachim 87a-b) treats the marriage as real and tells the story of Hosea being taught not to give up Israel.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Maimonides (Guide 2:46) held the marriage happened in a prophetic vision.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Calvin held it was a figure set before the people like a scene on a stage.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The name Hosea means salvation.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Name etymology cited only to Wikipedia.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary, article 'Hosea'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Hosea and Joshua's original name Hoshea are the same Hebrew name.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew name identity is not covered by claims[3], which only cites Num 13:16.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary, article 'Hosea'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Rashi counts Hosea first of four contemporary prophets with Isaiah, Amos and Micah.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-hosea",
+        "maimonides-guide-2-46",
+        "rashi-hosea",
+        "talmud-pesachim-87",
+        "wikipedia-book-of-hosea",
+        "wikipedia-hosea"
+      ]
+    },
+    {
+      "id": "not-my-people",
+      "title": "Children with hard names",
+      "fingerprint": "64efd62d341e",
+      "summary": "Sound; two small wording fixes in deeper; Hebrew-name and dating points mostly unsourced or Wikipedia-only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 6,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "does not say him about the other two",
+          "issue": "Garbled sentence. Hos 1:3 says she 'bore him a son'; 1:6 and 1:8 say only that she gave birth.",
+          "suggestedFix": "The text says Gomer bore the first son 'to him' (Hos 1:3) but does not say that of the other two (1:6, 1:8)."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "There a prophet praises Jehu for it",
+          "issue": "In 2 Kgs 9:6-10 a young prophet commissions the purge; the commendation in 2 Kgs 10:30 is spoken by the LORD, with no prophet named.",
+          "suggestedFix": "There a prophet commissions it (2 Kgs 9:6-10) and the LORD commends Jehu for it (2 Kgs 10:30)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Jehu's coup at Jezreel was almost a century before Hosea's oracle.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced dating.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary, article 'Jehu'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-jehu"
+        },
+        {
+          "where": "body[1]",
+          "statement": "Lo-ruhamah means No Compassion / unpitied; Lo-ammi means Not My People.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Hebrew name meanings cited only to a Wikipedia list.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary, article 'Lo-ruhamah'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Some readers take the wording as a hint the later children were not Hosea's; James Mays calls it hardly an implication of adultery.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Mays's view is cited secondhand via Wikipedia; cite his commentary directly.",
+          "suggestedSource": {
+            "title": "Hosea: A Commentary",
+            "author": "James Luther Mays",
+            "publisher": "Westminster Press (Old Testament Library)",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some read Hosea's oracle as judgment on the violence of Jehu's coup itself.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading but unsourced.",
+          "suggestedSource": {
+            "title": "Hosea (Anchor Bible 24)",
+            "author": "Francis I. Andersen and David Noel Freedman",
+            "publisher": "Doubleday",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The name Jezreel means 'God sows'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; also the name means 'God sows' rather than merely sounding like it, so 'sounds like' could become 'means'.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary, article 'Jezreel'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[9]",
+          "statement": "Jezreel the son is named after the valley of Jezreel.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary, article 'Jezreel'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-gomer-wife-of-hosea",
+        "wikipedia-minor-hebrew-bible-figures-l-z"
+      ]
+    },
+    {
+      "id": "i-will-betroth-you",
+      "title": "I will betroth you to Me forever",
+      "fingerprint": "f9b1fb416925",
+      "summary": "Accurate to the text; scholarly readings fairly attributed but several rest on Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 7,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Renita Weems's Battered Love (1995) asks what the angry-husband image implies about women, men and God.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Ben Zvi and Connolly read the image as reflecting unequal marriage as men then imagined it.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Attributed readings cited only via Wikipedia.",
+          "suggestedSource": {
+            "title": "Hosea (Forms of the Old Testament Literature 21A/1)",
+            "author": "Ehud Ben Zvi",
+            "publisher": "Eerdmans",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "body[2]",
+          "statement": "'My Master' in 2:16 is Hebrew baal, a wordplay on the god's name.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced Hebrew wordplay.",
+          "suggestedSource": {
+            "title": "Hosea (Anchor Bible 24)",
+            "author": "Francis I. Andersen and David Noel Freedman",
+            "publisher": "Doubleday",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "body[3]",
+          "statement": "Hos 2:19-20 (Hebrew 2:21-22) is said while winding the tefillin strap round the middle finger in the weekday morning service.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "English 2:19-20 is Hebrew 2:21-22.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Coogan reads Hosea as a covenant lawsuit; Kelle notes many read chapter 2's sexual language as about Baal worship.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia only; its wording on Kelle (cultic sexual practices in Baal worship) differs slightly from the idea's paraphrase.",
+          "suggestedSource": {
+            "title": "Hosea 2: Metaphor and Rhetoric in Historical Perspective",
+            "author": "Brad E. Kelle",
+            "publisher": "Society of Biblical Literature",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "claims[8]",
+          "statement": "Renita Weems was the first Black woman in the US to earn a PhD in Old Testament.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "siddur-tefillin-hosea",
+        "weems-battered-love",
+        "wikipedia-book-of-hosea",
+        "wikipedia-renita-weems",
+        "wikipedia-tefillin"
+      ]
+    },
+    {
+      "id": "go-love-her-again",
+      "title": "Go, love her again",
+      "fingerprint": "76c083a63903",
+      "summary": "Mostly accurate; 'bought her back' assumes Gomer, and the Jeremiah cakes are not raisin cakes.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "So Hosea bought her back",
+          "issue": "Hos 3:2 says 'I bought her'; 'back' (also in the card) assumes the unnamed woman is Gomer, which claims[4] marks as debated but the body does not mention.",
+          "suggestedFix": "So Hosea bought her. Most readers take her to be Gomer, though chapter 3 does not name her. (Also drop 'back' in the card.)"
+        },
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "Jeremiah describes families baking cakes for the Queen of Heaven",
+          "issue": "Jer 7:18 and 44:19 speak of cakes for the Queen of Heaven but never call them raisin cakes, so they do not show raisin cakes 'in other places'.",
+          "suggestedFix": "Cakes also appear as offerings to other gods: Jeremiah describes families baking cakes for the Queen of Heaven (Jer 7:18; 44:19), though they are not called raisin cakes there."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "A homer was a large grain measure and a lethech probably half a homer.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced measures.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary, article 'Weights and Measures'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Raisin cakes were used in the worship of other gods.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "Hosea (Anchor Bible 24)",
+            "author": "Francis I. Andersen and David Noel Freedman",
+            "publisher": "Doubleday",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Hebrew word for bought can mean hired, as the Septuagint renders it.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "Hosea (Anchor Bible 24)",
+            "author": "Francis I. Andersen and David Noel Freedman",
+            "publisher": "Doubleday",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Whether the woman in chapter 3 is Gomer or another woman is debated.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "Hosea: A Commentary",
+            "author": "James Luther Mays",
+            "publisher": "Westminster Press (Old Testament Library)",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-hosea",
+        "wikipedia-gomer-wife-of-hosea",
+        "wikipedia-hosea-3"
+      ]
+    },
+    {
+      "id": "lack-of-knowledge",
+      "title": "Destroyed for lack of knowledge",
+      "fingerprint": "8993baf7bd5b",
+      "summary": "One factual slip on the murdered kings; 'largest tribe' is inaccurate; rest sound.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "deeper[0]",
+          "text": "four kings of Israel in a row were killed",
+          "issue": "They were not in a row: Menahem, between Shallum and Pekahiah, died in peace (2 Kgs 15:22). Zechariah, Shallum, Pekahiah and Pekah were killed.",
+          "suggestedFix": "...when four of the five kings after him were killed by the men who took their thrones (2 Kings 15)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Beth-aven, 'house of wickedness', is Hosea's mocking name for Bethel.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Body states it flatly while claims[6] says 'may'; a Wikipedia list is the only source.",
+          "suggestedSource": {
+            "title": "Hosea: A Commentary",
+            "author": "James Luther Mays",
+            "publisher": "Westminster Press (Old Testament Library)",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Hosea 4 may reflect the disorder after Jeroboam II's death.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "Hosea: A Commentary",
+            "author": "James Luther Mays",
+            "publisher": "Westminster Press (Old Testament Library)",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Hos 5:8ff may refer to the Syro-Ephraimite war of about 734-732 BC.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "Hosea (Anchor Bible 24)",
+            "author": "Francis I. Andersen and David Noel Freedman",
+            "publisher": "Doubleday",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Hosea calls Israel Ephraim after its largest tribe.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Ephraim was the leading, dominant northern tribe, not clearly the largest (Num 26 counts others larger); say 'leading tribe'.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary, article 'Ephraim'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-hosea",
+        "wikipedia-hosea-4",
+        "wikipedia-minor-biblical-places",
+        "wikipedia-syro-ephraimite-war"
+      ]
+    },
+    {
+      "id": "mercy-not-sacrifice",
+      "title": "Mercy, not sacrifice",
+      "fingerprint": "043091a9d47a",
+      "summary": "Accurate; Jerusalem Bible and 'short while' points rest on Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "'Two days... the third day' may simply mean after a short while.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia only; the long Christian reading of 6:2 toward the resurrection is not mentioned.",
+          "suggestedSource": {
+            "title": "Hosea: A Commentary",
+            "author": "James Luther Mays",
+            "publisher": "Westminster Press (Old Testament Library)",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "claims[7]",
+          "statement": "Hosea 6:6, like Isaiah 1, Jeremiah 7 and Micah 6, puts right living above ritual.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "Hosea: A Commentary",
+            "author": "James Luther Mays",
+            "publisher": "Westminster Press (Old Testament Library)",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Avot de-Rabbi Natan: Yohanan ben Zakkai says acts of lovingkindness atone, quoting Hos 6:6.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jerusalem Bible editors suggest 6:1-3 was borrowed from a ritual of repentance.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia only, and claims[9] says 'atonement ritual' while deeper says 'ritual of repentance'; align them.",
+          "suggestedSource": {
+            "title": "The Jerusalem Bible",
+            "author": "Alexander Jones (general editor)",
+            "publisher": "Doubleday",
+            "year": 1966
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["avot-de-rabbi-natan-4", "wikipedia-hosea-6"]
+    },
+    {
+      "id": "sow-the-wind",
+      "title": "Sow the wind, reap the whirlwind",
+      "fingerprint": "4ca870b8aeed",
+      "summary": "Sound; claims[12] turns Hosea's prediction into past fact; Baal-bull claim is disputed but labelled consensus.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[12]",
+          "text": "which was broken to pieces",
+          "issue": "Hos 8:6 predicts the calf 'will be broken to pieces'; it does not report it. The claim is also plain text, so 'consensus' with only a Wikipedia source is the wrong layer.",
+          "suggestedFix": "Relabel as scripture with refs Hos 8:5-6: 'Hosea says the calf of Samaria will be broken to pieces.'"
+        },
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "In Samaria a golden calf was worshiped",
+          "issue": "Hos 8:5-6 speaks of 'your calf, O Samaria'; Samaria likely names the kingdom and the calf is usually taken as Bethel's (cf. 10:5), and 'golden' is not said in Hosea 8.",
+          "suggestedFix": "Hosea condemns 'the calf of Samaria' (Hos 8:5-6), probably the calf at Bethel."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "'Reap the whirlwind' comes from Hosea and is still in common use.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[11]",
+          "statement": "By Hosea's time the Bethel bull was worshiped as an image of Baal.",
+          "claim": 11,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Many scholars think the calves stood for the LORD or his pedestal and that Hosea polemically equates them with Baal; label debated, not consensus.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary, article 'Golden Calf'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-golden-calf"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-hosea",
+        "wikipedia-golden-calf",
+        "wikipedia-hosea-10",
+        "wikipedia-hosea-8"
+      ]
+    },
+    {
+      "id": "out-of-egypt-i-called-my-son",
+      "title": "Out of Egypt I called My son",
+      "fingerprint": "f355bd0ca9da",
+      "summary": "Accurate; Matthew-Hosea readings well attributed; Day and Septuagint points Wikipedia-only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Rashi reads the son as Israel, called out of Egypt and to God's law.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Calvin saw the Exodus as a first sign of redemption in Christ and called a mere comparison too cold.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[7]",
+          "statement": "Modern readers explain Matthew's use as fuller meaning or as a repeated pattern (typology).",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "The Gospel of Matthew (NICNT)",
+            "author": "R. T. France",
+            "publisher": "Eerdmans",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel-of-matthew"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "John Day calls Hosea 11 one of the high points of the Old Testament.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Day's words are cited secondhand via Wikipedia; cite his commentary.",
+          "suggestedSource": {
+            "title": "The Oxford Bible Commentary (Day, 'Hosea')",
+            "author": "John Barton and John Muddiman (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Septuagint reads 'his children', perhaps from a small difference in one Hebrew word.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "Hosea (Anchor Bible 24)",
+            "author": "Francis I. Andersen and David Noel Freedman",
+            "publisher": "Doubleday",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        }
+      ],
+      "sourcesCited": [
+        "calvin-hosea",
+        "rashi-hosea",
+        "wikipedia-flight-into-egypt",
+        "wikipedia-hosea-11"
+      ]
+    },
+    {
+      "id": "o-death-where-is-your-sting",
+      "title": "Where, O Death, is your sting?",
+      "fingerprint": "09254e1951cb",
+      "summary": "Good overall; small conflation in Jacob retelling, and Genesis does show Jacob seeking a blessing.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 3,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "wept for his blessing at Bethel",
+          "issue": "Hos 12:4 links the weeping to the wrestling with the angel (Peniel, Gen 32) and then says he found God at Bethel; the body merges them.",
+          "suggestedFix": "...he wrestled with the angel, wept and sought his favor, and found God at Bethel."
+        },
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "Israel should be like him",
+          "issue": "Hos 12:2 opens with a charge to punish Jacob according to his ways; whether Jacob is a model or a warning is read differently. The call in 12:6 does not say 'be like him'.",
+          "suggestedFix": "Hosea uses Jacob's story to call Israel back: return to your God, maintain love and justice..."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "which Genesis does not say",
+          "issue": "Gen 32:26 does have Jacob demanding a blessing; only the weeping is new in Hosea.",
+          "suggestedFix": "Hosea adds that he wept, which Genesis does not mention."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Handel set 'O death, where is thy sting?' as a duet in Messiah.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Septuagint has 'where is your sting', which Paul follows.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia only; Paul adapts the Greek rather than following it exactly ('victory' for 'penalty', 'death' for 'Hades').",
+          "suggestedSource": {
+            "title": "The First Epistle to the Corinthians (NIGTC)",
+            "author": "Anthony C. Thiselton",
+            "publisher": "Eerdmans",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-first-corinthians"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Hebrew of 13:14 can be read as promise or threat; English versions differ.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "Hosea (Anchor Bible 24)",
+            "author": "Francis I. Andersen and David Noel Freedman",
+            "publisher": "Doubleday",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Two Qumran pesharim, 4Q166 and 4Q167, comment on Hosea.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "Encyclopedia of the Dead Sea Scrolls",
+            "author": "Lawrence H. Schiffman and James C. VanderKam (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-dead-sea-scrolls"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-1-corinthians-15",
+        "wikipedia-hosea-13",
+        "wikipedia-messiah-part-iii",
+        "wikipedia-pesher"
+      ]
+    },
+    {
+      "id": "return-o-israel",
+      "title": "Return, O Israel",
+      "fingerprint": "73d97db028ba",
+      "summary": "Accurate; outside points sound but rely on Wikipedia, one unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Hosea 14 (Hebrew 14:2-10) is read on Shabbat Shuvah, named for its first word; Hebrew counts 13:16 as 14:1.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Jewish liturgical custom cited only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica, article 'Shabbat Shuvah'",
+            "author": "Fred Skolnik and Michael Berenbaum (eds.)",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Jerusalem Bible treats 14:9 as a later wisdom-style addition.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for this scholarly point.",
+          "suggestedSource": {
+            "title": "The Jerusalem Bible",
+            "author": "Alexander Jones (general editor)",
+            "publisher": "Doubleday",
+            "year": 1966
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Others call 14:9 a summary of the whole book.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced attributed view.",
+          "suggestedSource": {
+            "title": "Hosea: A Commentary",
+            "author": "James Luther Mays",
+            "publisher": "Westminster Press (Old Testament Library)",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Hosea influenced later prophets such as Jeremiah; chapter 14 resembles wisdom literature.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia only, and its wisdom-format sentence is itself tagged 'citation needed'.",
+          "suggestedSource": {
+            "title": "Hosea: A Commentary",
+            "author": "James Luther Mays",
+            "publisher": "Westminster Press (Old Testament Library)",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-hosea"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-hosea",
+        "wikipedia-hosea",
+        "wikipedia-hosea-14",
+        "wikipedia-special-shabbat"
+      ]
+    }
+  ]
+}
