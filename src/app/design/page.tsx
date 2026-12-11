@@ -191,6 +191,14 @@ export default function DesignPage() {
               Sound beds: hear, swap and sort →
             </Link>
           </p>
+          <p className="mt-1 font-ui text-sm">
+            <Link
+              href="/design/portraits"
+              className="text-ink-muted underline underline-offset-4 hover:text-ink"
+            >
+              Portraits: flag what looks wrong →
+            </Link>
+          </p>
         </div>
         <ThemeToggle />
       </header>
