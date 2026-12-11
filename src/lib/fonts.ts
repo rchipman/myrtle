@@ -20,6 +20,7 @@ export const geistMono = Geist_Mono({
   subsets: ["latin"],
   variable: "--font-geist-mono",
   display: "swap",
+  preload: false, // only the /design page sets type in mono
 });
 export const garamond = EB_Garamond({
   subsets: ["latin"],

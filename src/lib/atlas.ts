@@ -48,11 +48,14 @@ import {
   visibleIdeas,
 } from "@/lib/content/site-content";
 import type {
+  AtlasDetails,
   AtlasJourney,
   AtlasMoment,
   AtlasPlace,
+  AtlasPlaceLite,
   AtlasPower,
   AtlasWorldEvent,
+  AtlasWorldEventLite,
   Landscape,
   Settlement,
 } from "@/components/atlas/types";
@@ -102,7 +105,48 @@ export function atlasPlaces(): AtlasPlace[] {
             book.storyPlace) as EraId,
         })),
     }))
+    .map((p) => ({ ...p, eras: p.appears.map((a) => a.era) }))
     .sort((a, b) => a.name.localeCompare(b.name, "en"));
+}
+
+/** The places as the Atlas page first sends them: no card-only fields. */
+export function atlasPlacesLite(): AtlasPlaceLite[] {
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars -- left for /atlas/details
+  return atlasPlaces().map(({ appears, say, original, ...lite }) => lite);
+}
+
+/** The world events as the Atlas page first sends them. */
+export function atlasWorldEventsLite(): AtlasWorldEventLite[] {
+  return atlasWorldEvents().map(
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars -- left for /atlas/details
+    ({ detail, image, sources, ...lite }) => lite,
+  );
+}
+
+/** What the Atlas's cards add, by id, served once as /atlas/details. */
+export function atlasDetails(): AtlasDetails {
+  return {
+    places: Object.fromEntries(
+      atlasPlaces().map((p) => [
+        p.id,
+        {
+          appears: p.appears,
+          ...(p.say !== undefined && { say: p.say }),
+          ...(p.original !== undefined && { original: p.original }),
+        },
+      ]),
+    ),
+    events: Object.fromEntries(
+      atlasWorldEvents().map((e) => [
+        e.id,
+        {
+          sources: e.sources,
+          ...(e.detail !== undefined && { detail: e.detail }),
+          ...(e.image !== undefined && { image: e.image }),
+        },
+      ]),
+    ),
+  };
 }
 
 /**

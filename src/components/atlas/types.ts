@@ -27,6 +27,10 @@ export type AtlasPlace = EntityView & {
   /** Absent when no one knows where it was (Eden). */
   at?: { lat: number; lon: number; confidence: LocationConfidence };
   appears: { href: string; title: string; book: string; era: EraId }[];
+  /** The era of each idea it appears in, one per idea (so `eras.length` is
+   * the number of ideas): enough for the map to filter and rank places
+   * before the full `appears` list has loaded. */
+  eras: EraId[];
   /** Its glossary page; `full` when the one sheet has more than the summary. */
   sheet: { href: string; full: boolean };
 };
@@ -106,6 +110,34 @@ export type AtlasWorldEvent = {
   /** Ready to show: "About 2560 BC". */
   when: string;
   sources: { title: string; url: string }[];
+};
+
+/*
+ * The Atlas page sends the map only what it draws and labels up front. What
+ * only an open card shows (a place's ideas and names, an event's picture,
+ * detail and sources) comes after, in one cached file (/atlas/details), so
+ * a phone has far less to download and parse before the map starts
+ * (speed pass, 2026-12-11: the page carried about 730 KB of card data).
+ */
+
+/** What a place's card adds to what the map needs. */
+export type AtlasPlaceMore = Pick<AtlasPlace, "appears" | "say" | "original">;
+/** What an event's card adds to what the map needs. */
+export type AtlasWorldEventMore = Pick<
+  AtlasWorldEvent,
+  "detail" | "image" | "sources"
+>;
+/** A place as the page first sends it. */
+export type AtlasPlaceLite = Omit<AtlasPlace, keyof AtlasPlaceMore>;
+/** A world event as the page first sends it. */
+export type AtlasWorldEventLite = Omit<
+  AtlasWorldEvent,
+  keyof AtlasWorldEventMore
+>;
+/** The cards' extra data, by id (/atlas/details). */
+export type AtlasDetails = {
+  places: Record<string, AtlasPlaceMore>;
+  events: Record<string, AtlasWorldEventMore>;
 };
 
 /**

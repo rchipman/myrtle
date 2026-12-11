@@ -24,7 +24,12 @@ import { Portrait } from "@/components/myrtle/portrait";
 import { OriginalName, SayName } from "@/components/myrtle/say-name";
 import type { LocationConfidence } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
-import { CONFIDENCE_LABEL, type AtlasJourney, type AtlasPlace } from "./types";
+import {
+  CONFIDENCE_LABEL,
+  type AtlasJourney,
+  type AtlasPlace,
+  type AtlasPlaceLite,
+} from "./types";
 import { ERAS, type EraId } from "@/lib/story";
 
 const RING: Record<LocationConfidence, string> = {
@@ -53,7 +58,7 @@ export function PlaceList({
   onChoose,
   onJourney,
 }: {
-  places: AtlasPlace[];
+  places: AtlasPlaceLite[];
   journeys: AtlasJourney[];
   era: EraId | null;
   onChoose: (id: string) => void;
@@ -61,14 +66,14 @@ export function PlaceList({
 }) {
   const trips = journeys.filter((j) => !era || j.era === era);
   const here = era
-    ? places.filter((p) => p.appears.some((a) => a.era === era))
+    ? places.filter((p) => p.eras.includes(era))
     : places;
   const mapped = here.filter((p) => p.at);
   const lost = here.filter((p) => !p.at);
   const label = ERAS.find((e) => e.id === era)?.label;
   // ideas in this part of the story (all of them with no era chosen)
-  const count = (p: AtlasPlace) =>
-    p.appears.filter((a) => !era || a.era === era).length;
+  const count = (p: AtlasPlaceLite) =>
+    p.eras.filter((e) => !era || e === era).length;
   return (
     <>
       <h2 className="font-reading text-xl text-ink">
@@ -678,7 +683,7 @@ export function MomentDetail({
   onChoose,
 }: {
   moment: AtlasMoment;
-  places: AtlasPlace[];
+  places: AtlasPlaceLite[];
   heading: React.RefObject<HTMLHeadingElement | null>;
   /** The powers whose borders hold its places, outlined on the map. */
   ruled?: { year: number; names: string[] };

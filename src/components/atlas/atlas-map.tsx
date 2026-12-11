@@ -72,14 +72,17 @@ import {
 } from "@/lib/scene-kind";
 import { useSceneLook } from "@/lib/scene-look";
 import type {
+  AtlasDetails,
   AtlasJourney,
   AtlasMoment,
-  AtlasPlace,
+  AtlasPlaceLite,
   AtlasPower,
   AtlasWorldEvent,
+  AtlasWorldEventLite,
   Landscape,
 } from "./types";
 import { CONFIDENCE_LABEL } from "./types";
+import { fullEvent, fullPlace, loadDetails } from "./load-details";
 import { Portrait } from "@/components/myrtle/portrait";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { cn } from "@/lib/cn";
@@ -101,15 +104,15 @@ import {
   type BorderFeature,
 } from "@/lib/borders";
 
-type Pinned = AtlasPlace & { at: NonNullable<AtlasPlace["at"]> };
+type Pinned = AtlasPlaceLite & { at: NonNullable<AtlasPlaceLite["at"]> };
 /** Anything framed on the map: a place's pin or a world event's. */
 type Spot = { at: { lat: number; lon: number } };
-const spotOf = (e: AtlasWorldEvent): Spot => ({
+const spotOf = (e: AtlasWorldEventLite): Spot => ({
   at: { lat: e.lat, lon: e.lon },
 });
 
 /** World events inside an era's years (all of them with no era chosen). */
-function eventsIn(events: AtlasWorldEvent[], era: EraId | null) {
+function eventsIn(events: AtlasWorldEventLite[], era: EraId | null) {
   const span = era ? ERA_YEARS[era] : undefined;
   if (span === null) return [];
   if (!span) return events;
@@ -146,16 +149,32 @@ export function AtlasMap({
   powers,
   sketches,
 }: {
-  places: AtlasPlace[];
+  /** The places without their cards' longer data (see loadDetails). */
+  places: AtlasPlaceLite[];
   journeys: AtlasJourney[];
   moments: AtlasMoment[];
-  /** Elsewhere in the world (content/world-events.json). */
-  events: AtlasWorldEvent[];
+  /** Elsewhere in the world (content/world-events.json), likewise. */
+  events: AtlasWorldEventLite[];
   /** The powers' cards, by Cliopatria name (content/powers.json). */
   powers: Record<string, AtlasPower>;
   /** The place sketches there are to show, by kind (lib/atlas.ts). */
   sketches: Record<string, string>;
 }) {
+  // The cards' longer data comes after the map has started (speed pass,
+  // 2026-12-11), when the page is idle, or at once if a card is opened first
+  // (see below). Only the cards read it; the map itself never waits for it.
+  const [details, setDetails] = useState<AtlasDetails | null>(null);
+  const wantDetails = useCallback(() => {
+    loadDetails().then(setDetails, () => {});
+  }, []);
+  useEffect(() => {
+    if (typeof requestIdleCallback === "function") {
+      const id = requestIdleCallback(wantDetails, { timeout: 2500 });
+      return () => cancelIdleCallback(id);
+    }
+    const t = setTimeout(wantDetails, 1200);
+    return () => clearTimeout(t);
+  }, [wantDetails]);
   // the tile hosts, reached while the library loads
   preconnect("https://tiles.openfreemap.org", { crossOrigin: "anonymous" });
   preconnect("https://elevation-tiles-prod.s3.amazonaws.com", {
@@ -172,7 +191,7 @@ export function AtlasMap({
   const pinEls = useRef(new Map<string, HTMLElement>());
   const [hosts, setHosts] = useState<{ place: Pinned; el: HTMLElement }[]>([]);
   const [eventHosts, setEventHosts] = useState<
-    { event: AtlasWorldEvent; el: HTMLElement }[]
+    { event: AtlasWorldEventLite; el: HTMLElement }[]
   >([]);
   /** "Elsewhere in the world" on (`?world=1`), and the event chosen. */
   const [world, setWorld] = useState(false);
@@ -244,7 +263,7 @@ export function AtlasMap({
   // The eras each place appears in, and how many mapped places each era has.
   const erasOf = useMemo(
     () =>
-      new Map(places.map((p) => [p.id, new Set(p.appears.map((a) => a.era))])),
+      new Map(places.map((p) => [p.id, new Set(p.eras)])),
     [places],
   );
   const counts = useMemo(() => {
@@ -877,7 +896,7 @@ export function AtlasMap({
         (a, b) =>
           Number(b.id === focus) - Number(a.id === focus) ||
           Number(b.id === current) - Number(a.id === current) ||
-          b.appears.length - a.appears.length,
+          b.eras.length - a.eras.length,
       );
     // every bright dot is taken first, so no label covers another place's
     // pin (a faded one may sit under a label)
@@ -1163,7 +1182,7 @@ export function AtlasMap({
   // sketch: a settlement by its size, in its region's look, a Levant town
   // turned Greco-Roman from the time of Jesus
   const atSea = SEA_SOUNDS.has(scene.clip ?? "");
-  const kindOf = (place: AtlasPlace | null) => sceneKind(place, era);
+  const kindOf = (place: AtlasPlaceLite | null) => sceneKind(place, era);
   const landView: LandView | null =
     // a room, or a day of creation (data/atlas/interiors.json): its scene
     scene.on && look.scenes && scene.room
@@ -1328,6 +1347,10 @@ export function AtlasMap({
     : (shownEvents.find((e) => e.id === eventId) ?? null);
   const opened = powerName ? (powers[powerName] ?? null) : null;
   const detail = Boolean(opened || chosen || trip || beat || happening);
+  // a card opened before the page went idle fetches its data straight away
+  useEffect(() => {
+    if (chosen || happening) wantDetails();
+  }, [chosen, happening, wantDetails]);
   const heading = useRef<HTMLHeadingElement>(null);
 
   // Keep what covers the map in step, for framing.
@@ -1543,6 +1566,7 @@ export function AtlasMap({
         createPortal(
           <EventPin
             event={event}
+            image={details?.events[event.id]?.image}
             host={el}
             shown={shownEvents.includes(event)}
             chosen={event.id === happening?.id}
@@ -1665,7 +1689,7 @@ export function AtlasMap({
           />
         ) : chosen ? (
           <PlaceDetail
-            place={chosen}
+            place={fullPlace(chosen, details)}
             ruled={ruled}
             onPower={powerLink}
             heading={heading}
@@ -1674,7 +1698,7 @@ export function AtlasMap({
           />
         ) : happening ? (
           <EventDetail
-            event={happening}
+            event={fullEvent(happening, details)}
             heading={heading}
             onPower={powerLink}
           />
@@ -1884,7 +1908,7 @@ function Pin({
   };
   const eras = [
     ...new Set(
-      place.appears.map((a) => ERAS.find((e) => e.id === a.era)?.label),
+      place.eras.map((era) => ERAS.find((e) => e.id === era)?.label),
     ),
   ].filter(Boolean);
   return (
@@ -1989,8 +2013,8 @@ function Pin({
             </p>
           )}
           <p className="mt-2 type-ui-caption text-ink-muted">
-            {place.appears.length > 0
-              ? `${place.appears.length} ${place.appears.length === 1 ? "idea" : "ideas"} · ${eras.join(", ")}`
+            {place.eras.length > 0
+              ? `${place.eras.length} ${place.eras.length === 1 ? "idea" : "ideas"} · ${eras.join(", ")}`
               : "Not in an idea yet"}
           </p>
           {held && (
@@ -2049,8 +2073,11 @@ function EventPin({
   onChoose,
   realms,
   onPoint,
+  image,
 }: {
-  event: AtlasWorldEvent;
+  event: AtlasWorldEventLite;
+  /** Its picture, for the hover card, once the cards' data has loaded. */
+  image?: AtlasWorldEvent["image"];
   /** Its map marker, raised above its neighbours while pointed at, as the places' are. */
   host: HTMLElement;
   shown: boolean;
@@ -2126,8 +2153,8 @@ function EventPin({
           )}
         >
           <div className="flex items-center gap-2.5">
-            {event.image ? (
-              <ArtSwap img={event.image}>
+            {image ? (
+              <ArtSwap img={image}>
                 {(pic, paired) => (
                   // eslint-disable-next-line @next/next/no-img-element -- a small, fixed thumbnail
                   <img
@@ -2165,8 +2192,8 @@ function EventPin({
           )}
           <p className="mt-2 type-ui-caption text-ink-muted">
             Elsewhere in the world
-            {event.image && (
-              <ArtSwap img={event.image}>
+            {image && (
+              <ArtSwap img={image}>
                 {(pic) => <> · Picture: {pic.credit}</>}
               </ArtSwap>
             )}
