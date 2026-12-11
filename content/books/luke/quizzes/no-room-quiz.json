@@ -9,7 +9,8 @@
       "choices": ["Herod", "Caesar Augustus", "Quirinius"],
       "answer": 1,
       "explanation": "A decree went out from Caesar Augustus that a census should be taken.",
-      "ref": "Luke 2:1"
+      "ref": "Luke 2:1",
+      "page": 1
     },
     {
       "id": "q2",
@@ -21,7 +22,8 @@
       ],
       "answer": 0,
       "explanation": "He went to Bethlehem since he was from the house and line of David.",
-      "ref": "Luke 2:4"
+      "ref": "Luke 2:4",
+      "page": 1
     },
     {
       "id": "q3",
@@ -29,7 +31,8 @@
       "choices": ["In a cradle", "In a manger", "In the temple"],
       "answer": 1,
       "explanation": "She laid him in a manger, because there was no room for them in the inn.",
-      "ref": "Luke 2:7"
+      "ref": "Luke 2:7",
+      "page": 2
     },
     {
       "id": "q4",
@@ -41,7 +44,8 @@
       ],
       "answer": 2,
       "explanation": "Luke's account gives no date. Keeping the birth on 25 December is first recorded in the 4th century.",
-      "ref": "Luke 2:1-7"
+      "ref": "Luke 2:1-7",
+      "page": 6
     }
   ],
   "status": "draft"

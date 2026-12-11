@@ -14,10 +14,15 @@
     },
     {
       "id": "q2",
-      "prompt": "What does the name Ai mean?",
-      "choices": ["The spring", "The fortress", "The ruin", "The gate"],
+      "prompt": "What did Joshua make of Ai?",
+      "choices": [
+        "The spring",
+        "The fortress",
+        "A permanent heap of ruins",
+        "The gate"
+      ],
       "answer": 2,
-      "explanation": "Ai means the ruin, and Joshua made it a permanent heap of ruins.",
+      "explanation": "Joshua made it a permanent heap of ruins.",
       "ref": "Josh 8:28",
       "page": 2
     },

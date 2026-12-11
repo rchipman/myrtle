@@ -7,14 +7,15 @@
       "id": "q1",
       "prompt": "Why does God decide to send the flood, according to Genesis 6:5-7?",
       "choices": [
-        "Human wickedness had become great and the earth was full of violence",
+        "Human wickedness had become great",
         "Noah asked for it",
         "The animals had grown too many",
         "The ark was finished"
       ],
       "answer": 0,
-      "explanation": "Genesis 6:5-7 says the LORD saw the wickedness of man, and Genesis 6:13 says the earth was full of violence.",
-      "ref": "Gen 6:5-7"
+      "explanation": "Genesis 6:5-7 says the LORD saw the wickedness of man.",
+      "ref": "Gen 6:5-7",
+      "page": 1
     },
     {
       "id": "q2",
@@ -22,7 +23,8 @@
       "choices": ["A dove", "A stone altar", "The rainbow", "The ark itself"],
       "answer": 2,
       "explanation": "In Genesis 9:13 God says he has set his rainbow in the clouds as the sign of the covenant.",
-      "ref": "Gen 9:12-16"
+      "ref": "Gen 9:12-16",
+      "page": 3
     },
     {
       "id": "q3",
@@ -35,7 +37,8 @@
       ],
       "answer": 3,
       "explanation": "Genesis 9:9-10 says the covenant is with Noah, his descendants and every living creature with him.",
-      "ref": "Gen 9:8-11"
+      "ref": "Gen 9:8-11",
+      "page": 3
     },
     {
       "id": "q4",
@@ -48,7 +51,8 @@
       ],
       "answer": 1,
       "explanation": "Genesis 9:15 says never again will the waters become a flood to destroy all life.",
-      "ref": "Gen 9:15"
+      "ref": "Gen 9:15",
+      "page": 2
     }
   ],
   "status": "draft"

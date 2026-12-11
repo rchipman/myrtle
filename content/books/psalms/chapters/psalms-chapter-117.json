@@ -32,15 +32,10 @@
     {
       "id": "q3",
       "prompt": "How long is Psalm 117?",
-      "choices": [
-        "Two hundred verses",
-        "It is the shortest psalm, with two verses",
-        "Ten verses",
-        "One line"
-      ],
+      "choices": ["Two hundred verses", "Two verses", "Ten verses", "One line"],
       "answer": 1,
       "explanation": "Praise the LORD, all you nations!",
-      "ref": "Ps 117:1"
+      "ref": "Ps 117:1-2"
     }
   ],
   "status": "draft"

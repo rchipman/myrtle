@@ -13,7 +13,8 @@
       ],
       "answer": 1,
       "explanation": "“Where is the One who has been born King of the Jews?”",
-      "ref": "Matt 2:2"
+      "ref": "Matt 2:2",
+      "page": 1
     },
     {
       "id": "q2",
@@ -21,7 +22,8 @@
       "choices": ["Nazareth", "Bethlehem", "Jericho"],
       "answer": 1,
       "explanation": "“In Bethlehem in Judea,” they replied.",
-      "ref": "Matt 2:5-6"
+      "ref": "Matt 2:5-6",
+      "page": 2
     },
     {
       "id": "q3",
@@ -33,15 +35,17 @@
       ],
       "answer": 0,
       "explanation": "They presented gifts of gold and frankincense and myrrh.",
-      "ref": "Matt 2:11"
+      "ref": "Matt 2:11",
+      "page": 2
     },
     {
       "id": "q4",
       "prompt": "How many Magi does Matthew say there were?",
       "choices": ["Three", "Twelve", "He does not say"],
       "answer": 2,
-      "explanation": "Matthew never gives a number; three is a later tradition from the three gifts.",
-      "ref": "Matt 2:1-12"
+      "explanation": "Matthew never gives a number; he names three gifts (2:11), not three men.",
+      "ref": "Matt 2:1-12",
+      "page": 4
     }
   ],
   "status": "draft"

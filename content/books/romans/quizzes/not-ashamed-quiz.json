@@ -14,7 +14,8 @@
       ],
       "answer": 2,
       "explanation": "Romans 1:16 calls the gospel the power of God for salvation to everyone who believes.",
-      "ref": "Rom 1:16-17"
+      "ref": "Rom 1:16-17",
+      "page": 1
     },
     {
       "id": "q2",
@@ -27,11 +28,12 @@
       ],
       "answer": 3,
       "explanation": "Paul says it is for everyone who believes, “first to the Jew, then to the Greek”.",
-      "ref": "Rom 1:16"
+      "ref": "Rom 1:16",
+      "page": 2
     },
     {
       "id": "q3",
-      "prompt": "Which line from the prophets does Paul quote in Romans 1:17?",
+      "prompt": "Which line of Scripture does Paul quote in Romans 1:17?",
       "choices": [
         "“The Lord is my shepherd.”",
         "“The righteous will live by faith.”",
@@ -39,8 +41,9 @@
         "“Let my people go.”"
       ],
       "answer": 1,
-      "explanation": "Paul writes “just as it is written: The righteous will live by faith” (quoting Habakkuk 2:4).",
-      "ref": "Rom 1:17"
+      "explanation": "Paul writes “just as it is written: The righteous will live by faith.”",
+      "ref": "Rom 1:17",
+      "page": 3
     },
     {
       "id": "q4",
@@ -53,7 +56,8 @@
       ],
       "answer": 0,
       "explanation": "Verse 17 says the gospel “reveals the righteousness of God that comes by faith from start to finish”.",
-      "ref": "Rom 1:17"
+      "ref": "Rom 1:17",
+      "page": 3
     }
   ],
   "status": "draft"

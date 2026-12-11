@@ -9,7 +9,8 @@
       "choices": ["On stone tablets", "On their hearts", "On the temple walls"],
       "answer": 1,
       "explanation": "I will inscribe it on their hearts.",
-      "ref": "Jer 31:33"
+      "ref": "Jer 31:33",
+      "page": 2
     },
     {
       "id": "q2",
@@ -21,7 +22,8 @@
       ],
       "answer": 0,
       "explanation": "I will forgive their iniquities and remember their sins no more.",
-      "ref": "Jer 31:34"
+      "ref": "Jer 31:34",
+      "page": 2
     },
     {
       "id": "q3",
@@ -29,15 +31,17 @@
       "choices": ["On the cross", "At his baptism", "At the Last Supper"],
       "answer": 2,
       "explanation": "After supper he took the cup.",
-      "ref": "Luke 22:20"
+      "ref": "Luke 22:14-20",
+      "page": 3
     },
     {
       "id": "q4",
-      "prompt": "Which New Testament book quotes Jeremiah's promise in full?",
+      "prompt": "Which New Testament book quotes Jeremiah's promise at length?",
       "choices": ["Romans", "Hebrews", "James"],
       "answer": 1,
       "explanation": "Hebrews 8 quotes it at length.",
-      "ref": "Heb 8:8-12"
+      "ref": "Jer 31:31-34; Heb 8:8-12",
+      "page": 3
     }
   ],
   "status": "draft"
