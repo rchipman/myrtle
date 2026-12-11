@@ -19,3 +19,7 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | the-plumb-line-quiz/q4 | Amos 7:7 | ambiguous | 7:7 gives the plumb line vision but does not establish it is the 'third' vision. | ref: "Amos 7:1; 7:4; 7:7" (or prompt: 'What was in the Lord's hand in Amos 7:7?') |
 | two-years-before-the-earthquake-quiz/q1 | Amos 9:1 | ambiguous | 9:1 shows the Lord beside the altar but does not make this the 'fifth' vision. | Prompt: 'Where did Amos see the Lord standing in Amos 9:1?' |
 | two-years-before-the-earthquake-quiz/q3 | Zech 14:5 | unsupported | Zech 14:5 recalls the earthquake in Uzziah's days but never names Zechariah as the prophet speaking. | ref: "Zech 1:1; 14:5" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 36 questions, 0 not covered, 0 partly covered, 0 with a page that doesn't point to the answer, 0 with no page set.
