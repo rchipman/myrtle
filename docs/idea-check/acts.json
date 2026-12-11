@@ -1,0 +1,1429 @@
+{
+  "book": "acts",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 17,
+    "scriptureFix": 1,
+    "scriptureSmall": 10,
+    "outside": 66,
+    "unsourced": 33,
+    "inaccurate": 0,
+    "labelIssues": 2,
+    "weakSources": 8,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "you-will-be-my-witnesses",
+      "title": "You will be my witnesses",
+      "fingerprint": "fb7b9ce29df2",
+      "summary": "Accurate to Acts 1; Luke-Acts authorship note unsourced, ascension-timing debate rests on Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Luke's Gospel and Acts share an author and are read together as Luke-Acts.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Authorship/reception point with no claim or source.",
+          "suggestedSource": {
+            "title": "The Acts of the Apostles (Anchor Bible 31)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Luke's Gospel seems to put the ascension on Easter day, Acts forty days later; harmonizers vs Dunn's 'deliberate' view.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested scholarly point backed only by Wikipedia (which does cite Dunn on Acts limiting the appearances).",
+          "suggestedSource": {
+            "title": "The Acts of the Apostles (Anchor Bible 31)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Feast of the Ascension falls on the fortieth day of Easter, always a Thursday.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Accurate for the feast's date, though some Catholic provinces transfer the observance to the following Sunday.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ascension-of-jesus"]
+    },
+    {
+      "id": "the-day-of-pentecost",
+      "title": "The day of Pentecost",
+      "fingerprint": "7bda868c1456",
+      "summary": "Accurate; Pentecost/Shavuot and the tongues debate are sourced, but the Sinai, east-to-west and Babel readings are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Pentecost is the Greek name for Shavuot, the harvest Feast of Weeks, fifty days after Passover.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Readers have long heard echoes of Sinai (fire, loud sound at the giving of the law) in Acts 2.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception point, fairly attributed, but no claim or source.",
+          "suggestedSource": {
+            "title": "The Book of the Acts (NICNT, revised edition)",
+            "author": "F. F. Bruce",
+            "publisher": "Eerdmans",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The list of nations in Acts 2:9-11 runs roughly east to west across the known world.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geographic observation with no claim or source.",
+          "suggestedSource": {
+            "title": "The Book of the Acts (NICNT, revised edition)",
+            "author": "F. F. Bruce",
+            "publisher": "Eerdmans",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers see Pentecost as Babel reversed.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Common reading, attributed, but unsourced.",
+          "suggestedSource": {
+            "title": "Acts: An Exegetical Commentary, vol. 1",
+            "author": "Craig S. Keener",
+            "publisher": "Baker Academic",
+            "year": 2012
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Debate over whether Pentecost tongues were real languages (Parham's view) and whether the gift continues (Pentecostal vs cessationist).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-cessationism",
+        "wikipedia-pentecost",
+        "wikipedia-pentecostalism",
+        "wikipedia-speaking-in-tongues"
+      ]
+    },
+    {
+      "id": "silver-or-gold",
+      "title": "Silver or gold I do not have",
+      "fingerprint": "c74f8e52c7db",
+      "summary": "Accurate; Gamaliel and Theudas points are sourced (Theudas only by Wikipedia); the ninth-hour offering note is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The ninth hour was the time of the evening offering and prayer in the temple, so a beggar met most people then.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Temple-practice background with no claim or source.",
+          "suggestedSource": {
+            "title": "The Book of the Acts (NICNT, revised edition)",
+            "author": "F. F. Bruce",
+            "publisher": "Eerdmans",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Gamaliel was Hillel's grandson, a leading teacher in the Sanhedrin, honored in the Mishnah.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Acts names Theudas before Judas the Galilean, while Josephus dates Theudas about forty years after Judas; explanations differ.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested historical point backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Acts of the Apostles (Anchor Bible 31)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-gamaliel",
+        "wikipedia-historical-reliability-of-acts"
+      ]
+    },
+    {
+      "id": "everything-in-common",
+      "title": "Everything in common",
+      "fingerprint": "0a16b4f3a60d",
+      "summary": "Accurate to the text; the Dunn quotation is unsourced and unverified, the ekklesia note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Acts 5:11 is Acts' first use of ekklesia, meaning an assembly, used in the Greek Old Testament for Israel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek word history with no claim or source.",
+          "suggestedSource": {
+            "title": "The Acts of the Apostles (Anchor Bible 31)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers compare Ananias and Sapphira with Achan in Joshua 7.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "James Dunn called the episode one of the most unnerving in the New Testament.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Quotation of a named scholar with no claim or source; could not verify the wording.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check James D. G. Dunn's commentary on Acts for the exact wording"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Whether the shared goods are a voluntary model or a pattern for life (monks, Hutterites, 'early communism').",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-ananias-and-sapphira",
+        "wikipedia-christian-communism"
+      ]
+    },
+    {
+      "id": "stephen-full-of-grace",
+      "title": "Stephen, full of grace",
+      "fingerprint": "ef03b7986a76",
+      "summary": "Accurate retelling; one inference about the seven stated as fact; deacon and 'standing' readings unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "The apostles gave the work to people from the group that had felt left out.",
+          "issue": "Acts 6:5 says the whole group chose the seven, and it never says they were Grecian Jews; that is inferred from their Greek names, which Judean Jews also bore (the apostles Andrew and Philip).",
+          "suggestedFix": "All seven have Greek names, so many readers think the church chose men from the group that had felt left out."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The seven's Greek names show they came from the Greek-speaking group.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "A common inference stated as fact; Greek names were common among Judean Jews too.",
+          "suggestedSource": {
+            "title": "The Acts of the Apostles (Anchor Bible 31)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many churches see the seven as the first deacons, from a Greek word meaning to serve.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Church tradition, fairly attributed, but unsourced.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church, 3rd rev. ed.",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jesus standing (not sitting) may mean he rises to welcome Stephen.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "One of several readings (witness, advocate, judge); attributed but unsourced.",
+          "suggestedSource": {
+            "title": "The Book of the Acts (NICNT, revised edition)",
+            "author": "F. F. Bruce",
+            "publisher": "Eerdmans",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Stephen is the protomartyr; his feast is December 26 in the West, the Feast of Stephen of Good King Wenceslas.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-saint-stephen"]
+    },
+    {
+      "id": "philip-on-the-desert-road",
+      "title": "Philip on the desert road",
+      "fingerprint": "f3e1f169909f",
+      "summary": "Accurate; Candace, simony and Spirit-reception readings sourced; Samaritan background and v.37 textual note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Samaritans and Jews shared Moses but split over worship on Mount Gerizim or in Jerusalem.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical background with no claim or source.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Candace was a Meroitic title for the queen of Kush; the Ethiopia of Acts lay in today's Sudan.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Ethiopian Orthodox Church honors the eunuch as a founder of the faith in Africa.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The word simony comes from Simon's request.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Acts 8:37 is absent from the oldest manuscripts; the KJV includes it from later copies.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Textual-critical point with no claim or source.",
+          "suggestedSource": {
+            "title": "A Textual Commentary on the Greek New Testament, 2nd ed.",
+            "author": "Bruce M. Metzger",
+            "publisher": "United Bible Societies / Deutsche Bibelgesellschaft",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Pentecostal, Catholic/Orthodox (confirmation) and Protestant readings of the delayed Spirit in Samaria.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-baptism-with-the-holy-spirit",
+        "wikipedia-ethiopian-eunuch",
+        "wikipedia-simon-magus"
+      ]
+    },
+    {
+      "id": "the-damascus-road",
+      "title": "The Damascus road",
+      "fingerprint": "f06dfad281bd",
+      "summary": "Accurate retelling; one position overstates Galatians, and the Acts/Galatians debate rests on Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[4].position[1]",
+          "text": "Galatians insists Paul consulted no one",
+          "issue": "Gal 1:16-17 says he did not consult anyone at first, but Gal 1:18-19 says he went up to confer with Cephas and saw James.",
+          "suggestedFix": "Galatians says he did not go up to Jerusalem for three years, then saw only Cephas and James, and stayed unknown by face to the churches of Judea, while Acts 9:27-28 has Barnabas bring him to the apostles and has him move freely in Jerusalem."
+        }
+      ],
+      "outside": [
+        {
+          "where": "claims[4]",
+          "statement": "How Acts 9 fits Paul's own account in Galatians 1 is debated.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested scholarly point backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "Galatians (Anchor Bible 33A)",
+            "author": "J. Louis Martyn",
+            "publisher": "Doubleday",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-galatia"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-conversion-of-paul",
+        "wikipedia-pauline-epistles"
+      ]
+    },
+    {
+      "id": "peter-and-cornelius",
+      "title": "Peter and Cornelius",
+      "fingerprint": "e2e885611ecc",
+      "summary": "Mostly accurate; the sheet's contents slightly overstated; tanner and cohort notes unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "full of animals the law calls unclean",
+          "issue": "Acts 10:12 says the sheet held 'all kinds of' animals, reptiles and birds; only Peter's reply (10:14) brings in impurity, and many readers think clean and unclean were mixed.",
+          "suggestedFix": "full of all kinds of animals, reptiles and birds, among them ones the law calls unclean"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Tanners handled dead animals, work many thought made a person unclean.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Common background note, hedged, but unsourced; some scholars doubt tanning itself made one unclean.",
+          "suggestedSource": {
+            "title": "The Book of the Acts (NICNT, revised edition)",
+            "author": "F. F. Bruce",
+            "publisher": "Eerdmans",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Italian Regiment was probably the Cohors II Italica known from inscriptions.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged but unsourced; the inscription places that cohort in Syria about AD 69, so its presence at Caesarea earlier is uncertain.",
+          "suggestedSource": {
+            "title": "The Book of Acts in the Setting of Hellenistic History",
+            "author": "Colin J. Hemer",
+            "publisher": "Mohr Siebeck",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Cornelius is often counted the first Gentile convert, though some give that place to the Ethiopian eunuch.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Claim wording 'an older tradition' is loose: the eunuch view is found in Eusebius, while Cornelius's place rests on Acts 15:7 itself.",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Tabitha (Aramaic) and Dorcas (Greek) both mean gazelle.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-cornelius", "wikipedia-dorcas"]
+    },
+    {
+      "id": "first-called-christians",
+      "title": "First called Christians",
+      "fingerprint": "7bbcea6a33d6",
+      "summary": "Accurate; name and founding claims sourced; Antioch's size, Antakya and the 'Herodian' analogy unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Antioch was one of the largest cities in the Roman world.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the city's size.",
+          "suggestedSource": {
+            "existing": "wikipedia-antioch"
+          },
+          "suggestedSourceExistingId": "wikipedia-antioch"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Christian' means a partisan of Christ, like 'Herodian', and may first have been an outsiders' label.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word-formation point with no claim behind it.",
+          "suggestedSource": {
+            "existing": "wikipedia-christians"
+          },
+          "suggestedSourceExistingId": "wikipedia-christians"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Acts 11:26 is the earliest known use of 'Christian'; Tacitus, Pliny and Josephus also use it.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Josephus's use sits in the Testimonium Flavianum, whose authenticity is partly disputed.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Antioch was founded by Seleucus I about 300 BC and became a great center of the church.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Antioch is today's Antakya in southern Turkey, with a cave church named for Peter.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Not covered by claim 5.",
+          "suggestedSource": {
+            "existing": "wikipedia-antioch"
+          },
+          "suggestedSourceExistingId": "wikipedia-antioch"
+        }
+      ],
+      "sourcesCited": ["wikipedia-antioch", "wikipedia-christians"]
+    },
+    {
+      "id": "the-angel-and-the-king",
+      "title": "The angel and the king",
+      "fingerprint": "c6b6b0b3fcca",
+      "summary": "Josephus parallel accurate and sourced, but two statements forget Judas: James is not the only one of the Twelve whose death the NT records.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "the first of the Twelve to die",
+          "issue": "Judas, one of the Twelve, died earlier (Matt 27:5; Acts 1:18).",
+          "suggestedFix": "the first of the Twelve to be killed for his faith"
+        },
+        {
+          "kind": "fix",
+          "where": "deeper[1]",
+          "text": "the only one of the Twelve whose death the New Testament records",
+          "issue": "The New Testament also records the death of Judas (Matt 27:5; Acts 1:18), in this same book.",
+          "suggestedFix": "the only one of the Twelve whose martyrdom the New Testament records"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The King Herod of Acts 12 is Herod Agrippa I, grandson of Herod the Great.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Josephus tells of Agrippa's death at Caesarea about 44: silver robe, flatterers calling him a god, death after five days.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The James of Acts 12:17 is the Lord's brother, who leads the Jerusalem church from here on.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Identification drawn from Galatians and later Acts, not stated in Acts 12; no claim covers it.",
+          "suggestedSource": {
+            "title": "The Book of the Acts (NICNT, revised edition)",
+            "author": "F. F. Bruce",
+            "publisher": "Eerdmans",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-herod-agrippa"]
+    },
+    {
+      "id": "a-light-for-the-gentiles",
+      "title": "A light for the Gentiles",
+      "fingerprint": "a399db6256eb",
+      "summary": "Accurate; Ovid parallel sourced and hedged; Saul/Paulus name note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Saul was his Hebrew name; Paulus, Latin for small, was likely his Roman name from birth as a citizen.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Name background with no claim or source.",
+          "suggestedSource": {
+            "title": "The Acts of the Apostles (Anchor Bible 31)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Ovid's tale of Zeus and Hermes visiting Philemon and Baucis in Phrygia may explain the Lystra crowd.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-lystra", "wikipedia-philemon-and-baucis"]
+    },
+    {
+      "id": "the-council-at-jerusalem",
+      "title": "The council at Jerusalem",
+      "fingerprint": "ada5442de2f6",
+      "summary": "One misattributed 'fathers' and one interpretation stated as fact; textual and Galatians debates sourced only by Wikipedia, and the cited page lacks the 8 percent and Blass details.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "a yoke on the Gentiles that their own fathers could not carry",
+          "issue": "In Acts 15:10 Peter speaks of a yoke 'that neither we nor our fathers have been able to bear', meaning the Jews' fathers, not the Gentiles'.",
+          "suggestedFix": "Why put on the Gentiles a yoke that neither we nor our fathers could bear?"
+        },
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "The four rules match what the law of Moses asked of foreigners",
+          "issue": "This link to Lev 17:8-16 and 18:26 is a scholarly reading, not something Acts says; others tie the list to Noahide laws or to pagan temple practice, and Lev 17 does not name strangled meat.",
+          "suggestedFix": "Many scholars connect the four rules with what Leviticus 17 and 18 asked of foreigners living among Israel; others see in them a ban on pagan temple practices."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The four rules match Leviticus 17-18's rules for foreigners and let Jews and Gentiles share meals.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "A leading but contested reading stated as settled fact, with no claim or source.",
+          "suggestedSource": {
+            "title": "The Acts of the Apostles (Anchor Bible 31)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Codex Bezae and the Western text drop 'strangled' and add a negative Golden Rule, making the decree ethical.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[0]",
+          "statement": "Most textual scholars follow the shorter text; the Western additions run about 8 percent longer.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The cited Western-text page gives no percentage, and estimates vary (Metzger says nearly a tenth longer).",
+          "suggestedSource": {
+            "title": "A Textual Commentary on the Greek New Testament, 2nd ed.",
+            "author": "Bruce M. Metzger",
+            "publisher": "United Bible Societies / Deutsche Bibelgesellschaft",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "A few scholars since Friedrich Blass in the 1890s argue Luke made two editions of Acts.",
+          "claim": 3,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The cited Western-text page does not mention Blass or the two-edition theory.",
+          "suggestedSource": {
+            "title": "A Textual Commentary on the Greek New Testament, 2nd ed.",
+            "author": "Bruce M. Metzger",
+            "publisher": "United Bible Societies / Deutsche Bibelgesellschaft",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "Whether Galatians 2 matches Acts 15, the famine visit of Acts 11 (Ramsay, Bruce), or a later decree.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested scholarly point backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Epistle to the Galatians (NIGTC)",
+            "author": "F. F. Bruce",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-galatians"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-apostolic-decree",
+        "wikipedia-codex-bezae",
+        "wikipedia-council-of-jerusalem",
+        "wikipedia-epistle-to-the-galatians",
+        "wikipedia-galatians-2",
+        "wikipedia-western-text-type"
+      ]
+    },
+    {
+      "id": "songs-at-midnight",
+      "title": "Songs at midnight",
+      "fingerprint": "4b6fd444a817",
+      "summary": "Accurate; Philippi colony fact sourced; the 'we' passages and Roman-law notes unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The shift to 'we' suggests the writer joined Paul's team.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged ('as if'), but whether the we-passages mark an eyewitness, a source or a literary device is debated and unsourced.",
+          "suggestedSource": {
+            "title": "The Acts of the Apostles (Anchor Bible 31)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Philippi was a Roman colony settled by veterans after the battle of 42 BC, proud to be Roman.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Beating Roman citizens without a trial was against Roman law.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Legal background with no claim or source.",
+          "suggestedSource": {
+            "title": "Roman Society and Roman Law in the New Testament",
+            "author": "A. N. Sherwin-White",
+            "publisher": "Clarendon Press",
+            "year": 1963
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-philippi"]
+    },
+    {
+      "id": "to-an-unknown-god",
+      "title": "To an unknown God",
+      "fingerprint": "3ea0f29a017c",
+      "summary": "Accurate; poets and Gallio inscription well sourced; the politarch 'once thought an error' story is unsourced and doubtful.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The Areopagus was the city's council.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background with no claim; the name covered both the hill and the council.",
+          "suggestedSource": {
+            "existing": "wikipedia-areopagus-sermon"
+          },
+          "suggestedSourceExistingId": "wikipedia-areopagus-sermon"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'In him we live' is often traced to Epimenides; 'we are his offspring' is from Aratus's Phaenomena; Aratus came from Cilicia.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A Delphi inscription dates Gallio's proconsulship to about 51-52, a firm anchor for Paul's chronology.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "'Politarchs' was once thought an error until inscriptions with the word turned up in Thessalonica.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The politarch inscriptions are real, but the claim that scholars once called the title an error is an apologetic commonplace that is thinly documented.",
+          "suggestedSource": {
+            "title": "The Book of Acts in Its Graeco-Roman Setting (incl. G. H. R. Horsley, 'The Politarchs')",
+            "author": "David W. J. Gill and Conrad Gempf (eds.)",
+            "publisher": "Eerdmans",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-politarch"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-aratus",
+        "wikipedia-areopagus-sermon",
+        "wikipedia-epimenides",
+        "wikipedia-gallio",
+        "wikipedia-gallio-inscription"
+      ]
+    },
+    {
+      "id": "great-is-artemis",
+      "title": "Great is Artemis",
+      "fingerprint": "c3234165a3c3",
+      "summary": "Mostly accurate; the beach kneeling belongs to Tyre, not Miletus; size, theater and wage notes unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "They weep and kneel on the beach to pray with him",
+          "issue": "At Miletus Paul knelt and prayed with the elders and they took him to the ship (Acts 20:36-38); kneeling on the beach happens at Tyre (Acts 21:5).",
+          "suggestedFix": "They kneel and pray with him, weep, and walk him to the ship"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The temple of Artemis was one of the Seven Wonders of the ancient world.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The temple was far larger than the Parthenon.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Not covered by claim 3.",
+          "suggestedSource": {
+            "existing": "wikipedia-temple-of-artemis"
+          },
+          "suggestedSourceExistingId": "wikipedia-temple-of-artemis"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The theater of Ephesus held about 25,000 people; its ruins still stand.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Archaeological detail with no claim or source.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "A drachma was about a day's pay, so 50,000 drachmas meant many lifetimes of wages.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; 50,000 days' pay is roughly four working lifetimes, so 'many' stretches it a little.",
+          "suggestedSource": {
+            "title": "The Book of the Acts (NICNT, revised edition)",
+            "author": "F. F. Bruce",
+            "publisher": "Eerdmans",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-temple-of-artemis"]
+    },
+    {
+      "id": "i-appeal-to-caesar",
+      "title": "I appeal to Caesar",
+      "fingerprint": "bf8c3d27b9bc",
+      "summary": "Accurate in substance; one timing slip and one 'scripture' claim adding Agrippa II; Felix, Drusilla and appeal notes unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "That night the Lord stands by him",
+          "issue": "The flogging scene is Acts 22:25-29; the council hearing follows the next day (22:30), and the Lord appears 'the following night' (23:11).",
+          "suggestedFix": "After a stormy hearing before the council, the Lord stands by him at night"
+        },
+        {
+          "kind": "small",
+          "where": "claims[2]",
+          "text": "King Agrippa II",
+          "issue": "Acts 26 says only 'King Agrippa'; identifying him as Agrippa II is historical, not in the refs.",
+          "suggestedFix": "Paul told his story to King Agrippa at Caesarea (or move the Agrippa II identification to a consensus claim)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Warning inscriptions barred Gentiles from the inner courts on pain of death; found in 1871 and 1935.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Small slip: the stones stood on the low balustrade (soreg) around the inner courts, not on an 'inner wall'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Felix was a former slave; Tacitus said he used a king's power with a slave's mind.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical detail and quotation with no claim or source.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Drusilla was the sister of Agrippa II, the King Agrippa of Acts 25-26.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical identification with no consensus claim or source.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "A Roman citizen could appeal to the emperor, moving the case to Rome, and Festus could not refuse.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Roman-law background with no claim or source.",
+          "suggestedSource": {
+            "title": "Roman Society and Roman Law in the New Testament",
+            "author": "A. N. Sherwin-White",
+            "publisher": "Clarendon Press",
+            "year": 1963
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-temple-warning-inscription"]
+    },
+    {
+      "id": "without-hindrance",
+      "title": "Shipwreck, and Rome at last",
+      "fingerprint": "bb4669276729",
+      "summary": "Accurate apart from who decided to sail; reliability and ending debates sourced only by Wikipedia; Malta holiday unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "but the captain sails on",
+          "issue": "Acts 27:11-12: the centurion, persuaded by the pilot and the ship's owner, and the majority decided to sail on.",
+          "suggestedFix": "but the centurion listens to the pilot and the owner, and they sail on"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The believers met Paul along the Appian Way.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Acts 28:15 names the Forum of Appius and Three Taverns, which lay on the Appian Way; no claim covers it.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In 1848 James Smith of Jordanhill found Luke's voyage account so exact it must come from someone on board.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "How far Acts can be trusted as history: Ramsay and Hemer, the Tubingen school, and a middle view.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested scholarly point backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Book of Acts in the Setting of Hellenistic History",
+            "author": "Colin J. Hemer",
+            "publisher": "Mohr Siebeck",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "St Paul's Bay is the traditional site of the wreck; Malta keeps a February 10 holiday for the Shipwreck.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Tradition and civic calendar with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check the Maltese government's official public holidays list"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Early tradition holds Paul was beheaded in Rome under Nero; Clement (c. 96) says he reached the limit of the west.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Why Acts ends without the trial's outcome: written about 62, goal reached, or death already known.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested scholarly point backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Acts of the Apostles (Anchor Bible 31)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-acts-of-the-apostles",
+        "wikipedia-first-epistle-of-clement",
+        "wikipedia-historical-reliability-of-acts",
+        "wikipedia-james-smith-of-jordanhill",
+        "wikipedia-paul-the-apostle",
+        "wikipedia-tubingen-school",
+        "wikipedia-william-mitchell-ramsay"
+      ]
+    }
+  ]
+}
