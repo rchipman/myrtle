@@ -61,12 +61,20 @@
   --type-body-reading-leading: 1.6;
   --type-quote-size: 1.375rem;
   --type-quote-leading: 1.5455;
+  --type-kicker-size: 0.9375rem;
+  --type-kicker-leading: 1.3333;
+  --type-passage-heading-size: 1.125rem;
+  --type-passage-heading-leading: 1.4444;
   --type-ui-body-size: 1rem;
   --type-ui-body-leading: 1.5;
   --type-ui-label-size: 0.875rem;
   --type-ui-label-leading: 1.4286;
   --type-ui-caption-size: 0.8125rem;
   --type-ui-caption-leading: 1.3846;
+  --type-ui-heading-size: 0.875rem;
+  --type-ui-heading-leading: 1.4286;
+  --type-ui-label-s-size: 0.75rem;
+  --type-ui-label-s-leading: 1.3333;
   --type-ui-overline-size: 0.75rem;
   --type-ui-overline-leading: 1.3333;
 }
@@ -173,6 +181,22 @@
   font-weight: 400;
   font-style: italic;
 }
+@utility type-kicker {
+  font-family: var(--font-garamond), "EB Garamond", Georgia, "Times New Roman", serif;
+  font-size: var(--type-kicker-size);
+  line-height: var(--type-kicker-leading);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.06em;
+  font-variant-caps: all-small-caps;
+}
+@utility type-passage-heading {
+  font-family: var(--font-garamond), "EB Garamond", Georgia, "Times New Roman", serif;
+  font-size: var(--type-passage-heading-size);
+  line-height: var(--type-passage-heading-leading);
+  font-weight: 400;
+  font-style: italic;
+}
 @utility type-ui-body {
   font-family: var(--font-geist), "Geist", "Inter", system-ui, sans-serif;
   font-size: var(--type-ui-body-size);
@@ -192,6 +216,20 @@
   font-size: var(--type-ui-caption-size);
   line-height: var(--type-ui-caption-leading);
   font-weight: 400;
+  font-style: normal;
+}
+@utility type-ui-heading {
+  font-family: var(--font-geist), "Geist", "Inter", system-ui, sans-serif;
+  font-size: var(--type-ui-heading-size);
+  line-height: var(--type-ui-heading-leading);
+  font-weight: 600;
+  font-style: normal;
+}
+@utility type-ui-label-s {
+  font-family: var(--font-geist), "Geist", "Inter", system-ui, sans-serif;
+  font-size: var(--type-ui-label-s-size);
+  line-height: var(--type-ui-label-s-leading);
+  font-weight: 500;
   font-style: normal;
 }
 @utility type-ui-overline {

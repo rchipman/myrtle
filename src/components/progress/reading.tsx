@@ -54,7 +54,7 @@ export function ReadMark({
   if (!progress?.reads.some((r) => r.idea === idea && r.session === session))
     return null;
   return (
-    <span className="inline-flex items-center gap-1 rounded-full border border-rule-strong px-2 py-0.5 font-ui text-[0.6875rem] font-semibold tracking-[0.08em] text-ink uppercase">
+    <span className="inline-flex items-center gap-1 rounded-full border border-rule-strong px-2 py-0.5 type-ui-label-s text-ink">
       <Check aria-hidden className="size-3" strokeWidth={3} />
       Read
     </span>

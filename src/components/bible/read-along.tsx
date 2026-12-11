@@ -1182,9 +1182,7 @@ export function ReadAlong({
             )}
           </span>
           <span className="min-w-0">
-            <span className="block text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-              Speaking
-            </span>
+            <span className="sr-only">Speaking: </span>
             <span
               className={cn(
                 "block truncate font-reading text-base leading-tight",
@@ -1312,13 +1310,11 @@ function NarratorCard() {
           <Mic className="size-6" strokeWidth={1.5} />
         </span>
         <div className="min-w-0 flex-1">
-          <span className="block text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-            About the reader
-          </span>
           <h2
             id="narrator-card-h"
-            className="mt-1 font-reading text-xl leading-tight font-medium"
+            className="font-reading text-xl leading-tight font-medium"
           >
+            <span className="sr-only">About the reader: </span>
             Bob Souer
           </h2>
         </div>

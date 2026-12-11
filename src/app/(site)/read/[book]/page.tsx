@@ -68,8 +68,9 @@ export async function generateMetadata({
 /** Lets notFound() return a real 404, as on the book pages. */
 export const instant = false;
 
-const OVERLINE =
-  "font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase";
+const KICKER = "type-kicker text-ink-muted";
+const HEADING = "type-ui-heading text-ink";
+const LABEL = "type-ui-label-s text-ink-muted";
 
 /**
  * A book's overview as a web page (Rob, 2026-12-08, a demo: "lets try a book
@@ -198,7 +199,7 @@ export default async function BookOverviewPage({
             </svg>
             <span className="h-px w-16 bg-gilt" />
           </span>
-          <p className={`mt-(--space-3) ${OVERLINE}`}>
+          <p className={`mt-(--space-3) ${KICKER}`}>
             {book.genre}
             {era && <> · {era}</>}
             {book.draft && <> · Draft</>}
@@ -322,7 +323,7 @@ export default async function BookOverviewPage({
                   id={`arc-${part.id}`}
                   className="scroll-mt-28"
                 >
-                  <p className={OVERLINE}>
+                  <p className={KICKER}>
                     Part {p + 1} · {part.range}
                   </p>
                   <h3 className="mt-0.5 font-read text-read-1 leading-read-tight font-medium">
@@ -531,7 +532,7 @@ function AboutBook({
         aria-label="At a glance"
         className="self-start rounded-md border border-rule bg-surface-raised/80 p-(--space-4) shadow-raised"
       >
-        <p className={OVERLINE}>At a glance</p>
+        <p className={HEADING}>At a glance</p>
         <dl className="mt-(--space-2) divide-y divide-rule">
           {glance.map(([label, value]) => (
             <div key={label} className="py-(--space-2)">
@@ -600,7 +601,7 @@ function FactPicture({
 function Label({ c }: { c: Context }) {
   return (
     <span className="flex flex-wrap items-center gap-2">
-      <span className={OVERLINE}>{c.label}</span>
+      <span className={LABEL}>{c.label}</span>
       <CertaintyBadge level={c.certainty} compact />
     </span>
   );
@@ -663,7 +664,7 @@ function GoDeeper({
         <Portrait id={portrait} size={56} />
       )}
       <span className="min-w-0 flex-1">
-        <span className={OVERLINE}>Go deeper · Deep dive</span>
+        <span className={KICKER}>Go deeper · Deep dive</span>
         <span className="mt-0.5 block font-read text-read-0 leading-read-tight font-medium">
           {name}
         </span>
@@ -730,7 +731,7 @@ function Cast({
 }) {
   return (
     <>
-      <h2 className={OVERLINE}>{title}</h2>
+      <h2 className={HEADING}>{title}</h2>
       <ul className="mt-(--space-2) divide-y divide-rule border-y border-rule">
         {cast.map((c) => (
           <li key={c.id}>

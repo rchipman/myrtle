@@ -69,8 +69,7 @@ export async function generateMetadata({
 /** The page depends wholly on the URL; opting out lets `notFound()` return a real 404. */
 export const instant = false;
 
-const HEADING =
-  "mb-3 font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase";
+const HEADING = "mb-3 type-ui-heading text-ink";
 const LINK =
   "font-medium text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink";
 
@@ -409,10 +408,10 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
                 size={112}
               />
               <div className="min-w-0 flex-1">
-                <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
+                <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted tabular-nums">
                   <span>{sheet.label}</span>
                   {e.status === "draft" && (
-                    <span className="rounded-sm border border-dashed border-ink-muted px-1 tracking-normal normal-case">
+                    <span className="rounded-sm border border-dashed border-ink-muted px-1">
                       draft
                     </span>
                   )}
@@ -610,7 +609,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
                             )}
                           </span>
                           <span className="min-w-0">
-                            <span className="block font-sans text-[0.68rem] font-semibold tracking-[0.12em] text-ink-muted uppercase">
+                            <span className="block type-ui-label-s text-ink-muted">
                               {i.book}
                             </span>
                             <span className="mt-0.5 block font-read text-base leading-snug text-ink group-hover:underline group-hover:decoration-rule-strong group-hover:underline-offset-2">

@@ -96,9 +96,7 @@ export function PlaceList({
       </ul>
       {trips.length > 0 && (
         <>
-          <h3 className="mt-(--space-3) type-ui-overline text-ink-muted">
-            Journeys
-          </h3>
+          <h3 className="mt-(--space-3) type-ui-heading text-ink">Journeys</h3>
           <ul className="mt-1 divide-y divide-rule/60">
             {trips.map((j) => (
               <li key={j.id}>
@@ -118,9 +116,7 @@ export function PlaceList({
               </li>
             ))}
           </ul>
-          <h3 className="mt-(--space-3) type-ui-overline text-ink-muted">
-            Places
-          </h3>
+          <h3 className="mt-(--space-3) type-ui-heading text-ink">Places</h3>
         </>
       )}
       <ul
@@ -154,7 +150,7 @@ export function PlaceList({
       </ul>
       {lost.length > 0 && (
         <>
-          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+          <h3 className="mt-(--space-4) type-ui-heading text-ink">
             Not on the map
           </h3>
           <ul className="mt-1">
@@ -230,7 +226,7 @@ export function JourneyDetail({
         e.preventDefault();
       }}
     >
-      <p className="flex items-center gap-1.5 type-ui-overline text-ink-muted">
+      <p className="flex items-center gap-1.5 type-kicker text-ink-muted">
         <Route aria-hidden className="size-3.5" />
         Journey · {j.people.join(" and ")}
       </p>
@@ -403,7 +399,7 @@ export function PlaceDetail({
           variant="bust"
         />
         <div className="min-w-0">
-          <p className="flex items-center gap-1.5 type-ui-overline text-ink-muted">
+          <p className="flex items-center gap-1.5 type-kicker text-ink-muted">
             {p.at ? (
               <>
                 <Ring confidence={p.at.confidence} />
@@ -431,7 +427,7 @@ export function PlaceDetail({
       {ruled && <RuledBy {...ruled} onPower={onPower} />}
       {p.appears.length > 0 && (
         <>
-          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+          <h3 className="mt-(--space-4) type-ui-heading text-ink">
             Read about it in
           </h3>
           <ul className="mt-1 space-y-1">
@@ -476,7 +472,7 @@ function RuledBy({
   const when = year < 0 ? `about ${-year} BC` : `about AD ${year}`;
   return (
     <>
-      <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+      <h3 className="mt-(--space-4) type-ui-heading text-ink">
         Who ruled here, {when}
       </h3>
       <p className="mt-1 type-ui-body text-ink">
@@ -542,21 +538,14 @@ export function PowerDetail({
   const part = (title: string, text?: string) =>
     text && (
       <>
-        <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
-          {title}
-        </h3>
+        <h3 className="mt-(--space-4) type-ui-heading text-ink">{title}</h3>
         <p className="mt-1 type-ui-body text-ink">{text}</p>
       </>
     );
   return (
     <>
       {back && <Back label={back} onBack={onBack} />}
-      <p
-        className={cn(
-          "type-ui-overline text-ink-muted",
-          back && "mt-(--space-2)",
-        )}
-      >
+      <p className={cn("type-ui-heading text-ink", back && "mt-(--space-2)")}>
         A power on the map
       </p>
       <h2
@@ -586,7 +575,7 @@ export function PowerDetail({
       {part("Key places", p.places)}
       {p.events.length > 0 && (
         <>
-          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+          <h3 className="mt-(--space-4) type-ui-heading text-ink">
             {p.events.length > 1 ? "Key events" : "Key event"}
           </h3>
           <ul className="mt-1 space-y-1.5">
@@ -601,7 +590,7 @@ export function PowerDetail({
       {part("How it ended", p.fall)}
       {p.story && (
         <div className="mt-(--space-4) rounded-md border border-rule bg-surface-sunken/60 p-3">
-          <h3 className="type-ui-overline text-ink-muted">A story</h3>
+          <h3 className="type-ui-heading text-ink">A story</h3>
           <p className="mt-1 font-reading text-[1.0625rem] leading-relaxed text-ink">
             {p.story}
           </p>
@@ -609,9 +598,7 @@ export function PowerDetail({
       )}
       {p.sources.length > 0 && (
         <>
-          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
-            Sources
-          </h3>
+          <h3 className="mt-(--space-4) type-ui-heading text-ink">Sources</h3>
           <ul className="mt-1 space-y-1">
             {p.sources.map((s) => (
               <li key={s.url}>
@@ -693,7 +680,7 @@ export function MomentDetail({
   const here = m.places.flatMap((id) => places.find((p) => p.id === id) ?? []);
   return (
     <>
-      <p className="type-ui-overline text-ink-muted">{era} · The Whole Story</p>
+      <p className="type-kicker text-ink-muted">{era} · The Whole Story</p>
       <h2
         ref={heading}
         tabIndex={-1}
@@ -706,7 +693,7 @@ export function MomentDetail({
       </p>
       {here.length > 0 ? (
         <>
-          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+          <h3 className="mt-(--space-4) type-ui-heading text-ink">
             Where it happened
           </h3>
           <ul className="mt-1 divide-y divide-rule/60">
@@ -798,7 +785,7 @@ export function EventDetail({
           </figcaption>
         </figure>
       )}
-      <p className="type-ui-overline text-ink-muted">Elsewhere in the world</p>
+      <p className="type-kicker text-ink-muted">Elsewhere in the world</p>
       <h2
         ref={heading}
         tabIndex={-1}
@@ -820,7 +807,7 @@ export function EventDetail({
       )}
       {e.realms.length > 0 && (
         <>
-          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
+          <h3 className="mt-(--space-4) type-ui-heading text-ink">
             {e.realms.length > 1 ? "The powers" : "The power"}, outlined on the
             map
           </h3>
@@ -831,9 +818,7 @@ export function EventDetail({
       )}
       {e.sources.length > 0 && (
         <>
-          <h3 className="mt-(--space-4) type-ui-overline text-ink-muted">
-            Sources
-          </h3>
+          <h3 className="mt-(--space-4) type-ui-heading text-ink">Sources</h3>
           <ul className="mt-1 space-y-1">
             {e.sources.map((s) => (
               <li key={s.url}>

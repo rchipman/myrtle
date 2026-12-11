@@ -97,15 +97,17 @@ export function MentionCards({
             variant="bust"
           />
           <span className="min-w-0 flex-1">
-            <span className="flex items-center text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-              {view.label ?? KIND_LABEL[view.kind]}
+            <span className="flex items-start">
+              <span className="sr-only">
+                {view.label ?? KIND_LABEL[view.kind]}:{" "}
+              </span>
+              <span
+                id={h}
+                className="block min-w-0 flex-1 font-reading text-base leading-tight font-medium"
+              >
+                {view.name}
+              </span>
               <SheetClose popId={popId} />
-            </span>
-            <span
-              id={h}
-              className="mt-0.5 block font-reading text-base leading-tight font-medium"
-            >
-              {view.name}
             </span>
             {view.say && (
               <SayName name={view.name} say={view.say} className="mt-0.5" />

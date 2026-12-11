@@ -380,7 +380,7 @@ function Hub({
           )}
         >
           <div className="min-w-0">
-            <p className="type-ui-overline text-ink-muted">
+            <p className="type-kicker text-ink-muted">
               {last ? "Pick up where you left off" : "Ready for you"}
             </p>
             <p className="mt-1 font-reading text-lg leading-snug">
@@ -846,7 +846,7 @@ function Where({ j }: { j: Journey }) {
           />
         </div>
         <div className="min-w-0 flex-1">
-          <h2 id="where" className="type-ui-overline text-ink-muted">
+          <h2 id="where" className="type-ui-heading text-ink">
             You are here
           </h2>
           <p className="mt-1 type-headline-s">{s.headline}</p>
@@ -857,7 +857,7 @@ function Where({ j }: { j: Journey }) {
 
       <div className="space-y-4">
         <div className={CARD}>
-          <p className="type-ui-overline text-ink-muted">Experience</p>
+          <p className="type-ui-label-s text-ink-muted">Experience</p>
           <p className="mt-1 font-reading text-4xl tabular-nums">
             {j.xp.total} <span className="text-xl text-ink-muted">XP</span>
           </p>
@@ -894,7 +894,7 @@ function Where({ j }: { j: Journey }) {
         </div>
         {last && (
           <div className={CARD}>
-            <p className="type-ui-overline text-ink-muted">
+            <p className="type-kicker text-ink-muted">
               Pick up where you left off
             </p>
             <p className="mt-1 font-reading text-lg leading-snug">
@@ -1342,7 +1342,7 @@ function AwardMeaning({ a }: { a: Award }) {
 
 function AwardOverline({ a, got }: { a: Award; got: boolean }) {
   return (
-    <p className="flex items-center gap-2 type-ui-overline text-ink-muted">
+    <p className="flex items-center gap-2 type-ui-caption text-ink-muted tabular-nums">
       {AWARD_KIND[a.kind]}
       {got && (
         <span className="inline-flex items-center gap-1 text-ink">
@@ -1676,7 +1676,7 @@ function BookAwardCard({
           />
         </Link>
         <div className="min-w-0 pt-2">
-          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-overline text-ink-muted">
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-kicker text-ink-muted">
             {info.name}
           </p>
           <h4

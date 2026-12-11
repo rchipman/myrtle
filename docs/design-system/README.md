@@ -42,7 +42,7 @@ Three families, each with one job:
 - **EB Garamond** (`reading`): headlines, idea-card titles, scripture, all long-form reading. Headlines use weight 500, sentence case.
 - **Geist** (`ui`): navigation, buttons, labels, metadata, data, forms.
 
-Scale: `headline-xl` 56/60 (hero only, one per page) → `headline-l` 40/46 → `headline-m` 30/36 → `headline-s` 24/30 → `lead` 22/32 → `body-reading` 20/32 → `quote` 22/34 italic. UI: `ui-body` 16/24, `ui-label` 14/20, `ui-caption` 13/18, `ui-overline` 12/16 caps tracked.
+Scale: `headline-xl` 56/60 (hero only, one per page) → `headline-l` 40/46 → `headline-m` 30/36 → `headline-s` 24/30 → `lead` 22/32 → `body-reading` 20/32 → `quote` 22/34 italic. Reading extras: `kicker` 15/20 Garamond small caps (the line above a title), `passage-heading` 18/26 italic (headings set inside Bible text). UI: `ui-body` 16/24, `ui-label` 14/20, `ui-caption` 13/18, `ui-heading` 14/20 semibold (section headings, sentence case, full ink), `ui-label-s` 12/16 medium (pills and small labels, sentence case), `ui-overline` 12/16 caps tracked (internal pages only; see /design/eyebrows).
 
 - All type is rem-based and driven by CSS custom properties so **Reading Settings** (typeface, size, leading, measure, alignment) can change it everywhere.
 - Reading text never exceeds `measure-reading` (66ch default).

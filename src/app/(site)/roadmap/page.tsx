@@ -111,7 +111,9 @@ export default function RoadmapPage() {
   return (
     <article className="max-w-3xl space-y-14 py-6">
       <header>
-        <p className="type-ui-overline text-ink-muted">Draft</p>
+        <p className="inline-flex rounded-full border border-rule-strong px-2 py-0.5 type-ui-label-s text-ink">
+          Draft
+        </p>
         <h1 className="mt-1 font-reading text-4xl font-medium">Roadmap</h1>
         <p className="mt-4 font-reading text-xl text-ink-muted">
           Myrtle is free, and it will stay free. Here is what we are working on

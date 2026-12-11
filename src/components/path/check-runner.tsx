@@ -163,7 +163,7 @@ function Round({
         >
           {/* At a checkpoint the step's heading already names the idea. */}
           {!checkpoint && (
-            <p className="mb-(--space-2) type-ui-overline text-ink-muted">
+            <p className="mb-(--space-2) type-kicker text-ink-muted">
               {t.again
                 ? "Once more"
                 : i >= firstEarlier

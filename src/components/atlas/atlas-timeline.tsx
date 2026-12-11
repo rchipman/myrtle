@@ -374,7 +374,7 @@ function EraTrack({
       onPointerLeave={() => point(null)}
     >
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-        <h2 className="type-ui-overline text-ink-muted">
+        <h2 className="type-ui-heading text-ink">
           {label}
           {moments.length > 0 && (
             <span className="normal-case">

@@ -102,8 +102,8 @@ export async function generateMetadata({
 /** The page depends wholly on the URL; opting out lets `notFound()` return a real 404. */
 export const instant = false;
 
-const OVERLINE =
-  "flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase";
+const KICKER =
+  "flex flex-wrap items-center gap-x-2 gap-y-1 type-kicker text-ink-muted";
 
 export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
   const found = find((await params).id);
@@ -182,7 +182,7 @@ export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
               </span>
             )}
             <div className="mt-4 w-full min-w-0 flex-1 sm:mt-6">
-              <p className={OVERLINE}>
+              <p className={KICKER}>
                 <span>Deep dive · {KIND_LABEL[kind]}</span>
               </p>
               <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
@@ -212,10 +212,7 @@ export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
           </header>
 
           <nav aria-labelledby="dive-contents" className="mt-8">
-            <h2
-              id="dive-contents"
-              className="font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase"
-            >
+            <h2 id="dive-contents" className="type-ui-heading text-ink">
               In this deep dive
             </h2>
             <ol className="mt-3 divide-y divide-rule border-y border-rule">
@@ -353,7 +350,7 @@ function DiveSection({
             <lens.icon className="size-5 text-ink" />
           </span>
           <div className="min-w-0">
-            <p className={OVERLINE}>
+            <p className={KICKER}>
               <span>
                 Part {number} · {lens.label}
               </span>

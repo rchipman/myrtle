@@ -118,7 +118,7 @@ export function SoundMix({
           !end && "translate-x-[-50%]",
         )}
       >
-        <p className="text-[0.6875rem] font-semibold tracking-[0.12em] text-ink-muted uppercase">
+        <p className="type-ui-heading text-ink">
           Under the reading
           {draft && (
             <span className="ml-2 rounded-sm border border-dashed border-ink-muted px-1 tracking-normal normal-case">
@@ -169,9 +169,7 @@ export function SoundMix({
         </ul>
         {switches.length > 0 && (
           <>
-            <p className="mt-4 text-[0.6875rem] font-semibold tracking-[0.12em] text-ink-muted uppercase">
-              On the screen
-            </p>
+            <p className="mt-4 type-ui-heading text-ink">On the screen</p>
             <ul className="mt-2 grid gap-1">
               {switches.map(([k, label, about]) => (
                 <li key={k}>

@@ -11,7 +11,7 @@ import { OriginalName, SayName } from "./say-name";
 /** Books past this many fold under "more". */
 const BOOKS_SHOWN = 8;
 
-const heading = "type-ui-overline text-ink-muted";
+const heading = "type-ui-heading text-ink";
 const link =
   "font-medium text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink";
 
@@ -73,8 +73,10 @@ export function MentionEntry({ view }: { view: MentionView }) {
           variant="bust"
         />
         <div className="min-w-0 flex-1">
-          <p className={heading}>{view.label ?? KIND_LABEL[view.kind]}</p>
-          <h3 className="mt-0.5 font-reading text-xl leading-tight text-ink">
+          <h3 className="font-reading text-xl leading-tight text-ink">
+            <span className="sr-only">
+              {view.label ?? KIND_LABEL[view.kind]}:{" "}
+            </span>
             {view.name}
           </h3>
           {view.say && (

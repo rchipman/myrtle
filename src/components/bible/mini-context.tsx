@@ -127,7 +127,7 @@ function Group({
 }) {
   return (
     <section>
-      <h3 className="type-ui-overline text-ink-muted">{title}</h3>
+      <h3 className="type-ui-heading text-ink">{title}</h3>
       <div className="mt-1.5">{children}</div>
     </section>
   );

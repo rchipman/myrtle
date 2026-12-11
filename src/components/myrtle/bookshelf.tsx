@@ -255,7 +255,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                 </ul>
                 <h2
                   id={`shelf-${g.genre}`}
-                  className="mt-2 px-1 type-ui-overline text-ink-muted"
+                  className="mt-2 px-1 type-ui-heading text-ink"
                 >
                   {g.label}
                 </h2>

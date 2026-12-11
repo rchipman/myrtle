@@ -74,7 +74,7 @@ export default function Page() {
       </header>
 
       <section aria-labelledby="coming">
-        <h2 id="coming" className="type-ui-label text-ink-muted uppercase">
+        <h2 id="coming" className="type-ui-heading text-ink">
           Coming
         </h2>
         <ul className="mt-(--space-3) divide-y divide-rule border-y border-rule">
@@ -90,7 +90,7 @@ export default function Page() {
       </section>
 
       <section aria-labelledby="open-now">
-        <h2 id="open-now" className="type-ui-label text-ink-muted uppercase">
+        <h2 id="open-now" className="type-ui-heading text-ink">
           Open now
         </h2>
         <ul className="mt-(--space-3) grid grid-cols-1 gap-(--space-4) sm:grid-cols-3">

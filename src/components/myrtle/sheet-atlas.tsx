@@ -357,7 +357,7 @@ export function SheetAtlas({
         </div>
         {eras.length > 0 && (
           <div className="border-t border-rule md:border-t-0 md:border-l">
-            <h3 className="px-4 pt-3 pb-1 font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase">
+            <h3 className="px-4 pt-3 pb-1 type-ui-heading text-ink">
               Through the story
             </h3>
             <ol className="relative pb-2">
@@ -388,7 +388,7 @@ export function SheetAtlas({
                       <span className="min-w-0">
                         <span
                           className={cn(
-                            "block font-sans text-xs font-semibold tracking-wide uppercase",
+                            "block type-ui-label-s",
                             on ? "text-ink" : "text-ink-muted",
                           )}
                         >

@@ -134,9 +134,7 @@ function Preview({ entity, large }: { entity: EntityView; large?: boolean }) {
           variant="bust"
         />
         <span className="min-w-0">
-          <span className="block text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-            {KIND_LABEL[entity.kind]}
-          </span>
+          <span className="sr-only">{KIND_LABEL[entity.kind]}: </span>
           <span className="block font-reading text-lg leading-tight font-medium">
             {entity.name}
           </span>
