@@ -4,6 +4,11 @@ Times every word of a BSB chapter against Bob Souer's public-domain reading
 as it is spoken and the panel follows the verse.
 
   <venv>/bin/python -I scripts/audio/align.py <OSIS> [<OSIS> ...]
+  <venv>/bin/python -I scripts/audio/align.py --voice kjv-sophia Exod:22 2Chr:4
+
+--voice times one of openbible.com's AI voices instead (VOICES below, the
+ones offered in src/lib/content/narrators.ts), into data/audio/<voice>/.
+A book can be narrowed to one chapter as <OSIS>:<chapter>.
 
 Each chapter's reading is downloaded to a temporary folder, timed, and
 deleted; chapters that already have timings are skipped.
@@ -36,6 +41,15 @@ import torchaudio
 
 ROOT = os.getcwd()
 BASE = "https://openbible.com/audio/souer"
+# openbible.com's AI voices (Rob, 2026-12-11): the folder under
+# data/audio/ -> (version, folder on openbible.com, file suffix, name)
+VOICES = {
+    "bsb-sophia": ("bsb", "sophia", "_S", "Sophia"),
+    "bsb-david": ("bsb", "david", "_D", "David"),
+    "bsb-arabella": ("bsb", "arabella", "_A", "Arabella"),
+    "bsb-frederick-surrey": ("bsb", "bsb_frederick_surrey", "_FS", "Frederick Surrey"),
+    "kjv-sophia": ("kjv", "kjv_sophia", "_S", "Sophia"),
+}
 # openbible.com's file names: book number and its own short name
 FILES = {
     "Gen": "01_Gen", "Exod": "02_Exo", "Lev": "03_Lev", "Num": "04_Num",
@@ -76,11 +90,20 @@ model = bundle.get_model(with_star=True)
 dictionary = bundle.get_dict(star="*")
 
 
-def align(mp3: str, osis: str, chapter: int, url: str) -> str:
+def align(
+    mp3: str,
+    osis: str,
+    chapter: int,
+    url: str,
+    text: str = "bsb",
+    out_dir: str = "bsb",
+    narrator: str = "Bob Souer",
+    source: str = "openbible.com/audio/souer (public domain)",
+) -> str:
     verses = [
         v
         for v in json.load(
-            open(os.path.join(ROOT, "data/bible/bsb", osis, f"{chapter}.json"))
+            open(os.path.join(ROOT, "data/bible", text, osis, f"{chapter}.json"))
         )["verses"]
         if v.get("text") and not v.get("omitted")
     ]
@@ -128,15 +151,15 @@ def align(mp3: str, osis: str, chapter: int, url: str) -> str:
     duration = round(1000 * waveform.size(1) / bundle.sample_rate)
     result = {
         "src": url,
-        "narrator": "Bob Souer",
-        "source": "openbible.com/audio/souer (public domain)",
+        "narrator": narrator,
+        "source": source,
         "duration": duration,
         "verses": [
             {"v": v, "start": ws[0][2], "end": ws[-1][3], "words": ws}
             for v, ws in sorted(by_verse.items())
         ],
     }
-    out = os.path.join(ROOT, "data/audio/bsb", osis, f"{chapter}.json")
+    out = os.path.join(ROOT, "data/audio", out_dir, osis, f"{chapter}.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w") as f:
         json.dump(result, f, separators=(",", ":"))
@@ -154,16 +177,39 @@ def align(mp3: str, osis: str, chapter: int, url: str) -> str:
     )
 
 
-for osis in sys.argv[1:]:
-    folder = os.path.join(ROOT, "data/bible/bsb", osis)
-    chapters = sorted(int(f[:-5]) for f in os.listdir(folder) if f.endswith(".json"))
+args = sys.argv[1:]
+voice = None
+if args[:1] == ["--voice"]:
+    voice, args = args[1], args[2:]
+    if voice not in VOICES:
+        sys.exit(f"unknown voice {voice}: one of {', '.join(VOICES)}")
+text, folder, suffix, name = VOICES[voice] if voice else ("bsb", "souer", "", "Bob Souer")
+out_dir = voice or "bsb"
+source = (
+    "openbible.com (AI voice)" if voice else "openbible.com/audio/souer (public domain)"
+)
+
+for arg in args:
+    osis, _, only = arg.partition(":")
+    texts = os.path.join(ROOT, "data/bible", text, osis)
+    chapters = (
+        [int(only)]
+        if only
+        else sorted(int(f[:-5]) for f in os.listdir(texts) if f.endswith(".json"))
+    )
     for ch in chapters:
-        if os.path.exists(os.path.join(ROOT, "data/audio/bsb", osis, f"{ch}.json")):
+        if os.path.exists(os.path.join(ROOT, "data/audio", out_dir, osis, f"{ch}.json")):
             continue
-        url = f"{BASE}/BSB_{FILES[osis]}_{ch:03d}.mp3"
+        url = (
+            f"https://openbible.com/audio/{folder}/"
+            f"{text.upper()}_{FILES[osis]}_{ch:03d}{suffix}.mp3"
+        )
         with tempfile.TemporaryDirectory() as tmp:
             mp3 = os.path.join(tmp, "c.mp3")
             req = urllib.request.Request(url, headers={"User-Agent": "myrtle-align"})
             with urllib.request.urlopen(req) as r, open(mp3, "wb") as f:
                 f.write(r.read())
-            print(align(mp3, osis, ch, url), flush=True)
+            print(
+                align(mp3, osis, ch, url, text, out_dir, name, source),
+                flush=True,
+            )

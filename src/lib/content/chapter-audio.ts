@@ -2,16 +2,33 @@
  * The read-along timings of a chapter: when each word of a public-domain
  * reading is spoken (scripts/audio/align.py). The BSB is Bob Souer's, from
  * openbible.com; the KJV is a LibriVox reading, one file a chapter with a
- * spoken intro, so its timings carry the window to play. The readings stream
- * from their sites; nothing is hosted here.
+ * spoken intro, so its timings carry the window to play. openbible.com's AI
+ * voices (narrators.ts) can read instead, where they are timed: the listener
+ * picks one, or one stands in where the version's own reader has no reading.
+ * The readings stream from their sites; nothing is hosted here.
  */
 import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import {
+  defaultNarrator,
+  fallbackNarrator,
+  narratorById,
+  narratorsOf,
+  type Narrator,
+  type Version,
+} from "./narrators";
 
 export type ChapterAudio = {
   src: string;
   narrator: string;
+  /** The voice's id in narrators.ts, when it is not the version's default. */
+  voice?: string;
+  /** A computer voice (openbible.com's AI readers): the player says so. */
+  ai?: boolean;
+  /** Read by another voice because the default reader has no reading of
+   * this chapter: the player calls it out. */
+  fallback?: boolean;
   /** Where it comes from, when not openbible.com ("LibriVox (public domain)"). */
   source?: string;
   /** Said under the player: why this chapter has another reader (the
@@ -37,26 +54,98 @@ export type ChapterAudio = {
   }>;
 };
 
+function readTimings(
+  dir: string,
+  osis: string,
+  chapter: number,
+): ChapterAudio | undefined {
+  const file = join(process.cwd(), "data/audio", dir, osis, `${chapter}.json`);
+  if (!existsSync(file)) return undefined;
+  return JSON.parse(readFileSync(file, "utf8")) as ChapterAudio;
+}
+
+/** A voice's timed reading of the chapter, labelled with who reads it. */
+function voiced(
+  n: Narrator,
+  osis: string,
+  chapter: number,
+): ChapterAudio | undefined {
+  const audio = readTimings(n.dir, osis, chapter);
+  if (!audio) return undefined;
+  return n.ai ? { ...audio, narrator: n.name, voice: n.id, ai: true } : audio;
+}
+
+/**
+ * The chapter read aloud. With no voice named, the version's own reader,
+ * except where that reader skips the chapter (the four the LibriVox KJV
+ * reading leaves out, and any chapter with no reading at all): there the
+ * AI voice reads it, with a note saying why, once its reading is timed.
+ * Until then another LibriVox reader stands in, as before (2026-12-10).
+ * A voice named but not timed for this chapter gets the same.
+ */
 export function chapterAudio(
   osis: string,
   chapter: number,
-  version: "BSB" | "KJV" = "BSB",
+  version: Version = "BSB",
+  voice?: string,
 ): ChapterAudio | undefined {
-  const file = join(
-    process.cwd(),
-    "data/audio",
-    version.toLowerCase(),
-    osis,
-    `${chapter}.json`,
-  );
-  if (!existsSync(file)) return undefined;
-  return JSON.parse(readFileSync(file, "utf8")) as ChapterAudio;
+  const own = defaultNarrator(version);
+  const picked = voice ? narratorById(version, voice) : undefined;
+  if (picked && picked.id !== own.id) {
+    const audio = voiced(picked, osis, chapter);
+    if (audio) return audio;
+  }
+  const standing = readTimings(own.dir, osis, chapter);
+  // a reading of its own, read by the reader himself
+  if (standing && !standing.note) return standing;
+  const ai = voiced(fallbackNarrator(version), osis, chapter);
+  if (ai)
+    return {
+      ...ai,
+      fallback: true,
+      note: standing
+        ? `${own.name}'s reading skips this chapter, so ${ai.narrator}, an AI voice, reads it here.`
+        : `${own.name} has no reading of this chapter, so ${ai.narrator}, an AI voice, reads it here.`,
+    };
+  return standing;
+}
+
+/**
+ * The voices that can read this chapter, for the player's picker: first
+ * whoever reads it unasked (the version's own reader, or the voice standing
+ * in for him), then each AI voice with a timed reading of it.
+ */
+export function chapterVoices(
+  osis: string,
+  chapter: number,
+  version: Version = "BSB",
+): Array<Pick<Narrator, "id" | "name" | "ai">> {
+  const own = chapterAudio(osis, chapter, version);
+  if (!own) return [];
+  const first = {
+    id: own.voice ?? defaultNarrator(version).id,
+    name: own.narrator,
+    ai: !!own.ai,
+  };
+  return [
+    first,
+    ...narratorsOf(version)
+      .filter(
+        (n) =>
+          n.ai &&
+          n.id !== first.id &&
+          existsSync(
+            join(process.cwd(), "data/audio", n.dir, osis, `${chapter}.json`),
+          ),
+      )
+      .map(({ id, name, ai }) => ({ id, name, ai })),
+  ];
 }
 
 /** The book's chapters read aloud in this version, in order. */
 export function narratedChapters(
   osis: string,
-  version: "BSB" | "KJV" = "BSB",
+  version: Version = "BSB",
 ): number[] {
   const dir = join(process.cwd(), "data/audio", version.toLowerCase(), osis);
   if (!existsSync(dir)) return [];

@@ -158,8 +158,14 @@ function wordAt(words: Word[], t: number) {
   return lo;
 }
 
+/** A voice the listener can pick for this chapter (narrators.ts). */
+export type VoiceChoice = { id: string; name: string; ai: boolean };
+
 export function ReadAlong({
   audio,
+  voices = [],
+  onVoice,
+  startAt,
   speech,
   speakers,
   cues,
@@ -170,6 +176,13 @@ export function ReadAlong({
   bedStatus = "draft",
   scenes = false,
 }: {
+  /** The voices that can read this chapter, for the picker under the
+   * player (read-along-voices.tsx). One or none: no picker. */
+  voices?: VoiceChoice[];
+  /** The listener picked a voice, while at this verse (if reading). */
+  onVoice?: (id: string, verse?: number) => void;
+  /** Open and play from this verse at once: a new voice picked mid-read. */
+  startAt?: number;
   /** The page has painted scenes, for the waves menu's switch. */
   scenes?: boolean;
   /** Draft until Rob has listened to this chapter's sounds in place. */
@@ -826,6 +839,17 @@ export function ReadAlong({
     void player.current?.play().catch(() => setFailed(true));
   }
 
+  // a new voice picked while reading: carry on from the same verse
+  const resume = useEffectEvent(() => {
+    if (startAt === undefined) return;
+    music.prime();
+    sound.prime();
+    setOpen(true);
+    const verse = audio.verses.find((v) => v.v >= startAt) ?? audio.verses[0];
+    if (verse) seek(verse.start);
+  });
+  useEffect(() => resume(), []);
+
   function close() {
     player.current?.pause();
     setOpen(false);
@@ -949,6 +973,17 @@ export function ReadAlong({
           />
         );
       })}
+      {audio.note && (
+        // the reader changes for this chapter: said where it shows, not
+        // buried in the credits (Rob, 2026-12-11: "with a call out")
+        <p
+          role="note"
+          className="mb-3 flex max-w-prose items-start gap-2 rounded-md border border-rule bg-surface-sunken px-3 py-2 type-ui-caption text-ink"
+        >
+          <Mic aria-hidden className="mt-0.5 size-4 shrink-0 text-ink-muted" />
+          <span>{audio.note}</span>
+        </p>
+      )}
       {!open && (
         <button
           type="button"
@@ -1235,7 +1270,26 @@ export function ReadAlong({
       {open && (
         <p className="mb-5 type-ui-caption text-ink-muted">
           Read by{" "}
-          {audio.narrator === "Bob Souer" ? (
+          {voices.length > 1 && onVoice ? (
+            <select
+              aria-label="Voice"
+              value={audio.voice ?? voices[0].id}
+              onChange={(e) => {
+                const i = audio.verses.findLastIndex((v) => v.start <= now + 1);
+                onVoice(
+                  e.target.value,
+                  playing ? audio.verses[Math.max(0, i)]?.v : undefined,
+                );
+              }}
+              className="rounded border border-rule bg-surface-raised px-1 py-0.5 text-ink focus-visible:outline-2 focus-visible:outline-focus"
+            >
+              {voices.map((v) => (
+                <option key={v.id} value={v.id}>
+                  {v.ai ? `${v.name} (AI voice)` : v.name}
+                </option>
+              ))}
+            </select>
+          ) : audio.narrator === "Bob Souer" ? (
             <button
               type="button"
               popoverTarget="narrator-card"
@@ -1247,10 +1301,13 @@ export function ReadAlong({
           ) : (
             audio.narrator
           )}
-          {audio.source
-            ? `, from ${audio.source}.`
-            : " (public domain), from openbible.com."}{" "}
-          {audio.note && <>{audio.note} </>}
+          {audio.ai
+            ? voices.length > 1 && onVoice
+              ? ", from openbible.com."
+              : ", an AI voice, from openbible.com."
+            : audio.source
+              ? `, from ${audio.source}.`
+              : " (public domain), from openbible.com."}{" "}
           Tap a verse number to hear it.
           {credited.length > 0 && (
             <>
