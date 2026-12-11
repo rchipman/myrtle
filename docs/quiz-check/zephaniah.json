@@ -1,0 +1,642 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "zephaniah",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 33,
+    "needsFix": 0,
+    "small": 5,
+    "pass": 28
+  },
+  "coverage": {
+    "ideaQuestions": 24,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "zephaniah-chapter-1",
+      "question": "q1",
+      "file": "content/books/zephaniah/chapters/zephaniah-chapter-1.json",
+      "ref": "Zeph 1:1",
+      "contentHash": "84585d8a34e53ff9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zephaniah-chapter-1",
+      "question": "q2",
+      "file": "content/books/zephaniah/chapters/zephaniah-chapter-1.json",
+      "ref": "Zeph 1:10",
+      "contentHash": "79fc1223492e2c64",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zephaniah-chapter-1",
+      "question": "q3",
+      "file": "content/books/zephaniah/chapters/zephaniah-chapter-1.json",
+      "ref": "Zeph 1:13",
+      "contentHash": "936c8df21d365701",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:13 says 'they' will build houses; the prompt's 'the complacent' comes from 1:12, outside the ref.",
+        "suggestedFix": "ref: \"Zeph 1:12-13\""
+      }
+    },
+    {
+      "quiz": "zephaniah-chapter-2",
+      "question": "q1",
+      "file": "content/books/zephaniah/chapters/zephaniah-chapter-2.json",
+      "ref": "Zeph 2:6",
+      "contentHash": "7bb3a0c5c1c82922",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zephaniah-chapter-2",
+      "question": "q2",
+      "file": "content/books/zephaniah/chapters/zephaniah-chapter-2.json",
+      "ref": "Zeph 2:14",
+      "contentHash": "1b63cd5d047998c7",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:14 speaks of 'her' pillars; the prompt names Nineveh, which is only named in 2:13.",
+        "suggestedFix": "ref: \"Zeph 2:13-14\""
+      }
+    },
+    {
+      "quiz": "zephaniah-chapter-2",
+      "question": "q3",
+      "file": "content/books/zephaniah/chapters/zephaniah-chapter-2.json",
+      "ref": "Zeph 2:15",
+      "contentHash": "3b61b5390727ec3e",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:15 says 'this carefree city'; the prompt's 'Nineveh' is named only in 2:13.",
+        "suggestedFix": "ref: \"Zeph 2:13; 2:15\""
+      }
+    },
+    {
+      "quiz": "zephaniah-chapter-3",
+      "question": "q1",
+      "file": "content/books/zephaniah/chapters/zephaniah-chapter-3.json",
+      "ref": "Zeph 3:4",
+      "contentHash": "6e57e0867c7c1dce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zephaniah-chapter-3",
+      "question": "q2",
+      "file": "content/books/zephaniah/chapters/zephaniah-chapter-3.json",
+      "ref": "Zeph 3:13",
+      "contentHash": "be03f594357769c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "zephaniah-chapter-3",
+      "question": "q3",
+      "file": "content/books/zephaniah/chapters/zephaniah-chapter-3.json",
+      "ref": "Zeph 3:20",
+      "contentHash": "39217ea649192d79",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-day-of-wrath-quiz",
+      "question": "q1",
+      "file": "content/books/zephaniah/quizzes/a-day-of-wrath-quiz.json",
+      "ref": "Zeph 1:2",
+      "contentHash": "79339215b106aacd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-day-of-wrath-quiz",
+      "question": "q2",
+      "file": "content/books/zephaniah/quizzes/a-day-of-wrath-quiz.json",
+      "ref": "Zeph 1:5",
+      "contentHash": "0455389d44f3f292",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-day-of-wrath-quiz",
+      "question": "q3",
+      "file": "content/books/zephaniah/quizzes/a-day-of-wrath-quiz.json",
+      "ref": "Zeph 1:12",
+      "contentHash": "a65c0830f43abe7a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-day-of-wrath-quiz",
+      "question": "q4",
+      "file": "content/books/zephaniah/quizzes/a-day-of-wrath-quiz.json",
+      "ref": "Zeph 1:18",
+      "contentHash": "6bb827dcf0c1d2d7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "from-gaza-to-nineveh-quiz",
+      "question": "q1",
+      "file": "content/books/zephaniah/quizzes/from-gaza-to-nineveh-quiz.json",
+      "ref": "Zeph 2:4",
+      "contentHash": "8439d9f9b4eaad02",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "from-gaza-to-nineveh-quiz",
+      "question": "q2",
+      "file": "content/books/zephaniah/quizzes/from-gaza-to-nineveh-quiz.json",
+      "ref": "Zeph 2:9",
+      "contentHash": "81fd21ea5c2cd7ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "from-gaza-to-nineveh-quiz",
+      "question": "q3",
+      "file": "content/books/zephaniah/quizzes/from-gaza-to-nineveh-quiz.json",
+      "ref": "Zeph 2:7",
+      "contentHash": "410e4747fc975ca7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "from-gaza-to-nineveh-quiz",
+      "question": "q4",
+      "file": "content/books/zephaniah/quizzes/from-gaza-to-nineveh-quiz.json",
+      "ref": "Zeph 2:15",
+      "contentHash": "255c2c00d82f956d",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:15 says 'this carefree city'; the prompt's 'Nineveh' is named only in 2:13.",
+        "suggestedFix": "ref: \"Zeph 2:13; 2:15\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "he-will-rejoice-over-you-quiz",
+      "question": "q1",
+      "file": "content/books/zephaniah/quizzes/he-will-rejoice-over-you-quiz.json",
+      "ref": "Zeph 3:14",
+      "contentHash": "fd432699cab6322d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "he-will-rejoice-over-you-quiz",
+      "question": "q2",
+      "file": "content/books/zephaniah/quizzes/he-will-rejoice-over-you-quiz.json",
+      "ref": "Zeph 3:15",
+      "contentHash": "f005397d9f8c4b85",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "he-will-rejoice-over-you-quiz",
+      "question": "q3",
+      "file": "content/books/zephaniah/quizzes/he-will-rejoice-over-you-quiz.json",
+      "ref": "Zeph 3:17",
+      "contentHash": "091adc3f72e9a6f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "he-will-rejoice-over-you-quiz",
+      "question": "q4",
+      "file": "content/books/zephaniah/quizzes/he-will-rejoice-over-you-quiz.json",
+      "ref": "Zeph 3:19",
+      "contentHash": "0720c90efa57810b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "pure-lips-for-the-peoples-quiz",
+      "question": "q1",
+      "file": "content/books/zephaniah/quizzes/pure-lips-for-the-peoples-quiz.json",
+      "ref": "Zeph 3:9",
+      "contentHash": "1cee1d5b2be271d4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "pure-lips-for-the-peoples-quiz",
+      "question": "q2",
+      "file": "content/books/zephaniah/quizzes/pure-lips-for-the-peoples-quiz.json",
+      "ref": "Zeph 3:9",
+      "contentHash": "2e64bc66fe3a6983",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "pure-lips-for-the-peoples-quiz",
+      "question": "q3",
+      "file": "content/books/zephaniah/quizzes/pure-lips-for-the-peoples-quiz.json",
+      "ref": "Zeph 3:10",
+      "contentHash": "20d40df2c285459e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "pure-lips-for-the-peoples-quiz",
+      "question": "q4",
+      "file": "content/books/zephaniah/quizzes/pure-lips-for-the-peoples-quiz.json",
+      "ref": "Zeph 3:12",
+      "contentHash": "a6c1e654d6a0089e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "seek-humility-quiz",
+      "question": "q1",
+      "file": "content/books/zephaniah/quizzes/seek-humility-quiz.json",
+      "ref": "Zeph 2:2",
+      "contentHash": "f64d5463967a7a9b",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The call to 'gather together' in the prompt is 2:1; the printed 2:2 has only the 'before' clauses.",
+        "suggestedFix": "ref: \"Zeph 2:1-2\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "seek-humility-quiz",
+      "question": "q2",
+      "file": "content/books/zephaniah/quizzes/seek-humility-quiz.json",
+      "ref": "Zeph 2:2",
+      "contentHash": "f380a3be47dce03e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "seek-humility-quiz",
+      "question": "q3",
+      "file": "content/books/zephaniah/quizzes/seek-humility-quiz.json",
+      "ref": "Zeph 2:3",
+      "contentHash": "e7324c4077bc6460",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "seek-humility-quiz",
+      "question": "q4",
+      "file": "content/books/zephaniah/quizzes/seek-humility-quiz.json",
+      "ref": "Zeph 2:3",
+      "contentHash": "7eb9a8cbc5c988a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-city-that-would-not-listen-quiz",
+      "question": "q1",
+      "file": "content/books/zephaniah/quizzes/the-city-that-would-not-listen-quiz.json",
+      "ref": "Zeph 3:2",
+      "contentHash": "9e5546fccb57a7cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Page 1 never mentions correction; page 2 says she 'took no correction' (also in the 3:2 quote).",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-city-that-would-not-listen-quiz",
+      "question": "q2",
+      "file": "content/books/zephaniah/quizzes/the-city-that-would-not-listen-quiz.json",
+      "ref": "Zeph 3:3",
+      "contentHash": "5588e387258a3d9c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-city-that-would-not-listen-quiz",
+      "question": "q3",
+      "file": "content/books/zephaniah/quizzes/the-city-that-would-not-listen-quiz.json",
+      "ref": "Zeph 3:3",
+      "contentHash": "8c6dfa40740862b1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-city-that-would-not-listen-quiz",
+      "question": "q4",
+      "file": "content/books/zephaniah/quizzes/the-city-that-would-not-listen-quiz.json",
+      "ref": "Zeph 3:5",
+      "contentHash": "e0964df09ca34933",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}
