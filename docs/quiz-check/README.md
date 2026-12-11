@@ -7,7 +7,7 @@ Each book has a `.md` for reading and a `.json` with one entry per question (ver
 
 Progress: 66 of 66 books, 6410 of 6410 questions. So far 382 need a fix and 92 are small.
 
-Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 63 of 66 books. Chapter and book review quizzes are checked against the passage only.
+Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 64 of 66 books. Chapter and book review quizzes are checked against the passage only.
 
 | Book | Status | Questions | Need a fix | Small | Idea coverage |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Idea coverage (could a reader who read the key idea answer its quiz, from the id
 | [lamentations](lamentations.md) | done | 45 | 10 | 0 | 0 not, 1 partly, 0 wrong page |
 | [ezekiel](ezekiel.md) | done | 208 | 7 | 5 | 0 not, 1 partly, 3 wrong page |
 | [daniel](daniel.md) | done | 88 | 2 | 2 | 1 not, 0 partly, 1 wrong page, 4 no page |
-| [hosea](hosea.md) | done | 81 | 2 | 1 | not yet |
+| [hosea](hosea.md) | done | 81 | 2 | 1 | 0 not, 0 partly, 2 wrong page |
 | [joel](joel.md) | done | 41 | 1 | 2 | not yet |
 | [amos](amos.md) | done | 63 | 11 | 0 | not yet |
 | [obadiah](obadiah.md) | done | 22 | 0 | 0 | 0 not, 0 partly, 0 wrong page |

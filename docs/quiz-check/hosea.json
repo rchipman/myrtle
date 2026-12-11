@@ -8,6 +8,13 @@
     "small": 1,
     "pass": 78
   },
+  "coverage": {
+    "ideaQuestions": 39,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 2,
+    "missingPage": 0
+  },
   "questions": [
     {
       "quiz": "hosea-chapter-1",
@@ -652,6 +659,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -667,6 +679,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -682,6 +699,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -697,6 +719,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Only the Hos 1:1 quote says Hosea was the son of Beeri; no page mentions Beeri, so page 1 does not explain the answer.",
+        "suggestedFix": "add to page 1: 'Hosea son of Beeri lived in the northern kingdom...'",
+        "page": 1
       }
     },
     {
@@ -712,6 +741,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The reason (the land has been unfaithful to the LORD) is stated on page 1, not page 2; page 2 explains the marriage picture in general.",
+        "suggestedFix": "page: 1",
+        "page": 2
       }
     },
     {
@@ -727,6 +763,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -742,6 +783,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -757,6 +803,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -772,6 +823,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -787,6 +843,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -802,6 +863,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
       }
     },
     {
@@ -817,6 +883,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -832,6 +903,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -847,6 +923,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -862,6 +943,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -877,6 +963,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -893,6 +984,11 @@
         "explanationConsistent": true,
         "notes": "6:4 addresses Ephraim and Judah, not 'Israel'; the prompt's 'Israel's loyalty' misstates who is addressed.",
         "suggestedFix": "Prompt: 'What does God say the loyalty of Ephraim and Judah is like?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -908,6 +1004,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -924,6 +1025,11 @@
         "explanationConsistent": true,
         "notes": "Answer is in 9:13, but the prompt's 'Jesus' and 'the Pharisees' come from 9:11-12, outside the printed verse.",
         "suggestedFix": "ref: \"Matt 9:11-13\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -939,6 +1045,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -954,6 +1065,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -969,6 +1085,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -984,6 +1105,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
       }
     },
     {
@@ -1000,6 +1126,11 @@
         "explanationConsistent": true,
         "notes": "12:3 says only 'he grasped his brother's heel'; Jacob is named in 12:2, outside the ref, so the printed verse does not establish Jacob over Esau.",
         "suggestedFix": "ref: \"Hos 12:2-3\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1015,6 +1146,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1030,6 +1166,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1045,6 +1186,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1060,6 +1206,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1075,6 +1226,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1090,6 +1246,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1105,6 +1266,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     },
     {
@@ -1120,6 +1286,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1135,6 +1306,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1150,6 +1326,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1165,6 +1346,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1180,6 +1366,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
       }
     },
     {
@@ -1195,6 +1386,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1210,6 +1406,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
       }
     },
     {
@@ -1225,6 +1426,11 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
       }
     }
   ]
