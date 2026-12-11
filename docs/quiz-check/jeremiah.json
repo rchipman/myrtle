@@ -1,0 +1,3341 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "jeremiah",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 220,
+    "needsFix": 7,
+    "small": 21,
+    "pass": 192
+  },
+  "questions": [
+    {
+      "quiz": "jeremiah-chapter-1",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-1.json",
+      "ref": "Jer 1:11",
+      "contentHash": "8689626c0d75fcf7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-1",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-1.json",
+      "ref": "Jer 1:13",
+      "contentHash": "b46eccf84a085b7d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-1",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-1.json",
+      "ref": "Jer 1:18",
+      "contentHash": "df1e9329cf4ac8f9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-2",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-2.json",
+      "ref": "Jer 2:13",
+      "contentHash": "7b04965a4e8d9fda",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-2",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-2.json",
+      "ref": "Jer 2:13",
+      "contentHash": "af8854a664bab049",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-2",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-2.json",
+      "ref": "Jer 2:21",
+      "contentHash": "52f91572f690c9a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-3",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-3.json",
+      "ref": "Jer 3:6",
+      "contentHash": "453f8fdafda3a97b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-3",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-3.json",
+      "ref": "Jer 3:16",
+      "contentHash": "9f17e783137cd7c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-3",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-3.json",
+      "ref": "Jer 3:17",
+      "contentHash": "0ff84b0e2474b6bf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-4",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-4.json",
+      "ref": "Jer 4:3",
+      "contentHash": "7d8cfcf2a796194a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-4",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-4.json",
+      "ref": "Jer 4:4",
+      "contentHash": "466decb0d6760311",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-4",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-4.json",
+      "ref": "Jer 4:23",
+      "contentHash": "a59b1ceeafdf8072",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-5",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-5.json",
+      "ref": "Jer 5:1",
+      "contentHash": "8b162136a6ba8d62",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-5",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-5.json",
+      "ref": "Jer 5:22",
+      "contentHash": "8f53db979a636330",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-5",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-5.json",
+      "ref": "Jer 5:27",
+      "contentHash": "dab1e0c9f77185fa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-6",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-6.json",
+      "ref": "Jer 6:14",
+      "contentHash": "57a7ea0d58dfe90c",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt says 'false prophets', but 6:14 only says 'They'; prophets and priests are named in 6:13.",
+        "suggestedFix": "ref: \"Jer 6:13-14\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-6",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-6.json",
+      "ref": "Jer 6:16",
+      "contentHash": "854bc49bf4462862",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-6",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-6.json",
+      "ref": "Jer 6:20",
+      "contentHash": "b73da371b603a65e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-7",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-7.json",
+      "ref": "Jer 7:11",
+      "contentHash": "11f310c527ea62a3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-7",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-7.json",
+      "ref": "Jer 7:12",
+      "contentHash": "478eddcbad9d9de1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-7",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-7.json",
+      "ref": "Jer 7:18",
+      "contentHash": "3753c2878971c105",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-8",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-8.json",
+      "ref": "Jer 8:7",
+      "contentHash": "2a3386fac3e11a01",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-8",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-8.json",
+      "ref": "Jer 8:20",
+      "contentHash": "b19f1056cada04ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-8",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-8.json",
+      "ref": "Jer 8:22",
+      "contentHash": "f4a0df0debcf4bd2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-9",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-9.json",
+      "ref": "Jer 9:1",
+      "contentHash": "cdd868f2fc6ce4af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-9",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-9.json",
+      "ref": "Jer 9:17",
+      "contentHash": "1b1c63289bb82809",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-9",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-9.json",
+      "ref": "Jer 9:24",
+      "contentHash": "ac120c1b2eb4b453",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-10",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-10.json",
+      "ref": "Jer 10:5",
+      "contentHash": "74818e5b980d797d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-10",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-10.json",
+      "ref": "Jer 10:9",
+      "contentHash": "449d5f9c11307c06",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-10",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-10.json",
+      "ref": "Jer 10:23",
+      "contentHash": "4016d657c84cbb4d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-11",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-11.json",
+      "ref": "Jer 11:16",
+      "contentHash": "9a03a198dc62c52d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-11",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-11.json",
+      "ref": "Jer 11:19",
+      "contentHash": "9ba535f269bb3546",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-11",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-11.json",
+      "ref": "Jer 11:21",
+      "contentHash": "32b8e0ac7803ee73",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-12",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-12.json",
+      "ref": "Jer 12:1",
+      "contentHash": "2855837219fcc9be",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-12",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-12.json",
+      "ref": "Jer 12:5",
+      "contentHash": "285ebe4ae04909c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-12",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-12.json",
+      "ref": "Jer 12:13",
+      "contentHash": "5258ac4022d204f7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-13",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-13.json",
+      "ref": "Jer 13:1",
+      "contentHash": "009263baa2e09ad4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-13",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-13.json",
+      "ref": "Jer 13:4",
+      "contentHash": "50bae915844905e3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-13",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-13.json",
+      "ref": "Jer 13:23",
+      "contentHash": "2add40f433ddcca2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-14",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-14.json",
+      "ref": "Jer 14:1",
+      "contentHash": "ea24f10a29c4af99",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-14",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-14.json",
+      "ref": "Jer 14:3",
+      "contentHash": "6e629cf199ae9c42",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-14",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-14.json",
+      "ref": "Jer 14:8",
+      "contentHash": "99e3b9d72628dd20",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-15",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-15.json",
+      "ref": "Jer 15:1",
+      "contentHash": "75263ab426376ec8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-15",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-15.json",
+      "ref": "Jer 15:16",
+      "contentHash": "4d292d88872ee6fd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-15",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-15.json",
+      "ref": "Jer 15:18",
+      "contentHash": "0bb77fb03ed9ac69",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-16",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-16.json",
+      "ref": "Jer 16:2",
+      "contentHash": "277776bcd451b9f9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-16",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-16.json",
+      "ref": "Jer 16:15",
+      "contentHash": "d47ad330645d2d73",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt's 'in place of Egypt' comes from 16:14; 16:15 alone says only 'Instead'.",
+        "suggestedFix": "ref: \"Jer 16:14-15\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-16",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-16.json",
+      "ref": "Jer 16:16",
+      "contentHash": "1cbfbb92493c3a05",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-17",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-17.json",
+      "ref": "Jer 17:1",
+      "contentHash": "be74662dd8c01af9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-17",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-17.json",
+      "ref": "Jer 17:8",
+      "contentHash": "83f881d9ad6726f6",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt's 'the one who trusts in the LORD' is 17:7; 17:8 only says 'He is like a tree'.",
+        "suggestedFix": "ref: \"Jer 17:7-8\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-17",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-17.json",
+      "ref": "Jer 17:9",
+      "contentHash": "ef6591002cd1ce9a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-18",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-18.json",
+      "ref": "Jer 18:2",
+      "contentHash": "d1de32a8d248db43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-18",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-18.json",
+      "ref": "Jer 18:4",
+      "contentHash": "e2d8e53b7fe617bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-18",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-18.json",
+      "ref": "Jer 18:20",
+      "contentHash": "9772aa0dae2f9cb7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-19",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-19.json",
+      "ref": "Jer 19:1",
+      "contentHash": "5b54d65afd33df45",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-19",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-19.json",
+      "ref": "Jer 19:2",
+      "contentHash": "4fea32987d03270b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-19",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-19.json",
+      "ref": "Jer 19:10",
+      "contentHash": "23e8415e64c05240",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-20",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-20.json",
+      "ref": "Jer 20:2",
+      "contentHash": "f413bddc3fdd9703",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt names Pashhur, but 20:2 only says 'he had Jeremiah beaten'; Pashhur is named in 20:1.",
+        "suggestedFix": "ref: \"Jer 20:1-2\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-20",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-20.json",
+      "ref": "Jer 20:3",
+      "contentHash": "80bf0f7917601749",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-20",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-20.json",
+      "ref": "Jer 20:9",
+      "contentHash": "4db55ac7d0dd0c1e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-21",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-21.json",
+      "ref": "Jer 21:1",
+      "contentHash": "d4fa9a5bec8632b9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-21",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-21.json",
+      "ref": "Jer 21:8",
+      "contentHash": "e3f8b8fb9a70b328",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-21",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-21.json",
+      "ref": "Jer 21:9",
+      "contentHash": "7df129c245f1191b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-22",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-22.json",
+      "ref": "Jer 22:14",
+      "contentHash": "5e204636cf189fb8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-22",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-22.json",
+      "ref": "Jer 22:16",
+      "contentHash": "e70bb6cbc659948b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-22",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-22.json",
+      "ref": "Jer 22:19",
+      "contentHash": "b32bd9cc57b00492",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt names Jehoiakim, but 22:19 only says 'He'; Jehoiakim is named in 22:18.",
+        "suggestedFix": "ref: \"Jer 22:18-19\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-23",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-23.json",
+      "ref": "Jer 23:5",
+      "contentHash": "ffc6fdd0a1d3458b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-23",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-23.json",
+      "ref": "Jer 23:6",
+      "contentHash": "5476024d03a63388",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-23",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-23.json",
+      "ref": "Jer 23:29",
+      "contentHash": "218b589234c4b5ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-24",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-24.json",
+      "ref": "Jer 24:1",
+      "contentHash": "aa2e1975a1682827",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-24",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-24.json",
+      "ref": "Jer 24:5",
+      "contentHash": "616d7208a3e967e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-24",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-24.json",
+      "ref": "Jer 24:8",
+      "contentHash": "6178e1da459cbc94",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-25",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-25.json",
+      "ref": "Jer 25:11",
+      "contentHash": "3af1c1d9d6630267",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-25",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-25.json",
+      "ref": "Jer 25:15",
+      "contentHash": "68e4dc6d956526db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-25",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-25.json",
+      "ref": "Jer 25:3",
+      "contentHash": "16a84cb73807dbf4",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt's 'by the fourth year of Jehoiakim' is from 25:1; 25:3 gives only the 23 years from Josiah's 13th year.",
+        "suggestedFix": "ref: \"Jer 25:1-3\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-26",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-26.json",
+      "ref": "Jer 26:6",
+      "contentHash": "ec961e875a70b6e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-26",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-26.json",
+      "ref": "Jer 26:18",
+      "contentHash": "706ef416f61fc798",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt says the elders cited Micah to defend Jeremiah; 26:18 shows only the Micah quote, the elders are in 26:17.",
+        "suggestedFix": "ref: \"Jer 26:17-18\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-26",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-26.json",
+      "ref": "Jer 26:24",
+      "contentHash": "14b8efca5b3f5b3b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-27",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-27.json",
+      "ref": "Jer 27:2",
+      "contentHash": "2b4052335dc9b0af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-27",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-27.json",
+      "ref": "Jer 27:12",
+      "contentHash": "f6b13d8e69252d00",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-27",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-27.json",
+      "ref": "Jer 27:22",
+      "contentHash": "13f51ea256c28447",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt is about the temple articles left in Jerusalem, but 27:22 only says 'They'; the articles are named in 27:21.",
+        "suggestedFix": "ref: \"Jer 27:21-22\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-28",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-28.json",
+      "ref": "Jer 28:3",
+      "contentHash": "bc5160cac977261a",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt attributes the words to Hananiah, but 28:3 has no speaker; Hananiah is named in 28:1-2.",
+        "suggestedFix": "ref: \"Jer 28:1-3\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-28",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-28.json",
+      "ref": "Jer 28:10",
+      "contentHash": "38a4ef009d56d33d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-28",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-28.json",
+      "ref": "Jer 28:13",
+      "contentHash": "4becacdcb1291ccd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-29",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-29.json",
+      "ref": "Jer 29:5",
+      "contentHash": "8e1d414f846c623b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-29",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-29.json",
+      "ref": "Jer 29:7",
+      "contentHash": "06aaca1d1c1c5efc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-29",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-29.json",
+      "ref": "Jer 29:13",
+      "contentHash": "03bd4f793ad88e31",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-30",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-30.json",
+      "ref": "Jer 30:2",
+      "contentHash": "15eb7218a62e34f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-30",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-30.json",
+      "ref": "Jer 30:8",
+      "contentHash": "742c981f5025cd7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-30",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-30.json",
+      "ref": "Jer 30:17",
+      "contentHash": "b08139321e7cf5db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-31",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-31.json",
+      "ref": "Jer 31:3",
+      "contentHash": "db0f45f390736942",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-31",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-31.json",
+      "ref": "Jer 31:15",
+      "contentHash": "f5294394c0b4ad0c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-31",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-31.json",
+      "ref": "Jer 31:33",
+      "contentHash": "6927bf45b844b9e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-32",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-32.json",
+      "ref": "Jer 32:9",
+      "contentHash": "f19d519ace211615",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-32",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-32.json",
+      "ref": "Jer 32:14",
+      "contentHash": "8cbe2431719008c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-32",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-32.json",
+      "ref": "Jer 32:17",
+      "contentHash": "1b174ad9550526e8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-33",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-33.json",
+      "ref": "Jer 33:3",
+      "contentHash": "19f687a384d06276",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-33",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-33.json",
+      "ref": "Jer 33:11",
+      "contentHash": "6ee958cf3de10689",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-33",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-33.json",
+      "ref": "Jer 33:20",
+      "contentHash": "c821efd2fe611556",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt mentions the covenant with David, which is 33:21; 33:20 speaks only of the covenant with day and night.",
+        "suggestedFix": "ref: \"Jer 33:20-21\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-34",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-34.json",
+      "ref": "Jer 34:7",
+      "contentHash": "92d1f167aa5b0efe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-34",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-34.json",
+      "ref": "Jer 34:10",
+      "contentHash": "b989d5991a4345a7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-34",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-34.json",
+      "ref": "Jer 34:11",
+      "contentHash": "6c5779745ee7f81e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-35",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-35.json",
+      "ref": "Jer 35:6",
+      "contentHash": "ac23bbccb6ecd1ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-35",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-35.json",
+      "ref": "Jer 35:7",
+      "contentHash": "d116fa94d2b0b21a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-35",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-35.json",
+      "ref": "Jer 35:11",
+      "contentHash": "fb5de29cfdbc89c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-36",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-36.json",
+      "ref": "Jer 36:4",
+      "contentHash": "cfe89ce3c458a49e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-36",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-36.json",
+      "ref": "Jer 36:23",
+      "contentHash": "9225b91738714bfd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-36",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-36.json",
+      "ref": "Jer 36:32",
+      "contentHash": "5f9b4fd22bc83369",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-37",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-37.json",
+      "ref": "Jer 37:5",
+      "contentHash": "6a387a9e486ff493",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-37",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-37.json",
+      "ref": "Jer 37:13",
+      "contentHash": "111ab197dc74053e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-37",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-37.json",
+      "ref": "Jer 37:21",
+      "contentHash": "69c04daa2709c512",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-38",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-38.json",
+      "ref": "Jer 38:6",
+      "contentHash": "c78241aca5a045fa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-38",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-38.json",
+      "ref": "Jer 38:7",
+      "contentHash": "37e7b78d4cbabafc",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "38:7 says only that Ebed-melech heard Jeremiah was in the cistern; his going to the king and speaking up is 38:8-9.",
+        "suggestedFix": "ref: \"Jer 38:7-9\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-38",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-38.json",
+      "ref": "Jer 38:11",
+      "contentHash": "29a1c43d99d85af0",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt's purpose 'so the ropes would not hurt Jeremiah' is from 38:12; 38:11 only says he lowered the rags.",
+        "suggestedFix": "ref: \"Jer 38:11-12\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-39",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-39.json",
+      "ref": "Jer 39:2",
+      "contentHash": "aa9855f0269770df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-39",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-39.json",
+      "ref": "Jer 39:5",
+      "contentHash": "84e1dd0a53443fd3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-39",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-39.json",
+      "ref": "Jer 39:14",
+      "contentHash": "dd5204317872d3af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-40",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-40.json",
+      "ref": "Jer 40:1",
+      "contentHash": "76c3c2be88502ec7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-40",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-40.json",
+      "ref": "Jer 40:6",
+      "contentHash": "519ee4e558ae2bb8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-40",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-40.json",
+      "ref": "Jer 40:14",
+      "contentHash": "2e2e4f0955d18443",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt names Johanan, but 40:14 says only 'said to him'; Johanan is named in 40:13.",
+        "suggestedFix": "ref: \"Jer 40:13-14\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-41",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-41.json",
+      "ref": "Jer 41:2",
+      "contentHash": "b9e82d0d18f1820e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-41",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-41.json",
+      "ref": "Jer 41:12",
+      "contentHash": "c10eb5402a46a699",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt names Johanan, but 41:12 only says 'they'; Johanan is named in 41:11.",
+        "suggestedFix": "ref: \"Jer 41:11-12\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-41",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-41.json",
+      "ref": "Jer 41:18",
+      "contentHash": "3471e1b2fd5c5cbf",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "41:18 says only 'to escape the Chaldeans'; the stop near Bethlehem and the road to Egypt are in 41:17, and the fear explains the flight to Egypt rather than the stop itself.",
+        "suggestedFix": "ref: \"Jer 41:17-18\"; prompt: \"Why were the people heading for Egypt?\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-42",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-42.json",
+      "ref": "Jer 42:7",
+      "contentHash": "9445aac8ea262d0d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-42",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-42.json",
+      "ref": "Jer 42:10",
+      "contentHash": "9653aa1e8c640cb4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-42",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-42.json",
+      "ref": "Jer 42:14",
+      "contentHash": "1de3a1b0554ab60c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-43",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-43.json",
+      "ref": "Jer 43:2",
+      "contentHash": "bdf980ddea9afac4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-43",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-43.json",
+      "ref": "Jer 43:6",
+      "contentHash": "9c484ea2c2338409",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "43:6 lists the people with Jeremiah and Baruch but does not say they were taken to Egypt; that is 43:7.",
+        "suggestedFix": "ref: \"Jer 43:6-7\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-43",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-43.json",
+      "ref": "Jer 43:9",
+      "contentHash": "b8e89357bc140800",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-44",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-44.json",
+      "ref": "Jer 44:17",
+      "contentHash": "0a4edcc4390e047d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-44",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-44.json",
+      "ref": "Jer 44:19",
+      "contentHash": "0d4522ff9d2c30f3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-44",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-44.json",
+      "ref": "Jer 44:30",
+      "contentHash": "438c4509cca3f94f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-45",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-45.json",
+      "ref": "Jer 45:1",
+      "contentHash": "43c0133421d5bdea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-45",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-45.json",
+      "ref": "Jer 45:5",
+      "contentHash": "3e0bf12ab8cc3150",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt names Baruch, but 45:5 only says 'as for you'; Baruch is named in 45:1-2.",
+        "suggestedFix": "ref: \"Jer 45:2-5\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-45",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-45.json",
+      "ref": "Jer 45:5",
+      "contentHash": "9a6c7acd431d7db3",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt names Baruch, but 45:5 only says 'wherever you go'; Baruch is named in 45:1-2.",
+        "suggestedFix": "ref: \"Jer 45:2-5\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-46",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-46.json",
+      "ref": "Jer 46:2",
+      "contentHash": "c3d347a2568e367e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-46",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-46.json",
+      "ref": "Jer 46:8",
+      "contentHash": "ed86f217cd67a53f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-46",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-46.json",
+      "ref": "Jer 46:11",
+      "contentHash": "8ff35f0fe89abd4b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-47",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-47.json",
+      "ref": "Jer 47:1",
+      "contentHash": "4026a6f98515dd84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-47",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-47.json",
+      "ref": "Jer 47:2",
+      "contentHash": "3f0ebddadf7d0662",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-47",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-47.json",
+      "ref": "Jer 47:6",
+      "contentHash": "84aca1910705ecb3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-48",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-48.json",
+      "ref": "Jer 48:7",
+      "contentHash": "d7ecd8abf778acd6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-48",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-48.json",
+      "ref": "Jer 48:11",
+      "contentHash": "49b5bf3c75c6a019",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-48",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-48.json",
+      "ref": "Jer 48:47",
+      "contentHash": "e427608ec8e9d565",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-49",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-49.json",
+      "ref": "Jer 49:1",
+      "contentHash": "1303214b571f7eb7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-49",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-49.json",
+      "ref": "Jer 49:16",
+      "contentHash": "b5954c5b8621f9ad",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt names Edom, but 49:16 does not; Edom is named in 49:17.",
+        "suggestedFix": "ref: \"Jer 49:16-17\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-49",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-49.json",
+      "ref": "Jer 49:39",
+      "contentHash": "4400834cd5cdb111",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-50",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-50.json",
+      "ref": "Jer 50:2",
+      "contentHash": "1167f3498171bb61",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-50",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-50.json",
+      "ref": "Jer 50:3",
+      "contentHash": "9921aac5c5eb5ebd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-50",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-50.json",
+      "ref": "Jer 50:23",
+      "contentHash": "57c1fa7d943a428b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-51",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-51.json",
+      "ref": "Jer 51:7",
+      "contentHash": "2578f775bb2a95bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-51",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-51.json",
+      "ref": "Jer 51:11",
+      "contentHash": "f429c16898ff1d36",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-51",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-51.json",
+      "ref": "Jer 51:63",
+      "contentHash": "8562affee96b541c",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt names Seraiah, but 51:63 only says 'When you finish'; Seraiah is named in 51:61.",
+        "suggestedFix": "ref: \"Jer 51:61-63\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-52",
+      "question": "q1",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-52.json",
+      "ref": "Jer 52:1",
+      "contentHash": "46935ddea47fce6d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-52",
+      "question": "q2",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-52.json",
+      "ref": "Jer 52:13",
+      "contentHash": "d3ae8bdbf6ccc69e",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt names Nebuzaradan, but 52:13 only says 'He'; Nebuzaradan is named in 52:12.",
+        "suggestedFix": "ref: \"Jer 52:12-13\""
+      }
+    },
+    {
+      "quiz": "jeremiah-chapter-52",
+      "question": "q3",
+      "file": "content/books/jeremiah/chapters/jeremiah-chapter-52.json",
+      "ref": "Jer 52:33",
+      "contentHash": "ae44aef41d517d2c",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "52:33 shows only that Jehoiachin changed his prison clothes and dined at the king's table; the release (part of the marked answer) is in 52:31.",
+        "suggestedFix": "ref: \"Jer 52:31-33\""
+      }
+    },
+    {
+      "quiz": "babylon-will-fall-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/babylon-will-fall-quiz.json",
+      "ref": "Jer 46:2",
+      "contentHash": "aa5614d400945e83",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "babylon-will-fall-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/babylon-will-fall-quiz.json",
+      "ref": "Jer 50:2",
+      "contentHash": "3677cbdc076d020e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "babylon-will-fall-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/babylon-will-fall-quiz.json",
+      "ref": "Jer 51:63",
+      "contentHash": "e9d8b6f51799d01d",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt names Seraiah, but 51:63 only says 'When you finish'; Seraiah is named in 51:61.",
+        "suggestedFix": "ref: \"Jer 51:61-63\""
+      }
+    },
+    {
+      "quiz": "babylon-will-fall-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/babylon-will-fall-quiz.json",
+      "ref": "Jer 51:64",
+      "contentHash": "38c7b16371338e47",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "before-i-formed-you-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/before-i-formed-you-quiz.json",
+      "ref": "Jer 1:1",
+      "contentHash": "2f736d48fe1bdf9f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "before-i-formed-you-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/before-i-formed-you-quiz.json",
+      "ref": "Jer 1:6",
+      "contentHash": "0f3a26a71b428e03",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "before-i-formed-you-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/before-i-formed-you-quiz.json",
+      "ref": "Jer 1:11",
+      "contentHash": "dcddfe0381910152",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "before-i-formed-you-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/before-i-formed-you-quiz.json",
+      "ref": "Jer 1:14",
+      "contentHash": "ca7086b03f61c62e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "broken-cisterns-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/broken-cisterns-quiz.json",
+      "ref": "Jer 2:13",
+      "contentHash": "e9c8a93bc6bfb1c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "broken-cisterns-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/broken-cisterns-quiz.json",
+      "ref": "Jer 2:13",
+      "contentHash": "3821e6980643d91e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "broken-cisterns-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/broken-cisterns-quiz.json",
+      "ref": "Jer 2:2",
+      "contentHash": "c2ef4868f2b223d4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "broken-cisterns-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/broken-cisterns-quiz.json",
+      "ref": "Jer 8:22",
+      "contentHash": "6dda1c4ba6d2c050",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "buying-the-field-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/buying-the-field-quiz.json",
+      "ref": "Jer 32:9",
+      "contentHash": "b170ba6e4417effa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "buying-the-field-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/buying-the-field-quiz.json",
+      "ref": "Jer 32:9",
+      "contentHash": "7747c3fce4fcd2c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "buying-the-field-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/buying-the-field-quiz.json",
+      "ref": "Jer 32:12",
+      "contentHash": "0596aa6100f97c47",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "buying-the-field-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/buying-the-field-quiz.json",
+      "ref": "Jer 32:14",
+      "contentHash": "9b5374dcd67052c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "flight-to-egypt-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/flight-to-egypt-quiz.json",
+      "ref": "Jer 40:6",
+      "contentHash": "260a6dbe4a7e854c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "flight-to-egypt-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/flight-to-egypt-quiz.json",
+      "ref": "Jer 41:2",
+      "contentHash": "b0d1c3920ef38620",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "flight-to-egypt-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/flight-to-egypt-quiz.json",
+      "ref": "Jer 42:7",
+      "contentHash": "47dc3b612c6fd16e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "flight-to-egypt-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/flight-to-egypt-quiz.json",
+      "ref": "Jer 43:7",
+      "contentHash": "0342ec6656d9aec6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "in-the-cistern-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/in-the-cistern-quiz.json",
+      "ref": "Jer 38:6",
+      "contentHash": "802bca613af8a6d1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "in-the-cistern-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/in-the-cistern-quiz.json",
+      "ref": "Jer 38:7",
+      "contentHash": "84daca80fd50bf2b",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "38:7 says only that Ebed-melech heard Jeremiah was in the cistern; his speaking up to the king is 38:8-9.",
+        "suggestedFix": "ref: \"Jer 38:7-9\""
+      }
+    },
+    {
+      "quiz": "in-the-cistern-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/in-the-cistern-quiz.json",
+      "ref": "Jer 38:10",
+      "contentHash": "3dc8cb031e7355b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "in-the-cistern-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/in-the-cistern-quiz.json",
+      "ref": "Jer 38:11",
+      "contentHash": "4ab9375e055222f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "letter-to-the-exiles-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/letter-to-the-exiles-quiz.json",
+      "ref": "Jer 29:3",
+      "contentHash": "5fd0c45d6672c17f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "letter-to-the-exiles-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/letter-to-the-exiles-quiz.json",
+      "ref": "Jer 29:5",
+      "contentHash": "afb50a289c10cf58",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "letter-to-the-exiles-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/letter-to-the-exiles-quiz.json",
+      "ref": "Jer 29:7",
+      "contentHash": "8a9ff6afa9af15bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "letter-to-the-exiles-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/letter-to-the-exiles-quiz.json",
+      "ref": "Jer 29:11",
+      "contentHash": "5b000b100428c5e3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "new-covenant-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/new-covenant-quiz.json",
+      "ref": "Jer 31:33",
+      "contentHash": "0d59667de61111a8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "new-covenant-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/new-covenant-quiz.json",
+      "ref": "Jer 31:34",
+      "contentHash": "052cc8ce3cf30286",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "new-covenant-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/new-covenant-quiz.json",
+      "ref": "Luke 22:20",
+      "contentHash": "eb4f51d307c47f61",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Luke 22:20 says 'after supper He took the cup' but names neither Jesus nor a 'Last Supper'; the answer is only partly in the printed text.",
+        "suggestedFix": "ref: \"Luke 22:14-20\", or choice: \"After supper, when he took the cup\""
+      }
+    },
+    {
+      "quiz": "new-covenant-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/new-covenant-quiz.json",
+      "ref": "Heb 8:8-12",
+      "contentHash": "2550df7b91853c1d",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Heb 8:8-12 never names Jeremiah, so the passage alone does not show it quotes Jeremiah's promise, let alone 'in full'.",
+        "suggestedFix": "ref: \"Jer 31:31-34; Heb 8:8-12\"; prompt: drop \"in full\" or say \"at length\""
+      }
+    },
+    {
+      "quiz": "rachel-weeping-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/rachel-weeping-quiz.json",
+      "ref": "Jer 31:15",
+      "contentHash": "90a3ea7ed4fceca6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "rachel-weeping-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/rachel-weeping-quiz.json",
+      "ref": "Jer 31:15",
+      "contentHash": "b0a18113531bd70a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "rachel-weeping-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/rachel-weeping-quiz.json",
+      "ref": "Jer 31:16",
+      "contentHash": "5e1ae57782f1d21d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "rachel-weeping-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/rachel-weeping-quiz.json",
+      "ref": "Matt 2:18",
+      "contentHash": "85e9cf26068ebf75",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Matt 2:18 prints the words but does not show they are quoted from Jeremiah; 2:17 says so.",
+        "suggestedFix": "ref: \"Jer 31:15; Matt 2:17-18\""
+      }
+    },
+    {
+      "quiz": "seventy-years-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/seventy-years-quiz.json",
+      "ref": "Jer 25:1",
+      "contentHash": "e9c4b2412649078b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "seventy-years-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/seventy-years-quiz.json",
+      "ref": "Jer 25:11",
+      "contentHash": "a71e4fae40f2a16d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "seventy-years-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/seventy-years-quiz.json",
+      "ref": "Jer 25:12",
+      "contentHash": "de178203a0d2ba18",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "seventy-years-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/seventy-years-quiz.json",
+      "ref": "Dan 9:2",
+      "contentHash": "a343b91c4fb66245",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-burned-scroll-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/the-burned-scroll-quiz.json",
+      "ref": "Jer 36:4",
+      "contentHash": "dca607a0946e2ccf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-burned-scroll-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/the-burned-scroll-quiz.json",
+      "ref": "Jer 36:22",
+      "contentHash": "84841e9e9b0f6874",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-burned-scroll-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/the-burned-scroll-quiz.json",
+      "ref": "Jer 36:23",
+      "contentHash": "113ec7cd2d45bbe1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-burned-scroll-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/the-burned-scroll-quiz.json",
+      "ref": "Jer 36:32",
+      "contentHash": "df42aa908088e410",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-city-falls-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/the-city-falls-quiz.json",
+      "ref": "Jer 39:2",
+      "contentHash": "9951b557773343d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-city-falls-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/the-city-falls-quiz.json",
+      "ref": "Jer 39:5",
+      "contentHash": "44a3bc071de53ac8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-city-falls-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/the-city-falls-quiz.json",
+      "ref": "Jer 52:12",
+      "contentHash": "824d00657c6fff8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-city-falls-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/the-city-falls-quiz.json",
+      "ref": "Jer 39:14",
+      "contentHash": "08f0722cb6cd0578",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-confessions-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/the-confessions-quiz.json",
+      "ref": "Jer 12:1",
+      "contentHash": "2edd0075bfa37f79",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-confessions-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/the-confessions-quiz.json",
+      "ref": "Jer 20:9",
+      "contentHash": "80ca31fbc45c304f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-confessions-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/the-confessions-quiz.json",
+      "ref": "Jer 20:3",
+      "contentHash": "6f224536be7b4ca5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-confessions-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/the-confessions-quiz.json",
+      "ref": "Jer 9:1",
+      "contentHash": "f9c1fe6f80922037",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-potters-house-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/the-potters-house-quiz.json",
+      "ref": "Jer 18:4",
+      "contentHash": "4f4a84a053f21a67",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-potters-house-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/the-potters-house-quiz.json",
+      "ref": "Jer 18:6",
+      "contentHash": "278f3138b45868b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-potters-house-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/the-potters-house-quiz.json",
+      "ref": "Jer 18:8",
+      "contentHash": "550c30f32819021d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-potters-house-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/the-potters-house-quiz.json",
+      "ref": "Jer 19:1",
+      "contentHash": "82d5cf5460e806b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-temple-sermon-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/the-temple-sermon-quiz.json",
+      "ref": "Jer 7:2",
+      "contentHash": "4731b03ba7cc8dfc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-temple-sermon-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/the-temple-sermon-quiz.json",
+      "ref": "Jer 7:11",
+      "contentHash": "7c51524e19453896",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-temple-sermon-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/the-temple-sermon-quiz.json",
+      "ref": "Jer 7:12",
+      "contentHash": "f3f809c31254356f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-temple-sermon-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/the-temple-sermon-quiz.json",
+      "ref": "Jer 26:24",
+      "contentHash": "a21240fc8c09405c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-yoke-quiz",
+      "question": "q1",
+      "file": "content/books/jeremiah/quizzes/the-yoke-quiz.json",
+      "ref": "Jer 27:2",
+      "contentHash": "ec451744012d66a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-yoke-quiz",
+      "question": "q2",
+      "file": "content/books/jeremiah/quizzes/the-yoke-quiz.json",
+      "ref": "Jer 28:1",
+      "contentHash": "6163414dcab118e2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-yoke-quiz",
+      "question": "q3",
+      "file": "content/books/jeremiah/quizzes/the-yoke-quiz.json",
+      "ref": "Jer 28:3",
+      "contentHash": "8bc418fbe0ec8277",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt attributes the words to Hananiah, but 28:3 has no speaker; Hananiah is named in 28:1-2.",
+        "suggestedFix": "ref: \"Jer 28:2-3\""
+      }
+    },
+    {
+      "quiz": "the-yoke-quiz",
+      "question": "q4",
+      "file": "content/books/jeremiah/quizzes/the-yoke-quiz.json",
+      "ref": "Jer 28:13",
+      "contentHash": "81d3576d9c80b495",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    }
+  ]
+}
