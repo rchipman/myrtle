@@ -1,0 +1,639 @@
+{
+  "book": "philippians",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 8,
+    "scriptureFix": 0,
+    "scriptureSmall": 1,
+    "outside": 31,
+    "unsourced": 8,
+    "inaccurate": 3,
+    "labelIssues": 2,
+    "weakSources": 6,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "partners-in-the-gospel",
+      "title": "Partners in the gospel",
+      "fingerprint": "004023ee56a2",
+      "summary": "Accurate to Phil 1:1-11 and Acts 16; 'ten years or so earlier' quietly assumes the disputed Rome dating; word and background notes unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Lydia and the jailer's welcome were 'ten years or so' before the letter.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "Claim 3 supports the c. AD 49-50 founding, but 'ten years' assumes a Rome imprisonment; on the Ephesus dating (mid-50s) it is about five years. Write 'Some years earlier'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Greek word koinonia means partnership, fellowship or sharing.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word meaning given without a source; accurate.",
+          "suggestedSource": {
+            "title": "Paul's Letter to the Philippians (NICNT)",
+            "author": "Gordon D. Fee",
+            "publisher": "Eerdmans",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": "wikipedia-philippi"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In chapter 4 Paul uses commercial language (giving and receiving, credit to an account).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background on commercial terms in 4:15-18 is unsourced; accurate.",
+          "suggestedSource": {
+            "title": "Paul's Letter to the Philippians (NICNT)",
+            "author": "Gordon D. Fee",
+            "publisher": "Eerdmans",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": "wikipedia-philippi"
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Philippi was a Roman colony on the Via Egnatia; Paul first came about AD 49-50.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-philippi", "wikipedia-via-egnatia"]
+    },
+    {
+      "id": "to-live-is-christ",
+      "title": "To live is Christ",
+      "fingerprint": "8d57d4488be4",
+      "summary": "Accurate to Phil 1:12-30; place of writing fairly shown as open; one slip says the Greek 'palace guard' translates a Latin word.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 1,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'The whole palace guard' translates the Latin word praetorium.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The letter is Greek: Phil 1:13 has praitorion, a Greek loanword from Latin praetorium. Write 'translates praitorion, a Greek form of the Latin word praetorium'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Tradition dates the letter to Rome in the early 60s; many prefer Ephesus mid-50s, some Caesarea.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A scholarly dating debate rests only on Wikipedia; also deeper says 'many scholars' prefer Ephesus while claims[2].position[1] says 'some'.",
+          "suggestedSource": {
+            "title": "Philippians (Word Biblical Commentary 43)",
+            "author": "Gerald F. Hawthorne",
+            "publisher": "Word Books",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": "wikipedia-philippi"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-epistle-to-the-philippians",
+        "wikipedia-praetorian-guard",
+        "wikipedia-praetorium"
+      ]
+    },
+    {
+      "id": "he-emptied-himself",
+      "title": "He emptied himself",
+      "fingerprint": "c9e39ab2d6f8",
+      "summary": "Accurate to Phil 2:1-11; hymn and kenosis debates clearly labelled; hymn debate and the slaves-and-rebels note thinly sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Crucifixion was the death given to slaves and rebels.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical background with no covering claim.",
+          "suggestedSource": {
+            "title": "Crucifixion in the Ancient World and the Folly of the Message of the Cross",
+            "author": "Martin Hengel",
+            "publisher": "Fortress Press",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": "wikipedia-crucifixion"
+        },
+        {
+          "where": "body[1]",
+          "statement": "Phil 2:6-11 reads like a poem; since Lohmeyer (1928) many think it a pre-Pauline hymn, others Paul's own prose.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Named scholars (Lohmeyer, Ehrman, Barton) are cited only through Wikipedia.",
+          "suggestedSource": {
+            "title": "A Hymn of Christ: Philippians 2:5-11 in Recent Interpretation and in the Setting of Early Christian Worship",
+            "author": "Ralph P. Martin",
+            "publisher": "InterVarsity Press",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-philippi"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Greek word for 'emptied' gives the term kenosis.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Most churches hold Christ set aside glory and rights, not his divinity.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "19th-century kenotic theologians (Thomasius, later Forsyth, Gore) held he laid aside powers such as omniscience.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In 1951 Pope Pius XII called the kenotic reading an error.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-epistle-to-the-philippians",
+        "wikipedia-kenosis"
+      ]
+    },
+    {
+      "id": "shine-like-stars",
+      "title": "Work out your salvation",
+      "fingerprint": "29ef79c14433",
+      "summary": "Accurate to Phil 2:12-18; reception views well sourced; the claim that Jewish drink offerings were poured over the sacrifice is inaccurate.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "'Lights in the world' pictures stars in a dark sky.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reading of the Greek phosteres ('luminaries') is unsourced; fair (cf. Dan 12:3).",
+          "suggestedSource": {
+            "title": "Paul's Letter to the Philippians (NICNT)",
+            "author": "Gordon D. Fee",
+            "publisher": "Eerdmans",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": "wikipedia-philippi"
+        },
+        {
+          "where": "body[2]",
+          "statement": "At Greek and Jewish altars, wine was poured over a sacrifice.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Pouring wine on the burning sacrifice fits Greek practice, but Israel's drink offerings accompanied the sacrifice and were poured at the base of the altar (Sir 50:15; Josephus, Ant. 3.234); write 'At Greek altars wine was poured over a sacrifice, and in Israel drink offerings went with sacrifices.'",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Augustine: the command speaks to free will, while God works both to will and to do.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2].position[1]",
+          "statement": "Council of Trent cited the verse: the justified keep working out salvation, by grace.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2].position[2]",
+          "statement": "Albert Barnes: the verse means honest effort in God's way, not earning salvation.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "augustine-grace-and-free-will",
+        "barnes-philippians-2",
+        "council-of-trent-session-6",
+        "wikipedia-libation"
+      ]
+    },
+    {
+      "id": "timothy-and-epaphroditus",
+      "title": "Timothy and Epaphroditus",
+      "fingerprint": "4ecd14857484",
+      "summary": "Accurate to Phil 2:19-30 apart from Timothy's presence at Philippi's founding stated as fact; leitourgos note rests on a weak source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "Timothy had been with Paul when the church in Philippi began",
+          "issue": "Acts 16:1-3 has Timothy join Paul just before Philippi, but the Philippi account names only Paul and Silas (Acts 16:19, 25); Timothy's presence is an inference (cf. Acts 17:14).",
+          "suggestedFix": "Write: 'Timothy had joined Paul just before he first came to Philippi (Acts 16:1-3), so they knew him well.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Leitourgos was used of people who served the public at their own cost; it gives us 'liturgy'.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A Greek word history is supported only by a Wikipedia article about Epaphroditus.",
+          "suggestedSource": {
+            "title": "Paul's Letter to the Philippians (NICNT)",
+            "author": "Gordon D. Fee",
+            "publisher": "Eerdmans",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": "wikipedia-philippi"
+        },
+        {
+          "where": "claims[3].position[0]",
+          "statement": "Philip Sellew and others take 4:10-20 as an earlier thank-you note joined to the letter.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A named scholar's view cited only through Wikipedia.",
+          "suggestedSource": {
+            "title": "Laodiceans and the Philippians Fragments Hypothesis (Harvard Theological Review 87)",
+            "author": "Philip Sellew",
+            "publisher": "Cambridge University Press",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-philippi"
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "Unity readers say Paul saved formal thanks for the end; Luter and Lee find a chiasm across the letter.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "luter-lee-philippians-chiasmus",
+        "wikipedia-epaphroditus",
+        "wikipedia-epistle-to-the-philippians"
+      ]
+    },
+    {
+      "id": "i-press-on",
+      "title": "I press on",
+      "fingerprint": "bb3925b83dbf",
+      "summary": "Accurate to Phil 3; opponents debate sourced; colony background sourced, imperial titles note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The 'dogs' of 3:2 were teachers urging circumcision (Judaizers); some see a warning about a danger elsewhere.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Philippi was refounded as a Roman colony after 42 BC, settled with veterans, proud of Roman citizenship.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Savior' and 'Lord' were also titles given to the emperor.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background on imperial titles has no covering claim.",
+          "suggestedSource": {
+            "title": "Paul's Letter to the Philippians (NICNT)",
+            "author": "Gordon D. Fee",
+            "publisher": "Eerdmans",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": "wikipedia-philippi"
+        }
+      ],
+      "sourcesCited": [
+        "barnes-philippians-3",
+        "wikipedia-battle-of-philippi",
+        "wikipedia-epistle-to-the-philippians",
+        "wikipedia-judaizers",
+        "wikipedia-philippi"
+      ]
+    },
+    {
+      "id": "rejoice-in-the-lord-always",
+      "title": "Rejoice in the Lord always",
+      "fingerprint": "5632797871b5",
+      "summary": "Accurate to Phil 4:1-9; yokefellow debate has a name slip (Alistair, not Alexander, Stewart) and Benson's view is not in the cited sources; Bengel quote unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 1,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "No one knows who the 'true yokefellow' was; Silas (Benson), Timothy, Epaphroditus (Barclay) suggested.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The cited Wikipedia page names Barclay's Epaphroditus suggestion but does not mention Joseph Benson (checked).",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Joseph Benson's own commentary on Phil 4:3"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[2].position[1]",
+          "statement": "Richard Fellows and 'Alexander' Stewart read the yokefellow as the Philippian church itself.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The co-author is Alistair Stewart (as the cited Wikipedia page gives it), not Alexander; the view itself is reported correctly.",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "The peace of God will guard their hearts 'like a sentry' (military sense of the verb).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Military sense of phroureo given without a source; accurate.",
+          "suggestedSource": {
+            "title": "Paul's Letter to the Philippians (NICNT)",
+            "author": "Gordon D. Fee",
+            "publisher": "Eerdmans",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": "wikipedia-philippi"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Lutheran scholar J. A. Bengel: 'The sum of the epistle is, I rejoice, rejoice ye.'",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Quotation from Bengel with no covering claim or source.",
+          "suggestedSource": {
+            "title": "Gnomon of the New Testament",
+            "author": "Johann Albrecht Bengel",
+            "publisher": "T. & T. Clark",
+            "year": 1858
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Phil 4:4-7 was read on the Third Sunday of Advent, Gaudete Sunday, named from the first Latin word.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-epaphroditus",
+        "wikipedia-epistle-to-the-philippians",
+        "wikipedia-euodia-and-syntyche",
+        "wikipedia-gaudete-sunday"
+      ]
+    },
+    {
+      "id": "i-have-learned-to-be-content",
+      "title": "I have learned to be content",
+      "fingerprint": "80e8b15f1e0c",
+      "summary": "Accurate to Phil 4:10-23; Stoic background fair but weakly sourced, and 'these same years' for Seneca assumes the Rome dating.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "'Caesar's household' meant the emperor's slaves and freedmen; the gospel had reached his staff.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Autarkes/autarkeia, needing nothing outside oneself, was a Stoic (and Cynic) ideal.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia's 'Autarky' is mainly about economic self-sufficiency; a Philippians commentary would fit better.",
+          "suggestedSource": {
+            "title": "Paul's Letter to the Philippians (NICNT)",
+            "author": "Gordon D. Fee",
+            "publisher": "Eerdmans",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": "wikipedia-philippi"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Seneca, writing to Lucilius 'in these same years', praised self-sufficiency.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Seneca's letters (c. AD 62-65) do praise self-sufficiency, but 'these same years' assumes the Rome dating that to-live-is-christ calls open; write 'around this time' or 'in the early 60s'.",
+          "suggestedSource": {
+            "title": "Epistles 1-65 (Loeb Classical Library 75)",
+            "author": "Seneca, trans. Richard M. Gummere",
+            "publisher": "Harvard University Press",
+            "year": 1917
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-autarky",
+        "wikipedia-epistle-to-the-philippians"
+      ]
+    }
+  ]
+}
