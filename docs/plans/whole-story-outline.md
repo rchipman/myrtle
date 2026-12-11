@@ -47,6 +47,33 @@ that is feasible, not a string of ideas.
 Before the first king, dates are rough or debated. From Solomon on they are
 fairly firm, and in the Gospels and Acts mostly within a few years.
 
+## Sources, held to the same standard as key ideas
+
+Rob (2026-12-11): paths get the same sources rigor as key ideas.
+
+- **Scripture first:** every quote is checked against the repo's BSB text,
+  and every reference is valid.
+- **Every claim beyond the Bible carries a source:** dates, places, history,
+  archaeology, customs and word meanings in session text, bridges and side
+  stops. Each is a `claims` entry with a certainty level and source ids from
+  content/sources, the same `Claim` shape key ideas use (scripture claims
+  cite refs; anything else cites at least one source).
+- **Debated points get real sources:** standard works, not Wikipedia alone,
+  and the text says plainly that it's debated. A `debated` claim lists at
+  least two positions, as the schema already requires.
+- **Shown on screen:** sources appear on the path as footnotes, like the
+  one-sheets, so a reader sees which source backs which claim.
+- **Checked before release:** each session goes through the same accuracy
+  and sources check as key ideas, and its quizzes must be answerable from
+  what the session tells the reader.
+
+How this fits the data today: a path `Session` (src/lib/content/schema.ts)
+has no `claims` field. Its own text is `recap` (plain text, no sources), and
+everything else points at key ideas, which carry their own claims. The new
+setting, time and bridge lines are new prose, so the rewrite needs a
+`claims` array on `Session` (the existing `Claim` type) plus the validator
+check key ideas already get, before any bridge text is written.
+
 ## Arc 1: In the Beginning (Genesis)
 
 1. **In the beginning**
