@@ -9,7 +9,8 @@
       "choices": ["Bethlehem", "Nazareth", "Jerusalem"],
       "answer": 1,
       "explanation": "God sent Gabriel to a town in Galilee called Nazareth.",
-      "ref": "Luke 1:26-27"
+      "ref": "Luke 1:26-27",
+      "page": 1
     },
     {
       "id": "q2",
@@ -17,7 +18,8 @@
       "choices": ["David's", "Herod's", "Caesar's"],
       "answer": 0,
       "explanation": "“The Lord God will give Him the throne of His father David.”",
-      "ref": "Luke 1:32"
+      "ref": "Luke 1:32",
+      "page": 2
     },
     {
       "id": "q3",
@@ -29,7 +31,8 @@
       ],
       "answer": 1,
       "explanation": "“How can this be,” Mary asked, “since I am a virgin?”",
-      "ref": "Luke 1:34"
+      "ref": "Luke 1:34",
+      "page": 2
     },
     {
       "id": "q4",
@@ -41,7 +44,8 @@
       ],
       "answer": 0,
       "explanation": "Mary said yes: “I am the Lord's servant.”",
-      "ref": "Luke 1:38"
+      "ref": "Luke 1:38",
+      "page": 3
     }
   ],
   "status": "draft"
