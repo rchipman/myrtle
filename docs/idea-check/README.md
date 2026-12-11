@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-39 of 66 books checked so far (473 ideas).
+40 of 66 books checked so far (489 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 473 ideas checked; scripture 17 fix and 196 small; 1658 statements beyond the Bible, of which 571 have no source, 30 are inaccurate, 68 are labelled wrongly and 262 rest on a weak or wrong source.
+**So far:** 489 ideas checked; scripture 17 fix and 198 small; 1719 statements beyond the Bible, of which 588 have no source, 31 are inaccurate, 69 are labelled wrongly and 267 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -79,7 +79,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Haggai](haggai.md) | done | 5 | 0 / 4 | 26 | 8 | 0 | 0 | 3 |
 | [Zechariah](zechariah.md) | done | 13 | 0 / 4 | 29 | 3 | 0 | 1 | 3 |
 | [Malachi](malachi.md) | done | 6 | 1 / 2 | 40 | 17 | 0 | 0 | 6 |
-| Matthew | to do | 16 | | | | | | |
+| [Matthew](matthew.md) | done | 16 | 0 / 2 | 61 | 17 | 1 | 1 | 5 |
 | Mark | to do | 16 | | | | | | |
 | Luke | to do | 16 | | | | | | |
 | John | to do | 16 | | | | | | |
