@@ -865,9 +865,9 @@ export const RECENT: readonly {
   },
   {
     date: "2026-12-11",
-    title: "Eyebrow labels, to pick from",
+    title: "Eyebrow labels, picked and applied",
     summary:
-      "/design/eyebrows lists the 178 small all-caps labels (about 24 different styles) by what they do, beside two or three alternatives each, with picks that export as JSON. Applying Rob's picks across the screens is under way.",
+      "/design/eyebrows laid out the 178 small all-caps labels (about 24 different styles) beside two or three alternatives each, and Rob's picks are now applied through four new type styles: sentence-case section headings, small-caps kickers, icons in place of chip labels, sentence-case counts and badges, and italic headings inside the Bible text. Map labels and the brand are unchanged.",
   },
   {
     date: "2026-12-11",
