@@ -324,7 +324,7 @@ function GoFurther({
         <section aria-labelledby={h("where-to-read")} className="mt-5">
           <Sub
             id={h("where-to-read")}
-            className="mb-3 font-ui text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase"
+            className="mb-3 type-ui-heading text-ink"
           >
             Where to read
           </Sub>

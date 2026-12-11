@@ -24,7 +24,7 @@ export function HoverFacts({
             key={f.label}
             className="flex items-baseline gap-2 leading-snug"
           >
-            <span className="w-[4.5rem] shrink-0 text-[0.625rem] font-medium tracking-[0.1em] text-ink-muted uppercase">
+            <span className="w-[4.5rem] shrink-0 type-ui-label-s text-ink-muted">
               {f.label}
             </span>
             <span className="line-clamp-2 min-w-0 flex-1 text-ink">
@@ -38,7 +38,7 @@ export function HoverFacts({
     <span className={cn("block space-y-1.5", className)}>
       {facts.map((f) => (
         <span key={f.label} className="block leading-snug">
-          <span className="block text-[0.6875rem] font-medium tracking-[0.12em] text-ink-muted uppercase">
+          <span className="block type-ui-label-s text-ink-muted">
             {f.label}
           </span>
           <span className="block text-ink">{f.text}</span>

@@ -37,16 +37,20 @@ export function DateChip({
   // h: the sheet's heading id; none for the hover card, which has no close button
   const card = (h?: string) => (
     <>
-      <span className="flex items-center gap-1.5 text-[0.6875rem] tracking-[0.12em] text-ink-muted uppercase">
-        <CalendarDays aria-hidden className="size-3.5" strokeWidth={1.75} />
-        Date
+      <span className="flex items-start gap-1.5">
+        <CalendarDays
+          aria-hidden
+          className="mt-0.5 size-4 shrink-0 text-ink-muted"
+          strokeWidth={1.75}
+        />
+        <span className="sr-only">Date: </span>
+        <span
+          id={h}
+          className="block min-w-0 flex-1 font-reading text-base leading-tight font-medium"
+        >
+          {text}
+        </span>
         {h && <SheetClose popId={popId} />}
-      </span>
-      <span
-        id={h}
-        className="mt-1 block font-reading text-base leading-tight font-medium"
-      >
-        {text}
       </span>
       <span className="mt-2 block font-reading text-lg leading-snug text-ink">
         About {near === far ? count(near) : `${count(near)} to ${count(far)}`}{" "}

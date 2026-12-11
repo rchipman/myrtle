@@ -36,7 +36,7 @@ export function MyMarks({
   if (!marks.length) return null;
   return (
     <section className={className}>
-      <h3 className="type-ui-overline text-ink-muted">
+      <h3 className="type-ui-heading text-ink">
         {heading} ({marks.length})
       </h3>
       <ul className="mt-2 space-y-1">

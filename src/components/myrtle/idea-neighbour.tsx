@@ -73,7 +73,7 @@ export function IdeaNeighbour({
         )}
       </span>
       <span className="flex min-w-0 flex-1 flex-col justify-center gap-1">
-        <span className="type-ui-overline text-ink-muted">{overline}</span>
+        <span className="type-kicker text-ink-muted">{overline}</span>
         {/* Underlined like every link in the text, so the card reads as one
             (Rob, 2026-12-09: the plain card didn't "feel like links"). */}
         <span className="font-read text-read-1 leading-read-tight font-medium text-balance text-ink underline decoration-rule-strong decoration-1 underline-offset-4 transition-colors group-hover:decoration-ink motion-reduce:transition-none">

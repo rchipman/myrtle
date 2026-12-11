@@ -620,6 +620,19 @@ export default function EyebrowsMock() {
             Your picks stay on this device. When you are done, copy or download
             the JSON from the box at the bottom right and hand it back.
           </p>
+          <p className="mt-2 max-w-3xl font-ui text-sm">
+            <span className="font-semibold">Applied Dec 11, 2026.</span>{" "}
+            <span className="text-ink-muted">
+              Rob’s picks are now on the live screens: sentence-case section
+              headings (<code>type-ui-heading</code>), small-caps kickers (
+              <code>type-kicker</code>), chip icons on the title line, captions
+              with a thin bar for progress counts, sentence-case pills (
+              <code>type-ui-label-s</code>) and italic passage headings (
+              <code>type-passage-heading</code>). Map labels and the brand are
+              unchanged. “Current” below shows the old treatment, and the
+              inventory is the snapshot from before the change.
+            </span>
+          </p>
         </div>
         <ThemeToggle />
       </header>

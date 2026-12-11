@@ -352,7 +352,7 @@ export function PathJourney({
           style={{ top: cy + M / 2 + 18 }}
           aria-live="polite"
         >
-          <p className="type-ui-overline text-ink-muted">
+          <p className="type-kicker text-ink-muted">
             Stop {stop.n} of {stops.length} · {stop.eraLabel}
             {stop.linkLabel && ` · ${stop.linkLabel}`}
           </p>

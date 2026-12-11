@@ -3,8 +3,7 @@ import { Disclosure } from "@/components/myrtle/disclosure";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import type { bookReception } from "@/lib/content/site-content";
 
-const OVERLINE =
-  "font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase";
+const HEADING = "type-ui-heading text-ink";
 
 /**
  * Through the ages (Rob, 2026-12-07: "how that book was viewed through the
@@ -30,7 +29,7 @@ export function ThroughTheAges({
       aria-labelledby="ages-title"
       className="mt-(--space-7) scroll-mt-28 border-t border-rule pt-(--space-5)"
     >
-      <h2 id="ages-title" className={OVERLINE}>
+      <h2 id="ages-title" className={HEADING}>
         {title} through the ages
         {reception.status === "draft" && (
           <span className="ml-2 rounded-sm border border-dashed border-ink-muted px-1 tracking-normal normal-case">

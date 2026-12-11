@@ -113,7 +113,7 @@ export function ReadingDesk({ books }: { books: ShelfBook[] }) {
         <Current b={current} progress={progress} />
         {others.length > 0 && (
           <div className={cn(CARD, "font-ui text-sm")}>
-            <p className="type-ui-overline text-ink-muted">Also started</p>
+            <p className="type-kicker text-ink-muted">Also started</p>
             <ul className="mt-(--space-2) space-y-1">
               {others.slice(0, 5).map((b) => {
                 const n = chaptersRead(progress).get(b.slug)?.size ?? 0;
@@ -155,7 +155,7 @@ function Current({ b, progress }: { b: ShelfBook; progress: ProgressState }) {
         <BookCover cover={b.cover} sizes="144px" className="h-48 w-36" />
       </Link>
       <div className="min-w-0 flex-1">
-        <p className="type-ui-overline text-ink-muted">Where you left off</p>
+        <p className="type-kicker text-ink-muted">Where you left off</p>
         <Link
           href={openHref(b)}
           className="mt-(--space-1) inline-block font-reading text-3xl font-medium hover:underline"

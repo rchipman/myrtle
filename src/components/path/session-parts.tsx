@@ -514,7 +514,7 @@ export function NextStep({
 
       {next && (
         <div className={cn(CARD, "max-w-xl")}>
-          <p className="type-ui-overline text-ink-muted">
+          <p className="type-kicker text-ink-muted">
             Next · Step {next.n} · {next.era}
           </p>
           <p className="mt-(--space-1) type-headline-s">{next.title}</p>
@@ -526,7 +526,7 @@ export function NextStep({
 
       {!next && onward.length > 0 && (
         <section aria-labelledby="onward" className="max-w-2xl">
-          <h3 id="onward" className="type-ui-overline text-ink-muted">
+          <h3 id="onward" className="type-ui-heading text-ink">
             Where now? Another path to walk
           </h3>
           <ul className="mt-(--space-3) grid gap-(--space-3)">

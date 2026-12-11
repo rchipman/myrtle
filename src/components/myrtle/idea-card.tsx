@@ -52,7 +52,7 @@ export function IdeaCard({
     <article className="relative overflow-visible rounded-2xl border border-rule bg-surface-raised shadow-raised">
       <header className="flex items-start gap-5 px-7 pt-7">
         <div className="min-w-0 flex-1">
-          <p className="font-ui text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
+          <p className="type-kicker text-ink-muted">
             {idea.eyebrow}
             {idea.draft && (
               <span className="ml-2 rounded-sm border border-dashed border-ink-muted px-1 tracking-normal normal-case">
@@ -75,7 +75,7 @@ export function IdeaCard({
               readingScale
               alt={`Illustrated portrait of ${idea.hero.name}`}
             />
-            <figcaption className="font-ui text-[0.625rem] tracking-[0.12em] text-ink-faint uppercase">
+            <figcaption className="type-ui-label-s text-ink-faint">
               Illustration
             </figcaption>
           </figure>

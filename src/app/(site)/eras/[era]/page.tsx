@@ -47,8 +47,7 @@ export async function generateMetadata({
 /** Lets notFound() return a real 404, as on the book pages. */
 export const instant = false;
 
-const OVERLINE =
-  "font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase";
+const KICKER = "type-kicker text-ink-muted";
 const CARD =
   "flex h-full flex-col overflow-hidden rounded-md border border-rule bg-surface-raised shadow-raised";
 
@@ -141,7 +140,7 @@ export default async function EraDoorPage({
           className="mt-(--space-3) sm:hidden"
         />
         <div className="mt-(--space-4) flex flex-wrap items-center justify-between gap-x-(--space-5) gap-y-(--space-3)">
-          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted tabular-nums">
             <span>{door.label}</span>
             {door.books.length > 0 && (
               <>
@@ -269,7 +268,7 @@ export default async function EraDoorPage({
                       size={56}
                     />
                     <div className="min-w-0 pt-0.5">
-                      <p className={OVERLINE}>{s.range}</p>
+                      <p className={KICKER}>{s.range}</p>
                       <h3 className="mt-0.5 font-read text-read-1 leading-read-tight font-medium text-balance">
                         <Link
                           href={s.href}
@@ -424,7 +423,7 @@ export default async function EraDoorPage({
                   />
                 )}
                 <div className="min-w-0">
-                  <p className={OVERLINE}>
+                  <p className={KICKER}>
                     {w.when} · {w.place}
                   </p>
                   <h3 className="mt-1 font-read text-read-1 leading-read-tight font-medium text-balance text-ink">
@@ -537,7 +536,7 @@ function CoverPlate({ title, era }: { title: string; era: string }) {
         </svg>
         <span className="h-px w-10 bg-gilt" />
       </span>
-      <p className="type-ui-overline text-ink-muted">{era}</p>
+      <p className="type-kicker text-ink-muted">{era}</p>
       <h1 className="mt-(--space-1) font-read text-read-3 leading-read-tight font-medium text-balance sm:text-read-4">
         {title}
       </h1>

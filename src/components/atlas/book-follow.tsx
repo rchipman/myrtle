@@ -130,7 +130,7 @@ export function BookDetail({
         e.preventDefault();
       }}
     >
-      <p className="flex items-center gap-1.5 type-ui-overline text-ink-muted">
+      <p className="flex items-center gap-1.5 type-kicker text-ink-muted">
         <BookOpen aria-hidden className="size-3.5" />
         Following {book.name}
       </p>
@@ -212,7 +212,7 @@ export function BookDetail({
 
       {events.length > 0 && (
         <section className="mt-(--space-4)">
-          <h3 className="type-ui-overline text-ink-muted">Key events</h3>
+          <h3 className="type-ui-heading text-ink">Key events</h3>
           <ul className="mt-(--space-1)">
             {events.map((e) => (
               <li key={e.id}>
@@ -241,7 +241,7 @@ export function BookDetail({
       )}
 
       <section className="mt-(--space-4)">
-        <h3 className="type-ui-overline text-ink-muted">
+        <h3 className="type-ui-heading text-ink">
           Places named in this chapter
         </h3>
         {places.length ? (

@@ -287,7 +287,7 @@ function Intro({
 }) {
   return (
     <section aria-labelledby="review-title" className="mt-8 max-w-2xl">
-      <p className="type-ui-overline text-ink-muted">{overline}</p>
+      <p className="type-kicker text-ink-muted">{overline}</p>
       <h1 id="review-title" className="mt-1 type-headline-l">
         {title}
       </h1>
@@ -359,7 +359,7 @@ function ItemStep({
 
   return (
     <section aria-labelledby="item-prompt" className="mt-8 max-w-2xl">
-      <p className="type-ui-overline text-ink-muted">
+      <p className="type-kicker text-ink-muted">
         {reason} · Question {number} of {total}
       </p>
       <div
@@ -507,7 +507,7 @@ function ResultStep({
     return (
       <section aria-labelledby="result-title" className="mt-8">
         <div className="max-w-2xl">
-          <p className="type-ui-overline text-ink-muted">{reason}</p>
+          <p className="type-kicker text-ink-muted">{reason}</p>
           <h1
             ref={heading}
             id="result-title"
@@ -576,7 +576,7 @@ function ResultStep({
           </span>
         )}
         <div>
-          <p className="type-ui-overline text-ink-muted">{reason}</p>
+          <p className="type-kicker text-ink-muted">{reason}</p>
           <h1
             ref={heading}
             id="result-title"

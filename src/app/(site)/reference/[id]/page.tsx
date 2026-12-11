@@ -37,8 +37,7 @@ export async function generateMetadata({
 /** The page depends wholly on the URL; opting out lets `notFound()` return a real 404. */
 export const instant = false;
 
-const HEADING =
-  "mb-3 font-sans text-xs font-semibold tracking-[0.14em] text-ink-muted uppercase";
+const HEADING = "mb-3 type-ui-heading text-ink";
 
 export default async function Page({ params }: PageProps<"/reference/[id]">) {
   const entry = visibleReferenceEntry((await params).id);
@@ -59,7 +58,7 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
       <article className="mt-6 max-w-3xl">
         <ReadingSurface>
           <header>
-            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-xs font-medium tracking-[0.14em] text-ink-muted uppercase">
+            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-kicker text-ink-muted">
               <span>Then &amp; Now · {THEN_NOW_KIND_LABEL[entry.kind]}</span>
             </p>
             <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance first-letter:uppercase">
@@ -70,9 +69,7 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
 
           {modern && (
             <dl className="mt-6 rounded-xl border border-rule bg-surface p-4 font-sans">
-              <dt className="text-xs tracking-[0.12em] text-ink-muted uppercase">
-                Today, about
-              </dt>
+              <dt className="type-ui-label-s text-ink-muted">Today, about</dt>
               <dd className="mt-1 font-read text-2xl leading-snug">
                 {modern.assumed}
               </dd>

@@ -64,7 +64,7 @@ export function ListenTour() {
       className="fixed inset-x-3 top-16 z-50 rounded-2xl border border-rule bg-surface-raised p-4 font-ui shadow-raised outline-none transition-[opacity,translate] duration-300 sm:inset-x-auto sm:top-auto sm:bottom-5 sm:left-5 sm:w-[23rem] starting:translate-y-2 starting:opacity-0"
     >
       <div className="flex items-start gap-2">
-        <p className="flex-1 type-ui-overline text-ink-muted">
+        <p className="flex-1 type-ui-caption text-ink-muted tabular-nums">
           How listening works · {step + 1} of {STEPS.length}
         </p>
         <button

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { Deck, type DeckArt } from "@/components/myrtle/deck";
+import { MetaBar } from "@/components/myrtle/meta-bar";
 import { useProgress } from "@/lib/progress/hooks";
 import { bookSide } from "@/lib/progress/model";
 
@@ -45,11 +46,12 @@ export function EraDecks({ decks }: { decks: EraDeck[] }) {
                 <span className="block font-read text-read-1 leading-read-tight font-medium text-ink group-hover:underline group-hover:decoration-rule-strong group-hover:underline-offset-4">
                   {d.title}
                 </span>
-                <span className="mt-1 block font-sans text-xs tracking-[0.08em] text-ink-muted uppercase">
+                <span className="mt-1 block type-ui-caption text-ink-muted tabular-nums">
                   {n > 0
                     ? `${n} of ${d.ideas.length} cards read`
                     : `${d.ideas.length} ${d.ideas.length === 1 ? "card" : "cards"}`}
                 </span>
+                {n > 0 && <MetaBar value={n} max={d.ideas.length} />}
                 <span className="mt-(--space-2) block font-read text-read--1 leading-snug text-ink-muted italic">
                   {n > 0 && n < d.ideas.length ? "Next" : "Begins with"} &ldquo;
                   {next.title}&rdquo;

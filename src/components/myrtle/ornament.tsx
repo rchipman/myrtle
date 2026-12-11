@@ -94,7 +94,7 @@ export function RuledHeading({
     <h2
       id={id}
       className={cn(
-        "flex items-center gap-(--space-4) type-ui-overline text-ink-muted",
+        "flex items-center gap-(--space-4) type-ui-heading text-ink",
         className,
       )}
     >
