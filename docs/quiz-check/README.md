@@ -5,9 +5,9 @@ Findings are advice only. Nothing here edits a quiz or approves a question; deci
 
 Each book has a `.md` for reading and a `.json` with one entry per question (verdict fields as in quiz-llm.ts, plus `status`: fix, small or pass, and the question's `contentHash`).
 
-Progress: 38 of 66 books, 4596 of 6410 questions. So far 250 need a fix and 74 are small.
+Progress: 39 of 66 books, 4632 of 6410 questions. So far 254 need a fix and 74 are small.
 
-Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 8 of 66 books. Chapter and book review quizzes are checked against the passage only.
+Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 9 of 66 books. Chapter and book review quizzes are checked against the passage only.
 
 | Book | Status | Questions | Need a fix | Small | Idea coverage |
 |---|---|---|---|---|---|
@@ -49,7 +49,7 @@ Idea coverage (could a reader who read the key idea answer its quiz, from the id
 | [zephaniah](zephaniah.md) | done | 33 | 0 | 5 | 0 not, 0 partly, 1 wrong page |
 | [haggai](haggai.md) | done | 25 | 1 | 2 | 0 not, 0 partly, 0 wrong page |
 | [zechariah](zechariah.md) | done | 89 | 2 | 1 | 0 not, 0 partly, 0 wrong page, 47 no page |
-| malachi | not started | 36 | | | not yet |
+| [malachi](malachi.md) | done | 36 | 4 | 0 | 0 not, 1 partly, 0 wrong page |
 | matthew | not started | 147 | | | not yet |
 | mark | not started | 121 | | | not yet |
 | luke | not started | 136 | | | not yet |
