@@ -1,0 +1,868 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "james",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 46,
+    "needsFix": 3,
+    "small": 0,
+    "pass": 43
+  },
+  "coverage": {
+    "ideaQuestions": 31,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "james-chapter-1",
+      "question": "q1",
+      "file": "content/books/james/chapters/james-chapter-1.json",
+      "ref": "Jas 1:1",
+      "contentHash": "9aba9a45c0d1629c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-1",
+      "question": "q2",
+      "file": "content/books/james/chapters/james-chapter-1.json",
+      "ref": "Jas 1:12",
+      "contentHash": "0dee5503ba314fe2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-1",
+      "question": "q3",
+      "file": "content/books/james/chapters/james-chapter-1.json",
+      "ref": "Jas 1:13",
+      "contentHash": "050479cba36f1663",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-2",
+      "question": "q1",
+      "file": "content/books/james/chapters/james-chapter-2.json",
+      "ref": "Jas 2:2",
+      "contentHash": "92b8554b0dec2b11",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-2",
+      "question": "q2",
+      "file": "content/books/james/chapters/james-chapter-2.json",
+      "ref": "Jas 2:11",
+      "contentHash": "3c5ea8908a9f29be",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-2",
+      "question": "q3",
+      "file": "content/books/james/chapters/james-chapter-2.json",
+      "ref": "Jas 2:23",
+      "contentHash": "7d4f45b5eee699a5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-3",
+      "question": "q1",
+      "file": "content/books/james/chapters/james-chapter-3.json",
+      "ref": "Jas 3:3",
+      "contentHash": "2f90719bc539f6ef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-3",
+      "question": "q2",
+      "file": "content/books/james/chapters/james-chapter-3.json",
+      "ref": "Jas 3:5",
+      "contentHash": "3f2b20e8110519e8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-3",
+      "question": "q3",
+      "file": "content/books/james/chapters/james-chapter-3.json",
+      "ref": "Jas 3:18",
+      "contentHash": "adc863759105a723",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-4",
+      "question": "q1",
+      "file": "content/books/james/chapters/james-chapter-4.json",
+      "ref": "Jas 4:4",
+      "contentHash": "bc762d4f5aacd087",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-4",
+      "question": "q2",
+      "file": "content/books/james/chapters/james-chapter-4.json",
+      "ref": "Jas 4:7",
+      "contentHash": "547e1f379e2bdf59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-4",
+      "question": "q3",
+      "file": "content/books/james/chapters/james-chapter-4.json",
+      "ref": "Jas 4:12",
+      "contentHash": "fba2ce06e3c4ad00",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-5",
+      "question": "q1",
+      "file": "content/books/james/chapters/james-chapter-5.json",
+      "ref": "Jas 5:3",
+      "contentHash": "1ea3bf262572a238",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-5",
+      "question": "q2",
+      "file": "content/books/james/chapters/james-chapter-5.json",
+      "ref": "Jas 5:9",
+      "contentHash": "815f979214749b59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "james-chapter-5",
+      "question": "q3",
+      "file": "content/books/james/chapters/james-chapter-5.json",
+      "ref": "Jas 5:12",
+      "contentHash": "872a7b7b05c9bc4e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "count-it-all-joy-quiz",
+      "question": "q1",
+      "file": "content/books/james/quizzes/count-it-all-joy-quiz.json",
+      "ref": "Jas 1:3",
+      "contentHash": "44f6747061dc5f81",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "count-it-all-joy-quiz",
+      "question": "q2",
+      "file": "content/books/james/quizzes/count-it-all-joy-quiz.json",
+      "ref": "Jas 1:6",
+      "contentHash": "f0aa6ea44eb55661",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "count-it-all-joy-quiz",
+      "question": "q3",
+      "file": "content/books/james/quizzes/count-it-all-joy-quiz.json",
+      "ref": "Jas 1:10",
+      "contentHash": "968976a3f78a7454",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:10 says the rich man 'will pass away like a flower of the field'; it does not say his riches fade, and 'in the sun' is 1:11, outside the ref.",
+        "suggestedFix": "ref: \"Jas 1:10-11\" and change choice 1 to 'He will pass away like a flower of the field'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "count-it-all-joy-quiz",
+      "question": "q4",
+      "file": "content/books/james/quizzes/count-it-all-joy-quiz.json",
+      "ref": "Jas 1:17",
+      "contentHash": "c1e68705bcd442cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "doers-of-the-word-quiz",
+      "question": "q1",
+      "file": "content/books/james/quizzes/doers-of-the-word-quiz.json",
+      "ref": "Jas 1:19",
+      "contentHash": "06be3b9180765893",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "doers-of-the-word-quiz",
+      "question": "q2",
+      "file": "content/books/james/quizzes/doers-of-the-word-quiz.json",
+      "ref": "Jas 1:23-24",
+      "contentHash": "facad675ac128f53",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "doers-of-the-word-quiz",
+      "question": "q3",
+      "file": "content/books/james/quizzes/doers-of-the-word-quiz.json",
+      "ref": "Jas 1:27",
+      "contentHash": "9c7cb3801a001d9d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "faith-without-works-is-dead-quiz",
+      "question": "q1",
+      "file": "content/books/james/quizzes/faith-without-works-is-dead-quiz.json",
+      "ref": "Jas 2:17",
+      "contentHash": "b482b0734a9ae102",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "faith-without-works-is-dead-quiz",
+      "question": "q2",
+      "file": "content/books/james/quizzes/faith-without-works-is-dead-quiz.json",
+      "ref": "Jas 2:19",
+      "contentHash": "65239c8217dbf288",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "faith-without-works-is-dead-quiz",
+      "question": "q3",
+      "file": "content/books/james/quizzes/faith-without-works-is-dead-quiz.json",
+      "ref": "Jas 2:21",
+      "contentHash": "f912a615ac322e31",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:21 says Abraham was justified by offering Isaac, but the prompt's 'faith working with his actions' is 2:22, outside the ref.",
+        "suggestedFix": "ref: \"Jas 2:21-22\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "faith-without-works-is-dead-quiz",
+      "question": "q4",
+      "file": "content/books/james/quizzes/faith-without-works-is-dead-quiz.json",
+      "ref": "Jas 2:25",
+      "contentHash": "68fb1a9b802ed129",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "if-the-lord-is-willing-quiz",
+      "question": "q1",
+      "file": "content/books/james/quizzes/if-the-lord-is-willing-quiz.json",
+      "ref": "Jas 4:14",
+      "contentHash": "1baa67e3760a2e83",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "if-the-lord-is-willing-quiz",
+      "question": "q2",
+      "file": "content/books/james/quizzes/if-the-lord-is-willing-quiz.json",
+      "ref": "Jas 4:15",
+      "contentHash": "8dfa4e5da8453d3a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "if-the-lord-is-willing-quiz",
+      "question": "q3",
+      "file": "content/books/james/quizzes/if-the-lord-is-willing-quiz.json",
+      "ref": "Jas 5:2",
+      "contentHash": "5bcf3959bbf9c38e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "if-the-lord-is-willing-quiz",
+      "question": "q4",
+      "file": "content/books/james/quizzes/if-the-lord-is-willing-quiz.json",
+      "ref": "Jas 5:4",
+      "contentHash": "6b1284b6db6f15b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "no-favoritism-quiz",
+      "question": "q1",
+      "file": "content/books/james/quizzes/no-favoritism-quiz.json",
+      "ref": "Jas 2:3",
+      "contentHash": "390c1c60afc4a55b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "no-favoritism-quiz",
+      "question": "q2",
+      "file": "content/books/james/quizzes/no-favoritism-quiz.json",
+      "ref": "Jas 2:5",
+      "contentHash": "ab96a5ef2a58e315",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "no-favoritism-quiz",
+      "question": "q3",
+      "file": "content/books/james/quizzes/no-favoritism-quiz.json",
+      "ref": "Jas 2:8",
+      "contentHash": "2c3be168258890c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "no-favoritism-quiz",
+      "question": "q4",
+      "file": "content/books/james/quizzes/no-favoritism-quiz.json",
+      "ref": "Jas 2:13",
+      "contentHash": "ab0f7fca2fb4c32e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "taming-the-tongue-quiz",
+      "question": "q1",
+      "file": "content/books/james/quizzes/taming-the-tongue-quiz.json",
+      "ref": "Jas 3:1",
+      "contentHash": "70fb5a927b3b2cbc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "taming-the-tongue-quiz",
+      "question": "q2",
+      "file": "content/books/james/quizzes/taming-the-tongue-quiz.json",
+      "ref": "Jas 3:4",
+      "contentHash": "8e1b5088bf1ca478",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "taming-the-tongue-quiz",
+      "question": "q3",
+      "file": "content/books/james/quizzes/taming-the-tongue-quiz.json",
+      "ref": "Jas 3:8",
+      "contentHash": "6849a6de2d6d18e8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "taming-the-tongue-quiz",
+      "question": "q4",
+      "file": "content/books/james/quizzes/taming-the-tongue-quiz.json",
+      "ref": "Jas 3:11",
+      "contentHash": "6d52a7f5c243a347",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-prayer-of-a-righteous-man-quiz",
+      "question": "q1",
+      "file": "content/books/james/quizzes/the-prayer-of-a-righteous-man-quiz.json",
+      "ref": "Jas 5:7",
+      "contentHash": "4ee8744dd97dfa2b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-prayer-of-a-righteous-man-quiz",
+      "question": "q2",
+      "file": "content/books/james/quizzes/the-prayer-of-a-righteous-man-quiz.json",
+      "ref": "Jas 5:11",
+      "contentHash": "33b314bc4789b8dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-prayer-of-a-righteous-man-quiz",
+      "question": "q3",
+      "file": "content/books/james/quizzes/the-prayer-of-a-righteous-man-quiz.json",
+      "ref": "Jas 5:14",
+      "contentHash": "52de636d1235a09f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-prayer-of-a-righteous-man-quiz",
+      "question": "q4",
+      "file": "content/books/james/quizzes/the-prayer-of-a-righteous-man-quiz.json",
+      "ref": "Jas 5:17",
+      "contentHash": "a164a0e3ac5dfe8e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "wisdom-from-above-quiz",
+      "question": "q1",
+      "file": "content/books/james/quizzes/wisdom-from-above-quiz.json",
+      "ref": "Jas 3:15",
+      "contentHash": "8624c07e8be1a816",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:15 says only 'such wisdom'; the link to bitter jealousy and selfish ambition is in 3:14, outside the ref, so the passage alone does not tie the answer to the prompt.",
+        "suggestedFix": "ref: \"Jas 3:14-15\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "wisdom-from-above-quiz",
+      "question": "q2",
+      "file": "content/books/james/quizzes/wisdom-from-above-quiz.json",
+      "ref": "Jas 3:17",
+      "contentHash": "f13732677e586b18",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "wisdom-from-above-quiz",
+      "question": "q3",
+      "file": "content/books/james/quizzes/wisdom-from-above-quiz.json",
+      "ref": "Jas 4:2",
+      "contentHash": "118f261d3973cbd4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "wisdom-from-above-quiz",
+      "question": "q4",
+      "file": "content/books/james/quizzes/wisdom-from-above-quiz.json",
+      "ref": "Jas 4:8",
+      "contentHash": "57c0e1ad42d222bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    }
+  ]
+}
