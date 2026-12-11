@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-41 of 66 books checked so far (505 ideas).
+42 of 66 books checked so far (521 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 505 ideas checked; scripture 17 fix and 202 small; 1769 statements beyond the Bible, of which 609 have no source, 32 are inaccurate, 70 are labelled wrongly and 278 rest on a weak or wrong source.
+**So far:** 521 ideas checked; scripture 17 fix and 207 small; 1825 statements beyond the Bible, of which 621 have no source, 33 are inaccurate, 73 are labelled wrongly and 284 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -81,7 +81,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Malachi](malachi.md) | done | 6 | 1 / 2 | 40 | 17 | 0 | 0 | 6 |
 | [Matthew](matthew.md) | done | 16 | 0 / 2 | 61 | 17 | 1 | 1 | 5 |
 | [Mark](mark.md) | done | 16 | 0 / 4 | 50 | 21 | 1 | 1 | 11 |
-| Luke | to do | 16 | | | | | | |
+| [Luke](luke.md) | done | 16 | 0 / 5 | 56 | 12 | 1 | 3 | 6 |
 | John | to do | 16 | | | | | | |
 | Acts | to do | 17 | | | | | | |
 | Romans | to do | 16 | | | | | | |
