@@ -1,0 +1,1935 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "leviticus",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 127,
+    "needsFix": 13,
+    "small": 4,
+    "pass": 110
+  },
+  "questions": [
+    {
+      "quiz": "leviticus-chapter-1",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-1.json",
+      "ref": "Lev 1:1",
+      "contentHash": "cbf0744d980bb7be",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-1",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-1.json",
+      "ref": "Lev 1:3",
+      "contentHash": "e60de52966ab0b5f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-1",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-1.json",
+      "ref": "Lev 1:14",
+      "contentHash": "15b336a619adcc5d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-2",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-2.json",
+      "ref": "Lev 2:1",
+      "contentHash": "d097205911f55346",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-2",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-2.json",
+      "ref": "Lev 2:11",
+      "contentHash": "7d4f27f4098436d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-2",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-2.json",
+      "ref": "Lev 2:13",
+      "contentHash": "72967622c996132e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-3",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-3.json",
+      "ref": "Lev 3:1",
+      "contentHash": "936ebaa5c3d2c774",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-3",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-3.json",
+      "ref": "Lev 3:3-5",
+      "contentHash": "49a112fee131d1e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-3",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-3.json",
+      "ref": "Lev 3:17",
+      "contentHash": "8c2027caff2c1fb1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-4",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-4.json",
+      "ref": "Lev 4:2",
+      "contentHash": "29630ecd0ac8a531",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-4",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-4.json",
+      "ref": "Lev 4:3",
+      "contentHash": "2e8cecbf1c6ea999",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-4",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-4.json",
+      "ref": "Lev 4:28-32",
+      "contentHash": "97a9b8e898266d5c",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:28-32 give the female goat or lamb, but never say who 'he' is; 'one of the common people' is 4:27, and the choices hinge on which class is bringing the offering.",
+        "suggestedFix": "ref: \"Lev 4:27-32\""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-5",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-5.json",
+      "ref": "Lev 5:5",
+      "contentHash": "45a108bb5b2fcd44",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-5",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-5.json",
+      "ref": "Lev 5:11",
+      "contentHash": "deca9f547a3550be",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-5",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-5.json",
+      "ref": "Lev 5:16",
+      "contentHash": "d3db83433e826444",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-6",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-6.json",
+      "ref": "Lev 6:5",
+      "contentHash": "ba121f780730ad36",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-6",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-6.json",
+      "ref": "Lev 6:13",
+      "contentHash": "355b958bd6ee1c42",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-6",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-6.json",
+      "ref": "Lev 6:16",
+      "contentHash": "2e50e53ae6a546e3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-7",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-7.json",
+      "ref": "Lev 7:15",
+      "contentHash": "1ecfd505701221b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-7",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-7.json",
+      "ref": "Lev 7:30",
+      "contentHash": "7ad776416ea0e425",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-7",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-7.json",
+      "ref": "Lev 7:32",
+      "contentHash": "e82804189d44ef7a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-8",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-8.json",
+      "ref": "Lev 8:6",
+      "contentHash": "2cb5aa1f8597e80c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-8",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-8.json",
+      "ref": "Lev 8:12",
+      "contentHash": "e416dc6c65e23af5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-8",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-8.json",
+      "ref": "Lev 8:33",
+      "contentHash": "ece7c62c683dc810",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-9",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-9.json",
+      "ref": "Lev 9:1",
+      "contentHash": "86d8585f16b995fd",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "9:1 only says Moses summoned Aaron, his sons and the elders on the eighth day; it does not say Aaron began offering sacrifices that day.",
+        "suggestedFix": "ref: \"Lev 9:1-2; 9:8\", or reword prompt: 'On which day did Moses summon Aaron, his sons and the elders?'"
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-9",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-9.json",
+      "ref": "Lev 9:22",
+      "contentHash": "361796f323743821",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-9",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-9.json",
+      "ref": "Lev 9:24",
+      "contentHash": "1b0df2cfaf7dbfaa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-10",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-10.json",
+      "ref": "Lev 10:1",
+      "contentHash": "4432d4825200b9cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-10",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-10.json",
+      "ref": "Lev 10:3",
+      "contentHash": "e8456ffc221d753f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-10",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-10.json",
+      "ref": "Lev 10:9",
+      "contentHash": "47bea09179299499",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-11",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-11.json",
+      "ref": "Lev 11:3",
+      "contentHash": "0f9a9604692d3368",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-11",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-11.json",
+      "ref": "Lev 11:7",
+      "contentHash": "27a9eb7eafe9a988",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-11",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-11.json",
+      "ref": "Lev 11:9",
+      "contentHash": "cc341b1e8d6b99ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-12",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-12.json",
+      "ref": "Lev 12:2",
+      "contentHash": "14948b75f7b856c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-12",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-12.json",
+      "ref": "Lev 12:3",
+      "contentHash": "b857c35f92a679f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-12",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-12.json",
+      "ref": "Lev 12:8",
+      "contentHash": "4363ce8b48895f7e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-13",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-13.json",
+      "ref": "Lev 13:2",
+      "contentHash": "25703efcb6cf8cab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-13",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-13.json",
+      "ref": "Lev 13:45",
+      "contentHash": "5183e276bc445362",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-13",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-13.json",
+      "ref": "Lev 13:47",
+      "contentHash": "3d9eade1fba4ea50",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-14",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-14.json",
+      "ref": "Lev 14:3",
+      "contentHash": "553fea210a99327d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-14",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-14.json",
+      "ref": "Lev 14:7",
+      "contentHash": "1ed2352c157f344f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-14",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-14.json",
+      "ref": "Lev 14:34",
+      "contentHash": "fac7b5bb146e3799",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-15",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-15.json",
+      "ref": "Lev 15:2",
+      "contentHash": "c2e35453af35a593",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-15",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-15.json",
+      "ref": "Lev 15:5",
+      "contentHash": "b505d731117eef16",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-15",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-15.json",
+      "ref": "Lev 15:31",
+      "contentHash": "380582c1d218b2b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-16",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-16.json",
+      "ref": "Lev 16:2",
+      "contentHash": "c06f5eb4941cf82b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-16",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-16.json",
+      "ref": "Lev 16:21-22",
+      "contentHash": "4854ff5028872ed2",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Casting lots and the goat 'for Azazel/scapegoat' are 16:8-10, not printed; 16:21-22 say only 'the live goat' and 'he', yet the explanation names Aaron. Distractor 'set free in a field' is close to 'release it into the wilderness' (16:22).",
+        "suggestedFix": "ref: \"Lev 16:8-10; 16:21-22\"; change choice [3] to 'It is kept in the camp'"
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-16",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-16.json",
+      "ref": "Lev 16:29",
+      "contentHash": "f8c7a1d384cd6d4c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-17",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-17.json",
+      "ref": "Lev 17:4",
+      "contentHash": "1d23b84b15378ac1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-17",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-17.json",
+      "ref": "Lev 17:11",
+      "contentHash": "848f8577f64c9e79",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "17:11 gives 'the life of the flesh is in the blood' as the reason blood makes atonement; the ban on eating blood that the prompt asks about is in 17:10 and 17:12, not printed.",
+        "suggestedFix": "ref: \"Lev 17:10-12\""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-17",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-17.json",
+      "ref": "Lev 17:13",
+      "contentHash": "9cb8ca06c629cd11",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-18",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-18.json",
+      "ref": "Lev 18:3",
+      "contentHash": "9b733a99d0a01bec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-18",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-18.json",
+      "ref": "Lev 18:5",
+      "contentHash": "7bfc9a162062080c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-18",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-18.json",
+      "ref": "Lev 18:28",
+      "contentHash": "02d9c3b80116a166",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-19",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-19.json",
+      "ref": "Lev 19:2",
+      "contentHash": "9741e9716b36601f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-19",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-19.json",
+      "ref": "Lev 19:13",
+      "contentHash": "1fd92fc2d76c6ac6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-19",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-19.json",
+      "ref": "Lev 19:34",
+      "contentHash": "875c98cf3483b1b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-20",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-20.json",
+      "ref": "Lev 20:2",
+      "contentHash": "cdfbdbfd5bec74f9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-20",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-20.json",
+      "ref": "Lev 20:6",
+      "contentHash": "41cb33524bfbf90f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-20",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-20.json",
+      "ref": "Lev 20:26",
+      "contentHash": "bb4f97d124163e68",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-21",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-21.json",
+      "ref": "Lev 21:1-2",
+      "contentHash": "247fc6320b7ce9ed",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-21",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-21.json",
+      "ref": "Lev 21:13-14",
+      "contentHash": "3d1fcd8ff4b442b7",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "21:13-14 say only 'he'; that this is the high priest is 21:10, not printed, and the widow distractor depends on knowing it is the high priest rather than an ordinary priest.",
+        "suggestedFix": "ref: \"Lev 21:10; 21:13-14\""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-21",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-21.json",
+      "ref": "Lev 21:22",
+      "contentHash": "95e27eb7aeb3933f",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "21:22 says only that 'he' may eat the holy food; the physical defect and the ban on approaching the altar or veil (which rule out the distractors) are 21:21 and 21:23.",
+        "suggestedFix": "ref: \"Lev 21:21-23\""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-22",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-22.json",
+      "ref": "Lev 22:10",
+      "contentHash": "0835a72bf3c595fa",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [2],
+        "explanationConsistent": true,
+        "notes": "22:10 bars anyone outside the priest's family, a guest or hired hand; from that alone a slave could also be 'outside the family'. The slave and daughter exceptions are 22:11-13, not printed.",
+        "suggestedFix": "ref: \"Lev 22:10-13\""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-22",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-22.json",
+      "ref": "Lev 22:21",
+      "contentHash": "970809bc586b4ec3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-22",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-22.json",
+      "ref": "Lev 22:27",
+      "contentHash": "49dc2d61ee72c063",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-23",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-23.json",
+      "ref": "Lev 23:3",
+      "contentHash": "f0e55229045fd5e0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-23",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-23.json",
+      "ref": "Lev 23:5",
+      "contentHash": "6c13c05783fd3a31",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-23",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-23.json",
+      "ref": "Lev 23:42",
+      "contentHash": "dcd84d46f534c1d7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-24",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-24.json",
+      "ref": "Lev 24:2",
+      "contentHash": "c1da41378462fc71",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-24",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-24.json",
+      "ref": "Lev 24:5",
+      "contentHash": "0529128b6ccacc2f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-24",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-24.json",
+      "ref": "Lev 24:20",
+      "contentHash": "8aa1b310ec39f6d7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-25",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-25.json",
+      "ref": "Lev 25:4",
+      "contentHash": "f83d59eec83df2f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-25",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-25.json",
+      "ref": "Lev 25:10",
+      "contentHash": "f10f4566c4c43f22",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-25",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-25.json",
+      "ref": "Lev 25:36",
+      "contentHash": "a8699f0b0a7bc958",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-26",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-26.json",
+      "ref": "Lev 26:4",
+      "contentHash": "fe853ec5e447eeef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-26",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-26.json",
+      "ref": "Lev 26:12",
+      "contentHash": "08fb5080ac343468",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-26",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-26.json",
+      "ref": "Lev 26:42",
+      "contentHash": "5d8146fd1941d07e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-27",
+      "question": "q1",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-27.json",
+      "ref": "Lev 27:2",
+      "contentHash": "606a48788d7553fa",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "27:2 mentions only vows involving the value of persons; the explanation's animals, houses and fields are from later verses (27:9, 27:14, 27:16).",
+        "suggestedFix": "ref: \"Lev 27:2; 27:9; 27:14; 27:16\", or explanation: 'The chapter deals with special vows to the LORD, such as the value of persons.'"
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-27",
+      "question": "q2",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-27.json",
+      "ref": "Lev 27:30",
+      "contentHash": "1d0ce9bf443b4e29",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "leviticus-chapter-27",
+      "question": "q3",
+      "file": "content/books/leviticus/chapters/leviticus-chapter-27.json",
+      "ref": "Lev 27:34",
+      "contentHash": "e3b39c03f83c4043",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "appointed-feasts-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/appointed-feasts-quiz.json",
+      "ref": "Lev 23:3",
+      "contentHash": "c481a530ff190c13",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "23:3 describes the Sabbath but nothing printed shows it comes first in the chapter or before the yearly feasts, as the prompt and explanation claim.",
+        "suggestedFix": "ref: \"Lev 23:1-5\""
+      }
+    },
+    {
+      "quiz": "appointed-feasts-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/appointed-feasts-quiz.json",
+      "ref": "Lev 23:42",
+      "contentHash": "e018368353431703",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "appointed-feasts-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/appointed-feasts-quiz.json",
+      "ref": "Lev 23:43",
+      "contentHash": "5dea6340685f0238",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "appointed-feasts-quiz",
+      "question": "q4",
+      "file": "content/books/leviticus/quizzes/appointed-feasts-quiz.json",
+      "ref": "Acts 2:1-4",
+      "contentHash": "2e49bd330f79e33e",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Acts 2:1 names Pentecost, but the marked choice's 'the Feast of Weeks' is not in the printed verses.",
+        "suggestedFix": "Change choice [2] to 'Pentecost'"
+      }
+    },
+    {
+      "quiz": "be-holy-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/be-holy-quiz.json",
+      "ref": "Lev 19:2",
+      "contentHash": "ef5ff59ad5b785f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "be-holy-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/be-holy-quiz.json",
+      "ref": "Lev 19:9-10",
+      "contentHash": "be612f7bbf4ac289",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "be-holy-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/be-holy-quiz.json",
+      "ref": "Lev 19:14",
+      "contentHash": "9cd1e036b08a20d9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "clean-and-unclean-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/clean-and-unclean-quiz.json",
+      "ref": "Lev 11:3",
+      "contentHash": "ea1c6dd36323f4c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "clean-and-unclean-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/clean-and-unclean-quiz.json",
+      "ref": "Lev 11:9",
+      "contentHash": "bf8089c2ccab23c2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "clean-and-unclean-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/clean-and-unclean-quiz.json",
+      "ref": "Lev 11:44",
+      "contentHash": "17971cb42a755ace",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "clean-and-unclean-quiz",
+      "question": "q4",
+      "file": "content/books/leviticus/quizzes/clean-and-unclean-quiz.json",
+      "ref": "Mark 7:19",
+      "contentHash": "4f60fc4c2771ad7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "day-of-atonement-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/day-of-atonement-quiz.json",
+      "ref": "Lev 16:34",
+      "contentHash": "783c552fbfeb047c",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "16:34 says atonement is made once a year, but says nothing about the high priest entering the Most Holy Place.",
+        "suggestedFix": "Reword prompt: 'How often was atonement made for the Israelites?', or ref: \"Lev 16:2; 16:34\""
+      }
+    },
+    {
+      "quiz": "day-of-atonement-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/day-of-atonement-quiz.json",
+      "ref": "Lev 16:21-22",
+      "contentHash": "6f8ebc199ae0ef57",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "day-of-atonement-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/day-of-atonement-quiz.json",
+      "ref": "Heb 9:12",
+      "contentHash": "6d6e12f5f2f2bbdb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "day-of-atonement-quiz",
+      "question": "q4",
+      "file": "content/books/leviticus/quizzes/day-of-atonement-quiz.json",
+      "ref": "Lev 16:8-10",
+      "contentHash": "5a02feae77a340b3",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "16:8-10 call the goat the scapegoat, but the passage says nothing about the English word coming from it, and the explanation's claim about other Bibles saying Azazel is not in the passage.",
+        "suggestedFix": "Reword prompt: 'What does this passage call the goat sent into the wilderness?'; explanation: 'The goat chosen by lot is called the scapegoat (16:8, 16:10).'"
+      }
+    },
+    {
+      "quiz": "fire-from-the-lord-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/fire-from-the-lord-quiz.json",
+      "ref": "Lev 8:23",
+      "contentHash": "4d9352b809bce96b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "fire-from-the-lord-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/fire-from-the-lord-quiz.json",
+      "ref": "Lev 8:33",
+      "contentHash": "d95474ac73e220a3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "fire-from-the-lord-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/fire-from-the-lord-quiz.json",
+      "ref": "Lev 9:24",
+      "contentHash": "b0cb47d675f1f470",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "fire-from-the-lord-quiz",
+      "question": "q4",
+      "file": "content/books/leviticus/quizzes/fire-from-the-lord-quiz.json",
+      "ref": "Lev 6:13",
+      "contentHash": "1510369e61ad81c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jubilee-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/jubilee-quiz.json",
+      "ref": "Lev 25:4",
+      "contentHash": "ae57a4e89335fab2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jubilee-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/jubilee-quiz.json",
+      "ref": "Lev 25:10",
+      "contentHash": "5fab31c724ffc5e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jubilee-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/jubilee-quiz.json",
+      "ref": "Lev 25:9",
+      "contentHash": "677930c66069933c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jubilee-quiz",
+      "question": "q4",
+      "file": "content/books/leviticus/quizzes/jubilee-quiz.json",
+      "ref": "Lev 25:23",
+      "contentHash": "07900c8588f98c46",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "life-in-the-blood-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/life-in-the-blood-quiz.json",
+      "ref": "Lev 17:4-5",
+      "contentHash": "a44ece84b221256f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "life-in-the-blood-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/life-in-the-blood-quiz.json",
+      "ref": "Lev 17:11",
+      "contentHash": "bb34aaa8e4f96995",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "17:11 gives the life-in-the-blood reason for atonement; the ban on eating blood the prompt asks about is 17:10 and 17:12, not printed.",
+        "suggestedFix": "ref: \"Lev 17:10-12\""
+      }
+    },
+    {
+      "quiz": "life-in-the-blood-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/life-in-the-blood-quiz.json",
+      "ref": "Lev 17:13",
+      "contentHash": "5f4531a196d41a2c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "love-your-neighbor-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/love-your-neighbor-quiz.json",
+      "ref": "Lev 19:18",
+      "contentHash": "f964e0c3d1480464",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "19:18 gives the command, but the passage cannot show which book it 'first' comes from; that relies on outside knowledge (Matthew also quotes it).",
+        "suggestedFix": "Reword prompt: 'Which book records God's command in 19:18 to love your neighbor as yourself?' or ask what 19:18 forbids (revenge, a grudge)."
+      }
+    },
+    {
+      "quiz": "love-your-neighbor-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/love-your-neighbor-quiz.json",
+      "ref": "Lev 19:34",
+      "contentHash": "ed83f41445c1315c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "love-your-neighbor-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/love-your-neighbor-quiz.json",
+      "ref": "Lev 19:34",
+      "contentHash": "ea7d65eb301c363f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "love-your-neighbor-quiz",
+      "question": "q4",
+      "file": "content/books/leviticus/quizzes/love-your-neighbor-quiz.json",
+      "ref": "Mark 12:29-31",
+      "contentHash": "5440747d436df5d3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "making-it-right-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/making-it-right-quiz.json",
+      "ref": "Lev 4:2",
+      "contentHash": "344407be1d56b215",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "making-it-right-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/making-it-right-quiz.json",
+      "ref": "Lev 6:5",
+      "contentHash": "d4740f7775630501",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "making-it-right-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/making-it-right-quiz.json",
+      "ref": "Matt 5:24",
+      "contentHash": "979f6f7a786f0580",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "offerings-within-reach-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/offerings-within-reach-quiz.json",
+      "ref": "Lev 1:4",
+      "contentHash": "7f25d6cbe50bf24a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "offerings-within-reach-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/offerings-within-reach-quiz.json",
+      "ref": "Lev 5:7",
+      "contentHash": "03c8edbfbbd3a516",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "offerings-within-reach-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/offerings-within-reach-quiz.json",
+      "ref": "Luke 2:24",
+      "contentHash": "c557820dc57ed6f9",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Luke 2:24 gives the offering, but presenting Jesus is 2:22 and the explanation's 'the offering Leviticus allows for those who cannot afford a lamb' is Lev 12:8, neither printed.",
+        "suggestedFix": "ref: \"Luke 2:22-24; Lev 12:8\""
+      }
+    },
+    {
+      "quiz": "outside-the-camp-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/outside-the-camp-quiz.json",
+      "ref": "Lev 13:45",
+      "contentHash": "044c21cd39b5053d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "outside-the-camp-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/outside-the-camp-quiz.json",
+      "ref": "Lev 13:46",
+      "contentHash": "2fba269190640a95",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "outside-the-camp-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/outside-the-camp-quiz.json",
+      "ref": "Lev 14:7",
+      "contentHash": "60c6f34c342f347a",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'the priest dipped the live bird in the blood' is 14:6, outside the ref (14:7 only says it is released).",
+        "suggestedFix": "ref: \"Lev 14:6-7\""
+      }
+    },
+    {
+      "quiz": "outside-the-camp-quiz",
+      "question": "q4",
+      "file": "content/books/leviticus/quizzes/outside-the-camp-quiz.json",
+      "ref": "Mark 1:41-42",
+      "contentHash": "cfd23f9c27ca4665",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "strange-fire-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/strange-fire-quiz.json",
+      "ref": "Lev 10:1",
+      "contentHash": "e2367beac7164842",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "strange-fire-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/strange-fire-quiz.json",
+      "ref": "Lev 10:3",
+      "contentHash": "c5212acdc5de4d5a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "strange-fire-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/strange-fire-quiz.json",
+      "ref": "Lev 10:9",
+      "contentHash": "c5a45a2cd87a831d",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation says God told Aaron; that the LORD spoke to Aaron is 10:8, outside the ref.",
+        "suggestedFix": "ref: \"Lev 10:8-9\""
+      }
+    },
+    {
+      "quiz": "walk-among-you-quiz",
+      "question": "q1",
+      "file": "content/books/leviticus/quizzes/walk-among-you-quiz.json",
+      "ref": "Lev 26:12",
+      "contentHash": "afc51e5c7c702e4c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "walk-among-you-quiz",
+      "question": "q2",
+      "file": "content/books/leviticus/quizzes/walk-among-you-quiz.json",
+      "ref": "Lev 26:33",
+      "contentHash": "09556916887b2de6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "walk-among-you-quiz",
+      "question": "q3",
+      "file": "content/books/leviticus/quizzes/walk-among-you-quiz.json",
+      "ref": "Lev 26:44",
+      "contentHash": "bcf08199bd890035",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    }
+  ]
+}

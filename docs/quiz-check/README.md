@@ -5,13 +5,13 @@ Findings are advice only. Nothing here edits a quiz or approves a question; deci
 
 Each book has a `.md` for reading and a `.json` with one entry per question (verdict fields as in quiz-llm.ts, plus `status`: fix, small or pass, and the question's `contentHash`).
 
-Progress: 3 of 66 books, 443 of 6410 questions. So far 28 need a fix and 15 are small.
+Progress: 4 of 66 books, 570 of 6410 questions. So far 41 need a fix and 19 are small.
 
 | Book | Status | Questions | Need a fix | Small |
 |---|---|---|---|---|
 | [genesis](genesis.md) | done | 222 | 11 | 4 |
 | [exodus](exodus.md) | done | 173 | 8 | 7 |
-| leviticus | not started | 127 | | |
+| [leviticus](leviticus.md) | done | 127 | 13 | 4 |
 | numbers | not started | 168 | | |
 | deuteronomy | not started | 162 | | |
 | joshua | not started | 136 | | |
