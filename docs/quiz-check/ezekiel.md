@@ -25,3 +25,14 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 | ezekiel-chapter-41/q3 | Ezek 41:19 | supported | 41:19 gives a man's and a young lion's face but never mentions cherubim or that each had two faces; that is 41:18. | ref: "Ezek 41:18-19" |
 | ezekiel-chapter-44/q1 | Ezek 44:2 | supported | 44:2 says 'this gate' without saying it is the east gate; that identification is in 44:1. | ref: "Ezek 44:1-2" |
 | the-glory-comes-home-quiz/q4 | Ezek 44:2 | supported | 44:2 says 'this gate' without saying it is the east gate; that identification is in 44:1. | ref: "Ezek 44:1-2" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 64 questions, 0 not covered, 1 partly covered, 3 with a page that doesn't point to the answer, 0 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| the-fall-of-tyre-quiz/q2 | yes | no | The answer 'I am perfect in beauty' appears only in the 27:3 quote. Page 2 describes the ship lament but never gives Tyre's boast, so a reader sent back to page 2 will not find it. | add a sentence to page 2: 'Tyre had boasted, I am perfect in beauty.' |
+| the-glory-departs-quiz/q2 | partly | yes | Page 1 says the men were bowing to the sun with their backs to God's house, but never says they faced east; getting 'east' needs outside knowledge of the temple's orientation. | add to page 1: 'men bowing east to the sun with their backs to God's house', or reword the question to ask what the men were bowing to. |
+| the-watchman-quiz/q3 | yes | no | The answer is on page 4 (and in the 33:11 quote), not page 3. Page 3 only says the charge is repeated in chapter 33 and covers Ezekiel's silence. | page: 4 |
+| wheels-within-wheels-quiz/q3 | yes | no | Page 1 only says each creature had four faces; the four faces (a man, a lion, an ox and an eagle) are listed on page 5, not page 4, which is about the merkabah tradition. | page: 5 |
