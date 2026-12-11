@@ -1,0 +1,2291 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "mark",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 121,
+    "needsFix": 1,
+    "small": 0,
+    "pass": 120
+  },
+  "coverage": {
+    "ideaQuestions": 65,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 0,
+    "missingPage": 65
+  },
+  "questions": [
+    {
+      "quiz": "mark-chapter-1",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-1.json",
+      "ref": "Mark 1:6",
+      "contentHash": "594654f24194660f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-1",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-1.json",
+      "ref": "Mark 1:11",
+      "contentHash": "0681fc5e3536fa61",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-1",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-1.json",
+      "ref": "Mark 1:16",
+      "contentHash": "94752aae16bdce59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-2",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-2.json",
+      "ref": "Mark 2:4",
+      "contentHash": "dcebb41f53a71c9a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-2",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-2.json",
+      "ref": "Mark 2:14",
+      "contentHash": "1046acea0dbb8052",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-2",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-2.json",
+      "ref": "Mark 2:27",
+      "contentHash": "14302f3a1384c247",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-3",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-3.json",
+      "ref": "Mark 3:1",
+      "contentHash": "0662899e2d6f12fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-3",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-3.json",
+      "ref": "Mark 3:17",
+      "contentHash": "1b38a63dd7bf285b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-3",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-3.json",
+      "ref": "Mark 3:35",
+      "contentHash": "59d31ac71ab6db4d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-4",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-4.json",
+      "ref": "Mark 4:7",
+      "contentHash": "4d5dbaad713464ce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-4",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-4.json",
+      "ref": "Mark 4:31-32",
+      "contentHash": "294455fbddca4a74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-4",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-4.json",
+      "ref": "Mark 4:38",
+      "contentHash": "cc1cebb08cfce214",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-5",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-5.json",
+      "ref": "Mark 5:9",
+      "contentHash": "2e3b69c5c526724e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-5",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-5.json",
+      "ref": "Mark 5:25",
+      "contentHash": "6868ce49e8db9c64",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-5",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-5.json",
+      "ref": "Mark 5:43",
+      "contentHash": "f9c21621a5bd0c6a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-6",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-6.json",
+      "ref": "Mark 6:8",
+      "contentHash": "b6b939579ff5aa73",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-6",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-6.json",
+      "ref": "Mark 6:25",
+      "contentHash": "ad3fe0a9c8f465a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-6",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-6.json",
+      "ref": "Mark 6:43",
+      "contentHash": "b1382638b333695c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-7",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-7.json",
+      "ref": "Mark 7:2",
+      "contentHash": "d9e81c873bcada02",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-7",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-7.json",
+      "ref": "Mark 7:15",
+      "contentHash": "63e50c021060e32c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-7",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-7.json",
+      "ref": "Mark 7:34",
+      "contentHash": "244176b8ab47e208",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-8",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-8.json",
+      "ref": "Mark 8:5",
+      "contentHash": "aa0548cacf8e3ae2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-8",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-8.json",
+      "ref": "Mark 8:24",
+      "contentHash": "252f13b1573dfebc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-8",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-8.json",
+      "ref": "Mark 8:29",
+      "contentHash": "ce38dff884363046",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-9",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-9.json",
+      "ref": "Mark 9:4",
+      "contentHash": "e85cdc2960e69e23",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-9",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-9.json",
+      "ref": "Mark 9:24",
+      "contentHash": "3b8e9ac4ae290dd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-9",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-9.json",
+      "ref": "Mark 9:34",
+      "contentHash": "7ece9c19d2fa2bd5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-10",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-10.json",
+      "ref": "Mark 10:21",
+      "contentHash": "6d652d3949ba0c07",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-10",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-10.json",
+      "ref": "Mark 10:37",
+      "contentHash": "486ae012e44f682b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-10",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-10.json",
+      "ref": "Mark 10:46",
+      "contentHash": "153b0f8efb34fa43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-11",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-11.json",
+      "ref": "Mark 11:7",
+      "contentHash": "ffa73df0d4907130",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-11",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-11.json",
+      "ref": "Mark 11:13",
+      "contentHash": "c8e8e778ffc70968",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-11",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-11.json",
+      "ref": "Mark 11:15",
+      "contentHash": "72edbdbb6c194684",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-12",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-12.json",
+      "ref": "Mark 12:8",
+      "contentHash": "c53e946c4746151a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-12",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-12.json",
+      "ref": "Mark 12:16",
+      "contentHash": "ed7e1cc40c17f250",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-12",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-12.json",
+      "ref": "Mark 12:42",
+      "contentHash": "264c6439b91996e1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-13",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-13.json",
+      "ref": "Mark 13:2",
+      "contentHash": "e9512e70811a298c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-13",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-13.json",
+      "ref": "Mark 13:28",
+      "contentHash": "d02e91ec694ca1e1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-13",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-13.json",
+      "ref": "Mark 13:32",
+      "contentHash": "9c33f2493bac1045",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-14",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-14.json",
+      "ref": "Mark 14:3",
+      "contentHash": "897f4cd35d632f7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-14",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-14.json",
+      "ref": "Mark 14:44",
+      "contentHash": "405d2a9de9deb32d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-14",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-14.json",
+      "ref": "Mark 14:72",
+      "contentHash": "a52a0981f431ad9c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-15",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-15.json",
+      "ref": "Mark 15:15",
+      "contentHash": "a8aacbe4268ec94e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-15",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-15.json",
+      "ref": "Mark 15:21",
+      "contentHash": "6728828dc49c8b65",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-15",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-15.json",
+      "ref": "Mark 15:39",
+      "contentHash": "088de9e24775d054",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-16",
+      "question": "q1",
+      "file": "content/books/mark/chapters/mark-chapter-16.json",
+      "ref": "Mark 16:1",
+      "contentHash": "64d638712922d812",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-16",
+      "question": "q2",
+      "file": "content/books/mark/chapters/mark-chapter-16.json",
+      "ref": "Mark 16:4",
+      "contentHash": "ab50bc82f0c1256f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-chapter-16",
+      "question": "q3",
+      "file": "content/books/mark/chapters/mark-chapter-16.json",
+      "ref": "Mark 16:7",
+      "contentHash": "2e250e66ce5ab0c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "baptized-and-named-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/baptized-and-named-quiz.json",
+      "ref": "Mark 1:4-9",
+      "contentHash": "b934b1f528cfbd5a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "baptized-and-named-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/baptized-and-named-quiz.json",
+      "ref": "Mark 1:11",
+      "contentHash": "7e4207b7483d56db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "baptized-and-named-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/baptized-and-named-quiz.json",
+      "ref": "Mark 1:12-13",
+      "contentHash": "d01624fc879677ba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "baptized-and-named-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/baptized-and-named-quiz.json",
+      "ref": "Mark 1:1-11",
+      "contentHash": "d8a0b169b16a2030",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "crucified-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/crucified-quiz.json",
+      "ref": "Mark 15:15",
+      "contentHash": "031fd6c70866b3b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "crucified-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/crucified-quiz.json",
+      "ref": "Mark 15:26",
+      "contentHash": "77511df471c94fd9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "crucified-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/crucified-quiz.json",
+      "ref": "Mark 15:34",
+      "contentHash": "587aac4df969c639",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "crucified-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/crucified-quiz.json",
+      "ref": "Mark 15:39",
+      "contentHash": "e56851ac0a7c8ce1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "empty-tomb-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/empty-tomb-quiz.json",
+      "ref": "Mark 16:1",
+      "contentHash": "d1f055b9c8bf5da9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": false,
+        "notes": "Page 1 says the women go to the tomb with spices but never says the spices are to anoint the body; the question has no page.",
+        "suggestedFix": "page: 1, and on page 1 change 'go to the tomb with spices' to 'go to the tomb with spices to anoint his body'.",
+        "page": null
+      }
+    },
+    {
+      "quiz": "empty-tomb-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/empty-tomb-quiz.json",
+      "ref": "Mark 16:4",
+      "contentHash": "b6a09e486cf8c60e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "empty-tomb-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/empty-tomb-quiz.json",
+      "ref": "Mark 16:6",
+      "contentHash": "8703a82a011a09dc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "empty-tomb-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/empty-tomb-quiz.json",
+      "ref": "Mark 16:7",
+      "contentHash": "21fe6517b522069b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "empty-tomb-quiz",
+      "question": "q5",
+      "file": "content/books/mark/quizzes/empty-tomb-quiz.json",
+      "ref": "Mark 16:8",
+      "contentHash": "00f078b4cab1c36f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "follow-me-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/follow-me-quiz.json",
+      "ref": "Mark 1:16",
+      "contentHash": "27429021cbb3406c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "follow-me-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/follow-me-quiz.json",
+      "ref": "Mark 1:17",
+      "contentHash": "862970445915e0c3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "follow-me-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/follow-me-quiz.json",
+      "ref": "Mark 1:18",
+      "contentHash": "80203a3db45c6180",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "follow-me-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/follow-me-quiz.json",
+      "ref": "Mark 1:19-20",
+      "contentHash": "6d4d6028968522c9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "forgiveness-and-authority-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/forgiveness-and-authority-quiz.json",
+      "ref": "Mark 2:3-4",
+      "contentHash": "821bb1b35902d906",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "forgiveness-and-authority-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/forgiveness-and-authority-quiz.json",
+      "ref": "Mark 2:5",
+      "contentHash": "6287004332dfdb56",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "forgiveness-and-authority-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/forgiveness-and-authority-quiz.json",
+      "ref": "Mark 2:6-7",
+      "contentHash": "221ab8456ad5234a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "forgiveness-and-authority-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/forgiveness-and-authority-quiz.json",
+      "ref": "Mark 2:10-11",
+      "contentHash": "4f6b17f316348925",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "gethsemane-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/gethsemane-quiz.json",
+      "ref": "Mark 14:33-34",
+      "contentHash": "e805cc2dd5c7efbf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "gethsemane-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/gethsemane-quiz.json",
+      "ref": "Mark 14:36",
+      "contentHash": "060856ec78148c26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "gethsemane-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/gethsemane-quiz.json",
+      "ref": "Mark 14:37",
+      "contentHash": "daf57b8b784dacec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "gethsemane-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/gethsemane-quiz.json",
+      "ref": "Mark 14:44-45",
+      "contentHash": "008fcd334c6b97e7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "greatest-commandment-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/greatest-commandment-quiz.json",
+      "ref": "Mark 12:28",
+      "contentHash": "63c0b968d743be0d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "greatest-commandment-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/greatest-commandment-quiz.json",
+      "ref": "Mark 12:29-30",
+      "contentHash": "b0d735978cd47a29",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "greatest-commandment-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/greatest-commandment-quiz.json",
+      "ref": "Mark 12:31",
+      "contentHash": "4aece843d7252254",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "greatest-commandment-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/greatest-commandment-quiz.json",
+      "ref": "Mark 12:34",
+      "contentHash": "02ba8bd7a6cbb5dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "greatness-is-serving-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/greatness-is-serving-quiz.json",
+      "ref": "Mark 10:35-37",
+      "contentHash": "2dcf1f51c27f16d2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "greatness-is-serving-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/greatness-is-serving-quiz.json",
+      "ref": "Mark 10:41",
+      "contentHash": "eb9a799ac40aa159",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "greatness-is-serving-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/greatness-is-serving-quiz.json",
+      "ref": "Mark 10:43-44",
+      "contentHash": "a040250a1d6a79eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "greatness-is-serving-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/greatness-is-serving-quiz.json",
+      "ref": "Mark 10:45",
+      "contentHash": "cc49127829dca9b1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "house-of-prayer-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/house-of-prayer-quiz.json",
+      "ref": "Mark 11:15",
+      "contentHash": "f946a70aba331bd9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "house-of-prayer-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/house-of-prayer-quiz.json",
+      "ref": "Mark 11:17",
+      "contentHash": "3f3a23bc9a055f2c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "house-of-prayer-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/house-of-prayer-quiz.json",
+      "ref": "Mark 11:17",
+      "contentHash": "20feefe02e9b3e43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "house-of-prayer-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/house-of-prayer-quiz.json",
+      "ref": "Mark 11:18",
+      "contentHash": "2b18c9668c3d70bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "keep-watch-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/keep-watch-quiz.json",
+      "ref": "Mark 13:1-2",
+      "contentHash": "a1898de452c6a529",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "keep-watch-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/keep-watch-quiz.json",
+      "ref": "Mark 13:3-4",
+      "contentHash": "c04968e56fcaf9d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "keep-watch-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/keep-watch-quiz.json",
+      "ref": "Mark 13:32",
+      "contentHash": "059e59511a4dde3f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "keep-watch-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/keep-watch-quiz.json",
+      "ref": "Mark 13:33",
+      "contentHash": "64df402a74046930",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "king-on-a-colt-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/king-on-a-colt-quiz.json",
+      "ref": "Mark 11:2-7",
+      "contentHash": "5b367ffdde1185ad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "king-on-a-colt-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/king-on-a-colt-quiz.json",
+      "ref": "Mark 11:8-9",
+      "contentHash": "69de38db4d6bae43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "king-on-a-colt-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/king-on-a-colt-quiz.json",
+      "ref": "Mark 11:10",
+      "contentHash": "3599c3f0827b3b80",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "king-on-a-colt-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/king-on-a-colt-quiz.json",
+      "ref": "Mark 11:11",
+      "contentHash": "686a1971bc577e64",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "mark-review",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/mark-review.json",
+      "ref": "Mark 1:9",
+      "contentHash": "c1f051b0cbc48b42",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-review",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/mark-review.json",
+      "ref": "Mark 1:17",
+      "contentHash": "a4ae826ca2990f8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-review",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/mark-review.json",
+      "ref": "Mark 8:29",
+      "contentHash": "2248250c30e06b10",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-review",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/mark-review.json",
+      "ref": "Mark 10:43-44",
+      "contentHash": "fa4594682df39ff9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-review",
+      "question": "q5",
+      "file": "content/books/mark/quizzes/mark-review.json",
+      "ref": "Mark 11:15",
+      "contentHash": "5556fa04bee94d0a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-review",
+      "question": "q6",
+      "file": "content/books/mark/quizzes/mark-review.json",
+      "ref": "Mark 12:29-31",
+      "contentHash": "3aaa769777ba0a02",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-review",
+      "question": "q7",
+      "file": "content/books/mark/quizzes/mark-review.json",
+      "ref": "Mark 15:39",
+      "contentHash": "0b6d09af00b9451f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "mark-review",
+      "question": "q8",
+      "file": "content/books/mark/quizzes/mark-review.json",
+      "ref": "Mark 16:8",
+      "contentHash": "608c8963d4be57f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "on-the-mountain-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/on-the-mountain-quiz.json",
+      "ref": "Mark 9:2",
+      "contentHash": "dbfa72ab3f0e0b6d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "on-the-mountain-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/on-the-mountain-quiz.json",
+      "ref": "Mark 9:4",
+      "contentHash": "ee59df2245ac9a51",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "on-the-mountain-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/on-the-mountain-quiz.json",
+      "ref": "Mark 9:7",
+      "contentHash": "b0546294064143e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "on-the-mountain-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/on-the-mountain-quiz.json",
+      "ref": "Mark 9:9",
+      "contentHash": "02fbb77fa78c90ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "stories-of-the-kingdom-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/stories-of-the-kingdom-quiz.json",
+      "ref": "Mark 4:30-31",
+      "contentHash": "efafbb31a5bed668",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "stories-of-the-kingdom-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/stories-of-the-kingdom-quiz.json",
+      "ref": "Mark 4:32",
+      "contentHash": "b8301d642c35a949",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "stories-of-the-kingdom-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/stories-of-the-kingdom-quiz.json",
+      "ref": "Mark 4:30-32",
+      "contentHash": "c8c73c52ba9961b0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "stories-of-the-kingdom-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/stories-of-the-kingdom-quiz.json",
+      "ref": "Mark 4:8",
+      "contentHash": "449256ecfb6d88f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "suffering-messiah-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/suffering-messiah-quiz.json",
+      "ref": "Mark 8:31",
+      "contentHash": "67b4f247232f5fab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "suffering-messiah-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/suffering-messiah-quiz.json",
+      "ref": "Mark 8:32",
+      "contentHash": "d89745421d88f172",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "suffering-messiah-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/suffering-messiah-quiz.json",
+      "ref": "Mark 8:34",
+      "contentHash": "3457467fd9181181",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "suffering-messiah-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/suffering-messiah-quiz.json",
+      "ref": "Mark 8:35",
+      "contentHash": "2d4633407b0bd76b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-last-supper-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/the-last-supper-quiz.json",
+      "ref": "Mark 14:12-16",
+      "contentHash": "5d8d44e550d6edb1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-last-supper-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/the-last-supper-quiz.json",
+      "ref": "Mark 14:18",
+      "contentHash": "918f7054a8f9f2b6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-last-supper-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/the-last-supper-quiz.json",
+      "ref": "Mark 14:22",
+      "contentHash": "e0b35c5bb91d3063",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-last-supper-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/the-last-supper-quiz.json",
+      "ref": "Mark 14:24",
+      "contentHash": "d568e95a7582c6e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "who-do-you-say-quiz",
+      "question": "q1",
+      "file": "content/books/mark/quizzes/who-do-you-say-quiz.json",
+      "ref": "Mark 8:28",
+      "contentHash": "f977a668e59d0369",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "who-do-you-say-quiz",
+      "question": "q2",
+      "file": "content/books/mark/quizzes/who-do-you-say-quiz.json",
+      "ref": "Mark 8:29",
+      "contentHash": "074cb358e36848ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "who-do-you-say-quiz",
+      "question": "q3",
+      "file": "content/books/mark/quizzes/who-do-you-say-quiz.json",
+      "ref": "Mark 8:30",
+      "contentHash": "78f4c6a13f111c11",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "who-do-you-say-quiz",
+      "question": "q4",
+      "file": "content/books/mark/quizzes/who-do-you-say-quiz.json",
+      "ref": "Mark 8:29-30",
+      "contentHash": "cfbf9e3a2af13f9c",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "8:29-30 show a single command to keep quiet; the passage shows no recurring pattern and never names a 'messianic secret'. The explanation's 'here and elsewhere' and 'scholars call this' go beyond the printed verses.",
+        "suggestedFix": "ref: \"Mark 1:34; 1:43-44; 3:11-12; 8:29-30\" so the pattern is visible, and drop 'Scholars call this' from the explanation (or ask 'What does Jesus tell the disciples after Peter's answer?' if that does not duplicate q3)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page, and the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    }
+  ]
+}
