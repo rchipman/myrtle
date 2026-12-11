@@ -1,6 +1,7 @@
 import { glossed } from "@/components/myrtle/glossed";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SourcesSheet } from "@/components/myrtle/sources-sheet";
 import { notFound } from "next/navigation";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { DropCapParagraph, splitDropCap } from "@/components/myrtle/drop-cap";
@@ -323,16 +324,24 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         backdrop: ideaArt(k),
         crumb: `Idea ${i + 1} of ${ideas.length} · ${k.bookTitle}`,
         mark: <ReadMark idea={k.id} session={session.id} />,
-        foot: ideaHref(k) && (
-          <Link
-            href={ideaHref(k)!}
-            className="text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
-          >
-            <span className="sm:hidden">Full idea</span>
-            <span className="max-sm:hidden">
-              Open the full idea in {k.bookTitle}
-            </span>
-          </Link>
+        foot: (
+          <span className="inline-flex items-center gap-x-2 whitespace-nowrap sm:gap-x-4">
+            {ideaHref(k) && (
+              <Link
+                href={ideaHref(k)!}
+                className="text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+              >
+                <span className="sm:hidden">Full idea</span>
+                <span className="max-sm:hidden">
+                  Open the full idea in {k.bookTitle}
+                </span>
+              </Link>
+            )}
+            <SourcesSheet
+              sources={sourcesById(claimSourceIds(k.claims))}
+              count
+            />
+          </span>
         ),
         content: (
           <>

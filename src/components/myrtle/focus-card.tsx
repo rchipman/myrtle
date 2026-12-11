@@ -41,6 +41,7 @@ export function FocusCard({
   label,
   caption,
   status,
+  tools,
   leave,
   progress,
   backdrop: picture,
@@ -57,6 +58,8 @@ export function FocusCard({
   caption: ReactNode;
   /** Where the reader is ("Page 2 of 5"), read out when it changes. */
   status: ReactNode;
+  /** A quiet control before the status (the idea's sources). */
+  tools?: ReactNode;
   leave: { href: string; label: string };
   progress: FocusProgress;
   /** The picture faint behind the card: the swap shows when the reader hides nudity. */
@@ -227,6 +230,7 @@ export function FocusCard({
             <p className="min-w-0 flex-1 truncate type-ui-caption text-ink-muted">
               {caption}
             </p>
+            {tools}
             <p
               className="shrink-0 type-ui-caption text-ink-muted tabular-nums"
               aria-live="polite"

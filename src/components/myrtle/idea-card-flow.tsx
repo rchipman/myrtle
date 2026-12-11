@@ -8,12 +8,15 @@ import { CollectibleCard } from "@/components/progress/collectible-card";
 import type { QuizView } from "@/components/progress/quiz";
 import { ReadTracker } from "@/components/progress/reading";
 import type { CardFaceDisplay } from "@/lib/card-faces";
+import type { Source } from "@/lib/content/schema";
 import { markSeen, recordQuizAnswer } from "@/lib/progress/store";
 import { FOCUS_PRIMARY, FOCUS_QUIET } from "@/lib/ui";
 import { useChoiceKeys } from "@/lib/choice-keys";
 import { FocusCard } from "./focus-card";
 import type { Backdrop } from "./art-swap";
+import { BookStamp } from "./book-stamp";
 import { GrowingSprig } from "./growing-sprig";
+import { SourcesSheet } from "./sources-sheet";
 import { QuizChoice, type ChoiceState } from "./quiz-choice";
 
 type Step = { href: string; title: string };
@@ -34,6 +37,7 @@ const LETTERS = "ABCDE";
 export function IdeaCardFlow({
   idea,
   book,
+  bookTitle,
   overline,
   opening,
   pages,
@@ -43,10 +47,13 @@ export function IdeaCardFlow({
   next,
   finish,
   readMore,
+  sources = [],
   backdrops = [],
 }: {
   idea: string;
   book: string;
+  /** The book's name, on the Explorer stamp the questions ink in. */
+  bookTitle: string;
   /** "Ruth · idea 3 of 10". */
   overline: string;
   /** The opening page: picture, title and what is ahead. */
@@ -63,6 +70,8 @@ export function IdeaCardFlow({
   finish: Step;
   /** The idea on one page, with its passage, sources and people. */
   readMore: string;
+  /** The idea's sources, behind a quiet link in the top bar. */
+  sources?: Source[];
   /**
    * The painting or photo behind each page (opening first), shown faintly
    * across the screen behind the card on a wider screen.
@@ -242,6 +251,7 @@ export function IdeaCardFlow({
   else if (!done)
     content = (
       <QuestionPage
+        bookTitle={bookTitle}
         quiz={quiz!}
         q={qi}
         total={Q}
@@ -271,6 +281,7 @@ export function IdeaCardFlow({
       label={overline}
       caption={overline}
       status={label}
+      tools={sources.length > 0 && <SourcesSheet sources={sources} />}
       leave={{ href: leaveTo, label: "Close the idea" }}
       progress={{
         count: segments,
@@ -306,6 +317,7 @@ export function IdeaCardFlow({
 }
 
 function QuestionPage({
+  bookTitle,
   quiz,
   q,
   total,
@@ -315,6 +327,7 @@ function QuestionPage({
   onRetry,
   onReview,
 }: {
+  bookTitle: string;
   quiz: QuizView;
   q: number;
   total: number;
@@ -354,9 +367,16 @@ function QuestionPage({
             {question.prompt}
           </p>
         </div>
-        {/* The sprig in a medallion: a leaf pair for each right answer. */}
-        <div className="grid size-20 shrink-0 place-items-center rounded-full border border-rule bg-surface-sunken">
-          <GrowingSprig grown={solved / total} bloom={false} size={60} />
+        {/* The book's Explorer stamp, grey and faint at the start, inking in
+            with each right answer (Rob, 2026-12-11). */}
+        <div
+          aria-hidden
+          className="size-20 shrink-0 transition-[filter] duration-500 motion-reduce:transition-none"
+          style={{
+            filter: `grayscale(${1 - solved / total}) opacity(${0.35 + 0.65 * (solved / total)})`,
+          }}
+        >
+          <BookStamp book={bookTitle} disc size={80} />
         </div>
       </div>
       <ul className="mt-5 space-y-2">

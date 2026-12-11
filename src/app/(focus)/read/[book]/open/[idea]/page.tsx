@@ -12,10 +12,11 @@ import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { displayFace } from "@/lib/card-faces";
 import { ideaCardArt } from "@/lib/card-art";
-import { neighbours } from "@/lib/content/read";
+import { claimSourceIds, neighbours } from "@/lib/content/read";
 import {
   cardFaces,
   ideaQuiz,
+  sourcesById,
   quizView,
   taggedEntities,
   visibleBook,
@@ -169,6 +170,7 @@ export default async function Page({
       <IdeaCardFlow
         idea={idea.id}
         book={book.id}
+        bookTitle={book.title}
         overline={overline}
         opening={opening}
         pages={pages}
@@ -181,6 +183,7 @@ export default async function Page({
           title: `Back to ${book.title}`,
         }}
         readMore={`/read/${book.id}/${idea.id}`}
+        sources={sourcesById(claimSourceIds(idea.claims))}
         backdrops={Array.from({ length: pages.length + 1 }, (_, n) =>
           backdropOf(slots[n]?.image),
         )}
