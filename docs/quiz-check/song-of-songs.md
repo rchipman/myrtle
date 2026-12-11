@@ -19,3 +19,11 @@ Checked 2026-12-11 by hand against the quiz-llm.ts rubric: each question judged 
 |---|---|---|---|---|
 | song-of-songs-chapter-2/q3 | Song 2:11 | supported | Answer 'the winter' is in 2:11, but the prompt's 'so that the flowers appear' comes from 2:12, outside the ref. | ref: "Song 2:11-12" |
 | song-of-songs-chapter-3/q2 | Song 3:7 | supported | 'Solomon's carriage' is in 3:7, but the prompt's 'comes up from the wilderness' is from 3:6, outside the ref. | ref: "Song 3:6-7" |
+
+## Idea coverage
+
+Idea-quiz questions checked against their own idea's text and quotes (could a reader of the idea answer it?): 35 questions, 1 not covered, 0 partly covered, 0 with a page that doesn't point to the answer, 0 with no page set.
+
+| Question | Covered | Page ok | Issue | Suggested fix |
+|---|---|---|---|---|
+| a-garden-locked-quiz/q3 | no | yes | Page 3 only says she invites 'the winds' to blow and spread the garden's fragrance; it never names the north and south winds, and 4:16 is not among the quotes. | add to page 3: 'She calls, "Awake, O north wind, and come, O south wind," to blow on her garden and spread the fragrance of its spices.' |
