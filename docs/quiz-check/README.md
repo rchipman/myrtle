@@ -5,9 +5,9 @@ Findings are advice only. Nothing here edits a quiz or approves a question; deci
 
 Each book has a `.md` for reading and a `.json` with one entry per question (verdict fields as in quiz-llm.ts, plus `status`: fix, small or pass, and the question's `contentHash`).
 
-Progress: 44 of 66 books, 5315 of 6410 questions. So far 280 need a fix and 79 are small.
+Progress: 45 of 66 books, 5438 of 6410 questions. So far 283 need a fix and 86 are small.
 
-Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 14 of 66 books. Chapter and book review quizzes are checked against the passage only.
+Idea coverage (could a reader who read the key idea answer its quiz, from the idea's own text and quotes; and does each question's page point to the answer): checked for 15 of 66 books. Chapter and book review quizzes are checked against the passage only.
 
 | Book | Status | Questions | Need a fix | Small | Idea coverage |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Idea coverage (could a reader who read the key idea answer its quiz, from the id
 | [luke](luke.md) | done | 136 | 1 | 2 | 0 not, 0 partly, 0 wrong page, 32 no page |
 | [john](john.md) | done | 127 | 12 | 1 | 0 not, 0 partly, 0 wrong page, 4 no page |
 | [acts](acts.md) | done | 152 | 1 | 0 | 1 not, 0 partly, 1 wrong page |
-| romans | not started | 123 | | | not yet |
+| [romans](romans.md) | done | 123 | 3 | 7 | 0 not, 1 partly, 0 wrong page, 67 no page |
 | 1-corinthians | not started | 108 | | | not yet |
 | 2-corinthians | not started | 95 | | | not yet |
 | galatians | not started | 54 | | | not yet |

@@ -1,0 +1,2344 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "romans",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 123,
+    "needsFix": 3,
+    "small": 7,
+    "pass": 113
+  },
+  "coverage": {
+    "ideaQuestions": 67,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 0,
+    "missingPage": 67
+  },
+  "questions": [
+    {
+      "quiz": "romans-chapter-1",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-1.json",
+      "ref": "Rom 1:16",
+      "contentHash": "075ce166f206532f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-1",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-1.json",
+      "ref": "Rom 1:20",
+      "contentHash": "b7d906191fb0f151",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-1",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-1.json",
+      "ref": "Rom 1:23",
+      "contentHash": "943bb11b4f928175",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-2",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-2.json",
+      "ref": "Rom 2:1",
+      "contentHash": "405632647341c483",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-2",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-2.json",
+      "ref": "Rom 2:4",
+      "contentHash": "4853947f57c5f8d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-2",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-2.json",
+      "ref": "Rom 2:29",
+      "contentHash": "ce235e58a16b0736",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-3",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-3.json",
+      "ref": "Rom 3:2",
+      "contentHash": "80df0d437d63abb7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-3",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-3.json",
+      "ref": "Rom 3:20",
+      "contentHash": "a05cdbc52ec03a14",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-3",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-3.json",
+      "ref": "Rom 3:28",
+      "contentHash": "b03546f2a669493b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-4",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-4.json",
+      "ref": "Rom 4:3",
+      "contentHash": "76961805ea7341dc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-4",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-4.json",
+      "ref": "Rom 4:10",
+      "contentHash": "ad1c6a2ded37c7ae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-4",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-4.json",
+      "ref": "Rom 4:19",
+      "contentHash": "5280bd2f96615b6f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-5",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-5.json",
+      "ref": "Rom 5:1",
+      "contentHash": "49fd14177af995da",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-5",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-5.json",
+      "ref": "Rom 5:8",
+      "contentHash": "2e696287ddc84c26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-5",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-5.json",
+      "ref": "Rom 5:12",
+      "contentHash": "4de4ac6c3fdecb05",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-6",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-6.json",
+      "ref": "Rom 6:2",
+      "contentHash": "137cc074aa37f915",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The prompt quotes the question of 6:1, which is not in the printed passage; 6:2 alone gives the answer without the question.",
+        "suggestedFix": "ref: \"Rom 6:1-2\""
+      }
+    },
+    {
+      "quiz": "romans-chapter-6",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-6.json",
+      "ref": "Rom 6:3",
+      "contentHash": "57bf3adfca1f6950",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-6",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-6.json",
+      "ref": "Rom 6:23",
+      "contentHash": "b5fa5b954dece88f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-7",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-7.json",
+      "ref": "Rom 7:2",
+      "contentHash": "edf66042e4031881",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-7",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-7.json",
+      "ref": "Rom 7:7",
+      "contentHash": "9761bb0ea51c1d39",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-7",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-7.json",
+      "ref": "Rom 7:19",
+      "contentHash": "357a282de6bfb480",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-8",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-8.json",
+      "ref": "Rom 8:1",
+      "contentHash": "dfcff39999dc0048",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-8",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-8.json",
+      "ref": "Rom 8:15",
+      "contentHash": "fd3ca15d00c97050",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-8",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-8.json",
+      "ref": "Rom 8:38-39",
+      "contentHash": "b48fd9132b996e72",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-9",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-9.json",
+      "ref": "Rom 9:2",
+      "contentHash": "14a87116d6129154",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "9:2 states Paul's sorrow but not its cause; the link to 'his own people, Israel' in the prompt is 9:3-4.",
+        "suggestedFix": "ref: \"Rom 9:2-4\""
+      }
+    },
+    {
+      "quiz": "romans-chapter-9",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-9.json",
+      "ref": "Rom 9:16",
+      "contentHash": "d5e47e8c03c4ff7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-9",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-9.json",
+      "ref": "Rom 9:21",
+      "contentHash": "cf130ff43a72a783",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-10",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-10.json",
+      "ref": "Rom 10:2",
+      "contentHash": "441fec0c2bd87725",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-10",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-10.json",
+      "ref": "Rom 10:9",
+      "contentHash": "460f694c77a7bcb2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-10",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-10.json",
+      "ref": "Rom 10:17",
+      "contentHash": "bfe70af6fda3e78a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-11",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-11.json",
+      "ref": "Rom 11:1",
+      "contentHash": "b7fed7f5e8a3fac1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-11",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-11.json",
+      "ref": "Rom 11:17",
+      "contentHash": "25314d6a309946e5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-11",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-11.json",
+      "ref": "Rom 11:29",
+      "contentHash": "f8e12038a12872e7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-12",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-12.json",
+      "ref": "Rom 12:1",
+      "contentHash": "8d74c1698bea9ed9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-12",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-12.json",
+      "ref": "Rom 12:4-5",
+      "contentHash": "19be24138cd94c1a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-12",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-12.json",
+      "ref": "Rom 12:14",
+      "contentHash": "36067578e5fedf04",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-13",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-13.json",
+      "ref": "Rom 13:1",
+      "contentHash": "80a980e66cea8d63",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-13",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-13.json",
+      "ref": "Rom 13:8",
+      "contentHash": "ec548e804b1dcda3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-13",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-13.json",
+      "ref": "Rom 13:9",
+      "contentHash": "731018b6358a4b63",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-14",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-14.json",
+      "ref": "Rom 14:1",
+      "contentHash": "665a9c0e6188efdd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-14",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-14.json",
+      "ref": "Rom 14:10",
+      "contentHash": "76bae2f223e7c17b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-14",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-14.json",
+      "ref": "Rom 14:17",
+      "contentHash": "29eb2ae8a9d3c94b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-15",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-15.json",
+      "ref": "Rom 15:1",
+      "contentHash": "0699d1260be28143",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-15",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-15.json",
+      "ref": "Rom 15:24",
+      "contentHash": "818d67d535106969",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-15",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-15.json",
+      "ref": "Rom 15:25-26",
+      "contentHash": "220478e0b4ca5db7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-16",
+      "question": "q1",
+      "file": "content/books/romans/chapters/romans-chapter-16.json",
+      "ref": "Rom 16:1",
+      "contentHash": "9a01bdaf26a4ee99",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-16",
+      "question": "q2",
+      "file": "content/books/romans/chapters/romans-chapter-16.json",
+      "ref": "Rom 16:3-4",
+      "contentHash": "d142d29dffc880ba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-chapter-16",
+      "question": "q3",
+      "file": "content/books/romans/chapters/romans-chapter-16.json",
+      "ref": "Rom 16:22",
+      "contentHash": "e652adcedbc0e74c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "abraham-believed-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/abraham-believed-quiz.json",
+      "ref": "Rom 4:3",
+      "contentHash": "9b31ba487b8b9f57",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'quotes Genesis 15:6' is not in 4:3, which says only 'what does the Scripture say?'.",
+        "suggestedFix": "Rewrite explanation: 'Romans 4:3 quotes Scripture: Abraham believed God, and it was credited to him as righteousness.'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "abraham-believed-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/abraham-believed-quiz.json",
+      "ref": "Rom 4:10-11",
+      "contentHash": "bbaea15c41231152",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:11 makes Abraham father only of believers 'who are not circumcised'; the Jewish half of 'Jew and Gentile' is in 4:12, outside the ref. The explanation hedges with 'by extension'.",
+        "suggestedFix": "ref: \"Rom 4:10-12\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "abraham-believed-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/abraham-believed-quiz.json",
+      "ref": "Rom 4:20-22",
+      "contentHash": "aeac6f0267f3825b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "abraham-believed-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/abraham-believed-quiz.json",
+      "ref": "Rom 4:4-5",
+      "contentHash": "f0ff3126f8907bf5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": false,
+        "notes": "No page is set. Page 3 contrasts faith with a worker's wages, but the idea never says wages are an 'obligation' or that faith is credited as a gift; the 4:4-5 verses are not among the quotes.",
+        "suggestedFix": "page: 3; add to page 3: 'A worker's wages are owed, not a gift, but faith is credited as righteousness.'",
+        "page": null
+      }
+    },
+    {
+      "quiz": "adam-and-christ-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/adam-and-christ-quiz.json",
+      "ref": "Rom 5:12",
+      "contentHash": "3c1dbfb3045ef6f7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "adam-and-christ-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/adam-and-christ-quiz.json",
+      "ref": "Rom 5:18-19",
+      "contentHash": "dccf39c5d92087ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "adam-and-christ-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/adam-and-christ-quiz.json",
+      "ref": "Rom 5:20-21",
+      "contentHash": "8a68ea86b03fead9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "adam-and-christ-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/adam-and-christ-quiz.json",
+      "ref": "Rom 5:18-19",
+      "contentHash": "e520030ac68e4443",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "dead-to-sin-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/dead-to-sin-quiz.json",
+      "ref": "Rom 6:1-2",
+      "contentHash": "828f8bc5690445d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "dead-to-sin-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/dead-to-sin-quiz.json",
+      "ref": "Rom 6:3-4",
+      "contentHash": "50da652a218ca287",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "dead-to-sin-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/dead-to-sin-quiz.json",
+      "ref": "Rom 6:3-4",
+      "contentHash": "09b735fa58e8cf19",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "dead-to-sin-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/dead-to-sin-quiz.json",
+      "ref": "Rom 6:23",
+      "contentHash": "46af45fec5876f74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "living-sacrifice-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/living-sacrifice-quiz.json",
+      "ref": "Rom 12:1-2",
+      "contentHash": "1b93054144d35f14",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "living-sacrifice-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/living-sacrifice-quiz.json",
+      "ref": "Rom 12:1-2",
+      "contentHash": "6e6c6427e6f29361",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "living-sacrifice-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/living-sacrifice-quiz.json",
+      "ref": "Rom 12:17-18",
+      "contentHash": "24804eef44094a66",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "living-sacrifice-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/living-sacrifice-quiz.json",
+      "ref": "Rom 12:21",
+      "contentHash": "483fd71a517ff373",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "love-and-authorities-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/love-and-authorities-quiz.json",
+      "ref": "Rom 13:1",
+      "contentHash": "45c9b7251fe8e1b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "love-and-authorities-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/love-and-authorities-quiz.json",
+      "ref": "Rom 13:3-7",
+      "contentHash": "63cd2887e675a0ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "love-and-authorities-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/love-and-authorities-quiz.json",
+      "ref": "Rom 13:8-10",
+      "contentHash": "e08bd91a4b5672f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "love-and-authorities-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/love-and-authorities-quiz.json",
+      "ref": "Rom 13:8-10",
+      "contentHash": "97dd688574c82ca2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. Page 3 says the commandments are summed up in love; 'love is the fulfillment of the law' itself is only in the 13:8-10 and 13:10 quotes.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "mercy-and-choice-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/mercy-and-choice-quiz.json",
+      "ref": "Rom 9:6-13",
+      "contentHash": "f61be247ddf13795",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "mercy-and-choice-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/mercy-and-choice-quiz.json",
+      "ref": "Rom 9:11-12",
+      "contentHash": "4aca2fe14c71732f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "mercy-and-choice-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/mercy-and-choice-quiz.json",
+      "ref": "Rom 9:15-16",
+      "contentHash": "2a99e795d2167588",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "mercy-and-choice-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/mercy-and-choice-quiz.json",
+      "ref": "Rom 9:22-24",
+      "contentHash": "9d8fdb192772e36a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "mercy-and-choice-quiz",
+      "question": "q5",
+      "file": "content/books/romans/quizzes/mercy-and-choice-quiz.json",
+      "ref": "Rom 9:20-21",
+      "contentHash": "1011b0fba6801b62",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "names-in-rome-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/names-in-rome-quiz.json",
+      "ref": "Rom 16:1-2",
+      "contentHash": "b78653ab9b2a04e0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "names-in-rome-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/names-in-rome-quiz.json",
+      "ref": "Rom 16:3-5",
+      "contentHash": "b3e2fdbf7b040da1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "names-in-rome-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/names-in-rome-quiz.json",
+      "ref": "Rom 16:22",
+      "contentHash": "36afd0798bf797f7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "names-in-rome-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/names-in-rome-quiz.json",
+      "ref": "Rom 16:3-5",
+      "contentHash": "41adaf0272bdc189",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "The prompt's 'long list of names' and the explanation's 'many people by name, women and men' go beyond 16:3-5, which names only Prisca, Aquila and Epenetus.",
+        "suggestedFix": "ref: \"Rom 16:3-16\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "no-excuse-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/no-excuse-quiz.json",
+      "ref": "Rom 1:20",
+      "contentHash": "6d432162d9b52922",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. Page 1 says God can be known through creation; the 'without excuse' wording is in the 1:20 quote.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "no-excuse-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/no-excuse-quiz.json",
+      "ref": "Rom 2:1",
+      "contentHash": "8b8c5e1e45587831",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "no-excuse-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/no-excuse-quiz.json",
+      "ref": "Rom 3:9-10",
+      "contentHash": "ec8c12680a289b08",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "no-excuse-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/no-excuse-quiz.json",
+      "ref": "Rom 3:9-10",
+      "contentHash": "ee92a6edc033dbb2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "not-ashamed-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/not-ashamed-quiz.json",
+      "ref": "Rom 1:16-17",
+      "contentHash": "d25805fb72a954a8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "not-ashamed-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/not-ashamed-quiz.json",
+      "ref": "Rom 1:16",
+      "contentHash": "cf42a2c232a4dc24",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "not-ashamed-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/not-ashamed-quiz.json",
+      "ref": "Rom 1:17",
+      "contentHash": "451f43d187b29cab",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:17 says only 'just as it is written'; the explanation's 'quoting Habakkuk 2:4' (and the prompt's 'from the prophets') is not in the printed verse.",
+        "suggestedFix": "Drop '(quoting Habakkuk 2:4)' from the explanation and ask 'Which line of Scripture does Paul quote in Romans 1:17?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "not-ashamed-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/not-ashamed-quiz.json",
+      "ref": "Rom 1:17",
+      "contentHash": "acb55299a41d70f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "olive-tree-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/olive-tree-quiz.json",
+      "ref": "Rom 11:1-2",
+      "contentHash": "dc30bd9f89aaf38b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "olive-tree-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/olive-tree-quiz.json",
+      "ref": "Rom 11:17-18",
+      "contentHash": "9f4695f0d516c4ee",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "11:17-18 says only 'you, a wild olive shoot'; nothing in the printed verses identifies 'you' as Gentiles (that is 11:13), and the explanation's 'Paul speaks to Gentiles' is outside the ref.",
+        "suggestedFix": "ref: \"Rom 11:13; 11:17-18\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "olive-tree-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/olive-tree-quiz.json",
+      "ref": "Rom 11:17-18",
+      "contentHash": "83643c05fc086ba2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "olive-tree-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/olive-tree-quiz.json",
+      "ref": "Rom 11:28-29",
+      "contentHash": "8943d403d970dbe8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "olive-tree-quiz",
+      "question": "q5",
+      "file": "content/books/romans/quizzes/olive-tree-quiz.json",
+      "ref": "Rom 11:17-29",
+      "contentHash": "2fea50084c4e3596",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. The root supporting the branches is on page 2; God's irrevocable call to Israel is on page 3.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "paul-grieves-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/paul-grieves-quiz.json",
+      "ref": "Rom 9:1-3",
+      "contentHash": "4d58df6d33f45009",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "paul-grieves-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/paul-grieves-quiz.json",
+      "ref": "Rom 9:1-3",
+      "contentHash": "d7698234ba49bb2d",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "9:3 supports 'my brothers, my own flesh and blood', but the explanation quotes 'the people of Israel' from 9:4, outside the ref.",
+        "suggestedFix": "ref: \"Rom 9:1-4\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "paul-grieves-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/paul-grieves-quiz.json",
+      "ref": "Rom 9:4-5",
+      "contentHash": "bea38fb886ef61b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "paul-grieves-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/paul-grieves-quiz.json",
+      "ref": "Rom 9:4-5",
+      "contentHash": "dde8afee54cafa9d",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "9:4-5 shows Paul listing Israel's gifts as 'theirs' but nothing about writing as one of them; that comes from 'my own flesh and blood' in 9:3, which the explanation cites from outside the ref.",
+        "suggestedFix": "ref: \"Rom 9:3-5\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "peace-with-god-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/peace-with-god-quiz.json",
+      "ref": "Rom 5:1-2",
+      "contentHash": "a3edc080136a9b07",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "peace-with-god-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/peace-with-god-quiz.json",
+      "ref": "Rom 5:3-5",
+      "contentHash": "ecbff2eb9d0e927d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "peace-with-god-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/peace-with-god-quiz.json",
+      "ref": "Rom 5:8",
+      "contentHash": "51f1b1dc61a386c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "peace-with-god-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/peace-with-god-quiz.json",
+      "ref": "Rom 5:3-5",
+      "contentHash": "6c4f56d8cab92546",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set. 'Hope does not disappoint' and the poured-out love appear only in the 5:3-5 quote; page 2 is the page on hope.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "righteousness-through-faith-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/righteousness-through-faith-quiz.json",
+      "ref": "Rom 3:21-22",
+      "contentHash": "962a956d191ac235",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "righteousness-through-faith-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/righteousness-through-faith-quiz.json",
+      "ref": "Rom 3:21-22",
+      "contentHash": "59ebc2ed5ad0f4fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "righteousness-through-faith-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/righteousness-through-faith-quiz.json",
+      "ref": "Rom 3:23-24",
+      "contentHash": "decd769aa19fb971",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "righteousness-through-faith-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/righteousness-through-faith-quiz.json",
+      "ref": "Rom 3:25-26",
+      "contentHash": "8600b83065874803",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "righteousness-through-faith-quiz",
+      "question": "q5",
+      "file": "content/books/romans/quizzes/righteousness-through-faith-quiz.json",
+      "ref": "Rom 3:22-24",
+      "contentHash": "55306d7732f54e6b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "romans-review",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/romans-review.json",
+      "ref": "Rom 16:22",
+      "contentHash": "4fc3a1f2c5143993",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-review",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/romans-review.json",
+      "ref": "Rom 1:16-17",
+      "contentHash": "1dfde316095588a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-review",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/romans-review.json",
+      "ref": "Rom 3:9-10",
+      "contentHash": "4090869c809ed2b6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-review",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/romans-review.json",
+      "ref": "Rom 4:10-11",
+      "contentHash": "c1ccd37f14d2626d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-review",
+      "question": "q5",
+      "file": "content/books/romans/quizzes/romans-review.json",
+      "ref": "Rom 8:38-39",
+      "contentHash": "47ae1a78d5e9aa8d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-review",
+      "question": "q6",
+      "file": "content/books/romans/quizzes/romans-review.json",
+      "ref": "Rom 11:17-18",
+      "contentHash": "33da70ddaf78784c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-review",
+      "question": "q7",
+      "file": "content/books/romans/quizzes/romans-review.json",
+      "ref": "Rom 12:21",
+      "contentHash": "80babb74dacf947c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "romans-review",
+      "question": "q8",
+      "file": "content/books/romans/quizzes/romans-review.json",
+      "ref": "Rom 15:7",
+      "contentHash": "c2651e76c3396718",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "spirit-and-love-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/spirit-and-love-quiz.json",
+      "ref": "Rom 7:19-20",
+      "contentHash": "00091518fa5af0a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "spirit-and-love-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/spirit-and-love-quiz.json",
+      "ref": "Rom 8:1-2",
+      "contentHash": "3bf68547bf25493a",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "The prompt and explanation rely on the cry 'What a wretched man I am!' from 7:24, which is outside the ref.",
+        "suggestedFix": "ref: \"Rom 7:24; 8:1-2\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "spirit-and-love-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/spirit-and-love-quiz.json",
+      "ref": "Rom 8:15-17",
+      "contentHash": "fa6cd59eff4a2110",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "spirit-and-love-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/spirit-and-love-quiz.json",
+      "ref": "Rom 8:38-39",
+      "contentHash": "5776d8b0139e0ecf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "welcome-one-another-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/welcome-one-another-quiz.json",
+      "ref": "Rom 14:1",
+      "contentHash": "a4123eba53abe068",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "welcome-one-another-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/welcome-one-another-quiz.json",
+      "ref": "Rom 14:17",
+      "contentHash": "52be9716844ed907",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "welcome-one-another-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/welcome-one-another-quiz.json",
+      "ref": "Rom 15:7",
+      "contentHash": "c39341cb2719c998",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "welcome-one-another-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/welcome-one-another-quiz.json",
+      "ref": "Rom 15:5-12",
+      "contentHash": "14e013398d26a5cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "word-is-near-quiz",
+      "question": "q1",
+      "file": "content/books/romans/quizzes/word-is-near-quiz.json",
+      "ref": "Rom 10:1-3",
+      "contentHash": "1a0fd931fc8fdbbc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "word-is-near-quiz",
+      "question": "q2",
+      "file": "content/books/romans/quizzes/word-is-near-quiz.json",
+      "ref": "Rom 10:9-10",
+      "contentHash": "e3852eca6e9b3448",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "word-is-near-quiz",
+      "question": "q3",
+      "file": "content/books/romans/quizzes/word-is-near-quiz.json",
+      "ref": "Rom 10:12-13",
+      "contentHash": "76aa714ff420eb85",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "word-is-near-quiz",
+      "question": "q4",
+      "file": "content/books/romans/quizzes/word-is-near-quiz.json",
+      "ref": "Rom 10:4",
+      "contentHash": "30dc28534a73f663",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page is set; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    }
+  ]
+}
