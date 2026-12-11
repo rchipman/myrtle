@@ -1,0 +1,718 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "habakkuk",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 37,
+    "needsFix": 3,
+    "small": 0,
+    "pass": 34
+  },
+  "coverage": {
+    "ideaQuestions": 28,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "habakkuk-chapter-1",
+      "question": "q1",
+      "file": "content/books/habakkuk/chapters/habakkuk-chapter-1.json",
+      "ref": "Hab 1:2",
+      "contentHash": "da27949527f8a566",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "habakkuk-chapter-1",
+      "question": "q2",
+      "file": "content/books/habakkuk/chapters/habakkuk-chapter-1.json",
+      "ref": "Hab 1:8",
+      "contentHash": "f993daf0a9182a52",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "habakkuk-chapter-1",
+      "question": "q3",
+      "file": "content/books/habakkuk/chapters/habakkuk-chapter-1.json",
+      "ref": "Hab 1:14",
+      "contentHash": "4458887ff66836ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "habakkuk-chapter-2",
+      "question": "q1",
+      "file": "content/books/habakkuk/chapters/habakkuk-chapter-2.json",
+      "ref": "Hab 2:3",
+      "contentHash": "033c322098bda185",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "habakkuk-chapter-2",
+      "question": "q2",
+      "file": "content/books/habakkuk/chapters/habakkuk-chapter-2.json",
+      "ref": "Hab 2:9",
+      "contentHash": "dff7a9f860dd033b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "habakkuk-chapter-2",
+      "question": "q3",
+      "file": "content/books/habakkuk/chapters/habakkuk-chapter-2.json",
+      "ref": "Hab 2:19",
+      "contentHash": "23a6e9a53e6a1448",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "habakkuk-chapter-3",
+      "question": "q1",
+      "file": "content/books/habakkuk/chapters/habakkuk-chapter-3.json",
+      "ref": "Hab 3:1",
+      "contentHash": "8634e733e364455a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "habakkuk-chapter-3",
+      "question": "q2",
+      "file": "content/books/habakkuk/chapters/habakkuk-chapter-3.json",
+      "ref": "Hab 3:3",
+      "contentHash": "43f86c2226872eaa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "habakkuk-chapter-3",
+      "question": "q3",
+      "file": "content/books/habakkuk/chapters/habakkuk-chapter-3.json",
+      "ref": "Hab 3:19",
+      "contentHash": "1f48461fa9503b4f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "five-woes-quiz",
+      "question": "q1",
+      "file": "content/books/habakkuk/quizzes/five-woes-quiz.json",
+      "ref": "Hab 2:6",
+      "contentHash": "b8b464be029ce204",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Hab 2:6 shows only the first woe; the count of five needs the other woes at 2:9, 2:12, 2:15 and 2:19. The explanation quotes only the first woe and does not show the count.",
+        "suggestedFix": "ref: \"Hab 2:6; 2:9; 2:12; 2:15; 2:19\" and an explanation that lists the five woes"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "five-woes-quiz",
+      "question": "q2",
+      "file": "content/books/habakkuk/quizzes/five-woes-quiz.json",
+      "ref": "Hab 2:11",
+      "contentHash": "92cc48ba3a6aad18",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "five-woes-quiz",
+      "question": "q3",
+      "file": "content/books/habakkuk/quizzes/five-woes-quiz.json",
+      "ref": "Hab 2:14",
+      "contentHash": "e4a291d44f95a83c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "five-woes-quiz",
+      "question": "q4",
+      "file": "content/books/habakkuk/quizzes/five-woes-quiz.json",
+      "ref": "Hab 2:20",
+      "contentHash": "8f533951ec742047",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "god-came-from-teman-quiz",
+      "question": "q1",
+      "file": "content/books/habakkuk/quizzes/god-came-from-teman-quiz.json",
+      "ref": "Hab 3:2",
+      "contentHash": "ddb66b434ef921df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "god-came-from-teman-quiz",
+      "question": "q2",
+      "file": "content/books/habakkuk/quizzes/god-came-from-teman-quiz.json",
+      "ref": "Hab 3:3",
+      "contentHash": "30ea2687d7b31581",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "god-came-from-teman-quiz",
+      "question": "q3",
+      "file": "content/books/habakkuk/quizzes/god-came-from-teman-quiz.json",
+      "ref": "Hab 3:7",
+      "contentHash": "dd1cc11f65c9a190",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "god-came-from-teman-quiz",
+      "question": "q4",
+      "file": "content/books/habakkuk/quizzes/god-came-from-teman-quiz.json",
+      "ref": "Hab 3:11",
+      "contentHash": "41e3818c12d7c303",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "how-long-must-i-call-quiz",
+      "question": "q1",
+      "file": "content/books/habakkuk/quizzes/how-long-must-i-call-quiz.json",
+      "ref": "Hab 1:1",
+      "contentHash": "9d9e11da216fc428",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "how-long-must-i-call-quiz",
+      "question": "q2",
+      "file": "content/books/habakkuk/quizzes/how-long-must-i-call-quiz.json",
+      "ref": "Hab 1:2",
+      "contentHash": "7182ea52788d2a2d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "how-long-must-i-call-quiz",
+      "question": "q3",
+      "file": "content/books/habakkuk/quizzes/how-long-must-i-call-quiz.json",
+      "ref": "Hab 1:4",
+      "contentHash": "54a1bd13529f272c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "how-long-must-i-call-quiz",
+      "question": "q4",
+      "file": "content/books/habakkuk/quizzes/how-long-must-i-call-quiz.json",
+      "ref": "Hab 1:4",
+      "contentHash": "a10e882223560382",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "raising-up-the-chaldeans-quiz",
+      "question": "q1",
+      "file": "content/books/habakkuk/quizzes/raising-up-the-chaldeans-quiz.json",
+      "ref": "Hab 1:6",
+      "contentHash": "cb92bc420bca528a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "raising-up-the-chaldeans-quiz",
+      "question": "q2",
+      "file": "content/books/habakkuk/quizzes/raising-up-the-chaldeans-quiz.json",
+      "ref": "Hab 1:8",
+      "contentHash": "f2c8c2d68711f27d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "raising-up-the-chaldeans-quiz",
+      "question": "q3",
+      "file": "content/books/habakkuk/quizzes/raising-up-the-chaldeans-quiz.json",
+      "ref": "Hab 1:10",
+      "contentHash": "a18f45456364a4da",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "raising-up-the-chaldeans-quiz",
+      "question": "q4",
+      "file": "content/books/habakkuk/quizzes/raising-up-the-chaldeans-quiz.json",
+      "ref": "Acts 13:41",
+      "contentHash": "b429300835203dc1",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Acts 13:41 does not name the speaker or link the words to Habakkuk; nothing in the printed verse points to Paul over Peter, Stephen or James.",
+        "suggestedFix": "ref: \"Hab 1:5; Acts 13:16; 13:40-41\" (13:16 names Paul as the speaker)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-righteous-will-live-by-faith-quiz",
+      "question": "q1",
+      "file": "content/books/habakkuk/quizzes/the-righteous-will-live-by-faith-quiz.json",
+      "ref": "Hab 2:4",
+      "contentHash": "d1526b5359cbba63",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-righteous-will-live-by-faith-quiz",
+      "question": "q2",
+      "file": "content/books/habakkuk/quizzes/the-righteous-will-live-by-faith-quiz.json",
+      "ref": "Hab 2:5",
+      "contentHash": "fd97b0273f623395",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-righteous-will-live-by-faith-quiz",
+      "question": "q3",
+      "file": "content/books/habakkuk/quizzes/the-righteous-will-live-by-faith-quiz.json",
+      "ref": "Rom 1:17",
+      "contentHash": "db16a7235df22458",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-righteous-will-live-by-faith-quiz",
+      "question": "q4",
+      "file": "content/books/habakkuk/quizzes/the-righteous-will-live-by-faith-quiz.json",
+      "ref": "Hab 2:4",
+      "contentHash": "a2b647431d4d8ef9",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Hab 2:4 in English says only 'by faith'; it says nothing about the Hebrew word emunah or 'faithfulness'. No Bible ref can back a word-meaning answer, and the explanation just repeats 'by faith'.",
+        "suggestedFix": "Replace with a question the verse answers, e.g. 'Whose soul is not upright?' (The proud one), or keep it and change the explanation to the idea's page 2 wording about emunah meaning faithfulness"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "though-the-fig-tree-quiz",
+      "question": "q1",
+      "file": "content/books/habakkuk/quizzes/though-the-fig-tree-quiz.json",
+      "ref": "Hab 3:16",
+      "contentHash": "7bb78fe2a40b7109",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "though-the-fig-tree-quiz",
+      "question": "q2",
+      "file": "content/books/habakkuk/quizzes/though-the-fig-tree-quiz.json",
+      "ref": "Hab 3:17",
+      "contentHash": "ec800375e033d4d7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "though-the-fig-tree-quiz",
+      "question": "q3",
+      "file": "content/books/habakkuk/quizzes/though-the-fig-tree-quiz.json",
+      "ref": "Hab 3:18",
+      "contentHash": "583d4f0f11c2f778",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "though-the-fig-tree-quiz",
+      "question": "q4",
+      "file": "content/books/habakkuk/quizzes/though-the-fig-tree-quiz.json",
+      "ref": "Hab 3:19",
+      "contentHash": "61d347cf512c6934",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "watch-and-write-quiz",
+      "question": "q1",
+      "file": "content/books/habakkuk/quizzes/watch-and-write-quiz.json",
+      "ref": "Hab 1:13",
+      "contentHash": "21abb5d0a83230b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "watch-and-write-quiz",
+      "question": "q2",
+      "file": "content/books/habakkuk/quizzes/watch-and-write-quiz.json",
+      "ref": "Hab 1:16",
+      "contentHash": "3aa907533cc8686e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "watch-and-write-quiz",
+      "question": "q3",
+      "file": "content/books/habakkuk/quizzes/watch-and-write-quiz.json",
+      "ref": "Hab 2:1",
+      "contentHash": "6b9a9f1c35ed648c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "watch-and-write-quiz",
+      "question": "q4",
+      "file": "content/books/habakkuk/quizzes/watch-and-write-quiz.json",
+      "ref": "Hab 2:2",
+      "contentHash": "75be863e11c82b34",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}
