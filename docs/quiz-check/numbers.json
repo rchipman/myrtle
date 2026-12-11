@@ -8,6 +8,13 @@
     "small": 2,
     "pass": 151
   },
+  "coverage": {
+    "ideaQuestions": 60,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 39,
+    "missingPage": 21
+  },
   "questions": [
     {
       "quiz": "numbers-chapter-1",
@@ -1649,6 +1656,13 @@
         "explanationConsistent": false,
         "notes": "27:17 supports a leader so they are not sheep without a shepherd, but 'Moses asked for a man' (and that he asked at all) is 27:15-16, outside the ref.",
         "suggestedFix": "ref: \"Num 27:15-17\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: Moses asks God to appoint someone so the people will not be like sheep without a shepherd (also the 27:17 quote). The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1664,6 +1678,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 27:18 quote) calls Joshua a man with the Spirit in him; page 1 does not mention Joshua. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1680,6 +1701,13 @@
         "explanationConsistent": true,
         "notes": "27:23 gives the laying on of hands, but 'before Eleazar and the people' in the marked choice is 27:22.",
         "suggestedFix": "ref: \"Num 27:22-23\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 says Moses lays his hands on Joshua before Eleazar and the whole community; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1695,6 +1723,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says his name was Hoshea until Moses renamed him; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1710,6 +1745,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: each time Balaam blesses Israel instead. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1725,6 +1767,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 23:19 quote) has 'God is not a man, that he should lie'; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1740,6 +1789,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 24:17 quote) has the star from Jacob; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1756,6 +1812,13 @@
         "explanationConsistent": false,
         "notes": "24:5 says nothing about any later prayer; Ma Tovu and synagogue use are outside knowledge.",
         "suggestedFix": "Replace with a passage-based question (e.g. 'What did Balaam call lovely?' -> 'Jacob's tents'), or move this to a non-scored fact card"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 4, not 1. Page 4 names Ma Tovu as the prayer that opens with this line; page 1 does not mention it. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 4",
+        "page": 1
       }
     },
     {
@@ -1771,6 +1834,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: Balak, king of Moab, sends for Balaam to curse Israel. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1786,6 +1856,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 says the donkey sees the angel and Balaam does not; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1801,6 +1878,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 22:28 quote) says he beat her three times; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1816,6 +1900,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 22:38 quote) says he can speak only the word God puts in his mouth; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1831,6 +1922,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: God tells Moses to set aside six cities of refuge. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1846,6 +1944,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1 (and the 35:11 quote): someone who kills another person by accident can flee there. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1861,6 +1966,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says he stays until the high priest dies; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1876,6 +1988,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says God lives among Israel in that land (the 35:34 quote states it fully); page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1891,6 +2010,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1 (and the 1:46 quote) gives the total 603,550. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1907,6 +2033,13 @@
         "explanationConsistent": true,
         "notes": "1:50 gives the Levites' tabernacle duty but not that they were left out of the count, which is 1:49.",
         "suggestedFix": "ref: \"Num 1:49-50\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: the Levites are not counted because they are set apart to care for the tabernacle. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1922,6 +2055,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 puts the Tent of Meeting in the center; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1938,6 +2078,13 @@
         "explanationConsistent": false,
         "notes": "1:1 does not mention the book's Hebrew title or its meaning; the explanation's claim about the title's origin is not in the passage.",
         "suggestedFix": "Rewrite to 'Where did the LORD speak to Moses at the start of Numbers?' -> 'In the Wilderness of Sinai', or move the Bemidbar fact to a non-scored note"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says Bemidbar means in the wilderness; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1953,6 +2100,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: not one man from the first count is left, except Caleb and Joshua. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -1969,6 +2123,13 @@
         "explanationConsistent": true,
         "notes": "27:4 says their father had no sons, but that he died is in 27:3.",
         "suggestedFix": "ref: \"Num 27:3-4\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 1 gives only half (their father died with no sons); the request for his land is on page 2 (and the 27:4 quote). Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -1984,6 +2145,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 27:7 quote) says the daughters speak correctly; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -1999,6 +2167,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 4, not 3. Page 4 says the sisters marry within their father's tribe; page 3 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 4",
+        "page": 3
       }
     },
     {
@@ -2014,6 +2189,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: they criticize him for marrying a Cushite woman. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2029,6 +2211,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1 (and the 12:3 quote): Moses was very humble, more than anyone on earth. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2044,6 +2233,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 12:8 quote) has face to face, not in riddles; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2059,6 +2255,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says the people did not move on until Miriam came back; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -2074,6 +2277,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: they talk of choosing a leader to take them back to Egypt. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2090,6 +2300,13 @@
         "explanationConsistent": false,
         "notes": "14:18 gives the words, but that Moses was praying and repeating God's words is 14:13-17, outside the ref.",
         "suggestedFix": "ref: \"Num 14:17-18\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 has slow to anger and abounding in loving devotion; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2105,6 +2322,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 14:20 quote) says God has pardoned them as Moses asked; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2120,6 +2344,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 14:34 quote) ties forty years to the forty days; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -2135,6 +2366,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: why do these two set themselves above the rest. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2150,6 +2388,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 says the ground splits open and swallows them; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2165,6 +2410,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 16:48 quote) has Aaron with his censer standing between the living and the dead; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2180,6 +2432,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 17:8 quote) says the staff budded, blossomed and produced almonds; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -2195,6 +2454,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: no bread, no water, and they hate this wretched food. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2210,6 +2476,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 21:9 quote) says whoever looks at the bronze snake lives; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2226,6 +2499,13 @@
         "explanationConsistent": false,
         "notes": "2Kgs 18:4 says only 'He' demolished the bronze snake; Hezekiah is not named in the printed verse.",
         "suggestedFix": "ref: \"2Kgs 18:1; 18:4\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (also page 4) says Hezekiah broke the snake; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -2241,6 +2521,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the John 3:14 quote) has the Son of Man lifted up; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -2256,6 +2543,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: God gives Aaron and his sons words to bless Israel with. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2271,6 +2565,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1 (and the 6:24-26 quote): the last line asks God to give you peace. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2286,6 +2587,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 6:27 quote) says the priests put his name on the Israelites; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2302,6 +2610,13 @@
         "explanationConsistent": false,
         "notes": "6:24-26 is the blessing itself; the 1979 find, Ketef Hinnom and the date are all outside the passage.",
         "suggestedFix": "Replace with a passage-based question (e.g. 'What does the blessing ask the LORD to make shine on you?' -> 'His face'), or move the find to a non-scored fact card"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 describes the two silver scrolls found in 1979; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -2318,6 +2633,13 @@
         "explanationConsistent": true,
         "notes": "13:2 says one leader from each tribe but never gives the number twelve.",
         "suggestedFix": "choice: 'One leader from each tribe' (or ref \"Num 13:2-16\" to show the twelve names)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: Moses sends twelve men, one from each tribe. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2333,6 +2655,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: a cluster of grapes so big that two men carry it on a pole. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2348,6 +2677,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 13:33 quote) has the grasshoppers; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2364,6 +2700,13 @@
         "explanationConsistent": false,
         "notes": "14:6 only says Joshua and Caleb tore their clothes; urging the people to go in and 'spoke to the congregation' are 14:7-9.",
         "suggestedFix": "ref: \"Num 14:6-9\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 names Caleb and Joshua pleading with the people; page 2 names only Caleb. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -2379,6 +2722,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: at Kadesh, Miriam dies and is buried. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2394,6 +2744,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 20:8 quote) says God told Moses to speak to the rock; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2409,6 +2766,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 20:11 quote) says he struck the rock twice; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2424,6 +2788,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 20:12 quote) gives the reason; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -2439,6 +2810,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: at night the cloud looked like fire. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2454,6 +2832,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: when the cloud lifted, they set out. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2469,6 +2854,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 has the two trumpets of hammered silver; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2484,6 +2876,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 10:35 quote) has Rise up, O LORD; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     },
     {
@@ -2499,6 +2898,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1 (and the 11:5-6 quote) lists the fish, cucumbers, melons, leeks, onions and garlic. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
       }
     },
     {
@@ -2514,6 +2920,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 has the seventy elders; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2529,6 +2942,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 11:29 quote) has Moses wishing all the LORD's people were prophets; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
       }
     },
     {
@@ -2544,6 +2964,13 @@
         "defensibleDistractors": [],
         "explanationConsistent": true,
         "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says God sends quail; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
       }
     }
   ]
