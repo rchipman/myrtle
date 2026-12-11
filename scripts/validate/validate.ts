@@ -10,6 +10,8 @@
  *   - every picture names an open licence, and an artwork with nudity has a
  *     swap that exists, is openly licensed and has no nudity itself
  *   - original prose passes the style lint (docs/STYLE_GUIDE.md)
+ *   - a path session's own facts from outside the Bible are sourced claims,
+ *     like a key idea's (a warning on a draft session, an error once published)
  *
  * Usage: npm run validate [-- --strict]   (--strict turns warnings into failures)
  */
@@ -51,6 +53,11 @@ import { checkCues } from "./cues";
 import { checkPicture } from "./pictures";
 import { checkSpeech } from "./speech";
 import { citedIds, stripCites } from "../../src/lib/content/footnotes";
+import {
+  outsideBibleHints,
+  SESSION_TEXT_FIELDS,
+  sessionText,
+} from "./outside-bible";
 
 export function validate(
   content: Content,
@@ -1014,6 +1021,33 @@ export function validate(
         );
       }
       prose(p.file, `${at}.recap`, [s.recap]);
+      // Its own facts from outside the Bible are sourced claims, held to the
+      // key ideas' standard, each naming the field it backs (Rob, 2026-12-11).
+      s.claims.forEach((c, j) => {
+        claim(p.file, `${at}.claims.${j}`, c);
+        if (!c.section)
+          err(
+            p.file,
+            `${at}.claims.${j}.section`,
+            `name the field this claim backs (${SESSION_TEXT_FIELDS.join(", ")})`,
+          );
+        else if (!SESSION_TEXT_FIELDS.some((f) => f === c.section))
+          err(
+            p.file,
+            `${at}.claims.${j}.section`,
+            `"${c.section}" is not a session field (${SESSION_TEXT_FIELDS.join(", ")})`,
+          );
+      });
+      const backed = new Set(s.claims.map((c) => c.section));
+      for (const [field, text] of sessionText(s)) {
+        const hints = outsideBibleHints(text);
+        if (hints.length === 0 || backed.has(field)) continue;
+        (published ? err : warn)(
+          p.file,
+          field === "seeIt" ? `${at}.seeIt.caption` : `${at}.${field}`,
+          `reads like a fact from outside the Bible (${hints.map((h) => `“${h}”`).join(", ")}): back it with a sourced claim whose section is "${field}"`,
+        );
+      }
     });
   }
   // ---- journeys (Atlas routes): a published journey may only use published

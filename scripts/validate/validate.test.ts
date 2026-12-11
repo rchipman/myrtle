@@ -1068,6 +1068,106 @@ describe("content validator", () => {
     // A draft path keeps every session a draft, whatever the session says.
     expect(run(path(session("approved"), "draft"))).toEqual([]);
   });
+  it("holds a session's own facts from outside the Bible to sourced claims", () => {
+    const QUIZ = {
+      id: "loyal-quiz",
+      idea: "loyal",
+      book: "ruth",
+      questions: [
+        {
+          id: "q1",
+          prompt: "Who stayed with Naomi?",
+          choices: ["Ruth", "Orpah"],
+          answer: 0,
+          explanation: "Ruth refused to leave.",
+          ref: "Ruth 1:16",
+        },
+      ],
+      status: "approved",
+    };
+    const SESSION = {
+      id: "s1",
+      title: "Loyal love",
+      era: "conquest-judges",
+      recap: "Ruth's story is set some eleven centuries before Jesus.",
+      ideas: ["loyal"],
+      seeIt: {
+        caption: "Moab, across the Dead Sea, about fifty miles from Bethlehem.",
+      },
+      reflect: "Who has stayed with you when it would have been easier to go?",
+      quizzes: ["loyal-quiz"],
+      minutes: 15,
+    };
+    const CLAIM = {
+      text: "The judges' era is usually dated to about 1200 to 1050 BC.",
+      certainty: "consensus",
+      sources: ["src-a"],
+      section: "recap",
+    };
+    const path = (s: object, status = "draft") => ({
+      "books/ruth/quizzes/loyal-quiz.json": QUIZ,
+      "paths/pilot.json": {
+        id: "pilot",
+        title: "Pilot",
+        summary: "A short test path.",
+        kind: "short",
+        sessions: [s],
+        status,
+      },
+    });
+    // A draft session is warned, field by field; its reflect question is clean.
+    const warned = warnings(path(SESSION))
+      .filter((w) => w.includes("outside the Bible"))
+      .join("\n");
+    expect(warned).toMatch(/sessions\.0\.recap: .*“eleven centuries”/);
+    expect(warned).toMatch(
+      /sessions\.0\.seeIt\.caption: .*“about fifty miles”/,
+    );
+    expect(warned).not.toMatch(/reflect/);
+    // A claim naming the field backs it.
+    const backed = warnings(
+      path({
+        ...SESSION,
+        claims: [CLAIM, { ...CLAIM, section: "seeIt" }],
+      }),
+    ).filter((w) => w.includes("outside the Bible"));
+    expect(backed).toEqual([]);
+    // Once published, an unbacked field is an error.
+    const IDEA_OK = { ...IDEA, status: "approved" };
+    const RUTH_OK = { ...RUTH, status: "approved" };
+    const live = {
+      ...path(SESSION, "approved"),
+      "books/ruth/ideas/loyal.json": IDEA_OK,
+      "people/ruth.json": RUTH_OK,
+    };
+    expect(run(live).join("\n")).toMatch(
+      /sessions\.0\.recap: reads like a fact from outside the Bible/,
+    );
+    // Session claims follow the key ideas' rules, and name a real field.
+    expect(
+      run(path({ ...SESSION, claims: [{ ...CLAIM, sources: [] }] })).join("\n"),
+    ).toMatch(/a 'consensus' claim must cite at least one source/);
+    const errs = run(
+      path({
+        ...SESSION,
+        claims: [
+          { ...CLAIM, sources: ["nowhere"] },
+          { ...CLAIM, section: undefined },
+          { ...CLAIM, section: "title" },
+          {
+            ...CLAIM,
+            certainty: "scripture",
+            sources: [],
+            refs: ["Ruth 9:99"],
+          },
+        ],
+      }),
+    ).join("\n");
+    expect(errs).toMatch(/claims\.0\.sources\.0: unknown source "nowhere"/);
+    expect(errs).toMatch(/claims\.1\.section: name the field this claim backs/);
+    expect(errs).toMatch(/claims\.2\.section: "title" is not a session field/);
+    expect(errs).toMatch(/claims\.3\.refs\.0: "Ruth 9:99" is not a valid/);
+  });
   it("warns about ideas on no path, once there is a path", () => {
     expect(warnings()).toEqual([]);
     const PATH = {
