@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-55 of 66 books checked so far (661 ideas).
+56 of 66 books checked so far (667 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 661 ideas checked; scripture 18 fix and 251 small; 2421 statements beyond the Bible, of which 816 have no source, 40 are inaccurate, 95 are labelled wrongly and 364 rest on a weak or wrong source.
+**So far:** 667 ideas checked; scripture 18 fix and 253 small; 2444 statements beyond the Bible, of which 821 have no source, 42 are inaccurate, 97 are labelled wrongly and 367 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -95,7 +95,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [2 Thessalonians](2-thessalonians.md) | done | 6 | 0 / 0 | 34 | 4 | 1 | 1 | 5 |
 | [1 Timothy](1-timothy.md) | done | 8 | 0 / 3 | 45 | 16 | 1 | 1 | 9 |
 | [2 Timothy](2-timothy.md) | done | 6 | 0 / 3 | 24 | 8 | 0 | 1 | 9 |
-| Titus | to do | 6 | | | | | | |
+| [Titus](titus.md) | done | 6 | 0 / 2 | 23 | 5 | 2 | 2 | 3 |
 | Philemon | to do | 4 | | | | | | |
 | Hebrews | to do | 12 | | | | | | |
 | James | to do | 8 | | | | | | |
