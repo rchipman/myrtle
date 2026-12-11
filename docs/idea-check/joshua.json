@@ -1,0 +1,1143 @@
+{
+  "book": "joshua",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 0,
+    "scriptureSmall": 9,
+    "outside": 50,
+    "unsourced": 13,
+    "inaccurate": 1,
+    "labelIssues": 0,
+    "weakSources": 17,
+    "cleanIdeas": 5
+  },
+  "ideas": [
+    {
+      "id": "calebs-mountain",
+      "title": "Caleb's mountain",
+      "fingerprint": "d7ee32b3da36",
+      "summary": "Accurate to Josh 14-15, Num 13-14 and Judg 1, 3; one outside point (Acsah = anklet), sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "The name Acsah comes from the Hebrew word for an anklet.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-achsah", "wikipedia-othniel"]
+    },
+    {
+      "id": "strong-and-courageous",
+      "title": "Be strong and courageous",
+      "fingerprint": "c3016360f2a6",
+      "summary": "Accurate to Josh 1 and Deut 31; the name meaning and Greek form of Joshua are unsourced, and the Deuteronomist claim rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Yehoshua is usually read as 'the LORD is salvation'; its Greek form is the name Jesus.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the Hebrew meaning or the Greek form; claims[4] covers only the renaming in Num 13:16.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Joshua')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-joshua"
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Many scholars read Joshua 1 as a Deuteronomistic speech framing the whole book.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A scholarly-history point sourced only to Wikipedia; cite the classic statement of the theory.",
+          "suggestedSource": {
+            "title": "The Deuteronomistic History",
+            "author": "Martin Noth",
+            "publisher": "JSOT Press",
+            "year": 1981
+          },
+          "suggestedSourceExistingId": "wikipedia-deuteronomist"
+        }
+      ],
+      "sourcesCited": ["wikipedia-deuteronomist", "wikipedia-joshua-1"]
+    },
+    {
+      "id": "the-altar-of-witness",
+      "title": "The altar of witness",
+      "fingerprint": "12f25b5ff0a9",
+      "summary": "Accurate to Josh 22, Deut 12 and Num 25; almost entirely biblical retelling.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "claims[5]",
+          "statement": "Phinehas son of Eleazar was remembered as a zealous priest.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-phinehas"]
+    },
+    {
+      "id": "the-walls-of-jericho",
+      "title": "The walls of Jericho",
+      "fingerprint": "1e29f7140f89",
+      "summary": "Fair retelling with one small slip ('in silence'); the archaeology debate is well labelled but rests only on Wikipedia, and two deeper points are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 4
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "marches once around the city in silence",
+          "issue": "Only the people were silent (Josh 6:10); the priests blew the horns throughout each circuit (Josh 6:8-9, 13).",
+          "suggestedFix": "For six days the army marches once around the city without a word, while the priests keep blowing the horns."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Garstang (1930s) dated Jericho's fallen walls to about 1400 BC; Bryant Wood has defended that date.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly attributed and labelled debated, but a contested archaeological point rests only on Wikipedia biographies.",
+          "suggestedSource": {
+            "title": "Did the Israelites Conquer Jericho? A New Look at the Archaeological Evidence (Biblical Archaeology Review 16:2)",
+            "author": "Bryant G. Wood",
+            "publisher": "Biblical Archaeology Society",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": "wikipedia-israelites"
+        },
+        {
+          "where": "body[1]",
+          "statement": "Kenyon (1950s) dated the destruction to the end of the Middle Bronze Age, about 1550 BC; radiocarbon gives about 1617-1530 BC.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate (the Tell es-Sultan article gives 1617-1530 BCE for the City IV destruction), but better cited to Kenyon's own report.",
+          "suggestedSource": {
+            "title": "Digging Up Jericho",
+            "author": "Kathleen M. Kenyon",
+            "publisher": "Ernest Benn",
+            "year": 1957
+          },
+          "suggestedSourceExistingId": "wikipedia-jericho"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Nigro's team found a small Late Bronze town with upper layers cut away, and warns against matching it to the Bible.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Attributed correctly but sourced only to a general Wikipedia article.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a published report of the Italian-Palestinian expedition to Tell es-Sultan (Nigro)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Many scholars read the Jericho account as theology written long after, not a battle report; a minority see a real conquest.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Labelled debated with both views, but sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "The Bible Unearthed",
+            "author": "Israel Finkelstein and Neil Asher Silberman",
+            "publisher": "Free Press",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": "wikipedia-the-bible-unearthed"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jericho is among the world's oldest towns; its first stone wall and tower are Neolithic, per Kenyon's dig.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the Neolithic wall and tower.",
+          "suggestedSource": {
+            "existing": "wikipedia-tell-es-sultan"
+          },
+          "suggestedSourceExistingId": "wikipedia-tell-es-sultan"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The African American spiritual 'Joshua Fit the Battle of Jericho' made the story a song of hope.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history point with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard reference on African American spirituals"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-bryant-wood",
+        "wikipedia-fall-of-jericho",
+        "wikipedia-john-garstang",
+        "wikipedia-kathleen-kenyon",
+        "wikipedia-tell-es-sultan"
+      ]
+    },
+    {
+      "id": "as-for-me-and-my-house",
+      "title": "As for me and my house",
+      "fingerprint": "e3fa06ac3fea",
+      "summary": "Accurate to Josh 24 and Gen 50/Exod 13; outside points (massebah, Tell Balata, Talmud on authorship) are all sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Standing stones (massebah) were common in Canaan and Israel and marked treaties.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Jewish tradition: Joshua wrote his book; Eleazar and Phinehas added the account of his death.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[6]",
+          "statement": "Shechem is identified with Tell Balata, near Nablus.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "talmud-bava-batra-14b-15a",
+        "wikipedia-joshua-24",
+        "wikipedia-matzevah",
+        "wikipedia-shechem",
+        "wikipedia-tell-balata"
+      ]
+    },
+    {
+      "id": "devoted-to-destruction",
+      "title": "Devoted to destruction",
+      "fingerprint": "ac0c1b9785a7",
+      "summary": "Balanced and well attributed; child sacrifice is not in the cited Deuteronomy verses, and some views (Origen, Kitchen, Jenkins, Girgashites) rest on Wikipedia or a non-matching source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 8,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 4
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "including child sacrifice ... (Deut 7:2-4; 20:16-18)",
+          "issue": "Neither Deut 7:2-4 nor 20:16-18 mentions child sacrifice; Deut 20:18 speaks only of 'detestable things they do for their gods'. Child sacrifice is named in Deut 12:31 and 18:10. Herem is also not only Deuteronomic (Exod 22:20; Num 21:2-3).",
+          "suggestedFix": "Add the refs: (Deut 7:2-4; 12:29-31; 20:16-18), and say 'The command to devote Canaan's cities comes in Deuteronomy'."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The Hebrew word for 'devoted to destruction' is herem.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim states the Hebrew term; the source already in this idea covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-herem"
+          },
+          "suggestedSourceExistingId": "wikipedia-herem"
+        },
+        {
+          "where": "body[1]",
+          "statement": "About 840 BC King Mesha of Moab boasted on a stele of killing 7,000 at Nebo, devoted to Ashtar-Chemosh.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Kenneth Kitchen and others think ancient war reports used customary exaggeration.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Attributed view sourced only to Wikipedia; cite Kitchen himself.",
+          "suggestedSource": {
+            "title": "On the Reliability of the Old Testament",
+            "author": "K. A. Kitchen",
+            "publisher": "Eerdmans",
+            "year": 2003
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Maimonides taught Joshua first offered each city peace or the chance to leave.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "John Calvin defended the killing as God's command.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Origen read the wars as a picture of fighting sin.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Cited only to the general Wikipedia article on Origen; cite his Homilies on Joshua.",
+          "suggestedSource": {
+            "title": "Origen: Homilies on Joshua (Fathers of the Church 105), tr. Barbara J. Bruce",
+            "author": "Origen",
+            "publisher": "Catholic University of America Press",
+            "year": 2002
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Some modern scholars, such as Philip Jenkins, call the commands genocide.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Attributed view sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Laying Down the Sword: Why We Can't Ignore the Bible's Violent Verses",
+            "author": "Philip Jenkins",
+            "publisher": "HarperOne",
+            "year": 2011
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Talmud says the Canaanites were first given the chance to leave, and the Girgashites left.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Position[0] cites Maimonides and Wikipedia; neither is the Talmudic text, and Maimonides does not mention the Girgashites.",
+          "suggestedSource": {
+            "title": "Jerusalem Talmud, Sheviit 6:1",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-talmud-dating"
+        }
+      ],
+      "sourcesCited": [
+        "calvin-joshua-6",
+        "maimonides-kings-and-wars-6-5",
+        "wikipedia-herem",
+        "wikipedia-mesha-stele",
+        "wikipedia-origen"
+      ]
+    },
+    {
+      "id": "lots-at-shiloh",
+      "title": "Lots at Shiloh",
+      "fingerprint": "fac9a1d5bfca",
+      "summary": "Accurate to Josh 15-19 and Num 27; the card places the daughters' claim at Shiloh though it comes in Josh 17, before Shiloh.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "card",
+          "text": "At Shiloh the land is mapped and shared by lot, and five sisters claim",
+          "issue": "The daughters of Zelophehad make their claim in Josh 17:3-4, before the gathering at Shiloh in Josh 18:1; the card reads as if it happened at Shiloh.",
+          "suggestedFix": "The land is shared out by lot, finished at Shiloh, and five sisters claim the inheritance Moses promised them."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Casting lots was an ancient way of leaving a decision to God.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[7]",
+          "statement": "Shiloh is identified with Khirbet Seilun, north of Bethel.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-cleromancy", "wikipedia-shiloh"]
+    },
+    {
+      "id": "rahab-and-the-scarlet-cord",
+      "title": "Rahab and the scarlet cord",
+      "fingerprint": "7828ad9865bf",
+      "summary": "Accurate to Josh 2 and 6 and the NT; the prostitute/innkeeper readings and Clement are sourced and labelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The Hebrew (zonah), the Septuagint, Hebrews and James call Rahab a prostitute.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some rabbinic sources, following the Targum, read the word as innkeeper; Josephus speaks of Rahab's inn.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Clement of Rome, late first century, read the scarlet cord as redemption through the Lord's blood.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "clement-1-clement-12",
+        "wikipedia-rahab",
+        "wikisource-whiston-antiquities-5"
+      ]
+    },
+    {
+      "id": "achans-sin",
+      "title": "Achan's hidden treasure",
+      "fingerprint": "314aa46e9d25",
+      "summary": "Accurate to Josh 7, 1Chr 2:7 and Hos 2:15; the place-name reading is labelled and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Achor means 'trouble' in Hebrew.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many scholars read the story as explaining the names of the Valley of Achor and its stone heap.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly labelled debated, but a scholarly point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a critical Joshua commentary (e.g. Old Testament Library or Anchor Yale) on Josh 7:26"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-achan", "wikipedia-achor"]
+    },
+    {
+      "id": "not-one-promise-failed",
+      "title": "Not one promise failed",
+      "fingerprint": "d5e6391f5d8f",
+      "summary": "Accurate to Josh 13, 20, 21 and 23; one consensus claim is really a plain biblical fact.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[5]",
+          "text": "The Levitical cities numbered 48, six of which were also cities of refuge.",
+          "issue": "This is stated by the text itself (Num 35:6-7; Josh 21:41), so a 'consensus' label citing Wikipedia undersells it.",
+          "suggestedFix": "Relabel as scripture with refs Num 35:6-7 and Josh 21:41, or drop it as a duplicate of claims[2]."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Some readers see a tension between the complete promise and the unfinished conquest; others see God's part fulfilled.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard Joshua commentary on Josh 21:43-45"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-cities-of-refuge", "wikipedia-levitical-city"]
+    },
+    {
+      "id": "stones-from-the-jordan",
+      "title": "Twelve stones from the Jordan",
+      "fingerprint": "2739c20ea63b",
+      "summary": "Accurate to Josh 3-4, Exod 12 and the other stone passages; no claims beyond the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "ambush-at-ai",
+      "title": "Ambush at Ai and the altar on Ebal",
+      "fingerprint": "28fa33a21a2f",
+      "summary": "Good, with the archaeology labelled debated; body places the Ebal ceremony at Shechem, which Josh 8 does not name, and the archaeology rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "Then Joshua leads Israel north to Shechem",
+          "issue": "Josh 8:30-35 names only Mount Ebal (and Gerizim) and records no march; Shechem is not mentioned here.",
+          "suggestedFix": "Then, as Moses had ordered, Joshua builds an altar of uncut stones on Mount Ebal, the mountain above Shechem."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Ai means 'the ruin'.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Most scholars link Ai with et-Tell, destroyed about 2400 BC and empty until a small village after 1200 BC.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate, but the identification debate rests only on Wikipedia.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Ai')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Bryant Wood proposes Khirbet el-Maqatir, where a small fortress stood until about 1400 BC.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Minority view, attributed and labelled, but sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "The Search for Joshua's Ai, in Critical Issues in Early Israelite History",
+            "author": "Bryant G. Wood (in R. S. Hess, G. A. Klingbeil and P. J. Ray, eds.)",
+            "publisher": "Eisenbrauns",
+            "year": 2008
+          },
+          "suggestedSourceExistingId": "wikipedia-joshua"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Shechem lies between Mount Ebal and Mount Gerizim (geography assumed by 'north to Shechem').",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geography not stated in Josh 8 and not covered by any claim.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Shechem')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-shechem"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Zertal found a structure on Mount Ebal in 1980 and called it Joshua's altar; Kempinski argued it was a watchtower.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Well labelled, but both views rest only on Wikipedia; cite the original articles.",
+          "suggestedSource": {
+            "title": "Has Joshua's Altar Been Found on Mt. Ebal? (Biblical Archaeology Review 11:1)",
+            "author": "Adam Zertal",
+            "publisher": "Biblical Archaeology Society",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "wikipedia-joshua"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-ai-canaan",
+        "wikipedia-bryant-wood",
+        "wikipedia-khirbet-el-maqatir",
+        "wikipedia-mount-ebal-site"
+      ]
+    },
+    {
+      "id": "holy-ground-at-gilgal",
+      "title": "Holy ground at Gilgal",
+      "fingerprint": "f67c427d82cd",
+      "summary": "Accurate to Josh 5 and Exod 3; the galal wordplay and the readings of the Commander scene are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Gilgal sounds like the Hebrew verb galal, 'to roll'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the wordplay; claims[4] gives a different meaning (circle of stones).",
+          "suggestedSource": {
+            "existing": "wikipedia-gilgal"
+          },
+          "suggestedSourceExistingId": "wikipedia-gilgal"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Gilgal's site is not known for certain; several Gilgals vs one site (Na'aman).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Labelled debated, but a site-identification debate rests only on Wikipedia.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Gilgal')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-gilgal"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Readers have identified the Commander of the LORD's army in different ways.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception point with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard Joshua commentary on Josh 5:13-15"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "'Neither' has been read as a warning: is Israel on God's side, not God on Israel's.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed homiletic reading with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard Joshua commentary on Josh 5:14"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-joshua", "wikipedia-gilgal"]
+    },
+    {
+      "id": "the-gibeonite-ruse",
+      "title": "The Gibeonite trick",
+      "fingerprint": "653acf9fad05",
+      "summary": "Accurate to Josh 9-10 and 2Sam 21 apart from 'a day's walk'; the el-Jib archaeology is sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "live only a day's walk away",
+          "issue": "The text gives no distance; Josh 9:17 says Israel reached their cities on the third day, and 10:9 an all-night march from Gilgal.",
+          "suggestedFix": "The people of Gibeon live close by, in the hill country near Israel's camp."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Gibeon is el-Jib; Pritchard (1956-62) found a rock-cut pool, 'Gibeon' jar handles and no Late Bronze city.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-gibeon-ancient-city"]
+    },
+    {
+      "id": "the-sun-stood-still",
+      "title": "The sun stood still",
+      "fingerprint": "dfa61ea509bd",
+      "summary": "Accurate to Josh 10; one wording slip attributes 10:14 to Jashar; Rashi, the lost-book point and the feet-on-necks custom are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "There has been no day like it, it says",
+          "issue": "'It' reads as the Book of Jashar, but Josh 10:14 is the narrator's own comment after the Jashar quotation in 10:13.",
+          "suggestedFix": "Then the book adds: there has been no day like it, when the LORD listened to the voice of a man."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The Book of Jashar ('the Upright') is an older source, now lost.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim says the book is lost or explains the name; the source on it is cited only for the poetry view.",
+          "suggestedSource": {
+            "existing": "wikipedia-book-of-jasher"
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-jasher"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Josephus said the day was lengthened, as recorded in the temple books.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Galileo used the verse (Letter to Christina, 1615) to argue the Bible speaks in everyday language.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "In 2017 Humphreys and Waddington proposed an annular eclipse of 30 Oct 1207 BC, reading 'stopped shining'.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4].position[3]",
+          "statement": "Many scholars read the Jashar lines as a war poem about the heavens fighting for Israel.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Scholarly reading sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a critical Joshua commentary on Josh 10:12-14"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi said the Book of Jashar means the Torah, the book of the upright.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim or source for Rashi.",
+          "suggestedSource": {
+            "title": "Rashi on Joshua 10:13",
+            "author": "Rashi",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-rashi"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Putting a foot on a defeated king's neck was a common ancient sign of victory.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Ancient Near Eastern custom stated with no claim or source.",
+          "suggestedSource": {
+            "title": "The Symbolism of the Biblical World",
+            "author": "Othmar Keel",
+            "publisher": "Seabury Press",
+            "year": 1978
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "cambridge-eclipse-1207",
+        "wikipedia-book-of-jasher",
+        "wikipedia-galileo-affair",
+        "wikipedia-joshua-10",
+        "wikipedia-letter-to-christina",
+        "wikisource-whiston-antiquities-5"
+      ]
+    },
+    {
+      "id": "hazor-burned",
+      "title": "Hazor, head of all the kingdoms",
+      "fingerprint": "5af004e33939",
+      "summary": "Good, with archaeology labelled debated; two small wording slips (sand simile; 'only city' burned), and Gottwald's view is misstated.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "horses and chariots as many as the sand on the seashore",
+          "issue": "In Josh 11:4 the sand simile describes the troops; the horses and chariots are simply 'a great number'.",
+          "suggestedFix": "an army as many as the sand on the seashore, with a great number of horses and chariots."
+        },
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "It is the only city on its mound that Joshua burns.",
+          "issue": "Josh 11:13 limits this to the northern cities; Jericho (6:24) and Ai (8:28) were also burned. Claims[2] repeats it.",
+          "suggestedFix": "Of the northern cities on their mounds, it is the only one Joshua burns."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Hazor was the largest fortified city in the region in the Bronze Age.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers Hazor's size.",
+          "suggestedSource": {
+            "existing": "wikipedia-tel-hazor"
+          },
+          "suggestedSourceExistingId": "wikipedia-tel-hazor"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Excavators found a palace burned in the 13th century BC.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Ben-Tor sees Israel's attack; Zuckerman, internal strife; Finkelstein, wider Late Bronze unrest.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Well labelled, but three named scholars' views rest only on Wikipedia.",
+          "suggestedSource": {
+            "title": "Hazor: Canaanite Metropolis, Israelite City",
+            "author": "Amnon Ben-Tor",
+            "publisher": "Israel Exploration Society",
+            "year": 2016
+          },
+          "suggestedSourceExistingId": "wikipedia-canaan"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Gottwald suggested Hazor's burning was remembered by the tribe of Naphtali and later credited to Joshua.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The cited Jabin article says Gottwald held Hazor was destroyed by part of a group later identified with Naphtali, not merely remembered by it; reword to 'destroyed by a group later counted as the tribe of Naphtali'.",
+          "suggestedSource": {
+            "title": "The Tribes of Yahweh",
+            "author": "Norman K. Gottwald",
+            "publisher": "Orbis Books",
+            "year": 1979
+          },
+          "suggestedSourceExistingId": "wikipedia-yahweh"
+        }
+      ],
+      "sourcesCited": ["wikipedia-jabin", "wikipedia-tel-hazor"]
+    }
+  ]
+}

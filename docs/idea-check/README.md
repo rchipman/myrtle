@@ -2,7 +2,7 @@
 
 Rob asked (Dec 11) for every key idea to be checked for accuracy to Scripture and to other sources, and for each idea to list the sources it uses beyond the Bible. This folder holds the findings, one book at a time in Bible order. Nothing in `content/` was changed.
 
-6 of 66 books checked so far (85 ideas).
+7 of 66 books checked so far (101 ideas).
 
 ## How each idea was checked
 
@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**So far:** 85 ideas checked; scripture 3 fix and 33 small; 214 statements beyond the Bible, of which 81 have no source, 8 are inaccurate, 9 are labelled wrongly and 34 rest on a weak or wrong source.
+**So far:** 101 ideas checked; scripture 3 fix and 42 small; 264 statements beyond the Bible, of which 94 have no source, 9 are inaccurate, 9 are labelled wrongly and 51 rest on a weak or wrong source.
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -45,7 +45,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Leviticus](leviticus.md) | done | 13 | 0 / 7 | 33 | 15 | 1 | 2 | 6 |
 | [Numbers](numbers.md) | done | 15 | 0 / 4 | 28 | 10 | 2 | 4 | 4 |
 | [Deuteronomy](deuteronomy.md) | done | 15 | 2 / 5 | 28 | 6 | 1 | 1 | 2 |
-| Joshua | to do | 16 | | | | | | |
+| [Joshua](joshua.md) | done | 16 | 0 / 9 | 50 | 13 | 1 | 0 | 17 |
 | Judges | to do | 16 | | | | | | |
 | [Ruth](ruth.md) | done | 10 | 0 / 5 | 35 | 12 | 2 | 0 | 5 |
 | 1 Samuel | to do | 17 | | | | | | |
