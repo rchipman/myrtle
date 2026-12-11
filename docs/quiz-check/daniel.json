@@ -1,0 +1,1337 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "daniel",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 88,
+    "needsFix": 2,
+    "small": 2,
+    "pass": 84
+  },
+  "questions": [
+    {
+      "quiz": "daniel-chapter-1",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-1.json",
+      "ref": "Dan 1:1",
+      "contentHash": "5482573df1b82f64",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-1",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-1.json",
+      "ref": "Dan 1:10",
+      "contentHash": "8725a46fc63982f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-1",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-1.json",
+      "ref": "Dan 1:21",
+      "contentHash": "c8916d8afafb3896",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-2",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-2.json",
+      "ref": "Dan 2:11",
+      "contentHash": "dd9280543926dab7",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:11 says only that 'what the king requests' is too hard; the printed verse never says the request is to tell his dream, nor names the astrologers as speakers.",
+        "suggestedFix": "ref: \"Dan 2:9-11\""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-2",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-2.json",
+      "ref": "Dan 2:14",
+      "contentHash": "a7adac28187e07e5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-2",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-2.json",
+      "ref": "Dan 2:48",
+      "contentHash": "32908f975164ad65",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-3",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-3.json",
+      "ref": "Dan 3:5",
+      "contentHash": "c3e25cf0bb6d9e17",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-3",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-3.json",
+      "ref": "Dan 3:22",
+      "contentHash": "0b1bac8941beede6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-3",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-3.json",
+      "ref": "Dan 3:29",
+      "contentHash": "bef0a282182748f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-4",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-4.json",
+      "ref": "Dan 4:13",
+      "contentHash": "77cbfcfd100784fc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-4",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-4.json",
+      "ref": "Dan 4:15",
+      "contentHash": "71de693bf71a2a64",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-4",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-4.json",
+      "ref": "Dan 4:29",
+      "contentHash": "73a2e844e121dc8d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-5",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-5.json",
+      "ref": "Dan 5:1",
+      "contentHash": "202c4462ea292ac6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-5",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-5.json",
+      "ref": "Dan 5:7",
+      "contentHash": "826270d5def6afda",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-5",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-5.json",
+      "ref": "Dan 5:28",
+      "contentHash": "0af8a52755a592c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-6",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-6.json",
+      "ref": "Dan 6:2",
+      "contentHash": "3540394a41b93083",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "6:2 gives three administrators including Daniel, but Darius (named in prompt and explanation) appears only in 6:1.",
+        "suggestedFix": "ref: \"Dan 6:1-2\""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-6",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-6.json",
+      "ref": "Dan 6:8",
+      "contentHash": "86917f0daaa9fb97",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-6",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-6.json",
+      "ref": "Dan 6:18",
+      "contentHash": "7c11429c458ef698",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-7",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-7.json",
+      "ref": "Dan 7:2-3",
+      "contentHash": "f0b9305e77da3492",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-7",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-7.json",
+      "ref": "Dan 7:4",
+      "contentHash": "8614b022baefa6e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-7",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-7.json",
+      "ref": "Dan 7:27",
+      "contentHash": "e834702e89fa3a93",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-8",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-8.json",
+      "ref": "Dan 8:2",
+      "contentHash": "bbe7f72048a307f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-8",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-8.json",
+      "ref": "Dan 8:14",
+      "contentHash": "3ce8d52c90bb5cd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-8",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-8.json",
+      "ref": "Dan 8:27",
+      "contentHash": "0b98633a480df696",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-9",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-9.json",
+      "ref": "Dan 9:1",
+      "contentHash": "725700558a49c91c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-9",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-9.json",
+      "ref": "Dan 9:11",
+      "contentHash": "bf5e342e9d741fdc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-9",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-9.json",
+      "ref": "Dan 9:23",
+      "contentHash": "a84678a4ad94cf0d",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "9:23 supports 'for you are highly precious', but the speaker is not named there; the explanation's 'Gabriel came' is from 9:21.",
+        "suggestedFix": "ref: \"Dan 9:21-23\""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-10",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-10.json",
+      "ref": "Dan 10:3",
+      "contentHash": "12021239c2fada98",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-10",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-10.json",
+      "ref": "Dan 10:6",
+      "contentHash": "da37bb82ce21413e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-10",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-10.json",
+      "ref": "Dan 10:20",
+      "contentHash": "61a88b96ee1928b2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-11",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-11.json",
+      "ref": "Dan 11:2",
+      "contentHash": "e9b8a17193795fd6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-11",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-11.json",
+      "ref": "Dan 11:6",
+      "contentHash": "540e90f444fdf043",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-11",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-11.json",
+      "ref": "Dan 11:30",
+      "contentHash": "10a5770329fe6b57",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-12",
+      "question": "q1",
+      "file": "content/books/daniel/chapters/daniel-chapter-12.json",
+      "ref": "Dan 12:8",
+      "contentHash": "7283a7abbba570ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-12",
+      "question": "q2",
+      "file": "content/books/daniel/chapters/daniel-chapter-12.json",
+      "ref": "Dan 12:7",
+      "contentHash": "0dd3917df35dda18",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniel-chapter-12",
+      "question": "q3",
+      "file": "content/books/daniel/chapters/daniel-chapter-12.json",
+      "ref": "Dan 12:12",
+      "contentHash": "7c4ab149abc8eb22",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniels-prayer-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/daniels-prayer-quiz.json",
+      "ref": "Dan 9:2",
+      "contentHash": "415a07ec2c795fc8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniels-prayer-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/daniels-prayer-quiz.json",
+      "ref": "Dan 9:3",
+      "contentHash": "ec9198b5aedb194c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniels-prayer-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/daniels-prayer-quiz.json",
+      "ref": "Dan 9:5",
+      "contentHash": "84ca7e0d0125b543",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "daniels-prayer-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/daniels-prayer-quiz.json",
+      "ref": "Dan 9:18",
+      "contentHash": "6345e6d6cb2c4b7a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "even-if-he-does-not-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/even-if-he-does-not-quiz.json",
+      "ref": "Dan 3:1",
+      "contentHash": "73676c422b2b79da",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "even-if-he-does-not-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/even-if-he-does-not-quiz.json",
+      "ref": "Dan 3:18",
+      "contentHash": "8c0d356e87e29238",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "even-if-he-does-not-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/even-if-he-does-not-quiz.json",
+      "ref": "Dan 3:25",
+      "contentHash": "894f8ae932212d7f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "even-if-he-does-not-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/even-if-he-does-not-quiz.json",
+      "ref": "Dan 3:19",
+      "contentHash": "58da4b7f9c829a7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "not-with-the-kings-food-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/not-with-the-kings-food-quiz.json",
+      "ref": "Dan 1:4-5",
+      "contentHash": "25f872f3ec65356d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "not-with-the-kings-food-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/not-with-the-kings-food-quiz.json",
+      "ref": "Dan 1:12",
+      "contentHash": "efaeb5866344b701",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "not-with-the-kings-food-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/not-with-the-kings-food-quiz.json",
+      "ref": "Dan 1:20",
+      "contentHash": "2894a5df418394ba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "not-with-the-kings-food-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/not-with-the-kings-food-quiz.json",
+      "ref": "Dan 1:7",
+      "contentHash": "7b83339c3b1e8db2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "one-like-a-son-of-man-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/one-like-a-son-of-man-quiz.json",
+      "ref": "Dan 7:3",
+      "contentHash": "6e4bc7b50dc0ea7c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "one-like-a-son-of-man-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/one-like-a-son-of-man-quiz.json",
+      "ref": "Dan 7:13",
+      "contentHash": "c43dab30c463ae3f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "one-like-a-son-of-man-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/one-like-a-son-of-man-quiz.json",
+      "ref": "Dan 7:14",
+      "contentHash": "eb676fa0214f982f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "one-like-a-son-of-man-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/one-like-a-son-of-man-quiz.json",
+      "ref": "Mark 14:61-62",
+      "contentHash": "ab9654be010e2590",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "seventy-weeks-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/seventy-weeks-quiz.json",
+      "ref": "Dan 9:21",
+      "contentHash": "470659e44f9887b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "seventy-weeks-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/seventy-weeks-quiz.json",
+      "ref": "Dan 9:24",
+      "contentHash": "03f751d405cf0b82",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "seventy-weeks-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/seventy-weeks-quiz.json",
+      "ref": "Dan 9:26",
+      "contentHash": "78c16a3d006db0a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "seventy-weeks-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/seventy-weeks-quiz.json",
+      "ref": "Dan 9:24",
+      "contentHash": "20dda4f2543ed682",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "9:24 says only 'seventy weeks are decreed'; reading them as weeks of years (490) and linking to Jeremiah's seventy years is interpretation, not in the passage.",
+        "suggestedFix": "Rewrite to ask what the seventy weeks were decreed to do (9:24), e.g. answer 'Put an end to sin and make atonement for iniquity'; or drop the question."
+      }
+    },
+    {
+      "quiz": "the-king-of-the-north-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/the-king-of-the-north-quiz.json",
+      "ref": "Dan 11:4",
+      "contentHash": "3fa34d5c171e4288",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-king-of-the-north-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/the-king-of-the-north-quiz.json",
+      "ref": "Dan 11:31",
+      "contentHash": "fb973564670a3129",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-king-of-the-north-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/the-king-of-the-north-quiz.json",
+      "ref": "Dan 11:32",
+      "contentHash": "ca783a0ddccfe43e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-king-of-the-north-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/the-king-of-the-north-quiz.json",
+      "ref": "Dan 11:45",
+      "contentHash": "48298598960d221c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lions-den-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/the-lions-den-quiz.json",
+      "ref": "Dan 6:7",
+      "contentHash": "d7f6540b179fc09b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lions-den-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/the-lions-den-quiz.json",
+      "ref": "Dan 6:10",
+      "contentHash": "55acd24af06e6226",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lions-den-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/the-lions-den-quiz.json",
+      "ref": "Dan 6:17",
+      "contentHash": "aea5eab6b8972e06",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-lions-den-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/the-lions-den-quiz.json",
+      "ref": "Dan 6:22",
+      "contentHash": "64539d0d0b7c29d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-most-high-rules-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/the-most-high-rules-quiz.json",
+      "ref": "Dan 4:10-11",
+      "contentHash": "54edb7cbb73e37c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-most-high-rules-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/the-most-high-rules-quiz.json",
+      "ref": "Dan 4:29-31",
+      "contentHash": "3a7aea6dc5fa0be1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-most-high-rules-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/the-most-high-rules-quiz.json",
+      "ref": "Dan 4:33",
+      "contentHash": "717d11102ed10b17",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-most-high-rules-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/the-most-high-rules-quiz.json",
+      "ref": "Dan 4:37",
+      "contentHash": "aafcaba320a893c9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-prince-of-persia-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/the-prince-of-persia-quiz.json",
+      "ref": "Dan 10:2",
+      "contentHash": "41debe3f36a40afe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-prince-of-persia-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/the-prince-of-persia-quiz.json",
+      "ref": "Dan 10:4",
+      "contentHash": "57dc993c0d5b3212",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-prince-of-persia-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/the-prince-of-persia-quiz.json",
+      "ref": "Dan 10:13",
+      "contentHash": "16f477a91b8e9b83",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-prince-of-persia-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/the-prince-of-persia-quiz.json",
+      "ref": "Dan 10:13",
+      "contentHash": "17a2a8966ff85fa6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-ram-and-the-goat-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/the-ram-and-the-goat-quiz.json",
+      "ref": "Dan 8:7",
+      "contentHash": "1b9ad8bf648fb6df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-ram-and-the-goat-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/the-ram-and-the-goat-quiz.json",
+      "ref": "Dan 8:8",
+      "contentHash": "2c75cad7cab94587",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-ram-and-the-goat-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/the-ram-and-the-goat-quiz.json",
+      "ref": "Dan 8:16",
+      "contentHash": "13ea8800a9c73ced",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-ram-and-the-goat-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/the-ram-and-the-goat-quiz.json",
+      "ref": "Dan 8:20",
+      "contentHash": "a0c630076820052e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-stone-and-the-statue-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/the-stone-and-the-statue-quiz.json",
+      "ref": "Dan 2:5",
+      "contentHash": "23977b420f0e47fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-stone-and-the-statue-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/the-stone-and-the-statue-quiz.json",
+      "ref": "Dan 2:32",
+      "contentHash": "9d5d5112e04091bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-stone-and-the-statue-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/the-stone-and-the-statue-quiz.json",
+      "ref": "Dan 2:35",
+      "contentHash": "c4a9fa7b6356d5ae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-stone-and-the-statue-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/the-stone-and-the-statue-quiz.json",
+      "ref": "Dan 2:44",
+      "contentHash": "5c5374c10090c88c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-writing-on-the-wall-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/the-writing-on-the-wall-quiz.json",
+      "ref": "Dan 5:2-3",
+      "contentHash": "cfd38edfa2221da5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-writing-on-the-wall-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/the-writing-on-the-wall-quiz.json",
+      "ref": "Dan 5:10-12",
+      "contentHash": "6f2630dae4cf7d0f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-writing-on-the-wall-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/the-writing-on-the-wall-quiz.json",
+      "ref": "Dan 5:27",
+      "contentHash": "1b37603ea052967e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "the-writing-on-the-wall-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/the-writing-on-the-wall-quiz.json",
+      "ref": "Dan 5:30",
+      "contentHash": "af688b45bc39d0db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "those-who-sleep-in-the-dust-quiz",
+      "question": "q1",
+      "file": "content/books/daniel/quizzes/those-who-sleep-in-the-dust-quiz.json",
+      "ref": "Dan 12:1",
+      "contentHash": "8784748c006acbd9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "those-who-sleep-in-the-dust-quiz",
+      "question": "q2",
+      "file": "content/books/daniel/quizzes/those-who-sleep-in-the-dust-quiz.json",
+      "ref": "Dan 12:2",
+      "contentHash": "6414fa091216cb25",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "those-who-sleep-in-the-dust-quiz",
+      "question": "q3",
+      "file": "content/books/daniel/quizzes/those-who-sleep-in-the-dust-quiz.json",
+      "ref": "Dan 12:3",
+      "contentHash": "b8a3f30ffb816387",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "those-who-sleep-in-the-dust-quiz",
+      "question": "q4",
+      "file": "content/books/daniel/quizzes/those-who-sleep-in-the-dust-quiz.json",
+      "ref": "Dan 12:4",
+      "contentHash": "9b697c68781663bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    }
+  ]
+}
