@@ -2,9 +2,11 @@
  * Where readers send corrections (Rob, 2026-12-06): GitHub issues, or email
  * for readers without a GitHub account. The issue forms live in
  * .github/ISSUE_TEMPLATE; a field's id can be filled from the URL.
+ * The address moved to Myrtle's own domain on 2026-12-11 (Rob); mail to it
+ * reaches Rob only once forwarding on myrtlebible.org is set up.
  */
 export const FEEDBACK_REPO = "rchipman/myrtle";
-export const FEEDBACK_EMAIL = "rob@tinyforestlabs.com";
+export const FEEDBACK_EMAIL = "feedback@myrtlebible.org";
 
 /** An email to us with the same prompts as the content form. */
 export function feedbackMailto(): string {
