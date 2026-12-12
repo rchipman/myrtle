@@ -956,6 +956,14 @@ export const NEXT_LIVE: readonly { item: string; state: string }[] = [
     state: "Mock first",
   },
   {
+    item: "Page skeletons: each page holds its shape while it loads, so nothing jumps (less layout shift)",
+    state: "To do",
+  },
+  {
+    item: "Four new faces: Solomon, Jeremiah, Baruch and Jonah get their own sketch",
+    state: "Drawing; then on the portraits page for you",
+  },
+  {
     item: "Click through dev: home, a chapter, a book, an idea, the quiz, the Whole Story and a step",
     state: "To do before the build",
   },
