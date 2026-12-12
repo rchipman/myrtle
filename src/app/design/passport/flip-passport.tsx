@@ -1,5 +1,6 @@
 "use client";
 
+import { pageTurn } from "./page-sound";
 import {
   cloneElement,
   createContext,
@@ -1494,6 +1495,7 @@ export function FlipPassport({
       const next = Math.max(0, Math.min(n, to));
       if (next === from) return;
       openRef.current = next;
+      pageTurn(Math.abs(next - from));
       setMoving(next > from ? from : next);
       setOpen(next);
       clearTimeout(timer.current);
