@@ -618,11 +618,11 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
     {
       id: "world",
       title: "Elsewhere in the world, in one shape",
-      done: "Each era front door shows the wider world the same way, not a scatter of facts: perhaps a map with points of interest and medallions that open hover cards. Format to workshop with Rob.",
-      n: 0,
+      done: "Each era front door shows the wider world the same way, not a scatter of facts: a world map with numbered points and cards, the same on every era and book page.",
+      n: 1,
       of: 1,
       detail:
-        "Rob, 2026-12-09: rework the rest-of-the-world part into a format we can use consistently",
+        'Rob, 2026-12-09: rework the rest-of-the-world part into a format we can use consistently. Worked out in the /design/world mock on 2026-12-12 and built as "Elsewhere in the world" (see that row)',
     },
     {
       id: "debates",
@@ -833,6 +833,105 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
   ];
 }
 
+/**
+ * Every design mock under /design, and whether Rob has approved it
+ * (Rob, 2026-12-12: "a directory of design mocks ... with an approved or
+ * draft tag"). Approved means the look is settled; draft means it waits on
+ * him. Add each new mock here when it lands.
+ */
+export const DESIGN_MOCKS: {
+  title: string;
+  href: string;
+  status: "approved" | "draft";
+  note: string;
+  made: string;
+}[] = [
+  {
+    title: "Elsewhere in the world",
+    href: "/design/world",
+    status: "approved",
+    note: "Numbered dots on a small world map, events listed below; built on era and book pages",
+    made: "2026-12-12",
+  },
+  {
+    title: "Passport and path awards",
+    href: "/design/passport",
+    status: "approved",
+    note: "Approved 2026-12-11; the path test that sets the Scholar seal is next",
+    made: "2026-12-11",
+  },
+  {
+    title: "Deck cards",
+    href: "/design/deck",
+    status: "draft",
+    note: "Lift and flip chosen; the card size is still to decide",
+    made: "2026-12-11",
+  },
+  {
+    title: "Quiz stamp and sources",
+    href: "/design/quiz-and-sources",
+    status: "draft",
+    note: "The Explorer stamp in the quiz, and quiet places for an idea's sources",
+    made: "2026-12-11",
+  },
+  {
+    title: "Rolodex picker",
+    href: "/design/rolodex",
+    status: "draft",
+    note: "Waiting on you",
+    made: "2026-12-11",
+  },
+  {
+    title: "Eyebrows",
+    href: "/design/eyebrows",
+    status: "draft",
+    note: "Section labels above headings",
+    made: "2026-12-11",
+  },
+  {
+    title: "At a glance",
+    href: "/design/glance",
+    status: "draft",
+    note: "Waiting on you",
+    made: "2026-12-11",
+  },
+  {
+    title: "Cast portraits",
+    href: "/design/portraits",
+    status: "draft",
+    note: "Flag the faces that look wrong",
+    made: "2026-12-11",
+  },
+  {
+    title: "Music under each chapter",
+    href: "/design/sound-beds",
+    status: "draft",
+    note: "Listen and mark the music to keep",
+    made: "2026-12-11",
+  },
+  {
+    title: "Book stamps and seals",
+    href: "/design/stamps",
+    status: "approved",
+    note: "Green globe stamp for Explorers; bronze, silver and red-wax gold seals for Scholars",
+    made: "2026-12-10",
+  },
+  {
+    title: "Card backs: Genesis deck",
+    href: "/design/card-backs",
+    status: "approved",
+    note: "Deck back from the book's scene and cast medallions",
+    made: "2026-12-10",
+  },
+  {
+    title: "Card backs by era, and the path card",
+    href: "/design/path-card",
+    status: "draft",
+    note: "Whether the home path card's thumbnails become full cards",
+    made: "2026-12-10",
+  },
+];
+
 /** docs/plans/mvp.md: built and in the MVP as it stands, and what waits on Rob. */
 export const BUILT = [
   "The Bible reader (BSB and KJV)",
@@ -941,6 +1040,20 @@ export function reviews(): Review[] {
       decide:
         "Approved 2026-12-11. Next: the path test that sets the Scholar seal.",
       state: "Mock done; on dev only",
+    },
+    {
+      title: "Elsewhere in the world: live on an era",
+      href: "/eras/divided-kingdom#elsewhere",
+      decide:
+        'See the map with powers among the events, and "Part of:" linking an event to its power.',
+      state: "On dev, waiting on you",
+    },
+    {
+      title: "A power sheet",
+      href: "/glossary/place-han-dynasty",
+      decide:
+        'One of the 47 "Kingdom or empire" sheets, with "Events in its time". Powers with no link to Israel also get "Meanwhile in the Bible\'s story" (try /glossary/place-olmec).',
+      state: "47 drafts; on dev only",
     },
     {
       title: "Music under each chapter",

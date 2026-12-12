@@ -5,6 +5,7 @@ import {
   atlasStatus,
   BUILT,
   COLUMNS,
+  DESIGN_MOCKS,
   NEEDS_ROB,
   NEXT_LIVE,
   reviews,
@@ -185,6 +186,36 @@ export default async function Page({
                 </tbody>
               </table>
             </div>
+          </section>
+
+          <section className="max-w-3xl space-y-3">
+            <h2 className="text-sm font-semibold tracking-wide text-ink-muted uppercase">
+              Design mocks
+            </h2>
+            <ul className="divide-y divide-rule rounded-lg border border-rule text-sm">
+              {DESIGN_MOCKS.map((m) => (
+                <li key={m.href} className="flex items-start gap-3 px-3 py-2">
+                  <span
+                    className={`mt-0.5 shrink-0 rounded-full px-2 py-0.5 text-xs font-medium ${
+                      m.status === "approved"
+                        ? "bg-ink text-page"
+                        : "border border-rule-strong text-ink-muted"
+                    }`}
+                  >
+                    {m.status === "approved" ? "Approved" : "Draft"}
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <Link href={m.href} className="font-medium underline">
+                      {m.title}
+                    </Link>
+                    <span className="block text-ink-muted">{m.note}</span>
+                  </span>
+                  <span className="shrink-0 text-ink-muted tabular-nums">
+                    {m.made}
+                  </span>
+                </li>
+              ))}
+            </ul>
           </section>
 
           <section className="max-w-3xl space-y-3">
