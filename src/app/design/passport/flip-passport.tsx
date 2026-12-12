@@ -156,59 +156,7 @@ export function Cover({
               Passport
             </p>
 
-            {/* The tracker: one row per arc, a pip per stop, a small diamond per side stop. */}
-            <ul className="mt-5 w-full space-y-[7px]">
-              {arcs.map((a) => {
-                const c = count(a);
-                return (
-                  <li
-                    key={a.n}
-                    className="grid grid-cols-[1.6rem_1fr_auto] items-center gap-2 text-left"
-                  >
-                    <span
-                      className="text-right text-[0.7rem]"
-                      style={{
-                        fontFamily: "var(--font-im-fell), Georgia, serif",
-                        opacity: c.got ? 1 : 0.6,
-                      }}
-                    >
-                      {a.n}
-                    </span>
-                    <span className="flex items-center gap-[5px]">
-                      {a.stops.map((x) => (
-                        <span
-                          key={x.id}
-                          className="flex items-center gap-[3px]"
-                        >
-                          <span
-                            className="block size-[9px] rounded-full border"
-                            style={{
-                              borderColor: FOIL,
-                              background: x.got ? FOIL : "transparent",
-                              opacity: x.got ? 1 : 0.55,
-                            }}
-                          />
-                          {(x.side ?? []).map((y) => (
-                            <span
-                              key={y.id}
-                              className="block size-[6px] rotate-45 border"
-                              style={{
-                                borderColor: FOIL,
-                                background: y.got ? FOIL : "transparent",
-                                opacity: y.got ? 1 : 0.55,
-                              }}
-                            />
-                          ))}
-                        </span>
-                      ))}
-                    </span>
-                    <span className="font-ui text-[0.58rem] tabular-nums opacity-75">
-                      {c.all ? "✓" : `${c.got}/${c.main}`}
-                    </span>
-                  </li>
-                );
-              })}
-            </ul>
+            <Tracker arcs={arcs} ink={FOIL} />
             <p className="mt-auto pb-6 font-ui text-[0.6rem] uppercase tracking-[0.2em] opacity-75">
               {total === of ? "Path complete" : `${total} of ${of} stamps`}
             </p>
@@ -240,7 +188,101 @@ export function Cover({
   );
 }
 
-function InsideCover() {
+/** One row per arc, a pip per stop, a small diamond per side stop: on the full cover, or inside the plain one (Rob, 2026-12-12). */
+function Tracker({ arcs, ink }: { arcs: Arc[]; ink: string }) {
+  return (
+    <>
+      {/* The tracker: one row per arc, a pip per stop, a small diamond per side stop. */}
+      <ul className="mt-5 w-full space-y-[7px]">
+        {arcs.map((a) => {
+          const c = count(a);
+          return (
+            <li
+              key={a.n}
+              className="grid grid-cols-[1.6rem_1fr_auto] items-center gap-2 text-left"
+            >
+              <span
+                className="text-right text-[0.7rem]"
+                style={{
+                  fontFamily: "var(--font-im-fell), Georgia, serif",
+                  opacity: c.got ? 1 : 0.6,
+                }}
+              >
+                {a.n}
+              </span>
+              <span className="flex items-center gap-[5px]">
+                {a.stops.map((x) => (
+                  <span key={x.id} className="flex items-center gap-[3px]">
+                    <span
+                      className="block size-[9px] rounded-full border"
+                      style={{
+                        borderColor: ink,
+                        background: x.got ? ink : "transparent",
+                        opacity: x.got ? 1 : 0.55,
+                      }}
+                    />
+                    {(x.side ?? []).map((y) => (
+                      <span
+                        key={y.id}
+                        className="block size-[6px] rotate-45 border"
+                        style={{
+                          borderColor: ink,
+                          background: y.got ? ink : "transparent",
+                          opacity: y.got ? 1 : 0.55,
+                        }}
+                      />
+                    ))}
+                  </span>
+                ))}
+              </span>
+              <span className="font-ui text-[0.58rem] tabular-nums opacity-75">
+                {c.all ? "✓" : `${c.got}/${c.main}`}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </>
+  );
+}
+
+function InsideCover({ arcs }: { arcs?: Arc[] }) {
+  if (arcs) {
+    // the plain cover's tracker moves to this first page, foil on the
+    // leather of the cover's inside, as it was on the cover (Rob, 2026-12-12)
+    const total = arcs.reduce(
+      (n, a) => n + count(a).got + count(a).sidesGot,
+      0,
+    );
+    const of = arcs.reduce((n, a) => n + count(a).main + count(a).sides, 0);
+    return (
+      <Leather side="left">
+        <div
+          className="absolute inset-[10px] rounded-[4px] border"
+          style={{ borderColor: `${FOIL}66` }}
+        />
+        <div
+          className="relative flex h-full flex-col items-center px-7 pt-9 text-center"
+          style={{ color: FOIL }}
+        >
+          <p className="font-ui text-[0.6rem] uppercase tracking-[0.25em] opacity-80">
+            This passport
+          </p>
+          <p
+            className="mt-2 text-[0.95rem] leading-snug"
+            style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
+          >
+            Every stop on the Whole Story stamps a page; side stops leave a
+            smaller stamp beside it.
+          </p>
+          <Tracker arcs={arcs} ink={FOIL} />
+          <p className="mt-auto pb-7 font-ui text-[0.6rem] uppercase tracking-[0.2em] opacity-80">
+            {total === of ? "Path complete" : `${total} of ${of} stamps`}
+          </p>
+        </div>
+      </Leather>
+    );
+  }
   return (
     <Paper side="left">
       <div className="flex h-full flex-col justify-center gap-3 px-7 text-center text-[#5e5240]">
@@ -943,13 +985,44 @@ function HandStamp({
   );
 }
 
-function Endpaper({
+/** The cover's leather on the inside, foil rule and foil type, as a real passport's lining (Rob, 2026-12-12). */
+function Lining({
   side,
   children,
 }: {
   side: "left" | "right";
   children?: ReactNode;
 }) {
+  return (
+    <Leather side={side}>
+      <div
+        className="absolute inset-[10px] rounded-[4px] border"
+        style={{ borderColor: `${FOIL}66` }}
+      />
+      <div className="relative h-full" style={{ color: FOIL }}>
+        {children}
+      </div>
+    </Leather>
+  );
+}
+
+function Endpaper({
+  side,
+  leather = false,
+  children,
+}: {
+  side: "left" | "right";
+  leather?: boolean;
+  children?: ReactNode;
+}) {
+  if (leather)
+    return (
+      <Lining side={side}>
+        <div className="flex h-full items-center justify-center px-8 text-center opacity-90">
+          {children}
+        </div>
+      </Lining>
+    );
   return (
     <Paper side={side}>
       <div className="flex h-full items-center justify-center px-8 text-center text-[#8a7b5f]">
@@ -959,7 +1032,41 @@ function Endpaper({
   );
 }
 
-function DonePage({ done, fresh }: { done: boolean; fresh: string | null }) {
+function DonePage({
+  done,
+  fresh,
+  leather = false,
+}: {
+  done: boolean;
+  fresh: string | null;
+  leather?: boolean;
+}) {
+  if (leather)
+    return (
+      <Lining side="right">
+        <div className="flex h-full flex-col items-center justify-center gap-3 px-8 text-center">
+          <p className="font-ui text-[0.6rem] uppercase tracking-[0.25em] opacity-80">
+            {done ? "Every step stamped" : "When every step is stamped"}
+          </p>
+          <p
+            className="text-[1.2rem] leading-tight"
+            style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
+          >
+            The Whole Story
+          </p>
+          {/* pressed in foil, not ink, on the leather */}
+          <Inking id="done" on={fresh === "done"}>
+            <PathStamp
+              id="done"
+              name="The Whole Story"
+              ink={FOIL}
+              size={150}
+              state={done ? "inked" : "empty"}
+            />
+          </Inking>
+        </div>
+      </Lining>
+    );
   return (
     <Paper side="right">
       <div className="flex h-full flex-col items-center justify-center gap-3 px-8 text-center text-[#7a6b4f]">
@@ -1032,6 +1139,15 @@ const START = new Set([
   ),
 ]);
 
+/** The plain cover alone at full size (260 by 370), as the home card shows it scaled down: the same drawing as the open passport's, so nothing jumps between them. */
+export function PlainCover() {
+  return (
+    <div className="relative h-[370px] w-[260px]">
+      <Cover arcs={ARCS} seal={null} fresh={null} simple />
+    </div>
+  );
+}
+
 export function FlipPassport({
   bare = false,
   openAt = 0,
@@ -1072,7 +1188,7 @@ export function FlipPassport({
       fresh={fresh}
       simple={bare}
     />,
-    <InsideCover key="inside" />,
+    <InsideCover key="inside" arcs={bare ? arcs : undefined} />,
     ...arcs.map((a, i) => (
       <ArcPage
         key={a.n}
@@ -1083,7 +1199,7 @@ export function FlipPassport({
         visa={got.has(`visa-${a.n}`)}
       />
     )),
-    <Endpaper key="notes" side="left">
+    <Endpaper key="notes" side="left" leather={bare}>
       <p
         className="text-[0.95rem]"
         style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
@@ -1091,7 +1207,7 @@ export function FlipPassport({
         The story goes on.
       </p>
     </Endpaper>,
-    <DonePage key="done" done={got.has("done")} fresh={fresh} />,
+    <DonePage key="done" done={got.has("done")} fresh={fresh} leather={bare} />,
     <BackCover key="back" />,
   ];
   const leaves: [ReactNode, ReactNode][] = [];

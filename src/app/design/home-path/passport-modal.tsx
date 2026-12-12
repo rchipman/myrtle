@@ -2,13 +2,11 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import type { CSSProperties } from "react";
 import { X } from "lucide-react";
-import { Flower } from "@/components/myrtle/brand";
-import { FlipPassport } from "../passport/flip-passport";
+import { FlipPassport, PlainCover } from "../passport/flip-passport";
 
-const LEATHER = "#2f4a35";
-const FOIL = "#d4b56a";
+/** The small cover's width, in px; its height keeps the passport's 260 by 370. */
+const MINI = 84;
 
 /**
  * Mock (Rob, 2026-12-12): a small, plain passport cover on the home card, the
@@ -105,55 +103,30 @@ export function MiniPassport({
     return () => window.removeEventListener("keydown", onKey);
   });
 
+  const lifted = phase === "up" && at.ease;
+
   return (
     <>
       <button
         type="button"
         ref={btn}
         onClick={show}
-        style={{ visibility: phase === "closed" ? "visible" : "hidden" }}
         aria-label={`Open your ${name} passport: ${got} of ${of} stamps`}
-        className="group shrink-0 rounded-[3px_7px_7px_3px] transition-transform -rotate-2 hover:-translate-y-1 hover:-rotate-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+        style={{
+          width: MINI,
+          height: (MINI * 370) / 260,
+          visibility: phase === "closed" ? "visible" : "hidden",
+        }}
+        className="group shrink-0 overflow-hidden rounded-[1px_3px_3px_1px] shadow-[0_3px_8px_rgba(40,30,10,.28)] transition-[transform,box-shadow] duration-200 -rotate-2 hover:-translate-y-1 hover:-rotate-3 hover:shadow-[0_8px_16px_rgba(40,30,10,.3)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
       >
+        {/* the open passport's own cover, scaled down, so it lands back
+            exactly as it left (Rob, 2026-12-12) */}
         <span
-          className="relative flex h-[7.5rem] w-[5.25rem] flex-col items-center rounded-[3px_7px_7px_3px] px-2 pt-3 text-center shadow-raised"
-          style={{
-            color: FOIL,
-            background: `radial-gradient(120% 90% at 30% 20%, #3b5b42 0%, ${LEATHER} 55%, #233a29 100%)`,
-            boxShadow:
-              "inset 0 0 0 1px rgba(0,0,0,.25), inset 0 0 14px rgba(0,0,0,.35), 0 3px 8px rgba(40,30,10,.25)",
-          }}
+          aria-hidden
+          className="block origin-top-left"
+          style={{ transform: `scale(${MINI / 260})` }}
         >
-          <span
-            aria-hidden
-            className="absolute inset-[5px] rounded-[2px] border"
-            style={{ borderColor: `${FOIL}55` }}
-          />
-          <svg viewBox="-24 -24 48 48" width={22} height={22} aria-hidden>
-            <g
-              style={
-                {
-                  "--gilt": "transparent",
-                  "--flower-line": FOIL,
-                  "--flower-heart": FOIL,
-                } as CSSProperties
-              }
-            >
-              <Flower detail={false} />
-            </g>
-          </svg>
-          <span
-            className="mt-1.5 text-[0.62rem] uppercase leading-tight tracking-[0.1em]"
-            style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
-          >
-            {name}
-          </span>
-          <span className="mt-auto mb-3 block h-[3px] w-[3.25rem] overflow-hidden rounded-full bg-[#d4b56a33]">
-            <span
-              className="block h-full rounded-full"
-              style={{ width: `${(got / of) * 100}%`, background: FOIL }}
-            />
-          </span>
+          <PlainCover />
         </span>
       </button>
 
@@ -169,15 +142,21 @@ export function MiniPassport({
               type="button"
               aria-label="Close the passport"
               onClick={hide}
-              className="absolute inset-0 cursor-default bg-black/55 backdrop-blur-[2px] transition-opacity duration-500"
+              className="absolute inset-0 cursor-default bg-black/40 backdrop-blur-[2px] transition-opacity duration-500"
               style={{ opacity: phase === "up" && at.ease ? 1 : 0 }}
             />
             <div
               className="relative w-[520px]"
               style={{
                 transform: at.t,
+                // the shadow deepens as it is picked up and settles as it
+                // is set down; it scales with the book, so the resting
+                // one is the small cover's, divided by its scale
+                filter: lifted
+                  ? "drop-shadow(0 6px 8px rgba(0,0,0,.35)) drop-shadow(0 34px 44px rgba(0,0,0,.55))"
+                  : "drop-shadow(0 3px 4px rgba(40,30,10,.25)) drop-shadow(0 9px 12px rgba(40,30,10,.3))",
                 transition: at.ease
-                  ? "transform .48s cubic-bezier(.2,.7,.2,1)"
+                  ? "transform .48s cubic-bezier(.2,.7,.2,1), filter .48s cubic-bezier(.2,.7,.2,1)"
                   : "none",
               }}
             >
