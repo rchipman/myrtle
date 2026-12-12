@@ -376,6 +376,7 @@ function Cylinder({
   light,
   top,
   n = 20,
+  children,
 }: {
   r: number;
   z: number;
@@ -384,6 +385,7 @@ function Cylinder({
   sat: number;
   light: number;
   top?: string;
+  children?: ReactNode;
   n?: number;
 }) {
   const s = 2 * r * Math.tan(Math.PI / n) * 1.04;
@@ -423,7 +425,9 @@ function Cylinder({
             `radial-gradient(circle at 38% 34%, hsl(${hue} ${sat}% ${light * 1.25}%), hsl(${hue} ${sat}% ${light * 0.85}%))`,
           transform: `translateZ(${z + h}px)`,
         }}
-      />
+      >
+        {children}
+      </div>
     </>
   );
 }
@@ -504,13 +508,22 @@ function HandStamp({
           n={12}
         />
         <Cylinder
-          r={w * 0.17}
+          r={w * 0.2}
           z={pad + base + 4 + neck}
           h={w * 0.16}
           hue={28}
           sat={48}
           light={40}
-        />
+        >
+          {/* the Myrtle flower, inlaid in gilt on the knob */}
+          <svg
+            viewBox="-26 -26 52 52"
+            className="absolute inset-[8%]"
+            style={{ filter: "drop-shadow(0 .5px .5px rgba(40,20,5,.5))" }}
+          >
+            <Flower />
+          </svg>
+        </Cylinder>
       </div>
     </div>
   );
