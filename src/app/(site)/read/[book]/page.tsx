@@ -40,6 +40,8 @@ import {
 } from "@/lib/content/site-content";
 import { ideaPageArt } from "@/lib/idea-art";
 import { ERAS, type EraId } from "@/lib/story";
+import { elsewhereForBook } from "@/lib/content/elsewhere";
+import { ElsewhereMap } from "@/components/world/elsewhere-map";
 import { FOCUS_QUIET } from "@/lib/ui";
 import { prerenderFew } from "@/lib/prerender";
 
@@ -142,11 +144,15 @@ export default async function BookOverviewPage({
       : [];
   });
 
+  // The world in the book's own years (Rob, 2026-12-12).
+  const world = elsewhereForBook(book.id);
+
   const contents = [
     book.context.length > 0 && ["about", "About the book"],
     book.parts.length > 0 && ["stories", "How it unfolds"],
     book.people.length + book.places.length > 0 && ["cast", "Who and where"],
     mapPlaces.length > 0 && ["map", "The map"],
+    world.length > 0 && ["world", "Elsewhere in the world"],
   ].filter(Boolean) as [string, string][];
 
   return (
@@ -425,6 +431,22 @@ export default async function BookOverviewPage({
               // no count here: the facts' Places counts the key ideas' places,
               // the map every place the book names, and two numbers jar
               note={`The places ${book.title} names; the larger, the more often.`}
+            />
+          </div>
+        </section>
+      )}
+
+      {world.length > 0 && (
+        <section
+          id="world"
+          aria-labelledby="world-title"
+          className="mt-(--space-8) scroll-mt-28"
+        >
+          <SectionHead id="world-title" title="Elsewhere in the world" />
+          <div className="mt-(--space-3)">
+            <ElsewhereMap
+              events={world}
+              atlasHref={`/atlas?era=${eraId}&world=1`}
             />
           </div>
         </section>

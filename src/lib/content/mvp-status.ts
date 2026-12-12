@@ -14,6 +14,7 @@ import { join } from "node:path";
 import { BOOKS, bookSlug, type BookInfo } from "@/lib/bible/books";
 import { SHEET_TYPES, sheetTypeOf, type SheetType } from "@/lib/one-sheet";
 import { chapterScenes } from "@/lib/content/chapter-scenes";
+import { elsewhereShown } from "@/lib/content/elsewhere";
 import verseIndex from "../../../data/bible/bsb/index.json";
 
 const ROOT = process.cwd();
@@ -816,6 +817,17 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         n: glossary.filter((e) => e.checked).length,
         of: glossary.length,
         detail: `Checked so far, of ${glossary.length}. Cite a source besides Wikipedia: ${glossary.filter(cites).length}. Have a picture: ${glossary.filter((e) => e.portrait).length}. Runs at the end (Rob, 2026-12-12)`,
+      };
+    })(),
+    (() => {
+      const shown = elsewhereShown();
+      return {
+        id: "elsewhere",
+        title: "Elsewhere in the world",
+        done: 'Each era and book page has an "Elsewhere in the world" map: numbered dots on a small world map, the Bible\'s lands ringed, the events listed below by number, and dots that would overlap merged into one whose card lists them. No events from the Bible\'s own lands, at most two to a place. Every event shown has its own one sheet, in the sheet layout, sourced beyond Wikipedia and only as long as the sources go, linked as "Read more" from its card and row.',
+        n: shown.filter((e) => e.href).length,
+        of: shown.length,
+        detail: `Map live on era and book pages. Sheets written, of the ${shown.length} events shown. Marked draft, checked in the rigor pass (Rob, 2026-12-12)`,
       };
     })(),
   ];

@@ -7,9 +7,10 @@
  * pictures, the Atlas and the world events. Server only.
  */
 import "server-only";
+import { elsewhere } from "@/lib/content/elsewhere";
 import { z } from "zod";
 import doors from "../../../content/era-doors.json";
-import { atlasMoments, atlasPlaces, atlasWorldEvents } from "@/lib/atlas";
+import { atlasMoments, atlasPlaces } from "@/lib/atlas";
 import { BORDER_YEARS } from "@/lib/borders";
 import { glossaryKey } from "@/lib/glossary";
 import { ideaPageArt } from "@/lib/idea-art";
@@ -204,18 +205,8 @@ export function eraDoor(era: EraId) {
   );
   const moments = atlasMoments().filter((m) => m.era === era);
 
-  // the world in the same years, pictured, at most a dozen spread across them
-
-  const near = years
-    ? atlasWorldEvents().filter(
-        (w) => w.image && w.to >= years[0] - 25 && w.from <= years[1] + 25,
-      )
-    : [];
-  const step = Math.max(1, near.length / 12);
-  const world =
-    near.length <= 12
-      ? near
-      : Array.from({ length: 12 }, (_, i) => near[Math.floor(i * step)]);
+  // the world in the same years (Rob, 2026-12-12: on a numbered map)
+  const world = elsewhere(years);
 
   const prev = at > 0 ? ERAS[at - 1] : undefined;
   const next = at < ERAS.length - 1 ? ERAS[at + 1] : undefined;

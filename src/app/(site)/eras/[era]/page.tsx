@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ElsewhereMap } from "@/components/world/elsewhere-map";
 import { shareCard } from "@/lib/share";
 import { SectionNav } from "@/components/myrtle/section-nav";
 import Link from "next/link";
@@ -9,7 +10,6 @@ import { EraAtlas } from "@/components/eras/era-atlas";
 import { EraMedallions } from "@/components/eras/era-medallions";
 import Image from "next/image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
-import { BookArt } from "@/components/myrtle/book-art";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
 import { EraDecks } from "@/components/eras/era-decks";
 import { Flower } from "@/components/myrtle/brand";
@@ -17,7 +17,6 @@ import { glossed } from "@/components/myrtle/glossed";
 import { Portrait } from "@/components/myrtle/portrait";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
-import type { BookArtImage } from "@/lib/content/schema";
 import { eraDoor, eraDoorIds } from "@/lib/content/era-door";
 import { ERAS, type EraId } from "@/lib/story";
 import { cn } from "@/lib/cn";
@@ -403,41 +402,12 @@ export default async function EraDoorPage({
           className="mt-(--space-8) scroll-mt-28"
         >
           <SectionHead id="world-title" title="Elsewhere in the world" />
-          {/* As the cast above (Rob, 2026-12-09: the full-bleed photo
-              cards "don't fit the Myrtle look"): a small framed picture
-              beside the date, place, title and a few lines. */}
-          <ul className="mt-(--space-3) grid grid-cols-1 gap-(--space-3) md:grid-cols-2">
-            {door.world.map((w) => (
-              <li
-                key={w.id}
-                className="flex items-start gap-(--space-4) rounded-md border border-rule bg-surface-raised p-(--space-4) shadow-raised"
-              >
-                {w.image && (
-                  <BookArt
-                    slot={{
-                      brief: w.title,
-                      // world pictures are vetted when the event is
-                      image: { status: "approved", ...w.image } as BookArtImage,
-                    }}
-                    shape="portrait"
-                    sizes="6rem"
-                    className="w-20 shrink-0 overflow-hidden rounded-sm border border-rule sm:w-24"
-                  />
-                )}
-                <div className="min-w-0">
-                  <p className={KICKER}>
-                    {w.when} · {w.place}
-                  </p>
-                  <h3 className="mt-1 font-read text-read-1 leading-read-tight font-medium text-balance text-ink">
-                    {w.title}
-                  </h3>
-                  <p className="mt-1 line-clamp-3 font-read text-read--1 leading-snug text-pretty text-ink-muted">
-                    {w.text}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ul>
+          <div className="mt-(--space-3)">
+            <ElsewhereMap
+              events={door.world}
+              atlasHref={`/atlas?era=${door.era}&world=1`}
+            />
+          </div>
         </section>
       )}
 
