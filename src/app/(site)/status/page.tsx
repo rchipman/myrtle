@@ -6,6 +6,8 @@ import {
   BUILT,
   COLUMNS,
   NEEDS_ROB,
+  NEXT_LIVE,
+  reviews,
   RECENT,
   bookMatrix,
   mvpGoals,
@@ -154,6 +156,58 @@ export default function Page() {
             );
           })}
         </ol>
+      </section>
+
+      <section className="space-y-3">
+        <h2 className="text-sm font-semibold tracking-wide text-ink-muted uppercase">
+          To review
+        </h2>
+        <div className="overflow-x-auto rounded-lg border border-rule">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-surface-sunken text-ink-muted">
+              <tr>
+                <th className="px-3 py-2 font-medium">Review</th>
+                <th className="px-3 py-2 font-medium">What to decide</th>
+                <th className="px-3 py-2 font-medium">Where it stands</th>
+                <th className="px-3 py-2 font-medium">Holding up</th>
+              </tr>
+            </thead>
+            <tbody>
+              {reviews().map((r) => (
+                <tr key={r.title} className="border-t border-rule align-top">
+                  <td className="px-3 py-2 font-medium">
+                    {r.href.startsWith("http") ? (
+                      <a href={r.href} className="underline">
+                        {r.title}
+                      </a>
+                    ) : (
+                      <Link href={r.href} className="underline">
+                        {r.title}
+                      </Link>
+                    )}
+                  </td>
+                  <td className="px-3 py-2">{r.decide}</td>
+                  <td className="px-3 py-2 text-ink-muted">{r.state}</td>
+                  <td className="px-3 py-2 text-ink-muted">{r.blocks ?? ""}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="max-w-3xl space-y-3">
+        <h2 className="text-sm font-semibold tracking-wide text-ink-muted uppercase">
+          Next go-live
+        </h2>
+        <ul className="space-y-1 text-sm">
+          {NEXT_LIVE.map((x) => (
+            <li key={x.item} className="flex justify-between gap-4">
+              <span>{x.item}</span>
+              <span className="shrink-0 text-ink-muted">{x.state}</span>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="grid grid-cols-1 gap-(--space-5) sm:grid-cols-2">

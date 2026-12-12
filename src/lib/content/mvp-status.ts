@@ -852,6 +852,112 @@ export const AUDIT: readonly {
   },
 ];
 
+/**
+ * Rob's home base for reviewing (Rob, 2026-12-11: "with a link to the review
+ * pages so i have home base? make a review table"): every page waiting on his
+ * eye or his call, what to decide there, and where it stands. Counts are read
+ * off disk; the rest is kept by hand as reviews open and close.
+ */
+export type Review = {
+  title: string;
+  href: string;
+  decide: string;
+  state: string;
+  /** Holding up other work, or the next go-live. */
+  blocks?: string;
+};
+
+export function reviews(): Review[] {
+  const beds = json<{
+    approved?: string[];
+    chapters?: Record<string, unknown>;
+  }>("data/audio/beds.json");
+  const placed = Object.keys(beds?.chapters ?? {}).length;
+  const kept = beds?.approved?.length ?? 0;
+  const whole = json<{ sessions?: { status?: string }[] }>(
+    "content/paths/whole-story.json",
+  );
+  const steps = whole?.sessions ?? [];
+  const drafts = steps.filter((x) => x.status === "draft").length;
+  return [
+    {
+      title: "The Whole Story, Arcs 1 to 7",
+      href: "/path/in-the-beginning",
+      decide:
+        "Read the path from creation to new creation; say what to change, and whether it goes live as a draft now.",
+      state: `${steps.length} steps written, ${drafts} marked draft; on dev only`,
+      blocks: "the next go-live, and the path test",
+    },
+    {
+      title: "Passport and path awards",
+      href: "/design/passport",
+      decide:
+        "Approved 2026-12-11. Next: the path test that sets the Scholar seal.",
+      state: "Mock done; on dev only",
+    },
+    {
+      title: "Music under each chapter",
+      href: "/design/sound-beds",
+      decide: "Listen and mark the music to keep.",
+      state: `${kept} of ${placed.toLocaleString()} chapters kept`,
+    },
+    {
+      title: "Cast portraits",
+      href: "/design/portraits",
+      decide: "Flag the faces that look wrong.",
+      state: "Waiting on you",
+    },
+    {
+      title: "Card backs",
+      href: "/design/card-backs",
+      decide:
+        "The look of one deck's back (book scene and cast medallions) before the other 65.",
+      state: "Mock waiting on you",
+      blocks: "the other 65 card backs",
+    },
+    {
+      title: "Key-idea check findings",
+      href: "https://github.com/rchipman/myrtle/pull/2",
+      decide: "Read the scripture and sources findings; keep, fix or close.",
+      state: "Draft PR 2",
+    },
+    {
+      title: "Quiz check findings",
+      href: "https://github.com/rchipman/myrtle/pull/1",
+      decide: "The fixes are applied; close the PR if you agree.",
+      state: "Draft PR 1",
+    },
+  ];
+}
+
+/** What should be on dev and checked before the next go-live to main. */
+export const NEXT_LIVE: readonly { item: string; state: string }[] = [
+  {
+    item: "Speed pass: art through the image resizer, home hero loads first",
+    state: "On dev, ready",
+  },
+  {
+    item: "Explorer stamp inks in through the quiz; an idea's sources behind a quiet link",
+    state: "On dev, ready",
+  },
+  {
+    item: "The Whole Story, Arcs 1 to 7, as a draft",
+    state: "Your call: now or later",
+  },
+  {
+    item: "Vercel builds main only (vercel.json)",
+    state: "On dev, ready",
+  },
+  {
+    item: "Click through dev: home, a chapter, a book, an idea, the quiz, the Whole Story and a step",
+    state: "To do before the build",
+  },
+  {
+    item: "npm run build:main passes, then main moves and the live site is checked",
+    state: "To do",
+  },
+];
+
 export const NEEDS_ROB = [
   "Click the confirmation link the registry emails for myrtlebible.org and .com",
   "Hear the music under each chapter on /design/sound-beds and mark what to keep (1,189 chapters placed, all draft)",
