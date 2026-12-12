@@ -1,123 +1,58 @@
 "use client";
 
+import { LayoutGrid, X } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { EraArt } from "@/components/atlas/atlas-timeline";
 import { cn } from "@/lib/cn";
-import type { EraId } from "@/lib/story";
 
-export type RoloBook = { id: string; title: string; src?: string };
-type RoloEra = { id: EraId; label: string };
+export type RoloItem = {
+  id: string;
+  label: string;
+  /** The shelf a book sits on (Law, History…); eras have none. */
+  group?: string;
+  src?: string;
+  focus?: [number, number];
+  /** For an era: the book whose painting it borrows. */
+  from?: string;
+};
 
 /**
  * Rob, 2026-12-11: "it needs to fit in the spot it already sits in, meaning
- * it looks the same but is scrollable", and the line fades with the
- * medallions so it never shows through them. So the line is today's line
- * exactly (middle, one each side, named), plus two smaller, fainter
- * medallions further out. Each stretch of line runs only between two
- * medallions and wears the fainter one's fade.
+ * it looks the same but is scrollable", the line fading with the
+ * medallions; then one line for both page kinds, and a picker for the far
+ * jumps. So: today's book line exactly (middle, one named neighbour each
+ * side), plus two smaller, fainter medallions further out. Each stretch of
+ * line runs only between two medallions and wears the fainter one's fade.
  */
 const FAR = [
   { scale: 0.72, fade: 0.5 },
   { scale: 0.5, fade: 0.22 },
 ];
-
-type Look = {
-  kind: "book" | "era";
-  /** Middle and neighbour sizes, as on the live page. */
-  mid: number;
-  near: number;
-  /** The gilt stretch between the middle and a neighbour. */
-  inner: string;
-  /** The fading tail past the last medallion (eras have one today). */
-  tail?: string;
-  sides: string;
-  art: (i: number, px: number, on: boolean) => ReactNode;
-};
+const MID = 52;
+const NEAR = 34;
 
 export function RolodexMock({
   books,
   eras,
 }: {
-  books: RoloBook[];
-  eras: RoloEra[];
+  books: RoloItem[];
+  eras: RoloItem[];
 }) {
-  const [tap, setTap] = useState<"turn" | "open">("turn");
-  const bookItems = books.map((b) => ({ id: b.id, label: b.title }));
-  const eraItems = eras.map((e) => ({ id: e.id, label: e.label }));
-  const bookLook: Look = {
-    kind: "book",
-    mid: 52,
-    near: 34,
-    inner: "w-4 sm:w-8",
-    sides: "grid-cols-[1fr_auto_1fr]",
-    art: (i, px) => <BookThumb book={books[i]} px={px} />,
-  };
-  const eraLook: Look = {
-    kind: "era",
-    mid: 60,
-    near: 36,
-    inner: "w-5 sm:w-8",
-    tail: "w-8 sm:w-14",
-    sides: "grid-cols-[1fr_auto_1fr] sm:grid-cols-[13rem_auto_13rem]",
-    art: (i, px, on) => <EraArt era={eras[i].id} on={on} px={px} />,
-  };
-  const exodus = Math.max(
-    0,
-    books.findIndex((b) => b.id === "exodus"),
-  );
-  const exile = Math.max(
-    0,
-    eras.findIndex((e) => e.id === "exile"),
-  );
-
+  const at = (list: RoloItem[], id: string) =>
+    Math.max(
+      0,
+      list.findIndex((x) => x.id === id),
+    );
   return (
-    <div className="mt-8 space-y-12">
+    <div className="mt-10 space-y-12">
       <style>{KEYFRAMES}</style>
-      <fieldset className="flex flex-wrap items-center gap-3 font-ui text-sm">
-        <legend className="sr-only">Tapping a book at the side</legend>
-        <span className="text-ink-muted">Tap a book at the side:</span>
-        {(
-          [
-            ["turn", "A. turns it to the middle (tap again to open)"],
-            ["open", "B. opens it straight away"],
-          ] as const
-        ).map(([v, label]) => (
-          <label
-            key={v}
-            className={cn(
-              "cursor-pointer rounded-pill border px-3 py-1",
-              tap === v
-                ? "border-ink bg-ink text-on-ink"
-                : "border-rule-strong text-ink-muted hover:text-ink",
-            )}
-          >
-            <input
-              type="radio"
-              name="tap"
-              value={v}
-              checked={tap === v}
-              onChange={() => setTap(v)}
-              className="sr-only"
-            />
-            {label}
-          </label>
-        ))}
-      </fieldset>
 
       <Panel
         title="Book page: Exodus"
-        note="Under the framed painting, the same width it has today. Top: today. Bottom: the Rolodex."
+        note="Under the framed painting, at the width it has today. Tap Exodus in the middle for every book."
       >
-        <div className="mx-auto max-w-[30rem] space-y-10">
-          <Line items={bookItems} current={exodus} look={bookLook} depth={1} />
-          <Line
-            items={bookItems}
-            current={exodus}
-            look={bookLook}
-            depth={3}
-            tap={tap}
-          />
+        <div className="mx-auto max-w-[30rem]">
+          <Line items={books} current={at(books, "exodus")} kind="book" />
         </div>
       </Panel>
 
@@ -126,36 +61,38 @@ export function RolodexMock({
         note="At either end the line simply stops, as it does today."
       >
         <div className="mx-auto max-w-[30rem]">
-          <Line
-            items={bookItems}
-            current={0}
-            look={bookLook}
-            depth={3}
-            tap={tap}
-          />
+          <Line items={books} current={0} kind="book" />
         </div>
       </Panel>
 
       <Panel
         title="Era front door: Exile"
-        note="In the frosted pill on the cover. Top: today. Bottom: the Rolodex."
+        note="The same line, in the frosted pill on the cover. Tap Exile for every era."
       >
-        <div className="space-y-10 rounded-md bg-linear-to-br from-ink/85 to-gilt/70 p-8">
-          {[1, 3].map((depth) => (
-            <div
-              key={depth}
-              className="mx-auto w-fit rounded-full bg-surface-raised/85 px-(--space-2) py-1.5 shadow-raised backdrop-blur-sm"
-            >
-              <Line
-                items={eraItems}
-                current={exile}
-                look={eraLook}
-                depth={depth}
-                tap={depth > 1 ? tap : undefined}
-              />
-            </div>
-          ))}
+        <div className="rounded-md bg-linear-to-br from-ink/85 to-gilt/70 p-8 pb-24">
+          <div className="mx-auto max-w-[30rem] rounded-full bg-surface-raised/85 px-(--space-2) py-1.5 shadow-raised backdrop-blur-sm">
+            <Line items={eras} current={at(eras, "exile")} kind="era" />
+          </div>
         </div>
+      </Panel>
+
+      <Panel
+        title="Where each era's picture comes from"
+        note="Borrowed from one of its books, so no new art is needed. Genesis has no people in it, so the Patriarchs borrow Job, whose story is traditionally set in their time."
+      >
+        <ul className="grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3">
+          {eras.map((e) => (
+            <li key={e.id} className="flex items-center gap-3">
+              <Pic item={e} px={MID} />
+              <span className="font-sans text-sm">
+                {e.label}
+                <span className="block text-xs text-ink-muted">
+                  from {e.from}
+                </span>
+              </span>
+            </li>
+          ))}
+        </ul>
       </Panel>
     </div>
   );
@@ -164,9 +101,11 @@ export function RolodexMock({
 const KEYFRAMES = `
 @keyframes rolo-from-right { from { transform: translateX(14px); opacity: .5 } }
 @keyframes rolo-from-left { from { transform: translateX(-14px); opacity: .5 } }
+@keyframes rolo-open { from { transform: translateY(-6px); opacity: 0 } }
 @media (prefers-reduced-motion: no-preference) {
   .rolo-from-right { animation: rolo-from-right 180ms ease-out }
   .rolo-from-left { animation: rolo-from-left 180ms ease-out }
+  .rolo-open { animation: rolo-open 160ms ease-out }
 }`;
 
 function Panel({
@@ -189,53 +128,49 @@ function Panel({
   );
 }
 
-function BookThumb({ book, px }: { book: RoloBook; px: number }) {
+/** Today's book thumb: a gilt-ringed round painting, or the first letter. */
+function Pic({ item, px }: { item: RoloItem; px: number }) {
+  const [fx, fy] = item.focus ?? [0.5, 0.4];
   return (
     <span
       className="relative grid shrink-0 place-items-center overflow-hidden rounded-full border-2 border-gilt bg-surface-sunken font-read text-ink-muted"
       style={{ width: px, height: px }}
     >
-      {book.src ? (
+      {item.src ? (
         <Image
-          src={book.src}
+          src={item.src}
           alt=""
           fill
-          sizes={`${px}px`}
+          sizes={`${px * 2}px`}
           className="rounded-full object-cover p-[2px]"
+          style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
         />
       ) : (
-        book.title[0]
+        item.label[0]
       )}
     </span>
   );
 }
 
-/**
- * Today's line when depth is 1; with depth 3 it turns through every item.
- * The middle and its neighbours sit where they do today; the far
- * medallions are clipped at the edge when there is no room.
- */
 function Line({
   items,
   current,
-  look,
-  depth,
-  tap,
+  kind,
 }: {
-  items: { id: string; label: string }[];
+  items: RoloItem[];
   current: number;
-  look: Look;
-  depth: number;
-  tap?: "turn" | "open";
+  kind: "book" | "era";
 }) {
   const [at, setAt] = useState(current);
   const [dir, setDir] = useState<"left" | "right">();
   const [opened, setOpened] = useState<string>();
+  const [picker, setPicker] = useState(false);
   const box = useRef<HTMLDivElement>(null);
+  const wrap = useRef<HTMLDivElement>(null);
   const wheel = useRef(0);
   const drag = useRef<{ x: number; moved: boolean } | null>(null);
-  const live = depth > 1;
   const last = items.length - 1;
+  const word = kind === "book" ? "book" : "era";
 
   const go = (to: number) => {
     const next = Math.max(0, Math.min(last, to));
@@ -253,7 +188,7 @@ function Line({
   // scroll is left to the page.
   useEffect(() => {
     const el = box.current;
-    if (!el || !live) return;
+    if (!el) return;
     const onWheel = (e: WheelEvent) => {
       const dx = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : 0;
       const d = dx || (e.shiftKey ? e.deltaY : 0);
@@ -267,31 +202,34 @@ function Line({
     };
     el.addEventListener("wheel", onWheel, { passive: false });
     return () => el.removeEventListener("wheel", onWheel);
-  }, [live]);
+  }, []);
 
-  const pick = (i: number) => {
+  // The picker closes on Escape or a tap anywhere else.
+  useEffect(() => {
+    if (!picker) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setPicker(false);
+    const onDown = (e: PointerEvent) => {
+      if (!wrap.current?.contains(e.target as Node)) setPicker(false);
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onDown);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onDown);
+    };
+  }, [picker]);
+
+  const open = (i: number) => {
     if (drag.current?.moved) return;
-    if (i === at) {
-      if (live) setOpened(items[i].label);
-      return;
-    }
-    if (!live || tap === "open") setOpened(items[i].label);
-    else go(i);
+    setOpened(items[i].label);
+    setPicker(false);
   };
 
-  const seg = (d: 1 | -1, key: string, cls: string, fade = 1, grad = false) => (
+  const seg = (d: 1 | -1, key: string, cls: string, fade = 1) => (
     <span
       key={key}
       aria-hidden
-      className={cn(
-        "h-px shrink-0",
-        grad
-          ? d < 0
-            ? "bg-linear-to-r from-transparent to-gilt"
-            : "bg-linear-to-l from-transparent to-gilt"
-          : "bg-gilt",
-        cls,
-      )}
+      className={cn("h-px shrink-0 bg-gilt", cls)}
       style={{ opacity: fade }}
     />
   );
@@ -299,89 +237,89 @@ function Line({
   const side = (d: 1 | -1) => {
     const near = items[at + d];
     if (!near) return null;
-    const parts: ReactNode[] = [seg(d, "in", look.inner)];
+    const parts: ReactNode[] = [seg(d, "in", "w-4 sm:w-8")];
     parts.push(
       <button
         key={near.id}
         type="button"
-        tabIndex={-1}
-        onClick={() => pick(at + d)}
+        onClick={() => open(at + d)}
+        aria-label={`${d < 0 ? "Before" : "After"}: ${near.label}`}
         className={cn(
-          "group flex shrink-0 items-center gap-2 rounded-full p-1",
+          "group flex shrink-0 items-center gap-2 rounded-full p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
           d < 0 && "flex-row-reverse",
         )}
       >
-        <span className="shrink-0 transition-transform group-hover:scale-110 motion-safe:duration-200">
-          {look.art(at + d, look.near, false)}
+        <span className="shrink-0 transition-transform group-hover:scale-110 group-hover:shadow-lift motion-safe:duration-200">
+          <Pic item={near} px={NEAR} />
         </span>
-        <span
-          className={cn(
-            "max-w-[9rem] truncate font-sans text-xs whitespace-nowrap text-ink-muted group-hover:text-ink group-hover:underline",
-            look.kind === "era" && "max-sm:hidden",
-          )}
-        >
+        <span className="max-w-[9rem] truncate font-sans text-xs whitespace-nowrap text-ink-muted group-hover:text-ink group-hover:underline">
           {near.label}
         </span>
       </button>,
     );
-    let fade = 1;
-    if (live) {
-      FAR.forEach((f, k) => {
-        const i = at + d * (k + 2);
-        if (!items[i]) return;
-        fade = f.fade;
-        parts.push(seg(d, `s${k}`, "w-2 sm:w-4", f.fade));
-        parts.push(
-          <button
-            key={items[i].id}
-            type="button"
-            tabIndex={-1}
-            onClick={() => pick(i)}
-            className="shrink-0 rounded-full"
-            style={{ opacity: f.fade }}
-            aria-label={items[i].label}
-            title={items[i].label}
-          >
-            {look.art(i, Math.round(look.near * f.scale), false)}
-          </button>,
-        );
-      });
-    }
-    if (look.tail) parts.push(seg(d, "tail", look.tail, fade, true));
+    FAR.forEach((f, k) => {
+      const i = at + d * (k + 2);
+      if (!items[i]) return;
+      parts.push(seg(d, `s${k}`, "w-2 sm:w-4", f.fade));
+      parts.push(
+        <button
+          key={items[i].id}
+          type="button"
+          tabIndex={-1}
+          onClick={() => open(i)}
+          className="shrink-0 rounded-full"
+          style={{ opacity: f.fade }}
+          aria-label={items[i].label}
+          title={items[i].label}
+        >
+          <Pic item={items[i]} px={Math.round(NEAR * f.scale)} />
+        </button>,
+      );
+    });
     return parts;
   };
 
+  const groups = items.reduce<{ name?: string; list: number[] }[]>(
+    (acc, it, i) => {
+      const g = acc[acc.length - 1];
+      if (g && g.name === it.group) g.list.push(i);
+      else acc.push({ name: it.group, list: [i] });
+      return acc;
+    },
+    [],
+  );
+
   return (
-    <div className="relative">
+    <div ref={wrap} className="relative">
       <div
         ref={box}
         data-at={at}
-        role={live ? "group" : undefined}
-        tabIndex={live ? 0 : undefined}
-        aria-label={
-          live
-            ? `Every ${look.kind}, turned to ${items[at].label}. Use the arrow keys to turn.`
-            : undefined
-        }
+        role="group"
+        aria-label={`Every ${word}, turned to ${items[at].label}. Use the arrow keys to turn.`}
+        tabIndex={0}
         onKeyDown={(e) => {
-          if (!live) return;
+          if (e.target !== e.currentTarget) return;
           const k = e.key;
-          if (k === "ArrowLeft") {
+          if (
+            k === "ArrowLeft" ||
+            k === "ArrowRight" ||
+            k === "Home" ||
+            k === "End"
+          ) {
             e.preventDefault();
-            go(at - 1);
-          } else if (k === "ArrowRight") {
-            e.preventDefault();
-            go(at + 1);
-          } else if (k === "Home") {
-            e.preventDefault();
-            go(0);
-          } else if (k === "End") {
-            e.preventDefault();
-            go(last);
-          } else if (k === "Enter") setOpened(items[at].label);
+            go(
+              k === "ArrowLeft"
+                ? at - 1
+                : k === "ArrowRight"
+                  ? at + 1
+                  : k === "Home"
+                    ? 0
+                    : last,
+            );
+          }
         }}
         onPointerDown={(e) => {
-          if (live) drag.current = { x: e.clientX, moved: false };
+          drag.current = { x: e.clientX, moved: false };
         }}
         onPointerMove={(e) => {
           const g = drag.current;
@@ -396,16 +334,12 @@ function Line({
           setTimeout(() => (drag.current = null), 0);
         }}
         onPointerLeave={() => (drag.current = null)}
-        className={cn(
-          "grid items-center rounded-full select-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus",
-          live && "touch-pan-y",
-          look.sides,
-        )}
+        className="grid touch-pan-y grid-cols-[1fr_auto_1fr] items-center rounded-full select-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
       >
         <span
           key={`l${at}`}
           className={cn(
-            "flex min-w-0 flex-row-reverse items-center overflow-hidden",
+            "flex min-w-0 flex-row-reverse items-center overflow-hidden py-1",
             dir && `rolo-from-${dir}`,
           )}
         >
@@ -413,30 +347,40 @@ function Line({
         </span>
         <button
           type="button"
-          tabIndex={-1}
-          onClick={() => pick(at)}
-          aria-current={at === current ? "page" : undefined}
-          aria-label={`${look.kind === "book" ? "This book" : "This era"}: ${items[at].label}`}
-          className="rounded-full"
+          onClick={() => !drag.current?.moved && setPicker((p) => !p)}
+          aria-expanded={picker}
+          aria-label={`${items[at].label}. Show every ${word}`}
+          className="group relative rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
         >
           <span
             key={`m${at}`}
             className={cn("block", dir && `rolo-from-${dir}`)}
           >
-            {look.art(at, look.mid, true)}
+            <Pic item={items[at]} px={MID} />
+          </span>
+          {/* a small badge says the middle opens the full list */}
+          <span
+            aria-hidden
+            className={cn(
+              "absolute -right-1 -bottom-1 grid size-5 place-items-center rounded-full border border-gilt bg-surface-raised text-ink-muted shadow-raised transition-colors group-hover:text-ink",
+              picker && "bg-ink text-on-ink group-hover:text-on-ink",
+            )}
+          >
+            <LayoutGrid className="size-3" />
           </span>
         </button>
         <span
           key={`r${at}`}
           className={cn(
-            "flex min-w-0 items-center overflow-hidden",
+            "flex min-w-0 items-center overflow-hidden py-1",
             dir && `rolo-from-${dir}`,
           )}
         >
           {side(1)}
         </span>
       </div>
-      {live && (at !== current || opened) && (
+
+      {!picker && (at !== current || opened) && (
         <p className="absolute inset-x-0 top-full mt-1 text-center font-sans text-[11px] text-ink-muted">
           {opened ? <>Would open {opened}. </> : null}
           {at !== current && (
@@ -449,6 +393,57 @@ function Line({
             </button>
           )}
         </p>
+      )}
+
+      {picker && (
+        <div
+          role="dialog"
+          aria-label={`Every ${word}`}
+          className="rolo-open absolute top-full left-1/2 z-20 mt-3 max-h-[26rem] w-[min(36rem,calc(100vw-2rem))] -translate-x-1/2 overflow-y-auto rounded-md border border-rule bg-surface-raised p-4 text-left shadow-raised"
+        >
+          <div className="mb-2 flex items-center justify-between">
+            <span className="type-ui-label">
+              {kind === "book" ? "Every book" : "Every era"}
+            </span>
+            <button
+              type="button"
+              onClick={() => setPicker(false)}
+              aria-label="Close"
+              className="grid size-8 place-items-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink"
+            >
+              <X className="size-4" aria-hidden />
+            </button>
+          </div>
+          {groups.map((g) => (
+            <div key={g.name ?? "all"} className="mb-3 last:mb-0">
+              {g.name && (
+                <p className="mb-1 font-sans text-[11px] tracking-wide text-ink-muted uppercase">
+                  {g.name}
+                </p>
+              )}
+              <ul className="grid grid-cols-2 gap-x-2 gap-y-0.5 sm:grid-cols-3">
+                {g.list.map((i) => (
+                  <li key={items[i].id}>
+                    <button
+                      type="button"
+                      onClick={() => open(i)}
+                      aria-current={i === current ? "page" : undefined}
+                      className={cn(
+                        "flex w-full items-center gap-2 rounded-full p-1 pr-3 text-left font-sans text-xs hover:bg-surface-sunken",
+                        i === current
+                          ? "bg-surface-sunken font-medium text-ink"
+                          : "text-ink-muted hover:text-ink",
+                      )}
+                    >
+                      <Pic item={items[i]} px={kind === "book" ? 24 : 30} />
+                      <span className="truncate">{items[i].label}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
       )}
     </div>
   );
