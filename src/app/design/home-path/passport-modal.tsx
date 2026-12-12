@@ -5,6 +5,7 @@ import { createPortal } from "react-dom";
 import { X } from "lucide-react";
 import { FlipPassport, PlainCover } from "../passport/flip-passport";
 import type { Arc } from "../passport/arcs";
+import type { SealTier } from "../passport/awards";
 
 /** The small cover's width, in px; its height keeps the passport's 260 by 370. */
 const MINI = 84;
@@ -23,7 +24,10 @@ export function MiniPassport({
   tilt = -2,
   width = MINI,
   arcs,
+  seal,
 }: {
+  /** The Scholar seal on the cover, once earned. */
+  seal?: SealTier;
   /** The path's own parts and stamps (the Whole Story's when left out). */
   arcs?: Arc[];
   name: string;
@@ -142,6 +146,7 @@ export function MiniPassport({
         >
           <PlainCover
             title={name}
+            seal={seal}
             look={look}
             fraction={look ? got / of : undefined}
           />
@@ -180,6 +185,7 @@ export function MiniPassport({
             >
               <FlipPassport
                 arcs={arcs}
+                seal={seal}
                 bare
                 openTo={turn}
                 title={name}

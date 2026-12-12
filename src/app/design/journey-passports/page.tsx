@@ -5,6 +5,7 @@ import { cn } from "@/lib/cn";
 import { MiniPassport } from "../home-path/passport-modal";
 import { PlainCover } from "../passport/flip-passport";
 import { PATH_ARCS } from "./path-arcs";
+import type { SealTier } from "../passport/awards";
 
 /**
  * Mock (Rob, 2026-12-12): the reader's path passports on My Journey. Each path
@@ -20,12 +21,23 @@ type Shelf = {
   got: number;
   of: number;
   tilt: number;
+  /** The Scholar seal on the cover, once the path test is passed. */
+  seal?: SealTier;
+  /** A caption in place of the stamp count (the seal examples). */
+  note?: string;
 };
 
 /** A reader partway through two paths, done with one, not started on two. */
 const SHELF: Shelf[] = [
   { id: "whole-story", name: "The Whole Story", got: 8, of: 40, tilt: -2 },
-  { id: "christmas", name: "The Christmas Story", got: 13, of: 13, tilt: 3 },
+  {
+    id: "christmas",
+    name: "The Christmas Story",
+    got: 13,
+    of: 13,
+    tilt: 3,
+    seal: "gold",
+  },
   { id: "the-exodus", name: "The Exodus", got: 5, of: 19, tilt: -4 },
   {
     id: "jesus-in-the-old-testament",
@@ -48,11 +60,12 @@ function Caption({ p }: { p: Shelf }) {
     <span className="mt-3 block max-w-[7.5rem] text-center font-ui text-xs leading-snug">
       <span className="block font-medium text-ink">{p.name}</span>
       <span className="block text-ink-muted">
-        {p.got === 0
-          ? "Not started"
-          : p.got === p.of
-            ? "Complete"
-            : `${p.got} of ${p.of} stamps`}
+        {p.note ??
+          (p.got === 0
+            ? "Not started"
+            : p.got === p.of
+              ? "Complete"
+              : `${p.got} of ${p.of} stamps`)}
       </span>
     </span>
   );
@@ -81,11 +94,35 @@ function Blank({ p, width }: { p: Shelf; width: number }) {
   );
 }
 
-function Passports({ width }: { width: number }) {
+/** The same finished passport as an Explorer (no test) and with each Scholar seal: the path test decides it, as a book's does (80% bronze, 90% silver, every answer gold). */
+const SEALS: Shelf[] = (
+  [
+    [undefined, "Explorer: no test, no seal"],
+    ["bronze", "Scholar: bronze, 80% on the test"],
+    ["silver", "Scholar: silver, 90%"],
+    ["gold", "Scholar: gold, every answer"],
+  ] as const
+).map(([seal, note], i) => ({
+  id: "christmas",
+  name: "The Christmas Story",
+  got: 13,
+  of: 13,
+  tilt: [-2, 2, -3, 1][i],
+  seal,
+  note,
+}));
+
+function Passports({
+  width,
+  shelf = SHELF,
+}: {
+  width: number;
+  shelf?: Shelf[];
+}) {
   return (
     <ul className="flex flex-wrap justify-center gap-x-6 gap-y-8 sm:justify-start">
-      {SHELF.map((p) => (
-        <li key={p.id} className="flex flex-col items-center">
+      {shelf.map((p, i) => (
+        <li key={`${p.id}-${i}`} className="flex flex-col items-center">
           {p.got > 0 ? (
             <MiniPassport
               name={p.name}
@@ -93,6 +130,7 @@ function Passports({ width }: { width: number }) {
               of={p.of}
               openAt={p.id === "whole-story" ? 2 : p.got === p.of ? 3 : 1}
               arcs={PATH_ARCS[p.id]}
+              seal={p.seal}
               look={p.id}
               tilt={p.tilt}
               width={width}
@@ -152,6 +190,13 @@ export default function JourneyPassportsMock() {
       </h2>
       <section className={cn(CARD, "mt-3 px-5 pt-6 pb-8 sm:px-7")}>
         <Passports width={108} />
+      </section>
+
+      <h2 className="mt-12 type-kicker text-ink">
+        C · Scholar seals: the wax seal on its ribbon, on the cover
+      </h2>
+      <section className={cn(CARD, "mt-3 px-5 pt-8 pb-8 sm:px-7")}>
+        <Passports width={108} shelf={SEALS} />
       </section>
     </main>
   );

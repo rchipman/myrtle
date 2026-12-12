@@ -299,6 +299,7 @@ export function Cover({
 }) {
   const total = arcs.reduce((n, a) => n + count(a).got + count(a).sidesGot, 0);
   const of = arcs.reduce((n, a) => n + count(a).main + count(a).sides, 0);
+  const uid = useId().replace(/:/g, "");
   const share = fraction ?? total / of;
   // a long name with "in the" stacks in three lines: Jesus / in the / Old Testament
   const split = /^(.+?) (in the) (.+)$/i.exec(title);
@@ -400,8 +401,8 @@ export function Cover({
           }}
         >
           <RibbonSeal
-            id="cover-seal"
-            label="The Whole Story"
+            id={`cover-seal-${uid}`}
+            label={title}
             tier={seal}
             size={56}
           />
@@ -1347,12 +1348,19 @@ export function PlainCover({
   title,
   look,
   fraction,
-}: { title?: string; look?: string; fraction?: number } = {}) {
+  seal = null,
+}: {
+  title?: string;
+  look?: string;
+  fraction?: number;
+  /** The Scholar seal, once the path test is passed. */
+  seal?: SealTier | null;
+} = {}) {
   return (
     <div className="relative h-[370px] w-[260px]">
       <Cover
         arcs={ARCS}
-        seal={null}
+        seal={seal}
         fresh={null}
         simple
         title={title}
@@ -1371,7 +1379,10 @@ export function FlipPassport({
   look = "whole-story",
   fraction,
   arcs: given,
+  seal,
 }: {
+  /** A Scholar seal already earned, on the cover (the shelf's examples). */
+  seal?: SealTier;
   /** Another path's passport: its name, look (leather, emblem, border) and share on the cover. */
   title?: string;
   /** Its own parts and stamps (the Whole Story's arcs when left out). */
@@ -1386,13 +1397,17 @@ export function FlipPassport({
   openAt?: number;
 } = {}) {
   const base = given ?? ARCS;
-  const [got, setGot] = useState<Set<string>>(() =>
-    given ? startOf(given) : START,
-  );
+  const [got, setGot] = useState<Set<string>>(() => {
+    const start = new Set(given ? startOf(given) : START);
+    if (seal) start.add("seal");
+    return start;
+  });
   // Explorer takes no test; in Scholar mode the path test decides the seal,
   // as a book's test does (Rob, 2026-12-11): 80% bronze, 90% silver, every
   // answer gold.
-  const [tier, setTier] = useState<SealTier | null>(bare ? null : "gold");
+  const [tier, setTier] = useState<SealTier | null>(
+    bare ? (seal ?? null) : "gold",
+  );
   const [fresh, setFresh] = useState<string | null>(null);
   const [hit, setHit] = useState<{
     x: number;
