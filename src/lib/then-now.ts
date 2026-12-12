@@ -131,12 +131,81 @@ function formPattern(form: string) {
   );
 }
 
+/**
+ * Longer names that hold a glossary name but mean something else (Rob,
+ * 2026-12-12: "Tel Dan" marked Dan the city, "King James" the disciple).
+ */
+const NOT_THIS_NAME = new RegExp(
+  "\\b(?:Tell? \\p{Lu}[\\p{L}-]*|Kfar \\p{Lu}\\p{L}*|Rabbi(?: \\p{Lu}\\p{L}*)+|King James|Saudi Arabia|United Nations|John Paul|Ruth Rabbah|Jesus Barabbas|Joseph Mede|" +
+    "(?:[123]|First|Second|Third|1st|2nd|3rd) (?:Samuel|Kings|Chronicles|Peter|John|Timothy|Thessalonians|Corinthians|Isaiah|Zechariah)|" +
+    "[A-Z][a-z]+ (?:Stele|Stela|Cylinder|Scroll|Document|Tunnel|Inscription|Prism|Papyrus|Codex))\\b",
+  "gu",
+);
+
+/** Words that may stand before a name without making it part of a longer one. */
+const TITLES = new Set(
+  (
+    "King Queen Prince Princess Pharaoh Emperor Governor Mount Saint St Lord " +
+    "Prophet Apostle Priest Judge Father Mother Brother Sister Lady Uncle Aunt"
+  ).split(" "),
+);
+
+/** Words after a person's name that make it someone else of that name: "Joseph of Arimathea", "James the brother of Jesus". */
+const OTHER_BEARER_AFTER =
+  /^ (?:of \p{Lu}|(?:the )?(?:son|daughter|brother|sister|wife|mother|father) of\b|the (?:Zealot|Less|Younger|Elder|tetrarch|Pharisee|leper|sorcerer|tanner|Maccabee|Galilean)\b)/u;
+
+const TRIBES =
+  "Reuben|Simeon|Levi|Judah|Dan|Naphtali|Gad|Asher|Issachar|Zebulun|Benjamin|Ephraim|Manasseh";
+
+/** Words before a name that make it a tribe, land or kingdom: "the tribe of Manasseh", "king of Judah". */
+const GROUP_BEFORE = new RegExp(
+  `(?:\\b(?:kingdom|kings?|tribes?|land|hill country|hills|wilderness|cities|towns|people|men|elders|clans?|territory|army|exiles|half) of |\\b(?:${TRIBES})(?:,| and) )$`,
+  "u",
+);
+
+/** Words after a name that make it one of a list of tribes: "Manasseh and Ephraim". */
+const GROUP_AFTER = new RegExp(`^(?:,| and) (?:${TRIBES})\\b`, "u");
+
+/**
+ * A name stands alone: not one word of a longer proper name ("Thomas
+ * Aquinas", "Saudi Arabia"), unless the other word is itself a name in the
+ * glossary ("Jesus Christ") or a title ("King David", "Mount Zion").
+ */
+function standsAlone(
+  entry: ChipEntry,
+  text: string,
+  start: number,
+  end: number,
+  known: Set<string>,
+) {
+  for (const m of text.matchAll(NOT_THIS_NAME))
+    if (m.index < end && m.index + m[0].length > start) return false;
+  const before = text.slice(0, start);
+  const after = text.slice(end);
+  const prev = /(\S?)\s*\*{0,2}(\p{Lu}[\p{L}’'-]*) $/u.exec(before);
+  // a capital after ". " or at the start of a line only starts a sentence
+  if (prev && prev[1] && !/[.!?:;"“‘(\[#>•-]/u.test(prev[1])) {
+    const word = prev[2].replace(/['’]s$/u, "");
+    if (!TITLES.has(word) && !known.has(word)) return false;
+  }
+  const next = /^ (\p{Lu}[\p{L}]*)/u.exec(after);
+  if (next && next[1] !== "I" && !known.has(next[1])) return false;
+  if (entry.id.startsWith(MENTION + "person-")) {
+    if (OTHER_BEARER_AFTER.test(after)) return false;
+    if (GROUP_BEFORE.test(before) || GROUP_AFTER.test(after)) return false;
+  }
+  return true;
+}
+
 function passesGuards(
   entry: ChipEntry,
   text: string,
   start: number,
   end: number,
+  known: Set<string>,
 ) {
+  if (entry.id.startsWith(MENTION))
+    return standsAlone(entry, text, start, end, known);
   if (!MEASURE_KINDS.has(entry.kind)) return true;
   // `**` emphasis markers (src/lib/emphasis.ts) don't break the count: "twenty **shekels**".
   return (
@@ -148,12 +217,16 @@ function passesGuards(
 /** Every Then & Now term in `text`, left to right, with no overlaps. */
 export function findTerms(text: string, entries: ChipEntry[]): TermMatch[] {
   const candidates: TermMatch[] = [];
+  // the first word of every name, so "Jesus Christ" and "Egypt Joseph" read as two names
+  const known = new Set(["God", "LORD", "Lord", "Christ", "Messiah"]);
+  for (const e of entries)
+    for (const f of [e.term, ...e.forms]) known.add(f.split(" ")[0]);
   for (const entry of entries) {
     for (const form of new Set([entry.term, ...entry.forms])) {
       for (const m of text.matchAll(formPattern(form))) {
         const start = m.index;
         const end = start + m[0].length;
-        if (passesGuards(entry, text, start, end))
+        if (passesGuards(entry, text, start, end, known))
           candidates.push({ start, end, entry: entry.id });
       }
     }

@@ -79,6 +79,7 @@ export function eraDoor(era: EraId) {
   );
   const books = [...new Set(parts.map((p) => p.book))].map((book) => ({
     id: book.id,
+    osis: book.osis,
     title: book.title,
     href: `/read/${book.id}`,
     genre: canonGenre(book.osis),

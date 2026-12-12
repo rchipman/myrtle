@@ -525,7 +525,7 @@ function FactSpotlight({ view }: { view: ReturnType<typeof factView> }) {
         {view.title} <CertaintyBadge level={view.certainty} compact />
       </p>
       <p className="mt-(--space-2) font-reading text-lg leading-relaxed">
-        {glossed([view.text], "fact")[0]}
+        {glossed([view.text], "fact", { passages: view.refs })[0]}
       </p>
       {(view.refs.length > 0 || view.reference) && (
         <p className="mt-(--space-3) type-ui-caption text-ink-muted">

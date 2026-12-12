@@ -14,7 +14,9 @@ import { ProseText } from "./prose-text";
  * marked once, at its first appearance across them all. Server only; the
  * reader picks how they are marked, or none (lib/prefs.ts, marks). On a
  * page about one name or word, pass it as `self` ("person-elijah") or
- * `selfTerm` (a Then & Now id) so it doesn't mark itself.
+ * `selfTerm` (a Then & Now id) so it doesn't mark itself. Pass the
+ * `passages` the page covers ("Hag", "Exod 17:8-16") so a name two people
+ * share ("Joshua") marks the one named there; without them it stays plain.
  *
  *   const say = glossed([a.text, b.text], "how");
  *   <p>{say[0]}</p> <p>{say[1]}</p>
@@ -22,9 +24,9 @@ import { ProseText } from "./prose-text";
 export function glossed(
   texts: string[],
   idPrefix: string,
-  opts: { self?: string; selfTerm?: string } = {},
+  opts: { self?: string; selfTerm?: string; passages?: string[] } = {},
 ): ReactNode[] {
-  const { mentions, views } = textMentions(texts, {}, opts.self);
+  const { mentions, views } = textMentions(texts, {}, opts.self, opts.passages);
   const marked = visibleReference().filter((t) => t.id !== opts.selfTerm);
   const chipped = chipParagraphs(texts, marked, mentions);
   const terms = thenNowViews();

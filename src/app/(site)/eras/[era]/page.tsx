@@ -64,7 +64,9 @@ export default async function EraDoorPage({
 }: PageProps<"/eras/[era]">) {
   const door = doorFor((await params).era);
   if (!door) notFound();
-  const short = glossed(door.short, `era-${door.era}`);
+  const short = glossed(door.short, `era-${door.era}`, {
+    passages: door.books.map((b) => b.osis),
+  });
   const overline = `Era ${door.index + 1} of ${ERAS.length}${door.span ? ` · ${door.span}` : ""}`;
   const first = door.books[0];
 

@@ -20,6 +20,7 @@ import type { MentionView } from "@/components/myrtle/mention-chip";
 import type { ThenNowView } from "@/components/myrtle/then-now-chip";
 import type { DidYouKnowView } from "@/components/home/did-you-know-card";
 import { formatRef, isValidRef, parseRef } from "@/lib/bible/reference";
+import { nameChapters, nameIsShared, nameLinks } from "@/lib/bible/names";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { verseHref } from "@/lib/bible/bible-href";
 import type { VerseView } from "@/components/home/did-you-know-card";
@@ -233,26 +234,63 @@ export function ideaMentions(tags: {
  * The other names that would point a reader to the wrong entry when found in
  * plain prose (Rob's era doors, 2026-12-08: "Saul" opened Paul, "Babylon"
  * opened Babel): another entry's own name, an other name two entries share
- * ("John"), and "Israel", which in prose is nearly always the people, not
- * Jacob. Tagged entries keep every name; this is for names found by reading.
+ * ("John"), a name two entries both go by ("Zechariah"), and names that in
+ * prose nearly always mean something else: "Israel" and "Judah" the people,
+ * not Jacob or his son, and "Levi" the tribe, not Matthew. Tagged entries
+ * keep every name; this is for names found by reading.
  */
-const NOT_FOUND_BY_READING = new Set(["Israel"]);
+const NOT_FOUND_BY_READING = new Set(["Israel", "Judah", "Levi"]);
 
-function ownForms(entities: Entity[]) {
-  const names = new Set(entities.map((x) => x.name));
+/** The chapters a page's passages cover ("Exod.17"); a bare book ("Hag") is every chapter. */
+function chaptersOf(passages: string[]): Set<string> {
+  const out = new Set<string>();
+  for (const p of passages)
+    for (const r of parseRef(p)?.ranges ?? []) {
+      if (r.start.book !== r.end.book) {
+        out.add(`${r.start.book}.${r.start.chapter}`);
+        out.add(`${r.end.book}.${r.end.chapter}`);
+        continue;
+      }
+      for (let c = r.start.chapter; c <= r.end.chapter; c++)
+        out.add(`${r.start.book}.${c}`);
+    }
+  return out;
+}
+
+/**
+ * A name someone else of note also goes by ("Joseph", "Joshua") marks its
+ * entry only where the page's own passages name that person; with no
+ * passages to go by it stays plain, since a wrong card is worse than none.
+ */
+function namedHere(x: Entity, form: string, chapters?: Set<string>) {
+  const id = nameLinks()[x.id];
+  if (!id || !nameIsShared(form, id)) return true;
+  if (!chapters?.size) return false;
+  for (const c of nameChapters(id)) if (chapters.has(c)) return true;
+  return false;
+}
+
+function ownForms(entities: Entity[], chapters?: Set<string>) {
+  const names = new Set<string>();
+  const shared = new Set<string>();
+  for (const x of entities) (names.has(x.name) ? shared : names).add(x.name);
   const count = new Map<string, number>();
   for (const x of entities)
     for (const a of new Set(x.aliases)) count.set(a, (count.get(a) ?? 0) + 1);
-  return (x: Entity) => [
-    x.name,
-    ...x.aliases.filter(
-      (a) =>
-        a !== x.name &&
-        !names.has(a) &&
-        count.get(a) === 1 &&
-        !NOT_FOUND_BY_READING.has(a),
-    ),
-  ];
+  return (x: Entity) =>
+    [
+      ...(shared.has(x.name) || NOT_FOUND_BY_READING.has(x.name)
+        ? []
+        : [x.name]),
+      ...x.aliases.filter(
+        (a) =>
+          a !== x.name &&
+          /^\p{Lu}/u.test(a) && // a proper noun: not "the man" (Adam) or "the rock" (Sela)
+          !names.has(a) &&
+          count.get(a) === 1 &&
+          !NOT_FOUND_BY_READING.has(a),
+      ),
+    ].filter((f) => namedHere(x, f, chapters));
 }
 
 /**
@@ -265,23 +303,25 @@ export function sheetMentions(
   e: Entity,
   paragraphs: string[],
 ): { mentions: Mention[]; views: Map<string, MentionView> } {
-  return textMentions(paragraphs, e.tags, `${e.kind}-${e.id}`);
+  return textMentions(paragraphs, e.tags, `${e.kind}-${e.id}`, e.tags.passages);
 }
 
 /**
  * The glossary names any run of prose says (Rob, 2026-12-08: glossary terms
  * marked "everywhere maybe, as a rule"): every person, place or object whose
  * name (or other name) appears as a proper noun, plus any tags given. `self`
- * is an entry never to mark, its own page.
+ * is an entry never to mark, its own page; `passages` are what the page is
+ * about, so a name two people share marks the one named there.
  */
 export function textMentions(
   paragraphs: string[],
   tags: Partial<Entity["tags"]> = {},
   self?: string,
+  passages: string[] = [],
 ): { mentions: Mention[]; views: Map<string, MentionView> } {
   const text = paragraphs.join("\n");
   const visible = getContent().entities.filter(isVisible);
-  const own = ownForms(visible);
+  const own = ownForms(visible, chaptersOf(passages));
   const named = (x: Entity) =>
     own(x).some(
       (n) =>

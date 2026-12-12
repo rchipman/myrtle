@@ -600,7 +600,7 @@ export function MiniReader() {
         <div
           role="region"
           aria-label={`Reading aloud: ${chapter.label}`}
-          className="cinema-show pointer-events-none fixed inset-x-0 bottom-0 z-50 h-[9vh] items-center justify-center font-ui text-white"
+          className="cinema-show pointer-events-none fixed inset-x-0 bottom-0 z-50 h-[9vh] items-center justify-start pl-3 font-ui text-white sm:justify-center sm:pl-0"
         >
           <div className="pointer-events-auto flex items-center gap-1">
             <CinemaButton label="The verse before" onClick={() => step(-1)}>
@@ -621,7 +621,7 @@ export function MiniReader() {
             <CinemaButton label="The next verse" onClick={() => step(1)}>
               <SkipForward aria-hidden className="size-4" />
             </CinemaButton>
-            <div className="ml-3 w-[min(16rem,40vw)]">
+            <div className="ml-3 w-[min(16rem,40vw)] max-sm:w-[30vw]">
               <p className="flex justify-between gap-3 text-[0.6875rem] tracking-[0.08em] text-white/60">
                 <span className="truncate">{chapter.label}</span>
                 <span className="shrink-0">
