@@ -129,12 +129,15 @@ export const ARCS: Arc[] = [
     books: "The four Gospels",
     ink: INK.violet,
     stops: [
-      s("word", "BETHLEHEM", "", { side: [s("christmas", "THE MANGER")] }),
-      s("follow", "GALILEE"),
-      s("kingdom", "THE MOUNT"),
-      s("who", "CAESAREA"),
-      s("cross", "GOLGOTHA"),
-      s("risen", "THE TOMB"),
+      s("word", "BETHLEHEM", "6 to 4 BC", {
+        drawing: "manger",
+        side: [s("christmas", "NAZARETH", "6 to 4 BC", { drawing: "lily" })],
+      }),
+      s("follow", "GALILEE", "About AD 28", { drawing: "fish" }),
+      s("kingdom", "THE MOUNT", "AD 28 to 29", { drawing: "mount" }),
+      s("who", "CAESAREA", "About AD 29", { drawing: "keys" }),
+      s("cross", "GOLGOTHA", "AD 30 or 33", { drawing: "golgotha" }),
+      s("risen", "THE TOMB", "The third day", { drawing: "tomb" }),
     ],
   },
   {
@@ -143,9 +146,12 @@ export const ARCS: Arc[] = [
     books: "Acts and the letters",
     ink: INK.silver,
     stops: [
-      s("spirit", "PENTECOST"),
-      s("door", "ANTIOCH", "", { side: [s("letters", "LETTERS")] }),
-      s("rome", "ROME"),
+      s("spirit", "PENTECOST", "AD 30 to 34", { drawing: "flames" }),
+      s("door", "CAESAREA", "AD 34 to 40", {
+        drawing: "helmet",
+        side: [s("letters", "LETTERS", "AD 50 to 100", { drawing: "letter" })],
+      }),
+      s("rome", "ROME", "AD 45 to 65", { drawing: "arch" }),
     ],
   },
   {
@@ -153,6 +159,9 @@ export const ARCS: Arc[] = [
     title: "All Things New",
     books: "Revelation",
     ink: INK.gold,
-    stops: [s("lamb", "PATMOS"), s("new", "NEW JERUSALEM")],
+    stops: [
+      s("lamb", "PATMOS", "Near AD 95", { drawing: "patmos" }),
+      s("new", "NEW JERUSALEM", "Beyond history", { drawing: "newcity" }),
+    ],
   },
 ];

@@ -245,10 +245,10 @@ export default function PassportMock() {
       </Section>
 
       <Section
-        title="Arcs 3 and 4, all stamped"
+        title="Arcs 3 to 7, all stamped"
         note="The new drawings for the places the writers chose, side stops beside their stop. In the book above they wait as outlines until the reader gets there."
       >
-        {ARCS.slice(2, 4).map((arc, a) => (
+        {ARCS.slice(2).map((arc, a) => (
           <div
             key={arc.n}
             className="mb-4 flex flex-wrap items-center gap-3 rounded-md p-4"
@@ -382,7 +382,7 @@ export default function PassportMock() {
 
       <Section
         title="The drawings on their own"
-        note="Arcs 1 and 2; Arcs 3 and 4 are above. Judge these: if they read as clumsy, Gemini gets the job."
+        note="Arcs 1 and 2; Arcs 3 to 7 are above. Judge these: if they read as clumsy, Gemini gets the job."
       >
         <div
           className="grid grid-cols-2 gap-4 rounded-md p-4 sm:grid-cols-5"

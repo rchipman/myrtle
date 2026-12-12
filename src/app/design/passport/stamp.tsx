@@ -276,6 +276,159 @@ export const DRAWINGS: Record<string, Drawing> = {
       ))}
     </>
   ),
+  // ---- Arcs 5 to 7
+  manger: (paper) => (
+    <>
+      <path d="M8 57 H56" />
+      <path d="M14 57 L26 38 M26 57 L14 38 M38 57 L50 38 M50 57 L38 38" />
+      <path d="M15 36 H49 L44 46 H20 Z" fill={paper} />
+      <path d="M17 36 q3 -4 6 -1 q3 -4 6 0 q3 -4 6 0 q3 -4 6 0 q3 -4 6 1" />
+      <path d="M32 4 V20 M24 12 H40 M28.5 8.5 L35.5 15.5 M35.5 8.5 L28.5 15.5" />
+    </>
+  ),
+  lily: () => (
+    <>
+      <path d="M32 58 C31 46 33 36 32 26" />
+      <path d="M32 50 C24 48 20 42 19 36 C25 40 29 44 32 50 Z" />
+      <path d="M32 43 C40 41 44 35 45 29 C39 33 35 37 32 43 Z" />
+      <path d="M32 26 C26 22 22 16 21 10 C26 14 30 18 32 26" />
+      <path d="M32 26 C38 22 42 16 43 10 C38 14 34 18 32 26" />
+      <path d="M32 26 C29.5 19 29.5 12 32 6 C34.5 12 34.5 19 32 26" />
+    </>
+  ),
+  fish: () => (
+    <>
+      <path d="M14 22 C20 14 32 14 38 22 C32 30 20 30 14 22 Z M38 22 L46 16 V28 Z" />
+      <path d="M50 40 C44 32 32 32 26 40 C32 48 44 48 50 40 Z M26 40 L18 34 V46 Z" />
+      <path d="M19 21 h0.1 M45 39 h0.1" strokeWidth={2.6} />
+      <path d="M6 56 q4 -3 8 0 t8 0 t8 0 t8 0 t8 0 t8 0" />
+    </>
+  ),
+  mount: () => (
+    <>
+      <path d="M4 56 C16 32 26 26 34 28 C44 30 52 40 60 56" />
+      <path d="M14 16 q3 -3 6 0 q3 -3 6 0 M36 10 q2.5 -2.5 5 0 q2.5 -2.5 5 0" />
+      <path d="M20 56 V49 M27 56 V47 M44 56 V49" />
+      <circle cx="20" cy="47" r="2" />
+      <circle cx="27" cy="45" r="2" />
+      <circle cx="44" cy="47" r="2" />
+    </>
+  ),
+  keys: (paper) => (
+    <>
+      <path d="M20.5 20.5 L50 50 M44 44 l4 -4 M48 48 l4 -4" />
+      <path d="M43.5 20.5 L14 50 M20 44 l-4 -4 M16 48 l-4 -4" />
+      <circle cx="16" cy="16" r="6" fill={paper} />
+      <circle cx="48" cy="16" r="6" fill={paper} />
+      <circle cx="16" cy="16" r="2" />
+      <circle cx="48" cy="16" r="2" />
+    </>
+  ),
+  golgotha: () => (
+    <>
+      <path d="M6 56 C18 40 26 36 32 36 C38 36 46 40 58 56" />
+      <path d="M32 36 V8 M24 16 H40" />
+      <path d="M16 46 V28 M11 33 H21 M48 46 V28 M43 33 H53" />
+    </>
+  ),
+  tomb: (paper) => (
+    <>
+      <path d="M2 56 H62" />
+      <path d="M4 56 V30 C4 18 18 12 30 13 C38 14 42 18 44 26" />
+      <path d="M16 56 V40 a8 8 0 0 1 16 0 V56" />
+      <circle cx="46" cy="45" r="11" fill={paper} />
+      <circle cx="46" cy="45" r="6" />
+      <path d="M54 12 L58 8 M50 9 V4 M57 17 H62" />
+    </>
+  ),
+  flames: () => (
+    <>
+      {(
+        [
+          [32, 36, 28],
+          [17, 42, 18],
+          [47, 42, 18],
+        ] as const
+      ).map(([x, b, h]) => {
+        const w = h * 0.32;
+        return (
+          <path
+            key={x}
+            d={`M${x} ${b} C${x - w} ${b - h * 0.25} ${x - w * 0.6} ${b - h * 0.7} ${x} ${b - h} C${x + w * 0.2} ${b - h * 0.65} ${x + w} ${b - h * 0.5} ${x + w * 0.6} ${b - h * 0.2} C${x + w * 0.4} ${b - h * 0.05} ${x + w * 0.2} ${b} ${x} ${b} Z`}
+          />
+        );
+      })}
+      <path d="M8 50 C20 44 30 56 42 50 S56 46 58 48" />
+      <path d="M10 58 C22 52 32 62 54 56" />
+    </>
+  ),
+  helmet: (paper) => (
+    <>
+      <path d="M18 40 C18 26 26 20 34 20 C44 20 50 28 50 38 L54 44" />
+      <path d="M14 40 H50 M24 40 V50 H32 V40" />
+      <path
+        d="M16 24 C22 10 42 8 52 20 L48 24 C40 15 25 16 20 27 Z"
+        fill={paper}
+      />
+      <path d="M24 19 l2 4 M30 15 l1 4 M37 14 v4 M44 16 l-1 4" />
+      <path d="M6 58 q4 -3 8 0 t8 0 t8 0 t8 0 t8 0 t8 0" />
+    </>
+  ),
+  arch: () => (
+    <>
+      <path d="M10 14 H54 V20 H10 Z M8 20 H56 M22 17 H42" />
+      <path d="M10 20 V56 H24 V38 a8 8 0 0 1 16 0 V56 H54 V20" />
+      <path d="M15 24 V52 M49 24 V52" />
+      <path d="M4 56 H60 M28 56 L22 62 M36 56 L42 62" />
+    </>
+  ),
+  patmos: () => (
+    <>
+      <path d="M10 50 C16 36 24 30 30 34 C34 26 44 26 48 38 C52 42 54 46 56 50" />
+      <path d="M30 50 v-5 a3 3 0 0 1 6 0 v5" />
+      <path d="M4 52 q4 -3 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 t8 0 M8 58 q4 -3 8 0 t8 0 t8 0 t8 0 t8 0 t8 0" />
+      {(
+        [
+          [9, 26],
+          [15, 18],
+          [23, 12],
+          [32, 10],
+          [41, 12],
+          [49, 18],
+          [55, 26],
+        ] as const
+      ).map(([x, y]) => (
+        <path
+          key={x}
+          d={`M${x} ${y - 2.5} V${y + 2.5} M${x - 2.5} ${y} H${x + 2.5}`}
+        />
+      ))}
+    </>
+  ),
+  newcity: (paper) => (
+    <>
+      <path d="M6 26 V10 H58 V26 M6 10 v-3 h4 v3 M18 10 v-3 h4 v3 M30 10 v-3 h4 v3 M42 10 v-3 h4 v3 M54 10 v-3 h4 v3" />
+      <path d="M12 26 V20 a3 3 0 0 1 6 0 V26 M29 26 V20 a3 3 0 0 1 6 0 V26 M46 26 V20 a3 3 0 0 1 6 0 V26" />
+      <path d="M4 34 C18 28 26 38 34 32 S50 30 60 34 M4 40 C18 34 26 44 34 38 S50 36 60 40" />
+      <path d="M16 60 V50 M48 60 V50" />
+      <circle cx="16" cy="45" r="7" fill={paper} />
+      <circle cx="48" cy="45" r="7" fill={paper} />
+      <path
+        d="M13 44 h0.1 M18 47 h0.1 M45 47 h0.1 M50 44 h0.1"
+        strokeWidth={2.6}
+      />
+    </>
+  ),
+  letter: (paper) => (
+    <>
+      <path d="M12 8 H42 L48 14 V58 H12 Z" fill={paper} />
+      <path d="M42 8 V14 H48" />
+      <path d="M17 20 H38 M17 26 H43 M17 32 H43 M17 38 H36 M17 44 H40" />
+      <circle cx="38" cy="51" r="3.5" />
+      <path d="M58 4 C48 8 42 18 42 30 C48 24 54 14 58 4 Z" fill={paper} />
+      <path d="M58 4 L36 46" />
+    </>
+  ),
 };
 
 // ---- a stamp, in the book stamp's hand: IM Fell capitals, thin lines, the
