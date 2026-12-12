@@ -2494,3 +2494,35 @@ html[data-player-docked] .panel-toggle-label {
 html:has(dialog:modal) {
   overflow: hidden;
 }
+
+/* The book and era line (components/myrtle/rolodex.tsx): a turn slides in
+   from the side it came from; the picker drops open. */
+@keyframes rolo-from-right {
+  from {
+    transform: translateX(14px);
+    opacity: 0.5;
+  }
+}
+@keyframes rolo-from-left {
+  from {
+    transform: translateX(-14px);
+    opacity: 0.5;
+  }
+}
+@keyframes rolo-open {
+  from {
+    transform: translateY(-6px);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .rolo-from-right {
+    animation: rolo-from-right 180ms ease-out;
+  }
+  .rolo-from-left {
+    animation: rolo-from-left 180ms ease-out;
+  }
+  .rolo-open {
+    animation: rolo-open 160ms ease-out;
+  }
+}

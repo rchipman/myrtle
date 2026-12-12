@@ -877,8 +877,8 @@ export const DESIGN_MOCKS: {
   {
     title: "Rolodex picker",
     href: "/design/rolodex",
-    status: "draft",
-    note: "Waiting on you",
+    status: "approved",
+    note: "Live on book and era pages",
     made: "2026-12-11",
   },
   {

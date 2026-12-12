@@ -7,7 +7,8 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Crown, MapPin } from "lucide-react";
 import { Medallion } from "@/components/myrtle/theme-medallion";
 import { EraAtlas } from "@/components/eras/era-atlas";
-import { EraMedallions } from "@/components/eras/era-medallions";
+import { Rolodex } from "@/components/myrtle/rolodex";
+import { rolodexEras } from "@/lib/content/rolodex";
 import Image from "next/image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
@@ -63,6 +64,11 @@ export default async function EraDoorPage({
 }: PageProps<"/eras/[era]">) {
   const door = doorFor((await params).era);
   if (!door) notFound();
+  const eras = rolodexEras();
+  const eraAt = Math.max(
+    0,
+    eras.findIndex((e) => e.id === door.era),
+  );
   const short = glossed(door.short, `era-${door.era}`, {
     passages: door.books.map((b) => b.osis),
   });
@@ -123,22 +129,19 @@ export default async function EraDoorPage({
               <div className="grid flex-1 place-items-center">
                 <CoverPlate title={door.title} era={overline} />
               </div>
-              <EraMedallions
-                era={door.era}
-                label={door.label}
-                prev={door.prev}
-                next={door.next}
-                className="mx-auto mb-(--space-2) rounded-full bg-surface-raised/85 px-(--space-2) py-1.5 shadow-raised backdrop-blur-sm max-sm:hidden"
-              />
+              {/* Every era on a line that turns (Rob, 2026-12-12, approved
+                  from /design/rolodex), in the frosted pill on the cover. */}
+              <div className="relative z-10 mx-auto mb-(--space-2) w-full max-w-[30rem] rounded-full bg-surface-raised/85 px-(--space-2) py-1.5 shadow-raised backdrop-blur-sm max-sm:hidden">
+                <Rolodex items={eras} current={eraAt} kind="era" />
+              </div>
             </div>
           </div>
         </div>
-        <EraMedallions
-          era={door.era}
-          label={door.label}
-          prev={door.prev}
-          next={door.next}
-          className="mt-(--space-3) sm:hidden"
+        <Rolodex
+          items={eras}
+          current={eraAt}
+          kind="era"
+          className="mx-auto mt-(--space-3) max-w-[30rem] sm:hidden"
         />
         <div className="mt-(--space-4) flex flex-wrap items-center justify-between gap-x-(--space-5) gap-y-(--space-3)">
           <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted tabular-nums">

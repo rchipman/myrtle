@@ -253,7 +253,7 @@ function Line({
           d < 0 && "flex-row-reverse",
         )}
       >
-        <span className="shrink-0 transition-transform group-hover:scale-110 group-hover:shadow-lift motion-safe:duration-200">
+        <span className="shrink-0 rounded-full transition-transform group-hover:scale-110 group-hover:shadow-lift motion-safe:duration-200">
           <Pic item={near} px={NEAR} />
         </span>
         <span className="max-w-[9rem] truncate font-sans text-xs whitespace-nowrap text-ink-muted group-hover:text-ink group-hover:underline">

@@ -28,6 +28,8 @@ import { getPortrait } from "@/lib/art";
 import { bookArt } from "@/lib/book-art";
 import { cn } from "@/lib/cn";
 import { teaser } from "@/lib/content/read";
+import { Rolodex } from "@/components/myrtle/rolodex";
+import { rolodexBooks } from "@/lib/content/rolodex";
 import { openBook, type CastMember, type OpenBook } from "@/lib/content/shelf";
 import {
   getContent,
@@ -115,16 +117,13 @@ export default async function BookOverviewPage({
   const img = book.hero?.image;
   let n = 0;
   const divesIn = diveFinder();
-  // The books either side on the shelf, as an era's door shows its
-  // neighbours (Rob, 2026-12-08: "the current book and next and previous").
-  const shelf = visibleBooks();
-  const at = shelf.findIndex((b) => b.id === book.id);
-  const near = (b?: (typeof shelf)[number]) =>
-    b && {
-      title: b.title,
-      href: `/read/${b.id}`,
-      src: bookArt(b.id, "hero")?.image?.src,
-    };
+  // Every book on a line that turns (Rob, 2026-12-12, approved from
+  // /design/rolodex), in the spot the neighbours line held.
+  const shelf = rolodexBooks();
+  const at = Math.max(
+    0,
+    shelf.findIndex((b) => b.id === book.id),
+  );
 
   // The places its ideas name, on the era's map (Rob, 2026-12-08: "add
   // the atlas piece as well"), sized by how often, as on an era front door.
@@ -288,11 +287,10 @@ export default async function BookOverviewPage({
         ) : (
           <div className="art-placeholder order-2 aspect-[4/3] self-center rounded-md lg:col-start-2 lg:row-start-1" />
         )}
-        <BookNeighbours
-          title={book.title}
-          src={img?.src}
-          prev={near(shelf[at - 1])}
-          next={near(shelf[at + 1])}
+        <Rolodex
+          items={shelf}
+          current={at}
+          kind="book"
           className="order-4 mt-(--space-4) lg:col-start-2 lg:row-start-2"
         />
       </header>
@@ -790,112 +788,5 @@ function Cast({
         ))}
       </ul>
     </>
-  );
-}
-
-type Near = { title: string; href: string; src?: string };
-
-/**
- * This book between the ones either side on the shelf: the era door's
- * medallion line, here under the framed painting, the neighbours named.
- */
-function BookNeighbours({
-  title,
-  src,
-  prev,
-  next,
-  className,
-}: {
-  title: string;
-  src?: string;
-  prev?: Near;
-  next?: Near;
-  className?: string;
-}) {
-  return (
-    <nav
-      aria-label="The books either side"
-      className={cn("grid grid-cols-[1fr_auto_1fr] items-center", className)}
-    >
-      <span className="flex min-w-0 items-center justify-end">
-        {prev && (
-          <>
-            <Side book={prev} side="before" />
-            <span aria-hidden className="h-px w-4 shrink-0 bg-gilt sm:w-8" />
-          </>
-        )}
-      </span>
-      <span aria-current="page" aria-label={`This book: ${title}`}>
-        <Thumb src={src} label={title} size={52} />
-      </span>
-      <span className="flex min-w-0 items-center">
-        {next && (
-          <>
-            <span aria-hidden className="h-px w-4 shrink-0 bg-gilt sm:w-8" />
-            <Side book={next} side="after" />
-          </>
-        )}
-      </span>
-    </nav>
-  );
-}
-
-function Side({ book, side }: { book: Near; side: "before" | "after" }) {
-  return (
-    <Link
-      href={book.href}
-      aria-label={`${side === "before" ? "Previous" : "Next"} book: ${book.title}`}
-      className={cn(
-        "group flex min-w-0 items-center gap-2 rounded-full p-1 transition-transform focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-safe:duration-200",
-        side === "before"
-          ? "flex-row-reverse motion-safe:hover:-translate-x-1"
-          : "motion-safe:hover:translate-x-1",
-      )}
-    >
-      <Thumb
-        src={book.src}
-        label={book.title}
-        size={34}
-        className="transition-[transform,box-shadow] group-hover:shadow-lift motion-safe:duration-200 motion-safe:group-hover:scale-110"
-      />
-      <span className="truncate font-sans text-xs text-ink-muted underline-offset-4 group-hover:text-ink group-hover:underline">
-        {book.title}
-      </span>
-    </Link>
-  );
-}
-
-function Thumb({
-  src,
-  label,
-  size,
-  className,
-}: {
-  src?: string;
-  label: string;
-  size: number;
-  className?: string;
-}) {
-  return (
-    <span
-      aria-hidden
-      className={cn(
-        "relative grid shrink-0 place-items-center overflow-hidden rounded-full border-2 border-gilt bg-surface-sunken font-read text-ink-muted",
-        className,
-      )}
-      style={{ width: size, height: size }}
-    >
-      {src ? (
-        <Image
-          src={src}
-          alt=""
-          fill
-          sizes={`${size}px`}
-          className="rounded-full object-cover p-[2px]"
-        />
-      ) : (
-        label.slice(0, 1)
-      )}
-    </span>
   );
 }
