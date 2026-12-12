@@ -1,7 +1,7 @@
 {
   "id": "whole-story",
   "title": "The Whole Story",
-  "summary": "The Bible's grand story in order, one short step at a time. Pilot: Genesis and Mark.",
+  "summary": "The Bible's grand story in order, one short step at a time, from creation to the return from exile, then Mark's Gospel.",
   "kind": "whole-story",
   "scene": "scene-creation",
   "arcs": [
@@ -39,21 +39,55 @@
       "id": "in-the-beginning",
       "title": "In the beginning",
       "era": "creation",
-      "recap": "This is where the story starts. Genesis opens with a world that God calls good, and with people made in God's image. Then a garden, a choice and a door that closes behind them.",
+      "arc": "in-the-beginning-arc",
+      "when": "Before history",
+      "recap": "This is where the story starts, before any date or map. Genesis opens with a world that God calls good, and with people made in God's image. Then the story narrows to one garden in Eden, one man and one woman, a choice, and a door that closes behind them.",
+      "world": "Israel's neighbors told their own creation stories. In the Babylonian one, the gods make people to be their slaves and do their work for them. Genesis tells it another way: one God makes people on purpose and calls the world very good. In that world a king's image was a statue, set up to show where he ruled. Genesis gives that title to every person.",
       "ideas": ["good-world", "garden-and-the-choice"],
+      "seeIt": {
+        "place": "eden",
+        "ref": "Gen 2:8",
+        "caption": "The garden God planted in Eden, in the east, where He placed the first man."
+      },
       "spotlight": {
         "kind": "theme",
         "id": "image-of-god"
       },
       "quizzes": ["good-world-quiz", "garden-and-the-choice-quiz"],
-      "reflect": "What do you think it means for a person to be made in God's image?",
-      "minutes": 15
+      "reflect": "What do you think it means for every person to be made in God's image?",
+      "stamp": {
+        "place": "Eden"
+      },
+      "claims": [
+        {
+          "text": "God calls what He made very good, and makes people in His image, male and female.",
+          "certainty": "scripture",
+          "refs": ["Gen 1:27", "Gen 1:31"],
+          "section": "world"
+        },
+        {
+          "text": "In the Babylonian creation poem Enuma Elish, the gods create humans to be their slaves; Genesis 1, with one God, reads as a contrast.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-genesis-creation-narrative"],
+          "section": "world"
+        },
+        {
+          "text": "In the ancient Near East, 'image' was used of cult statues and of kings and the statues that stood for them; kings set up images of themselves where they meant to rule.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-image-of-god"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
     },
     {
       "id": "flood-and-tower",
       "title": "A flood and a tower",
       "era": "creation",
-      "recap": "Last time, the first people left the garden. Now trouble spreads across the earth. God sends a flood, makes a promise to all living things, and scatters a proud city.",
+      "arc": "in-the-beginning-arc",
+      "when": "The distant past",
+      "recap": "Last time, the first people left the garden. Many generations pass, and the earth fills with violence. The story narrows to one man, Noah, and his family. After the flood their children spread out, and some settle on a plain in Shinar and start to build a city with a tower meant to reach the heavens.",
+      "world": "Noah's is not the only flood story from the ancient Near East. Babylonian poems such as Atrahasis and the Epic of Gilgamesh also tell of a great flood and a boat that saves life. Cities there built ziggurats, huge stepped towers of mud brick faced with baked brick, and Genesis says Babel's builders used brick instead of stone. Whether Babel means one real ziggurat is debated; Etemenanki in Babylon is the guess made most often.",
       "ideas": ["flood-and-covenant", "babel"],
       "seeIt": {
         "place": "babel",
@@ -66,127 +100,1338 @@
       },
       "quizzes": ["flood-and-covenant-quiz", "babel-quiz"],
       "reflect": "Why might a story about many languages matter to readers today?",
-      "minutes": 15
+      "stamp": {
+        "place": "Shinar"
+      },
+      "claims": [
+        {
+          "text": "Generations pass from Adam to Noah, the earth fills with violence, and God speaks to Noah.",
+          "certainty": "scripture",
+          "refs": ["Gen 5:1-32", "Gen 6:11-13"],
+          "section": "recap"
+        },
+        {
+          "text": "People settle on a plain in Shinar and plan a city with a tower that reaches to the heavens.",
+          "certainty": "scripture",
+          "refs": ["Gen 11:2-4"],
+          "section": "recap"
+        },
+        {
+          "text": "Mesopotamian flood stories, among them Atrahasis and the Epic of Gilgamesh, parallel the Genesis flood.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-genesis-flood-narrative"],
+          "section": "world"
+        },
+        {
+          "text": "A ziggurat such as the one at Ur was a stepped tower, a solid mass of mud brick faced with burnt brick.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ziggurat-of-ur"],
+          "section": "world"
+        },
+        {
+          "text": "Babel's builders bake bricks and use brick instead of stone.",
+          "certainty": "scripture",
+          "refs": ["Gen 11:3"],
+          "section": "world"
+        },
+        {
+          "text": "Which ziggurat, if any, lies behind the tower of Babel is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-tower-of-babel"],
+          "positions": [
+            {
+              "label": "Etemenanki in Babylon",
+              "text": "The inspiration named most often is Etemenanki, the great ziggurat of Babylon.",
+              "sources": ["wikipedia-tower-of-babel"]
+            },
+            {
+              "label": "Another tower",
+              "text": "Others have proposed towers at Borsippa, Dur-Kurigalzu or Eridu.",
+              "sources": ["wikipedia-tower-of-babel"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
     },
     {
-      "id": "abrams-call",
-      "title": "Abram's call",
+      "id": "abrahams-call",
+      "title": "Abraham's call",
       "era": "patriarchs",
-      "recap": "Last time, the people of Babel were scattered. Now the story narrows to one family. God calls Abram to leave his country, and Abram trusts a promise he cannot yet see.",
-      "ideas": ["leave-your-country", "counted-as-righteous"],
+      "arc": "in-the-beginning-arc",
+      "when": "About 2000 BC (debated)",
+      "recap": "Last time, the builders of Babel were scattered across the earth. About ten generations pass between Noah's son Shem and a man named Abram. Now the story narrows to one family from Ur. Abram's father moves them to Haran, and there God calls Abram, later named Abraham, to leave for a land called Canaan.",
+      "world": "Ur was a large city in the south of Mesopotamia, and its chief god was Nanna, the moon god. Abram leaves city life to herd flocks and live in tents. The Bible later condemns peoples of the region for offering their children to their gods, so God's test of Abraham on Moriah touches a fear of that world, and it ends with a ram instead of a son. Which Ur is meant is debated, though most place it in southern Iraq.",
+      "ideas": ["leave-your-country", "binding-of-isaac"],
       "seeIt": {
         "place": "canaan",
-        "ref": "Gen 12:4-6",
-        "caption": "Abram's family travels from Haran to the land of Canaan."
-      },
-      "spotlight": {
-        "kind": "fact",
-        "id": "genesis-apocryphon"
-      },
-      "quizzes": ["leave-your-country-quiz", "counted-as-righteous-quiz"],
-      "reflect": "What would make it hard to leave home for a place you had never seen?",
-      "minutes": 15
-    },
-    {
-      "id": "laughter-and-the-test",
-      "title": "Laughter and a test",
-      "era": "patriarchs",
-      "recap": "Last time, Abram trusted God's promise of a family as many as the stars. Now the promised son arrives at last, and then comes the hardest test of Abraham's life.",
-      "ideas": ["laughter-in-the-tent", "binding-of-isaac"],
-      "seeIt": {
-        "place": "moriah",
-        "ref": "Gen 22:1-2",
-        "caption": "Abraham and Isaac walk to a mountain in the land of Moriah."
+        "ref": "Gen 12:5-6",
+        "caption": "The land of Canaan, where Abram arrives with Sarai, Lot and all they own."
       },
       "spotlight": {
         "kind": "person",
-        "id": "sarah"
+        "id": "abraham"
       },
-      "quizzes": ["laughter-in-the-tent-quiz", "binding-of-isaac-quiz"],
-      "reflect": "Which person in these two stories do you find easiest to understand, and why?",
-      "minutes": 15
-    },
-    {
-      "id": "two-brothers",
-      "title": "Two brothers",
-      "era": "patriarchs",
-      "recap": "Last time, Isaac was spared on the mountain. Now Isaac has twin sons who struggle from birth. Jacob takes his brother's blessing, runs for his life and dreams of a ladder reaching up to heaven.",
-      "ideas": ["birthright-and-blessing", "jacobs-ladder"],
-      "seeIt": {
-        "place": "bethel",
-        "ref": "Gen 28:10-19",
-        "caption": "Jacob stops for the night on the road to Haran and names the place Bethel."
+      "quizzes": ["leave-your-country-quiz", "binding-of-isaac-quiz"],
+      "reflect": "Abram left home without knowing where he would end up. What would make that kind of trust possible?",
+      "stamp": {
+        "place": "Ur"
       },
-      "spotlight": {
-        "kind": "person",
-        "id": "rebekah"
-      },
-      "quizzes": ["birthright-and-blessing-quiz", "jacobs-ladder-quiz"],
-      "reflect": "Jacob's dream comes while he is running away. What do you make of that timing?",
-      "minutes": 15
+      "claims": [
+        {
+          "text": "When Abraham lived, if he can be dated at all, is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-patriarchal-age"],
+          "positions": [
+            {
+              "label": "Early second millennium BC",
+              "text": "The Bible's own numbers place the patriarchs in the first half of the second millennium BC.",
+              "sources": ["wikipedia-patriarchal-age"]
+            },
+            {
+              "label": "Cannot be dated",
+              "text": "Many hold that the patriarchs' history can be neither proven nor disproven, and some see the stories as written much later.",
+              "sources": ["wikipedia-patriarchal-age"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Ten generations run from Shem to Abram; Terah takes the family from Ur toward Canaan and settles in Haran, where God calls Abram, later renamed Abraham.",
+          "certainty": "scripture",
+          "refs": ["Gen 11:10-26", "Gen 11:31", "Gen 12:1-5", "Gen 17:5"],
+          "section": "recap"
+        },
+        {
+          "text": "Ur was a major Sumerian city whose patron god was the moon god Nanna.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ur"],
+          "section": "world"
+        },
+        {
+          "text": "Abram pitches his tent and is rich in livestock.",
+          "certainty": "scripture",
+          "refs": ["Gen 12:8", "Gen 13:2"],
+          "section": "world"
+        },
+        {
+          "text": "The Bible condemns the peoples of the land for burning their children as offerings to their gods, and tells of a king of Moab who did so.",
+          "certainty": "scripture",
+          "refs": ["Deut 12:31", "2 Kgs 3:27"],
+          "section": "world"
+        },
+        {
+          "text": "Where Abraham's Ur lay is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-ur-kasdim"],
+          "positions": [
+            {
+              "label": "Ur in southern Iraq",
+              "text": "The mainstream view, since Leonard Woolley's dig, is the city of Ur near Nasiriyah in southern Iraq.",
+              "sources": ["wikipedia-ur-kasdim"]
+            },
+            {
+              "label": "A northern Ur",
+              "text": "Some, including Nachmanides and a minority of modern writers, place it in upper Mesopotamia, near Urfa and Haran.",
+              "sources": ["wikipedia-ur-kasdim"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
     },
     {
       "id": "jacob-becomes-israel",
       "title": "Jacob becomes Israel",
       "era": "patriarchs",
-      "recap": "Last time, Jacob fled from Esau and dreamed at Bethel. Now the deceiver is deceived by his uncle Laban. Years later, Jacob wrestles through the night and is given a new name.",
-      "ideas": ["laban-leah-rachel", "wrestling-at-the-jabbok"],
+      "arc": "in-the-beginning-arc",
+      "when": "Two generations after Abraham",
+      "recap": "Last time, Abraham trusted God on Moriah. Now his son Isaac has twin sons, Esau and Jacob. The story narrows to the younger twin, Jacob, who wants what belongs to his older brother. He gets it by a trick, flees to his uncle in Haran, and comes home twenty years later to wrestle through the night by the river Jabbok.",
+      "world": "In that world the firstborn son held the birthright, and later Israelite law gives him a double share of what his father owns. A father's spoken blessing could not be taken back: once Isaac blesses Jacob, he tells Esau he has made Jacob his master. Jacob pays for his bride in work, seven years for Rachel. Clay tablets from Nuzi were once read as close parallels to these customs, but scholars now treat that link with caution.",
+      "ideas": ["birthright-and-blessing", "wrestling-at-the-jabbok"],
       "seeIt": {
         "place": "haran",
-        "ref": "Gen 29:1-4",
-        "caption": "Jacob reaches Haran and meets shepherds at a well."
+        "ref": "Gen 29:9-10",
+        "caption": "Near Haran, Jacob meets Rachel at a well and waters her father's sheep."
       },
       "spotlight": {
         "kind": "person",
-        "id": "rachel"
+        "id": "jacob"
       },
-      "quizzes": ["laban-leah-rachel-quiz", "wrestling-at-the-jabbok-quiz"],
-      "reflect": "Have you ever been treated the way you once treated someone else? What did it teach you?",
-      "minutes": 15
+      "quizzes": [
+        "birthright-and-blessing-quiz",
+        "wrestling-at-the-jabbok-quiz"
+      ],
+      "reflect": "Jacob gets a new name after a night of struggle. Has a hard time ever changed how you see yourself?",
+      "stamp": {
+        "place": "The Jabbok"
+      },
+      "claims": [
+        {
+          "text": "Isaac's twins are Esau and Jacob; Jacob takes the blessing by a trick, flees to Laban in Haran, serves twenty years, and wrestles by the Jabbok.",
+          "certainty": "scripture",
+          "refs": [
+            "Gen 25:24-26",
+            "Gen 27:18-29",
+            "Gen 28:5",
+            "Gen 31:41",
+            "Gen 32:22-28"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "The firstborn receives a double portion; Isaac cannot undo the blessing and has made Jacob Esau's master; Jacob serves seven years for Rachel.",
+          "certainty": "scripture",
+          "refs": ["Deut 21:17", "Gen 27:33-37", "Gen 29:18-20"],
+          "section": "world"
+        },
+        {
+          "text": "The Nuzi texts were once seen as evidence for the age of the patriarch stories, but most now give them only a limited, illustrative role.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-nuzi-texts"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
     },
     {
-      "id": "joseph-sold",
-      "title": "Joseph sold into Egypt",
+      "id": "meant-for-good",
+      "title": "Meant for good",
       "era": "patriarchs",
-      "recap": "Last time, Jacob became Israel and made peace with Esau. Now his favorite son, Joseph, is sold by his brothers. In Egypt he falls to a prison cell and rises to the palace.",
-      "ideas": ["coat-and-the-pit", "prison-to-palace"],
+      "arc": "in-the-beginning-arc",
+      "when": "One generation later",
+      "recap": "Last time, Jacob came home with a new name, Israel. Now he has twelve sons, and he loves one of them, Joseph, more than the rest. The story narrows to Joseph: sold by his brothers, carried down to Egypt, and raised up there. Years later, when famine strikes Canaan, the brothers come to Egypt to buy grain.",
+      "world": "Canaan's fields drank the rain, but Egypt's were watered from the Nile, so in famine people went down to Egypt for grain. Archaeology shows people from Canaan settling in Egypt's eastern delta, and a tomb painting at Beni Hasan shows a band of Asiatic visitors arriving. Genesis says Egyptians would not eat with Hebrews and found shepherds detestable, so Jacob's family lives apart in Goshen. No Egyptian record names Joseph.",
+      "ideas": ["coat-and-the-pit", "meant-for-good"],
       "seeIt": {
         "place": "egypt",
-        "ref": "Gen 37:25-28",
-        "caption": "Traders carry Joseph down to Egypt."
+        "ref": "Gen 46:5-7",
+        "caption": "Jacob's whole family goes down to Egypt with their livestock and everything they own."
       },
       "spotlight": {
         "kind": "person",
         "id": "joseph"
       },
-      "quizzes": ["coat-and-the-pit-quiz", "prison-to-palace-quiz"],
-      "reflect": "Joseph's story turns on dreams. Where do you see hope in the darkest parts of it?",
-      "minutes": 15
+      "quizzes": ["coat-and-the-pit-quiz", "meant-for-good-quiz"],
+      "reflect": "Joseph says God meant for good what his brothers meant for harm. Where have you seen good come out of something hard?",
+      "stamp": {
+        "place": "Egypt"
+      },
+      "claims": [
+        {
+          "text": "Jacob, renamed Israel, has twelve sons and loves Joseph most; Joseph is sold into Egypt and raised up; in famine his brothers come to buy grain.",
+          "certainty": "scripture",
+          "refs": [
+            "Gen 32:28",
+            "Gen 35:22-26",
+            "Gen 37:3",
+            "Gen 37:28",
+            "Gen 41:41",
+            "Gen 42:1-3"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Canaan drinks the rain while Egypt is irrigated, and in famine people go to Egypt for grain.",
+          "certainty": "scripture",
+          "refs": ["Deut 11:10-11", "Gen 12:10", "Gen 41:57"],
+          "section": "world"
+        },
+        {
+          "text": "Canaanites settled gradually in the eastern Nile delta from about 1800 BC, and the tomb of Khnumhotep II at Beni Hasan shows a group of West Asiatic foreigners, the Aamu.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-hyksos"],
+          "section": "world"
+        },
+        {
+          "text": "Egyptians would not eat with Hebrews and found shepherds detestable; Jacob's family settles in Goshen.",
+          "certainty": "scripture",
+          "refs": ["Gen 43:32", "Gen 46:34", "Gen 47:6"],
+          "section": "world"
+        },
+        {
+          "text": "There is no evidence outside the Bible for the events of Genesis, the Joseph story included.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-hyksos"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
     },
     {
-      "id": "meant-for-good",
-      "title": "What you meant for evil",
-      "era": "patriarchs",
-      "recap": "Last time, Joseph rose from prison to rule Egypt's grain. Now famine brings his brothers to him. Judah offers himself for his youngest brother, and the family is brought back together.",
-      "ideas": ["judah-steps-forward", "meant-for-good"],
+      "id": "slaves-and-a-fire",
+      "title": "Slaves and a fire",
+      "era": "exodus",
+      "arc": "out-of-egypt",
+      "when": "1400s or 1200s BC (debated)",
+      "recap": "Last time, Jacob's family settled in Egypt. About four hundred years pass; Exodus counts 430. The family has grown into a people, and a new Pharaoh who never knew Joseph makes them slaves. The story narrows to one baby boy, hidden in a basket by the Nile, who grows up to be Moses.",
+      "world": "Exodus tells how the slaves made bricks with straw, and then had to gather the straw themselves. Pharaoh was treated as divine, the go-between of gods and people, so Moses' demands challenge a king who was counted as a god. When Moses runs, he hides among the shepherds of Midian for years. No Egyptian record mentions the Exodus, and its date is debated; many who see a real event behind it place it in the 1200s BC.",
+      "ideas": ["a-new-king", "burning-bush"],
       "seeIt": {
-        "place": "egypt",
-        "ref": "Gen 46:5-7",
-        "caption": "Jacob's whole family goes down to Egypt, where Genesis ends."
+        "place": "midian",
+        "ref": "Exod 2:15",
+        "caption": "Midian, where Moses fled from Pharaoh and sat down beside a well."
       },
       "spotlight": {
         "kind": "person",
-        "id": "judah"
+        "id": "moses"
       },
-      "quizzes": ["judah-steps-forward-quiz", "meant-for-good-quiz"],
-      "reflect": "Joseph says God meant it for good. How do you read that line?",
-      "minutes": 15
+      "quizzes": ["a-new-king-quiz", "burning-bush-quiz"],
+      "reflect": "Moses asks God, “Who am I?” before he goes. When have you felt too small for something?",
+      "stamp": {
+        "place": "Horeb"
+      },
+      "claims": [
+        {
+          "text": "The date of the Exodus is debated.",
+          "certainty": "debated",
+          "sources": ["bas-dating-the-exodus", "wikipedia-the-exodus"],
+          "positions": [
+            {
+              "label": "Early date, 1400s BC",
+              "text": "Counting back from 1 Kings 6:1 puts the Exodus about 1446 BC, in the reign of Thutmose III.",
+              "sources": ["bas-dating-the-exodus"]
+            },
+            {
+              "label": "Late date, 1200s BC",
+              "text": "Many who see a real event behind the story place it in the 1200s BC, under Ramesses II.",
+              "sources": ["bas-dating-the-exodus", "wikipedia-the-exodus"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Israel's stay in Egypt lasts 430 years; a new king who did not know Joseph enslaves them; a baby is hidden in a basket by the Nile and named Moses.",
+          "certainty": "scripture",
+          "refs": ["Exod 12:40", "Exod 1:7-11", "Exod 2:1-10"],
+          "section": "recap"
+        },
+        {
+          "text": "The slaves make bricks with straw, then must gather their own straw; Moses flees to Midian and keeps a priest's flocks there.",
+          "certainty": "scripture",
+          "refs": ["Exod 5:6-8", "Exod 2:15-21", "Exod 3:1"],
+          "section": "world"
+        },
+        {
+          "text": "In ancient Egypt the pharaoh was often considered divine and was the go-between for the gods and humans.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-pharaoh"],
+          "section": "world"
+        },
+        {
+          "text": "No contemporary Egyptian text mentions a large-scale exodus.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-the-exodus"],
+          "section": "world"
+        },
+        {
+          "text": "The date of the Exodus is debated.",
+          "certainty": "debated",
+          "sources": ["bas-dating-the-exodus", "wikipedia-the-exodus"],
+          "positions": [
+            {
+              "label": "Early date, 1400s BC",
+              "text": "Counting back from 1 Kings 6:1 puts the Exodus about 1446 BC, in the reign of Thutmose III.",
+              "sources": ["bas-dating-the-exodus"]
+            },
+            {
+              "label": "Late date, 1200s BC",
+              "text": "Many who see a real event behind the story place it in the 1200s BC, under Ramesses II.",
+              "sources": ["bas-dating-the-exodus", "wikipedia-the-exodus"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Moses asks God who he is to go to Pharaoh.",
+          "certainty": "scripture",
+          "refs": ["Exod 3:11"],
+          "section": "reflect"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "a-road-through-the-sea",
+      "title": "Through the sea",
+      "era": "exodus",
+      "arc": "out-of-egypt",
+      "when": "Months later",
+      "recap": "Last time, God sent Moses back to Egypt with his brother Aaron. Now Moses stands before Pharaoh, and Pharaoh says no. Plague follows plague, until a last night when every household of Israel eats a lamb in haste. Then the people leave, and the story follows them to the edge of the sea with Pharaoh's army close behind.",
+      "world": "Exodus says the last plague was a judgment on all the gods of Egypt, and the plagues are often read as striking at Egypt's gods one by one. Passover was a household meal, eaten dressed for travel, with sandals on and staff in hand. Where the people crossed is debated: a lake near Suez, a lagoon by the Mediterranean, and the Gulf of Aqaba have all been proposed.",
+      "ideas": ["passover-lamb", "through-the-sea"],
+      "seeIt": {
+        "place": "red-sea",
+        "ref": "Exod 14:21-22",
+        "caption": "The sea where an east wind blew all night and Israel crossed on dry ground."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "passover"
+      },
+      "quizzes": ["passover-lamb-quiz", "through-the-sea-quiz"],
+      "reflect": "Israel was told to remember this night every year. Why do you think remembering matters so much?",
+      "stamp": {
+        "place": "The Red Sea"
+      },
+      "claims": [
+        {
+          "text": "Aaron joins Moses; Pharaoh refuses; after the plagues each household eats the Passover lamb, and Israel leaves with Pharaoh's army in pursuit.",
+          "certainty": "scripture",
+          "refs": ["Exod 4:27-31", "Exod 5:2", "Exod 12:1-13", "Exod 14:9-10"],
+          "section": "recap"
+        },
+        {
+          "text": "God says He will execute judgment against all the gods of Egypt; the Passover is eaten dressed for travel, sandals on and staff in hand.",
+          "certainty": "scripture",
+          "refs": ["Exod 12:11-12"],
+          "section": "world"
+        },
+        {
+          "text": "The plagues are often read as confronting Pharaoh and the gods of Egypt one by one.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-plagues-of-egypt"],
+          "section": "world"
+        },
+        {
+          "text": "Where Israel crossed the sea is debated; none of the proposed places is certain.",
+          "certainty": "debated",
+          "sources": ["wikipedia-crossing-the-red-sea"],
+          "positions": [
+            {
+              "label": "Near Suez",
+              "text": "Some place it at Lake Timsah or the north end of the Gulf of Suez.",
+              "sources": ["wikipedia-crossing-the-red-sea"]
+            },
+            {
+              "label": "By the Mediterranean",
+              "text": "Others propose Lake Sirbonis, a lagoon on the Mediterranean coast.",
+              "sources": ["wikipedia-crossing-the-red-sea"]
+            },
+            {
+              "label": "Gulf of Aqaba",
+              "text": "Others place it at Nuweiba Beach on the Gulf of Aqaba.",
+              "sources": ["wikipedia-crossing-the-red-sea"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Israel is to keep the day as a memorial for all generations.",
+          "certainty": "scripture",
+          "refs": ["Exod 12:14"],
+          "section": "reflect"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "at-sinai",
+      "title": "At the mountain",
+      "era": "exodus",
+      "arc": "out-of-egypt",
+      "when": "Three months after Egypt",
+      "recap": "Last time, Israel crossed the sea and Miriam led the song. Now the people walk into the desert, and soon they complain of thirst and hunger. God sends manna each morning. In the third month after leaving Egypt they reach Mount Sinai and camp in front of it, and the story follows Moses up the mountain.",
+      "world": "The covenant at Sinai follows the shape of treaties between great kings and lesser ones in the ancient Near East. Like them, it opens with who the king is and what he has done, then sets out what he asks. A bull or calf was a familiar picture of divine power in Egypt and Canaan, which helps explain the golden calf. Some compare the covenant with Hittite treaties, others with Assyrian ones from about the 600s BC, so what it says about when the books were written is debated.",
+      "ideas": ["ten-words", "golden-calf"],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Exod 19:1-2",
+        "caption": "The Wilderness of Sinai, where Israel camped in front of the mountain."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "where-is-sinai"
+      },
+      "quizzes": ["ten-words-quiz", "golden-calf-quiz"],
+      "reflect": "The Ten Commandments begin with what God has already done. Why might rules start with a rescue?",
+      "stamp": {
+        "place": "Sinai"
+      },
+      "claims": [
+        {
+          "text": "Miriam leads the song; the people grumble about water and food; God sends manna; in the third month they camp before Sinai and Moses goes up.",
+          "certainty": "scripture",
+          "refs": ["Exod 15:20-24", "Exod 16:2-15", "Exod 19:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "The covenant's form resembles ancient Near Eastern suzerainty treaties, which open by naming the king and what he has done for his vassal.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-covenant-biblical"],
+          "section": "world"
+        },
+        {
+          "text": "The bull was linked with divine power in Egypt, as with Apis, and in Canaan with Baal and El.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-golden-calf"],
+          "section": "world"
+        },
+        {
+          "text": "What the treaty likeness says about when the books were written is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-book-of-deuteronomy"],
+          "positions": [
+            {
+              "label": "Hittite treaties",
+              "text": "Some compare the structure of Deuteronomy with Hittite treaties.",
+              "sources": ["wikipedia-book-of-deuteronomy"]
+            },
+            {
+              "label": "Assyrian treaties",
+              "text": "Moshe Weinfeld found its blessings and curses close to the treaties of the Assyrian king Esarhaddon, pointing to the late 600s BC.",
+              "sources": ["wikipedia-book-of-deuteronomy"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "The commandments open with the LORD who brought Israel out of slavery.",
+          "certainty": "scripture",
+          "refs": ["Exod 20:2"],
+          "section": "reflect"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "forty-years-wandering",
+      "title": "Forty years",
+      "era": "exodus",
+      "arc": "out-of-egypt",
+      "when": "A year on, then forty more",
+      "recap": "Last time, Israel received the law at Sinai. About a year later the cloud lifts and the people march north to Kadesh, at the edge of Canaan. Twelve spies go in. Ten come back afraid, and the people refuse to enter. So a generation wanders forty years, until their children camp on the plains of Moab and hear Moses speak one last time.",
+      "world": "The spies report cities that are large and walled. On the plains of Moab many Israelites join in worshiping Baal of Peor. Moses answers with the Shema, the call to love the one LORD with all your heart, and tells Israel to write it on their doorposts. Jews say it each morning and evening to this day. Very little has been found from the desert years, and digs at Kadesh have found nothing from the time usually given for the Exodus.",
+      "ideas": ["twelve-spies", "hear-o-israel"],
+      "seeIt": {
+        "place": "kadesh",
+        "ref": "Num 13:26",
+        "caption": "Kadesh in the Wilderness of Paran, where the spies brought back their report and the fruit of the land."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "caleb"
+      },
+      "quizzes": ["twelve-spies-quiz", "hear-o-israel-quiz"],
+      "reflect": "Ten spies saw giants and two saw a good land. What makes people see the same thing so differently?",
+      "stamp": {
+        "place": "Kadesh"
+      },
+      "claims": [
+        {
+          "text": "In the second year the cloud lifts; the spies report from Kadesh; the people refuse and wander forty years; their children camp on the plains of Moab, where Moses speaks in the fortieth year.",
+          "certainty": "scripture",
+          "refs": [
+            "Num 10:11-12",
+            "Num 13:26-33",
+            "Num 14:1-4",
+            "Num 14:33-34",
+            "Num 22:1",
+            "Deut 1:3"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "The spies report large, fortified cities; Israel joins in worshiping Baal of Peor; Moses gives the Shema and tells them to write it on their doorposts.",
+          "certainty": "scripture",
+          "refs": ["Num 13:28", "Num 25:1-3", "Deut 6:4-9"],
+          "section": "world"
+        },
+        {
+          "text": "The Shema is said in Jewish prayer each morning and evening.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-shema"],
+          "section": "world"
+        },
+        {
+          "text": "There is no direct evidence for the people or events of Exodus, and at Ain el-Qudeirat, the usual site of Kadesh, the Late Bronze Age, the conventional time of the Exodus, is unattested.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-the-exodus", "wikipedia-kadesh-biblical"],
+          "section": "world"
+        },
+        {
+          "text": "Ten spies see giants; Caleb and Joshua call it a good land.",
+          "certainty": "scripture",
+          "refs": ["Num 13:31-33", "Num 14:6-9"],
+          "section": "reflect"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "into-the-land",
+      "title": "Into the land",
+      "era": "conquest-judges",
+      "arc": "a-land-and-a-king",
+      "when": "A generation after Sinai",
+      "recap": "On the plains of Moab, Moses gave the new generation the Shema and sent them on without him. He climbed Mount Nebo, saw the land from far off, and died there. Now Joshua leads. The people cross the Jordan into Canaan, and the walled city of Jericho stands in their way. This session follows Joshua, from the fall of Jericho to his last speech at Shechem, where he asks every family to choose whom they will serve.",
+      "world": "Canaan was a land of small cities, each with its own king. The book of Joshua lists thirty-one that Israel defeated. Many homes kept small idols, often called household gods, and Joshua told the people to throw away the gods their fathers had served. Jericho itself is debated. A dig in the 1930s dated its fallen walls to about 1400 BC. A later dig in the 1950s dated them centuries earlier, and the argument goes on.",
+      "ideas": ["the-walls-of-jericho", "as-for-me-and-my-house"],
+      "seeIt": {
+        "place": "jericho",
+        "ref": "Josh 6:20",
+        "caption": "The wall falls, and the people go straight up into the city and take it."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "joshua"
+      },
+      "quizzes": ["the-walls-of-jericho-quiz", "as-for-me-and-my-house-quiz"],
+      "reflect": "Joshua made his choice in front of everyone. What choice would you want your own home to make?",
+      "stamp": {
+        "place": "JERICHO"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Moses calls Israel to hear that the Lord is one, then dies on Mount Nebo after seeing the land, and Joshua leads the people over the Jordan.",
+          "certainty": "scripture",
+          "refs": ["Deut 6:4", "Deut 34:1-5", "Josh 3:17"],
+          "section": "recap"
+        },
+        {
+          "text": "Jericho's wall falls, and at Shechem Joshua asks the people to choose whom they will serve.",
+          "certainty": "scripture",
+          "refs": ["Josh 6:20", "Josh 24:1", "Josh 24:15"],
+          "section": "recap"
+        },
+        {
+          "text": "Joshua 12 lists thirty-one kings defeated by Israel, and Joshua tells the people to throw away the gods their fathers served.",
+          "certainty": "scripture",
+          "refs": ["Josh 12:24", "Josh 24:14"],
+          "section": "world"
+        },
+        {
+          "text": "Teraphim are small figurines that many translations call household gods.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-teraphim"],
+          "section": "world"
+        },
+        {
+          "text": "When the walls of Jericho fell, and whether the story matches what is in the ground, is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-tell-es-sultan", "wikipedia-fall-of-jericho"],
+          "positions": [
+            {
+              "label": "About 1400 BC",
+              "text": "John Garstang dug at Jericho in the 1930s and dated its fallen walls to about 1400 BC; Bryant Wood later argued for that date again.",
+              "sources": [
+                "wikipedia-john-garstang",
+                "wikipedia-bryant-wood",
+                "wikipedia-fall-of-jericho"
+              ]
+            },
+            {
+              "label": "Much earlier",
+              "text": "Kathleen Kenyon dug in the 1950s and dated the destruction to about 1550 BC, with little sign of a walled city later.",
+              "sources": [
+                "wikipedia-kathleen-kenyon",
+                "wikipedia-tell-es-sultan"
+              ]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "when-the-judges-ruled",
+      "title": "When the judges ruled",
+      "era": "conquest-judges",
+      "arc": "a-land-and-a-king",
+      "when": "About 1200 to 1050 BC",
+      "recap": "Joshua and his whole generation died, and a new one grew up that did not know the Lord. This session covers about 150 years in a few scenes. The same circle turns again and again. Israel drifts to other gods, raiders come, the people cry out, and God raises up a judge to save them. Then it starts over. We follow Gideon, a frightened farmer whom an angel calls a mighty warrior while he hides his grain.",
+      "world": "Israel lived in small villages in the hill country. Families farmed and kept flocks, living in stone homes that archaeologists call four-room houses. Raiders on camels swept in at harvest time, so Gideon threshed his wheat in a winepress, out of sight. Many of Israel's neighbors worshiped Baal, a storm god thought to bring rain, and the goddess Asherah, honored with wooden poles.",
+      "ideas": ["the-cycle-of-the-judges", "gideon-in-the-winepress"],
+      "seeIt": {
+        "place": "ophrah",
+        "ref": "Judg 6:11",
+        "caption": "Gideon threshes wheat in a winepress at Ophrah to hide it from Midian."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "gideon"
+      },
+      "quizzes": [
+        "the-cycle-of-the-judges-quiz",
+        "gideon-in-the-winepress-quiz"
+      ],
+      "reflect": "Gideon felt like the least in his family. Where might God see more in you than you see in yourself?",
+      "stamp": {
+        "place": "OPHRAH"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Many Israelite villages appeared in the central hill country in the 1100s BC, the setting the book of Judges describes.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-israelites", "wikipedia-biblical-judges"],
+          "section": "when"
+        },
+        {
+          "text": "A generation rises that does not know the Lord, and the cycle of sin, oppression and rescue by judges begins.",
+          "certainty": "scripture",
+          "refs": ["Judg 2:10", "Judg 2:16-19"],
+          "section": "recap"
+        },
+        {
+          "text": "The angel of the Lord calls Gideon a mighty man of valor while he threshes wheat in a winepress.",
+          "certainty": "scripture",
+          "refs": ["Judg 6:11-12"],
+          "section": "recap"
+        },
+        {
+          "text": "The early Israelite hill-country villages had four-room houses and a mixed economy of crops and animal herding.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-israelites"],
+          "section": "world"
+        },
+        {
+          "text": "Midianite raiders came with camels beyond counting, and Gideon threshed wheat in a winepress to hide it.",
+          "certainty": "scripture",
+          "refs": ["Judg 6:5", "Judg 6:11"],
+          "section": "world"
+        },
+        {
+          "text": "Baal was a Canaanite storm and rain god, and Asherah was honored with wooden cult poles.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-baal", "wikipedia-asherah-pole"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "a-king-like-the-nations",
+      "title": "Give us a king",
+      "era": "kingdom",
+      "arc": "a-land-and-a-king",
+      "when": "About 1050 to 1010 BC",
+      "recap": "After the judges, Samuel led Israel as prophet and judge. When he grew old, the elders came to him at Ramah and asked for a king, to be like the other nations. God let them have one. Samuel anointed Saul, tall and gifted, but Saul did not obey. So Samuel went quietly to Bethlehem and anointed a shepherd boy, David. This session follows David from the sheepfold to the Valley of Elah, where he faces the giant Goliath.",
+      "world": "The Philistines held the coast, and most scholars trace them to the Aegean world around Greece. The Bible says they kept Israel from having smiths, so farmers went to them to sharpen tools. Whether they truly controlled iron is debated. Kings were set apart by pouring oil on the head. Goliath's height differs between copies: the main Hebrew text says six cubits, while the Dead Sea Scrolls and the Greek say four.",
+      "ideas": ["give-us-a-king", "david-and-goliath"],
+      "seeIt": {
+        "place": "elah-valley",
+        "ref": "1 Sam 17:2",
+        "caption": "Saul's army camps in the Valley of Elah, lined up to face the Philistines."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "samuel"
+      },
+      "quizzes": ["give-us-a-king-quiz", "david-and-goliath-quiz"],
+      "reflect": "Israel wanted a king like everyone else had. When have you wanted to be just like everyone else?",
+      "stamp": {
+        "place": "ELAH"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Common chronologies place Saul's reign at roughly 1050 to 1010 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-united-monarchy", "wikipedia-saul"],
+          "section": "when"
+        },
+        {
+          "text": "The elders ask Samuel at Ramah for a king like the nations; Samuel anoints Saul, then David at Bethlehem; David faces Goliath in the Valley of Elah.",
+          "certainty": "scripture",
+          "refs": [
+            "1 Sam 8:4-5",
+            "1 Sam 10:1",
+            "1 Sam 15:22-23",
+            "1 Sam 16:13",
+            "1 Sam 17:2-4"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Most scholars link the Philistines' origin to the Aegean, citing pottery with close Greek parallels.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-philistines", "wikipedia-sea-peoples"],
+          "section": "world"
+        },
+        {
+          "text": "No blacksmith was found in Israel, so Israelites went down to the Philistines to sharpen their tools.",
+          "certainty": "scripture",
+          "refs": ["1 Sam 13:19-20"],
+          "section": "world"
+        },
+        {
+          "text": "Whether the Philistines held a real monopoly on iron is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-philistines"],
+          "positions": [
+            {
+              "label": "A local ban",
+              "text": "The ban may have been a local disarmament after a Philistine victory.",
+              "sources": ["wikipedia-philistines"]
+            },
+            {
+              "label": "Not shown",
+              "text": "Philistine sites show skilled metalwork in gold, bronze and iron, but not that they controlled all iron.",
+              "sources": ["wikipedia-philistines"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Samuel anointed Saul and David with oil in place of a coronation.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-anointing"],
+          "section": "world"
+        },
+        {
+          "text": "Goliath's height differs: the Masoretic Text gives six cubits and a span, while the Dead Sea Scrolls text of Samuel, the Septuagint and Josephus give four cubits and a span.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-goliath",
+            "wikipedia-dead-sea-scrolls",
+            "josephus-antiquities-6"
+          ],
+          "positions": [
+            {
+              "label": "Four cubits first",
+              "text": "Many scholars think four is older and six came in as copies were made.",
+              "sources": ["wikipedia-goliath", "wikipedia-dead-sea-scrolls"]
+            },
+            {
+              "label": "Six cubits",
+              "text": "The Masoretic Text, behind most English Bibles, keeps six cubits.",
+              "sources": ["wikipedia-goliath"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "king-after-gods-heart",
+      "title": "A king after God's heart",
+      "era": "kingdom",
+      "arc": "a-land-and-a-king",
+      "when": "About 1010 to 970 BC",
+      "recap": "Saul spent years hunting David, and David lived on the run. Then Saul and Jonathan fell in battle on Mount Gilboa. David became king at Hebron, then took Jerusalem and made it his capital. God promised him a family line whose throne would last forever. But at the height of his power, David used it to take Bathsheba, another man's wife, and had her husband killed. This session follows David, and the prophet Nathan who confronts him.",
+      "world": "Jerusalem was a small hilltop stronghold of the Jebusites when David took it. Kings went out to war in spring, but that year David stayed home. A stone from Tel Dan, carved in the 800s BC, is read by most scholars as naming the house of David. How large David's Jerusalem and kingdom really were is debated.",
+      "ideas": ["davids-son", "you-are-that-man"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "2 Sam 5:7",
+        "caption": "David captures the stronghold of Zion, and it becomes the City of David."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "nathan"
+      },
+      "quizzes": ["davids-son-quiz", "you-are-that-man-quiz"],
+      "reflect": "Nathan told David the truth through a story. Who in your life is brave enough to tell you the truth?",
+      "stamp": {
+        "place": "JERUSALEM"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Common chronologies place David's reign at roughly 1010 to 970 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-united-monarchy"],
+          "section": "when"
+        },
+        {
+          "text": "Saul and Jonathan die on Mount Gilboa; David is anointed at Hebron, takes Jerusalem, and receives the promise of a throne forever.",
+          "certainty": "scripture",
+          "refs": ["1 Sam 31:1-2", "2 Sam 2:4", "2 Sam 5:6-7", "2 Sam 7:16"],
+          "section": "recap"
+        },
+        {
+          "text": "David takes Bathsheba, has Uriah killed, and Nathan confronts him.",
+          "certainty": "scripture",
+          "refs": ["2 Sam 11:4", "2 Sam 11:15", "2 Sam 12:7"],
+          "section": "recap"
+        },
+        {
+          "text": "Before David, Jerusalem was a small stronghold on the ridge above the Gihon Spring.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jerusalem-during-the-iron-age"],
+          "section": "world"
+        },
+        {
+          "text": "In the spring, when kings march out to war, David stays in Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["2 Sam 11:1"],
+          "section": "world"
+        },
+        {
+          "text": "The Tel Dan Stele, from the 9th century BC, is read by most scholars as naming the House of David.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tel-dan-stele"],
+          "section": "world"
+        },
+        {
+          "text": "How large David's Jerusalem and kingdom were is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-united-monarchy",
+            "wikipedia-jerusalem-during-the-iron-age"
+          ],
+          "positions": [
+            {
+              "label": "Small",
+              "text": "Israel Finkelstein's low chronology sees a small, chiefdom-like kingdom centered on Judah.",
+              "sources": [
+                "wikipedia-israel-finkelstein",
+                "wikipedia-low-chronology"
+              ]
+            },
+            {
+              "label": "An early state",
+              "text": "Eilat Mazar dated the Large Stone Structure to about 1000 BC, and Amihai Mazar keeps much building in the 10th century.",
+              "sources": [
+                "wikipedia-large-stone-structure",
+                "wikipedia-amihai-mazar"
+              ]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "wisdom-and-a-temple",
+      "title": "Wisdom and a temple",
+      "era": "kingdom",
+      "arc": "kingdoms-fall-and-rise",
+      "when": "About 970 to 930 BC",
+      "recap": "David died, and his son Solomon took the throne. At Gibeon, God came to the young king in a dream and told him to ask for anything. Solomon asked for an understanding heart to judge the people well, and God gave him wisdom, riches, and honor besides. Then Solomon built what his father had longed to build, a temple for the Lord in Jerusalem. This session follows Solomon from that dream to the day God's glory filled the house.",
+      "world": "The temple had three parts: a porch, a main hall, and an inner room. Temples with much the same plan have been found in Syria and Turkey. Cedar and skilled builders came from Hiram, king of Tyre, and Solomon drafted thousands of Israelites to work in shifts. No sure trace of the temple itself has been found. How large and rich Solomon's kingdom was is debated, and many scholars think it was smaller than the Bible's account.",
+      "ideas": ["an-understanding-heart", "building-the-temple"],
+      "seeIt": {
+        "place": "gibeon",
+        "ref": "1 Kgs 3:5",
+        "caption": "At Gibeon the Lord appears to Solomon in a dream by night."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "solomon"
+      },
+      "quizzes": ["an-understanding-heart-quiz", "building-the-temple-quiz"],
+      "reflect": "If God told you to ask for anything, what would you ask for? What does your answer say about you?",
+      "stamp": {
+        "place": "GIBEON"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Common chronologies place Solomon's reign at roughly 970 to 931 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-united-monarchy", "wikipedia-solomon"],
+          "section": "when"
+        },
+        {
+          "text": "Solomon succeeds David, asks God at Gibeon for an understanding heart, builds the temple, and the glory of the Lord fills it.",
+          "certainty": "scripture",
+          "refs": [
+            "1 Kgs 2:10-12",
+            "1 Kgs 3:5",
+            "1 Kgs 3:9",
+            "1 Kgs 3:12-13",
+            "1 Kgs 8:10-11"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "The temple's three-part plan of porch, hall and inner sanctuary shares features with Syro-Hittite temples such as Ain Dara and Tell Tayinat.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-solomons-temple"],
+          "section": "world"
+        },
+        {
+          "text": "Hiram of Tyre supplies cedar, and Solomon raises a labor force of thirty thousand men working in shifts.",
+          "certainty": "scripture",
+          "refs": ["1 Kgs 5:8-10", "1 Kgs 5:13-14"],
+          "section": "world"
+        },
+        {
+          "text": "No positively identified remains of Solomon's temple have been found.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-solomons-temple"],
+          "section": "world"
+        },
+        {
+          "text": "How large and rich Solomon's kingdom was is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-united-monarchy"],
+          "positions": [
+            {
+              "label": "Much smaller",
+              "text": "Many scholars accept a kingdom of David and Solomon but think its size and wealth are exaggerated; Finkelstein sees a small polity.",
+              "sources": [
+                "wikipedia-united-monarchy",
+                "wikipedia-israel-finkelstein"
+              ]
+            },
+            {
+              "label": "A real early state",
+              "text": "William Dever and Amihai Mazar keep major building in the 10th century and see an early state.",
+              "sources": ["wikipedia-william-g-dever", "wikipedia-amihai-mazar"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "a-kingdom-splits",
+      "title": "A kingdom splits",
+      "era": "divided-kingdom",
+      "arc": "kingdoms-fall-and-rise",
+      "when": "About 930 BC, then about 860 BC",
+      "recap": "As Solomon grew old, his wives turned his heart to other gods. After he died, the northern tribes met his son Rehoboam at Shechem and asked for a lighter load. He promised a heavier one, so ten tribes broke away under Jeroboam. Now there were two kingdoms, Israel in the north and Judah in the south. About seventy years later, King Ahab and Queen Jezebel led Israel into Baal worship. This session follows the prophet Elijah to Mount Carmel.",
+      "world": "Solomon's building had come at a price of heavy taxes and forced labor. Jeroboam set up two golden calves, at Bethel and at Dan, so his people would not go to Jerusalem to worship. At Dan, archaeologists have found a large stone platform and an altar, which many link to his shrine. Baal was the storm god said to bring rain, so a drought and fire from heaven made the contest on Carmel sharp.",
+      "ideas": ["to-your-tents-o-israel", "fire-on-mount-carmel"],
+      "seeIt": {
+        "place": "mount-carmel",
+        "ref": "1 Kgs 18:38",
+        "caption": "Fire from the Lord falls and burns up the offering, the stones, and the water."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "elijah"
+      },
+      "quizzes": ["to-your-tents-o-israel-quiz", "fire-on-mount-carmel-quiz"],
+      "reflect": "Elijah asked the people to stop sitting on the fence. Where are you tempted to stay on the fence?",
+      "stamp": {
+        "place": "CARMEL"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "The kingdom divided about 931 BC, and Ahab ruled Israel in the mid 800s BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jeroboam", "wikipedia-ahab"],
+          "section": "when"
+        },
+        {
+          "text": "Solomon's heart turns, Rehoboam refuses the tribes at Shechem, Jeroboam rules the north, Ahab serves Baal, and Elijah calls Israel to Carmel.",
+          "certainty": "scripture",
+          "refs": [
+            "1 Kgs 11:4",
+            "1 Kgs 12:1-4",
+            "1 Kgs 12:14-16",
+            "1 Kgs 12:20",
+            "1 Kgs 16:30-31",
+            "1 Kgs 18:19-20"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "The people ask Rehoboam to lighten Solomon's heavy yoke, and Jeroboam sets up golden calves at Bethel and Dan.",
+          "certainty": "scripture",
+          "refs": ["1 Kgs 12:4", "1 Kgs 12:28-29"],
+          "section": "world"
+        },
+        {
+          "text": "Excavations at Tel Dan found a cult compound with a large horned altar and a podium called the high place, which seems in line with the biblical account.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tel-dan", "wikipedia-high-place"],
+          "section": "world"
+        },
+        {
+          "text": "Baal was the Canaanite storm god, the bringer of rain.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-baal"],
+          "section": "world"
+        },
+        {
+          "text": "Elijah announces a drought, and on Carmel fire from the Lord falls on the offering.",
+          "certainty": "scripture",
+          "refs": ["1 Kgs 17:1", "1 Kgs 18:38"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "both-kingdoms-fall",
+      "title": "Both kingdoms fall",
+      "era": "divided-kingdom",
+      "arc": "kingdoms-fall-and-rise",
+      "when": "722 BC, then 587 or 586 BC",
+      "recap": "This session covers about two hundred years. Kings rose and fell in both kingdoms, and prophets warned them again and again. Meanwhile Assyria grew into an empire. Its army took Samaria and carried Israel away, and the northern kingdom was gone. Judah held on, and King Hezekiah trusted God when Assyria came to his walls. But later kings turned away. This session follows Judah to its last king, Zedekiah, when Babylon burned Jerusalem and its temple.",
+      "world": "Assyria moved whole peoples from land to land. Its kings wrote down their wins: Sargon II claimed he took Samaria, and Sennacherib said he shut Hezekiah up in Jerusalem like a bird in a cage. Carvings from his palace show the siege of Lachish. Hezekiah's water tunnel under Jerusalem survives, with its builders' own note cut into the rock. Letters on broken pottery from Lachish show a fort waiting as Babylon closed in.",
+      "ideas": ["the-fall-of-samaria", "jerusalem-falls"],
+      "seeIt": {
+        "place": "samaria",
+        "ref": "2 Kgs 17:6",
+        "caption": "The king of Assyria captures Samaria and carries the Israelites away to Assyria."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "watching-for-the-fires-of-lachish"
+      },
+      "quizzes": ["the-fall-of-samaria-quiz", "jerusalem-falls-quiz"],
+      "reflect": "The prophets warned for many years before the end came. Why do you think warnings are so easy to ignore?",
+      "stamp": {
+        "place": "SAMARIA"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Samaria fell to Assyria about 722 BC, and Babylon destroyed Jerusalem in 587 or 586 BC.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-samaria-ancient-city",
+            "wikipedia-siege-of-jerusalem-587-bc"
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Assyria takes Samaria and exiles Israel; Hezekiah trusts the Lord; Babylon besieges Jerusalem under Zedekiah and burns the temple.",
+          "certainty": "scripture",
+          "refs": ["2 Kgs 17:6", "2 Kgs 17:13", "2 Kgs 18:5", "2 Kgs 25:1-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Assyria deported conquered peoples, including the people of Israel after Samaria fell.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-assyrian-captivity-of-israel",
+            "wikipedia-neo-assyrian-empire"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Which Assyrian king took Samaria?",
+          "certainty": "debated",
+          "sources": ["wikipedia-shalmaneser-v", "wikipedia-sargon-ii"],
+          "positions": [
+            {
+              "label": "Shalmaneser V",
+              "text": "Many link the capture to Shalmaneser V, who began the siege.",
+              "sources": ["wikipedia-shalmaneser-v", "josephus-antiquities-9"]
+            },
+            {
+              "label": "Sargon II",
+              "text": "Sargon II's own inscriptions claim the capture of Samaria.",
+              "sources": [
+                "wikipedia-sargon-ii",
+                "wikipedia-assyrian-captivity-of-israel"
+              ]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Sennacherib's annals claim he shut Hezekiah in Jerusalem like a caged bird.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-sennacheribs-annals"],
+          "section": "world"
+        },
+        {
+          "text": "The Lachish reliefs from Sennacherib's palace at Nineveh show the siege of Lachish.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-lachish-reliefs"],
+          "section": "world"
+        },
+        {
+          "text": "The Siloam tunnel under Jerusalem survives, with an inscription by its diggers.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-siloam-tunnel",
+            "wikipedia-siloam-inscription"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "The Lachish letters, written on pottery about 590 BC, come from the last years before Babylon took Judah.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-lachish-letters"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "exiles-in-babylon",
+      "title": "Exile",
+      "era": "exile",
+      "arc": "kingdoms-fall-and-rise",
+      "when": "About 600 to 570 BC",
+      "recap": "Babylon did not wait for the final fall to take Judah's best. Years before the end, it marched leaders, craftsmen, and young nobles away to Babylon. Among them were Daniel and his three friends, trained to serve the king, and a priest named Ezekiel, who lived among the exiles by the river Chebar. This session follows two kinds of exile: three friends who will not bow to a king's statue, and a prophet who sees dry bones live.",
+      "world": "Babylon was a huge city of walls, gates, and temples, with its blue-glazed Ishtar Gate. The exiles lived in farming villages. About 200 clay tablets from one of them, called Judah-town, tell of Judean families there. Other tablets list rations for Jehoiachin, the captive king of Judah. Many scholars date the book of Daniel to the 160s BC, long after the story it tells, while others hold to Daniel's own time.",
+      "ideas": ["even-if-he-does-not", "dry-bones"],
+      "seeIt": {
+        "place": "chebar",
+        "ref": "Ezek 1:1",
+        "caption": "Among the exiles by the Kebar River, the heavens open and Ezekiel sees visions of God."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "oil-for-the-king-of-judah"
+      },
+      "quizzes": ["even-if-he-does-not-quiz", "dry-bones-quiz"],
+      "reflect": "The three friends trusted God whether or not he rescued them. What makes that kind of trust possible?",
+      "stamp": {
+        "place": "BABYLON"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Ezekiel's dated visions run from about 593 to 571 BC, and the deportations to Babylon began about 605 to 597 BC.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-book-of-ezekiel",
+            "wikipedia-babylonian-captivity"
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Babylon carries off Judah's leaders and craftsmen; Daniel and his friends are trained for the king; Ezekiel sees visions by the Chebar.",
+          "certainty": "scripture",
+          "refs": [
+            "2 Kgs 24:14-16",
+            "Dan 1:3-6",
+            "Ezek 1:1-3",
+            "Dan 3:18",
+            "Ezek 37:1-10"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Babylon's Ishtar Gate was faced with glazed blue bricks.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ishtar-gate", "wikipedia-babylon"],
+          "section": "world"
+        },
+        {
+          "text": "The Al-Yahudu tablets, about 200 cuneiform tablets, record the exiled Judean community near Nippur; exiles lived in farming settlements such as Tel-Abib.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-babylonian-captivity"],
+          "section": "world"
+        },
+        {
+          "text": "Ration tablets from Babylon name Jehoiachin, king of Judah.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-jehoiachins-rations-tablets",
+            "wikipedia-babylonian-captivity"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "When was the book of Daniel written?",
+          "certainty": "debated",
+          "sources": ["wikipedia-book-of-daniel"],
+          "positions": [
+            {
+              "label": "The 160s BC",
+              "text": "Most modern scholars date the book in its final form to about 164 BC, under Antiochus IV.",
+              "sources": ["wikipedia-book-of-daniel"]
+            },
+            {
+              "label": "Daniel's own time",
+              "text": "Traditional readers hold that Daniel wrote it in the 500s BC.",
+              "sources": ["wikipedia-book-of-daniel"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "coming-home",
+      "title": "Coming home",
+      "era": "return",
+      "arc": "kingdoms-fall-and-rise",
+      "when": "538 BC, then about 445 BC",
+      "recap": "About fifty years after Jerusalem fell, Persia conquered Babylon. Cyrus, the Persian king, let the exiles go home and rebuild the temple. Some went back to a ruined land and slowly built again. Almost a century later, Nehemiah, the cupbearer of the Persian king, heard that Jerusalem's walls still lay in ruins, and he went to rebuild them. This session follows the return, then Nehemiah and Ezra as the people hear God's law read aloud and weep, then rejoice.",
+      "world": "Cyrus's own clay cylinder tells of gods and people sent back to their homes, but it names only places in Mesopotamia, never Jews or Jerusalem. So whether it shows a policy that reached Judah is debated. Judah was now Yehud, a small Persian province of perhaps 30,000 people. Jerusalem itself was a small town of maybe 1,500.",
+      "ideas": ["the-lord-stirred-cyrus", "the-joy-of-the-lord"],
+      "seeIt": {
+        "place": "water-gate",
+        "ref": "Neh 8:1",
+        "caption": "All the people gather in the square before the Water Gate to hear the Law read."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "the-cylinder-that-never-names-jerusalem"
+      },
+      "quizzes": ["the-lord-stirred-cyrus-quiz", "the-joy-of-the-lord-quiz"],
+      "reflect": "The people wept when they heard God's law, but Nehemiah told them to rejoice. Why might joy be the right answer?",
+      "stamp": {
+        "place": "WATER GATE"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Cyrus took Babylon in 539 BC and his decree is dated to 538 BC; Nehemiah came to Jerusalem in the 20th year of Artaxerxes I, about 445 BC.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-fall-of-babylon",
+            "wikipedia-cyrus-the-great",
+            "wikipedia-book-of-nehemiah",
+            "wikipedia-artaxerxes-i"
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Persia conquered Babylon in 539 BC, nearly fifty years after Jerusalem fell, and Nehemiah's mission came almost a century after the first return.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-fall-of-babylon",
+            "wikipedia-book-of-nehemiah"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Cyrus lets the exiles return to build the house of the Lord; Nehemiah hears of the broken walls and goes to rebuild; Ezra reads the Law and the people weep, then rejoice.",
+          "certainty": "scripture",
+          "refs": [
+            "Ezra 1:1-3",
+            "Neh 1:3",
+            "Neh 1:11",
+            "Neh 2:5",
+            "Neh 8:9-10"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Does the Cyrus Cylinder show a policy that covered Judah?",
+          "certainty": "debated",
+          "sources": ["wikipedia-cyrus-cylinder"],
+          "positions": [
+            {
+              "label": "It fits Ezra",
+              "text": "Biblical scholars have traditionally read the cylinder as backing Ezra's account of Cyrus letting the Jews return.",
+              "sources": ["wikipedia-cyrus-cylinder"]
+            },
+            {
+              "label": "Only Mesopotamia",
+              "text": "The cylinder names only Mesopotamian places; Bob Becking and Amelie Kuhrt doubt it shows any wider policy.",
+              "sources": ["wikipedia-cyrus-cylinder"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Persian-era Yehud had about 30,000 people, and Jerusalem about 1,500.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-yehud-medinata"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
     },
     {
       "id": "the-beginning-of-the-good-news",
       "title": "The beginning of the good news",
       "era": "jesus",
-      "recap": "Genesis ended with a family in Egypt. The path jumps ahead here: the steps for the books in between are still being written. Mark's Gospel opens fast, with John in the wilderness and Jesus calling his first followers.",
+      "recap": "The last steps left God's people home from exile, rebuilding and waiting. The steps for the years in between and for Jesus' birth are still being written, so the path jumps ahead here. Mark's Gospel opens fast, with John in the wilderness and Jesus calling his first followers.",
       "ideas": ["baptized-and-named", "follow-me"],
       "seeIt": {
         "place": "jordan-river",
@@ -338,5 +1583,702 @@
       "minutes": 20
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "sideStops": [
+    {
+      "id": "job-and-the-whirlwind",
+      "title": "Job",
+      "era": "patriarchs",
+      "arc": "in-the-beginning-arc",
+      "after": "meant-for-good",
+      "when": "An age like the patriarchs'",
+      "recap": "We step off the road here. The Book of Job is set in the land of Uz, among the people of the East, in a time that looks like the age of the patriarchs. It follows one good man, Job, who loses his children, his wealth and his health, and asks God why. When it was written is debated, and many place it much later than its setting.",
+      "world": "In Job's world wealth was counted in flocks, herds and servants, and Job owned thousands of animals. When his three friends come, they sit with him on the ground for seven days without a word. Joseph mourned his father for seven days too. Other peoples also wrote about why good people suffer. A Babylonian poem, Ludlul bel nemeqi, tells of a just man struck down without cause.",
+      "ideas": ["does-job-fear-god-for-nothing", "out-of-the-whirlwind"],
+      "seeIt": {
+        "place": "uz",
+        "ref": "Job 1:1",
+        "caption": "The land of Uz, where a blameless and upright man named Job lived."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "job"
+      },
+      "quizzes": [
+        "does-job-fear-god-for-nothing-quiz",
+        "out-of-the-whirlwind-quiz"
+      ],
+      "reflect": "Job's friends helped most when they sat with him in silence. Why might that be?",
+      "stamp": {
+        "place": "Uz"
+      },
+      "claims": [
+        {
+          "text": "Whether Job is set in the patriarchs' age is debated.",
+          "certainty": "debated",
+          "sources": [
+            "je-job",
+            "maimonides-guide-3-22",
+            "talmud-bava-batra-14b-15a",
+            "wikipedia-book-of-job"
+          ],
+          "positions": [
+            {
+              "label": "In the patriarchs' age",
+              "text": "Some rabbis held that Job lived in the time of the patriarchs.",
+              "sources": ["je-job", "talmud-bava-batra-14b-15a"]
+            },
+            {
+              "label": "An old setting for a story",
+              "text": "Others, among them a rabbi in the Talmud and Maimonides, read Job as a story told in an old setting.",
+              "sources": [
+                "talmud-bava-batra-14b-15a",
+                "maimonides-guide-3-22",
+                "wikipedia-book-of-job"
+              ]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Job lives in Uz and is the greatest of the people of the East; he loses his children, his wealth and his health.",
+          "certainty": "scripture",
+          "refs": ["Job 1:1-3", "Job 1:13-19", "Job 2:7"],
+          "section": "recap"
+        },
+        {
+          "text": "When the Book of Job was written is debated.",
+          "certainty": "debated",
+          "sources": [
+            "je-job-the-book-of",
+            "talmud-bava-batra-14b-15a",
+            "wikipedia-book-of-job"
+          ],
+          "positions": [
+            {
+              "label": "Early, by Moses",
+              "text": "A Talmud tradition says Moses wrote the Book of Job.",
+              "sources": ["talmud-bava-batra-14b-15a"]
+            },
+            {
+              "label": "About the 600s BC",
+              "text": "Some date it to about the 600s BC.",
+              "sources": ["je-job-the-book-of"]
+            },
+            {
+              "label": "About the 500s to 300s BC",
+              "text": "Many date it between the 500s and 300s BC.",
+              "sources": ["wikipedia-book-of-job", "je-job-the-book-of"]
+            }
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Job owns thousands of animals and many servants; his friends sit with him seven days in silence; Joseph mourns his father seven days.",
+          "certainty": "scripture",
+          "refs": ["Job 1:3", "Job 2:13", "Gen 50:10"],
+          "section": "world"
+        },
+        {
+          "text": "Ludlul bel nemeqi, an Akkadian poem from Babylon, tells of a just man who suffers unjustly and is sometimes called the Babylonian Job.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ludlul-bel-nemeqi"],
+          "section": "world"
+        }
+      ],
+      "minutes": 8
+    },
+    {
+      "id": "feasts-and-holy-days",
+      "title": "Feasts and holy days",
+      "era": "exodus",
+      "arc": "out-of-egypt",
+      "after": "at-sinai",
+      "when": "At Sinai, the same year",
+      "recap": "We step off the road here, at the foot of Sinai. While Israel camps by the mountain, God gives Moses a calendar of holy days for the land ahead: the weekly Sabbath, yearly feasts, and one solemn day to deal with sin. This stop looks at that calendar, and at the day the high priest went where no one else could go.",
+      "world": "The feasts follow the farming year. The first sheaf of barley is brought at Passover time, the Feast of Weeks marks the wheat harvest, and the Feast of Booths comes after the fall gathering. On the Day of Atonement the high priest entered the inner room of the tabernacle, once a year. A second goat carried the people's sins away into the wilderness.",
+      "ideas": ["appointed-feasts", "day-of-atonement"],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Lev 27:34",
+        "caption": "Mount Sinai, where the LORD gave Moses the commands of Leviticus for Israel."
+      },
+      "quizzes": ["appointed-feasts-quiz", "day-of-atonement-quiz"],
+      "reflect": "Israel's year was built around remembering. What days in your year help you remember what matters?",
+      "stamp": {
+        "place": "The tabernacle"
+      },
+      "claims": [
+        {
+          "text": "At Sinai God gives the Sabbath, the yearly feasts and the Day of Atonement.",
+          "certainty": "scripture",
+          "refs": ["Lev 23:1-44", "Lev 16:29-34", "Lev 27:34"],
+          "section": "recap"
+        },
+        {
+          "text": "A sheaf of firstfruits is brought, the Feast of Weeks comes with the wheat harvest, and the Feast of Booths after the produce is gathered.",
+          "certainty": "scripture",
+          "refs": ["Lev 23:10-17", "Lev 23:39", "Exod 34:22"],
+          "section": "world"
+        },
+        {
+          "text": "The grain harvest began with barley at Passover and ended with wheat at Shavuot.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-shavuot"],
+          "section": "world"
+        },
+        {
+          "text": "The high priest enters the Most Holy Place once a year, and a goat carries the people's sins into the wilderness.",
+          "certainty": "scripture",
+          "refs": ["Lev 16:2", "Lev 16:21-22", "Lev 16:34"],
+          "section": "world"
+        }
+      ],
+      "minutes": 8
+    },
+    {
+      "id": "ruth-in-bethlehem",
+      "title": "Ruth",
+      "era": "conquest-judges",
+      "arc": "a-land-and-a-king",
+      "after": "when-the-judges-ruled",
+      "when": "In the days of the judges",
+      "recap": "This stop steps off the main road for a short family story set in the days of the judges. A famine drove Naomi's family from Bethlehem to Moab, and her husband and sons died there. Her Moabite daughter-in-law, Ruth, would not leave her and came with her to Bethlehem. There Ruth gathered grain in the fields of Boaz, a relative who could redeem the family. Their son Obed became King David's grandfather.",
+      "world": "The law let the poor glean, gathering grain the reapers left behind. Grain was threshed on an open floor, where the owner might sleep to guard it. A kinsman redeemer bought back a relative's land. To seal the deal, one man pulled off his sandal and gave it to the other. Boaz was not Ruth's brother-in-law, so their marriage only partly fits the law about a dead brother's widow.",
+      "ideas": ["where-you-go", "line-to-david"],
+      "seeIt": {
+        "place": "bethlehem",
+        "ref": "Ruth 2:3",
+        "caption": "Ruth gleans in the field that belongs to Boaz, of Elimelech's clan."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "ruth"
+      },
+      "quizzes": ["where-you-go-quiz", "line-to-david-quiz"],
+      "reflect": "Ruth chose to stay with Naomi when leaving was easier. Who has stayed with you like that?",
+      "stamp": {
+        "place": "BETHLEHEM"
+      },
+      "minutes": 8,
+      "claims": [
+        {
+          "text": "In the days of the judges, Naomi's family goes to Moab; Ruth returns with her, gleans in Boaz's field, and their son Obed is David's grandfather.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:1-5", "Ruth 1:16", "Ruth 2:3", "Ruth 4:13-17"],
+          "section": "recap"
+        },
+        {
+          "text": "The law leaves gleanings for the poor and lets a close relative redeem land; Boaz sleeps at the threshing floor; a sandal seals the deal.",
+          "certainty": "scripture",
+          "refs": ["Lev 19:9-10", "Lev 25:25", "Ruth 3:2-7", "Ruth 4:7"],
+          "section": "world"
+        },
+        {
+          "text": "A threshing floor was a flattened outdoor surface where grain was threshed and winnowed.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-threshing-floor"],
+          "section": "world"
+        },
+        {
+          "text": "Boaz was not Mahlon's brother, so his marriage to Ruth does not fit the strict terms of Deuteronomy 25:5-10, and scholars describe it as levirate-like.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-book-of-ruth"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "israels-songbook",
+      "title": "The Psalms",
+      "era": "kingdom",
+      "arc": "a-land-and-a-king",
+      "after": "king-after-gods-heart",
+      "when": "About 1000 to 450 BC",
+      "recap": "This stop steps off the road into Israel's songbook. David, shepherd and king, is the name most tied to the Psalms, so his reign is a good place to pause and listen. The 150 psalms hold praise, thanks, grief, and even anger, all spoken to God. Some sing of a shepherd who leads through the darkest valley. Others cry out and ask how long God will wait. Both kinds of prayer belong here.",
+      "world": "The psalms were written over at least five centuries, from about David's time to after the exile. Seventy-three carry David's name in their headings. Whether he wrote them is debated: modern scholars doubt it, while Jewish and Christian tradition has long said he did. Chronicles says David set Levites to sing with harps, lyres, and cymbals. Psalms 120 to 134, the Songs of Ascents, were likely sung by pilgrims going up to Jerusalem.",
+      "ideas": ["the-lord-is-my-shepherd", "how-long-o-lord"],
+      "spotlight": {
+        "kind": "person",
+        "id": "asaph"
+      },
+      "quizzes": ["the-lord-is-my-shepherd-quiz", "how-long-o-lord-quiz"],
+      "reflect": "The psalms let people bring God their anger and fear as well as praise. What would you bring today?",
+      "stamp": {
+        "place": "ZION"
+      },
+      "minutes": 8,
+      "claims": [
+        {
+          "text": "The composition of the psalms spans at least five centuries, from about the 10th century BC to after the exile.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-psalms"],
+          "section": "when"
+        },
+        {
+          "text": "The psalms include a shepherd who leads through the valley of the shadow of death and a cry of how long.",
+          "certainty": "scripture",
+          "refs": ["Ps 23:4", "Ps 13:1"],
+          "section": "recap"
+        },
+        {
+          "text": "The composition of the psalms spans at least five centuries, and seventy-three psalms are headed 'of David'.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-psalms"],
+          "section": "world"
+        },
+        {
+          "text": "Did David write the psalms that carry his name?",
+          "certainty": "debated",
+          "sources": ["wikipedia-psalms", "je-psalms"],
+          "positions": [
+            {
+              "label": "Doubted",
+              "text": "Modern scholars do not accept Davidic authorship as historical fact.",
+              "sources": ["wikipedia-psalms", "psalms-wikipedia-hermann-gunkel"]
+            },
+            {
+              "label": "David wrote them",
+              "text": "Jewish and Christian tradition long held that David wrote the psalms.",
+              "sources": ["je-psalms"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "David appoints Levites to sing with harps, lyres and cymbals.",
+          "certainty": "scripture",
+          "refs": ["1 Chr 15:16"],
+          "section": "world"
+        },
+        {
+          "text": "Psalms 120 to 134 are the Songs of Ascents, often linked to pilgrims going up to Jerusalem.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-song-of-ascents"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "the-wisdom-books",
+      "title": "Wisdom",
+      "era": "kingdom",
+      "arc": "kingdoms-fall-and-rise",
+      "after": "wisdom-and-a-temple",
+      "when": "Solomon's day and after",
+      "recap": "This stop steps off the road to sit with Israel's wise sayings, close to Solomon's day. Solomon was famous for wisdom, and the book of Proverbs carries his name. Its short sayings teach how to live well with words, money, work, and friends, and they start from the fear of the Lord. Ecclesiastes asks harder questions about time, work, and death, and says there is a season for everything.",
+      "world": "Proverbs was gathered over a long time; its own headings name Solomon, Hezekiah's men, Agur, and Lemuel. Ecclesiastes is often dated much later. One section of Proverbs is very like an Egyptian book, the Instruction of Amenemope. Most scholars think Proverbs borrowed from it, while others think both used a shared source or doubt any link. Kings kept scribes and secretaries at court.",
+      "ideas": ["the-beginning-of-knowledge", "a-time-for-everything"],
+      "spotlight": {
+        "kind": "person",
+        "id": "agur"
+      },
+      "quizzes": [
+        "the-beginning-of-knowledge-quiz",
+        "a-time-for-everything-quiz"
+      ],
+      "reflect": "Ecclesiastes says there is a time for everything. What season do you think you are in right now?",
+      "stamp": {
+        "place": "JERUSALEM"
+      },
+      "minutes": 8,
+      "claims": [
+        {
+          "text": "Proverbs opens with Solomon's name and the fear of the Lord; Ecclesiastes says there is a season for everything.",
+          "certainty": "scripture",
+          "refs": ["Prov 1:1", "Prov 1:7", "Eccl 3:1"],
+          "section": "recap"
+        },
+        {
+          "text": "Proverbs names Solomon, the men of Hezekiah, Agur and Lemuel; Solomon's officials include secretaries.",
+          "certainty": "scripture",
+          "refs": [
+            "Prov 1:1",
+            "Prov 25:1",
+            "Prov 30:1",
+            "Prov 31:1",
+            "1 Kgs 4:3"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Ecclesiastes is often dated to the Persian or Hellenistic period, long after Solomon.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ecclesiastes"],
+          "section": "world"
+        },
+        {
+          "text": "How is Proverbs 22:17 to 23:11 related to the Instruction of Amenemope?",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-instruction-of-amenemope",
+            "wikipedia-book-of-proverbs"
+          ],
+          "positions": [
+            {
+              "label": "Proverbs borrowed",
+              "text": "The majority view is that this part of Proverbs depends on Amenemope.",
+              "sources": ["wikipedia-instruction-of-amenemope"]
+            },
+            {
+              "label": "Other views",
+              "text": "Some think both used a lost source, or that the link is not proven.",
+              "sources": ["wikipedia-instruction-of-amenemope"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "jonah-runs",
+      "title": "Jonah",
+      "era": "divided-kingdom",
+      "arc": "kingdoms-fall-and-rise",
+      "after": "a-kingdom-splits",
+      "when": "The 700s BC",
+      "recap": "This stop steps off the road to follow one prophet who ran the other way. Second Kings places Jonah in the days of Jeroboam II, about a century after Elijah. God sent him to Nineveh, a great city of Assyria, Israel's enemy. Jonah took a ship for Tarshish instead. After a storm and a great fish, he went, and Nineveh turned from its evil. Then Jonah sulked, and God asked him a question.",
+      "world": "Nineveh became one of Assyria's great capitals, and its kings carved scenes of their wars on palace walls. That helps explain why Jonah did not want it spared. Joppa was a port on Israel's coast. Tarshish lay far to the west, perhaps in Spain, though no one knows for sure. Whether Jonah is history is debated: many scholars read it as a story told to teach, while others take it as history.",
+      "ideas": ["running-from-god", "should-i-not-care"],
+      "seeIt": {
+        "place": "joppa",
+        "ref": "Jonah 1:3",
+        "caption": "Jonah goes down to Joppa and finds a ship bound for Tarshish."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jonah"
+      },
+      "quizzes": ["running-from-god-quiz", "should-i-not-care-quiz"],
+      "reflect": "Jonah was angry that God was kind to his enemies. Is there anyone you would rather God not forgive?",
+      "stamp": {
+        "place": "JOPPA"
+      },
+      "minutes": 8,
+      "claims": [
+        {
+          "text": "2 Kings 14:25 places Jonah under Jeroboam II, who reigned about 786 to 746 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-book-of-jonah", "wikipedia-jeroboam-ii"],
+          "section": "when"
+        },
+        {
+          "text": "Jeroboam II reigned about 786 to 746 BC, roughly a century after Elijah's time under Ahab.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jeroboam-ii", "wikipedia-ahab"],
+          "section": "recap"
+        },
+        {
+          "text": "Jonah son of Amittai prophesies under Jeroboam II, flees toward Tarshish, is swallowed by a fish, and Nineveh repents.",
+          "certainty": "scripture",
+          "refs": [
+            "2 Kgs 14:25",
+            "Jonah 1:2-3",
+            "Jonah 1:17",
+            "Jonah 3:10",
+            "Jonah 4:11"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Nineveh became a capital of Assyria, and Sennacherib's palace there was lined with carved reliefs of his campaigns.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-nineveh", "wikipedia-lachish-reliefs"],
+          "section": "world"
+        },
+        {
+          "text": "Jonah goes down to Joppa and finds a ship bound for Tarshish.",
+          "certainty": "scripture",
+          "refs": ["Jonah 1:3"],
+          "section": "world"
+        },
+        {
+          "text": "Where Tarshish was is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-tarshish"],
+          "positions": [
+            {
+              "label": "Southern Spain",
+              "text": "Many place it in southern Spain.",
+              "sources": ["wikipedia-tarshish"]
+            },
+            {
+              "label": "Elsewhere",
+              "text": "Others suggest Tarsus or Sardinia.",
+              "sources": ["wikipedia-tarshish"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Is the book of Jonah history?",
+          "certainty": "debated",
+          "sources": ["wikipedia-book-of-jonah"],
+          "positions": [
+            {
+              "label": "A teaching story",
+              "text": "Mainstream scholars generally read it as fiction, partly satire, written long after.",
+              "sources": ["wikipedia-book-of-jonah"]
+            },
+            {
+              "label": "History",
+              "text": "Donald Wiseman and others argue against reading it as a late parable.",
+              "sources": ["wikipedia-book-of-jonah"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "the-prophets-speak",
+      "title": "The Prophets",
+      "era": "divided-kingdom",
+      "arc": "kingdoms-fall-and-rise",
+      "after": "a-kingdom-splits",
+      "when": "About 760 to 700 BC",
+      "recap": "This stop steps off the road to hear the prophets who spoke while both kingdoms still stood. Amos, a shepherd from Tekoa, went north to Israel in a time of wealth and told the rich that God wanted justice, not just songs. In Judah, Isaiah saw the Lord high and lifted up. His book also holds songs about a servant who suffers for others, words Christians later read as pointing to Jesus.",
+      "world": "Prophets were known across the region. Letters from the city of Mari, written about a thousand years before Amos, tell of prophets who advised the king. Amos speaks against winter houses, summer houses, and beds of ivory, and carved ivories have been found in the palace at Samaria. Many scholars date the later chapters of Isaiah, with the servant songs, to the exile, while others hold that Isaiah wrote the whole book.",
+      "ideas": ["let-justice-roll-down", "suffering-servant"],
+      "seeIt": {
+        "place": "tekoa",
+        "ref": "Amos 1:1",
+        "caption": "Amos is among the sheepherders of Tekoa when he receives his visions about Israel."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "the-ivories-of-samaria"
+      },
+      "quizzes": ["let-justice-roll-down-quiz", "suffering-servant-quiz"],
+      "reflect": "Amos said God cares more about justice than fine songs. Where could you help justice roll down?",
+      "stamp": {
+        "place": "TEKOA"
+      },
+      "minutes": 8,
+      "claims": [
+        {
+          "text": "Amos prophesied in the reign of Jeroboam II, about 760 BC, and Isaiah worked in Judah in the late 700s BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-book-of-amos", "wikipedia-book-of-isaiah"],
+          "section": "when"
+        },
+        {
+          "text": "Amos of Tekoa calls for justice over songs; Isaiah sees the Lord; the servant is pierced for our transgressions.",
+          "certainty": "scripture",
+          "refs": ["Amos 1:1", "Amos 5:23-24", "Isa 6:1", "Isa 53:5"],
+          "section": "recap"
+        },
+        {
+          "text": "Christians read the suffering servant of Isaiah 53 as pointing to Jesus.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-isaiah-53"],
+          "section": "recap"
+        },
+        {
+          "text": "The Mari archive dates to about 1800 to 1750 BC, and prophets there gave counsel to the king.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mari-syria"],
+          "section": "world"
+        },
+        {
+          "text": "Amos speaks against winter and summer houses, houses of ivory, and beds of ivory.",
+          "certainty": "scripture",
+          "refs": ["Amos 3:15", "Amos 6:4"],
+          "section": "world"
+        },
+        {
+          "text": "Excavations in the palace at Samaria uncovered hundreds of pieces of carved ivory.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-samaria-ancient-city"],
+          "section": "world"
+        },
+        {
+          "text": "Who wrote Isaiah 40 to 66?",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-deutero-isaiah",
+            "catholic-encyclopedia-isaias"
+          ],
+          "positions": [
+            {
+              "label": "Later prophets",
+              "text": "Many scholars assign these chapters and the servant songs to an exilic or later prophet.",
+              "sources": ["wikipedia-deutero-isaiah", "wikipedia-servant-songs"]
+            },
+            {
+              "label": "Isaiah of Jerusalem",
+              "text": "Traditional readers hold that Isaiah wrote the whole book.",
+              "sources": [
+                "catholic-encyclopedia-isaias",
+                "josephus-antiquities-11-1"
+              ]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "esther-in-susa",
+      "title": "Esther",
+      "era": "return",
+      "arc": "kingdoms-fall-and-rise",
+      "after": "coming-home",
+      "when": "About 480 BC",
+      "recap": "This stop steps back in time, to a few decades after the first exiles went home and before Nehemiah. Many Jews still lived across the Persian Empire. In the royal city of Susa, a young Jewish woman named Esther became queen. When the official Haman plotted to destroy her people, her cousin Mordecai urged her to speak. Esther risked her life to go to the king unasked, and a day of sorrow turned to joy.",
+      "world": "The king is usually identified as Xerxes I, who ruled Persia from 486 to 465 BC. Susa was one of his capitals, with a great palace. The book shows Persian ways: long feasts, royal riders carrying the king's orders, and laws that could not be changed. Whether Esther is history is debated: many scholars read it as a novella, while others defend it as history. Jews keep the feast of Purim from it.",
+      "ideas": ["for-such-a-time-as-this", "sorrow-turned-to-joy"],
+      "seeIt": {
+        "place": "susa",
+        "ref": "Esth 2:17",
+        "caption": "The king loves Esther more than all the others and sets the royal crown on her head."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "mordecai"
+      },
+      "quizzes": ["for-such-a-time-as-this-quiz", "sorrow-turned-to-joy-quiz"],
+      "reflect": "Mordecai wondered if Esther was placed where she was for a reason. Where might you be placed for a reason?",
+      "stamp": {
+        "place": "SUSA"
+      },
+      "minutes": 8,
+      "claims": [
+        {
+          "text": "Ahasuerus is usually identified with Xerxes I, who ruled from 486 to 465 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-book-of-esther", "wikipedia-xerxes-i"],
+          "section": "when"
+        },
+        {
+          "text": "Esther becomes queen in Susa, Haman plots against the Jews, Mordecai urges her, she goes to the king, and sorrow turns to joy.",
+          "certainty": "scripture",
+          "refs": [
+            "Esth 2:17",
+            "Esth 3:6",
+            "Esth 4:14",
+            "Esth 4:16",
+            "Esth 9:22"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Susa was a Persian capital with a royal palace.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-susa", "wikipedia-xerxes-i"],
+          "section": "world"
+        },
+        {
+          "text": "The king holds long feasts, sends orders by mounted couriers, and a sealed royal decree cannot be revoked.",
+          "certainty": "scripture",
+          "refs": ["Esth 1:3-4", "Esth 8:8", "Esth 8:10"],
+          "section": "world"
+        },
+        {
+          "text": "Is the book of Esther history?",
+          "certainty": "debated",
+          "sources": ["wikipedia-book-of-esther"],
+          "positions": [
+            {
+              "label": "A novella",
+              "text": "Many scholars read it as a historical novella, written to explain Purim.",
+              "sources": ["wikipedia-book-of-esther"]
+            },
+            {
+              "label": "History",
+              "text": "Others argue its historical problems can be resolved.",
+              "sources": ["wikipedia-book-of-esther", "esther-rec-je-esther"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Jews celebrate Purim to remember the deliverance in Esther.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-purim"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "between-the-testaments",
+      "title": "Between the Testaments",
+      "era": "return",
+      "arc": "kingdoms-fall-and-rise",
+      "after": "coming-home",
+      "when": "About 430 BC to Jesus' birth",
+      "recap": "This stop steps off the road to cross the long quiet between the Old and New Testaments. Malachi, the last of the prophets, spoke around Nehemiah's time. He promised that God would send his messenger to prepare the way, and Elijah before the great day of the Lord. Then no new prophet spoke in the Bible's story for about four hundred years, until a voice cried out in the wilderness.",
+      "world": "Alexander the Great conquered Persia in the 330s BC, and Greek ways spread through the east. Later the Greek king Antiochus IV banned Jewish worship. The Maccabees led a revolt and rededicated the temple about 164 BC, and Jews still remember it at Hanukkah. In these years groups such as the Pharisees and Sadducees grew strong. By the time Jesus was born, Rome ruled, with Herod as king of Judea.",
+      "ideas": ["my-messenger", "elijah-before-the-day"],
+      "seeIt": {
+        "place": "jerusalem-temple",
+        "ref": "John 10:22-23",
+        "caption": "Jesus walks in the temple courts at the Feast of Dedication, in winter."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "malachi"
+      },
+      "quizzes": ["my-messenger-quiz", "elijah-before-the-day-quiz"],
+      "reflect": "Israel waited a long time for God to speak again. What is it like for you when God seems quiet?",
+      "stamp": {
+        "place": "JERUSALEM"
+      },
+      "minutes": 8,
+      "claims": [
+        {
+          "text": "Malachi is usually dated to the 5th century BC, around the time of Nehemiah.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-book-of-malachi", "je-malachi-book"],
+          "section": "when"
+        },
+        {
+          "text": "Malachi promises a messenger to prepare the way and Elijah before the day of the Lord; John cries out in the wilderness.",
+          "certainty": "scripture",
+          "refs": ["Mal 3:1", "Mal 4:5", "Mark 1:2-4"],
+          "section": "recap"
+        },
+        {
+          "text": "Malachi is the last of the prophetic books, from about the 5th century BC, centuries before John the Baptist.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-book-of-malachi", "je-malachi-book"],
+          "section": "recap"
+        },
+        {
+          "text": "Alexander the Great conquered the Persian Empire in the 330s BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-wars-of-alexander-the-great"],
+          "section": "world"
+        },
+        {
+          "text": "Antiochus IV banned Jewish practice, the Maccabees revolted, and the temple was rededicated about 164 BC, the origin of Hanukkah.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-hanukkah",
+            "nehemiah-rec-wikipedia-2-maccabees"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "The Pharisees and Sadducees were active Jewish groups in the last centuries BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-pharisees", "ej-sadducees"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus is born in the days of Herod the king, while Caesar Augustus rules.",
+          "certainty": "scripture",
+          "refs": ["Matt 2:1", "Luke 2:1"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    }
+  ]
 }
