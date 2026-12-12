@@ -61,7 +61,8 @@ export default function Page() {
       focus: pick.focus ?? (img?.focus as [number, number] | undefined),
       from: books.find((b) => b.id === pick.book)?.label,
       books: bookRange(shelf.filter((b) => b.storyPlace === e.id)),
-      years: eraSpan(e.id),
+      // "~" for "about" (Rob, 2026-12-12)
+      years: eraSpan(e.id)?.replace(/^About /, "~"),
     };
   });
   return (

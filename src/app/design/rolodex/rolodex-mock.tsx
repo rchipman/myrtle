@@ -458,7 +458,7 @@ function Line({
                       <Pic item={items[i]} px={kind === "book" ? 24 : 30} />
                       {items[i].books || items[i].years ? (
                         <span className="min-w-0 py-0.5">
-                          <span className="block truncate">
+                          <span className="block truncate font-semibold">
                             {items[i].label}
                           </span>
                           {items[i].books && (
@@ -467,7 +467,7 @@ function Line({
                             </span>
                           )}
                           {items[i].years && (
-                            <span className="block text-[11px] leading-snug whitespace-nowrap text-ink-muted tabular-nums">
+                            <span className="block text-[11px] leading-snug whitespace-nowrap text-ink-muted/70 tabular-nums">
                               {items[i].years}
                             </span>
                           )}
