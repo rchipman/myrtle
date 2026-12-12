@@ -911,7 +911,7 @@ export function reviews(): Review[] {
       title: "Deck and card flip",
       href: "/design/deck",
       decide:
-        "How a key-idea card turns over (four motions), its size, and the front: ringed portrait, verse, faint scene. 4 of 747 cards overflow with the verse.",
+        "How a key-idea card turns over (four motions), its size, and the front: ringed portrait, verse with headphones and BSB/KJV, faint scene. Text that does not fit scrolls above a fixed sprig foot.",
       state: "Mock waiting on you",
       blocks: "the card flip on My Journey and the paths",
     },
