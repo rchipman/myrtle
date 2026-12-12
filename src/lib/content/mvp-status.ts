@@ -755,7 +755,8 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       done: "In Explorer mode a reader may skip a key idea's questions and still take its card, an Explorer card with an open diamond in its corner; answering the questions later turns the diamond gold. A full deck with even one Explorer card wears the open diamond on its bar; every card answered makes it gold. Scholar mode still asks every question. Asked by Rob 2026-12-12; mocked at /design/journey-rethink.",
       n: 0,
       of: 1,
-      detail: "Mocked; the card rule (every question right) is unchanged so far",
+      detail:
+        "Mocked; the card rule (every question right) is unchanged so far",
     },
     {
       id: "worlds",
