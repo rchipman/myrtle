@@ -72,7 +72,10 @@ function Stack({
               />
             )}
             {/* the reader's progress through this deck, on the deck itself */}
-            <span className="absolute top-2 right-2 rounded-full bg-ink/85 px-2 py-0.5 font-ui text-xs font-semibold text-on-ink tabular-nums shadow-raised">
+            <span
+              aria-hidden
+              className="absolute top-2 right-2 rounded-full bg-ink/85 px-2 py-0.5 font-ui text-xs font-semibold text-on-ink tabular-nums shadow-raised"
+            >
               {got}/{total}
             </span>
           </span>
@@ -91,7 +94,8 @@ function Stack({
           <span className="block font-reading text-lg leading-tight">
             {deck.title}
           </span>
-          <span className="mt-0.5 block font-ui text-xs text-ink-muted tabular-nums">
+          {/* the badge and bar show it; this says it aloud */}
+          <span className="sr-only">
             {got} of {total} collected
           </span>
         </span>
