@@ -1,0 +1,979 @@
+{
+  "id": "pauls-journeys",
+  "title": "Paul's Journeys",
+  "summary": "Follow Paul from the Damascus road to a rented house in Rome: twelve stops across the roads and seas of the Roman world, with the letters he wrote along the way.",
+  "kind": "topic",
+  "status": "draft",
+  "sessions": [
+    {
+      "id": "damascus-road-light",
+      "title": "Light on the Damascus road",
+      "era": "early-church",
+      "when": "About AD 31 to 36",
+      "recap": "Our path begins in Jerusalem, a few years after Jesus rose. A young man named Saul approves as a crowd stones Stephen. Then he sets out for Damascus with letters to arrest anyone who belongs to the Way. Near the city a light from heaven flashes around him, and Jesus speaks. Blind for three days, Saul is healed and baptized, and he starts preaching the message he came to stamp out. Later he goes away into Arabia, and only after three years goes up to Jerusalem.",
+      "world": "Saul came from Tarsus in Cilicia, on the southern coast of what is now Turkey, then the capital of a Roman province and a center of learning. He grew up a Greek speaking Jew, studied in Jerusalem under Gamaliel, and was born a Roman citizen. Damascus, an old Syrian city, had a Jewish community with synagogues. Later, when the governor under King Aretas guarded the city to seize him, friends lowered him in a basket through a window in the wall.",
+      "ideas": ["the-damascus-road", "no-other-gospel"],
+      "seeIt": {
+        "place": "damascus",
+        "ref": "Acts 9:3",
+        "caption": "Damascus, the old Syrian city where Saul was heading to make arrests when a light from heaven stopped him on the road."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "paul"
+      },
+      "quizzes": ["the-damascus-road-quiz", "no-other-gospel-quiz"],
+      "reflect": "Saul was sure he was right until the light stopped him. Is there something you are sure of that you have never stopped to test?",
+      "stamp": {
+        "place": "DAMASCUS"
+      },
+      "claims": [
+        {
+          "text": "Saul watched and approved as Stephen was stoned, then asked for letters to arrest followers of the Way in Damascus.",
+          "certainty": "scripture",
+          "refs": ["Acts 7:58", "Acts 8:1", "Acts 9:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "Near Damascus a light from heaven flashed around Saul; he was blind for three days, then Ananias laid hands on him, he was baptized, and he began to preach Jesus in the synagogues.",
+          "certainty": "scripture",
+          "refs": ["Acts 9:3-9", "Acts 9:17-20"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul says he went into Arabia, returned to Damascus, and only after three years went up to Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["Gal 1:17-18"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul's conversion is usually dated between AD 31 and 36.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-paul-the-apostle",
+            "wikipedia-conversion-of-paul"
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Tarsus became the capital of the Roman province of Cilicia and was a center of learning with its own schools.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tarsus-mersin"],
+          "section": "world"
+        },
+        {
+          "text": "Paul was a Jew born in Tarsus, educated under Gamaliel in Jerusalem, and a Roman citizen by birth.",
+          "certainty": "scripture",
+          "refs": ["Acts 21:39", "Acts 22:3", "Acts 22:28"],
+          "section": "world"
+        },
+        {
+          "text": "Damascus had a Jewish community, and Saul asked for letters to its synagogues.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jewish-diaspora"],
+          "refs": ["Acts 9:2"],
+          "section": "world"
+        },
+        {
+          "text": "The governor under King Aretas guarded Damascus to arrest Paul, and he was lowered in a basket through a window in the wall.",
+          "certainty": "scripture",
+          "refs": ["2Cor 11:32-33", "Acts 9:23-25"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "barnabas-finds-saul",
+      "title": "Barnabas goes looking for Saul",
+      "era": "early-church",
+      "when": "The years before AD 46",
+      "recap": "Years pass. Saul spends them in Tarsus and the lands of Syria and Cilicia. Meanwhile believers scattered by persecution reach Antioch, and some tell Greeks about Jesus too. Many believe. Jerusalem sends Barnabas, whose name means Son of Encouragement. He goes to Tarsus, finds Saul, and brings him back. For a whole year they teach together, and in Antioch the disciples are first called Christians. When a prophet warns of famine, the church sends help to Judea with Barnabas and Saul.",
+      "world": "Antioch, on the Orontes river in Syria, was the third largest city of the Roman world, after Rome and Alexandria. At its peak it may have held over half a million people. Seleucus I, one of Alexander the Great's generals, founded it about 300 BC. It was also a main center of Greek speaking Judaism, so Jews and Greeks already met in its streets. That mix made it a natural home for a church of Jews and Gentiles together.",
+      "ideas": ["first-called-christians"],
+      "seeIt": {
+        "place": "antioch",
+        "ref": "Acts 11:26",
+        "caption": "Antioch in Syria, the great city where Barnabas and Saul taught for a year and the disciples were first called Christians."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "barnabas"
+      },
+      "quizzes": ["first-called-christians-quiz"],
+      "reflect": "Barnabas went out of his way to find Saul and bring him in. Who might be waiting for someone to come looking for them?",
+      "stamp": {
+        "place": "ANTIOCH"
+      },
+      "claims": [
+        {
+          "text": "After Jerusalem, Saul was sent off to Tarsus and went to the regions of Syria and Cilicia.",
+          "certainty": "scripture",
+          "refs": ["Acts 9:30", "Gal 1:21"],
+          "section": "recap"
+        },
+        {
+          "text": "Believers scattered after Stephen's death reached Antioch, and some spoke to Greeks as well; Jerusalem sent Barnabas, a Levite from Cyprus called Son of Encouragement.",
+          "certainty": "scripture",
+          "refs": ["Acts 11:19-24", "Acts 4:36"],
+          "section": "recap"
+        },
+        {
+          "text": "Barnabas brought Saul from Tarsus to Antioch, they taught for a full year, and the disciples were first called Christians there.",
+          "certainty": "scripture",
+          "refs": ["Acts 11:25-26"],
+          "section": "recap"
+        },
+        {
+          "text": "When Agabus foretold a famine, the disciples sent relief to Judea with Barnabas and Saul.",
+          "certainty": "scripture",
+          "refs": ["Acts 11:27-30"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul's first journey is usually dated about AD 46 to 49, so his year in Antioch came before it.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-paul-the-apostle"],
+          "section": "when"
+        },
+        {
+          "text": "Antioch was founded by Seleucus I about 300 BC, was the third largest city of the empire after Rome and Alexandria with over 500,000 people at its peak, and was a main center of Hellenistic Judaism.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-antioch"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "cyprus-and-galatia",
+      "title": "Sent out from Antioch",
+      "era": "early-church",
+      "when": "About AD 46 to 48",
+      "recap": "The Holy Spirit sets apart Barnabas and Saul, and the church at Antioch sends them out. With John Mark as helper they sail to Cyprus, where the Roman governor at Paphos believes. From here on Saul goes by his other name, Paul. Mark turns back at Perga, and the others climb inland to Pisidian Antioch, Iconium, Lystra and Derbe. In each town they start at the synagogue. At Lystra Paul is stoned and left for dead, but he gets up and goes on.",
+      "world": "Inland from Perga, the roads climbed into the hills of Galatia, a Roman province since the days of Augustus. A Roman road called the Via Sebaste, finished in 6 BC, ran from Pisidian Antioch down to Perga, and Paul may have walked parts of it. In the synagogues he spoke to Jews and to Gentiles who worshiped Israel's God without fully joining. Acts calls them Gentiles who fear God. At Lystra the crowd shouted in their own Lycaonian language.",
+      "ideas": ["a-light-for-the-gentiles"],
+      "seeIt": {
+        "place": "lystra",
+        "ref": "Acts 14:8",
+        "caption": "Lystra, the hill town where a lame man walked, the crowd called Paul and Barnabas gods, and then Paul was stoned."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "lystra"
+      },
+      "quizzes": ["a-light-for-the-gentiles-quiz"],
+      "reflect": "Paul was stoned at Lystra, and the next day he went on to Derbe. What keeps someone going after a day like that?",
+      "stamp": {
+        "place": "LYSTRA"
+      },
+      "claims": [
+        {
+          "text": "The Holy Spirit set apart Barnabas and Saul; with John as helper they sailed to Cyprus and went through the island to Paphos, where the proconsul Sergius Paulus believed.",
+          "certainty": "scripture",
+          "refs": ["Acts 13:2-5", "Acts 13:6-12"],
+          "section": "recap"
+        },
+        {
+          "text": "Saul was also called Paul.",
+          "certainty": "scripture",
+          "refs": ["Acts 13:9"],
+          "section": "recap"
+        },
+        {
+          "text": "At Perga John left them, and they went on to Pisidian Antioch, Iconium, Lystra and Derbe, starting in the synagogues and being driven out of more than one town.",
+          "certainty": "scripture",
+          "refs": ["Acts 13:13-14", "Acts 13:44-51", "Acts 14:1-7"],
+          "section": "recap"
+        },
+        {
+          "text": "At Lystra Paul was stoned and left for dead, got up, went on to Derbe, and on the way back they appointed elders in each church.",
+          "certainty": "scripture",
+          "refs": ["Acts 14:19-23"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul's first journey is usually dated about AD 46 to 49.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-paul-the-apostle"],
+          "section": "when"
+        },
+        {
+          "text": "Galatia became a Roman province under Augustus.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-galatia"],
+          "section": "world"
+        },
+        {
+          "text": "The Via Sebaste, completed in 6 BC, ran from Pisidian Antioch to Perga with a branch to Iconium and Lystra, and Paul may have used it.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-via-sebaste"],
+          "refs": ["Acts 13:14"],
+          "section": "world"
+        },
+        {
+          "text": "God-fearers were Gentiles who kept some Jewish practices without becoming full converts; Acts speaks of Gentiles who fear God in the synagogue.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-god-fearer"],
+          "refs": ["Acts 13:16"],
+          "section": "world"
+        },
+        {
+          "text": "The crowd at Lystra spoke in the Lycaonian language.",
+          "certainty": "scripture",
+          "refs": ["Acts 14:11"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "the-question-at-jerusalem",
+      "title": "The question at Jerusalem",
+      "era": "early-church",
+      "when": "About AD 48 to 50",
+      "recap": "Back in Antioch, men from Judea teach that Gentile believers must be circumcised to be saved. Paul and Barnabas argue hard, and the church sends them to Jerusalem to settle it. Peter reminds the apostles and elders that God gave the Holy Spirit to Gentiles just as to them. Then James, the brother of Jesus, gives his judgment: do not make it hard for Gentiles who turn to God. A letter goes back to Antioch, and the church there rejoices.",
+      "world": "This was no small question. Circumcision and the law of Moses marked out God's people, and some believers who had been Pharisees said Gentiles must keep it too. The council asked Gentiles only to keep away from food offered to idols, from blood, from strangled meat, and from sexual immorality. In Galatians Paul tells of a visit when James, Peter and John gave him the right hand of fellowship. Scholars debate whether that visit is this council or an earlier trip.",
+      "ideas": ["the-council-at-jerusalem", "right-hand-of-fellowship"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Acts 15:4",
+        "caption": "Jerusalem, where the apostles and elders met to decide whether Gentile believers had to be circumcised."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "james-brother-of-jesus"
+      },
+      "quizzes": [
+        "the-council-at-jerusalem-quiz",
+        "right-hand-of-fellowship-quiz"
+      ],
+      "reflect": "The church settled a hard question by listening, telling what God had done, and reading Scripture. What helps you work through a real disagreement?",
+      "stamp": {
+        "place": "JERUSALEM"
+      },
+      "claims": [
+        {
+          "text": "Men from Judea taught that Gentiles must be circumcised to be saved, and Paul and Barnabas were sent to Jerusalem about the question.",
+          "certainty": "scripture",
+          "refs": ["Acts 15:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "Peter said God gave the Holy Spirit to the Gentiles just as to them, and James judged that they should not trouble Gentiles turning to God.",
+          "certainty": "scripture",
+          "refs": ["Acts 15:7-9", "Acts 15:13", "Acts 15:19"],
+          "section": "recap"
+        },
+        {
+          "text": "James was the Lord's brother.",
+          "certainty": "scripture",
+          "refs": ["Gal 1:19"],
+          "section": "recap"
+        },
+        {
+          "text": "The council's letter was read at Antioch and the church rejoiced.",
+          "certainty": "scripture",
+          "refs": ["Acts 15:22-23", "Acts 15:30-31"],
+          "section": "recap"
+        },
+        {
+          "text": "James, Cephas and John gave Paul and Barnabas the right hand of fellowship.",
+          "certainty": "scripture",
+          "refs": ["Gal 2:9"],
+          "section": "world"
+        },
+        {
+          "text": "The Council of Jerusalem is usually dated about AD 48 to 50.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-council-of-jerusalem",
+            "wikipedia-paul-the-apostle"
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Some believers from the party of the Pharisees said Gentiles must be circumcised and keep the law of Moses.",
+          "certainty": "scripture",
+          "refs": ["Acts 15:5"],
+          "section": "world"
+        },
+        {
+          "text": "The council asked Gentiles to abstain from food sacrificed to idols, from blood, from the meat of strangled animals, and from sexual immorality.",
+          "certainty": "scripture",
+          "refs": ["Acts 15:29"],
+          "section": "world"
+        },
+        {
+          "text": "When Galatians was written, and so whether Galatians 2 describes the council of Acts 15, is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-epistle-to-the-galatians"],
+          "positions": [
+            {
+              "label": "After the council",
+              "text": "Galatians was written to churches in the north of the province some years after the council, and Galatians 2 tells of the council itself.",
+              "sources": ["wikipedia-epistle-to-the-galatians"]
+            },
+            {
+              "label": "Before the council",
+              "text": "Galatians was written to the churches of the first journey in the south of the province, about AD 48 or 49, before or on the way to the council.",
+              "sources": ["wikipedia-epistle-to-the-galatians"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "come-over-to-macedonia",
+      "title": "Come over to Macedonia",
+      "era": "early-church",
+      "when": "About AD 49 to 50",
+      "recap": "Paul and Barnabas disagree so sharply over taking Mark that they part ways. Paul sets out with Silas, and at Lystra Timothy joins them. At Troas Paul sees a man of Macedonia in a vision, pleading, “Come over to Macedonia and help us.” Here the story starts to say “we.” At Philippi, Lydia, a dealer in purple cloth, opens her home. Then Paul and Silas are beaten and jailed, and at midnight they are praying and singing when an earthquake shakes the prison open.",
+      "world": "Philippi sat on the Via Egnatia, the great Roman road that crossed northern Greece toward Byzantium. In 42 BC a famous battle was fought outside the town, and afterward veteran soldiers settled there and it became a Roman colony, a little piece of Rome abroad. Acts calls it just that. Paul and Silas were charged with pushing customs no Roman could accept. Later the officials were alarmed to learn that the men they had beaten without a trial were Roman citizens.",
+      "ideas": ["songs-at-midnight"],
+      "seeIt": {
+        "place": "philippi",
+        "ref": "Acts 16:12",
+        "caption": "Philippi, a Roman colony on the great road across Macedonia, where Lydia believed and Paul and Silas sang in prison."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "silas"
+      },
+      "quizzes": ["songs-at-midnight-quiz"],
+      "reflect": "Paul and Silas sang in the dark with their feet in the stocks. What do you find yourself doing when a day goes badly wrong?",
+      "stamp": {
+        "place": "PHILIPPI"
+      },
+      "claims": [
+        {
+          "text": "Paul and Barnabas parted over Mark; Barnabas sailed for Cyprus and Paul took Silas, and Timothy joined Paul at Lystra.",
+          "certainty": "scripture",
+          "refs": ["Acts 15:36-41", "Acts 16:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "At Troas Paul saw a man of Macedonia in a vision, and the account begins to say “we.”",
+          "certainty": "scripture",
+          "refs": ["Acts 16:8-10"],
+          "section": "recap"
+        },
+        {
+          "text": "At Philippi Lydia, a dealer in purple cloth, believed and hosted them; Paul and Silas were beaten and jailed, and at midnight they prayed and sang before an earthquake opened the prison.",
+          "certainty": "scripture",
+          "refs": ["Acts 16:14-15", "Acts 16:22-26"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul's second journey began about AD 49.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-paul-the-apostle"],
+          "section": "when"
+        },
+        {
+          "text": "The Via Egnatia, built in the second century BC, ran across the Balkans to Byzantium through Neapolis, Philippi and Thessalonica.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-via-egnatia"],
+          "section": "world"
+        },
+        {
+          "text": "After the battle of Philippi in 42 BC veterans were settled there and it became a Roman colony.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-battle-of-philippi"],
+          "refs": ["Acts 16:12"],
+          "section": "world"
+        },
+        {
+          "text": "Paul and Silas were charged with promoting customs unlawful for Romans, and the magistrates were alarmed to learn they were Roman citizens.",
+          "certainty": "scripture",
+          "refs": ["Acts 16:20-21", "Acts 16:37-38"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "the-world-upside-down",
+      "title": "The world upside down",
+      "era": "early-church",
+      "when": "About AD 50",
+      "recap": "Paul and Silas follow the road west to Thessalonica. For three Sabbaths Paul reasons in the synagogue, and some Jews, many God-fearing Greeks and quite a few leading women believe. A mob drags their host Jason before the city officials, shouting that these men have turned the world upside down. At Berea people examine the Scriptures every day. When trouble follows, Paul goes on to Athens, a city full of idols, and the philosophers bring him to the Areopagus to explain his new teaching.",
+      "world": "Thessalonica was the capital of the Roman province of Macedonia and a busy trading city on the Via Egnatia. Its rulers had an unusual title, politarchs, and a carved stone from an old city gate names them, just as Acts does. Athens was still known for its thinkers. Epicurean and Stoic philosophers argued with Paul and took him to the Areopagus, the rock of Ares, home to temples and an old court. There Paul quoted Greek poets to meet his listeners where they were.",
+      "ideas": ["to-an-unknown-god"],
+      "seeIt": {
+        "place": "athens",
+        "ref": "Acts 17:22",
+        "caption": "Athens, where Paul stood up before the Areopagus and spoke about an altar to an unknown god."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "a-stone-names-thessalonicas-politarchs"
+      },
+      "quizzes": ["to-an-unknown-god-quiz"],
+      "reflect": "In Athens Paul started from an altar the people already had. How do you begin a conversation about something that matters to you?",
+      "stamp": {
+        "place": "ATHENS"
+      },
+      "claims": [
+        {
+          "text": "Paul reasoned in the synagogue at Thessalonica on three Sabbaths, and some Jews, many God-fearing Greeks and leading women believed.",
+          "certainty": "scripture",
+          "refs": ["Acts 17:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "A mob dragged Jason before the city officials, shouting that these men had turned the world upside down.",
+          "certainty": "scripture",
+          "refs": ["Acts 17:5-6"],
+          "section": "recap"
+        },
+        {
+          "text": "The Bereans examined the Scriptures every day; Paul was then taken to Athens, was disturbed by its idols, and was brought to the Areopagus.",
+          "certainty": "scripture",
+          "refs": ["Acts 17:10-11", "Acts 17:13-19"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul preached in Thessalonica's synagogue about AD 50.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-thessaloniki"],
+          "section": "when"
+        },
+        {
+          "text": "Thessalonica was the capital of the province of Macedonia and a trade hub on the Via Egnatia.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-thessaloniki"],
+          "section": "world"
+        },
+        {
+          "text": "An inscription from Thessalonica's Vardar Gate names its politarchs, the title Acts uses for the city officials.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-politarch"],
+          "refs": ["Acts 17:6"],
+          "section": "world"
+        },
+        {
+          "text": "Epicurean and Stoic philosophers debated with Paul and took him to the Areopagus, the rock of Ares, a place of temples and a high court.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-areopagus-sermon"],
+          "refs": ["Acts 17:18-19"],
+          "section": "world"
+        },
+        {
+          "text": "Paul quoted the Athenians' own poets.",
+          "certainty": "scripture",
+          "refs": ["Acts 17:28"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "eighteen-months-in-corinth",
+      "title": "Eighteen months in Corinth",
+      "era": "early-church",
+      "when": "About AD 50 to 52",
+      "recap": "In Corinth Paul finds Aquila and Priscilla, Jews lately forced out of Rome, and works beside them making tents. When Timothy comes down from Macedonia, he brings good news: the young church in Thessalonica is standing firm. Paul writes to them, and 1 Thessalonians may well be the oldest of his letters we have. In a vision the Lord tells him, “Do not be afraid; keep on speaking,” and he stays a year and a half. The governor Gallio throws out the case against him.",
+      "world": "Corinth had two ports, one facing west toward Italy and one, Cenchreae, facing the eastern sea, so traders and travelers were always passing through. Tentmaking was a trade Paul could carry anywhere, and in Corinth it kept him from being a burden on anyone. A letter from the emperor Claudius written in the year 52 and carved in stone at Delphi names Gallio as governor of the province. That stone is an important anchor for dating Paul's life, and it places his time in Corinth in the early 50s.",
+      "ideas": ["priscilla-and-aquila", "timothys-good-news"],
+      "seeIt": {
+        "place": "corinth",
+        "ref": "Acts 18:11",
+        "caption": "Corinth, the busy port city where Paul made tents, wrote to the Thessalonians, and stayed a year and a half."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "gallio-on-a-stone-at-delphi"
+      },
+      "quizzes": ["priscilla-and-aquila-quiz", "timothys-good-news-quiz"],
+      "reflect": "Paul wrote to the Thessalonians because he could not stop thinking about them. Who would be glad to hear from you this week?",
+      "stamp": {
+        "place": "CORINTH"
+      },
+      "claims": [
+        {
+          "text": "In Corinth Paul stayed and worked with Aquila and Priscilla, tentmakers who had left Rome when Claudius ordered the Jews out.",
+          "certainty": "scripture",
+          "refs": ["Acts 18:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "Silas and Timothy came from Macedonia, and Timothy brought good news of the Thessalonians' faith.",
+          "certainty": "scripture",
+          "refs": ["Acts 18:5", "1Thess 3:1-2", "1Thess 3:6"],
+          "section": "recap"
+        },
+        {
+          "text": "1 Thessalonians is usually dated about AD 50 or 51 and is very likely the oldest surviving Christian text.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-first-thessalonians"],
+          "section": "recap"
+        },
+        {
+          "text": "The Lord told Paul in a vision not to be afraid, and he stayed a year and a half; Gallio refused to judge a dispute about words and names.",
+          "certainty": "scripture",
+          "refs": ["Acts 18:9-11", "Acts 18:12-15"],
+          "section": "recap"
+        },
+        {
+          "text": "Gallio was proconsul of Achaia about AD 51 to 52; a letter of Claudius found at Delphi, dated AD 52, names him.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-gallio", "wikipedia-gallio-inscription"],
+          "refs": ["Acts 18:12"],
+          "section": "when"
+        },
+        {
+          "text": "Corinth had two ports, Lechaeum toward Italy and Cenchreae toward the eastern Mediterranean.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ancient-corinth"],
+          "section": "world"
+        },
+        {
+          "text": "Paul supported himself by making tents while in Corinth.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tentmaker"],
+          "refs": ["Acts 18:3", "1Thess 2:9"],
+          "section": "world"
+        },
+        {
+          "text": "The Gallio inscription, a letter of Claudius dated AD 52, is an important marker for the chronology of Paul's life.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-gallio-inscription"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "two-years-in-ephesus",
+      "title": "Two years in Ephesus",
+      "era": "early-church",
+      "when": "About AD 52 to 55",
+      "recap": "After a trip east, Paul comes back through Galatia and Phrygia to Ephesus. He teaches in the synagogue for three months, then daily in the hall of Tyrannus for two years, until people across the province of Asia have heard. From here he writes 1 Corinthians, saying he will stay until Pentecost because a great door has opened. Then a silversmith named Demetrius stirs up the city. A crowd fills the theater and shouts for about two hours, “Great is Artemis of the Ephesians!”",
+      "world": "Ephesus was the leading city of the Roman province of Asia, which Augustus had made its capital. Its temple of Artemis was counted among the Seven Wonders of the ancient world, so a whole trade grew up around her. The city's theater, which still stands, could seat about 24,000 people. Paul later wrote that in Asia he was crushed far beyond his strength and despaired even of life.",
+      "ideas": ["great-is-artemis", "stand-firm"],
+      "seeIt": {
+        "place": "ephesus",
+        "ref": "Acts 19:10",
+        "caption": "Ephesus, the great city of Asia, where Paul taught daily for two years and a crowd filled the theater for Artemis."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "ephesus"
+      },
+      "quizzes": ["great-is-artemis-quiz", "stand-firm-quiz"],
+      "reflect": "In Ephesus the good news touched people's work and money, and the city erupted. Where does faith rub against the way your own world works?",
+      "stamp": {
+        "place": "EPHESUS"
+      },
+      "claims": [
+        {
+          "text": "Paul passed through Galatia and Phrygia, came to Ephesus, taught three months in the synagogue and two years in the hall of Tyrannus, so that all Asia heard.",
+          "certainty": "scripture",
+          "refs": ["Acts 18:22-23", "Acts 19:1", "Acts 19:8-10"],
+          "section": "recap"
+        },
+        {
+          "text": "Writing to Corinth, Paul addresses quarrels and says he will stay in Ephesus until Pentecost because a great door has opened.",
+          "certainty": "scripture",
+          "refs": ["1Cor 1:11-12", "1Cor 16:8-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Demetrius the silversmith stirred up a riot, and the crowd shouted “Great is Artemis of the Ephesians!” for about two hours.",
+          "certainty": "scripture",
+          "refs": ["Acts 19:24", "Acts 19:34"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul is thought to have been in Ephesus from about AD 52, and he later speaks of three years there.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ephesus"],
+          "refs": ["Acts 20:31"],
+          "section": "when"
+        },
+        {
+          "text": "1 Corinthians was written in Ephesus, usually dated between AD 53 and 57.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-first-corinthians"],
+          "section": "recap"
+        },
+        {
+          "text": "Augustus made Ephesus the capital of proconsular Asia, and its theater held about 24,000 people.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ephesus"],
+          "section": "world"
+        },
+        {
+          "text": "The Temple of Artemis at Ephesus was one of the Seven Wonders of the ancient world.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-temple-of-artemis"],
+          "section": "world"
+        },
+        {
+          "text": "Paul says that in Asia he was under a burden beyond his strength and despaired even of life.",
+          "certainty": "scripture",
+          "refs": ["2Cor 1:8"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "a-letter-ahead-to-rome",
+      "title": "A letter ahead to Rome",
+      "era": "early-church",
+      "when": "About AD 55 to 57",
+      "recap": "After the riot Paul leaves for Macedonia, restless until Titus brings good news from Corinth. From there he writes 2 Corinthians and urges the churches to finish a gift for the poor believers in Jerusalem. Then he spends three months in Greece, most likely at Corinth, and writes to the believers in Rome, a church he has never visited. After Jerusalem, he hopes to see them on his way to Spain. Sailing east, he says goodbye to the Ephesian elders at Miletus, and they weep.",
+      "world": "Paul did not write alone. Romans names Tertius, who wrote the letter down, and sends greetings from Gaius and from Erastus, the city treasurer. It commends Phoebe, a servant of the church at Cenchreae, the eastern port of Corinth, who most likely carried the letter to Rome. The gift came from Gentile churches in Macedonia and Achaia. Paul said they owed it, since they had shared in the spiritual blessings of the Jewish believers.",
+      "ideas": ["the-cheerful-giver", "not-ashamed"],
+      "seeIt": {
+        "place": "miletus",
+        "ref": "Acts 20:17",
+        "caption": "Miletus, the harbor town where Paul said goodbye to the elders of Ephesus on his way to Jerusalem."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "phoebe"
+      },
+      "quizzes": ["the-cheerful-giver-quiz", "not-ashamed-quiz"],
+      "reflect": "At Miletus Paul's friends wept as he left. Who has said a goodbye to you that you still remember?",
+      "stamp": {
+        "place": "MILETUS"
+      },
+      "claims": [
+        {
+          "text": "Paul went to Macedonia, was comforted by the arrival of Titus, and urged the churches to give to the saints.",
+          "certainty": "scripture",
+          "refs": ["Acts 20:1", "2Cor 7:5-6", "2Cor 8:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "2 Corinthians does not say where it was written, but it is usually placed in Macedonia after Paul left Ephesus.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-second-epistle-to-the-corinthians"],
+          "section": "recap"
+        },
+        {
+          "text": "Romans was most probably written in Corinth, in the home of Gaius, about AD 55 to 57.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-epistle-to-the-romans"],
+          "refs": ["Rom 16:23"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul spent three months in Greece; he told the Romans he was taking a gift to Jerusalem and hoped to visit them on the way to Spain.",
+          "certainty": "scripture",
+          "refs": ["Acts 20:2-3", "Rom 15:23-28"],
+          "section": "recap"
+        },
+        {
+          "text": "At Miletus Paul sent for the Ephesian elders, and they wept as he left.",
+          "certainty": "scripture",
+          "refs": ["Acts 20:17", "Acts 20:36-38"],
+          "section": "recap"
+        },
+        {
+          "text": "Romans is dated late AD 55 to early 57.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-epistle-to-the-romans"],
+          "section": "when"
+        },
+        {
+          "text": "Tertius wrote the letter down; Gaius and Erastus the city treasurer sent greetings; Phoebe served the church in Cenchrea.",
+          "certainty": "scripture",
+          "refs": ["Rom 16:22-23", "Rom 16:1"],
+          "section": "world"
+        },
+        {
+          "text": "Phoebe was a deacon of the church at Cenchreae, the port east of Corinth, and may have carried the letter to Rome.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-epistle-to-the-romans"],
+          "section": "world"
+        },
+        {
+          "text": "Macedonia and Achaia gave for the poor in Jerusalem, and Paul says the Gentiles owed it for sharing in spiritual blessings.",
+          "certainty": "scripture",
+          "refs": ["Rom 15:26-27"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "bound-in-jerusalem",
+      "title": "Arrested in Jerusalem",
+      "era": "early-church",
+      "when": "About AD 57 to 59",
+      "recap": "Paul reaches Jerusalem with the gift, though friends beg him not to go. Days later, men from Asia see him in the temple and cry that he has brought Greeks inside. A crowd drags Paul out and tries to kill him until Roman soldiers seize him. When a plot against his life comes to light, he is sent under guard to the governor Felix at Caesarea, who keeps him two years. When Festus takes over, Paul says, “I appeal to Caesar!”",
+      "world": "The temple's inner courts were fenced off by a low wall with signs warning foreigners that anyone caught going further would be to blame for his own death. A complete one of those signs was found in 1871. Beside the temple stood the Antonia, a fortress built by Herod the Great, where Roman soldiers kept watch over the festival crowds, with stairs down into the temple courts. Roman citizens could appeal a court's decision and could not lawfully be whipped, which is why Paul's citizenship kept changing his story.",
+      "ideas": ["i-appeal-to-caesar"],
+      "seeIt": {
+        "place": "caesarea",
+        "ref": "Acts 25:11",
+        "caption": "Caesarea on the coast, where Paul was held for two years and finally appealed to Caesar."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "antonius-felix"
+      },
+      "quizzes": ["i-appeal-to-caesar-quiz"],
+      "reflect": "Paul used his rights as a citizen without shame. When is it right to stand up for yourself, and when is it right to let something go?",
+      "stamp": {
+        "place": "CAESAREA"
+      },
+      "claims": [
+        {
+          "text": "Friends pleaded with Paul not to go up to Jerusalem; men from Asia accused him of bringing Greeks into the temple, a crowd seized him, and the Roman commander arrested him.",
+          "certainty": "scripture",
+          "refs": ["Acts 21:10-14", "Acts 21:27-33"],
+          "section": "recap"
+        },
+        {
+          "text": "Because of a plot, Paul was sent under heavy guard to Governor Felix at Caesarea; Felix kept him two years, and when Festus suggested a trial in Jerusalem Paul appealed to Caesar.",
+          "certainty": "scripture",
+          "refs": ["Acts 23:23-24", "Acts 24:27", "Acts 25:9-12"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul was arrested in Jerusalem about AD 57 and held two years at Caesarea until Festus replaced Felix.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-paul-the-apostle", "wikipedia-porcius-festus"],
+          "section": "when"
+        },
+        {
+          "text": "The temple warning inscription told foreigners not to go past the balustrade on pain of death; the complete tablet was found in 1871.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-temple-warning-inscription"],
+          "refs": ["Acts 21:28"],
+          "section": "world"
+        },
+        {
+          "text": "The Antonia Fortress, built by Herod the Great at the corner of the Temple Mount, held Roman soldiers who watched festival crowds, with stairs to the temple porticoes.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-antonia-fortress"],
+          "refs": ["Acts 21:40"],
+          "section": "world"
+        },
+        {
+          "text": "Roman citizens had the right of appeal and could not be whipped or tortured.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-roman-citizenship"],
+          "refs": ["Acts 22:25", "Acts 25:11"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "the-grain-ship",
+      "title": "Shipwreck",
+      "era": "early-church",
+      "when": "About AD 59 to 60",
+      "recap": "Paul sails for Italy as a prisoner, guarded by a centurion named Julius. At Myra they board a ship from Alexandria. The season is late and Paul warns them, but they sail on, and a fierce northeaster drives them until all hope is gone. Then Paul stands up: an angel has told him everyone aboard will live. The ship breaks up on a sandbar, but all 276 people reach shore. The island is Malta, and its people light a fire for them in the rain.",
+      "world": "Rome fed its people with grain from Egypt, loaded at Alexandria onto big merchant ships, some able to carry 350 tonnes or more. That is why a ship from Alexandria was heading for Italy, and why the crew at last threw the grain into the sea. Romans thought November to March the most dangerous months for sailing, and Luke says the voyage was already dangerous because the Fast was past. After three months on Malta, Paul sailed on in another ship from Alexandria.",
+      "ideas": ["without-hindrance"],
+      "seeIt": {
+        "place": "malta",
+        "ref": "Acts 28:1",
+        "caption": "Malta, the island where the ship broke up and all 276 people came safely to land."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "shipwreck-day-in-malta"
+      },
+      "quizzes": ["without-hindrance-quiz"],
+      "reflect": "On a ship in a storm Paul gave thanks for bread in front of everyone, and they took heart. What does courage look like when others are afraid?",
+      "stamp": {
+        "place": "MALTA"
+      },
+      "claims": [
+        {
+          "text": "Paul and other prisoners were handed to a centurion named Julius; at Myra he put them on an Alexandrian ship sailing for Italy.",
+          "certainty": "scripture",
+          "refs": ["Acts 27:1", "Acts 27:5-6"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul warned them, a northeaster struck, hope was abandoned, and Paul said an angel had promised that all aboard would live.",
+          "certainty": "scripture",
+          "refs": ["Acts 27:9-10", "Acts 27:14", "Acts 27:20-26"],
+          "section": "recap"
+        },
+        {
+          "text": "The ship ran aground and broke up, and all 276 aboard reached land on Malta, where the islanders lit a fire and Paul healed the father of Publius.",
+          "certainty": "scripture",
+          "refs": ["Acts 27:37", "Acts 27:41-44", "Acts 28:1-2", "Acts 28:7-8"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul reached Rome about AD 60.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-paul-the-apostle"],
+          "section": "when"
+        },
+        {
+          "text": "Egypt was Rome's main grain source, with grain loaded at Alexandria on ships that could carry 350 tonnes or more.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cura-annonae"],
+          "section": "world"
+        },
+        {
+          "text": "The crew lightened the ship by throwing the grain into the sea.",
+          "certainty": "scripture",
+          "refs": ["Acts 27:38"],
+          "section": "world"
+        },
+        {
+          "text": "Romans treated November to March as the most dangerous months for sailing.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mare-clausum"],
+          "section": "world"
+        },
+        {
+          "text": "The voyage was dangerous because it was after the Fast, and after three months they sailed in an Alexandrian ship that had wintered on the island.",
+          "certainty": "scripture",
+          "refs": ["Acts 27:9", "Acts 28:11"],
+          "section": "world"
+        },
+        {
+          "text": "Paul gave thanks for bread in front of them all, and they were encouraged.",
+          "certainty": "scripture",
+          "refs": ["Acts 27:35-36"],
+          "section": "reflect"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "rome-at-last",
+      "title": "Rome at last",
+      "era": "early-church",
+      "when": "From about AD 60",
+      "recap": "The ship lands at Puteoli, and Paul goes on toward Rome. Believers come out as far as the Forum of Appius and the Three Taverns to meet him, and he thanks God and takes courage. In Rome he may live on his own, with a soldier to guard him. Acts ends here: two full years in a rented house, welcoming all who came and teaching boldly. Philippians, written in chains, may come from these years: “For to me, to live is Christ, and to die is gain.”",
+      "world": "The last miles followed the Appian Way, one of Rome's oldest roads. Philippians sends greetings from Caesar's household. Most scholars think it came from Rome; others argue for an earlier prison in Ephesus or Caesarea. Scripture does not tell what came after. Paul hoped to reach Spain, and whether he did is an open question. Early Christian writers say he was beheaded in Rome under Nero, probably in the mid 60s. 2 Timothy pictures his last days, though many scholars think it was written later in his name.",
+      "ideas": ["to-live-is-christ", "i-have-finished-the-race"],
+      "seeIt": {
+        "place": "rome",
+        "ref": "Acts 28:16",
+        "caption": "Rome, where Paul lived two years under guard in a rented house, welcoming everyone who came."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "rome"
+      },
+      "quizzes": ["to-live-is-christ-quiz", "i-have-finished-the-race-quiz"],
+      "reflect": "Paul was under guard, yet he kept his door open to all who came. What can you still give when your own choices are limited?",
+      "stamp": {
+        "place": "ROME"
+      },
+      "claims": [
+        {
+          "text": "From Puteoli Paul came to Rome; believers met him at the Forum of Appius and the Three Taverns, and he was allowed to stay by himself with a soldier to guard him.",
+          "certainty": "scripture",
+          "refs": ["Acts 28:13-16"],
+          "section": "recap"
+        },
+        {
+          "text": "Acts ends with Paul two full years in his own rented house, welcoming all and teaching boldly and freely.",
+          "certainty": "scripture",
+          "refs": ["Acts 28:30-31"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul wrote Philippians in chains, saying “For to me, to live is Christ, and to die is gain.”",
+          "certainty": "scripture",
+          "refs": ["Phil 1:13", "Phil 1:21"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul arrived in Rome about AD 60 and spent two years under house arrest.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-paul-the-apostle"],
+          "section": "when"
+        },
+        {
+          "text": "The Appian Way's first section was built in 312 BC, and Forum Appii and Tres Tabernae stood on its route.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-appian-way"],
+          "section": "world"
+        },
+        {
+          "text": "Philippians sends greetings from those of Caesar's household.",
+          "certainty": "scripture",
+          "refs": ["Phil 4:22"],
+          "section": "world"
+        },
+        {
+          "text": "Where Paul was held when he wrote Philippians is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-epistle-to-the-philippians"],
+          "positions": [
+            {
+              "label": "Rome",
+              "text": "Most scholars think Paul wrote from Rome about AD 62, which fits the palace guard and Caesar's household.",
+              "sources": ["wikipedia-epistle-to-the-philippians"]
+            },
+            {
+              "label": "Ephesus or Caesarea",
+              "text": "Others argue for an earlier imprisonment at Ephesus about AD 52 to 55, or at Caesarea about AD 57 to 59.",
+              "sources": ["wikipedia-epistle-to-the-philippians"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Whether Paul reached Spain is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-paul-the-apostle"],
+          "positions": [
+            {
+              "label": "He went",
+              "text": "Some point to 1 Clement, which says Paul reached the farthest bounds of the West, and to a later list that mentions a journey to Spain.",
+              "sources": [
+                "wikipedia-paul-the-apostle",
+                "wikipedia-first-epistle-of-clement"
+              ]
+            },
+            {
+              "label": "Unknown",
+              "text": "Others note that Acts and Paul's letters show only that he hoped to go, so the trip cannot be confirmed.",
+              "sources": ["wikipedia-paul-the-apostle"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Early Christian tradition says Paul was beheaded in Rome under Nero, probably between AD 64 and 68.",
+          "certainty": "tradition",
+          "sources": [
+            "wikipedia-paul-the-apostle",
+            "eusebius-church-history-2"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Who wrote 2 Timothy is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-authorship-of-the-pauline-epistles"],
+          "positions": [
+            {
+              "label": "Later, in his name",
+              "text": "Most critical scholars count the Pastoral letters, 2 Timothy among them, as written after Paul by a follower.",
+              "sources": ["wikipedia-authorship-of-the-pauline-epistles"]
+            },
+            {
+              "label": "Paul's own",
+              "text": "Many early church writers accepted it as Paul's, and some scholars today accept 2 Timothy as his last letter.",
+              "sources": ["wikipedia-authorship-of-the-pauline-epistles"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    }
+  ]
+}

@@ -2920,6 +2920,26 @@
     "status": "draft"
   },
   {
+    "id": "path-pauls-journeys",
+    "title": "Take courage",
+    "kind": "path",
+    "rule": {
+      "type": "path-complete",
+      "path": "pauls-journeys"
+    },
+    "summary": "You followed Paul from the Damascus road to a rented house in Rome, across the roads and seas of the Roman world.",
+    "meaning": [
+      "On the night after the riot in Jerusalem, with plots against his life, the Lord stood near Paul and told him he would bear witness in Rome. Everything after that, from Felix's prison to the storm to the wreck on Malta, was the long road to keeping that promise.",
+      "Paul did not travel or write alone. Barnabas, Silas, Timothy, Lydia, Priscilla and Aquila, Phoebe and many others walked parts of the road with him, and Acts ends with his door open to anyone who came."
+    ],
+    "quote": {
+      "ref": "Acts 23:11",
+      "translation": "BSB",
+      "text": "The following night the Lord stood near Paul and said, “Take courage! As you have testified about Me in Jerusalem, so also you must testify in Rome.”"
+    },
+    "status": "draft"
+  },
+  {
     "id": "margin-notes-1",
     "title": "A note in the margin",
     "kind": "marks",

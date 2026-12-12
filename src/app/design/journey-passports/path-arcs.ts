@@ -210,6 +210,27 @@ const EASTER = [
   ]),
 ];
 
+const PAUL = [
+  part("I", "The Call", "Acts 9 to 15", INK.bronze, [
+    ["damascus-road-light", "DAMASCUS", "Three days blind", "flames"],
+    ["barnabas-finds-saul", "ANTIOCH", "A whole year", "letter"],
+    ["cyprus-and-galatia", "LYSTRA", "The next day", "arch"],
+    ["the-question-at-jerusalem", "JERUSALEM", "After much discussion", "davidcity"],
+  ]),
+  part("II", "Across the Sea", "Acts 16 to 20", INK.blue, [
+    ["come-over-to-macedonia", "PHILIPPI", "About midnight", "keys"],
+    ["the-world-upside-down", "ATHENS", "Three Sabbaths", "arch"],
+    ["eighteen-months-in-corinth", "CORINTH", "A year and a half", "letter"],
+    ["two-years-in-ephesus", "EPHESUS", "Two years", "flames"],
+    ["a-letter-ahead-to-rome", "MILETUS", "Three months", "letter"],
+  ]),
+  part("III", "Bound for Rome", "Acts 21 to 28", INK.red, [
+    ["bound-in-jerusalem", "CAESAREA", "After two years", "helmet"],
+    ["the-grain-ship", "MALTA", "The fourteenth night", "joppa"],
+    ["rome-at-last", "ROME", "Two full years", "arch"],
+  ]),
+];
+
 const PARTS: Record<string, Arc[]> = {
   christmas: reached(CHRISTMAS, 0),
   "the-exodus": reached(EXODUS, 0),
@@ -218,6 +239,7 @@ const PARTS: Record<string, Arc[]> = {
   "women-of-the-bible": reached(WOMEN, 0),
   "the-parables": reached(PARABLES, 0),
   "easter-week": reached(EASTER, 0),
+  "pauls-journeys": reached(PAUL, 0),
 };
 
 /**
