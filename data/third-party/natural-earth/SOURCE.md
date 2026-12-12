@@ -29,3 +29,11 @@ Sea of Galilee, Van, Urmia), clipped to lon 8 to 56, lat 20 to 44 by
 `src/lib/chart/world.generated.ts`, which every engraved map except the Atlas
 draws from (the Path's front door and the small "where it is" maps). As above,
 the rose, rhumb lines and Latin sea names are decoration.
+
+## The whole world (2026-12-12)
+
+`world-land.json` holds the outer rings of `ne_110m_land.geojson`
+(sha256 `9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9`,
+downloaded 2026-12-12 from the same mirror), rounded to 0.1 degree, with
+Antarctica left out. It draws the small world map behind an era's "Elsewhere
+in the world" (mock at /design/world).
