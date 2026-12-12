@@ -1,8 +1,10 @@
 "use client";
 
 import Image from "next/image";
+import { ChevronDown } from "lucide-react";
 import { useLayoutEffect, useRef, useState } from "react";
 import { bookSketchSrc } from "@/components/myrtle/era-sketch";
+import { Sprig } from "@/components/myrtle/ornament";
 import { SpeechText } from "@/components/myrtle/speech-text";
 import { VerseRule } from "@/components/myrtle/verse-rule";
 import type { CardFaceDisplay } from "@/lib/card-faces";
@@ -11,8 +13,11 @@ import { cn } from "@/lib/cn";
 /**
  * The key-idea card's face at one fixed size (5:7), so it can share a flip
  * with the card back. Type scales with the card's width (1em = width / 15).
- * `onFit` reports whether everything fits; in the mock an overflowing card
- * gets a red edge.
+ * `onFit` reports whether everything fits. What does not fit scrolls inside
+ * the card above a fixed foot, the myrtle sprig breaking a gilt rule (Rob,
+ * 2026-12-11: type large enough to read matters more than never scrolling);
+ * a chevron in the foot says there is more. `showOverflow` rings such a card
+ * red, for the fit check.
  *
  * The portrait sits in a gilt ring on a gilt rule that the ring breaks, with
  * no soft edge (Rob, 2026-12-11), and the book's sketch, the one on its
@@ -23,7 +28,7 @@ export function FixedFace({
   width,
   verse = true,
   onFit,
-  showOverflow = true,
+  showOverflow = false,
   scene = true,
   className,
 }: {
@@ -38,6 +43,7 @@ export function FixedFace({
 }) {
   const body = useRef<HTMLDivElement>(null);
   const [fits, setFits] = useState(true);
+  const [atEnd, setAtEnd] = useState(false);
   useLayoutEffect(() => {
     const el = body.current;
     if (!el) return;
@@ -77,7 +83,16 @@ export function FixedFace({
       )}
       <div
         ref={body}
-        className="relative flex min-h-0 flex-1 flex-col overflow-hidden"
+        onScroll={(e) => {
+          const el = e.currentTarget;
+          setAtEnd(el.scrollTop + el.clientHeight >= el.scrollHeight - 2);
+        }}
+        className="relative flex min-h-0 flex-1 flex-col overflow-y-auto overscroll-contain"
+        style={{
+          scrollbarWidth: "thin",
+          scrollbarColor:
+            "color-mix(in srgb, var(--gilt) 60%, transparent) transparent",
+        }}
       >
         {face.image && (
           <div className="mb-[0.5em] flex shrink-0 items-center gap-[0.35em]">
@@ -131,14 +146,27 @@ export function FixedFace({
           </figure>
         )}
       </div>
-      {verse && (
-        <p className="relative shrink-0 pt-[0.4em] font-ui text-[0.68em] text-ink-muted">
-          <cite className="font-semibold text-ink not-italic">
-            {face.verse.refLabel}
-          </cite>{" "}
-          ({face.translation})
-        </p>
-      )}
+      <footer className="relative shrink-0 pt-[0.5em]">
+        {verse && (
+          <p className="pb-[0.35em] font-ui text-[0.68em] text-ink-muted">
+            <cite className="font-semibold text-ink not-italic">
+              {face.verse.refLabel}
+            </cite>{" "}
+            ({face.translation})
+          </p>
+        )}
+        <div className="flex items-center gap-[0.3em] text-gilt">
+          <span className="h-px flex-1 bg-gilt/70" />
+          <Sprig className="h-[1em] w-[2.8em]" />
+          <span className="h-px flex-1 bg-gilt/70" />
+        </div>
+        {!fits && !atEnd && (
+          <ChevronDown
+            aria-hidden
+            className="absolute right-0 bottom-[0.9em] size-[0.9em] animate-bounce text-ink-muted motion-reduce:animate-none"
+          />
+        )}
+      </footer>
     </div>
   );
 }

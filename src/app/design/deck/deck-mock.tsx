@@ -422,8 +422,8 @@ export function DeckMock({
               {measured < faces.length
                 ? `Measuring ${measured} of ${faces.length}…`
                 : bad.length
-                  ? `${bad.length} of ${faces.length} don't fit at ${width}px${verse ? " with the verse" : ""}`
-                  : `All ${faces.length} fit at ${width}px`}
+                  ? `${bad.length} of ${faces.length} have to scroll at ${width}px${verse ? " with the verse" : ""}`
+                  : `All ${faces.length} fit without scrolling at ${width}px`}
             </span>
           )}
         </div>
@@ -431,7 +431,7 @@ export function DeckMock({
           <ul className="flex flex-wrap gap-4">
             {bad.slice(0, shownBad).map((f) => (
               <li key={key(f)} className="space-y-1">
-                <FixedFace face={f} width={width} verse={verse} />
+                <FixedFace face={f} width={width} verse={verse} showOverflow />
                 <p className="font-ui text-xs text-ink-muted">
                   {f.bookTitle}: {f.summary.length} + {f.verse.text.length}{" "}
                   letters
