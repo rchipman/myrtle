@@ -244,7 +244,11 @@ export default async function BookOverviewPage({
             </div>
           </div>
           {catalog && (
-            <BookProgressLine book={catalog} className="mt-(--space-4)" />
+            <BookProgressLine
+              book={catalog}
+              reserve
+              className="mt-(--space-4)"
+            />
           )}
         </div>
         {img ? (

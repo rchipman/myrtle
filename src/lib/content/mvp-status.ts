@@ -957,7 +957,7 @@ export const NEXT_LIVE: readonly { item: string; state: string }[] = [
   },
   {
     item: "Page skeletons: each page holds its shape while it loads, so nothing jumps (less layout shift)",
-    state: "To do",
+    state: "On dev: 8 pages measured, only the book page jumped, now fixed",
   },
   {
     item: "Four new faces: Solomon, Jeremiah, Baruch and Jonah get their own sketch",

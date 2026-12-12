@@ -91,16 +91,34 @@ export function IdeaStatus({
 export function BookProgressLine({
   book,
   className = "mt-5 max-w-md",
+  reserve = false,
 }: {
   book: CatalogBook;
   className?: string;
+  /** Hold the line's height while progress loads and when there is none,
+   *  so the cover beside it never jumps (the book page centres both). */
+  reserve?: boolean;
 }) {
   const progress = useProgress();
-  if (!progress) return null;
-  const [p] = bookProgress(progress, { books: [book] });
-  if (p.ideasRead === 0 && p.mastered === 0) return null;
+  const [p] = progress
+    ? bookProgress(progress, { books: [book] })
+    : [
+        {
+          ideasRead: 0,
+          ideasTotal: 0,
+          mastered: 0,
+          questionsTotal: 0,
+          mastery: 0,
+          percent: 0,
+        },
+      ];
+  const empty = !progress || (p.ideasRead === 0 && p.mastered === 0);
+  if (empty && !reserve) return null;
   return (
-    <div className={cn("font-ui", className)}>
+    <div
+      className={cn("font-ui", empty && "invisible", className)}
+      aria-hidden={empty || undefined}
+    >
       <p className="flex justify-between text-sm">
         <span>
           {p.ideasRead} of {p.ideasTotal} ideas read
