@@ -2488,3 +2488,9 @@ html[data-player-docked] .panel-toggle-label {
     transition-duration: 1ms !important;
   }
 }
+
+/* The page behind an open modal (a deck's hand, the lightbox, settings) stays
+   put: it doesn't scroll under the modal (Rob, 2026-12-11). */
+html:has(dialog:modal) {
+  overflow: hidden;
+}
