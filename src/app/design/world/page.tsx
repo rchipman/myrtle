@@ -62,43 +62,40 @@ function landPath() {
 }
 
 type Ev = EraDoor["world"][number] & { n: number; x: number; y: number };
-type Pt = { x: number; y: number };
 
-/** Badges of radius r (map units) pushed apart where they crowd. */
-function spread(events: Ev[], r: number): Pt[] {
-  // events at one spot start in a row in number order, so they stay in order
-  const b = events.map((e) => ({ x: e.x, y: e.y }));
-  const groups: number[][] = [];
-  events.forEach((e, i) => {
-    const g = groups.find((g) =>
-      g.some((j) => Math.hypot(events[j].x - e.x, events[j].y - e.y) < r * 2),
-    );
-    if (g) g.push(i);
-    else groups.push([i]);
-  });
-  for (const g of groups) {
-    const cx = g.reduce((t, i) => t + events[i].x, 0) / g.length;
-    const cy = g.reduce((t, i) => t + events[i].y, 0) / g.length;
-    g.forEach((i, k) => {
-      b[i].x = cx + (k - (g.length - 1) / 2) * r * 2.3;
-      b[i].y = cy;
-    });
+type Marker = { evs: Ev[]; x: number; y: number };
+
+/**
+ * One marker per event, except where badges of radius r (map units) would
+ * overlap: those merge into one marker at the middle of their true spots,
+ * repeated until nothing overlaps (Rome's six events become one dot).
+ */
+function cluster(events: Ev[], r: number): Marker[] {
+  const m: Marker[] = events.map((e) => ({ evs: [e], x: e.x, y: e.y }));
+  for (;;) {
+    let pair: [number, number] | null = null;
+    for (let i = 0; i < m.length && !pair; i++)
+      for (let j = i + 1; j < m.length && !pair; j++)
+        if (Math.hypot(m[i].x - m[j].x, m[i].y - m[j].y) < r * 2.2)
+          pair = [i, j];
+    if (!pair) return m;
+    const [i, j] = pair;
+    const evs = [...m[i].evs, ...m[j].evs].sort((a, b) => a.n - b.n);
+    m[i] = {
+      evs,
+      x: evs.reduce((t, e) => t + e.x, 0) / evs.length,
+      y: evs.reduce((t, e) => t + e.y, 0) / evs.length,
+    };
+    m.splice(j, 1);
   }
-  for (let k = 0; k < 160; k++)
-    for (let i = 0; i < b.length; i++)
-      for (let j = i + 1; j < b.length; j++) {
-        let dx = b[j].x - b[i].x;
-        let dy = b[j].y - b[i].y;
-        let d = Math.hypot(dx, dy);
-        if (d >= r * 2.2) continue;
-        if (d < 0.01) [dx, dy, d] = [Math.cos(i + j), Math.sin(i + j), 1];
-        const push = (r * 2.2 - d) / 2;
-        b[i].x -= (dx / d) * push;
-        b[i].y -= (dy / d) * push;
-        b[j].x += (dx / d) * push;
-        b[j].y += (dy / d) * push;
-      }
-  return b;
+}
+
+/** "3 to 8" for a run, "3, 5 and 9" otherwise. */
+function numbers(evs: Ev[]) {
+  const ns = evs.map((e) => e.n);
+  if (ns.every((n, k) => k === 0 || n === ns[k - 1] + 1))
+    return `${ns[0]} to ${ns.at(-1)}`;
+  return `${ns.slice(0, -1).join(", ")} and ${ns.at(-1)}`;
 }
 
 export default async function Page({
@@ -136,54 +133,40 @@ export default async function Page({
   const ch = Math.max(cw / 2, Math.max(...ys) - Math.min(...ys) + 120);
   const y0 = Math.max(0, (Math.min(...ys) + Math.max(...ys)) / 2 - ch / 2);
   // badges are 24px across on a ~1000px map, 22px on a ~340px phone map
-  const wide = spread(events, (12 / 1000) * cw);
-  const narrow = spread(events, (11 / 340) * cw);
-  const pct = (p: Pt) => ({
-    left: `${((p.x - x0) / cw) * 100}%`,
-    top: `${((p.y - y0) / ch) * 100}%`,
-  });
+  const wide = cluster(events, (12 / 1000) * cw);
+  const narrow = cluster(events, (11 / 340) * cw);
 
   // pointing at a number marks its row; pointing at a row marks its number
   const link = events
     .map(
       (e) =>
-        `.wm:has([data-ev="${e.id}"]:is(:hover,:focus-within)) [data-row="${e.id}"]{background:var(--color-surface-sunken)}` +
-        `.wm:has([data-row="${e.id}"]:hover) [data-ev="${e.id}"] .badge{scale:1.25}`,
+        `.wm:has([data-ev~="${e.id}"]:is(:hover,:focus-within)) [data-row="${e.id}"]{background:var(--color-surface-sunken)}` +
+        `.wm:has([data-row="${e.id}"]:hover) [data-ev~="${e.id}"] .badge{scale:1.25}`,
     )
     .join("");
 
-  const ticks = (b: Pt[], className: string) => (
-    <g className={className}>
-      {events.map((e, i) => (
-        <g key={e.id}>
-          <path
-            d={`M${e.x} ${e.y}L${b[i].x} ${b[i].y}`}
-            className="stroke-ink"
-            strokeWidth={1}
-            vectorEffect="non-scaling-stroke"
-          />
-          <circle cx={e.x} cy={e.y} r={cw * 0.004} className="fill-ink" />
-        </g>
-      ))}
-    </g>
-  );
-
-  const badge = (e: Ev, p: Pt, withCard: boolean) => {
-    const left = ((p.x - x0) / cw) * 100;
-    const top = ((p.y - y0) / ch) * 100;
+  const badge = ({ evs, x, y }: Marker, withCard: boolean) => {
+    const left = ((x - x0) / cw) * 100;
+    const top = ((y - y0) / ch) * 100;
+    const [e] = evs;
+    const many = evs.length > 1;
     return (
       <li
         key={e.id}
-        data-ev={e.id}
+        data-ev={evs.map((v) => v.id).join(" ")}
         className="group absolute focus-within:z-20 hover:z-20"
-        style={pct(p)}
+        style={{ left: `${left}%`, top: `${top}%` }}
       >
         <a
           href={`#ev-${e.id}`}
-          aria-label={`${e.n}. ${e.when}, ${e.place}: ${e.title}`}
+          aria-label={
+            many
+              ? `${numbers(evs)}, ${evs.length} events near ${e.place.split(",").at(-1)!.trim()}`
+              : `${e.n}. ${e.when}, ${e.place}: ${e.title}`
+          }
           className="badge -mt-3 -ml-3 grid size-6 place-items-center rounded-full bg-ink font-ui text-xs font-bold text-page tabular-nums ring-2 ring-page transition-[scale] group-hover:scale-125 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink max-lg:-mt-[11px] max-lg:-ml-[11px] max-lg:size-[22px] max-lg:text-[0.6875rem]"
         >
-          {e.n}
+          {many ? <span className="block size-2 rounded-full bg-page" /> : e.n}
         </a>
         {withCard && (
           <div
@@ -197,21 +180,56 @@ export default async function Page({
                   : "left-0 -translate-x-1/2",
             )}
           >
-            <div className="flex items-start gap-3">
-              <Thumb e={e} />
-              <div className="min-w-0">
-                <p className="type-kicker text-ink tabular-nums">{e.when}</p>
-                <p className="mt-0.5 font-read text-read--1 leading-snug font-medium text-balance text-ink">
-                  {e.title}
+            {many ? (
+              <>
+                <p className="type-kicker text-ink tabular-nums">
+                  {numbers(evs)} &middot;{" "}
+                  {
+                    evs
+                      .map((v) => v.place.split(",").at(-1)!.trim())
+                      .sort((a, b) => a.length - b.length)[0]
+                  }
                 </p>
-                <p className="mt-0.5 type-ui-caption text-ink-muted">
-                  {e.place}
+                <ol className="mt-2 space-y-2">
+                  {evs.map((v) => (
+                    <li key={v.id} className="flex items-center gap-2.5">
+                      <span className="grid size-5 shrink-0 place-items-center rounded-full bg-ink font-ui text-[0.6875rem] font-bold text-page tabular-nums">
+                        {v.n}
+                      </span>
+                      <Thumb e={v} small />
+                      <div className="min-w-0">
+                        <p className="type-kicker text-ink-muted tabular-nums">
+                          {v.when}
+                        </p>
+                        <p className="font-read text-read--1 leading-snug font-medium text-ink">
+                          {v.title}
+                        </p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </>
+            ) : (
+              <>
+                <div className="flex items-start gap-3">
+                  <Thumb e={e} />
+                  <div className="min-w-0">
+                    <p className="type-kicker text-ink tabular-nums">
+                      {e.when}
+                    </p>
+                    <p className="mt-0.5 font-read text-read--1 leading-snug font-medium text-balance text-ink">
+                      {e.title}
+                    </p>
+                    <p className="mt-0.5 type-ui-caption text-ink-muted">
+                      {e.place}
+                    </p>
+                  </div>
+                </div>
+                <p className="mt-2 line-clamp-4 font-read text-read--1 leading-snug text-pretty text-ink-muted">
+                  {e.text}
                 </p>
-              </div>
-            </div>
-            <p className="mt-2 line-clamp-4 font-read text-read--1 leading-snug text-pretty text-ink-muted">
-              {e.text}
-            </p>
+              </>
+            )}
           </div>
         )}
       </li>
@@ -225,8 +243,9 @@ export default async function Page({
         <p>
           One layout on every screen: the era&rsquo;s world events as numbered
           dots on a small world map, the Bible&rsquo;s lands ringed, and the
-          events listed below by number. Where numbers crowd they move apart,
-          each with a short tick back to its true spot.
+          events listed below by number. Where numbers would crowd they merge
+          into one plain dot in the middle; opening it lists the events there,
+          numbered.
         </p>
         <p>
           On a laptop, point at a number (or tab to it) and its card opens there
@@ -298,15 +317,9 @@ export default async function Page({
               vectorEffect="non-scaling-stroke"
             />
             <circle cx={hx} cy={hy} r={cw * 0.006} className="fill-ink" />
-            {ticks(wide, "max-lg:hidden")}
-            {ticks(narrow, "lg:hidden")}
           </svg>
-          <ul className="max-lg:hidden">
-            {events.map((e, i) => badge(e, wide[i], true))}
-          </ul>
-          <ul className="lg:hidden">
-            {events.map((e, i) => badge(e, narrow[i], false))}
-          </ul>
+          <ul className="max-lg:hidden">{wide.map((m) => badge(m, true))}</ul>
+          <ul className="lg:hidden">{narrow.map((m) => badge(m, false))}</ul>
         </div>
         <p className="mt-2 flex flex-wrap justify-between gap-2 type-ui-caption text-ink-muted">
           <span className="inline-flex items-center gap-1.5">
