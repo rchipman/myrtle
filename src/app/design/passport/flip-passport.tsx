@@ -235,7 +235,12 @@ function fitGrid(n: number) {
     const size = Math.min(80, Math.round(cell * OVERLAP));
     if (size > best.size) best = { cols, cell, size };
   }
-  return best;
+  // Stamps may overlap each other but not the page margin: inset the grid
+  // by however far the outer stamps would hang past it (plus a little for
+  // their tilt), solving for the narrower cells that inset leaves.
+  const { cols, size } = best;
+  const inset = Math.max(0, (size + 4 - GRID_W / cols) / (2 * (1 - 1 / cols)));
+  return { ...best, inset: Math.ceil(inset) };
 }
 
 function ArcPage({
@@ -269,8 +274,9 @@ function ArcPage({
         <div
           className="mt-2 grid content-start items-center justify-items-center"
           style={{
-            gridTemplateColumns: `repeat(${fit.cols}, 1fr)`,
+            gridTemplateColumns: `repeat(${fit.cols}, minmax(0, 1fr))`,
             gridAutoRows: fit.cell,
+            paddingInline: fit.inset,
           }}
         >
           {arc.stops.flatMap((x) => {
