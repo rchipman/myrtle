@@ -1,0 +1,132 @@
+{
+  "kind": "place",
+  "id": "phrygia",
+  "name": "Phrygia",
+  "say": {
+    "respell": "FRIJ-ee-uh"
+  },
+  "aliases": ["Phrygians", "Bryges", "Kingdom of Midas", "Gordion"],
+  "placeholder": "group-greco-roman",
+  "summary": "An Iron Age kingdom in west-central Anatolia (modern Turkey), about 1200 to 695 BC, with its capital at Gordion. King Midas ruled it at its height.",
+  "years": {
+    "from": -1200,
+    "to": -695
+  },
+  "claims": [
+    {
+      "text": "Phrygia was an Iron Age kingdom in west-central Anatolia, on the Sakarya River.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-phrygia"],
+      "section": "period"
+    },
+    {
+      "text": "Visitors from Phrygia were in Jerusalem at Pentecost.",
+      "certainty": "scripture",
+      "refs": ["Acts 2:10"],
+      "section": "israel"
+    },
+    {
+      "text": "Paul and his companions travelled through the region of Phrygia and Galatia.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:6", "Acts 18:23"],
+      "section": "israel"
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 2:10", "Acts 16:6", "Acts 18:23"],
+    "places": ["galatia"]
+  },
+  "location": {
+    "lat": 39.65,
+    "lon": 31.99,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Phrygia was a kingdom of the Iron Age in west-central Anatolia, in what is now Turkey, with its capital at Gordion.[^wikipedia-phrygia][^penn-gordion-iron-age] Its best-known king was Midas, who ruled in the late 700s BC, when the kingdom was at its height.[^penn-gordion-iron-age]",
+        "The kingdom fell after raiders called the Cimmerians sacked Gordion in the early 600s BC, but the Phrygian people and language lived on for centuries.[^wikipedia-phrygia] In the New Testament, Phrygians hear the apostles at Pentecost and Paul crosses their land (Acts 2:10; 16:6)."
+      ],
+      "period": [
+        "Greek writers said the Phrygians came from the Balkans, where they were called Bryges.[^wikipedia-phrygia] At Gordion new people with pottery like that of southeast Europe settled in the Early Iron Age, about 1200 to 950 BC, possibly the first Phrygians.[^penn-gordion-iron-age]",
+        "By the 900s BC Gordion had a fortified citadel, a sign of a ruling power.[^penn-gordion-iron-age] A great fire struck the citadel about 800 BC, and its people then rebuilt it 4 to 5 meters higher.[^penn-gordion-iron-age]"
+      ],
+      "leaders": [
+        "Midas was a real king: the Assyrian records call him Mita.[^wikipedia-phrygia] He clashed with Sargon II of Assyria and then made peace with him by about 709 BC.[^wikipedia-phrygia][^penn-gordion-iron-age] The Greek story of his golden touch is a story told about him much later, and their dates for his death are not trusted.[^penn-gordion-iron-age]"
+      ],
+      "capital": [
+        "Gordion stood on the Sakarya River, in the middle of Anatolia.[^wikipedia-phrygia] Penn Museum teams dug there from 1950 to 1973 and again since 1988.[^penn-gordion]",
+        "Beside the city rises Tumulus MM, a burial mound about 53 meters high, built over a wooden tomb whose logs date to about 740 BC.[^penn-gordion-iron-age] Inside lay a man in his early 60s with 166 bronze bowls, 172 bronze pins and nine wooden tables; he may have been Midas's father.[^penn-gordion-iron-age]"
+      ],
+      "religion": [
+        "The Phrygians worshipped a mother goddess they called Matar, the goddess the Greeks later knew as Cybele.[^wikipedia-phrygia][^penn-gordion-iron-age]"
+      ],
+      "gifts": [
+        "The Phrygians wrote with an alphabet related to the Phoenician and Greek ones, mostly scratched on pottery from the 700s BC.[^wikipedia-phrygia][^penn-gordion-iron-age] The Greeks gave Phrygia credit for a musical scale, the Phrygian mode, and for the soft cap later called the Phrygian cap.[^wikipedia-phrygia] One hall at Gordion, Megaron 2, had a floor of colored pebbles laid in patterns.[^penn-gordion-iron-age]"
+      ],
+      "fall": [
+        "The Cimmerians sacked Gordion in about 695 BC, or perhaps 675 BC.[^wikipedia-phrygia] Phrygia then came under Lydia, and in the 540s BC under the Persians of Cyrus.[^penn-gordion-iron-age] In 333 BC Alexander the Great passed through Gordion, where a famous story says he cut the Gordian Knot.[^wikipedia-phrygia][^penn-gordion]"
+      ],
+      "israel": [
+        "Phrygia had no part in the story of ancient Israel, but Jews came to live there: the Seleucid king Antiochus III settled 2,000 Jewish families in Lydia and Phrygia.[^wikipedia-phrygia] By the New Testament it was a region of Roman Asia Minor. Phrygians were among the crowd in Jerusalem at Pentecost (Acts 2:10), and Paul travelled through Phrygia and Galatia on his journeys (Acts 16:6; 18:23)."
+      ],
+      "language": [
+        "Phrygian was an Indo-European language, closest to Greek, and it was still spoken in the 500s AD.[^wikipedia-phrygia]"
+      ]
+    },
+    "hover": {
+      "capital": "Gordion, on the Sakarya River",
+      "gifts": "Midas's kingdom; the Phrygian cap"
+    },
+    "eras": {
+      "conquest-judges": "Phrygians settle at Gordion",
+      "kingdom": "Fortified citadel at Gordion",
+      "divided-kingdom": "King Midas; sacked by Cimmerians"
+    },
+    "stats": {
+      "capital": [
+        {
+          "value": "53 m",
+          "label": "high, the burial mound Tumulus MM",
+          "source": "penn-gordion-iron-age"
+        },
+        {
+          "value": "166",
+          "label": "bronze bowls in the tomb under Tumulus MM",
+          "source": "penn-gordion-iron-age"
+        }
+      ],
+      "leaders": [
+        {
+          "value": "709 BC",
+          "label": "Midas makes peace with Assyria",
+          "source": "penn-gordion-iron-age"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "When did the Phrygians come? Greek writers said they came from the Balkans, and some scholars place their arrival after the Hittite empire fell, early in the 1100s BC. Others see a true Phrygian kingdom only from about 950 BC.[^wikipedia-phrygia][^penn-gordion-iron-age]"
+      },
+      "leaders": {
+        "kind": "did-you-know",
+        "text": "The great tomb at Gordion was long called the tomb of Midas. But its logs date to about 740 BC, before his time as king. So it more likely held his father.[^penn-gordion-iron-age]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/phrygia/picture.webp",
+        "alt": "A tall outcrop of pale, weathered rock with square doorways and dark openings cut into it, above a slope of grass and scattered stones.",
+        "title": "Rock-cut Phrygian tombs at Midas City (Yazılıkaya), Eskişehir, Turkey",
+        "credit": "Photo: Zeynel Cebeci, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yaz%C4%B1l%C4%B1kaya_-_Midas_city,_Eski%C5%9Fehir_01.jpg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}

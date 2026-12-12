@@ -1,0 +1,134 @@
+{
+  "kind": "place",
+  "id": "urartu",
+  "name": "Urartu",
+  "say": {
+    "respell": "oo-RAR-too"
+  },
+  "aliases": ["Ararat", "Biainili", "Kingdom of Van", "Uruatri", "Urartians"],
+  "placeholder": "group-mesopotamian",
+  "summary": "A kingdom of fortresses around Lake Van in the highlands of eastern Turkey and Armenia, about 860 to 590 BC. The Bible knows its name as Ararat.",
+  "years": {
+    "from": -860,
+    "to": -590
+  },
+  "claims": [
+    {
+      "text": "Urartu was a kingdom around Lake Van from the 9th to the 7th century BC, with its capital at Tushpa.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-urartu", "archaeology-kingdom-of-fortresses"],
+      "section": "period"
+    },
+    {
+      "text": "The ark came to rest on the mountains of Ararat.",
+      "certainty": "scripture",
+      "refs": ["Gen 8:4"],
+      "section": "israel"
+    },
+    {
+      "text": "Sennacherib's sons killed him and escaped to the land of Ararat.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:37"],
+      "section": "israel"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 8:4", "2Kgs 19:37", "Isa 37:38", "Jer 51:27"],
+    "people": ["sennacherib"],
+    "places": ["assyria"]
+  },
+  "location": {
+    "lat": 38.5,
+    "lon": 43.34,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Urartu was a kingdom of the highlands around Lake Van, in what is now eastern Turkey, Armenia and northwest Iran, from the 800s to the 600s BC.[^archaeology-kingdom-of-fortresses] Its kings built stone fortresses on rocky ridges, dug long canals and long fought Assyria.[^archaeology-kingdom-of-fortresses] Its people called their land Biainili.[^wikipedia-urartu]",
+        "The name Urartu is the same name as Ararat in the Bible, where the land of Ararat is where Noah's ark came to rest (Genesis 8:4).[^wikipedia-urartu]"
+      ],
+      "period": [
+        "An Assyrian king, Shalmaneser I, first named the land Uruatri in about 1274 BC, when it was still a group of small chiefdoms.[^wikipedia-urartu] Local chiefs around Lake Van joined into one kingdom by the mid-800s BC: the first state of eastern Anatolia to grow from the region itself.[^archaeology-kingdom-of-fortresses][^wikipedia-urartu]"
+      ],
+      "leaders": [
+        "Arame is the first known king, about 860 to 843 BC.[^wikipedia-urartu] Sarduri I moved the capital to Tushpa, by Lake Van.[^wikipedia-urartu] Menua dug a canal about 30 miles long, marked by 14 inscriptions.[^archaeology-kingdom-of-fortresses] Argishti I founded the fortress of Erebuni in about 782 BC, the start of modern Yerevan.[^wikipedia-urartu]"
+      ],
+      "capital": [
+        "Tushpa sat on the Rock of Van, a long ridge beside the lake.[^wikipedia-urartu] Inscriptions of King Sarduri are cut into the rock, and royal tombs are carved into the cliffs of Van Castle.[^google-arts-urartu]"
+      ],
+      "religion": [
+        "The chief god was Haldi, with the storm god Teisheba and the sun god Shiuini.[^google-arts-urartu] Haldi's great temple stood at Musasir, and the king served as his chief priest.[^archaeology-kingdom-of-fortresses] People hung gifts of bronze on temple walls.[^google-arts-urartu]"
+      ],
+      "gifts": [
+        "Urartian smiths made fine bronze helmets, shields and belts, and some belts were believed to protect the wearer.[^archaeology-kingdom-of-fortresses][^google-arts-urartu] At Çavuştepe, Sarduri II cut stone cisterns that held about 26,000 gallons each, and at Bastam storerooms kept grain, wine and oil.[^archaeology-kingdom-of-fortresses] The Urartians borrowed the Assyrian cuneiform script to write their own language.[^archaeology-kingdom-of-fortresses]"
+      ],
+      "army": [
+        "Urartu was famous for its horsemen.[^archaeology-kingdom-of-fortresses] Its wars with Assyria went both ways. Tiglath-Pileser III beat Sarduri II and reached Tushpa. Then in about 714 BC Sargon II beat Rusa I, robbed Haldi's temple at Musasir and took the god's statue.[^archaeology-kingdom-of-fortresses][^wikipedia-urartu]"
+      ],
+      "fall": [
+        "Urartu recovered under Rusa II, about 685 to 645 BC.[^wikipedia-urartu] Later it was pressed by Cimmerians, Scythians and Medes, and its fortresses ended in fire.[^archaeology-kingdom-of-fortresses] The Medes probably took Van about 590 BC, though some date the end later.[^wikipedia-urartu]"
+      ],
+      "survives": [
+        "By about 520 BC, the Persian king Darius wrote \"Armenia\" where the Babylonian text of his Behistun inscription still read Urartu.[^wikipedia-urartu]"
+      ],
+      "israel": [
+        "Urartu and Israel never met, but the Bible knows the land. The Hebrew name Ararat and the Assyrian name Urartu are the same word.[^wikipedia-urartu] In Genesis the ark rests on \"the mountains of Ararat\": a range in that land, not one named peak (Genesis 8:4).",
+        "When two of Sennacherib's sons killed him, they fled \"to the land of Ararat\" (2 Kings 19:37; Isaiah 37:38). Jeremiah later calls the kingdom of Ararat to war against Babylon (Jeremiah 51:27)."
+      ]
+    },
+    "hover": {
+      "capital": "Tushpa, on the Rock of Van",
+      "gifts": "Fortresses, canals and bronzes"
+    },
+    "eras": {
+      "divided-kingdom": "Fortress kingdom fights Assyria",
+      "exile": "Urartu falls; Medes take Van"
+    },
+    "stats": {
+      "leaders": [
+        {
+          "value": "30 miles",
+          "label": "of canal dug under King Menua",
+          "source": "archaeology-kingdom-of-fortresses"
+        },
+        {
+          "value": "782 BC",
+          "label": "Argishti I founds Erebuni, now Yerevan",
+          "source": "wikipedia-urartu"
+        }
+      ],
+      "gifts": [
+        {
+          "value": "26,000 gal",
+          "label": "in each stone cistern at Çavuştepe",
+          "source": "archaeology-kingdom-of-fortresses"
+        }
+      ]
+    },
+    "callouts": {
+      "israel": {
+        "kind": "did-you-know",
+        "text": "One land, three names: its own people called it Biainili, the Assyrians called it Urartu, and the Hebrew Bible calls it Ararat.[^wikipedia-urartu]"
+      },
+      "survives": {
+        "kind": "in-dispute",
+        "text": "Who were the Urartians' heirs? Their Hurro-Urartian language has no living descendant, and scholars debate whether speakers of early Armenian already lived in the kingdom.[^wikipedia-urartu]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/urartu/picture.webp",
+        "alt": "A long rocky ridge crowned with ruined walls and towers rises above poplar trees and green fields under a pale sky.",
+        "title": "The Rock of Van, site of Tushpa, the capital of Urartu, Van, Turkey",
+        "credit": "Photo: Bjørn Christian Tørrissen, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Fortress_From_Northwest.JPG",
+        "focus": [0.55, 0.35],
+        "status": "draft"
+      }
+    }
+  }
+}

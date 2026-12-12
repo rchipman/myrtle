@@ -1,0 +1,121 @@
+{
+  "kind": "place",
+  "id": "vedic-india",
+  "name": "Vedic India",
+  "say": {
+    "respell": "VAY-dik IN-dee-uh"
+  },
+  "aliases": ["Vedic period", "Vedic age", "Kuru kingdom", "Indo-Aryans"],
+  "placeholder": "crowd",
+  "summary": "The people of the Vedas in northern India, from about 1500 to 500 BC: herders and farmers whose hymns, still chanted today, are among the oldest texts of Hinduism.",
+  "years": {
+    "from": -1500,
+    "to": -500
+  },
+  "claims": [
+    {
+      "text": "The Vedic period lasted from about 1500 to 500 BC in northern India, between the end of the Indus civilization and the rise of the great kingdoms.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-vedic-period"],
+      "section": "period"
+    },
+    {
+      "text": "The Rigveda is a collection of 1,028 hymns in ten books, passed down by memory for centuries before it was written.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rigveda"],
+      "section": "gifts"
+    }
+  ],
+  "tags": {},
+  "location": {
+    "lat": 29.97,
+    "lon": 76.84,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Vedic India was a culture, not one state: the world of the people who composed the Vedas, the oldest sacred texts of Hinduism, in northern India from about 1500 to 500 BC.[^wikipedia-vedic-period] They were herders and farmers who lived in tribes led by chiefs, and they counted wealth in cattle.[^wikipedia-vedic-period]",
+        "In time the Kuru tribes formed the first Vedic kingdom, and their priests gathered the hymns into collections.[^wikipedia-kuru-kingdom] The hymns are still chanted today, learned by heart as they were three thousand years ago.[^unesco-vedic-chanting]"
+      ],
+      "period": [
+        "Historians split the age in two: the early Vedic period, about 1500 to 1000 BC, in the Punjab, and the later Vedic period, about 1000 to 500 BC, on the plain of the Ganges River.[^wikipedia-vedic-period] It spans the late Bronze Age and the early Iron Age.[^wikipedia-vedic-period]",
+        "Most scholars think speakers of Indo-Aryan languages moved into northwest India after the Indus civilization declined, about 1900 BC.[^wikipedia-vedic-period] The idea that the Vedic people began in India itself is outside the mainstream of scholarship.[^wikipedia-vedic-period]"
+      ],
+      "government": [
+        "Early on, each tribe had a chief called a rajan, whose power was limited by councils called the sabha and the samiti.[^wikipedia-vedic-period] The Kuru kingdom, formed about 1200 to 900 BC in what is now Haryana and Delhi, joined many tribes under one king and is called the first Vedic state.[^wikipedia-kuru-kingdom] Its first capital was Āsandīvat, and later Hastinapura.[^wikipedia-kuru-kingdom]",
+        "In the later period society was divided into four classes, or varnas: priests (Brahmins), warriors (Kshatriyas), farmers and traders (Vaishyas) and servants (Shudras).[^wikipedia-vedic-period]"
+      ],
+      "religion": [
+        "The Rigveda praises many gods, among them Indra the warrior god, Agni the god of fire, Soma the sacred drink, and Ushas the dawn.[^wikipedia-rigveda] Worship centred on fire sacrifices led by priests, and the Kuru kings shaped these into the great public rites called Śrauta rituals.[^wikipedia-kuru-kingdom] The Upanishads, the last of the Vedic texts, belong to the final part of the age.[^wikipedia-vedic-period]"
+      ],
+      "gifts": [
+        "The Rigveda has ten books and 1,028 hymns, about 10,600 verses.[^wikipedia-rigveda] It was passed down by mouth with great care for many centuries; the oldest written copies are only about a thousand years old.[^wikipedia-rigveda]",
+        "There are four Vedas: the Rigveda of hymns, the Samaveda of musical settings, the Yajurveda of words for the sacrifice and the Atharvaveda of spells and charms.[^unesco-vedic-chanting] Iron appears in the later texts, and after about 1000 BC iron tools helped clear the forests of the Ganges plain.[^wikipedia-vedic-period]"
+      ],
+      "fall": [
+        "By the 6th century BC the tribes had grown into larger kingdoms called the mahajanapadas, and new movements such as Jainism and Buddhism challenged the Vedic priests.[^wikipedia-vedic-period] The Kuru kingdom faded into a backwater.[^wikipedia-kuru-kingdom]"
+      ],
+      "today": [
+        "Vedic chanting is still taught, from childhood, by memory; UNESCO added it to its list of the world's living heritage in 2008.[^unesco-vedic-chanting] Of more than a thousand old schools of recitation, only 13 survive.[^unesco-vedic-chanting]"
+      ]
+    },
+    "hover": {
+      "then": "Tribes of herders and farmers",
+      "gifts": "The Vedas, still chanted by heart"
+    },
+    "eras": {
+      "exodus": "Early Vedic hymns in the Punjab",
+      "conquest-judges": "Kuru tribes join as a kingdom",
+      "kingdom": "Iron tools clear the Ganges plain",
+      "divided-kingdom": "Later Vedas and the Upanishads",
+      "exile": "Kingdoms grow; Buddha teaches",
+      "return": "Vedic age gives way to kingdoms"
+    },
+    "stats": {
+      "gifts": [
+        {
+          "value": "1,028",
+          "label": "hymns in the Rigveda's ten books",
+          "source": "wikipedia-rigveda"
+        },
+        {
+          "value": "4",
+          "label": "Vedas: Rig, Sama, Yajur and Atharva",
+          "source": "unesco-vedic-chanting"
+        }
+      ],
+      "today": [
+        {
+          "value": "13",
+          "label": "of over 1,000 old recitation schools survive",
+          "source": "unesco-vedic-chanting"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "When were the hymns made? Most scholars date the Rigveda to about 1500 to 1000 BC, but the dates are argued, because the hymns were passed down by mouth for centuries before anyone wrote them down.[^wikipedia-rigveda]"
+      },
+      "gifts": {
+        "kind": "did-you-know",
+        "text": "For thousands of years the Vedas were kept without books. Chanters learned them by heart from childhood, in special ways that kept every word and sound right.[^unesco-vedic-chanting][^wikipedia-rigveda]"
+      }
+    },
+    "figures": {
+      "gifts": {
+        "src": "/art/sheets/vedic-india/picture.webp",
+        "alt": "A page of handwritten Sanskrit in black ink in neat rows of Devanagari script, with small red marks above and below the letters to show the pitch of each syllable.",
+        "title": "A page of the Rigveda, a paper manuscript copied in the early 1800s, long after the hymns were composed. Schøyen Collection MS 2097",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

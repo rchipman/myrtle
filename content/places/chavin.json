@@ -1,0 +1,118 @@
+{
+  "kind": "place",
+  "id": "chavin",
+  "name": "Chavín",
+  "say": {
+    "respell": "chah-VEEN"
+  },
+  "aliases": [
+    "Chavin",
+    "Chavín culture",
+    "Chavín de Huántar",
+    "Chavin de Huantar"
+  ],
+  "placeholder": "crowd",
+  "summary": "A culture of the Andes in Peru, from about 900 to 200 BC. Its great temple was at Chavín de Huántar, and its gods and art spread far along the coast and mountains.",
+  "years": {
+    "from": -900,
+    "to": -200
+  },
+  "claims": [
+    {
+      "text": "The Chavín culture flourished in the northern highlands of Peru from about 900 to 250 BC, centered on the temple at Chavín de Huántar.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-chavin-culture"],
+      "section": "period"
+    }
+  ],
+  "tags": {},
+  "location": {
+    "lat": -9.59,
+    "lon": -77.18,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Chavín was a culture, not an empire: a shared religion and art style that spread across Peru from a great temple at Chavín de Huántar, in the Andes.[^wikipedia-chavin-culture][^british-museum-peru-guide] It flourished from about 900 to 200 BC.[^wikipedia-chavin-culture]",
+        "Pilgrims came to the temple, where water roared through carved channels and priests met them in dark stone passages.[^british-museum-peru-guide][^archaeology-listening-chavin] Its images of jaguars, eagles and snakes were copied far along the coast and in the mountains.[^wikipedia-chavin-culture][^british-museum-peru-guide]"
+      ],
+      "period": [
+        "Scholars still debate the dates. Many give about 900 to 250 BC for the Chavín culture, while the British Museum dates its images from about 1500 to 200 BC.[^wikipedia-chavin-culture][^british-museum-peru-guide] The Old Temple was built about 900 to 500 BC, and the New Temple about 500 to 200 BC.[^wikipedia-chavin-culture]"
+      ],
+      "capital": [
+        "Chavín de Huántar stands about 3,150 meters high, where two rivers, the Mosna and the Huachecsa, meet.[^wikipedia-chavin-culture] Its stone galleries run deep inside the temple, some more than 12 meters below ground.[^archaeology-listening-chavin] A wide square plaza could hold about 5,200 people, but the gallery of the main idol held only about 15.[^wikipedia-chavin-culture]",
+        "The archaeologist John Rick has dug there since 1995.[^archaeology-listening-chavin] Small robots have since explored more than 30 tunnels, and in 2018 his team found men buried face down under stones, who were probably sacrificed.[^archaeology-chavin-burials]"
+      ],
+      "religion": [
+        "Chavín art mixes human, feline, bird and snake forms into fanged gods.[^british-museum-peru-guide] At the heart of the temple stands the Lanzón, a granite shaft about 4.5 meters tall carved as a fanged god.[^wikipedia-chavin-culture] Priests may have taken drugs from plants such as the San Pedro cactus to enter trances.[^british-museum-peru-guide][^wikipedia-chavin-culture]",
+        "Sound mattered too. Water rushing through the drains under the temple roared, and in 2001 archaeologists found 20 decorated conch-shell trumpets that can still be played.[^wikipedia-chavin-culture][^archaeology-listening-chavin]"
+      ],
+      "government": [
+        "There is little sign of war at Chavín, and its leaders seem to have been priests whose power came from religion.[^wikipedia-chavin-culture]"
+      ],
+      "culture": [
+        "Chavín farmers grew potatoes and quinoa with the help of irrigation, and herded llamas.[^wikipedia-chavin-culture] Its metalworkers soldered gold, and at Kuntur Wasi, more than 400 km away, gold crowns from about 800 to 550 BC show the Chavín beliefs.[^wikipedia-chavin-culture][^british-museum-peru-guide] Chavín style reached from Piura in the north to Paracas in the south.[^wikipedia-chavin-culture]"
+      ]
+    },
+    "hover": {
+      "capital": "Temple at Chavín de Huántar",
+      "gifts": "Fanged gods in stone and gold"
+    },
+    "eras": {
+      "divided-kingdom": "Old Temple built in the Andes",
+      "exile": "Pilgrims flock to Chavín",
+      "return": "New Temple; style spreads widely"
+    },
+    "stats": {
+      "capital": [
+        {
+          "value": "3,150 m",
+          "label": "above sea level, the temple at Chavín de Huántar",
+          "source": "wikipedia-chavin-culture"
+        },
+        {
+          "value": "5,200",
+          "label": "people the Square Plaza could hold",
+          "source": "wikipedia-chavin-culture"
+        }
+      ],
+      "religion": [
+        {
+          "value": "4.5 m",
+          "label": "tall, the Lanzón idol",
+          "source": "wikipedia-chavin-culture"
+        },
+        {
+          "value": "20",
+          "label": "conch-shell trumpets found in 2001",
+          "source": "archaeology-listening-chavin"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "How old is Chavín? Some scholars date the culture from about 900 BC, others see its temple in use from about 1500 BC. Its end, too, is placed anywhere from about 400 to 200 BC.[^wikipedia-chavin-culture][^british-museum-peru-guide][^archaeology-listening-chavin]"
+      },
+      "religion": {
+        "kind": "did-you-know",
+        "text": "The temple had about three miles of stone drains. When water rushed through them, the noise may have sounded like a jaguar's roar.[^wikipedia-chavin-culture][^archaeology-listening-chavin]"
+      }
+    },
+    "figures": {
+      "religion": {
+        "src": "/art/sheets/chavin/picture.webp",
+        "alt": "A tall gray granite slab carved in fine lines: a standing figure holds a staff in each hand, under a towering headdress of stacked fanged faces and curling snake-like plumes.",
+        "title": "The Raimondi Stela, from Chavín de Huántar, National Museum of Archaeology, Anthropology and History of Peru, Lima",
+        "credit": "Photo: Ariadnayteseo, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estela_Raimondi.JPG",
+        "focus": [0.5, 0.35],
+        "status": "draft"
+      }
+    }
+  }
+}

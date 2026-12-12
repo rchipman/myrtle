@@ -1,0 +1,114 @@
+{
+  "kind": "place",
+  "id": "shang-dynasty",
+  "name": "Shang dynasty",
+  "say": {
+    "respell": "SHAHNG"
+  },
+  "placeholder": "king-foreign",
+  "aliases": ["Shang", "Yin", "Shang China"],
+  "summary": "The first Chinese dynasty known from its own writing, about 1600 to 1046 BC. Its kings ruled from Anyang, asked questions on oracle bones and cast great ritual bronzes.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": []
+  },
+  "years": {
+    "from": -1600,
+    "to": -1046
+  },
+  "location": {
+    "lat": 36.13,
+    "lon": 114.32,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Shang ruled the Yellow River valley of northern China from about 1600 to about 1046 BC. They are the first Chinese dynasty known from their own writing, carved on bones used to ask questions of the spirits. Their craftsmen cast huge bronze vessels for offerings to the ancestors. In about 1046 BC they were overthrown by the Zhou from the west."
+      ],
+      "period": [
+        "Chinese tradition dated the Shang from 1766 to 1122 BC.[^wikipedia-shang-dynasty] A Chinese government project on early dates later settled on about 1600 to 1046 BC, but scholars have proposed more than forty dates for the dynasty's end.[^wikipedia-shang-dynasty] The story says the founder, Tang, overthrew the last king of the Xia.[^wikipedia-shang-dynasty]",
+        "Historians speak of an early Erligang stage and a later Anyang stage, when kings known by name ruled from one city for 273 years.[^asian-art-museum-shang-dynasty]"
+      ],
+      "capital": [
+        "The Shang moved their capital several times.[^wikipedia-shang-dynasty] Its last and best-known seat, called Yin, lay near the modern city of Anyang in Henan Province; King Pan Geng moved the court there.[^wikipedia-shang-dynasty] Excavations at the ruins, called Yinxu, began in 1928, and by 1937 archaeologists had found eleven royal tombs.[^wikipedia-shang-dynasty]"
+      ],
+      "leaders": [
+        "The Shang king was both chief priest and war leader.[^asian-art-museum-shang-dynasty] Wu Ding, the fourth king at Anyang, ruled in the 1200s BC.[^asian-art-museum-shang-dynasty][^wikipedia-shang-dynasty] One of his wives, Fu Hao, led armies in the field and appears in many oracle-bone records.[^wikipedia-shang-dynasty] Her tomb, found in 1976, held more than 200 bronze ritual vessels.[^wikipedia-shang-dynasty]"
+      ],
+      "religion": [
+        "The Shang honoured a high god called Di, along with nature spirits and the spirits of royal ancestors.[^wikipedia-shang-dynasty] To learn the will of the spirits, diviners heated cattle shoulder blades and turtle shells until they cracked, then read the cracks.[^asian-art-museum-shang-dynasty] The questions covered harvests, wars and births, and even a king's toothache.[^asian-art-museum-shang-dynasty]",
+        "Shang royal rites included human sacrifice. Most of the victims were war captives, many of them from a people the Shang called the Qiang.[^wikipedia-shang-dynasty] People and dogs were buried in royal tombs, and some nobles were buried with their chariots.[^asian-art-museum-shang-dynasty]"
+      ],
+      "language": [
+        "The answers on the oracle bones are the earliest known Chinese writing.[^wikipedia-shang-dynasty] More than 20,000 inscribed pieces were found in the 1920s and 1930s, and over four times as many since.[^wikipedia-shang-dynasty] Scholars first traced them to Anyang after collectors noticed them in 1898 and 1899.[^asian-art-museum-shang-dynasty]"
+      ],
+      "army": [
+        "The king kept about 1,000 troops at the capital and could raise 3,000 to 5,000 for border wars, and as many as 13,000 against a rebellion.[^wikipedia-shang-dynasty] Chariots arrived in China in about 1200 BC.[^wikipedia-shang-dynasty]"
+      ],
+      "gifts": [
+        "Shang bronze casting reached its height between about 1300 and 900 BC.[^smithsonian-bronze-age-casting] Workers did not hammer the metal. They poured it into clay molds made in pieces, and the seams often show on the finished vessel as raised ribs.[^smithsonian-bronze-age-casting] The bronzes served for offerings to the ancestors and for weapons.[^asian-art-museum-shang-dynasty] Cowrie shells served as a kind of money.[^asian-art-museum-shang-dynasty]"
+      ],
+      "fall": [
+        "In about 1046 BC King Wu of Zhou defeated the last Shang king, Di Xin, at the Battle of Muye.[^wikipedia-shang-dynasty] Di Xin took his own life after the defeat.[^wikipedia-shang-dynasty]"
+      ]
+    },
+    "hover": {
+      "capital": "Yin, near Anyang, Henan",
+      "gifts": "Oracle bones; great ritual bronzes"
+    },
+    "eras": {
+      "exodus": "Shang kings rule from Anyang",
+      "conquest-judges": "Late Shang; Zhou rising in west"
+    },
+    "stats": {
+      "language": [
+        {
+          "value": "20,000+",
+          "label": "oracle bones found in the 1920s and 1930s",
+          "source": "wikipedia-shang-dynasty"
+        }
+      ],
+      "leaders": [
+        {
+          "value": "200+",
+          "label": "bronze vessels in the tomb of Fu Hao",
+          "source": "wikipedia-shang-dynasty"
+        }
+      ],
+      "capital": [
+        {
+          "value": "273 years",
+          "label": "of named kings ruling from Anyang",
+          "source": "asian-art-museum-shang-dynasty"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "When did the Shang end? Scholars have proposed at least 44 dates, from 1130 to 1018 BC. The date 1046 BC comes from a Chinese government project, and radiocarbon dates on oracle bones point to about 1041 BC.[^wikipedia-shang-dynasty]"
+      },
+      "religion": {
+        "kind": "did-you-know",
+        "text": "Kings asked the oracle bones about almost everything, from war and harvests to childbirth and even a royal toothache.[^asian-art-museum-shang-dynasty]"
+      }
+    },
+    "figures": {
+      "gifts": {
+        "src": "/art/sheets/shang-dynasty/picture.webp",
+        "alt": "A square bronze cooking vessel standing on four legs, with two upright handles and rows of raised studs framing each side panel.",
+        "title": "Square ritual cauldron (fang ding), Shang dynasty, bronze, Shanxi Museum, Taiyuan",
+        "credit": "Photo: Gary Lee Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shang_Bronze_Fang_Ding_01.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "kind": "place",
+  "id": "western-zhou",
+  "name": "Western Zhou",
+  "say": {
+    "respell": "WES-tern JOH"
+  },
+  "aliases": ["Zhou", "Chou", "Zhou dynasty", "Western Chou"],
+  "placeholder": "king-foreign",
+  "summary": "The Zhou kings of northern China, about 1046 to 771 BC, ruling from Fenghao near modern Xi'an. They gave China the idea of the Mandate of Heaven.",
+  "years": {
+    "from": -1046,
+    "to": -771
+  },
+  "claims": [
+    {
+      "text": "The Zhou overthrew the Shang dynasty in about 1046 BC and ruled from the west until 771 BC, when their capital was sacked.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-western-zhou", "smithsonian-zhou-dynasty"],
+      "section": "period"
+    }
+  ],
+  "tags": {},
+  "location": {
+    "lat": 34.21,
+    "lon": 108.72,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Western Zhou were a line of Chinese kings who overthrew the Shang dynasty in about 1046 BC and ruled northern China from the Wei River valley.[^wikipedia-western-zhou][^smithsonian-zhou-dynasty] Their capital was Fenghao, near modern Xi'an.[^wikipedia-fenghao]",
+        "They taught that Heaven gives a ruler the right to rule, the Mandate of Heaven, and takes it away from a ruler who fails.[^smithsonian-zhou-dynasty] In 771 BC rebels and raiders sacked their capital, and the kings moved east, so the age that follows is called the Eastern Zhou.[^wikipedia-western-zhou]"
+      ],
+      "period": [
+        "King Wu of Zhou defeated the last Shang king at the Battle of Muye in about 1046 BC.[^wikipedia-western-zhou] After Wu died, his brother the Duke of Zhou ruled for Wu's young son, King Cheng; he put down a revolt and founded a second capital at Chengzhou, near modern Luoyang.[^wikipedia-western-zhou]",
+        "The Zhou were at their strongest for about seventy years.[^wikipedia-western-zhou] Then, in about 977 BC, King Zhao led his armies against the state of Chu in the south and lost both the armies and his life.[^wikipedia-western-zhou]"
+      ],
+      "capital": [
+        "Fenghao was a pair of cities on either side of the Feng River, in the southwest of modern Xi'an. King Wen founded Fengjing on the west bank, and his son King Wu built Haojing on the east bank.[^wikipedia-fenghao]"
+      ],
+      "government": [
+        "The king ruled a home domain in the Wei valley himself, and gave the lands beyond to relatives and nobles who ruled them as regional states.[^wikipedia-western-zhou][^smithsonian-zhou-dynasty] This is often called feudalism, but historians warn that the word fits poorly.[^wikipedia-western-zhou] The king kept two standing forces: the Six Armies in the west and the Eight Armies at Chengzhou.[^wikipedia-western-zhou]"
+      ],
+      "religion": [
+        "The Zhou worshipped Heaven, Tian, as the highest power.[^smithsonian-zhou-dynasty] They explained their victory over the Shang by saying Heaven had taken its mandate from a wicked king and given it to them.[^wikipedia-western-zhou][^smithsonian-zhou-dynasty]"
+      ],
+      "gifts": [
+        "The Zhou cast ritual bronze vessels for offerings to their ancestors, and their inscriptions grew longer, recording gifts, battles and honors.[^smithsonian-zhou-dynasty] Thousands of these inscriptions survive, and they are the main written record of the age.[^wikipedia-western-zhou] Sets of bronze bells were a new Zhou form.[^smithsonian-zhou-dynasty]",
+        "Some of the oldest parts of the Book of Songs and the Book of Documents, later Chinese classics, come from this time.[^wikipedia-western-zhou]"
+      ],
+      "fall": [
+        "In 841 BC King Li was driven into exile and a regency ruled in his place; the historian Sima Qian's year-by-year dates begin from this year.[^wikipedia-western-zhou] King You set aside his queen for a favorite, Bao Si. The queen's father, the Marquis of Shen, joined with the state of Zeng and the Quanrong people; in 771 BC they killed King You and sacked Fenghao.[^wikipedia-western-zhou][^wikipedia-fenghao] The court moved east to Luoyi, near Luoyang.[^wikipedia-western-zhou]"
+      ],
+      "survives": [
+        "The Zhou house lasted as the Eastern Zhou until 221 BC, though real power passed to the regional states.[^smithsonian-zhou-dynasty] Confucius, who lived from 551 to 479 BC, taught in the Eastern Zhou age.[^smithsonian-zhou-dynasty]"
+      ]
+    },
+    "hover": {
+      "capital": "Fenghao, near modern Xi'an",
+      "gifts": "Ritual bronzes; Mandate of Heaven"
+    },
+    "eras": {
+      "kingdom": "Zhou kings defeat the Shang",
+      "divided-kingdom": "Zhou rule ends; court moves east"
+    },
+    "stats": {
+      "period": [
+        {
+          "value": "1046–771 BC",
+          "label": "the Western Zhou, from Muye to Fenghao's fall",
+          "source": "wikipedia-western-zhou"
+        }
+      ],
+      "fall": [
+        {
+          "value": "841 BC",
+          "label": "where Sima Qian's yearly dates begin",
+          "source": "wikipedia-western-zhou"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "The date of the Zhou conquest is still argued. Many follow about 1046 BC, while the Smithsonian gives about 1050 BC; dates before 841 BC cannot be fixed for certain.[^wikipedia-western-zhou][^smithsonian-zhou-dynasty]"
+      },
+      "gifts": {
+        "kind": "look-closer",
+        "text": "Zhou bronze inscriptions grew longer over time, so that a single vessel could record a whole event, such as a gift from the king.[^smithsonian-zhou-dynasty]"
+      }
+    },
+    "figures": {
+      "gifts": {
+        "src": "/art/sheets/western-zhou/picture.webp",
+        "alt": "A heavy bronze cauldron on three legs, with two upright handles on its rim and bands of square spiral patterns around the body, in a museum case.",
+        "title": "Bronze ding cauldron, Western Zhou, from the state of Yan, Capital Museum, Beijing",
+        "credit": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_Zhou_Bronze_Ding_02.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

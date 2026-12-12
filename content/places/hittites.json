@@ -1,0 +1,137 @@
+{
+  "kind": "place",
+  "id": "hittites",
+  "name": "Hittite Empire",
+  "say": {
+    "respell": "HIT-tites"
+  },
+  "placeholder": "king-foreign",
+  "aliases": ["Hittites", "Hatti", "Children of Heth"],
+  "summary": "A Bronze Age empire in Anatolia, now central Turkey, ruled from Hattusa from about 1650 to 1180 BC. It rivaled Egypt for Syria, and the Bible names Hittites many times.",
+  "claims": [],
+  "tags": {
+    "passages": [
+      "Gen 23:10",
+      "Gen 26:34",
+      "2Sam 11:3",
+      "1Kgs 11:1",
+      "2Chr 1:17",
+      "2Kgs 7:6"
+    ],
+    "people": ["uriah", "abraham", "esau", "solomon"],
+    "places": ["hebron"]
+  },
+  "years": {
+    "from": -1650,
+    "to": -1180
+  },
+  "location": {
+    "lat": 40.02,
+    "lon": 34.61,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Hittites built a great empire in Anatolia, in what is now central Turkey, from about 1650 to about 1180 BC. From their capital, Hattusa, they fought Egypt for Syria and then made a lasting peace with it. Their scribes left some 30,000 clay tablets in the oldest written Indo-European language we know. The Bible names Hittites many times, from Ephron, who sold Abraham a burial cave, to Uriah, a soldier in David's army, though scholars debate how those Hittites relate to this empire."
+      ],
+      "period": [
+        "Historians date the Hittite kingdom from about 1650 to about 1190 BC.[^wikipedia-hittites] In about 1650 BC a king named Labarna moved his capital from Neša to Hattusa and took the throne name Hattusili, \"man of Hattusa\".[^wikipedia-hattusa][^nwe-hittites] A later king, Mursili I, marched as far as Babylon and sacked it, in about 1595 BC by the most common reckoning.[^wikipedia-hittites][^nwe-hittites]",
+        "The empire was at its peak in the middle of the 1300s BC, when it held most of Anatolia.[^wikipedia-hittites]"
+      ],
+      "capital": [
+        "Hattusa lies near the town of Boğazkale, in Turkey's Çorum Province, inside a great bend of the Kızılırmak River.[^wikipedia-hattusa] At its height the city covered about 1.8 km², and its people have been estimated at about 10,000.[^wikipedia-hattusa] More than 6 km of double walls were built around it under Suppiluliuma I, who reigned from about 1344 to 1322 BC.[^wikipedia-hattusa]",
+        "About 30,000 clay tablets have been recovered there.[^wikipedia-hattusa] UNESCO added Hattusa to the World Heritage list in 1986.[^wikipedia-hattusa]"
+      ],
+      "leaders": [
+        "Suppiluliuma I and his son Mursili II spread Hittite rule over most of Anatolia and into Syria.[^nwe-hittites] Queen Puduhepa signed treaties with her husband, King Hattusili III.[^nwe-hittites] She also wrote her own letters to Ramesses II of Egypt.[^nwe-hittites]"
+      ],
+      "israel": [
+        "The Bible names the Hittites, or \"children of Heth\", many times.[^wikipedia-biblical-hittites] Ephron the Hittite sold Abraham the cave of Machpelah at Hebron as a family grave (Genesis 23:10-20). Esau married Hittite wives (Genesis 26:34), Uriah the Hittite was a soldier in David's army (2 Samuel 11:3), and Hittite women were among Solomon's foreign wives (1 Kings 11:1).",
+        "In two places the Hittites appear as a great power. Solomon's traders sold horses and chariots to the Hittite kings (2 Chronicles 1:17). Later, the Aramean army besieging Samaria fled, afraid that Israel's king had hired the Hittite kings against them (2 Kings 7:6).",
+        "Scholars debate how these Hittites relate to the empire of Hattusa.[^wikipedia-biblical-hittites] Archaeologists of the 1800s gave the newly found empire the Bible's name, and the label has stayed by custom, though the match has come under closer study since.[^wikipedia-hittites] Some scholars hold that the two are one people; others, such as E. A. Speiser, think the likeness of the names is a coincidence.[^wikipedia-biblical-hittites]",
+        "Trevor Bryce takes a middle view. Most of the Bible's Hittites, he argues, were a small Canaanite hill people with Semitic names. The Hittite kings of 2 Kings and 2 Chronicles were the Neo-Hittite kingdoms of northern Syria, which outlived the empire.[^wikipedia-biblical-hittites]"
+      ],
+      "government": [
+        "Queens held real power at the Hittite court, as Puduhepa's treaties show.[^nwe-hittites] About 200 Hittite laws survive on clay tablets.[^nwe-hittites] Over time the laws moved away from death and maiming as punishments toward fines and payment to the victim, though some crimes stayed capital.[^wikipedia-hittites][^nwe-hittites]"
+      ],
+      "religion": [
+        "Hittite religion drew on the beliefs of many neighbours, from the Hurrians to Mesopotamia and Canaan.[^wikipedia-hittites] The storm god Tarhunt was chief among the gods, and the bull was his animal.[^wikipedia-hittites] One Hittite story tells of his fight with a great serpent, Illuyanka.[^wikipedia-hittites]"
+      ],
+      "language": [
+        "Hittite and its close cousin Luwian are the oldest written languages we know from the Indo-European family, which includes English.[^wikipedia-hittites] A Czech scholar, Bedřich Hrozný, cracked the script in 1915.[^wikipedia-hittites][^nwe-hittites] He wrote that \"Hittite is in the main an Indo-European language\".[^wikipedia-hittites]"
+      ],
+      "army": [
+        "The Hittites were famous for their chariots.[^nwe-hittites] In about 1274 BC, in the fifth year of Ramesses II, the Hittite and Egyptian armies met at Kadesh in Syria.[^wikipedia-hittites] Ramesses claimed a victory, but the battle was in fact a draw.[^nwe-hittites]",
+        "In about 1258 BC, in Ramesses' 21st year, the two empires made peace.[^wikipedia-hittites] A Hittite copy of the treaty is on display at the Istanbul Archaeology Museum.[^wikipedia-hattusa]"
+      ],
+      "fall": [
+        "The empire was worn down by civil war, rival claims to the throne and the raids of the Sea Peoples.[^nwe-hittites] Hattusa was destroyed with the Hittite state in about 1200 BC, during the wider collapse of the Late Bronze Age.[^wikipedia-hattusa]",
+        "Smaller Neo-Hittite city-states lived on in southern Anatolia and northern Syria, some until about 700 BC under Assyrian rule.[^wikipedia-hittites][^nwe-hittites]"
+      ],
+      "survives": [
+        "Hugo Winckler began digging at Hattusa in 1906 and found a royal archive of about 10,000 tablets.[^wikipedia-hittites] German archaeologists have dug there since 1932.[^nwe-hittites]"
+      ]
+    },
+    "hover": {
+      "capital": "Hattusa, in central Turkey",
+      "gifts": "Oldest written Indo-European tongue"
+    },
+    "eras": {
+      "patriarchs": "Old Kingdom rises at Hattusa",
+      "exodus": "Empire rivals Egypt for Syria",
+      "conquest-judges": "Hattusa falls, about 1200 BC"
+    },
+    "stats": {
+      "capital": [
+        {
+          "value": "1.8 km²",
+          "label": "area of Hattusa at its height",
+          "source": "wikipedia-hattusa"
+        },
+        {
+          "value": "30,000",
+          "label": "clay tablets found at Hattusa",
+          "source": "wikipedia-hattusa"
+        },
+        {
+          "value": "6 km+",
+          "label": "of city walls under Suppiluliuma I",
+          "source": "wikipedia-hattusa"
+        }
+      ],
+      "army": [
+        {
+          "value": "about 1274 BC",
+          "label": "battle with Egypt at Kadesh",
+          "source": "wikipedia-hittites"
+        },
+        {
+          "value": "about 1258 BC",
+          "label": "peace treaty with Ramesses II",
+          "source": "wikipedia-hittites"
+        }
+      ]
+    },
+    "callouts": {
+      "israel": {
+        "kind": "in-dispute",
+        "text": "Are the Bible's Hittites the Hittites of Hattusa? Scholars of the 1800s thought so and named the empire after them. Today some agree, some see only a likeness of names, and Trevor Bryce splits the difference: a small Canaanite people in Genesis, the Neo-Hittite kings of Syria in 2 Kings.[^wikipedia-biblical-hittites][^wikipedia-hittites]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/hittites/picture.webp",
+        "alt": "Two huge upright stones form a gateway in a wall of rough boulders; each is carved with the head and chest of a lion, and a gravel path runs between them.",
+        "title": "The Lion Gate of Hattusa, Hittite capital, Boğazkale, Turkey",
+        "credit": "Photo: Bernard Gagnon, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lion_Gate,_Hattusa_01.jpg",
+        "focus": [0.5, 0.55],
+        "status": "draft"
+      }
+    }
+  }
+}

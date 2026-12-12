@@ -1,0 +1,151 @@
+{
+  "kind": "place",
+  "id": "kingdom-of-kush",
+  "name": "Kingdom of Kush",
+  "say": {
+    "respell": "KOOSH"
+  },
+  "aliases": [
+    "Kush",
+    "Cush",
+    "Kushites",
+    "Nubia",
+    "Napata",
+    "Meroë",
+    "Meroe",
+    "Ethiopia"
+  ],
+  "placeholder": "group-egyptian",
+  "summary": "A Nubian kingdom on the Nile in what is now Sudan, from about 900 BC to about AD 350. Its kings ruled Egypt for a time, and its later capital Meroë built over 200 pyramids.",
+  "years": {
+    "from": -900,
+    "to": 350
+  },
+  "claims": [
+    {
+      "text": "The kingdom of Kush rose in Nubia after Egypt's New Kingdom declined, first with its capital at Napata and later at Meroë.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kingdom-of-kush"],
+      "section": "period"
+    },
+    {
+      "text": "Tirhakah king of Cush came out to fight Sennacherib.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:9"],
+      "section": "israel"
+    },
+    {
+      "text": "Philip met an Ethiopian official in charge of the treasury of Candace, queen of the Ethiopians.",
+      "certainty": "scripture",
+      "refs": ["Acts 8:27"],
+      "section": "israel"
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 19:9", "Isa 37:9", "Acts 8:27"],
+    "people": ["tirhakah", "sennacherib", "hezekiah", "philip-the-evangelist"],
+    "places": ["cush", "egypt"]
+  },
+  "location": {
+    "lat": 16.94,
+    "lon": 33.75,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Kush was a kingdom of Nubia, on the Nile south of Egypt, in what is now Sudan.[^wikipedia-kingdom-of-kush] Its kings conquered Egypt in the 700s BC and ruled it as pharaohs for nearly a century.[^natgeo-nubian-pharaohs][^wikipedia-kingdom-of-kush] After the Assyrians drove them out, they ruled on from Napata and then Meroë, where they built more than 200 pyramids, until about AD 350.[^wikipedia-meroe][^wikipedia-kingdom-of-kush]",
+        "The Bible calls this land Cush. Its king Tirhakah marched against Sennacherib (2 Kings 19:9), and centuries later an official of its queen met Philip on the road to Gaza (Acts 8:27)."
+      ],
+      "period": [
+        "Kush grew up where the Kerma kingdom had stood long before.[^wikipedia-kingdom-of-kush] After Egypt's New Kingdom lost its hold on Nubia, about 1070 BC, an independent kingdom rose with its center at Napata, near the holy mountain of Jebel Barkal.[^wikipedia-kingdom-of-kush] Its first king known by name is Alara.[^wikipedia-kingdom-of-kush]"
+      ],
+      "height": [
+        "King Kashta took Upper Egypt, and his son Piye marched north in about 727 BC, taking Hermopolis and Memphis.[^natgeo-nubian-pharaohs][^wikipedia-kingdom-of-kush] The Kushite kings became Egypt's Twenty-fifth Dynasty, and Shabaka and Shebitku made Thebes their capital.[^natgeo-nubian-pharaohs]",
+        "Taharqa, who reigned from 690 to 664 BC, built at Karnak and at Kawa in Nubia.[^natgeo-nubian-pharaohs][^wikipedia-taharqa] But the Assyrian king Esarhaddon took Memphis in about 671 BC, Ashurbanipal drove Taharqa south, and his successor Tanutamani was beaten in about 663 BC.[^wikipedia-taharqa][^natgeo-nubian-pharaohs]"
+      ],
+      "capital": [
+        "The early kings were buried at el-Kurru, near Napata, where Piye built the first true Kushite pyramid.[^wikipedia-kingdom-of-kush][^natgeo-nubian-pharaohs] Taharqa was buried at Nuri in the largest Nubian pyramid.[^wikipedia-taharqa]",
+        "After the Egyptian king Psamtik II sacked Napata, King Aspelta moved the capital south to Meroë, perhaps about 591 BC.[^wikipedia-kingdom-of-kush] Meroë lay on the east bank of the Nile about 200 km northeast of Khartoum, in a land rich in iron ore and wood.[^wikipedia-meroe][^wikipedia-kingdom-of-kush]"
+      ],
+      "government": [
+        "Women held great power at Meroë. The kandake, the queen mother, shared rule with the king, and some kandakes ruled in their own right.[^wikipedia-meroe][^wikipedia-kandake] When Rome took Egypt, Queen Amanirenas sent an army that sacked Aswan; the Romans struck back as far as Napata, but Kush won a favorable peace.[^wikipedia-kingdom-of-kush][^wikipedia-kandake]"
+      ],
+      "religion": [
+        "The Kushites worshipped Amun, the god of Egypt's Thebes, and believed Jebel Barkal was his home.[^wikipedia-kingdom-of-kush] At Meroë they also honored their own lion god, Apedemak, with a temple at Naqa.[^wikipedia-kingdom-of-kush][^wikipedia-meroe]"
+      ],
+      "gifts": [
+        "Meroë smelted iron in furnaces from at least the 600s or 500s BC.[^wikipedia-kingdom-of-kush] By the 200s BC scribes there wrote the Meroitic language in its own alphabet of 23 letters; the letters can be read, but the language is still poorly understood.[^wikipedia-meroe][^wikipedia-kingdom-of-kush] Farmers lifted river water with the saqiyah, an ox-driven waterwheel.[^wikipedia-kingdom-of-kush]"
+      ],
+      "fall": [
+        "Kush weakened from the 1st and 2nd centuries AD.[^wikipedia-kingdom-of-kush] In about AD 330 to 350 armies of Aksum, from what is now Ethiopia and Eritrea, took Meroë, and the land later split into three kingdoms, Nobatia, Makuria and Alodia.[^wikipedia-kingdom-of-kush][^wikipedia-meroe]"
+      ],
+      "today": [
+        "Sudan has more pyramids than Egypt, more than 200 at Meroë alone.[^natgeo-nubian-pharaohs][^wikipedia-meroe] The sites of the island of Meroë became a UNESCO World Heritage Site in 2011.[^wikipedia-meroe]"
+      ],
+      "israel": [
+        "The Bible's land of Cush is this Nubian kingdom on the Nile south of Egypt.[^wikipedia-kingdom-of-kush] In 701 BC, when Sennacherib of Assyria invaded Judah, Tirhakah king of Cush marched out against him, and the Assyrian turned to meet him while threatening Hezekiah in Jerusalem (2 Kings 19:9; Isaiah 37:9).[^wikipedia-kingdom-of-kush][^wikipedia-taharqa] This is Taharqa, one of the Kushite pharaohs of Egypt.[^wikipedia-taharqa]",
+        "Kandake was a royal title at Meroë, which Greeks and Romans took for a name.[^wikipedia-kandake] So when Acts tells of an Ethiopian official in charge of all the treasure of Candace, queen of the Ethiopians, who was baptized by Philip, he served a queen of Meroë (Acts 8:26-39).[^wikipedia-kandake][^wikipedia-ethiopian-eunuch] Which kandake reigned then is not known.[^wikipedia-kandake]"
+      ]
+    },
+    "hover": {
+      "capital": "Napata, then Meroë, on the Nile",
+      "gifts": "Pyramids, iron, a script of its own"
+    },
+    "eras": {
+      "divided-kingdom": "Kushite pharaohs rule Egypt",
+      "exile": "Capital moves south to Meroë",
+      "return": "Meroë grows rich on iron",
+      "jesus": "Queens rule at Meroë",
+      "early-church": "The kandake's official meets Philip",
+      "after-the-bible": "Aksum takes Meroë, about AD 350"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "690–664 BC",
+          "label": "the reign of Taharqa, Tirhakah in the Bible",
+          "source": "wikipedia-taharqa"
+        }
+      ],
+      "today": [
+        {
+          "value": "200+",
+          "label": "pyramids at Meroë",
+          "source": "wikipedia-meroe"
+        }
+      ],
+      "gifts": [
+        {
+          "value": "23",
+          "label": "letters in the Meroitic alphabet",
+          "source": "wikipedia-meroe"
+        }
+      ]
+    },
+    "callouts": {
+      "israel": {
+        "kind": "in-dispute",
+        "text": "Was Tirhakah king in about 701 BC? He did not take the throne until 690 BC, so many scholars think 2 Kings uses his later title for a young prince leading the army. One estimate makes him about 25 to 33 years old then, a commander sent by King Shabaka.[^wikipedia-taharqa]"
+      },
+      "capital": {
+        "kind": "did-you-know",
+        "text": "Long after Egypt itself had changed, Meroë kept the old Egyptian ways of worship and building alive, into the 300s AD.[^natgeo-nubian-pharaohs]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/kingdom-of-kush/picture.webp",
+        "alt": "A steep pyramid of dark stone rises behind a small sandstone chapel with a tall, gate-shaped doorway; more pyramids stand in the sand at either side.",
+        "title": "Pyramids of Meroë at Begrawiya, Sudan",
+        "credit": "Photo: Ahmed Amir, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyramids_of_Meroe_in_Bajrawiya,_Sudan_04.jpg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}

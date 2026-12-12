@@ -1,0 +1,95 @@
+{
+  "kind": "place",
+  "id": "nok-culture",
+  "name": "Nok culture",
+  "say": {
+    "respell": "NOK"
+  },
+  "aliases": ["Nok", "Nok terracottas"],
+  "placeholder": "crowd",
+  "summary": "A farming culture of central Nigeria, from about 900 BC to AD 200, known for its life-size clay sculptures of heads and figures and for early iron smelting.",
+  "years": {
+    "from": -900,
+    "to": 200
+  },
+  "claims": [
+    {
+      "text": "The Nok culture of central Nigeria made terracotta sculptures from at least 900 BC to about AD 200.",
+      "certainty": "consensus",
+      "sources": ["archaeology-nok-of-nigeria", "wikipedia-nok-culture"],
+      "section": "short"
+    }
+  ],
+  "tags": {},
+  "location": {
+    "lat": 9.5,
+    "lon": 8.0,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Nok was a culture, not a kingdom: farming people of central Nigeria who lived in small villages from at least 900 BC to about AD 200.[^archaeology-nok-of-nigeria][^wikipedia-nok-culture] They are known for clay sculptures of human heads and figures, some almost life-size, and for early iron smelting.[^wikipedia-nok-culture][^archaeology-nok-of-nigeria] It is named after the village of Nok, where the first sculptures were found.[^wikipedia-nok-culture]"
+      ],
+      "culture": [
+        "The Nok people grew pearl millet and cowpeas and lived in small hamlets; there is no sign of towns or of a ruling class.[^wikipedia-nok-culture] They seem to have been complex mainly in their rituals.[^wikipedia-nok-culture]",
+        "At Taruga archaeologists found 13 iron furnaces, and a smelter at Intini dates to about 519 to 410 BC.[^archaeology-nok-of-nigeria] Whether the Nok people learned ironworking on their own or from others is still debated.[^archaeology-nok-of-nigeria]"
+      ],
+      "gifts": [
+        "The sculptures are hollow, built up from coils of clay, with large heads, almond eyes, parted lips and careful hair and jewelry.[^wikipedia-nok-culture][^archaeology-nok-of-nigeria] They show musicians, couples and other people; what they were made for is unknown.[^archaeology-nok-of-nigeria][^wikipedia-nok-culture]",
+        "Tin miners found the first one in 1928, about 7 meters down. In 1943 the archaeologist Bernard Fagg saw a clay head being used as a scarecrow, and went on to gather nearly 200 pieces.[^wikipedia-nok-culture][^archaeology-nok-of-nigeria]"
+      ],
+      "today": [
+        "Looting has done great harm: in the area German teams studied from 2005 to 2021, over 90 percent of sites had been dug up by looters.[^wikipedia-nok-culture] Some see Nok art as an ancestor of the later art of Ife and Benin, but that link is not proven.[^archaeology-nok-of-nigeria][^wikipedia-nok-culture]"
+      ]
+    },
+    "hover": {
+      "then": "Farming villages; early iron",
+      "gifts": "Clay heads, almost life-size"
+    },
+    "eras": {
+      "divided-kingdom": "Nok sculptors at work",
+      "exile": "Iron smelting in central Nigeria",
+      "return": "Nok villages and furnaces",
+      "jesus": "Late Nok culture",
+      "early-church": "Late Nok culture",
+      "after-the-bible": "Nok fades after about AD 200"
+    },
+    "stats": {
+      "culture": [
+        {
+          "value": "13",
+          "label": "iron furnaces found at Taruga",
+          "source": "archaeology-nok-of-nigeria"
+        }
+      ],
+      "today": [
+        {
+          "value": "90%+",
+          "label": "of sites in one study area dug by looters",
+          "source": "wikipedia-nok-culture"
+        }
+      ]
+    },
+    "callouts": {
+      "short": {
+        "kind": "in-dispute",
+        "text": "When did Nok begin? Dates for the culture run from about 1500 BC to about 900 BC for its start, and the decline after about AD 200 is little understood.[^wikipedia-nok-culture][^archaeology-nok-of-nigeria]"
+      }
+    },
+    "figures": {
+      "gifts": {
+        "src": "/art/sheets/nok-culture/picture.webp",
+        "alt": "A clay head of reddish brown terracotta with high arched brows, almond-shaped eyes with pierced pupils, a broad nose and slightly open lips.",
+        "title": "Male head, Nok culture, 550 to 50 BC, terracotta, Brooklyn Museum",
+        "credit": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Head,_Nok_culture,_Kaduna,_Plateau,_or_Nassarawa_state,_Nigeria,_550-50_BC,_terracotta_-_Brooklyn_Museum_-_Brooklyn,_NY_-_DSC08511.JPG",
+        "focus": [0.5, 0.4],
+        "status": "draft"
+      }
+    }
+  }
+}

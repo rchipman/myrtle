@@ -1,0 +1,116 @@
+{
+  "kind": "place",
+  "id": "olmec",
+  "name": "Olmec",
+  "say": {
+    "respell": "OHL-mek"
+  },
+  "aliases": ["Olmecs", "Olmec civilization", "San Lorenzo", "La Venta"],
+  "placeholder": "king-foreign",
+  "summary": "The first great civilization of Mexico, on the Gulf Coast of Veracruz and Tabasco from about 1200 to 400 BC, known for its giant stone heads of rulers.",
+  "years": {
+    "from": -1200,
+    "to": -400
+  },
+  "claims": [
+    {
+      "text": "The Olmecs flourished on the Gulf Coast of Mexico from about 1200 to 400 BC, first at San Lorenzo and later at La Venta.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-olmecs", "archaeology-kings-of-cooperation"],
+      "section": "period"
+    }
+  ],
+  "tags": {},
+  "location": {
+    "lat": 18.1,
+    "lon": -94.04,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Olmecs built the earliest known great civilization of Mexico, in the hot, wet lowlands of the Gulf Coast, from about 1200 to 400 BC.[^wikipedia-olmecs][^archaeology-spotlight-olmec] Their rulers lived in large centers at San Lorenzo and later La Venta, and carved giant stone heads that were likely portraits of kings.[^archaeology-kings-of-cooperation]",
+        "Later peoples of Mexico shared many Olmec ideas, though scholars debate how much they owed to them.[^wikipedia-olmecs] We do not know what the Olmecs called themselves: their name comes from Nahuatl, the language of the later Aztecs, and means \"rubber people\".[^wikipedia-olmecs]"
+      ],
+      "period": [
+        "Olmec ways first show at San Lorenzo, in Veracruz, by about 1400 BC, and the city flourished from about 1200 to 900 BC.[^wikipedia-olmecs][^archaeology-kings-of-cooperation] After San Lorenzo declined, La Venta, in Tabasco, became the leading center from about 900 BC.[^wikipedia-olmecs]"
+      ],
+      "capital": [
+        "La Venta's Great Pyramid, an earthen mound, was the largest building in Mexico in its day.[^wikipedia-olmecs]"
+      ],
+      "government": [
+        "The colossal heads suggest strong kings who ruled from palaces and showed off their power.[^archaeology-kings-of-cooperation] Statues of rulers were often broken after their time, perhaps when a ruler fell from power.[^archaeology-spotlight-olmec]",
+        "At Tres Zapotes, a later center, archaeologists see something different: four plazas, each perhaps run by its own group, sharing power instead of one king ruling alone.[^archaeology-kings-of-cooperation]"
+      ],
+      "religion": [
+        "There is evidence of bloodletting as a ritual; whether they made human sacrifices is not known for certain.[^wikipedia-olmecs]"
+      ],
+      "trade": [
+        "Olmec rulers traded for jade from the Motagua River valley in Guatemala and for other precious stones from far away.[^wikipedia-olmecs] Some scholars think La Venta fell when this trade in fine goods stopped.[^archaeology-kings-of-cooperation]"
+      ],
+      "gifts": [
+        "Seventeen colossal heads are known, ten from San Lorenzo and four from La Venta.[^wikipedia-olmecs] They are carved from basalt and stand up to 3.4 meters high.[^wikipedia-olmecs]",
+        "Rubber balls found at El Manatí, from about 1600 BC, are among the oldest signs of the Mesoamerican ball game.[^wikipedia-olmecs] A stone block from Cascajal, about 1100 to 900 BC, carries signs that some think are the earliest writing in the Americas.[^wikipedia-olmecs]"
+      ],
+      "fall": [
+        "The population of the Olmec heartland fell sharply between about 400 and 350 BC.[^wikipedia-olmecs] The cause is unsettled: changes in the rivers, earthquakes or volcanoes may have played a part.[^wikipedia-olmecs]"
+      ]
+    },
+    "hover": {
+      "capital": "San Lorenzo, then La Venta",
+      "gifts": "Colossal heads; the ball game"
+    },
+    "eras": {
+      "conquest-judges": "San Lorenzo rises on the Gulf Coast",
+      "kingdom": "San Lorenzo at its height",
+      "divided-kingdom": "La Venta and its Great Pyramid",
+      "exile": "La Venta leads the Gulf Coast",
+      "return": "The Olmec heartland empties"
+    },
+    "stats": {
+      "gifts": [
+        {
+          "value": "17",
+          "label": "colossal heads found so far",
+          "source": "wikipedia-olmecs"
+        },
+        {
+          "value": "3.4 m",
+          "label": "high, the tallest of the heads",
+          "source": "wikipedia-olmecs"
+        }
+      ],
+      "period": [
+        {
+          "value": "800 years",
+          "label": "of Olmec civilization, about 1200 to 400 BC",
+          "source": "archaeology-kings-of-cooperation"
+        }
+      ]
+    },
+    "callouts": {
+      "gifts": {
+        "kind": "in-dispute",
+        "text": "Did the Olmecs write? The Cascajal Block, from about 1100 to 900 BC, carries carved signs that some scholars call the oldest writing in the Americas. Others doubt that the signs are writing at all, and the question is open.[^wikipedia-olmecs]"
+      },
+      "government": {
+        "kind": "did-you-know",
+        "text": "The first colossal head known to modern scholars was found in 1862 at Tres Zapotes, long after the Olmec world had ended.[^archaeology-kings-of-cooperation]"
+      }
+    },
+    "figures": {
+      "gifts": {
+        "src": "/art/sheets/olmec/picture.webp",
+        "alt": "A huge round head carved from dark gray stone, with a broad nose, full lips and a close-fitting band across the forehead, set on a wooden base against a blue wall.",
+        "title": "Colossal head from San Lorenzo, Veracruz, about 1200 to 600 BC, National Museum of Anthropology, Mexico City",
+        "credit": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olmec_Colossal_Head,_San_Lorenzo,_Veracruz,_1200-600_BC.jpg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "kind": "place",
+  "id": "erlitou-xia",
+  "name": "Erlitou culture",
+  "say": {
+    "respell": "ER-lee-toe"
+  },
+  "placeholder": "crowd",
+  "aliases": ["Erlitou", "Xia dynasty", "Xia"],
+  "summary": "An early Bronze Age state in the Yellow River valley, about 1750 to 1500 BC, centred on a palace city at Erlitou. Many link it to the Xia of Chinese tradition; that is unproven.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": []
+  },
+  "years": {
+    "from": -1750,
+    "to": -1500
+  },
+  "location": {
+    "lat": 34.69,
+    "lon": 112.69,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Erlitou was a large early city on the Yellow River plain in China, and the centre of one of China's earliest states. Its people built palaces on raised earth platforms and cast the earliest Chinese bronze vessels on a large scale. Many Chinese scholars identify Erlitou with the Xia, the first dynasty of Chinese tradition. No writing has been found there, so the link remains unproven."
+      ],
+      "period": [
+        "Archaeologists first dated the Erlitou culture to about 1900 to 1500 BC; radiocarbon dates since 2007 narrow it to about 1750 to 1500 BC.[^wikipedia-erlitou-culture] The site, near Yanshi in Henan Province, was found in 1959.[^wikipedia-erlitou-culture]"
+      ],
+      "capital": [
+        "The city grew to about 300 hectares and, at its height, perhaps 24,000 people.[^wikipedia-erlitou-culture] A palace district was walled with rammed earth, and its largest hall stood on a platform of about 9,600 m².[^wikipedia-erlitou-culture] The site also holds the earliest wheel tracks yet found in China.[^wikipedia-erlitou-culture] By about 1450 to 1300 BC the palaces were abandoned, with no sign of war, and only a village remained.[^wikipedia-erlitou-culture]"
+      ],
+      "gifts": [
+        "Erlitou was the first culture in China to make bronze on a large scale.[^wikipedia-erlitou-culture][^smithsonian-bronze-age-casting] Its foundries cast wine cups called jue, the earliest known ding cauldrons, bells and weapons, along with objects inlaid with turquoise.[^wikipedia-erlitou-culture] The Shang later built on these skills.[^smithsonian-bronze-age-casting]"
+      ]
+    },
+    "hover": {
+      "capital": "Erlitou, near Yanshi, Henan",
+      "gifts": "First large-scale bronze in China"
+    },
+    "eras": {
+      "patriarchs": "Palace city at Erlitou"
+    },
+    "stats": {
+      "capital": [
+        {
+          "value": "300 ha",
+          "label": "area of the city at its height",
+          "source": "wikipedia-erlitou-culture"
+        },
+        {
+          "value": "24,000",
+          "label": "estimated people at the peak",
+          "source": "wikipedia-erlitou-culture"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "Was Erlitou the Xia? Many Chinese archaeologists say yes, and a government dating project assigned the site to the Xia. Some Western scholars call this premature: no writing from the time names the Xia, and the dynasty's existence remains unproven. Others have argued Erlitou was an early Shang capital.[^wikipedia-erlitou-culture][^wikipedia-xia-dynasty][^asian-art-museum-shang-dynasty]"
+      }
+    },
+    "figures": {
+      "gifts": {
+        "src": "/art/sheets/erlitou-xia/picture.webp",
+        "alt": "A slender bronze wine cup on three thin pointed legs, with a long pouring spout, a short tail and a small handle on one side.",
+        "title": "Bronze wine cup (jue), Erlitou culture, found at Yanshi, Henan, in 1984; National Museum of China",
+        "credit": "Photo: Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xia_Bronze_Jue.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

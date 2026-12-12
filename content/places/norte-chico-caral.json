@@ -1,0 +1,102 @@
+{
+  "kind": "place",
+  "id": "norte-chico-caral",
+  "name": "Caral–Supe (Norte Chico)",
+  "say": {
+    "respell": "kah-RAHL"
+  },
+  "placeholder": "crowd",
+  "aliases": ["Norte Chico", "Caral", "Caral–Supe civilization"],
+  "summary": "The oldest known civilization in the Americas, on the coast of Peru, about 3000 to 1800 BC. Its towns, such as Caral, built great stone mounds and sunken plazas, but made no pottery.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": []
+  },
+  "years": {
+    "from": -3000,
+    "to": -1800
+  },
+  "location": {
+    "lat": -10.89,
+    "lon": -77.52,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Caral–Supe, also called Norte Chico, grew up in river valleys on the dry coast of Peru, north of Lima. From about 3000 BC its people built large towns with stone platform mounds and round sunken plazas, the oldest known in the Americas. They made no pottery, grew cotton for fishing nets and traded with fishing villages on the coast. Around 1800 BC the towns were slowly left behind."
+      ],
+      "period": [
+        "Caral–Supe flourished from about 3500 to 1800 BC, with large settlements from about 3200 BC.[^wikipedia-caral-supe] In 2001 a team led by Ruth Shady, Jonathan Haas and Winifred Creamer published radiocarbon dates showing that Caral was already a town about 2600 BC.[^field-museum-caral-2001] It is the oldest known civilization in the Americas.[^wikipedia-caral-supe]"
+      ],
+      "height": [
+        "As many as 30 major centres stood in three neighbouring valleys, covering about 1,800 km².[^wikipedia-caral-supe] The Supe valley alone holds 18 large sites from before the age of pottery.[^field-museum-caral-2001]"
+      ],
+      "capital": [
+        "The best-known centre is Caral, about 120 miles north of Lima and 14 miles inland.[^field-museum-caral-2001] Its core covers just over 65 hectares.[^wikipedia-caral-supe] The largest mound, the Pirámide Mayor, measures 160 by 150 m at its base and rises about 18 m.[^wikipedia-caral-supe] Builders filled the mounds with stones packed in mesh bags woven from plant fibre, called shicra.[^wikipedia-caral-supe]"
+      ],
+      "government": [
+        "Archaeologists have found no evidence of warfare in Caral–Supe.[^wikipedia-caral-supe] Jonathan Haas has argued that government itself was \"invented\" here, though other scholars call that claim overstated.[^wikipedia-caral-supe]"
+      ],
+      "culture": [
+        "The people of Caral made no pottery, and almost no art survives.[^wikipedia-caral-supe] Archaeologists have found 32 flutes made from pelican bones.[^wikipedia-caral-supe] Knotted strings that may be an early quipu, the Andean record-keeping cord, have been reported but not yet fully published.[^wikipedia-caral-supe]"
+      ],
+      "trade": [
+        "Inland farmers grew cotton, squash and beans with the help of canals.[^field-museum-caral-2001] Coastal villages caught anchovies and sardines with cotton nets.[^wikipedia-caral-supe] A 2022 study found that plant foods made up most of the diet at Caral, which weighs against the older idea that the civilization was built on the sea.[^wikipedia-caral-supe]"
+      ],
+      "fall": [
+        "The towns declined from about 1800 BC.[^wikipedia-caral-supe] A 2025 study links the decline to a long drought, which drove people to move elsewhere.[^wikipedia-caral-supe]"
+      ]
+    },
+    "hover": {
+      "capital": "Caral, in Peru's Supe valley",
+      "gifts": "Oldest cities in the Americas"
+    },
+    "eras": {
+      "patriarchs": "Mound towns on Peru's coast"
+    },
+    "stats": {
+      "capital": [
+        {
+          "value": "18 m",
+          "label": "height of Caral's largest mound",
+          "source": "wikipedia-caral-supe"
+        },
+        {
+          "value": "65 ha",
+          "label": "Caral's central zone",
+          "source": "wikipedia-caral-supe"
+        }
+      ],
+      "height": [
+        {
+          "value": "up to 30",
+          "label": "major centres in three valleys",
+          "source": "wikipedia-caral-supe"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "Was Caral the oldest city in the Americas? It is the oldest known civilization there, but whether its towns count as true cities, and whether it was the first, is still argued.[^wikipedia-caral-supe]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/norte-chico-caral/picture.webp",
+        "alt": "A broad, stepped mound of grey stone rises from a dry, sandy plain under an overcast sky, with small flags on its top.",
+        "title": "A platform mound at Caral, Supe valley, Peru",
+        "credit": "Photo: Johnattan Rupire, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pir%C3%A1mide_en_Caral_2a.jpg",
+        "focus": [0.5, 0.55],
+        "status": "draft"
+      }
+    }
+  }
+}

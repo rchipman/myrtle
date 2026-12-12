@@ -1,0 +1,102 @@
+{
+  "kind": "place",
+  "id": "minoan-civilization",
+  "name": "Minoan civilization",
+  "say": {
+    "respell": "mih-NO-un"
+  },
+  "placeholder": "crowd",
+  "aliases": ["Minoans", "Minoan Crete", "Keftiu"],
+  "summary": "A Bronze Age culture on the island of Crete, about 3000 to 1100 BC, known for palace centres such as Knossos, bright wall paintings and its unread script, Linear A.",
+  "claims": [],
+  "tags": {
+    "passages": ["Amos 9:7", "Jer 47:4"],
+    "people": ["philistines"],
+    "places": ["crete"]
+  },
+  "years": {
+    "from": -3000,
+    "to": -1100
+  },
+  "location": {
+    "lat": 35.3,
+    "lon": 25.16,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Minoans lived on the island of Crete in the Bronze Age, from about 3000 BC. They built great palace centres such as Knossos, painted bright pictures on their walls and traded across the eastern Mediterranean. Their writing, Linear A, has never been read, so we do not know what they called themselves. After about 1450 BC, Greeks from the mainland, the Mycenaeans, came to rule the island."
+      ],
+      "period": [
+        "The Minoan civilization lasted from about 3100 to about 1100 BC, on Crete and on other islands of the Aegean.[^wikipedia-minoan-civilization] Towns grew into complex centres from about 2000 BC.[^wikipedia-minoan-civilization] The name is modern: Arthur Evans made it popular after Minos, a king in old Greek stories, and what the Minoans called themselves is unknown.[^wikipedia-minoan-civilization]"
+      ],
+      "capital": [
+        "The great palace centres stood at Knossos, Phaistos, Malia and Kato Zakros.[^wikipedia-minoan-civilization] Evans called them palaces, but later research shows they served religious and economic purposes as much as royal ones.[^wikipedia-minoan-civilization][^smarthistory-palace-at-knossos] Knossos was the largest. Estimates of its people run from about 18,000 in about 2000 BC to anywhere from 20,000 to 100,000 in about 1600 BC.[^wikipedia-minoan-civilization]",
+        "Evans dug at Knossos almost every year from 1900 to 1930, and his team rebuilt parts of it in concrete.[^smarthistory-palace-at-knossos] Much of what visitors see, including the Throne Room and most of the wall paintings, is now thought to be Mycenaean work from the palace's last phase rather than Minoan.[^smarthistory-palace-at-knossos]"
+      ],
+      "israel": [
+        "The Bible says God brought the Philistines from Caphtor (Amos 9:7), and Jeremiah calls them \"the remnant of the Caphtorim\" (Jeremiah 47:4). Caphtor has sometimes been identified with Crete, though the match is not certain.[^wikipedia-minoan-civilization][^wikipedia-philistines]"
+      ],
+      "religion": [
+        "Female figures lead in Minoan art, and their religion seems to have centred on goddesses served by women.[^wikipedia-minoan-civilization] Worship took place at peak sanctuaries on mountain tops and in sacred caves.[^wikipedia-minoan-civilization] Scenes of young people leaping over bulls appear in paintings and sculpture and probably had a religious meaning.[^wikipedia-minoan-civilization]"
+      ],
+      "language": [
+        "The Minoans wrote in two scripts, Cretan hieroglyphs and Linear A. Neither has been fully deciphered, so their language is still unknown.[^wikipedia-minoan-civilization] The Mycenaeans later adapted Linear A into Linear B to write Greek, and Linear B was deciphered in 1952.[^wikipedia-minoan-civilization]"
+      ],
+      "trade": [
+        "Crete had few metals, so the Minoans traded farm goods and fine crafts for raw metal.[^wikipedia-minoan-civilization] Their contacts reached Egypt, Cyprus, Canaan and Anatolia.[^wikipedia-minoan-civilization] Egyptian paintings of the 1400s BC show Cretans bringing gifts, and Egyptian texts call them Keftiu, from \"islands in the middle of the sea\".[^wikipedia-minoan-civilization]"
+      ],
+      "fall": [
+        "Severe destructions across Crete in about 1470 BC ended the age of the great palaces.[^wikipedia-minoan-civilization] Because some sites were spared, many scholars think the fires were set on purpose, but the cause is still debated: Mycenaean conquest, unrest on the island, or the lasting effects of the eruption of Thera.[^wikipedia-minoan-civilization] After about 1450 BC the Mycenaean Greeks dominated Crete in culture and perhaps in politics.[^wikipedia-minoan-civilization]"
+      ]
+    },
+    "hover": {
+      "capital": "Knossos and other palaces, Crete",
+      "gifts": "Bright frescoes; Linear A script"
+    },
+    "eras": {
+      "patriarchs": "Palace age on Crete",
+      "exodus": "Palaces burn; Mycenaeans take over",
+      "conquest-judges": "Crete under Mycenaean Greeks"
+    },
+    "stats": {
+      "capital": [
+        {
+          "value": "18,000",
+          "label": "people at Knossos in about 2000 BC",
+          "source": "wikipedia-minoan-civilization"
+        },
+        {
+          "value": "1900–1930",
+          "label": "years Arthur Evans dug at Knossos",
+          "source": "smarthistory-palace-at-knossos"
+        }
+      ]
+    },
+    "callouts": {
+      "capital": {
+        "kind": "look-closer",
+        "text": "The throne in the picture may not be Minoan at all. Scholars now think the Throne Room at Knossos, like most of its wall paintings, belongs to the palace's last phase, under Mycenaean rule.[^smarthistory-palace-at-knossos]"
+      },
+      "fall": {
+        "kind": "in-dispute",
+        "text": "When did Thera erupt? Radiocarbon dates put the great eruption of the volcano north of Crete at about 1600 BC, but links to Egyptian records would place it about a century later. Scholars still argue over the date.[^wikipedia-minoan-civilization]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/minoan-civilization/picture.webp",
+        "alt": "A stone chair with a tall wavy back stands against a deep red wall painted with tall plants and a lying griffin, with stone benches along the walls on either side.",
+        "title": "The Throne Room of the palace at Knossos, Crete, as restored by Arthur Evans",
+        "credit": "Photo: Jebulon, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Throne_of_Minos_at_Knossos_Palace.jpg",
+        "focus": [0.6, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

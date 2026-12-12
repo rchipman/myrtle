@@ -1,0 +1,91 @@
+{
+  "kind": "place",
+  "id": "kerma-culture",
+  "name": "Kingdom of Kerma",
+  "say": {
+    "respell": "KUR-muh"
+  },
+  "placeholder": "king-foreign",
+  "aliases": ["Kerma", "Kerma culture", "Early Kush"],
+  "summary": "A Nubian kingdom on the Nile in today's Sudan, about 2500 to 1500 BC, ruled from the city of Kerma. At its height it rivaled Egypt, until Egyptian armies destroyed it.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": ["cush"]
+  },
+  "years": {
+    "from": -2500,
+    "to": -1450
+  },
+  "location": {
+    "lat": 19.6,
+    "lon": 30.41,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Kerma was the first great kingdom of Nubia, on the Nile south of Egypt, in what is now Sudan. From about 2500 BC its capital, also called Kerma, grew into the earliest known city in Africa outside Egypt. At its height it ruled the Nile valley for hundreds of miles and even raided Egypt. Egyptian armies destroyed it in about 1500 BC, but later Nubian kingdoms grew from its roots."
+      ],
+      "period": [
+        "Archaeologists divide Kerma into early, middle and classic phases, from about 2500 to 1500 BC; it was strongest in the classic phase, from about 1750 BC.[^wikipedia-kerma-culture] By about 1650 BC its kings ruled the Nile from the First to the Fourth Cataract.[^ebsco-kerma-kingdom]"
+      ],
+      "capital": [
+        "The city of Kerma lies near the Third Cataract of the Nile.[^wikipedia-kerma-culture] Its great mud-brick temple, the Western Deffufa, still stands about 19 m high.[^ebsco-kerma-kingdom] Early excavators thought it was the palace of an Egyptian governor, but later work showed that Nubians built it.[^archaeology-stirn-kerma]"
+      ],
+      "trade": [
+        "Kerma traded gold, ebony, ivory, incense, leopard skins and ostrich eggshells, much of it with Egypt.[^ebsco-kerma-kingdom][^wikipedia-kerma-culture] Its army was known for its archers.[^wikipedia-kerma-culture]"
+      ],
+      "religion": [
+        "Kerma's kings were buried under huge round mounds about 200 feet across.[^archaeology-stirn-kerma] The largest royal burials included human sacrifice, with more than a hundred people buried alongside the king.[^archaeology-stirn-kerma] Hundreds of cattle skulls ring some graves.[^archaeology-stirn-kerma]"
+      ],
+      "fall": [
+        "Kerma allied with the Hyksos, the foreign rulers of northern Egypt, and an Egyptian tomb inscription records a Kerman attack deep into Egypt in about 1575 to 1550 BC.[^wikipedia-kerma-culture] Egypt struck back. Thutmose I invaded in about 1500 BC, and Egypt took over Nubia, though revolts went on for many years.[^wikipedia-kerma-culture][^archaeology-stirn-kerma]",
+        "Some scholars call Kerma the first capital of Kush, and a later Kingdom of Kush rose in the same region from about 1000 BC.[^archaeology-stirn-kerma][^wikipedia-kerma-culture]"
+      ]
+    },
+    "hover": {
+      "capital": "Kerma, by the Nile's Third Cataract",
+      "gifts": "Africa's oldest city beyond Egypt"
+    },
+    "eras": {
+      "patriarchs": "Kerma rules Upper Nubia",
+      "exodus": "Egypt conquers Kerma"
+    },
+    "stats": {
+      "capital": [
+        {
+          "value": "about 19 m",
+          "label": "height of the Western Deffufa",
+          "source": "ebsco-kerma-kingdom"
+        },
+        {
+          "value": "about 30,000",
+          "label": "burials in Kerma's great cemetery",
+          "source": "archaeology-stirn-kerma"
+        }
+      ]
+    },
+    "callouts": {
+      "capital": {
+        "kind": "did-you-know",
+        "text": "Kerma was built by Nubians, not Egyptians. One archaeologist quoted in Archaeology magazine says the city \"represents the real roots of Sudanese identity\".[^archaeology-stirn-kerma]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/kerma-culture/picture.webp",
+        "alt": "A tall, weathered mud-brick mass with sloping sides rises from flat desert ground under a pale sky.",
+        "title": "The Western Deffufa, a mud-brick temple at Kerma, Sudan",
+        "credit": "Photo: Lassi, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerma-Deffufa.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

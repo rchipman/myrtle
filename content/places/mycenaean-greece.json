@@ -1,0 +1,116 @@
+{
+  "kind": "place",
+  "id": "mycenaean-greece",
+  "name": "Mycenaean Greece",
+  "say": {
+    "respell": "my-suh-NEE-un"
+  },
+  "placeholder": "king-foreign",
+  "aliases": ["Mycenaeans", "Ahhiyawa", "Achaeans"],
+  "summary": "The first Greek-speaking civilization, about 1600 to 1100 BC, ruled from fortified palaces such as Mycenae and Pylos. It wrote the earliest Greek, in Linear B, then collapsed.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": ["philistines"],
+    "places": ["philistia", "crete"]
+  },
+  "years": {
+    "from": -1600,
+    "to": -1100
+  },
+  "location": {
+    "lat": 37.73,
+    "lon": 22.76,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Mycenaeans were the first people to write in Greek. From about 1600 BC they ruled southern and central Greece from walled palaces such as Mycenae, Pylos and Tiryns, and they later took over Crete. Their kings were buried with gold masks and weapons, and their traders carried olive oil and pottery across the Mediterranean. Their palaces were destroyed in about 1200 BC, and Greece entered a long, quiet age without writing."
+      ],
+      "period": [
+        "Mycenaean Greece lasted from about 1750 to 1050 BC, the last phase of the Bronze Age in Greece.[^wikipedia-mycenaean-greece] Its great palace age ran from about 1400 to 1200 BC.[^wikipedia-mycenaean-greece] The civilization takes its name from Mycenae, in the northeast of the Peloponnese.[^wikipedia-mycenaean-greece]"
+      ],
+      "capital": [
+        "There was no single capital. Palace centres stood at Mycenae, Pylos, Tiryns, Midea, Orchomenos, Thebes, Athens and other places, each ruling its own district.[^wikipedia-mycenaean-greece] Their walls were built of boulders so huge that later Greeks believed the giant Cyclopes had set them in place.[^libretexts-myers-mycenaean]",
+        "At Mycenae, visitors still enter through the Lion Gate, built about 1300 to 1250 BC.[^libretexts-myers-mycenaean] Above its doorway two carved lions stand on either side of a column.[^libretexts-myers-mycenaean]"
+      ],
+      "leaders": [
+        "Linear B tablets name the king as the wanax.[^wikipedia-mycenaean-greece] Below him came an official called the lawagetas, probably a war leader, and a class of nobles.[^wikipedia-mycenaean-greece] The palaces kept careful records of land, workers, livestock and goods.[^wikipedia-mycenaean-greece]"
+      ],
+      "israel": [
+        "Mycenaean Greece had no direct dealings with Israel that the Bible records. But it is part of the Philistine story. The earliest Philistine pottery in Canaan was a locally made version of late Mycenaean pottery, which points to roots in the Aegean world.[^wikipedia-philistines] A 2019 study of ancient DNA from Ashkelon found mostly local ancestry along with some from southern Europe.[^wikipedia-philistines]"
+      ],
+      "religion": [
+        "Linear B tablets name gods later worshiped across Greece, among them Poseidon, Athena and Dionysus.[^wikipedia-mycenaean-greece] Zeus appears too, though he does not seem to have been the chief god yet.[^wikipedia-mycenaean-greece]"
+      ],
+      "language": [
+        "The Mycenaeans adapted the Minoan script of Crete to write their own language.[^wikipedia-mycenaean-greece] The result, Linear B, is the oldest known form of written Greek.[^wikipedia-mycenaean-greece] It was deciphered in 1952.[^wikipedia-mycenaean-greece]"
+      ],
+      "trade": [
+        "Mycenaean traders sold olive oil and other goods abroad.[^wikipedia-mycenaean-greece] Their pottery spread across the Aegean. Workshops in Anatolia and southern Italy made it too.[^pagel-betts-mycenaean-culture] Hittite letters name a western kingdom called Ahhiyawa, which most scholars think was Mycenaean Greece.[^wikipedia-mycenaean-greece]"
+      ],
+      "gifts": [
+        "In 1876 Heinrich Schliemann opened the royal shaft graves of Grave Circle A at Mycenae: six tombs holding nineteen bodies.[^libretexts-myers-mycenaean] One gold death mask, made about 1550 to 1500 BC, is known as the Mask of Agamemnon.[^libretexts-myers-mycenaean][^wikipedia-mycenaean-greece] It is now in the National Archaeological Museum in Athens.[^libretexts-myers-mycenaean]",
+        "Later kings were laid in tholos tombs, round stone chambers under mounds of earth.[^wikipedia-mycenaean-greece] The largest, the Treasury of Atreus, is almost 15 m across.[^pagel-betts-mycenaean-culture]"
+      ],
+      "fall": [
+        "A wave of destruction struck the palaces from about 1250 BC.[^wikipedia-mycenaean-greece] Mycenae fell in about 1190 BC and Pylos in about 1180 BC.[^wikipedia-mycenaean-greece] Scholars still debate why: invaders such as the Dorians or the Sea Peoples, wars between the palaces, earthquakes and drought have all been proposed.[^wikipedia-mycenaean-greece]",
+        "Writing then vanished from Greece, and a Dark Age of about three centuries followed.[^pagel-betts-mycenaean-culture] Homer's Iliad, composed long afterward, remembered this world, though its poet described weapons as he knew them in his own day.[^pagel-betts-mycenaean-culture]"
+      ]
+    },
+    "hover": {
+      "capital": "Mycenae, Pylos and other palaces",
+      "gifts": "Earliest written Greek; gold masks"
+    },
+    "eras": {
+      "exodus": "Palace age at Mycenae and Pylos",
+      "conquest-judges": "Palaces fall; Philistines in Canaan"
+    },
+    "stats": {
+      "gifts": [
+        {
+          "value": "19",
+          "label": "bodies in the six tombs of Grave Circle A",
+          "source": "libretexts-myers-mycenaean"
+        },
+        {
+          "value": "almost 15 m",
+          "label": "across the Treasury of Atreus",
+          "source": "pagel-betts-mycenaean-culture"
+        }
+      ],
+      "fall": [
+        {
+          "value": "about 1180 BC",
+          "label": "palace of Pylos destroyed",
+          "source": "wikipedia-mycenaean-greece"
+        }
+      ]
+    },
+    "callouts": {
+      "gifts": {
+        "kind": "look-closer",
+        "text": "The \"Mask of Agamemnon\" is a romantic name. Schliemann hoped he had found the king of Homer's Iliad, but the mask was made in the 1500s BC, centuries before the usual dates given for the Trojan War.[^libretexts-myers-mycenaean][^wikipedia-mycenaean-greece]"
+      },
+      "fall": {
+        "kind": "in-dispute",
+        "text": "Why did the palaces fall? There is no agreed answer. Invasion, raids by the Sea Peoples, wars among the Greek kingdoms, earthquakes and drought have all been proposed, and many scholars think several struck together.[^wikipedia-mycenaean-greece]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/mycenaean-greece/picture.webp",
+        "alt": "A stone gateway in a wall of huge grey blocks, with a triangular slab above the doorway carved with two headless lions facing a central column.",
+        "title": "The Lion Gate at Mycenae, Greece, about 1300 to 1250 BC",
+        "credit": "Photo: Zde, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lion_Gate,_Mycenae,_201505.jpg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}
