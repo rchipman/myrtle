@@ -1,14 +1,29 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
-import { allPortraits, getPortrait } from "@/lib/art";
+import {
+  allPortraits,
+  getPortrait,
+  nameStandInKind,
+  speakerStandInKind,
+  standIn,
+} from "@/lib/art";
+import { bibleHref } from "@/lib/bible/bible-href";
+import { BOOK_BY_OSIS, BOOKS } from "@/lib/bible/books";
+import { nameEntry, nameLinks } from "@/lib/bible/names";
+import { isVisible } from "@/lib/content/load";
 import { getContent } from "@/lib/content/site-content";
 import { nameOfPortrait } from "@/lib/generated-art";
 import { glossaryKey } from "@/lib/glossary";
-import { PortraitBoard, type CastMember, type StandInOption } from "./board";
+import {
+  PortraitBoard,
+  type CastMember,
+  type Ref,
+  type StandInOption,
+} from "./board";
 
 export const metadata: Metadata = {
   title: "Portraits · Design system",
@@ -23,24 +38,149 @@ export const metadata: Metadata = {
  * person's part in the Bible (data/art/portrait-ratings.json). Picks, flags
  * and notes stay on this device and go back as JSON, as on /design/eyebrows
  * and /design/sound-beds. Dev only: nothing here changes a portrait.
+ *
+ * Second section (Rob, 2026-12-12: "Add them", the speakers without a person
+ * page, "include the book/chapter/verse where used"): every speaker the
+ * tagged speech names only by a label ("the shepherds", "the elders", "the
+ * crowd") or by a name-index entry no page of ours links to, with the
+ * stand-in the reader shows for them worked out the reader's way
+ * (src/lib/content/bible-chapter.ts), rated in data/art/speaker-ratings.json.
+ * Every card lists the verses where that speaker speaks.
  */
 
 type Rating = {
-  wears: string;
+  wears: string | null;
   confidence: number;
   why: string;
   suggest?: string;
 };
 type RatingsFile = { rated: string; ratings: Record<string, Rating> };
 
-function ratings(): RatingsFile {
+function ratings(file: string): RatingsFile {
   return JSON.parse(
-    readFileSync(join(process.cwd(), "data/art/portrait-ratings.json"), "utf8"),
+    readFileSync(join(process.cwd(), "data/art", file), "utf8"),
   ) as RatingsFile;
 }
 
+/** The labels the reader leaves without a figure on purpose (art.ts). */
+const NO_FIGURE =
+  /^(God\b|the LORD\b|the Lord\b|the (Holy )?Spirit\b|the wisdom of God|Scripture|the psalmist|the Book|you\b|those\b|people speaking|God’s|God's)/;
+
+type Quote = { from: [number, number]; who?: string; label?: string };
+type SpeechFile = { chapter: number; quotes: Quote[] };
+type RawRef = { osis: string; chapter: number; verse: number };
+type Spoken = {
+  key: string;
+  name: string;
+  summary: string;
+  label: boolean;
+  wears: string | null;
+  refs: RawRef[];
+};
+
+const ORDER = new Map(BOOKS.map((b, i) => [b.osis, i]));
+
+/** Where a speaker speaks, in Bible order, one entry per verse. */
+function verses(raw: RawRef[]): Ref[] {
+  const seen = new Set<string>();
+  return raw
+    .filter((r) => {
+      const k = `${r.osis}.${r.chapter}.${r.verse}`;
+      if (seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    })
+    .sort(
+      (a, b) =>
+        (ORDER.get(a.osis) ?? 99) - (ORDER.get(b.osis) ?? 99) ||
+        a.chapter - b.chapter ||
+        a.verse - b.verse,
+    )
+    .map((r) => ({
+      label: `${BOOK_BY_OSIS.get(r.osis)?.name ?? r.osis} ${r.chapter}:${r.verse}`,
+      href: `${bibleHref(r.osis, r.chapter)}#bsb-v${r.verse}`,
+    }));
+}
+
+/**
+ * Every tagged quote, sorted by who speaks: lines of people with a page of
+ * ours (keyed by entity id), and the speakers without one, grouped the way
+ * the reader pictures them (a label with the stand-in it gets in that book,
+ * or a name-index entry with its seeded stand-in). God is left out.
+ */
+function speech() {
+  const content = getContent();
+  const osisOf = new Map(content.books.map((b) => [b.id, b.osis]));
+  const links = nameLinks();
+  const linked = new Map<string, string>();
+  for (const e of content.entities)
+    if (
+      isVisible(e) &&
+      (e.kind === "person" || e.kind === "place") &&
+      links[e.id]
+    )
+      linked.set(links[e.id], e.id);
+
+  const castRefs = new Map<string, RawRef[]>();
+  const spoken = new Map<string, Spoken>();
+  const dir = join(process.cwd(), "content/speech");
+  for (const book of readdirSync(dir)) {
+    const osis = osisOf.get(book);
+    if (!osis) continue;
+    for (const f of readdirSync(join(dir, book))) {
+      if (!f.endsWith(".json")) continue;
+      const file = JSON.parse(
+        readFileSync(join(dir, book, f), "utf8"),
+      ) as SpeechFile;
+      for (const q of file.quotes) {
+        const ref = { osis, chapter: file.chapter, verse: q.from[0] };
+        if (q.who) {
+          if (q.who === "lord") continue;
+          const ours = linked.get(q.who);
+          if (ours) {
+            castRefs.set(ours, [...(castRefs.get(ours) ?? []), ref]);
+            continue;
+          }
+          const e = nameEntry(q.who);
+          if (!e) continue;
+          const key = `name:${e.id}`;
+          const s = spoken.get(key) ?? {
+            key,
+            name: e.name,
+            summary: [e.brief ?? e.about, e.tribe].filter(Boolean).join(" · "),
+            label: false,
+            wears: standIn(nameStandInKind(e), e.id) ?? null,
+            refs: [],
+          };
+          s.refs.push(ref);
+          spoken.set(key, s);
+        } else if (q.label) {
+          if (NO_FIGURE.test(q.label)) continue;
+          const wears = standIn(speakerStandInKind(q.label, osis)) ?? null;
+          const key = `label:${q.label}|${wears ?? "none"}`;
+          const s = spoken.get(key) ?? {
+            key,
+            name: q.label,
+            summary: "Named only by this label in the tagged speech.",
+            label: true,
+            wears,
+            refs: [],
+          };
+          s.refs.push(ref);
+          spoken.set(key, s);
+        }
+      }
+    }
+  }
+  return { castRefs, spoken: [...spoken.values()] };
+}
+
 function load() {
-  const { rated, ratings: byId } = ratings();
+  const { rated, ratings: byId } = ratings("portrait-ratings.json");
+  const { rated: speakersRated, ratings: bySpeaker } = ratings(
+    "speaker-ratings.json",
+  );
+  const { castRefs, spoken } = speech();
   const people = getContent().entities.filter((e) => e.kind === "person");
   const worn = new Map<string, number>();
   const wears = (portrait: string | undefined) =>
@@ -65,7 +205,9 @@ function load() {
     const asset = id ? getPortrait(id) : undefined;
     const r = byId[e.id];
     const stale = Boolean(r && id && r.wears !== id);
+    const refs = verses(castRefs.get(e.id) ?? []);
     return {
+      section: "cast",
       id: e.id,
       name: e.name,
       summary: e.summary,
@@ -79,6 +221,32 @@ function load() {
       stale,
       suggest: r?.suggest ?? null,
       suggestName: r?.suggest ? nameOf(r.suggest) : null,
+      lines: castRefs.get(e.id)?.length ?? 0,
+      refs,
+    };
+  });
+
+  const speakers: CastMember[] = spoken.map((s) => {
+    const r = bySpeaker[s.key];
+    const stale = Boolean(r && (r.wears ?? null) !== s.wears);
+    return {
+      section: "speaker",
+      id: s.key,
+      name: s.name,
+      summary: s.summary,
+      href: null,
+      portrait: s.wears,
+      wears: s.wears ? nameOf(s.wears) : "No portrait",
+      own: false,
+      sharedBy: 0,
+      confidence: r && !stale ? r.confidence : null,
+      why: r ? r.why : "Not rated yet.",
+      stale,
+      suggest: r?.suggest ?? null,
+      suggestName: r?.suggest ? nameOf(r.suggest) : null,
+      lines: s.refs.length,
+      refs: verses(s.refs),
+      label: s.label,
     };
   });
 
@@ -89,12 +257,12 @@ function load() {
     .map((p) => ({ id: p.id, name: nameOf(p.id) }))
     .sort((a, b) => a.name.localeCompare(b.name));
 
-  return { cast, standIns, rated };
+  return { cast, speakers, standIns, rated, speakersRated };
 }
 
 export default function PortraitsPage() {
   if (process.env.NODE_ENV === "production") notFound();
-  const { cast, standIns, rated } = load();
+  const { cast, speakers, standIns, rated, speakersRated } = load();
   const low = cast.filter((c) => c.confidence !== null && c.confidence < 60);
   return (
     <main className="mx-auto max-w-[96rem] px-5 pt-10 pb-56 sm:px-8">
@@ -122,10 +290,20 @@ export default function PortraitsPage() {
             the bottom right and hand it back. Nothing here changes a portrait
             until the JSON is applied.
           </p>
+          <p className="mt-2 max-w-3xl font-ui text-sm text-ink-muted">
+            The second tab holds the {speakers.length} speakers without a person
+            page: those the tagged speech names only by a label (the shepherds,
+            the elders, the crowd) and the named speakers no page of ours links
+            to, each with the stand-in the reader shows for them, or none (rated{" "}
+            {speakersRated}, by rule from what each stand-in shows). Every card,
+            in both tabs, lists the verses where that speaker speaks. God is
+            left out, as are the labels the reader leaves without a figure on
+            purpose (the Spirit, Scripture, “you”).
+          </p>
         </div>
         <ThemeToggle />
       </header>
-      <PortraitBoard cast={cast} standIns={standIns} />
+      <PortraitBoard cast={cast} speakers={speakers} standIns={standIns} />
     </main>
   );
 }
