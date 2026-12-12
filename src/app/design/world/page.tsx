@@ -30,7 +30,7 @@ const W = 1200;
 const S = W / (WIN.east - WIN.west);
 const MAP_H = (WIN.north - WIN.south) * S;
 /** Room above and below the map for the lines to leave their cards. */
-const GAP = 30;
+const GAP = 64;
 const H = MAP_H + GAP * 2;
 const at = (lon: number, lat: number): [number, number] => [
   (lon - WIN.west) * S,
@@ -154,24 +154,43 @@ export default async function Page({
     </li>
   );
 
-  const lines = (band: Ev[], below: boolean) =>
-    band.map((e, i) => {
-      const x = colX(i, band.length);
+  /**
+   * Right-angle leaders: down from the card to the line's own track in the
+   * strip between cards and map, along it, then straight to the dot. Lines
+   * heading right take tracks nearer the cards the further right their card
+   * sits, lines heading left the reverse, so no two cross.
+   */
+  const lines = (band: Ev[], below: boolean) => {
+    const cards = band.map((e, i) => ({ e, x: colX(i, band.length) }));
+    const right = cards.filter((c) => c.e.x >= c.x).sort((a, b) => a.x - b.x);
+    const left = cards.filter((c) => c.e.x < c.x).sort((a, b) => b.x - a.x);
+    const lane = new Map<string, number>();
+    // further from the cards = lower lane number; the first in each list is deepest
+    right.forEach((c, i) => lane.set(c.e.id, right.length - i));
+    left.forEach((c, i) => lane.set(c.e.id, left.length - i));
+    const n = Math.max(right.length, left.length, 1);
+    const step = (GAP - 14) / (n + 1);
+    return cards.map(({ e, x }) => {
+      const k = lane.get(e.id)!;
+      // lane 1 sits nearest the map
+      const off = 7 + step * (n + 1 - k);
+      const yTrack = below ? H - off : off;
       const y0 = below ? H : 0;
-      const y1 = below ? H - GAP * 0.55 : GAP * 0.55;
       return (
         <path
           key={e.id}
           data-line={e.id}
-          d={`M${x} ${y0}L${x} ${y1}L${e.x} ${e.y}`}
+          d={`M${x} ${y0}V${yTrack}H${e.x}V${e.y}`}
           className="stroke-ink-muted"
           strokeWidth={1}
-          opacity={0.55}
+          opacity={0.6}
           fill="none"
+          strokeLinejoin="round"
           vectorEffect="non-scaling-stroke"
         />
       );
     });
+  };
 
   const map = (numbered: boolean) => (
     <svg
