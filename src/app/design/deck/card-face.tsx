@@ -16,7 +16,8 @@ import { cn } from "@/lib/cn";
  * `onFit` reports whether everything fits. What does not fit scrolls inside
  * the card above a fixed foot, the myrtle sprig breaking a gilt rule (Rob,
  * 2026-12-11: type large enough to read matters more than never scrolling);
- * a chevron in the foot says there is more. `showOverflow` rings such a card
+ * a chevron in the foot says there is more. The portrait stays put above
+ * the text, and the kicker is the site's small-caps kicker. `showOverflow` rings such a card
  * red, for the fit check.
  *
  * The portrait sits in a gilt ring on a gilt rule that the ring breaks, with
@@ -81,6 +82,31 @@ export function FixedFace({
           />
         </div>
       )}
+      {face.image && (
+        <div className="relative mb-[0.5em] flex shrink-0 items-center gap-[0.35em]">
+          <span className="h-px flex-1 bg-gilt/70" />
+          <span
+            className="relative shrink-0 overflow-hidden rounded-full"
+            style={{
+              width: art,
+              height: art,
+              border: "1px solid var(--gilt)",
+              outline:
+                "1px solid color-mix(in srgb, var(--gilt) 60%, transparent)",
+              outlineOffset: 2,
+            }}
+          >
+            <Image
+              src={face.image.src}
+              alt=""
+              fill
+              sizes={`${art}px`}
+              className="object-cover"
+            />
+          </span>
+          <span className="h-px flex-1 bg-gilt/70" />
+        </div>
+      )}
       <div
         ref={body}
         onScroll={(e) => {
@@ -94,32 +120,7 @@ export function FixedFace({
             "color-mix(in srgb, var(--gilt) 60%, transparent) transparent",
         }}
       >
-        {face.image && (
-          <div className="mb-[0.5em] flex shrink-0 items-center gap-[0.35em]">
-            <span className="h-px flex-1 bg-gilt/70" />
-            <span
-              className="relative shrink-0 overflow-hidden rounded-full"
-              style={{
-                width: art,
-                height: art,
-                border: "1px solid var(--gilt)",
-                outline:
-                  "1px solid color-mix(in srgb, var(--gilt) 60%, transparent)",
-                outlineOffset: 2,
-              }}
-            >
-              <Image
-                src={face.image.src}
-                alt=""
-                fill
-                sizes={`${art}px`}
-                className="object-cover"
-              />
-            </span>
-            <span className="h-px flex-1 bg-gilt/70" />
-          </div>
-        )}
-        <p className="font-ui text-[0.68em] font-semibold tracking-wide uppercase">
+        <p className="type-kicker text-ink" style={{ fontSize: "0.95em" }}>
           {face.bookTitle}
           {face.arcTitle && ` · ${face.arcTitle}`}
         </p>
