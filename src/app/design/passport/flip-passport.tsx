@@ -366,6 +366,19 @@ function shade(angle: number, hue: number, sat: number, light: number) {
   return `hsl(${hue} ${sat}% ${light * (0.55 + 0.6 * lit)}%)`;
 }
 
+// Wood grain. Round the sides it runs up the handle, in uneven dark and pale
+// lines laid out once and slid along strip by strip so it wraps unbroken.
+// On the flat tops it is end grain: rings, set off-centre like a real cut.
+const GRAIN_SIDE = [
+  "repeating-linear-gradient(90deg, rgba(50,22,6,0) 0 1.6px, rgba(50,22,6,.24) 1.6px 2.2px, rgba(50,22,6,0) 2.2px 4.1px, rgba(50,22,6,.13) 4.1px 4.6px, rgba(50,22,6,0) 4.6px 7.3px)",
+  "repeating-linear-gradient(90deg, rgba(255,225,180,0) 0 5px, rgba(255,225,180,.12) 5px 6.6px, rgba(255,225,180,0) 6.6px 11.9px)",
+  "repeating-linear-gradient(90deg, rgba(50,22,6,0) 0 13px, rgba(50,22,6,.18) 13px 14.8px, rgba(50,22,6,0) 14.8px 29px)",
+].join(", ");
+const GRAIN_END = [
+  "repeating-radial-gradient(ellipse 120% 100% at 30% 68%, rgba(50,22,6,0) 0 1.8px, rgba(50,22,6,.17) 2.2px 2.7px, rgba(50,22,6,0) 3.1px 4.4px)",
+  "repeating-radial-gradient(ellipse 120% 100% at 30% 68%, rgba(255,225,180,0) 0 5px, rgba(255,225,180,.08) 5.5px 7px, rgba(255,225,180,0) 7.5px 11px)",
+].join(", ");
+
 /** A round post standing up off the page: strips round the side, a disc on top. */
 function Cylinder({
   r,
@@ -406,7 +419,10 @@ function Cylinder({
               top: -h / 2,
               width: s,
               height: h,
-              background: shade(a, hue, sat, light),
+              background: sat
+                ? `${GRAIN_SIDE}, ${shade(a, hue, sat, light)}`
+                : shade(a, hue, sat, light),
+              backgroundPosition: `${-i * s}px 0`,
               transform: `translateZ(${z + h / 2}px) rotateZ(${a}deg) translateY(${r}px) rotateX(90deg)`,
             }}
           />
@@ -422,7 +438,7 @@ function Cylinder({
           borderRadius: "50%",
           background:
             top ??
-            `radial-gradient(circle at 38% 34%, hsl(${hue} ${sat}% ${light * 1.25}%), hsl(${hue} ${sat}% ${light * 0.85}%))`,
+            `${GRAIN_END}, radial-gradient(circle at 38% 34%, hsl(${hue} ${sat}% ${light * 1.25}%), hsl(${hue} ${sat}% ${light * 0.85}%))`,
           transform: `translateZ(${z + h}px)`,
         }}
       >
@@ -455,7 +471,12 @@ function BurnedFlower() {
     </>
   );
   return (
-    <svg viewBox="-26 -26 52 52" className="absolute inset-[6%]" aria-hidden>
+    <svg
+      viewBox="-26 -26 52 52"
+      className="absolute inset-[6%]"
+      style={{ opacity: 0.72, mixBlendMode: "multiply" }}
+      aria-hidden
+    >
       <defs>
         {/* rough the burn edge so it isn't a clean vector line */}
         <filter id={`${id}r`} x="-20%" y="-20%" width="140%" height="140%">
