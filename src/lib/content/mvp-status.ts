@@ -908,14 +908,6 @@ export function reviews(): Review[] {
       state: "Waiting on you",
     },
     {
-      title: "Card backs",
-      href: "/design/card-backs",
-      decide:
-        "The look of one deck's back (book scene and cast medallions) before the other 65.",
-      state: "Mock waiting on you",
-      blocks: "the other 65 card backs",
-    },
-    {
       title: "Deck and card flip",
       href: "/design/deck",
       decide:
@@ -982,7 +974,6 @@ export const NEEDS_ROB = [
   "Before the donation button goes live: a Myrtle team on Vercel Pro, paid personally; then the project and domains move into it",
   "Spend: art (the quizzes were checked by hand on 2026-12-11, so the paid quiz checker isn't needed)",
   "Whether entity paths (goal 3) mean what we took them to mean",
-  "Card backs: the look of one deck's back (book scene and cast medallions), mocked up for you before the other 65. Cards not yet collected lie face down, collected ones face up, so progress shows at a glance",
 ];
 
 /**

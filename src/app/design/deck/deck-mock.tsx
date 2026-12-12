@@ -133,12 +133,7 @@ function FlipCard({
               transform: `rotate${m.axis}(180deg)`,
             }}
           >
-            <FixedFace
-              face={face}
-              width={width}
-              verse={verse}
-              scene={back.painting}
-            />
+            <FixedFace face={face} width={width} verse={verse} />
           </div>
         </div>
       </button>
@@ -436,12 +431,7 @@ export function DeckMock({
           <ul className="flex flex-wrap gap-4">
             {bad.slice(0, shownBad).map((f) => (
               <li key={key(f)} className="space-y-1">
-                <FixedFace
-                  face={f}
-                  width={width}
-                  verse={verse}
-                  scene={backs[f.book]?.painting}
-                />
+                <FixedFace face={f} width={width} verse={verse} />
                 <p className="font-ui text-xs text-ink-muted">
                   {f.bookTitle}: {f.summary.length} + {f.verse.text.length}{" "}
                   letters

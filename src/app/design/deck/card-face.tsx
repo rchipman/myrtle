@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useLayoutEffect, useRef, useState } from "react";
+import { bookSketchSrc } from "@/components/myrtle/era-sketch";
 import { SpeechText } from "@/components/myrtle/speech-text";
 import { VerseRule } from "@/components/myrtle/verse-rule";
 import type { CardFaceDisplay } from "@/lib/card-faces";
@@ -14,8 +15,8 @@ import { cn } from "@/lib/cn";
  * gets a red edge.
  *
  * The portrait sits in a gilt ring on a gilt rule that the ring breaks, with
- * no soft edge (Rob, 2026-12-11), and the book's scene shows faintly along
- * the foot, the same painting as the card's back.
+ * no soft edge (Rob, 2026-12-11), and the book's sketch, the one on its
+ * overview, shows faintly along the foot (hidden with AI art off).
  */
 export function FixedFace({
   face,
@@ -23,7 +24,7 @@ export function FixedFace({
   verse = true,
   onFit,
   showOverflow = true,
-  scene,
+  scene = true,
   className,
 }: {
   face: CardFaceDisplay;
@@ -31,8 +32,8 @@ export function FixedFace({
   verse?: boolean;
   onFit?: (fits: boolean) => void;
   showOverflow?: boolean;
-  /** The book's painting, shown faintly along the foot. */
-  scene?: { src: string; focus: [number, number] };
+  /** Show the book's sketch faintly along the foot. */
+  scene?: boolean;
   className?: string;
 }) {
   const body = useRef<HTMLDivElement>(null);
@@ -60,18 +61,17 @@ export function FixedFace({
       {scene && (
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-[42%]"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[30%] opacity-25 mix-blend-multiply ink:opacity-15 ink:mix-blend-screen [html[data-ai-art=off]_&]:hidden"
           style={{
             maskImage: "linear-gradient(to top, #000 35%, transparent)",
           }}
         >
           <Image
-            src={scene.src}
+            src={bookSketchSrc(face.book)}
             alt=""
             fill
             sizes={`${width}px`}
-            className="object-cover opacity-[0.16]"
-            style={{ objectPosition: `${scene.focus[0]}% ${scene.focus[1]}%` }}
+            className="object-cover object-[center_60%]"
           />
         </div>
       )}
