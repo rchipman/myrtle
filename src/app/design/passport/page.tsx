@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { DRAWINGS, INK, PAPER, Stamp, type Frame, type State } from "./stamp";
 import { FlipPassport } from "./flip-passport";
-import { ARCS, FRAMES as CYCLE } from "./arcs";
+import { ARCS, FRAME_OF } from "./arcs";
 
 // ---- the stops in the mock
 
@@ -248,7 +248,7 @@ export default function PassportMock() {
         title="Arcs 3 to 7, all stamped"
         note="The new drawings for the places the writers chose, side stops beside their stop. In the book above they wait as outlines until the reader gets there."
       >
-        {ARCS.slice(2).map((arc, a) => (
+        {ARCS.slice(2).map((arc) => (
           <div
             key={arc.n}
             className="mb-4 flex flex-wrap items-center gap-3 rounded-md p-4"
@@ -256,14 +256,14 @@ export default function PassportMock() {
           >
             {arc.stops
               .flatMap((st) => [st, ...(st.side ?? [])])
-              .map((st, i) => (
+              .map((st) => (
                 <Stamp
                   key={st.id}
                   id={st.id}
                   place={st.place}
                   date={st.date}
                   drawing={st.drawing!}
-                  frame={CYCLE[(a * 2 + i) % CYCLE.length]}
+                  frame={FRAME_OF[st.id]}
                   ink={arc.ink}
                   state="inked"
                   size={st.place.length > 8 ? 132 : 120}

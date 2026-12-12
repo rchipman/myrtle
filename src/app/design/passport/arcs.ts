@@ -49,13 +49,7 @@ export const ARCS: Arc[] = [
       s("egypt", "EGYPT", "Joseph's day", {
         drawing: "egypt",
         got: true,
-        side: [
-          s("uz", "UZ", "Long ago", {
-            drawing: "uz",
-            frame: "circle",
-            got: true,
-          }),
-        ],
+        side: [s("uz", "UZ", "Long ago", { drawing: "uz", got: true })],
       }),
     ],
   },
@@ -165,3 +159,26 @@ export const ARCS: Arc[] = [
     ],
   },
 ];
+
+/**
+ * Each stamp's frame, in reading order through the passport (side stops
+ * included). A stamp never shares a frame with the three before it, so no two
+ * in a row match and the one above it in the grid differs too; which of the
+ * three left it gets comes from its id, so the pattern doesn't repeat.
+ */
+export const FRAME_OF: Record<string, Frame> = (() => {
+  const out: Record<string, Frame> = {};
+  const recent: Frame[] = [];
+  for (const arc of ARCS)
+    for (const stop of arc.stops)
+      for (const x of [stop, ...(stop.side ?? [])]) {
+        let h = 0;
+        for (const c of x.id) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+        const open = FRAMES.filter((f) => !recent.includes(f));
+        const f = x.frame ?? open[h % open.length];
+        out[x.id] = f;
+        recent.push(f);
+        if (recent.length > 3) recent.shift();
+      }
+  return out;
+})();

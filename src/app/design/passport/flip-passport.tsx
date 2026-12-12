@@ -12,7 +12,7 @@ import type { CSSProperties, ReactElement, ReactNode } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Flower } from "@/components/myrtle/brand";
 import { PAPER, Stamp } from "./stamp";
-import { ARCS, FRAMES, type Arc, type Stop } from "./arcs";
+import { ARCS, FRAME_OF, type Arc, type Stop } from "./arcs";
 
 /**
  * Mock (Rob, 2026-12-11): the passport as a little book you can flip
@@ -231,7 +231,6 @@ function ArcPage({
   fresh: string | null;
 }) {
   const c = count(arc);
-  let k = 0;
   return (
     <Paper side={side}>
       <div className="flex h-full flex-col px-4 pb-3 pt-4">
@@ -252,7 +251,7 @@ function ArcPage({
                   place={x.place}
                   date={x.date}
                   drawing={x.drawing ?? "uz"}
-                  frame={x.frame ?? FRAMES[(index * 2 + k++) % FRAMES.length]}
+                  frame={FRAME_OF[x.id]}
                   ink={arc.ink}
                   state={x.got ? "inked" : "empty"}
                   size={80}
@@ -266,7 +265,7 @@ function ArcPage({
                   place={y.place}
                   date={y.date}
                   drawing={y.drawing ?? "uz"}
-                  frame={y.frame ?? "circle"}
+                  frame={FRAME_OF[y.id]}
                   ink={arc.ink}
                   state={y.got ? "inked" : "empty"}
                   size={58}
