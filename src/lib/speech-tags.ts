@@ -68,14 +68,20 @@ export type VerseSpeech = {
  * first), so the person
  * quoted claims their words (speechSegments keeps the first claim).
  */
+/** What speechByVerse reads of a quote (a KJV carried quote has these too). */
+export type SpokenRange = Pick<
+  TaggedQuote,
+  "id" | "from" | "to" | "who" | "label" | "within"
+>;
+
 export function speechByVerse(
-  quotes: readonly TaggedQuote[],
+  quotes: readonly SpokenRange[],
   lengths: ReadonlyMap<number, number>,
   nameOf: (id: string) => string | undefined,
 ): Map<number, VerseSpeech[]> {
   const out = new Map<number, VerseSpeech[]>();
   const byId = new Map(quotes.map((q) => [q.id, q]));
-  const depth = (q: TaggedQuote): number => {
+  const depth = (q: SpokenRange): number => {
     const up = q.within ? byId.get(q.within) : undefined;
     return up && up !== q ? 1 + depth(up) : 0;
   };

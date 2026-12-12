@@ -1,0 +1,61 @@
+{
+  "book": "psalms",
+  "chapter": 75,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        2,
+        0
+      ],
+      "to": [
+        5,
+        59
+      ],
+      "text": "When I shall receive the congregation I will judge uprightly. The earth and all the inhabitants thereof are dissolved: I bear up the pillars of it. Selah. I said unto the fools, Deal not foolishly: and to the wicked, Lift not up the horn: Lift not up your horn on high: speak not with a stiff neck.",
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [
+        4,
+        23
+      ],
+      "to": [
+        4,
+        41
+      ],
+      "text": "Deal not foolishly",
+      "who": "lord",
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [
+        4,
+        62
+      ],
+      "to": [
+        5,
+        59
+      ],
+      "text": "Lift not up the horn: Lift not up your horn on high: speak not with a stiff neck.",
+      "who": "lord",
+      "within": "q1",
+      "unsure": true
+    },
+    {
+      "id": "q4",
+      "from": [
+        10,
+        0
+      ],
+      "to": [
+        10,
+        97
+      ],
+      "text": "All the horns of the wicked also will I cut off; but the horns of the righteous shall be exalted.",
+      "who": "lord"
+    }
+  ]
+}

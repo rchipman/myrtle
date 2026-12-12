@@ -1,0 +1,61 @@
+{
+  "book": "1-corinthians",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        4,
+        21
+      ],
+      "to": [
+        4,
+        33
+      ],
+      "text": "I am of Paul",
+      "label": "one member",
+      "unsure": true
+    },
+    {
+      "id": "q2",
+      "from": [
+        4,
+        48
+      ],
+      "to": [
+        4,
+        63
+      ],
+      "text": "I am of Apollos",
+      "label": "another member",
+      "unsure": true
+    },
+    {
+      "id": "q3",
+      "from": [
+        19,
+        73
+      ],
+      "to": [
+        19,
+        116
+      ],
+      "text": "He taketh the wise in their own craftiness.",
+      "who": "eliphaz"
+    },
+    {
+      "id": "q4",
+      "from": [
+        20,
+        11
+      ],
+      "to": [
+        20,
+        73
+      ],
+      "text": "The Lord knoweth the thoughts of the wise, that they are vain.",
+      "label": "the psalmist",
+      "unsure": true
+    }
+  ]
+}

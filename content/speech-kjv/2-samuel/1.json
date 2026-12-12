@@ -1,0 +1,286 @@
+{
+  "book": "2-samuel",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        25
+      ],
+      "to": [
+        3,
+        49
+      ],
+      "text": "From whence comest thou?",
+      "who": "david"
+    },
+    {
+      "id": "q2",
+      "from": [
+        3,
+        72
+      ],
+      "to": [
+        3,
+        111
+      ],
+      "text": "Out of the camp of Israel am I escaped.",
+      "label": "the Amalekite"
+    },
+    {
+      "id": "q3",
+      "from": [
+        4,
+        25
+      ],
+      "to": [
+        4,
+        45
+      ],
+      "text": "How went the matter?",
+      "who": "david"
+    },
+    {
+      "id": "q4",
+      "from": [
+        4,
+        46
+      ],
+      "to": [
+        4,
+        67
+      ],
+      "text": "I pray thee, tell me.",
+      "who": "david"
+    },
+    {
+      "id": "q5",
+      "from": [
+        4,
+        85
+      ],
+      "to": [
+        4,
+        125
+      ],
+      "text": "That the people are fled from the battle",
+      "label": "the Amalekite"
+    },
+    {
+      "id": "q6",
+      "from": [
+        4,
+        127
+      ],
+      "to": [
+        4,
+        220
+      ],
+      "text": "and many of the people also are fallen and dead; and Saul and Jonathan his son are dead also.",
+      "label": "the Amalekite"
+    },
+    {
+      "id": "q7",
+      "from": [
+        5,
+        49
+      ],
+      "to": [
+        5,
+        105
+      ],
+      "text": "How knowest thou that Saul and Jonathan his son be dead?",
+      "who": "david"
+    },
+    {
+      "id": "q8",
+      "from": [
+        6,
+        38
+      ],
+      "to": [
+        6,
+        79
+      ],
+      "text": "As I happened by chance upon mount Gilboa",
+      "label": "the Amalekite"
+    },
+    {
+      "id": "q9",
+      "from": [
+        6,
+        81
+      ],
+      "to": [
+        10,
+        228
+      ],
+      "text": "behold, Saul leaned upon his spear; and, lo, the chariots and horsemen followed hard after him. And when he looked behind him, he saw me, and called unto me. And I answered, Here am I. And he said unto me, Who art thou? And I answered him, I am an Amalekite. He said unto me again, Stand, I pray thee, upon me, and slay me: for anguish is come upon me, because my life is yet whole in me. So I stood upon him, and slew him, because I was sure that he could not live after that he was fallen: and I took the crown that was upon his head, and the bracelet that was on his arm, and have brought them hither unto my lord.",
+      "label": "the Amalekite"
+    },
+    {
+      "id": "q10",
+      "from": [
+        7,
+        78
+      ],
+      "to": [
+        7,
+        88
+      ],
+      "text": "Here am I.",
+      "label": "the Amalekite",
+      "within": "q9"
+    },
+    {
+      "id": "q11",
+      "from": [
+        8,
+        21
+      ],
+      "to": [
+        8,
+        34
+      ],
+      "text": "Who art thou?",
+      "who": "saul",
+      "within": "q9"
+    },
+    {
+      "id": "q12",
+      "from": [
+        8,
+        55
+      ],
+      "to": [
+        8,
+        73
+      ],
+      "text": "I am an Amalekite.",
+      "label": "the Amalekite",
+      "within": "q9"
+    },
+    {
+      "id": "q13",
+      "from": [
+        9,
+        23
+      ],
+      "to": [
+        9,
+        129
+      ],
+      "text": "Stand, I pray thee, upon me, and slay me: for anguish is come upon me, because my life is yet whole in me.",
+      "who": "saul",
+      "within": "q9"
+    },
+    {
+      "id": "q14",
+      "from": [
+        13,
+        49
+      ],
+      "to": [
+        13,
+        65
+      ],
+      "text": "Whence art thou?",
+      "who": "david"
+    },
+    {
+      "id": "q15",
+      "from": [
+        13,
+        83
+      ],
+      "to": [
+        13,
+        109
+      ],
+      "text": "I am the son of a stranger",
+      "label": "the Amalekite"
+    },
+    {
+      "id": "q16",
+      "from": [
+        13,
+        111
+      ],
+      "to": [
+        13,
+        124
+      ],
+      "text": "an Amalekite.",
+      "label": "the Amalekite"
+    },
+    {
+      "id": "q17",
+      "from": [
+        14,
+        25
+      ],
+      "to": [
+        14,
+        109
+      ],
+      "text": "How wast thou not afraid to stretch forth thine hand to destroy the LORD’s anointed?",
+      "who": "david"
+    },
+    {
+      "id": "q18",
+      "from": [
+        15,
+        49
+      ],
+      "to": [
+        15,
+        56
+      ],
+      "text": "Go near",
+      "who": "david",
+      "unsure": true
+    },
+    {
+      "id": "q19",
+      "from": [
+        16,
+        25
+      ],
+      "to": [
+        16,
+        137
+      ],
+      "text": "Thy blood be upon thy head; for thy mouth hath testified against thee, saying, I have slain the LORD’s anointed.",
+      "who": "david"
+    },
+    {
+      "id": "q20",
+      "from": [
+        16,
+        104
+      ],
+      "to": [
+        16,
+        137
+      ],
+      "text": "I have slain the LORD’s anointed.",
+      "label": "the Amalekite",
+      "within": "q19"
+    },
+    {
+      "id": "q21",
+      "from": [
+        19,
+        0
+      ],
+      "to": [
+        27,
+        59
+      ],
+      "text": "The beauty of Israel is slain upon thy high places: how are the mighty fallen! Tell it not in Gath, publish it not in the streets of Askelon; lest the daughters of the Philistines rejoice, lest the daughters of the uncircumcised triumph. Ye mountains of Gilboa, let there be no dew, neither let there be rain, upon you, nor fields of offerings: for there the shield of the mighty is vilely cast away, the shield of Saul, as though he had not been anointed with oil. From the blood of the slain, from the fat of the mighty, the bow of Jonathan turned not back, and the sword of Saul returned not empty. Saul and Jonathan were lovely and pleasant in their lives, and in their death they were not divided: they were swifter than eagles, they were stronger than lions. Ye daughters of Israel, weep over Saul, who clothed you in scarlet, with other delights, who put on ornaments of gold upon your apparel. How are the mighty fallen in the midst of the battle! O Jonathan, thou wast slain in thine high places. I am distressed for thee, my brother Jonathan: very pleasant hast thou been unto me: thy love to me was wonderful, passing the love of women. How are the mighty fallen, and the weapons of war perished!",
+      "who": "david",
+      "label": "David's lament"
+    }
+  ]
+}

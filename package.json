@@ -31,6 +31,7 @@
     "art:world": "tsx scripts/assets/chart-world.ts",
     "art:borders": "tsx scripts/assets/borders.ts",
     "speech:extract": "tsx scripts/speech/extract-quotes.ts",
+    "speech:kjv": "tsx scripts/speech/carry-to-kjv.ts",
     "audio:name-clips": "tsx scripts/audio/name-clips.ts",
     "build:main": "sh scripts/build-main.sh",
     "art:card-glass": "tsx --conditions=react-server scripts/art/card-back-glass.ts"

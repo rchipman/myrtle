@@ -1,0 +1,273 @@
+{
+  "book": "2-kings",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        2,
+        140
+      ],
+      "to": [
+        2,
+        223
+      ],
+      "text": "Go, enquire of Baal-zebub the god of Ekron whether I shall recover of this disease.",
+      "who": "ahaziah-1kgs-22-40"
+    },
+    {
+      "id": "q2",
+      "from": [
+        3,
+        55
+      ],
+      "to": [
+        4,
+        122
+      ],
+      "text": "Arise, go up to meet the messengers of the king of Samaria, and say unto them, Is it not because there is not a God in Israel, that ye go to enquire of Baal-zebub the god of Ekron? Now therefore thus saith the LORD, Thou shalt not come down from that bed on which thou art gone up, but shalt surely die.",
+      "label": "the angel of the LORD"
+    },
+    {
+      "id": "q3",
+      "from": [
+        3,
+        134
+      ],
+      "to": [
+        3,
+        235
+      ],
+      "text": "Is it not because there is not a God in Israel, that ye go to enquire of Baal-zebub the god of Ekron?",
+      "label": "the angel of the LORD",
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [
+        4,
+        35
+      ],
+      "to": [
+        4,
+        122
+      ],
+      "text": "Thou shalt not come down from that bed on which thou art gone up, but shalt surely die.",
+      "who": "lord",
+      "within": "q2"
+    },
+    {
+      "id": "q5",
+      "from": [
+        5,
+        65
+      ],
+      "to": [
+        5,
+        92
+      ],
+      "text": "Why are ye now turned back?",
+      "who": "ahaziah-1kgs-22-40"
+    },
+    {
+      "id": "q6",
+      "from": [
+        6,
+        24
+      ],
+      "to": [
+        6,
+        363
+      ],
+      "text": "There came a man up to meet us, and said unto us, Go, turn again unto the king that sent you, and say unto him, Thus saith the LORD, Is it not because there is not a God in Israel, that thou sendest to enquire of Baal-zebub the god of Ekron? therefore thou shalt not come down from that bed on which thou art gone up, but shalt surely die.",
+      "label": "the messengers"
+    },
+    {
+      "id": "q7",
+      "from": [
+        6,
+        157
+      ],
+      "to": [
+        6,
+        363
+      ],
+      "text": "Is it not because there is not a God in Israel, that thou sendest to enquire of Baal-zebub the god of Ekron? therefore thou shalt not come down from that bed on which thou art gone up, but shalt surely die.",
+      "who": "elijah",
+      "within": "q6"
+    },
+    {
+      "id": "q8",
+      "from": [
+        7,
+        23
+      ],
+      "to": [
+        7,
+        101
+      ],
+      "text": "What manner of man was he which came up to meet you, and told you these words?",
+      "who": "ahaziah-1kgs-22-40"
+    },
+    {
+      "id": "q9",
+      "from": [
+        8,
+        23
+      ],
+      "to": [
+        8,
+        42
+      ],
+      "text": "He was an hairy man",
+      "label": "the messengers"
+    },
+    {
+      "id": "q10",
+      "from": [
+        8,
+        44
+      ],
+      "to": [
+        8,
+        94
+      ],
+      "text": "and girt with a girdle of leather about his loins.",
+      "label": "the messengers"
+    },
+    {
+      "id": "q11",
+      "from": [
+        8,
+        108
+      ],
+      "to": [
+        8,
+        134
+      ],
+      "text": "It is Elijah the Tishbite.",
+      "who": "ahaziah-1kgs-22-40"
+    },
+    {
+      "id": "q12",
+      "from": [
+        9,
+        189
+      ],
+      "to": [
+        9,
+        199
+      ],
+      "text": "Come down.",
+      "label": "the captain"
+    },
+    {
+      "id": "q13",
+      "from": [
+        9,
+        189
+      ],
+      "to": [
+        9,
+        199
+      ],
+      "text": "Come down.",
+      "who": "ahaziah-1kgs-22-40",
+      "within": "q12",
+      "unsure": true
+    },
+    {
+      "id": "q14",
+      "from": [
+        10,
+        54
+      ],
+      "to": [
+        10,
+        144
+      ],
+      "text": "If I be a man of God, then let fire come down from heaven, and consume thee and thy fifty.",
+      "who": "elijah"
+    },
+    {
+      "id": "q15",
+      "from": [
+        11,
+        143
+      ],
+      "to": [
+        11,
+        161
+      ],
+      "text": "Come down quickly.",
+      "label": "the second captain"
+    },
+    {
+      "id": "q16",
+      "from": [
+        11,
+        143
+      ],
+      "to": [
+        11,
+        161
+      ],
+      "text": "Come down quickly.",
+      "who": "ahaziah-1kgs-22-40",
+      "within": "q15",
+      "unsure": true
+    },
+    {
+      "id": "q17",
+      "from": [
+        12,
+        40
+      ],
+      "to": [
+        12,
+        125
+      ],
+      "text": "If I be a man of God, let fire come down from heaven, and consume thee and thy fifty.",
+      "who": "elijah"
+    },
+    {
+      "id": "q18",
+      "from": [
+        13,
+        186
+      ],
+      "to": [
+        14,
+        165
+      ],
+      "text": "O man of God, I pray thee, let my life, and the life of these fifty thy servants, be precious in thy sight. Behold, there came fire down from heaven, and burnt up the two captains of the former fifties with their fifties: therefore let my life now be precious in thy sight.",
+      "label": "the third captain"
+    },
+    {
+      "id": "q19",
+      "from": [
+        15,
+        44
+      ],
+      "to": [
+        15,
+        83
+      ],
+      "text": "Go down with him: be not afraid of him.",
+      "label": "the angel of the LORD"
+    },
+    {
+      "id": "q20",
+      "from": [
+        16,
+        22
+      ],
+      "to": [
+        16,
+        289
+      ],
+      "text": "Thus saith the LORD, Forasmuch as thou hast sent messengers to enquire of Baal-zebub the god of Ekron, is it not because there is no God in Israel to enquire of his word? therefore thou shalt not come down off that bed on which thou art gone up, but shalt surely die.",
+      "who": "elijah"
+    }
+  ]
+}

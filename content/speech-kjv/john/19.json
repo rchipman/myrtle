@@ -1,0 +1,360 @@
+{
+  "book": "john",
+  "chapter": 19,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        10
+      ],
+      "to": [
+        3,
+        33
+      ],
+      "text": "Hail, King of the Jews!",
+      "label": "the soldiers"
+    },
+    {
+      "id": "q2",
+      "from": [
+        4,
+        56
+      ],
+      "to": [
+        4,
+        135
+      ],
+      "text": "Behold, I bring him forth to you, that ye may know that I find no fault in him.",
+      "who": "pilate"
+    },
+    {
+      "id": "q3",
+      "from": [
+        5,
+        101
+      ],
+      "to": [
+        5,
+        116
+      ],
+      "text": "Behold the man!",
+      "who": "pilate"
+    },
+    {
+      "id": "q4",
+      "from": [
+        6,
+        79
+      ],
+      "to": [
+        6,
+        104
+      ],
+      "text": "Crucify him, crucify him.",
+      "label": "the chief priests and officers"
+    },
+    {
+      "id": "q5",
+      "from": [
+        6,
+        129
+      ],
+      "to": [
+        6,
+        157
+      ],
+      "text": "Take ye him, and crucify him",
+      "who": "pilate"
+    },
+    {
+      "id": "q6",
+      "from": [
+        6,
+        159
+      ],
+      "to": [
+        6,
+        186
+      ],
+      "text": "for I find no fault in him.",
+      "who": "pilate"
+    },
+    {
+      "id": "q7",
+      "from": [
+        7,
+        23
+      ],
+      "to": [
+        7,
+        36
+      ],
+      "text": "We have a law",
+      "label": "the Jews"
+    },
+    {
+      "id": "q8",
+      "from": [
+        7,
+        38
+      ],
+      "to": [
+        7,
+        109
+      ],
+      "text": "and by our law he ought to die, because he made himself the Son of God.",
+      "label": "the Jews"
+    },
+    {
+      "id": "q9",
+      "from": [
+        9,
+        61
+      ],
+      "to": [
+        9,
+        77
+      ],
+      "text": "Whence art thou?",
+      "who": "pilate"
+    },
+    {
+      "id": "q10",
+      "from": [
+        10,
+        28
+      ],
+      "to": [
+        10,
+        138
+      ],
+      "text": "Speakest thou not unto me? knowest thou not that I have power to crucify thee, and have power to release thee?",
+      "who": "pilate"
+    },
+    {
+      "id": "q11",
+      "from": [
+        11,
+        16
+      ],
+      "to": [
+        11,
+        163
+      ],
+      "text": "Thou couldest have no power at all against me, except it were given thee from above: therefore he that delivered me unto thee hath the greater sin.",
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [
+        12,
+        83
+      ],
+      "to": [
+        12,
+        192
+      ],
+      "text": "If thou let this man go, thou art not Cæsar’s friend: whosoever maketh himself a king speaketh against Cæsar.",
+      "label": "the Jews"
+    },
+    {
+      "id": "q13",
+      "from": [
+        14,
+        98
+      ],
+      "to": [
+        14,
+        115
+      ],
+      "text": "Behold your King!",
+      "who": "pilate"
+    },
+    {
+      "id": "q14",
+      "from": [
+        15,
+        20
+      ],
+      "to": [
+        15,
+        62
+      ],
+      "text": "Away with him, away with him, crucify him.",
+      "label": "the Jews"
+    },
+    {
+      "id": "q15",
+      "from": [
+        15,
+        87
+      ],
+      "to": [
+        15,
+        113
+      ],
+      "text": "Shall I crucify your King?",
+      "who": "pilate"
+    },
+    {
+      "id": "q16",
+      "from": [
+        15,
+        142
+      ],
+      "to": [
+        15,
+        168
+      ],
+      "text": "We have no king but Cæsar.",
+      "label": "the chief priests"
+    },
+    {
+      "id": "q17",
+      "from": [
+        21,
+        102
+      ],
+      "to": [
+        21,
+        124
+      ],
+      "text": "I am King of the Jews.",
+      "label": "the chief priests"
+    },
+    {
+      "id": "q18",
+      "from": [
+        21,
+        102
+      ],
+      "to": [
+        21,
+        124
+      ],
+      "text": "I am King of the Jews.",
+      "label": "the inscription",
+      "within": "q17",
+      "unsure": true
+    },
+    {
+      "id": "q20",
+      "from": [
+        22,
+        17
+      ],
+      "to": [
+        22,
+        52
+      ],
+      "text": "What I have written I have written.",
+      "who": "pilate"
+    },
+    {
+      "id": "q21",
+      "from": [
+        24,
+        38
+      ],
+      "to": [
+        24,
+        97
+      ],
+      "text": "Let us not rend it, but cast lots for it, whose it shall be",
+      "label": "the soldiers"
+    },
+    {
+      "id": "q22",
+      "from": [
+        24,
+        151
+      ],
+      "to": [
+        24,
+        224
+      ],
+      "text": "They parted my raiment among them, and for my vesture they did cast lots.",
+      "who": "david",
+      "label": "the psalmist"
+    },
+    {
+      "id": "q23",
+      "from": [
+        26,
+        108
+      ],
+      "to": [
+        26,
+        130
+      ],
+      "text": "Woman, behold thy son!",
+      "who": "jesus"
+    },
+    {
+      "id": "q24",
+      "from": [
+        27,
+        31
+      ],
+      "to": [
+        27,
+        49
+      ],
+      "text": "Behold thy mother!",
+      "who": "jesus"
+    },
+    {
+      "id": "q25",
+      "from": [
+        28,
+        111
+      ],
+      "to": [
+        28,
+        120
+      ],
+      "text": "I thirst.",
+      "who": "jesus"
+    },
+    {
+      "id": "q26",
+      "from": [
+        30,
+        56
+      ],
+      "to": [
+        30,
+        70
+      ],
+      "text": "It is finished",
+      "who": "jesus"
+    },
+    {
+      "id": "q27",
+      "from": [
+        36,
+        68
+      ],
+      "to": [
+        36,
+        102
+      ],
+      "text": "A bone of him shall not be broken.",
+      "label": "Scripture"
+    },
+    {
+      "id": "q28",
+      "from": [
+        37,
+        35
+      ],
+      "to": [
+        37,
+        76
+      ],
+      "text": "They shall look on him whom they pierced.",
+      "who": "lord"
+    }
+  ]
+}

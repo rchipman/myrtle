@@ -1,0 +1,47 @@
+{
+  "book": "2-samuel",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        8,
+        85
+      ],
+      "to": [
+        8,
+        245
+      ],
+      "text": "Behold the head of Ish-bosheth the son of Saul thine enemy, which sought thy life; and the LORD hath avenged my lord the king this day of Saul, and of his seed.",
+      "who": "rechab-2sam-4-2",
+      "label": "Rechab and Baanah"
+    },
+    {
+      "id": "q2",
+      "from": [
+        9,
+        105
+      ],
+      "to": [
+        11,
+        183
+      ],
+      "text": "As the LORD liveth, who hath redeemed my soul out of all adversity, When one told me, saying, Behold, Saul is dead, thinking to have brought good tidings, I took hold of him, and slew him in Ziklag, who thought that I would have given him a reward for his tidings: How much more, when wicked men have slain a righteous person in his own house upon his bed? shall I not therefore now require his blood of your hand, and take you away from the earth?",
+      "who": "david"
+    },
+    {
+      "id": "q3",
+      "from": [
+        10,
+        26
+      ],
+      "to": [
+        10,
+        46
+      ],
+      "text": "Behold, Saul is dead",
+      "label": "the Amalekite",
+      "within": "q2"
+    }
+  ]
+}

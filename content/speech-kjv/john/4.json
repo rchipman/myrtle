@@ -1,0 +1,479 @@
+{
+  "book": "john",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        7,
+        69
+      ],
+      "to": [
+        7,
+        86
+      ],
+      "text": "Give me to drink.",
+      "who": "jesus"
+    },
+    {
+      "id": "q2",
+      "from": [
+        9,
+        42
+      ],
+      "to": [
+        9,
+        61
+      ],
+      "text": "How is it that thou",
+      "label": "the Samaritan woman"
+    },
+    {
+      "id": "q3",
+      "from": [
+        9,
+        63
+      ],
+      "to": [
+        9,
+        124
+      ],
+      "text": "being a Jew, askest drink of me, which am a woman of Samaria?",
+      "label": "the Samaritan woman"
+    },
+    {
+      "id": "q4",
+      "from": [
+        10,
+        34
+      ],
+      "to": [
+        10,
+        194
+      ],
+      "text": "If thou knewest the gift of God, and who it is that saith to thee, Give me to drink; thou wouldest have asked of him, and he would have given thee living water.",
+      "who": "jesus"
+    },
+    {
+      "id": "q5",
+      "from": [
+        11,
+        26
+      ],
+      "to": [
+        11,
+        29
+      ],
+      "text": "Sir",
+      "label": "the Samaritan woman"
+    },
+    {
+      "id": "q6",
+      "from": [
+        11,
+        31
+      ],
+      "to": [
+        12,
+        124
+      ],
+      "text": "thou hast nothing to draw with, and the well is deep: from whence then hast thou that living water? Art thou greater than our father Jacob, which gave us the well, and drank thereof himself, and his children, and his cattle?",
+      "label": "the Samaritan woman"
+    },
+    {
+      "id": "q7",
+      "from": [
+        13,
+        34
+      ],
+      "to": [
+        14,
+        181
+      ],
+      "text": "Whosoever drinketh of this water shall thirst again: But whosoever drinketh of the water that I shall give him shall never thirst; but the water that I shall give him shall be in him a well of water springing up into everlasting life.",
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [
+        15,
+        26
+      ],
+      "to": [
+        15,
+        98
+      ],
+      "text": "Sir, give me this water, that I thirst not, neither come hither to draw.",
+      "label": "the Samaritan woman"
+    },
+    {
+      "id": "q9",
+      "from": [
+        16,
+        22
+      ],
+      "to": [
+        16,
+        60
+      ],
+      "text": "Go, call thy husband, and come hither.",
+      "who": "jesus"
+    },
+    {
+      "id": "q10",
+      "from": [
+        17,
+        29
+      ],
+      "to": [
+        17,
+        47
+      ],
+      "text": "I have no husband.",
+      "label": "the Samaritan woman"
+    },
+    {
+      "id": "q11",
+      "from": [
+        17,
+        69
+      ],
+      "to": [
+        18,
+        105
+      ],
+      "text": "Thou hast well said, I have no husband: For thou hast had five husbands; and he whom thou now hast is not thy husband: in that saidst thou truly.",
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [
+        19,
+        26
+      ],
+      "to": [
+        19,
+        29
+      ],
+      "text": "Sir",
+      "label": "the Samaritan woman"
+    },
+    {
+      "id": "q13",
+      "from": [
+        19,
+        31
+      ],
+      "to": [
+        20,
+        111
+      ],
+      "text": "I perceive that thou art a prophet. Our fathers worshipped in this mountain; and ye say, that in Jerusalem is the place where men ought to worship.",
+      "label": "the Samaritan woman"
+    },
+    {
+      "id": "q14",
+      "from": [
+        21,
+        22
+      ],
+      "to": [
+        21,
+        39
+      ],
+      "text": "Woman, believe me",
+      "who": "jesus"
+    },
+    {
+      "id": "q15",
+      "from": [
+        21,
+        41
+      ],
+      "to": [
+        24,
+        83
+      ],
+      "text": "the hour cometh, when ye shall neither in this mountain, nor yet at Jerusalem, worship the Father. Ye worship ye know not what: we know what we worship: for salvation is of the Jews. But the hour cometh, and now is, when the true worshippers shall worship the Father in spirit and in truth: for the Father seeketh such to worship him. God is a Spirit: and they that worship him must worship him in spirit and in truth.",
+      "who": "jesus"
+    },
+    {
+      "id": "q16",
+      "from": [
+        25,
+        26
+      ],
+      "to": [
+        25,
+        52
+      ],
+      "text": "I know that Messias cometh",
+      "label": "the Samaritan woman"
+    },
+    {
+      "id": "q17",
+      "from": [
+        25,
+        54
+      ],
+      "to": [
+        25,
+        122
+      ],
+      "text": "which is called Christ: when he is come, he will tell us all things.",
+      "label": "the Samaritan woman",
+      "unsure": true
+    },
+    {
+      "id": "q18",
+      "from": [
+        26,
+        22
+      ],
+      "to": [
+        26,
+        51
+      ],
+      "text": "I that speak unto thee am he.",
+      "who": "jesus"
+    },
+    {
+      "id": "q19",
+      "from": [
+        27,
+        96
+      ],
+      "to": [
+        27,
+        117
+      ],
+      "text": "What seekest thou? or",
+      "label": "the disciples"
+    },
+    {
+      "id": "q20",
+      "from": [
+        27,
+        119
+      ],
+      "to": [
+        27,
+        145
+      ],
+      "text": "Why talkest thou with her?",
+      "label": "the disciples"
+    },
+    {
+      "id": "q21",
+      "from": [
+        29,
+        0
+      ],
+      "to": [
+        29,
+        82
+      ],
+      "text": "Come, see a man, which told me all things that ever I did: is not this the Christ?",
+      "label": "the Samaritan woman"
+    },
+    {
+      "id": "q22",
+      "from": [
+        31,
+        52
+      ],
+      "to": [
+        31,
+        64
+      ],
+      "text": "Master, eat.",
+      "label": "the disciples"
+    },
+    {
+      "id": "q23",
+      "from": [
+        32,
+        23
+      ],
+      "to": [
+        32,
+        62
+      ],
+      "text": "I have meat to eat that ye know not of.",
+      "who": "jesus"
+    },
+    {
+      "id": "q24",
+      "from": [
+        33,
+        45
+      ],
+      "to": [
+        33,
+        83
+      ],
+      "text": "Hath any man brought him ought to eat?",
+      "label": "the disciples"
+    },
+    {
+      "id": "q25",
+      "from": [
+        34,
+        23
+      ],
+      "to": [
+        38,
+        113
+      ],
+      "text": "My meat is to do the will of him that sent me, and to finish his work. Say not ye, There are yet four months, and then cometh harvest? behold, I say unto you, Lift up your eyes, and look on the fields; for they are white already to harvest. And he that reapeth receiveth wages, and gathereth fruit unto life eternal: that both he that soweth and he that reapeth may rejoice together. And herein is that saying true, One soweth, and another reapeth. I sent you to reap that whereon ye bestowed no labour: other men laboured, and ye are entered into their labours.",
+      "who": "jesus"
+    },
+    {
+      "id": "q26",
+      "from": [
+        35,
+        12
+      ],
+      "to": [
+        35,
+        63
+      ],
+      "text": "There are yet four months, and then cometh harvest?",
+      "label": "the disciples",
+      "within": "q25",
+      "unsure": true
+    },
+    {
+      "id": "q27",
+      "from": [
+        37,
+        32
+      ],
+      "to": [
+        37,
+        64
+      ],
+      "text": "One soweth, and another reapeth.",
+      "label": "the saying",
+      "within": "q25"
+    },
+    {
+      "id": "q28",
+      "from": [
+        39,
+        102
+      ],
+      "to": [
+        39,
+        133
+      ],
+      "text": "He told me all that ever I did.",
+      "label": "the Samaritan woman"
+    },
+    {
+      "id": "q29",
+      "from": [
+        42,
+        68
+      ],
+      "to": [
+        42,
+        167
+      ],
+      "text": "for we have heard him ourselves, and know that this is indeed the Christ, the Saviour of the world.",
+      "label": "the Samaritans"
+    },
+    {
+      "id": "q30",
+      "from": [
+        48,
+        26
+      ],
+      "to": [
+        48,
+        79
+      ],
+      "text": "Except ye see signs and wonders, ye will not believe.",
+      "who": "jesus"
+    },
+    {
+      "id": "q31",
+      "from": [
+        49,
+        29
+      ],
+      "to": [
+        49,
+        32
+      ],
+      "text": "Sir",
+      "label": "the royal official"
+    },
+    {
+      "id": "q32",
+      "from": [
+        49,
+        34
+      ],
+      "to": [
+        49,
+        61
+      ],
+      "text": "come down ere my child die.",
+      "label": "the royal official"
+    },
+    {
+      "id": "q33",
+      "from": [
+        50,
+        22
+      ],
+      "to": [
+        50,
+        32
+      ],
+      "text": "Go thy way",
+      "who": "jesus",
+      "unsure": true
+    },
+    {
+      "id": "q34",
+      "from": [
+        50,
+        112
+      ],
+      "to": [
+        50,
+        132
+      ],
+      "text": "and he went his way.",
+      "who": "jesus"
+    },
+    {
+      "id": "q35",
+      "from": [
+        52,
+        82
+      ],
+      "to": [
+        52,
+        131
+      ],
+      "text": "Yesterday at the seventh hour the fever left him.",
+      "label": "his servants"
+    },
+    {
+      "id": "q36",
+      "from": [
+        53,
+        83
+      ],
+      "to": [
+        53,
+        97
+      ],
+      "text": "Thy son liveth",
+      "who": "jesus"
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "book": "luke",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        29
+      ],
+      "to": [
+        3,
+        97
+      ],
+      "text": "If thou be the Son of God, command this stone that it be made bread.",
+      "who": "satan",
+      "label": "the devil"
+    },
+    {
+      "id": "q2",
+      "from": [
+        4,
+        32
+      ],
+      "to": [
+        4,
+        112
+      ],
+      "text": "It is written, That man shall not live by bread alone, but by every word of God.",
+      "who": "jesus"
+    },
+    {
+      "id": "q3",
+      "from": [
+        4,
+        47
+      ],
+      "to": [
+        4,
+        112
+      ],
+      "text": "That man shall not live by bread alone, but by every word of God.",
+      "who": "moses",
+      "within": "q2",
+      "unsure": true
+    },
+    {
+      "id": "q4",
+      "from": [
+        6,
+        29
+      ],
+      "to": [
+        6,
+        83
+      ],
+      "text": "All this power will I give thee, and the glory of them",
+      "who": "satan",
+      "label": "the devil"
+    },
+    {
+      "id": "q5",
+      "from": [
+        6,
+        85
+      ],
+      "to": [
+        7,
+        54
+      ],
+      "text": "for that is delivered unto me; and to whomsoever I will I give it. If thou therefore wilt worship me, all shall be thine.",
+      "who": "satan",
+      "label": "the devil"
+    },
+    {
+      "id": "q6",
+      "from": [
+        8,
+        38
+      ],
+      "to": [
+        8,
+        151
+      ],
+      "text": "Get thee behind me, Satan: for it is written, Thou shalt worship the Lord thy God, and him only shalt thou serve.",
+      "who": "jesus"
+    },
+    {
+      "id": "q7",
+      "from": [
+        8,
+        84
+      ],
+      "to": [
+        8,
+        151
+      ],
+      "text": "Thou shalt worship the Lord thy God, and him only shalt thou serve.",
+      "who": "moses",
+      "within": "q6"
+    },
+    {
+      "id": "q8",
+      "from": [
+        9,
+        93
+      ],
+      "to": [
+        9,
+        118
+      ],
+      "text": "If thou be the Son of God",
+      "who": "satan",
+      "label": "the devil"
+    },
+    {
+      "id": "q9",
+      "from": [
+        9,
+        120
+      ],
+      "to": [
+        11,
+        96
+      ],
+      "text": "cast thyself down from hence: For it is written, He shall give his angels charge over thee, to keep thee: And in their hands they shall bear thee up, lest at any time thou dash thy foot against a stone.",
+      "who": "satan",
+      "label": "the devil"
+    },
+    {
+      "id": "q10",
+      "from": [
+        10,
+        19
+      ],
+      "to": [
+        11,
+        96
+      ],
+      "text": "He shall give his angels charge over thee, to keep thee: And in their hands they shall bear thee up, lest at any time thou dash thy foot against a stone.",
+      "label": "the psalmist",
+      "within": "q9",
+      "unsure": true
+    },
+    {
+      "id": "q11",
+      "from": [
+        12,
+        35
+      ],
+      "to": [
+        12,
+        85
+      ],
+      "text": "It is said, Thou shalt not tempt the Lord thy God.",
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [
+        12,
+        35
+      ],
+      "to": [
+        12,
+        85
+      ],
+      "text": "It is said, Thou shalt not tempt the Lord thy God.",
+      "who": "moses",
+      "within": "q11"
+    },
+    {
+      "id": "q13",
+      "from": [
+        18,
+        0
+      ],
+      "to": [
+        19,
+        42
+      ],
+      "text": "The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised, To preach the acceptable year of the Lord.",
+      "who": "jesus",
+      "label": "Jesus, reading Isaiah"
+    },
+    {
+      "id": "q14",
+      "from": [
+        21,
+        31
+      ],
+      "to": [
+        21,
+        81
+      ],
+      "text": "This day is this scripture fulfilled in your ears.",
+      "who": "jesus"
+    },
+    {
+      "id": "q15",
+      "from": [
+        22,
+        110
+      ],
+      "to": [
+        22,
+        135
+      ],
+      "text": "Is not this Joseph’s son?",
+      "label": "the people of the synagogue"
+    },
+    {
+      "id": "q16",
+      "from": [
+        23,
+        64
+      ],
+      "to": [
+        23,
+        161
+      ],
+      "text": "Physician, heal thyself: whatsoever we have heard done in Capernaum, do also here in thy country.",
+      "who": "jesus",
+      "unsure": true
+    },
+    {
+      "id": "q17",
+      "from": [
+        23,
+        64
+      ],
+      "to": [
+        23,
+        161
+      ],
+      "text": "Physician, heal thyself: whatsoever we have heard done in Capernaum, do also here in thy country.",
+      "label": "the people of Nazareth",
+      "within": "q16"
+    },
+    {
+      "id": "q18",
+      "from": [
+        24,
+        13
+      ],
+      "to": [
+        27,
+        123
+      ],
+      "text": "Verily I say unto you, No prophet is accepted in his own country. But I tell you of a truth, many widows were in Israel in the days of Elias, when the heaven was shut up three years and six months, when great famine was throughout all the land; But unto none of them was Elias sent, save unto Sarepta, a city of Sidon, unto a woman that was a widow. And many lepers were in Israel in the time of Eliseus the prophet; and none of them was cleansed, saving Naaman the Syrian.",
+      "who": "jesus"
+    },
+    {
+      "id": "q19",
+      "from": [
+        34,
+        8
+      ],
+      "to": [
+        34,
+        151
+      ],
+      "text": "Let us alone; what have we to do with thee, thou Jesus of Nazareth? art thou come to destroy us? I know thee who thou art; the Holy One of God.",
+      "label": "the unclean demon"
+    },
+    {
+      "id": "q20",
+      "from": [
+        35,
+        31
+      ],
+      "to": [
+        35,
+        45
+      ],
+      "text": "Hold thy peace",
+      "who": "jesus"
+    },
+    {
+      "id": "q21",
+      "from": [
+        35,
+        47
+      ],
+      "to": [
+        35,
+        67
+      ],
+      "text": "and come out of him.",
+      "who": "jesus"
+    },
+    {
+      "id": "q22",
+      "from": [
+        36,
+        62
+      ],
+      "to": [
+        36,
+        165
+      ],
+      "text": "What a word is this! for with authority and power he commandeth the unclean spirits, and they come out.",
+      "label": "the people"
+    },
+    {
+      "id": "q23",
+      "from": [
+        41,
+        58
+      ],
+      "to": [
+        41,
+        89
+      ],
+      "text": "Thou art Christ the Son of God.",
+      "label": "the demons"
+    },
+    {
+      "id": "q24",
+      "from": [
+        43,
+        23
+      ],
+      "to": [
+        43,
+        102
+      ],
+      "text": "I must preach the kingdom of God to other cities also: for therefore am I sent.",
+      "who": "jesus"
+    }
+  ]
+}

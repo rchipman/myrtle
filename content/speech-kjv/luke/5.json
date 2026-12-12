@@ -1,0 +1,348 @@
+{
+  "book": "luke",
+  "chapter": 5,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        4,
+        51
+      ],
+      "to": [
+        4,
+        114
+      ],
+      "text": "Launch out into the deep, and let down your nets for a draught.",
+      "who": "jesus"
+    },
+    {
+      "id": "q2",
+      "from": [
+        5,
+        35
+      ],
+      "to": [
+        5,
+        41
+      ],
+      "text": "Master",
+      "who": "peter"
+    },
+    {
+      "id": "q3",
+      "from": [
+        5,
+        43
+      ],
+      "to": [
+        5,
+        146
+      ],
+      "text": "we have toiled all the night, and have taken nothing: nevertheless at thy word I will let down the net.",
+      "who": "peter"
+    },
+    {
+      "id": "q4",
+      "from": [
+        8,
+        63
+      ],
+      "to": [
+        8,
+        77
+      ],
+      "text": "Depart from me",
+      "who": "peter"
+    },
+    {
+      "id": "q5",
+      "from": [
+        8,
+        79
+      ],
+      "to": [
+        8,
+        109
+      ],
+      "text": "for I am a sinful man, O Lord.",
+      "who": "peter"
+    },
+    {
+      "id": "q6",
+      "from": [
+        10,
+        113
+      ],
+      "to": [
+        10,
+        121
+      ],
+      "text": "Fear not",
+      "who": "jesus"
+    },
+    {
+      "id": "q7",
+      "from": [
+        10,
+        123
+      ],
+      "to": [
+        10,
+        160
+      ],
+      "text": "from henceforth thou shalt catch men.",
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [
+        12,
+        143
+      ],
+      "to": [
+        12,
+        188
+      ],
+      "text": "Lord, if thou wilt, thou canst make me clean.",
+      "label": "a man with leprosy"
+    },
+    {
+      "id": "q9",
+      "from": [
+        13,
+        52
+      ],
+      "to": [
+        13,
+        58
+      ],
+      "text": "I will",
+      "who": "jesus"
+    },
+    {
+      "id": "q10",
+      "from": [
+        13,
+        60
+      ],
+      "to": [
+        13,
+        74
+      ],
+      "text": "be thou clean.",
+      "who": "jesus"
+    },
+    {
+      "id": "q11",
+      "from": [
+        14,
+        35
+      ],
+      "to": [
+        14,
+        41
+      ],
+      "text": "but go",
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [
+        14,
+        43
+      ],
+      "to": [
+        14,
+        160
+      ],
+      "text": "and shew thyself to the priest, and offer for thy cleansing, according as Moses commanded, for a testimony unto them.",
+      "who": "jesus"
+    },
+    {
+      "id": "q13",
+      "from": [
+        20,
+        47
+      ],
+      "to": [
+        20,
+        79
+      ],
+      "text": "Man, thy sins are forgiven thee.",
+      "who": "jesus"
+    },
+    {
+      "id": "q14",
+      "from": [
+        21,
+        59
+      ],
+      "to": [
+        21,
+        135
+      ],
+      "text": "Who is this which speaketh blasphemies? Who can forgive sins, but God alone?",
+      "label": "the scribes and Pharisees"
+    },
+    {
+      "id": "q15",
+      "from": [
+        22,
+        70
+      ],
+      "to": [
+        24,
+        78
+      ],
+      "text": "What reason ye in your hearts? Whether is easier, to say, Thy sins be forgiven thee; or to say, Rise up and walk? But that ye may know that the Son of man hath power upon earth to forgive sins",
+      "who": "jesus"
+    },
+    {
+      "id": "q16",
+      "from": [
+        23,
+        27
+      ],
+      "to": [
+        23,
+        52
+      ],
+      "text": "Thy sins be forgiven thee",
+      "who": "jesus",
+      "within": "q15"
+    },
+    {
+      "id": "q17",
+      "from": [
+        23,
+        65
+      ],
+      "to": [
+        23,
+        82
+      ],
+      "text": "Rise up and walk?",
+      "who": "jesus",
+      "within": "q15"
+    },
+    {
+      "id": "q18",
+      "from": [
+        24,
+        135
+      ],
+      "to": [
+        24,
+        189
+      ],
+      "text": "Arise, and take up thy couch, and go into thine house.",
+      "who": "jesus",
+      "unsure": true
+    },
+    {
+      "id": "q19",
+      "from": [
+        26,
+        85
+      ],
+      "to": [
+        26,
+        120
+      ],
+      "text": "We have seen strange things to day.",
+      "label": "everyone"
+    },
+    {
+      "id": "q20",
+      "from": [
+        27,
+        126
+      ],
+      "to": [
+        27,
+        136
+      ],
+      "text": "Follow me.",
+      "who": "jesus"
+    },
+    {
+      "id": "q21",
+      "from": [
+        30,
+        72
+      ],
+      "to": [
+        30,
+        123
+      ],
+      "text": "Why do ye eat and drink with publicans and sinners?",
+      "label": "the Pharisees and their scribes"
+    },
+    {
+      "id": "q22",
+      "from": [
+        31,
+        36
+      ],
+      "to": [
+        32,
+        60
+      ],
+      "text": "They that are whole need not a physician; but they that are sick. I came not to call the righteous, but sinners to repentance.",
+      "who": "jesus"
+    },
+    {
+      "id": "q23",
+      "from": [
+        33,
+        24
+      ],
+      "to": [
+        33,
+        152
+      ],
+      "text": "Why do the disciples of John fast often, and make prayers, and likewise the disciples of the Pharisees; but thine eat and drink?",
+      "label": "the Pharisees and their scribes"
+    },
+    {
+      "id": "q24",
+      "from": [
+        34,
+        23
+      ],
+      "to": [
+        35,
+        114
+      ],
+      "text": "Can ye make the children of the bridechamber fast, while the bridegroom is with them? But the days will come, when the bridegroom shall be taken away from them, and then shall they fast in those days.",
+      "who": "jesus"
+    },
+    {
+      "id": "q25",
+      "from": [
+        36,
+        39
+      ],
+      "to": [
+        39,
+        92
+      ],
+      "text": "No man putteth a piece of a new garment upon an old; if otherwise, then both the new maketh a rent, and the piece that was taken out of the new agreeth not with the old. And no man putteth new wine into old bottles; else the new wine will burst the bottles, and be spilled, and the bottles shall perish. But new wine must be put into new bottles; and both are preserved. No man also having drunk old wine straightway desireth new: for he saith, The old is better.",
+      "who": "jesus"
+    },
+    {
+      "id": "q26",
+      "from": [
+        39,
+        74
+      ],
+      "to": [
+        39,
+        92
+      ],
+      "text": "The old is better.",
+      "label": "the wine drinker",
+      "within": "q25"
+    }
+  ]
+}

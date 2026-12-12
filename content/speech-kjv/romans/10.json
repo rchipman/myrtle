@@ -1,0 +1,193 @@
+{
+  "book": "romans",
+  "chapter": 10,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        5,
+        60
+      ],
+      "to": [
+        5,
+        117
+      ],
+      "text": "That the man which doeth those things shall live by them.",
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [
+        6,
+        63
+      ],
+      "to": [
+        7,
+        87
+      ],
+      "text": "Say not in thine heart, Who shall ascend into heaven? (that is, to bring Christ down from above:) Or, Who shall descend into the deep? (that is, to bring up Christ again from the dead.)",
+      "label": "righteousness by faith"
+    },
+    {
+      "id": "q3",
+      "from": [
+        6,
+        87
+      ],
+      "to": [
+        6,
+        116
+      ],
+      "text": "Who shall ascend into heaven?",
+      "label": "someone",
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [
+        7,
+        0
+      ],
+      "to": [
+        7,
+        36
+      ],
+      "text": "Or, Who shall descend into the deep?",
+      "label": "someone",
+      "within": "q2"
+    },
+    {
+      "id": "q5",
+      "from": [
+        8,
+        19
+      ],
+      "to": [
+        8,
+        77
+      ],
+      "text": "The word is nigh thee, even in thy mouth, and in thy heart",
+      "label": "righteousness by faith",
+      "unsure": true
+    },
+    {
+      "id": "q6",
+      "from": [
+        9,
+        131
+      ],
+      "to": [
+        9,
+        151
+      ],
+      "text": "thou shalt be saved.",
+      "label": "the believer",
+      "unsure": true
+    },
+    {
+      "id": "q7",
+      "from": [
+        11,
+        25
+      ],
+      "to": [
+        11,
+        73
+      ],
+      "text": "Whosoever believeth on him shall not be ashamed.",
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [
+        13,
+        0
+      ],
+      "to": [
+        13,
+        66
+      ],
+      "text": "For whosoever shall call upon the name of the Lord shall be saved.",
+      "label": "Joel"
+    },
+    {
+      "id": "q9",
+      "from": [
+        15,
+        66
+      ],
+      "to": [
+        15,
+        172
+      ],
+      "text": "How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things!",
+      "who": "isaiah"
+    },
+    {
+      "id": "q10",
+      "from": [
+        16,
+        59
+      ],
+      "to": [
+        16,
+        94
+      ],
+      "text": "Lord, who hath believed our report?",
+      "who": "isaiah"
+    },
+    {
+      "id": "q11",
+      "from": [
+        18,
+        32
+      ],
+      "to": [
+        18,
+        124
+      ],
+      "text": "Yes verily, their sound went into all the earth, and their words unto the ends of the world.",
+      "who": "david",
+      "unsure": true
+    },
+    {
+      "id": "q12",
+      "from": [
+        19,
+        51
+      ],
+      "to": [
+        19,
+        151
+      ],
+      "text": "I will provoke you to jealousy by them that are no people, and by a foolish nation I will anger you.",
+      "who": "lord"
+    },
+    {
+      "id": "q13",
+      "from": [
+        20,
+        36
+      ],
+      "to": [
+        20,
+        130
+      ],
+      "text": "I was found of them that sought me not; I was made manifest unto them that asked not after me.",
+      "who": "lord"
+    },
+    {
+      "id": "q14",
+      "from": [
+        21,
+        24
+      ],
+      "to": [
+        21,
+        110
+      ],
+      "text": "All day long I have stretched forth my hands unto a disobedient and gainsaying people.",
+      "who": "lord"
+    }
+  ]
+}

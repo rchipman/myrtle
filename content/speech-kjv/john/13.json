@@ -1,0 +1,296 @@
+{
+  "book": "john",
+  "chapter": 13,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        6,
+        57
+      ],
+      "to": [
+        6,
+        86
+      ],
+      "text": "Lord, dost thou wash my feet?",
+      "who": "peter"
+    },
+    {
+      "id": "q2",
+      "from": [
+        7,
+        34
+      ],
+      "to": [
+        7,
+        96
+      ],
+      "text": "What I do thou knowest not now; but thou shalt know hereafter.",
+      "who": "jesus"
+    },
+    {
+      "id": "q3",
+      "from": [
+        8,
+        22
+      ],
+      "to": [
+        8,
+        52
+      ],
+      "text": "Thou shalt never wash my feet.",
+      "who": "peter"
+    },
+    {
+      "id": "q4",
+      "from": [
+        8,
+        73
+      ],
+      "to": [
+        8,
+        119
+      ],
+      "text": "If I wash thee not, thou hast no part with me.",
+      "who": "jesus"
+    },
+    {
+      "id": "q5",
+      "from": [
+        9,
+        28
+      ],
+      "to": [
+        9,
+        32
+      ],
+      "text": "Lord",
+      "who": "peter"
+    },
+    {
+      "id": "q6",
+      "from": [
+        9,
+        34
+      ],
+      "to": [
+        9,
+        82
+      ],
+      "text": "not my feet only, but also my hands and my head.",
+      "who": "peter"
+    },
+    {
+      "id": "q7",
+      "from": [
+        10,
+        20
+      ],
+      "to": [
+        10,
+        128
+      ],
+      "text": "He that is washed needeth not save to wash his feet, but is clean every whit: and ye are clean, but not all.",
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [
+        11,
+        54
+      ],
+      "to": [
+        11,
+        75
+      ],
+      "text": "Ye are not all clean.",
+      "who": "jesus"
+    },
+    {
+      "id": "q9",
+      "from": [
+        12,
+        106
+      ],
+      "to": [
+        20,
+        134
+      ],
+      "text": "Know ye what I have done to you? Ye call me Master and Lord: and ye say well; for so I am. If I then, your Lord and Master, have washed your feet; ye also ought to wash one another’s feet. For I have given you an example, that ye should do as I have done to you. Verily, verily, I say unto you, The servant is not greater than his lord; neither he that is sent greater than he that sent him. If ye know these things, happy are ye if ye do them. I speak not of you all: I know whom I have chosen: but that the scripture may be fulfilled, He that eateth bread with me hath lifted up his heel against me. Now I tell you before it come, that, when it is come to pass, ye may believe that I am he. Verily, verily, I say unto you, He that receiveth whomsoever I send receiveth me; and he that receiveth me receiveth him that sent me.",
+      "who": "jesus"
+    },
+    {
+      "id": "q10",
+      "from": [
+        18,
+        92
+      ],
+      "to": [
+        18,
+        156
+      ],
+      "text": "He that eateth bread with me hath lifted up his heel against me.",
+      "who": "david",
+      "label": "the psalmist",
+      "within": "q9"
+    },
+    {
+      "id": "q11",
+      "from": [
+        21,
+        78
+      ],
+      "to": [
+        21,
+        142
+      ],
+      "text": "Verily, verily, I say unto you, that one of you shall betray me.",
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [
+        25,
+        47
+      ],
+      "to": [
+        25,
+        63
+      ],
+      "text": "Lord, who is it?",
+      "label": "the disciple whom Jesus loved"
+    },
+    {
+      "id": "q13",
+      "from": [
+        26,
+        16
+      ],
+      "to": [
+        26,
+        76
+      ],
+      "text": "He it is, to whom I shall give a sop, when I have dipped it.",
+      "who": "jesus"
+    },
+    {
+      "id": "q14",
+      "from": [
+        27,
+        68
+      ],
+      "to": [
+        27,
+        96
+      ],
+      "text": "That thou doest, do quickly.",
+      "who": "jesus"
+    },
+    {
+      "id": "q15",
+      "from": [
+        31,
+        45
+      ],
+      "to": [
+        35,
+        84
+      ],
+      "text": "Now is the Son of man glorified, and God is glorified in him. If God be glorified in him, God shall also glorify him in himself, and shall straightway glorify him. Little children, yet a little while I am with you. Ye shall seek me: and as I said unto the Jews, Whither I go, ye cannot come; so now I say to you. A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another. By this shall all men know that ye are my disciples, if ye have love one to another.",
+      "who": "jesus"
+    },
+    {
+      "id": "q16",
+      "from": [
+        33,
+        98
+      ],
+      "to": [
+        33,
+        126
+      ],
+      "text": "Whither I go, ye cannot come",
+      "who": "jesus",
+      "within": "q15",
+      "unsure": true
+    },
+    {
+      "id": "q17",
+      "from": [
+        36,
+        27
+      ],
+      "to": [
+        36,
+        52
+      ],
+      "text": "Lord, whither goest thou?",
+      "who": "peter"
+    },
+    {
+      "id": "q18",
+      "from": [
+        36,
+        73
+      ],
+      "to": [
+        36,
+        153
+      ],
+      "text": "Whither I go, thou canst not follow me now; but thou shalt follow me afterwards.",
+      "who": "jesus"
+    },
+    {
+      "id": "q19",
+      "from": [
+        37,
+        21
+      ],
+      "to": [
+        37,
+        25
+      ],
+      "text": "Lord",
+      "who": "peter"
+    },
+    {
+      "id": "q20",
+      "from": [
+        37,
+        27
+      ],
+      "to": [
+        37,
+        94
+      ],
+      "text": "why cannot I follow thee now? I will lay down my life for thy sake.",
+      "who": "peter"
+    },
+    {
+      "id": "q21",
+      "from": [
+        38,
+        20
+      ],
+      "to": [
+        38,
+        60
+      ],
+      "text": "Wilt thou lay down thy life for my sake?",
+      "who": "jesus"
+    },
+    {
+      "id": "q22",
+      "from": [
+        38,
+        61
+      ],
+      "to": [
+        38,
+        151
+      ],
+      "text": "Verily, verily, I say unto thee, The cock shall not crow, till thou hast denied me thrice.",
+      "who": "jesus"
+    }
+  ]
+}

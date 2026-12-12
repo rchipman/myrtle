@@ -1,0 +1,59 @@
+{
+  "book": "leviticus",
+  "chapter": 8,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        2,
+        0
+      ],
+      "to": [
+        3,
+        98
+      ],
+      "text": "Take Aaron and his sons with him, and the garments, and the anointing oil, and a bullock for the sin offering, and two rams, and a basket of unleavened bread; And gather thou all the congregation together unto the door of the tabernacle of the congregation.",
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [
+        5,
+        38
+      ],
+      "to": [
+        5,
+        92
+      ],
+      "text": "This is the thing which the LORD commanded to be done.",
+      "who": "moses"
+    },
+    {
+      "id": "q3",
+      "from": [
+        31,
+        43
+      ],
+      "to": [
+        35,
+        173
+      ],
+      "text": "Boil the flesh at the door of the tabernacle of the congregation: and there eat it with the bread that is in the basket of consecrations, as I commanded, saying, Aaron and his sons shall eat it. And that which remaineth of the flesh and of the bread shall ye burn with fire. And ye shall not go out of the door of the tabernacle of the congregation in seven days, until the days of your consecration be at an end: for seven days shall he consecrate you. As he hath done this day, so the LORD hath commanded to do, to make an atonement for you. Therefore shall ye abide at the door of the tabernacle of the congregation day and night seven days, and keep the charge of the LORD, that ye die not: for so I am commanded.",
+      "who": "moses"
+    },
+    {
+      "id": "q4",
+      "from": [
+        31,
+        205
+      ],
+      "to": [
+        31,
+        237
+      ],
+      "text": "Aaron and his sons shall eat it.",
+      "who": "moses",
+      "within": "q3"
+    }
+  ]
+}

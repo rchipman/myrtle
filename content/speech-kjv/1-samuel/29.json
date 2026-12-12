@@ -1,0 +1,125 @@
+{
+  "book": "1-samuel",
+  "chapter": 29,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        42
+      ],
+      "to": [
+        3,
+        69
+      ],
+      "text": "What do these Hebrews here?",
+      "label": "the Philistine commanders"
+    },
+    {
+      "id": "q2",
+      "from": [
+        3,
+        123
+      ],
+      "to": [
+        3,
+        303
+      ],
+      "text": "Is not this David, the servant of Saul the king of Israel, which hath been with me these days, or these years, and I have found no fault in him since he fell unto me unto this day?",
+      "who": "achish"
+    },
+    {
+      "id": "q3",
+      "from": [
+        4,
+        106
+      ],
+      "to": [
+        5,
+        124
+      ],
+      "text": "Make this fellow return, that he may go again to his place which thou hast appointed him, and let him not go down with us to battle, lest in the battle he be an adversary to us: for wherewith should he reconcile himself unto his master? should it not be with the heads of these men? Is not this David, of whom they sang one to another in dances, saying, Saul slew his thousands, and David his ten thousands?",
+      "label": "the Philistine commanders"
+    },
+    {
+      "id": "q4",
+      "from": [
+        5,
+        71
+      ],
+      "to": [
+        5,
+        124
+      ],
+      "text": "Saul slew his thousands, and David his ten thousands?",
+      "label": "the Philistine commanders",
+      "within": "q3"
+    },
+    {
+      "id": "q5",
+      "from": [
+        6,
+        45
+      ],
+      "to": [
+        7,
+        92
+      ],
+      "text": "Surely, as the LORD liveth, thou hast been upright, and thy going out and thy coming in with me in the host is good in my sight: for I have not found evil in thee since the day of thy coming unto me unto this day: nevertheless the lords favour thee not. Wherefore now return, and go in peace, that thou displease not the lords of the Philistines.",
+      "who": "achish"
+    },
+    {
+      "id": "q6",
+      "from": [
+        8,
+        28
+      ],
+      "to": [
+        8,
+        49
+      ],
+      "text": "But what have I done?",
+      "who": "david"
+    },
+    {
+      "id": "q7",
+      "from": [
+        8,
+        50
+      ],
+      "to": [
+        8,
+        202
+      ],
+      "text": "and what hast thou found in thy servant so long as I have been with thee unto this day, that I may not go fight against the enemies of my lord the king?",
+      "who": "david"
+    },
+    {
+      "id": "q8",
+      "from": [
+        9,
+        39
+      ],
+      "to": [
+        10,
+        164
+      ],
+      "text": "I know that thou art good in my sight, as an angel of God: notwithstanding the princes of the Philistines have said, He shall not go up with us to the battle. Wherefore now rise up early in the morning with thy master’s servants that are come with thee: and as soon as ye be up early in the morning, and have light, depart.",
+      "who": "achish"
+    },
+    {
+      "id": "q9",
+      "from": [
+        9,
+        156
+      ],
+      "to": [
+        9,
+        197
+      ],
+      "text": "He shall not go up with us to the battle.",
+      "who": "achish",
+      "within": "q8"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "book": "esther",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        15,
+        39
+      ],
+      "to": [
+        15,
+        55
+      ],
+      "text": "according to law",
+      "who": "ahasuerus"
+    },
+    {
+      "id": "q2",
+      "from": [
+        15,
+        57
+      ],
+      "to": [
+        15,
+        146
+      ],
+      "text": "because she hath not performed the commandment of the king Ahasuerus by the chamberlains?",
+      "who": "ahasuerus"
+    },
+    {
+      "id": "q3",
+      "from": [
+        16,
+        54
+      ],
+      "to": [
+        20,
+        187
+      ],
+      "text": "Vashti the queen hath not done wrong to the king only, but also to all the princes, and to all the people that are in all the provinces of the king Ahasuerus. For this deed of the queen shall come abroad unto all women, so that they shall despise their husbands in their eyes, when it shall be reported, The king Ahasuerus commanded Vashti the queen to be brought in before him, but she came not. Likewise shall the ladies of Persia and Media say this day unto all the king’s princes, which have heard of the deed of the queen. Thus shall there arise too much contempt and wrath. If it please the king, let there go a royal commandment from him, and let it be written among the laws of the Persians and the Medes, that it be not altered, That Vashti come no more before king Ahasuerus; and let the king give her royal estate unto another that is better than she. And when the king’s decree which he shall make shall be published throughout all his empire, (for it is great,) all the wives shall give to their husbands honour, both to great and small.",
+      "who": "memucan"
+    },
+    {
+      "id": "q4",
+      "from": [
+        17,
+        145
+      ],
+      "to": [
+        17,
+        237
+      ],
+      "text": "The king Ahasuerus commanded Vashti the queen to be brought in before him, but she came not.",
+      "label": "the noble women",
+      "within": "q3",
+      "unsure": true
+    }
+  ]
+}

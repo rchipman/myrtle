@@ -1,0 +1,59 @@
+{
+  "book": "1-kings",
+  "chapter": 5,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        6,
+        307
+      ],
+      "text": "Thou knowest how that David my father could not build an house unto the name of the LORD his God for the wars which were about him on every side, until the LORD put them under the soles of his feet. But now the LORD my God hath given me rest on every side, so that there is neither adversary nor evil occurrent. And, behold, I purpose to build an house unto the name of the LORD my God, as the LORD spake unto David my father, saying, Thy son, whom I will set upon thy throne in thy room, he shall build an house unto my name. Now therefore command thou that they hew me cedar trees out of Lebanon; and my servants shall be with thy servants: and unto thee will I give hire for thy servants according to all that thou shalt appoint: for thou knowest that there is not among us any that can skill to hew timber like unto the Sidonians.",
+      "who": "solomon"
+    },
+    {
+      "id": "q2",
+      "from": [
+        5,
+        123
+      ],
+      "to": [
+        5,
+        214
+      ],
+      "text": "Thy son, whom I will set upon thy throne in thy room, he shall build an house unto my name.",
+      "who": "lord",
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [
+        7,
+        96
+      ],
+      "to": [
+        7,
+        188
+      ],
+      "text": "Blessed be the LORD this day, which hath given unto David a wise son over this great people.",
+      "who": "hiram"
+    },
+    {
+      "id": "q4",
+      "from": [
+        8,
+        35
+      ],
+      "to": [
+        9,
+        286
+      ],
+      "text": "I have considered the things which thou sentest to me for: and I will do all thy desire concerning timber of cedar, and concerning timber of fir. My servants shall bring them down from Lebanon unto the sea: and I will convey them by sea in floats unto the place that thou shalt appoint me, and will cause them to be discharged there, and thou shalt receive them: and thou shalt accomplish my desire, in giving food for my household.",
+      "who": "hiram"
+    }
+  ]
+}

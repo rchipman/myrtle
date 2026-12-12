@@ -1,0 +1,88 @@
+{
+  "book": "acts",
+  "chapter": 28,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        4,
+        93
+      ],
+      "to": [
+        4,
+        200
+      ],
+      "text": "No doubt this man is a murderer, whom, though he hath escaped the sea, yet vengeance suffereth not to live.",
+      "label": "the islanders"
+    },
+    {
+      "id": "q2",
+      "from": [
+        17,
+        140
+      ],
+      "to": [
+        20,
+        146
+      ],
+      "text": "Men and brethren, though I have committed nothing against the people, or customs of our fathers, yet was I delivered prisoner from Jerusalem into the hands of the Romans. Who, when they had examined me, would have let me go, because there was no cause of death in me. But when the Jews spake against it, I was constrained to appeal unto Cæsar; not that I had ought to accuse my nation of. For this cause therefore have I called for you, to see you, and to speak with you: because that for the hope of Israel I am bound with this chain.",
+      "who": "paul"
+    },
+    {
+      "id": "q3",
+      "from": [
+        21,
+        24
+      ],
+      "to": [
+        22,
+        125
+      ],
+      "text": "We neither received letters out of Judæa concerning thee, neither any of the brethren that came shewed or spake any harm of thee. But we desire to hear of thee what thou thinkest: for as concerning this sect, we know that every where it is spoken against.",
+      "label": "the Jewish leaders"
+    },
+    {
+      "id": "q4",
+      "from": [
+        25,
+        95
+      ],
+      "to": [
+        28,
+        112
+      ],
+      "text": "Well spake the Holy Ghost by Esaias the prophet unto our fathers, Saying, Go unto this people, and say, Hearing ye shall hear, and shall not understand; and seeing ye shall see, and not perceive: For the heart of this people is waxed gross, and their ears are dull of hearing, and their eyes have they closed; lest they should see with their eyes, and hear with their ears, and understand with their heart, and should be converted, and I should heal them. Be it known therefore unto you, that the salvation of God is sent unto the Gentiles, and that they will hear it.",
+      "who": "paul"
+    },
+    {
+      "id": "q5",
+      "from": [
+        26,
+        8
+      ],
+      "to": [
+        27,
+        259
+      ],
+      "text": "Go unto this people, and say, Hearing ye shall hear, and shall not understand; and seeing ye shall see, and not perceive: For the heart of this people is waxed gross, and their ears are dull of hearing, and their eyes have they closed; lest they should see with their eyes, and hear with their ears, and understand with their heart, and should be converted, and I should heal them.",
+      "who": "lord",
+      "label": "God, through Isaiah",
+      "within": "q4"
+    },
+    {
+      "id": "q6",
+      "from": [
+        26,
+        38
+      ],
+      "to": [
+        26,
+        129
+      ],
+      "text": "Hearing ye shall hear, and shall not understand; and seeing ye shall see, and not perceive:",
+      "who": "lord",
+      "label": "God, through Isaiah",
+      "within": "q5"
+    }
+  ]
+}

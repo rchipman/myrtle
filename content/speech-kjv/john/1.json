@@ -1,0 +1,499 @@
+{
+  "book": "john",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        15,
+        74
+      ],
+      "to": [
+        15,
+        143
+      ],
+      "text": "He that cometh after me is preferred before me: for he was before me.",
+      "who": "john"
+    },
+    {
+      "id": "q2",
+      "from": [
+        15,
+        74
+      ],
+      "to": [
+        15,
+        143
+      ],
+      "text": "He that cometh after me is preferred before me: for he was before me.",
+      "who": "john",
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [
+        19,
+        98
+      ],
+      "to": [
+        19,
+        111
+      ],
+      "text": "Who art thou?",
+      "label": "the priests and Levites",
+      "unsure": true
+    },
+    {
+      "id": "q4",
+      "from": [
+        20,
+        49
+      ],
+      "to": [
+        20,
+        69
+      ],
+      "text": "I am not the Christ.",
+      "who": "john"
+    },
+    {
+      "id": "q5",
+      "from": [
+        21,
+        20
+      ],
+      "to": [
+        21,
+        30
+      ],
+      "text": "What then?",
+      "label": "the priests and Levites"
+    },
+    {
+      "id": "q6",
+      "from": [
+        21,
+        31
+      ],
+      "to": [
+        21,
+        46
+      ],
+      "text": "Art thou Elias?",
+      "label": "the priests and Levites",
+      "unsure": true
+    },
+    {
+      "id": "q7",
+      "from": [
+        21,
+        61
+      ],
+      "to": [
+        21,
+        70
+      ],
+      "text": "I am not.",
+      "who": "john"
+    },
+    {
+      "id": "q8",
+      "from": [
+        21,
+        71
+      ],
+      "to": [
+        21,
+        93
+      ],
+      "text": "Art thou that prophet?",
+      "label": "the priests and Levites"
+    },
+    {
+      "id": "q9",
+      "from": [
+        21,
+        111
+      ],
+      "to": [
+        21,
+        114
+      ],
+      "text": "No.",
+      "who": "john"
+    },
+    {
+      "id": "q10",
+      "from": [
+        22,
+        25
+      ],
+      "to": [
+        22,
+        116
+      ],
+      "text": "Who art thou? that we may give an answer to them that sent us. What sayest thou of thyself?",
+      "label": "the priests and Levites"
+    },
+    {
+      "id": "q11",
+      "from": [
+        23,
+        9
+      ],
+      "to": [
+        23,
+        119
+      ],
+      "text": "I am the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Esaias.",
+      "who": "john",
+      "unsure": true
+    },
+    {
+      "id": "q12",
+      "from": [
+        23,
+        57
+      ],
+      "to": [
+        23,
+        119
+      ],
+      "text": "Make straight the way of the Lord, as said the prophet Esaias.",
+      "who": "john",
+      "label": "a voice in the wilderness",
+      "within": "q11"
+    },
+    {
+      "id": "q13",
+      "from": [
+        25,
+        39
+      ],
+      "to": [
+        25,
+        124
+      ],
+      "text": "Why baptizest thou then, if thou be not that Christ, nor Elias, neither that prophet?",
+      "label": "the Pharisees"
+    },
+    {
+      "id": "q14",
+      "from": [
+        26,
+        28
+      ],
+      "to": [
+        26,
+        48
+      ],
+      "text": "I baptize with water",
+      "who": "john"
+    },
+    {
+      "id": "q15",
+      "from": [
+        26,
+        50
+      ],
+      "to": [
+        27,
+        102
+      ],
+      "text": "but there standeth one among you, whom ye know not; He it is, who coming after me is preferred before me, whose shoe’s latchet I am not worthy to unloose.",
+      "who": "john"
+    },
+    {
+      "id": "q16",
+      "from": [
+        29,
+        58
+      ],
+      "to": [
+        31,
+        108
+      ],
+      "text": "Behold the Lamb of God, which taketh away the sin of the world. This is he of whom I said, After me cometh a man which is preferred before me: for he was before me. And I knew him not: but that he should be made manifest to Israel, therefore am I come baptizing with water.",
+      "who": "john"
+    },
+    {
+      "id": "q17",
+      "from": [
+        30,
+        27
+      ],
+      "to": [
+        30,
+        100
+      ],
+      "text": "After me cometh a man which is preferred before me: for he was before me.",
+      "who": "john",
+      "within": "q16"
+    },
+    {
+      "id": "q18",
+      "from": [
+        32,
+        30
+      ],
+      "to": [
+        34,
+        55
+      ],
+      "text": "I saw the Spirit descending from heaven like a dove, and it abode upon him. And I knew him not: but he that sent me to baptize with water, the same said unto me, Upon whom thou shalt see the Spirit descending, and remaining on him, the same is he which baptizeth with the Holy Ghost. And I saw, and bare record that this is the Son of God.",
+      "who": "john"
+    },
+    {
+      "id": "q19",
+      "from": [
+        33,
+        86
+      ],
+      "to": [
+        33,
+        207
+      ],
+      "text": "Upon whom thou shalt see the Spirit descending, and remaining on him, the same is he which baptizeth with the Holy Ghost.",
+      "who": "lord",
+      "within": "q18"
+    },
+    {
+      "id": "q20",
+      "from": [
+        36,
+        47
+      ],
+      "to": [
+        36,
+        70
+      ],
+      "text": "Behold the Lamb of God!",
+      "who": "john"
+    },
+    {
+      "id": "q21",
+      "from": [
+        38,
+        64
+      ],
+      "to": [
+        38,
+        77
+      ],
+      "text": "What seek ye?",
+      "who": "jesus"
+    },
+    {
+      "id": "q22",
+      "from": [
+        38,
+        98
+      ],
+      "to": [
+        38,
+        103
+      ],
+      "text": "Rabbi",
+      "who": "andrew",
+      "label": "the two disciples"
+    },
+    {
+      "id": "q23",
+      "from": [
+        38,
+        123
+      ],
+      "to": [
+        38,
+        171
+      ],
+      "text": "being interpreted, Master,) where dwellest thou?",
+      "who": "andrew",
+      "label": "the two disciples"
+    },
+    {
+      "id": "q24",
+      "from": [
+        39,
+        20
+      ],
+      "to": [
+        39,
+        33
+      ],
+      "text": "Come and see.",
+      "who": "jesus"
+    },
+    {
+      "id": "q25",
+      "from": [
+        41,
+        60
+      ],
+      "to": [
+        41,
+        85
+      ],
+      "text": "We have found the Messias",
+      "who": "andrew",
+      "unsure": true
+    },
+    {
+      "id": "q26",
+      "from": [
+        42,
+        65
+      ],
+      "to": [
+        42,
+        124
+      ],
+      "text": "Thou art Simon the son of Jona: thou shalt be called Cephas",
+      "who": "jesus",
+      "unsure": true
+    },
+    {
+      "id": "q27",
+      "from": [
+        43,
+        93
+      ],
+      "to": [
+        43,
+        103
+      ],
+      "text": "Follow me.",
+      "who": "jesus"
+    },
+    {
+      "id": "q28",
+      "from": [
+        45,
+        46
+      ],
+      "to": [
+        45,
+        157
+      ],
+      "text": "We have found him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of Joseph.",
+      "who": "philip-matt-10-3"
+    },
+    {
+      "id": "q29",
+      "from": [
+        46,
+        29
+      ],
+      "to": [
+        46,
+        75
+      ],
+      "text": "Can there any good thing come out of Nazareth?",
+      "who": "nathanael"
+    },
+    {
+      "id": "q30",
+      "from": [
+        46,
+        99
+      ],
+      "to": [
+        46,
+        112
+      ],
+      "text": "Come and see.",
+      "who": "philip-matt-10-3"
+    },
+    {
+      "id": "q31",
+      "from": [
+        47,
+        53
+      ],
+      "to": [
+        47,
+        101
+      ],
+      "text": "Behold an Israelite indeed, in whom is no guile!",
+      "who": "jesus"
+    },
+    {
+      "id": "q32",
+      "from": [
+        48,
+        26
+      ],
+      "to": [
+        48,
+        49
+      ],
+      "text": "Whence knowest thou me?",
+      "who": "nathanael"
+    },
+    {
+      "id": "q33",
+      "from": [
+        48,
+        84
+      ],
+      "to": [
+        48,
+        162
+      ],
+      "text": "Before that Philip called thee, when thou wast under the fig tree, I saw thee.",
+      "who": "jesus"
+    },
+    {
+      "id": "q34",
+      "from": [
+        49,
+        39
+      ],
+      "to": [
+        49,
+        44
+      ],
+      "text": "Rabbi",
+      "who": "nathanael"
+    },
+    {
+      "id": "q35",
+      "from": [
+        49,
+        46
+      ],
+      "to": [
+        49,
+        99
+      ],
+      "text": "thou art the Son of God; thou art the King of Israel.",
+      "who": "nathanael"
+    },
+    {
+      "id": "q36",
+      "from": [
+        50,
+        60
+      ],
+      "to": [
+        50,
+        148
+      ],
+      "text": "I saw thee under the fig tree, believest thou? thou shalt see greater things than these.",
+      "who": "jesus"
+    },
+    {
+      "id": "q37",
+      "from": [
+        51,
+        23
+      ],
+      "to": [
+        51,
+        158
+      ],
+      "text": "Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man.",
+      "who": "jesus"
+    }
+  ]
+}

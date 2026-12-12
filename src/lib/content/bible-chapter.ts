@@ -36,8 +36,10 @@ import type { EraId } from "@/lib/story";
 import {
   speechByVerse,
   type SpeechFile,
+  type SpokenRange,
   type VerseSpeech,
 } from "@/lib/speech-tags";
+import type { CarriedFile } from "@/lib/speech-kjv";
 
 export type ChapterVerse = {
   v: number;
@@ -109,6 +111,34 @@ export function tagged(book: string, chapter: number): SpeechFile | undefined {
   return JSON.parse(readFileSync(file, "utf8")) as SpeechFile;
 }
 
+/** The BSB's tagged dialogue carried onto the KJV wording
+ * (scripts/speech/carry-to-kjv.ts), where its book has been read through. */
+function carried(book: string, chapter: number): CarriedFile | undefined {
+  const id = getContent().books.find((b) => b.osis === book)?.id;
+  if (!id) return undefined;
+  const file = join(process.cwd(), "content/speech-kjv", id, `${chapter}.json`);
+  if (!existsSync(file)) return undefined;
+  return JSON.parse(readFileSync(file, "utf8")) as CarriedFile;
+}
+
+/** The chapter's spoken ranges in a translation: the BSB's tags where their
+ * quotation marks still sit where they were tagged, the KJV's as carried. */
+function spokenRanges(
+  translation: Translation,
+  book: string,
+  chapter: number,
+  text: Map<number, string>,
+): SpokenRange[] | undefined {
+  if (translation === "KJV") return carried(book, chapter)?.quotes;
+  const file = tagged(book, chapter);
+  // a quote whose marks have moved (the text was re-imported) is left out
+  return file?.quotes.filter(
+    (q) =>
+      /[“‘]/.test(text.get(q.from[0])?.[q.from[1]] ?? "") &&
+      (q.open || /[”’]/.test(text.get(q.to[0])?.[q.to[1] - 1] ?? "")),
+  );
+}
+
 /** Each verse's speech: the BSB's own words of Jesus first, then the tags. */
 function chapterSpeech(
   translation: Translation,
@@ -129,19 +159,23 @@ function chapterSpeech(
           divine: "jesus" as const,
         })),
       );
-  const file = translation === "BSB" ? tagged(book, chapter) : undefined;
-  if (!file) return out;
   const text = new Map(verses.map((v) => [v.v, v.text ?? ""]));
-  // a quote whose marks have moved (the text was re-imported) is left out
-  const quotes = file.quotes.filter(
-    (q) =>
-      /[“‘]/.test(text.get(q.from[0])?.[q.from[1]] ?? "") &&
-      (q.open || /[”’]/.test(text.get(q.to[0])?.[q.to[1] - 1] ?? "")),
-  );
+  const quotes = spokenRanges(translation, book, chapter, text);
+  if (!quotes) return out;
   const lengths = new Map([...text].map(([v, t]) => [v, t.length]));
-  for (const [v, list] of speechByVerse(quotes, lengths, (id) =>
+  for (const [v, said] of speechByVerse(quotes, lengths, (id) =>
     id === "lord" ? "God" : nameEntry(id)?.name,
-  ))
+  )) {
+    // the BSB's words of Jesus (above) claim everything inside his speech,
+    // quotes he quotes too; the KJV has no such markup, so his tagged
+    // speech goes first to the same effect
+    const list =
+      translation === "KJV"
+        ? [
+            ...said.filter((s) => s.divine === "jesus"),
+            ...said.filter((s) => s.divine !== "jesus"),
+          ]
+        : said;
     out.set(v, [
       ...(out.get(v) ?? []),
       ...list.map((s) => {
@@ -153,6 +187,7 @@ function chapterSpeech(
         return p ? { ...s, portrait: p } : s;
       }),
     ]);
+  }
   return out;
 }
 

@@ -1,0 +1,33 @@
+{
+  "book": "2-chronicles",
+  "chapter": 11,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        4,
+        134
+      ],
+      "text": "Speak unto Rehoboam the son of Solomon, king of Judah, and to all Israel in Judah and Benjamin, saying, Thus saith the LORD, Ye shall not go up, nor fight against your brethren: return every man to his house: for this thing is done of me.",
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [
+        4,
+        21
+      ],
+      "to": [
+        4,
+        134
+      ],
+      "text": "Ye shall not go up, nor fight against your brethren: return every man to his house: for this thing is done of me.",
+      "who": "lord",
+      "within": "q1"
+    }
+  ]
+}

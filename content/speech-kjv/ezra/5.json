@@ -1,0 +1,73 @@
+{
+  "book": "ezra",
+  "chapter": 5,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        182
+      ],
+      "to": [
+        3,
+        207
+      ],
+      "text": "and to make up this wall?",
+      "who": "tattenai"
+    },
+    {
+      "id": "q2",
+      "from": [
+        4,
+        42
+      ],
+      "to": [
+        4,
+        96
+      ],
+      "text": "What are the names of the men that make this building?",
+      "who": "tattenai"
+    },
+    {
+      "id": "q3",
+      "from": [
+        9,
+        92
+      ],
+      "to": [
+        9,
+        119
+      ],
+      "text": "and to make up these walls?",
+      "who": "tattenai",
+      "unsure": true
+    },
+    {
+      "id": "q4",
+      "from": [
+        11,
+        42
+      ],
+      "to": [
+        16,
+        187
+      ],
+      "text": "We are the servants of the God of heaven and earth, and build the house that was builded these many years ago, which a great king of Israel builded and set up. But after that our fathers had provoked the God of heaven unto wrath, he gave them into the hand of Nebuchadnezzar the king of Babylon, the Chaldean, who destroyed this house, and carried the people away into Babylon. But in the first year of Cyrus the king of Babylon the same king Cyrus made a decree to build this house of God. And the vessels also of gold and silver of the house of God, which Nebuchadnezzar took out of the temple that was in Jerusalem, and brought them into the temple of Babylon, those did Cyrus the king take out of the temple of Babylon, and they were delivered unto one, whose name was Sheshbazzar, whom he had made governor; And said unto him, Take these vessels, go, carry them into the temple that is in Jerusalem, and let the house of God be builded in his place. Then came the same Sheshbazzar, and laid the foundation of the house of God which is in Jerusalem: and since that time even until now hath it been in building, and yet it is not finished.",
+      "label": "the elders of the Jews"
+    },
+    {
+      "id": "q5",
+      "from": [
+        15,
+        19
+      ],
+      "to": [
+        15,
+        141
+      ],
+      "text": "Take these vessels, go, carry them into the temple that is in Jerusalem, and let the house of God be builded in his place.",
+      "who": "cyrus",
+      "within": "q4"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "book": "luke",
+  "chapter": 23,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        2,
+        38
+      ],
+      "to": [
+        2,
+        163
+      ],
+      "text": "We found this fellow perverting the nation, and forbidding to give tribute to Cæsar, saying that he himself is Christ a King.",
+      "label": "the Council"
+    },
+    {
+      "id": "q2",
+      "from": [
+        3,
+        30
+      ],
+      "to": [
+        3,
+        60
+      ],
+      "text": "Art thou the King of the Jews?",
+      "who": "pilate"
+    },
+    {
+      "id": "q3",
+      "from": [
+        3,
+        91
+      ],
+      "to": [
+        3,
+        106
+      ],
+      "text": "Thou sayest it.",
+      "who": "jesus"
+    },
+    {
+      "id": "q4",
+      "from": [
+        4,
+        57
+      ],
+      "to": [
+        4,
+        85
+      ],
+      "text": "I find no fault in this man.",
+      "who": "pilate"
+    },
+    {
+      "id": "q5",
+      "from": [
+        5,
+        39
+      ],
+      "to": [
+        5,
+        134
+      ],
+      "text": "He stirreth up the people, teaching throughout all Jewry, beginning from Galilee to this place.",
+      "label": "the chief priests and the crowds"
+    },
+    {
+      "id": "q6",
+      "from": [
+        14,
+        16
+      ],
+      "to": [
+        16,
+        47
+      ],
+      "text": "Ye have brought this man unto me, as one that perverteth the people: and, behold, I, having examined him before you, have found no fault in this man touching those things whereof ye accuse him: No, nor yet Herod: for I sent you to him; and, lo, nothing worthy of death is done unto him. I will therefore chastise him, and release him.",
+      "who": "pilate"
+    },
+    {
+      "id": "q7",
+      "from": [
+        18,
+        40
+      ],
+      "to": [
+        18,
+        89
+      ],
+      "text": "Away with this man, and release unto us Barabbas:",
+      "label": "the chief priests, rulers and people"
+    },
+    {
+      "id": "q8",
+      "from": [
+        21,
+        24
+      ],
+      "to": [
+        21,
+        49
+      ],
+      "text": "Crucify him, crucify him.",
+      "label": "the chief priests, rulers and people"
+    },
+    {
+      "id": "q9",
+      "from": [
+        22,
+        38
+      ],
+      "to": [
+        22,
+        152
+      ],
+      "text": "Why, what evil hath he done? I have found no cause of death in him: I will therefore chastise him, and let him go.",
+      "who": "pilate"
+    },
+    {
+      "id": "q10",
+      "from": [
+        28,
+        34
+      ],
+      "to": [
+        31,
+        75
+      ],
+      "text": "Daughters of Jerusalem, weep not for me, but weep for yourselves, and for your children. For, behold, the days are coming, in the which they shall say, Blessed are the barren, and the wombs that never bare, and the paps which never gave suck. Then shall they begin to say to the mountains, Fall on us; and to the hills, Cover us. For if they do these things in a green tree, what shall be done in the dry?",
+      "who": "jesus"
+    },
+    {
+      "id": "q11",
+      "from": [
+        29,
+        63
+      ],
+      "to": [
+        29,
+        153
+      ],
+      "text": "Blessed are the barren, and the wombs that never bare, and the paps which never gave suck.",
+      "label": "people",
+      "within": "q10"
+    },
+    {
+      "id": "q12",
+      "from": [
+        30,
+        47
+      ],
+      "to": [
+        30,
+        86
+      ],
+      "text": "Fall on us; and to the hills, Cover us.",
+      "who": "hosea",
+      "within": "q10",
+      "unsure": true
+    },
+    {
+      "id": "q13",
+      "from": [
+        30,
+        47
+      ],
+      "to": [
+        30,
+        57
+      ],
+      "text": "Fall on us",
+      "label": "the people",
+      "within": "q12"
+    },
+    {
+      "id": "q14",
+      "from": [
+        30,
+        77
+      ],
+      "to": [
+        30,
+        86
+      ],
+      "text": "Cover us.",
+      "label": "the people",
+      "within": "q12"
+    },
+    {
+      "id": "q15",
+      "from": [
+        34,
+        17
+      ],
+      "to": [
+        34,
+        70
+      ],
+      "text": "Father, forgive them; for they know not what they do.",
+      "who": "jesus"
+    },
+    {
+      "id": "q16",
+      "from": [
+        35,
+        83
+      ],
+      "to": [
+        35,
+        157
+      ],
+      "text": "He saved others; let him save himself, if he be Christ, the chosen of God.",
+      "label": "the rulers"
+    },
+    {
+      "id": "q17",
+      "from": [
+        37,
+        12
+      ],
+      "to": [
+        37,
+        43
+      ],
+      "text": "If thou be the king of the Jews",
+      "label": "the soldiers"
+    },
+    {
+      "id": "q18",
+      "from": [
+        37,
+        45
+      ],
+      "to": [
+        37,
+        58
+      ],
+      "text": "save thyself.",
+      "label": "the soldiers"
+    },
+    {
+      "id": "q19",
+      "from": [
+        39,
+        68
+      ],
+      "to": [
+        39,
+        85
+      ],
+      "text": "If thou be Christ",
+      "label": "one of the criminals"
+    },
+    {
+      "id": "q20",
+      "from": [
+        39,
+        87
+      ],
+      "to": [
+        39,
+        107
+      ],
+      "text": "save thyself and us.",
+      "label": "one of the criminals"
+    },
+    {
+      "id": "q21",
+      "from": [
+        40,
+        45
+      ],
+      "to": [
+        41,
+        103
+      ],
+      "text": "Dost not thou fear God, seeing thou art in the same condemnation? And we indeed justly; for we receive the due reward of our deeds: but this man hath done nothing amiss.",
+      "label": "the other criminal"
+    },
+    {
+      "id": "q22",
+      "from": [
+        42,
+        24
+      ],
+      "to": [
+        42,
+        76
+      ],
+      "text": "Lord, remember me when thou comest into thy kingdom.",
+      "label": "the other criminal"
+    },
+    {
+      "id": "q23",
+      "from": [
+        43,
+        25
+      ],
+      "to": [
+        43,
+        90
+      ],
+      "text": "Verily I say unto thee, To day shalt thou be with me in paradise.",
+      "who": "jesus"
+    },
+    {
+      "id": "q24",
+      "from": [
+        46,
+        53
+      ],
+      "to": [
+        46,
+        95
+      ],
+      "text": "Father, into thy hands I commend my spirit",
+      "who": "jesus"
+    },
+    {
+      "id": "q25",
+      "from": [
+        47,
+        68
+      ],
+      "to": [
+        47,
+        103
+      ],
+      "text": "Certainly this was a righteous man.",
+      "label": "the centurion"
+    }
+  ]
+}

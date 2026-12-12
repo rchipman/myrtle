@@ -1,0 +1,88 @@
+{
+  "book": "2-chronicles",
+  "chapter": 7,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        224
+      ],
+      "to": [
+        3,
+        272
+      ],
+      "text": "For he is good; for his mercy endureth for ever.",
+      "label": "all Israel"
+    },
+    {
+      "id": "q2",
+      "from": [
+        6,
+        148
+      ],
+      "to": [
+        6,
+        183
+      ],
+      "text": "because his mercy endureth for ever",
+      "label": "the Levites"
+    },
+    {
+      "id": "q3",
+      "from": [
+        12,
+        62
+      ],
+      "to": [
+        22,
+        246
+      ],
+      "text": "I have heard thy prayer, and have chosen this place to myself for an house of sacrifice. If I shut up heaven that there be no rain, or if I command the locusts to devour the land, or if I send pestilence among my people; If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land. Now mine eyes shall be open, and mine ears attent unto the prayer that is made in this place. For now have I chosen and sanctified this house, that my name may be there for ever: and mine eyes and mine heart shall be there perpetually. And as for thee, if thou wilt walk before me, as David thy father walked, and do according to all that I have commanded thee, and shalt observe my statutes and my judgments; Then will I stablish the throne of thy kingdom, according as I have covenanted with David thy father, saying, There shall not fail thee a man to be ruler in Israel. But if ye turn away, and forsake my statutes and my commandments, which I have set before you, and shall go and serve other gods, and worship them; Then will I pluck them up by the roots out of my land which I have given them; and this house, which I have sanctified for my name, will I cast out of my sight, and will make it to be a proverb and a byword among all nations. And this house, which is high, shall be an astonishment to every one that passeth by it; so that he shall say, Why hath the LORD done thus unto this land, and unto this house? And it shall be answered, Because they forsook the LORD God of their fathers, which brought them forth out of the land of Egypt, and laid hold on other gods, and worshipped them, and served them: therefore hath he brought all this evil upon them.",
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [
+        18,
+        110
+      ],
+      "to": [
+        18,
+        164
+      ],
+      "text": "There shall not fail thee a man to be ruler in Israel.",
+      "who": "lord",
+      "within": "q3"
+    },
+    {
+      "id": "q5",
+      "from": [
+        21,
+        111
+      ],
+      "to": [
+        21,
+        175
+      ],
+      "text": "Why hath the LORD done thus unto this land, and unto this house?",
+      "label": "passers-by",
+      "within": "q3"
+    },
+    {
+      "id": "q6",
+      "from": [
+        22,
+        26
+      ],
+      "to": [
+        22,
+        246
+      ],
+      "text": "Because they forsook the LORD God of their fathers, which brought them forth out of the land of Egypt, and laid hold on other gods, and worshipped them, and served them: therefore hath he brought all this evil upon them.",
+      "label": "others",
+      "within": "q3",
+      "unsure": true
+    }
+  ]
+}

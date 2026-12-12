@@ -1,0 +1,499 @@
+{
+  "book": "1-samuel",
+  "chapter": 14,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        1,
+        108
+      ],
+      "to": [
+        1,
+        189
+      ],
+      "text": "Come, and let us go over to the Philistines’ garrison, that is on the other side.",
+      "who": "jonathan",
+      "unsure": true
+    },
+    {
+      "id": "q2",
+      "from": [
+        6,
+        57
+      ],
+      "to": [
+        6,
+        230
+      ],
+      "text": "Come, and let us go over unto the garrison of these uncircumcised: it may be that the LORD will work for us: for there is no restraint to the LORD to save by many or by few.",
+      "who": "jonathan",
+      "unsure": true
+    },
+    {
+      "id": "q3",
+      "from": [
+        7,
+        36
+      ],
+      "to": [
+        7,
+        124
+      ],
+      "text": "Do all that is in thine heart: turn thee; behold, I am with thee according to thy heart.",
+      "label": "Jonathan’s armor-bearer"
+    },
+    {
+      "id": "q4",
+      "from": [
+        8,
+        20
+      ],
+      "to": [
+        8,
+        26
+      ],
+      "text": "Behold",
+      "who": "jonathan"
+    },
+    {
+      "id": "q5",
+      "from": [
+        8,
+        28
+      ],
+      "to": [
+        10,
+        140
+      ],
+      "text": "we will pass over unto these men, and we will discover ourselves unto them. If they say thus unto us, Tarry until we come to you; then we will stand still in our place, and will not go up unto them. But if they say thus, Come up unto us; then we will go up: for the LORD hath delivered them into our hand: and this shall be a sign unto us.",
+      "who": "jonathan"
+    },
+    {
+      "id": "q6",
+      "from": [
+        9,
+        26
+      ],
+      "to": [
+        9,
+        52
+      ],
+      "text": "Tarry until we come to you",
+      "who": "jonathan",
+      "within": "q5"
+    },
+    {
+      "id": "q7",
+      "from": [
+        10,
+        22
+      ],
+      "to": [
+        10,
+        37
+      ],
+      "text": "Come up unto us",
+      "who": "jonathan",
+      "within": "q5"
+    },
+    {
+      "id": "q8",
+      "from": [
+        11,
+        103
+      ],
+      "to": [
+        11,
+        181
+      ],
+      "text": "Behold, the Hebrews come forth out of the holes where they had hid themselves.",
+      "who": "philistia",
+      "label": "the Philistines"
+    },
+    {
+      "id": "q9",
+      "from": [
+        12,
+        78
+      ],
+      "to": [
+        12,
+        122
+      ],
+      "text": "Come up to us, and we will shew you a thing.",
+      "label": "the men of the outpost"
+    },
+    {
+      "id": "q10",
+      "from": [
+        12,
+        164
+      ],
+      "to": [
+        12,
+        180
+      ],
+      "text": "Come up after me",
+      "who": "jonathan"
+    },
+    {
+      "id": "q11",
+      "from": [
+        12,
+        182
+      ],
+      "to": [
+        12,
+        239
+      ],
+      "text": "for the LORD hath delivered them into the hand of Israel.",
+      "who": "jonathan"
+    },
+    {
+      "id": "q12",
+      "from": [
+        17,
+        51
+      ],
+      "to": [
+        17,
+        91
+      ],
+      "text": "Number now, and see who is gone from us.",
+      "who": "saul",
+      "unsure": true
+    },
+    {
+      "id": "q13",
+      "from": [
+        18,
+        26
+      ],
+      "to": [
+        18,
+        54
+      ],
+      "text": "Bring hither the ark of God.",
+      "who": "saul"
+    },
+    {
+      "id": "q14",
+      "from": [
+        19,
+        165
+      ],
+      "to": [
+        19,
+        185
+      ],
+      "text": "Withdraw thine hand.",
+      "who": "saul"
+    },
+    {
+      "id": "q15",
+      "from": [
+        24,
+        89
+      ],
+      "to": [
+        24,
+        181
+      ],
+      "text": "Cursed be the man that eateth any food until evening, that I may be avenged on mine enemies.",
+      "who": "saul"
+    },
+    {
+      "id": "q16",
+      "from": [
+        28,
+        104
+      ],
+      "to": [
+        28,
+        179
+      ],
+      "text": "Cursed be the man that eateth any food this day. And the people were faint.",
+      "label": "one of the soldiers"
+    },
+    {
+      "id": "q17",
+      "from": [
+        28,
+        104
+      ],
+      "to": [
+        28,
+        152
+      ],
+      "text": "Cursed be the man that eateth any food this day.",
+      "who": "saul",
+      "within": "q16"
+    },
+    {
+      "id": "q18",
+      "from": [
+        29,
+        20
+      ],
+      "to": [
+        29,
+        57
+      ],
+      "text": "My father hath troubled the land: see",
+      "who": "jonathan"
+    },
+    {
+      "id": "q19",
+      "from": [
+        29,
+        59
+      ],
+      "to": [
+        30,
+        181
+      ],
+      "text": "I pray you, how mine eyes have been enlightened, because I tasted a little of this honey. How much more, if haply the people had eaten freely to day of the spoil of their enemies which they found? for had there not been now a much greater slaughter among the Philistines?",
+      "who": "jonathan"
+    },
+    {
+      "id": "q20",
+      "from": [
+        33,
+        29
+      ],
+      "to": [
+        33,
+        102
+      ],
+      "text": "Behold, the people sin against the LORD, in that they eat with the blood.",
+      "label": "some of the troops"
+    },
+    {
+      "id": "q21",
+      "from": [
+        33,
+        116
+      ],
+      "to": [
+        33,
+        136
+      ],
+      "text": "Ye have transgressed",
+      "who": "saul"
+    },
+    {
+      "id": "q22",
+      "from": [
+        33,
+        138
+      ],
+      "to": [
+        33,
+        174
+      ],
+      "text": "roll a great stone unto me this day.",
+      "who": "saul"
+    },
+    {
+      "id": "q23",
+      "from": [
+        34,
+        72
+      ],
+      "to": [
+        34,
+        300
+      ],
+      "text": "Bring me hither every man his ox, and every man his sheep, and slay them here, and eat; and sin not against the LORD in eating with the blood. And all the people brought every man his ox with him that night, and slew them there.",
+      "who": "saul"
+    },
+    {
+      "id": "q24",
+      "from": [
+        34,
+        72
+      ],
+      "to": [
+        34,
+        300
+      ],
+      "text": "Bring me hither every man his ox, and every man his sheep, and slay them here, and eat; and sin not against the LORD in eating with the blood. And all the people brought every man his ox with him that night, and slew them there.",
+      "who": "saul",
+      "within": "q23"
+    },
+    {
+      "id": "q25",
+      "from": [
+        36,
+        15
+      ],
+      "to": [
+        36,
+        137
+      ],
+      "text": "Let us go down after the Philistines by night, and spoil them until the morning light, and let us not leave a man of them.",
+      "who": "saul"
+    },
+    {
+      "id": "q26",
+      "from": [
+        36,
+        153
+      ],
+      "to": [
+        36,
+        190
+      ],
+      "text": "Do whatsoever seemeth good unto thee.",
+      "who": "israel",
+      "label": "the troops"
+    },
+    {
+      "id": "q27",
+      "from": [
+        36,
+        213
+      ],
+      "to": [
+        36,
+        246
+      ],
+      "text": "Let us draw near hither unto God.",
+      "label": "the priest"
+    },
+    {
+      "id": "q28",
+      "from": [
+        37,
+        31
+      ],
+      "to": [
+        37,
+        117
+      ],
+      "text": "Shall I go down after the Philistines? wilt thou deliver them into the hand of Israel?",
+      "who": "saul"
+    },
+    {
+      "id": "q29",
+      "from": [
+        38,
+        15
+      ],
+      "to": [
+        39,
+        99
+      ],
+      "text": "Draw ye near hither, all the chief of the people: and know and see wherein this sin hath been this day. For, as the LORD liveth, which saveth Israel, though it be in Jonathan my son, he shall surely die.",
+      "who": "saul"
+    },
+    {
+      "id": "q30",
+      "from": [
+        40,
+        30
+      ],
+      "to": [
+        40,
+        101
+      ],
+      "text": "Be ye on one side, and I and Jonathan my son will be on the other side.",
+      "who": "saul"
+    },
+    {
+      "id": "q31",
+      "from": [
+        40,
+        133
+      ],
+      "to": [
+        40,
+        164
+      ],
+      "text": "Do what seemeth good unto thee.",
+      "who": "israel",
+      "label": "the troops"
+    },
+    {
+      "id": "q32",
+      "from": [
+        41,
+        49
+      ],
+      "to": [
+        41,
+        68
+      ],
+      "text": "Give a perfect lot.",
+      "who": "saul"
+    },
+    {
+      "id": "q33",
+      "from": [
+        42,
+        15
+      ],
+      "to": [
+        42,
+        56
+      ],
+      "text": "Cast lots between me and Jonathan my son.",
+      "who": "saul",
+      "unsure": true
+    },
+    {
+      "id": "q34",
+      "from": [
+        43,
+        28
+      ],
+      "to": [
+        43,
+        56
+      ],
+      "text": "Tell me what thou hast done.",
+      "who": "saul"
+    },
+    {
+      "id": "q35",
+      "from": [
+        43,
+        90
+      ],
+      "to": [
+        43,
+        188
+      ],
+      "text": "I did but taste a little honey with the end of the rod that was in mine hand, and, lo, I must die.",
+      "who": "jonathan"
+    },
+    {
+      "id": "q36",
+      "from": [
+        44,
+        19
+      ],
+      "to": [
+        44,
+        80
+      ],
+      "text": "God do so and more also: for thou shalt surely die, Jonathan.",
+      "who": "saul"
+    },
+    {
+      "id": "q37",
+      "from": [
+        45,
+        31
+      ],
+      "to": [
+        45,
+        227
+      ],
+      "text": "Shall Jonathan die, who hath wrought this great salvation in Israel? God forbid: as the LORD liveth, there shall not one hair of his head fall to the ground; for he hath wrought with God this day.",
+      "who": "israel",
+      "label": "the troops"
+    }
+  ]
+}

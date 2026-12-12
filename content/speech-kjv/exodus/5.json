@@ -1,0 +1,303 @@
+{
+  "book": "exodus",
+  "chapter": 5,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        1,
+        57
+      ],
+      "to": [
+        1,
+        163
+      ],
+      "text": "Thus saith the LORD God of Israel, Let my people go, that they may hold a feast unto me in the wilderness.",
+      "who": "moses",
+      "label": "Moses and Aaron"
+    },
+    {
+      "id": "q2",
+      "from": [
+        1,
+        92
+      ],
+      "to": [
+        1,
+        163
+      ],
+      "text": "Let my people go, that they may hold a feast unto me in the wilderness.",
+      "who": "lord",
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [
+        2,
+        18
+      ],
+      "to": [
+        2,
+        132
+      ],
+      "text": "Who is the LORD, that I should obey his voice to let Israel go? I know not the LORD, neither will I let Israel go.",
+      "who": "pharaoh"
+    },
+    {
+      "id": "q4",
+      "from": [
+        3,
+        15
+      ],
+      "to": [
+        3,
+        54
+      ],
+      "text": "The God of the Hebrews hath met with us",
+      "who": "moses",
+      "label": "Moses and Aaron"
+    },
+    {
+      "id": "q5",
+      "from": [
+        3,
+        56
+      ],
+      "to": [
+        3,
+        211
+      ],
+      "text": "let us go, we pray thee, three days’ journey into the desert, and sacrifice unto the LORD our God; lest he fall upon us with pestilence, or with the sword.",
+      "who": "moses",
+      "label": "Moses and Aaron"
+    },
+    {
+      "id": "q6",
+      "from": [
+        4,
+        38
+      ],
+      "to": [
+        4,
+        131
+      ],
+      "text": "Wherefore do ye, Moses and Aaron, let the people from their works? get you unto your burdens.",
+      "who": "pharaoh",
+      "label": "the king of Egypt"
+    },
+    {
+      "id": "q7",
+      "from": [
+        5,
+        18
+      ],
+      "to": [
+        5,
+        104
+      ],
+      "text": "Behold, the people of the land now are many, and ye make them rest from their burdens.",
+      "who": "pharaoh"
+    },
+    {
+      "id": "q8",
+      "from": [
+        7,
+        0
+      ],
+      "to": [
+        9,
+        107
+      ],
+      "text": "Ye shall no more give the people straw to make brick, as heretofore: let them go and gather straw for themselves. And the tale of the bricks, which they did make heretofore, ye shall lay upon them; ye shall not diminish ought thereof: for they be idle; therefore they cry, saying, Let us go and sacrifice to our God. Let there more work be laid upon the men, that they may labour therein; and let them not regard vain words.",
+      "who": "pharaoh"
+    },
+    {
+      "id": "q9",
+      "from": [
+        8,
+        167
+      ],
+      "to": [
+        8,
+        202
+      ],
+      "text": "Let us go and sacrifice to our God.",
+      "label": "the Israelites",
+      "within": "q8"
+    },
+    {
+      "id": "q10",
+      "from": [
+        10,
+        102
+      ],
+      "to": [
+        11,
+        90
+      ],
+      "text": "Thus saith Pharaoh, I will not give you straw. Go ye, get you straw where ye can find it: yet not ought of your work shall be diminished.",
+      "label": "the taskmasters and foremen"
+    },
+    {
+      "id": "q11",
+      "from": [
+        10,
+        122
+      ],
+      "to": [
+        11,
+        90
+      ],
+      "text": "I will not give you straw. Go ye, get you straw where ye can find it: yet not ought of your work shall be diminished.",
+      "who": "pharaoh",
+      "within": "q10"
+    },
+    {
+      "id": "q12",
+      "from": [
+        13,
+        41
+      ],
+      "to": [
+        13,
+        102
+      ],
+      "text": "Fulfil your works, your daily tasks, as when there was straw.",
+      "label": "the taskmasters"
+    },
+    {
+      "id": "q13",
+      "from": [
+        14,
+        118
+      ],
+      "to": [
+        14,
+        217
+      ],
+      "text": "Wherefore have ye not fulfilled your task in making brick both yesterday and to day, as heretofore?",
+      "label": "Pharaoh's taskmasters"
+    },
+    {
+      "id": "q14",
+      "from": [
+        15,
+        81
+      ],
+      "to": [
+        16,
+        150
+      ],
+      "text": "Wherefore dealest thou thus with thy servants? There is no straw given unto thy servants, and they say to us, Make brick: and, behold, thy servants are beaten; but the fault is in thine own people.",
+      "label": "the Israelite foremen"
+    },
+    {
+      "id": "q15",
+      "from": [
+        16,
+        63
+      ],
+      "to": [
+        16,
+        73
+      ],
+      "text": "Make brick",
+      "label": "the taskmasters",
+      "within": "q14",
+      "unsure": true
+    },
+    {
+      "id": "q16",
+      "from": [
+        17,
+        13
+      ],
+      "to": [
+        17,
+        24
+      ],
+      "text": "Ye are idle",
+      "who": "pharaoh"
+    },
+    {
+      "id": "q17",
+      "from": [
+        17,
+        26
+      ],
+      "to": [
+        18,
+        107
+      ],
+      "text": "ye are idle: therefore ye say, Let us go and do sacrifice to the LORD. Go therefore now, and work; for there shall no straw be given you, yet shall ye deliver the tale of bricks.",
+      "who": "pharaoh"
+    },
+    {
+      "id": "q18",
+      "from": [
+        17,
+        57
+      ],
+      "to": [
+        17,
+        96
+      ],
+      "text": "Let us go and do sacrifice to the LORD.",
+      "label": "the foremen",
+      "within": "q17"
+    },
+    {
+      "id": "q19",
+      "from": [
+        19,
+        99
+      ],
+      "to": [
+        19,
+        161
+      ],
+      "text": "Ye shall not minish ought from your bricks of your daily task.",
+      "label": "the taskmasters",
+      "unsure": true
+    },
+    {
+      "id": "q20",
+      "from": [
+        21,
+        25
+      ],
+      "to": [
+        21,
+        58
+      ],
+      "text": "The LORD look upon you, and judge",
+      "label": "the Israelite foremen"
+    },
+    {
+      "id": "q21",
+      "from": [
+        21,
+        60
+      ],
+      "to": [
+        21,
+        204
+      ],
+      "text": "because ye have made our savour to be abhorred in the eyes of Pharaoh, and in the eyes of his servants, to put a sword in their hand to slay us.",
+      "label": "the Israelite foremen"
+    },
+    {
+      "id": "q22",
+      "from": [
+        22,
+        44
+      ],
+      "to": [
+        23,
+        130
+      ],
+      "text": "Lord, wherefore hast thou so evil entreated this people? why is it that thou hast sent me? For since I came to Pharaoh to speak in thy name, he hath done evil to this people; neither hast thou delivered thy people at all.",
+      "who": "moses"
+    }
+  ]
+}

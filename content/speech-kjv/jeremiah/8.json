@@ -1,0 +1,143 @@
+{
+  "book": "jeremiah",
+  "chapter": 8,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        1,
+        0
+      ],
+      "to": [
+        1,
+        12
+      ],
+      "text": "At that time",
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [
+        1,
+        30
+      ],
+      "to": [
+        3,
+        101
+      ],
+      "text": "they shall bring out the bones of the kings of Judah, and the bones of his princes, and the bones of the priests, and the bones of the prophets, and the bones of the inhabitants of Jerusalem, out of their graves: And they shall spread them before the sun, and the moon, and all the host of heaven, whom they have loved, and whom they have served, and after whom they have walked, and whom they have sought, and whom they have worshipped: they shall not be gathered, nor be buried; they shall be for dung upon the face of the earth. And death shall be chosen rather than life by all the residue of them that remain of this evil family",
+      "who": "lord",
+      "unsure": true
+    },
+    {
+      "id": "q3",
+      "from": [
+        4,
+        35
+      ],
+      "to": [
+        13,
+        197
+      ],
+      "text": "Thus saith the LORD; Shall they fall, and not arise? shall he turn away, and not return? Why then is this people of Jerusalem slidden back by a perpetual backsliding? they hold fast deceit, they refuse to return. I hearkened and heard, but they spake not aright: no man repented him of his wickedness, saying, What have I done? every one turned to his course, as the horse rusheth into the battle. Yea, the stork in the heaven knoweth her appointed times; and the turtle and the crane and the swallow observe the time of their coming; but my people know not the judgment of the LORD. How do ye say, We are wise, and the law of the LORD is with us? Lo, certainly in vain made he it; the pen of the scribes is in vain. The wise men are ashamed, they are dismayed and taken: lo, they have rejected the word of the LORD; and what wisdom is in them? Therefore will I give their wives unto others, and their fields to them that shall inherit them: for every one from the least even unto the greatest is given to covetousness, from the prophet even unto the priest every one dealeth falsely. For they have healed the hurt of the daughter of my people slightly, saying, Peace, peace; when there is no peace. Were they ashamed when they had committed abomination? nay, they were not at all ashamed, neither could they blush: therefore shall they fall among them that fall: in the time of their visitation they shall be cast down, saith the LORD. I will surely consume them, saith the LORD: there shall be no grapes on the vine, nor figs on the fig tree, and the leaf shall fade; and the things that I have given them shall pass away from them.",
+      "who": "lord",
+      "unsure": true
+    },
+    {
+      "id": "q4",
+      "from": [
+        6,
+        97
+      ],
+      "to": [
+        6,
+        114
+      ],
+      "text": "What have I done?",
+      "label": "the people",
+      "within": "q3"
+    },
+    {
+      "id": "q5",
+      "from": [
+        8,
+        15
+      ],
+      "to": [
+        8,
+        63
+      ],
+      "text": "We are wise, and the law of the LORD is with us?",
+      "label": "the people",
+      "within": "q3",
+      "unsure": true
+    },
+    {
+      "id": "q6",
+      "from": [
+        11,
+        77
+      ],
+      "to": [
+        11,
+        89
+      ],
+      "text": "Peace, peace",
+      "label": "the prophets and priests",
+      "within": "q3"
+    },
+    {
+      "id": "q7",
+      "from": [
+        17,
+        0
+      ],
+      "to": [
+        17,
+        109
+      ],
+      "text": "For, behold, I will send serpents, cockatrices, among you, which will not be charmed, and they shall bite you",
+      "who": "lord",
+      "unsure": true
+    },
+    {
+      "id": "q8",
+      "from": [
+        19,
+        102
+      ],
+      "to": [
+        19,
+        150
+      ],
+      "text": "Is not the LORD in Zion? is not her king in her?",
+      "label": "the daughter of my people"
+    },
+    {
+      "id": "q9",
+      "from": [
+        19,
+        151
+      ],
+      "to": [
+        19,
+        238
+      ],
+      "text": "Why have they provoked me to anger with their graven images, and with strange vanities?",
+      "who": "lord"
+    },
+    {
+      "id": "q10",
+      "from": [
+        20,
+        0
+      ],
+      "to": [
+        20,
+        63
+      ],
+      "text": "The harvest is past, the summer is ended, and we are not saved.",
+      "label": "the people"
+    }
+  ]
+}

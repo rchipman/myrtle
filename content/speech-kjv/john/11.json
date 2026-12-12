@@ -1,0 +1,424 @@
+{
+  "book": "john",
+  "chapter": 11,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        45
+      ],
+      "to": [
+        3,
+        87
+      ],
+      "text": "Lord, behold, he whom thou lovest is sick.",
+      "label": "Martha and Mary"
+    },
+    {
+      "id": "q2",
+      "from": [
+        4,
+        32
+      ],
+      "to": [
+        4,
+        138
+      ],
+      "text": "This sickness is not unto death, but for the glory of God, that the Son of God might be glorified thereby.",
+      "who": "jesus"
+    },
+    {
+      "id": "q3",
+      "from": [
+        7,
+        43
+      ],
+      "to": [
+        7,
+        70
+      ],
+      "text": "Let us go into Judæa again.",
+      "who": "jesus"
+    },
+    {
+      "id": "q4",
+      "from": [
+        8,
+        28
+      ],
+      "to": [
+        8,
+        34
+      ],
+      "text": "Master",
+      "label": "the disciples"
+    },
+    {
+      "id": "q5",
+      "from": [
+        8,
+        36
+      ],
+      "to": [
+        8,
+        104
+      ],
+      "text": "the Jews of late sought to stone thee; and goest thou thither again?",
+      "label": "the disciples"
+    },
+    {
+      "id": "q6",
+      "from": [
+        9,
+        16
+      ],
+      "to": [
+        10,
+        79
+      ],
+      "text": "Are there not twelve hours in the day? If any man walk in the day, he stumbleth not, because he seeth the light of this world. But if a man walk in the night, he stumbleth, because there is no light in him.",
+      "who": "jesus"
+    },
+    {
+      "id": "q7",
+      "from": [
+        11,
+        57
+      ],
+      "to": [
+        11,
+        130
+      ],
+      "text": "Our friend Lazarus sleepeth; but I go, that I may awake him out of sleep.",
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [
+        12,
+        25
+      ],
+      "to": [
+        12,
+        61
+      ],
+      "text": "Lord, if he sleep, he shall do well.",
+      "label": "the disciples"
+    },
+    {
+      "id": "q9",
+      "from": [
+        14,
+        35
+      ],
+      "to": [
+        15,
+        113
+      ],
+      "text": "Lazarus is dead. And I am glad for your sakes that I was not there, to the intent ye may believe; nevertheless let us go unto him.",
+      "who": "jesus"
+    },
+    {
+      "id": "q10",
+      "from": [
+        16,
+        69
+      ],
+      "to": [
+        16,
+        110
+      ],
+      "text": "Let us also go, that we may die with him.",
+      "who": "thomas",
+      "unsure": true
+    },
+    {
+      "id": "q11",
+      "from": [
+        21,
+        29
+      ],
+      "to": [
+        22,
+        82
+      ],
+      "text": "Lord, if thou hadst been here, my brother had not died. But I know, that even now, whatsoever thou wilt ask of God, God will give it thee.",
+      "who": "martha"
+    },
+    {
+      "id": "q12",
+      "from": [
+        23,
+        22
+      ],
+      "to": [
+        23,
+        51
+      ],
+      "text": "Thy brother shall rise again.",
+      "who": "jesus"
+    },
+    {
+      "id": "q13",
+      "from": [
+        24,
+        23
+      ],
+      "to": [
+        24,
+        91
+      ],
+      "text": "I know that he shall rise again in the resurrection at the last day.",
+      "who": "martha"
+    },
+    {
+      "id": "q14",
+      "from": [
+        25,
+        21
+      ],
+      "to": [
+        26,
+        78
+      ],
+      "text": "I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live: And whosoever liveth and believeth in me shall never die. Believest thou this?",
+      "who": "jesus"
+    },
+    {
+      "id": "q15",
+      "from": [
+        27,
+        20
+      ],
+      "to": [
+        27,
+        29
+      ],
+      "text": "Yea, Lord",
+      "who": "martha"
+    },
+    {
+      "id": "q16",
+      "from": [
+        27,
+        31
+      ],
+      "to": [
+        27,
+        116
+      ],
+      "text": "I believe that thou art the Christ, the Son of God, which should come into the world.",
+      "who": "martha"
+    },
+    {
+      "id": "q17",
+      "from": [
+        28,
+        89
+      ],
+      "to": [
+        28,
+        130
+      ],
+      "text": "The Master is come, and calleth for thee.",
+      "who": "martha"
+    },
+    {
+      "id": "q18",
+      "from": [
+        32,
+        98
+      ],
+      "to": [
+        32,
+        153
+      ],
+      "text": "Lord, if thou hadst been here, my brother had not died.",
+      "who": "mary-luke-10-39"
+    },
+    {
+      "id": "q19",
+      "from": [
+        34,
+        10
+      ],
+      "to": [
+        34,
+        33
+      ],
+      "text": "Where have ye laid him?",
+      "who": "jesus"
+    },
+    {
+      "id": "q20",
+      "from": [
+        34,
+        54
+      ],
+      "to": [
+        34,
+        73
+      ],
+      "text": "Lord, come and see.",
+      "label": "the mourners"
+    },
+    {
+      "id": "q21",
+      "from": [
+        36,
+        20
+      ],
+      "to": [
+        36,
+        44
+      ],
+      "text": "Behold how he loved him!",
+      "label": "the Jews"
+    },
+    {
+      "id": "q22",
+      "from": [
+        37,
+        23
+      ],
+      "to": [
+        37,
+        131
+      ],
+      "text": "Could not this man, which opened the eyes of the blind, have caused that even this man should not have died?",
+      "label": "some of the Jews"
+    },
+    {
+      "id": "q23",
+      "from": [
+        39,
+        12
+      ],
+      "to": [
+        39,
+        35
+      ],
+      "text": "Take ye away the stone.",
+      "who": "jesus"
+    },
+    {
+      "id": "q24",
+      "from": [
+        39,
+        93
+      ],
+      "to": [
+        39,
+        123
+      ],
+      "text": "Lord, by this time he stinketh",
+      "who": "martha"
+    },
+    {
+      "id": "q25",
+      "from": [
+        39,
+        125
+      ],
+      "to": [
+        39,
+        157
+      ],
+      "text": "for he hath been dead four days.",
+      "who": "martha"
+    },
+    {
+      "id": "q26",
+      "from": [
+        40,
+        44
+      ],
+      "to": [
+        40,
+        112
+      ],
+      "text": "that, if thou wouldest believe, thou shouldest see the glory of God?",
+      "who": "jesus"
+    },
+    {
+      "id": "q27",
+      "from": [
+        41,
+        110
+      ],
+      "to": [
+        42,
+        137
+      ],
+      "text": "Father, I thank thee that thou hast heard me. And I knew that thou hearest me always: but because of the people which stand by I said it, that they may believe that thou hast sent me.",
+      "who": "jesus"
+    },
+    {
+      "id": "q28",
+      "from": [
+        43,
+        57
+      ],
+      "to": [
+        43,
+        77
+      ],
+      "text": "Lazarus, come forth.",
+      "who": "jesus"
+    },
+    {
+      "id": "q29",
+      "from": [
+        44,
+        139
+      ],
+      "to": [
+        44,
+        165
+      ],
+      "text": "Loose him, and let him go.",
+      "who": "jesus"
+    },
+    {
+      "id": "q30",
+      "from": [
+        47,
+        71
+      ],
+      "to": [
+        48,
+        121
+      ],
+      "text": "What do we? for this man doeth many miracles. If we let him thus alone, all men will believe on him: and the Romans shall come and take away both our place and nation.",
+      "label": "the chief priests and Pharisees"
+    },
+    {
+      "id": "q31",
+      "from": [
+        49,
+        87
+      ],
+      "to": [
+        50,
+        119
+      ],
+      "text": "Ye know nothing at all, Nor consider that it is expedient for us, that one man should die for the people, and that the whole nation perish not.",
+      "who": "caiaphas"
+    },
+    {
+      "id": "q32",
+      "from": [
+        56,
+        85
+      ],
+      "to": [
+        56,
+        135
+      ],
+      "text": "What think ye, that he will not come to the feast?",
+      "label": "the people",
+      "unsure": true
+    }
+  ]
+}

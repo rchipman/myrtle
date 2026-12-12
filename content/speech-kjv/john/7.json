@@ -1,0 +1,399 @@
+{
+  "book": "john",
+  "chapter": 7,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        38
+      ],
+      "to": [
+        4,
+        146
+      ],
+      "text": "Depart hence, and go into Judæa, that thy disciples also may see the works that thou doest. For there is no man that doeth any thing in secret, and he himself seeketh to be known openly. If thou do these things, shew thyself to the world.",
+      "label": "his brothers"
+    },
+    {
+      "id": "q2",
+      "from": [
+        6,
+        27
+      ],
+      "to": [
+        8,
+        92
+      ],
+      "text": "My time is not yet come: but your time is alway ready. The world cannot hate you; but me it hateth, because I testify of it, that the works thereof are evil. Go ye up unto this feast: I go not up yet unto this feast; for my time is not yet full come.",
+      "who": "jesus"
+    },
+    {
+      "id": "q3",
+      "from": [
+        11,
+        49
+      ],
+      "to": [
+        11,
+        61
+      ],
+      "text": "Where is he?",
+      "label": "the Jews"
+    },
+    {
+      "id": "q4",
+      "from": [
+        12,
+        77
+      ],
+      "to": [
+        12,
+        93
+      ],
+      "text": "He is a good man",
+      "label": "some in the crowd"
+    },
+    {
+      "id": "q5",
+      "from": [
+        12,
+        108
+      ],
+      "to": [
+        12,
+        141
+      ],
+      "text": "Nay; but he deceiveth the people.",
+      "label": "others in the crowd"
+    },
+    {
+      "id": "q6",
+      "from": [
+        15,
+        32
+      ],
+      "to": [
+        15,
+        83
+      ],
+      "text": "How knoweth this man letters, having never learned?",
+      "label": "the Jews"
+    },
+    {
+      "id": "q7",
+      "from": [
+        16,
+        31
+      ],
+      "to": [
+        16,
+        54
+      ],
+      "text": "My doctrine is not mine",
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [
+        16,
+        56
+      ],
+      "to": [
+        19,
+        96
+      ],
+      "text": "but his that sent me. If any man will do his will, he shall know of the doctrine, whether it be of God, or whether I speak of myself. He that speaketh of himself seeketh his own glory: but he that seeketh his glory that sent him, the same is true, and no unrighteousness is in him. Did not Moses give you the law, and yet none of you keepeth the law? Why go ye about to kill me?",
+      "who": "jesus"
+    },
+    {
+      "id": "q9",
+      "from": [
+        20,
+        30
+      ],
+      "to": [
+        20,
+        47
+      ],
+      "text": "Thou hast a devil",
+      "label": "the crowd"
+    },
+    {
+      "id": "q10",
+      "from": [
+        20,
+        49
+      ],
+      "to": [
+        20,
+        78
+      ],
+      "text": "who goeth about to kill thee?",
+      "label": "the crowd"
+    },
+    {
+      "id": "q11",
+      "from": [
+        21,
+        35
+      ],
+      "to": [
+        24,
+        68
+      ],
+      "text": "I have done one work, and ye all marvel. Moses therefore gave unto you circumcision; (not because it is of Moses, but of the fathers;) and ye on the sabbath day circumcise a man. If a man on the sabbath day receive circumcision, that the law of Moses should not be broken; are ye angry at me, because I have made a man every whit whole on the sabbath day? Judge not according to the appearance, but judge righteous judgment.",
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [
+        25,
+        37
+      ],
+      "to": [
+        27,
+        91
+      ],
+      "text": "Is not this he, whom they seek to kill? But, lo, he speaketh boldly, and they say nothing unto him. Do the rulers know indeed that this is the very Christ? Howbeit we know this man whence he is: but when Christ cometh, no man knoweth whence he is.",
+      "label": "some of the people of Jerusalem"
+    },
+    {
+      "id": "q13",
+      "from": [
+        28,
+        53
+      ],
+      "to": [
+        29,
+        55
+      ],
+      "text": "Ye both know me, and ye know whence I am: and I am not come of myself, but he that sent me is true, whom ye know not. But I know him: for I am from him, and he hath sent me.",
+      "who": "jesus"
+    },
+    {
+      "id": "q14",
+      "from": [
+        31,
+        50
+      ],
+      "to": [
+        31,
+        131
+      ],
+      "text": "When Christ cometh, will he do more miracles than these which this man hath done?",
+      "label": "many in the crowd"
+    },
+    {
+      "id": "q15",
+      "from": [
+        33,
+        27
+      ],
+      "to": [
+        34,
+        80
+      ],
+      "text": "Yet a little while am I with you, and then I go unto him that sent me. Ye shall seek me, and shall not find me: and where I am, thither ye cannot come.",
+      "who": "jesus"
+    },
+    {
+      "id": "q16",
+      "from": [
+        35,
+        37
+      ],
+      "to": [
+        36,
+        124
+      ],
+      "text": "Whither will he go, that we shall not find him? will he go unto the dispersed among the Gentiles, and teach the Gentiles? What manner of saying is this that he said, Ye shall seek me, and shall not find me: and where I am, thither ye cannot come?",
+      "label": "the Jews"
+    },
+    {
+      "id": "q17",
+      "from": [
+        36,
+        44
+      ],
+      "to": [
+        36,
+        83
+      ],
+      "text": "Ye shall seek me, and shall not find me",
+      "who": "jesus",
+      "within": "q16"
+    },
+    {
+      "id": "q18",
+      "from": [
+        36,
+        85
+      ],
+      "to": [
+        36,
+        124
+      ],
+      "text": "and where I am, thither ye cannot come?",
+      "who": "jesus",
+      "within": "q16"
+    },
+    {
+      "id": "q19",
+      "from": [
+        37,
+        77
+      ],
+      "to": [
+        38,
+        104
+      ],
+      "text": "If any man thirst, let him come unto me, and drink. He that believeth on me, as the scripture hath said, out of his belly shall flow rivers of living water.",
+      "who": "jesus"
+    },
+    {
+      "id": "q20",
+      "from": [
+        38,
+        53
+      ],
+      "to": [
+        38,
+        104
+      ],
+      "text": "out of his belly shall flow rivers of living water.",
+      "label": "Scripture",
+      "within": "q19"
+    },
+    {
+      "id": "q21",
+      "from": [
+        40,
+        65
+      ],
+      "to": [
+        40,
+        96
+      ],
+      "text": "Of a truth this is the Prophet.",
+      "label": "some of the people"
+    },
+    {
+      "id": "q22",
+      "from": [
+        41,
+        13
+      ],
+      "to": [
+        41,
+        32
+      ],
+      "text": "This is the Christ.",
+      "label": "others in the crowd"
+    },
+    {
+      "id": "q23",
+      "from": [
+        41,
+        48
+      ],
+      "to": [
+        42,
+        120
+      ],
+      "text": "Shall Christ come out of Galilee? Hath not the scripture said, That Christ cometh of the seed of David, and out of the town of Bethlehem, where David was?",
+      "label": "still others in the crowd"
+    },
+    {
+      "id": "q24",
+      "from": [
+        45,
+        84
+      ],
+      "to": [
+        45,
+        112
+      ],
+      "text": "Why have ye not brought him?",
+      "label": "the chief priests and Pharisees"
+    },
+    {
+      "id": "q25",
+      "from": [
+        46,
+        23
+      ],
+      "to": [
+        46,
+        53
+      ],
+      "text": "Never man spake like this man.",
+      "label": "the officers"
+    },
+    {
+      "id": "q26",
+      "from": [
+        47,
+        34
+      ],
+      "to": [
+        47,
+        55
+      ],
+      "text": "Are ye also deceived?",
+      "label": "the Pharisees"
+    },
+    {
+      "id": "q27",
+      "from": [
+        48,
+        0
+      ],
+      "to": [
+        49,
+        51
+      ],
+      "text": "Have any of the rulers or of the Pharisees believed on him? But this people who knoweth not the law are cursed.",
+      "label": "the Pharisees"
+    },
+    {
+      "id": "q28",
+      "from": [
+        51,
+        0
+      ],
+      "to": [
+        51,
+        71
+      ],
+      "text": "Doth our law judge any man, before it hear him, and know what he doeth?",
+      "who": "nicodemus"
+    },
+    {
+      "id": "q29",
+      "from": [
+        52,
+        33
+      ],
+      "to": [
+        52,
+        58
+      ],
+      "text": "Art thou also of Galilee?",
+      "label": "the Pharisees"
+    },
+    {
+      "id": "q30",
+      "from": [
+        52,
+        59
+      ],
+      "to": [
+        52,
+        115
+      ],
+      "text": "Search, and look: for out of Galilee ariseth no prophet.",
+      "label": "the Pharisees"
+    }
+  ]
+}

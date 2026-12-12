@@ -1,0 +1,126 @@
+{
+  "book": "acts",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        7,
+        53
+      ],
+      "to": [
+        7,
+        103
+      ],
+      "text": "By what power, or by what name, have ye done this?",
+      "label": "the council"
+    },
+    {
+      "id": "q2",
+      "from": [
+        8,
+        56
+      ],
+      "to": [
+        12,
+        125
+      ],
+      "text": "Ye rulers of the people, and elders of Israel, If we this day be examined of the good deed done to the impotent man, by what means he is made whole; Be it known unto you all, and to all the people of Israel, that by the name of Jesus Christ of Nazareth, whom ye crucified, whom God raised from the dead, even by him doth this man stand here before you whole. This is the stone which was set at nought of you builders, which is become the head of the corner. Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.",
+      "who": "peter"
+    },
+    {
+      "id": "q3",
+      "from": [
+        11,
+        0
+      ],
+      "to": [
+        11,
+        98
+      ],
+      "text": "This is the stone which was set at nought of you builders, which is become the head of the corner.",
+      "label": "the psalmist",
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [
+        16,
+        8
+      ],
+      "to": [
+        16,
+        38
+      ],
+      "text": "What shall we do to these men?",
+      "label": "the council"
+    },
+    {
+      "id": "q5",
+      "from": [
+        16,
+        39
+      ],
+      "to": [
+        17,
+        129
+      ],
+      "text": "for that indeed a notable miracle hath been done by them is manifest to all them that dwell in Jerusalem; and we can not deny it. But that it spread no further among the people, let us straitly threaten them, that they speak henceforth to no man in this name.",
+      "label": "the council"
+    },
+    {
+      "id": "q6",
+      "from": [
+        19,
+        48
+      ],
+      "to": [
+        20,
+        65
+      ],
+      "text": "Whether it be right in the sight of God to hearken unto you more than unto God, judge ye. For we can not but speak the things which we have seen and heard.",
+      "who": "peter",
+      "label": "Peter and John"
+    },
+    {
+      "id": "q7",
+      "from": [
+        24,
+        87
+      ],
+      "to": [
+        24,
+        91
+      ],
+      "text": "Lord",
+      "label": "the believers"
+    },
+    {
+      "id": "q8",
+      "from": [
+        24,
+        93
+      ],
+      "to": [
+        30,
+        115
+      ],
+      "text": "thou art God, which hast made heaven, and earth, and the sea, and all that in them is: Who by the mouth of thy servant David hast said, Why did the heathen rage, and the people imagine vain things? The kings of the earth stood up, and the rulers were gathered together against the Lord, and against his Christ. For of a truth against thy holy child Jesus, whom thou hast anointed, both Herod, and Pontius Pilate, with the Gentiles, and the people of Israel, were gathered together, For to do whatsoever thy hand and thy counsel determined before to be done. And now, Lord, behold their threatenings: and grant unto thy servants, that with all boldness they may speak thy word, By stretching forth thine hand to heal; and that signs and wonders may be done by the name of thy holy child Jesus.",
+      "label": "the believers"
+    },
+    {
+      "id": "q9",
+      "from": [
+        25,
+        49
+      ],
+      "to": [
+        26,
+        112
+      ],
+      "text": "Why did the heathen rage, and the people imagine vain things? The kings of the earth stood up, and the rulers were gathered together against the Lord, and against his Christ.",
+      "who": "david",
+      "within": "q8"
+    }
+  ]
+}

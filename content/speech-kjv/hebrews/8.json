@@ -1,0 +1,46 @@
+{
+  "book": "hebrews",
+  "chapter": 8,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        5,
+        151
+      ],
+      "to": [
+        5,
+        230
+      ],
+      "text": "that thou make all things according to the pattern shewed to thee in the mount.",
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [
+        8,
+        78
+      ],
+      "to": [
+        12,
+        109
+      ],
+      "text": "when I will make a new covenant with the house of Israel and with the house of Judah: Not according to the covenant that I made with their fathers in the day when I took them by the hand to lead them out of the land of Egypt; because they continued not in my covenant, and I regarded them not, saith the Lord. For this is the covenant that I will make with the house of Israel after those days, saith the Lord; I will put my laws into their mind, and write them in their hearts: and I will be to them a God, and they shall be to me a people: And they shall not teach every man his neighbour, and every man his brother, saying, Know the Lord: for all shall know me, from the least to the greatest. For I will be merciful to their unrighteousness, and their sins and their iniquities will I remember no more.",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [
+        11,
+        85
+      ],
+      "to": [
+        11,
+        98
+      ],
+      "text": "Know the Lord",
+      "label": "neighbors",
+      "within": "q2"
+    }
+  ]
+}

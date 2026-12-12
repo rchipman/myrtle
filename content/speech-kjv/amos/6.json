@@ -1,0 +1,125 @@
+{
+  "book": "amos",
+  "chapter": 6,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        8,
+        69
+      ],
+      "to": [
+        8,
+        186
+      ],
+      "text": "I abhor the excellency of Jacob, and hate his palaces: therefore will I deliver up the city with all that is therein.",
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [
+        10,
+        161
+      ],
+      "to": [
+        10,
+        188
+      ],
+      "text": "Is there yet any with thee?",
+      "label": "the relative",
+      "unsure": true
+    },
+    {
+      "id": "q3",
+      "from": [
+        10,
+        207
+      ],
+      "to": [
+        10,
+        210
+      ],
+      "text": "No.",
+      "label": "the one inside"
+    },
+    {
+      "id": "q4",
+      "from": [
+        10,
+        230
+      ],
+      "to": [
+        10,
+        245
+      ],
+      "text": "Hold thy tongue",
+      "label": "the relative"
+    },
+    {
+      "id": "q5",
+      "from": [
+        10,
+        247
+      ],
+      "to": [
+        10,
+        299
+      ],
+      "text": "for we may not make mention of the name of the LORD.",
+      "label": "the relative"
+    },
+    {
+      "id": "q6",
+      "from": [
+        11,
+        34
+      ],
+      "to": [
+        11,
+        116
+      ],
+      "text": "and he will smite the great house with breaches, and the little house with clefts.",
+      "who": "lord"
+    },
+    {
+      "id": "q7",
+      "from": [
+        12,
+        0
+      ],
+      "to": [
+        14,
+        68
+      ],
+      "text": "Shall horses run upon the rock? will one plow there with oxen? for ye have turned judgment into gall, and the fruit of righteousness into hemlock: Ye which rejoice in a thing of nought, which say, Have we not taken to us horns by our own strength? But, behold, I will raise up against you a nation, O house of Israel",
+      "who": "lord"
+    },
+    {
+      "id": "q8",
+      "from": [
+        13,
+        50
+      ],
+      "to": [
+        13,
+        100
+      ],
+      "text": "Have we not taken to us horns by our own strength?",
+      "label": "the people of Israel",
+      "within": "q7"
+    },
+    {
+      "id": "q9",
+      "from": [
+        14,
+        103
+      ],
+      "to": [
+        14,
+        194
+      ],
+      "text": "and they shall afflict you from the entering in of Hemath unto the river of the wilderness.",
+      "who": "lord"
+    }
+  ]
+}

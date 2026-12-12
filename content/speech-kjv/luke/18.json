@@ -1,0 +1,402 @@
+{
+  "book": "luke",
+  "chapter": 18,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        2,
+        8
+      ],
+      "to": [
+        5,
+        98
+      ],
+      "text": "There was in a city a judge, which feared not God, neither regarded man: And there was a widow in that city; and she came unto him, saying, Avenge me of mine adversary. And he would not for a while: but afterward he said within himself, Though I fear not God, nor regard man; Yet because this widow troubleth me, I will avenge her, lest by her continual coming she weary me.",
+      "who": "jesus"
+    },
+    {
+      "id": "q2",
+      "from": [
+        3,
+        67
+      ],
+      "to": [
+        3,
+        95
+      ],
+      "text": "Avenge me of mine adversary.",
+      "label": "the widow",
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [
+        4,
+        68
+      ],
+      "to": [
+        5,
+        98
+      ],
+      "text": "Though I fear not God, nor regard man; Yet because this widow troubleth me, I will avenge her, lest by her continual coming she weary me.",
+      "label": "the judge",
+      "within": "q1"
+    },
+    {
+      "id": "q4",
+      "from": [
+        6,
+        19
+      ],
+      "to": [
+        8,
+        120
+      ],
+      "text": "Hear what the unjust judge saith. And shall not God avenge his own elect, which cry day and night unto him, though he bear long with them? I tell you that he will avenge them speedily. Nevertheless when the Son of man cometh, shall he find faith on the earth?",
+      "who": "jesus"
+    },
+    {
+      "id": "q5",
+      "from": [
+        10,
+        0
+      ],
+      "to": [
+        14,
+        176
+      ],
+      "text": "Two men went up into the temple to pray; the one a Pharisee, and the other a publican. The Pharisee stood and prayed thus with himself, God, I thank thee, that I am not as other men are, extortioners, unjust, adulterers, or even as this publican. I fast twice in the week, I give tithes of all that I possess. And the publican, standing afar off, would not lift up so much as his eyes unto heaven, but smote upon his breast, saying, God be merciful to me a sinner. I tell you, this man went down to his house justified rather than the other: for every one that exalteth himself shall be abased; and he that humbleth himself shall be exalted.",
+      "who": "jesus"
+    },
+    {
+      "id": "q6",
+      "from": [
+        11,
+        49
+      ],
+      "to": [
+        12,
+        62
+      ],
+      "text": "God, I thank thee, that I am not as other men are, extortioners, unjust, adulterers, or even as this publican. I fast twice in the week, I give tithes of all that I possess.",
+      "label": "the Pharisee",
+      "within": "q5"
+    },
+    {
+      "id": "q7",
+      "from": [
+        13,
+        123
+      ],
+      "to": [
+        13,
+        154
+      ],
+      "text": "God be merciful to me a sinner.",
+      "label": "the tax collector",
+      "within": "q5"
+    },
+    {
+      "id": "q8",
+      "from": [
+        16,
+        42
+      ],
+      "to": [
+        17,
+        119
+      ],
+      "text": "Suffer little children to come unto me, and forbid them not: for of such is the kingdom of God. Verily I say unto you, Whosoever shall not receive the kingdom of God as a little child shall in no wise enter therein.",
+      "who": "jesus"
+    },
+    {
+      "id": "q9",
+      "from": [
+        18,
+        39
+      ],
+      "to": [
+        18,
+        92
+      ],
+      "text": "Good Master, what shall I do to inherit eternal life?",
+      "label": "a certain ruler"
+    },
+    {
+      "id": "q10",
+      "from": [
+        19,
+        25
+      ],
+      "to": [
+        19,
+        50
+      ],
+      "text": "Why callest thou me good?",
+      "who": "jesus"
+    },
+    {
+      "id": "q11",
+      "from": [
+        19,
+        51
+      ],
+      "to": [
+        20,
+        142
+      ],
+      "text": "none is good, save one, that is, God. Thou knowest the commandments, Do not commit adultery, Do not kill, Do not steal, Do not bear false witness, Honour thy father and thy mother.",
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [
+        20,
+        31
+      ],
+      "to": [
+        20,
+        142
+      ],
+      "text": "Do not commit adultery, Do not kill, Do not steal, Do not bear false witness, Honour thy father and thy mother.",
+      "who": "lord",
+      "within": "q11"
+    },
+    {
+      "id": "q13",
+      "from": [
+        21,
+        13
+      ],
+      "to": [
+        21,
+        52
+      ],
+      "text": "All these have I kept from my youth up.",
+      "label": "the ruler"
+    },
+    {
+      "id": "q14",
+      "from": [
+        22,
+        53
+      ],
+      "to": [
+        22,
+        196
+      ],
+      "text": "Yet lackest thou one thing: sell all that thou hast, and distribute unto the poor, and thou shalt have treasure in heaven: and come, follow me.",
+      "who": "jesus"
+    },
+    {
+      "id": "q15",
+      "from": [
+        24,
+        56
+      ],
+      "to": [
+        25,
+        112
+      ],
+      "text": "How hardly shall they that have riches enter into the kingdom of God! For it is easier for a camel to go through a needle’s eye, than for a rich man to enter into the kingdom of God.",
+      "who": "jesus"
+    },
+    {
+      "id": "q16",
+      "from": [
+        26,
+        29
+      ],
+      "to": [
+        26,
+        51
+      ],
+      "text": "Who then can be saved?",
+      "label": "those who heard"
+    },
+    {
+      "id": "q17",
+      "from": [
+        27,
+        13
+      ],
+      "to": [
+        27,
+        76
+      ],
+      "text": "The things which are impossible with men are possible with God.",
+      "who": "jesus"
+    },
+    {
+      "id": "q18",
+      "from": [
+        28,
+        17
+      ],
+      "to": [
+        28,
+        19
+      ],
+      "text": "Lo",
+      "who": "peter"
+    },
+    {
+      "id": "q19",
+      "from": [
+        28,
+        21
+      ],
+      "to": [
+        28,
+        57
+      ],
+      "text": "we have left all, and followed thee.",
+      "who": "peter"
+    },
+    {
+      "id": "q20",
+      "from": [
+        29,
+        23
+      ],
+      "to": [
+        29,
+        44
+      ],
+      "text": "Verily I say unto you",
+      "who": "jesus"
+    },
+    {
+      "id": "q21",
+      "from": [
+        29,
+        46
+      ],
+      "to": [
+        30,
+        100
+      ],
+      "text": "There is no man that hath left house, or parents, or brethren, or wife, or children, for the kingdom of God’s sake, Who shall not receive manifold more in this present time, and in the world to come life everlasting.",
+      "who": "jesus"
+    },
+    {
+      "id": "q22",
+      "from": [
+        31,
+        54
+      ],
+      "to": [
+        33,
+        88
+      ],
+      "text": "Behold, we go up to Jerusalem, and all things that are written by the prophets concerning the Son of man shall be accomplished. For he shall be delivered unto the Gentiles, and shall be mocked, and spitefully entreated, and spitted on: And they shall scourge him, and put him to death: and the third day he shall rise again.",
+      "who": "jesus"
+    },
+    {
+      "id": "q23",
+      "from": [
+        37,
+        19
+      ],
+      "to": [
+        37,
+        53
+      ],
+      "text": "that Jesus of Nazareth passeth by.",
+      "label": "the crowd"
+    },
+    {
+      "id": "q24",
+      "from": [
+        38,
+        22
+      ],
+      "to": [
+        38,
+        65
+      ],
+      "text": "Jesus, thou Son of David, have mercy on me.",
+      "label": "the blind man"
+    },
+    {
+      "id": "q25",
+      "from": [
+        39,
+        102
+      ],
+      "to": [
+        39,
+        138
+      ],
+      "text": "Thou Son of David, have mercy on me.",
+      "label": "the blind man"
+    },
+    {
+      "id": "q26",
+      "from": [
+        41,
+        8
+      ],
+      "to": [
+        41,
+        49
+      ],
+      "text": "What wilt thou that I shall do unto thee?",
+      "who": "jesus"
+    },
+    {
+      "id": "q27",
+      "from": [
+        41,
+        63
+      ],
+      "to": [
+        41,
+        67
+      ],
+      "text": "Lord",
+      "label": "the blind man"
+    },
+    {
+      "id": "q28",
+      "from": [
+        41,
+        69
+      ],
+      "to": [
+        41,
+        97
+      ],
+      "text": "that I may receive my sight.",
+      "label": "the blind man",
+      "unsure": true
+    },
+    {
+      "id": "q29",
+      "from": [
+        42,
+        25
+      ],
+      "to": [
+        42,
+        42
+      ],
+      "text": "Receive thy sight",
+      "who": "jesus"
+    },
+    {
+      "id": "q30",
+      "from": [
+        42,
+        44
+      ],
+      "to": [
+        42,
+        70
+      ],
+      "text": "thy faith hath saved thee.",
+      "who": "jesus"
+    }
+  ]
+}

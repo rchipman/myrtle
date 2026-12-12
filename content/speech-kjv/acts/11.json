@@ -1,0 +1,131 @@
+{
+  "book": "acts",
+  "chapter": 11,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        8
+      ],
+      "to": [
+        3,
+        70
+      ],
+      "text": "Thou wentest in to men uncircumcised, and didst eat with them.",
+      "label": "the circumcised believers"
+    },
+    {
+      "id": "q2",
+      "from": [
+        5,
+        0
+      ],
+      "to": [
+        17,
+        143
+      ],
+      "text": "I was in the city of Joppa praying: and in a trance I saw a vision, A certain vessel descend, as it had been a great sheet, let down from heaven by four corners; and it came even to me: Upon the which when I had fastened mine eyes, I considered, and saw fourfooted beasts of the earth, and wild beasts, and creeping things, and fowls of the air. And I heard a voice saying unto me, Arise, Peter; slay and eat. But I said, Not so, Lord: for nothing common or unclean hath at any time entered into my mouth. But the voice answered me again from heaven, What God hath cleansed, that call not thou common. And this was done three times: and all were drawn up again into heaven. And, behold, immediately there were three men already come unto the house where I was, sent from Cæsarea unto me. And the Spirit bade me go with them, nothing doubting. Moreover these six brethren accompanied me, and we entered into the man’s house: And he shewed us how he had seen an angel in his house, which stood and said unto him, Send men to Joppa, and call for Simon, whose surname is Peter; Who shall tell thee words, whereby thou and all thy house shall be saved. And as I began to speak, the Holy Ghost fell on them, as on us at the beginning. Then remembered I the word of the Lord, how that he said, John indeed baptized with water; but ye shall be baptized with the Holy Ghost. Forasmuch then as God gave them the like gift as he did unto us, who believed on the Lord Jesus Christ; what was I, that I could withstand God?",
+      "who": "peter"
+    },
+    {
+      "id": "q3",
+      "from": [
+        7,
+        36
+      ],
+      "to": [
+        7,
+        63
+      ],
+      "text": "Arise, Peter; slay and eat.",
+      "who": "lord",
+      "label": "a voice",
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [
+        8,
+        12
+      ],
+      "to": [
+        8,
+        24
+      ],
+      "text": "Not so, Lord",
+      "who": "peter",
+      "within": "q2"
+    },
+    {
+      "id": "q5",
+      "from": [
+        8,
+        26
+      ],
+      "to": [
+        8,
+        95
+      ],
+      "text": "for nothing common or unclean hath at any time entered into my mouth.",
+      "who": "peter",
+      "within": "q2"
+    },
+    {
+      "id": "q6",
+      "from": [
+        9,
+        45
+      ],
+      "to": [
+        9,
+        95
+      ],
+      "text": "What God hath cleansed, that call not thou common.",
+      "who": "lord",
+      "label": "a voice",
+      "within": "q2"
+    },
+    {
+      "id": "q7",
+      "from": [
+        13,
+        87
+      ],
+      "to": [
+        14,
+        73
+      ],
+      "text": "Send men to Joppa, and call for Simon, whose surname is Peter; Who shall tell thee words, whereby thou and all thy house shall be saved.",
+      "label": "an angel",
+      "within": "q2"
+    },
+    {
+      "id": "q8",
+      "from": [
+        16,
+        58
+      ],
+      "to": [
+        16,
+        136
+      ],
+      "text": "John indeed baptized with water; but ye shall be baptized with the Holy Ghost.",
+      "who": "jesus",
+      "within": "q2"
+    },
+    {
+      "id": "q9",
+      "from": [
+        18,
+        80
+      ],
+      "to": [
+        18,
+        144
+      ],
+      "text": "Then hath God also to the Gentiles granted repentance unto life.",
+      "label": "the believers in Jerusalem"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "book": "ezekiel",
+  "chapter": 12,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        2,
+        0
+      ],
+      "to": [
+        6,
+        203
+      ],
+      "text": "Son of man, thou dwellest in the midst of a rebellious house, which have eyes to see, and see not; they have ears to hear, and hear not: for they are a rebellious house. Therefore, thou son of man, prepare thee stuff for removing, and remove by day in their sight; and thou shalt remove from thy place to another place in their sight: it may be they will consider, though they be a rebellious house. Then shalt thou bring forth thy stuff by day in their sight, as stuff for removing: and thou shalt go forth at even in their sight, as they that go forth into captivity. Dig thou through the wall in their sight, and carry out thereby. In their sight shalt thou bear it upon thy shoulders, and carry it forth in the twilight: thou shalt cover thy face, that thou see not the ground: for I have set thee for a sign unto the house of Israel.",
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [
+        9,
+        0
+      ],
+      "to": [
+        16,
+        214
+      ],
+      "text": "Son of man, hath not the house of Israel, the rebellious house, said unto thee, What doest thou? Say thou unto them, Thus saith the Lord GOD; This burden concerneth the prince in Jerusalem, and all the house of Israel that are among them. Say, I am your sign: like as I have done, so shall it be done unto them: they shall remove and go into captivity. And the prince that is among them shall bear upon his shoulder in the twilight, and shall go forth: they shall dig through the wall to carry out thereby: he shall cover his face, that he see not the ground with his eyes. My net also will I spread upon him, and he shall be taken in my snare: and I will bring him to Babylon to the land of the Chaldeans; yet shall he not see it, though he shall die there. And I will scatter toward every wind all that are about him to help him, and all his bands; and I will draw out the sword after them. And they shall know that I am the LORD, when I shall scatter them among the nations, and disperse them in the countries. But I will leave a few men of them from the sword, from the famine, and from the pestilence; that they may declare all their abominations among the heathen whither they come; and they shall know that I am the LORD.",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [
+        9,
+        80
+      ],
+      "to": [
+        9,
+        96
+      ],
+      "text": "What doest thou?",
+      "label": "the house of Israel",
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [
+        10,
+        45
+      ],
+      "to": [
+        10,
+        141
+      ],
+      "text": "This burden concerneth the prince in Jerusalem, and all the house of Israel that are among them.",
+      "who": "lord",
+      "within": "q2"
+    },
+    {
+      "id": "q5",
+      "from": [
+        11,
+        5
+      ],
+      "to": [
+        11,
+        19
+      ],
+      "text": "I am your sign",
+      "who": "ezekiel",
+      "within": "q2"
+    },
+    {
+      "id": "q6",
+      "from": [
+        18,
+        0
+      ],
+      "to": [
+        20,
+        124
+      ],
+      "text": "Son of man, eat thy bread with quaking, and drink thy water with trembling and with carefulness; And say unto the people of the land, Thus saith the Lord GOD of the inhabitants of Jerusalem, and of the land of Israel; They shall eat their bread with carefulness, and drink their water with astonishment, that her land may be desolate from all that is therein, because of the violence of all them that dwell therein. And the cities that are inhabited shall be laid waste, and the land shall be desolate; and ye shall know that I am the LORD.",
+      "who": "lord"
+    },
+    {
+      "id": "q7",
+      "from": [
+        19,
+        121
+      ],
+      "to": [
+        20,
+        124
+      ],
+      "text": "They shall eat their bread with carefulness, and drink their water with astonishment, that her land may be desolate from all that is therein, because of the violence of all them that dwell therein. And the cities that are inhabited shall be laid waste, and the land shall be desolate; and ye shall know that I am the LORD.",
+      "who": "lord",
+      "within": "q6"
+    },
+    {
+      "id": "q8",
+      "from": [
+        22,
+        0
+      ],
+      "to": [
+        25,
+        215
+      ],
+      "text": "Son of man, what is that proverb that ye have in the land of Israel, saying, The days are prolonged, and every vision faileth? Tell them therefore, Thus saith the Lord GOD; I will make this proverb to cease, and they shall no more use it as a proverb in Israel; but say unto them, The days are at hand, and the effect of every vision. For there shall be no more any vain vision nor flattering divination within the house of Israel. For I am the LORD: I will speak, and the word that I shall speak shall come to pass; it shall be no more prolonged: for in your days, O rebellious house, will I say the word, and will perform it, saith the Lord GOD.",
+      "who": "lord"
+    },
+    {
+      "id": "q9",
+      "from": [
+        22,
+        77
+      ],
+      "to": [
+        22,
+        126
+      ],
+      "text": "The days are prolonged, and every vision faileth?",
+      "label": "the people of Israel",
+      "within": "q8"
+    },
+    {
+      "id": "q10",
+      "from": [
+        23,
+        46
+      ],
+      "to": [
+        23,
+        133
+      ],
+      "text": "I will make this proverb to cease, and they shall no more use it as a proverb in Israel",
+      "who": "lord",
+      "within": "q8"
+    },
+    {
+      "id": "q11",
+      "from": [
+        23,
+        154
+      ],
+      "to": [
+        25,
+        215
+      ],
+      "text": "The days are at hand, and the effect of every vision. For there shall be no more any vain vision nor flattering divination within the house of Israel. For I am the LORD: I will speak, and the word that I shall speak shall come to pass; it shall be no more prolonged: for in your days, O rebellious house, will I say the word, and will perform it, saith the Lord GOD.",
+      "who": "lord",
+      "within": "q8"
+    },
+    {
+      "id": "q12",
+      "from": [
+        27,
+        0
+      ],
+      "to": [
+        28,
+        169
+      ],
+      "text": "Son of man, behold, they of the house of Israel say, The vision that he seeth is for many days to come, and he prophesieth of the times that are far off. Therefore say unto them, Thus saith the Lord GOD; There shall none of my words be prolonged any more, but the word which I have spoken shall be done, saith the Lord GOD.",
+      "who": "lord"
+    },
+    {
+      "id": "q13",
+      "from": [
+        27,
+        53
+      ],
+      "to": [
+        27,
+        153
+      ],
+      "text": "The vision that he seeth is for many days to come, and he prophesieth of the times that are far off.",
+      "label": "the house of Israel",
+      "within": "q12"
+    },
+    {
+      "id": "q14",
+      "from": [
+        28,
+        50
+      ],
+      "to": [
+        28,
+        169
+      ],
+      "text": "There shall none of my words be prolonged any more, but the word which I have spoken shall be done, saith the Lord GOD.",
+      "who": "lord",
+      "within": "q12"
+    }
+  ]
+}

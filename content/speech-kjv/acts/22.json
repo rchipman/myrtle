@@ -1,0 +1,320 @@
+{
+  "book": "acts",
+  "chapter": 22,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        1,
+        0
+      ],
+      "to": [
+        1,
+        73
+      ],
+      "text": "Men, brethren, and fathers, hear ye my defence which I make now unto you.",
+      "who": "paul"
+    },
+    {
+      "id": "q2",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        21,
+        78
+      ],
+      "text": "I am verily a man which am a Jew, born in Tarsus, a city in Cilicia, yet brought up in this city at the feet of Gamaliel, and taught according to the perfect manner of the law of the fathers, and was zealous toward God, as ye all are this day. And I persecuted this way unto the death, binding and delivering into prisons both men and women. As also the high priest doth bear me witness, and all the estate of the elders: from whom also I received letters unto the brethren, and went to Damascus, to bring them which were there bound unto Jerusalem, for to be punished. And it came to pass, that, as I made my journey, and was come nigh unto Damascus about noon, suddenly there shone from heaven a great light round about me. And I fell unto the ground, and heard a voice saying unto me, Saul, Saul, why persecutest thou me? And I answered, Who art thou, Lord? And he said unto me, I am Jesus of Nazareth, whom thou persecutest. And they that were with me saw indeed the light, and were afraid; but they heard not the voice of him that spake to me. And I said, What shall I do, Lord? And the Lord said unto me, Arise, and go into Damascus; and there it shall be told thee of all things which are appointed for thee to do. And when I could not see for the glory of that light, being led by the hand of them that were with me, I came into Damascus. And one Ananias, a devout man according to the law, having a good report of all the Jews which dwelt there, Came unto me, and stood, and said unto me, Brother Saul, receive thy sight. And the same hour I looked up upon him. And he said, The God of our fathers hath chosen thee, that thou shouldest know his will, and see that Just One, and shouldest hear the voice of his mouth. For thou shalt be his witness unto all men of what thou hast seen and heard. And now why tarriest thou? arise, and be baptized, and wash away thy sins, calling on the name of the Lord. And it came to pass, that, when I was come again to Jerusalem, even while I prayed in the temple, I was in a trance; And saw him saying unto me, Make haste, and get thee quickly out of Jerusalem: for they will not receive thy testimony concerning me. And I said, Lord, they know that I imprisoned and beat in every synagogue them that believed on thee: And when the blood of thy martyr Stephen was shed, I also was standing by, and consenting unto his death, and kept the raiment of them that slew him. And he said unto me, Depart: for I will send thee far hence unto the Gentiles.",
+      "who": "paul"
+    },
+    {
+      "id": "q3",
+      "from": [
+        7,
+        62
+      ],
+      "to": [
+        7,
+        98
+      ],
+      "text": "Saul, Saul, why persecutest thou me?",
+      "who": "jesus",
+      "within": "q2"
+    },
+    {
+      "id": "q4",
+      "from": [
+        8,
+        16
+      ],
+      "to": [
+        8,
+        35
+      ],
+      "text": "Who art thou, Lord?",
+      "who": "paul",
+      "within": "q2"
+    },
+    {
+      "id": "q5",
+      "from": [
+        8,
+        57
+      ],
+      "to": [
+        8,
+        103
+      ],
+      "text": "I am Jesus of Nazareth, whom thou persecutest.",
+      "who": "jesus",
+      "within": "q2"
+    },
+    {
+      "id": "q6",
+      "from": [
+        10,
+        12
+      ],
+      "to": [
+        10,
+        34
+      ],
+      "text": "What shall I do, Lord?",
+      "who": "paul",
+      "within": "q2"
+    },
+    {
+      "id": "q7",
+      "from": [
+        10,
+        62
+      ],
+      "to": [
+        10,
+        89
+      ],
+      "text": "Arise, and go into Damascus",
+      "who": "jesus",
+      "within": "q2"
+    },
+    {
+      "id": "q8",
+      "from": [
+        10,
+        91
+      ],
+      "to": [
+        10,
+        172
+      ],
+      "text": "and there it shall be told thee of all things which are appointed for thee to do.",
+      "who": "jesus",
+      "within": "q2"
+    },
+    {
+      "id": "q9",
+      "from": [
+        13,
+        43
+      ],
+      "to": [
+        13,
+        55
+      ],
+      "text": "Brother Saul",
+      "who": "ananias",
+      "within": "q2"
+    },
+    {
+      "id": "q10",
+      "from": [
+        13,
+        57
+      ],
+      "to": [
+        13,
+        75
+      ],
+      "text": "receive thy sight.",
+      "who": "ananias",
+      "within": "q2"
+    },
+    {
+      "id": "q11",
+      "from": [
+        14,
+        13
+      ],
+      "to": [
+        16,
+        107
+      ],
+      "text": "The God of our fathers hath chosen thee, that thou shouldest know his will, and see that Just One, and shouldest hear the voice of his mouth. For thou shalt be his witness unto all men of what thou hast seen and heard. And now why tarriest thou? arise, and be baptized, and wash away thy sins, calling on the name of the Lord.",
+      "who": "ananias",
+      "within": "q2"
+    },
+    {
+      "id": "q12",
+      "from": [
+        18,
+        28
+      ],
+      "to": [
+        18,
+        133
+      ],
+      "text": "Make haste, and get thee quickly out of Jerusalem: for they will not receive thy testimony concerning me.",
+      "who": "jesus",
+      "within": "q2"
+    },
+    {
+      "id": "q13",
+      "from": [
+        19,
+        12
+      ],
+      "to": [
+        19,
+        16
+      ],
+      "text": "Lord",
+      "who": "paul",
+      "within": "q2"
+    },
+    {
+      "id": "q14",
+      "from": [
+        19,
+        18
+      ],
+      "to": [
+        20,
+        149
+      ],
+      "text": "they know that I imprisoned and beat in every synagogue them that believed on thee: And when the blood of thy martyr Stephen was shed, I also was standing by, and consenting unto his death, and kept the raiment of them that slew him.",
+      "who": "paul",
+      "within": "q2"
+    },
+    {
+      "id": "q15",
+      "from": [
+        21,
+        21
+      ],
+      "to": [
+        21,
+        78
+      ],
+      "text": "Depart: for I will send thee far hence unto the Gentiles.",
+      "who": "jesus",
+      "within": "q2"
+    },
+    {
+      "id": "q16",
+      "from": [
+        22,
+        86
+      ],
+      "to": [
+        22,
+        164
+      ],
+      "text": "Away with such a fellow from the earth: for it is not fit that he should live.",
+      "label": "the crowd"
+    },
+    {
+      "id": "q17",
+      "from": [
+        25,
+        79
+      ],
+      "to": [
+        25,
+        150
+      ],
+      "text": "Is it lawful for you to scourge a man that is a Roman, and uncondemned?",
+      "who": "paul"
+    },
+    {
+      "id": "q18",
+      "from": [
+        26,
+        75
+      ],
+      "to": [
+        26,
+        100
+      ],
+      "text": "Take heed what thou doest",
+      "label": "the centurion"
+    },
+    {
+      "id": "q19",
+      "from": [
+        26,
+        102
+      ],
+      "to": [
+        26,
+        126
+      ],
+      "text": "for this man is a Roman.",
+      "label": "the centurion"
+    },
+    {
+      "id": "q20",
+      "from": [
+        27,
+        48
+      ],
+      "to": [
+        27,
+        74
+      ],
+      "text": "Tell me, art thou a Roman?",
+      "who": "lysias",
+      "label": "the commander"
+    },
+    {
+      "id": "q21",
+      "from": [
+        27,
+        84
+      ],
+      "to": [
+        27,
+        88
+      ],
+      "text": "Yea.",
+      "who": "paul"
+    },
+    {
+      "id": "q22",
+      "from": [
+        28,
+        32
+      ],
+      "to": [
+        28,
+        73
+      ],
+      "text": "With a great sum obtained I this freedom.",
+      "who": "lysias",
+      "label": "the commander"
+    },
+    {
+      "id": "q23",
+      "from": [
+        28,
+        89
+      ],
+      "to": [
+        28,
+        109
+      ],
+      "text": "But I was free born.",
+      "who": "paul"
+    }
+  ]
+}

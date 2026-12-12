@@ -1,0 +1,502 @@
+{
+  "book": "john",
+  "chapter": 18,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        4,
+        95
+      ],
+      "to": [
+        4,
+        108
+      ],
+      "text": "Whom seek ye?",
+      "who": "jesus"
+    },
+    {
+      "id": "q2",
+      "from": [
+        5,
+        19
+      ],
+      "to": [
+        5,
+        37
+      ],
+      "text": "Jesus of Nazareth.",
+      "label": "the soldiers and officers"
+    },
+    {
+      "id": "q3",
+      "from": [
+        5,
+        61
+      ],
+      "to": [
+        5,
+        69
+      ],
+      "text": "I am he.",
+      "who": "jesus"
+    },
+    {
+      "id": "q4",
+      "from": [
+        6,
+        39
+      ],
+      "to": [
+        6,
+        46
+      ],
+      "text": "I am he",
+      "who": "jesus",
+      "unsure": true
+    },
+    {
+      "id": "q5",
+      "from": [
+        7,
+        26
+      ],
+      "to": [
+        7,
+        39
+      ],
+      "text": "Whom seek ye?",
+      "who": "jesus"
+    },
+    {
+      "id": "q6",
+      "from": [
+        7,
+        55
+      ],
+      "to": [
+        7,
+        73
+      ],
+      "text": "Jesus of Nazareth.",
+      "label": "the soldiers and officers"
+    },
+    {
+      "id": "q7",
+      "from": [
+        8,
+        16
+      ],
+      "to": [
+        8,
+        44
+      ],
+      "text": "I have told you that I am he",
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [
+        8,
+        46
+      ],
+      "to": [
+        8,
+        94
+      ],
+      "text": "if therefore ye seek me, let these go their way:",
+      "who": "jesus"
+    },
+    {
+      "id": "q9",
+      "from": [
+        9,
+        52
+      ],
+      "to": [
+        9,
+        98
+      ],
+      "text": "Of them which thou gavest me have I lost none.",
+      "who": "jesus"
+    },
+    {
+      "id": "q10",
+      "from": [
+        11,
+        28
+      ],
+      "to": [
+        11,
+        60
+      ],
+      "text": "Put up thy sword into the sheath",
+      "who": "jesus"
+    },
+    {
+      "id": "q11",
+      "from": [
+        11,
+        62
+      ],
+      "to": [
+        11,
+        122
+      ],
+      "text": "the cup which my Father hath given me, shall I not drink it?",
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [
+        17,
+        53
+      ],
+      "to": [
+        17,
+        99
+      ],
+      "text": "Art not thou also one of this man’s disciples?",
+      "label": "the servant girl at the door"
+    },
+    {
+      "id": "q13",
+      "from": [
+        17,
+        110
+      ],
+      "to": [
+        17,
+        119
+      ],
+      "text": "I am not.",
+      "who": "peter"
+    },
+    {
+      "id": "q14",
+      "from": [
+        20,
+        20
+      ],
+      "to": [
+        20,
+        47
+      ],
+      "text": "I spake openly to the world",
+      "who": "jesus"
+    },
+    {
+      "id": "q15",
+      "from": [
+        20,
+        81
+      ],
+      "to": [
+        21,
+        103
+      ],
+      "text": "and in the temple, whither the Jews always resort; and in secret have I said nothing. Why askest thou me? ask them which heard me, what I have said unto them: behold, they know what I said.",
+      "who": "jesus"
+    },
+    {
+      "id": "q16",
+      "from": [
+        22,
+        112
+      ],
+      "to": [
+        22,
+        146
+      ],
+      "text": "Answerest thou the high priest so?",
+      "label": "one of the officers"
+    },
+    {
+      "id": "q17",
+      "from": [
+        23,
+        43
+      ],
+      "to": [
+        23,
+        102
+      ],
+      "text": "bear witness of the evil: but if well, why smitest thou me?",
+      "who": "jesus",
+      "unsure": true
+    },
+    {
+      "id": "q18",
+      "from": [
+        25,
+        72
+      ],
+      "to": [
+        25,
+        111
+      ],
+      "text": "Art not thou also one of his disciples?",
+      "label": "those standing by"
+    },
+    {
+      "id": "q19",
+      "from": [
+        25,
+        136
+      ],
+      "to": [
+        25,
+        145
+      ],
+      "text": "I am not.",
+      "who": "peter"
+    },
+    {
+      "id": "q20",
+      "from": [
+        26,
+        90
+      ],
+      "to": [
+        26,
+        132
+      ],
+      "text": "Did not I see thee in the garden with him?",
+      "label": "a servant of the high priest"
+    },
+    {
+      "id": "q21",
+      "from": [
+        29,
+        42
+      ],
+      "to": [
+        29,
+        84
+      ],
+      "text": "What accusation bring ye against this man?",
+      "who": "pilate"
+    },
+    {
+      "id": "q22",
+      "from": [
+        30,
+        33
+      ],
+      "to": [
+        30,
+        60
+      ],
+      "text": "If he were not a malefactor",
+      "label": "the Jews"
+    },
+    {
+      "id": "q23",
+      "from": [
+        30,
+        62
+      ],
+      "to": [
+        30,
+        107
+      ],
+      "text": "we would not have delivered him up unto thee.",
+      "label": "the Jews"
+    },
+    {
+      "id": "q24",
+      "from": [
+        31,
+        28
+      ],
+      "to": [
+        31,
+        77
+      ],
+      "text": "Take ye him, and judge him according to your law.",
+      "who": "pilate"
+    },
+    {
+      "id": "q25",
+      "from": [
+        31,
+        112
+      ],
+      "to": [
+        31,
+        160
+      ],
+      "text": "It is not lawful for us to put any man to death:",
+      "label": "the Jews"
+    },
+    {
+      "id": "q26",
+      "from": [
+        33,
+        87
+      ],
+      "to": [
+        33,
+        117
+      ],
+      "text": "Art thou the King of the Jews?",
+      "who": "pilate"
+    },
+    {
+      "id": "q27",
+      "from": [
+        34,
+        20
+      ],
+      "to": [
+        34,
+        53
+      ],
+      "text": "Sayest thou this thing of thyself",
+      "who": "jesus"
+    },
+    {
+      "id": "q28",
+      "from": [
+        34,
+        55
+      ],
+      "to": [
+        34,
+        88
+      ],
+      "text": "or did others tell it thee of me?",
+      "who": "jesus"
+    },
+    {
+      "id": "q29",
+      "from": [
+        35,
+        17
+      ],
+      "to": [
+        35,
+        28
+      ],
+      "text": "Am I a Jew?",
+      "who": "pilate"
+    },
+    {
+      "id": "q30",
+      "from": [
+        35,
+        29
+      ],
+      "to": [
+        35,
+        117
+      ],
+      "text": "Thine own nation and the chief priests have delivered thee unto me: what hast thou done?",
+      "who": "pilate"
+    },
+    {
+      "id": "q31",
+      "from": [
+        36,
+        16
+      ],
+      "to": [
+        36,
+        194
+      ],
+      "text": "My kingdom is not of this world: if my kingdom were of this world, then would my servants fight, that I should not be delivered to the Jews: but now is my kingdom not from hence.",
+      "who": "jesus"
+    },
+    {
+      "id": "q32",
+      "from": [
+        37,
+        32
+      ],
+      "to": [
+        37,
+        53
+      ],
+      "text": "Art thou a king then?",
+      "who": "pilate"
+    },
+    {
+      "id": "q33",
+      "from": [
+        37,
+        70
+      ],
+      "to": [
+        37,
+        99
+      ],
+      "text": "Thou sayest that I am a king.",
+      "who": "jesus"
+    },
+    {
+      "id": "q34",
+      "from": [
+        37,
+        100
+      ],
+      "to": [
+        37,
+        257
+      ],
+      "text": "To this end was I born, and for this cause came I into the world, that I should bear witness unto the truth. Every one that is of the truth heareth my voice.",
+      "who": "jesus"
+    },
+    {
+      "id": "q35",
+      "from": [
+        38,
+        23
+      ],
+      "to": [
+        38,
+        37
+      ],
+      "text": "What is truth?",
+      "who": "pilate"
+    },
+    {
+      "id": "q36",
+      "from": [
+        38,
+        119
+      ],
+      "to": [
+        39,
+        137
+      ],
+      "text": "I find in him no fault at all. But ye have a custom, that I should release unto you one at the passover: will ye therefore that I release unto you the King of the Jews?",
+      "who": "pilate"
+    },
+    {
+      "id": "q37",
+      "from": [
+        40,
+        35
+      ],
+      "to": [
+        40,
+        47
+      ],
+      "text": "Not this man",
+      "label": "the Jews"
+    },
+    {
+      "id": "q38",
+      "from": [
+        40,
+        49
+      ],
+      "to": [
+        40,
+        62
+      ],
+      "text": "but Barabbas.",
+      "label": "the Jews"
+    }
+  ]
+}

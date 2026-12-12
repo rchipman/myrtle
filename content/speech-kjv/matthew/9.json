@@ -1,0 +1,362 @@
+{
+  "book": "matthew",
+  "chapter": 9,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        2,
+        136
+      ],
+      "to": [
+        2,
+        185
+      ],
+      "text": "Son, be of good cheer; thy sins be forgiven thee.",
+      "who": "jesus"
+    },
+    {
+      "id": "q2",
+      "from": [
+        3,
+        60
+      ],
+      "to": [
+        3,
+        81
+      ],
+      "text": "This man blasphemeth.",
+      "label": "some of the scribes"
+    },
+    {
+      "id": "q3",
+      "from": [
+        4,
+        39
+      ],
+      "to": [
+        6,
+        76
+      ],
+      "text": "Wherefore think ye evil in your hearts? For whether is easier, to say, Thy sins be forgiven thee; or to say, Arise, and walk? But that ye may know that the Son of man hath power on earth to forgive sins",
+      "who": "jesus",
+      "unsure": true
+    },
+    {
+      "id": "q4",
+      "from": [
+        5,
+        31
+      ],
+      "to": [
+        5,
+        56
+      ],
+      "text": "Thy sins be forgiven thee",
+      "who": "jesus",
+      "within": "q3"
+    },
+    {
+      "id": "q5",
+      "from": [
+        5,
+        69
+      ],
+      "to": [
+        5,
+        85
+      ],
+      "text": "Arise, and walk?",
+      "who": "jesus",
+      "within": "q3"
+    },
+    {
+      "id": "q6",
+      "from": [
+        6,
+        120
+      ],
+      "to": [
+        6,
+        168
+      ],
+      "text": "Arise, take up thy bed, and go unto thine house.",
+      "who": "jesus",
+      "unsure": true
+    },
+    {
+      "id": "q7",
+      "from": [
+        9,
+        125
+      ],
+      "to": [
+        9,
+        135
+      ],
+      "text": "Follow me.",
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [
+        11,
+        61
+      ],
+      "to": [
+        11,
+        111
+      ],
+      "text": "Why eateth your Master with publicans and sinners?",
+      "label": "the Pharisees"
+    },
+    {
+      "id": "q9",
+      "from": [
+        12,
+        46
+      ],
+      "to": [
+        13,
+        144
+      ],
+      "text": "They that be whole need not a physician, but they that are sick. But go ye and learn what that meaneth, I will have mercy, and not sacrifice: for I am not come to call the righteous, but sinners to repentance.",
+      "who": "jesus"
+    },
+    {
+      "id": "q10",
+      "from": [
+        13,
+        39
+      ],
+      "to": [
+        13,
+        75
+      ],
+      "text": "I will have mercy, and not sacrifice",
+      "who": "lord",
+      "within": "q9"
+    },
+    {
+      "id": "q11",
+      "from": [
+        14,
+        48
+      ],
+      "to": [
+        14,
+        113
+      ],
+      "text": "Why do we and the Pharisees fast oft, but thy disciples fast not?",
+      "label": "John's disciples"
+    },
+    {
+      "id": "q12",
+      "from": [
+        15,
+        26
+      ],
+      "to": [
+        17,
+        183
+      ],
+      "text": "Can the children of the bridechamber mourn, as long as the bridegroom is with them? but the days will come, when the bridegroom shall be taken from them, and then shall they fast. No man putteth a piece of new cloth unto an old garment, for that which is put in to fill it up taketh from the garment, and the rent is made worse. Neither do men put new wine into old bottles: else the bottles break, and the wine runneth out, and the bottles perish: but they put new wine into new bottles, and both are preserved.",
+      "who": "jesus"
+    },
+    {
+      "id": "q13",
+      "from": [
+        18,
+        103
+      ],
+      "to": [
+        18,
+        131
+      ],
+      "text": "My daughter is even now dead",
+      "label": "the synagogue leader"
+    },
+    {
+      "id": "q14",
+      "from": [
+        18,
+        133
+      ],
+      "to": [
+        18,
+        188
+      ],
+      "text": "but come and lay thy hand upon her, and she shall live.",
+      "label": "the synagogue leader"
+    },
+    {
+      "id": "q15",
+      "from": [
+        21,
+        29
+      ],
+      "to": [
+        21,
+        78
+      ],
+      "text": "If I may but touch his garment, I shall be whole.",
+      "label": "the bleeding woman"
+    },
+    {
+      "id": "q16",
+      "from": [
+        22,
+        58
+      ],
+      "to": [
+        22,
+        86
+      ],
+      "text": "Daughter, be of good comfort",
+      "who": "jesus"
+    },
+    {
+      "id": "q17",
+      "from": [
+        22,
+        88
+      ],
+      "to": [
+        22,
+        119
+      ],
+      "text": "thy faith hath made thee whole.",
+      "who": "jesus"
+    },
+    {
+      "id": "q18",
+      "from": [
+        24,
+        19
+      ],
+      "to": [
+        24,
+        29
+      ],
+      "text": "Give place",
+      "who": "jesus"
+    },
+    {
+      "id": "q19",
+      "from": [
+        24,
+        31
+      ],
+      "to": [
+        24,
+        70
+      ],
+      "text": "for the maid is not dead, but sleepeth.",
+      "who": "jesus"
+    },
+    {
+      "id": "q20",
+      "from": [
+        27,
+        80
+      ],
+      "to": [
+        27,
+        116
+      ],
+      "text": "Thou Son of David, have mercy on us.",
+      "label": "the two blind men"
+    },
+    {
+      "id": "q21",
+      "from": [
+        28,
+        91
+      ],
+      "to": [
+        28,
+        128
+      ],
+      "text": "Believe ye that I am able to do this?",
+      "who": "jesus"
+    },
+    {
+      "id": "q22",
+      "from": [
+        28,
+        149
+      ],
+      "to": [
+        28,
+        159
+      ],
+      "text": "Yea, Lord.",
+      "label": "the two blind men"
+    },
+    {
+      "id": "q23",
+      "from": [
+        29,
+        36
+      ],
+      "to": [
+        29,
+        75
+      ],
+      "text": "According to your faith be it unto you.",
+      "who": "jesus"
+    },
+    {
+      "id": "q24",
+      "from": [
+        30,
+        69
+      ],
+      "to": [
+        30,
+        93
+      ],
+      "text": "See that no man know it.",
+      "who": "jesus"
+    },
+    {
+      "id": "q25",
+      "from": [
+        33,
+        87
+      ],
+      "to": [
+        33,
+        118
+      ],
+      "text": "It was never so seen in Israel.",
+      "label": "the crowds"
+    },
+    {
+      "id": "q26",
+      "from": [
+        34,
+        24
+      ],
+      "to": [
+        34,
+        79
+      ],
+      "text": "He casteth out devils through the prince of the devils.",
+      "label": "the Pharisees"
+    },
+    {
+      "id": "q27",
+      "from": [
+        37,
+        34
+      ],
+      "to": [
+        38,
+        94
+      ],
+      "text": "The harvest truly is plenteous, but the labourers are few; Pray ye therefore the Lord of the harvest, that he will send forth labourers into his harvest.",
+      "who": "jesus"
+    }
+  ]
+}

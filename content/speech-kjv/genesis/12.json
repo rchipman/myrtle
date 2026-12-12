@@ -1,0 +1,87 @@
+{
+  "book": "genesis",
+  "chapter": 12,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        1,
+        34
+      ],
+      "to": [
+        3,
+        127
+      ],
+      "text": "Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee: And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing: And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.",
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [
+        7,
+        44
+      ],
+      "to": [
+        7,
+        79
+      ],
+      "text": "Unto thy seed will I give this land",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [
+        11,
+        98
+      ],
+      "to": [
+        13,
+        119
+      ],
+      "text": "Behold now, I know that thou art a fair woman to look upon: Therefore it shall come to pass, when the Egyptians shall see thee, that they shall say, This is his wife: and they will kill me, but they will save thee alive. Say, I pray thee, thou art my sister: that it may be well with me for thy sake; and my soul shall live because of thee.",
+      "who": "abraham"
+    },
+    {
+      "id": "q4",
+      "from": [
+        12,
+        89
+      ],
+      "to": [
+        12,
+        105
+      ],
+      "text": "This is his wife",
+      "label": "the Egyptians",
+      "within": "q3"
+    },
+    {
+      "id": "q5",
+      "from": [
+        18,
+        36
+      ],
+      "to": [
+        19,
+        132
+      ],
+      "text": "What is this that thou hast done unto me? why didst thou not tell me that she was thy wife? Why saidst thou, She is my sister? so I might have taken her to me to wife: now therefore behold thy wife, take her, and go thy way.",
+      "who": "pharaoh-gen-12-15"
+    },
+    {
+      "id": "q6",
+      "from": [
+        19,
+        17
+      ],
+      "to": [
+        19,
+        34
+      ],
+      "text": "She is my sister?",
+      "who": "abraham",
+      "within": "q5",
+      "unsure": true
+    }
+  ]
+}

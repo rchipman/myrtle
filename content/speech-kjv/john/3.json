@@ -1,0 +1,164 @@
+{
+  "book": "john",
+  "chapter": 3,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        2,
+        52
+      ],
+      "to": [
+        2,
+        179
+      ],
+      "text": "Rabbi, we know that thou art a teacher come from God: for no man can do these miracles that thou doest, except God be with him.",
+      "who": "nicodemus"
+    },
+    {
+      "id": "q2",
+      "from": [
+        3,
+        34
+      ],
+      "to": [
+        3,
+        128
+      ],
+      "text": "Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.",
+      "who": "jesus"
+    },
+    {
+      "id": "q3",
+      "from": [
+        4,
+        26
+      ],
+      "to": [
+        4,
+        63
+      ],
+      "text": "How can a man be born when he is old?",
+      "who": "nicodemus"
+    },
+    {
+      "id": "q4",
+      "from": [
+        4,
+        64
+      ],
+      "to": [
+        4,
+        129
+      ],
+      "text": "can he enter the second time into his mother’s womb, and be born?",
+      "who": "nicodemus"
+    },
+    {
+      "id": "q5",
+      "from": [
+        5,
+        16
+      ],
+      "to": [
+        8,
+        173
+      ],
+      "text": "Verily, verily, I say unto thee, Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God. That which is born of the flesh is flesh; and that which is born of the Spirit is spirit. Marvel not that I said unto thee, Ye must be born again. The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit.",
+      "who": "jesus"
+    },
+    {
+      "id": "q6",
+      "from": [
+        7,
+        34
+      ],
+      "to": [
+        7,
+        56
+      ],
+      "text": "Ye must be born again.",
+      "who": "jesus",
+      "within": "q5"
+    },
+    {
+      "id": "q7",
+      "from": [
+        9,
+        38
+      ],
+      "to": [
+        9,
+        62
+      ],
+      "text": "How can these things be?",
+      "who": "nicodemus"
+    },
+    {
+      "id": "q8",
+      "from": [
+        10,
+        34
+      ],
+      "to": [
+        10,
+        61
+      ],
+      "text": "Art thou a master of Israel",
+      "who": "jesus"
+    },
+    {
+      "id": "q9",
+      "from": [
+        10,
+        63
+      ],
+      "to": [
+        21,
+        111
+      ],
+      "text": "and knowest not these things? Verily, verily, I say unto thee, We speak that we do know, and testify that we have seen; and ye receive not our witness. If I have told you earthly things, and ye believe not, how shall ye believe, if I tell you of heavenly things? And no man hath ascended up to heaven, but he that came down from heaven, even the Son of man which is in heaven. And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up: That whosoever believeth in him should not perish, but have eternal life. For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life. For God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil. For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved. But he that doeth truth cometh to the light, that his deeds may be made manifest, that they are wrought in God.",
+      "who": "jesus"
+    },
+    {
+      "id": "q10",
+      "from": [
+        26,
+        44
+      ],
+      "to": [
+        26,
+        169
+      ],
+      "text": "Rabbi, he that was with thee beyond Jordan, to whom thou barest witness, behold, the same baptizeth, and all men come to him.",
+      "label": "John's disciples"
+    },
+    {
+      "id": "q11",
+      "from": [
+        27,
+        24
+      ],
+      "to": [
+        36,
+        142
+      ],
+      "text": "A man can receive nothing, except it be given him from heaven. Ye yourselves bear me witness, that I said, I am not the Christ, but that I am sent before him. He that hath the bride is the bridegroom: but the friend of the bridegroom, which standeth and heareth him, rejoiceth greatly because of the bridegroom’s voice: this my joy therefore is fulfilled. He must increase, but I must decrease. He that cometh from above is above all: he that is of the earth is earthly, and speaketh of the earth: he that cometh from heaven is above all. And what he hath seen and heard, that he testifieth; and no man receiveth his testimony. He that hath received his testimony hath set to his seal that God is true. For he whom God hath sent speaketh the words of God: for God giveth not the Spirit by measure unto him. The Father loveth the Son, and hath given all things into his hand. He that believeth on the Son hath everlasting life: and he that believeth not the Son shall not see life; but the wrath of God abideth on him.",
+      "who": "john"
+    },
+    {
+      "id": "q12",
+      "from": [
+        28,
+        44
+      ],
+      "to": [
+        28,
+        95
+      ],
+      "text": "I am not the Christ, but that I am sent before him.",
+      "who": "john",
+      "within": "q11"
+    }
+  ]
+}

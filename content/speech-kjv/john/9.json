@@ -1,0 +1,503 @@
+{
+  "book": "john",
+  "chapter": 9,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        2,
+        37
+      ],
+      "to": [
+        2,
+        107
+      ],
+      "text": "Master, who did sin, this man, or his parents, that he was born blind?",
+      "label": "the disciples"
+    },
+    {
+      "id": "q2",
+      "from": [
+        3,
+        16
+      ],
+      "to": [
+        5,
+        58
+      ],
+      "text": "Neither hath this man sinned, nor his parents: but that the works of God should be made manifest in him. I must work the works of him that sent me, while it is day: the night cometh, when no man can work. As long as I am in the world, I am the light of the world.",
+      "who": "jesus"
+    },
+    {
+      "id": "q3",
+      "from": [
+        7,
+        19
+      ],
+      "to": [
+        7,
+        78
+      ],
+      "text": "Go, wash in the pool of Siloam, (which is by interpretation",
+      "who": "jesus"
+    },
+    {
+      "id": "q4",
+      "from": [
+        7,
+        80
+      ],
+      "to": [
+        7,
+        86
+      ],
+      "text": "Sent.)",
+      "label": "the narrator"
+    },
+    {
+      "id": "q5",
+      "from": [
+        8,
+        86
+      ],
+      "to": [
+        8,
+        121
+      ],
+      "text": "Is not this he that sat and begged?",
+      "label": "his neighbors"
+    },
+    {
+      "id": "q6",
+      "from": [
+        9,
+        36
+      ],
+      "to": [
+        9,
+        50
+      ],
+      "text": "He is like him",
+      "label": "others among his neighbors"
+    },
+    {
+      "id": "q7",
+      "from": [
+        9,
+        65
+      ],
+      "to": [
+        9,
+        73
+      ],
+      "text": "I am he.",
+      "label": "the man born blind"
+    },
+    {
+      "id": "q8",
+      "from": [
+        10,
+        30
+      ],
+      "to": [
+        10,
+        57
+      ],
+      "text": "How were thine eyes opened?",
+      "label": "his neighbors"
+    },
+    {
+      "id": "q9",
+      "from": [
+        11,
+        22
+      ],
+      "to": [
+        11,
+        182
+      ],
+      "text": "A man that is called Jesus made clay, and anointed mine eyes, and said unto me, Go to the pool of Siloam, and wash: and I went and washed, and I received sight.",
+      "label": "the man born blind"
+    },
+    {
+      "id": "q10",
+      "from": [
+        12,
+        25
+      ],
+      "to": [
+        12,
+        37
+      ],
+      "text": "Where is he?",
+      "label": "his neighbors"
+    },
+    {
+      "id": "q11",
+      "from": [
+        12,
+        47
+      ],
+      "to": [
+        12,
+        58
+      ],
+      "text": "I know not.",
+      "label": "the man born blind"
+    },
+    {
+      "id": "q12",
+      "from": [
+        15,
+        90
+      ],
+      "to": [
+        15,
+        143
+      ],
+      "text": "He put clay upon mine eyes, and I washed, and do see.",
+      "label": "the man born blind"
+    },
+    {
+      "id": "q13",
+      "from": [
+        16,
+        38
+      ],
+      "to": [
+        16,
+        101
+      ],
+      "text": "This man is not of God, because he keepeth not the sabbath day.",
+      "label": "some of the Pharisees"
+    },
+    {
+      "id": "q14",
+      "from": [
+        16,
+        115
+      ],
+      "to": [
+        16,
+        163
+      ],
+      "text": "How can a man that is a sinner do such miracles?",
+      "label": "others among the Pharisees"
+    },
+    {
+      "id": "q15",
+      "from": [
+        17,
+        60
+      ],
+      "to": [
+        17,
+        91
+      ],
+      "text": "that he hath opened thine eyes?",
+      "label": "the Pharisees",
+      "unsure": true
+    },
+    {
+      "id": "q16",
+      "from": [
+        17,
+        101
+      ],
+      "to": [
+        17,
+        117
+      ],
+      "text": "He is a prophet.",
+      "label": "the man born blind"
+    },
+    {
+      "id": "q17",
+      "from": [
+        19,
+        29
+      ],
+      "to": [
+        19,
+        99
+      ],
+      "text": "Is this your son, who ye say was born blind? how then doth he now see?",
+      "label": "the Jews"
+    },
+    {
+      "id": "q18",
+      "from": [
+        20,
+        36
+      ],
+      "to": [
+        21,
+        137
+      ],
+      "text": "We know that this is our son, and that he was born blind: But by what means he now seeth, we know not; or who hath opened his eyes, we know not: he is of age; ask him: he shall speak for himself.",
+      "label": "his parents"
+    },
+    {
+      "id": "q19",
+      "from": [
+        23,
+        28
+      ],
+      "to": [
+        23,
+        50
+      ],
+      "text": "He is of age; ask him.",
+      "label": "his parents"
+    },
+    {
+      "id": "q20",
+      "from": [
+        24,
+        66
+      ],
+      "to": [
+        24,
+        121
+      ],
+      "text": "Give God the praise: we know that this man is a sinner.",
+      "label": "the Jews"
+    },
+    {
+      "id": "q21",
+      "from": [
+        25,
+        22
+      ],
+      "to": [
+        25,
+        119
+      ],
+      "text": "Whether he be a sinner or no, I know not: one thing I know, that, whereas I was blind, now I see.",
+      "label": "the man born blind"
+    },
+    {
+      "id": "q22",
+      "from": [
+        26,
+        29
+      ],
+      "to": [
+        26,
+        49
+      ],
+      "text": "What did he to thee?",
+      "label": "the Jews"
+    },
+    {
+      "id": "q23",
+      "from": [
+        26,
+        50
+      ],
+      "to": [
+        26,
+        75
+      ],
+      "text": "how opened he thine eyes?",
+      "label": "the Jews"
+    },
+    {
+      "id": "q24",
+      "from": [
+        27,
+        43
+      ],
+      "to": [
+        27,
+        128
+      ],
+      "text": "and ye did not hear: wherefore would ye hear it again? will ye also be his disciples?",
+      "label": "the man born blind",
+      "unsure": true
+    },
+    {
+      "id": "q25",
+      "from": [
+        28,
+        33
+      ],
+      "to": [
+        29,
+        85
+      ],
+      "text": "Thou art his disciple; but we are Moses’ disciples. We know that God spake unto Moses: as for this fellow, we know not from whence he is.",
+      "label": "the Jews"
+    },
+    {
+      "id": "q26",
+      "from": [
+        30,
+        37
+      ],
+      "to": [
+        30,
+        69
+      ],
+      "text": "Why herein is a marvellous thing",
+      "label": "the man born blind"
+    },
+    {
+      "id": "q27",
+      "from": [
+        30,
+        71
+      ],
+      "to": [
+        33,
+        49
+      ],
+      "text": "that ye know not from whence he is, and yet he hath opened mine eyes. Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth. Since the world began was it not heard that any man opened the eyes of one that was born blind. If this man were not of God, he could do nothing.",
+      "label": "the man born blind"
+    },
+    {
+      "id": "q28",
+      "from": [
+        34,
+        33
+      ],
+      "to": [
+        34,
+        91
+      ],
+      "text": "Thou wast altogether born in sins, and dost thou teach us?",
+      "label": "the Jews"
+    },
+    {
+      "id": "q29",
+      "from": [
+        35,
+        85
+      ],
+      "to": [
+        35,
+        121
+      ],
+      "text": "Dost thou believe on the Son of God?",
+      "who": "jesus"
+    },
+    {
+      "id": "q30",
+      "from": [
+        36,
+        22
+      ],
+      "to": [
+        36,
+        37
+      ],
+      "text": "Who is he, Lord",
+      "label": "the man born blind"
+    },
+    {
+      "id": "q31",
+      "from": [
+        36,
+        39
+      ],
+      "to": [
+        36,
+        67
+      ],
+      "text": "that I might believe on him?",
+      "label": "the man born blind"
+    },
+    {
+      "id": "q32",
+      "from": [
+        37,
+        25
+      ],
+      "to": [
+        37,
+        48
+      ],
+      "text": "Thou hast both seen him",
+      "who": "jesus"
+    },
+    {
+      "id": "q33",
+      "from": [
+        37,
+        50
+      ],
+      "to": [
+        37,
+        86
+      ],
+      "text": "and it is he that talketh with thee.",
+      "who": "jesus",
+      "unsure": true
+    },
+    {
+      "id": "q34",
+      "from": [
+        38,
+        13
+      ],
+      "to": [
+        38,
+        29
+      ],
+      "text": "Lord, I believe.",
+      "label": "the man born blind"
+    },
+    {
+      "id": "q35",
+      "from": [
+        39,
+        16
+      ],
+      "to": [
+        39,
+        135
+      ],
+      "text": "For judgment I am come into this world, that they which see not might see; and that they which see might be made blind.",
+      "who": "jesus"
+    },
+    {
+      "id": "q36",
+      "from": [
+        40,
+        84
+      ],
+      "to": [
+        40,
+        102
+      ],
+      "text": "Are we blind also?",
+      "label": "some of the Pharisees"
+    },
+    {
+      "id": "q37",
+      "from": [
+        41,
+        22
+      ],
+      "to": [
+        41,
+        38
+      ],
+      "text": "If ye were blind",
+      "who": "jesus"
+    },
+    {
+      "id": "q38",
+      "from": [
+        41,
+        40
+      ],
+      "to": [
+        41,
+        116
+      ],
+      "text": "ye should have no sin: but now ye say, We see; therefore your sin remaineth.",
+      "who": "jesus"
+    }
+  ]
+}

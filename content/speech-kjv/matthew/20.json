@@ -1,0 +1,328 @@
+{
+  "book": "matthew",
+  "chapter": 20,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        1,
+        0
+      ],
+      "to": [
+        16,
+        83
+      ],
+      "text": "For the kingdom of heaven is like unto a man that is an householder, which went out early in the morning to hire labourers into his vineyard. And when he had agreed with the labourers for a penny a day, he sent them into his vineyard. And he went out about the third hour, and saw others standing idle in the marketplace, And said unto them; Go ye also into the vineyard, and whatsoever is right I will give you. And they went their way. Again he went out about the sixth and ninth hour, and did likewise. And about the eleventh hour he went out, and found others standing idle, and saith unto them, Why stand ye here all the day idle? They say unto him, Because no man hath hired us. He saith unto them, Go ye also into the vineyard; and whatsoever is right, that shall ye receive. So when even was come, the lord of the vineyard saith unto his steward, Call the labourers, and give them their hire, beginning from the last unto the first. And when they came that were hired about the eleventh hour, they received every man a penny. But when the first came, they supposed that they should have received more; and they likewise received every man a penny. And when they had received it, they murmured against the goodman of the house, Saying, These last have wrought but one hour, and thou hast made them equal unto us, which have borne the burden and heat of the day. But he answered one of them, and said, Friend, I do thee no wrong: didst not thou agree with me for a penny? Take that thine is, and go thy way: I will give unto this last, even as unto thee. Is it not lawful for me to do what I will with mine own? Is thine eye evil, because I am good? So the last shall be first, and the first last: for many be called, but few chosen.",
+      "who": "jesus"
+    },
+    {
+      "id": "q2",
+      "from": [
+        4,
+        20
+      ],
+      "to": [
+        4,
+        48
+      ],
+      "text": "Go ye also into the vineyard",
+      "label": "the landowner",
+      "within": "q1"
+    },
+    {
+      "id": "q3",
+      "from": [
+        4,
+        50
+      ],
+      "to": [
+        4,
+        115
+      ],
+      "text": "and whatsoever is right I will give you. And they went their way.",
+      "label": "the landowner",
+      "within": "q1"
+    },
+    {
+      "id": "q4",
+      "from": [
+        6,
+        94
+      ],
+      "to": [
+        6,
+        129
+      ],
+      "text": "Why stand ye here all the day idle?",
+      "label": "the landowner",
+      "within": "q1"
+    },
+    {
+      "id": "q5",
+      "from": [
+        7,
+        19
+      ],
+      "to": [
+        7,
+        48
+      ],
+      "text": "Because no man hath hired us.",
+      "label": "the workers hired last",
+      "within": "q1"
+    },
+    {
+      "id": "q6",
+      "from": [
+        7,
+        69
+      ],
+      "to": [
+        7,
+        146
+      ],
+      "text": "Go ye also into the vineyard; and whatsoever is right, that shall ye receive.",
+      "label": "the landowner",
+      "within": "q1"
+    },
+    {
+      "id": "q7",
+      "from": [
+        8,
+        72
+      ],
+      "to": [
+        8,
+        157
+      ],
+      "text": "Call the labourers, and give them their hire, beginning from the last unto the first.",
+      "label": "the landowner",
+      "within": "q1"
+    },
+    {
+      "id": "q8",
+      "from": [
+        12,
+        8
+      ],
+      "to": [
+        12,
+        44
+      ],
+      "text": "These last have wrought but one hour",
+      "label": "the workers hired first",
+      "within": "q1"
+    },
+    {
+      "id": "q9",
+      "from": [
+        12,
+        46
+      ],
+      "to": [
+        12,
+        133
+      ],
+      "text": "and thou hast made them equal unto us, which have borne the burden and heat of the day.",
+      "label": "the workers hired first",
+      "within": "q1"
+    },
+    {
+      "id": "q10",
+      "from": [
+        13,
+        39
+      ],
+      "to": [
+        15,
+        94
+      ],
+      "text": "Friend, I do thee no wrong: didst not thou agree with me for a penny? Take that thine is, and go thy way: I will give unto this last, even as unto thee. Is it not lawful for me to do what I will with mine own? Is thine eye evil, because I am good?",
+      "label": "the landowner",
+      "within": "q1"
+    },
+    {
+      "id": "q11",
+      "from": [
+        18,
+        0
+      ],
+      "to": [
+        19,
+        121
+      ],
+      "text": "Behold, we go up to Jerusalem; and the Son of man shall be betrayed unto the chief priests and unto the scribes, and they shall condemn him to death, And shall deliver him to the Gentiles to mock, and to scourge, and to crucify him: and the third day he shall rise again.",
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [
+        21,
+        22
+      ],
+      "to": [
+        21,
+        37
+      ],
+      "text": "What wilt thou?",
+      "who": "jesus"
+    },
+    {
+      "id": "q13",
+      "from": [
+        21,
+        58
+      ],
+      "to": [
+        21,
+        165
+      ],
+      "text": "Grant that these my two sons may sit, the one on thy right hand, and the other on the left, in thy kingdom.",
+      "label": "the mother of Zebedee's sons"
+    },
+    {
+      "id": "q14",
+      "from": [
+        22,
+        29
+      ],
+      "to": [
+        22,
+        53
+      ],
+      "text": "Ye know not what ye ask.",
+      "who": "jesus"
+    },
+    {
+      "id": "q15",
+      "from": [
+        22,
+        54
+      ],
+      "to": [
+        22,
+        169
+      ],
+      "text": "Are ye able to drink of the cup that I shall drink of, and to be baptized with the baptism that I am baptized with?",
+      "who": "jesus",
+      "unsure": true
+    },
+    {
+      "id": "q16",
+      "from": [
+        22,
+        189
+      ],
+      "to": [
+        22,
+        201
+      ],
+      "text": "We are able.",
+      "label": "James and John"
+    },
+    {
+      "id": "q17",
+      "from": [
+        23,
+        24
+      ],
+      "to": [
+        23,
+        55
+      ],
+      "text": "Ye shall drink indeed of my cup",
+      "who": "jesus"
+    },
+    {
+      "id": "q18",
+      "from": [
+        23,
+        57
+      ],
+      "to": [
+        23,
+        248
+      ],
+      "text": "and be baptized with the baptism that I am baptized with: but to sit on my right hand, and on my left, is not mine to give, but it shall be given to them for whom it is prepared of my Father.",
+      "who": "jesus"
+    },
+    {
+      "id": "q19",
+      "from": [
+        25,
+        42
+      ],
+      "to": [
+        28,
+        111
+      ],
+      "text": "Ye know that the princes of the Gentiles exercise dominion over them, and they that are great exercise authority upon them. But it shall not be so among you: but whosoever will be great among you, let him be your minister; And whosoever will be chief among you, let him be your servant: Even as the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.",
+      "who": "jesus"
+    },
+    {
+      "id": "q20",
+      "from": [
+        30,
+        109
+      ],
+      "to": [
+        30,
+        153
+      ],
+      "text": "Have mercy on us, O Lord, thou Son of David.",
+      "label": "the two blind men"
+    },
+    {
+      "id": "q21",
+      "from": [
+        31,
+        103
+      ],
+      "to": [
+        31,
+        147
+      ],
+      "text": "Have mercy on us, O Lord, thou Son of David.",
+      "label": "the two blind men"
+    },
+    {
+      "id": "q22",
+      "from": [
+        32,
+        50
+      ],
+      "to": [
+        32,
+        88
+      ],
+      "text": "What will ye that I shall do unto you?",
+      "who": "jesus"
+    },
+    {
+      "id": "q23",
+      "from": [
+        33,
+        19
+      ],
+      "to": [
+        33,
+        23
+      ],
+      "text": "Lord",
+      "label": "the two blind men"
+    },
+    {
+      "id": "q24",
+      "from": [
+        33,
+        25
+      ],
+      "to": [
+        33,
+        53
+      ],
+      "text": "that our eyes may be opened.",
+      "label": "the two blind men"
+    }
+  ]
+}

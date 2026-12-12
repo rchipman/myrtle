@@ -1,0 +1,86 @@
+{
+  "book": "hosea",
+  "chapter": 1,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        2,
+        76
+      ],
+      "to": [
+        2,
+        210
+      ],
+      "text": "Go, take unto thee a wife of whoredoms and children of whoredoms: for the land hath committed great whoredom, departing from the LORD.",
+      "who": "lord"
+    },
+    {
+      "id": "q2",
+      "from": [
+        4,
+        28
+      ],
+      "to": [
+        5,
+        100
+      ],
+      "text": "Call his name Jezreel; for yet a little while, and I will avenge the blood of Jezreel upon the house of Jehu, and will cause to cease the kingdom of the house of Israel. And it shall come to pass at that day, that I will break the bow of Israel in the valley of Jezreel.",
+      "who": "lord"
+    },
+    {
+      "id": "q3",
+      "from": [
+        6,
+        69
+      ],
+      "to": [
+        7,
+        176
+      ],
+      "text": "Call her name Lo-ruhamah: for I will no more have mercy upon the house of Israel; but I will utterly take them away. But I will have mercy upon the house of Judah, and will save them by the LORD their God, and will not save them by bow, nor by sword, nor by battle, by horses, nor by horsemen.",
+      "who": "lord"
+    },
+    {
+      "id": "q4",
+      "from": [
+        9,
+        15
+      ],
+      "to": [
+        11,
+        193
+      ],
+      "text": "Call his name Lo-ammi: for ye are not my people, and I will not be your God. Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God. Then shall the children of Judah and the children of Israel be gathered together, and appoint themselves one head, and they shall come up out of the land: for great shall be the day of Jezreel.",
+      "who": "lord"
+    },
+    {
+      "id": "q5",
+      "from": [
+        10,
+        187
+      ],
+      "to": [
+        10,
+        207
+      ],
+      "text": "Ye are not my people",
+      "who": "lord",
+      "within": "q4"
+    },
+    {
+      "id": "q6",
+      "from": [
+        10,
+        243
+      ],
+      "to": [
+        10,
+        277
+      ],
+      "text": "Ye are the sons of the living God.",
+      "label": "someone",
+      "within": "q4"
+    }
+  ]
+}

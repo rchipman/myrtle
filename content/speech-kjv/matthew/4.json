@@ -1,0 +1,238 @@
+{
+  "book": "matthew",
+  "chapter": 4,
+  "quotes": [
+    {
+      "id": "q1",
+      "from": [
+        3,
+        43
+      ],
+      "to": [
+        3,
+        110
+      ],
+      "text": "If thou be the Son of God, command that these stones be made bread.",
+      "who": "satan",
+      "label": "the tempter"
+    },
+    {
+      "id": "q2",
+      "from": [
+        4,
+        26
+      ],
+      "to": [
+        4,
+        134
+      ],
+      "text": "It is written, Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God.",
+      "who": "jesus"
+    },
+    {
+      "id": "q3",
+      "from": [
+        4,
+        41
+      ],
+      "to": [
+        4,
+        134
+      ],
+      "text": "Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God.",
+      "who": "moses",
+      "within": "q2",
+      "unsure": true
+    },
+    {
+      "id": "q4",
+      "from": [
+        6,
+        20
+      ],
+      "to": [
+        6,
+        45
+      ],
+      "text": "If thou be the Son of God",
+      "who": "satan",
+      "label": "the devil"
+    },
+    {
+      "id": "q5",
+      "from": [
+        6,
+        47
+      ],
+      "to": [
+        6,
+        230
+      ],
+      "text": "cast thyself down: for it is written, He shall give his angels charge concerning thee: and in their hands they shall bear thee up, lest at any time thou dash thy foot against a stone.",
+      "who": "satan",
+      "label": "the devil"
+    },
+    {
+      "id": "q6",
+      "from": [
+        6,
+        85
+      ],
+      "to": [
+        6,
+        230
+      ],
+      "text": "He shall give his angels charge concerning thee: and in their hands they shall bear thee up, lest at any time thou dash thy foot against a stone.",
+      "label": "the psalmist",
+      "within": "q5"
+    },
+    {
+      "id": "q7",
+      "from": [
+        7,
+        21
+      ],
+      "to": [
+        7,
+        80
+      ],
+      "text": "It is written again, Thou shalt not tempt the Lord thy God.",
+      "who": "jesus"
+    },
+    {
+      "id": "q8",
+      "from": [
+        7,
+        21
+      ],
+      "to": [
+        7,
+        80
+      ],
+      "text": "It is written again, Thou shalt not tempt the Lord thy God.",
+      "who": "moses",
+      "within": "q7"
+    },
+    {
+      "id": "q9",
+      "from": [
+        9,
+        20
+      ],
+      "to": [
+        9,
+        53
+      ],
+      "text": "All these things will I give thee",
+      "who": "satan",
+      "label": "the devil"
+    },
+    {
+      "id": "q10",
+      "from": [
+        9,
+        55
+      ],
+      "to": [
+        9,
+        93
+      ],
+      "text": "if thou wilt fall down and worship me.",
+      "who": "satan",
+      "label": "the devil"
+    },
+    {
+      "id": "q11",
+      "from": [
+        10,
+        27
+      ],
+      "to": [
+        10,
+        48
+      ],
+      "text": "Get thee hence, Satan",
+      "who": "jesus"
+    },
+    {
+      "id": "q12",
+      "from": [
+        10,
+        50
+      ],
+      "to": [
+        10,
+        136
+      ],
+      "text": "for it is written, Thou shalt worship the Lord thy God, and him only shalt thou serve.",
+      "who": "jesus"
+    },
+    {
+      "id": "q13",
+      "from": [
+        10,
+        69
+      ],
+      "to": [
+        10,
+        136
+      ],
+      "text": "Thou shalt worship the Lord thy God, and him only shalt thou serve.",
+      "who": "moses",
+      "within": "q12",
+      "unsure": true
+    },
+    {
+      "id": "q14",
+      "from": [
+        15,
+        0
+      ],
+      "to": [
+        16,
+        125
+      ],
+      "text": "The land of Zabulon, and the land of Nephthalim, by the way of the sea, beyond Jordan, Galilee of the Gentiles; The people which sat in darkness saw great light; and to them which sat in the region and shadow of death light is sprung up.",
+      "who": "isaiah"
+    },
+    {
+      "id": "q15",
+      "from": [
+        17,
+        50
+      ],
+      "to": [
+        17,
+        95
+      ],
+      "text": "Repent: for the kingdom of heaven is at hand.",
+      "who": "jesus"
+    },
+    {
+      "id": "q16",
+      "from": [
+        19,
+        24
+      ],
+      "to": [
+        19,
+        33
+      ],
+      "text": "Follow me",
+      "who": "jesus"
+    },
+    {
+      "id": "q17",
+      "from": [
+        19,
+        35
+      ],
+      "to": [
+        19,
+        70
+      ],
+      "text": "and I will make you fishers of men.",
+      "who": "jesus"
+    }
+  ]
+}
