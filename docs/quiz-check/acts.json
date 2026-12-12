@@ -1,0 +1,2643 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "acts",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 152,
+    "needsFix": 1,
+    "small": 0,
+    "pass": 151
+  },
+  "coverage": {
+    "ideaQuestions": 68,
+    "notCovered": 1,
+    "partlyCovered": 0,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "acts-chapter-1",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-1.json",
+      "ref": "Acts 1:1",
+      "contentHash": "46dfb212b3b5efc9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-1",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-1.json",
+      "ref": "Acts 1:10",
+      "contentHash": "17e6092c9f4ed95f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-1",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-1.json",
+      "ref": "Acts 1:23",
+      "contentHash": "79374f2e2b454911",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-2",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-2.json",
+      "ref": "Acts 2:2",
+      "contentHash": "0b40e212a6c2beeb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-2",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-2.json",
+      "ref": "Acts 2:15",
+      "contentHash": "167f954694a929ef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-2",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-2.json",
+      "ref": "Acts 2:42",
+      "contentHash": "f37e0fde6dc8dd18",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-3",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-3.json",
+      "ref": "Acts 3:1",
+      "contentHash": "ec0b923669f35c10",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-3",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-3.json",
+      "ref": "Acts 3:8",
+      "contentHash": "2031daf0053a2207",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-3",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-3.json",
+      "ref": "Acts 3:11",
+      "contentHash": "c5aa41adf2763dd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-4",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-4.json",
+      "ref": "Acts 4:4",
+      "contentHash": "9bbd41e39eda0221",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-4",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-4.json",
+      "ref": "Acts 4:13",
+      "contentHash": "38e66ef1fe8ae8d0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-4",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-4.json",
+      "ref": "Acts 4:31",
+      "contentHash": "18eb2af2e6faf4c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-5",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-5.json",
+      "ref": "Acts 5:7",
+      "contentHash": "5bc3f079fa6157bf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-5",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-5.json",
+      "ref": "Acts 5:15",
+      "contentHash": "5d386949fc4baf2c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-5",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-5.json",
+      "ref": "Acts 5:19",
+      "contentHash": "cff14b6031b07651",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-6",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-6.json",
+      "ref": "Acts 6:2",
+      "contentHash": "f8d6087fd74dceff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-6",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-6.json",
+      "ref": "Acts 6:6",
+      "contentHash": "5daf77f959e763c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-6",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-6.json",
+      "ref": "Acts 6:9",
+      "contentHash": "6ec5f459037ef5f7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-7",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-7.json",
+      "ref": "Acts 7:2",
+      "contentHash": "3a96b27d0bd4ba69",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-7",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-7.json",
+      "ref": "Acts 7:30",
+      "contentHash": "b3dd1bb57834b9ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-7",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-7.json",
+      "ref": "Acts 7:47",
+      "contentHash": "dacb7b8f960194d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-8",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-8.json",
+      "ref": "Acts 8:1",
+      "contentHash": "a80df7ccbf928f7a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-8",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-8.json",
+      "ref": "Acts 8:10",
+      "contentHash": "fe00eff060471573",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-8",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-8.json",
+      "ref": "Acts 8:40",
+      "contentHash": "6c688a808042d787",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-9",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-9.json",
+      "ref": "Acts 9:11",
+      "contentHash": "b53504077ba63377",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-9",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-9.json",
+      "ref": "Acts 9:33",
+      "contentHash": "b273bbd505530e76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-9",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-9.json",
+      "ref": "Acts 9:43",
+      "contentHash": "fd54de6616f2b7cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-10",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-10.json",
+      "ref": "Acts 10:1",
+      "contentHash": "39a1f453e8239961",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-10",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-10.json",
+      "ref": "Acts 10:16",
+      "contentHash": "5663fbe65018ad5a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-10",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-10.json",
+      "ref": "Acts 10:25",
+      "contentHash": "49551bd5bd0019cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-11",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-11.json",
+      "ref": "Acts 11:3",
+      "contentHash": "81ab401f849d04ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-11",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-11.json",
+      "ref": "Acts 11:12",
+      "contentHash": "84eeb3859e5dea33",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-11",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-11.json",
+      "ref": "Acts 11:29",
+      "contentHash": "01db4c9f671f04f3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-12",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-12.json",
+      "ref": "Acts 12:3",
+      "contentHash": "2a4da12cb95d6903",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-12",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-12.json",
+      "ref": "Acts 12:15",
+      "contentHash": "67989668bfd52e5d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-12",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-12.json",
+      "ref": "Acts 12:25",
+      "contentHash": "75c34aba026ca159",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-13",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-13.json",
+      "ref": "Acts 13:4",
+      "contentHash": "4f9ccbe6adc20bd6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-13",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-13.json",
+      "ref": "Acts 13:7",
+      "contentHash": "c982b0bcabb90263",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-13",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-13.json",
+      "ref": "Acts 13:22",
+      "contentHash": "e6b8d0cbd94f8be3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-14",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-14.json",
+      "ref": "Acts 14:1",
+      "contentHash": "3ce4f4f6952db3e3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-14",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-14.json",
+      "ref": "Acts 14:10",
+      "contentHash": "fd1caca355564987",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-14",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-14.json",
+      "ref": "Acts 14:20",
+      "contentHash": "a275e72e8653a6f9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-15",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-15.json",
+      "ref": "Acts 15:12",
+      "contentHash": "07bb305cb089d494",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-15",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-15.json",
+      "ref": "Acts 15:22",
+      "contentHash": "b6a3cd29e88be767",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-15",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-15.json",
+      "ref": "Acts 15:31",
+      "contentHash": "d305db223f5b15fd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-16",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-16.json",
+      "ref": "Acts 16:1",
+      "contentHash": "6fcc5d272dd2c5f3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-16",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-16.json",
+      "ref": "Acts 16:12",
+      "contentHash": "8bb24d8225fd5148",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-16",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-16.json",
+      "ref": "Acts 16:16",
+      "contentHash": "6431705b5ff79aa6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-17",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-17.json",
+      "ref": "Acts 17:2",
+      "contentHash": "5a2d5b8c630d5551",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-17",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-17.json",
+      "ref": "Acts 17:6",
+      "contentHash": "da14adc8f733f434",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-17",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-17.json",
+      "ref": "Acts 17:16",
+      "contentHash": "79bdfe9ffc8bf809",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-18",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-18.json",
+      "ref": "Acts 18:2",
+      "contentHash": "0bd01f351c560362",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-18",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-18.json",
+      "ref": "Acts 18:8",
+      "contentHash": "a7bbce555044c41d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-18",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-18.json",
+      "ref": "Acts 18:24",
+      "contentHash": "308bf12dd001e89c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-19",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-19.json",
+      "ref": "Acts 19:2",
+      "contentHash": "8b5419a06aa9d517",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-19",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-19.json",
+      "ref": "Acts 19:9",
+      "contentHash": "82f6ff780d0474c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-19",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-19.json",
+      "ref": "Acts 19:12",
+      "contentHash": "f6d77d393704dc40",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-20",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-20.json",
+      "ref": "Acts 20:7",
+      "contentHash": "7a1533e38ef40839",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-20",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-20.json",
+      "ref": "Acts 20:9",
+      "contentHash": "3ce0e7c28060f0b0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-20",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-20.json",
+      "ref": "Acts 20:16",
+      "contentHash": "c4ff74ef23db727d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-21",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-21.json",
+      "ref": "Acts 21:8",
+      "contentHash": "146f953c8498ac63",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-21",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-21.json",
+      "ref": "Acts 21:9",
+      "contentHash": "f96cc8f02f4e9525",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-21",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-21.json",
+      "ref": "Acts 21:40",
+      "contentHash": "2a7cd0c91594dbfa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-22",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-22.json",
+      "ref": "Acts 22:3",
+      "contentHash": "6c11c28978079025",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-22",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-22.json",
+      "ref": "Acts 22:22",
+      "contentHash": "35164f52d2395a67",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-22",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-22.json",
+      "ref": "Acts 22:30",
+      "contentHash": "3ca7f9201bb8c53f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-23",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-23.json",
+      "ref": "Acts 23:3",
+      "contentHash": "be886d8d0783d81a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-23",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-23.json",
+      "ref": "Acts 23:16",
+      "contentHash": "72b990971aa04d45",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-23",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-23.json",
+      "ref": "Acts 23:23",
+      "contentHash": "eccb91e266c84016",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-24",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-24.json",
+      "ref": "Acts 24:1",
+      "contentHash": "32e92502a001eab3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-24",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-24.json",
+      "ref": "Acts 24:5",
+      "contentHash": "f68b924b09013257",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-24",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-24.json",
+      "ref": "Acts 24:27",
+      "contentHash": "118ea817da611e60",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-25",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-25.json",
+      "ref": "Acts 25:1",
+      "contentHash": "19868f84aa482ca4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-25",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-25.json",
+      "ref": "Acts 25:13",
+      "contentHash": "eea1861c771535e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-25",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-25.json",
+      "ref": "Acts 25:19",
+      "contentHash": "8a4730ceee2c9727",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-26",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-26.json",
+      "ref": "Acts 26:1",
+      "contentHash": "4e675e18711a3a5b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-26",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-26.json",
+      "ref": "Acts 26:14",
+      "contentHash": "5ff3bc8eafeeaf7e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-26",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-26.json",
+      "ref": "Acts 26:24",
+      "contentHash": "d6cb397a01c90273",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-27",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-27.json",
+      "ref": "Acts 27:1",
+      "contentHash": "3fe02ee8044b712d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-27",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-27.json",
+      "ref": "Acts 27:29",
+      "contentHash": "fc915b13b197337d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-27",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-27.json",
+      "ref": "Acts 27:30",
+      "contentHash": "025e50471a36c159",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-28",
+      "question": "q1",
+      "file": "content/books/acts/chapters/acts-chapter-28.json",
+      "ref": "Acts 28:2",
+      "contentHash": "f2df54ce3da8c2fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-28",
+      "question": "q2",
+      "file": "content/books/acts/chapters/acts-chapter-28.json",
+      "ref": "Acts 28:11",
+      "contentHash": "3369a69fdaaff6a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "acts-chapter-28",
+      "question": "q3",
+      "file": "content/books/acts/chapters/acts-chapter-28.json",
+      "ref": "Acts 28:13",
+      "contentHash": "35a3f2cdb012f095",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-light-for-the-gentiles-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/a-light-for-the-gentiles-quiz.json",
+      "ref": "Acts 13:2",
+      "contentHash": "9f49bf1c25ed087c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-light-for-the-gentiles-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/a-light-for-the-gentiles-quiz.json",
+      "ref": "Acts 13:11",
+      "contentHash": "f427544f8500669b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-light-for-the-gentiles-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/a-light-for-the-gentiles-quiz.json",
+      "ref": "Acts 14:12",
+      "contentHash": "7571500de88ba979",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-light-for-the-gentiles-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/a-light-for-the-gentiles-quiz.json",
+      "ref": "Acts 14:19",
+      "contentHash": "f735a77d1dde83f7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "everything-in-common-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/everything-in-common-quiz.json",
+      "ref": "Acts 2:45",
+      "contentHash": "b9e8981336926e27",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "everything-in-common-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/everything-in-common-quiz.json",
+      "ref": "Acts 4:36",
+      "contentHash": "84116cf25304a8d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "everything-in-common-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/everything-in-common-quiz.json",
+      "ref": "Acts 5:2",
+      "contentHash": "3a38d4ae5c6625df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "everything-in-common-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/everything-in-common-quiz.json",
+      "ref": "Acts 5:4",
+      "contentHash": "8211a07f9e5e0a0e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "first-called-christians-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/first-called-christians-quiz.json",
+      "ref": "Acts 11:20",
+      "contentHash": "636316994f75dd01",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "first-called-christians-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/first-called-christians-quiz.json",
+      "ref": "Acts 11:25",
+      "contentHash": "5dcb866b71983ee2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "first-called-christians-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/first-called-christians-quiz.json",
+      "ref": "Acts 11:26",
+      "contentHash": "d3f5339766e6a526",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "first-called-christians-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/first-called-christians-quiz.json",
+      "ref": "Acts 11:28",
+      "contentHash": "e587fa2bf82fdfe2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "great-is-artemis-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/great-is-artemis-quiz.json",
+      "ref": "Acts 19:15",
+      "contentHash": "18f352e71840961f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "great-is-artemis-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/great-is-artemis-quiz.json",
+      "ref": "Acts 19:24",
+      "contentHash": "06759e9f75892b75",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "great-is-artemis-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/great-is-artemis-quiz.json",
+      "ref": "Acts 19:34",
+      "contentHash": "302853f7729bdfbd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "great-is-artemis-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/great-is-artemis-quiz.json",
+      "ref": "Acts 20:35",
+      "contentHash": "ae1a7af22c3a5170",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "i-appeal-to-caesar-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/i-appeal-to-caesar-quiz.json",
+      "ref": "Acts 21:11",
+      "contentHash": "36cb50a258db6e87",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "no",
+        "pageOk": false,
+        "notes": "Page 1 says only that Agabus warns Paul will be bound in Jerusalem; it never mentions the belt or Agabus binding his own feet and hands, and no quote covers 21:11.",
+        "suggestedFix": "add to page 1: 'Agabus takes Paul's belt and ties up his own feet and hands to show what will happen', or replace the question with one about Agabus's warning that Paul will be bound in Jerusalem",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "i-appeal-to-caesar-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/i-appeal-to-caesar-quiz.json",
+      "ref": "Acts 21:28",
+      "contentHash": "261b599d1cd6b915",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "i-appeal-to-caesar-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/i-appeal-to-caesar-quiz.json",
+      "ref": "Acts 22:25",
+      "contentHash": "f42032db7e58c5b6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "i-appeal-to-caesar-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/i-appeal-to-caesar-quiz.json",
+      "ref": "Acts 24:26",
+      "contentHash": "2ea28fc4b73905c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "peter-and-cornelius-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/peter-and-cornelius-quiz.json",
+      "ref": "Acts 9:40",
+      "contentHash": "29baf613c428c3ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "peter-and-cornelius-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/peter-and-cornelius-quiz.json",
+      "ref": "Acts 10:11",
+      "contentHash": "0faed9561a00f5a8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "peter-and-cornelius-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/peter-and-cornelius-quiz.json",
+      "ref": "Acts 10:15",
+      "contentHash": "6df66164ac519ace",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "peter-and-cornelius-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/peter-and-cornelius-quiz.json",
+      "ref": "Acts 10:34",
+      "contentHash": "a54f305770cd3398",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "philip-on-the-desert-road-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/philip-on-the-desert-road-quiz.json",
+      "ref": "Acts 8:4",
+      "contentHash": "52136adf9f8b49ad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "philip-on-the-desert-road-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/philip-on-the-desert-road-quiz.json",
+      "ref": "Acts 8:18",
+      "contentHash": "bba2f408e6ff180e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "philip-on-the-desert-road-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/philip-on-the-desert-road-quiz.json",
+      "ref": "Acts 8:28",
+      "contentHash": "728c2e0b24fe6fa0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "philip-on-the-desert-road-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/philip-on-the-desert-road-quiz.json",
+      "ref": "Acts 8:36",
+      "contentHash": "aa057bea9ca9d76d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "silver-or-gold-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/silver-or-gold-quiz.json",
+      "ref": "Acts 3:6",
+      "contentHash": "0d6d8aba28569586",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "silver-or-gold-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/silver-or-gold-quiz.json",
+      "ref": "Acts 3:2",
+      "contentHash": "355ad8448c2475bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "silver-or-gold-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/silver-or-gold-quiz.json",
+      "ref": "Acts 4:12",
+      "contentHash": "3d2ae2cd3bc4b644",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "silver-or-gold-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/silver-or-gold-quiz.json",
+      "ref": "Acts 5:39",
+      "contentHash": "e72217df5f7fe29e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "songs-at-midnight-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/songs-at-midnight-quiz.json",
+      "ref": "Acts 16:9",
+      "contentHash": "52061a8eb5e6d040",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "songs-at-midnight-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/songs-at-midnight-quiz.json",
+      "ref": "Acts 16:14",
+      "contentHash": "9b186709685c2c26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "songs-at-midnight-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/songs-at-midnight-quiz.json",
+      "ref": "Acts 16:25",
+      "contentHash": "e47a01d4ac176f4e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "songs-at-midnight-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/songs-at-midnight-quiz.json",
+      "ref": "Acts 16:31",
+      "contentHash": "ca02b3d43d9bf02e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "stephen-full-of-grace-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/stephen-full-of-grace-quiz.json",
+      "ref": "Acts 6:1",
+      "contentHash": "c4418bc21b2b8dc3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "stephen-full-of-grace-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/stephen-full-of-grace-quiz.json",
+      "ref": "Acts 6:15",
+      "contentHash": "24878912c93e42c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "stephen-full-of-grace-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/stephen-full-of-grace-quiz.json",
+      "ref": "Acts 7:56",
+      "contentHash": "1b6cb45a9a8367bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "stephen-full-of-grace-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/stephen-full-of-grace-quiz.json",
+      "ref": "Acts 7:58",
+      "contentHash": "f237db0a86086145",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-angel-and-the-king-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/the-angel-and-the-king-quiz.json",
+      "ref": "Acts 12:2",
+      "contentHash": "3e554fdeaf11e36d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-angel-and-the-king-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/the-angel-and-the-king-quiz.json",
+      "ref": "Acts 12:5",
+      "contentHash": "10612369c2716a0e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-angel-and-the-king-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/the-angel-and-the-king-quiz.json",
+      "ref": "Acts 12:14",
+      "contentHash": "b3e2b97572764422",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-angel-and-the-king-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/the-angel-and-the-king-quiz.json",
+      "ref": "Acts 12:23",
+      "contentHash": "1a73cfe6e6125c8c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-council-at-jerusalem-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/the-council-at-jerusalem-quiz.json",
+      "ref": "Acts 15:1",
+      "contentHash": "60a3321fe2bb4d0c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-council-at-jerusalem-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/the-council-at-jerusalem-quiz.json",
+      "ref": "Acts 15:11",
+      "contentHash": "a7a25467e5fa2ee8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-council-at-jerusalem-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/the-council-at-jerusalem-quiz.json",
+      "ref": "Acts 15:29",
+      "contentHash": "9ef71c26e2eb0b43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-council-at-jerusalem-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/the-council-at-jerusalem-quiz.json",
+      "ref": "Acts 15:39",
+      "contentHash": "5dd51f5072128eaa",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "15:39 says only that the disagreement was sharp and that Barnabas took Mark; what they disagreed about (taking Mark) is stated in 15:37-38, outside the ref.",
+        "suggestedFix": "ref: \"Acts 15:37-39\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-damascus-road-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/the-damascus-road-quiz.json",
+      "ref": "Acts 9:2",
+      "contentHash": "87894d48ba44a020",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-damascus-road-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/the-damascus-road-quiz.json",
+      "ref": "Acts 9:4",
+      "contentHash": "634f93e442e99bbf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-damascus-road-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/the-damascus-road-quiz.json",
+      "ref": "Acts 9:18",
+      "contentHash": "b78e8ad590e720bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-damascus-road-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/the-damascus-road-quiz.json",
+      "ref": "Acts 9:25",
+      "contentHash": "03f479b7b592c523",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-day-of-pentecost-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/the-day-of-pentecost-quiz.json",
+      "ref": "Acts 2:3",
+      "contentHash": "2e13c7a28265a49f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-day-of-pentecost-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/the-day-of-pentecost-quiz.json",
+      "ref": "Acts 2:13",
+      "contentHash": "4cdd616bea7f2e32",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-day-of-pentecost-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/the-day-of-pentecost-quiz.json",
+      "ref": "Acts 2:16",
+      "contentHash": "90e88b8ae5e6a3cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-day-of-pentecost-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/the-day-of-pentecost-quiz.json",
+      "ref": "Acts 2:41",
+      "contentHash": "2146f11a38619cb6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "to-an-unknown-god-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/to-an-unknown-god-quiz.json",
+      "ref": "Acts 17:11",
+      "contentHash": "c3bddfabb8fa08eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "to-an-unknown-god-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/to-an-unknown-god-quiz.json",
+      "ref": "Acts 17:23",
+      "contentHash": "843a6aaddff47c85",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "to-an-unknown-god-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/to-an-unknown-god-quiz.json",
+      "ref": "Acts 17:32",
+      "contentHash": "e879fa01f10395e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "to-an-unknown-god-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/to-an-unknown-god-quiz.json",
+      "ref": "Acts 18:3",
+      "contentHash": "3453b663b35a1a90",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "without-hindrance-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/without-hindrance-quiz.json",
+      "ref": "Acts 27:14",
+      "contentHash": "a31a43404e0b4f23",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "without-hindrance-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/without-hindrance-quiz.json",
+      "ref": "Acts 27:37",
+      "contentHash": "41115d104a13601d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "without-hindrance-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/without-hindrance-quiz.json",
+      "ref": "Acts 28:3",
+      "contentHash": "57956d88306c3739",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "without-hindrance-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/without-hindrance-quiz.json",
+      "ref": "Acts 28:30",
+      "contentHash": "633d117800ae4589",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "you-will-be-my-witnesses-quiz",
+      "question": "q1",
+      "file": "content/books/acts/quizzes/you-will-be-my-witnesses-quiz.json",
+      "ref": "Acts 1:3",
+      "contentHash": "8a922f8cdd1e920b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "you-will-be-my-witnesses-quiz",
+      "question": "q2",
+      "file": "content/books/acts/quizzes/you-will-be-my-witnesses-quiz.json",
+      "ref": "Acts 1:8",
+      "contentHash": "a5cc16f7e82d2c4f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "you-will-be-my-witnesses-quiz",
+      "question": "q3",
+      "file": "content/books/acts/quizzes/you-will-be-my-witnesses-quiz.json",
+      "ref": "Acts 1:9",
+      "contentHash": "bc2e6b9227e3ef71",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "you-will-be-my-witnesses-quiz",
+      "question": "q4",
+      "file": "content/books/acts/quizzes/you-will-be-my-witnesses-quiz.json",
+      "ref": "Acts 1:26",
+      "contentHash": "cf7a81b0b0128785",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

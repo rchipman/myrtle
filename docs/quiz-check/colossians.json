@@ -1,0 +1,684 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "colossians",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 36,
+    "needsFix": 2,
+    "small": 2,
+    "pass": 32
+  },
+  "coverage": {
+    "ideaQuestions": 24,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "colossians-chapter-1",
+      "question": "q1",
+      "file": "content/books/colossians/chapters/colossians-chapter-1.json",
+      "ref": "Col 1:2",
+      "contentHash": "1071cbd9f99e3501",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "colossians-chapter-1",
+      "question": "q2",
+      "file": "content/books/colossians/chapters/colossians-chapter-1.json",
+      "ref": "Col 1:13",
+      "contentHash": "a8bc1da7d49676fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "colossians-chapter-1",
+      "question": "q3",
+      "file": "content/books/colossians/chapters/colossians-chapter-1.json",
+      "ref": "Col 1:18",
+      "contentHash": "8bd33bf32f2645ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "colossians-chapter-2",
+      "question": "q1",
+      "file": "content/books/colossians/chapters/colossians-chapter-2.json",
+      "ref": "Col 2:1",
+      "contentHash": "d7e78d64957cf6a3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "colossians-chapter-2",
+      "question": "q2",
+      "file": "content/books/colossians/chapters/colossians-chapter-2.json",
+      "ref": "Col 2:3",
+      "contentHash": "b0b6216fe9adefd8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "colossians-chapter-2",
+      "question": "q3",
+      "file": "content/books/colossians/chapters/colossians-chapter-2.json",
+      "ref": "Col 2:11",
+      "contentHash": "55a28c911472f428",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "colossians-chapter-3",
+      "question": "q1",
+      "file": "content/books/colossians/chapters/colossians-chapter-3.json",
+      "ref": "Col 3:1",
+      "contentHash": "f369453eaa9a771f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "colossians-chapter-3",
+      "question": "q2",
+      "file": "content/books/colossians/chapters/colossians-chapter-3.json",
+      "ref": "Col 3:13",
+      "contentHash": "c04a80dfc51721d5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "colossians-chapter-3",
+      "question": "q3",
+      "file": "content/books/colossians/chapters/colossians-chapter-3.json",
+      "ref": "Col 3:15",
+      "contentHash": "60aaa64731b15a12",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "colossians-chapter-4",
+      "question": "q1",
+      "file": "content/books/colossians/chapters/colossians-chapter-4.json",
+      "ref": "Col 4:6",
+      "contentHash": "d0383855fa0176e8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "colossians-chapter-4",
+      "question": "q2",
+      "file": "content/books/colossians/chapters/colossians-chapter-4.json",
+      "ref": "Col 4:10",
+      "contentHash": "fb336ff6938cc5e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "colossians-chapter-4",
+      "question": "q3",
+      "file": "content/books/colossians/chapters/colossians-chapter-4.json",
+      "ref": "Col 4:18",
+      "contentHash": "a1dcb8fca054e0c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-shadow-of-things-to-come-quiz",
+      "question": "q1",
+      "file": "content/books/colossians/quizzes/a-shadow-of-things-to-come-quiz.json",
+      "ref": "Col 2:17",
+      "contentHash": "f6fb875514c4d028",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The prompt says feasts, New Moons and Sabbaths are the shadow, but 2:17 only says 'These are a shadow'; the list is in 2:16, outside the ref.",
+        "suggestedFix": "ref: \"Col 2:16-17\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-shadow-of-things-to-come-quiz",
+      "question": "q2",
+      "file": "content/books/colossians/quizzes/a-shadow-of-things-to-come-quiz.json",
+      "ref": "Col 2:18",
+      "contentHash": "38f4e8710642ca2c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-shadow-of-things-to-come-quiz",
+      "question": "q3",
+      "file": "content/books/colossians/quizzes/a-shadow-of-things-to-come-quiz.json",
+      "ref": "Col 2:20-21",
+      "contentHash": "a274abbe94f2963d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "filling-up-what-is-lacking-quiz",
+      "question": "q1",
+      "file": "content/books/colossians/quizzes/filling-up-what-is-lacking-quiz.json",
+      "ref": "Col 1:24",
+      "contentHash": "0e227d7ad07d5524",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "filling-up-what-is-lacking-quiz",
+      "question": "q2",
+      "file": "content/books/colossians/quizzes/filling-up-what-is-lacking-quiz.json",
+      "ref": "Col 1:27",
+      "contentHash": "25a02d7bd140a208",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "filling-up-what-is-lacking-quiz",
+      "question": "q3",
+      "file": "content/books/colossians/quizzes/filling-up-what-is-lacking-quiz.json",
+      "ref": "Col 1:29",
+      "contentHash": "23a12fbe4ca68b5c",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:29 says only 'His energy'; the printed verse does not say whose (in context it could be Christ's, named in 1:28), so 'God's' is not established by the passage.",
+        "suggestedFix": "Change choice 1 to 'His energy, working powerfully within him', or ref: \"Col 1:28-29\" with the choice reading 'Christ's energy, working powerfully within him'."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "greetings-from-prison-quiz",
+      "question": "q1",
+      "file": "content/books/colossians/quizzes/greetings-from-prison-quiz.json",
+      "ref": "Col 4:9",
+      "contentHash": "e7bc2d2ca15bc9ec",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:9 says 'With him I am sending Onesimus' but never names Tychicus; he is named in 4:7, outside the ref.",
+        "suggestedFix": "ref: \"Col 4:7-9\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "greetings-from-prison-quiz",
+      "question": "q2",
+      "file": "content/books/colossians/quizzes/greetings-from-prison-quiz.json",
+      "ref": "Col 4:14",
+      "contentHash": "e08ad1be1ce3b734",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "greetings-from-prison-quiz",
+      "question": "q3",
+      "file": "content/books/colossians/quizzes/greetings-from-prison-quiz.json",
+      "ref": "Col 4:16",
+      "contentHash": "709334396b509b68",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "hollow-and-deceptive-philosophy-quiz",
+      "question": "q1",
+      "file": "content/books/colossians/quizzes/hollow-and-deceptive-philosophy-quiz.json",
+      "ref": "Col 2:8",
+      "contentHash": "08fd0a47c1c3a827",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "hollow-and-deceptive-philosophy-quiz",
+      "question": "q2",
+      "file": "content/books/colossians/quizzes/hollow-and-deceptive-philosophy-quiz.json",
+      "ref": "Col 2:9",
+      "contentHash": "099fa30f23e9554f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "hollow-and-deceptive-philosophy-quiz",
+      "question": "q3",
+      "file": "content/books/colossians/quizzes/hollow-and-deceptive-philosophy-quiz.json",
+      "ref": "Col 2:12",
+      "contentHash": "611222805cc311fc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "nailed-to-the-cross-quiz",
+      "question": "q1",
+      "file": "content/books/colossians/quizzes/nailed-to-the-cross-quiz.json",
+      "ref": "Col 2:13",
+      "contentHash": "a064f5937c3f4e86",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "nailed-to-the-cross-quiz",
+      "question": "q2",
+      "file": "content/books/colossians/quizzes/nailed-to-the-cross-quiz.json",
+      "ref": "Col 2:14",
+      "contentHash": "209782126f777915",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "nailed-to-the-cross-quiz",
+      "question": "q3",
+      "file": "content/books/colossians/quizzes/nailed-to-the-cross-quiz.json",
+      "ref": "Col 2:15",
+      "contentHash": "1517120ceac729a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "set-your-minds-on-things-above-quiz",
+      "question": "q1",
+      "file": "content/books/colossians/quizzes/set-your-minds-on-things-above-quiz.json",
+      "ref": "Col 3:2",
+      "contentHash": "202ae366e17d5493",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "set-your-minds-on-things-above-quiz",
+      "question": "q2",
+      "file": "content/books/colossians/quizzes/set-your-minds-on-things-above-quiz.json",
+      "ref": "Col 3:11",
+      "contentHash": "58682f9cd1995c57",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "set-your-minds-on-things-above-quiz",
+      "question": "q3",
+      "file": "content/books/colossians/quizzes/set-your-minds-on-things-above-quiz.json",
+      "ref": "Col 3:14",
+      "contentHash": "6546373a43f10fd8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-household-code-quiz",
+      "question": "q1",
+      "file": "content/books/colossians/quizzes/the-household-code-quiz.json",
+      "ref": "Col 3:19",
+      "contentHash": "63182a6e587c751b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-household-code-quiz",
+      "question": "q2",
+      "file": "content/books/colossians/quizzes/the-household-code-quiz.json",
+      "ref": "Col 3:23",
+      "contentHash": "73383bed1b5b5988",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:23 does not mention slaves; the prompt's 'Slaves are told' comes from 3:22, outside the ref.",
+        "suggestedFix": "ref: \"Col 3:22-23\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-household-code-quiz",
+      "question": "q3",
+      "file": "content/books/colossians/quizzes/the-household-code-quiz.json",
+      "ref": "Col 4:1",
+      "contentHash": "b941b27346176b5c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-image-of-the-invisible-god-quiz",
+      "question": "q1",
+      "file": "content/books/colossians/quizzes/the-image-of-the-invisible-god-quiz.json",
+      "ref": "Col 1:7",
+      "contentHash": "22e9a52a3b3f9092",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-image-of-the-invisible-god-quiz",
+      "question": "q2",
+      "file": "content/books/colossians/quizzes/the-image-of-the-invisible-god-quiz.json",
+      "ref": "Col 1:15",
+      "contentHash": "187df960c6f5fa07",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-image-of-the-invisible-god-quiz",
+      "question": "q3",
+      "file": "content/books/colossians/quizzes/the-image-of-the-invisible-god-quiz.json",
+      "ref": "Col 1:20",
+      "contentHash": "482e2a7fbc0b7cec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,2256 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "judges",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 127,
+    "needsFix": 7,
+    "small": 0,
+    "pass": 120
+  },
+  "coverage": {
+    "ideaQuestions": 64,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "judges-chapter-1",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-1.json",
+      "ref": "Judg 1:2",
+      "contentHash": "8597dad0ee88016d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-1",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-1.json",
+      "ref": "Judg 1:12",
+      "contentHash": "9bc2be7dcfb8e328",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-1",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-1.json",
+      "ref": "Judg 1:19",
+      "contentHash": "a68d72f20c8db998",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-2",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-2.json",
+      "ref": "Judg 2:1",
+      "contentHash": "68d0db263b0ffd09",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-2",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-2.json",
+      "ref": "Judg 2:8",
+      "contentHash": "e97987ac7363a870",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-2",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-2.json",
+      "ref": "Judg 2:16",
+      "contentHash": "c0db6f70570a8885",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-3",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-3.json",
+      "ref": "Judg 3:8",
+      "contentHash": "bd9934159e774582",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-3",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-3.json",
+      "ref": "Judg 3:16",
+      "contentHash": "da2a930db51193ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-3",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-3.json",
+      "ref": "Judg 3:31",
+      "contentHash": "c46850991602cdf2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-4",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-4.json",
+      "ref": "Judg 4:2",
+      "contentHash": "d70f74b83b1df853",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-4",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-4.json",
+      "ref": "Judg 4:3",
+      "contentHash": "56f6904c0fed82ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-4",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-4.json",
+      "ref": "Judg 4:19",
+      "contentHash": "caf045bb8bdf9c2a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-5",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-5.json",
+      "ref": "Judg 5:1",
+      "contentHash": "c8e1593e276d6c48",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-5",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-5.json",
+      "ref": "Judg 5:21",
+      "contentHash": "ac6721812e5d1de9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-5",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-5.json",
+      "ref": "Judg 5:31",
+      "contentHash": "2ea5551597472225",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-6",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-6.json",
+      "ref": "Judg 6:1",
+      "contentHash": "2f6615e90241c59f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-6",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-6.json",
+      "ref": "Judg 6:21",
+      "contentHash": "92b69d86c8f4d89c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-6",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-6.json",
+      "ref": "Judg 6:37",
+      "contentHash": "096c6cc13da6f065",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-7",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-7.json",
+      "ref": "Judg 7:1",
+      "contentHash": "34a47fbac60b1a35",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-7",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-7.json",
+      "ref": "Judg 7:3",
+      "contentHash": "2255dc8ef23e2ef8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-7",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-7.json",
+      "ref": "Judg 7:10-11",
+      "contentHash": "a5f5f75e56134070",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-8",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-8.json",
+      "ref": "Judg 8:5",
+      "contentHash": "b3a45093033b5a1a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-8",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-8.json",
+      "ref": "Judg 8:24",
+      "contentHash": "f81efd399d7e3749",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-8",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-8.json",
+      "ref": "Judg 8:30",
+      "contentHash": "d4b0cfdb96a77344",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-9",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-9.json",
+      "ref": "Judg 9:4",
+      "contentHash": "9ffc40d104405dc1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-9",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-9.json",
+      "ref": "Judg 9:5",
+      "contentHash": "c1dd103a8663bf6e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-9",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-9.json",
+      "ref": "Judg 9:45",
+      "contentHash": "e292c9af709eb246",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-10",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-10.json",
+      "ref": "Judg 10:3-4",
+      "contentHash": "97080e11a1c9f32b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-10",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-10.json",
+      "ref": "Judg 10:8",
+      "contentHash": "fe3ba47260796c59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-10",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-10.json",
+      "ref": "Judg 10:14",
+      "contentHash": "fc137f4485250c77",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-11",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-11.json",
+      "ref": "Judg 11:3",
+      "contentHash": "372aa0880c22c722",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-11",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-11.json",
+      "ref": "Judg 11:26",
+      "contentHash": "85d3ca99f213b809",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-11",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-11.json",
+      "ref": "Judg 11:38",
+      "contentHash": "7baba8dbfeb83a1f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-12",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-12.json",
+      "ref": "Judg 12:1",
+      "contentHash": "d5f06e2158f2d66f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-12",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-12.json",
+      "ref": "Judg 12:6",
+      "contentHash": "e45a3db4e17a240a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-12",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-12.json",
+      "ref": "Judg 12:8",
+      "contentHash": "2753ae2df7048a08",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-13",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-13.json",
+      "ref": "Judg 13:1",
+      "contentHash": "e460c5a502782c6b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-13",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-13.json",
+      "ref": "Judg 13:2",
+      "contentHash": "26baedcb78e02704",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-13",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-13.json",
+      "ref": "Judg 13:20",
+      "contentHash": "b8f786ee006ca214",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-14",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-14.json",
+      "ref": "Judg 14:1",
+      "contentHash": "69596a8149fd010c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-14",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-14.json",
+      "ref": "Judg 14:11",
+      "contentHash": "ca68e0c6fc0bc730",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-14",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-14.json",
+      "ref": "Judg 14:19",
+      "contentHash": "6eeb51393cc34d1e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-15",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-15.json",
+      "ref": "Judg 15:4",
+      "contentHash": "5b5d7519e2cbdb9f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-15",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-15.json",
+      "ref": "Judg 15:11",
+      "contentHash": "3b4ea44130f08d37",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-15",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-15.json",
+      "ref": "Judg 15:20",
+      "contentHash": "d377c29af30476e2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-16",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-16.json",
+      "ref": "Judg 16:3",
+      "contentHash": "b0ba1b280e3ec7ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-16",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-16.json",
+      "ref": "Judg 16:4",
+      "contentHash": "f7b6066d86d1ce1c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-16",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-16.json",
+      "ref": "Judg 16:27",
+      "contentHash": "6c47020b7689f817",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-17",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-17.json",
+      "ref": "Judg 17:4",
+      "contentHash": "c4506f8d9443c32c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-17",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-17.json",
+      "ref": "Judg 17:7",
+      "contentHash": "0e015c434277ce5d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-17",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-17.json",
+      "ref": "Judg 17:5",
+      "contentHash": "1c9b6024b01e85f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-18",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-18.json",
+      "ref": "Judg 18:2",
+      "contentHash": "7e1924f316e6bd2c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-18",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-18.json",
+      "ref": "Judg 18:11",
+      "contentHash": "0dfa67f225555cdb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-18",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-18.json",
+      "ref": "Judg 18:28",
+      "contentHash": "71b6a09cb3964c0d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-19",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-19.json",
+      "ref": "Judg 19:1",
+      "contentHash": "8d2962e550eebc40",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-19",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-19.json",
+      "ref": "Judg 19:12",
+      "contentHash": "b5ba5db3c2f57122",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-19",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-19.json",
+      "ref": "Judg 19:16-20",
+      "contentHash": "abc220ccaff307aa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-20",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-20.json",
+      "ref": "Judg 20:1",
+      "contentHash": "147e34716dcb8503",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-20",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-20.json",
+      "ref": "Judg 20:16",
+      "contentHash": "6eb484140dbbb56f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-20",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-20.json",
+      "ref": "Judg 20:27-28",
+      "contentHash": "254269c5b5ff474e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-21",
+      "question": "q1",
+      "file": "content/books/judges/chapters/judges-chapter-21.json",
+      "ref": "Judg 21:1",
+      "contentHash": "be19fd5fffac0b12",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-21",
+      "question": "q2",
+      "file": "content/books/judges/chapters/judges-chapter-21.json",
+      "ref": "Judg 21:8",
+      "contentHash": "45c83bd00bd788d0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "judges-chapter-21",
+      "question": "q3",
+      "file": "content/books/judges/chapters/judges-chapter-21.json",
+      "ref": "Judg 21:19",
+      "contentHash": "2e4c20eface7e5f7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-nazirite-from-the-womb-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/a-nazirite-from-the-womb-quiz.json",
+      "ref": "Judg 13:5",
+      "contentHash": "ee3c131d17de25fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-nazirite-from-the-womb-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/a-nazirite-from-the-womb-quiz.json",
+      "ref": "Judg 13:18",
+      "contentHash": "d3b346f9369e9f9f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-nazirite-from-the-womb-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/a-nazirite-from-the-womb-quiz.json",
+      "ref": "Judg 14:8",
+      "contentHash": "d8f5fe7814a07699",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-nazirite-from-the-womb-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/a-nazirite-from-the-womb-quiz.json",
+      "ref": "Judg 15:15",
+      "contentHash": "36d0def3f0eb36cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "deborah-and-barak-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/deborah-and-barak-quiz.json",
+      "ref": "Judg 4:3",
+      "contentHash": "960e6fd9236e496f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "deborah-and-barak-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/deborah-and-barak-quiz.json",
+      "ref": "Judg 4:5",
+      "contentHash": "b150db9400c3245e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 1 says Deborah sits under a palm tree in the hills of Ephraim, but never says between Ramah and Bethel, which is part of the marked answer. The palm tree alone lets a reader pick it, so this is a small gap.",
+        "suggestedFix": "add to page 1: 'She sits under a palm tree between Ramah and Bethel in the hills of Ephraim', or shorten the answer to 'Under a palm tree'",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "deborah-and-barak-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/deborah-and-barak-quiz.json",
+      "ref": "Judg 4:8",
+      "contentHash": "d5a5bd05c47df627",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "deborah-and-barak-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/deborah-and-barak-quiz.json",
+      "ref": "Judg 4:17",
+      "contentHash": "83ede57f8a387aee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "ehud-the-left-handed-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/ehud-the-left-handed-quiz.json",
+      "ref": "Judg 3:14",
+      "contentHash": "f5284f444f73b939",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:14 says only that Israel served Eglon 18 years; Ehud is not in the verse, and 'ruled over Israel before Ehud' could also describe Cushan-rishathaim (3:8).",
+        "suggestedFix": "ref: \"Judg 3:14-15\"; prompt: 'Which king did Israel serve for eighteen years before the LORD raised up Ehud?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "ehud-the-left-handed-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/ehud-the-left-handed-quiz.json",
+      "ref": "Judg 3:15",
+      "contentHash": "0f053e2e2b15c655",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "ehud-the-left-handed-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/ehud-the-left-handed-quiz.json",
+      "ref": "Judg 3:20",
+      "contentHash": "bb1c4616c14fda6f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "ehud-the-left-handed-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/ehud-the-left-handed-quiz.json",
+      "ref": "Judg 3:31",
+      "contentHash": "8bce27e20afcbbaa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "gideon-in-the-winepress-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/gideon-in-the-winepress-quiz.json",
+      "ref": "Judg 6:11",
+      "contentHash": "5d21d003f1900b38",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "gideon-in-the-winepress-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/gideon-in-the-winepress-quiz.json",
+      "ref": "Judg 6:12",
+      "contentHash": "8284aa4b135703a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "gideon-in-the-winepress-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/gideon-in-the-winepress-quiz.json",
+      "ref": "Judg 6:24",
+      "contentHash": "112d6331facdb47f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "gideon-in-the-winepress-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/gideon-in-the-winepress-quiz.json",
+      "ref": "Judg 6:27",
+      "contentHash": "41f7e35509552233",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "gideons-three-hundred-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/gideons-three-hundred-quiz.json",
+      "ref": "Judg 7:2",
+      "contentHash": "5163b4d3dc72a976",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "gideons-three-hundred-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/gideons-three-hundred-quiz.json",
+      "ref": "Judg 7:6",
+      "contentHash": "fc545ab588143b00",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "7:6 gives the number who lapped (300) but does not say these were the men Gideon kept; that is 7:7.",
+        "suggestedFix": "ref: \"Judg 7:6-7\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "gideons-three-hundred-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/gideons-three-hundred-quiz.json",
+      "ref": "Judg 7:13",
+      "contentHash": "f3b0ce5892150076",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "gideons-three-hundred-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/gideons-three-hundred-quiz.json",
+      "ref": "Judg 7:20",
+      "contentHash": "3c97e7afee60c677",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "jephthahs-vow-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/jephthahs-vow-quiz.json",
+      "ref": "Judg 10:8",
+      "contentHash": "5af177ae5d5c0c18",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "10:8 begins 'who that very year...' and never names the oppressor; the Ammonites are not in the printed verse (10:7 would also name the Philistines).",
+        "suggestedFix": "ref: \"Judg 11:4-5\"; prompt: 'Who was fighting Israel when the elders of Gilead went to get Jephthah?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "jephthahs-vow-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/jephthahs-vow-quiz.json",
+      "ref": "Judg 11:2",
+      "contentHash": "4dd5198f49dd97ca",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "11:2 says only that Jephthah was 'the son of another woman'; that his mother was a prostitute is 11:1.",
+        "suggestedFix": "ref: \"Judg 11:1-2\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "jephthahs-vow-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/jephthahs-vow-quiz.json",
+      "ref": "Judg 11:34",
+      "contentHash": "122b3d65c60a6ca6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "jephthahs-vow-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/jephthahs-vow-quiz.json",
+      "ref": "Judg 11:40",
+      "contentHash": "71264085d07c21f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "no-king-in-israel-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/no-king-in-israel-quiz.json",
+      "ref": "Judg 17:2",
+      "contentHash": "cb24b1a7606bd1e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "no-king-in-israel-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/no-king-in-israel-quiz.json",
+      "ref": "Judg 17:10",
+      "contentHash": "a03e73ea33c32b09",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "no-king-in-israel-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/no-king-in-israel-quiz.json",
+      "ref": "Judg 18:29",
+      "contentHash": "222393560863dbb4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "no-king-in-israel-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/no-king-in-israel-quiz.json",
+      "ref": "Judg 18:30",
+      "contentHash": "735a5efba560e4b2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "samson-and-delilah-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/samson-and-delilah-quiz.json",
+      "ref": "Judg 16:5",
+      "contentHash": "09be97839904be9b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "samson-and-delilah-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/samson-and-delilah-quiz.json",
+      "ref": "Judg 16:17",
+      "contentHash": "bb3232fec62eb593",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "samson-and-delilah-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/samson-and-delilah-quiz.json",
+      "ref": "Judg 16:20",
+      "contentHash": "8d97d5d6ae369633",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "samson-and-delilah-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/samson-and-delilah-quiz.json",
+      "ref": "Judg 16:23",
+      "contentHash": "0977604e85dc28e6",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "16:23 shows a sacrifice to Dagon but says nothing of a temple or of Samson bringing it down (16:29-30).",
+        "suggestedFix": "ref: \"Judg 16:23; 16:29-30\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "shibboleth-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/shibboleth-quiz.json",
+      "ref": "Judg 12:1",
+      "contentHash": "bf4ab2e672d6c632",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "shibboleth-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/shibboleth-quiz.json",
+      "ref": "Judg 12:6",
+      "contentHash": "87e60f9f3b16ecf6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "shibboleth-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/shibboleth-quiz.json",
+      "ref": "Judg 12:7",
+      "contentHash": "7c289b3dc8348ad2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The six years of Jephthah's judging are on page 3 ('Jephthah judges six years and dies'), not page 2.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "shibboleth-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/shibboleth-quiz.json",
+      "ref": "Judg 12:13-14",
+      "contentHash": "5a3f5b40295a2e44",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-cycle-of-the-judges-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/the-cycle-of-the-judges-quiz.json",
+      "ref": "Judg 2:10",
+      "contentHash": "93068ef60fa025cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-cycle-of-the-judges-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/the-cycle-of-the-judges-quiz.json",
+      "ref": "Judg 2:18",
+      "contentHash": "9caf3ae34712d998",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-cycle-of-the-judges-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/the-cycle-of-the-judges-quiz.json",
+      "ref": "Judg 2:19",
+      "contentHash": "08328f5afd64dc80",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-cycle-of-the-judges-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/the-cycle-of-the-judges-quiz.json",
+      "ref": "Judg 3:11",
+      "contentHash": "aa32301ef627fc3f",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:11 says the land had rest forty years until Othniel died, i.e. during his life, not 'after Othniel' as the prompt says.",
+        "suggestedFix": "prompt: 'How long did the land have rest until Othniel son of Kenaz died?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-fleece-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/the-fleece-quiz.json",
+      "ref": "Judg 6:33",
+      "contentHash": "298b2717ef3792ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-fleece-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/the-fleece-quiz.json",
+      "ref": "Judg 6:37",
+      "contentHash": "517e31b02ec8bd7f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-fleece-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/the-fleece-quiz.json",
+      "ref": "Judg 6:38",
+      "contentHash": "bb0526c359460c68",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-fleece-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/the-fleece-quiz.json",
+      "ref": "Judg 6:40",
+      "contentHash": "2d2e06e18f19991a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-levite-and-his-concubine-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/the-levite-and-his-concubine-quiz.json",
+      "ref": "Judg 19:15",
+      "contentHash": "aee0b8e608524ffa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-levite-and-his-concubine-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/the-levite-and-his-concubine-quiz.json",
+      "ref": "Judg 19:30",
+      "contentHash": "299dfc3b8eedeb7c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-levite-and-his-concubine-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/the-levite-and-his-concubine-quiz.json",
+      "ref": "Judg 20:47",
+      "contentHash": "6490a025ad01d9d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-levite-and-his-concubine-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/the-levite-and-his-concubine-quiz.json",
+      "ref": "Judg 21:25",
+      "contentHash": "c33d07f0a4177abf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-lord-will-rule-over-you-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/the-lord-will-rule-over-you-quiz.json",
+      "ref": "Judg 8:22",
+      "contentHash": "7c8be4d5399db2c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-lord-will-rule-over-you-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/the-lord-will-rule-over-you-quiz.json",
+      "ref": "Judg 8:23",
+      "contentHash": "57d124f770a7bbcb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-lord-will-rule-over-you-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/the-lord-will-rule-over-you-quiz.json",
+      "ref": "Judg 8:27",
+      "contentHash": "f681220cef1ec68a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-lord-will-rule-over-you-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/the-lord-will-rule-over-you-quiz.json",
+      "ref": "Judg 8:33",
+      "contentHash": "c5be4624492f85a3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-song-of-deborah-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/the-song-of-deborah-quiz.json",
+      "ref": "Judg 5:7",
+      "contentHash": "32dd4b2036c68c59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-song-of-deborah-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/the-song-of-deborah-quiz.json",
+      "ref": "Judg 5:16",
+      "contentHash": "28c0dbcdb5fa5152",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-song-of-deborah-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/the-song-of-deborah-quiz.json",
+      "ref": "Judg 5:20",
+      "contentHash": "b30bf6e59d2a4238",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-song-of-deborah-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/the-song-of-deborah-quiz.json",
+      "ref": "Judg 5:28",
+      "contentHash": "52b72bd8c2237481",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-thornbush-king-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/the-thornbush-king-quiz.json",
+      "ref": "Judg 9:5",
+      "contentHash": "9939b0fbdfa17cb4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-thornbush-king-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/the-thornbush-king-quiz.json",
+      "ref": "Judg 9:14",
+      "contentHash": "08a316cbc52d69a4",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "9:14 shows only that the trees finally asked the thornbush; its acceptance is in 9:15.",
+        "suggestedFix": "ref: \"Judg 9:14-15\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-thornbush-king-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/the-thornbush-king-quiz.json",
+      "ref": "Judg 9:7",
+      "contentHash": "66a2b0171fd60728",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-thornbush-king-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/the-thornbush-king-quiz.json",
+      "ref": "Judg 9:53",
+      "contentHash": "22f16b1dfa3e44c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "thorns-in-your-sides-quiz",
+      "question": "q1",
+      "file": "content/books/judges/quizzes/thorns-in-your-sides-quiz.json",
+      "ref": "Judg 1:2",
+      "contentHash": "f7dbc307e69dc8d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "thorns-in-your-sides-quiz",
+      "question": "q2",
+      "file": "content/books/judges/quizzes/thorns-in-your-sides-quiz.json",
+      "ref": "Judg 1:19",
+      "contentHash": "4b0f4018c58e8234",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "thorns-in-your-sides-quiz",
+      "question": "q3",
+      "file": "content/books/judges/quizzes/thorns-in-your-sides-quiz.json",
+      "ref": "Judg 1:28",
+      "contentHash": "c6dba595895565e0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "thorns-in-your-sides-quiz",
+      "question": "q4",
+      "file": "content/books/judges/quizzes/thorns-in-your-sides-quiz.json",
+      "ref": "Judg 2:3",
+      "contentHash": "1967eace6d22e17c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

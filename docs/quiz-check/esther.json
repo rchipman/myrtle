@@ -1,0 +1,1337 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "esther",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 73,
+    "needsFix": 5,
+    "small": 0,
+    "pass": 68
+  },
+  "coverage": {
+    "ideaQuestions": 43,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "esther-chapter-1",
+      "question": "q1",
+      "file": "content/books/esther/chapters/esther-chapter-1.json",
+      "ref": "Esth 1:2",
+      "contentHash": "26845d21fe099851",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-1",
+      "question": "q2",
+      "file": "content/books/esther/chapters/esther-chapter-1.json",
+      "ref": "Esth 1:7",
+      "contentHash": "ba8668e992c92e6b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-1",
+      "question": "q3",
+      "file": "content/books/esther/chapters/esther-chapter-1.json",
+      "ref": "Esth 1:10",
+      "contentHash": "73f1ea5401dac196",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:10 names the seven eunuchs but breaks off mid-sentence; that they were sent to bring Vashti is in 1:11, outside the ref.",
+        "suggestedFix": "ref: \"Esth 1:10-11\""
+      }
+    },
+    {
+      "quiz": "esther-chapter-2",
+      "question": "q1",
+      "file": "content/books/esther/chapters/esther-chapter-2.json",
+      "ref": "Esth 2:8",
+      "contentHash": "bac3555c1bee6935",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-2",
+      "question": "q2",
+      "file": "content/books/esther/chapters/esther-chapter-2.json",
+      "ref": "Esth 2:12",
+      "contentHash": "25236a01654e0234",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-2",
+      "question": "q3",
+      "file": "content/books/esther/chapters/esther-chapter-2.json",
+      "ref": "Esth 2:18",
+      "contentHash": "043484e5fb97bdda",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-3",
+      "question": "q1",
+      "file": "content/books/esther/chapters/esther-chapter-3.json",
+      "ref": "Esth 3:1",
+      "contentHash": "3e2f157cd5a0694d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-3",
+      "question": "q2",
+      "file": "content/books/esther/chapters/esther-chapter-3.json",
+      "ref": "Esth 3:7",
+      "contentHash": "41c4c77fbfefed96",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-3",
+      "question": "q3",
+      "file": "content/books/esther/chapters/esther-chapter-3.json",
+      "ref": "Esth 3:12",
+      "contentHash": "0be11a45c70c2e93",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-4",
+      "question": "q1",
+      "file": "content/books/esther/chapters/esther-chapter-4.json",
+      "ref": "Esth 4:2",
+      "contentHash": "75666c03ea7fbb33",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:2 says only 'he'; nothing in the printed verse identifies him as Mordecai (named in 4:1).",
+        "suggestedFix": "ref: \"Esth 4:1-2\""
+      }
+    },
+    {
+      "quiz": "esther-chapter-4",
+      "question": "q2",
+      "file": "content/books/esther/chapters/esther-chapter-4.json",
+      "ref": "Esth 4:4",
+      "contentHash": "f4f1040f3394672d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-4",
+      "question": "q3",
+      "file": "content/books/esther/chapters/esther-chapter-4.json",
+      "ref": "Esth 4:5",
+      "contentHash": "8f229a65775a8a27",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-5",
+      "question": "q1",
+      "file": "content/books/esther/chapters/esther-chapter-5.json",
+      "ref": "Esth 5:1",
+      "contentHash": "1c7e0ce7b67afda9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-5",
+      "question": "q2",
+      "file": "content/books/esther/chapters/esther-chapter-5.json",
+      "ref": "Esth 5:11",
+      "contentHash": "ae2810e4c47012ad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-5",
+      "question": "q3",
+      "file": "content/books/esther/chapters/esther-chapter-5.json",
+      "ref": "Esth 5:14",
+      "contentHash": "47554f0567318e19",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-6",
+      "question": "q1",
+      "file": "content/books/esther/chapters/esther-chapter-6.json",
+      "ref": "Esth 6:3",
+      "contentHash": "501bbde7169f22b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-6",
+      "question": "q2",
+      "file": "content/books/esther/chapters/esther-chapter-6.json",
+      "ref": "Esth 6:8",
+      "contentHash": "1b1fbfbf6644bd77",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "6:8 is a speech fragment with no speaker; that Haman proposed it for the man the king delights to honor is in 6:6-7.",
+        "suggestedFix": "ref: \"Esth 6:6-8\""
+      }
+    },
+    {
+      "quiz": "esther-chapter-6",
+      "question": "q3",
+      "file": "content/books/esther/chapters/esther-chapter-6.json",
+      "ref": "Esth 6:12",
+      "contentHash": "a5ec5ae691fc82ef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-7",
+      "question": "q1",
+      "file": "content/books/esther/chapters/esther-chapter-7.json",
+      "ref": "Esth 7:2",
+      "contentHash": "c5dc39902e191a1d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-7",
+      "question": "q2",
+      "file": "content/books/esther/chapters/esther-chapter-7.json",
+      "ref": "Esth 7:4",
+      "contentHash": "8e5c412e4d3f894d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-7",
+      "question": "q3",
+      "file": "content/books/esther/chapters/esther-chapter-7.json",
+      "ref": "Esth 7:8",
+      "contentHash": "2b88cc74d55e3dd1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-8",
+      "question": "q1",
+      "file": "content/books/esther/chapters/esther-chapter-8.json",
+      "ref": "Esth 8:2",
+      "contentHash": "019e58656b3489b0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-8",
+      "question": "q2",
+      "file": "content/books/esther/chapters/esther-chapter-8.json",
+      "ref": "Esth 8:10",
+      "contentHash": "53eabb184070cd43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-8",
+      "question": "q3",
+      "file": "content/books/esther/chapters/esther-chapter-8.json",
+      "ref": "Esth 8:15",
+      "contentHash": "5a5a8168ffabbba6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-9",
+      "question": "q1",
+      "file": "content/books/esther/chapters/esther-chapter-9.json",
+      "ref": "Esth 9:1",
+      "contentHash": "82fd8f86f11cccc5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-9",
+      "question": "q2",
+      "file": "content/books/esther/chapters/esther-chapter-9.json",
+      "ref": "Esth 9:3",
+      "contentHash": "6d5594fc0518a4fd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-9",
+      "question": "q3",
+      "file": "content/books/esther/chapters/esther-chapter-9.json",
+      "ref": "Esth 9:26",
+      "contentHash": "f6eaff115a4210fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-10",
+      "question": "q1",
+      "file": "content/books/esther/chapters/esther-chapter-10.json",
+      "ref": "Esth 10:1",
+      "contentHash": "ea40ebe8a18c0d26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-10",
+      "question": "q2",
+      "file": "content/books/esther/chapters/esther-chapter-10.json",
+      "ref": "Esth 10:2",
+      "contentHash": "949391cda2fca613",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "esther-chapter-10",
+      "question": "q3",
+      "file": "content/books/esther/chapters/esther-chapter-10.json",
+      "ref": "Esth 10:3",
+      "contentHash": "865666e0d2425dec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "an-orphan-becomes-queen-quiz",
+      "question": "q1",
+      "file": "content/books/esther/quizzes/an-orphan-becomes-queen-quiz.json",
+      "ref": "Esth 2:7",
+      "contentHash": "d84b50a7fe48bd75",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:7 gives Hadassah as Esther's other name but does not say it is her Hebrew name.",
+        "suggestedFix": "prompt: \"What other name did Esther have?\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Page 1 is about the search for a new queen and never mentions Hadassah. Page 2 gives her name as Hadassah, also called Esther, and page 5 says Hadassah is Hebrew for myrtle, which is what makes it her Hebrew name.",
+        "suggestedFix": "page: 5",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "an-orphan-becomes-queen-quiz",
+      "question": "q2",
+      "file": "content/books/esther/quizzes/an-orphan-becomes-queen-quiz.json",
+      "ref": "Esth 2:7",
+      "contentHash": "7e2b870a566ea0d0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "an-orphan-becomes-queen-quiz",
+      "question": "q3",
+      "file": "content/books/esther/quizzes/an-orphan-becomes-queen-quiz.json",
+      "ref": "Esth 2:10",
+      "contentHash": "ada510614a6524b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "an-orphan-becomes-queen-quiz",
+      "question": "q4",
+      "file": "content/books/esther/quizzes/an-orphan-becomes-queen-quiz.json",
+      "ref": "Esth 2:17",
+      "contentHash": "465ce3a115d296f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "esther-names-her-enemy-quiz",
+      "question": "q1",
+      "file": "content/books/esther/quizzes/esther-names-her-enemy-quiz.json",
+      "ref": "Esth 7:3",
+      "contentHash": "bdfcfccdbba281cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "esther-names-her-enemy-quiz",
+      "question": "q2",
+      "file": "content/books/esther/quizzes/esther-names-her-enemy-quiz.json",
+      "ref": "Esth 7:6",
+      "contentHash": "3160d6f3aea0ba88",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "esther-names-her-enemy-quiz",
+      "question": "q3",
+      "file": "content/books/esther/quizzes/esther-names-her-enemy-quiz.json",
+      "ref": "Esth 7:7",
+      "contentHash": "6dbbf187d06a5f76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "esther-names-her-enemy-quiz",
+      "question": "q4",
+      "file": "content/books/esther/quizzes/esther-names-her-enemy-quiz.json",
+      "ref": "Esth 7:9",
+      "contentHash": "3f321c5df29a7da7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "for-such-a-time-as-this-quiz",
+      "question": "q1",
+      "file": "content/books/esther/quizzes/for-such-a-time-as-this-quiz.json",
+      "ref": "Esth 4:1",
+      "contentHash": "723d6d42056ef47f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "for-such-a-time-as-this-quiz",
+      "question": "q2",
+      "file": "content/books/esther/quizzes/for-such-a-time-as-this-quiz.json",
+      "ref": "Esth 4:11",
+      "contentHash": "206cd06c9defe307",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "for-such-a-time-as-this-quiz",
+      "question": "q3",
+      "file": "content/books/esther/quizzes/for-such-a-time-as-this-quiz.json",
+      "ref": "Esth 4:14",
+      "contentHash": "ede908e388504ba8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "for-such-a-time-as-this-quiz",
+      "question": "q4",
+      "file": "content/books/esther/quizzes/for-such-a-time-as-this-quiz.json",
+      "ref": "Esth 4:16",
+      "contentHash": "8e332cccc2bfa1c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "mordecai-will-not-bow-quiz",
+      "question": "q1",
+      "file": "content/books/esther/quizzes/mordecai-will-not-bow-quiz.json",
+      "ref": "Esth 3:1",
+      "contentHash": "715fb2887a2b491f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "mordecai-will-not-bow-quiz",
+      "question": "q2",
+      "file": "content/books/esther/quizzes/mordecai-will-not-bow-quiz.json",
+      "ref": "Esth 3:2",
+      "contentHash": "0b8f8a34d5c91ae2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "mordecai-will-not-bow-quiz",
+      "question": "q3",
+      "file": "content/books/esther/quizzes/mordecai-will-not-bow-quiz.json",
+      "ref": "Esth 3:4",
+      "contentHash": "acebeaa2d03266e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "mordecai-will-not-bow-quiz",
+      "question": "q4",
+      "file": "content/books/esther/quizzes/mordecai-will-not-bow-quiz.json",
+      "ref": "Esth 3:6",
+      "contentHash": "24498cd8a4dbfedb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "sorrow-turned-to-joy-quiz",
+      "question": "q1",
+      "file": "content/books/esther/quizzes/sorrow-turned-to-joy-quiz.json",
+      "ref": "Esth 9:18",
+      "contentHash": "b9b30ee374180aa4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "sorrow-turned-to-joy-quiz",
+      "question": "q2",
+      "file": "content/books/esther/quizzes/sorrow-turned-to-joy-quiz.json",
+      "ref": "Esth 9:22",
+      "contentHash": "e20f02f7ea8c71a2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "sorrow-turned-to-joy-quiz",
+      "question": "q3",
+      "file": "content/books/esther/quizzes/sorrow-turned-to-joy-quiz.json",
+      "ref": "Esth 9:26",
+      "contentHash": "878c067ae6d24062",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "sorrow-turned-to-joy-quiz",
+      "question": "q4",
+      "file": "content/books/esther/quizzes/sorrow-turned-to-joy-quiz.json",
+      "ref": "Esth 10:3",
+      "contentHash": "d9dd28befe24503a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-day-turned-around-quiz",
+      "question": "q1",
+      "file": "content/books/esther/quizzes/the-day-turned-around-quiz.json",
+      "ref": "Esth 8:8",
+      "contentHash": "cdd5071fc770e7c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-day-turned-around-quiz",
+      "question": "q2",
+      "file": "content/books/esther/quizzes/the-day-turned-around-quiz.json",
+      "ref": "Esth 8:11",
+      "contentHash": "d68fa1997ab668c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-day-turned-around-quiz",
+      "question": "q3",
+      "file": "content/books/esther/quizzes/the-day-turned-around-quiz.json",
+      "ref": "Esth 8:16",
+      "contentHash": "6511955da652d13b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-day-turned-around-quiz",
+      "question": "q4",
+      "file": "content/books/esther/quizzes/the-day-turned-around-quiz.json",
+      "ref": "Esth 9:10",
+      "contentHash": "11886691fa46f8c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-golden-scepter-quiz",
+      "question": "q1",
+      "file": "content/books/esther/quizzes/the-golden-scepter-quiz.json",
+      "ref": "Esth 5:2",
+      "contentHash": "2a19ed2e66956fd9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-golden-scepter-quiz",
+      "question": "q2",
+      "file": "content/books/esther/quizzes/the-golden-scepter-quiz.json",
+      "ref": "Esth 5:3",
+      "contentHash": "4f2ff643c0ef95af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-golden-scepter-quiz",
+      "question": "q3",
+      "file": "content/books/esther/quizzes/the-golden-scepter-quiz.json",
+      "ref": "Esth 5:9",
+      "contentHash": "73cb57d0cdc55afe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-golden-scepter-quiz",
+      "question": "q4",
+      "file": "content/books/esther/quizzes/the-golden-scepter-quiz.json",
+      "ref": "Esth 5:14",
+      "contentHash": "5ae2c2137cef4dc9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-lot-is-cast-quiz",
+      "question": "q1",
+      "file": "content/books/esther/quizzes/the-lot-is-cast-quiz.json",
+      "ref": "Esth 3:7",
+      "contentHash": "9cb548f1f9667098",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-lot-is-cast-quiz",
+      "question": "q2",
+      "file": "content/books/esther/quizzes/the-lot-is-cast-quiz.json",
+      "ref": "Esth 3:9",
+      "contentHash": "3b4b9343b7bf1a2d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-lot-is-cast-quiz",
+      "question": "q3",
+      "file": "content/books/esther/quizzes/the-lot-is-cast-quiz.json",
+      "ref": "Esth 3:10",
+      "contentHash": "e7efa737b9e15d2e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-lot-is-cast-quiz",
+      "question": "q4",
+      "file": "content/books/esther/quizzes/the-lot-is-cast-quiz.json",
+      "ref": "Esth 3:15",
+      "contentHash": "580bf6a71f0d96a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-plot-at-the-gate-quiz",
+      "question": "q1",
+      "file": "content/books/esther/quizzes/the-plot-at-the-gate-quiz.json",
+      "ref": "Esth 2:21",
+      "contentHash": "9759620d10f18784",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-plot-at-the-gate-quiz",
+      "question": "q2",
+      "file": "content/books/esther/quizzes/the-plot-at-the-gate-quiz.json",
+      "ref": "Esth 2:21",
+      "contentHash": "c5d11a70fde992e7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-plot-at-the-gate-quiz",
+      "question": "q3",
+      "file": "content/books/esther/quizzes/the-plot-at-the-gate-quiz.json",
+      "ref": "Esth 2:23",
+      "contentHash": "dff9292969cb2472",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-queen-who-said-no-quiz",
+      "question": "q1",
+      "file": "content/books/esther/quizzes/the-queen-who-said-no-quiz.json",
+      "ref": "Esth 1:4",
+      "contentHash": "e4f9a02315dcc3ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-queen-who-said-no-quiz",
+      "question": "q2",
+      "file": "content/books/esther/quizzes/the-queen-who-said-no-quiz.json",
+      "ref": "Esth 1:12",
+      "contentHash": "8eccd0c5557ae76b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-queen-who-said-no-quiz",
+      "question": "q3",
+      "file": "content/books/esther/quizzes/the-queen-who-said-no-quiz.json",
+      "ref": "Esth 1:21",
+      "contentHash": "7dfaab84ba7ce4be",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:21 says the king did as Memucan advised but not what the advice was; removing Vashti is in 1:19.",
+        "suggestedFix": "ref: \"Esth 1:19-21\" (or drop 'to remove Vashti' from the prompt)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-queen-who-said-no-quiz",
+      "question": "q4",
+      "file": "content/books/esther/quizzes/the-queen-who-said-no-quiz.json",
+      "ref": "Esth 1:22",
+      "contentHash": "7b2627cfdc962eca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-sleepless-night-quiz",
+      "question": "q1",
+      "file": "content/books/esther/quizzes/the-sleepless-night-quiz.json",
+      "ref": "Esth 6:1",
+      "contentHash": "073ae5eeab221abc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-sleepless-night-quiz",
+      "question": "q2",
+      "file": "content/books/esther/quizzes/the-sleepless-night-quiz.json",
+      "ref": "Esth 6:4",
+      "contentHash": "7d024dba3f6628f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-sleepless-night-quiz",
+      "question": "q3",
+      "file": "content/books/esther/quizzes/the-sleepless-night-quiz.json",
+      "ref": "Esth 6:6",
+      "contentHash": "b49de03e3615b575",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-sleepless-night-quiz",
+      "question": "q4",
+      "file": "content/books/esther/quizzes/the-sleepless-night-quiz.json",
+      "ref": "Esth 6:13",
+      "contentHash": "cede316633fe6d88",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    }
+  ]
+}

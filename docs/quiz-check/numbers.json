@@ -1,0 +1,2977 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "numbers",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 168,
+    "needsFix": 15,
+    "small": 2,
+    "pass": 151
+  },
+  "coverage": {
+    "ideaQuestions": 60,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 39,
+    "missingPage": 21
+  },
+  "questions": [
+    {
+      "quiz": "numbers-chapter-1",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-1.json",
+      "ref": "Num 1:1",
+      "contentHash": "67d28cfc9ec2281b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-1",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-1.json",
+      "ref": "Num 1:3",
+      "contentHash": "85a7ded1594897e5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-1",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-1.json",
+      "ref": "Num 1:46",
+      "contentHash": "7d6db2407df29297",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-2",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-2.json",
+      "ref": "Num 2:2",
+      "contentHash": "5eb8eaf4e9c2470f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-2",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-2.json",
+      "ref": "Num 2:3",
+      "contentHash": "72adc46bf41ad972",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-2",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-2.json",
+      "ref": "Num 2:17",
+      "contentHash": "f8916ecc78d37afd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-3",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-3.json",
+      "ref": "Num 3:4",
+      "contentHash": "62fa349d43714b4b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-3",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-3.json",
+      "ref": "Num 3:12",
+      "contentHash": "d9f72b381344710d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-3",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-3.json",
+      "ref": "Num 3:46-47",
+      "contentHash": "43ea0cd6ae70d20d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-4",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-4.json",
+      "ref": "Num 4:3",
+      "contentHash": "89f7a6d228abcd8b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-4",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-4.json",
+      "ref": "Num 4:15",
+      "contentHash": "6ed25b359d320d16",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-4",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-4.json",
+      "ref": "Num 4:20",
+      "contentHash": "e233310c9a5f3392",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-5",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-5.json",
+      "ref": "Num 5:2",
+      "contentHash": "e2b3086e9fe40252",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-5",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-5.json",
+      "ref": "Num 5:7",
+      "contentHash": "769f7d7ddb258415",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-5",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-5.json",
+      "ref": "Num 5:17",
+      "contentHash": "9bd07d855e83e40a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-6",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-6.json",
+      "ref": "Num 6:2",
+      "contentHash": "33eb8c56255f43a8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-6",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-6.json",
+      "ref": "Num 6:5",
+      "contentHash": "b0bac13660d31806",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-6",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-6.json",
+      "ref": "Num 6:26",
+      "contentHash": "33782de9aa44d317",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-7",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-7.json",
+      "ref": "Num 7:3",
+      "contentHash": "cf7d71d94785c3c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-7",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-7.json",
+      "ref": "Num 7:9",
+      "contentHash": "f1ac89cef642efc6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-7",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-7.json",
+      "ref": "Num 7:89",
+      "contentHash": "df27a4d3a94fde78",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-8",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-8.json",
+      "ref": "Num 8:2",
+      "contentHash": "ef1b213e1f7b5ac8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-8",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-8.json",
+      "ref": "Num 8:7",
+      "contentHash": "14ca96f71586ab50",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-8",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-8.json",
+      "ref": "Num 8:24-25",
+      "contentHash": "6a00c62cac85b2f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-9",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-9.json",
+      "ref": "Num 9:10-11",
+      "contentHash": "0d83819930fcd4ef",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "9:10-11 give the fourteenth day of the second month, but nothing printed says the normal Passover is in the first month, so 'a month later' is not established.",
+        "suggestedFix": "ref: \"Num 9:5; 9:10-11\" (or change the choice to 'Keep it on the fourteenth day of the second month')"
+      }
+    },
+    {
+      "quiz": "numbers-chapter-9",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-9.json",
+      "ref": "Num 9:14",
+      "contentHash": "fb4c451ebbad58ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-9",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-9.json",
+      "ref": "Num 9:18",
+      "contentHash": "342337570305cf69",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-10",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-10.json",
+      "ref": "Num 10:2",
+      "contentHash": "0599ac80d32b1a5c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-10",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-10.json",
+      "ref": "Num 10:29-31",
+      "contentHash": "1e867475c72d5de6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-10",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-10.json",
+      "ref": "Num 10:33",
+      "contentHash": "9f39372e62a56781",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-11",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-11.json",
+      "ref": "Num 11:3",
+      "contentHash": "65693de8eed8f433",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-11",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-11.json",
+      "ref": "Num 11:6",
+      "contentHash": "532309079d247ae9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-11",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-11.json",
+      "ref": "Num 11:33",
+      "contentHash": "44bd777f5ff4181e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-12",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-12.json",
+      "ref": "Num 12:1",
+      "contentHash": "042db255866a0c9b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-12",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-12.json",
+      "ref": "Num 12:8",
+      "contentHash": "c282a7dfe2ae6da0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-12",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-12.json",
+      "ref": "Num 12:16",
+      "contentHash": "95ab5670e52464ae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-13",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-13.json",
+      "ref": "Num 13:16",
+      "contentHash": "56cc7879f4e5292c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-13",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-13.json",
+      "ref": "Num 13:22",
+      "contentHash": "23a07c99b9d75918",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-13",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-13.json",
+      "ref": "Num 13:30",
+      "contentHash": "d0ce08d12dad9393",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-14",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-14.json",
+      "ref": "Num 14:30",
+      "contentHash": "caf69c0d18fb19f3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-14",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-14.json",
+      "ref": "Num 14:34",
+      "contentHash": "d45daa72345dc9af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-14",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-14.json",
+      "ref": "Num 14:44",
+      "contentHash": "a34efea08dcc50c5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-15",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-15.json",
+      "ref": "Num 15:30",
+      "contentHash": "b27dd8fc126adf04",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-15",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-15.json",
+      "ref": "Num 15:32",
+      "contentHash": "123f7bdcbbc4791c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-15",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-15.json",
+      "ref": "Num 15:39",
+      "contentHash": "bcbfbe4d582cded2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-16",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-16.json",
+      "ref": "Num 16:1-2",
+      "contentHash": "a02065e11d600b7e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-16",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-16.json",
+      "ref": "Num 16:38",
+      "contentHash": "a6fa3778551c1e8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-16",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-16.json",
+      "ref": "Num 16:48",
+      "contentHash": "dd9d5f4125543d5e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-17",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-17.json",
+      "ref": "Num 17:5",
+      "contentHash": "08e0656d10da5219",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-17",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-17.json",
+      "ref": "Num 17:8",
+      "contentHash": "ba848af5bb2aabd9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-17",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-17.json",
+      "ref": "Num 17:12",
+      "contentHash": "3b0cd0f89c994d62",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-18",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-18.json",
+      "ref": "Num 18:20",
+      "contentHash": "6d665ca2bffad2c2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-18",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-18.json",
+      "ref": "Num 18:21",
+      "contentHash": "6f0e67a6516afe68",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-18",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-18.json",
+      "ref": "Num 18:26",
+      "contentHash": "f42c8d84aa45bbda",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-19",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-19.json",
+      "ref": "Num 19:2",
+      "contentHash": "1fe95535790da96e",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "19:2 only says to bring a red heifer; it says nothing about ashes or the water of purification (that is 19:9).",
+        "suggestedFix": "ref: \"Num 19:2; 19:9\""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-19",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-19.json",
+      "ref": "Num 19:9",
+      "contentHash": "280088bd8bd2c464",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-19",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-19.json",
+      "ref": "Num 19:11",
+      "contentHash": "2e5c078f0cfa75d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-20",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-20.json",
+      "ref": "Num 20:11",
+      "contentHash": "cbe85b0da223a5d0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-20",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-20.json",
+      "ref": "Num 20:21",
+      "contentHash": "aa414ecb2d58da2e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-20",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-20.json",
+      "ref": "Num 20:28",
+      "contentHash": "2741e70de62870e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-21",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-21.json",
+      "ref": "Num 21:6",
+      "contentHash": "818bd980bf18f997",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-21",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-21.json",
+      "ref": "Num 21:17",
+      "contentHash": "3aadfe36af5372ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-21",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-21.json",
+      "ref": "Num 21:33-34",
+      "contentHash": "7864ccd12d74055f",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "21:34 implies Sihon was already defeated but only promises Og's defeat; neither verse says 'east of the Jordan'.",
+        "suggestedFix": "ref: \"Num 21:33-35\" and drop 'east of the Jordan' from the prompt, or add a ref that places it"
+      }
+    },
+    {
+      "quiz": "numbers-chapter-22",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-22.json",
+      "ref": "Num 22:6",
+      "contentHash": "4d895aae865976ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-22",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-22.json",
+      "ref": "Num 22:28",
+      "contentHash": "deb2567bd4138e8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-22",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-22.json",
+      "ref": "Num 22:31",
+      "contentHash": "dd98c56f874887db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-23",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-23.json",
+      "ref": "Num 23:8",
+      "contentHash": "7129de33d11e7bba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-23",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-23.json",
+      "ref": "Num 23:14",
+      "contentHash": "04a07fc88c094c72",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-23",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-23.json",
+      "ref": "Num 23:19",
+      "contentHash": "e641126754d9cf99",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-24",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-24.json",
+      "ref": "Num 24:2",
+      "contentHash": "db5b30a83f354f42",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-24",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-24.json",
+      "ref": "Num 24:5",
+      "contentHash": "8f8ca554cbdda368",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "24:5 alone shows neither that this is the third blessing nor that the oracle begins with these words.",
+        "suggestedFix": "prompt: \"Which words did Balaam speak over Israel's camp?\" (same choices)"
+      }
+    },
+    {
+      "quiz": "numbers-chapter-24",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-24.json",
+      "ref": "Num 24:17",
+      "contentHash": "343993f62ebc99da",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-25",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-25.json",
+      "ref": "Num 25:3",
+      "contentHash": "542ae3c4715d5063",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-25",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-25.json",
+      "ref": "Num 25:11",
+      "contentHash": "7b3844e8f5f8d69d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-25",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-25.json",
+      "ref": "Num 25:9",
+      "contentHash": "9f5bd3ffb7ab0b8b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-26",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-26.json",
+      "ref": "Num 26:51",
+      "contentHash": "74a4477720ae993b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-26",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-26.json",
+      "ref": "Num 26:55",
+      "contentHash": "5f4b891586d54685",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-26",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-26.json",
+      "ref": "Num 26:65",
+      "contentHash": "85aa62750d5f4e63",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-27",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-27.json",
+      "ref": "Num 27:4",
+      "contentHash": "1663e40e1550e7d3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-27",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-27.json",
+      "ref": "Num 27:12",
+      "contentHash": "0b04a0d3c87afb0a",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "27:12 says only 'see the land that I have given the Israelites'; that Moses would not enter it is in 27:13-14.",
+        "suggestedFix": "ref: \"Num 27:12-14\" (or choice: 'See the land given to the Israelites')"
+      }
+    },
+    {
+      "quiz": "numbers-chapter-27",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-27.json",
+      "ref": "Num 27:18",
+      "contentHash": "2f46929a4f3bea13",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "27:18 names Joshua for the laying on of hands, but nothing printed says he is to lead after Moses (27:16-17).",
+        "suggestedFix": "ref: \"Num 27:16-18\""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-28",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-28.json",
+      "ref": "Num 28:3",
+      "contentHash": "5257b927a9bd0a33",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-28",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-28.json",
+      "ref": "Num 28:16",
+      "contentHash": "a9de58381fcfb82e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-28",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-28.json",
+      "ref": "Num 28:26",
+      "contentHash": "08a36c994ceab490",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-29",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-29.json",
+      "ref": "Num 29:1",
+      "contentHash": "e97b933348a78fbb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-29",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-29.json",
+      "ref": "Num 29:7",
+      "contentHash": "db37ac86909cbc4a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-29",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-29.json",
+      "ref": "Num 29:13",
+      "contentHash": "8ca0b876b78929e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-30",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-30.json",
+      "ref": "Num 30:2",
+      "contentHash": "47c2d36eca6a1df6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-30",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-30.json",
+      "ref": "Num 30:5",
+      "contentHash": "e4e81470adbba2c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-30",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-30.json",
+      "ref": "Num 30:9",
+      "contentHash": "8f811187806dc124",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-31",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-31.json",
+      "ref": "Num 31:2",
+      "contentHash": "d7d0402c7b6936a3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-31",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-31.json",
+      "ref": "Num 31:8",
+      "contentHash": "36e9fadd01fb6cc2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-31",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-31.json",
+      "ref": "Num 31:49",
+      "contentHash": "712848b1fe20a5ef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-32",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-32.json",
+      "ref": "Num 32:1",
+      "contentHash": "d70b18b221e4c14d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-32",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-32.json",
+      "ref": "Num 32:17",
+      "contentHash": "d9a062446b1a5cf5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-32",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-32.json",
+      "ref": "Num 32:23",
+      "contentHash": "ace30d4e3d539b73",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-33",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-33.json",
+      "ref": "Num 33:2",
+      "contentHash": "b819f7faa6c58ced",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-33",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-33.json",
+      "ref": "Num 33:39",
+      "contentHash": "a16b74eaff524993",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-33",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-33.json",
+      "ref": "Num 33:55",
+      "contentHash": "01b4364d7b17941b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-34",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-34.json",
+      "ref": "Num 34:2",
+      "contentHash": "6489124b17ea21b8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-34",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-34.json",
+      "ref": "Num 34:12",
+      "contentHash": "71ebea7aff8028f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-34",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-34.json",
+      "ref": "Num 34:17",
+      "contentHash": "cfb3cd9b1bb08d9b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-35",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-35.json",
+      "ref": "Num 35:2",
+      "contentHash": "e44213423d5d15da",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-35",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-35.json",
+      "ref": "Num 35:6",
+      "contentHash": "6833076a34a8b71e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-35",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-35.json",
+      "ref": "Num 35:30",
+      "contentHash": "17ca50aadc0b0942",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-36",
+      "question": "q1",
+      "file": "content/books/numbers/chapters/numbers-chapter-36.json",
+      "ref": "Num 36:1",
+      "contentHash": "03ff2cbe82d53463",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-36",
+      "question": "q2",
+      "file": "content/books/numbers/chapters/numbers-chapter-36.json",
+      "ref": "Num 36:7",
+      "contentHash": "734505c7d3ebc0b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "numbers-chapter-36",
+      "question": "q3",
+      "file": "content/books/numbers/chapters/numbers-chapter-36.json",
+      "ref": "Num 36:11-12",
+      "contentHash": "76bb8a2a99fafbf3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-shepherd-for-the-people-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/a-shepherd-for-the-people-quiz.json",
+      "ref": "Num 27:17",
+      "contentHash": "0f9f1b3ddf87210c",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "27:17 supports a leader so they are not sheep without a shepherd, but 'Moses asked for a man' (and that he asked at all) is 27:15-16, outside the ref.",
+        "suggestedFix": "ref: \"Num 27:15-17\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: Moses asks God to appoint someone so the people will not be like sheep without a shepherd (also the 27:17 quote). The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-shepherd-for-the-people-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/a-shepherd-for-the-people-quiz.json",
+      "ref": "Num 27:18",
+      "contentHash": "4dbcd96a33a62cd4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 27:18 quote) calls Joshua a man with the Spirit in him; page 1 does not mention Joshua. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-shepherd-for-the-people-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/a-shepherd-for-the-people-quiz.json",
+      "ref": "Num 27:23",
+      "contentHash": "79dab3274552e3f0",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "27:23 gives the laying on of hands, but 'before Eleazar and the people' in the marked choice is 27:22.",
+        "suggestedFix": "ref: \"Num 27:22-23\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 says Moses lays his hands on Joshua before Eleazar and the whole community; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-shepherd-for-the-people-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/a-shepherd-for-the-people-quiz.json",
+      "ref": "Num 13:16",
+      "contentHash": "69906f5306f9d983",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says his name was Hoshea until Moses renamed him; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-star-out-of-jacob-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/a-star-out-of-jacob-quiz.json",
+      "ref": "Num 24:10",
+      "contentHash": "9bce4b18944a1112",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: each time Balaam blesses Israel instead. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-star-out-of-jacob-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/a-star-out-of-jacob-quiz.json",
+      "ref": "Num 23:19",
+      "contentHash": "8d34fa6293a7d81c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 23:19 quote) has 'God is not a man, that he should lie'; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-star-out-of-jacob-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/a-star-out-of-jacob-quiz.json",
+      "ref": "Num 24:17",
+      "contentHash": "403f0db8dcfeaf31",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 24:17 quote) has the star from Jacob; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-star-out-of-jacob-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/a-star-out-of-jacob-quiz.json",
+      "ref": "Num 24:5",
+      "contentHash": "38551693f9e1f4a5",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "24:5 says nothing about any later prayer; Ma Tovu and synagogue use are outside knowledge.",
+        "suggestedFix": "Replace with a passage-based question (e.g. 'What did Balaam call lovely?' -> 'Jacob's tents'), or move this to a non-scored fact card"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 4, not 1. Page 4 names Ma Tovu as the prayer that opens with this line; page 1 does not mention it. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 4",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "balaams-donkey-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/balaams-donkey-quiz.json",
+      "ref": "Num 22:4-5",
+      "contentHash": "6860595dc41fbe58",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: Balak, king of Moab, sends for Balaam to curse Israel. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "balaams-donkey-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/balaams-donkey-quiz.json",
+      "ref": "Num 22:23",
+      "contentHash": "acb27ad5ce8b66fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 says the donkey sees the angel and Balaam does not; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "balaams-donkey-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/balaams-donkey-quiz.json",
+      "ref": "Num 22:28",
+      "contentHash": "ac088b84d16de31c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 22:28 quote) says he beat her three times; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "balaams-donkey-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/balaams-donkey-quiz.json",
+      "ref": "Num 22:38",
+      "contentHash": "f7c7da575ed134a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 22:38 quote) says he can speak only the word God puts in his mouth; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "cities-of-refuge-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/cities-of-refuge-quiz.json",
+      "ref": "Num 35:13",
+      "contentHash": "7c23b2d06f0dee9a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: God tells Moses to set aside six cities of refuge. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "cities-of-refuge-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/cities-of-refuge-quiz.json",
+      "ref": "Num 35:11",
+      "contentHash": "a9c1718317155973",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1 (and the 35:11 quote): someone who kills another person by accident can flee there. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "cities-of-refuge-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/cities-of-refuge-quiz.json",
+      "ref": "Num 35:25",
+      "contentHash": "ee4c9c448188019c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says he stays until the high priest dies; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "cities-of-refuge-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/cities-of-refuge-quiz.json",
+      "ref": "Num 35:34",
+      "contentHash": "774a60040b236d6b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says God lives among Israel in that land (the 35:34 quote states it fully); page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "counted-and-camped-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/counted-and-camped-quiz.json",
+      "ref": "Num 1:46",
+      "contentHash": "57403c43c27870a5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1 (and the 1:46 quote) gives the total 603,550. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "counted-and-camped-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/counted-and-camped-quiz.json",
+      "ref": "Num 1:50",
+      "contentHash": "8712e20301d993f6",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:50 gives the Levites' tabernacle duty but not that they were left out of the count, which is 1:49.",
+        "suggestedFix": "ref: \"Num 1:49-50\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: the Levites are not counted because they are set apart to care for the tabernacle. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "counted-and-camped-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/counted-and-camped-quiz.json",
+      "ref": "Num 2:2",
+      "contentHash": "98b746baf238c694",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 puts the Tent of Meeting in the center; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "counted-and-camped-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/counted-and-camped-quiz.json",
+      "ref": "Num 1:1",
+      "contentHash": "bdc7e4a3ea987310",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:1 does not mention the book's Hebrew title or its meaning; the explanation's claim about the title's origin is not in the passage.",
+        "suggestedFix": "Rewrite to 'Where did the LORD speak to Moses at the start of Numbers?' -> 'In the Wilderness of Sinai', or move the Bemidbar fact to a non-scored note"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says Bemidbar means in the wilderness; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "daughters-of-zelophehad-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/daughters-of-zelophehad-quiz.json",
+      "ref": "Num 26:65",
+      "contentHash": "5a4f0bb73b324f98",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: not one man from the first count is left, except Caleb and Joshua. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "daughters-of-zelophehad-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/daughters-of-zelophehad-quiz.json",
+      "ref": "Num 27:4",
+      "contentHash": "f736fc02e300686f",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "27:4 says their father had no sons, but that he died is in 27:3.",
+        "suggestedFix": "ref: \"Num 27:3-4\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 1 gives only half (their father died with no sons); the request for his land is on page 2 (and the 27:4 quote). Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "daughters-of-zelophehad-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/daughters-of-zelophehad-quiz.json",
+      "ref": "Num 27:7",
+      "contentHash": "82ce4bd5ce3d1c38",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 27:7 quote) says the daughters speak correctly; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "daughters-of-zelophehad-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/daughters-of-zelophehad-quiz.json",
+      "ref": "Num 36:6",
+      "contentHash": "0c50e2bbcec7f87e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 4, not 3. Page 4 says the sisters marry within their father's tribe; page 3 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 4",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "face-to-face-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/face-to-face-quiz.json",
+      "ref": "Num 12:1",
+      "contentHash": "9a29241b0b6ee36d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: they criticize him for marrying a Cushite woman. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "face-to-face-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/face-to-face-quiz.json",
+      "ref": "Num 12:3",
+      "contentHash": "07f721b2b0750c23",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1 (and the 12:3 quote): Moses was very humble, more than anyone on earth. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "face-to-face-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/face-to-face-quiz.json",
+      "ref": "Num 12:8",
+      "contentHash": "52c08a28313b7fe9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 12:8 quote) has face to face, not in riddles; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "face-to-face-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/face-to-face-quiz.json",
+      "ref": "Num 12:15",
+      "contentHash": "c822d057b46f8ec7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says the people did not move on until Miriam came back; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "forty-years-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/forty-years-quiz.json",
+      "ref": "Num 14:4",
+      "contentHash": "b35e506482812b04",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: they talk of choosing a leader to take them back to Egypt. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "forty-years-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/forty-years-quiz.json",
+      "ref": "Num 14:18",
+      "contentHash": "5cbc2864b22c1e1b",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "14:18 gives the words, but that Moses was praying and repeating God's words is 14:13-17, outside the ref.",
+        "suggestedFix": "ref: \"Num 14:17-18\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 has slow to anger and abounding in loving devotion; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "forty-years-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/forty-years-quiz.json",
+      "ref": "Num 14:20",
+      "contentHash": "00a495b21d94609b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 14:20 quote) says God has pardoned them as Moses asked; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "forty-years-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/forty-years-quiz.json",
+      "ref": "Num 14:34",
+      "contentHash": "5076a6cf8f467100",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 14:34 quote) ties forty years to the forty days; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "korahs-rebellion-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/korahs-rebellion-quiz.json",
+      "ref": "Num 16:3",
+      "contentHash": "35e12cd221777d4b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: why do these two set themselves above the rest. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "korahs-rebellion-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/korahs-rebellion-quiz.json",
+      "ref": "Num 16:32",
+      "contentHash": "405ad12d4eaab733",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 says the ground splits open and swallows them; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "korahs-rebellion-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/korahs-rebellion-quiz.json",
+      "ref": "Num 16:47-48",
+      "contentHash": "2e3bfc1012cd1c17",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 16:48 quote) has Aaron with his censer standing between the living and the dead; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "korahs-rebellion-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/korahs-rebellion-quiz.json",
+      "ref": "Num 17:8",
+      "contentHash": "ceb6c7da4f2d08bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 17:8 quote) says the staff budded, blossomed and produced almonds; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-bronze-snake-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/the-bronze-snake-quiz.json",
+      "ref": "Num 21:5",
+      "contentHash": "d0662a76dbfdbd74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: no bread, no water, and they hate this wretched food. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-bronze-snake-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/the-bronze-snake-quiz.json",
+      "ref": "Num 21:9",
+      "contentHash": "f9cb4dc1cd3e992d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 21:9 quote) says whoever looks at the bronze snake lives; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-bronze-snake-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/the-bronze-snake-quiz.json",
+      "ref": "2Kgs 18:4",
+      "contentHash": "07a87d45ea2adced",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "2Kgs 18:4 says only 'He' demolished the bronze snake; Hezekiah is not named in the printed verse.",
+        "suggestedFix": "ref: \"2Kgs 18:1; 18:4\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (also page 4) says Hezekiah broke the snake; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-bronze-snake-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/the-bronze-snake-quiz.json",
+      "ref": "John 3:14",
+      "contentHash": "48775e37135574db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the John 3:14 quote) has the Son of Man lifted up; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-lord-bless-you-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/the-lord-bless-you-quiz.json",
+      "ref": "Num 6:23",
+      "contentHash": "bc30dea97fc0840e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: God gives Aaron and his sons words to bless Israel with. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-lord-bless-you-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/the-lord-bless-you-quiz.json",
+      "ref": "Num 6:26",
+      "contentHash": "d264c79403ee391b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1 (and the 6:24-26 quote): the last line asks God to give you peace. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-lord-bless-you-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/the-lord-bless-you-quiz.json",
+      "ref": "Num 6:27",
+      "contentHash": "8100770369d2f918",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 6:27 quote) says the priests put his name on the Israelites; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-lord-bless-you-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/the-lord-bless-you-quiz.json",
+      "ref": "Num 6:24-26",
+      "contentHash": "03c9260b421a0d53",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "6:24-26 is the blessing itself; the 1979 find, Ketef Hinnom and the date are all outside the passage.",
+        "suggestedFix": "Replace with a passage-based question (e.g. 'What does the blessing ask the LORD to make shine on you?' -> 'His face'), or move the find to a non-scored fact card"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 describes the two silver scrolls found in 1979; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "twelve-spies-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/twelve-spies-quiz.json",
+      "ref": "Num 13:2",
+      "contentHash": "531794d24fb2ae00",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "13:2 says one leader from each tribe but never gives the number twelve.",
+        "suggestedFix": "choice: 'One leader from each tribe' (or ref \"Num 13:2-16\" to show the twelve names)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: Moses sends twelve men, one from each tribe. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "twelve-spies-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/twelve-spies-quiz.json",
+      "ref": "Num 13:23",
+      "contentHash": "810710c5d69ae718",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: a cluster of grapes so big that two men carry it on a pole. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "twelve-spies-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/twelve-spies-quiz.json",
+      "ref": "Num 13:33",
+      "contentHash": "4e370b8550548665",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 13:33 quote) has the grasshoppers; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "twelve-spies-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/twelve-spies-quiz.json",
+      "ref": "Num 14:6",
+      "contentHash": "0f1e7da484d41479",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "14:6 only says Joshua and Caleb tore their clothes; urging the people to go in and 'spoke to the congregation' are 14:7-9.",
+        "suggestedFix": "ref: \"Num 14:6-9\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 names Caleb and Joshua pleading with the people; page 2 names only Caleb. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "water-from-the-rock-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/water-from-the-rock-quiz.json",
+      "ref": "Num 20:1",
+      "contentHash": "567a99ec3543348b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: at Kadesh, Miriam dies and is buried. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "water-from-the-rock-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/water-from-the-rock-quiz.json",
+      "ref": "Num 20:8",
+      "contentHash": "83ca867a4a650403",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 20:8 quote) says God told Moses to speak to the rock; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "water-from-the-rock-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/water-from-the-rock-quiz.json",
+      "ref": "Num 20:11",
+      "contentHash": "756f6211272adf63",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 20:11 quote) says he struck the rock twice; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "water-from-the-rock-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/water-from-the-rock-quiz.json",
+      "ref": "Num 20:12",
+      "contentHash": "64e7a24ab3e871ad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 20:12 quote) gives the reason; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "when-the-cloud-lifted-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/when-the-cloud-lifted-quiz.json",
+      "ref": "Num 9:16",
+      "contentHash": "30da65b7a20399ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: at night the cloud looked like fire. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "when-the-cloud-lifted-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/when-the-cloud-lifted-quiz.json",
+      "ref": "Num 9:17",
+      "contentHash": "9ec15d0a5b095001",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1: when the cloud lifted, they set out. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "when-the-cloud-lifted-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/when-the-cloud-lifted-quiz.json",
+      "ref": "Num 10:2",
+      "contentHash": "79999f16b5fe1a18",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 has the two trumpets of hammered silver; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "when-the-cloud-lifted-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/when-the-cloud-lifted-quiz.json",
+      "ref": "Num 10:35",
+      "contentHash": "889b0a0255c711a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 (and the 10:35 quote) has Rise up, O LORD; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "who-will-feed-us-meat-quiz",
+      "question": "q1",
+      "file": "content/books/numbers/quizzes/who-will-feed-us-meat-quiz.json",
+      "ref": "Num 11:5",
+      "contentHash": "b4a6657433a7d946",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered: Page 1 (and the 11:5-6 quote) lists the fish, cucumbers, melons, leeks, onions and garlic. The question has no page, so one can be added.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "who-will-feed-us-meat-quiz",
+      "question": "q2",
+      "file": "content/books/numbers/quizzes/who-will-feed-us-meat-quiz.json",
+      "ref": "Num 11:16",
+      "contentHash": "db43d4f1babe66e7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 has the seventy elders; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "who-will-feed-us-meat-quiz",
+      "question": "q3",
+      "file": "content/books/numbers/quizzes/who-will-feed-us-meat-quiz.json",
+      "ref": "Num 11:29",
+      "contentHash": "fb19d4d68a284eb1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Page 2 (and the 11:29 quote) has Moses wishing all the LORD's people were prophets; page 1 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "who-will-feed-us-meat-quiz",
+      "question": "q4",
+      "file": "content/books/numbers/quizzes/who-will-feed-us-meat-quiz.json",
+      "ref": "Num 11:31",
+      "contentHash": "9ce36ff8692e8302",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Page 3 says God sends quail; page 2 does not. Every page= in this book's idea quizzes is one lower than the page that explains the answer, which suggests a 0-based page index.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    }
+  ]
+}

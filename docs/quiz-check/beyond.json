@@ -1,0 +1,680 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "beyond",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 33,
+    "needsFix": 0,
+    "small": 0,
+    "pass": 33
+  },
+  "coverage": {
+    "ideaQuestions": 33,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "a-book-found-in-the-temple-quiz",
+      "question": "q1",
+      "file": "content/beyond/ancient-israel/quizzes/a-book-found-in-the-temple-quiz.json",
+      "ref": "2 Kgs 22:8",
+      "contentHash": "a27788e66507cc88",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-book-found-in-the-temple-quiz",
+      "question": "q2",
+      "file": "content/beyond/ancient-israel/quizzes/a-book-found-in-the-temple-quiz.json",
+      "ref": "2 Kgs 22:11",
+      "contentHash": "45f852bc5b699aad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-book-found-in-the-temple-quiz",
+      "question": "q3",
+      "file": "content/beyond/ancient-israel/quizzes/a-book-found-in-the-temple-quiz.json",
+      "ref": "2 Kgs 23:2",
+      "contentHash": "b6446e4cd7155387",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "before-writing-quiz",
+      "question": "q1",
+      "file": "content/beyond/ancient-israel/quizzes/before-writing-quiz.json",
+      "ref": "Deut 6:6-7",
+      "contentHash": "2b185b448dd838b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "before-writing-quiz",
+      "question": "q2",
+      "file": "content/beyond/ancient-israel/quizzes/before-writing-quiz.json",
+      "ref": null,
+      "contentHash": "3fbe0ad985586d15",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "before-writing-quiz",
+      "question": "q3",
+      "file": "content/beyond/ancient-israel/quizzes/before-writing-quiz.json",
+      "ref": "Exod 24:4",
+      "contentHash": "4479961607df84cd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "scrolls-ink-and-letters-quiz",
+      "question": "q1",
+      "file": "content/beyond/ancient-israel/quizzes/scrolls-ink-and-letters-quiz.json",
+      "ref": null,
+      "contentHash": "b5199f3b108f6272",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "scrolls-ink-and-letters-quiz",
+      "question": "q2",
+      "file": "content/beyond/ancient-israel/quizzes/scrolls-ink-and-letters-quiz.json",
+      "ref": null,
+      "contentHash": "b32f2bd3bf0c2ecb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "scrolls-ink-and-letters-quiz",
+      "question": "q3",
+      "file": "content/beyond/ancient-israel/quizzes/scrolls-ink-and-letters-quiz.json",
+      "ref": "Jer 32:14",
+      "contentHash": "ac41a09dc032e7e5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-scroll-the-king-burned-quiz",
+      "question": "q1",
+      "file": "content/beyond/ancient-israel/quizzes/the-scroll-the-king-burned-quiz.json",
+      "ref": "Jer 36:4",
+      "contentHash": "c10dcdc6272404b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-scroll-the-king-burned-quiz",
+      "question": "q2",
+      "file": "content/beyond/ancient-israel/quizzes/the-scroll-the-king-burned-quiz.json",
+      "ref": "Jer 36:23",
+      "contentHash": "8a29f932d1b78cf8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-scroll-the-king-burned-quiz",
+      "question": "q3",
+      "file": "content/beyond/ancient-israel/quizzes/the-scroll-the-king-burned-quiz.json",
+      "ref": "Jer 36:32",
+      "contentHash": "6314780afa88bfcf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "from-scroll-to-book-quiz",
+      "question": "q1",
+      "file": "content/beyond/greek-and-the-nt/quizzes/from-scroll-to-book-quiz.json",
+      "ref": null,
+      "contentHash": "ac867e4c9cd24c34",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "from-scroll-to-book-quiz",
+      "question": "q2",
+      "file": "content/beyond/greek-and-the-nt/quizzes/from-scroll-to-book-quiz.json",
+      "ref": "2 Tim 4:13",
+      "contentHash": "42cb5d80a3f36ee6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "from-scroll-to-book-quiz",
+      "question": "q3",
+      "file": "content/beyond/greek-and-the-nt/quizzes/from-scroll-to-book-quiz.json",
+      "ref": null,
+      "contentHash": "5e27328a94d556b6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "letters-read-aloud-quiz",
+      "question": "q1",
+      "file": "content/beyond/greek-and-the-nt/quizzes/letters-read-aloud-quiz.json",
+      "ref": "Rom 16:22",
+      "contentHash": "b203b5d86e22150f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "letters-read-aloud-quiz",
+      "question": "q2",
+      "file": "content/beyond/greek-and-the-nt/quizzes/letters-read-aloud-quiz.json",
+      "ref": "Col 4:16",
+      "contentHash": "a2dcd16982a798eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "letters-read-aloud-quiz",
+      "question": "q3",
+      "file": "content/beyond/greek-and-the-nt/quizzes/letters-read-aloud-quiz.json",
+      "ref": null,
+      "contentHash": "29694ab12f284792",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-bible-in-greek-quiz",
+      "question": "q1",
+      "file": "content/beyond/greek-and-the-nt/quizzes/the-bible-in-greek-quiz.json",
+      "ref": null,
+      "contentHash": "f19976be2c62b4bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-bible-in-greek-quiz",
+      "question": "q2",
+      "file": "content/beyond/greek-and-the-nt/quizzes/the-bible-in-greek-quiz.json",
+      "ref": null,
+      "contentHash": "5e87722b1fd8f5c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-bible-in-greek-quiz",
+      "question": "q3",
+      "file": "content/beyond/greek-and-the-nt/quizzes/the-bible-in-greek-quiz.json",
+      "ref": "Acts 8:30",
+      "contentHash": "a00e4f2be1ac826c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-earliest-copies-quiz",
+      "question": "q1",
+      "file": "content/beyond/greek-and-the-nt/quizzes/the-earliest-copies-quiz.json",
+      "ref": null,
+      "contentHash": "9642084a0f00723b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-earliest-copies-quiz",
+      "question": "q2",
+      "file": "content/beyond/greek-and-the-nt/quizzes/the-earliest-copies-quiz.json",
+      "ref": null,
+      "contentHash": "465889cf95f06abf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-earliest-copies-quiz",
+      "question": "q3",
+      "file": "content/beyond/greek-and-the-nt/quizzes/the-earliest-copies-quiz.json",
+      "ref": null,
+      "contentHash": "5546f7ad542b4d88",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-gospels-written-down-quiz",
+      "question": "q1",
+      "file": "content/beyond/greek-and-the-nt/quizzes/the-gospels-written-down-quiz.json",
+      "ref": "Luke 1:2",
+      "contentHash": "efe8109f17a1854b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-gospels-written-down-quiz",
+      "question": "q2",
+      "file": "content/beyond/greek-and-the-nt/quizzes/the-gospels-written-down-quiz.json",
+      "ref": null,
+      "contentHash": "f616225c16992950",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-gospels-written-down-quiz",
+      "question": "q3",
+      "file": "content/beyond/greek-and-the-nt/quizzes/the-gospels-written-down-quiz.json",
+      "ref": null,
+      "contentHash": "367e740115c965da",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "law-prophets-and-writings-quiz",
+      "question": "q1",
+      "file": "content/beyond/second-temple/quizzes/law-prophets-and-writings-quiz.json",
+      "ref": "Luke 24:44",
+      "contentHash": "4fcf9bb5145082f2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "law-prophets-and-writings-quiz",
+      "question": "q2",
+      "file": "content/beyond/second-temple/quizzes/law-prophets-and-writings-quiz.json",
+      "ref": null,
+      "contentHash": "fb8fb790e9bb1d42",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "law-prophets-and-writings-quiz",
+      "question": "q3",
+      "file": "content/beyond/second-temple/quizzes/law-prophets-and-writings-quiz.json",
+      "ref": null,
+      "contentHash": "ea9e2087417b232f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "read-aloud-and-explained-quiz",
+      "question": "q1",
+      "file": "content/beyond/second-temple/quizzes/read-aloud-and-explained-quiz.json",
+      "ref": "Neh 8:3",
+      "contentHash": "75e75b67a7815cc4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "read-aloud-and-explained-quiz",
+      "question": "q2",
+      "file": "content/beyond/second-temple/quizzes/read-aloud-and-explained-quiz.json",
+      "ref": "Neh 8:8",
+      "contentHash": "236fc1fce95a5448",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "read-aloud-and-explained-quiz",
+      "question": "q3",
+      "file": "content/beyond/second-temple/quizzes/read-aloud-and-explained-quiz.json",
+      "ref": "Neh 8:12",
+      "contentHash": "b54d2dec51fd519a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

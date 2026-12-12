@@ -1,0 +1,700 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "philippians",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 37,
+    "needsFix": 0,
+    "small": 0,
+    "pass": 37
+  },
+  "coverage": {
+    "ideaQuestions": 25,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "philippians-chapter-1",
+      "question": "q1",
+      "file": "content/books/philippians/chapters/philippians-chapter-1.json",
+      "ref": "Phil 1:1",
+      "contentHash": "632c73e8a4b7d2a8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philippians-chapter-1",
+      "question": "q2",
+      "file": "content/books/philippians/chapters/philippians-chapter-1.json",
+      "ref": "Phil 1:13",
+      "contentHash": "8bcb8491fb9a34e0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philippians-chapter-1",
+      "question": "q3",
+      "file": "content/books/philippians/chapters/philippians-chapter-1.json",
+      "ref": "Phil 1:29",
+      "contentHash": "7b9dfcc1b6144ec8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philippians-chapter-2",
+      "question": "q1",
+      "file": "content/books/philippians/chapters/philippians-chapter-2.json",
+      "ref": "Phil 2:3",
+      "contentHash": "1c3a8d868826cdaa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philippians-chapter-2",
+      "question": "q2",
+      "file": "content/books/philippians/chapters/philippians-chapter-2.json",
+      "ref": "Phil 2:8",
+      "contentHash": "f1c1961281aeee36",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philippians-chapter-2",
+      "question": "q3",
+      "file": "content/books/philippians/chapters/philippians-chapter-2.json",
+      "ref": "Phil 2:25",
+      "contentHash": "5ab5d66f55188ffb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philippians-chapter-3",
+      "question": "q1",
+      "file": "content/books/philippians/chapters/philippians-chapter-3.json",
+      "ref": "Phil 3:5",
+      "contentHash": "044732b2ff82a648",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philippians-chapter-3",
+      "question": "q2",
+      "file": "content/books/philippians/chapters/philippians-chapter-3.json",
+      "ref": "Phil 3:8",
+      "contentHash": "e477bc43744ef992",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philippians-chapter-3",
+      "question": "q3",
+      "file": "content/books/philippians/chapters/philippians-chapter-3.json",
+      "ref": "Phil 3:19",
+      "contentHash": "5caadad8fae7f071",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philippians-chapter-4",
+      "question": "q1",
+      "file": "content/books/philippians/chapters/philippians-chapter-4.json",
+      "ref": "Phil 4:3",
+      "contentHash": "95027affa5f9fca1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philippians-chapter-4",
+      "question": "q2",
+      "file": "content/books/philippians/chapters/philippians-chapter-4.json",
+      "ref": "Phil 4:16",
+      "contentHash": "4ed5ce6fccb60a51",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "philippians-chapter-4",
+      "question": "q3",
+      "file": "content/books/philippians/chapters/philippians-chapter-4.json",
+      "ref": "Phil 4:18",
+      "contentHash": "017d1fd103cae175",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "he-emptied-himself-quiz",
+      "question": "q1",
+      "file": "content/books/philippians/quizzes/he-emptied-himself-quiz.json",
+      "ref": "Phil 2:5",
+      "contentHash": "9c1c69b5d6e1df7e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "he-emptied-himself-quiz",
+      "question": "q2",
+      "file": "content/books/philippians/quizzes/he-emptied-himself-quiz.json",
+      "ref": "Phil 2:7",
+      "contentHash": "54dbe224637d3649",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "he-emptied-himself-quiz",
+      "question": "q3",
+      "file": "content/books/philippians/quizzes/he-emptied-himself-quiz.json",
+      "ref": "Phil 2:11",
+      "contentHash": "90b6d0f40dd7ad66",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "i-have-learned-to-be-content-quiz",
+      "question": "q1",
+      "file": "content/books/philippians/quizzes/i-have-learned-to-be-content-quiz.json",
+      "ref": "Phil 4:11",
+      "contentHash": "fe0633112e16361d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "i-have-learned-to-be-content-quiz",
+      "question": "q2",
+      "file": "content/books/philippians/quizzes/i-have-learned-to-be-content-quiz.json",
+      "ref": "Phil 4:13",
+      "contentHash": "3ae5ecd27c0e3b83",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "i-have-learned-to-be-content-quiz",
+      "question": "q3",
+      "file": "content/books/philippians/quizzes/i-have-learned-to-be-content-quiz.json",
+      "ref": "Phil 4:22",
+      "contentHash": "d5449d9fd2f2ce54",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "i-press-on-quiz",
+      "question": "q1",
+      "file": "content/books/philippians/quizzes/i-press-on-quiz.json",
+      "ref": "Phil 3:5",
+      "contentHash": "90a60a5d935fdabb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "i-press-on-quiz",
+      "question": "q2",
+      "file": "content/books/philippians/quizzes/i-press-on-quiz.json",
+      "ref": "Phil 3:7",
+      "contentHash": "f3998ca8e9ff2b23",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "i-press-on-quiz",
+      "question": "q3",
+      "file": "content/books/philippians/quizzes/i-press-on-quiz.json",
+      "ref": "Phil 3:20",
+      "contentHash": "5a3fa0f78ac5b5dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "i-press-on-quiz",
+      "question": "q4",
+      "file": "content/books/philippians/quizzes/i-press-on-quiz.json",
+      "ref": "Phil 3:13-14",
+      "contentHash": "86ab8d4aaf0dc714",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "partners-in-the-gospel-quiz",
+      "question": "q1",
+      "file": "content/books/philippians/quizzes/partners-in-the-gospel-quiz.json",
+      "ref": "Phil 1:5",
+      "contentHash": "bb5fa44b8236eb8c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "partners-in-the-gospel-quiz",
+      "question": "q2",
+      "file": "content/books/philippians/quizzes/partners-in-the-gospel-quiz.json",
+      "ref": "Phil 1:6",
+      "contentHash": "4b20ee7564e2d19e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "partners-in-the-gospel-quiz",
+      "question": "q3",
+      "file": "content/books/philippians/quizzes/partners-in-the-gospel-quiz.json",
+      "ref": "Phil 1:9",
+      "contentHash": "5d60733c6be1de6b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "rejoice-in-the-lord-always-quiz",
+      "question": "q1",
+      "file": "content/books/philippians/quizzes/rejoice-in-the-lord-always-quiz.json",
+      "ref": "Phil 4:2",
+      "contentHash": "9d3337b74f226ddb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "rejoice-in-the-lord-always-quiz",
+      "question": "q2",
+      "file": "content/books/philippians/quizzes/rejoice-in-the-lord-always-quiz.json",
+      "ref": "Phil 4:6",
+      "contentHash": "b1dcd14083cf70d7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "rejoice-in-the-lord-always-quiz",
+      "question": "q3",
+      "file": "content/books/philippians/quizzes/rejoice-in-the-lord-always-quiz.json",
+      "ref": "Phil 4:7",
+      "contentHash": "f38f922ad726039d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "shine-like-stars-quiz",
+      "question": "q1",
+      "file": "content/books/philippians/quizzes/shine-like-stars-quiz.json",
+      "ref": "Phil 2:13",
+      "contentHash": "bb7775921759b43e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "shine-like-stars-quiz",
+      "question": "q2",
+      "file": "content/books/philippians/quizzes/shine-like-stars-quiz.json",
+      "ref": "Phil 2:14-15",
+      "contentHash": "66ff5926962c274e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "shine-like-stars-quiz",
+      "question": "q3",
+      "file": "content/books/philippians/quizzes/shine-like-stars-quiz.json",
+      "ref": "Phil 2:17",
+      "contentHash": "f7becd0b87242f85",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "timothy-and-epaphroditus-quiz",
+      "question": "q1",
+      "file": "content/books/philippians/quizzes/timothy-and-epaphroditus-quiz.json",
+      "ref": "Phil 2:22",
+      "contentHash": "e569cc33369979ed",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "timothy-and-epaphroditus-quiz",
+      "question": "q2",
+      "file": "content/books/philippians/quizzes/timothy-and-epaphroditus-quiz.json",
+      "ref": "Phil 2:27",
+      "contentHash": "5d7deadca00910ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "timothy-and-epaphroditus-quiz",
+      "question": "q3",
+      "file": "content/books/philippians/quizzes/timothy-and-epaphroditus-quiz.json",
+      "ref": "Phil 2:29",
+      "contentHash": "57a8a3ae331d2f41",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "to-live-is-christ-quiz",
+      "question": "q1",
+      "file": "content/books/philippians/quizzes/to-live-is-christ-quiz.json",
+      "ref": "Phil 1:12",
+      "contentHash": "9cf8a284fb34ef2b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "to-live-is-christ-quiz",
+      "question": "q2",
+      "file": "content/books/philippians/quizzes/to-live-is-christ-quiz.json",
+      "ref": "Phil 1:21",
+      "contentHash": "e11d0aafcb1afbe0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "to-live-is-christ-quiz",
+      "question": "q3",
+      "file": "content/books/philippians/quizzes/to-live-is-christ-quiz.json",
+      "ref": "Phil 1:24-25",
+      "contentHash": "adcec2419b76cfcb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,3028 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "job",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 181,
+    "needsFix": 10,
+    "small": 0,
+    "pass": 171
+  },
+  "coverage": {
+    "ideaQuestions": 55,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 3,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "job-chapter-1",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-1.json",
+      "ref": "Job 1:1",
+      "contentHash": "ad0b94ed70f1a80c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-1",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-1.json",
+      "ref": "Job 1:9",
+      "contentHash": "90debe8f44e3e249",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-1",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-1.json",
+      "ref": "Job 1:21",
+      "contentHash": "45eb0d891a667c29",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-2",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-2.json",
+      "ref": "Job 2:4",
+      "contentHash": "c459941efcf753b0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-2",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-2.json",
+      "ref": "Job 2:8",
+      "contentHash": "18b0088aecc4d748",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-2",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-2.json",
+      "ref": "Job 2:13",
+      "contentHash": "bb342074b9553a90",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-3",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-3.json",
+      "ref": "Job 3:1",
+      "contentHash": "4c2aa19b7facebbd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-3",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-3.json",
+      "ref": "Job 3:17",
+      "contentHash": "b89d265d7f801cfd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-3",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-3.json",
+      "ref": "Job 3:25",
+      "contentHash": "499be8928ff6cec4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-4",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-4.json",
+      "ref": "Job 4:3",
+      "contentHash": "49b8dc5703c674b9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-4",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-4.json",
+      "ref": "Job 4:7",
+      "contentHash": "6b177f41162ea8f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-4",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-4.json",
+      "ref": "Job 4:13",
+      "contentHash": "3d0ec99ddf9203da",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:13 only describes night visions and deep sleep; the word that 'came secretly' to Eliphaz is in 4:12, so the printed verse does not say anything came to him.",
+        "suggestedFix": "ref: \"Job 4:12-13\""
+      }
+    },
+    {
+      "quiz": "job-chapter-5",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-5.json",
+      "ref": "Job 5:7",
+      "contentHash": "7aa8b225d991afeb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-5",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-5.json",
+      "ref": "Job 5:13",
+      "contentHash": "9bba8fcf336ba2dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-5",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-5.json",
+      "ref": "Job 5:17",
+      "contentHash": "3fceb6311c8ddbd4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-6",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-6.json",
+      "ref": "Job 6:3",
+      "contentHash": "4e9d553861d0cd8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-6",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-6.json",
+      "ref": "Job 6:15",
+      "contentHash": "9bd556f8c720293e",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "6:15 compares the brothers to wadis, 'seasonal streams that overflow'; the drying up is in 6:17, so 'Streams that dry up' is not in the printed verse (which says the opposite).",
+        "suggestedFix": "ref: \"Job 6:15-17\" (or change the choice to 'Seasonal streams (wadis)')"
+      }
+    },
+    {
+      "quiz": "job-chapter-6",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-6.json",
+      "ref": "Job 6:24",
+      "contentHash": "5c419fa93c62259b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-7",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-7.json",
+      "ref": "Job 7:6",
+      "contentHash": "30f8a7e4f07ae83a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-7",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-7.json",
+      "ref": "Job 7:9",
+      "contentHash": "21fba0d89a51ca2e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-7",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-7.json",
+      "ref": "Job 7:20",
+      "contentHash": "1f1d5419e246ec8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-8",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-8.json",
+      "ref": "Job 8:4",
+      "contentHash": "0d8016632ca7e035",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-8",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-8.json",
+      "ref": "Job 8:8",
+      "contentHash": "eb52a66a947dce5f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-8",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-8.json",
+      "ref": "Job 8:14",
+      "contentHash": "921f068658f4cd6d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-9",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-9.json",
+      "ref": "Job 9:3",
+      "contentHash": "a903b2e1331f8518",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-9",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-9.json",
+      "ref": "Job 9:9",
+      "contentHash": "4d853db2c0687b95",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-9",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-9.json",
+      "ref": "Job 9:33",
+      "contentHash": "48f118c401443322",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-10",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-10.json",
+      "ref": "Job 10:2",
+      "contentHash": "003096376f0e1a8a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-10",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-10.json",
+      "ref": "Job 10:9",
+      "contentHash": "6696841d4a129447",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-10",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-10.json",
+      "ref": "Job 10:21",
+      "contentHash": "3692a969dc31a594",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-11",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-11.json",
+      "ref": "Job 11:6",
+      "contentHash": "da07c8b654e8e737",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-11",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-11.json",
+      "ref": "Job 11:8",
+      "contentHash": "971ef54d9d0a975a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-11",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-11.json",
+      "ref": "Job 11:17",
+      "contentHash": "5864d9b850cd55c5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-12",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-12.json",
+      "ref": "Job 12:2",
+      "contentHash": "97878780c354d24b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-12",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-12.json",
+      "ref": "Job 12:7",
+      "contentHash": "6be1b247387b9aa6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-12",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-12.json",
+      "ref": "Job 12:13",
+      "contentHash": "d3598eca0769af26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-13",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-13.json",
+      "ref": "Job 13:4",
+      "contentHash": "adc88ed5dc4696f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-13",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-13.json",
+      "ref": "Job 13:15",
+      "contentHash": "a0947702c9377f24",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-13",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-13.json",
+      "ref": "Job 13:12",
+      "contentHash": "13d65bc6cad10d2f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-14",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-14.json",
+      "ref": "Job 14:1",
+      "contentHash": "e65f46b45e930f0a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-14",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-14.json",
+      "ref": "Job 14:7",
+      "contentHash": "75322fef5514979e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-14",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-14.json",
+      "ref": "Job 14:14",
+      "contentHash": "f9df32d744790356",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-15",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-15.json",
+      "ref": "Job 15:6",
+      "contentHash": "f40a6e9f76dc599b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-15",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-15.json",
+      "ref": "Job 15:10",
+      "contentHash": "6c9a3121065152cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-15",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-15.json",
+      "ref": "Job 15:16",
+      "contentHash": "42ee81cc9816c7ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-16",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-16.json",
+      "ref": "Job 16:2",
+      "contentHash": "182bf29cfb0a75b9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-16",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-16.json",
+      "ref": "Job 16:15",
+      "contentHash": "7d79b4dbcbe111f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-16",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-16.json",
+      "ref": "Job 16:19",
+      "contentHash": "446190087a959334",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-17",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-17.json",
+      "ref": "Job 17:1",
+      "contentHash": "d449a1dabc0b7da8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-17",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-17.json",
+      "ref": "Job 17:6",
+      "contentHash": "14cf8fbf832461fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-17",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-17.json",
+      "ref": "Job 17:13",
+      "contentHash": "c2c8be33e71bf592",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-18",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-18.json",
+      "ref": "Job 18:5",
+      "contentHash": "c3c95d64da9204f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-18",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-18.json",
+      "ref": "Job 18:14",
+      "contentHash": "3854cb3ba658348a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-18",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-18.json",
+      "ref": "Job 18:17",
+      "contentHash": "7364fcbd4b2bb0f3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-19",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-19.json",
+      "ref": "Job 19:3",
+      "contentHash": "37feb744161ac379",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-19",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-19.json",
+      "ref": "Job 19:20",
+      "contentHash": "7175f8187f61bb25",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-19",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-19.json",
+      "ref": "Job 19:25",
+      "contentHash": "1bae17e1e49dd77a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-20",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-20.json",
+      "ref": "Job 20:5",
+      "contentHash": "4f3fa50b0caf8dd3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-20",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-20.json",
+      "ref": "Job 20:8",
+      "contentHash": "949e92d039ea7f5c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-20",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-20.json",
+      "ref": "Job 20:14",
+      "contentHash": "aa8ea12a0bd138c9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-21",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-21.json",
+      "ref": "Job 21:7",
+      "contentHash": "da9ad36a57b494f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-21",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-21.json",
+      "ref": "Job 21:11",
+      "contentHash": "16d03182844bdee4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-21",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-21.json",
+      "ref": "Job 21:34",
+      "contentHash": "4985c6b62648cd1c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-22",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-22.json",
+      "ref": "Job 22:9",
+      "contentHash": "c4c160e0f0e78241",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-22",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-22.json",
+      "ref": "Job 22:25",
+      "contentHash": "9b08a848a189a472",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-22",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-22.json",
+      "ref": "Job 22:22",
+      "contentHash": "9f88a6004ad84584",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-23",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-23.json",
+      "ref": "Job 23:3",
+      "contentHash": "6bbdc60e63d967d5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-23",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-23.json",
+      "ref": "Job 23:10",
+      "contentHash": "077e8ade5884e147",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-23",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-23.json",
+      "ref": "Job 23:12",
+      "contentHash": "bdc2c1e92ff2fee4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-24",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-24.json",
+      "ref": "Job 24:2",
+      "contentHash": "0bf1da623b7e0526",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-24",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-24.json",
+      "ref": "Job 24:10",
+      "contentHash": "2f06dd9563c6a70e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-24",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-24.json",
+      "ref": "Job 24:14",
+      "contentHash": "26e7023c2c77075d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-25",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-25.json",
+      "ref": "Job 25:4",
+      "contentHash": "d8d3f14b2edfe5a0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-25",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-25.json",
+      "ref": "Job 25:5",
+      "contentHash": "9b7f1e8ca8ba2656",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-25",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-25.json",
+      "ref": "Job 25:6",
+      "contentHash": "9083ed3b76a4b948",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-26",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-26.json",
+      "ref": "Job 26:7",
+      "contentHash": "071e7702d11e5f4a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-26",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-26.json",
+      "ref": "Job 26:6",
+      "contentHash": "639458a1792eaa55",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-26",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-26.json",
+      "ref": "Job 26:14",
+      "contentHash": "1c2d5157e2932af4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-27",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-27.json",
+      "ref": "Job 27:5",
+      "contentHash": "933337eef12ac35f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-27",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-27.json",
+      "ref": "Job 27:17",
+      "contentHash": "944476475890479c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-27",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-27.json",
+      "ref": "Job 27:21",
+      "contentHash": "58b4a4cd1a5f577f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-28",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-28.json",
+      "ref": "Job 28:2",
+      "contentHash": "72d5ed4711b7b2bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-28",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-28.json",
+      "ref": "Job 28:18",
+      "contentHash": "36cdee52cf8a45b2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-28",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-28.json",
+      "ref": "Job 28:28",
+      "contentHash": "5370ea37ce859874",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-29",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-29.json",
+      "ref": "Job 29:7",
+      "contentHash": "340c1a0cbcaf9a03",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-29",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-29.json",
+      "ref": "Job 29:15",
+      "contentHash": "131caba41ae9e695",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-29",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-29.json",
+      "ref": "Job 29:14",
+      "contentHash": "4503770839cccd13",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-30",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-30.json",
+      "ref": "Job 30:1",
+      "contentHash": "d97fd69815bf8261",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-30",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-30.json",
+      "ref": "Job 30:20",
+      "contentHash": "46422e1a7b11a621",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-30",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-30.json",
+      "ref": "Job 30:31",
+      "contentHash": "1f0e45fe26f2bca4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-31",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-31.json",
+      "ref": "Job 31:1",
+      "contentHash": "e378975a03ecd9a3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-31",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-31.json",
+      "ref": "Job 31:32",
+      "contentHash": "4fd6e177c597b61f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-31",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-31.json",
+      "ref": "Job 31:35",
+      "contentHash": "5020aa16d8ffab31",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-32",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-32.json",
+      "ref": "Job 32:2",
+      "contentHash": "58736d35d7d9cab0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-32",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-32.json",
+      "ref": "Job 32:4",
+      "contentHash": "ae2533060ecd8ab5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-32",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-32.json",
+      "ref": "Job 32:19",
+      "contentHash": "27dd88a27af11dbd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-33",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-33.json",
+      "ref": "Job 33:6",
+      "contentHash": "51de16c74926f291",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-33",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-33.json",
+      "ref": "Job 33:15",
+      "contentHash": "989fe56ffbcabcb5",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "33:15 is a fragment about dreams and night visions; that God speaks in them is stated in 33:14, outside the ref.",
+        "suggestedFix": "ref: \"Job 33:14-16\""
+      }
+    },
+    {
+      "quiz": "job-chapter-33",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-33.json",
+      "ref": "Job 33:24",
+      "contentHash": "d9c2c8131d58bca4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-34",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-34.json",
+      "ref": "Job 34:3",
+      "contentHash": "835a47daa319780a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-34",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-34.json",
+      "ref": "Job 34:10",
+      "contentHash": "0dbb8c939ecd604c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-34",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-34.json",
+      "ref": "Job 34:35",
+      "contentHash": "cea9dd5a2a8b535c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-35",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-35.json",
+      "ref": "Job 35:5",
+      "contentHash": "3a0c6e79ef26d482",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-35",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-35.json",
+      "ref": "Job 35:10",
+      "contentHash": "645862a240b7dca2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-35",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-35.json",
+      "ref": "Job 35:16",
+      "contentHash": "8cc5a9aedfab1a30",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-36",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-36.json",
+      "ref": "Job 36:15",
+      "contentHash": "11d41dfc68577bda",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-36",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-36.json",
+      "ref": "Job 36:22",
+      "contentHash": "5437233ac4c5bbc1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-36",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-36.json",
+      "ref": "Job 36:32",
+      "contentHash": "d012453e33253c5d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-37",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-37.json",
+      "ref": "Job 37:2",
+      "contentHash": "8285b04155a59f12",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-37",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-37.json",
+      "ref": "Job 37:14",
+      "contentHash": "a04c10200669ead6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-37",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-37.json",
+      "ref": "Job 37:22",
+      "contentHash": "d2b57f32b73791a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-38",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-38.json",
+      "ref": "Job 38:1",
+      "contentHash": "20fc16b44f11d2f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-38",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-38.json",
+      "ref": "Job 38:4",
+      "contentHash": "024715664b433a43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-38",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-38.json",
+      "ref": "Job 38:7",
+      "contentHash": "716c78e5fad095ed",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-39",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-39.json",
+      "ref": "Job 39:6",
+      "contentHash": "df1cee8cbb67a79a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-39",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-39.json",
+      "ref": "Job 39:14",
+      "contentHash": "7e4ee9b2fb66d3fc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-39",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-39.json",
+      "ref": "Job 39:27",
+      "contentHash": "de46e89b4f5d6917",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-40",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-40.json",
+      "ref": "Job 40:4",
+      "contentHash": "bb5ec4fc6e5d8e71",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-40",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-40.json",
+      "ref": "Job 40:15",
+      "contentHash": "22627c21af3145e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-40",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-40.json",
+      "ref": "Job 40:19",
+      "contentHash": "66e7d580aaa0b9e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-41",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-41.json",
+      "ref": "Job 41:1",
+      "contentHash": "29c4fb0d5d2c352c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-41",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-41.json",
+      "ref": "Job 41:19",
+      "contentHash": "117d3cd1ae9a2d43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-41",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-41.json",
+      "ref": "Job 41:34",
+      "contentHash": "219e96a8d53d0dcb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-42",
+      "question": "q1",
+      "file": "content/books/job/chapters/job-chapter-42.json",
+      "ref": "Job 42:5",
+      "contentHash": "6bdd8c9dcc7a7fe7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-42",
+      "question": "q2",
+      "file": "content/books/job/chapters/job-chapter-42.json",
+      "ref": "Job 42:8",
+      "contentHash": "46f0f6eb6e96b39f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "job-chapter-42",
+      "question": "q3",
+      "file": "content/books/job/chapters/job-chapter-42.json",
+      "ref": "Job 42:14",
+      "contentHash": "f4cf17908e6c1a1b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-man-in-uz-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/a-man-in-uz-quiz.json",
+      "ref": "Job 1:1",
+      "contentHash": "9c2391cda769902a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-man-in-uz-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/a-man-in-uz-quiz.json",
+      "ref": "Job 1:5",
+      "contentHash": "33798fea5dfd8259",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-man-in-uz-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/a-man-in-uz-quiz.json",
+      "ref": "Job 1:5",
+      "contentHash": "5eab71b2c658ee56",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "A claim about the whole book (no law of Moses or Israel) cannot be shown from 1:5, which only shows Job offering burnt offerings himself.",
+        "suggestedFix": "Rewrite as a passage question, e.g. 'Who offered burnt offerings for Job's children?' (answer: Job himself), or move the book-wide point into lesson text."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-man-in-uz-quiz",
+      "question": "q4",
+      "file": "content/books/job/quizzes/a-man-in-uz-quiz.json",
+      "ref": "Ezek 14:14",
+      "contentHash": "1f74e08815c4a917",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Ezekiel naming Job beside Noah and Daniel is on page 6 (and in the Ezek 14:14 quote); page 3 only says Ezekiel and James speak of Job as a real man, without Noah or Daniel.",
+        "suggestedFix": "page: 6",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-mediator-between-us-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/a-mediator-between-us-quiz.json",
+      "ref": "Job 9:33",
+      "contentHash": "6a64ce7a2d1481ba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-mediator-between-us-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/a-mediator-between-us-quiz.json",
+      "ref": "Job 13:15",
+      "contentHash": "d0e89f3d361a43aa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-mediator-between-us-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/a-mediator-between-us-quiz.json",
+      "ref": "Job 16:19",
+      "contentHash": "ff4b94c498abdb4a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "behemoth-and-leviathan-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/behemoth-and-leviathan-quiz.json",
+      "ref": "Job 40:4",
+      "contentHash": "aeeef2e6d598a88d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "behemoth-and-leviathan-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/behemoth-and-leviathan-quiz.json",
+      "ref": "Job 40:15",
+      "contentHash": "0fbdd680b6561680",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "behemoth-and-leviathan-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/behemoth-and-leviathan-quiz.json",
+      "ref": "Job 41:1",
+      "contentHash": "34d6e1acb402217e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "behemoth-and-leviathan-quiz",
+      "question": "q4",
+      "file": "content/books/job/quizzes/behemoth-and-leviathan-quiz.json",
+      "ref": "Job 40:15",
+      "contentHash": "56b9bc092bb7a8e1",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "40:15 says only that Behemoth feeds on grass like an ox; the hippopotamus identification (and the crocodile in the explanation) is scholarly opinion not in the passage.",
+        "suggestedFix": "Rewrite as a passage question, e.g. 'What does God say Behemoth was made along with?' (answer: Job / 'along with you'), or drop it as a quiz item."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "does-job-fear-god-for-nothing-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/does-job-fear-god-for-nothing-quiz.json",
+      "ref": "Job 1:9",
+      "contentHash": "bb88281ea60660e0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "does-job-fear-god-for-nothing-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/does-job-fear-god-for-nothing-quiz.json",
+      "ref": "Job 1:12",
+      "contentHash": "fec9082d67c36a68",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "does-job-fear-god-for-nothing-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/does-job-fear-god-for-nothing-quiz.json",
+      "ref": "Job 1:6",
+      "contentHash": "0a1b40f0bfa34294",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:6 gives no meaning for the Hebrew 'ha-satan'; the answer rests on outside language knowledge.",
+        "suggestedFix": "Rewrite as a passage question, e.g. 'Who came with the sons of God before the LORD?' (answer: Satan), or keep the word note as lesson text rather than a quiz item."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "elihu-speaks-up-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/elihu-speaks-up-quiz.json",
+      "ref": "Job 32:3",
+      "contentHash": "9d994a7df0416342",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "elihu-speaks-up-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/elihu-speaks-up-quiz.json",
+      "ref": "Job 32:6",
+      "contentHash": "9dc3319c0bb2496e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "elihu-speaks-up-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/elihu-speaks-up-quiz.json",
+      "ref": "Job 36:15",
+      "contentHash": "baac48778a9ab0f3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "elihu-speaks-up-quiz",
+      "question": "q4",
+      "file": "content/books/job/quizzes/elihu-speaks-up-quiz.json",
+      "ref": "Job 32:1-6",
+      "contentHash": "8595ebb1c6b655b8",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "32:1-6 introduces Elihu but cannot show that he is absent from the opening chapters and from God's verdict in ch. 42; the scholarly-addition claim is outside the passage.",
+        "suggestedFix": "Rewrite as a passage question, e.g. 'Why was Elihu angry with Job?' (answer: he justified himself rather than God, 32:2), or drop it."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "here-is-my-signature-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/here-is-my-signature-quiz.json",
+      "ref": "Job 29:15",
+      "contentHash": "c98ce9156eddbfd3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "here-is-my-signature-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/here-is-my-signature-quiz.json",
+      "ref": "Job 31:15",
+      "contentHash": "3b4069c724a4aeb5",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "31:15 never mentions servants or fair treatment; 'them' refers back to the servants of 31:13-14, outside the ref.",
+        "suggestedFix": "ref: \"Job 31:13-15\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "here-is-my-signature-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/here-is-my-signature-quiz.json",
+      "ref": "Job 31:35",
+      "contentHash": "6178ee2a11438acf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "i-know-that-my-redeemer-lives-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/i-know-that-my-redeemer-lives-quiz.json",
+      "ref": "Job 19:24",
+      "contentHash": "604ae2880ef994a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "i-know-that-my-redeemer-lives-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/i-know-that-my-redeemer-lives-quiz.json",
+      "ref": "Job 19:25",
+      "contentHash": "fc4012fa202f71dc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "i-know-that-my-redeemer-lives-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/i-know-that-my-redeemer-lives-quiz.json",
+      "ref": "Job 19:25",
+      "contentHash": "55eff86d79b5f5d7",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "19:25 uses 'Redeemer' but does not define the Hebrew 'goel' or say it is a family member who buys back land or defends.",
+        "suggestedFix": "Add a ref that shows the role, e.g. \"Job 19:25; Ruth 4:4-6\" or \"Lev 25:25\", or turn the definition into lesson text."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "i-know-that-my-redeemer-lives-quiz",
+      "question": "q4",
+      "file": "content/books/job/quizzes/i-know-that-my-redeemer-lives-quiz.json",
+      "ref": "Job 19:26",
+      "contentHash": "ca143182ccb04456",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "may-the-day-perish-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/may-the-day-perish-quiz.json",
+      "ref": "Job 3:1",
+      "contentHash": "fb6eec13e9ffa19d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "may-the-day-perish-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/may-the-day-perish-quiz.json",
+      "ref": "Job 3:23",
+      "contentHash": "59383e5f0228c827",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "may-the-day-perish-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/may-the-day-perish-quiz.json",
+      "ref": "Job 42:7",
+      "contentHash": "3605d7fddd9072ae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "my-servant-job-will-pray-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/my-servant-job-will-pray-quiz.json",
+      "ref": "Job 42:7",
+      "contentHash": "4ceaac846027bdcc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "my-servant-job-will-pray-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/my-servant-job-will-pray-quiz.json",
+      "ref": "Job 42:10",
+      "contentHash": "ee0fbc6a7cceb416",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "my-servant-job-will-pray-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/my-servant-job-will-pray-quiz.json",
+      "ref": "Job 42:15",
+      "contentHash": "31c97b4f7d38e746",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "my-servant-job-will-pray-quiz",
+      "question": "q4",
+      "file": "content/books/job/quizzes/my-servant-job-will-pray-quiz.json",
+      "ref": "Jas 5:11",
+      "contentHash": "1686322429b3c01e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "James 5:11 and 'you have heard of Job's perseverance' are on page 6 (and in the Jas 5:11 quote); page 3 is about whether the ending answers suffering and does not mention James.",
+        "suggestedFix": "page: 6",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "now-my-eyes-have-seen-you-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/now-my-eyes-have-seen-you-quiz.json",
+      "ref": "Job 42:2",
+      "contentHash": "0bff9a93805adf96",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Only the Job 42:2 quote says 'no plan of Yours can be thwarted'; page 1 quotes just 'I know that You can do all things', so no page explains the marked answer.",
+        "suggestedFix": "add to page 1 after 'I know that You can do all things,': 'and no plan of Yours can be thwarted,' (keep page 1)",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "now-my-eyes-have-seen-you-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/now-my-eyes-have-seen-you-quiz.json",
+      "ref": "Job 42:5",
+      "contentHash": "cc52d39edf389a74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "now-my-eyes-have-seen-you-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/now-my-eyes-have-seen-you-quiz.json",
+      "ref": "Job 42:6",
+      "contentHash": "029a75e1080a3ca1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "out-of-the-whirlwind-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/out-of-the-whirlwind-quiz.json",
+      "ref": "Job 38:1",
+      "contentHash": "0bec3bb6efb73016",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "out-of-the-whirlwind-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/out-of-the-whirlwind-quiz.json",
+      "ref": "Job 38:4",
+      "contentHash": "7bb8a2f6549bdd82",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "38:4 has the foundations question but cannot show it was God's first; 38:2 ('Who is this who obscures My counsel...') comes before it.",
+        "suggestedFix": "Change the prompt to 'What did God ask Job about the foundations of the earth?' or widen ref to \"Job 38:2-4\" and drop 'first'."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "out-of-the-whirlwind-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/out-of-the-whirlwind-quiz.json",
+      "ref": "Job 38:31",
+      "contentHash": "3cc771a44986d493",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "out-of-the-whirlwind-quiz",
+      "question": "q4",
+      "file": "content/books/job/quizzes/out-of-the-whirlwind-quiz.json",
+      "ref": "Job 38:26",
+      "contentHash": "0e5b7dc99613c4f2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "seven-days-of-silence-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/seven-days-of-silence-quiz.json",
+      "ref": "Job 2:11",
+      "contentHash": "1ebd37c33f4d1e0d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "seven-days-of-silence-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/seven-days-of-silence-quiz.json",
+      "ref": "Job 2:13",
+      "contentHash": "65382bd52a4930f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "seven-days-of-silence-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/seven-days-of-silence-quiz.json",
+      "ref": "Job 2:13",
+      "contentHash": "8adedc452ab62797",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-friends-neat-answer-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/the-friends-neat-answer-quiz.json",
+      "ref": "Job 4:7",
+      "contentHash": "56e376f6274e2090",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-friends-neat-answer-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/the-friends-neat-answer-quiz.json",
+      "ref": "Job 8:4",
+      "contentHash": "22cb78716743ad10",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-friends-neat-answer-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/the-friends-neat-answer-quiz.json",
+      "ref": "Job 16:2",
+      "contentHash": "948dabce1c8de38c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-lord-gave-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/the-lord-gave-quiz.json",
+      "ref": "Job 1:19",
+      "contentHash": "6ea7f0916af19cd1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-lord-gave-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/the-lord-gave-quiz.json",
+      "ref": "Job 1:20",
+      "contentHash": "9a944b6437b56993",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-lord-gave-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/the-lord-gave-quiz.json",
+      "ref": "Job 2:8",
+      "contentHash": "27c0148780000949",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-lord-gave-quiz",
+      "question": "q4",
+      "file": "content/books/job/quizzes/the-lord-gave-quiz.json",
+      "ref": "Job 2:9",
+      "contentHash": "68f084d261dff0cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "where-wisdom-is-found-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/where-wisdom-is-found-quiz.json",
+      "ref": "Job 28:1",
+      "contentHash": "2a0204b3f6d6556e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 1 shows people mining and bringing up sapphires and gold, but never mentions silver, which is part of the marked answer.",
+        "suggestedFix": "change page 1 to 'bring silver, sapphires and gold up into the light', or change the answer to 'Mine for gold and precious stones'",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "where-wisdom-is-found-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/where-wisdom-is-found-quiz.json",
+      "ref": "Job 28:23",
+      "contentHash": "70681a28b0794057",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "where-wisdom-is-found-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/where-wisdom-is-found-quiz.json",
+      "ref": "Job 28:28",
+      "contentHash": "a1b458390c721893",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "why-do-the-wicked-live-on-quiz",
+      "question": "q1",
+      "file": "content/books/job/quizzes/why-do-the-wicked-live-on-quiz.json",
+      "ref": "Job 21:7",
+      "contentHash": "9006561405bbe0b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "why-do-the-wicked-live-on-quiz",
+      "question": "q2",
+      "file": "content/books/job/quizzes/why-do-the-wicked-live-on-quiz.json",
+      "ref": "Job 24:12",
+      "contentHash": "59556d52a548cdb9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "why-do-the-wicked-live-on-quiz",
+      "question": "q3",
+      "file": "content/books/job/quizzes/why-do-the-wicked-live-on-quiz.json",
+      "ref": "Job 25:1-6",
+      "contentHash": "ab8a5a258d8e712b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

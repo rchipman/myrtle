@@ -1,0 +1,727 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "1-thessalonians",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 39,
+    "needsFix": 2,
+    "small": 0,
+    "pass": 37
+  },
+  "coverage": {
+    "ideaQuestions": 24,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "1-thessalonians-chapter-1",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-1.json",
+      "ref": "1Thess 1:1",
+      "contentHash": "0a163513de7d6a57",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-1",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-1.json",
+      "ref": "1Thess 1:8",
+      "contentHash": "9b58a70c581c7a22",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-1",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-1.json",
+      "ref": "1Thess 1:10",
+      "contentHash": "ffa82744b6921dad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-2",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-2.json",
+      "ref": "1Thess 2:2",
+      "contentHash": "6734365a13a5784a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-2",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-2.json",
+      "ref": "1Thess 2:11",
+      "contentHash": "422b2f18ff232064",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-2",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-2.json",
+      "ref": "1Thess 2:20",
+      "contentHash": "77fe9c074910065d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-3",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-3.json",
+      "ref": "1Thess 3:2",
+      "contentHash": "02da60157307bc05",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-3",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-3.json",
+      "ref": "1Thess 3:4",
+      "contentHash": "a66fd5504c08f4d9",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:4 says Paul warned 'that we would suffer persecution'; the marked choice changes this to 'They would suffer persecution', which the verse does not say outright.",
+        "suggestedFix": "choice 3: 'That we would suffer persecution' (and keep the prompt as is)"
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-3",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-3.json",
+      "ref": "1Thess 3:12",
+      "contentHash": "7a67745734bc61ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-4",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-4.json",
+      "ref": "1Thess 4:3",
+      "contentHash": "5ec1ec6866ce6761",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-4",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-4.json",
+      "ref": "1Thess 4:16",
+      "contentHash": "46e84b0d545123ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-4",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-4.json",
+      "ref": "1Thess 4:18",
+      "contentHash": "297facbc7a54201e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-5",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-5.json",
+      "ref": "1Thess 5:3",
+      "contentHash": "e4bd84eb190b5fc2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-5",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-5.json",
+      "ref": "1Thess 5:19",
+      "contentHash": "22673a178ff1ec7a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-thessalonians-chapter-5",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/chapters/1-thessalonians-chapter-5.json",
+      "ref": "1Thess 5:27",
+      "contentHash": "0354e12aa49e8152",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-quiet-life-quiz",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/quizzes/a-quiet-life-quiz.json",
+      "ref": "1Thess 4:9",
+      "contentHash": "3b2dab3eca39cd19",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-quiet-life-quiz",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/quizzes/a-quiet-life-quiz.json",
+      "ref": "1Thess 4:11",
+      "contentHash": "de3608ffc677990a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-quiet-life-quiz",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/quizzes/a-quiet-life-quiz.json",
+      "ref": "1Thess 4:3",
+      "contentHash": "587b2dbd0176b464",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-thief-in-the-night-quiz",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/quizzes/a-thief-in-the-night-quiz.json",
+      "ref": "1Thess 5:2",
+      "contentHash": "5210dd5278fa4bf4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-thief-in-the-night-quiz",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/quizzes/a-thief-in-the-night-quiz.json",
+      "ref": "1Thess 5:5",
+      "contentHash": "c3af3ef81080b206",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-thief-in-the-night-quiz",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/quizzes/a-thief-in-the-night-quiz.json",
+      "ref": "1Thess 5:8",
+      "contentHash": "6a6e472ca9f24362",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "caught-up-in-the-clouds-quiz",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/quizzes/caught-up-in-the-clouds-quiz.json",
+      "ref": "1Thess 4:13",
+      "contentHash": "694cae93436ae782",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "caught-up-in-the-clouds-quiz",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/quizzes/caught-up-in-the-clouds-quiz.json",
+      "ref": "1Thess 4:16",
+      "contentHash": "2d2fa2fb654b4115",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "caught-up-in-the-clouds-quiz",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/quizzes/caught-up-in-the-clouds-quiz.json",
+      "ref": "1Thess 4:17",
+      "contentHash": "b9b73cd419e0a34e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "faith-love-and-hope-quiz",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/quizzes/faith-love-and-hope-quiz.json",
+      "ref": "1Thess 1:3",
+      "contentHash": "1dcacc4e86814791",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "faith-love-and-hope-quiz",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/quizzes/faith-love-and-hope-quiz.json",
+      "ref": "1Thess 1:9",
+      "contentHash": "028e2263b600cba6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "faith-love-and-hope-quiz",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/quizzes/faith-love-and-hope-quiz.json",
+      "ref": "1Thess 1:10",
+      "contentHash": "75c7ba135ff8c7ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "like-a-nursing-mother-quiz",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/quizzes/like-a-nursing-mother-quiz.json",
+      "ref": "1Thess 2:7",
+      "contentHash": "43dfc7b358558fd6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "like-a-nursing-mother-quiz",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/quizzes/like-a-nursing-mother-quiz.json",
+      "ref": "1Thess 2:8",
+      "contentHash": "b856bea542074d5c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "like-a-nursing-mother-quiz",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/quizzes/like-a-nursing-mother-quiz.json",
+      "ref": "1Thess 2:9",
+      "contentHash": "723fe18128885456",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "pray-without-ceasing-quiz",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/quizzes/pray-without-ceasing-quiz.json",
+      "ref": "1Thess 5:17",
+      "contentHash": "a00d51f01d2e7f08",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "pray-without-ceasing-quiz",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/quizzes/pray-without-ceasing-quiz.json",
+      "ref": "1Thess 5:21",
+      "contentHash": "a5761eab56c48df1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "pray-without-ceasing-quiz",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/quizzes/pray-without-ceasing-quiz.json",
+      "ref": "1Thess 5:26",
+      "contentHash": "b05b02d3f963844e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "suffering-like-the-churches-of-judea-quiz",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/quizzes/suffering-like-the-churches-of-judea-quiz.json",
+      "ref": "1Thess 2:13",
+      "contentHash": "be5f21549bb0cb81",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "suffering-like-the-churches-of-judea-quiz",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/quizzes/suffering-like-the-churches-of-judea-quiz.json",
+      "ref": "1Thess 2:14",
+      "contentHash": "5e77240a091a250a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "suffering-like-the-churches-of-judea-quiz",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/quizzes/suffering-like-the-churches-of-judea-quiz.json",
+      "ref": "1Thess 2:15",
+      "contentHash": "85bc1c927be7ab97",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "2:15 says nothing about a 1965 document or Nostra Aetate; the question and explanation come from the idea's page 5, not the passage.",
+        "suggestedFix": "replace with a question the verse answers, e.g. 'What does Paul say was done to him and his companions?' -> 'They were driven out' (2:15, 'drove us out as well'), page=2"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "timothys-good-news-quiz",
+      "question": "q1",
+      "file": "content/books/1-thessalonians/quizzes/timothys-good-news-quiz.json",
+      "ref": "1Thess 2:18",
+      "contentHash": "31796bc2cc7c8e67",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "timothys-good-news-quiz",
+      "question": "q2",
+      "file": "content/books/1-thessalonians/quizzes/timothys-good-news-quiz.json",
+      "ref": "1Thess 3:1",
+      "contentHash": "d1c705d91aa0a8e0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "timothys-good-news-quiz",
+      "question": "q3",
+      "file": "content/books/1-thessalonians/quizzes/timothys-good-news-quiz.json",
+      "ref": "1Thess 3:8",
+      "contentHash": "c029b948ee61fd15",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

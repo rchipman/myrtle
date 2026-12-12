@@ -1,0 +1,1742 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "2-corinthians",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 95,
+    "needsFix": 15,
+    "small": 0,
+    "pass": 80
+  },
+  "coverage": {
+    "ideaQuestions": 56,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "2-corinthians-chapter-1",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-1.json",
+      "ref": "2Cor 1:1",
+      "contentHash": "7f5427b8ad6b3162",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-1",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-1.json",
+      "ref": "2Cor 1:8",
+      "contentHash": "8d43992228eb335f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-1",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-1.json",
+      "ref": "2Cor 1:22",
+      "contentHash": "7e95d5f77bee41aa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-2",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-2.json",
+      "ref": "2Cor 2:1",
+      "contentHash": "2a4419d33205e907",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-2",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-2.json",
+      "ref": "2Cor 2:13",
+      "contentHash": "45433eb51a663965",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-2",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-2.json",
+      "ref": "2Cor 2:17",
+      "contentHash": "e865dae0ba1baf7f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-3",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-3.json",
+      "ref": "2Cor 3:3",
+      "contentHash": "2ed6e4b340b52dea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-3",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-3.json",
+      "ref": "2Cor 3:13",
+      "contentHash": "6c6454bc9412cb75",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-3",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-3.json",
+      "ref": "2Cor 3:18",
+      "contentHash": "0d71b42b364ee2d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-4",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-4.json",
+      "ref": "2Cor 4:4",
+      "contentHash": "2253473506d0239f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-4",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-4.json",
+      "ref": "2Cor 4:8",
+      "contentHash": "f8486e85baff54f3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-4",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-4.json",
+      "ref": "2Cor 4:16",
+      "contentHash": "c6c58e5e615e28c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-5",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-5.json",
+      "ref": "2Cor 5:5",
+      "contentHash": "802a8e10d99129e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-5",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-5.json",
+      "ref": "2Cor 5:14",
+      "contentHash": "4d9960d3f3013645",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-5",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-5.json",
+      "ref": "2Cor 5:18",
+      "contentHash": "375aae3dd73b9ee1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-6",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-6.json",
+      "ref": "2Cor 6:2",
+      "contentHash": "591d11a19236b150",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-6",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-6.json",
+      "ref": "2Cor 6:5",
+      "contentHash": "2df8ac4e5071c487",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-6",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-6.json",
+      "ref": "2Cor 6:13",
+      "contentHash": "b04f1c49c0d7ac74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-7",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-7.json",
+      "ref": "2Cor 7:5",
+      "contentHash": "f174f3cb3441d436",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-7",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-7.json",
+      "ref": "2Cor 7:10",
+      "contentHash": "6988408ff6bfc9a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-7",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-7.json",
+      "ref": "2Cor 7:13",
+      "contentHash": "7c97d0861e252866",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-8",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-8.json",
+      "ref": "2Cor 8:2",
+      "contentHash": "ed5a054e306e7356",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-8",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-8.json",
+      "ref": "2Cor 8:9",
+      "contentHash": "b2ade5fdb6ac0a89",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-8",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-8.json",
+      "ref": "2Cor 8:23",
+      "contentHash": "cc5bf5fafe3ceac5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-9",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-9.json",
+      "ref": "2Cor 9:2",
+      "contentHash": "40aa7d64ad761b40",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-9",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-9.json",
+      "ref": "2Cor 9:6",
+      "contentHash": "b2402b87853af1b8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-9",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-9.json",
+      "ref": "2Cor 9:15",
+      "contentHash": "c5a7212c48be2796",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-10",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-10.json",
+      "ref": "2Cor 10:4",
+      "contentHash": "69dd705f7c5d132f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-10",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-10.json",
+      "ref": "2Cor 10:10",
+      "contentHash": "3a664ef5887a35bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-10",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-10.json",
+      "ref": "2Cor 10:18",
+      "contentHash": "cd91c3303c16f614",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-11",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-11.json",
+      "ref": "2Cor 11:2",
+      "contentHash": "40bd52664ed67f74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-11",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-11.json",
+      "ref": "2Cor 11:9",
+      "contentHash": "6b50bdc066f1f8c5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-11",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-11.json",
+      "ref": "2Cor 11:25",
+      "contentHash": "c1140a649d279dd8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-12",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-12.json",
+      "ref": "2Cor 12:4",
+      "contentHash": "978572919456e490",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-12",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-12.json",
+      "ref": "2Cor 12:7",
+      "contentHash": "316f3107db7cd770",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-12",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-12.json",
+      "ref": "2Cor 12:14",
+      "contentHash": "5fe688904d1253c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-13",
+      "question": "q1",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-13.json",
+      "ref": "2Cor 13:1",
+      "contentHash": "716522b52be57d13",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-13",
+      "question": "q2",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-13.json",
+      "ref": "2Cor 13:4",
+      "contentHash": "e99f60af6834e8ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-corinthians-chapter-13",
+      "question": "q3",
+      "file": "content/books/2-corinthians/chapters/2-corinthians-chapter-13.json",
+      "ref": "2Cor 13:11",
+      "contentHash": "f7563b2fe08a8593",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-basket-over-the-wall-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/a-basket-over-the-wall-quiz.json",
+      "ref": "2Cor 11:22",
+      "contentHash": "98e53b3b53263117",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-basket-over-the-wall-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/a-basket-over-the-wall-quiz.json",
+      "ref": "2Cor 11:25",
+      "contentHash": "12e3d03d0fd3f94f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-basket-over-the-wall-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/a-basket-over-the-wall-quiz.json",
+      "ref": "2Cor 11:33",
+      "contentHash": "70692273126f8345",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-basket-over-the-wall-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/a-basket-over-the-wall-quiz.json",
+      "ref": "2Cor 11:33",
+      "contentHash": "b788efee8adc20e3",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 11:33 never mentions Bab Kisan or any gate tradition; the answer comes only from the idea's page 5.",
+        "suggestedFix": "Replace with a passage question, e.g. 'What was Paul lowered in?' (a basket, 11:33), or mark this as a background question the scripture check skips."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "ambassadors-for-christ-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/ambassadors-for-christ-quiz.json",
+      "ref": "2Cor 5:17",
+      "contentHash": "db9c814994875ad6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "ambassadors-for-christ-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/ambassadors-for-christ-quiz.json",
+      "ref": "2Cor 5:20",
+      "contentHash": "16395a67cfe85f8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "ambassadors-for-christ-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/ambassadors-for-christ-quiz.json",
+      "ref": "2Cor 6:10",
+      "contentHash": "2e991734897545c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "ambassadors-for-christ-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/ambassadors-for-christ-quiz.json",
+      "ref": "2Cor 5:21",
+      "contentHash": "6e1635a454793dc0",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 5:21 says nothing about readers taking 'to be sin' as 'a sin offering'; the explanation's Hebrew-word claim is not in the verse.",
+        "suggestedFix": "Replace with a passage question, e.g. 'What does God make believers in Him, per 5:21?' (the righteousness of God), or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "aroma-of-christ-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/aroma-of-christ-quiz.json",
+      "ref": "2Cor 2:14",
+      "contentHash": "cd6bcaba8e04b5fa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "aroma-of-christ-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/aroma-of-christ-quiz.json",
+      "ref": "2Cor 2:16",
+      "contentHash": "deb01e5dbbce5f14",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "aroma-of-christ-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/aroma-of-christ-quiz.json",
+      "ref": "2Cor 3:2",
+      "contentHash": "b7a253a6fe4fd80b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "aroma-of-christ-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/aroma-of-christ-quiz.json",
+      "ref": "2Cor 3:3",
+      "contentHash": "0f8b81dae91fd9a5",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 3:3 does not mention Jeremiah or Ezekiel; the explanation cites Ezek 36:26 and Jer 31:33, outside the ref.",
+        "suggestedFix": "ref: \"2Cor 3:3; Jer 31:33; Ezek 36:26\" and reword to 'Which prophets also speak of God writing on hearts?', or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "do-not-be-yoked-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/do-not-be-yoked-quiz.json",
+      "ref": "Deut 22:10",
+      "contentHash": "cc1481dba5ad6852",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "do-not-be-yoked-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/do-not-be-yoked-quiz.json",
+      "ref": "2Cor 6:15",
+      "contentHash": "6b23025ca03db237",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "6:15 names Belial but never says who Belial is; 'a name for Satan' (and the explanation's 'Jewish name for the evil one') comes from the idea text, not the verse.",
+        "suggestedFix": "Ask 'Whom does Paul set against Christ in 6:15?' (Belial), or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "do-not-be-yoked-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/do-not-be-yoked-quiz.json",
+      "ref": "2Cor 6:16",
+      "contentHash": "ad7ede36ecb47d17",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "do-not-be-yoked-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/do-not-be-yoked-quiz.json",
+      "ref": "2Cor 7:2",
+      "contentHash": "9eb1256bfe7f0a5d",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Scholarly-theory question: 7:2 alone does not show that 6:14-7:1 interrupts anything; the 6:13 link in the explanation is outside the ref.",
+        "suggestedFix": "ref: \"2Cor 6:13; 7:2\" and mark as background, or replace with 'What does Paul ask in 7:2?' (make room for us in your hearts)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The reason (7:2 picks up the plea of 6:13, a sudden break) is on page 3; page 4 covers other theories, not this reason.",
+        "suggestedFix": "page: 3",
+        "page": 4
+      }
+    },
+    {
+      "quiz": "examine-yourselves-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/examine-yourselves-quiz.json",
+      "ref": "2Cor 12:14",
+      "contentHash": "d0b283bcc68bd053",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "examine-yourselves-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/examine-yourselves-quiz.json",
+      "ref": "2Cor 13:5",
+      "contentHash": "cae42c7bb65ed034",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "examine-yourselves-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/examine-yourselves-quiz.json",
+      "ref": "2Cor 13:12",
+      "contentHash": "d30acde0ba51ab46",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "examine-yourselves-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/examine-yourselves-quiz.json",
+      "ref": "2Cor 13:14",
+      "contentHash": "70670074b0d33c3f",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 13:14 does not say the verse is called 'the Grace' or that it closes services.",
+        "suggestedFix": "Replace with 'Which three does Paul name in his closing blessing?' (grace of Christ, love of God, fellowship of the Spirit), or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "god-of-all-comfort-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/god-of-all-comfort-quiz.json",
+      "ref": "2Cor 1:3",
+      "contentHash": "280ca74c09c4dbbd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "god-of-all-comfort-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/god-of-all-comfort-quiz.json",
+      "ref": "2Cor 1:4",
+      "contentHash": "ca44dcd7b3044fb3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "god-of-all-comfort-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/god-of-all-comfort-quiz.json",
+      "ref": "2Cor 1:9",
+      "contentHash": "e9e83b70856785a1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "god-of-all-comfort-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/god-of-all-comfort-quiz.json",
+      "ref": "2Cor 1:8",
+      "contentHash": "22f4d643d857e2f0",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 1:8 says only 'the province of Asia'; nothing links it to the riot in Ephesus or Artemis (Acts 19).",
+        "suggestedFix": "Replace with 'How heavy was the burden in Asia?' (so that they despaired even of life, 1:8), or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "godly-sorrow-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/godly-sorrow-quiz.json",
+      "ref": "2Cor 7:6",
+      "contentHash": "728e056a6d854604",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "godly-sorrow-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/godly-sorrow-quiz.json",
+      "ref": "2Cor 7:10",
+      "contentHash": "6d214cb021e93838",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "godly-sorrow-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/godly-sorrow-quiz.json",
+      "ref": "2Cor 7:16",
+      "contentHash": "c081628b0e004570",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "godly-sorrow-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/godly-sorrow-quiz.json",
+      "ref": "2Cor 7:5",
+      "contentHash": "0ba425f3b628eef4",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 7:5 names Macedonia but no city and nothing about Easton's dictionary.",
+        "suggestedFix": "Replace with 'Where had Paul just arrived in 7:5?' (Macedonia), or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "jars-of-clay-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/jars-of-clay-quiz.json",
+      "ref": "2Cor 4:6",
+      "contentHash": "f4a14c385a3a00b1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "jars-of-clay-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/jars-of-clay-quiz.json",
+      "ref": "2Cor 4:7",
+      "contentHash": "0838c300a2cf0c6e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "jars-of-clay-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/jars-of-clay-quiz.json",
+      "ref": "2Cor 4:17",
+      "contentHash": "4829c301428bfa5f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "jars-of-clay-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/jars-of-clay-quiz.json",
+      "ref": "2Cor 4:7",
+      "contentHash": "2e71a97ccae5c4ad",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 4:7 says nothing about Gideon or John Gill; the explanation cites Judges 7, outside the ref.",
+        "suggestedFix": "Replace with 'Why is the treasure in jars of clay?' (to show the power is from God, not us, 4:7), or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "my-grace-is-sufficient-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/my-grace-is-sufficient-quiz.json",
+      "ref": "2Cor 12:2",
+      "contentHash": "5acd0bf143d919a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "my-grace-is-sufficient-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/my-grace-is-sufficient-quiz.json",
+      "ref": "2Cor 12:8",
+      "contentHash": "822ba9d794c13416",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "my-grace-is-sufficient-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/my-grace-is-sufficient-quiz.json",
+      "ref": "2Cor 12:9",
+      "contentHash": "a7b8db1cff44957e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "my-grace-is-sufficient-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/my-grace-is-sufficient-quiz.json",
+      "ref": "2Cor 12:7",
+      "contentHash": "b47ac6d0a5e16265",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 12:7 does not say what the thorn was or what Chrysostom thought.",
+        "suggestedFix": "Replace with 'Why was Paul given the thorn?' (to keep him from becoming conceited, 12:7), or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "super-apostles-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/super-apostles-quiz.json",
+      "ref": "2Cor 10:5",
+      "contentHash": "77512c38d68aa99e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "super-apostles-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/super-apostles-quiz.json",
+      "ref": "2Cor 10:10",
+      "contentHash": "a5146813876a3f75",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "super-apostles-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/super-apostles-quiz.json",
+      "ref": "2Cor 11:14",
+      "contentHash": "7db06b2df3fdda31",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "super-apostles-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/super-apostles-quiz.json",
+      "ref": "2Cor 11:5",
+      "contentHash": "464f467c69166b30",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 11:5 does not identify the super-apostles or mention Chrysostom.",
+        "suggestedFix": "Replace with 'How does Paul compare himself to the super-apostles in 11:5?' (in no way inferior), or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-cheerful-giver-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/the-cheerful-giver-quiz.json",
+      "ref": "2Cor 8:1-2",
+      "contentHash": "c6b1ee82a563cdff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-cheerful-giver-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/the-cheerful-giver-quiz.json",
+      "ref": "2Cor 8:15",
+      "contentHash": "72663e3c5a3ae8e3",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "8:15 quotes 'gathered much ... gathered little' but never names manna or the wilderness, so the passage alone does not identify the story.",
+        "suggestedFix": "ref: \"Exod 16:17-18; 2Cor 8:15\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-cheerful-giver-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/the-cheerful-giver-quiz.json",
+      "ref": "2Cor 9:7",
+      "contentHash": "f5821abb68c2f307",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-cheerful-giver-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/the-cheerful-giver-quiz.json",
+      "ref": "2Cor 8:18",
+      "contentHash": "d6add80b53ef707f",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 8:18 leaves the brother unnamed; Luke and the early writers come only from the idea's page 5.",
+        "suggestedFix": "Replace with 'Who is sent along with the brother in 8:18?' (Titus), or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "the-earthly-tent-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/the-earthly-tent-quiz.json",
+      "ref": "2Cor 5:1",
+      "contentHash": "759e49a39f093447",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-earthly-tent-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/the-earthly-tent-quiz.json",
+      "ref": "2Cor 5:7",
+      "contentHash": "50658850216b823a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-earthly-tent-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/the-earthly-tent-quiz.json",
+      "ref": "2Cor 5:10",
+      "contentHash": "c4627bd7fcb7ee99",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-earthly-tent-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/the-earthly-tent-quiz.json",
+      "ref": "2Cor 5:6-8",
+      "contentHash": "213dfa6aff98ed10",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 5:6-8 does not mention any church or teaching about soul sleep.",
+        "suggestedFix": "Replace with 'What would Paul prefer, per 5:8?' (to be away from the body and at home with the Lord), or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-veil-removed-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/the-veil-removed-quiz.json",
+      "ref": "2Cor 3:7",
+      "contentHash": "e9b65ba00af7af18",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-veil-removed-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/the-veil-removed-quiz.json",
+      "ref": "2Cor 3:16",
+      "contentHash": "975af6d461c2aefa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-veil-removed-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/the-veil-removed-quiz.json",
+      "ref": "2Cor 3:17",
+      "contentHash": "59466de59b4e1247",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-veil-removed-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/the-veil-removed-quiz.json",
+      "ref": "2Cor 3:14-15",
+      "contentHash": "2af0376e486c10bb",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Background question: 3:14-15 speaks of a veil over hearts but says nothing of medieval art or Synagoga.",
+        "suggestedFix": "Replace with 'When does a veil cover their hearts, per 3:15?' (when Moses is read), or mark as background."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "yes-in-christ-quiz",
+      "question": "q1",
+      "file": "content/books/2-corinthians/quizzes/yes-in-christ-quiz.json",
+      "ref": "2Cor 1:17",
+      "contentHash": "842161c10721e8cd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "yes-in-christ-quiz",
+      "question": "q2",
+      "file": "content/books/2-corinthians/quizzes/yes-in-christ-quiz.json",
+      "ref": "2Cor 1:20",
+      "contentHash": "787b367aa37dd974",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "yes-in-christ-quiz",
+      "question": "q3",
+      "file": "content/books/2-corinthians/quizzes/yes-in-christ-quiz.json",
+      "ref": "2Cor 2:4",
+      "contentHash": "e1b0d65b88242197",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "yes-in-christ-quiz",
+      "question": "q4",
+      "file": "content/books/2-corinthians/quizzes/yes-in-christ-quiz.json",
+      "ref": "2Cor 2:7",
+      "contentHash": "ad6a79fcbcb403c2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

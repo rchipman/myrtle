@@ -1,0 +1,2473 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "2-kings",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 141,
+    "needsFix": 6,
+    "small": 0,
+    "pass": 135
+  },
+  "coverage": {
+    "ideaQuestions": 66,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "2-kings-chapter-1",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-1.json",
+      "ref": "2Kgs 1:1",
+      "contentHash": "1107a5e5b51e1462",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-1",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-1.json",
+      "ref": "2Kgs 1:8",
+      "contentHash": "c4c64623994065f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-1",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-1.json",
+      "ref": "2Kgs 1:13",
+      "contentHash": "636e7bc11b4f74df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-2",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-2.json",
+      "ref": "2Kgs 2:11",
+      "contentHash": "9a1401430bc03339",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-2",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-2.json",
+      "ref": "2Kgs 2:14",
+      "contentHash": "0bf4a84c4f9e6946",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-2",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-2.json",
+      "ref": "2Kgs 2:21",
+      "contentHash": "1058dfcf712475cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-3",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-3.json",
+      "ref": "2Kgs 3:4",
+      "contentHash": "9652f0a18d9f12d0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-3",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-3.json",
+      "ref": "2Kgs 3:15",
+      "contentHash": "1245f0cd48ad5da5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-3",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-3.json",
+      "ref": "2Kgs 3:22",
+      "contentHash": "d7a1a6e614c7bb3a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-4",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-4.json",
+      "ref": "2Kgs 4:6",
+      "contentHash": "d9287e8ee1aa0bbc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-4",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-4.json",
+      "ref": "2Kgs 4:41",
+      "contentHash": "2ae7a4895855db08",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-4",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-4.json",
+      "ref": "2Kgs 4:43",
+      "contentHash": "e468609cc883d95f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-5",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-5.json",
+      "ref": "2Kgs 5:1",
+      "contentHash": "1f59a8cdb8bdf5f2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-5",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-5.json",
+      "ref": "2Kgs 5:12",
+      "contentHash": "6e6ee3a50cc0241c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-5",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-5.json",
+      "ref": "2Kgs 5:13",
+      "contentHash": "5e242450d398c516",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-6",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-6.json",
+      "ref": "2Kgs 6:18",
+      "contentHash": "edc8a75bf5ba5343",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-6",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-6.json",
+      "ref": "2Kgs 6:20",
+      "contentHash": "0fe068ad83f3f55b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-6",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-6.json",
+      "ref": "2Kgs 6:25",
+      "contentHash": "d2d36b4f142e19c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-7",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-7.json",
+      "ref": "2Kgs 7:3",
+      "contentHash": "c302a73b740e1190",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-7",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-7.json",
+      "ref": "2Kgs 7:6",
+      "contentHash": "af3dfe602a3bf587",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-7",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-7.json",
+      "ref": "2Kgs 7:16",
+      "contentHash": "9757a1a2e3cdb54f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-8",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-8.json",
+      "ref": "2Kgs 8:1",
+      "contentHash": "152c0f8d09f3123a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-8",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-8.json",
+      "ref": "2Kgs 8:5",
+      "contentHash": "775dd4955229e398",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-8",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-8.json",
+      "ref": "2Kgs 8:20",
+      "contentHash": "3a5d82746dd1c0a3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-9",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-9.json",
+      "ref": "2Kgs 9:13",
+      "contentHash": "09518d6d10da7f8b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-9",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-9.json",
+      "ref": "2Kgs 9:4",
+      "contentHash": "4f535cb01687a717",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "9:4 only says the young prophet went to Ramoth-gilead; it does not mention Jehu, the army or the anointing (9:5-6).",
+        "suggestedFix": "ref: \"2Kgs 9:4-6\""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-9",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-9.json",
+      "ref": "2Kgs 9:30",
+      "contentHash": "5030f8345898a3c2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-10",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-10.json",
+      "ref": "2Kgs 10:1",
+      "contentHash": "5bfd451bdaeb9d49",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-10",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-10.json",
+      "ref": "2Kgs 10:27",
+      "contentHash": "b875186a89389c88",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-10",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-10.json",
+      "ref": "2Kgs 10:36",
+      "contentHash": "ac263d6f79e02c94",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-11",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-11.json",
+      "ref": "2Kgs 11:2",
+      "contentHash": "f075f601f43cc3e1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-11",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-11.json",
+      "ref": "2Kgs 11:12",
+      "contentHash": "d4c22ccf0ef9ea0b",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "11:12 says Jehoiada put the crown on him and 'presented him with the Testimony'; the prompt's 'put on Joash' does not match the passage's wording for the Testimony.",
+        "suggestedFix": "Prompt: 'Besides the crown, what did Jehoiada present to Joash?'"
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-11",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-11.json",
+      "ref": "2Kgs 11:18",
+      "contentHash": "b264c7bf8c5f70ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-12",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-12.json",
+      "ref": "2Kgs 12:1",
+      "contentHash": "c5d5f6100194cccb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-12",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-12.json",
+      "ref": "2Kgs 12:9",
+      "contentHash": "77a051c6fcb14e51",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-12",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-12.json",
+      "ref": "2Kgs 12:18",
+      "contentHash": "ff402bc9344fbb5f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-13",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-13.json",
+      "ref": "2Kgs 13:7",
+      "contentHash": "c38b0c05dec87703",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-13",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-13.json",
+      "ref": "2Kgs 13:17",
+      "contentHash": "05e02e34a4172b6c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-13",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-13.json",
+      "ref": "2Kgs 13:20",
+      "contentHash": "99be1bb600cb5f86",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-14",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-14.json",
+      "ref": "2Kgs 14:7",
+      "contentHash": "88c6650470bbea58",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-14",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-14.json",
+      "ref": "2Kgs 14:13",
+      "contentHash": "da6bffa729385c4a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-14",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-14.json",
+      "ref": "2Kgs 14:23",
+      "contentHash": "21150b253df5c465",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-15",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-15.json",
+      "ref": "2Kgs 15:13",
+      "contentHash": "0f909f6005f5ba9e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-15",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-15.json",
+      "ref": "2Kgs 15:5",
+      "contentHash": "de73e44e8da358b1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-15",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-15.json",
+      "ref": "2Kgs 15:35",
+      "contentHash": "0f0423fb2fdac58e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-16",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-16.json",
+      "ref": "2Kgs 16:5",
+      "contentHash": "82b0c3118e79c038",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-16",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-16.json",
+      "ref": "2Kgs 16:9",
+      "contentHash": "e7dc42765ab41a49",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-16",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-16.json",
+      "ref": "2Kgs 16:20",
+      "contentHash": "14a42b63f82fe83f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-17",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-17.json",
+      "ref": "2Kgs 17:1",
+      "contentHash": "836fb721553b4be8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-17",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-17.json",
+      "ref": "2Kgs 17:6",
+      "contentHash": "94f46ccc98e6e74f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-17",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-17.json",
+      "ref": "2Kgs 17:25",
+      "contentHash": "822d9d6e9d65ad1a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-18",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-18.json",
+      "ref": "2Kgs 18:2",
+      "contentHash": "608cec4750efcfc0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-18",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-18.json",
+      "ref": "2Kgs 18:26",
+      "contentHash": "b28dd2ca3f896c4c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-18",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-18.json",
+      "ref": "2Kgs 18:36",
+      "contentHash": "786b691a887d20c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-19",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-19.json",
+      "ref": "2Kgs 19:2",
+      "contentHash": "8717c67afea8a39f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-19",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-19.json",
+      "ref": "2Kgs 19:9",
+      "contentHash": "f160c78b2d3e9643",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-19",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-19.json",
+      "ref": "2Kgs 19:37",
+      "contentHash": "b5ab1931312096c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-20",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-20.json",
+      "ref": "2Kgs 20:2",
+      "contentHash": "cebbdb2f65d1466e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-20",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-20.json",
+      "ref": "2Kgs 20:7",
+      "contentHash": "1a13e20a83c4aec1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-20",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-20.json",
+      "ref": "2Kgs 20:12",
+      "contentHash": "77dd6e3997fd38e1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-21",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-21.json",
+      "ref": "2Kgs 21:3",
+      "contentHash": "59ee2a5840853800",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-21",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-21.json",
+      "ref": "2Kgs 21:18",
+      "contentHash": "c6f99df88134d25c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-21",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-21.json",
+      "ref": "2Kgs 21:19",
+      "contentHash": "50c199828b211eb4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-22",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-22.json",
+      "ref": "2Kgs 22:1",
+      "contentHash": "c30dbe0472d7b58c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-22",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-22.json",
+      "ref": "2Kgs 22:10",
+      "contentHash": "8b0d16bedea400ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-22",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-22.json",
+      "ref": "2Kgs 22:14",
+      "contentHash": "6aa22b51fe6ff499",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-23",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-23.json",
+      "ref": "2Kgs 23:3",
+      "contentHash": "b714c081f552a19b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-23",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-23.json",
+      "ref": "2Kgs 23:15",
+      "contentHash": "5b7f664a3ea2e0e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-23",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-23.json",
+      "ref": "2Kgs 23:21",
+      "contentHash": "d21b802932c8afe6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-24",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-24.json",
+      "ref": "2Kgs 24:17",
+      "contentHash": "07a186a7470e8d4d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-24",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-24.json",
+      "ref": "2Kgs 24:8",
+      "contentHash": "8f94f4797220a518",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-24",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-24.json",
+      "ref": "2Kgs 24:14",
+      "contentHash": "11af74e66e4dcf6f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-25",
+      "question": "q1",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-25.json",
+      "ref": "2Kgs 25:1",
+      "contentHash": "603ec79f01340a1a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-25",
+      "question": "q2",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-25.json",
+      "ref": "2Kgs 25:6",
+      "contentHash": "3a81f4f9af02c347",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-kings-chapter-25",
+      "question": "q3",
+      "file": "content/books/2-kings/chapters/2-kings-chapter-25.json",
+      "ref": "2Kgs 25:22",
+      "contentHash": "d5661965cb943ac7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-day-of-good-news-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/a-day-of-good-news-quiz.json",
+      "ref": "2Kgs 7:2",
+      "contentHash": "d7e25a217dfeecd1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-day-of-good-news-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/a-day-of-good-news-quiz.json",
+      "ref": "2Kgs 7:6",
+      "contentHash": "21b39134d8c52a12",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "7:6 gives the sound of a great army and their fear, but never says the Arameans fled; the flight is in 7:7.",
+        "suggestedFix": "ref: \"2Kgs 7:6-7\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-day-of-good-news-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/a-day-of-good-news-quiz.json",
+      "ref": "2Kgs 7:9",
+      "contentHash": "c5eca917778d66f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-day-of-good-news-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/a-day-of-good-news-quiz.json",
+      "ref": "2Kgs 8:12",
+      "contentHash": "f08a84d870d61355",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "assyria-comes-west-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/assyria-comes-west-quiz.json",
+      "ref": "2Kgs 14:25",
+      "contentHash": "3aeb73cb90f92499",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "assyria-comes-west-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/assyria-comes-west-quiz.json",
+      "ref": "2Kgs 15:19",
+      "contentHash": "330527ffab4caa98",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "assyria-comes-west-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/assyria-comes-west-quiz.json",
+      "ref": "2Kgs 16:7",
+      "contentHash": "3e832f473b473dec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "assyria-comes-west-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/assyria-comes-west-quiz.json",
+      "ref": "2Kgs 16:10",
+      "contentHash": "64017f8610640380",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "athaliah-and-joash-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/athaliah-and-joash-quiz.json",
+      "ref": "2Kgs 11:3",
+      "contentHash": "4bb4ade481ab19a3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "athaliah-and-joash-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/athaliah-and-joash-quiz.json",
+      "ref": "2Kgs 11:12",
+      "contentHash": "7d84df7e65815928",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "athaliah-and-joash-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/athaliah-and-joash-quiz.json",
+      "ref": "2Kgs 11:14",
+      "contentHash": "a174f49fd11ecd27",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "athaliah-and-joash-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/athaliah-and-joash-quiz.json",
+      "ref": "2Kgs 11:21",
+      "contentHash": "35c80352dc36bd1a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "chariot-of-fire-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/chariot-of-fire-quiz.json",
+      "ref": "2Kgs 2:9",
+      "contentHash": "e2155ab71bc252bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "chariot-of-fire-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/chariot-of-fire-quiz.json",
+      "ref": "2Kgs 2:11",
+      "contentHash": "a369faa515678144",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "chariot-of-fire-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/chariot-of-fire-quiz.json",
+      "ref": "2Kgs 2:14",
+      "contentHash": "a90263291fc87b17",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "chariot-of-fire-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/chariot-of-fire-quiz.json",
+      "ref": "2Kgs 2:15",
+      "contentHash": "d0307adc00a55803",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "elisha-and-the-bears-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/elisha-and-the-bears-quiz.json",
+      "ref": "2Kgs 2:21",
+      "contentHash": "b3f3e60f7757f314",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "elisha-and-the-bears-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/elisha-and-the-bears-quiz.json",
+      "ref": "2Kgs 2:23",
+      "contentHash": "3ee0c25f92a77f91",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "elisha-and-the-bears-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/elisha-and-the-bears-quiz.json",
+      "ref": "2Kgs 3:16",
+      "contentHash": "ecfa90cb74fd1cdc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "elisha-and-the-bears-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/elisha-and-the-bears-quiz.json",
+      "ref": "2Kgs 3:22",
+      "contentHash": "17f7a2f0f8728676",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:22 only says the water looked red as blood to the Moabites; it does not say they attacked the camp or why (3:23-24).",
+        "suggestedFix": "ref: \"2Kgs 3:22-24\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "elishas-last-arrows-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/elishas-last-arrows-quiz.json",
+      "ref": "2Kgs 13:14",
+      "contentHash": "8844efe1031e0db4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "elishas-last-arrows-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/elishas-last-arrows-quiz.json",
+      "ref": "2Kgs 13:18",
+      "contentHash": "9507b11938459e85",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "elishas-last-arrows-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/elishas-last-arrows-quiz.json",
+      "ref": "2Kgs 13:21",
+      "contentHash": "8566ee434836d575",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "fifteen-more-years-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/fifteen-more-years-quiz.json",
+      "ref": "2Kgs 20:6",
+      "contentHash": "4ecf2002e70565ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "fifteen-more-years-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/fifteen-more-years-quiz.json",
+      "ref": "2Kgs 20:11",
+      "contentHash": "c307928bb1bd1b77",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "fifteen-more-years-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/fifteen-more-years-quiz.json",
+      "ref": "2Kgs 20:15",
+      "contentHash": "6802d41f7fd79338",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "fifteen-more-years-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/fifteen-more-years-quiz.json",
+      "ref": "2Kgs 20:20",
+      "contentHash": "8f2c3d04f4d781c9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "is-there-no-god-in-israel-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/is-there-no-god-in-israel-quiz.json",
+      "ref": "2Kgs 1:2",
+      "contentHash": "271ecfda4936f06d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "is-there-no-god-in-israel-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/is-there-no-god-in-israel-quiz.json",
+      "ref": "2Kgs 1:10",
+      "contentHash": "8afff1bdb21e4f9d",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Prompt asks about the first two captains, but 1:10 covers only the first; the second captain's fate is in 1:12.",
+        "suggestedFix": "ref: \"2Kgs 1:10-12\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "is-there-no-god-in-israel-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/is-there-no-god-in-israel-quiz.json",
+      "ref": "2Kgs 1:16",
+      "contentHash": "88f78a3445b231dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "is-there-no-god-in-israel-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/is-there-no-god-in-israel-quiz.json",
+      "ref": "2Kgs 1:17",
+      "contentHash": "3a87c0a31d6f8f60",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "jehus-purge-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/jehus-purge-quiz.json",
+      "ref": "2Kgs 9:10",
+      "contentHash": "050e394a64136bd9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "jehus-purge-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/jehus-purge-quiz.json",
+      "ref": "2Kgs 9:20",
+      "contentHash": "1ea33fc0936ad03a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "jehus-purge-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/jehus-purge-quiz.json",
+      "ref": "2Kgs 10:16",
+      "contentHash": "168e401315f1c373",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "jehus-purge-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/jehus-purge-quiz.json",
+      "ref": "2Kgs 10:29",
+      "contentHash": "21357035102db7b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "jerusalem-falls-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/jerusalem-falls-quiz.json",
+      "ref": "2Kgs 24:14",
+      "contentHash": "04ab191222e5daca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "jerusalem-falls-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/jerusalem-falls-quiz.json",
+      "ref": "2Kgs 24:17",
+      "contentHash": "dc50de2150b59cc7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": false,
+        "notes": "Page 2 (not page 1) says Nebuchadnezzar makes Jehoiachin's uncle king and renames him Zedekiah, but the idea never gives the uncle's original name Mattaniah, so the reader must guess that Mattaniah is the uncle.",
+        "suggestedFix": "page: 2; and on page 2 change 'makes Jehoiachin's uncle king and renames him Zedekiah' to 'makes Jehoiachin's uncle Mattaniah king and renames him Zedekiah'",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "jerusalem-falls-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/jerusalem-falls-quiz.json",
+      "ref": "2Kgs 25:25",
+      "contentHash": "c4ce91078081494f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "jerusalem-falls-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/jerusalem-falls-quiz.json",
+      "ref": "2Kgs 25:29",
+      "contentHash": "8a60b48ee4d7ae1e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "manasseh-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/manasseh-quiz.json",
+      "ref": "2Kgs 21:1",
+      "contentHash": "b6b1758d78a5265e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "manasseh-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/manasseh-quiz.json",
+      "ref": "2Kgs 21:13",
+      "contentHash": "17156201fb18c9a0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "manasseh-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/manasseh-quiz.json",
+      "ref": "2Kgs 21:24",
+      "contentHash": "21b057e85a6cfd19",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "naaman-is-healed-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/naaman-is-healed-quiz.json",
+      "ref": "2Kgs 5:3",
+      "contentHash": "c307a891a5a24a41",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "5:3 says only 'She said to her mistress'; that she was a young girl captured from Israel is in 5:2.",
+        "suggestedFix": "ref: \"2Kgs 5:2-3\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "naaman-is-healed-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/naaman-is-healed-quiz.json",
+      "ref": "2Kgs 5:10",
+      "contentHash": "549da34d2fa7f63a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "naaman-is-healed-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/naaman-is-healed-quiz.json",
+      "ref": "2Kgs 5:17",
+      "contentHash": "07f29f9f3896c268",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "naaman-is-healed-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/naaman-is-healed-quiz.json",
+      "ref": "2Kgs 5:27",
+      "contentHash": "bd07ee4846ebd2fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "open-his-eyes-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/open-his-eyes-quiz.json",
+      "ref": "2Kgs 6:5",
+      "contentHash": "84f74d22a63e4e01",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "open-his-eyes-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/open-his-eyes-quiz.json",
+      "ref": "2Kgs 6:13",
+      "contentHash": "59f8745649e1b3fc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "open-his-eyes-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/open-his-eyes-quiz.json",
+      "ref": "2Kgs 6:17",
+      "contentHash": "117934179f0fe722",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "open-his-eyes-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/open-his-eyes-quiz.json",
+      "ref": "2Kgs 6:22",
+      "contentHash": "4a6c25077380b655",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "sennacherib-at-the-gates-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/sennacherib-at-the-gates-quiz.json",
+      "ref": "2Kgs 18:4",
+      "contentHash": "0ac8118c9b2c5a25",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "sennacherib-at-the-gates-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/sennacherib-at-the-gates-quiz.json",
+      "ref": "2Kgs 18:21",
+      "contentHash": "01b6306fa01aa912",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "sennacherib-at-the-gates-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/sennacherib-at-the-gates-quiz.json",
+      "ref": "2Kgs 19:14",
+      "contentHash": "b8c9782a17dc0f40",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "sennacherib-at-the-gates-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/sennacherib-at-the-gates-quiz.json",
+      "ref": "2Kgs 19:36",
+      "contentHash": "06f4555f2b248ba8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-book-of-the-law-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/the-book-of-the-law-quiz.json",
+      "ref": "2Kgs 22:8",
+      "contentHash": "58ab6f7d7c857aa1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-book-of-the-law-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/the-book-of-the-law-quiz.json",
+      "ref": "2Kgs 22:11",
+      "contentHash": "ca47ea71643af646",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-book-of-the-law-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/the-book-of-the-law-quiz.json",
+      "ref": "2Kgs 22:14",
+      "contentHash": "aa269672df8b7b7f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-book-of-the-law-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/the-book-of-the-law-quiz.json",
+      "ref": "2Kgs 23:29",
+      "contentHash": "158f70d363d92e4d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-fall-of-samaria-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/the-fall-of-samaria-quiz.json",
+      "ref": "2Kgs 17:4",
+      "contentHash": "bdb9b57af567513b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-fall-of-samaria-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/the-fall-of-samaria-quiz.json",
+      "ref": "2Kgs 17:5",
+      "contentHash": "357218c433e720a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-fall-of-samaria-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/the-fall-of-samaria-quiz.json",
+      "ref": "2Kgs 17:18",
+      "contentHash": "60e643105122dddc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-fall-of-samaria-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/the-fall-of-samaria-quiz.json",
+      "ref": "2Kgs 17:27",
+      "contentHash": "645b868c971efb4f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-shunammite-woman-quiz",
+      "question": "q1",
+      "file": "content/books/2-kings/quizzes/the-shunammite-woman-quiz.json",
+      "ref": "2Kgs 4:2",
+      "contentHash": "d85c0481ac3a7352",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-shunammite-woman-quiz",
+      "question": "q2",
+      "file": "content/books/2-kings/quizzes/the-shunammite-woman-quiz.json",
+      "ref": "2Kgs 4:10",
+      "contentHash": "11aa3705b080fa77",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-shunammite-woman-quiz",
+      "question": "q3",
+      "file": "content/books/2-kings/quizzes/the-shunammite-woman-quiz.json",
+      "ref": "2Kgs 4:26",
+      "contentHash": "cdc14beccf9b94c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-shunammite-woman-quiz",
+      "question": "q4",
+      "file": "content/books/2-kings/quizzes/the-shunammite-woman-quiz.json",
+      "ref": "2Kgs 4:43",
+      "contentHash": "358454aa0bc63400",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    }
+  ]
+}

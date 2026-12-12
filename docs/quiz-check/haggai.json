@@ -1,0 +1,493 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "haggai",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 25,
+    "needsFix": 1,
+    "small": 2,
+    "pass": 22
+  },
+  "coverage": {
+    "ideaQuestions": 19,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "haggai-chapter-1",
+      "question": "q1",
+      "file": "content/books/haggai/chapters/haggai-chapter-1.json",
+      "ref": "Hag 1:1",
+      "contentHash": "d5be4f9b00b10660",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "haggai-chapter-1",
+      "question": "q2",
+      "file": "content/books/haggai/chapters/haggai-chapter-1.json",
+      "ref": "Hag 1:10",
+      "contentHash": "8f70aa21c483c649",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:10 backs 'dew and crops', but the prompt's 'because his house lay in ruins' comes from 1:9, outside the ref; 1:10 says only 'on account of you'.",
+        "suggestedFix": "ref: \"Hag 1:9-10\""
+      }
+    },
+    {
+      "quiz": "haggai-chapter-1",
+      "question": "q3",
+      "file": "content/books/haggai/chapters/haggai-chapter-1.json",
+      "ref": "Hag 1:12",
+      "contentHash": "64a1e9b8a713b240",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "haggai-chapter-2",
+      "question": "q1",
+      "file": "content/books/haggai/chapters/haggai-chapter-2.json",
+      "ref": "Hag 2:5",
+      "contentHash": "3f07358339397d90",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "haggai-chapter-2",
+      "question": "q2",
+      "file": "content/books/haggai/chapters/haggai-chapter-2.json",
+      "ref": "Hag 2:19",
+      "contentHash": "115feded50096023",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "haggai-chapter-2",
+      "question": "q3",
+      "file": "content/books/haggai/chapters/haggai-chapter-2.json",
+      "ref": "Hag 2:23",
+      "contentHash": "c1137ad1dd2e23ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "consider-your-ways-quiz",
+      "question": "q1",
+      "file": "content/books/haggai/quizzes/consider-your-ways-quiz.json",
+      "ref": "Hag 1:2",
+      "contentHash": "710c06f561a1ebc0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "consider-your-ways-quiz",
+      "question": "q2",
+      "file": "content/books/haggai/quizzes/consider-your-ways-quiz.json",
+      "ref": "Hag 1:4",
+      "contentHash": "1c8d35d844fc272c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "consider-your-ways-quiz",
+      "question": "q3",
+      "file": "content/books/haggai/quizzes/consider-your-ways-quiz.json",
+      "ref": "Hag 1:6",
+      "contentHash": "0a274b033de5d96d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "consider-your-ways-quiz",
+      "question": "q4",
+      "file": "content/books/haggai/quizzes/consider-your-ways-quiz.json",
+      "ref": "Hag 1:8",
+      "contentHash": "8ddb34d342d33a36",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "holy-and-unclean-quiz",
+      "question": "q1",
+      "file": "content/books/haggai/quizzes/holy-and-unclean-quiz.json",
+      "ref": "Hag 2:12",
+      "contentHash": "ea65251e463e3abf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "holy-and-unclean-quiz",
+      "question": "q2",
+      "file": "content/books/haggai/quizzes/holy-and-unclean-quiz.json",
+      "ref": "Hag 2:14",
+      "contentHash": "cd085668959c363e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "holy-and-unclean-quiz",
+      "question": "q3",
+      "file": "content/books/haggai/quizzes/holy-and-unclean-quiz.json",
+      "ref": "Hag 2:16",
+      "contentHash": "82f0ff3e75c60097",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "holy-and-unclean-quiz",
+      "question": "q4",
+      "file": "content/books/haggai/quizzes/holy-and-unclean-quiz.json",
+      "ref": "Hag 2:19",
+      "contentHash": "3fb0a426131041bd",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:19 has 'from this day on, I will bless you', but the prompt's 'the day the foundation was laid' is 2:18, outside the ref.",
+        "suggestedFix": "ref: \"Hag 2:18-19\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "i-am-with-you-quiz",
+      "question": "q1",
+      "file": "content/books/haggai/quizzes/i-am-with-you-quiz.json",
+      "ref": "Hag 1:12",
+      "contentHash": "9f58e7e6ab89b314",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "i-am-with-you-quiz",
+      "question": "q2",
+      "file": "content/books/haggai/quizzes/i-am-with-you-quiz.json",
+      "ref": "Hag 1:13",
+      "contentHash": "49384f35f9c47c46",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "i-am-with-you-quiz",
+      "question": "q3",
+      "file": "content/books/haggai/quizzes/i-am-with-you-quiz.json",
+      "ref": "Hag 1:14",
+      "contentHash": "8706368fbbaf0d84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "i-am-with-you-quiz",
+      "question": "q4",
+      "file": "content/books/haggai/quizzes/i-am-with-you-quiz.json",
+      "ref": "Hag 1:15",
+      "contentHash": "c01f19952b93323b",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:15 is only a date fragment; that the work on the house began then is stated in 1:14, outside the ref.",
+        "suggestedFix": "ref: \"Hag 1:14-15\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "my-signet-ring-quiz",
+      "question": "q1",
+      "file": "content/books/haggai/quizzes/my-signet-ring-quiz.json",
+      "ref": "Hag 2:22",
+      "contentHash": "2dbf3d13d6ab18f3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "my-signet-ring-quiz",
+      "question": "q2",
+      "file": "content/books/haggai/quizzes/my-signet-ring-quiz.json",
+      "ref": "Hag 2:23",
+      "contentHash": "70fd30381d3a9399",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "my-signet-ring-quiz",
+      "question": "q3",
+      "file": "content/books/haggai/quizzes/my-signet-ring-quiz.json",
+      "ref": "Jer 22:24",
+      "contentHash": "1579a8c7ae7c7283",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-latter-glory-quiz",
+      "question": "q1",
+      "file": "content/books/haggai/quizzes/the-latter-glory-quiz.json",
+      "ref": "Hag 2:3",
+      "contentHash": "2e2c0efca98ce1aa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-latter-glory-quiz",
+      "question": "q2",
+      "file": "content/books/haggai/quizzes/the-latter-glory-quiz.json",
+      "ref": "Hag 2:4",
+      "contentHash": "2198360d7abf6559",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-latter-glory-quiz",
+      "question": "q3",
+      "file": "content/books/haggai/quizzes/the-latter-glory-quiz.json",
+      "ref": "Hag 2:8",
+      "contentHash": "baccc8df7e200ae4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-latter-glory-quiz",
+      "question": "q4",
+      "file": "content/books/haggai/quizzes/the-latter-glory-quiz.json",
+      "ref": "Hag 2:9",
+      "contentHash": "7e9269e10a0bccbe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,2426 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "2-samuel",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 132,
+    "needsFix": 5,
+    "small": 1,
+    "pass": 126
+  },
+  "coverage": {
+    "ideaQuestions": 60,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 42,
+    "missingPage": 18
+  },
+  "questions": [
+    {
+      "quiz": "2-samuel-chapter-1",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-1.json",
+      "ref": "2Sam 1:13",
+      "contentHash": "6956cafd6ea81cbd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-1",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-1.json",
+      "ref": "2Sam 1:11",
+      "contentHash": "f77eabdc6aa85af3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-1",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-1.json",
+      "ref": "2Sam 1:19",
+      "contentHash": "50e04bdf0085aa7f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-2",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-2.json",
+      "ref": "2Sam 2:1",
+      "contentHash": "ff4d9a3886588205",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-2",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-2.json",
+      "ref": "2Sam 2:10",
+      "contentHash": "53976cf39f9035b8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-2",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-2.json",
+      "ref": "2Sam 2:23",
+      "contentHash": "0252b88b181a475d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-3",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-3.json",
+      "ref": "2Sam 3:13",
+      "contentHash": "573f0e56c8e6100c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-3",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-3.json",
+      "ref": "2Sam 3:27",
+      "contentHash": "e45351b610fce512",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-3",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-3.json",
+      "ref": "2Sam 3:32",
+      "contentHash": "e2510b3424370ebb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-4",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-4.json",
+      "ref": "2Sam 4:4",
+      "contentHash": "d6ee89541bc6b23d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-4",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-4.json",
+      "ref": "2Sam 4:5",
+      "contentHash": "4084656893e3a1f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-4",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-4.json",
+      "ref": "2Sam 4:12",
+      "contentHash": "612f99eefb2a4269",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-5",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-5.json",
+      "ref": "2Sam 5:4",
+      "contentHash": "31bd89caa376cc79",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-5",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-5.json",
+      "ref": "2Sam 5:9",
+      "contentHash": "9099bf3a1841197b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-5",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-5.json",
+      "ref": "2Sam 5:24",
+      "contentHash": "14afe050231f8686",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-6",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-6.json",
+      "ref": "2Sam 6:6",
+      "contentHash": "05b0ac42099646ad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-6",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-6.json",
+      "ref": "2Sam 6:11",
+      "contentHash": "7528465f8e345e59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-6",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-6.json",
+      "ref": "2Sam 6:16",
+      "contentHash": "571830f6324175eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-7",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-7.json",
+      "ref": "2Sam 7:2",
+      "contentHash": "669ceaf406aa7124",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-7",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-7.json",
+      "ref": "2Sam 7:11",
+      "contentHash": "68369594496a5bdd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-7",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-7.json",
+      "ref": "2Sam 7:16",
+      "contentHash": "ff3bd6d6cabd19ae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-8",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-8.json",
+      "ref": "2Sam 8:7",
+      "contentHash": "31f6b2ffb597ab85",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-8",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-8.json",
+      "ref": "2Sam 8:11",
+      "contentHash": "34e0ccc4993497ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-8",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-8.json",
+      "ref": "2Sam 8:16",
+      "contentHash": "5b03c166c73c0453",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-9",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-9.json",
+      "ref": "2Sam 9:1",
+      "contentHash": "f31593c8add8752e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-9",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-9.json",
+      "ref": "2Sam 9:4",
+      "contentHash": "ddcc05c16b00e6b0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-9",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-9.json",
+      "ref": "2Sam 9:7",
+      "contentHash": "30e114e93ecb24b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-10",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-10.json",
+      "ref": "2Sam 10:2",
+      "contentHash": "1a1daaff372eeb47",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-10",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-10.json",
+      "ref": "2Sam 10:4",
+      "contentHash": "5d474ecd069e129f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-10",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-10.json",
+      "ref": "2Sam 10:6",
+      "contentHash": "afd75ac4ac2f1ee2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-11",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-11.json",
+      "ref": "2Sam 11:1",
+      "contentHash": "a7ba14dc0dd0a756",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-11",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-11.json",
+      "ref": "2Sam 11:9",
+      "contentHash": "d9729b13c70e759b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-11",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-11.json",
+      "ref": "2Sam 11:15",
+      "contentHash": "eb378c8a22c1d410",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-12",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-12.json",
+      "ref": "2Sam 12:4",
+      "contentHash": "4320f9e05e661351",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-12",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-12.json",
+      "ref": "2Sam 12:7",
+      "contentHash": "b8557f13967bd9dc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-12",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-12.json",
+      "ref": "2Sam 12:24",
+      "contentHash": "0800c319143654d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-13",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-13.json",
+      "ref": "2Sam 13:5",
+      "contentHash": "b2b877315a11b6ae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-13",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-13.json",
+      "ref": "2Sam 13:20",
+      "contentHash": "c582313384d4c7ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-13",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-13.json",
+      "ref": "2Sam 13:37",
+      "contentHash": "c0783c77be3115a0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-14",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-14.json",
+      "ref": "2Sam 14:2",
+      "contentHash": "47188e0f9865b46b",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'he put the words in her mouth' is 14:3, outside the ref; 14:2 also does not say she was sent to speak to the king about Absalom.",
+        "suggestedFix": "ref: \"2Sam 14:2-3\""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-14",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-14.json",
+      "ref": "2Sam 14:24",
+      "contentHash": "5e4592570c13e1a2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-14",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-14.json",
+      "ref": "2Sam 14:30",
+      "contentHash": "9d5894774a10f438",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "14:30 shows Absalom having Joab's field burned, but not that this was to summon Joab or that Joab then came (14:29, 14:31).",
+        "suggestedFix": "ref: \"2Sam 14:29-31\""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-15",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-15.json",
+      "ref": "2Sam 15:4",
+      "contentHash": "164c0e6a0acf0a65",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-15",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-15.json",
+      "ref": "2Sam 15:10",
+      "contentHash": "97a055c2f4ccc6bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-15",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-15.json",
+      "ref": "2Sam 15:25",
+      "contentHash": "54a1081d4785e630",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-16",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-16.json",
+      "ref": "2Sam 16:1",
+      "contentHash": "890a831eb10835c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-16",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-16.json",
+      "ref": "2Sam 16:13",
+      "contentHash": "96c89a924c22c1ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-16",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-16.json",
+      "ref": "2Sam 16:11",
+      "contentHash": "7b8c68a41701253c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-17",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-17.json",
+      "ref": "2Sam 17:1",
+      "contentHash": "cdd2cdeb36e80c3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-17",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-17.json",
+      "ref": "2Sam 17:14",
+      "contentHash": "ac9993b0fc6c8290",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-17",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-17.json",
+      "ref": "2Sam 17:18",
+      "contentHash": "27eda14c7102c50c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-18",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-18.json",
+      "ref": "2Sam 18:5",
+      "contentHash": "0a5c01181ed4229b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-18",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-18.json",
+      "ref": "2Sam 18:9",
+      "contentHash": "b3598a73992c6679",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-18",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-18.json",
+      "ref": "2Sam 18:33",
+      "contentHash": "8225de437cd7c815",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-19",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-19.json",
+      "ref": "2Sam 19:7",
+      "contentHash": "0e752b8f708025a7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-19",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-19.json",
+      "ref": "2Sam 19:23",
+      "contentHash": "af9171a180d67072",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-19",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-19.json",
+      "ref": "2Sam 19:37",
+      "contentHash": "b8e355e0e319baa1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-20",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-20.json",
+      "ref": "2Sam 20:1",
+      "contentHash": "db75dc790817010e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-20",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-20.json",
+      "ref": "2Sam 20:10",
+      "contentHash": "5a8aebe8e3097e65",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-20",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-20.json",
+      "ref": "2Sam 20:22",
+      "contentHash": "a97018eed28362f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-21",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-21.json",
+      "ref": "2Sam 21:1",
+      "contentHash": "a0910efd1a6d509d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-21",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-21.json",
+      "ref": "2Sam 21:10",
+      "contentHash": "47bc875cb5a9992b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-21",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-21.json",
+      "ref": "2Sam 21:17",
+      "contentHash": "a8d6c834e6d4b541",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-22",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-22.json",
+      "ref": "2Sam 22:2",
+      "contentHash": "63c43a7dc29e7e76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-22",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-22.json",
+      "ref": "2Sam 22:7",
+      "contentHash": "2a49f1951e9ca71c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-22",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-22.json",
+      "ref": "2Sam 22:29",
+      "contentHash": "3e148b4cfa8a19d1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-23",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-23.json",
+      "ref": "2Sam 23:4",
+      "contentHash": "96f2fd7c1a459891",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "23:4 begins mid-sentence ('is like the light...'); the just ruler it describes is named only in 23:3, so the passage alone does not say what is being compared.",
+        "suggestedFix": "ref: \"2Sam 23:3-4\" (as in water-from-bethlehem-quiz/q4)"
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-23",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-23.json",
+      "ref": "2Sam 23:16",
+      "contentHash": "7b221887eb06c40a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-23",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-23.json",
+      "ref": "2Sam 23:20",
+      "contentHash": "4bb2d0fcdb8452e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-24",
+      "question": "q1",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-24.json",
+      "ref": "2Sam 24:3",
+      "contentHash": "6b92f47ea7cb6714",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-24",
+      "question": "q2",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-24.json",
+      "ref": "2Sam 24:14",
+      "contentHash": "89dd1437d2397000",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-samuel-chapter-24",
+      "question": "q3",
+      "file": "content/books/2-samuel/chapters/2-samuel-chapter-24.json",
+      "ref": "2Sam 24:24",
+      "contentHash": "a98ece3d66b20d2b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-seat-at-the-kings-table-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/a-seat-at-the-kings-table-quiz.json",
+      "ref": "2Sam 9:1",
+      "contentHash": "44155aed24729d04",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says David asks to show kindness for Jonathan's sake.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-seat-at-the-kings-table-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/a-seat-at-the-kings-table-quiz.json",
+      "ref": "2Sam 4:4",
+      "contentHash": "f85ea09dbdce7a3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The fall when the nurse fled is told on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-seat-at-the-kings-table-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/a-seat-at-the-kings-table-quiz.json",
+      "ref": "2Sam 9:7",
+      "contentHash": "d085c513a8d4b738",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Giving back Saul's land is on page 3 (and in the 2Sam 9:7 quote).",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-seat-at-the-kings-table-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/a-seat-at-the-kings-table-quiz.json",
+      "ref": "2Sam 9:11",
+      "contentHash": "51c9643b5336c87f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Eating at the king's table is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "absaloms-revolt-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/absaloms-revolt-quiz.json",
+      "ref": "2Sam 15:4",
+      "contentHash": "c27743d90ea90078",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 tells how Absalom offered to be judge for those seeking justice.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "absaloms-revolt-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/absaloms-revolt-quiz.json",
+      "ref": "2Sam 15:30",
+      "contentHash": "b5dca12ba28b6ce9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Weeping, barefoot, head covered is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "absaloms-revolt-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/absaloms-revolt-quiz.json",
+      "ref": "2Sam 15:25",
+      "contentHash": "b46924fe087f09bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. David sending the ark back is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "absaloms-revolt-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/absaloms-revolt-quiz.json",
+      "ref": "2Sam 17:14",
+      "contentHash": "4fdb803f77a88b00",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Hushai's advice winning out is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "city-of-david-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/city-of-david-quiz.json",
+      "ref": "2Sam 5:6",
+      "contentHash": "41be8c496eb6446e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says the Jebusites held Jerusalem.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "city-of-david-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/city-of-david-quiz.json",
+      "ref": "2Sam 5:9",
+      "contentHash": "427f93b006d61404",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Naming it the City of David is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "city-of-david-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/city-of-david-quiz.json",
+      "ref": "2Sam 5:11",
+      "contentHash": "ed37506c9a70e4a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Hiram king of Tyre is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "city-of-david-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/city-of-david-quiz.json",
+      "ref": "2Sam 5:10",
+      "contentHash": "63cd0f6e2b523401",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. The LORD God of Hosts being with him is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "david-and-bathsheba-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/david-and-bathsheba-quiz.json",
+      "ref": "2Sam 11:2",
+      "contentHash": "582d0dbc81a8bb72",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says David saw her from the palace roof.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "david-and-bathsheba-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/david-and-bathsheba-quiz.json",
+      "ref": "2Sam 11:11",
+      "contentHash": "5816b284a10726bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Uriah's refusal (ark and army in tents) is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "david-and-bathsheba-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/david-and-bathsheba-quiz.json",
+      "ref": "2Sam 11:15",
+      "contentHash": "a831f0912ba1552d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. The letter to Joab is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "david-and-bathsheba-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/david-and-bathsheba-quiz.json",
+      "ref": "2Sam 11:27",
+      "contentHash": "8c3672056ea2fccb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'Evil in the sight of the LORD' is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "davids-son-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/davids-son-quiz.json",
+      "ref": "2Sam 7:1-2",
+      "contentHash": "20082cb39c64b352",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "7:1-2 only has David contrast his cedar house with the ark's tent; it never says he wanted to build a house for God (that comes in 7:5).",
+        "suggestedFix": "ref: \"2Sam 7:1-5\", or reword prompt to 'What troubled David when he spoke to Nathan?' with answer 'The ark of God remained in a tent'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says David wanted to build a house for God.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "davids-son-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/davids-son-quiz.json",
+      "ref": "2Sam 7:4-5",
+      "contentHash": "b140581c7a0d8622",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 names the prophet Nathan.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "davids-son-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/davids-son-quiz.json",
+      "ref": "2Sam 7:16",
+      "contentHash": "13d1c993c51e613f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 2 says David's throne would last forever.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "davids-son-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/davids-son-quiz.json",
+      "ref": "Luke 1:26-33",
+      "contentHash": "65ec27aa865ec696",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 3 says Gabriel tells Mary.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "how-the-mighty-have-fallen-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/how-the-mighty-have-fallen-quiz.json",
+      "ref": "2Sam 1:11-12",
+      "contentHash": "e40a494e93ea1f1c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says David tore his clothes, wept and fasted.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "how-the-mighty-have-fallen-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/how-the-mighty-have-fallen-quiz.json",
+      "ref": "2Sam 1:19",
+      "contentHash": "7cef10747d9135de",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:19 shows 'How the mighty have fallen' only once, so the passage cannot show it is repeated three times; distractor 'Tell it not in Gath' (1:20) is also not in the printed text.",
+        "suggestedFix": "ref: \"2Sam 1:19; 1:25; 1:27\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The threefold 'How the mighty have fallen' is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "how-the-mighty-have-fallen-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/how-the-mighty-have-fallen-quiz.json",
+      "ref": "2Sam 1:23",
+      "contentHash": "f926d330845501d2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Eagles and lions are on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "how-the-mighty-have-fallen-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/how-the-mighty-have-fallen-quiz.json",
+      "ref": "2Sam 1:26",
+      "contentHash": "0186757249e10749",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'My brother' is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "king-in-hebron-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/king-in-hebron-quiz.json",
+      "ref": "2Sam 2:4",
+      "contentHash": "52cb7e3e7def3918",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says he was anointed in Hebron.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "king-in-hebron-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/king-in-hebron-quiz.json",
+      "ref": "2Sam 2:8-9",
+      "contentHash": "44158d9895f8023a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Ish-bosheth made king by Abner is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "king-in-hebron-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/king-in-hebron-quiz.json",
+      "ref": "2Sam 5:2",
+      "contentHash": "ab5288cc794e297e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'Shepherd his people' is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "king-in-hebron-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/king-in-hebron-quiz.json",
+      "ref": "2Sam 5:4",
+      "contentHash": "8ae42689ae5ace53",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Reigning forty years is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "o-my-son-absalom-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/o-my-son-absalom-quiz.json",
+      "ref": "2Sam 18:5",
+      "contentHash": "2d92a5978a28df92",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 gives the order to treat Absalom gently.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "o-my-son-absalom-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/o-my-son-absalom-quiz.json",
+      "ref": "2Sam 18:9",
+      "contentHash": "f547ea550f4c56b1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The head caught in the oak is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "o-my-son-absalom-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/o-my-son-absalom-quiz.json",
+      "ref": "2Sam 18:14-15",
+      "contentHash": "929345322b69cc4b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Joab and his armor-bearers killing him is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "o-my-son-absalom-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/o-my-son-absalom-quiz.json",
+      "ref": "2Sam 18:33",
+      "contentHash": "a0fd844028deda3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. The cry 'If only I had died instead of you' is only in the 2Sam 18:33 quote; page 3 (weeping in the room over the gate) is the page that tells this moment, not page 2.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "rizpah-keeps-watch-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/rizpah-keeps-watch-quiz.json",
+      "ref": "2Sam 21:1",
+      "contentHash": "5f8dcf919039cf64",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 (and the 2Sam 21:1 quote) gives Saul's killing of the Gibeonites as the cause.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "rizpah-keeps-watch-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/rizpah-keeps-watch-quiz.json",
+      "ref": "2Sam 21:7",
+      "contentHash": "61333df2fa5c414e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Sparing Mephibosheth for his oath is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "rizpah-keeps-watch-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/rizpah-keeps-watch-quiz.json",
+      "ref": "2Sam 21:10",
+      "contentHash": "2a04738a345afaa8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Rizpah guarding the bodies is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "rizpah-keeps-watch-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/rizpah-keeps-watch-quiz.json",
+      "ref": "2Sam 21:12-14",
+      "contentHash": "8ee522ccf0c22f64",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. David gathering and burying the bones is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-ark-comes-home-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/the-ark-comes-home-quiz.json",
+      "ref": "2Sam 6:3",
+      "contentHash": "52991b73f26c2f09",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says the ark was loaded on a new cart.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-ark-comes-home-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/the-ark-comes-home-quiz.json",
+      "ref": "2Sam 6:6-7",
+      "contentHash": "81acd399939c380a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Uzzah's death is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-ark-comes-home-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/the-ark-comes-home-quiz.json",
+      "ref": "2Sam 6:11",
+      "contentHash": "a7fa3715ab426fab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The house of Obed-edom is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-ark-comes-home-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/the-ark-comes-home-quiz.json",
+      "ref": "2Sam 6:16",
+      "contentHash": "4f2a50456e198c5e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Michal despising him is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-lord-is-my-rock-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/the-lord-is-my-rock-quiz.json",
+      "ref": "2Sam 22:1",
+      "contentHash": "c3970eaa778898eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says when he sang it.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-lord-is-my-rock-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/the-lord-is-my-rock-quiz.json",
+      "ref": "2Sam 22:2",
+      "contentHash": "f43a45c1aba7207a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 lists rock among the names for God.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-lord-is-my-rock-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/the-lord-is-my-rock-quiz.json",
+      "ref": "2Sam 22:20",
+      "contentHash": "7faec2a3b8d4cd15",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'Because he delighted in me' is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-lord-is-my-rock-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/the-lord-is-my-rock-quiz.json",
+      "ref": "2Sam 22:51",
+      "contentHash": "0a34cdb7558adc55",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Loving devotion to David and his descendants forever is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-sword-in-davids-house-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/the-sword-in-davids-house-quiz.json",
+      "ref": "2Sam 13:12",
+      "contentHash": "999f938f6bec0b09",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Tamar's words are quoted on page 4.",
+        "suggestedFix": "page: 4",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-sword-in-davids-house-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/the-sword-in-davids-house-quiz.json",
+      "ref": "2Sam 13:21",
+      "contentHash": "9f41912104a9299e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. David being furious is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-sword-in-davids-house-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/the-sword-in-davids-house-quiz.json",
+      "ref": "2Sam 13:23",
+      "contentHash": "ff1d1e2ea5c59589",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "13:23 gives 'two years later' for Absalom's invitation to the king's sons, but says nothing about Amnon being killed (13:28-29).",
+        "suggestedFix": "ref: \"2Sam 13:23; 13:28-29\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The two-year wait is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-sword-in-davids-house-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/the-sword-in-davids-house-quiz.json",
+      "ref": "2Sam 14:33",
+      "contentHash": "90db140df60c0621",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. The king kissing Absalom is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-threshing-floor-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/the-threshing-floor-quiz.json",
+      "ref": "2Sam 24:10",
+      "contentHash": "34fcb0082861a8a0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 tells of the count and 'I have sinned greatly'.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-threshing-floor-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/the-threshing-floor-quiz.json",
+      "ref": "2Sam 24:14",
+      "contentHash": "db9932cd9568888c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'His mercies are great' is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-threshing-floor-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/the-threshing-floor-quiz.json",
+      "ref": "2Sam 24:16",
+      "contentHash": "3c7cb8bb718caba7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 1. Page 3 says the angel had stopped by Araunah's threshing floor; page 1 is about the census.",
+        "suggestedFix": "page: 3",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-threshing-floor-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/the-threshing-floor-quiz.json",
+      "ref": "2Sam 24:24",
+      "contentHash": "c489c78336bee204",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'Cost me nothing' is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "water-from-bethlehem-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/water-from-bethlehem-quiz.json",
+      "ref": "2Sam 23:15",
+      "contentHash": "4553a7c6a0ab5fa3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The longing for water from the well by the gate is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "water-from-bethlehem-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/water-from-bethlehem-quiz.json",
+      "ref": "2Sam 23:16",
+      "contentHash": "61544ed90c5ba4c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Pouring it out to the LORD is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "water-from-bethlehem-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/water-from-bethlehem-quiz.json",
+      "ref": "2Sam 23:39",
+      "contentHash": "844f69a0a62fe930",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Uriah ending the list is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "water-from-bethlehem-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/water-from-bethlehem-quiz.json",
+      "ref": "2Sam 23:3-4",
+      "contentHash": "d8834663a12375fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Morning light after rain is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "you-are-that-man-quiz",
+      "question": "q1",
+      "file": "content/books/2-samuel/quizzes/you-are-that-man-quiz.json",
+      "ref": "2Sam 12:3",
+      "contentHash": "56bc655f94341b2b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered, but the question has no page. Page 1 says the poor man had one small lamb.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "you-are-that-man-quiz",
+      "question": "q2",
+      "file": "content/books/2-samuel/quizzes/you-are-that-man-quiz.json",
+      "ref": "2Sam 12:7",
+      "contentHash": "b12a3c677224dd7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'You are that man' is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "you-are-that-man-quiz",
+      "question": "q3",
+      "file": "content/books/2-samuel/quizzes/you-are-that-man-quiz.json",
+      "ref": "2Sam 12:10",
+      "contentHash": "9b25b61c30fecb72",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The sword never leaving his house is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "you-are-that-man-quiz",
+      "question": "q4",
+      "file": "content/books/2-samuel/quizzes/you-are-that-man-quiz.json",
+      "ref": "2Sam 12:13",
+      "contentHash": "31ead26d181c3e25",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'I have sinned against the LORD' is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    }
+  ]
+}

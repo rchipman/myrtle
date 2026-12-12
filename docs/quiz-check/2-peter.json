@@ -1,0 +1,559 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "2-peter",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 29,
+    "needsFix": 4,
+    "small": 0,
+    "pass": 25
+  },
+  "coverage": {
+    "ideaQuestions": 20,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "2-peter-chapter-1",
+      "question": "q1",
+      "file": "content/books/2-peter/chapters/2-peter-chapter-1.json",
+      "ref": "2Pet 1:1",
+      "contentHash": "f7a2e2641589b6d3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-peter-chapter-1",
+      "question": "q2",
+      "file": "content/books/2-peter/chapters/2-peter-chapter-1.json",
+      "ref": "2Pet 1:17",
+      "contentHash": "9ff3404f078d984b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-peter-chapter-1",
+      "question": "q3",
+      "file": "content/books/2-peter/chapters/2-peter-chapter-1.json",
+      "ref": "2Pet 1:19",
+      "contentHash": "5d821d45aa6d7f35",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-peter-chapter-2",
+      "question": "q1",
+      "file": "content/books/2-peter/chapters/2-peter-chapter-2.json",
+      "ref": "2Pet 2:7",
+      "contentHash": "12764eb442f41e25",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:7 says God rescued Lot, a righteous man, but the prompt's 'from Sodom' is only in 2:6, so the printed passage does not show where he was rescued from.",
+        "suggestedFix": "ref: \"2Pet 2:6-7\""
+      }
+    },
+    {
+      "quiz": "2-peter-chapter-2",
+      "question": "q2",
+      "file": "content/books/2-peter/chapters/2-peter-chapter-2.json",
+      "ref": "2Pet 2:19",
+      "contentHash": "c2b7e30c121a6be9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-peter-chapter-2",
+      "question": "q3",
+      "file": "content/books/2-peter/chapters/2-peter-chapter-2.json",
+      "ref": "2Pet 2:22",
+      "contentHash": "fbdf0ecbeedf8f91",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-peter-chapter-3",
+      "question": "q1",
+      "file": "content/books/2-peter/chapters/2-peter-chapter-3.json",
+      "ref": "2Pet 3:6",
+      "contentHash": "bd6c7a0d18e394a8",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:6 says only 'through which the world of that time perished in the flood'; neither Noah nor water is named, since 'through which' points back to water in 3:5.",
+        "suggestedFix": "ref: \"2Pet 3:5-6\" and reword prompt to 'By what did the world of that time perish?'"
+      }
+    },
+    {
+      "quiz": "2-peter-chapter-3",
+      "question": "q2",
+      "file": "content/books/2-peter/chapters/2-peter-chapter-3.json",
+      "ref": "2Pet 3:12",
+      "contentHash": "f2708ef70a3e3766",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "2-peter-chapter-3",
+      "question": "q3",
+      "file": "content/books/2-peter/chapters/2-peter-chapter-3.json",
+      "ref": "2Pet 3:13",
+      "contentHash": "8528e1c1d1fe5e04",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-day-like-a-thousand-years-quiz",
+      "question": "q1",
+      "file": "content/books/2-peter/quizzes/a-day-like-a-thousand-years-quiz.json",
+      "ref": "2Pet 3:4",
+      "contentHash": "d5ae84204062798b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-day-like-a-thousand-years-quiz",
+      "question": "q2",
+      "file": "content/books/2-peter/quizzes/a-day-like-a-thousand-years-quiz.json",
+      "ref": "2Pet 3:8",
+      "contentHash": "0f02720c6ba8f8b1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-day-like-a-thousand-years-quiz",
+      "question": "q3",
+      "file": "content/books/2-peter/quizzes/a-day-like-a-thousand-years-quiz.json",
+      "ref": "2Pet 3:9",
+      "contentHash": "404ee4aeec79958d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-day-like-a-thousand-years-quiz",
+      "question": "q4",
+      "file": "content/books/2-peter/quizzes/a-day-like-a-thousand-years-quiz.json",
+      "ref": "2Pet 3:10",
+      "contentHash": "aa7ebffc90c05394",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "add-to-your-faith-quiz",
+      "question": "q1",
+      "file": "content/books/2-peter/quizzes/add-to-your-faith-quiz.json",
+      "ref": "2Pet 1:3",
+      "contentHash": "a8e3b9810d379385",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "add-to-your-faith-quiz",
+      "question": "q2",
+      "file": "content/books/2-peter/quizzes/add-to-your-faith-quiz.json",
+      "ref": "2Pet 1:4",
+      "contentHash": "e5fd497a92ad72fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "add-to-your-faith-quiz",
+      "question": "q3",
+      "file": "content/books/2-peter/quizzes/add-to-your-faith-quiz.json",
+      "ref": "2Pet 1:7",
+      "contentHash": "790b0f2619106c3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "add-to-your-faith-quiz",
+      "question": "q4",
+      "file": "content/books/2-peter/quizzes/add-to-your-faith-quiz.json",
+      "ref": "2Pet 1:9",
+      "contentHash": "ac79a7e4f2cd83c0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "eyewitnesses-of-his-majesty-quiz",
+      "question": "q1",
+      "file": "content/books/2-peter/quizzes/eyewitnesses-of-his-majesty-quiz.json",
+      "ref": "2Pet 1:13",
+      "contentHash": "223f76607dd08151",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:13 gives 'the tent of my body', but the prompt's 'which he must soon lay aside' is 1:14, outside the ref.",
+        "suggestedFix": "ref: \"2Pet 1:13-14\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "eyewitnesses-of-his-majesty-quiz",
+      "question": "q2",
+      "file": "content/books/2-peter/quizzes/eyewitnesses-of-his-majesty-quiz.json",
+      "ref": "2Pet 1:16",
+      "contentHash": "3cd24be2afe7fc04",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "eyewitnesses-of-his-majesty-quiz",
+      "question": "q3",
+      "file": "content/books/2-peter/quizzes/eyewitnesses-of-his-majesty-quiz.json",
+      "ref": "2Pet 1:18",
+      "contentHash": "80d954ae56c3333f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "eyewitnesses-of-his-majesty-quiz",
+      "question": "q4",
+      "file": "content/books/2-peter/quizzes/eyewitnesses-of-his-majesty-quiz.json",
+      "ref": "2Pet 1:21",
+      "contentHash": "eea0d86c99e8aa95",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "false-teachers-quiz",
+      "question": "q1",
+      "file": "content/books/2-peter/quizzes/false-teachers-quiz.json",
+      "ref": "2Pet 2:1",
+      "contentHash": "fb42f2de379e6be2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "false-teachers-quiz",
+      "question": "q2",
+      "file": "content/books/2-peter/quizzes/false-teachers-quiz.json",
+      "ref": "2Pet 2:5",
+      "contentHash": "737c19b8bd2bf8b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "false-teachers-quiz",
+      "question": "q3",
+      "file": "content/books/2-peter/quizzes/false-teachers-quiz.json",
+      "ref": "2Pet 2:16",
+      "contentHash": "4efb046e2f950e9c",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:16 says 'he was rebuked ... by a donkey' but does not name Balaam; the name is in 2:15.",
+        "suggestedFix": "ref: \"2Pet 2:15-16\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "false-teachers-quiz",
+      "question": "q4",
+      "file": "content/books/2-peter/quizzes/false-teachers-quiz.json",
+      "ref": "2Pet 2:17",
+      "contentHash": "646040fe748c5a9d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "hard-to-understand-quiz",
+      "question": "q1",
+      "file": "content/books/2-peter/quizzes/hard-to-understand-quiz.json",
+      "ref": "2Pet 3:1",
+      "contentHash": "935edb90abb3539f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "hard-to-understand-quiz",
+      "question": "q2",
+      "file": "content/books/2-peter/quizzes/hard-to-understand-quiz.json",
+      "ref": "2Pet 3:15",
+      "contentHash": "0710373976bcfb28",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "hard-to-understand-quiz",
+      "question": "q3",
+      "file": "content/books/2-peter/quizzes/hard-to-understand-quiz.json",
+      "ref": "2Pet 3:16",
+      "contentHash": "efc10c98852ebf32",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "hard-to-understand-quiz",
+      "question": "q4",
+      "file": "content/books/2-peter/quizzes/hard-to-understand-quiz.json",
+      "ref": "2Pet 3:18",
+      "contentHash": "fefeab99bd20128b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    }
+  ]
+}

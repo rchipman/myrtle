@@ -1,0 +1,1019 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "ephesians",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 54,
+    "needsFix": 7,
+    "small": 0,
+    "pass": 47
+  },
+  "coverage": {
+    "ideaQuestions": 36,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "ephesians-chapter-1",
+      "question": "q1",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-1.json",
+      "ref": "Eph 1:1",
+      "contentHash": "4955fe0681c78d1f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-1",
+      "question": "q2",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-1.json",
+      "ref": "Eph 1:14",
+      "contentHash": "26e4118717d5dde3",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:14 begins 'who is the pledge'; the antecedent, the Holy Spirit, is named only in 1:13, so the printed verse never says the Spirit is the pledge.",
+        "suggestedFix": "ref: \"Eph 1:13-14\""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-1",
+      "question": "q3",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-1.json",
+      "ref": "Eph 1:22",
+      "contentHash": "6785b8f00037bb61",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-2",
+      "question": "q1",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-2.json",
+      "ref": "Eph 2:8",
+      "contentHash": "0ad9c2b846480847",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-2",
+      "question": "q2",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-2.json",
+      "ref": "Eph 2:14",
+      "contentHash": "843cd7ff3529daaf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-2",
+      "question": "q3",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-2.json",
+      "ref": "Eph 2:21",
+      "contentHash": "9e2891a6ffcd2a50",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-3",
+      "question": "q1",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-3.json",
+      "ref": "Eph 3:1",
+      "contentHash": "03531f5b9be43e51",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-3",
+      "question": "q2",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-3.json",
+      "ref": "Eph 3:14",
+      "contentHash": "662d9ea3c39b3682",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-3",
+      "question": "q3",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-3.json",
+      "ref": "Eph 3:20",
+      "contentHash": "885447dab8996753",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-4",
+      "question": "q1",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-4.json",
+      "ref": "Eph 4:5",
+      "contentHash": "f573e3ece959561a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-4",
+      "question": "q2",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-4.json",
+      "ref": "Eph 4:11",
+      "contentHash": "7c1cf3e875e3b20c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-4",
+      "question": "q3",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-4.json",
+      "ref": "Eph 4:30",
+      "contentHash": "67b5b5cb95bfe282",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-5",
+      "question": "q1",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-5.json",
+      "ref": "Eph 5:1",
+      "contentHash": "e01570748d96fa67",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-5",
+      "question": "q2",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-5.json",
+      "ref": "Eph 5:8",
+      "contentHash": "7efd2f379a1f438e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-5",
+      "question": "q3",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-5.json",
+      "ref": "Eph 5:31",
+      "contentHash": "7f15c336254ca234",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "5:31 gives the quotation but never names its source; 'Genesis 2:24' in the explanation is not in the passage.",
+        "suggestedFix": "Rewrite prompt: 'According to 5:31, what will the two become?' with answer 'One flesh', or drop the source question."
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-6",
+      "question": "q1",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-6.json",
+      "ref": "Eph 6:2",
+      "contentHash": "3b1176eaf92e906d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-6",
+      "question": "q2",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-6.json",
+      "ref": "Eph 6:17",
+      "contentHash": "25c519c02c404296",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ephesians-chapter-6",
+      "question": "q3",
+      "file": "content/books/ephesians/chapters/ephesians-chapter-6.json",
+      "ref": "Eph 6:21",
+      "contentHash": "dafacc1e89756dd3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "every-spiritual-blessing-quiz",
+      "question": "q1",
+      "file": "content/books/ephesians/quizzes/every-spiritual-blessing-quiz.json",
+      "ref": "Eph 1:3",
+      "contentHash": "2030a0b67862fd4b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "every-spiritual-blessing-quiz",
+      "question": "q2",
+      "file": "content/books/ephesians/quizzes/every-spiritual-blessing-quiz.json",
+      "ref": "Eph 1:4",
+      "contentHash": "a9ecbfa156943969",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "every-spiritual-blessing-quiz",
+      "question": "q3",
+      "file": "content/books/ephesians/quizzes/every-spiritual-blessing-quiz.json",
+      "ref": "Eph 1:14",
+      "contentHash": "c19f55687fbe6bfd",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:14 says 'who is the pledge of our inheritance'; that 'who' is the Holy Spirit is stated only in 1:13.",
+        "suggestedFix": "ref: \"Eph 1:13-14\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "every-spiritual-blessing-quiz",
+      "question": "q4",
+      "file": "content/books/ephesians/quizzes/every-spiritual-blessing-quiz.json",
+      "ref": "Eph 1:4",
+      "contentHash": "7fc62a00c770d01f",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:4 says only 'He chose us in Him'; it names no interpretive view, so 'corporate election' cannot be established from the passage.",
+        "suggestedFix": "Replace with a question the verse answers, e.g. 'For what purpose did God choose us in Him?' answer 'To be holy and blameless in His presence'; or keep as an idea-text question only if the checker accepts non-scripture items."
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 3 describes the view (God choosing a people, the church, in Christ) but never gives it the name 'corporate election', so the reader must already know the term.",
+        "suggestedFix": "add to page 3: 'This is often called corporate election.', or rewrite the question to ask what that second view says rather than its name.",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "length-and-width-and-height-and-depth-quiz",
+      "question": "q1",
+      "file": "content/books/ephesians/quizzes/length-and-width-and-height-and-depth-quiz.json",
+      "ref": "Eph 3:6",
+      "contentHash": "2a9feb2db1a04b7a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "length-and-width-and-height-and-depth-quiz",
+      "question": "q2",
+      "file": "content/books/ephesians/quizzes/length-and-width-and-height-and-depth-quiz.json",
+      "ref": "Eph 3:8",
+      "contentHash": "89f1f64cef84b5c3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "length-and-width-and-height-and-depth-quiz",
+      "question": "q3",
+      "file": "content/books/ephesians/quizzes/length-and-width-and-height-and-depth-quiz.json",
+      "ref": "Eph 3:10",
+      "contentHash": "5cf3d693efca8001",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "length-and-width-and-height-and-depth-quiz",
+      "question": "q4",
+      "file": "content/books/ephesians/quizzes/length-and-width-and-height-and-depth-quiz.json",
+      "ref": "Eph 3:18-19",
+      "contentHash": "f6f5eab1c0349811",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "one-body-and-many-gifts-quiz",
+      "question": "q1",
+      "file": "content/books/ephesians/quizzes/one-body-and-many-gifts-quiz.json",
+      "ref": "Eph 4:4-6",
+      "contentHash": "d7e13257e258d590",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "one-body-and-many-gifts-quiz",
+      "question": "q2",
+      "file": "content/books/ephesians/quizzes/one-body-and-many-gifts-quiz.json",
+      "ref": "Eph 4:8",
+      "contentHash": "d1f047afcb0e9986",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "4:8 says only 'this is why it says' and gives the quote; it never names Psalm 68 (the explanation's 'Psalm 68:18' is not in the passage).",
+        "suggestedFix": "ref: \"Eph 4:8; Ps 68:18\", or rewrite prompt: 'According to 4:8, what did He give when He ascended on high?' answer 'Gifts to men'."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "one-body-and-many-gifts-quiz",
+      "question": "q3",
+      "file": "content/books/ephesians/quizzes/one-body-and-many-gifts-quiz.json",
+      "ref": "Eph 4:11-12",
+      "contentHash": "fcfb2b724d0e25f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "one-body-and-many-gifts-quiz",
+      "question": "q4",
+      "file": "content/books/ephesians/quizzes/one-body-and-many-gifts-quiz.json",
+      "ref": "Eph 4:15",
+      "contentHash": "949d4312036efcfa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "put-off-the-old-self-quiz",
+      "question": "q1",
+      "file": "content/books/ephesians/quizzes/put-off-the-old-self-quiz.json",
+      "ref": "Eph 4:22",
+      "contentHash": "53c2abd71b4ddd74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "put-off-the-old-self-quiz",
+      "question": "q2",
+      "file": "content/books/ephesians/quizzes/put-off-the-old-self-quiz.json",
+      "ref": "Eph 4:26",
+      "contentHash": "8a09b90148e27303",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "put-off-the-old-self-quiz",
+      "question": "q3",
+      "file": "content/books/ephesians/quizzes/put-off-the-old-self-quiz.json",
+      "ref": "Eph 4:28",
+      "contentHash": "b6a49fff17733ddc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "put-off-the-old-self-quiz",
+      "question": "q4",
+      "file": "content/books/ephesians/quizzes/put-off-the-old-self-quiz.json",
+      "ref": "Eph 5:18",
+      "contentHash": "da38eed7287c1101",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "saved-by-grace-quiz",
+      "question": "q1",
+      "file": "content/books/ephesians/quizzes/saved-by-grace-quiz.json",
+      "ref": "Eph 2:1",
+      "contentHash": "1e9933f386651c9b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "saved-by-grace-quiz",
+      "question": "q2",
+      "file": "content/books/ephesians/quizzes/saved-by-grace-quiz.json",
+      "ref": "Eph 2:4-5",
+      "contentHash": "2642bfa7c4465237",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "saved-by-grace-quiz",
+      "question": "q3",
+      "file": "content/books/ephesians/quizzes/saved-by-grace-quiz.json",
+      "ref": "Eph 2:9",
+      "contentHash": "0e23ec89202ad2db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "saved-by-grace-quiz",
+      "question": "q4",
+      "file": "content/books/ephesians/quizzes/saved-by-grace-quiz.json",
+      "ref": "Eph 2:10",
+      "contentHash": "ebaf061b75ac1712",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "submit-to-one-another-quiz",
+      "question": "q1",
+      "file": "content/books/ephesians/quizzes/submit-to-one-another-quiz.json",
+      "ref": "Eph 5:21",
+      "contentHash": "34706af1976fbe98",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "submit-to-one-another-quiz",
+      "question": "q2",
+      "file": "content/books/ephesians/quizzes/submit-to-one-another-quiz.json",
+      "ref": "Eph 5:25",
+      "contentHash": "02ea328c27c06561",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "submit-to-one-another-quiz",
+      "question": "q3",
+      "file": "content/books/ephesians/quizzes/submit-to-one-another-quiz.json",
+      "ref": "Eph 6:9",
+      "contentHash": "464a1e775f0d2759",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "submit-to-one-another-quiz",
+      "question": "q4",
+      "file": "content/books/ephesians/quizzes/submit-to-one-another-quiz.json",
+      "ref": "Eph 6:5",
+      "contentHash": "b28822d79bf5195c",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "6:5 is the verse itself; nothing in it mentions an 1807 Slave Bible or what it kept or left out, and the explanation's KJV wording is not the printed text.",
+        "suggestedFix": "Replace with a question from 6:5, e.g. 'Slaves are to obey their earthly masters just as they would obey whom?' answer 'Christ'; or mark as a history question outside the scripture check."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "the-armor-of-god-quiz",
+      "question": "q1",
+      "file": "content/books/ephesians/quizzes/the-armor-of-god-quiz.json",
+      "ref": "Eph 6:12",
+      "contentHash": "9ec9278f828fc863",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-armor-of-god-quiz",
+      "question": "q2",
+      "file": "content/books/ephesians/quizzes/the-armor-of-god-quiz.json",
+      "ref": "Eph 6:17",
+      "contentHash": "4bc3b47d66bcddc5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-armor-of-god-quiz",
+      "question": "q3",
+      "file": "content/books/ephesians/quizzes/the-armor-of-god-quiz.json",
+      "ref": "Eph 6:16",
+      "contentHash": "25b9785d665219d9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-armor-of-god-quiz",
+      "question": "q4",
+      "file": "content/books/ephesians/quizzes/the-armor-of-god-quiz.json",
+      "ref": "Eph 6:19-20",
+      "contentHash": "65d2ff54b6481b6a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-dividing-wall-quiz",
+      "question": "q1",
+      "file": "content/books/ephesians/quizzes/the-dividing-wall-quiz.json",
+      "ref": "Eph 2:14",
+      "contentHash": "3e3f5815b8c5c01d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-dividing-wall-quiz",
+      "question": "q2",
+      "file": "content/books/ephesians/quizzes/the-dividing-wall-quiz.json",
+      "ref": "Eph 2:15",
+      "contentHash": "f66ce22501cf4b07",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-dividing-wall-quiz",
+      "question": "q3",
+      "file": "content/books/ephesians/quizzes/the-dividing-wall-quiz.json",
+      "ref": "Eph 2:20",
+      "contentHash": "674120aa1b7d7b38",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-dividing-wall-quiz",
+      "question": "q4",
+      "file": "content/books/ephesians/quizzes/the-dividing-wall-quiz.json",
+      "ref": "Acts 21:28-29",
+      "contentHash": "9aa8455152c74ba9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-eyes-of-your-heart-quiz",
+      "question": "q1",
+      "file": "content/books/ephesians/quizzes/the-eyes-of-your-heart-quiz.json",
+      "ref": "Eph 1:18",
+      "contentHash": "f5a9d2577fb3555d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-eyes-of-your-heart-quiz",
+      "question": "q2",
+      "file": "content/books/ephesians/quizzes/the-eyes-of-your-heart-quiz.json",
+      "ref": "Eph 1:20",
+      "contentHash": "c5575a9b2d222e51",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-eyes-of-your-heart-quiz",
+      "question": "q3",
+      "file": "content/books/ephesians/quizzes/the-eyes-of-your-heart-quiz.json",
+      "ref": "Eph 1:23",
+      "contentHash": "024f6d39fdd90f9a",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:23 begins 'which is His body'; the antecedent 'the church' is in 1:22, so the printed verse alone does not say the church is His body.",
+        "suggestedFix": "ref: \"Eph 1:22-23\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-eyes-of-your-heart-quiz",
+      "question": "q4",
+      "file": "content/books/ephesians/quizzes/the-eyes-of-your-heart-quiz.json",
+      "ref": "Acts 19:19",
+      "contentHash": "e11d8be5eae5b6af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

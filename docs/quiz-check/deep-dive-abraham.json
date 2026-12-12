@@ -1,0 +1,431 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "deep-dive-abraham",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 20,
+    "needsFix": 4,
+    "small": 7,
+    "pass": 9
+  },
+  "coverage": {
+    "ideaQuestions": 20,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "the-call",
+      "question": "call-three-things",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 12:1",
+      "contentHash": "cc414cf2c1d78294",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-call",
+      "question": "call-age",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 12:4",
+      "contentHash": "e5240b34ff295700",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "12:4 gives seventy-five; the explanation's 'He was a hundred when Isaac was born' is Gen 21:5, outside the ref.",
+        "suggestedFix": "ref: \"Gen 12:4; 21:5\" (or drop the Isaac sentence)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-road",
+      "question": "road-ur-today",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 11:31",
+      "contentHash": "001b658b2b0de3ee",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Gen 11:31 names Ur of the Chaldeans but says nothing about where its ruins are today; Iraq, Tell el-Muqayyar and Turkey come only from the idea text. The answer itself is correct (general knowledge).",
+        "suggestedFix": "ref: NONE (judge as a fact question against the idea text), or keep 11:31 only as background and make the question about where the family set out from"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-road",
+      "question": "road-famine",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 12:10",
+      "contentHash": "7d705ef9bff6bf1e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "covenant",
+      "question": "covenant-stars",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 15:5",
+      "contentHash": "eb1502bcb2c7efb6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "covenant",
+      "question": "covenant-credited",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 15:6",
+      "contentHash": "16407c6af8f1d4ce",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "15:6 supports the answer; 'Paul quotes this line in Romans 4' is outside the ref.",
+        "suggestedFix": "ref: \"Gen 15:6; Rom 4:3\" (or drop the Romans sentence)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "covenant",
+      "question": "covenant-name",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 17:5",
+      "contentHash": "ff035144b88fd890",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "17:5 gives 'father of many nations'; the explanation's ''He laughs' is the meaning of Isaac' is not in the printed verse (the scholarly 'father is exalted' aside is framed as opinion and is fine).",
+        "suggestedFix": "drop the 'He laughs' sentence, or ref: \"Gen 17:5; 21:6\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "two-sons",
+      "question": "sons-ishmael",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 16:15",
+      "contentHash": "b6e91e536911bba0",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "16:15 names Hagar; 'Sarai's Egyptian servant' (16:1) and 'when Abram was eighty-six' (16:16) are outside the ref, though the explanation cites 16:15-16.",
+        "suggestedFix": "ref: \"Gen 16:1; 16:15-16\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "two-sons",
+      "question": "sons-laugh",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 21:6",
+      "contentHash": "56112fec19d09e12",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "moriah",
+      "question": "moriah-provide",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 22:8",
+      "contentHash": "6015fa0f91720ce7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "moriah",
+      "question": "moriah-temple",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "2 Chr 3:1",
+      "contentHash": "ae9b6481807c2963",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "history",
+      "question": "history-evidence",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 11:27",
+      "contentHash": "7f156245b1385af2",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Gen 11:27 is a genealogy and says nothing about inscriptions. The marked answer is correct as a fact (no ancient inscription names Abraham; idea page 1), so only the ref is wrong.",
+        "suggestedFix": "ref: NONE"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "history",
+      "question": "history-chaldeans",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 11:31",
+      "contentHash": "41dcb8b8617fe18e",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Gen 11:31 contains the phrase 'Ur of the Chaldeans' but not when the Chaldeans appear in the region; that is a historical claim (idea page 3). As a fact question the marked answer is correct and no distractor is defensible.",
+        "suggestedFix": "ref: NONE (the phrase can stay quoted in the prompt)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "through-time",
+      "question": "time-nehemiah",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Neh 9:7",
+      "contentHash": "6a4effd8e3cacc32",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "through-time",
+      "question": "time-herod",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 23:19",
+      "contentHash": "31cfc29ed6bc3573",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Gen 23:19 tells of Sarah's burial at Machpelah and says nothing about Herod or the enclosure. As a fact question the answer (Herod the Great) is correct per the timeline and general knowledge.",
+        "suggestedFix": "ref: NONE"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "hebron",
+      "question": "hebron-cave",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 23:19",
+      "contentHash": "af164e742c7a0f25",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "23:19 supports burial in the cave of Machpelah; the explanation's 'He bought the cave' is the purchase in 23:16-18, outside the ref.",
+        "suggestedFix": "ref: \"Gen 23:16-19\" (or change the explanation to 'He buried her in the cave of Machpelah near Mamre')"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "hebron",
+      "question": "hebron-buried",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 25:9",
+      "contentHash": "cb559a13e2bd08af",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "father-of-many",
+      "question": "impact-friend",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Jas 2:23",
+      "contentHash": "c543bc7e422a1215",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Jas 2:23 supports James; the explanation's quote from Isaiah 41:8 is outside the ref.",
+        "suggestedFix": "ref: \"Jas 2:23; Isa 41:8\" (or drop the Isaiah sentence)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "father-of-many",
+      "question": "impact-father",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Rom 4:16",
+      "contentHash": "ef8c9b68f6bd148f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    },
+    {
+      "quiz": "father-of-many",
+      "question": "impact-families",
+      "file": "content/deep-dives/abraham.json",
+      "ref": "Gen 12:3",
+      "contentHash": "41a7300b239dda0a",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "12:3 supports the answer; 'Paul quotes it in Galatians 3:8 as the gospel told in advance' is outside the ref.",
+        "suggestedFix": "ref: \"Gen 12:3; Gal 3:8\" (or drop the Galatians sentence)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": null
+      }
+    }
+  ]
+}

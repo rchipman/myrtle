@@ -1,0 +1,2583 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "matthew",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 147,
+    "needsFix": 11,
+    "small": 2,
+    "pass": 134
+  },
+  "coverage": {
+    "ideaQuestions": 63,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 2,
+    "missingPage": 12
+  },
+  "questions": [
+    {
+      "quiz": "matthew-chapter-1",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-1.json",
+      "ref": "Matt 1:1",
+      "contentHash": "4e3364e754e3c2ce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-1",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-1.json",
+      "ref": "Matt 1:17",
+      "contentHash": "d5999de7b3883f8e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-1",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-1.json",
+      "ref": "Matt 1:19",
+      "contentHash": "41b74183977fc8cd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-2",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-2.json",
+      "ref": "Matt 2:2",
+      "contentHash": "2d14f35093f540b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-2",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-2.json",
+      "ref": "Matt 2:11",
+      "contentHash": "c8a4ae4fd9b917a7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-2",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-2.json",
+      "ref": "Matt 2:14",
+      "contentHash": "8d961d53492d5d1f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-3",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-3.json",
+      "ref": "Matt 3:4",
+      "contentHash": "a10f86259b14c883",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-3",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-3.json",
+      "ref": "Matt 3:7",
+      "contentHash": "061609a729024f37",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-3",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-3.json",
+      "ref": "Matt 3:16",
+      "contentHash": "160b3973a15eca18",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-4",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-4.json",
+      "ref": "Matt 4:5",
+      "contentHash": "32787d3207d6bd5a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-4",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-4.json",
+      "ref": "Matt 4:13",
+      "contentHash": "1edc214a064bc56c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-4",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-4.json",
+      "ref": "Matt 4:19",
+      "contentHash": "953e1f5adef41683",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-5",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-5.json",
+      "ref": "Matt 5:5",
+      "contentHash": "774d1e5c63813ed9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-5",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-5.json",
+      "ref": "Matt 5:14",
+      "contentHash": "6aca8b6e2a1289fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-5",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-5.json",
+      "ref": "Matt 5:39",
+      "contentHash": "34575c55bb65b8dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-6",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-6.json",
+      "ref": "Matt 6:20",
+      "contentHash": "d1395d75d56a21b6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-6",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-6.json",
+      "ref": "Matt 6:24",
+      "contentHash": "92a4e2e89aeac82c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-6",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-6.json",
+      "ref": "Matt 6:26",
+      "contentHash": "e68649a5f6ff5416",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-7",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-7.json",
+      "ref": "Matt 7:5",
+      "contentHash": "3ad3bea9cce4753e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-7",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-7.json",
+      "ref": "Matt 7:13",
+      "contentHash": "c2f388e3a455c488",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-7",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-7.json",
+      "ref": "Matt 7:16",
+      "contentHash": "52bea5ca2c9733ae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-8",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-8.json",
+      "ref": "Matt 8:10",
+      "contentHash": "40f71c64b2d4b3a1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-8",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-8.json",
+      "ref": "Matt 8:24",
+      "contentHash": "797cee44a6420caf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-8",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-8.json",
+      "ref": "Matt 8:31",
+      "contentHash": "1ad6f6b33247ed74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-9",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-9.json",
+      "ref": "Matt 9:2",
+      "contentHash": "1700ea447243f9cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-9",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-9.json",
+      "ref": "Matt 9:20",
+      "contentHash": "dc3a0f9386943280",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-9",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-9.json",
+      "ref": "Matt 9:37",
+      "contentHash": "9abff322b09142d7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-10",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-10.json",
+      "ref": "Matt 10:1",
+      "contentHash": "7756795798d03ad1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-10",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-10.json",
+      "ref": "Matt 10:6",
+      "contentHash": "7b7752a959c777c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-10",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-10.json",
+      "ref": "Matt 10:16",
+      "contentHash": "554ff91f7e3a3956",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-11",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-11.json",
+      "ref": "Matt 11:2-3",
+      "contentHash": "98fe2c16c4a53c71",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-11",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-11.json",
+      "ref": "Matt 11:21",
+      "contentHash": "3a52fd5afaa162a5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-11",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-11.json",
+      "ref": "Matt 11:28",
+      "contentHash": "cfe4a6ff042d816f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-12",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-12.json",
+      "ref": "Matt 12:1",
+      "contentHash": "b93e372bf6a13c46",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-12",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-12.json",
+      "ref": "Matt 12:39",
+      "contentHash": "d6f87e4f3ce0b39e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-12",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-12.json",
+      "ref": "Matt 12:50",
+      "contentHash": "5ba8ecf8d7a134c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-13",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-13.json",
+      "ref": "Matt 13:4",
+      "contentHash": "5388573b2e51d849",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-13",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-13.json",
+      "ref": "Matt 13:30",
+      "contentHash": "b889d7f6e0bf9e76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-13",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-13.json",
+      "ref": "Matt 13:57",
+      "contentHash": "7c1c263a82dbd2db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-14",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-14.json",
+      "ref": "Matt 14:3",
+      "contentHash": "7ad06da41fdb65f2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-14",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-14.json",
+      "ref": "Matt 14:17",
+      "contentHash": "d86a3ffa260a4462",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-14",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-14.json",
+      "ref": "Matt 14:20",
+      "contentHash": "9fac412e79d194db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-15",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-15.json",
+      "ref": "Matt 15:11",
+      "contentHash": "20f7a5455218000f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-15",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-15.json",
+      "ref": "Matt 15:27",
+      "contentHash": "d28e45a18c11f939",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-15",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-15.json",
+      "ref": "Matt 15:34",
+      "contentHash": "179d1b54b739e8cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-16",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-16.json",
+      "ref": "Matt 16:6",
+      "contentHash": "87254a8d0fad4104",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-16",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-16.json",
+      "ref": "Matt 16:14",
+      "contentHash": "0d92b83cc9f1c2cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-16",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-16.json",
+      "ref": "Matt 16:25",
+      "contentHash": "9213ffc75cc28fad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-17",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-17.json",
+      "ref": "Matt 17:3",
+      "contentHash": "014d11bd78a81fbe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-17",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-17.json",
+      "ref": "Matt 17:20",
+      "contentHash": "20816d3eef97c91c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-17",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-17.json",
+      "ref": "Matt 17:27",
+      "contentHash": "3b17a2fa378a55e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-18",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-18.json",
+      "ref": "Matt 18:2",
+      "contentHash": "84a905909ebeb969",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-18",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-18.json",
+      "ref": "Matt 18:22",
+      "contentHash": "44cc4b8c3e8c6dfd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-18",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-18.json",
+      "ref": "Matt 18:30",
+      "contentHash": "701edcedf780a375",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-19",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-19.json",
+      "ref": "Matt 19:14",
+      "contentHash": "519c952202d663c5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-19",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-19.json",
+      "ref": "Matt 19:21",
+      "contentHash": "9550cb378dadb4df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-19",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-19.json",
+      "ref": "Matt 19:24",
+      "contentHash": "15db03510e3c2113",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-20",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-20.json",
+      "ref": "Matt 20:9",
+      "contentHash": "d738b0570241bfc8",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "20:9 says the eleventh-hour workers each received a denarius, but 'the same as everyone' is not in the printed verse; the earlier workers' pay is in 20:10.",
+        "suggestedFix": "ref: \"Matt 20:9-10\", or change the choice to 'A denarius each'"
+      }
+    },
+    {
+      "quiz": "matthew-chapter-20",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-20.json",
+      "ref": "Matt 20:21",
+      "contentHash": "31b4e04b7b861d20",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-20",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-20.json",
+      "ref": "Matt 20:30",
+      "contentHash": "791f2db5471636a2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-21",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-21.json",
+      "ref": "Matt 21:7",
+      "contentHash": "28bbba0130ec7ba0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-21",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-21.json",
+      "ref": "Matt 21:19",
+      "contentHash": "930803a9fae357cd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-21",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-21.json",
+      "ref": "Matt 21:39",
+      "contentHash": "ca7a48858df6a8b5",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "21:39 says only that they killed 'him'; nothing in the printed verse identifies him as the owner's son, which the explanation asserts.",
+        "suggestedFix": "ref: \"Matt 21:37-39\""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-22",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-22.json",
+      "ref": "Matt 22:13",
+      "contentHash": "76d03918519b8ebe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-22",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-22.json",
+      "ref": "Matt 22:21",
+      "contentHash": "11e862d54dd59dca",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "22:21 gives the answer 'Caesar's' but the question about the image is in 22:20, so the printed verse never says whose image was on the coin.",
+        "suggestedFix": "ref: \"Matt 22:20-21\""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-22",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-22.json",
+      "ref": "Matt 22:37-38",
+      "contentHash": "12e9d58f67f89ab2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-23",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-23.json",
+      "ref": "Matt 23:6",
+      "contentHash": "5155c6a34d646216",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-23",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-23.json",
+      "ref": "Matt 23:27",
+      "contentHash": "3e8f9ef3dfde1baa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-23",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-23.json",
+      "ref": "Matt 23:37",
+      "contentHash": "5b5622f58535b0bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-24",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-24.json",
+      "ref": "Matt 24:2",
+      "contentHash": "e4465b1e98331b03",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-24",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-24.json",
+      "ref": "Matt 24:3",
+      "contentHash": "75ecd22f6bf6359a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-24",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-24.json",
+      "ref": "Matt 24:36",
+      "contentHash": "9dfe0c9db02a5119",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-25",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-25.json",
+      "ref": "Matt 25:3",
+      "contentHash": "3571b86e9fa3125c",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "25:3 says they did not take 'any extra oil'; the choice ('took no oil') and the explanation ('did not take along any oil') drop 'extra'.",
+        "suggestedFix": "choice: 'They took no extra oil'; explanation: quote 25:3 exactly ('did not take along any extra oil')"
+      }
+    },
+    {
+      "quiz": "matthew-chapter-25",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-25.json",
+      "ref": "Matt 25:18",
+      "contentHash": "d96b9031872441de",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-25",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-25.json",
+      "ref": "Matt 25:40",
+      "contentHash": "2d1b68f6116b72dc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-26",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-26.json",
+      "ref": "Matt 26:7",
+      "contentHash": "b93e97fb68c49b59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-26",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-26.json",
+      "ref": "Matt 26:49",
+      "contentHash": "0e7cfa7d3bf45406",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-26",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-26.json",
+      "ref": "Matt 26:74",
+      "contentHash": "cbea6a493602d9dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-27",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-27.json",
+      "ref": "Matt 27:7",
+      "contentHash": "45c0db51278427ce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-27",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-27.json",
+      "ref": "Matt 27:32",
+      "contentHash": "5d215a4d482c42ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-27",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-27.json",
+      "ref": "Matt 27:59-60",
+      "contentHash": "121c458babec30ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-28",
+      "question": "q1",
+      "file": "content/books/matthew/chapters/matthew-chapter-28.json",
+      "ref": "Matt 28:3",
+      "contentHash": "200e3c8d3dc684a0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-28",
+      "question": "q2",
+      "file": "content/books/matthew/chapters/matthew-chapter-28.json",
+      "ref": "Matt 28:7",
+      "contentHash": "4d1ccdb167258190",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "matthew-chapter-28",
+      "question": "q3",
+      "file": "content/books/matthew/chapters/matthew-chapter-28.json",
+      "ref": "Matt 28:19",
+      "contentHash": "68ff279d94b3aa2f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-tax-collector-called-matthew-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/a-tax-collector-called-matthew-quiz.json",
+      "ref": "Matt 9:9",
+      "contentHash": "6b6a42ba2669bed4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-tax-collector-called-matthew-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/a-tax-collector-called-matthew-quiz.json",
+      "ref": "Matt 9:11",
+      "contentHash": "73e58aa414f0b8ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-tax-collector-called-matthew-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/a-tax-collector-called-matthew-quiz.json",
+      "ref": "Matt 9:13",
+      "contentHash": "cf2fafb37cbd2a1e",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "9:13 quotes 'I desire mercy, not sacrifice' without naming the prophet; the Hosea 6:6 source is not in the printed passage.",
+        "suggestedFix": "ref: \"Hos 6:6; Matt 9:13\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-tax-collector-called-matthew-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/a-tax-collector-called-matthew-quiz.json",
+      "ref": "Mark 2:14",
+      "contentHash": "9a991f18448e93a5",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Mark 2:14 names Levi, but the prompt and explanation also claim Luke does, which is outside the ref.",
+        "suggestedFix": "ref: \"Mark 2:14; Luke 5:27\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "blood-of-the-covenant-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/blood-of-the-covenant-quiz.json",
+      "ref": "Matt 26:15",
+      "contentHash": "fef7f55f42862969",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "blood-of-the-covenant-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/blood-of-the-covenant-quiz.json",
+      "ref": "Matt 26:28",
+      "contentHash": "242c18ecb4cf5de5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "blood-of-the-covenant-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/blood-of-the-covenant-quiz.json",
+      "ref": "Matt 26:39",
+      "contentHash": "8621414dc9a62617",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "blood-of-the-covenant-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/blood-of-the-covenant-quiz.json",
+      "ref": "Matt 26:40",
+      "contentHash": "f8b818efa4988726",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "but-i-tell-you-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/but-i-tell-you-quiz.json",
+      "ref": "Matt 5:1",
+      "contentHash": "5e026333229af923",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "but-i-tell-you-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/but-i-tell-you-quiz.json",
+      "ref": "Matt 5:17",
+      "contentHash": "aeab9f46b0bf346c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "but-i-tell-you-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/but-i-tell-you-quiz.json",
+      "ref": "Matt 5:44",
+      "contentHash": "e74cd092e77168b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "but-i-tell-you-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/but-i-tell-you-quiz.json",
+      "ref": "Matt 7:24-25",
+      "contentHash": "af1d40af23fc49c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 4 mentions 'two builders, one on rock and one on sand' but never says which one was wise.",
+        "suggestedFix": "page 4: 'It ends with two builders: the wise one on rock, the foolish one on sand, ...'",
+        "page": 4
+      }
+    },
+    {
+      "quiz": "go-and-make-disciples-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/go-and-make-disciples-quiz.json",
+      "ref": "Matt 28:1",
+      "contentHash": "5976283f0714658d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "go-and-make-disciples-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/go-and-make-disciples-quiz.json",
+      "ref": "Matt 28:13",
+      "contentHash": "55088f8518e102c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "go-and-make-disciples-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/go-and-make-disciples-quiz.json",
+      "ref": "Matt 28:16",
+      "contentHash": "e8291c22cd9defdb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "go-and-make-disciples-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/go-and-make-disciples-quiz.json",
+      "ref": "Matt 28:20",
+      "contentHash": "74d97e239c211d4a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "josephs-dream-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/josephs-dream-quiz.json",
+      "ref": "Matt 1:19",
+      "contentHash": "977a442279cef3bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 1 says he decided to end the betrothal quietly (page 4 says that took a divorce).",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "josephs-dream-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/josephs-dream-quiz.json",
+      "ref": "Matt 1:20",
+      "contentHash": "753c15195dd39d38",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 2 says the angel spoke to him in a dream.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "josephs-dream-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/josephs-dream-quiz.json",
+      "ref": "Matt 1:21",
+      "contentHash": "cf716a6173ba3fb2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 2 and the 1:21 quote give the reason.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "josephs-dream-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/josephs-dream-quiz.json",
+      "ref": "Matt 1:17",
+      "contentHash": "559dd630d9d4a033",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 6 says three sets of fourteen generations.",
+        "suggestedFix": "page: 6",
+        "page": null
+      }
+    },
+    {
+      "quiz": "listen-to-him-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/listen-to-him-quiz.json",
+      "ref": "Matt 17:1",
+      "contentHash": "0554a8f665bc9c59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "listen-to-him-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/listen-to-him-quiz.json",
+      "ref": "Matt 17:3",
+      "contentHash": "23069e86fff09746",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "listen-to-him-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/listen-to-him-quiz.json",
+      "ref": "Matt 17:5",
+      "contentHash": "8ce895bb5babb13e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "listen-to-him-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/listen-to-him-quiz.json",
+      "ref": "Matt 17:13",
+      "contentHash": "4d375e281bd1d21a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "our-father-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/our-father-quiz.json",
+      "ref": "Matt 6:6",
+      "contentHash": "e0d4d7fe739759e7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "our-father-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/our-father-quiz.json",
+      "ref": "Matt 6:11",
+      "contentHash": "ee85fa81760c390d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "our-father-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/our-father-quiz.json",
+      "ref": "Matt 6:15",
+      "contentHash": "ff8fdb8307d656d0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "our-father-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/our-father-quiz.json",
+      "ref": "Matt 6:13",
+      "contentHash": "bb7d70372664addc",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "The question is about manuscript history; 6:13 says nothing about the doxology or the manuscripts, so no verse can back the answer.",
+        "suggestedFix": "Mark this as a non-scripture (idea-text) question with no ref, or replace it with one on 6:13, e.g. 'What does the prayer ask to be delivered from?' -> 'the evil one'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "out-of-egypt-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/out-of-egypt-quiz.json",
+      "ref": "Matt 2:13",
+      "contentHash": "e3d31982f3963c5d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 1 says flee to Egypt.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "out-of-egypt-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/out-of-egypt-quiz.json",
+      "ref": "Matt 2:15",
+      "contentHash": "196cd2b63e5a1b98",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 2 ('When Herod died, the angel told Joseph to go back') and the 2:14-15 quote give it.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "out-of-egypt-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/out-of-egypt-quiz.json",
+      "ref": "Matt 2:17-18",
+      "contentHash": "adaeca9924bbfa54",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 2 names Jeremiah's words of Rachel weeping.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "out-of-egypt-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/out-of-egypt-quiz.json",
+      "ref": "Matt 2:22-23",
+      "contentHash": "23f33d5612fc1bda",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 2 says the family settled in Nazareth.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "take-courage-it-is-i-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/take-courage-it-is-i-quiz.json",
+      "ref": "Matt 14:25",
+      "contentHash": "135d61b8941ce8e8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "take-courage-it-is-i-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/take-courage-it-is-i-quiz.json",
+      "ref": "Matt 14:26",
+      "contentHash": "aa9c09bde9b8c219",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "take-courage-it-is-i-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/take-courage-it-is-i-quiz.json",
+      "ref": "Matt 14:30",
+      "contentHash": "2a332c61162101a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "take-courage-it-is-i-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/take-courage-it-is-i-quiz.json",
+      "ref": "Matt 14:33",
+      "contentHash": "b4f92ffb611a45ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Page 3 says only that they worshiped him; the words 'Truly You are the Son of God' are on page 5 (and in the 14:33 quote).",
+        "suggestedFix": "page: 5",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-least-of-these-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/the-least-of-these-quiz.json",
+      "ref": "Matt 25:32",
+      "contentHash": "2580a611f009d511",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-least-of-these-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/the-least-of-these-quiz.json",
+      "ref": "Matt 25:35",
+      "contentHash": "1b5a26ebb7c53c0e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-least-of-these-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/the-least-of-these-quiz.json",
+      "ref": "Matt 25:37",
+      "contentHash": "59cdfd7b80f7c0fe",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "25:37 mentions hungry and thirsty only; 'in prison' in the marked choice is in 25:39.",
+        "suggestedFix": "ref: \"Matt 25:37-39\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-least-of-these-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/the-least-of-these-quiz.json",
+      "ref": "Matt 25:40",
+      "contentHash": "0c62785808b53a12",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "this-is-my-beloved-son-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/this-is-my-beloved-son-quiz.json",
+      "ref": "Matt 3:14",
+      "contentHash": "d8abf6bc000f43d1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "this-is-my-beloved-son-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/this-is-my-beloved-son-quiz.json",
+      "ref": "Matt 3:16",
+      "contentHash": "187bfe1ec9cea393",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "this-is-my-beloved-son-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/this-is-my-beloved-son-quiz.json",
+      "ref": "Matt 4:4",
+      "contentHash": "3a09eac5c671bd09",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "4:4 shows only one answer, so 'each of the temptations' is not established; 'quoting Deuteronomy' in the explanation is not in the printed text.",
+        "suggestedFix": "ref: \"Matt 4:4; 4:7; 4:10\" and drop 'quoting Deuteronomy' from the explanation"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "this-is-my-beloved-son-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/this-is-my-beloved-son-quiz.json",
+      "ref": "Matt 4:2",
+      "contentHash": "a90a927ccff91021",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "treasure-hidden-in-a-field-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/treasure-hidden-in-a-field-quiz.json",
+      "ref": "Matt 13:2",
+      "contentHash": "7e45e2e0573f9bbd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "treasure-hidden-in-a-field-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/treasure-hidden-in-a-field-quiz.json",
+      "ref": "Matt 13:32",
+      "contentHash": "9763316fa3591130",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "treasure-hidden-in-a-field-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/treasure-hidden-in-a-field-quiz.json",
+      "ref": "Matt 13:44",
+      "contentHash": "55a7d638b9e7827a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "truly-this-was-the-son-of-god-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/truly-this-was-the-son-of-god-quiz.json",
+      "ref": "Matt 27:24",
+      "contentHash": "08a02e4465e5f466",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "truly-this-was-the-son-of-god-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/truly-this-was-the-son-of-god-quiz.json",
+      "ref": "Matt 27:46",
+      "contentHash": "c255752b4b94bbad",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "27:46 gives the cry but never names Psalm 22.",
+        "suggestedFix": "ref: \"Ps 22:1; Matt 27:46\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Page 2 gives the cry but not the psalm; page 4 says it is the first line of Psalm 22.",
+        "suggestedFix": "page: 4",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "truly-this-was-the-son-of-god-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/truly-this-was-the-son-of-god-quiz.json",
+      "ref": "Matt 27:51",
+      "contentHash": "1bf0de9ed3a16786",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "truly-this-was-the-son-of-god-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/truly-this-was-the-son-of-god-quiz.json",
+      "ref": "Matt 27:54",
+      "contentHash": "5e49cb3f69d945db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "upon-this-rock-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/upon-this-rock-quiz.json",
+      "ref": "Matt 16:13",
+      "contentHash": "3ead85d97b6dd4d7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "upon-this-rock-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/upon-this-rock-quiz.json",
+      "ref": "Matt 16:16",
+      "contentHash": "e0d68fdbeeb593e1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "upon-this-rock-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/upon-this-rock-quiz.json",
+      "ref": "Matt 16:19",
+      "contentHash": "4c386c1547f37cff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "upon-this-rock-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/upon-this-rock-quiz.json",
+      "ref": "Matt 16:22-23",
+      "contentHash": "d09e77b1abe4590c",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "16:22-23 show Peter's rebuke ('This shall never happen to You!') but what 'this' is (suffer and die) is in 16:21, outside the ref.",
+        "suggestedFix": "ref: \"Matt 16:21-23\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "wise-men-and-a-star-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/wise-men-and-a-star-quiz.json",
+      "ref": "Matt 2:2",
+      "contentHash": "a312070fe6a6a5b1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 1 says they asked where the newborn King of the Jews was.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "wise-men-and-a-star-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/wise-men-and-a-star-quiz.json",
+      "ref": "Matt 2:5-6",
+      "contentHash": "9f758164266fa008",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 2 says Herod's scholars pointed to Micah: the ruler would come from Bethlehem.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "wise-men-and-a-star-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/wise-men-and-a-star-quiz.json",
+      "ref": "Matt 2:11",
+      "contentHash": "bafd07a531650f66",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 2 lists the gifts.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "wise-men-and-a-star-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/wise-men-and-a-star-quiz.json",
+      "ref": "Matt 2:1-12",
+      "contentHash": "8d11a57d76e2b356",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "2:1-12 gives no number, so the answer holds, but the explanation's 'three is a later tradition from the three gifts' is not in the passage.",
+        "suggestedFix": "explanation: 'Matthew never gives a number; he names three gifts (2:11), not three men.'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set; page 4 says Matthew does not say there were three.",
+        "suggestedFix": "page: 4",
+        "page": null
+      }
+    },
+    {
+      "quiz": "your-king-is-coming-quiz",
+      "question": "q1",
+      "file": "content/books/matthew/quizzes/your-king-is-coming-quiz.json",
+      "ref": "Matt 21:2",
+      "contentHash": "8c3d49be2dcae44e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "your-king-is-coming-quiz",
+      "question": "q2",
+      "file": "content/books/matthew/quizzes/your-king-is-coming-quiz.json",
+      "ref": "Matt 21:9",
+      "contentHash": "d886bbd395a93021",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "your-king-is-coming-quiz",
+      "question": "q3",
+      "file": "content/books/matthew/quizzes/your-king-is-coming-quiz.json",
+      "ref": "Matt 21:13",
+      "contentHash": "7494d27b918df646",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "your-king-is-coming-quiz",
+      "question": "q4",
+      "file": "content/books/matthew/quizzes/your-king-is-coming-quiz.json",
+      "ref": "Matt 21:9",
+      "contentHash": "180dc84c43f3f9ad",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "21:9 uses 'Hosanna' but never says what it means.",
+        "suggestedFix": "Mark this as a non-scripture (idea-text) question with no ref, or replace it with one 21:9 answers, e.g. 'Whom did the crowds call the Son of David?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    }
+  ]
+}

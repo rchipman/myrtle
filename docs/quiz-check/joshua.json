@@ -1,0 +1,2396 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "joshua",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 136,
+    "needsFix": 14,
+    "small": 0,
+    "pass": 122
+  },
+  "coverage": {
+    "ideaQuestions": 64,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "joshua-chapter-1",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-1.json",
+      "ref": "Josh 1:11",
+      "contentHash": "b4878274dcea000e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-1",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-1.json",
+      "ref": "Josh 1:12-14",
+      "contentHash": "28cc9da95a169596",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-1",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-1.json",
+      "ref": "Josh 1:8",
+      "contentHash": "75db8b8b2e7699d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-2",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-2.json",
+      "ref": "Josh 2:6",
+      "contentHash": "809d7c8ea377470a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-2",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-2.json",
+      "ref": "Josh 2:16",
+      "contentHash": "df3cf095eb9c389a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-2",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-2.json",
+      "ref": "Josh 2:18",
+      "contentHash": "f199415955784875",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-3",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-3.json",
+      "ref": "Josh 3:4",
+      "contentHash": "8d0ae7d0fe0f92f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-3",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-3.json",
+      "ref": "Josh 3:15",
+      "contentHash": "c5a262ba6454c974",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-3",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-3.json",
+      "ref": "Josh 3:12",
+      "contentHash": "96bfa13c279d5a5a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-4",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-4.json",
+      "ref": "Josh 4:9",
+      "contentHash": "20649298568a48cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-4",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-4.json",
+      "ref": "Josh 4:13",
+      "contentHash": "d790d99f62e4a788",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-4",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-4.json",
+      "ref": "Josh 4:19",
+      "contentHash": "a35d2e419c2d57c2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-5",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-5.json",
+      "ref": "Josh 5:12",
+      "contentHash": "b1cc21a8ee35c1b2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-5",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-5.json",
+      "ref": "Josh 5:3",
+      "contentHash": "68b4c624474032bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-5",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-5.json",
+      "ref": "Josh 5:15",
+      "contentHash": "bc5233620f38e3a8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-6",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-6.json",
+      "ref": "Josh 6:15",
+      "contentHash": "08ce41cf30949d3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-6",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-6.json",
+      "ref": "Josh 6:19",
+      "contentHash": "323e4feba6e0a592",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-6",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-6.json",
+      "ref": "Josh 6:26",
+      "contentHash": "71acd20a6ca3c4b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-7",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-7.json",
+      "ref": "Josh 7:4",
+      "contentHash": "d1c5a928d6669b92",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-7",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-7.json",
+      "ref": "Josh 7:21",
+      "contentHash": "9529655892bf9fb5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-7",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-7.json",
+      "ref": "Josh 7:6",
+      "contentHash": "56d577036800632a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-8",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-8.json",
+      "ref": "Josh 8:18",
+      "contentHash": "7d7deaac18f93b8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-8",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-8.json",
+      "ref": "Josh 8:27",
+      "contentHash": "622dfee53667140e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-8",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-8.json",
+      "ref": "Josh 8:30",
+      "contentHash": "51cc331255786cb6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-9",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-9.json",
+      "ref": "Josh 9:4-5",
+      "contentHash": "c60b59cda9298a99",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-9",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-9.json",
+      "ref": "Josh 9:14",
+      "contentHash": "d4bce4d75b4be393",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-9",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-9.json",
+      "ref": "Josh 9:16",
+      "contentHash": "788d3bd87413dd7a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-10",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-10.json",
+      "ref": "Josh 10:5",
+      "contentHash": "0e71d90b83463809",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-10",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-10.json",
+      "ref": "Josh 10:16",
+      "contentHash": "e073a6875c50e3ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-10",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-10.json",
+      "ref": "Josh 10:11",
+      "contentHash": "24c9ac0be53e8c9c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-11",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-11.json",
+      "ref": "Josh 11:5",
+      "contentHash": "9fca6de7fb9c6d2a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-11",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-11.json",
+      "ref": "Josh 11:6",
+      "contentHash": "fece9716df9f5e9c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-11",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-11.json",
+      "ref": "Josh 11:13",
+      "contentHash": "e7d7e262e57c4047",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-12",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-12.json",
+      "ref": "Josh 12:24",
+      "contentHash": "fd171ce9b21a9c20",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-12",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-12.json",
+      "ref": "Josh 12:1-6",
+      "contentHash": "5e969df24ae411d3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-12",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-12.json",
+      "ref": "Josh 12:9",
+      "contentHash": "1f4b76828b115b31",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "12:9 shows Jericho before Ai, but nothing printed shows it is the first entry of the list; the list's opening is 12:7-8.",
+        "suggestedFix": "ref: \"Josh 12:7-9\""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-13",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-13.json",
+      "ref": "Josh 13:1",
+      "contentHash": "9ab92957629e61f2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-13",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-13.json",
+      "ref": "Josh 13:14",
+      "contentHash": "dcbb64beb6184b89",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-13",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-13.json",
+      "ref": "Josh 13:22",
+      "contentHash": "cb82b528ee964c5e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-14",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-14.json",
+      "ref": "Josh 14:7",
+      "contentHash": "2b18e82deb5942f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-14",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-14.json",
+      "ref": "Josh 14:10",
+      "contentHash": "c8ce45eba96f2c73",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-14",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-14.json",
+      "ref": "Josh 14:13",
+      "contentHash": "413071dc02267bae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-15",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-15.json",
+      "ref": "Josh 15:14",
+      "contentHash": "56a57a0ae4fbfb27",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-15",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-15.json",
+      "ref": "Josh 15:19",
+      "contentHash": "121d81aee115bb72",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-15",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-15.json",
+      "ref": "Josh 15:63",
+      "contentHash": "dcaa31abd225dbab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-16",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-16.json",
+      "ref": "Josh 16:4",
+      "contentHash": "2d6135a9b5910d26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-16",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-16.json",
+      "ref": "Josh 16:10",
+      "contentHash": "2930e3dc175b20cd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-16",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-16.json",
+      "ref": "Josh 16:1",
+      "contentHash": "81b2ec081e7d14ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-17",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-17.json",
+      "ref": "Josh 17:3-4",
+      "contentHash": "c44b995664a1ba19",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-17",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-17.json",
+      "ref": "Josh 17:15",
+      "contentHash": "19e59963c6e8f53b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-17",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-17.json",
+      "ref": "Josh 17:16",
+      "contentHash": "fe2715f3b3060136",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-18",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-18.json",
+      "ref": "Josh 18:1",
+      "contentHash": "82d8a3bc1cb8e3d1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-18",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-18.json",
+      "ref": "Josh 18:2",
+      "contentHash": "f8db57cbb7c4e3b1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-18",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-18.json",
+      "ref": "Josh 18:4",
+      "contentHash": "7c2bc9a6fbda7e0a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-19",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-19.json",
+      "ref": "Josh 19:9",
+      "contentHash": "2d0d6d8eb8c44bdd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-19",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-19.json",
+      "ref": "Josh 19:50",
+      "contentHash": "6ad853f84e453e8b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-19",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-19.json",
+      "ref": "Josh 19:47",
+      "contentHash": "b6f05e13da044eed",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-20",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-20.json",
+      "ref": "Josh 20:3",
+      "contentHash": "4cb5eabd278dcc9b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-20",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-20.json",
+      "ref": "Josh 20:6",
+      "contentHash": "28971d0ba942c376",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-20",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-20.json",
+      "ref": "Josh 20:4",
+      "contentHash": "e9dd3d3caa65dc3a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-21",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-21.json",
+      "ref": "Josh 21:41",
+      "contentHash": "7e1f8c53b900609a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-21",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-21.json",
+      "ref": "Josh 21:4",
+      "contentHash": "2145dbb4d4811c52",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-21",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-21.json",
+      "ref": "Josh 21:44",
+      "contentHash": "590ae7be5c6ba282",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-22",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-22.json",
+      "ref": "Josh 22:10",
+      "contentHash": "092d4c9ca39edb17",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-22",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-22.json",
+      "ref": "Josh 22:17",
+      "contentHash": "75f3291772354dee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-22",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-22.json",
+      "ref": "Josh 22:27",
+      "contentHash": "9db88b15736c1e33",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [1],
+        "explanationConsistent": true,
+        "notes": "22:27 says 'Rather, let it be a witness' but also mentions burnt offerings; the 'not for burnt offerings' contrast is 22:26, so choice 1 looks defensible from the printed verse.",
+        "suggestedFix": "ref: \"Josh 22:26-27\""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-23",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-23.json",
+      "ref": "Josh 23:12-13",
+      "contentHash": "1fc405aa34662124",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-23",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-23.json",
+      "ref": "Josh 23:10",
+      "contentHash": "c6a0077babcc4bcc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-23",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-23.json",
+      "ref": "Josh 23:14",
+      "contentHash": "1407001320d6d2c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-24",
+      "question": "q1",
+      "file": "content/books/joshua/chapters/joshua-chapter-24.json",
+      "ref": "Josh 24:26",
+      "contentHash": "32d913e6791ccfd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-24",
+      "question": "q2",
+      "file": "content/books/joshua/chapters/joshua-chapter-24.json",
+      "ref": "Josh 24:29",
+      "contentHash": "d36a3d94982ded3c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "joshua-chapter-24",
+      "question": "q3",
+      "file": "content/books/joshua/chapters/joshua-chapter-24.json",
+      "ref": "Josh 24:32",
+      "contentHash": "7497c0d99abf6904",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "achans-sin-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/achans-sin-quiz.json",
+      "ref": "Josh 7:5",
+      "contentHash": "c697f9761409a617",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "achans-sin-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/achans-sin-quiz.json",
+      "ref": "Josh 7:14",
+      "contentHash": "9002f73cbdf2472a",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "7:14 gives only the instruction for the LORD's selection; it does not say 'by lot' or that Achan was the one taken (7:16-18).",
+        "suggestedFix": "ref: \"Josh 7:14-18\"; or reword choice to 'The LORD selected tribe, clan, family, then man'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "achans-sin-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/achans-sin-quiz.json",
+      "ref": "Josh 7:21",
+      "contentHash": "28dd3e0a3f939dec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "achans-sin-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/achans-sin-quiz.json",
+      "ref": "Josh 7:25-26",
+      "contentHash": "d0cf801061623dfc",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "7:25-26 repeat 'trouble' and then name the Valley of Achor, but never state what the name Achor means.",
+        "suggestedFix": "Reword prompt: 'What did Joshua say the LORD would bring on Achan that day?' (answer: Trouble), and drop 'Achor, trouble' from the explanation"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "ambush-at-ai-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/ambush-at-ai-quiz.json",
+      "ref": "Josh 8:18",
+      "contentHash": "50b15734fd921d39",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "ambush-at-ai-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/ambush-at-ai-quiz.json",
+      "ref": "Josh 8:28",
+      "contentHash": "1ee99a4279892154",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "8:28 says Joshua made Ai a permanent heap of ruins; it says nothing about what the name Ai means.",
+        "suggestedFix": "Reword prompt: 'What did Joshua make of Ai?' with answer 'A permanent heap of ruins'; drop the name meaning from the explanation"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "ambush-at-ai-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/ambush-at-ai-quiz.json",
+      "ref": "Josh 8:31",
+      "contentHash": "eae7b903b0805c79",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "ambush-at-ai-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/ambush-at-ai-quiz.json",
+      "ref": "Josh 8:35",
+      "contentHash": "0bc7ba65c4e3b58e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "as-for-me-and-my-house-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/as-for-me-and-my-house-quiz.json",
+      "ref": "Josh 24:1",
+      "contentHash": "bb588f6ae40fe699",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "as-for-me-and-my-house-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/as-for-me-and-my-house-quiz.json",
+      "ref": "Josh 24:15",
+      "contentHash": "2182d9156f521d99",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "as-for-me-and-my-house-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/as-for-me-and-my-house-quiz.json",
+      "ref": "Josh 24:26",
+      "contentHash": "aa1d2f0923ba51f1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "as-for-me-and-my-house-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/as-for-me-and-my-house-quiz.json",
+      "ref": "Josh 24:29",
+      "contentHash": "05a7220e05d6bf9d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "calebs-mountain-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/calebs-mountain-quiz.json",
+      "ref": "Josh 14:10-11",
+      "contentHash": "a005d10da8e20de3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "calebs-mountain-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/calebs-mountain-quiz.json",
+      "ref": "Josh 14:13",
+      "contentHash": "9772181d28115f69",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "calebs-mountain-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/calebs-mountain-quiz.json",
+      "ref": "Josh 15:17",
+      "contentHash": "74bb0302b3784125",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "calebs-mountain-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/calebs-mountain-quiz.json",
+      "ref": "Josh 15:19",
+      "contentHash": "d943807aad5f9394",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "devoted-to-destruction-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/devoted-to-destruction-quiz.json",
+      "ref": "Josh 6:17",
+      "contentHash": "7a092384a7cab563",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "6:17 is the English 'devoted to the LORD for destruction'; the Hebrew word herem is not in the passage.",
+        "suggestedFix": "Reword prompt: 'What was to happen to Jericho and everything in it?' (answer: devoted to the LORD for destruction), or drop the question"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "devoted-to-destruction-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/devoted-to-destruction-quiz.json",
+      "ref": "Josh 6:17",
+      "contentHash": "d653377dd3fa9673",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "devoted-to-destruction-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/devoted-to-destruction-quiz.json",
+      "ref": "Josh 6:21",
+      "contentHash": "34ee6b48ed91b8f3",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "6:21 says nothing about Mesha, Moab or the Mesha Stele; this is outside knowledge.",
+        "suggestedFix": "Replace with a passage question, e.g. 'What did Israel devote to destruction in Jericho?' (man and woman, young and old, oxen, sheep and donkeys, 6:21)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "devoted-to-destruction-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/devoted-to-destruction-quiz.json",
+      "ref": "Josh 11:19-20",
+      "contentHash": "7b661a29c7cb1a71",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "11:19-20 do not mention Maimonides or any offer to flee or make peace; the answer is outside the passage.",
+        "suggestedFix": "Replace with a passage question, e.g. 'Which city made peace with Israel?' (the Hivites of Gibeon, 11:19)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "hazor-burned-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/hazor-burned-quiz.json",
+      "ref": "Josh 11:1",
+      "contentHash": "f6dba412379bb528",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "hazor-burned-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/hazor-burned-quiz.json",
+      "ref": "Josh 11:6",
+      "contentHash": "f84dfb8bc5904077",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "hazor-burned-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/hazor-burned-quiz.json",
+      "ref": "Josh 12:24",
+      "contentHash": "767b8c2b915e8462",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "hazor-burned-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/hazor-burned-quiz.json",
+      "ref": "Josh 11:10-11",
+      "contentHash": "a0f369d1482bd4dc",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "11:10-11 say Joshua burned Hazor but say nothing of Amnon Ben-Tor, a palace or a 13th-century date.",
+        "suggestedFix": "Replace with a passage question, e.g. 'Why did Joshua single out Hazor?' (it was formerly the head of all these kingdoms, 11:10)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "holy-ground-at-gilgal-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/holy-ground-at-gilgal-quiz.json",
+      "ref": "Josh 5:9",
+      "contentHash": "3f345344271cd4e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "holy-ground-at-gilgal-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/holy-ground-at-gilgal-quiz.json",
+      "ref": "Josh 5:12",
+      "contentHash": "637847edba3dc8a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "holy-ground-at-gilgal-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/holy-ground-at-gilgal-quiz.json",
+      "ref": "Josh 5:14",
+      "contentHash": "1bc13691ce3c4ca9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "holy-ground-at-gilgal-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/holy-ground-at-gilgal-quiz.json",
+      "ref": "Josh 5:15",
+      "contentHash": "8b727e2946401eff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "lots-at-shiloh-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/lots-at-shiloh-quiz.json",
+      "ref": "Josh 18:1",
+      "contentHash": "2185ea9279782727",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "lots-at-shiloh-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/lots-at-shiloh-quiz.json",
+      "ref": "Josh 18:4",
+      "contentHash": "302734c999542e00",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "lots-at-shiloh-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/lots-at-shiloh-quiz.json",
+      "ref": "Josh 18:10",
+      "contentHash": "2df2258e9f469295",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "lots-at-shiloh-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/lots-at-shiloh-quiz.json",
+      "ref": "Josh 17:3-4",
+      "contentHash": "1664e409bcccb6b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "not-one-promise-failed-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/not-one-promise-failed-quiz.json",
+      "ref": "Josh 20:3",
+      "contentHash": "b9b8467c11940fbe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "not-one-promise-failed-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/not-one-promise-failed-quiz.json",
+      "ref": "Josh 20:6",
+      "contentHash": "63bd6f6a0e22f834",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Page 1 says refugees are safe until a fair trial but never says when they may go home. The answer (after the death of the high priest) is on page 4: 'A refugee could go home once the high priest died (Josh 20:6).'",
+        "suggestedFix": "page: 4",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "not-one-promise-failed-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/not-one-promise-failed-quiz.json",
+      "ref": "Josh 21:41",
+      "contentHash": "6634bcf5ef42aa30",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "not-one-promise-failed-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/not-one-promise-failed-quiz.json",
+      "ref": "Josh 21:45",
+      "contentHash": "3e10270de59ac6cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "rahab-and-the-scarlet-cord-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/rahab-and-the-scarlet-cord-quiz.json",
+      "ref": "Josh 2:6",
+      "contentHash": "b00beb1104f9cce4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "rahab-and-the-scarlet-cord-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/rahab-and-the-scarlet-cord-quiz.json",
+      "ref": "Josh 2:11",
+      "contentHash": "9ee28ca62124c61a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "rahab-and-the-scarlet-cord-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/rahab-and-the-scarlet-cord-quiz.json",
+      "ref": "Josh 2:18",
+      "contentHash": "9f3dd95e09de5697",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "rahab-and-the-scarlet-cord-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/rahab-and-the-scarlet-cord-quiz.json",
+      "ref": "Josh 2:15",
+      "contentHash": "fb7fa3f7ea11de25",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "stones-from-the-jordan-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/stones-from-the-jordan-quiz.json",
+      "ref": "Josh 3:16",
+      "contentHash": "7c6596bc0941024f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "stones-from-the-jordan-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/stones-from-the-jordan-quiz.json",
+      "ref": "Josh 4:3",
+      "contentHash": "f692b0c854e63d79",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "stones-from-the-jordan-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/stones-from-the-jordan-quiz.json",
+      "ref": "Josh 4:6-7",
+      "contentHash": "22e850ff8a5542cf",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:6-7 call the stones a sign among you and a memorial to the Israelites forever; 'mainly for future children' is an inference the passage does not state.",
+        "suggestedFix": "Reword prompt: 'Whose question would the stones answer?' or 'What would the stones be to the Israelites?' (a memorial forever, 4:7)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "stones-from-the-jordan-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/stones-from-the-jordan-quiz.json",
+      "ref": "Josh 4:20",
+      "contentHash": "7a2b18a1c022ddf7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "strong-and-courageous-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/strong-and-courageous-quiz.json",
+      "ref": "Josh 1:1",
+      "contentHash": "a7e1555a0413d209",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "strong-and-courageous-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/strong-and-courageous-quiz.json",
+      "ref": "Josh 1:8",
+      "contentHash": "859433cf5565a1c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "strong-and-courageous-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/strong-and-courageous-quiz.json",
+      "ref": "Josh 1:5",
+      "contentHash": "d246b4bc17d0ce6b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "strong-and-courageous-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/strong-and-courageous-quiz.json",
+      "ref": "Josh 1:12-13",
+      "contentHash": "810c8f1f34c9b7de",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:12-13 name the three tribes and a promise of 'this land', but say nothing about it being east of the Jordan (1:14-15).",
+        "suggestedFix": "ref: \"Josh 1:12-15\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-altar-of-witness-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/the-altar-of-witness-quiz.json",
+      "ref": "Josh 22:10",
+      "contentHash": "88919f7f2032aea3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-altar-of-witness-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/the-altar-of-witness-quiz.json",
+      "ref": "Josh 22:13",
+      "contentHash": "a9e7ad9f38686144",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-altar-of-witness-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/the-altar-of-witness-quiz.json",
+      "ref": "Josh 22:28",
+      "contentHash": "db6350f5eb11e46b",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "22:28 says 'a witness between us and you'; the choice's 'that they belonged to the LORD' is not in 22:28 (it reflects 22:27).",
+        "suggestedFix": "ref: \"Josh 22:27-28\"; or choice: 'A witness between them and the other tribes'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-altar-of-witness-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/the-altar-of-witness-quiz.json",
+      "ref": "Josh 22:34",
+      "contentHash": "5addfca16467ca0f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-gibeonite-ruse-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/the-gibeonite-ruse-quiz.json",
+      "ref": "Josh 9:5",
+      "contentHash": "a537ac61615bb692",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "9:5 has the dry, moldy bread, but the cracked wineskins in the marked choice and explanation are 9:4.",
+        "suggestedFix": "ref: \"Josh 9:4-5\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-gibeonite-ruse-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/the-gibeonite-ruse-quiz.json",
+      "ref": "Josh 9:14",
+      "contentHash": "31e51451e184f3c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-gibeonite-ruse-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/the-gibeonite-ruse-quiz.json",
+      "ref": "Josh 9:21",
+      "contentHash": "66fffe499fc9ee2d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-gibeonite-ruse-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/the-gibeonite-ruse-quiz.json",
+      "ref": "Josh 10:3-4",
+      "contentHash": "5a0dcba2748c294b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-sun-stood-still-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/the-sun-stood-still-quiz.json",
+      "ref": "Josh 10:11",
+      "contentHash": "1d112523177548fa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-sun-stood-still-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/the-sun-stood-still-quiz.json",
+      "ref": "Josh 10:12",
+      "contentHash": "fdbbf8f20828bd35",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-sun-stood-still-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/the-sun-stood-still-quiz.json",
+      "ref": "Josh 10:13",
+      "contentHash": "9184985a95772fec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-sun-stood-still-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/the-sun-stood-still-quiz.json",
+      "ref": "Josh 10:16",
+      "contentHash": "4209c9c12ebe7478",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-walls-of-jericho-quiz",
+      "question": "q1",
+      "file": "content/books/joshua/quizzes/the-walls-of-jericho-quiz.json",
+      "ref": "Josh 6:15",
+      "contentHash": "99ace084bf3ac85b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-walls-of-jericho-quiz",
+      "question": "q2",
+      "file": "content/books/joshua/quizzes/the-walls-of-jericho-quiz.json",
+      "ref": "Josh 6:4",
+      "contentHash": "e984a59d377f4fd5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-walls-of-jericho-quiz",
+      "question": "q3",
+      "file": "content/books/joshua/quizzes/the-walls-of-jericho-quiz.json",
+      "ref": "Josh 6:20",
+      "contentHash": "d8be1dfd2614407d",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "6:20 describes the wall collapsing; Kathleen Kenyon and any dating are not in the passage.",
+        "suggestedFix": "Replace with a passage question, e.g. 'What happened when the people gave a great shout?' (the wall collapsed, 6:20)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-walls-of-jericho-quiz",
+      "question": "q4",
+      "file": "content/books/joshua/quizzes/the-walls-of-jericho-quiz.json",
+      "ref": "Josh 6:26",
+      "contentHash": "cea6d84ffe8992c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    }
+  ]
+}

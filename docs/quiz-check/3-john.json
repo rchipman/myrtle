@@ -1,0 +1,246 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "3-john",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 12,
+    "needsFix": 1,
+    "small": 0,
+    "pass": 11
+  },
+  "coverage": {
+    "ideaQuestions": 9,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "3-john-chapter-1",
+      "question": "q1",
+      "file": "content/books/3-john/chapters/3-john-chapter-1.json",
+      "ref": "3John 1:4",
+      "contentHash": "a78d3e7a00e5a47d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "3-john-chapter-1",
+      "question": "q2",
+      "file": "content/books/3-john/chapters/3-john-chapter-1.json",
+      "ref": "3John 1:7",
+      "contentHash": "0b949db78d10835a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "3-john-chapter-1",
+      "question": "q3",
+      "file": "content/books/3-john/chapters/3-john-chapter-1.json",
+      "ref": "3John 1:14",
+      "contentHash": "7160c6034d4b7a7b",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:14 says only 'I hope to see you soon'; the printed verse never names the addressee as Gaius (that is 1:1).",
+        "suggestedFix": "ref: \"3John 1:1; 1:13-14\", or change choice [2] to 'See the reader and speak face to face'"
+      }
+    },
+    {
+      "quiz": "demetrius-and-the-good-report-quiz",
+      "question": "q1",
+      "file": "content/books/3-john/quizzes/demetrius-and-the-good-report-quiz.json",
+      "ref": "3John 1:12",
+      "contentHash": "b232f08f579e28c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "demetrius-and-the-good-report-quiz",
+      "question": "q2",
+      "file": "content/books/3-john/quizzes/demetrius-and-the-good-report-quiz.json",
+      "ref": "3John 1:13",
+      "contentHash": "551a7bb0984c3458",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "demetrius-and-the-good-report-quiz",
+      "question": "q3",
+      "file": "content/books/3-john/quizzes/demetrius-and-the-good-report-quiz.json",
+      "ref": "3John 1:14",
+      "contentHash": "5355e03546ff9d70",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "diotrephes-who-loves-to-be-first-quiz",
+      "question": "q1",
+      "file": "content/books/3-john/quizzes/diotrephes-who-loves-to-be-first-quiz.json",
+      "ref": "3John 1:9",
+      "contentHash": "2ad7a6a7d20d46be",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "diotrephes-who-loves-to-be-first-quiz",
+      "question": "q2",
+      "file": "content/books/3-john/quizzes/diotrephes-who-loves-to-be-first-quiz.json",
+      "ref": "3John 1:10",
+      "contentHash": "681eed0d6118e682",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "diotrephes-who-loves-to-be-first-quiz",
+      "question": "q3",
+      "file": "content/books/3-john/quizzes/diotrephes-who-loves-to-be-first-quiz.json",
+      "ref": "3John 1:11",
+      "contentHash": "f1cec475746d4997",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "gaius-and-the-travelling-brothers-quiz",
+      "question": "q1",
+      "file": "content/books/3-john/quizzes/gaius-and-the-travelling-brothers-quiz.json",
+      "ref": "3John 1:1",
+      "contentHash": "18c1ea972c042bb0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "gaius-and-the-travelling-brothers-quiz",
+      "question": "q2",
+      "file": "content/books/3-john/quizzes/gaius-and-the-travelling-brothers-quiz.json",
+      "ref": "3John 1:5",
+      "contentHash": "043d19c0ffacb0cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "gaius-and-the-travelling-brothers-quiz",
+      "question": "q3",
+      "file": "content/books/3-john/quizzes/gaius-and-the-travelling-brothers-quiz.json",
+      "ref": "3John 1:7",
+      "contentHash": "92baea8917527c6a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

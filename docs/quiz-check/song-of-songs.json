@@ -1,0 +1,1088 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "song-of-songs",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 59,
+    "needsFix": 4,
+    "small": 2,
+    "pass": 53
+  },
+  "coverage": {
+    "ideaQuestions": 35,
+    "notCovered": 1,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "song-of-songs-chapter-1",
+      "question": "q1",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-1.json",
+      "ref": "Song 1:2",
+      "contentHash": "e9996c5961e44230",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-1",
+      "question": "q2",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-1.json",
+      "ref": "Song 1:14",
+      "contentHash": "7d1b132bc4e8fabc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-1",
+      "question": "q3",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-1.json",
+      "ref": "Song 1:15",
+      "contentHash": "79265fc42871dd26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-2",
+      "question": "q1",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-2.json",
+      "ref": "Song 2:1",
+      "contentHash": "987c51e6f44a88bf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-2",
+      "question": "q2",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-2.json",
+      "ref": "Song 2:2",
+      "contentHash": "2926fc8ea6110dae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-2",
+      "question": "q3",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-2.json",
+      "ref": "Song 2:11",
+      "contentHash": "794c1ad1726bf6a2",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Answer 'the winter' is in 2:11, but the prompt's 'so that the flowers appear' comes from 2:12, outside the ref.",
+        "suggestedFix": "ref: \"Song 2:11-12\""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-3",
+      "question": "q1",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-3.json",
+      "ref": "Song 3:3",
+      "contentHash": "1f7c5033d1d54197",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-3",
+      "question": "q2",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-3.json",
+      "ref": "Song 3:7",
+      "contentHash": "b230eab9b1586fb0",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "'Solomon's carriage' is in 3:7, but the prompt's 'comes up from the wilderness' is from 3:6, outside the ref.",
+        "suggestedFix": "ref: \"Song 3:6-7\""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-3",
+      "question": "q3",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-3.json",
+      "ref": "Song 3:11",
+      "contentHash": "da1ca79793248dae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-4",
+      "question": "q1",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-4.json",
+      "ref": "Song 4:12",
+      "contentHash": "bb6976a4b2c23c59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-4",
+      "question": "q2",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-4.json",
+      "ref": "Song 4:8",
+      "contentHash": "1c964413b87a5fff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-4",
+      "question": "q3",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-4.json",
+      "ref": "Song 4:16",
+      "contentHash": "43baf64464da5ec6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-5",
+      "question": "q1",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-5.json",
+      "ref": "Song 5:2",
+      "contentHash": "b3d7a97b3921278e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-5",
+      "question": "q2",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-5.json",
+      "ref": "Song 5:7",
+      "contentHash": "78fc586d825ca5d5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-5",
+      "question": "q3",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-5.json",
+      "ref": "Song 5:16",
+      "contentHash": "0679f348d3fc3532",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-6",
+      "question": "q1",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-6.json",
+      "ref": "Song 6:2",
+      "contentHash": "af6686be5b65061a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-6",
+      "question": "q2",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-6.json",
+      "ref": "Song 6:4",
+      "contentHash": "c05baf97b4aaeea7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-6",
+      "question": "q3",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-6.json",
+      "ref": "Song 6:13",
+      "contentHash": "ab443d3e701fd25d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-7",
+      "question": "q1",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-7.json",
+      "ref": "Song 7:10",
+      "contentHash": "f024a64e66af2cf4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-7",
+      "question": "q2",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-7.json",
+      "ref": "Song 7:11",
+      "contentHash": "b5f6ba470131da8e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-7",
+      "question": "q3",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-7.json",
+      "ref": "Song 7:13",
+      "contentHash": "6b6cea5a88b0eef9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-8",
+      "question": "q1",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-8.json",
+      "ref": "Song 8:6",
+      "contentHash": "79dbc3f1ee6266da",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-8",
+      "question": "q2",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-8.json",
+      "ref": "Song 8:7",
+      "contentHash": "a23551a9cd6dd1e6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "song-of-songs-chapter-8",
+      "question": "q3",
+      "file": "content/books/song-of-songs/chapters/song-of-songs-chapter-8.json",
+      "ref": "Song 8:11",
+      "contentHash": "1aaae9f7ef29bbef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-garden-locked-quiz",
+      "question": "q1",
+      "file": "content/books/song-of-songs/quizzes/a-garden-locked-quiz.json",
+      "ref": "Song 4:8",
+      "contentHash": "dceb76f71cdda307",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-garden-locked-quiz",
+      "question": "q2",
+      "file": "content/books/song-of-songs/quizzes/a-garden-locked-quiz.json",
+      "ref": "Song 4:12",
+      "contentHash": "3c130a93c04cfabb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-garden-locked-quiz",
+      "question": "q3",
+      "file": "content/books/song-of-songs/quizzes/a-garden-locked-quiz.json",
+      "ref": "Song 4:16",
+      "contentHash": "c2492575ae041207",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "no",
+        "pageOk": true,
+        "notes": "Page 3 only says she invites 'the winds' to blow and spread the garden's fragrance; it never names the north and south winds, and 4:16 is not among the quotes.",
+        "suggestedFix": "add to page 3: 'She calls, \"Awake, O north wind, and come, O south wind,\" to blow on her garden and spread the fragrance of its spices.'",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-garden-locked-quiz",
+      "question": "q4",
+      "file": "content/books/song-of-songs/quizzes/a-garden-locked-quiz.json",
+      "ref": "Song 5:1",
+      "contentHash": "de7fd4a5d708aa3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "arise-my-love-quiz",
+      "question": "q1",
+      "file": "content/books/song-of-songs/quizzes/arise-my-love-quiz.json",
+      "ref": "Song 2:8",
+      "contentHash": "5d4887dca16017de",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "arise-my-love-quiz",
+      "question": "q2",
+      "file": "content/books/song-of-songs/quizzes/arise-my-love-quiz.json",
+      "ref": "Song 2:11",
+      "contentHash": "5ad3fb825f87c903",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "arise-my-love-quiz",
+      "question": "q3",
+      "file": "content/books/song-of-songs/quizzes/arise-my-love-quiz.json",
+      "ref": "Song 2:12",
+      "contentHash": "e1ec1ec05c571a15",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "arise-my-love-quiz",
+      "question": "q4",
+      "file": "content/books/song-of-songs/quizzes/arise-my-love-quiz.json",
+      "ref": "Song 2:15",
+      "contentHash": "c0f924bca059a228",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "dark-and-lovely-quiz",
+      "question": "q1",
+      "file": "content/books/song-of-songs/quizzes/dark-and-lovely-quiz.json",
+      "ref": "Song 1:5",
+      "contentHash": "52c4d976fa75d72e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "dark-and-lovely-quiz",
+      "question": "q2",
+      "file": "content/books/song-of-songs/quizzes/dark-and-lovely-quiz.json",
+      "ref": "Song 1:6",
+      "contentHash": "8fdfe8238af837ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "dark-and-lovely-quiz",
+      "question": "q3",
+      "file": "content/books/song-of-songs/quizzes/dark-and-lovely-quiz.json",
+      "ref": "Song 1:6",
+      "contentHash": "1e11e2b107bba993",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "dark-and-lovely-quiz",
+      "question": "q4",
+      "file": "content/books/song-of-songs/quizzes/dark-and-lovely-quiz.json",
+      "ref": "Song 1:8",
+      "contentHash": "fb5e5e1109fe94c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "do-not-stir-up-love-quiz",
+      "question": "q1",
+      "file": "content/books/song-of-songs/quizzes/do-not-stir-up-love-quiz.json",
+      "ref": "Song 8:4",
+      "contentHash": "e1bdde82c26824fd",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "8:4 shows the charge only once; nothing in the printed verse establishes that it is given three times.",
+        "suggestedFix": "ref: \"Song 2:7; 3:5; 8:4\"; explanation: 'The charge appears in 2:7, 3:5 and 8:4.'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "do-not-stir-up-love-quiz",
+      "question": "q2",
+      "file": "content/books/song-of-songs/quizzes/do-not-stir-up-love-quiz.json",
+      "ref": "Song 2:7",
+      "contentHash": "b2232a6d1d80b478",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "do-not-stir-up-love-quiz",
+      "question": "q3",
+      "file": "content/books/song-of-songs/quizzes/do-not-stir-up-love-quiz.json",
+      "ref": "Song 2:7",
+      "contentHash": "f2393dd77773ad3d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "love-is-strong-as-death-quiz",
+      "question": "q1",
+      "file": "content/books/song-of-songs/quizzes/love-is-strong-as-death-quiz.json",
+      "ref": "Song 8:6",
+      "contentHash": "865488796db073bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "love-is-strong-as-death-quiz",
+      "question": "q2",
+      "file": "content/books/song-of-songs/quizzes/love-is-strong-as-death-quiz.json",
+      "ref": "Song 8:6",
+      "contentHash": "a26011906dc93bf0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "love-is-strong-as-death-quiz",
+      "question": "q3",
+      "file": "content/books/song-of-songs/quizzes/love-is-strong-as-death-quiz.json",
+      "ref": "Song 8:7",
+      "contentHash": "ceba369390540c51",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "love-is-strong-as-death-quiz",
+      "question": "q4",
+      "file": "content/books/song-of-songs/quizzes/love-is-strong-as-death-quiz.json",
+      "ref": "Song 8:12",
+      "contentHash": "d78900931fdf5869",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "my-beloved-is-mine-quiz",
+      "question": "q1",
+      "file": "content/books/song-of-songs/quizzes/my-beloved-is-mine-quiz.json",
+      "ref": "Song 2:16",
+      "contentHash": "fe0948ae668cf3c3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "my-beloved-is-mine-quiz",
+      "question": "q2",
+      "file": "content/books/song-of-songs/quizzes/my-beloved-is-mine-quiz.json",
+      "ref": "Song 6:3",
+      "contentHash": "785e2451d661d04b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "my-beloved-is-mine-quiz",
+      "question": "q3",
+      "file": "content/books/song-of-songs/quizzes/my-beloved-is-mine-quiz.json",
+      "ref": "Song 7:10",
+      "contentHash": "99b9cad6813e2758",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "my-beloved-is-mine-quiz",
+      "question": "q4",
+      "file": "content/books/song-of-songs/quizzes/my-beloved-is-mine-quiz.json",
+      "ref": "Song 6:13",
+      "contentHash": "11f482f18d757812",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "solomons-procession-quiz",
+      "question": "q1",
+      "file": "content/books/song-of-songs/quizzes/solomons-procession-quiz.json",
+      "ref": "Song 3:6",
+      "contentHash": "817c0dc0ead9b671",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "solomons-procession-quiz",
+      "question": "q2",
+      "file": "content/books/song-of-songs/quizzes/solomons-procession-quiz.json",
+      "ref": "Song 3:7",
+      "contentHash": "019cab96a2f8d54c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "solomons-procession-quiz",
+      "question": "q3",
+      "file": "content/books/song-of-songs/quizzes/solomons-procession-quiz.json",
+      "ref": "Song 3:9",
+      "contentHash": "5da27e0a86b19deb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "solomons-procession-quiz",
+      "question": "q4",
+      "file": "content/books/song-of-songs/quizzes/solomons-procession-quiz.json",
+      "ref": "Song 3:11",
+      "contentHash": "6e3aa9ef29942551",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-night-search-quiz",
+      "question": "q1",
+      "file": "content/books/song-of-songs/quizzes/the-night-search-quiz.json",
+      "ref": "Song 3:1",
+      "contentHash": "ff98ea881dd8df34",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-night-search-quiz",
+      "question": "q2",
+      "file": "content/books/song-of-songs/quizzes/the-night-search-quiz.json",
+      "ref": "Song 3:3",
+      "contentHash": "3efc9ab227ab6188",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-night-search-quiz",
+      "question": "q3",
+      "file": "content/books/song-of-songs/quizzes/the-night-search-quiz.json",
+      "ref": "Song 5:6",
+      "contentHash": "6ffca19da5e7c32d",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "5:6 supports 'he had turned and gone', but the passage mentions no door and no 'second time', so the prompt's premise is not in the text and may confuse.",
+        "suggestedFix": "prompt: 'In 5:6, what had happened when she opened for her beloved?' (or ref: \"Song 5:2-6\" and drop 'the second time')"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-night-search-quiz",
+      "question": "q4",
+      "file": "content/books/song-of-songs/quizzes/the-night-search-quiz.json",
+      "ref": "Song 5:16",
+      "contentHash": "61501c45f3333100",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-song-of-songs-quiz",
+      "question": "q1",
+      "file": "content/books/song-of-songs/quizzes/the-song-of-songs-quiz.json",
+      "ref": "Song 1:1",
+      "contentHash": "560c0adc950b096e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-song-of-songs-quiz",
+      "question": "q2",
+      "file": "content/books/song-of-songs/quizzes/the-song-of-songs-quiz.json",
+      "ref": "Song 1:2",
+      "contentHash": "51dcd26a0adc3202",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-song-of-songs-quiz",
+      "question": "q3",
+      "file": "content/books/song-of-songs/quizzes/the-song-of-songs-quiz.json",
+      "ref": "Song 1:5",
+      "contentHash": "3b617ab4071640b6",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "In 1:5 the woman only addresses the daughters of Jerusalem; the verse does not show them answering the lovers or acting as a chorus.",
+        "suggestedFix": "prompt: 'Whom does the woman address in 1:5?' (or widen the ref to verses where the daughters of Jerusalem speak)"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-song-of-songs-quiz",
+      "question": "q4",
+      "file": "content/books/song-of-songs/quizzes/the-song-of-songs-quiz.json",
+      "ref": "Song 1:1",
+      "contentHash": "de32aa4207723dd1",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1:1 says nothing about any rabbi; 'Akiva' rests entirely on outside tradition, and the explanation just repeats 1:1.",
+        "suggestedFix": "Replace with a passage-based question, e.g. 'Whose Song of Songs does 1:1 say this is?' (answer: Solomon's), or drop the question."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    }
+  ]
+}

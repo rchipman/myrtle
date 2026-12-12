@@ -1,0 +1,1254 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "ezra",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 69,
+    "needsFix": 2,
+    "small": 0,
+    "pass": 67
+  },
+  "coverage": {
+    "ideaQuestions": 39,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "ezra-chapter-1",
+      "question": "q1",
+      "file": "content/books/ezra/chapters/ezra-chapter-1.json",
+      "ref": "Ezra 1:1",
+      "contentHash": "807bdc8ecbe72e8b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-1",
+      "question": "q2",
+      "file": "content/books/ezra/chapters/ezra-chapter-1.json",
+      "ref": "Ezra 1:4",
+      "contentHash": "c7de124af8eefde3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-1",
+      "question": "q3",
+      "file": "content/books/ezra/chapters/ezra-chapter-1.json",
+      "ref": "Ezra 1:10",
+      "contentHash": "7822243bd916d8bf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-2",
+      "question": "q1",
+      "file": "content/books/ezra/chapters/ezra-chapter-2.json",
+      "ref": "Ezra 2:1",
+      "contentHash": "1edbc37ca6676373",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-2",
+      "question": "q2",
+      "file": "content/books/ezra/chapters/ezra-chapter-2.json",
+      "ref": "Ezra 2:62",
+      "contentHash": "656a0b02770c47e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-2",
+      "question": "q3",
+      "file": "content/books/ezra/chapters/ezra-chapter-2.json",
+      "ref": "Ezra 2:63",
+      "contentHash": "5340279ea52ec524",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-3",
+      "question": "q1",
+      "file": "content/books/ezra/chapters/ezra-chapter-3.json",
+      "ref": "Ezra 3:1",
+      "contentHash": "9c96ae78a74c4242",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-3",
+      "question": "q2",
+      "file": "content/books/ezra/chapters/ezra-chapter-3.json",
+      "ref": "Ezra 3:4",
+      "contentHash": "2e69fb7bc8b7d9ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-3",
+      "question": "q3",
+      "file": "content/books/ezra/chapters/ezra-chapter-3.json",
+      "ref": "Ezra 3:13",
+      "contentHash": "df6445cdccc6c331",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-4",
+      "question": "q1",
+      "file": "content/books/ezra/chapters/ezra-chapter-4.json",
+      "ref": "Ezra 4:2",
+      "contentHash": "2514ceea257f1689",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-4",
+      "question": "q2",
+      "file": "content/books/ezra/chapters/ezra-chapter-4.json",
+      "ref": "Ezra 4:7",
+      "contentHash": "caa321a8f2f11a86",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-4",
+      "question": "q3",
+      "file": "content/books/ezra/chapters/ezra-chapter-4.json",
+      "ref": "Ezra 4:13",
+      "contentHash": "afc984f2d9a1b85b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-5",
+      "question": "q1",
+      "file": "content/books/ezra/chapters/ezra-chapter-5.json",
+      "ref": "Ezra 5:11",
+      "contentHash": "65c8cf9deac9f2eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-5",
+      "question": "q2",
+      "file": "content/books/ezra/chapters/ezra-chapter-5.json",
+      "ref": "Ezra 5:16",
+      "contentHash": "96c84c0474f12068",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-5",
+      "question": "q3",
+      "file": "content/books/ezra/chapters/ezra-chapter-5.json",
+      "ref": "Ezra 5:17",
+      "contentHash": "2a6945fecb50cf62",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-6",
+      "question": "q1",
+      "file": "content/books/ezra/chapters/ezra-chapter-6.json",
+      "ref": "Ezra 6:3",
+      "contentHash": "de547ac451ebe997",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-6",
+      "question": "q2",
+      "file": "content/books/ezra/chapters/ezra-chapter-6.json",
+      "ref": "Ezra 6:10",
+      "contentHash": "06371dfeda5bf208",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-6",
+      "question": "q3",
+      "file": "content/books/ezra/chapters/ezra-chapter-6.json",
+      "ref": "Ezra 6:22",
+      "contentHash": "1c8f621a72b0c4b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-7",
+      "question": "q1",
+      "file": "content/books/ezra/chapters/ezra-chapter-7.json",
+      "ref": "Ezra 7:7",
+      "contentHash": "13d99f4ae56134e2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-7",
+      "question": "q2",
+      "file": "content/books/ezra/chapters/ezra-chapter-7.json",
+      "ref": "Ezra 7:22",
+      "contentHash": "78a65e024573402b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-7",
+      "question": "q3",
+      "file": "content/books/ezra/chapters/ezra-chapter-7.json",
+      "ref": "Ezra 7:27",
+      "contentHash": "fdbd3f75f6184103",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-8",
+      "question": "q1",
+      "file": "content/books/ezra/chapters/ezra-chapter-8.json",
+      "ref": "Ezra 8:15",
+      "contentHash": "866a6f2b61bfebb9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-8",
+      "question": "q2",
+      "file": "content/books/ezra/chapters/ezra-chapter-8.json",
+      "ref": "Ezra 8:17",
+      "contentHash": "bf5b05373474eed5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-8",
+      "question": "q3",
+      "file": "content/books/ezra/chapters/ezra-chapter-8.json",
+      "ref": "Ezra 8:31",
+      "contentHash": "dd6770419a415556",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-9",
+      "question": "q1",
+      "file": "content/books/ezra/chapters/ezra-chapter-9.json",
+      "ref": "Ezra 9:4",
+      "contentHash": "3870d1a1c8271cd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-9",
+      "question": "q2",
+      "file": "content/books/ezra/chapters/ezra-chapter-9.json",
+      "ref": "Ezra 9:9",
+      "contentHash": "e4f0ce2a328bedb3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-9",
+      "question": "q3",
+      "file": "content/books/ezra/chapters/ezra-chapter-9.json",
+      "ref": "Ezra 9:11",
+      "contentHash": "2eeb427f0f0ff009",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-10",
+      "question": "q1",
+      "file": "content/books/ezra/chapters/ezra-chapter-10.json",
+      "ref": "Ezra 10:8",
+      "contentHash": "24506f3ed15f6d84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-10",
+      "question": "q2",
+      "file": "content/books/ezra/chapters/ezra-chapter-10.json",
+      "ref": "Ezra 10:6",
+      "contentHash": "a30dcc107368a98b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-chapter-10",
+      "question": "q3",
+      "file": "content/books/ezra/chapters/ezra-chapter-10.json",
+      "ref": "Ezra 10:19",
+      "contentHash": "a8a2fac811b3424c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "ezra-set-his-heart-quiz",
+      "question": "q1",
+      "file": "content/books/ezra/quizzes/ezra-set-his-heart-quiz.json",
+      "ref": "Ezra 7:6",
+      "contentHash": "dca4a6895b48544f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "ezra-set-his-heart-quiz",
+      "question": "q2",
+      "file": "content/books/ezra/quizzes/ezra-set-his-heart-quiz.json",
+      "ref": "Ezra 7:10",
+      "contentHash": "76fd76170f43f42c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "ezra-set-his-heart-quiz",
+      "question": "q3",
+      "file": "content/books/ezra/quizzes/ezra-set-his-heart-quiz.json",
+      "ref": "Ezra 7:24",
+      "contentHash": "44469f82cf4866c2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "ezra-set-his-heart-quiz",
+      "question": "q4",
+      "file": "content/books/ezra/quizzes/ezra-set-his-heart-quiz.json",
+      "ref": "Ezra 7:28",
+      "contentHash": "8523e404e55a4faa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "ezras-prayer-quiz",
+      "question": "q1",
+      "file": "content/books/ezra/quizzes/ezras-prayer-quiz.json",
+      "ref": "Ezra 9:3",
+      "contentHash": "05394f96c49382bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "ezras-prayer-quiz",
+      "question": "q2",
+      "file": "content/books/ezra/quizzes/ezras-prayer-quiz.json",
+      "ref": "Ezra 9:5",
+      "contentHash": "8647700d453fe561",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "ezras-prayer-quiz",
+      "question": "q3",
+      "file": "content/books/ezra/quizzes/ezras-prayer-quiz.json",
+      "ref": "Ezra 9:6",
+      "contentHash": "0c0331dfef15c492",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "ezras-prayer-quiz",
+      "question": "q4",
+      "file": "content/books/ezra/quizzes/ezras-prayer-quiz.json",
+      "ref": "Ezra 9:15",
+      "contentHash": "1bdf5adb0f6ca49b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "letters-to-the-king-quiz",
+      "question": "q1",
+      "file": "content/books/ezra/quizzes/letters-to-the-king-quiz.json",
+      "ref": "Ezra 4:2",
+      "contentHash": "62e97571e80f6441",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "letters-to-the-king-quiz",
+      "question": "q2",
+      "file": "content/books/ezra/quizzes/letters-to-the-king-quiz.json",
+      "ref": "Ezra 4:4",
+      "contentHash": "f53073bd234d8f76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "letters-to-the-king-quiz",
+      "question": "q3",
+      "file": "content/books/ezra/quizzes/letters-to-the-king-quiz.json",
+      "ref": "Ezra 4:12",
+      "contentHash": "99776b89a5017b5e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "letters-to-the-king-quiz",
+      "question": "q4",
+      "file": "content/books/ezra/quizzes/letters-to-the-king-quiz.json",
+      "ref": "Ezra 4:24",
+      "contentHash": "a25091369ab0449d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-hand-of-our-god-quiz",
+      "question": "q1",
+      "file": "content/books/ezra/quizzes/the-hand-of-our-god-quiz.json",
+      "ref": "Ezra 8:15",
+      "contentHash": "a3afbef5ddaf74f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-hand-of-our-god-quiz",
+      "question": "q2",
+      "file": "content/books/ezra/quizzes/the-hand-of-our-god-quiz.json",
+      "ref": "Ezra 8:22",
+      "contentHash": "bc1c15dfdb52461c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-hand-of-our-god-quiz",
+      "question": "q3",
+      "file": "content/books/ezra/quizzes/the-hand-of-our-god-quiz.json",
+      "ref": "Ezra 8:28",
+      "contentHash": "13afe419c3076db9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-hand-of-our-god-quiz",
+      "question": "q4",
+      "file": "content/books/ezra/quizzes/the-hand-of-our-god-quiz.json",
+      "ref": "Ezra 8:31",
+      "contentHash": "d7106ab6fc271f63",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-lord-stirred-cyrus-quiz",
+      "question": "q1",
+      "file": "content/books/ezra/quizzes/the-lord-stirred-cyrus-quiz.json",
+      "ref": "Ezra 1:1",
+      "contentHash": "05e7e19eb60466d9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-lord-stirred-cyrus-quiz",
+      "question": "q2",
+      "file": "content/books/ezra/quizzes/the-lord-stirred-cyrus-quiz.json",
+      "ref": "Ezra 1:1",
+      "contentHash": "0ae2e5f4c9d0dfe4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-lord-stirred-cyrus-quiz",
+      "question": "q3",
+      "file": "content/books/ezra/quizzes/the-lord-stirred-cyrus-quiz.json",
+      "ref": "Ezra 1:2",
+      "contentHash": "fe93a40a5f5bbfc7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-lord-stirred-cyrus-quiz",
+      "question": "q4",
+      "file": "content/books/ezra/quizzes/the-lord-stirred-cyrus-quiz.json",
+      "ref": "Ezra 1:5",
+      "contentHash": "091a62c86b25c5ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-temple-finished-quiz",
+      "question": "q1",
+      "file": "content/books/ezra/quizzes/the-temple-finished-quiz.json",
+      "ref": "Ezra 6:15",
+      "contentHash": "e7e4e6abecd46dc4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-temple-finished-quiz",
+      "question": "q2",
+      "file": "content/books/ezra/quizzes/the-temple-finished-quiz.json",
+      "ref": "Ezra 6:17",
+      "contentHash": "6478b3c89bcda09c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-temple-finished-quiz",
+      "question": "q3",
+      "file": "content/books/ezra/quizzes/the-temple-finished-quiz.json",
+      "ref": "Ezra 6:19",
+      "contentHash": "81aefd19ab066951",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-vessels-come-home-quiz",
+      "question": "q1",
+      "file": "content/books/ezra/quizzes/the-vessels-come-home-quiz.json",
+      "ref": "Ezra 1:7",
+      "contentHash": "bccaf916954b23c5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-vessels-come-home-quiz",
+      "question": "q2",
+      "file": "content/books/ezra/quizzes/the-vessels-come-home-quiz.json",
+      "ref": "Ezra 1:8",
+      "contentHash": "0445c86b861d3e24",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-vessels-come-home-quiz",
+      "question": "q3",
+      "file": "content/books/ezra/quizzes/the-vessels-come-home-quiz.json",
+      "ref": "Ezra 1:11",
+      "contentHash": "6a98a6bd5d2a8aa0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-vessels-come-home-quiz",
+      "question": "q4",
+      "file": "content/books/ezra/quizzes/the-vessels-come-home-quiz.json",
+      "ref": "Ezra 2:69",
+      "contentHash": "d48ed7beabf69c98",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-wives-sent-away-quiz",
+      "question": "q1",
+      "file": "content/books/ezra/quizzes/the-wives-sent-away-quiz.json",
+      "ref": "Ezra 10:2",
+      "contentHash": "c373c55751850b92",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "10:2 shows Shecaniah confessing and saying there is hope, but the covenant to send away the wives is proposed in 10:3, outside the ref.",
+        "suggestedFix": "ref: \"Ezra 10:2-3\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-wives-sent-away-quiz",
+      "question": "q2",
+      "file": "content/books/ezra/quizzes/the-wives-sent-away-quiz.json",
+      "ref": "Ezra 10:9",
+      "contentHash": "f8a59687fd687ac0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-wives-sent-away-quiz",
+      "question": "q3",
+      "file": "content/books/ezra/quizzes/the-wives-sent-away-quiz.json",
+      "ref": "Ezra 10:15",
+      "contentHash": "a7ba1d6412451ca2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-wives-sent-away-quiz",
+      "question": "q4",
+      "file": "content/books/ezra/quizzes/the-wives-sent-away-quiz.json",
+      "ref": "Ezra 10:44",
+      "contentHash": "edae1d26b17cd506",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer (the book's last line: some of them had children by these wives) is on page 3, not 4. Page 4 is about what the book does not say about the women and children.",
+        "suggestedFix": "page: 3",
+        "page": 4
+      }
+    },
+    {
+      "quiz": "weeping-and-shouting-quiz",
+      "question": "q1",
+      "file": "content/books/ezra/quizzes/weeping-and-shouting-quiz.json",
+      "ref": "Ezra 3:2",
+      "contentHash": "2cef7e213e6a3027",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:2 says they began to build the altar, but nothing in it shows this came before the temple's foundation (that is 3:6/3:10).",
+        "suggestedFix": "ref: \"Ezra 3:2; 3:6\" or reword prompt to 'What did Jeshua and Zerubbabel begin to build?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "weeping-and-shouting-quiz",
+      "question": "q2",
+      "file": "content/books/ezra/quizzes/weeping-and-shouting-quiz.json",
+      "ref": "Ezra 3:7",
+      "contentHash": "ca14b80996e21887",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "weeping-and-shouting-quiz",
+      "question": "q3",
+      "file": "content/books/ezra/quizzes/weeping-and-shouting-quiz.json",
+      "ref": "Ezra 3:11",
+      "contentHash": "13ab1532c9922987",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "weeping-and-shouting-quiz",
+      "question": "q4",
+      "file": "content/books/ezra/quizzes/weeping-and-shouting-quiz.json",
+      "ref": "Ezra 3:12",
+      "contentHash": "ca62095313f56313",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "who-authorized-you-quiz",
+      "question": "q1",
+      "file": "content/books/ezra/quizzes/who-authorized-you-quiz.json",
+      "ref": "Ezra 5:1",
+      "contentHash": "efecb918aea9ed80",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "who-authorized-you-quiz",
+      "question": "q2",
+      "file": "content/books/ezra/quizzes/who-authorized-you-quiz.json",
+      "ref": "Ezra 5:3",
+      "contentHash": "b2b70f3cb14d034d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "who-authorized-you-quiz",
+      "question": "q3",
+      "file": "content/books/ezra/quizzes/who-authorized-you-quiz.json",
+      "ref": "Ezra 6:2",
+      "contentHash": "1f75874124c713fd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "who-authorized-you-quiz",
+      "question": "q4",
+      "file": "content/books/ezra/quizzes/who-authorized-you-quiz.json",
+      "ref": "Ezra 6:8",
+      "contentHash": "7438a1aa1579b1f5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    }
+  ]
+}

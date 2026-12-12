@@ -1,0 +1,2604 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "proverbs",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 152,
+    "needsFix": 5,
+    "small": 0,
+    "pass": 147
+  },
+  "coverage": {
+    "ideaQuestions": 59,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 2,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "proverbs-chapter-1",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-1.json",
+      "ref": "Prov 1:7",
+      "contentHash": "1ed60b5bc2ea6295",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-1",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-1.json",
+      "ref": "Prov 1:10",
+      "contentHash": "715590d1352a578b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-1",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-1.json",
+      "ref": "Prov 1:20",
+      "contentHash": "43fc2a173a05e49e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-2",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-2.json",
+      "ref": "Prov 2:4",
+      "contentHash": "f153e8d1d6bfe90b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-2",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-2.json",
+      "ref": "Prov 2:6",
+      "contentHash": "65145d04dad8e81b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-2",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-2.json",
+      "ref": "Prov 2:21",
+      "contentHash": "e7db7c9eb5649e7e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-3",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-3.json",
+      "ref": "Prov 3:5",
+      "contentHash": "3fb848a739694c92",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-3",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-3.json",
+      "ref": "Prov 3:12",
+      "contentHash": "6f663f95df52cf49",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-3",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-3.json",
+      "ref": "Prov 3:18",
+      "contentHash": "93c684883c8b994e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-4",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-4.json",
+      "ref": "Prov 4:4",
+      "contentHash": "99df98a385fa0b55",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:4 says only 'he taught me'; that 'he' is the speaker's father, and 'when he was young', are both in 4:3, outside the ref.",
+        "suggestedFix": "ref: \"Prov 4:3-4\""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-4",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-4.json",
+      "ref": "Prov 4:18",
+      "contentHash": "aeb524b0e41f4911",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-4",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-4.json",
+      "ref": "Prov 4:23",
+      "contentHash": "0236b3c99ecf4fc9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-5",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-5.json",
+      "ref": "Prov 5:3",
+      "contentHash": "d947c591106f7a12",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-5",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-5.json",
+      "ref": "Prov 5:4",
+      "contentHash": "e27acaa18d84a47e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-5",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-5.json",
+      "ref": "Prov 5:18",
+      "contentHash": "aa64b276b705a46d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-6",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-6.json",
+      "ref": "Prov 6:6",
+      "contentHash": "40ea644796f63548",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-6",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-6.json",
+      "ref": "Prov 6:16",
+      "contentHash": "b2809cd44bd7282c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-6",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-6.json",
+      "ref": "Prov 6:23",
+      "contentHash": "96e07cba00f8df60",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-7",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-7.json",
+      "ref": "Prov 7:4",
+      "contentHash": "4d6dfa9d63561f2d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-7",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-7.json",
+      "ref": "Prov 7:6",
+      "contentHash": "724563f48506849b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-7",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-7.json",
+      "ref": "Prov 7:22",
+      "contentHash": "2d4760e99ccde96d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-8",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-8.json",
+      "ref": "Prov 8:10",
+      "contentHash": "7833d563c10fbb41",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-8",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-8.json",
+      "ref": "Prov 8:15",
+      "contentHash": "6d279b83a598f841",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "8:15 says 'By me kings reign' but never names the speaker; the marked answer 'By Wisdom' depends on 8:12 ('I, wisdom').",
+        "suggestedFix": "ref: \"Prov 8:12; 8:15\""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-8",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-8.json",
+      "ref": "Prov 8:35",
+      "contentHash": "0e188b4e86b1531b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-9",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-9.json",
+      "ref": "Prov 9:1",
+      "contentHash": "b9ff4917e3c54dac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-9",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-9.json",
+      "ref": "Prov 9:8",
+      "contentHash": "f39744c7ef5af2cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-9",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-9.json",
+      "ref": "Prov 9:17",
+      "contentHash": "fbeb2703d1313724",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-10",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-10.json",
+      "ref": "Prov 10:1",
+      "contentHash": "0e0d0c378d3421fa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-10",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-10.json",
+      "ref": "Prov 10:12",
+      "contentHash": "edf029430e4e1009",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-10",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-10.json",
+      "ref": "Prov 10:19",
+      "contentHash": "7ee8fa259803c1a0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-11",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-11.json",
+      "ref": "Prov 11:1",
+      "contentHash": "c7a0308026ee1699",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-11",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-11.json",
+      "ref": "Prov 11:2",
+      "contentHash": "ca7d16641fa5d99a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-11",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-11.json",
+      "ref": "Prov 11:25",
+      "contentHash": "05224206d97bf8be",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-12",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-12.json",
+      "ref": "Prov 12:4",
+      "contentHash": "177d62ed055c33f7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-12",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-12.json",
+      "ref": "Prov 12:18",
+      "contentHash": "377ebf67052266ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-12",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-12.json",
+      "ref": "Prov 12:24",
+      "contentHash": "acde5c134cf964eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-13",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-13.json",
+      "ref": "Prov 13:12",
+      "contentHash": "b0b6607bd570ad5e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-13",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-13.json",
+      "ref": "Prov 13:20",
+      "contentHash": "cbd2e6dfb9d39575",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-13",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-13.json",
+      "ref": "Prov 13:22",
+      "contentHash": "16c67928b5fc1f10",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-14",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-14.json",
+      "ref": "Prov 14:1",
+      "contentHash": "2e97387e36067a66",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-14",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-14.json",
+      "ref": "Prov 14:12",
+      "contentHash": "cccee908128d1af7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-14",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-14.json",
+      "ref": "Prov 14:34",
+      "contentHash": "83af5aaa734315c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-15",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-15.json",
+      "ref": "Prov 15:1",
+      "contentHash": "5f13b84594482e51",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-15",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-15.json",
+      "ref": "Prov 15:17",
+      "contentHash": "4cc00df1eb0c0455",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-15",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-15.json",
+      "ref": "Prov 15:22",
+      "contentHash": "93c81e8a53a1adb3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-16",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-16.json",
+      "ref": "Prov 16:3",
+      "contentHash": "05a04f1e29b86ba0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-16",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-16.json",
+      "ref": "Prov 16:18",
+      "contentHash": "c9530f826d085e9d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-16",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-16.json",
+      "ref": "Prov 16:32",
+      "contentHash": "352ba86bfeff25cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-17",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-17.json",
+      "ref": "Prov 17:1",
+      "contentHash": "52549404570500c5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-17",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-17.json",
+      "ref": "Prov 17:17",
+      "contentHash": "0ba829910c4e8067",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-17",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-17.json",
+      "ref": "Prov 17:22",
+      "contentHash": "7e038ec0c1acf5a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-18",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-18.json",
+      "ref": "Prov 18:10",
+      "contentHash": "ea3aabebc9bd8c43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-18",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-18.json",
+      "ref": "Prov 18:13",
+      "contentHash": "08dc5dde10d682ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-18",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-18.json",
+      "ref": "Prov 18:22",
+      "contentHash": "17acfc2793e0ae81",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-19",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-19.json",
+      "ref": "Prov 19:17",
+      "contentHash": "5f6cf7916f2475a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-19",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-19.json",
+      "ref": "Prov 19:21",
+      "contentHash": "17a1a93307815941",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-19",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-19.json",
+      "ref": "Prov 19:24",
+      "contentHash": "ceb890f91bb56546",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-20",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-20.json",
+      "ref": "Prov 20:1",
+      "contentHash": "7f94e4a19d5a136f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-20",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-20.json",
+      "ref": "Prov 20:4",
+      "contentHash": "f65f806d4eae8008",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-20",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-20.json",
+      "ref": "Prov 20:29",
+      "contentHash": "e8888689ee708a29",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-21",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-21.json",
+      "ref": "Prov 21:1",
+      "contentHash": "4bd8572ab4488ac3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-21",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-21.json",
+      "ref": "Prov 21:3",
+      "contentHash": "0a512ec3029a4f86",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-21",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-21.json",
+      "ref": "Prov 21:31",
+      "contentHash": "b78ea488cee5da77",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-22",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-22.json",
+      "ref": "Prov 22:1",
+      "contentHash": "bc880532bfed50e0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-22",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-22.json",
+      "ref": "Prov 22:7",
+      "contentHash": "5e1ecbe096541fa2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-22",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-22.json",
+      "ref": "Prov 22:28",
+      "contentHash": "7f293f732cd8b609",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-23",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-23.json",
+      "ref": "Prov 23:5",
+      "contentHash": "a8af4abadae818b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-23",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-23.json",
+      "ref": "Prov 23:26",
+      "contentHash": "d5a2c0fcc722bcde",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-23",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-23.json",
+      "ref": "Prov 23:32",
+      "contentHash": "d8c975c3e4d31e1f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-24",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-24.json",
+      "ref": "Prov 24:3",
+      "contentHash": "7d2b45e33e6bfec0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-24",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-24.json",
+      "ref": "Prov 24:16",
+      "contentHash": "cced9a4d442ab66a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-24",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-24.json",
+      "ref": "Prov 24:31",
+      "contentHash": "54d7ad3095443643",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-25",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-25.json",
+      "ref": "Prov 25:1",
+      "contentHash": "8b0a7384591fae71",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-25",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-25.json",
+      "ref": "Prov 25:11",
+      "contentHash": "7f6d35975183dbae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-25",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-25.json",
+      "ref": "Prov 25:25",
+      "contentHash": "b3d2ea5c63581073",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-26",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-26.json",
+      "ref": "Prov 26:4",
+      "contentHash": "f927904d8565cec4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-26",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-26.json",
+      "ref": "Prov 26:13",
+      "contentHash": "7deedb38c97e5f75",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-26",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-26.json",
+      "ref": "Prov 26:20",
+      "contentHash": "ffa6a420d7ae3041",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-27",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-27.json",
+      "ref": "Prov 27:1",
+      "contentHash": "3d712ab2e0ca0ba3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-27",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-27.json",
+      "ref": "Prov 27:17",
+      "contentHash": "514348e33f199bf7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-27",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-27.json",
+      "ref": "Prov 27:23",
+      "contentHash": "8e5015585318646a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-28",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-28.json",
+      "ref": "Prov 28:1",
+      "contentHash": "bece01163ace0ca8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-28",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-28.json",
+      "ref": "Prov 28:13",
+      "contentHash": "cfab999c40c4ffc3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-28",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-28.json",
+      "ref": "Prov 28:27",
+      "contentHash": "1e47d0ebb34613ba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-29",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-29.json",
+      "ref": "Prov 29:18",
+      "contentHash": "90d99e3ee3d0b475",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-29",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-29.json",
+      "ref": "Prov 29:23",
+      "contentHash": "17ee144d82819c95",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-29",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-29.json",
+      "ref": "Prov 29:25",
+      "contentHash": "50ba7440b7acaa06",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-30",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-30.json",
+      "ref": "Prov 30:1",
+      "contentHash": "6d4e0a7d8278423f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-30",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-30.json",
+      "ref": "Prov 30:8",
+      "contentHash": "06ea16bb325e6bb6",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The 'two things' framing is from 30:7 and Agur is named only in 30:1; 30:8 alone reads as three requests (falsehood far away, neither poverty nor riches, my portion of bread).",
+        "suggestedFix": "ref: \"Prov 30:7-8\""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-30",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-30.json",
+      "ref": "Prov 30:27",
+      "contentHash": "74abb0d6096ebd32",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-31",
+      "question": "q1",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-31.json",
+      "ref": "Prov 31:1",
+      "contentHash": "7efdcf5409b1c94c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-31",
+      "question": "q2",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-31.json",
+      "ref": "Prov 31:10",
+      "contentHash": "4dab6673fef6b3f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "proverbs-chapter-31",
+      "question": "q3",
+      "file": "content/books/proverbs/chapters/proverbs-chapter-31.json",
+      "ref": "Prov 31:30",
+      "contentHash": "a366a40ab078cba7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-gentle-answer-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/a-gentle-answer-quiz.json",
+      "ref": "Prov 15:1",
+      "contentHash": "bbca4ee707958a46",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-gentle-answer-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/a-gentle-answer-quiz.json",
+      "ref": "Prov 18:21",
+      "contentHash": "b81442e397a949a8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-gentle-answer-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/a-gentle-answer-quiz.json",
+      "ref": "Prov 25:11",
+      "contentHash": "021656f9f6e7fc4a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-gentle-answer-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/a-gentle-answer-quiz.json",
+      "ref": "Prov 17:28",
+      "contentHash": "e5374b029c416d70",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-woman-of-strength-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/a-woman-of-strength-quiz.json",
+      "ref": "Prov 31:1",
+      "contentHash": "44f917bfab0912c3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-woman-of-strength-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/a-woman-of-strength-quiz.json",
+      "ref": "Prov 31:8",
+      "contentHash": "9ba164464ad1df16",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-woman-of-strength-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/a-woman-of-strength-quiz.json",
+      "ref": "Prov 31:10",
+      "contentHash": "7d1e95dbdf96dbc0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-woman-of-strength-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/a-woman-of-strength-quiz.json",
+      "ref": "Prov 31:30",
+      "contentHash": "7da82cf5154bf332",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "answer-a-fool-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/answer-a-fool-quiz.json",
+      "ref": "Prov 25:1",
+      "contentHash": "aaabadb2f5a5f6d5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "answer-a-fool-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/answer-a-fool-quiz.json",
+      "ref": "Prov 26:4",
+      "contentHash": "d46233b3fda91da9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "answer-a-fool-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/answer-a-fool-quiz.json",
+      "ref": "Prov 26:5",
+      "contentHash": "5c944aa9828d14f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The reason (answer him, or he will think himself wise) is on page 1 (and in the 26:4-5 quote); page 2 is about the Talmud and Rashi and does not give it.",
+        "suggestedFix": "page: 1",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "answer-a-fool-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/answer-a-fool-quiz.json",
+      "ref": "Prov 26:11",
+      "contentHash": "bb24b80c34346a76",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "'As a dog returns to its vomit' is on page 4 (and in the 26:11 quote); page 3 only says the chapter is full of fools.",
+        "suggestedFix": "page: 4",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "give-me-neither-poverty-nor-riches-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/give-me-neither-poverty-nor-riches-quiz.json",
+      "ref": "Prov 30:1",
+      "contentHash": "18c641e0ef03e6c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "give-me-neither-poverty-nor-riches-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/give-me-neither-poverty-nor-riches-quiz.json",
+      "ref": "Prov 30:8",
+      "contentHash": "c436dde0cb13f6ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "give-me-neither-poverty-nor-riches-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/give-me-neither-poverty-nor-riches-quiz.json",
+      "ref": "Prov 30:9",
+      "contentHash": "81ab320c33a4bb03",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "give-me-neither-poverty-nor-riches-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/give-me-neither-poverty-nor-riches-quiz.json",
+      "ref": "Prov 30:26",
+      "contentHash": "d7033a6feea63141",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "go-to-the-ant-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/go-to-the-ant-quiz.json",
+      "ref": "Prov 6:6",
+      "contentHash": "a6bed643df49c915",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "go-to-the-ant-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/go-to-the-ant-quiz.json",
+      "ref": "Prov 6:8",
+      "contentHash": "0b5af242d7343950",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "go-to-the-ant-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/go-to-the-ant-quiz.json",
+      "ref": "Prov 26:13",
+      "contentHash": "0db682baa89ee700",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "go-to-the-ant-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/go-to-the-ant-quiz.json",
+      "ref": "Prov 24:31",
+      "contentHash": "de2857e5abc58b4b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "iron-sharpens-iron-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/iron-sharpens-iron-quiz.json",
+      "ref": "Prov 27:17",
+      "contentHash": "4856ddde17cbf74d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "iron-sharpens-iron-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/iron-sharpens-iron-quiz.json",
+      "ref": "Prov 27:6",
+      "contentHash": "7032d283d9cb9615",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "iron-sharpens-iron-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/iron-sharpens-iron-quiz.json",
+      "ref": "Prov 17:17",
+      "contentHash": "682df4bb26234b18",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "iron-sharpens-iron-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/iron-sharpens-iron-quiz.json",
+      "ref": "Prov 25:21",
+      "contentHash": "b1e4e6fccc2bf59b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "listen-my-son-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/listen-my-son-quiz.json",
+      "ref": "Prov 1:8",
+      "contentHash": "5c763b48ee84dddd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "listen-my-son-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/listen-my-son-quiz.json",
+      "ref": "Prov 1:11",
+      "contentHash": "44623ceba741b0db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "listen-my-son-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/listen-my-son-quiz.json",
+      "ref": "Prov 3:5",
+      "contentHash": "f3ed398000d2a371",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "listen-my-son-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/listen-my-son-quiz.json",
+      "ref": "Prov 3:12",
+      "contentHash": "2aafa93b4204de7f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "pride-goes-before-destruction-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/pride-goes-before-destruction-quiz.json",
+      "ref": "Prov 16:18",
+      "contentHash": "ee56bcdbbef5996c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "pride-goes-before-destruction-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/pride-goes-before-destruction-quiz.json",
+      "ref": "Prov 16:9",
+      "contentHash": "f6927e5100d7aa21",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "pride-goes-before-destruction-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/pride-goes-before-destruction-quiz.json",
+      "ref": "Prov 16:33",
+      "contentHash": "a8a1da091fae0afe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "pride-goes-before-destruction-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/pride-goes-before-destruction-quiz.json",
+      "ref": "Prov 3:34",
+      "contentHash": "a35389771c3f9878",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-beginning-of-knowledge-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/the-beginning-of-knowledge-quiz.json",
+      "ref": "Prov 1:7",
+      "contentHash": "6260a62780d61618",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-beginning-of-knowledge-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/the-beginning-of-knowledge-quiz.json",
+      "ref": "Prov 1:7",
+      "contentHash": "83a7edb9ef7222ef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-beginning-of-knowledge-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/the-beginning-of-knowledge-quiz.json",
+      "ref": "Prov 1:4",
+      "contentHash": "104bf98010c3845d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-beginning-of-knowledge-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/the-beginning-of-knowledge-quiz.json",
+      "ref": "Prov 9:10",
+      "contentHash": "e6b802bcffa7c73d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-forbidden-woman-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/the-forbidden-woman-quiz.json",
+      "ref": "Prov 5:3",
+      "contentHash": "1b5bf48f1290dd39",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-forbidden-woman-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/the-forbidden-woman-quiz.json",
+      "ref": "Prov 5:15",
+      "contentHash": "41a6e473f87fff69",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-forbidden-woman-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/the-forbidden-woman-quiz.json",
+      "ref": "Prov 7:9",
+      "contentHash": "8c78d7c459722416",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-forbidden-woman-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/the-forbidden-woman-quiz.json",
+      "ref": "Prov 7:4",
+      "contentHash": "9429722d99537ca4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-rich-and-the-poor-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/the-rich-and-the-poor-quiz.json",
+      "ref": "Prov 14:31",
+      "contentHash": "9465404192cc8eb4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-rich-and-the-poor-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/the-rich-and-the-poor-quiz.json",
+      "ref": "Prov 22:2",
+      "contentHash": "234caa489a0a5bc1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-rich-and-the-poor-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/the-rich-and-the-poor-quiz.json",
+      "ref": "Prov 19:17",
+      "contentHash": "7d7dc62e913826ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-rich-and-the-poor-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/the-rich-and-the-poor-quiz.json",
+      "ref": "Prov 15:16",
+      "contentHash": "5c525ae3518a96eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "thirty-sayings-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/thirty-sayings-quiz.json",
+      "ref": "Prov 22:20",
+      "contentHash": "06e7fff482d73ffc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "thirty-sayings-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/thirty-sayings-quiz.json",
+      "ref": "Prov 22:28",
+      "contentHash": "3032d5f4039ec612",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "thirty-sayings-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/thirty-sayings-quiz.json",
+      "ref": "Prov 23:5",
+      "contentHash": "b568358d41be2f9f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "thirty-sayings-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/thirty-sayings-quiz.json",
+      "ref": "Prov 22:19",
+      "contentHash": "21662cd2552f7035",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "train-up-a-child-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/train-up-a-child-quiz.json",
+      "ref": "Prov 22:6",
+      "contentHash": "cddd79efff77e47a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "train-up-a-child-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/train-up-a-child-quiz.json",
+      "ref": "Prov 10:1",
+      "contentHash": "f2682cfdfca5cb07",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "train-up-a-child-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/train-up-a-child-quiz.json",
+      "ref": "Prov 22:6",
+      "contentHash": "82f62a73c9581ae2",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Asks what Rashi says; 22:6 contains nothing about Rashi or 'good or bad' training, so the marked answer comes from commentary, not the passage.",
+        "suggestedFix": "Rewrite to ask from the verse, e.g. 'What will a child trained in the way he should go do when he is old?' with answer 'Not depart from it', or drop the question."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "train-up-a-child-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/train-up-a-child-quiz.json",
+      "ref": "Prov 13:24",
+      "contentHash": "2d22ca30fbf18007",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "wisdom-and-folly-set-their-tables-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/wisdom-and-folly-set-their-tables-quiz.json",
+      "ref": "Prov 9:1",
+      "contentHash": "c0401d417f96758a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "wisdom-and-folly-set-their-tables-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/wisdom-and-folly-set-their-tables-quiz.json",
+      "ref": "Prov 9:17",
+      "contentHash": "502201ed24a06ae8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "wisdom-and-folly-set-their-tables-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/wisdom-and-folly-set-their-tables-quiz.json",
+      "ref": "Prov 9:18",
+      "contentHash": "b6809ac1237f5f5f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "wisdom-and-folly-set-their-tables-quiz",
+      "question": "q4",
+      "file": "content/books/proverbs/quizzes/wisdom-and-folly-set-their-tables-quiz.json",
+      "ref": "Prov 9:1",
+      "contentHash": "edc1544c021a0b3a",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Asks what Rashi says the seven pillars are; 9:1 says nothing about Creation days, so the answer rests on commentary outside the passage.",
+        "suggestedFix": "Rewrite from the passage, e.g. 'What has Wisdom built?' with answer 'Her house' (9:1), or drop the question."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "wisdom-calls-out-quiz",
+      "question": "q1",
+      "file": "content/books/proverbs/quizzes/wisdom-calls-out-quiz.json",
+      "ref": "Prov 1:20",
+      "contentHash": "fd16f7757921c3d8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "wisdom-calls-out-quiz",
+      "question": "q2",
+      "file": "content/books/proverbs/quizzes/wisdom-calls-out-quiz.json",
+      "ref": "Prov 8:15",
+      "contentHash": "2ed7d38f96023a60",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "wisdom-calls-out-quiz",
+      "question": "q3",
+      "file": "content/books/proverbs/quizzes/wisdom-calls-out-quiz.json",
+      "ref": "Prov 8:30",
+      "contentHash": "7b2f6540c4b4c6a4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,1582 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "hebrews",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 87,
+    "needsFix": 15,
+    "small": 0,
+    "pass": 72
+  },
+  "coverage": {
+    "ideaQuestions": 48,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "hebrews-chapter-1",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-1.json",
+      "ref": "Heb 1:1",
+      "contentHash": "47f7019b4f19abb7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-1",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-1.json",
+      "ref": "Heb 1:8",
+      "contentHash": "aefeea46409da242",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-1",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-1.json",
+      "ref": "Heb 1:14",
+      "contentHash": "b255ad14602c74c3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-2",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-2.json",
+      "ref": "Heb 2:4",
+      "contentHash": "1b5f65cdf2203e84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-2",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-2.json",
+      "ref": "Heb 2:11",
+      "contentHash": "8183844f1b1dd56c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-2",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-2.json",
+      "ref": "Heb 2:16",
+      "contentHash": "6d7c41ba0ff5a899",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-3",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-3.json",
+      "ref": "Heb 3:1",
+      "contentHash": "fa39e5beae14c7c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-3",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-3.json",
+      "ref": "Heb 3:3",
+      "contentHash": "afc9a8efecb78fb1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-3",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-3.json",
+      "ref": "Heb 3:9",
+      "contentHash": "f2138f12d44e710f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-4",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-4.json",
+      "ref": "Heb 4:4",
+      "contentHash": "5701ab28dd1ef1c5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-4",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-4.json",
+      "ref": "Heb 4:8",
+      "contentHash": "97779d5b77e59d00",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-4",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-4.json",
+      "ref": "Heb 4:13",
+      "contentHash": "76cf68e232b2cc5f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-5",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-5.json",
+      "ref": "Heb 5:2-3",
+      "contentHash": "c4685e73a1efe6c6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-5",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-5.json",
+      "ref": "Heb 5:6",
+      "contentHash": "6d3ef7d650fee9c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-5",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-5.json",
+      "ref": "Heb 5:14",
+      "contentHash": "32259baa12b94dc5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-6",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-6.json",
+      "ref": "Heb 6:2",
+      "contentHash": "f5eb194e99a5860e",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The prompt asks about the elementary teachings 'in 6:1-2', but only 6:2 is printed; the list in 6:2 is not identified as elementary teachings without 6:1.",
+        "suggestedFix": "ref: \"Heb 6:1-2\""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-6",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-6.json",
+      "ref": "Heb 6:13",
+      "contentHash": "6541d006458eae45",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-6",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-6.json",
+      "ref": "Heb 6:20",
+      "contentHash": "d320f3add3a2de79",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-7",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-7.json",
+      "ref": "Heb 7:1",
+      "contentHash": "ae5481e9ef0dde20",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-7",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-7.json",
+      "ref": "Heb 7:19",
+      "contentHash": "bc29b3c957131261",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-7",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-7.json",
+      "ref": "Heb 7:22",
+      "contentHash": "cd2f72ea67bc9fd0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-8",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-8.json",
+      "ref": "Heb 8:2",
+      "contentHash": "359547fe26a7b486",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-8",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-8.json",
+      "ref": "Heb 8:8",
+      "contentHash": "6d1769648c80eb7d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-8",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-8.json",
+      "ref": "Heb 8:11",
+      "contentHash": "f975ad57c9fbfc7a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-9",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-9.json",
+      "ref": "Heb 9:4",
+      "contentHash": "e8233d0cede4e260",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-9",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-9.json",
+      "ref": "Heb 9:19",
+      "contentHash": "ce75963cb86bd141",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-9",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-9.json",
+      "ref": "Heb 9:27",
+      "contentHash": "ffc910cd7d18f638",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-10",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-10.json",
+      "ref": "Heb 10:4",
+      "contentHash": "a5cfdf7b9e4c5423",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-10",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-10.json",
+      "ref": "Heb 10:5",
+      "contentHash": "84547dce1de70d3b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-10",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-10.json",
+      "ref": "Heb 10:31",
+      "contentHash": "4856c48fc48f5b0f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-11",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-11.json",
+      "ref": "Heb 11:7",
+      "contentHash": "2740de73bd48ef0f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-11",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-11.json",
+      "ref": "Heb 11:22",
+      "contentHash": "4184238e9513f992",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-11",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-11.json",
+      "ref": "Heb 11:30",
+      "contentHash": "1d1bc871a74740e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-12",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-12.json",
+      "ref": "Heb 12:21",
+      "contentHash": "a00c943ef83afdda",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-12",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-12.json",
+      "ref": "Heb 12:24",
+      "contentHash": "02fee9c1a9c6199a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-12",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-12.json",
+      "ref": "Heb 12:29",
+      "contentHash": "db5c0201477c0f77",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-13",
+      "question": "q1",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-13.json",
+      "ref": "Heb 13:5",
+      "contentHash": "325f2f129e4b8f53",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-13",
+      "question": "q2",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-13.json",
+      "ref": "Heb 13:12",
+      "contentHash": "847a1da0c2e065d2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "hebrews-chapter-13",
+      "question": "q3",
+      "file": "content/books/hebrews/chapters/hebrews-chapter-13.json",
+      "ref": "Heb 13:23",
+      "contentHash": "4237db0bb44b98ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-better-covenant-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/a-better-covenant-quiz.json",
+      "ref": "Heb 8:5",
+      "contentHash": "7f746fa9b97d16bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-better-covenant-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/a-better-covenant-quiz.json",
+      "ref": "Heb 8:8",
+      "contentHash": "c982e27933688edf",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "8:8 quotes the new-covenant promise but never names Jeremiah; the prophet's name is not in the passage.",
+        "suggestedFix": "Rewrite the prompt to one the verse answers, e.g. 'With whom does God promise a new covenant in 8:8?' (the house of Israel and the house of Judah), or accept that the name comes only from the idea text."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-better-covenant-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/a-better-covenant-quiz.json",
+      "ref": "Heb 8:10",
+      "contentHash": "f0a51ca8bbd57ea7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-better-covenant-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/a-better-covenant-quiz.json",
+      "ref": "Heb 8:13",
+      "contentHash": "e591797a90518f13",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "8:13 says nothing about the Catholic Church or 1965; the explanation's 'Nostra aetate' is not in the passage either.",
+        "suggestedFix": "Replace with a question 8:13 answers, e.g. 'What did God make obsolete by speaking of a new covenant?' (the first covenant)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "a-high-priest-who-sympathizes-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/a-high-priest-who-sympathizes-quiz.json",
+      "ref": "Heb 4:15",
+      "contentHash": "bfbc2beeca03a89f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-high-priest-who-sympathizes-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/a-high-priest-who-sympathizes-quiz.json",
+      "ref": "Heb 4:16",
+      "contentHash": "1327a352b6748f12",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-high-priest-who-sympathizes-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/a-high-priest-who-sympathizes-quiz.json",
+      "ref": "Heb 5:4",
+      "contentHash": "bd910eceb2504f94",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-high-priest-who-sympathizes-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/a-high-priest-who-sympathizes-quiz.json",
+      "ref": "Heb 5:7",
+      "contentHash": "1af6cf1a5b9318eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-priest-like-melchizedek-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/a-priest-like-melchizedek-quiz.json",
+      "ref": "Heb 7:2",
+      "contentHash": "82b413ef427b8930",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-priest-like-melchizedek-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/a-priest-like-melchizedek-quiz.json",
+      "ref": "Heb 7:2",
+      "contentHash": "bb0a3df3ae00ebe2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-priest-like-melchizedek-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/a-priest-like-melchizedek-quiz.json",
+      "ref": "Heb 7:14",
+      "contentHash": "d811555fa458c11b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "a-priest-like-melchizedek-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/a-priest-like-melchizedek-quiz.json",
+      "ref": "Heb 7:3",
+      "contentHash": "20f8ae58338661f4",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "7:3 says nothing about Qumran or any scroll; the answer '11Q13' and the explanation come from outside the passage.",
+        "suggestedFix": "Replace with a question 7:3 answers, e.g. 'Whom is Melchizedek made like in 7:3?' (the Son of God)."
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 5 says 'a scroll from Qumran Cave 11' but never gives its name 11Q13, so the reader must guess the label.",
+        "suggestedFix": "add to page 5: 'a scroll from Qumran Cave 11, known as 11Q13,' or change the question to 'In which Qumran cave was the Melchizedek scroll found?'",
+        "page": 5
+      }
+    },
+    {
+      "quiz": "an-anchor-for-the-soul-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/an-anchor-for-the-soul-quiz.json",
+      "ref": "Heb 5:12",
+      "contentHash": "2584b6ca329625f8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "an-anchor-for-the-soul-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/an-anchor-for-the-soul-quiz.json",
+      "ref": "Heb 6:8",
+      "contentHash": "37f24bc9efe86f3c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "an-anchor-for-the-soul-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/an-anchor-for-the-soul-quiz.json",
+      "ref": "Heb 6:19",
+      "contentHash": "ba712ab5778e7d5b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "an-anchor-for-the-soul-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/an-anchor-for-the-soul-quiz.json",
+      "ref": "Heb 6:4-6",
+      "contentHash": "9b373a28ed7698e8",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "6:4-6 states the warning but says nothing about Arminian, Wesleyan or Reformed readers; the answer and explanation are about later interpretation.",
+        "suggestedFix": "Replace with a question 6:4-6 answers, e.g. 'What does 6:6 say those who fall away are doing to the Son of God?' (crucifying Him all over again)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "by-faith-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/by-faith-quiz.json",
+      "ref": "Heb 11:1",
+      "contentHash": "559e5a7ed07f0ed2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "by-faith-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/by-faith-quiz.json",
+      "ref": "Heb 11:8",
+      "contentHash": "ee8bf20e54fee665",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "by-faith-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/by-faith-quiz.json",
+      "ref": "Heb 11:16",
+      "contentHash": "27f4c089efd94317",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "by-faith-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/by-faith-quiz.json",
+      "ref": "Heb 11:31",
+      "contentHash": "6678b321ada581b2",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "11:31 names Rahab but does not mention Jericho, so 'woman of Jericho' is not established by the printed verse; Jericho is in 11:30.",
+        "suggestedFix": "ref: \"Heb 11:30-31\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "draw-near-and-hold-fast-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/draw-near-and-hold-fast-quiz.json",
+      "ref": "Heb 10:20",
+      "contentHash": "3dde583460b0236c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "draw-near-and-hold-fast-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/draw-near-and-hold-fast-quiz.json",
+      "ref": "Heb 10:25",
+      "contentHash": "5d1256721142ae28",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "draw-near-and-hold-fast-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/draw-near-and-hold-fast-quiz.json",
+      "ref": "Heb 10:34",
+      "contentHash": "d272a475274b45a5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "draw-near-and-hold-fast-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/draw-near-and-hold-fast-quiz.json",
+      "ref": "Heb 10:38",
+      "contentHash": "722d7d0c27c12135",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "10:38 quotes 'My righteous one will live by faith' but never names Habakkuk.",
+        "suggestedFix": "Rewrite the prompt to one the verse answers, e.g. 'How will My righteous one live, according to 10:38?' (by faith)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 5
+      }
+    },
+    {
+      "quiz": "god-has-spoken-by-his-son-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/god-has-spoken-by-his-son-quiz.json",
+      "ref": "Heb 1:2",
+      "contentHash": "78ace8a39e6beddf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "god-has-spoken-by-his-son-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/god-has-spoken-by-his-son-quiz.json",
+      "ref": "Heb 1:3",
+      "contentHash": "91328ed62eea5459",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "god-has-spoken-by-his-son-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/god-has-spoken-by-his-son-quiz.json",
+      "ref": "Heb 1:6",
+      "contentHash": "e6836bc19c0a9ea2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "god-has-spoken-by-his-son-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/god-has-spoken-by-his-son-quiz.json",
+      "ref": "Heb 1:13",
+      "contentHash": "078ce8bedf4d55fa",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:13 gives the quotation but does not say it is from a psalm or that it ends the chapter's quotations about the Son.",
+        "suggestedFix": "Rewrite the prompt: 'What did God never say to any angel, according to 1:13?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "mount-zion-and-the-city-to-come-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/mount-zion-and-the-city-to-come-quiz.json",
+      "ref": "Heb 12:22",
+      "contentHash": "5d4c8b44a1a51bd7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "mount-zion-and-the-city-to-come-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/mount-zion-and-the-city-to-come-quiz.json",
+      "ref": "Heb 12:28",
+      "contentHash": "afa63cccb9ac2f31",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "mount-zion-and-the-city-to-come-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/mount-zion-and-the-city-to-come-quiz.json",
+      "ref": "Heb 13:8",
+      "contentHash": "b03facfc45aae732",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "mount-zion-and-the-city-to-come-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/mount-zion-and-the-city-to-come-quiz.json",
+      "ref": "Heb 13:2",
+      "contentHash": "d1ad3e720f207f26",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "once-for-all-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/once-for-all-quiz.json",
+      "ref": "Heb 9:7",
+      "contentHash": "64465764aedd469e",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "9:7 says the high priest entered 'the second room' once a year; the passage does not identify it as the Most Holy Place (that is 9:3).",
+        "suggestedFix": "ref: \"Heb 9:3; 9:7\", or change the prompt to 'the second room'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "once-for-all-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/once-for-all-quiz.json",
+      "ref": "Heb 9:12",
+      "contentHash": "c8d985692a3f8174",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "once-for-all-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/once-for-all-quiz.json",
+      "ref": "Heb 10:12",
+      "contentHash": "a661817b541fc42c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "once-for-all-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/once-for-all-quiz.json",
+      "ref": "Heb 9:16",
+      "contentHash": "efdedc57cd6e793d",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "9:16 speaks of a will but says nothing about the Greek word diatheke or its meaning 'covenant'.",
+        "suggestedFix": "Replace with a question 9:16 answers, e.g. 'In the case of a will, whose death must be established?' (the one who made it)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "run-the-race-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/run-the-race-quiz.json",
+      "ref": "Heb 12:1",
+      "contentHash": "740e28e35d78e9b2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "run-the-race-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/run-the-race-quiz.json",
+      "ref": "Heb 12:6",
+      "contentHash": "bc35c0c583dfe1fd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "run-the-race-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/run-the-race-quiz.json",
+      "ref": "Heb 12:16",
+      "contentHash": "a6b07c49b86c4072",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "run-the-race-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/run-the-race-quiz.json",
+      "ref": "Heb 12:1",
+      "contentHash": "ce437347ee4b2bd0",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "12:1 mentions a cloud of witnesses but nothing about the Greek word martys or the English word martyr.",
+        "suggestedFix": "Replace with a question 12:1 answers, e.g. 'What are the runners told to throw off?' (every encumbrance and the sin that so easily entangles)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "such-a-great-salvation-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/such-a-great-salvation-quiz.json",
+      "ref": "Heb 2:1",
+      "contentHash": "e765f8364d7ff546",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "such-a-great-salvation-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/such-a-great-salvation-quiz.json",
+      "ref": "Heb 2:9",
+      "contentHash": "0242e97d9c495a2e",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:9 says Jesus 'was made a little lower than the angels, now crowned'; it never says 'for a while', and 'a little lower' can be read as degree rather than duration.",
+        "suggestedFix": "Rewrite the prompt: 'With what is Jesus now crowned, according to 2:9?' (glory and honor), or ref: \"Heb 2:7-9\" if the BSB note 'for a little while' is printed."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "such-a-great-salvation-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/such-a-great-salvation-quiz.json",
+      "ref": "Heb 2:14-15",
+      "contentHash": "25114fef5920b1ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "such-a-great-salvation-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/such-a-great-salvation-quiz.json",
+      "ref": "Heb 2:10",
+      "contentHash": "3091d30b6da8e22d",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:10 uses the word 'author' but says nothing about the Greek word or its meaning 'pioneer'.",
+        "suggestedFix": "Replace with a question 2:10 answers, e.g. 'How was the author of salvation made perfect?' (through suffering)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "today-if-you-hear-his-voice-quiz",
+      "question": "q1",
+      "file": "content/books/hebrews/quizzes/today-if-you-hear-his-voice-quiz.json",
+      "ref": "Heb 3:6",
+      "contentHash": "3b2efb06efc8be6e",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:6 says Christ is faithful as the Son over God's house but does not mention Moses or that he was a servant; that contrast is in 3:5.",
+        "suggestedFix": "ref: \"Heb 3:5-6\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "today-if-you-hear-his-voice-quiz",
+      "question": "q2",
+      "file": "content/books/hebrews/quizzes/today-if-you-hear-his-voice-quiz.json",
+      "ref": "Heb 3:7-8",
+      "contentHash": "e3df5696fd4e788b",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:7-8 quotes 'Today, if you hear His voice' but never names Psalm 95.",
+        "suggestedFix": "Rewrite the prompt to one the verses answer, e.g. 'What does the Holy Spirit say not to do today?' (harden your hearts)."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "today-if-you-hear-his-voice-quiz",
+      "question": "q3",
+      "file": "content/books/hebrews/quizzes/today-if-you-hear-his-voice-quiz.json",
+      "ref": "Heb 4:9",
+      "contentHash": "dabbc91abbbda876",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "today-if-you-hear-his-voice-quiz",
+      "question": "q4",
+      "file": "content/books/hebrews/quizzes/today-if-you-hear-his-voice-quiz.json",
+      "ref": "Heb 4:12",
+      "contentHash": "e44110aa5e63f240",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

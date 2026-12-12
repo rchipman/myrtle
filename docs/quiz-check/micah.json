@@ -1,0 +1,980 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "micah",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 53,
+    "needsFix": 3,
+    "small": 0,
+    "pass": 50
+  },
+  "coverage": {
+    "ideaQuestions": 32,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 1,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "micah-chapter-1",
+      "question": "q1",
+      "file": "content/books/micah/chapters/micah-chapter-1.json",
+      "ref": "Mic 1:4",
+      "contentHash": "4ea12e9e7bc692bb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-1",
+      "question": "q2",
+      "file": "content/books/micah/chapters/micah-chapter-1.json",
+      "ref": "Mic 1:6",
+      "contentHash": "bb44345b54b32881",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-1",
+      "question": "q3",
+      "file": "content/books/micah/chapters/micah-chapter-1.json",
+      "ref": "Mic 1:13",
+      "contentHash": "3f80ae58c99a3499",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-2",
+      "question": "q1",
+      "file": "content/books/micah/chapters/micah-chapter-2.json",
+      "ref": "Mic 2:1",
+      "contentHash": "a43a2d9a642c0244",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-2",
+      "question": "q2",
+      "file": "content/books/micah/chapters/micah-chapter-2.json",
+      "ref": "Mic 2:2",
+      "contentHash": "ec2607f41f3a9e79",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-2",
+      "question": "q3",
+      "file": "content/books/micah/chapters/micah-chapter-2.json",
+      "ref": "Mic 2:12",
+      "contentHash": "e20916a2b03dd3fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-3",
+      "question": "q1",
+      "file": "content/books/micah/chapters/micah-chapter-3.json",
+      "ref": "Mic 3:1",
+      "contentHash": "5a01a102b0b8f613",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-3",
+      "question": "q2",
+      "file": "content/books/micah/chapters/micah-chapter-3.json",
+      "ref": "Mic 3:11",
+      "contentHash": "ef5a2d4dd15c551f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-3",
+      "question": "q3",
+      "file": "content/books/micah/chapters/micah-chapter-3.json",
+      "ref": "Mic 3:12",
+      "contentHash": "b783d14e395b04d9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-4",
+      "question": "q1",
+      "file": "content/books/micah/chapters/micah-chapter-4.json",
+      "ref": "Mic 4:1",
+      "contentHash": "7c5fa06171e66d32",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-4",
+      "question": "q2",
+      "file": "content/books/micah/chapters/micah-chapter-4.json",
+      "ref": "Mic 4:6",
+      "contentHash": "954147323947c8d7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-4",
+      "question": "q3",
+      "file": "content/books/micah/chapters/micah-chapter-4.json",
+      "ref": "Mic 4:10",
+      "contentHash": "59349bd10c06611d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-5",
+      "question": "q1",
+      "file": "content/books/micah/chapters/micah-chapter-5.json",
+      "ref": "Mic 5:2",
+      "contentHash": "95fee51f667766d5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-5",
+      "question": "q2",
+      "file": "content/books/micah/chapters/micah-chapter-5.json",
+      "ref": "Mic 5:5",
+      "contentHash": "f15673d586b81130",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-5",
+      "question": "q3",
+      "file": "content/books/micah/chapters/micah-chapter-5.json",
+      "ref": "Mic 5:7",
+      "contentHash": "eeffd52f1f633cce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-6",
+      "question": "q1",
+      "file": "content/books/micah/chapters/micah-chapter-6.json",
+      "ref": "Mic 6:1",
+      "contentHash": "b302f0cd859078b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-6",
+      "question": "q2",
+      "file": "content/books/micah/chapters/micah-chapter-6.json",
+      "ref": "Mic 6:5",
+      "contentHash": "3a57b4d648838d2c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-6",
+      "question": "q3",
+      "file": "content/books/micah/chapters/micah-chapter-6.json",
+      "ref": "Mic 6:16",
+      "contentHash": "7c17c226d7adda8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-7",
+      "question": "q1",
+      "file": "content/books/micah/chapters/micah-chapter-7.json",
+      "ref": "Mic 7:1",
+      "contentHash": "2b9343ff4dd2b2bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-7",
+      "question": "q2",
+      "file": "content/books/micah/chapters/micah-chapter-7.json",
+      "ref": "Mic 7:7",
+      "contentHash": "54aa713cea4f1e49",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "micah-chapter-7",
+      "question": "q3",
+      "file": "content/books/micah/chapters/micah-chapter-7.json",
+      "ref": "Mic 7:20",
+      "contentHash": "c23fa7abe9db515e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "bethlehem-ephrathah-quiz",
+      "question": "q1",
+      "file": "content/books/micah/quizzes/bethlehem-ephrathah-quiz.json",
+      "ref": "Mic 5:2",
+      "contentHash": "25f2a052c71ef60f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "bethlehem-ephrathah-quiz",
+      "question": "q2",
+      "file": "content/books/micah/quizzes/bethlehem-ephrathah-quiz.json",
+      "ref": "Mic 5:2",
+      "contentHash": "86a3c8947424e040",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "bethlehem-ephrathah-quiz",
+      "question": "q3",
+      "file": "content/books/micah/quizzes/bethlehem-ephrathah-quiz.json",
+      "ref": "Mic 5:4",
+      "contentHash": "aca3a7f26622722c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "bethlehem-ephrathah-quiz",
+      "question": "q4",
+      "file": "content/books/micah/quizzes/bethlehem-ephrathah-quiz.json",
+      "ref": "Matt 2:4",
+      "contentHash": "a216ebae845c69a6",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Matt 2:4 says only 'he asked them'; Herod is named in 2:3, outside the ref.",
+        "suggestedFix": "ref: \"Matt 2:3-4\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "swords-into-plowshares-quiz",
+      "question": "q1",
+      "file": "content/books/micah/quizzes/swords-into-plowshares-quiz.json",
+      "ref": "Mic 4:3",
+      "contentHash": "dac8cd151ced950f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "swords-into-plowshares-quiz",
+      "question": "q2",
+      "file": "content/books/micah/quizzes/swords-into-plowshares-quiz.json",
+      "ref": "Mic 4:3",
+      "contentHash": "73b6dd91dc172eb5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "swords-into-plowshares-quiz",
+      "question": "q3",
+      "file": "content/books/micah/quizzes/swords-into-plowshares-quiz.json",
+      "ref": "Mic 4:4",
+      "contentHash": "09dbb11f4b5052aa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "swords-into-plowshares-quiz",
+      "question": "q4",
+      "file": "content/books/micah/quizzes/swords-into-plowshares-quiz.json",
+      "ref": "Joel 3:10",
+      "contentHash": "b52acb965fda3ae9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "tell-it-not-in-gath-quiz",
+      "question": "q1",
+      "file": "content/books/micah/quizzes/tell-it-not-in-gath-quiz.json",
+      "ref": "Mic 1:10",
+      "contentHash": "6ef5e7eb4cb1a52b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Page 1 never mentions Gath; 'Tell it not in Gath' is on page 4 (and in the Mic 1:10 quote).",
+        "suggestedFix": "page: 4",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "tell-it-not-in-gath-quiz",
+      "question": "q2",
+      "file": "content/books/micah/quizzes/tell-it-not-in-gath-quiz.json",
+      "ref": "Mic 1:10",
+      "contentHash": "cbe2d1f1bb2ae031",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "tell-it-not-in-gath-quiz",
+      "question": "q3",
+      "file": "content/books/micah/quizzes/tell-it-not-in-gath-quiz.json",
+      "ref": "Mic 1:14",
+      "contentHash": "80044aee9bc7780a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "tell-it-not-in-gath-quiz",
+      "question": "q4",
+      "file": "content/books/micah/quizzes/tell-it-not-in-gath-quiz.json",
+      "ref": "Mic 1:15",
+      "contentHash": "7046ed47be12221a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-lord-comes-down-quiz",
+      "question": "q1",
+      "file": "content/books/micah/quizzes/the-lord-comes-down-quiz.json",
+      "ref": "Mic 1:1",
+      "contentHash": "98555539ec103cea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-lord-comes-down-quiz",
+      "question": "q2",
+      "file": "content/books/micah/quizzes/the-lord-comes-down-quiz.json",
+      "ref": "Mic 1:5",
+      "contentHash": "341668a69e84e465",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-lord-comes-down-quiz",
+      "question": "q3",
+      "file": "content/books/micah/quizzes/the-lord-comes-down-quiz.json",
+      "ref": "Mic 1:4",
+      "contentHash": "76826bdf310fb21e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-lord-comes-down-quiz",
+      "question": "q4",
+      "file": "content/books/micah/quizzes/the-lord-comes-down-quiz.json",
+      "ref": "Mic 1:9",
+      "contentHash": "50e3d04880bc2e96",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:9 speaks of 'her wound' but never names Samaria, so the prompt's 'Samaria's wound' is not in the passage (Samaria is named in 1:6).",
+        "suggestedFix": "ref: \"Mic 1:6-9\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "what-does-the-lord-require-quiz",
+      "question": "q1",
+      "file": "content/books/micah/quizzes/what-does-the-lord-require-quiz.json",
+      "ref": "Mic 6:8",
+      "contentHash": "679b104a25dca53f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "what-does-the-lord-require-quiz",
+      "question": "q2",
+      "file": "content/books/micah/quizzes/what-does-the-lord-require-quiz.json",
+      "ref": "Mic 6:4",
+      "contentHash": "cc9b1dd850acad38",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "what-does-the-lord-require-quiz",
+      "question": "q3",
+      "file": "content/books/micah/quizzes/what-does-the-lord-require-quiz.json",
+      "ref": "Mic 6:7",
+      "contentHash": "737af368f829379b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "what-does-the-lord-require-quiz",
+      "question": "q4",
+      "file": "content/books/micah/quizzes/what-does-the-lord-require-quiz.json",
+      "ref": "Mic 6:3",
+      "contentHash": "1a31bb0002869dbd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "who-is-a-god-like-you-quiz",
+      "question": "q1",
+      "file": "content/books/micah/quizzes/who-is-a-god-like-you-quiz.json",
+      "ref": "Mic 7:19",
+      "contentHash": "4f941e4f6e73552a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "who-is-a-god-like-you-quiz",
+      "question": "q2",
+      "file": "content/books/micah/quizzes/who-is-a-god-like-you-quiz.json",
+      "ref": "Mic 7:18",
+      "contentHash": "fbc1d7aba2726441",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "who-is-a-god-like-you-quiz",
+      "question": "q3",
+      "file": "content/books/micah/quizzes/who-is-a-god-like-you-quiz.json",
+      "ref": "Mic 7:6",
+      "contentHash": "db64e4a5b0e56419",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "who-is-a-god-like-you-quiz",
+      "question": "q4",
+      "file": "content/books/micah/quizzes/who-is-a-god-like-you-quiz.json",
+      "ref": "Mic 7:8",
+      "contentHash": "39b5a5ed5a0a8bd7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "woe-to-those-who-plot-quiz",
+      "question": "q1",
+      "file": "content/books/micah/quizzes/woe-to-those-who-plot-quiz.json",
+      "ref": "Mic 2:1",
+      "contentHash": "78fe2f6265af4af8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "woe-to-those-who-plot-quiz",
+      "question": "q2",
+      "file": "content/books/micah/quizzes/woe-to-those-who-plot-quiz.json",
+      "ref": "Mic 2:2",
+      "contentHash": "b6a87bf5d9f93cef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "woe-to-those-who-plot-quiz",
+      "question": "q3",
+      "file": "content/books/micah/quizzes/woe-to-those-who-plot-quiz.json",
+      "ref": "Mic 2:6",
+      "contentHash": "91970579240fcd0d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "woe-to-those-who-plot-quiz",
+      "question": "q4",
+      "file": "content/books/micah/quizzes/woe-to-those-who-plot-quiz.json",
+      "ref": "Mic 2:11",
+      "contentHash": "33a97989bbb1553e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "zion-plowed-like-a-field-quiz",
+      "question": "q1",
+      "file": "content/books/micah/quizzes/zion-plowed-like-a-field-quiz.json",
+      "ref": "Mic 3:12",
+      "contentHash": "38b92370b5f982dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "zion-plowed-like-a-field-quiz",
+      "question": "q2",
+      "file": "content/books/micah/quizzes/zion-plowed-like-a-field-quiz.json",
+      "ref": "Mic 3:11",
+      "contentHash": "52c1b2c6c420956c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "zion-plowed-like-a-field-quiz",
+      "question": "q3",
+      "file": "content/books/micah/quizzes/zion-plowed-like-a-field-quiz.json",
+      "ref": "Mic 3:8",
+      "contentHash": "659e8bfa1d2ff149",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "zion-plowed-like-a-field-quiz",
+      "question": "q4",
+      "file": "content/books/micah/quizzes/zion-plowed-like-a-field-quiz.json",
+      "ref": "Jer 26:19",
+      "contentHash": "16d374bce15804f6",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Jer 26:19 says Hezekiah did not put 'him' to death; that 'him' is Micah is only in 26:18, outside the ref.",
+        "suggestedFix": "ref: \"Jer 26:18-19\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

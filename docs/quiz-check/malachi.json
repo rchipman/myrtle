@@ -1,0 +1,686 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "malachi",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 36,
+    "needsFix": 4,
+    "small": 0,
+    "pass": 32
+  },
+  "coverage": {
+    "ideaQuestions": 24,
+    "notCovered": 0,
+    "partlyCovered": 1,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "malachi-chapter-1",
+      "question": "q1",
+      "file": "content/books/malachi/chapters/malachi-chapter-1.json",
+      "ref": "Mal 1:1",
+      "contentHash": "16711a4ddfc8f3a1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "malachi-chapter-1",
+      "question": "q2",
+      "file": "content/books/malachi/chapters/malachi-chapter-1.json",
+      "ref": "Mal 1:7",
+      "contentHash": "eba201d36b22a53f",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:7 supports 'contemptible', but the passage only says 'you'; that the speakers are the priests is in 1:6, outside the ref.",
+        "suggestedFix": "ref: \"Mal 1:6-7\""
+      }
+    },
+    {
+      "quiz": "malachi-chapter-1",
+      "question": "q3",
+      "file": "content/books/malachi/chapters/malachi-chapter-1.json",
+      "ref": "Mal 1:14",
+      "contentHash": "8b190f5e0ed07694",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "malachi-chapter-2",
+      "question": "q1",
+      "file": "content/books/malachi/chapters/malachi-chapter-2.json",
+      "ref": "Mal 2:5",
+      "contentHash": "9eefa8d735f8e416",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:5 says 'My covenant with him' but never names Levi (named in 2:4), so the prompt's premise is not in the passage.",
+        "suggestedFix": "ref: \"Mal 2:4-5\""
+      }
+    },
+    {
+      "quiz": "malachi-chapter-2",
+      "question": "q2",
+      "file": "content/books/malachi/chapters/malachi-chapter-2.json",
+      "ref": "Mal 2:7",
+      "contentHash": "9288a12200c43789",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "malachi-chapter-2",
+      "question": "q3",
+      "file": "content/books/malachi/chapters/malachi-chapter-2.json",
+      "ref": "Mal 2:17",
+      "contentHash": "e474e1e66ec8b6a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "malachi-chapter-3",
+      "question": "q1",
+      "file": "content/books/malachi/chapters/malachi-chapter-3.json",
+      "ref": "Mal 3:1",
+      "contentHash": "9c1868300628d143",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "malachi-chapter-3",
+      "question": "q2",
+      "file": "content/books/malachi/chapters/malachi-chapter-3.json",
+      "ref": "Mal 3:10",
+      "contentHash": "d106770d7fd2c079",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "malachi-chapter-3",
+      "question": "q3",
+      "file": "content/books/malachi/chapters/malachi-chapter-3.json",
+      "ref": "Mal 3:17",
+      "contentHash": "20977e1f3df4373b",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "3:17 says 'They will be Mine ... My treasured possession' but does not say who 'they' are; 'those who fear him' is 3:16.",
+        "suggestedFix": "ref: \"Mal 3:16-17\""
+      }
+    },
+    {
+      "quiz": "malachi-chapter-4",
+      "question": "q1",
+      "file": "content/books/malachi/chapters/malachi-chapter-4.json",
+      "ref": "Mal 4:1",
+      "contentHash": "856a7035b19bc554",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "malachi-chapter-4",
+      "question": "q2",
+      "file": "content/books/malachi/chapters/malachi-chapter-4.json",
+      "ref": "Mal 4:4",
+      "contentHash": "039940ecff980134",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "malachi-chapter-4",
+      "question": "q3",
+      "file": "content/books/malachi/chapters/malachi-chapter-4.json",
+      "ref": "Mal 4:6",
+      "contentHash": "fc8b538e2c286915",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:6 says only 'he will turn the hearts'; Elijah is named in 4:5, outside the ref.",
+        "suggestedFix": "ref: \"Mal 4:5-6\""
+      }
+    },
+    {
+      "quiz": "elijah-before-the-day-quiz",
+      "question": "q1",
+      "file": "content/books/malachi/quizzes/elijah-before-the-day-quiz.json",
+      "ref": "Mal 3:14",
+      "contentHash": "26fdce48f41987e8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "elijah-before-the-day-quiz",
+      "question": "q2",
+      "file": "content/books/malachi/quizzes/elijah-before-the-day-quiz.json",
+      "ref": "Mal 3:16",
+      "contentHash": "3a0df7dd16f607c3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "elijah-before-the-day-quiz",
+      "question": "q3",
+      "file": "content/books/malachi/quizzes/elijah-before-the-day-quiz.json",
+      "ref": "Mal 4:2",
+      "contentHash": "d26a73e25c9fd93b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "elijah-before-the-day-quiz",
+      "question": "q4",
+      "file": "content/books/malachi/quizzes/elijah-before-the-day-quiz.json",
+      "ref": "Mal 4:5",
+      "contentHash": "b81e9c56344da41d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "i-have-loved-you-quiz",
+      "question": "q1",
+      "file": "content/books/malachi/quizzes/i-have-loved-you-quiz.json",
+      "ref": "Mal 1:2",
+      "contentHash": "f76698f64304b9c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "i-have-loved-you-quiz",
+      "question": "q2",
+      "file": "content/books/malachi/quizzes/i-have-loved-you-quiz.json",
+      "ref": "Mal 1:2-3",
+      "contentHash": "fbe6d50132d7ae1b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "i-have-loved-you-quiz",
+      "question": "q3",
+      "file": "content/books/malachi/quizzes/i-have-loved-you-quiz.json",
+      "ref": "Mal 1:4",
+      "contentHash": "50ca2d27c466f95d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "i-have-loved-you-quiz",
+      "question": "q4",
+      "file": "content/books/malachi/quizzes/i-have-loved-you-quiz.json",
+      "ref": "Mal 1:5",
+      "contentHash": "b3d20a1f72f5d5d3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "my-messenger-quiz",
+      "question": "q1",
+      "file": "content/books/malachi/quizzes/my-messenger-quiz.json",
+      "ref": "Mal 2:17",
+      "contentHash": "fe3b6f40e1eb2b6e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "my-messenger-quiz",
+      "question": "q2",
+      "file": "content/books/malachi/quizzes/my-messenger-quiz.json",
+      "ref": "Mal 3:1",
+      "contentHash": "697e9913fa8abc7f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "my-messenger-quiz",
+      "question": "q3",
+      "file": "content/books/malachi/quizzes/my-messenger-quiz.json",
+      "ref": "Mal 3:2",
+      "contentHash": "40a1f6f903bb1118",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "my-messenger-quiz",
+      "question": "q4",
+      "file": "content/books/malachi/quizzes/my-messenger-quiz.json",
+      "ref": "Mal 3:5",
+      "contentHash": "9e6e34de15fbcedb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "the-wife-of-your-youth-quiz",
+      "question": "q1",
+      "file": "content/books/malachi/quizzes/the-wife-of-your-youth-quiz.json",
+      "ref": "Mal 2:10",
+      "contentHash": "8eecd3df8c40ce25",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-wife-of-your-youth-quiz",
+      "question": "q2",
+      "file": "content/books/malachi/quizzes/the-wife-of-your-youth-quiz.json",
+      "ref": "Mal 2:11",
+      "contentHash": "018911070ede139c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-wife-of-your-youth-quiz",
+      "question": "q3",
+      "file": "content/books/malachi/quizzes/the-wife-of-your-youth-quiz.json",
+      "ref": "Mal 2:14",
+      "contentHash": "ae90f6717f0b161b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-wife-of-your-youth-quiz",
+      "question": "q4",
+      "file": "content/books/malachi/quizzes/the-wife-of-your-youth-quiz.json",
+      "ref": "Mal 2:16",
+      "contentHash": "484be39deb1a4b0b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 4 says 'guard yourselves, and do not break faith' but never says 'in your spirit', and the 2:16 quote stops before that clause; the reader can only get there by elimination.",
+        "suggestedFix": "page 4: change to 'Malachi ends: guard yourselves in your spirit, and do not break faith.'",
+        "page": 4
+      }
+    },
+    {
+      "quiz": "where-is-my-honor-quiz",
+      "question": "q1",
+      "file": "content/books/malachi/quizzes/where-is-my-honor-quiz.json",
+      "ref": "Mal 1:6",
+      "contentHash": "63d68a088a3280d6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "where-is-my-honor-quiz",
+      "question": "q2",
+      "file": "content/books/malachi/quizzes/where-is-my-honor-quiz.json",
+      "ref": "Mal 1:8",
+      "contentHash": "51131fe36f09fcda",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "where-is-my-honor-quiz",
+      "question": "q3",
+      "file": "content/books/malachi/quizzes/where-is-my-honor-quiz.json",
+      "ref": "Mal 1:11",
+      "contentHash": "90e41bcc39c8ec1f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "where-is-my-honor-quiz",
+      "question": "q4",
+      "file": "content/books/malachi/quizzes/where-is-my-honor-quiz.json",
+      "ref": "Mal 2:7",
+      "contentHash": "3000197494f19dab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "will-a-man-rob-god-quiz",
+      "question": "q1",
+      "file": "content/books/malachi/quizzes/will-a-man-rob-god-quiz.json",
+      "ref": "Mal 3:6",
+      "contentHash": "4bebf3e255f4f71a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "will-a-man-rob-god-quiz",
+      "question": "q2",
+      "file": "content/books/malachi/quizzes/will-a-man-rob-god-quiz.json",
+      "ref": "Mal 3:8",
+      "contentHash": "b5bc8fce6c24a54a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "will-a-man-rob-god-quiz",
+      "question": "q3",
+      "file": "content/books/malachi/quizzes/will-a-man-rob-god-quiz.json",
+      "ref": "Mal 3:10",
+      "contentHash": "40b69d559d071e14",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "will-a-man-rob-god-quiz",
+      "question": "q4",
+      "file": "content/books/malachi/quizzes/will-a-man-rob-god-quiz.json",
+      "ref": "Mal 3:12",
+      "contentHash": "5ff583e461a937f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    }
+  ]
+}

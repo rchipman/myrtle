@@ -1,0 +1,2923 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "exodus",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 173,
+    "needsFix": 8,
+    "small": 7,
+    "pass": 158
+  },
+  "coverage": {
+    "ideaQuestions": 53,
+    "notCovered": 1,
+    "partlyCovered": 2,
+    "wrongPage": 4,
+    "missingPage": 8
+  },
+  "questions": [
+    {
+      "quiz": "exodus-chapter-1",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-1.json",
+      "ref": "Exod 1:11",
+      "contentHash": "85b4f12f3240a400",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-1",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-1.json",
+      "ref": "Exod 1:15",
+      "contentHash": "63710e8bdd1a9239",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-1",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-1.json",
+      "ref": "Exod 1:19",
+      "contentHash": "8437ad3e7dbd26b8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-2",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-2.json",
+      "ref": "Exod 2:2",
+      "contentHash": "f4a79bc48862834f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-2",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-2.json",
+      "ref": "Exod 2:11-12",
+      "contentHash": "0a9ce909a8a98241",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-2",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-2.json",
+      "ref": "Exod 2:21",
+      "contentHash": "355195617b1035d1",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "2:21 says only 'the man'; the explanation's name 'Reuel' is from 2:18, outside the ref.",
+        "suggestedFix": "ref: \"Exod 2:18-21\""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-3",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-3.json",
+      "ref": "Exod 3:1",
+      "contentHash": "301be1d91f97558d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-3",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-3.json",
+      "ref": "Exod 3:8",
+      "contentHash": "23bf8ccf0abf61dc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-3",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-3.json",
+      "ref": "Exod 3:21-22",
+      "contentHash": "5452957bddef60b9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-4",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-4.json",
+      "ref": "Exod 4:3",
+      "contentHash": "a8729c9d6abec986",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-4",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-4.json",
+      "ref": "Exod 4:22",
+      "contentHash": "6c3f3344f02cd7cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-4",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-4.json",
+      "ref": "Exod 4:31",
+      "contentHash": "b6f17c14886d65c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-5",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-5.json",
+      "ref": "Exod 5:8",
+      "contentHash": "7cb32ff7201c5ca9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-5",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-5.json",
+      "ref": "Exod 5:14",
+      "contentHash": "9f71c4088be92b36",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-5",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-5.json",
+      "ref": "Exod 5:20-21",
+      "contentHash": "3645fa124132854d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-6",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-6.json",
+      "ref": "Exod 6:3",
+      "contentHash": "e2823855e02012d0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-6",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-6.json",
+      "ref": "Exod 6:9",
+      "contentHash": "2476a84fa82205ef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-6",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-6.json",
+      "ref": "Exod 6:20",
+      "contentHash": "d2ce8d57955ffa91",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-7",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-7.json",
+      "ref": "Exod 7:7",
+      "contentHash": "ee008af301671809",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-7",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-7.json",
+      "ref": "Exod 7:12",
+      "contentHash": "8814e14f31d160c5",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "7:12 says 'each one' and 'the other staffs' without naming the magicians; the magicians are in 7:11.",
+        "suggestedFix": "ref: \"Exod 7:11-12\""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-7",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-7.json",
+      "ref": "Exod 7:22",
+      "contentHash": "f845bcb5b1cb1af7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-8",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-8.json",
+      "ref": "Exod 8:18",
+      "contentHash": "624c006088ab4cd3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-8",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-8.json",
+      "ref": "Exod 8:19",
+      "contentHash": "57f0620bd63369a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-8",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-8.json",
+      "ref": "Exod 8:22",
+      "contentHash": "d9a5823ec797890a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-9",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-9.json",
+      "ref": "Exod 9:6",
+      "contentHash": "f5005dd821f4c6ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-9",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-9.json",
+      "ref": "Exod 9:8-10",
+      "contentHash": "25dc740d2f960aac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-9",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-9.json",
+      "ref": "Exod 9:20",
+      "contentHash": "3f8ba429974d506a",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "9:20 says some officials brought servants and livestock to shelter but mentions neither the hail nor that they were spared; the warning that those left in the field die is 9:19.",
+        "suggestedFix": "ref: \"Exod 9:19-21\""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-10",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-10.json",
+      "ref": "Exod 10:7",
+      "contentHash": "bf04d526ac15db56",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-10",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-10.json",
+      "ref": "Exod 10:22",
+      "contentHash": "9aa0d252989b235d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-10",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-10.json",
+      "ref": "Exod 10:23",
+      "contentHash": "e9396b4a47c41515",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-11",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-11.json",
+      "ref": "Exod 11:5",
+      "contentHash": "8c90a265fddb70b9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-11",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-11.json",
+      "ref": "Exod 11:3",
+      "contentHash": "d075aa678caee93f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-11",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-11.json",
+      "ref": "Exod 11:7",
+      "contentHash": "889bc0450e68d4eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-12",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-12.json",
+      "ref": "Exod 12:11",
+      "contentHash": "236e2a2f7781318c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-12",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-12.json",
+      "ref": "Exod 12:39",
+      "contentHash": "0594e2f544270ff4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-12",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-12.json",
+      "ref": "Exod 12:40",
+      "contentHash": "101f6dc8bc1513df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-13",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-13.json",
+      "ref": "Exod 13:17",
+      "contentHash": "0bcca796a22b16ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-13",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-13.json",
+      "ref": "Exod 13:19",
+      "contentHash": "4af2a92afc1616ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-13",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-13.json",
+      "ref": "Exod 13:21",
+      "contentHash": "be593342ddc9d30e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-14",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-14.json",
+      "ref": "Exod 14:11",
+      "contentHash": "54f61251f6d947aa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-14",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-14.json",
+      "ref": "Exod 14:19-20",
+      "contentHash": "4e42e6c919a9acce",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-14",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-14.json",
+      "ref": "Exod 14:31",
+      "contentHash": "43d7ab19caac0c33",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-15",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-15.json",
+      "ref": "Exod 15:25",
+      "contentHash": "ef57d0cf9e6811dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-15",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-15.json",
+      "ref": "Exod 15:3",
+      "contentHash": "c253f683a8c2e15c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-15",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-15.json",
+      "ref": "Exod 15:27",
+      "contentHash": "5c8c032f95df91c1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-16",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-16.json",
+      "ref": "Exod 16:13",
+      "contentHash": "ad661721959e4fd4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-16",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-16.json",
+      "ref": "Exod 16:20",
+      "contentHash": "bbba5f97a78795eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-16",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-16.json",
+      "ref": "Exod 16:35",
+      "contentHash": "37f77d5f7b510818",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-17",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-17.json",
+      "ref": "Exod 17:1-2",
+      "contentHash": "0f38a2c37cc56c4a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-17",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-17.json",
+      "ref": "Exod 17:11",
+      "contentHash": "34f1d9ae20f5f5ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-17",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-17.json",
+      "ref": "Exod 17:12",
+      "contentHash": "45e8fb38d07d9059",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-18",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-18.json",
+      "ref": "Exod 18:3",
+      "contentHash": "5fdcba3e31db5791",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-18",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-18.json",
+      "ref": "Exod 18:12",
+      "contentHash": "5f1b7c9fa0dcfd72",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-18",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-18.json",
+      "ref": "Exod 18:26",
+      "contentHash": "5055eda98eba81ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-19",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-19.json",
+      "ref": "Exod 19:10-11",
+      "contentHash": "82b2e5f5e4bf544d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-19",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-19.json",
+      "ref": "Exod 19:12",
+      "contentHash": "1f07af5d21316011",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-19",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-19.json",
+      "ref": "Exod 19:18",
+      "contentHash": "95c397cd81214eaa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-20",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-20.json",
+      "ref": "Exod 20:11",
+      "contentHash": "3bf6866c408837a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-20",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-20.json",
+      "ref": "Exod 20:21",
+      "contentHash": "edf051080d8a22dd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-20",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-20.json",
+      "ref": "Exod 20:24-25",
+      "contentHash": "ce956163e2f376bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-21",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-21.json",
+      "ref": "Exod 21:2",
+      "contentHash": "9447d5f845f5a773",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-21",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-21.json",
+      "ref": "Exod 21:15",
+      "contentHash": "fadd2bb4c52bd28c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-21",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-21.json",
+      "ref": "Exod 21:26",
+      "contentHash": "e3c7492e47a5488e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-22",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-22.json",
+      "ref": "Exod 22:1",
+      "contentHash": "d86244d7cd75f4df",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-22",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-22.json",
+      "ref": "Exod 22:26",
+      "contentHash": "70b821ff8c57cb7a",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'because it is his only covering' is 22:27, outside the ref.",
+        "suggestedFix": "ref: \"Exod 22:26-27\""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-22",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-22.json",
+      "ref": "Exod 22:22-23",
+      "contentHash": "601bf26224c440c2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-23",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-23.json",
+      "ref": "Exod 23:4",
+      "contentHash": "9f8b74e2cca2fa74",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-23",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-23.json",
+      "ref": "Exod 23:11",
+      "contentHash": "21bee18946a2f26c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-23",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-23.json",
+      "ref": "Exod 23:20",
+      "contentHash": "9fcffabaff33a4d4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-24",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-24.json",
+      "ref": "Exod 24:9",
+      "contentHash": "f7b6db7d93fb0d58",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-24",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-24.json",
+      "ref": "Exod 24:10",
+      "contentHash": "78eb7a196809fc84",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-24",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-24.json",
+      "ref": "Exod 24:18",
+      "contentHash": "a9f8b483b4ea441d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-25",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-25.json",
+      "ref": "Exod 25:2",
+      "contentHash": "90604bf74a72cad6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-25",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-25.json",
+      "ref": "Exod 25:10-11",
+      "contentHash": "ed2d3884b5f53907",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-25",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-25.json",
+      "ref": "Exod 25:30",
+      "contentHash": "070047240aa77d75",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-26",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-26.json",
+      "ref": "Exod 26:33",
+      "contentHash": "97b45f2505085cb6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-26",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-26.json",
+      "ref": "Exod 26:1",
+      "contentHash": "18e18ae34aeaa7e2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-26",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-26.json",
+      "ref": "Exod 26:35",
+      "contentHash": "b20920cc908efa93",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-27",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-27.json",
+      "ref": "Exod 27:1-2",
+      "contentHash": "503a0d338bd579bd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-27",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-27.json",
+      "ref": "Exod 27:2",
+      "contentHash": "b8dc7bf1da2f0c75",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-27",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-27.json",
+      "ref": "Exod 27:20",
+      "contentHash": "0ee2aaff328e05dc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-28",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-28.json",
+      "ref": "Exod 28:9-10",
+      "contentHash": "cae7c373f38878cc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-28",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-28.json",
+      "ref": "Exod 28:33",
+      "contentHash": "5f066202e7b87f4f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-28",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-28.json",
+      "ref": "Exod 28:36",
+      "contentHash": "b2361142a481a635",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-29",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-29.json",
+      "ref": "Exod 29:35",
+      "contentHash": "518ef929b0c757f6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-29",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-29.json",
+      "ref": "Exod 29:20",
+      "contentHash": "7bf110405b7734cb",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [3],
+        "explanationConsistent": true,
+        "notes": "29:20 puts blood on right thumbs and right big toes, so 'On their hands and feet' is also loosely true.",
+        "suggestedFix": "Replace choice 3 with 'On their heads and chests'."
+      }
+    },
+    {
+      "quiz": "exodus-chapter-29",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-29.json",
+      "ref": "Exod 29:39",
+      "contentHash": "d6a8623b8e991809",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-30",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-30.json",
+      "ref": "Exod 30:7",
+      "contentHash": "1a444953fdd29724",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-30",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-30.json",
+      "ref": "Exod 30:15",
+      "contentHash": "6df34d067eb1cb80",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-30",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-30.json",
+      "ref": "Exod 30:20",
+      "contentHash": "37bbf163d296c92d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-31",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-31.json",
+      "ref": "Exod 31:6",
+      "contentHash": "9d17431d76dc66e3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-31",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-31.json",
+      "ref": "Exod 31:13",
+      "contentHash": "dc14f0871d8e402d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-31",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-31.json",
+      "ref": "Exod 31:18",
+      "contentHash": "7690b1b407b797ec",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-32",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-32.json",
+      "ref": "Exod 32:5",
+      "contentHash": "2a22586b6aaf6875",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-32",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-32.json",
+      "ref": "Exod 32:20",
+      "contentHash": "1f3c624ce0a1ffde",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-32",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-32.json",
+      "ref": "Exod 32:24",
+      "contentHash": "fe595808b308b059",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-33",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-33.json",
+      "ref": "Exod 33:3-4",
+      "contentHash": "10e6a251f7824ea2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-33",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-33.json",
+      "ref": "Exod 33:11",
+      "contentHash": "65d2d745bc6b7b1b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-33",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-33.json",
+      "ref": "Exod 33:11",
+      "contentHash": "a45bd1d3c8b78bc9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-34",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-34.json",
+      "ref": "Exod 34:1",
+      "contentHash": "55dd1afceeaa9505",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-34",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-34.json",
+      "ref": "Exod 34:28",
+      "contentHash": "c893113a42393cff",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-34",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-34.json",
+      "ref": "Exod 34:14",
+      "contentHash": "d154b1c848dea839",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-35",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-35.json",
+      "ref": "Exod 35:3",
+      "contentHash": "62de19f05c8cdfd7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-35",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-35.json",
+      "ref": "Exod 35:21",
+      "contentHash": "ca265bbb8614088a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-35",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-35.json",
+      "ref": "Exod 35:25",
+      "contentHash": "bb149ed86d48e223",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-36",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-36.json",
+      "ref": "Exod 36:1",
+      "contentHash": "0c971b89ba525122",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-36",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-36.json",
+      "ref": "Exod 36:3",
+      "contentHash": "9504fd582943d589",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-36",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-36.json",
+      "ref": "Exod 36:8",
+      "contentHash": "dcbd97ece6c64e9c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-37",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-37.json",
+      "ref": "Exod 37:1",
+      "contentHash": "4da700b8c2ead3b3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-37",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-37.json",
+      "ref": "Exod 37:9",
+      "contentHash": "b131eddbfa319277",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-37",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-37.json",
+      "ref": "Exod 37:18",
+      "contentHash": "d2f81611da13cc09",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-38",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-38.json",
+      "ref": "Exod 38:8",
+      "contentHash": "2ab819a436286312",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-38",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-38.json",
+      "ref": "Exod 38:21",
+      "contentHash": "ea804c2adc234b22",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-38",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-38.json",
+      "ref": "Exod 38:22",
+      "contentHash": "0383b7646137eba6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-39",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-39.json",
+      "ref": "Exod 39:14",
+      "contentHash": "066dcf0ebd6514f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-39",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-39.json",
+      "ref": "Exod 39:43",
+      "contentHash": "c2f3d7d0d3c1d43d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-39",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-39.json",
+      "ref": "Exod 39:42",
+      "contentHash": "3824768270563cad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-40",
+      "question": "q1",
+      "file": "content/books/exodus/chapters/exodus-chapter-40.json",
+      "ref": "Exod 40:17",
+      "contentHash": "fa01ac34baf87448",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-40",
+      "question": "q2",
+      "file": "content/books/exodus/chapters/exodus-chapter-40.json",
+      "ref": "Exod 40:35",
+      "contentHash": "6c908a148f239300",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "exodus-chapter-40",
+      "question": "q3",
+      "file": "content/books/exodus/chapters/exodus-chapter-40.json",
+      "ref": "Exod 40:38",
+      "contentHash": "5a3434899e6ea362",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-new-king-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/a-new-king-quiz.json",
+      "ref": "Exod 1:9-10",
+      "contentHash": "a372974666cd539b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 1 says the king sees the Israelites as a threat and that Jacob's family has grown into a people, and page 2 hints at it ('fails to shrink them'), but the idea never says outright that he fears how numerous they have become.",
+        "suggestedFix": "add to page 1: 'He fears how numerous they have become, and that they might join Egypt's enemies in a war.'",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-new-king-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/a-new-king-quiz.json",
+      "ref": "Exod 1:17",
+      "contentHash": "a5341b99f7d90fe8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-new-king-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/a-new-king-quiz.json",
+      "ref": "Exod 1:22",
+      "contentHash": "386bff43d857aaf3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "book-of-the-covenant-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/book-of-the-covenant-quiz.json",
+      "ref": "Exod 22:21",
+      "contentHash": "93dd70c6b4150bee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "book-of-the-covenant-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/book-of-the-covenant-quiz.json",
+      "ref": "Exod 24:7",
+      "contentHash": "eadef530f85e32b5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "book-of-the-covenant-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/book-of-the-covenant-quiz.json",
+      "ref": "Exod 24:8",
+      "contentHash": "a986d4906364eaca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "burning-bush-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/burning-bush-quiz.json",
+      "ref": "Exod 3:2",
+      "contentHash": "06b4a4b5d3ad9031",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "burning-bush-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/burning-bush-quiz.json",
+      "ref": "Exod 3:5",
+      "contentHash": "d377cb86d652a9ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "burning-bush-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/burning-bush-quiz.json",
+      "ref": "Exod 3:14",
+      "contentHash": "ec6dc728c2de85a7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "burning-bush-quiz",
+      "question": "q4",
+      "file": "content/books/exodus/quizzes/burning-bush-quiz.json",
+      "ref": "Exod 4:14-16",
+      "contentHash": "fff0ee706bd283db",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "drawn-from-the-water-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/drawn-from-the-water-quiz.json",
+      "ref": "Exod 2:3",
+      "contentHash": "a68abdd777ed3883",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "drawn-from-the-water-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/drawn-from-the-water-quiz.json",
+      "ref": "Exod 2:8-9",
+      "contentHash": "e517e492ad877955",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "drawn-from-the-water-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/drawn-from-the-water-quiz.json",
+      "ref": "Exod 2:15",
+      "contentHash": "8f6ebc730826dfb8",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "2:15 says Pharaoh 'heard about this matter' and sought to kill Moses; the killing of the Egyptian named in the answer and explanation is 2:12.",
+        "suggestedFix": "ref: \"Exod 2:11-15\""
+      },
+      "coverage": {
+        "covered": "partly",
+        "pageOk": true,
+        "notes": "Page 3 says Moses kills an Egyptian and flees to Midian, but never says Pharaoh heard of it and sought to kill him, which is the marked answer.",
+        "suggestedFix": "add to page 3: 'When Pharaoh hears of it and seeks to kill him, Moses flees to Midian.'",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "dwelling-among-them-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/dwelling-among-them-quiz.json",
+      "ref": "Exod 25:8",
+      "contentHash": "cf48c76eef6be6f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "dwelling-among-them-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/dwelling-among-them-quiz.json",
+      "ref": "Exod 25:16",
+      "contentHash": "41b8b55de93368f7",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "25:16 says only 'the Testimony'; nothing printed equates it with the tablets of the law.",
+        "suggestedFix": "ref: \"Exod 25:16; 31:18\" (31:18 'the two tablets of the Testimony')"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "dwelling-among-them-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/dwelling-among-them-quiz.json",
+      "ref": "Exod 25:22",
+      "contentHash": "7ba47aeddc3dda43",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "dwelling-among-them-quiz",
+      "question": "q4",
+      "file": "content/books/exodus/quizzes/dwelling-among-them-quiz.json",
+      "ref": "Exod 31:2-3",
+      "contentHash": "1228dfe4e33e20c9",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'work in gold, silver and bronze' is 31:4, outside the ref.",
+        "suggestedFix": "ref: \"Exod 31:2-4\""
+      },
+      "coverage": {
+        "covered": "no",
+        "pageOk": false,
+        "notes": "Page 3 says craftsmen filled with God's Spirit are named to build it, but the idea never gives the name Bezalel.",
+        "suggestedFix": "add to page 3: 'chief among them Bezalel, whom God fills with his Spirit', or replace the question with one about what the Spirit-filled craftsmen are named to do.",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "eagles-wings-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/eagles-wings-quiz.json",
+      "ref": "Exod 19:4",
+      "contentHash": "5fc74251afec2ec0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "eagles-wings-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/eagles-wings-quiz.json",
+      "ref": "Exod 19:5-6",
+      "contentHash": "56826b6b75085b75",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "eagles-wings-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/eagles-wings-quiz.json",
+      "ref": "Exod 19:16",
+      "contentHash": "2f7d2f479c58a719",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "glory-fills-the-tent-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/glory-fills-the-tent-quiz.json",
+      "ref": "Exod 36:5-7",
+      "contentHash": "b8ab49409f175f67",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "glory-fills-the-tent-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/glory-fills-the-tent-quiz.json",
+      "ref": "Exod 40:34",
+      "contentHash": "1e2922031e368db4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "glory-fills-the-tent-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/glory-fills-the-tent-quiz.json",
+      "ref": "Exod 40:36",
+      "contentHash": "dc6e3ad1fa020f86",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "golden-calf-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/golden-calf-quiz.json",
+      "ref": "Exod 32:1",
+      "contentHash": "c46d39b7021199a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "golden-calf-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/golden-calf-quiz.json",
+      "ref": "Exod 32:2-4",
+      "contentHash": "85f700e080733e95",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "golden-calf-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/golden-calf-quiz.json",
+      "ref": "Exod 32:19",
+      "contentHash": "5591d94c8031ed3c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "golden-calf-quiz",
+      "question": "q4",
+      "file": "content/books/exodus/quizzes/golden-calf-quiz.json",
+      "ref": "Exod 32:32",
+      "contentHash": "a11e86edcf7c3abb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "goodness-passes-by-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/goodness-passes-by-quiz.json",
+      "ref": "Exod 33:18",
+      "contentHash": "0d5714669879728f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "goodness-passes-by-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/goodness-passes-by-quiz.json",
+      "ref": "Exod 33:22",
+      "contentHash": "2c33458af4c11c57",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "goodness-passes-by-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/goodness-passes-by-quiz.json",
+      "ref": "Exod 34:6",
+      "contentHash": "8b49ed0660c29142",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "goodness-passes-by-quiz",
+      "question": "q4",
+      "file": "content/books/exodus/quizzes/goodness-passes-by-quiz.json",
+      "ref": "Exod 34:29-35",
+      "contentHash": "c879a9b2ef0a7b72",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "in-the-wilderness-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/in-the-wilderness-quiz.json",
+      "ref": "Exod 16:31",
+      "contentHash": "aa201f2561db7c53",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 1 says they called the bread from heaven manna.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "in-the-wilderness-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/in-the-wilderness-quiz.json",
+      "ref": "Exod 17:6",
+      "contentHash": "a7b60e91f77b7ecb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 1 says at Horeb Moses struck a rock and water poured out.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "in-the-wilderness-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/in-the-wilderness-quiz.json",
+      "ref": "Num 21:8-9",
+      "contentHash": "097a7c509415a787",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 2 (and the Num 21:8 quote) says anyone bitten who looked at it lived.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "in-the-wilderness-quiz",
+      "question": "q4",
+      "file": "content/books/exodus/quizzes/in-the-wilderness-quiz.json",
+      "ref": "2Kgs 18:4",
+      "contentHash": "333bc99322dc210f",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2Kgs 18:4 says only 'He'; Hezekiah is not named in the printed verse.",
+        "suggestedFix": "ref: \"2Kgs 18:1-4\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 4 says King Hezekiah broke it in pieces.",
+        "suggestedFix": "page: 4",
+        "page": null
+      }
+    },
+    {
+      "quiz": "jethros-advice-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/jethros-advice-quiz.json",
+      "ref": "Exod 18:5",
+      "contentHash": "42957fa6688bab24",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'the priest of Midian' is 18:1, not in 18:5.",
+        "suggestedFix": "ref: \"Exod 18:1, 5\" (or drop 'the priest of Midian')"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "jethros-advice-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/jethros-advice-quiz.json",
+      "ref": "Exod 18:17-18",
+      "contentHash": "67c6f613f8fbf7da",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "jethros-advice-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/jethros-advice-quiz.json",
+      "ref": "Exod 18:21",
+      "contentHash": "8c4a7aa3cca5e64e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The kind of leaders (capable, trustworthy men who fear God) is given on page 2, not page 3; page 3 only gives the levels of leaders.",
+        "suggestedFix": "page: 2",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "let-my-people-go-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/let-my-people-go-quiz.json",
+      "ref": "Exod 5:2",
+      "contentHash": "bbf98ff287abd225",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "let-my-people-go-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/let-my-people-go-quiz.json",
+      "ref": "Exod 5:7-8",
+      "contentHash": "6557b9932109d36a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "let-my-people-go-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/let-my-people-go-quiz.json",
+      "ref": "Exod 7:20",
+      "contentHash": "a70765887ed513e0",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "7:20 describes the Nile turning to blood but nothing in it says this was the first plague, so the ordinal the question turns on is not in the passage.",
+        "suggestedFix": "Reword prompt: 'What happens when Aaron strikes the Nile with his staff?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "let-my-people-go-quiz",
+      "question": "q4",
+      "file": "content/books/exodus/quizzes/let-my-people-go-quiz.json",
+      "ref": "Exod 7:5",
+      "contentHash": "54cf0c53fb6fa848",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "passover-lamb-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/passover-lamb-quiz.json",
+      "ref": "Exod 12:7",
+      "contentHash": "292888db7a37b8f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 1 says they painted its blood on the doorposts.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "passover-lamb-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/passover-lamb-quiz.json",
+      "ref": "Exod 12:46",
+      "contentHash": "4c5457f72994e74d",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation 'John sees this fulfilled at the cross' is not in 12:46 (it is John 19:36).",
+        "suggestedFix": "ref: \"Exod 12:46; John 19:36\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 3 says none of Jesus' bones were broken, as with the Passover lamb.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "passover-lamb-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/passover-lamb-quiz.json",
+      "ref": "John 1:29",
+      "contentHash": "2ffe2595fc98835e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 3 says John the Baptist calls him the Lamb of God.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "passover-lamb-quiz",
+      "question": "q4",
+      "file": "content/books/exodus/quizzes/passover-lamb-quiz.json",
+      "ref": "1Cor 5:7",
+      "contentHash": "998da7d44c38e981",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "1Cor 5:7 does not name its author; Paul and the Corinthian church are not in the printed verse.",
+        "suggestedFix": "ref: \"1Cor 1:1-2; 5:7\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "No page set. Page 3 says Paul writes 'Christ, our Passover lamb, has been sacrificed' (also in the 1Cor 5:7 quote, which does not name Paul).",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "ten-words-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/ten-words-quiz.json",
+      "ref": "Exod 20:2",
+      "contentHash": "8f87064840c546a1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "ten-words-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/ten-words-quiz.json",
+      "ref": "Exod 20:12",
+      "contentHash": "fcd206c6a9e9792e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Page 2 lists 'honor your parents' but not its promise of long life in the land; only the Exod 20:12 quote states the promise, so no page explains the answer.",
+        "suggestedFix": "add to page 2: 'honor your parents, the one command with a promise of long life in the land'",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "ten-words-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/ten-words-quiz.json",
+      "ref": "Exod 20:19",
+      "contentHash": "9f14c74ebc8be842",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'the people tremble' is 20:18, outside the ref.",
+        "suggestedFix": "ref: \"Exod 20:18-19\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "ten-words-quiz",
+      "question": "q4",
+      "file": "content/books/exodus/quizzes/ten-words-quiz.json",
+      "ref": "Exod 20:1-17",
+      "contentHash": "9279ee49a3ff4e7f",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "20:1-17 lists the commands but says nothing about Jewish or Christian traditions or how they number them; the answer rests on outside knowledge.",
+        "suggestedFix": "Rewrite to a text-based prompt, e.g. 'What does 20:4 forbid making?', or move this item to a non-passage note."
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 4 (traditions count the sentences into ten differently), not page 3.",
+        "suggestedFix": "page: 4",
+        "page": 3
+      }
+    },
+    {
+      "quiz": "through-the-sea-quiz",
+      "question": "q1",
+      "file": "content/books/exodus/quizzes/through-the-sea-quiz.json",
+      "ref": "Exod 14:13-14",
+      "contentHash": "24c9f06ff7b491e3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "through-the-sea-quiz",
+      "question": "q2",
+      "file": "content/books/exodus/quizzes/through-the-sea-quiz.json",
+      "ref": "Exod 14:21",
+      "contentHash": "0a9bd7cda621ba45",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "through-the-sea-quiz",
+      "question": "q3",
+      "file": "content/books/exodus/quizzes/through-the-sea-quiz.json",
+      "ref": "Exod 15:20",
+      "contentHash": "6e048831bd439f7a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

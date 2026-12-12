@@ -1,0 +1,727 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "1-john",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 39,
+    "needsFix": 2,
+    "small": 0,
+    "pass": 37
+  },
+  "coverage": {
+    "ideaQuestions": 24,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 0
+  },
+  "questions": [
+    {
+      "quiz": "1-john-chapter-1",
+      "question": "q1",
+      "file": "content/books/1-john/chapters/1-john-chapter-1.json",
+      "ref": "1John 1:1",
+      "contentHash": "6a83ac3b159a05d2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-1",
+      "question": "q2",
+      "file": "content/books/1-john/chapters/1-john-chapter-1.json",
+      "ref": "1John 1:5",
+      "contentHash": "f0aaba8502887a8f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-1",
+      "question": "q3",
+      "file": "content/books/1-john/chapters/1-john-chapter-1.json",
+      "ref": "1John 1:8",
+      "contentHash": "cc02173afea137c9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-2",
+      "question": "q1",
+      "file": "content/books/1-john/chapters/1-john-chapter-2.json",
+      "ref": "1John 2:17",
+      "contentHash": "31644de8d48bd70e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-2",
+      "question": "q2",
+      "file": "content/books/1-john/chapters/1-john-chapter-2.json",
+      "ref": "1John 2:11",
+      "contentHash": "1d778fbbc4fd2a81",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-2",
+      "question": "q3",
+      "file": "content/books/1-john/chapters/1-john-chapter-2.json",
+      "ref": "1John 2:20",
+      "contentHash": "b5bfe6277470d072",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-3",
+      "question": "q1",
+      "file": "content/books/1-john/chapters/1-john-chapter-3.json",
+      "ref": "1John 3:8",
+      "contentHash": "2c55cbe26b83e69c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-3",
+      "question": "q2",
+      "file": "content/books/1-john/chapters/1-john-chapter-3.json",
+      "ref": "1John 3:15",
+      "contentHash": "1a81da76ad2a7f3e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-3",
+      "question": "q3",
+      "file": "content/books/1-john/chapters/1-john-chapter-3.json",
+      "ref": "1John 3:20",
+      "contentHash": "5e452b5f70934fbe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-4",
+      "question": "q1",
+      "file": "content/books/1-john/chapters/1-john-chapter-4.json",
+      "ref": "1John 4:1",
+      "contentHash": "bc32262dc7754ddd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-4",
+      "question": "q2",
+      "file": "content/books/1-john/chapters/1-john-chapter-4.json",
+      "ref": "1John 4:12",
+      "contentHash": "03d0038d4709fdd3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-4",
+      "question": "q3",
+      "file": "content/books/1-john/chapters/1-john-chapter-4.json",
+      "ref": "1John 4:20",
+      "contentHash": "3f194763369212f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-5",
+      "question": "q1",
+      "file": "content/books/1-john/chapters/1-john-chapter-5.json",
+      "ref": "1John 5:3",
+      "contentHash": "297282de0dc919ca",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-5",
+      "question": "q2",
+      "file": "content/books/1-john/chapters/1-john-chapter-5.json",
+      "ref": "1John 5:13",
+      "contentHash": "cce917f59efbfc06",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "1-john-chapter-5",
+      "question": "q3",
+      "file": "content/books/1-john/chapters/1-john-chapter-5.json",
+      "ref": "1John 5:21",
+      "contentHash": "f24ceb16bdc76ffc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "children-of-god-quiz",
+      "question": "q1",
+      "file": "content/books/1-john/quizzes/children-of-god-quiz.json",
+      "ref": "1John 3:1",
+      "contentHash": "ed623cb50da12261",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "children-of-god-quiz",
+      "question": "q2",
+      "file": "content/books/1-john/quizzes/children-of-god-quiz.json",
+      "ref": "1John 3:2",
+      "contentHash": "107fded629f74ef8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "children-of-god-quiz",
+      "question": "q3",
+      "file": "content/books/1-john/quizzes/children-of-god-quiz.json",
+      "ref": "1John 3:9",
+      "contentHash": "89859daa2f602910",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "god-is-light-quiz",
+      "question": "q1",
+      "file": "content/books/1-john/quizzes/god-is-light-quiz.json",
+      "ref": "1John 1:5",
+      "contentHash": "7e5983636c722e5e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "god-is-light-quiz",
+      "question": "q2",
+      "file": "content/books/1-john/quizzes/god-is-light-quiz.json",
+      "ref": "1John 1:9",
+      "contentHash": "92cc5f6b262c6c0c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "god-is-light-quiz",
+      "question": "q3",
+      "file": "content/books/1-john/quizzes/god-is-light-quiz.json",
+      "ref": "1John 2:1",
+      "contentHash": "ba5991c84301d234",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "god-is-love-quiz",
+      "question": "q1",
+      "file": "content/books/1-john/quizzes/god-is-love-quiz.json",
+      "ref": "1John 4:8",
+      "contentHash": "f6091544846264a5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "god-is-love-quiz",
+      "question": "q2",
+      "file": "content/books/1-john/quizzes/god-is-love-quiz.json",
+      "ref": "1John 4:18",
+      "contentHash": "848b0b649a154b8a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "god-is-love-quiz",
+      "question": "q3",
+      "file": "content/books/1-john/quizzes/god-is-love-quiz.json",
+      "ref": "1John 4:19",
+      "contentHash": "12e1118cc5ef33c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 4
+      }
+    },
+    {
+      "quiz": "love-one-another-quiz",
+      "question": "q1",
+      "file": "content/books/1-john/quizzes/love-one-another-quiz.json",
+      "ref": "1John 3:12",
+      "contentHash": "1f0600eee1372dd2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "love-one-another-quiz",
+      "question": "q2",
+      "file": "content/books/1-john/quizzes/love-one-another-quiz.json",
+      "ref": "1John 3:16",
+      "contentHash": "9e7e8af56c271dd2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "love-one-another-quiz",
+      "question": "q3",
+      "file": "content/books/1-john/quizzes/love-one-another-quiz.json",
+      "ref": "1John 3:18",
+      "contentHash": "23d853f1cae28d7c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "many-antichrists-quiz",
+      "question": "q1",
+      "file": "content/books/1-john/quizzes/many-antichrists-quiz.json",
+      "ref": "1John 2:18",
+      "contentHash": "c025cad71527774d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "many-antichrists-quiz",
+      "question": "q2",
+      "file": "content/books/1-john/quizzes/many-antichrists-quiz.json",
+      "ref": "1John 2:19",
+      "contentHash": "467131dc8978a0c3",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "2:19 says only 'They went out from us'; it never names the antichrists (that is 2:18), and 'the church' is a gloss on 'us'.",
+        "suggestedFix": "ref: \"1John 2:18-19\"; choice 1: 'They went out from us'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "many-antichrists-quiz",
+      "question": "q3",
+      "file": "content/books/1-john/quizzes/many-antichrists-quiz.json",
+      "ref": "1John 2:22",
+      "contentHash": "39a6351a123c1d61",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "test-the-spirits-quiz",
+      "question": "q1",
+      "file": "content/books/1-john/quizzes/test-the-spirits-quiz.json",
+      "ref": "1John 4:1",
+      "contentHash": "65c8928a915181c3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "test-the-spirits-quiz",
+      "question": "q2",
+      "file": "content/books/1-john/quizzes/test-the-spirits-quiz.json",
+      "ref": "1John 4:2",
+      "contentHash": "2d77d009a63987c4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "test-the-spirits-quiz",
+      "question": "q3",
+      "file": "content/books/1-john/quizzes/test-the-spirits-quiz.json",
+      "ref": "1John 4:4",
+      "contentHash": "b3e28b534d70f548",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "the-water-and-the-blood-quiz",
+      "question": "q1",
+      "file": "content/books/1-john/quizzes/the-water-and-the-blood-quiz.json",
+      "ref": "1John 5:4",
+      "contentHash": "f5023c9d42900da5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-water-and-the-blood-quiz",
+      "question": "q2",
+      "file": "content/books/1-john/quizzes/the-water-and-the-blood-quiz.json",
+      "ref": "1John 5:8",
+      "contentHash": "8e505c3c6901347e",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "5:8 lists the Spirit, the water and the blood as 'in agreement' but does not say they testify (that is 5:7), and nothing printed backs 'in the Bible's oldest copies'.",
+        "suggestedFix": "ref: \"1John 5:6-8\"; prompt: 'Which three testify, the writer says?'"
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-water-and-the-blood-quiz",
+      "question": "q3",
+      "file": "content/books/1-john/quizzes/the-water-and-the-blood-quiz.json",
+      "ref": "1John 5:12",
+      "contentHash": "b72d0d82b19330c9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    },
+    {
+      "quiz": "what-we-have-seen-quiz",
+      "question": "q1",
+      "file": "content/books/1-john/quizzes/what-we-have-seen-quiz.json",
+      "ref": "1John 1:1",
+      "contentHash": "0aeb8810745c08d3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 1
+      }
+    },
+    {
+      "quiz": "what-we-have-seen-quiz",
+      "question": "q2",
+      "file": "content/books/1-john/quizzes/what-we-have-seen-quiz.json",
+      "ref": "1John 1:3",
+      "contentHash": "1ec9c8cff6bf8364",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 2
+      }
+    },
+    {
+      "quiz": "what-we-have-seen-quiz",
+      "question": "q3",
+      "file": "content/books/1-john/quizzes/what-we-have-seen-quiz.json",
+      "ref": "1John 1:4",
+      "contentHash": "246547d93be79dc1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": true,
+        "page": 3
+      }
+    }
+  ]
+}

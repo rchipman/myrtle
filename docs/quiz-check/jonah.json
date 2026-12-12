@@ -1,0 +1,643 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "jonah",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 32,
+    "needsFix": 3,
+    "small": 0,
+    "pass": 29
+  },
+  "coverage": {
+    "ideaQuestions": 20,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 0,
+    "missingPage": 20
+  },
+  "questions": [
+    {
+      "quiz": "jonah-chapter-1",
+      "question": "q1",
+      "file": "content/books/jonah/chapters/jonah-chapter-1.json",
+      "ref": "Jonah 1:2",
+      "contentHash": "9e4e2cb29eadba3c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonah-chapter-1",
+      "question": "q2",
+      "file": "content/books/jonah/chapters/jonah-chapter-1.json",
+      "ref": "Jonah 1:7",
+      "contentHash": "11cea051a588a84c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonah-chapter-1",
+      "question": "q3",
+      "file": "content/books/jonah/chapters/jonah-chapter-1.json",
+      "ref": "Jonah 1:13",
+      "contentHash": "fccf9e66fc0be61c",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:13 shows the rowing, but the prompt's 'before throwing Jonah into the sea' rests on 1:15, which is not printed, so the order is not shown.",
+        "suggestedFix": "ref: \"Jonah 1:13-15\""
+      }
+    },
+    {
+      "quiz": "jonah-chapter-2",
+      "question": "q1",
+      "file": "content/books/jonah/chapters/jonah-chapter-2.json",
+      "ref": "Jonah 2:1",
+      "contentHash": "74b07b6e1e527fbd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonah-chapter-2",
+      "question": "q2",
+      "file": "content/books/jonah/chapters/jonah-chapter-2.json",
+      "ref": "Jonah 2:5",
+      "contentHash": "ed745d6c1b467951",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonah-chapter-2",
+      "question": "q3",
+      "file": "content/books/jonah/chapters/jonah-chapter-2.json",
+      "ref": "Jonah 2:10",
+      "contentHash": "a6be178a0b21a51e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonah-chapter-3",
+      "question": "q1",
+      "file": "content/books/jonah/chapters/jonah-chapter-3.json",
+      "ref": "Jonah 3:3",
+      "contentHash": "708cd55b75d121b2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonah-chapter-3",
+      "question": "q2",
+      "file": "content/books/jonah/chapters/jonah-chapter-3.json",
+      "ref": "Jonah 3:4",
+      "contentHash": "a06ece08390cf341",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonah-chapter-3",
+      "question": "q3",
+      "file": "content/books/jonah/chapters/jonah-chapter-3.json",
+      "ref": "Jonah 3:7-8",
+      "contentHash": "defc40b59c12da68",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonah-chapter-4",
+      "question": "q1",
+      "file": "content/books/jonah/chapters/jonah-chapter-4.json",
+      "ref": "Jonah 4:1",
+      "contentHash": "5ff3d6ff4376f0a3",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:1 gives the anger, but nothing printed says it was because God spared Nineveh (that is 3:10).",
+        "suggestedFix": "ref: \"Jonah 3:10; 4:1\""
+      }
+    },
+    {
+      "quiz": "jonah-chapter-4",
+      "question": "q2",
+      "file": "content/books/jonah/chapters/jonah-chapter-4.json",
+      "ref": "Jonah 4:5",
+      "contentHash": "06e9d2dde8ab9278",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "jonah-chapter-4",
+      "question": "q3",
+      "file": "content/books/jonah/chapters/jonah-chapter-4.json",
+      "ref": "Jonah 4:10",
+      "contentHash": "bb54f614938a42eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-prayer-from-the-deep-quiz",
+      "question": "q1",
+      "file": "content/books/jonah/quizzes/a-prayer-from-the-deep-quiz.json",
+      "ref": "Jonah 2:1",
+      "contentHash": "85d333bed5062205",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-prayer-from-the-deep-quiz",
+      "question": "q2",
+      "file": "content/books/jonah/quizzes/a-prayer-from-the-deep-quiz.json",
+      "ref": "Jonah 2:6",
+      "contentHash": "fdadbcc2249d2878",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 2 (and the Jonah 2:6 quote).",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-prayer-from-the-deep-quiz",
+      "question": "q3",
+      "file": "content/books/jonah/quizzes/a-prayer-from-the-deep-quiz.json",
+      "ref": "Jonah 2:9",
+      "contentHash": "d105a1a8cff88723",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 3 (and the Jonah 2:9 quote).",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-prayer-from-the-deep-quiz",
+      "question": "q4",
+      "file": "content/books/jonah/quizzes/a-prayer-from-the-deep-quiz.json",
+      "ref": "Jonah 2:10",
+      "contentHash": "73f4463d805b65a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "running-from-god-quiz",
+      "question": "q1",
+      "file": "content/books/jonah/quizzes/running-from-god-quiz.json",
+      "ref": "Jonah 1:3",
+      "contentHash": "0fc4c17dc7a474bc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "running-from-god-quiz",
+      "question": "q2",
+      "file": "content/books/jonah/quizzes/running-from-god-quiz.json",
+      "ref": "Jonah 1:5",
+      "contentHash": "dfd5990b95c7dbb7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "running-from-god-quiz",
+      "question": "q3",
+      "file": "content/books/jonah/quizzes/running-from-god-quiz.json",
+      "ref": "Jonah 1:9",
+      "contentHash": "bbdbaadbe88de25b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 3 (and the Jonah 1:9 quote).",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "running-from-god-quiz",
+      "question": "q4",
+      "file": "content/books/jonah/quizzes/running-from-god-quiz.json",
+      "ref": "Jonah 1:16",
+      "contentHash": "5bd5172124e7b874",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "1:16 gives the sacrifice and vows, but 'once the sea grew calm' is 1:15, outside the ref.",
+        "suggestedFix": "ref: \"Jonah 1:15-16\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 3 (and the Jonah 1:16 quote).",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "should-i-not-care-quiz",
+      "question": "q1",
+      "file": "content/books/jonah/quizzes/should-i-not-care-quiz.json",
+      "ref": "Jonah 4:2",
+      "contentHash": "76910d93f0102bbe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 1 (and the Jonah 4:2 quote).",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "should-i-not-care-quiz",
+      "question": "q2",
+      "file": "content/books/jonah/quizzes/should-i-not-care-quiz.json",
+      "ref": "Jonah 4:6",
+      "contentHash": "3c9bbcb1be772e5b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "should-i-not-care-quiz",
+      "question": "q3",
+      "file": "content/books/jonah/quizzes/should-i-not-care-quiz.json",
+      "ref": "Jonah 4:7",
+      "contentHash": "a5e904939ca72f0f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "should-i-not-care-quiz",
+      "question": "q4",
+      "file": "content/books/jonah/quizzes/should-i-not-care-quiz.json",
+      "ref": "Jonah 4:11",
+      "contentHash": "dabe2f6dea1f08a8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-city-that-turned-quiz",
+      "question": "q1",
+      "file": "content/books/jonah/quizzes/the-city-that-turned-quiz.json",
+      "ref": "Jonah 3:4",
+      "contentHash": "56fcabce128e8838",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 1 (and the Jonah 3:4 quote).",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-city-that-turned-quiz",
+      "question": "q2",
+      "file": "content/books/jonah/quizzes/the-city-that-turned-quiz.json",
+      "ref": "Jonah 3:5",
+      "contentHash": "6729c186374439ed",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 2 (and the Jonah 3:5 quote).",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-city-that-turned-quiz",
+      "question": "q3",
+      "file": "content/books/jonah/quizzes/the-city-that-turned-quiz.json",
+      "ref": "Jonah 3:6",
+      "contentHash": "8218f64861f50c8e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 2.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-city-that-turned-quiz",
+      "question": "q4",
+      "file": "content/books/jonah/quizzes/the-city-that-turned-quiz.json",
+      "ref": "Jonah 3:10",
+      "contentHash": "516939100d2364f4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 3 (and the Jonah 3:10 quote).",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "three-days-in-the-fish-quiz",
+      "question": "q1",
+      "file": "content/books/jonah/quizzes/three-days-in-the-fish-quiz.json",
+      "ref": "Jonah 1:2",
+      "contentHash": "a49cf2c6151a8543",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 1.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "three-days-in-the-fish-quiz",
+      "question": "q2",
+      "file": "content/books/jonah/quizzes/three-days-in-the-fish-quiz.json",
+      "ref": "Jonah 1:17",
+      "contentHash": "291eb0572035af21",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 2 (and the Jonah 1:17 quote).",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "three-days-in-the-fish-quiz",
+      "question": "q3",
+      "file": "content/books/jonah/quizzes/three-days-in-the-fish-quiz.json",
+      "ref": "Jonah 3:5",
+      "contentHash": "94aef431a38ad692",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 2 ('the city repented'; also the Matt 12:41 quote).",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "three-days-in-the-fish-quiz",
+      "question": "q4",
+      "file": "content/books/jonah/quizzes/three-days-in-the-fish-quiz.json",
+      "ref": "Matt 12:39",
+      "contentHash": "f2ae7d09744ddd18",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Question has no page; the answer is on page 3.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    }
+  ]
+}

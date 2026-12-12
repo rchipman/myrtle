@@ -1,0 +1,2882 @@
+{
+  "$comment": "Hand check by Claude in Claude Duet against the quiz-llm.ts rubric (judge only from the BSB text of each question's ref). Advice only: nothing here approves a question; decisions stay in reports/quiz-llm/decisions.json. contentHash matches quiz-llm.ts contentHash(), so an edit to a question makes its entry stale.",
+  "book": "deuteronomy",
+  "checkedAt": "2026-12-11",
+  "summary": {
+    "questions": 162,
+    "needsFix": 10,
+    "small": 2,
+    "pass": 150
+  },
+  "coverage": {
+    "ideaQuestions": 60,
+    "notCovered": 0,
+    "partlyCovered": 0,
+    "wrongPage": 38,
+    "missingPage": 22
+  },
+  "questions": [
+    {
+      "quiz": "deuteronomy-chapter-1",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-1.json",
+      "ref": "Deut 1:2",
+      "contentHash": "c2a0c1d345ff285e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-1",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-1.json",
+      "ref": "Deut 1:23",
+      "contentHash": "3b61ef801581bf4b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-1",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-1.json",
+      "ref": "Deut 1:36",
+      "contentHash": "93c91cac58f65af2",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Explanation's 'not one of that generation would see the good land' is 1:35, outside the ref; 1:36 gives only the Caleb exception.",
+        "suggestedFix": "ref: \"Deut 1:35-36\""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-2",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-2.json",
+      "ref": "Deut 2:5",
+      "contentHash": "cba9cfdbd3e9f542",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-2",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-2.json",
+      "ref": "Deut 2:14",
+      "contentHash": "9562f0ed2a0f958a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-2",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-2.json",
+      "ref": "Deut 2:30",
+      "contentHash": "02bd2c92f6144328",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-3",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-3.json",
+      "ref": "Deut 3:4",
+      "contentHash": "b1f31856d9b9553c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-3",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-3.json",
+      "ref": "Deut 3:11",
+      "contentHash": "02c99147136e4afa",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-3",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-3.json",
+      "ref": "Deut 3:27",
+      "contentHash": "ec2c8a3cb209eaea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-4",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-4.json",
+      "ref": "Deut 4:12",
+      "contentHash": "91177b9964cbf0ae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-4",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-4.json",
+      "ref": "Deut 4:24",
+      "contentHash": "c9805366c187f090",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-4",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-4.json",
+      "ref": "Deut 4:41",
+      "contentHash": "e79a6c1831cf156c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-5",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-5.json",
+      "ref": "Deut 5:3",
+      "contentHash": "6a006a0fb1c9f147",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-5",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-5.json",
+      "ref": "Deut 5:15",
+      "contentHash": "50ee4459c7cff2ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-5",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-5.json",
+      "ref": "Deut 5:27",
+      "contentHash": "05c77860a9cb5e20",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-6",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-6.json",
+      "ref": "Deut 6:4",
+      "contentHash": "bd84e8909d252b83",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-6",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-6.json",
+      "ref": "Deut 6:9",
+      "contentHash": "3a5cbb709a5a1ccc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-6",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-6.json",
+      "ref": "Deut 6:21",
+      "contentHash": "b45fe9f6439acf56",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-7",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-7.json",
+      "ref": "Deut 7:1",
+      "contentHash": "461e2af88f5feed3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-7",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-7.json",
+      "ref": "Deut 7:7",
+      "contentHash": "09e2b7e7bf7e0ffd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-7",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-7.json",
+      "ref": "Deut 7:22",
+      "contentHash": "4cf139c677cdc82c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-8",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-8.json",
+      "ref": "Deut 8:3",
+      "contentHash": "c5e80b837654b603",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-8",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-8.json",
+      "ref": "Deut 8:4",
+      "contentHash": "0d311d95171af120",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-8",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-8.json",
+      "ref": "Deut 8:17",
+      "contentHash": "ca95888da576c187",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-9",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-9.json",
+      "ref": "Deut 9:4",
+      "contentHash": "1aa9d4cdfe4079e2",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-9",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-9.json",
+      "ref": "Deut 9:17",
+      "contentHash": "1cdbb2e6fad6f0bf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-9",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-9.json",
+      "ref": "Deut 9:21",
+      "contentHash": "aa55289a00ef7038",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-10",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-10.json",
+      "ref": "Deut 10:3",
+      "contentHash": "857fa88a3c8f83b7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-10",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-10.json",
+      "ref": "Deut 10:8",
+      "contentHash": "444e3f4bc117d5d3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-10",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-10.json",
+      "ref": "Deut 10:22",
+      "contentHash": "86998e5743881774",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-11",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-11.json",
+      "ref": "Deut 11:6",
+      "contentHash": "c9ba9b3e9fca5982",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-11",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-11.json",
+      "ref": "Deut 11:11",
+      "contentHash": "9c8e560cc7d1bb90",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The question asks how the land differs from Egypt, but 11:11 never mentions Egypt; the contrast is in 11:10.",
+        "suggestedFix": "ref: \"Deut 11:10-11\""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-11",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-11.json",
+      "ref": "Deut 11:29",
+      "contentHash": "148c345d8a891e3b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-12",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-12.json",
+      "ref": "Deut 12:2",
+      "contentHash": "6c3ce1c4e0e5e4e4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-12",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-12.json",
+      "ref": "Deut 12:14",
+      "contentHash": "a1d526659c1d95cb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-12",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-12.json",
+      "ref": "Deut 12:16",
+      "contentHash": "d12374ba660c4a37",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-13",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-13.json",
+      "ref": "Deut 13:3",
+      "contentHash": "ec9705147a522253",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-13",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-13.json",
+      "ref": "Deut 13:6",
+      "contentHash": "685bfc1b3b247c5a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-13",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-13.json",
+      "ref": "Deut 13:14",
+      "contentHash": "01efbce6e414ab1a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-14",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-14.json",
+      "ref": "Deut 14:6",
+      "contentHash": "acaa0383a99a196e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-14",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-14.json",
+      "ref": "Deut 14:9",
+      "contentHash": "f08d6649debc9534",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-14",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-14.json",
+      "ref": "Deut 14:29",
+      "contentHash": "8bd010c0684bb7a9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-15",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-15.json",
+      "ref": "Deut 15:1",
+      "contentHash": "9497c8527be5f910",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-15",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-15.json",
+      "ref": "Deut 15:12",
+      "contentHash": "05f3fd82ec50fafe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-15",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-15.json",
+      "ref": "Deut 15:13",
+      "contentHash": "46658180407cee8c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-16",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-16.json",
+      "ref": "Deut 16:1",
+      "contentHash": "d2268bcd8eeaf93d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-16",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-16.json",
+      "ref": "Deut 16:9",
+      "contentHash": "5f0e4124e0b44382",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-16",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-16.json",
+      "ref": "Deut 16:19",
+      "contentHash": "2f5c03666dfcd4e1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-17",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-17.json",
+      "ref": "Deut 17:6",
+      "contentHash": "16c7901f0fa0dbb4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-17",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-17.json",
+      "ref": "Deut 17:16",
+      "contentHash": "864c1ae538bc2ec8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-17",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-17.json",
+      "ref": "Deut 17:18",
+      "contentHash": "983b4f1c49a6b2fe",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-18",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-18.json",
+      "ref": "Deut 18:2",
+      "contentHash": "f9665c939d16b778",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-18",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-18.json",
+      "ref": "Deut 18:15",
+      "contentHash": "03d19c0bcb302675",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-18",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-18.json",
+      "ref": "Deut 18:22",
+      "contentHash": "ed37d51c3ae0d26e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-19",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-19.json",
+      "ref": "Deut 19:5",
+      "contentHash": "979e3e94af328776",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-19",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-19.json",
+      "ref": "Deut 19:14",
+      "contentHash": "e887644e3e99d92e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-19",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-19.json",
+      "ref": "Deut 19:19",
+      "contentHash": "6c8677bbd7b26978",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "19:19 says 'do to him as he intended to do to his brother' but never says 'he' is a lying witness; that is set up in 19:16-18.",
+        "suggestedFix": "ref: \"Deut 19:18-19\""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-20",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-20.json",
+      "ref": "Deut 20:2",
+      "contentHash": "8f178dd7f7334554",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-20",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-20.json",
+      "ref": "Deut 20:8",
+      "contentHash": "b6d0932ba76fc069",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-20",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-20.json",
+      "ref": "Deut 20:19",
+      "contentHash": "aa73c634007e7e37",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-21",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-21.json",
+      "ref": "Deut 21:6",
+      "contentHash": "2d0d5b39d19ac682",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-21",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-21.json",
+      "ref": "Deut 21:17",
+      "contentHash": "d64421061017262e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-21",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-21.json",
+      "ref": "Deut 21:23",
+      "contentHash": "44f2f6f37a1e3f59",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-22",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-22.json",
+      "ref": "Deut 22:1",
+      "contentHash": "a04ee0f339c92fae",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-22",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-22.json",
+      "ref": "Deut 22:7",
+      "contentHash": "acf040e01e0fb27e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-22",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-22.json",
+      "ref": "Deut 22:8",
+      "contentHash": "67f319635acce84a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-23",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-23.json",
+      "ref": "Deut 23:5",
+      "contentHash": "bece96cc5a03ef30",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-23",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-23.json",
+      "ref": "Deut 23:15",
+      "contentHash": "b4103cb4bfcc57b4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-23",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-23.json",
+      "ref": "Deut 23:24",
+      "contentHash": "8c0a5f554607fb91",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-24",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-24.json",
+      "ref": "Deut 24:5",
+      "contentHash": "44b7c874635f820c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-24",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-24.json",
+      "ref": "Deut 24:15",
+      "contentHash": "25a07b54fcc3e4e9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-24",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-24.json",
+      "ref": "Deut 24:19",
+      "contentHash": "369a7176054455c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-25",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-25.json",
+      "ref": "Deut 25:3",
+      "contentHash": "7a89655cdf692354",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-25",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-25.json",
+      "ref": "Deut 25:4",
+      "contentHash": "c1cd32e8efac2d73",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-25",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-25.json",
+      "ref": "Deut 25:18",
+      "contentHash": "36d912cdfe434a5f",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "25:18 says only 'they' attacked the stragglers; the Amalekites and 'on the way from Egypt' are named in 25:17.",
+        "suggestedFix": "ref: \"Deut 25:17-18\""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-26",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-26.json",
+      "ref": "Deut 26:2",
+      "contentHash": "35c4ca8a527fd3ab",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-26",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-26.json",
+      "ref": "Deut 26:5",
+      "contentHash": "34096a2a41bbea2c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-26",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-26.json",
+      "ref": "Deut 26:18",
+      "contentHash": "7cbbe4fee144591b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-27",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-27.json",
+      "ref": "Deut 27:2",
+      "contentHash": "558b177aac85a99e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-27",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-27.json",
+      "ref": "Deut 27:6",
+      "contentHash": "14f543dfcded2fa9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-27",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-27.json",
+      "ref": "Deut 27:15",
+      "contentHash": "e7ab85f816f80eac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-28",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-28.json",
+      "ref": "Deut 28:7",
+      "contentHash": "09f27c7616d34d33",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-28",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-28.json",
+      "ref": "Deut 28:13",
+      "contentHash": "25d9d16dbca0025e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-28",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-28.json",
+      "ref": "Deut 28:23",
+      "contentHash": "37ef5e3b1850357e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-29",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-29.json",
+      "ref": "Deut 29:1",
+      "contentHash": "6ac783a3712b6301",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-29",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-29.json",
+      "ref": "Deut 29:5",
+      "contentHash": "1ad684fefa31554b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-29",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-29.json",
+      "ref": "Deut 29:29",
+      "contentHash": "eb560531ec0ba0cd",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-30",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-30.json",
+      "ref": "Deut 30:3",
+      "contentHash": "b689598aae28e7eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-30",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-30.json",
+      "ref": "Deut 30:14",
+      "contentHash": "7d587d4330b16a81",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-30",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-30.json",
+      "ref": "Deut 30:19",
+      "contentHash": "ab24bfeca3a8161d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-31",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-31.json",
+      "ref": "Deut 31:2",
+      "contentHash": "6606a5f75da91d6c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-31",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-31.json",
+      "ref": "Deut 31:10",
+      "contentHash": "b31b0f76914efb77",
+      "status": "fix",
+      "result": {
+        "verdict": "unsupported",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "31:10 gives the time (every seven years, Feast of Tabernacles) but not that the law is read aloud; the reading and the explanation's 'read this law in the hearing of all Israel' are 31:11.",
+        "suggestedFix": "ref: \"Deut 31:10-11\""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-31",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-31.json",
+      "ref": "Deut 31:26",
+      "contentHash": "4ab5cae79cc97357",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-32",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-32.json",
+      "ref": "Deut 32:4",
+      "contentHash": "c9faad4ac56de01d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-32",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-32.json",
+      "ref": "Deut 32:11",
+      "contentHash": "6b1f9532b8543a8e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-32",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-32.json",
+      "ref": "Deut 32:49",
+      "contentHash": "2c3e8cc88627bd83",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-33",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-33.json",
+      "ref": "Deut 33:8",
+      "contentHash": "2d7b34806f1b7ad0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-33",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-33.json",
+      "ref": "Deut 33:22",
+      "contentHash": "58856620f50aaa93",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-33",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-33.json",
+      "ref": "Deut 33:27",
+      "contentHash": "842d2baaabf4cedf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-34",
+      "question": "q1",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-34.json",
+      "ref": "Deut 34:6",
+      "contentHash": "ecd1b956adda52ef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-34",
+      "question": "q2",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-34.json",
+      "ref": "Deut 34:8",
+      "contentHash": "395c5950987a83fb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "deuteronomy-chapter-34",
+      "question": "q3",
+      "file": "content/books/deuteronomy/chapters/deuteronomy-chapter-34.json",
+      "ref": "Deut 34:9",
+      "contentHash": "03483c8fad89d2ac",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      }
+    },
+    {
+      "quiz": "a-king-with-a-scroll-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/a-king-with-a-scroll-quiz.json",
+      "ref": "Deut 17:15",
+      "contentHash": "e0025e4a99bb6fd4",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says the king must be one God chooses and one of their own people.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-king-with-a-scroll-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/a-king-with-a-scroll-quiz.json",
+      "ref": "Deut 17:16",
+      "contentHash": "c39a759926aca32c",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The ban on gathering many horses is on page 2; page 1 only sets up the idea of a king.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-king-with-a-scroll-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/a-king-with-a-scroll-quiz.json",
+      "ref": "Deut 17:17",
+      "contentHash": "cd3902dd49001cf5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'or his heart will go astray' is on page 2 (and in the 17:17 quote); page 1 does not mention wives.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-king-with-a-scroll-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/a-king-with-a-scroll-quiz.json",
+      "ref": "Deut 17:18",
+      "contentHash": "9e95c643bed270c7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Writing out a copy of the law on taking the throne is on page 3 (and in the 17:18 quote); page 2 is about horses, wives and gold.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-wandering-aramean-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/a-wandering-aramean-quiz.json",
+      "ref": "Deut 26:2",
+      "contentHash": "7c787b518b1480ee",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says the farmer puts the first ripe produce in a basket and hands it to the priest.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "a-wandering-aramean-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/a-wandering-aramean-quiz.json",
+      "ref": "Deut 26:5",
+      "contentHash": "3b1dc19f7c52ee35",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The opening words 'My father was a wandering Aramean' are on page 2 (and in the 26:5 quote); page 1 is the basket and the priest.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "a-wandering-aramean-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/a-wandering-aramean-quiz.json",
+      "ref": "Deut 26:11",
+      "contentHash": "82a41dcd4931cb98",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Rejoicing with the Levites and the foreigners is on page 3 (and in the 26:11 quote); page 2 is the story itself.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "a-wandering-aramean-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/a-wandering-aramean-quiz.json",
+      "ref": "Deut 26:12",
+      "contentHash": "4e1cb1bfce0a0305",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. The third-year tithe to the Levite, foreigner, fatherless and widow is on page 3; page 2 does not mention it.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "alive-here-today-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/alive-here-today-quiz.json",
+      "ref": "Deut 5:3",
+      "contentHash": "2d2d0acc4fcdd7f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says the covenant was made with all of us who are alive here today.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "alive-here-today-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/alive-here-today-quiz.json",
+      "ref": "Deut 5:15",
+      "contentHash": "f52a608099677d24",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The Sabbath reason (slaves in Egypt, brought out) is on page 2 (and in the 5:15 quote); page 1 is about the covenant with the living.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "alive-here-today-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/alive-here-today-quiz.json",
+      "ref": "Deut 5:14",
+      "contentHash": "151bcc6677182786",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'their servants must be able to rest as they do' is on page 2; page 1 does not mention the Sabbath.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "alive-here-today-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/alive-here-today-quiz.json",
+      "ref": "Deut 5:27",
+      "contentHash": "0e6b5d7a5afb66a6",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. The leaders asking Moses to listen for them is on page 3; page 2 is the Sabbath change.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "be-strong-and-courageous-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/be-strong-and-courageous-quiz.json",
+      "ref": "Deut 31:2",
+      "contentHash": "1bac20aad48e02be",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says Moses is a hundred and twenty years old and will not cross the Jordan.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "be-strong-and-courageous-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/be-strong-and-courageous-quiz.json",
+      "ref": "Deut 31:8",
+      "contentHash": "98ddb3b67a38afad",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says the LORD will cross ahead of them and will never leave them (also the 31:8 quote).",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "be-strong-and-courageous-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/be-strong-and-courageous-quiz.json",
+      "ref": "Deut 31:10-11",
+      "contentHash": "5772abcbbdfab6ba",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'Every seventh year ... it is to be read aloud to everyone' is on page 2; page 1 is the charge to Joshua.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "be-strong-and-courageous-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/be-strong-and-courageous-quiz.json",
+      "ref": "Deut 31:19",
+      "contentHash": "7860a9461efaed00",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. The song that will speak as a witness after the people turn to other gods is on page 3; page 2 is the seventh-year reading.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "choose-life-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/choose-life-quiz.json",
+      "ref": "Deut 30:3",
+      "contentHash": "f490541979aca75a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says God will gather them and bring them home if they turn back.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "choose-life-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/choose-life-quiz.json",
+      "ref": "Deut 30:14",
+      "contentHash": "599283d5415e6324",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'The word is very near you ... in your mouth and in your heart' is on page 2 (and in the 30:14 quote); page 1 is the return from exile.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "choose-life-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/choose-life-quiz.json",
+      "ref": "Deut 30:19",
+      "contentHash": "d2bfbc2dcc534bbc",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Heaven and earth as witnesses is on page 3 (and in the 30:19 quote); page 2 is the word being near.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "choose-life-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/choose-life-quiz.json",
+      "ref": "Deut 30:19",
+      "contentHash": "05847a7b674a857b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'Choose life' is on page 3 (and in the 30:19 quote); page 2 is the word being near.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "eleven-days-forty-years-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/eleven-days-forty-years-quiz.json",
+      "ref": "Deut 1:5",
+      "contentHash": "1f300b00e79a0ad3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says the book opens on the plains of Moab, east of the Jordan River.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "eleven-days-forty-years-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/eleven-days-forty-years-quiz.json",
+      "ref": "Deut 1:2",
+      "contentHash": "c8caea0a3345c6e5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The eleven-day journey is on page 2 (and in the 1:2 quote); page 1 does not mention it.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "eleven-days-forty-years-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/eleven-days-forty-years-quiz.json",
+      "ref": "Deut 1:27",
+      "contentHash": "66a30f7c9980a732",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'They said the LORD hated them' is on page 2; page 1 does not mention Kadesh.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "eleven-days-forty-years-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/eleven-days-forty-years-quiz.json",
+      "ref": "Deut 1:31",
+      "contentHash": "0adaa9b3f8bba2ea",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'carried them ... as a man carries his son' is on page 3 (and in the 1:30-31 quote); page 2 is the spies at Kadesh.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "hear-o-israel-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/hear-o-israel-quiz.json",
+      "ref": "Deut 6:5",
+      "contentHash": "3bd77069377b57c5",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says to love the LORD with all their heart, soul and strength.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "hear-o-israel-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/hear-o-israel-quiz.json",
+      "ref": "Deut 6:7",
+      "contentHash": "d557b35d432e2833",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Talking about the words at home, on the road, at bedtime and on waking is on page 2 (and in the 6:6-7 quote); page 1 is the Shema itself.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "hear-o-israel-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/hear-o-israel-quiz.json",
+      "ref": "Deut 6:9",
+      "contentHash": "a75935626d3fb2d9",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Writing the words on the doorposts and gates is on page 2; page 1 does not mention it.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "hear-o-israel-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/hear-o-israel-quiz.json",
+      "ref": "Mark 12:31",
+      "contentHash": "fff8d74ade8b319f",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "Mark 12:31 does not name Jesus, the question about the most important command, or the first command it is joined to (12:28-30).",
+        "suggestedFix": "ref: \"Mark 12:29-31\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Jesus joining 'love your neighbor as yourself' is on page 3; page 2 is about teaching children.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "not-by-bread-alone-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/not-by-bread-alone-quiz.json",
+      "ref": "Deut 8:3",
+      "contentHash": "08006ec194ef2479",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says the manna taught that people do not live on bread alone (also the 8:3 quote).",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "not-by-bread-alone-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/not-by-bread-alone-quiz.json",
+      "ref": "Deut 8:17",
+      "contentHash": "193d9894d3b1bf99",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The fear that they will say their own strength made this wealth is on page 2 (and in the 8:17-18 quote); page 1 is the manna.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "not-by-bread-alone-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/not-by-bread-alone-quiz.json",
+      "ref": "Deut 8:10",
+      "contentHash": "e095e26d81e21d7d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'bless God when they are full' is on page 2; page 1 does not mention it.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "not-by-bread-alone-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/not-by-bread-alone-quiz.json",
+      "ref": "Matt 4:4",
+      "contentHash": "4cd0b2e2b9ce1c4d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Jesus answering the stones-into-bread dare with the bread-alone line is on page 3 (and in the Matt 4:4 quote); page 2 is about wealth in the land.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "only-a-voice-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/only-a-voice-quiz.json",
+      "ref": "Deut 4:12",
+      "contentHash": "bdc918f26fe4b32c",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "4:12 says they saw no form and 'there was only a voice'; the marked choice's 'only fire and darkness' is not in the verse (darkness never appears) and clashes with 'only a voice'.",
+        "suggestedFix": "choice [2]: \"No form at all; there was only a voice\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says they saw no form, with the mountain in fire, black cloud and deep darkness (also the 4:12 quote).",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "only-a-voice-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/only-a-voice-quiz.json",
+      "ref": "Deut 4:15-16",
+      "contentHash": "3581863c1f66f531",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The rule to make no idol of any shape is on page 2; page 1 is the scene at Horeb.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "only-a-voice-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/only-a-voice-quiz.json",
+      "ref": "Deut 4:19",
+      "contentHash": "9caeb97b6f6c365f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'Nor may they bow to the sun, moon and stars' is on page 2; page 1 does not mention it.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "only-a-voice-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/only-a-voice-quiz.json",
+      "ref": "Deut 4:35",
+      "contentHash": "d5c60e29ed01c7f0",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'so they would know that the LORD is God and there is no other' is on page 3 (and in the 4:35 quote); page 2 is the ban on images.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "open-your-hand-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/open-your-hand-quiz.json",
+      "ref": "Deut 15:1",
+      "contentHash": "5018338ce6de6f5d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says debts are to be canceled every seventh year.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "open-your-hand-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/open-your-hand-quiz.json",
+      "ref": "Deut 15:9",
+      "contentHash": "583c614afc28d8e1",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Refusing a loan because the seventh year is near, called a wicked thought, is on page 2; page 1 is the release itself.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "open-your-hand-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/open-your-hand-quiz.json",
+      "ref": "Deut 15:13-14",
+      "contentHash": "dd251e322a06548f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says freed servants are sent off with gifts from the master's flock, grain and wine.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "open-your-hand-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/open-your-hand-quiz.json",
+      "ref": "Deut 15:11",
+      "contentHash": "bdfb127b04dcf7c8",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'there will never cease to be poor in the land, and that is why the hand must stay open' is on page 3 (and in the 15:11 quote); page 2 is the loophole.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "prophet-like-moses-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/prophet-like-moses-quiz.json",
+      "ref": "Deut 18:16",
+      "contentHash": "043f5f9789eead12",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "18:16 gives the reason as 'so that we will not die'; 'afraid of the fire' only partly matches, and the explanation ('They feared they would die') says something different from the marked choice.",
+        "suggestedFix": "choice [2]: \"They feared the voice and the great fire would kill them\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says the fire and the voice of God terrified them and they begged not to hear it again.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "prophet-like-moses-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/prophet-like-moses-quiz.json",
+      "ref": "Deut 18:15",
+      "contentHash": "76eeeb776b97df7b",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 2 says the prophet would come from among their own people (also the 18:15 quote).",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "prophet-like-moses-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/prophet-like-moses-quiz.json",
+      "ref": "Deut 34:10",
+      "contentHash": "4a322f017920440a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 2 says the book's last chapter says no prophet like Moses had arisen.",
+        "suggestedFix": "page: 2",
+        "page": null
+      }
+    },
+    {
+      "quiz": "prophet-like-moses-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/prophet-like-moses-quiz.json",
+      "ref": "Acts 3:12-22",
+      "contentHash": "3e4bedb369bb11f9",
+      "status": "small",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "Answer is clear from 3:12 and 3:22, but the explanation's 'lame man at the temple gate' (and the prompt's temple setting) come from 3:1-11, outside the ref.",
+        "suggestedFix": "ref: \"Acts 3:1-2; 3:12-22\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 3 says Peter told the crowds at the temple that Moses had been speaking about Jesus.",
+        "suggestedFix": "page: 3",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-fewest-of-all-peoples-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/the-fewest-of-all-peoples-quiz.json",
+      "ref": "Deut 7:8",
+      "contentHash": "63ab66883d9a17ec",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "7:8 gives love and the oath as the reason He 'brought you out', not explicitly why He chose Israel; the choosing is in 7:7.",
+        "suggestedFix": "ref: \"Deut 7:7-8\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says the LORD loved them and kept the oath he swore to their fathers (also the 7:8 quote).",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-fewest-of-all-peoples-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/the-fewest-of-all-peoples-quiz.json",
+      "ref": "Deut 7:7",
+      "contentHash": "2f576c8027ded99f",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says they were the fewest of all peoples (also the 7:7 quote).",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-fewest-of-all-peoples-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/the-fewest-of-all-peoples-quiz.json",
+      "ref": "Deut 9:4",
+      "contentHash": "3bbcd650f7fb54a3",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. The warning not to say God gave them the land for being righteous is on page 2 (and in the 9:6 quote); page 1 says only that it was not their size.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-fewest-of-all-peoples-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/the-fewest-of-all-peoples-quiz.json",
+      "ref": "Deut 9:18-19",
+      "contentHash": "5c61fd73cf1701eb",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. Moses lying before God forty days and nights without food or water is on page 3; page 2 does not mention the tablets.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-view-from-nebo-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/the-view-from-nebo-quiz.json",
+      "ref": "Deut 34:1",
+      "contentHash": "ce8bb9b47e2a44ef",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says God shows him the whole land sworn to Abraham, Isaac and Jacob (also the 34:4 quote).",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "the-view-from-nebo-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/the-view-from-nebo-quiz.json",
+      "ref": "Deut 3:26",
+      "contentHash": "940911513ba11cb7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. God telling Moses that was enough and not to speak of it again is on page 2; page 1 is the view from the top.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "the-view-from-nebo-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/the-view-from-nebo-quiz.json",
+      "ref": "Deut 34:6",
+      "contentHash": "2b4aa957d60acd54",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'no one knows where the grave is' is on page 3 (and in the 34:5-6 quote); page 2 is the reason at Meribah.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "the-view-from-nebo-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/the-view-from-nebo-quiz.json",
+      "ref": "Deut 34:7",
+      "contentHash": "1914a3008ecfd74a",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'his eyes still clear and his strength not gone' is on page 3 (and in the 34:7 quote); page 2 is the reason at Meribah.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "two-mountains-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/two-mountains-quiz.json",
+      "ref": "Deut 27:4",
+      "contentHash": "57a9f0f9fa2299bd",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": false,
+        "defensibleDistractors": [],
+        "explanationConsistent": false,
+        "notes": "27:4 mentions setting up plastered stones on Mount Ebal but not writing the law on them; the explanation's 'write on them all the words of this law' is 27:3 (and 27:8).",
+        "suggestedFix": "ref: \"Deut 27:2-4\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says to set up large stones on Mount Ebal, coat them with plaster and write the law on them.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "two-mountains-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/two-mountains-quiz.json",
+      "ref": "Deut 27:12",
+      "contentHash": "9b0b0509cd6f8b1d",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says six tribes will stand on Mount Gerizim to bless.",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "two-mountains-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/two-mountains-quiz.json",
+      "ref": "Deut 28:3",
+      "contentHash": "4871c283281893cf",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. Blessing in the city and the country is on page 2 (and in the 28:2-3 quote); page 1 is the ceremony on the two mountains.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "two-mountains-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/two-mountains-quiz.json",
+      "ref": "Deut 28:64",
+      "contentHash": "6b2a78dc1e4da327",
+      "status": "fix",
+      "result": {
+        "verdict": "ambiguous",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": "The printed 28:64 shows scattering among the nations but cannot show that this is how the curses end (they run on to 28:68).",
+        "suggestedFix": "prompt: \"Where does Moses say the LORD will scatter a disobedient Israel?\""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'scattered among all the nations' is on page 3; page 2 is the list of blessings and curses.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "what-the-lord-asks-quiz",
+      "question": "q1",
+      "file": "content/books/deuteronomy/quizzes/what-the-lord-asks-quiz.json",
+      "ref": "Deut 10:12",
+      "contentHash": "0d59ff8a0e6c3899",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "Covered; the question has no page. Page 1 says to fear him, walk in his ways, love him and serve him with all the heart and soul (also the 10:12 quote).",
+        "suggestedFix": "page: 1",
+        "page": null
+      }
+    },
+    {
+      "quiz": "what-the-lord-asks-quiz",
+      "question": "q2",
+      "file": "content/books/deuteronomy/quizzes/what-the-lord-asks-quiz.json",
+      "ref": "Deut 10:16",
+      "contentHash": "29707e12b644d91e",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 2, not 1. 'circumcise your hearts' is on page 2 (and in the 10:16 quote); page 1 is what the LORD asks.",
+        "suggestedFix": "page: 2",
+        "page": 1
+      }
+    },
+    {
+      "quiz": "what-the-lord-asks-quiz",
+      "question": "q3",
+      "file": "content/books/deuteronomy/quizzes/what-the-lord-asks-quiz.json",
+      "ref": "Deut 10:19",
+      "contentHash": "6db3fa3b18812c78",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'they were once foreigners in Egypt' is on page 3 (and in the 10:18-19 quote); page 2 is about circumcised hearts.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    },
+    {
+      "quiz": "what-the-lord-asks-quiz",
+      "question": "q4",
+      "file": "content/books/deuteronomy/quizzes/what-the-lord-asks-quiz.json",
+      "ref": "Deut 10:18",
+      "contentHash": "d2e27dcec8ba2da7",
+      "status": "pass",
+      "result": {
+        "verdict": "supported",
+        "answerSupported": true,
+        "defensibleDistractors": [],
+        "explanationConsistent": true,
+        "notes": ""
+      },
+      "coverage": {
+        "covered": "yes",
+        "pageOk": false,
+        "notes": "The answer is on page 3, not 2. 'giving him food and clothing' is on page 3 (and in the 10:18-19 quote); page 2 is about circumcised hearts.",
+        "suggestedFix": "page: 3",
+        "page": 2
+      }
+    }
+  ]
+}
