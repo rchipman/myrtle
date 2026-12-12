@@ -28,6 +28,8 @@ import { isVisible } from "@/lib/content/load";
 import { eraLines, sheetView } from "@/lib/content/one-sheet-view";
 import { erasDuring } from "@/lib/content/era-door";
 import { formatYears } from "@/lib/world-events";
+import { powerEvents } from "@/lib/content/elsewhere";
+import { Thumb } from "@/components/world/elsewhere-map";
 import { claimSourceIds } from "@/lib/content/read";
 import type { Entity } from "@/lib/content/schema";
 import {
@@ -345,6 +347,44 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
         </ol>
       </section>
     ) : null;
+  // the world events that belong to this power (content/world-events.json
+  // "power"), dated, for "Events in its time"
+  const own = sheet.type === "power" ? powerEvents(e.id) : [];
+  const happenings =
+    own.length > 0 ? (
+      <section aria-labelledby="its-events" className="mt-8">
+        <h2 id="its-events" className={HEADING}>
+          Events in its time
+        </h2>
+        <ol className="mt-4 grid gap-x-6 gap-y-4 sm:grid-cols-2">
+          {own.map((v) => (
+            <li key={v.id} className="flex items-start gap-3">
+              <Thumb e={v} small />
+              <div className="min-w-0">
+                <p className="type-kicker text-ink-muted tabular-nums">
+                  {v.when}
+                </p>
+                <p className="font-read text-read--1 leading-snug font-medium text-ink">
+                  {v.title}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ) : null;
+  const times = (meanwhile || happenings) && (
+    <>
+      {meanwhile}
+      {happenings}
+    </>
+  );
+  const timesToc = [
+    ...(meanwhile
+      ? [{ id: "meanwhile", title: "Meanwhile in the Bible's story" }]
+      : []),
+    ...(happenings ? [{ id: "its-events", title: "Events in its time" }] : []),
+  ];
   const atlas = atlasHref(e, sheet.type);
   // the powers its map can name, each opening its sheet, else its card on
   // the Atlas (Rob, 2026-12-08: "put the power for the era so the user can
@@ -436,14 +476,10 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
     ...(!spot && eras.length > 0
       ? [{ id: "eras", title: "Through the story" }]
       : []),
-    ...(meanwhile && !duringAfter
-      ? [{ id: "meanwhile", title: "Meanwhile in the Bible's story" }]
-      : []),
+    ...(!duringAfter ? timesToc : []),
     ...rest.flatMap((s) => [
       { id: `s-${s.key}`, title: s.title },
-      ...(meanwhile && s.key === duringAfter
-        ? [{ id: "meanwhile", title: "Meanwhile in the Bible's story" }]
-        : []),
+      ...(s.key === duringAfter ? timesToc : []),
     ]),
     ...(sheet.loose.length > 0
       ? [
@@ -578,7 +614,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
               </section>
             )}
 
-            {!duringAfter && meanwhile}
+            {!duringAfter && times}
 
             {rest.map((s) => (
               <Fragment key={s.key}>
@@ -615,7 +651,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
                     />
                   )}
                 </section>
-                {s.key === duringAfter && meanwhile}
+                {s.key === duringAfter && times}
               </Fragment>
             ))}
           </ReadingSurface>

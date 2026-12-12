@@ -213,6 +213,7 @@ export function ElsewhereMap({
                     <p className="mt-0.5 type-ui-caption text-ink-muted">
                       {where(e)}
                     </p>
+                    <PartOf e={e} />
                   </div>
                 </div>
                 <p className="mt-2 line-clamp-4 font-read text-read--1 leading-snug text-pretty text-ink-muted">
@@ -310,6 +311,7 @@ export function ElsewhereMap({
               <p className="truncate type-ui-caption text-ink-muted">
                 {where(e)}
               </p>
+              <PartOf e={e} />
               <ReadMore e={e} />
             </div>
           </li>
@@ -317,6 +319,21 @@ export function ElsewhereMap({
       </ol>
     </div>
   );
+}
+
+/** The power an event belongs to, linked to its sheet. */
+function PartOf({ e }: { e: ElsewhereEvent }) {
+  return e.partOf ? (
+    <p className="type-ui-caption text-ink-muted">
+      Part of:{" "}
+      <Link
+        href={e.partOf.href}
+        className="pointer-events-auto text-ink underline decoration-gilt underline-offset-4 hover:decoration-ink"
+      >
+        {e.partOf.name}
+      </Link>
+    </p>
+  ) : null;
 }
 
 function ReadMore({ e }: { e: ElsewhereEvent }) {
@@ -330,7 +347,8 @@ function ReadMore({ e }: { e: ElsewhereEvent }) {
   ) : null;
 }
 
-function Thumb({ e, small }: { e: ElsewhereEvent; small?: boolean }) {
+/** An event's round picture (its swap when the reader asks). */
+export function Thumb({ e, small }: { e: ElsewhereEvent; small?: boolean }) {
   return (
     <span
       className={cn(

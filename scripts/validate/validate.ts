@@ -735,10 +735,28 @@ export function validate(
   if (content.worldEvents) {
     const { file, list } = content.worldEvents;
     const seen = new Set<string>();
+    const powers = new Map<
+      string,
+      Extract<(typeof content.entities)[number], { kind: "place" }>
+    >(
+      content.entities.flatMap((p) =>
+        p.kind === "place" && p.sheet?.type === "power" ? [[p.id, p]] : [],
+      ),
+    );
     list.forEach((e, i) => {
       const at = `events.${i}`;
       if (seen.has(e.id)) err(file, `${at}.id`, `"${e.id}" is listed twice`);
       seen.add(e.id);
+      if (e.power) {
+        const p = powers.get(e.power);
+        if (!p)
+          err(file, `${at}.power`, `"${e.power}" is not a power's place entry`);
+        else if (
+          p.years &&
+          (e.year.from > p.years.to || e.year.to < p.years.from)
+        )
+          warn(file, `${at}.power`, `outside ${e.power}'s years`);
+      }
       if (e.claim.certainty === "scripture")
         err(
           file,

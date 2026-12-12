@@ -43,6 +43,8 @@ export type ElsewhereEvent = AtlasWorldEvent & {
    * yet: the event one sheets are an MVP row on /status.
    */
   href?: string;
+  /** The power it belongs to, linked to that power's sheet. */
+  partOf?: { id: string; name: string; href: string };
 };
 
 /**
@@ -64,15 +66,25 @@ export function elsewhere(
     POWERS,
     seed,
   );
-  const near = atlasWorldEvents().filter(
-    (w) =>
-      w.image &&
-      w.to >= years[0] - 25 &&
-      w.from <= years[1] + 25 &&
-      !inBibleLands(w),
+  const near = withPowers(
+    atlasWorldEvents().filter(
+      (w) =>
+        w.image &&
+        w.to >= years[0] - 25 &&
+        w.from <= years[1] + 25 &&
+        !inBibleLands(w),
+    ),
   );
-  // spread first, so the cap keeps the events best spaced in time
-  const order = [...spread(near, n, seed), ...near];
+  // the shown powers' own events first, so a card and its power go
+  // together; then the rest, spread first so the cap keeps them best
+  // spaced in time
+  const shown = new Set(powers.map((p) => p.id.replace(/^power-/, "")));
+  const own = near.filter((w) => w.partOf && shown.has(w.partOf.id));
+  const order = [
+    ...spread(own, Math.ceil((n - powers.length) / 2), seed),
+    ...spread(near, n, seed),
+    ...near,
+  ];
   const picked: ElsewhereEvent[] = [...powers];
   for (const w of order) {
     if (picked.length >= n) break;
@@ -83,6 +95,32 @@ export function elsewhere(
     if (there < PER_PLACE) picked.push(w);
   }
   return picked.sort((a, b) => a.from - b.from);
+}
+
+/** A power's own events, oldest first: its sheet's "Events in its time". */
+export function powerEvents(powerId: string): ElsewhereEvent[] {
+  const ids = new Set(
+    (getContent().worldEvents?.list ?? []).flatMap((e) =>
+      e.power === powerId ? [e.id] : [],
+    ),
+  );
+  return atlasWorldEvents().filter((w) => ids.has(w.id));
+}
+
+/** Each event with the power it belongs to, when it names one. */
+function withPowers(list: AtlasWorldEvent[]): ElsewhereEvent[] {
+  const of = new Map(
+    (getContent().worldEvents?.list ?? []).flatMap((e) =>
+      e.power ? [[e.id, e.power]] : [],
+    ),
+  );
+  const powers = new Map(worldPowers().map((p) => [p.id, p]));
+  return list.map((w) => {
+    const p = powers.get(`power-${of.get(w.id)}`);
+    return p
+      ? { ...w, partOf: { id: of.get(w.id)!, name: p.title, href: p.href! } }
+      : w;
+  });
 }
 
 /** `n` items spaced evenly through a list (all of it when it is short). */

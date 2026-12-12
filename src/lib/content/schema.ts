@@ -858,6 +858,12 @@ export const WorldEvent = z.object({
     lon: z.number().min(-180).max(180),
     confidence: z.enum(["certain", "approximate"]),
   }),
+  /**
+   * The world power it belongs to: a place entry whose sheet is a power
+   * ("greek-city-states"). Its map card says "Part of the ..." and the
+   * power's sheet lists it under "Events in its time".
+   */
+  power: Id.optional(),
   claim: z.lazy(() => Claim),
   /**
    * A fuller telling, 2 to 5 sentences, for a World's "Elsewhere in the
