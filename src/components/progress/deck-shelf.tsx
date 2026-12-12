@@ -91,7 +91,10 @@ function Stack({
           />
         </span>
         <span>
-          <span className="block font-reading text-lg leading-tight">
+          <span
+            className="block font-reading text-lg leading-tight text-balance"
+            style={{ maxWidth: STACK }}
+          >
             {deck.title}
           </span>
           {/* the badge and bar show it; this says it aloud */}
@@ -319,11 +322,15 @@ export function DeckShelf({
         faces: [f],
       });
   }
-  const eraOf = (d: Deck) => d.back?.era ?? "after-the-bible";
+  const eraOf = (d: Deck) => d.back?.era ?? "beyond";
+  const shelves = [
+    ...ERAS,
+    { id: "beyond", label: "Beyond the Bible" },
+  ] as const;
   const shown = decks.find((d) => d.id === open);
   return (
     <div className="flex flex-wrap gap-x-12 gap-y-10">
-      {ERAS.map((era) => {
+      {shelves.map((era) => {
         const mine = decks.filter((d) => eraOf(d) === era.id);
         if (mine.length === 0) return null;
         return (
