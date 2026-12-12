@@ -53,8 +53,18 @@ describe("parsePrefs", () => {
       aiArt: "on",
       hideNudity: false,
       marks: "icons",
+      portrait: null,
+      levelSeen: 0,
     });
     expect(parsePrefs(JSON.stringify({ chosenAt: -1 })).chosenAt).toBeNull();
+    expect(parsePrefs(JSON.stringify({ portrait: "ruth" })).portrait).toBe(
+      "ruth",
+    );
+    expect(
+      parsePrefs(JSON.stringify({ portrait: "../x" })).portrait,
+    ).toBeNull();
+    expect(parsePrefs(JSON.stringify({ levelSeen: 3.7 })).levelSeen).toBe(3);
+    expect(parsePrefs(JSON.stringify({ levelSeen: -2 })).levelSeen).toBe(0);
     expect(parsePrefs(JSON.stringify({ aiArt: false })).aiArt).toBe("off");
     expect(parsePrefs(JSON.stringify({ aiArt: "off" })).aiArt).toBe("off");
     // the retired three-way setting's "all" and "sketches" are both "on"
