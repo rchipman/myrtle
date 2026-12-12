@@ -787,6 +787,36 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       n: events,
       detail: `${events} events; era borders on the Atlas`,
     },
+    (() => {
+      // an entry counts once it cites a source that isn't Wikipedia or the BSB
+      const sources =
+        json<{ id: string; url?: string }[]>("content/sources.json") ?? [];
+      const plain = new Set(
+        sources
+          .filter((x) => x.id === "bsb" || x.url?.includes("wikipedia.org"))
+          .map((x) => x.id),
+      );
+      const known = new Set(sources.map((x) => x.id));
+      const cites = (o: unknown): boolean =>
+        Array.isArray(o)
+          ? o.some(cites)
+          : !!o &&
+            typeof o === "object" &&
+            Object.entries(o).some(([k, v]) =>
+              k === "sources" && Array.isArray(v)
+                ? v.some((id) => known.has(id) && !plain.has(id))
+                : cites(v),
+            );
+      return {
+        id: "rigor",
+        title: "Scholarly rigor pass",
+        done: "Near the end: an agent with no other context reads each glossary entry and one sheet, then the era and book pages and Beyond, against their sources only, and fixes what is wrong or overstated. Every glossary entry cites at least one source besides Wikipedia.",
+        n: glossary.filter(cites).length,
+        of: glossary.length,
+        detail:
+          "Counted: glossary entries citing a source besides Wikipedia. Review not started; it runs at the end (Rob, 2026-12-12)",
+      };
+    })(),
   ];
 }
 
