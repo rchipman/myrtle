@@ -25,6 +25,8 @@ type Row = {
   value: string;
   count: number;
   face?: Pick<Tally, "portrait" | "god">;
+  /** Where the name leads: its glossary entry. */
+  href?: string;
 };
 type List = { title: string; note?: string; rows: Row[]; faces?: boolean };
 
@@ -155,6 +157,20 @@ export function BookNumbers({
         count: d.count,
       })),
     },
+    ...(tally
+      ? [
+          {
+            title: "Ideas it names most",
+            note: "Verses that use the word, in any of its forms.",
+            rows: tally.concepts.map((d) => ({
+              label: d.name,
+              value: n(d.count),
+              count: d.count,
+              href: `/glossary/theme-${d.key}`,
+            })),
+          },
+        ]
+      : []),
   ].filter((l) => l.rows.length > 0);
 
   const voices = tally?.voices.filter((v) => v.chapters.length > 0) ?? [];
@@ -322,9 +338,18 @@ function BarList({ list: l }: { list: List }) {
             {l.faces && <Face face={r.face} size={32} />}
             <div className="min-w-0 flex-1">
               <div className="flex items-baseline justify-between gap-3">
-                <span className="truncate font-read text-read--1">
-                  {r.label}
-                </span>
+                {r.href ? (
+                  <Link
+                    href={r.href}
+                    className="truncate font-read text-read--1 underline decoration-rule underline-offset-4 hover:decoration-ink"
+                  >
+                    {r.label}
+                  </Link>
+                ) : (
+                  <span className="truncate font-read text-read--1">
+                    {r.label}
+                  </span>
+                )}
                 <span className="shrink-0 font-sans text-xs text-ink-muted tabular-nums">
                   {r.value}
                 </span>

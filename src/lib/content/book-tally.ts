@@ -14,6 +14,7 @@ import {
   speakerStandInKind,
   standIn,
 } from "@/lib/art";
+import { getChapter } from "@/lib/bible/text";
 import { isVisible } from "@/lib/content/load";
 import { getContent } from "@/lib/content/site-content";
 
@@ -38,7 +39,58 @@ export type BookTally = {
   people: Tally[];
   /** Places named in the most verses. */
   places: Tally[];
+  /** Glossary concepts whose words the most verses use; key is the id. */
+  concepts: Tally[];
 };
+
+/**
+ * How the text says each glossary concept, as the BSB words it: "Loyal love"
+ * is the BSB's "loving devotion", "Messiah" is also "Christ". Lower case, whole
+ * words. Concepts the text never names in a word (Providence, the Fall) have
+ * none and are not counted.
+ */
+const CONCEPT_WORDS: Record<string, string> = {
+  blessing: "bless(?:es|ed|ing|ings)?",
+  covenant: "covenants?",
+  creation: "creat(?:e|ed|es|ion|or)",
+  discipleship: "disciples?",
+  faith: "faith",
+  forgiveness: "forgiv(?:e|es|en|eness|ing)|forgave",
+  grace: "grace|gracious",
+  hope: "hop(?:e|es|ed|ing)",
+  "image-of-god": "image of god|in (?:our|his)(?: own)? image",
+  "jews-and-gentiles": "gentiles?",
+  "kingdom-of-god": "kingdom of (?:god|heaven)",
+  law: "laws?",
+  love: "lov(?:e|es|ed|ing)",
+  loyalty: "loving devotion|loyal love|steadfast love",
+  messiah: "messiah|christ",
+  nations: "nations",
+  passover: "passover",
+  promise: "promis(?:e|es|ed)",
+  redemption: "redeem(?:s|ed|er)?|redemption|ransom(?:ed)?",
+  resurrection: "resurrection",
+  righteousness: "righteous(?:ness)?",
+  sin: "sin(?:s|ned|ner|ners|ful|ning)?",
+};
+
+let conceptRes: Array<{ id: string; name: string; re: RegExp }> | undefined;
+function concepts() {
+  conceptRes ??= getContent()
+    .entities.filter(
+      (e) => e.kind === "theme" && isVisible(e) && CONCEPT_WORDS[e.id],
+    )
+    .map((e) => ({
+      id: e.id,
+      name: e.name,
+      re: new RegExp(
+        // not "father-in-law" for Law
+        `(?<![\\p{L}-])(?:${CONCEPT_WORDS[e.id]})(?![\\p{L}-])`,
+        "u",
+      ),
+    }));
+  return conceptRes;
+}
 
 type SpeechFile = {
   quotes: { text: string; who?: string; label?: string }[];
@@ -145,6 +197,22 @@ export function bookTally(
         else if (e?.kind === "place") add(places, id, 1);
       }
 
+  const said = new Map<string, number>();
+  const known = concepts();
+  for (let c = 1; c <= chapters; c++)
+    for (const v of getChapter("BSB", osis, c).verses) {
+      const text = v.text.toLowerCase();
+      for (const k of known) if (k.re.test(text)) add(said, k.id, 1);
+    }
+  const conceptsUsed = [...said]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .slice(0, n)
+    .map(([key, count]) => ({
+      key,
+      name: known.find((k) => k.id === key)?.name ?? key,
+      count,
+    }));
+
   const speaking = top(speakers, n, osis, true);
   return {
     speakers: speaking,
@@ -155,5 +223,6 @@ export function bookTally(
     spokenWords,
     people: top(people, n, osis, true),
     places: top(places, n, osis, false),
+    concepts: conceptsUsed,
   };
 }
