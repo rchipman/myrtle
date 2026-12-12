@@ -7,6 +7,7 @@ import { FixedFace, type DeckFace } from "./card-face";
 
 type Motion = "flip" | "lift" | "tip" | "snap";
 
+/** Rob, 2026-12-11: "lift and flip" is the motion for the real build. */
 const MOTIONS: Record<
   Motion,
   { label: string; ms: number; ease: string; axis: "Y" | "X"; lift: boolean }
@@ -19,7 +20,7 @@ const MOTIONS: Record<
     lift: false,
   },
   lift: {
-    label: "Lift and flip",
+    label: "Lift and flip (chosen)",
     ms: 760,
     ease: "cubic-bezier(.3,.6,.2,1)",
     axis: "Y",
