@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useRef, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Flower } from "@/components/myrtle/brand";
@@ -432,6 +432,104 @@ function Cylinder({
   );
 }
 
+/**
+ * The Myrtle flower burned into the knob: scorched outlines with a charred
+ * halo bleeding into the grain, a little uneven, sunk below the surface.
+ */
+function BurnedFlower() {
+  const id = useId().replace(/:/g, "");
+  const petals = [0, 72, 144, 216, 288];
+  const stamens = [22, 67, 112, 157, 202, 247, 292, 337];
+  const shape = (
+    <>
+      {petals.map((r) => (
+        <ellipse
+          key={r}
+          cx={0}
+          cy={-11}
+          rx={7}
+          ry={11}
+          transform={`rotate(${r})`}
+        />
+      ))}
+    </>
+  );
+  return (
+    <svg viewBox="-26 -26 52 52" className="absolute inset-[6%]" aria-hidden>
+      <defs>
+        {/* rough the burn edge so it isn't a clean vector line */}
+        <filter id={`${id}r`} x="-20%" y="-20%" width="140%" height="140%">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.9"
+            numOctaves="2"
+            seed="4"
+          />
+          <feDisplacementMap in="SourceGraphic" scale="1.4" />
+        </filter>
+        <filter id={`${id}h`} x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="1.8" />
+        </filter>
+      </defs>
+      {/* the scorch halo, soaking out into the wood */}
+      <g
+        fill="none"
+        stroke="#4a2410"
+        strokeWidth={4.5}
+        opacity={0.45}
+        filter={`url(#${id}h)`}
+      >
+        {shape}
+        <circle r={4} />
+      </g>
+      <g filter={`url(#${id}r)`}>
+        {/* petals toasted lightly inside, lines burned dark */}
+        <g fill="#6b3818" fillOpacity={0.28} stroke="#2e1406" strokeWidth={1.9}>
+          {shape}
+        </g>
+        <g
+          stroke="#2e1406"
+          strokeWidth={0.9}
+          strokeLinecap="round"
+          opacity={0.85}
+        >
+          {stamens.map((r) => (
+            <line
+              key={r}
+              x1={0}
+              y1={-5}
+              x2={0}
+              y2={-14}
+              transform={`rotate(${r})`}
+            />
+          ))}
+        </g>
+        <g fill="#24100a">
+          {stamens.map((r) => (
+            <circle
+              key={r}
+              cx={0}
+              cy={-15}
+              r={1.3}
+              transform={`rotate(${r})`}
+            />
+          ))}
+          <circle r={3.6} />
+        </g>
+      </g>
+      {/* a hairline of light on the lower lip makes the lines sit below the surface */}
+      <g
+        fill="none"
+        stroke="rgba(255,220,180,.25)"
+        strokeWidth={0.6}
+        transform="translate(0 .7)"
+      >
+        {shape}
+      </g>
+    </svg>
+  );
+}
+
 /** The hand stamp, over the spot it will ink; size is the stamp's width. */
 function HandStamp({
   x,
@@ -515,14 +613,7 @@ function HandStamp({
           sat={48}
           light={40}
         >
-          {/* the Myrtle flower, inlaid in gilt on the knob */}
-          <svg
-            viewBox="-26 -26 52 52"
-            className="absolute inset-[8%]"
-            style={{ filter: "drop-shadow(0 .5px .5px rgba(40,20,5,.5))" }}
-          >
-            <Flower />
-          </svg>
+          <BurnedFlower />
         </Cylinder>
       </div>
     </div>
