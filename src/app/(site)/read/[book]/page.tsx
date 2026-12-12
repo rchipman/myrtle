@@ -7,6 +7,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ScrollText } from "lucide-react";
 import { BookTestPanel } from "@/components/bible/book-test-panel";
+import { BookNumbers } from "@/components/bible/book-numbers";
+import { bookStats } from "@/lib/bible/stats";
+import { bookTally } from "@/lib/content/book-tally";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { BookCredits } from "@/components/myrtle/book-credits";
 import { ChapterListen } from "@/components/bible/chapter-grid";
@@ -146,12 +149,18 @@ export default async function BookOverviewPage({
   // The world in the book's own years (Rob, 2026-12-12).
   const world = elsewhereForBook(book.id);
 
+  // the book by the numbers, back from the retired prologue (Rob,
+  // 2026-12-12: "top speakers by word, top places by mentions")
+  const stats = bookStats(book.osis);
+  const tally = stats && bookTally(book.id, book.osis, chapters);
+
   const contents = [
     book.context.length > 0 && ["about", "About the book"],
     book.parts.length > 0 && ["stories", "How it unfolds"],
     book.people.length + book.places.length > 0 && ["cast", "Who and where"],
     mapPlaces.length > 0 && ["map", "The map"],
     world.length > 0 && ["world", "Elsewhere in the world"],
+    stats && ["numbers", "By the numbers"],
   ].filter(Boolean) as [string, string][];
 
   return (
@@ -448,6 +457,15 @@ export default async function BookOverviewPage({
             />
           </div>
         </section>
+      )}
+
+      {stats && (
+        <BookNumbers
+          stats={stats}
+          title={book.title}
+          osis={book.osis}
+          tally={tally}
+        />
       )}
 
       {/* No "How to dive in" (Rob, 2026-12-08: "rework or drop"): the

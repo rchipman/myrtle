@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { bibleHref } from "@/lib/bible/bible-href";
 import type { BookStats } from "@/lib/bible/stats";
+import type { BookTally } from "@/lib/content/book-tally";
 
 const HEADING = "type-ui-heading text-ink";
 const n = (x: number) => x.toLocaleString("en-US");
@@ -21,10 +22,13 @@ export function BookNumbers({
   stats: s,
   title,
   osis,
+  tally,
 }: {
   stats: BookStats;
   title: string;
   osis: string;
+  /** Voices, people and places; replaces the plain "Names it uses most". */
+  tally?: BookTally;
 }) {
   const max = Math.max(...s.chapters.map((c) => c.words));
   const facts: Array<[string, string, string?]> = [
@@ -55,6 +59,39 @@ export function BookNumbers({
     ["Lord GOD", s.divine.lordGod, "YHWH with “Lord” before it"],
   ] as const;
   const lists = [
+    ...(tally
+      ? [
+          {
+            title: "Who speaks most",
+            note: "Words spoken aloud, as the speech is marked.",
+            rows: tally.speakers.map((d) => ({
+              label: d.name,
+              value: `${n(d.count)} words`,
+            })),
+          },
+          {
+            title: "People named most",
+            note: "Verses that name them.",
+            rows: tally.people.map((d) => ({
+              label: d.name,
+              value: n(d.count),
+            })),
+          },
+          {
+            title: "Places named most",
+            note: "Verses that name them.",
+            rows: tally.places.map((d) => ({
+              label: d.name,
+              value: n(d.count),
+            })),
+          },
+        ]
+      : [
+          {
+            title: "Names it uses most",
+            rows: s.names.map((d) => ({ label: d.name, value: n(d.count) })),
+          },
+        ]),
     {
       title: "Words it leans on",
       note: "Used here far more often than in the rest of the Bible.",
@@ -62,10 +99,6 @@ export function BookNumbers({
         label: d.word,
         value: `${n(d.count)} times, ${often(d.times)}`,
       })),
-    },
-    {
-      title: "Names it uses most",
-      rows: s.names.map((d) => ({ label: d.name, value: n(d.count) })),
     },
     {
       title: "Phrases it repeats",
@@ -131,7 +164,7 @@ export function BookNumbers({
         </figure>
       )}
 
-      <div className="mt-(--space-6) grid grid-cols-1 gap-(--space-6) md:grid-cols-3">
+      <div className="mt-(--space-6) grid grid-cols-1 gap-(--space-6) sm:grid-cols-2 lg:grid-cols-3">
         {lists.map((l) => (
           <div key={l.title}>
             <h3 className="font-sans text-sm font-semibold text-ink">
@@ -143,7 +176,7 @@ export function BookNumbers({
             <ol className="mt-2 divide-y divide-rule">
               {l.rows.map((r) => (
                 <li
-                  key={r.label}
+                  key={`${r.label}-${r.value}`}
                   className="flex items-baseline justify-between gap-3 py-1.5"
                 >
                   <span className="font-read text-read--1">{r.label}</span>
