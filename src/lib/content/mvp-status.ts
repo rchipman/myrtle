@@ -847,6 +847,13 @@ export const DESIGN_MOCKS: {
   made: string;
 }[] = [
   {
+    title: "Home path card as a passport",
+    href: "/design/home-path",
+    status: "draft",
+    note: "A keeps the painting with this arc's page open; B shows the closed cover and the next stamp",
+    made: "2026-12-12",
+  },
+  {
     title: "Elsewhere in the world",
     href: "/design/world",
     status: "approved",
@@ -863,8 +870,8 @@ export const DESIGN_MOCKS: {
   {
     title: "Deck cards",
     href: "/design/deck",
-    status: "draft",
-    note: "Lift and flip chosen; the card size is still to decide",
+    status: "approved",
+    note: "Lift and flip, 240 in grids and 300 alone; live on My Journey, the Cards page, the review and the paths (approved 2026-12-12)",
     made: "2026-12-11",
   },
   {
@@ -927,7 +934,7 @@ export const DESIGN_MOCKS: {
     title: "Card backs by era, and the path card",
     href: "/design/path-card",
     status: "draft",
-    note: "Whether the home path card's thumbnails become full cards",
+    note: "Superseded: the home path card moves to the passport instead (Rob, 2026-12-12)",
     made: "2026-12-10",
   },
 ];
@@ -1066,13 +1073,6 @@ export function reviews(): Review[] {
       href: "/design/portraits",
       decide: "Flag the faces that look wrong.",
       state: "Waiting on you",
-    },
-    {
-      title: "Deck cards in place",
-      href: "/journey/cards",
-      decide:
-        "Look at the real cards on My Journey, the review, the paths and the end of an idea (240 in grids, 300 alone). Should the home path card's small thumbnails become 180 cards too?",
-      state: "On dev, waiting on you",
     },
     {
       title: "Key-idea check findings",

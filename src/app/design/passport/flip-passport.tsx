@@ -88,7 +88,7 @@ function Leather({
   );
 }
 
-function Cover({
+export function Cover({
   arcs,
   seal,
   fresh,
