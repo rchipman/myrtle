@@ -1,6 +1,13 @@
 import manifest from "../../content/art/portraits.json";
 import { PortraitAsset, type PlaceholderKind } from "./content/schema";
 import { SHOW_DRAFTS } from "./drafts";
+import {
+  LABEL_SKETCHES,
+  LABEL_STAND_INS,
+  NAME_SKETCHES,
+  NAME_STAND_INS,
+} from "./speaker-stand-ins";
+import { GOD_LABEL } from "./speech-tags";
 
 const portraits = new Map(
   manifest.portraits.map((p) => {
@@ -260,13 +267,15 @@ export function speakerStandInKind(
 ): PlaceholderKind | undefined {
   const nt = NT_BOOKS.has(book);
   const first = book === "Gen";
-  // God, the Spirit and Scripture have no figure; nor do "you" and "those who"
-  if (
-    /^(God\b|the LORD\b|the Lord\b|the (Holy )?Spirit\b|the wisdom of God|Scripture|the psalmist|the Book|you\b|those\b|people speaking|God’s|God's)/.test(
-      label,
-    )
-  )
-    return undefined;
+  // God and the Holy Spirit have no figure: they show God's mark, the hand
+  // from the cloud (speech-tags.ts GOD_LABEL, components/myrtle/god-mark.tsx)
+  if (GOD_LABEL.test(label)) return undefined;
+  // a chosen stand-in for this label (speaker-stand-ins.ts)
+  const pick = LABEL_STAND_INS[label];
+  if (pick) {
+    const kind = typeof pick === "string" ? pick : nt ? pick.nt : pick.ot;
+    if (kind) return kind;
+  }
   const l = label.toLowerCase();
   const has = (re: RegExp) => re.test(l);
   if (has(/seraph|cherub|living creature/)) return "heavenly-creature";
@@ -334,6 +343,28 @@ export function speakerStandInKind(
 }
 
 /**
+ * The portrait a speaker named only by a label wears: their own sketch
+ * ("Abraham", "Paul"), else the stand-in for their kind; undefined for God.
+ */
+export function speakerPortrait(label: string, book: string) {
+  return (
+    namedSketch(LABEL_SKETCHES[label]) ??
+    standIn(speakerStandInKind(label, book))
+  );
+}
+
+/**
+ * The portrait a name from the Bible's name index wears (one with no page of
+ * ours linked): a sketch of their own where there is one, else the stand-in
+ * for their kind, seeded by their id so they keep the same take.
+ */
+export function namePortrait(e: Parameters<typeof nameStandInKind>[0]) {
+  return (
+    namedSketch(NAME_SKETCHES[e.id ?? ""]) ?? standIn(nameStandInKind(e), e.id)
+  );
+}
+
+/**
  * The stand-in kind for a name from the Bible's name index (one Myrtle has
  * not written up). People: an Egyptian, Babylonian or Persian, or Roman man
  * by the index's nation or description; otherwise a man or woman of the
@@ -350,6 +381,8 @@ export function nameStandInKind(e: {
   about?: string;
   brief?: string;
 }): PlaceholderKind {
+  const chosen = e.id ? NAME_STAND_INS[e.id] : undefined;
+  if (chosen) return chosen;
   if (e.kind === "being") return beingStandIn(e.id ?? "");
   if (e.kind === "person") {
     const woman = e.gender === "female";

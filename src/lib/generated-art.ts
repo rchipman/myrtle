@@ -18,8 +18,8 @@ import { join } from "node:path";
 import {
   allPortraits,
   ERA_PLACE,
-  nameStandInKind,
-  speakerStandInKind,
+  namePortrait,
+  speakerPortrait,
   standIn,
 } from "@/lib/art";
 import { atlasSketches } from "@/lib/atlas";
@@ -123,7 +123,7 @@ function nameTally(): Tally {
   const tally: Tally = new Map();
   for (const e of nameEntries().values()) {
     if (own.has(e.id) || e.id === "lord") continue;
-    const id = standIn(nameStandInKind(e), e.id);
+    const id = namePortrait(e);
     if (!id) continue;
     const [osis, ch] = (e.first ?? "").split(".");
     const chapter = Number(ch);
@@ -156,7 +156,7 @@ function speakerTally(): Tally {
       ) as SpeechFile;
       for (const q of file.quotes) {
         if (q.who || !q.label) continue;
-        const id = standIn(speakerStandInKind(q.label, book.osis));
+        const id = speakerPortrait(q.label, book.osis);
         if (!id) continue;
         add(tally, id, {
           label: `${q.label} (${chapterLabel(book.osis, chapter)})`,

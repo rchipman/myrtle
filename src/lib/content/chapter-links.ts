@@ -21,12 +21,7 @@ import {
   type NameEntry,
 } from "@/lib/bible/names";
 import type { LocatorPlace } from "@/components/myrtle/chart-locator";
-import {
-  getPortrait,
-  nameStandInKind,
-  stagePortrait,
-  standIn,
-} from "@/lib/art";
+import { getPortrait, namePortrait, stagePortrait } from "@/lib/art";
 import { allScenes } from "@/lib/scenes";
 import { chapterArt } from "@/lib/chapter-art";
 import { SHOW_DRAFTS } from "@/lib/drafts";
@@ -250,7 +245,7 @@ export function chapterLinks(osis: string, chapter: number): ChapterLinks {
                 stagePortrait(`${own.kind}:${own.id}`, osis, chapter, v) ??
                 own.portrait,
             }
-          : withPortrait(standIn(nameStandInKind(e), e.id))),
+          : withPortrait(namePortrait(e))),
         links,
       });
     }

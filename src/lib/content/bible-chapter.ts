@@ -25,12 +25,7 @@ import { isVisible } from "./load";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { atlasBookHref } from "@/lib/atlas-href";
 import { getContent, toEntityView } from "./site-content";
-import {
-  nameStandInKind,
-  speakerStandInKind,
-  stagePortrait,
-  standIn,
-} from "@/lib/art";
+import { namePortrait, speakerPortrait, stagePortrait } from "@/lib/art";
 import { chapterEra, featuredIn, nameWhere } from "./name-reach";
 import type { EraId } from "@/lib/story";
 import {
@@ -74,7 +69,7 @@ function viewFor(e: NameEntry, ours: Map<string, MentionView>): MentionView {
     glossary: false,
     mark: markOfName(e),
     // no art of its own: the stand-in for its kind and time, never a letter
-    portrait: standIn(nameStandInKind(e), e.id),
+    portrait: namePortrait(e),
   };
 }
 
@@ -181,9 +176,7 @@ function chapterSpeech(
       ...list.map((s) => {
         // a speaker named only by a label gets the sketch for their kind
         const p =
-          !s.who && s.speaker
-            ? standIn(speakerStandInKind(s.speaker, book))
-            : undefined;
+          !s.who && s.speaker ? speakerPortrait(s.speaker, book) : undefined;
         return p ? { ...s, portrait: p } : s;
       }),
     ]);

@@ -3,6 +3,7 @@
 import { useMemo, useState, useSyncExternalStore, type ReactNode } from "react";
 import Link from "next/link";
 import { Check, Copy, Download, Flag, Trash2 } from "lucide-react";
+import { GodMark } from "@/components/myrtle/god-mark";
 import { Portrait } from "@/components/myrtle/portrait";
 
 /**
@@ -616,6 +617,13 @@ function Faces({
   name: string;
   mode: "pp-on" | "pp-off";
 }) {
+  if (id === "god-mark")
+    return (
+      <div className={mode + " flex items-end justify-center gap-2"}>
+        <GodMark size={88} />
+        <GodMark size={40} />
+      </div>
+    );
   return (
     <div className={mode + " flex items-end justify-center gap-2"}>
       <Portrait id={id} size={88} variant="medallion" alt={name} />

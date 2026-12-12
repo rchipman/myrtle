@@ -7,9 +7,8 @@ import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import {
   allPortraits,
   getPortrait,
-  nameStandInKind,
-  speakerStandInKind,
-  standIn,
+  namePortrait,
+  speakerPortrait,
 } from "@/lib/art";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOK_BY_OSIS, BOOKS } from "@/lib/bible/books";
@@ -18,6 +17,7 @@ import { isVisible } from "@/lib/content/load";
 import { getContent } from "@/lib/content/site-content";
 import { nameOfPortrait } from "@/lib/generated-art";
 import { glossaryKey } from "@/lib/glossary";
+import { GOD_LABEL } from "@/lib/speech-tags";
 import {
   PortraitBoard,
   type CastMember,
@@ -96,9 +96,8 @@ function ratings(file: string): RatingsFile {
   ) as RatingsFile;
 }
 
-/** The labels the reader leaves without a figure on purpose (art.ts). */
-const NO_FIGURE =
-  /^(God\b|the LORD\b|the Lord\b|the (Holy )?Spirit\b|the wisdom of God|Scripture|the psalmist|the Book|you\b|those\b|people speaking|God’s|God's)/;
+/** God's mark (the hand from the cloud) stands in for God and the Holy Spirit. */
+const GOD_MARK = "god-mark";
 
 type Quote = {
   from: [number, number];
@@ -195,7 +194,7 @@ function speech() {
             name: e.name,
             summary: [e.brief ?? e.about, e.tribe].filter(Boolean).join(" · "),
             label: false,
-            wears: standIn(nameStandInKind(e), e.id) ?? null,
+            wears: namePortrait(e) ?? null,
             refs: [],
             words: 0,
           };
@@ -203,8 +202,9 @@ function speech() {
           s.words += wordCount(q.text);
           spoken.set(key, s);
         } else if (q.label) {
-          if (NO_FIGURE.test(q.label)) continue;
-          const wears = standIn(speakerStandInKind(q.label, osis)) ?? null;
+          const wears = GOD_LABEL.test(q.label)
+            ? GOD_MARK
+            : (speakerPortrait(q.label, osis) ?? null);
           const key = `label:${q.label}|${wears ?? "none"}`;
           const s = spoken.get(key) ?? {
             key,
@@ -244,7 +244,11 @@ function load() {
     let n = named.get(id);
     if (n === undefined) {
       const p = getPortrait(id);
-      n = p ? nameOfPortrait(p) : id;
+      n = p
+        ? nameOfPortrait(p)
+        : id === GOD_MARK
+          ? "God’s mark (the hand from the cloud)"
+          : id;
       named.set(id, n);
     }
     return n;
@@ -353,11 +357,12 @@ export default function PortraitsPage() {
             The second tab holds the {speakers.length} speakers without a person
             page: those the tagged speech names only by a label (the shepherds,
             the elders, the crowd) and the named speakers no page of ours links
-            to, each with the stand-in the reader shows for them, or none (rated{" "}
-            {speakersRated}, by rule from what each stand-in shows). Every card,
-            in both tabs, lists the verses where that speaker speaks. God is
-            left out, as are the labels the reader leaves without a figure on
-            purpose (the Spirit, Scripture, “you”).
+            to, each with the stand-in the reader shows for them (rated{" "}
+            {speakersRated}). Every card, in both tabs, lists the verses where
+            that speaker speaks. God and the Holy Spirit show God’s mark, the
+            hand from the cloud, never a figure; where God speaks under an index
+            id the reader shows the mark too, and those lines are not listed
+            here.
           </p>
         </div>
         <ThemeToggle />

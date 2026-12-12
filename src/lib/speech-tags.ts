@@ -50,6 +50,15 @@ export const DIVINE: Record<string, "god" | "jesus"> = {
   jesus: "jesus",
 };
 
+/**
+ * A label that names God or the Holy Spirit with no index id to go by ("the
+ * Spirit", "God, as Moses puts it"): the speaker shows God's mark, the hand
+ * from the cloud, never a figure (Rob, 2026-12-12). Not "God's people" or
+ * "the LORD's angel".
+ */
+export const GOD_LABEL =
+  /^(God(?![’'])\b|the LORD(?![’'])\b|the Lord(?![’'])\b|the (Holy )?Spirit\b|the wisdom of God)/;
+
 /** A [start, end) range of one verse's text and who speaks it. */
 export type VerseSpeech = {
   start: number;
@@ -61,6 +70,8 @@ export type VerseSpeech = {
   /** A stand-in sketch for a speaker named only by a label ("the crowd"). */
   portrait?: string;
   divine?: "god" | "jesus";
+  /** God speaks (or the Holy Spirit): the speaker shows God's mark. */
+  god?: true;
 };
 
 /**
@@ -90,6 +101,8 @@ export function speechByVerse(
   for (const q of ordered) {
     const speaker = q.label ?? (q.who ? nameOf(q.who) : undefined);
     const divine = q.who ? DIVINE[q.who] : undefined;
+    const god =
+      q.who === "lord" || (!q.who && q.label && GOD_LABEL.test(q.label));
     for (let v = q.from[0]; v <= q.to[0]; v++) {
       const len = lengths.get(v);
       if (len === undefined) continue;
@@ -103,6 +116,7 @@ export function speechByVerse(
         ...(speaker && { speaker }),
         ...(q.who && { who: q.who }),
         ...(divine && { divine }),
+        ...(god && { god: true as const }),
       });
       out.set(v, list);
     }

@@ -377,7 +377,7 @@ export function MiniReader() {
         portrait: known?.portrait ?? s.portrait,
       }),
       ...((s.divine || known?.divine) && { divine: true }),
-      ...(s.who === "lord" && { god: true }),
+      ...((s.who === "lord" || s.god) && { god: true }),
       ...(s === now_ && { speaking: true }),
     };
     return JSON.stringify(voice);

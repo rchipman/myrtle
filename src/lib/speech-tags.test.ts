@@ -22,11 +22,36 @@ describe("speechByVerse", () => {
       () => "God",
     );
     expect(out.get(6)).toEqual([
-      { start: 19, end: 40, speaker: "God", who: "lord", divine: "god" },
+      {
+        start: 19,
+        end: 40,
+        speaker: "God",
+        who: "lord",
+        divine: "god",
+        god: true,
+      },
     ]);
     expect(out.get(7)).toEqual([
-      { start: 0, end: 10, speaker: "God", who: "lord", divine: "god" },
+      {
+        start: 0,
+        end: 10,
+        speaker: "God",
+        who: "lord",
+        divine: "god",
+        god: true,
+      },
     ]);
+  });
+
+  it("marks God's speakers, by id or by a label with no id", () => {
+    const lengths = new Map([[1, 30]]);
+    const god = (label: string) =>
+      speechByVerse([q({ label, to: [1, 20] })], lengths, names).get(1)?.[0]
+        ?.god;
+    expect(god("the Spirit")).toBe(true);
+    expect(god("God, as Moses puts it")).toBe(true);
+    expect(god("God's people")).toBeUndefined();
+    expect(god("the LORD’s angel")).toBeUndefined();
   });
 
   it("puts a quote within a quote first, so its speaker wins", () => {

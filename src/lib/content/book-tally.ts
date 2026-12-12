@@ -8,13 +8,9 @@ import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { chapterNames, nameEntry, nameLinks } from "@/lib/bible/names";
-import {
-  getPortrait,
-  nameStandInKind,
-  speakerStandInKind,
-  standIn,
-} from "@/lib/art";
+import { getPortrait, namePortrait, speakerPortrait } from "@/lib/art";
 import { getChapter } from "@/lib/bible/text";
+import { GOD_LABEL } from "@/lib/speech-tags";
 import { isVisible } from "@/lib/content/load";
 import { getContent } from "@/lib/content/site-content";
 
@@ -123,7 +119,7 @@ function faceOf(indexId: string): string | undefined {
   const own = ourEntity(indexId)?.portrait;
   if (own && getPortrait(own)) return own;
   const e = nameEntry(indexId);
-  return e ? standIn(nameStandInKind(e), e.id) : undefined;
+  return e ? namePortrait(e) : undefined;
 }
 
 /** Counted by key, so two people who share a name stay apart. */
@@ -140,13 +136,13 @@ function top(
       if (key === "lord") return { key, name: "God", count, god: true };
       if (key.startsWith("label:")) {
         const label = key.slice(6);
+        if (GOD_LABEL.test(label))
+          return { key, name: capital(label), count, god: true };
         return {
           key,
           name: capital(label),
           count,
-          portrait: faces
-            ? standIn(speakerStandInKind(label, osis))
-            : undefined,
+          portrait: faces ? speakerPortrait(label, osis) : undefined,
         };
       }
       return {

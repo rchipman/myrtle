@@ -267,7 +267,9 @@ export function ReadAlong({
   const [failed, setFailed] = useState(false);
   const [now, setNow] = useState(0);
   const [speed, setSpeed] = useState(0);
-  const [voice, setVoice] = useState<(Speaker & { key: string }) | undefined>();
+  const [voice, setVoice] = useState<
+    (Speaker & { key: string; god?: boolean }) | undefined
+  >();
   // the last voice stays while its chip fades out (Rob, 2026-12-07)
   const [said, setSaid] = useState(voice);
   if (voice && voice !== said) setSaid(voice);
@@ -587,6 +589,7 @@ export function ReadAlong({
         portrait: known?.portrait ?? s.portrait,
       }),
       ...((s.divine || known?.divine) && { divine: true }),
+      ...((s.who === "lord" || s.god) && { god: true }),
     };
   }
 
@@ -1203,7 +1206,7 @@ export function ReadAlong({
         >
           {/* flex, not inline: an inline box leaves a descender's gap under the portrait */}
           <span className={cn("flex shrink-0 rounded-full")}>
-            {said.key.startsWith("lord|") ? (
+            {said.god ? (
               // no picture of God: the hand from the cloud
               <GodMark size={36} />
             ) : (
