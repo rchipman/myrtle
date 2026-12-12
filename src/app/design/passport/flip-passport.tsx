@@ -418,6 +418,7 @@ function Cylinder({
   top,
   n = 20,
   children,
+  texture = GRAIN_SIDE,
 }: {
   r: number;
   z: number;
@@ -428,6 +429,8 @@ function Cylinder({
   top?: string;
   children?: ReactNode;
   n?: number;
+  /** side texture in place of wood grain */
+  texture?: string;
 }) {
   const s = 2 * r * Math.tan(Math.PI / n) * 1.04;
   const face: CSSProperties = {
@@ -448,7 +451,7 @@ function Cylinder({
               width: s,
               height: h,
               background: sat
-                ? `${GRAIN_SIDE}, ${shade(a, hue, sat, light)}`
+                ? `${texture}, ${shade(a, hue, sat, light)}`
                 : shade(a, hue, sat, light),
               backgroundPosition: `${-i * s}px 0`,
               transform: `translateZ(${z + h / 2}px) rotateZ(${a}deg) translateY(${r}px) rotateX(90deg)`,
@@ -467,6 +470,82 @@ function Cylinder({
           background:
             top ??
             `${GRAIN_END}, radial-gradient(circle at 38% 34%, hsl(${hue} ${sat}% ${light * 1.25}%), hsl(${hue} ${sat}% ${light * 0.85}%))`,
+          transform: `translateZ(${z + h}px)`,
+        }}
+      >
+        {children}
+      </div>
+    </>
+  );
+}
+
+/**
+ * A rectangular wooden block, `w` across and `d` deep, standing `h` tall on
+ * `z`: four grained sides lit like the cylinder's strips, and a top.
+ */
+function Box({
+  w,
+  d,
+  z,
+  h,
+  hue,
+  sat,
+  light,
+  top,
+  children,
+  texture = GRAIN_SIDE,
+}: {
+  w: number;
+  d: number;
+  z: number;
+  h: number;
+  hue: number;
+  sat: number;
+  light: number;
+  top?: string;
+  children?: ReactNode;
+  texture?: string;
+}) {
+  const face: CSSProperties = {
+    position: "absolute",
+    backfaceVisibility: "visible",
+  };
+  // front, left, back, right: [angle, width of the face, distance out]
+  const sides: [number, number, number][] = [
+    [0, w, d / 2],
+    [90, d, w / 2],
+    [180, w, d / 2],
+    [270, d, w / 2],
+  ];
+  return (
+    <>
+      {sides.map(([a, len, out]) => (
+        <div
+          key={a}
+          style={{
+            ...face,
+            left: -len / 2,
+            top: -h / 2,
+            width: len,
+            height: h,
+            background: sat
+              ? `${texture}, ${shade(a, hue, sat, light)}`
+              : shade(a, hue, sat, light),
+            transform: `translateZ(${z + h / 2}px) rotateZ(${a}deg) translateY(${out}px) rotateX(90deg)`,
+          }}
+        />
+      ))}
+      <div
+        style={{
+          ...face,
+          left: -w / 2,
+          top: -d / 2,
+          width: w,
+          height: d,
+          borderRadius: 3,
+          background:
+            top ??
+            `${GRAIN_SIDE}, linear-gradient(160deg, hsl(${hue} ${sat}% ${light * 1.25}%), hsl(${hue} ${sat}% ${light * 0.85}%))`,
           transform: `translateZ(${z + h}px)`,
         }}
       >
@@ -580,30 +659,129 @@ function BurnedFlower() {
 }
 
 /** The hand stamp, over the spot it will ink; size is the stamp's width. */
+// Brushed pewter for the visa stamper: fine lines drawn one way across the
+// metal, pale and dark, and a soft sheen. Warm grey, low contrast.
+const BRUSHED = [
+  "repeating-linear-gradient(90deg, rgba(255,255,250,0) 0 0.7px, rgba(255,255,250,0.16) 0.7px 1.1px, rgba(255,255,250,0) 1.1px 2.3px, rgba(30,30,28,0.1) 2.3px 2.7px, rgba(30,30,28,0) 2.7px 3.6px)",
+].join(", ");
+const BRUSHED_TOP = (light: number) =>
+  `repeating-linear-gradient(0deg, rgba(255,255,250,0) 0 0.8px, rgba(255,255,250,0.13) 0.8px 1.2px, rgba(30,30,28,0) 1.2px 2.4px, rgba(30,30,28,0.08) 2.4px 2.8px, rgba(30,30,28,0) 2.8px 3.8px), linear-gradient(115deg, hsl(40 6% ${light * 0.9}%), hsl(40 7% ${light * 1.3}%) 42%, hsl(40 6% ${light * 0.95}%) 58%, hsl(40 5% ${light * 0.8}%))`;
+const PEWTER = { hue: 40, sat: 6, texture: BRUSHED };
+
+/** The Myrtle flower engraved in the pewter knob: cut lines, a pale lip. */
+function EngravedFlower() {
+  return (
+    <svg viewBox="-26 -26 52 52" className="absolute inset-[8%]">
+      <g
+        transform="translate(.5 .7)"
+        style={
+          {
+            "--gilt": "transparent",
+            "--flower-line": "rgba(255,255,250,.45)",
+            "--flower-heart": "rgba(255,255,250,.45)",
+          } as CSSProperties
+        }
+      >
+        <Flower detail={false} />
+      </g>
+      <g
+        style={
+          {
+            "--gilt": "rgba(40,38,34,.12)",
+            "--flower-line": "rgba(45,42,38,.75)",
+            "--flower-heart": "rgba(45,42,38,.75)",
+          } as CSSProperties
+        }
+      >
+        <Flower detail={false} />
+      </g>
+    </svg>
+  );
+}
+
+/**
+ * The visa stamper: brushed pewter, the way an official desk stamp is metal.
+ * A long rubber pad and block, a low rail along the top, a turned neck and a
+ * knob with the flower engraved.
+ */
+function WideBody({ w, d, ink }: { w: number; d: number; ink: string }) {
+  const pad = 3;
+  const base = d * 0.26;
+  const rail = d * 0.14;
+  const neck = d * 0.42;
+  const k = d * 0.3; // knob radius
+  return (
+    <>
+      <Box w={w} d={d} z={0} h={pad} hue={0} sat={0} light={22} top={ink} />
+      <Box
+        w={w}
+        d={d}
+        z={pad}
+        h={base}
+        {...PEWTER}
+        light={54}
+        top={BRUSHED_TOP(58)}
+      />
+      <Box
+        w={w * 0.62}
+        d={d * 0.42}
+        z={pad + base}
+        h={rail}
+        {...PEWTER}
+        light={46}
+        top={BRUSHED_TOP(52)}
+      />
+      <Cylinder
+        r={d * 0.11}
+        z={pad + base + rail}
+        h={neck}
+        {...PEWTER}
+        light={48}
+        n={12}
+      />
+      <Cylinder
+        r={k}
+        z={pad + base + rail + neck}
+        h={d * 0.2}
+        {...PEWTER}
+        light={52}
+        top={`radial-gradient(circle at 36% 32%, hsl(40 8% 78%), hsl(40 6% 58%) 55%, hsl(40 5% 44%))`}
+      >
+        <EngravedFlower />
+      </Cylinder>
+    </>
+  );
+}
+
 function HandStamp({
   x,
   y,
   size,
   ink,
+  wide,
 }: {
   x: number;
   y: number;
   size: number;
   ink: string;
+  /** A visa's footprint: a long rectangular block instead of a round one */
+  wide?: { w: number; d: number };
 }) {
   const w = size;
   const pad = 3;
   const base = w * 0.2;
   const neck = w * 0.34;
+  const fw = wide?.w ?? w;
+  const fd = wide?.d ?? w;
   return (
     <div
       aria-hidden
       className="ps-3d pointer-events-none absolute z-[200]"
       style={{
-        left: x - w / 2,
-        top: y - w / 2,
-        width: w,
-        height: w,
+        left: x - fw / 2,
+        top: y - fd / 2,
+        width: fw,
+        height: fd,
         perspective: 520,
         perspectiveOrigin: "50% 260%",
         animation: `ps-3d-fade ${STAMP_MS}ms both`,
@@ -612,8 +790,8 @@ function HandStamp({
       <div
         className="absolute left-1/2 top-1/2 rounded-full"
         style={{
-          width: w * 0.95,
-          height: w * 0.95,
+          width: fw * 0.95,
+          height: fd * 0.95,
           background:
             "radial-gradient(closest-side, rgba(40,25,10,.55), rgba(40,25,10,0))",
           animation: `ps-shadow ${STAMP_MS}ms both`,
@@ -626,44 +804,57 @@ function HandStamp({
           animation: `ps-3d ${STAMP_MS}ms cubic-bezier(.45,.05,.3,1) both`,
         }}
       >
-        {/* rubber, block, collar, neck, knob */}
-        <Cylinder
-          r={w * 0.47}
-          z={0}
-          h={pad}
-          hue={0}
-          sat={0}
-          light={22}
-          top={ink}
-        />
-        <Cylinder r={w * 0.47} z={pad} h={base} hue={28} sat={46} light={38} />
-        <Cylinder
-          r={w * 0.2}
-          z={pad + base}
-          h={4}
-          hue={28}
-          sat={40}
-          light={28}
-        />
-        <Cylinder
-          r={w * 0.085}
-          z={pad + base + 4}
-          h={neck}
-          hue={26}
-          sat={40}
-          light={34}
-          n={12}
-        />
-        <Cylinder
-          r={w * 0.2}
-          z={pad + base + 4 + neck}
-          h={w * 0.16}
-          hue={28}
-          sat={48}
-          light={40}
-        >
-          <BurnedFlower />
-        </Cylinder>
+        {wide ? (
+          <WideBody w={wide.w} d={wide.d} ink={ink} />
+        ) : (
+          <>
+            {/* rubber, block, collar, neck, knob */}
+            <Cylinder
+              r={w * 0.47}
+              z={0}
+              h={pad}
+              hue={0}
+              sat={0}
+              light={22}
+              top={ink}
+            />
+            <Cylinder
+              r={w * 0.47}
+              z={pad}
+              h={base}
+              hue={28}
+              sat={46}
+              light={38}
+            />
+            <Cylinder
+              r={w * 0.2}
+              z={pad + base}
+              h={4}
+              hue={28}
+              sat={40}
+              light={28}
+            />
+            <Cylinder
+              r={w * 0.085}
+              z={pad + base + 4}
+              h={neck}
+              hue={26}
+              sat={40}
+              light={34}
+              n={12}
+            />
+            <Cylinder
+              r={w * 0.2}
+              z={pad + base + 4 + neck}
+              h={w * 0.16}
+              hue={28}
+              sat={48}
+              light={40}
+            >
+              <BurnedFlower />
+            </Cylinder>
+          </>
+        )}
       </div>
     </div>
   );
@@ -764,6 +955,7 @@ export function FlipPassport() {
     y: number;
     size: number;
     ink: string;
+    wide?: { w: number; d: number };
   } | null>(null);
   const stage = useRef<HTMLDivElement>(null);
   const mark = (x: Stop): Stop => ({
@@ -862,6 +1054,10 @@ export function FlipPassport() {
           y: r.top - box.top + r.height / 2,
           size: Math.min(r.width, r.height * 1.5),
           ink,
+          // a visa gets the long stamper, a little bigger than its print
+          ...(id.startsWith("visa-")
+            ? { wide: { w: r.width + 8, d: r.height + 8 } }
+            : {}),
         });
       setFresh(id);
       setGot((g) => new Set(g).add(id));
