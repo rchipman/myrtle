@@ -1,0 +1,323 @@
+{
+  "$comment": "For /design/portraits/without-ai: instead of 29 new AI sketches, each stand-in the portraits page asks for gets a crop from an openly licensed picture already on the site (src from content/art, credit shown there), or a plain icon from lucide-react where no picture fits. focus is the crop centre as fractions of width and height; zoom enlarges around it. Draft for Rob; nothing is wired into the site yet.",
+  "picks": [
+    {
+      "sketch": "Band of Israelite men",
+      "uses": 37,
+      "src": "/art/ideas/2-samuel/water-from-bethlehem.webp",
+      "focus": [
+        0.75,
+        0.62
+      ],
+      "zoom": 2.4,
+      "title": "David and the three mighty men with water from Bethlehem, Pamplona Bible (Iruñeko Biblia), about 1200, folio 116v. Augsburg University Library",
+      "aspect": 0.696
+    },
+    {
+      "sketch": "Band of first-century Jewish men",
+      "uses": 17,
+      "src": "/art/ideas/mark/tissot-discourses.webp",
+      "focus": [
+        0.3,
+        0.62
+      ],
+      "zoom": 3.5,
+      "title": "James Tissot, Jesus Discourses with His Disciples, 1886–94. Brooklyn Museum",
+      "aspect": 1.741
+    },
+    {
+      "sketch": "Group of Israelite women",
+      "uses": 14,
+      "src": "/art/ideas/numbers/daughters-of-zelophehad.webp",
+      "focus": [
+        0.85,
+        0.2
+      ],
+      "zoom": 2.6,
+      "title": "After Frederick Richard Pickersgill, The Daughters of Zelophehad, Dalziels' Bible Gallery, 1865 to 1881. Metropolitan Museum of Art",
+      "aspect": 0.857
+    },
+    {
+      "sketch": "Band of men of Aram, Moab or Ammon",
+      "uses": 12,
+      "src": "/art/ideas/2-kings/grebber-naaman.webp",
+      "focus": [
+        0.5,
+        0.25
+      ],
+      "zoom": 2.2,
+      "title": "Pieter de Grebber, Elisha Refusing Gifts from Naaman, about 1630",
+      "aspect": 1.466
+    },
+    {
+      "sketch": "Pharisees and scribes",
+      "uses": 10,
+      "src": "/art/ideas/mark/tissot-pharisees.webp",
+      "focus": [
+        0.6,
+        0.3
+      ],
+      "zoom": 2.6,
+      "title": "James Tissot, The Pharisees Question Jesus, 1886–94. Brooklyn Museum",
+      "aspect": 1.528
+    },
+    {
+      "sketch": "Royal officials and scribes",
+      "uses": 9,
+      "src": "/art/ideas/esther/persepolis-audience-relief.webp",
+      "focus": [
+        0.42,
+        0.27
+      ],
+      "zoom": 2.5,
+      "title": "Relief of a royal audience from Persepolis, about 500 BC. National Museum of Iran, Tehran",
+      "aspect": 1.852
+    },
+    {
+      "sketch": "Priests and Levites in white linen",
+      "uses": 8,
+      "src": "/art/books/joshua/hero.webp",
+      "focus": [
+        0.62,
+        0.68
+      ],
+      "zoom": 3.5,
+      "title": "Benjamin West, Joshua Passing the River Jordan with the Ark of the Covenant, 1800",
+      "aspect": 1.467
+    },
+    {
+      "sketch": "Band of prophets",
+      "uses": 8,
+      "src": "/art/ideas/habakkuk/sargent-prophets.webp",
+      "focus": [
+        0.5,
+        0.14
+      ],
+      "zoom": 1.3,
+      "title": "John Singer Sargent, Frieze of the Prophets: Jeremiah, Jonah, Isaiah and Habakkuk, Boston Public Library, about 1895. From The Story of the Masterpieces, 1906",
+      "aspect": 1.021
+    },
+    {
+      "sketch": "People of many nations",
+      "uses": 8,
+      "icon": "Globe"
+    },
+    {
+      "sketch": "Talking tree from the fables, no face",
+      "uses": 7,
+      "icon": "TreeDeciduous"
+    },
+    {
+      "sketch": "Pharaoh in headcloth and crown",
+      "uses": 6,
+      "src": "/art/ideas/genesis/cornelius-joseph-pharaoh.webp",
+      "focus": [
+        0.47,
+        0.6
+      ],
+      "zoom": 3,
+      "title": "Peter von Cornelius, Joseph Interpreting Pharaoh's Dreams, 1816. Alte Nationalgalerie, Berlin",
+      "aspect": 0.905
+    },
+    {
+      "sketch": "Men of the patriarchs' time",
+      "uses": 5,
+      "src": "/art/ideas/genesis/bouchet-joseph-brothers.webp",
+      "focus": [
+        0.32,
+        0.4
+      ],
+      "zoom": 2,
+      "title": "Louis-André-Gabriel Bouchet, Joseph Recognised by His Brothers, 1789",
+      "aspect": 1.321
+    },
+    {
+      "sketch": "Cushite man in court dress",
+      "uses": 5,
+      "src": "/art/ideas/acts/rembrandt-baptism-of-the-eunuch.webp",
+      "focus": [
+        0.42,
+        0.55
+      ],
+      "zoom": 2.6,
+      "title": "Rembrandt, The Baptism of the Eunuch, 1626. Museum Catharijneconvent, Utrecht",
+      "aspect": 0.756
+    },
+    {
+      "sketch": "Desert chief of Amalek or Midian",
+      "uses": 5,
+      "icon": "Tent"
+    },
+    {
+      "sketch": "Herodian king",
+      "uses": 4,
+      "src": "/art/ideas/micah/tissot-magi-herod.webp",
+      "focus": [
+        0.84,
+        0.5
+      ],
+      "zoom": 2.2,
+      "title": "James Tissot, The Magi in the House of Herod, about 1886 to 1894. Brooklyn Museum",
+      "aspect": 1.247
+    },
+    {
+      "sketch": "Babylonian or Persian court men",
+      "uses": 4,
+      "src": "/art/chapters/matt-2.webp",
+      "focus": [
+        0.33,
+        0.5
+      ],
+      "zoom": 2.2,
+      "title": "Giotto, The Adoration of the Magi, about 1305. Scrovegni Chapel, Padua",
+      "aspect": 0.992
+    },
+    {
+      "sketch": "Old high priest",
+      "uses": 3,
+      "src": "/art/books/leviticus/hero.webp",
+      "focus": [
+        0.9,
+        0.3
+      ],
+      "zoom": 3,
+      "title": "Attributed to Jan Tengnagel, The Sacrifice of Aaron, early 1600s",
+      "aspect": 1.475
+    },
+    {
+      "sketch": "Temple guard",
+      "uses": 3,
+      "src": "/art/ideas/philippians/praetorian-guard-relief.webp",
+      "focus": [
+        0.38,
+        0.38
+      ],
+      "zoom": 2.2,
+      "title": "Relief of soldiers of the Praetorian Guard, Rome, about 51 to 52. Louvre, Paris",
+      "aspect": 1.333
+    },
+    {
+      "sketch": "Squad of Roman soldiers",
+      "uses": 3,
+      "src": "/art/ideas/2-timothy/praetorians-relief.webp",
+      "focus": [
+        0.55,
+        0.45
+      ],
+      "zoom": 1.2,
+      "title": "Relief of Praetorian Guards, from a Roman monument of the first century. Louvre-Lens",
+      "aspect": 0.662
+    },
+    {
+      "sketch": "Group of children",
+      "uses": 3,
+      "src": "/art/ideas/mark/cranach-children.webp",
+      "focus": [
+        0.8,
+        0.3
+      ],
+      "zoom": 2.4,
+      "title": "Lucas Cranach the Elder, Christ Blessing the Children, after 1537. Statens Museum for Kunst, Copenhagen",
+      "aspect": 1.353
+    },
+    {
+      "sketch": "Group of first-century Jewish women",
+      "uses": 3,
+      "src": "/art/books/mark/hero.webp",
+      "focus": [
+        0.18,
+        0.47
+      ],
+      "zoom": 2.2,
+      "title": "Duccio, The Three Marys at the Tomb, from the Maestà, 1308–11",
+      "aspect": 1.071
+    },
+    {
+      "sketch": "Egyptian woman of rank",
+      "uses": 2,
+      "src": "/art/ideas/exodus/drawn-from-the-water.webp",
+      "focus": [
+        0.55,
+        0.3
+      ],
+      "zoom": 2.8,
+      "title": "Lodewijk Toeput, The Finding of the Infant Moses, about 1570 to 1605",
+      "aspect": 1.429
+    },
+    {
+      "sketch": "Elder of Revelation",
+      "uses": 2,
+      "src": "/art/ideas/revelation/bamberg-worship-before-the-throne.webp",
+      "focus": [
+        0.3,
+        0.62
+      ],
+      "zoom": 3,
+      "title": "Worship before the throne of God, Bamberg Apocalypse, Reichenau, about 1000 to 1020. Staatsbibliothek Bamberg",
+      "aspect": 0.742
+    },
+    {
+      "sketch": "Egyptian servant woman",
+      "uses": 1,
+      "src": "/art/ideas/galatians/kauffman-abraham-banishing-hagar.webp",
+      "focus": [
+        0.82,
+        0.3
+      ],
+      "zoom": 2.6,
+      "title": "Abraham Banishing Hagar, Angelica Kauffman, 1792, Cincinnati Art Museum",
+      "aspect": 0.787
+    },
+    {
+      "sketch": "Philistine king",
+      "uses": 1,
+      "icon": "Crown"
+    },
+    {
+      "sketch": "Mesopotamian seer",
+      "uses": 1,
+      "src": "/art/ideas/numbers/balaams-donkey.webp",
+      "focus": [
+        0.6,
+        0.45
+      ],
+      "zoom": 2.4,
+      "title": "Rembrandt, Balaam and the Ass, 1626. Musée Cognacq-Jay, Paris",
+      "aspect": 0.734
+    },
+    {
+      "sketch": "Priest-king",
+      "uses": 1,
+      "src": "/art/chapters/gen-14.webp",
+      "focus": [
+        0.7,
+        0.32
+      ],
+      "zoom": 3,
+      "title": "Peter Paul Rubens, The Meeting of Abraham and Melchizedek, about 1626. National Gallery of Art, Washington",
+      "aspect": 1.253
+    },
+    {
+      "sketch": "Nazirite strongman",
+      "uses": 1,
+      "icon": "BicepsFlexed"
+    },
+    {
+      "sketch": "Persian noblewoman",
+      "uses": 1,
+      "icon": "Gem"
+    },
+    {
+      "sketch": "A great king, Persian or Assyrian",
+      "uses": 0,
+      "src": "/art/ideas/ezra/dore-cyrus-vessels.webp",
+      "focus": [
+        0.5,
+        0.47
+      ],
+      "zoom": 2.8,
+      "title": "Gustave Doré, Cyrus Restores the Vessels of the Temple, an engraving from 1866",
+      "aspect": 0.794
+    }
+  ]
+}
