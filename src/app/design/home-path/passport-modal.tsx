@@ -61,7 +61,10 @@ export function MiniPassport({
     const m = btn.current!.getBoundingClientRect();
     const dx = m.left + m.width / 2 - window.innerWidth / 2;
     const dy = m.top + m.height / 2 - window.innerHeight / 2;
-    return `translate(${dx}px, ${dy}px) scale(${m.width / 260})`;
+    // set down on the card a little crooked, 2° (Rob, 2026-12-12): the
+    // bounding box of a turned cover is wider, so scale by its own width
+    const w = btn.current!.offsetWidth;
+    return `translate(${dx}px, ${dy}px) rotate(-2deg) scale(${w / 260})`;
   };
   const fit = () =>
     Math.min(
@@ -77,7 +80,12 @@ export function MiniPassport({
     setAt({ t: from(), ease: false });
     setPhase("up");
     requestAnimationFrame(() =>
-      requestAnimationFrame(() => setAt({ t: `scale(${fit()})`, ease: true })),
+      requestAnimationFrame(() =>
+        setAt({
+          t: `translate(0px, 0px) rotate(0deg) scale(${fit()})`,
+          ease: true,
+        }),
+      ),
     );
     turnRef.current = 0;
     riffle(openAt, reduce() ? 0 : 560);
@@ -105,7 +113,7 @@ export function MiniPassport({
         onClick={show}
         style={{ visibility: phase === "closed" ? "visible" : "hidden" }}
         aria-label={`Open your ${name} passport: ${got} of ${of} stamps`}
-        className="group shrink-0 rounded-[3px_7px_7px_3px] transition-transform hover:-translate-y-0.5 hover:-rotate-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+        className="group shrink-0 rounded-[3px_7px_7px_3px] transition-transform -rotate-2 hover:-translate-y-1 hover:-rotate-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
       >
         <span
           className="relative flex h-[7.5rem] w-[5.25rem] flex-col items-center rounded-[3px_7px_7px_3px] px-2 pt-3 text-center shadow-raised"
