@@ -2291,8 +2291,11 @@ function Cinema({ scene, onLeave }: { scene: MiniScene; onLeave: () => void }) {
       <div className="atlas-cinema-bar absolute inset-x-0 top-0 h-[9vh]" />
       {/* the verse hangs from the bar over the map, the one speaking out
           past its edge, for depth (Rob, 2026-12-08: "the speaker and the
-          verse bubble can overlay out of the letterboxing"); the speaker's
-          column is a fixed width, so a two-line name never covers the words */}
+          verse bubble can overlay out of the letterboxing"); on wide
+          screens the speaker stands at the card's left in a fixed column; on
+          phones (Rob, 2026-12-12: "make sure the speaker medallion or name
+          doesn't overlap the text") it sits on the card's top edge, name
+          beside it, and the verse starts below */}
       {line && (
         <div className="absolute inset-x-0 top-[max(1rem,calc(9vh-2.5rem))] flex justify-center px-4 md:px-10">
           <div
@@ -2300,13 +2303,13 @@ function Cinema({ scene, onLeave }: { scene: MiniScene; onLeave: () => void }) {
             aria-live="polite"
             className={cn(
               "atlas-cinema-line relative max-w-3xl rounded-2xl px-5 py-3.5 transition-[opacity,translate] duration-700 ease-out motion-reduce:transition-none starting:-translate-y-2 starting:opacity-0 md:px-7 md:py-4",
-              voice && "ml-12 pl-14 md:pl-16",
+              voice && "max-sm:mt-10 sm:ml-12 sm:pl-14 md:pl-16",
             )}
           >
             {voice && (
               <span
                 key={voice.name}
-                className="absolute top-1/2 -left-12 flex w-24 -translate-y-1/2 flex-col items-center gap-1.5 transition-[opacity,scale] duration-500 starting:scale-90 starting:opacity-0"
+                className="-mt-12 mb-1.5 flex items-end gap-2 sm:absolute sm:top-1/2 sm:-left-12 sm:m-0 sm:w-24 sm:-translate-y-1/2 sm:flex-col sm:items-center sm:gap-1.5 transition-[opacity,scale] duration-500 starting:scale-90 starting:opacity-0"
               >
                 <span
                   data-speaking={voice.speaking ? "" : undefined}
@@ -2354,7 +2357,7 @@ function Cinema({ scene, onLeave }: { scene: MiniScene; onLeave: () => void }) {
                     />
                   </svg>
                 </span>
-                <span className="line-clamp-2 max-w-24 rounded-lg bg-[oklch(0.14_0.005_60/0.9)] px-2 py-0.5 text-center type-ui-label-s leading-tight text-balance text-white/80">
+                <span className="mb-2 rounded-lg sm:mb-0 sm:line-clamp-2 sm:max-w-24 bg-[oklch(0.14_0.005_60/0.9)] px-2 py-0.5 text-center type-ui-label-s leading-tight text-balance text-white/80">
                   <span className="sr-only">
                     {voice.speaking ? "Speaking: " : "In this verse: "}
                   </span>
