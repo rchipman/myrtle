@@ -8,15 +8,23 @@ import { Portrait } from "@/components/myrtle/portrait";
 /**
  * The portrait picker's board: one card per person, the AI sketch and the
  * AI-off slot side by side, my confidence and reason, a "Looks wrong" flag,
- * a pick (AI on, AI off, or another stand-in) and a note. Everything stays in
- * localStorage until Rob copies or downloads the JSON.
+ * a pick (AI on, AI off, or another stand-in), a note and the verses where
+ * they speak. Two tabs: people with a page, and the speakers without one.
+ * Everything stays in localStorage until Rob copies or downloads the JSON.
  */
 
+/** A verse where someone speaks, and its place in the reader. */
+export type Ref = { label: string; href: string };
+
 export type CastMember = {
+  /** "cast": a person with a page; "speaker": a speaker without one. */
+  section: "cast" | "speaker";
+  /** Entity id, or label:<label>|<portrait> / name:<name-index id>. */
   id: string;
   name: string;
   summary: string;
-  href: string;
+  /** Their page, where they have one. */
+  href: string | null;
   /** The portrait id this person wears today (retired paintings resolved). */
   portrait: string | null;
   /** What that portrait is, in words ("Stand-in: older king"). */
@@ -33,6 +41,11 @@ export type CastMember = {
   /** A stand-in I think fits better, if any. */
   suggest: string | null;
   suggestName: string | null;
+  /** How many tagged lines they speak, and in which verses. */
+  lines: number;
+  refs: Ref[];
+  /** A speaker named only by a label, not by a name. */
+  label?: boolean;
 };
 
 export type StandInOption = { id: string; name: string };
@@ -101,14 +114,16 @@ function update(id: string, change: Partial<Pick>) {
 }
 
 /** What I would pick for this person, as the pre-marked choice. */
-function recommended(m: CastMember): Choice {
+function recommended(m: CastMember): Choice | null {
   if (m.suggest) return "other";
+  if (!m.portrait) return null;
   if (m.confidence !== null && m.confidence < LOW) return "ai-off";
   return "ai-on";
 }
 
-type Band = "low" | "middling" | "high" | "unrated";
+type Band = "none" | "low" | "middling" | "high" | "unrated";
 function band(m: CastMember): Band {
+  if (!m.portrait) return "none";
   if (m.confidence === null) return "unrated";
   if (m.confidence < LOW) return "low";
   if (m.confidence < HIGH) return "middling";
@@ -116,6 +131,7 @@ function band(m: CastMember): Band {
 }
 
 const BAND_STYLE: Record<Band, string> = {
+  none: "border-ink border-dashed text-ink",
   low: "border-ink bg-ink text-page",
   middling: "border-ink text-ink",
   high: "border-rule-strong text-ink-muted",
@@ -139,9 +155,11 @@ const LOCAL_CSS = `
 .pp-on span:has(> img) { background: var(--medallion-canvas) !important; }
 `;
 
-type Filter = "all" | "low" | "middling" | "high" | "flagged" | "changed";
+type Filter =
+  "all" | "none" | "low" | "middling" | "high" | "flagged" | "changed";
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "All" },
+  { id: "none", label: "No portrait" },
   { id: "low", label: `Low (under ${LOW})` },
   { id: "middling", label: `Middling (${LOW} to ${HIGH - 1})` },
   { id: "high", label: `High (${HIGH} and up)` },
@@ -149,32 +167,42 @@ const FILTERS: { id: Filter; label: string }[] = [
   { id: "changed", label: "Changed by you" },
 ];
 
+const PAGE = 60;
+
 export function PortraitBoard({
   cast,
+  speakers,
   standIns,
 }: {
   cast: CastMember[];
+  speakers: CastMember[];
   standIns: StandInOption[];
 }) {
   const picks = usePicks();
+  const [section, setSection] = useState<CastMember["section"]>("cast");
   const [filter, setFilter] = useState<Filter>("all");
   const [query, setQuery] = useState("");
+  const [limit, setLimit] = useState(PAGE);
+  const list = section === "cast" ? cast : speakers;
 
+  // shakiest first; among equals, those heard most
   const sorted = useMemo(
     () =>
-      [...cast].sort(
+      [...list].sort(
         (a, b) =>
+          (a.portrait ? 1 : 0) - (b.portrait ? 1 : 0) ||
           (a.confidence ?? -1) - (b.confidence ?? -1) ||
+          b.lines - a.lines ||
           a.name.localeCompare(b.name),
       ),
-    [cast],
+    [list],
   );
 
   const counts = useMemo(() => {
-    const c = { low: 0, middling: 0, high: 0, unrated: 0 };
-    for (const m of cast) c[band(m)]++;
+    const c = { none: 0, low: 0, middling: 0, high: 0, unrated: 0 };
+    for (const m of list) c[band(m)]++;
     return c;
-  }, [cast]);
+  }, [list]);
 
   const q = query.trim().toLowerCase();
   const shown = sorted.filter((m) => {
@@ -182,27 +210,75 @@ export function PortraitBoard({
     if (filter === "flagged" && !p?.wrong) return false;
     if (filter === "changed" && !p) return false;
     if (
-      (filter === "low" || filter === "middling" || filter === "high") &&
+      (filter === "none" ||
+        filter === "low" ||
+        filter === "middling" ||
+        filter === "high") &&
       band(m) !== filter
     )
       return false;
     if (!q) return true;
     return (
       m.name.toLowerCase().includes(q) ||
-      m.id.includes(q) ||
-      m.wears.toLowerCase().includes(q)
+      m.id.toLowerCase().includes(q) ||
+      m.wears.toLowerCase().includes(q) ||
+      m.refs.some((r) => r.label.toLowerCase().startsWith(q))
     );
   });
+
+  const tabs: [CastMember["section"], string][] = [
+    ["cast", `People with a page (${cast.length})`],
+    ["speaker", `Speakers without a page (${speakers.length})`],
+  ];
+  const summary = [
+    counts.none ? `${counts.none} with no portrait` : "",
+    `${counts.low} low`,
+    `${counts.middling} middling`,
+    `${counts.high} high`,
+    counts.unrated ? `${counts.unrated} not rated` : "",
+  ]
+    .filter(Boolean)
+    .join(", ")
+    .concat(`. Showing ${Math.min(limit, shown.length)} of ${shown.length}.`);
 
   return (
     <>
       <style>{LOCAL_CSS}</style>
+      <div
+        className="mb-6 flex flex-wrap gap-2 font-ui text-sm"
+        role="tablist"
+        aria-label="Which speakers"
+      >
+        {tabs.map(([id, label]) => (
+          <button
+            key={id}
+            type="button"
+            role="tab"
+            aria-selected={section === id}
+            onClick={() => {
+              setSection(id);
+              setLimit(PAGE);
+            }}
+            className={
+              "rounded-lg border px-4 py-2 font-medium transition-colors " +
+              (section === id
+                ? "border-ink bg-ink text-page"
+                : "border-rule-strong text-ink hover:bg-surface-sunken")
+            }
+          >
+            {label}
+          </button>
+        ))}
+      </div>
       <div className="mb-6 flex flex-wrap items-center gap-2 font-ui text-sm">
         {FILTERS.map((f) => (
           <button
             key={f.id}
             type="button"
-            onClick={() => setFilter(f.id)}
+            onClick={() => {
+              setFilter(f.id);
+              setLimit(PAGE);
+            }}
             className={
               "rounded-full border px-3 py-1.5 transition-colors " +
               (filter === f.id
@@ -216,22 +292,32 @@ export function PortraitBoard({
         <input
           type="search"
           value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder="Find a name or a stand-in"
+          onChange={(e) => {
+            setQuery(e.target.value);
+            setLimit(PAGE);
+          }}
+          placeholder="Find a name, a stand-in or a book"
           className="ml-auto w-64 rounded-full border border-rule bg-page px-3 py-1.5 text-ink placeholder:text-ink-faint focus:border-ink focus:outline-none"
         />
       </div>
-      <p className="mb-6 font-ui text-sm text-ink-muted">
-        {counts.low} low, {counts.middling} middling, {counts.high} high
-        {counts.unrated ? `, ${counts.unrated} not rated` : ""}. Showing{" "}
-        {shown.length}.
-      </p>
+      <p className="mb-6 font-ui text-sm text-ink-muted">{summary}</p>
       <div className="grid gap-5 md:grid-cols-2 2xl:grid-cols-3">
-        {shown.map((m) => (
+        {shown.slice(0, limit).map((m) => (
           <MemberCard key={m.id} m={m} pick={picks[m.id]} standIns={standIns} />
         ))}
       </div>
-      <ExportBar cast={cast} picks={picks} />
+      {shown.length > limit ? (
+        <div className="mt-8 flex justify-center">
+          <button
+            type="button"
+            onClick={() => setLimit((n) => n + PAGE * 2)}
+            className={BUTTON}
+          >
+            Show more ({shown.length - limit} left)
+          </button>
+        </div>
+      ) : null}
+      <ExportBar cast={cast} speakers={speakers} picks={picks} />
     </>
   );
 }
@@ -249,6 +335,19 @@ function MemberCard({
   const chosen = pick?.pick;
   const swapTo = pick?.swapTo ?? m.suggest ?? "";
   const b = band(m);
+  const title = m.label ? `“${m.name}”` : m.name;
+  const meta = [
+    m.section === "cast"
+      ? m.id
+      : m.label
+        ? "label"
+        : m.id.replace(/^name:/, "name index: "),
+    m.portrait ? `wears ${m.wears}` : "no portrait",
+    m.sharedBy > 1 ? `worn by ${m.sharedBy}` : "",
+    m.own ? "own sketch" : "",
+  ]
+    .filter(Boolean)
+    .join(" · ");
   return (
     <article
       className={
@@ -259,20 +358,20 @@ function MemberCard({
       <header className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <h2 className="font-reading text-xl font-medium">
-            <Link
-              href={m.href}
-              className="underline-offset-4 hover:underline"
-              target="_blank"
-              rel="noreferrer"
-            >
-              {m.name}
-            </Link>
+            {m.href ? (
+              <Link
+                href={m.href}
+                className="underline-offset-4 hover:underline"
+                target="_blank"
+                rel="noreferrer"
+              >
+                {m.name}
+              </Link>
+            ) : (
+              title
+            )}
           </h2>
-          <p className="mt-0.5 font-ui text-xs text-ink-faint">
-            {m.id} · wears {m.wears}
-            {m.sharedBy > 1 ? ` · worn by ${m.sharedBy}` : ""}
-            {m.own ? " · own sketch" : ""}
-          </p>
+          <p className="mt-0.5 font-ui text-xs text-ink-faint">{meta}</p>
         </div>
         <span
           className={
@@ -291,6 +390,7 @@ function MemberCard({
       <p className="mt-1 line-clamp-2 font-ui text-xs text-ink-muted">
         {m.summary}
       </p>
+      <Verses m={m} />
 
       <div className="mt-4 grid grid-cols-3 gap-3">
         <Tile
@@ -397,6 +497,54 @@ function MemberCard({
   );
 }
 
+const FIRST = 8;
+
+/** The verses where this speaker speaks, the first few open, the rest folded. */
+function Verses({ m }: { m: CastMember }) {
+  if (!m.refs.length)
+    return (
+      <p className="mt-2 font-ui text-xs text-ink-faint">
+        No tagged lines of speech.
+      </p>
+    );
+  const link = (r: Ref) => (
+    <Link
+      href={r.href}
+      target="_blank"
+      rel="noreferrer"
+      className="underline-offset-2 hover:text-ink hover:underline"
+    >
+      {r.label}
+    </Link>
+  );
+  const join = (refs: Ref[]) =>
+    refs.map((r, i) => (
+      <span key={r.href}>
+        {i ? ", " : ""}
+        {link(r)}
+      </span>
+    ));
+  const rest = m.refs.slice(FIRST);
+  const heading = `Speaks ${m.lines} ${m.lines === 1 ? "line" : "lines"} in ${m.refs.length} ${m.refs.length === 1 ? "verse" : "verses"}: `;
+  return (
+    <div className="mt-2 font-ui text-xs text-ink-muted">
+      <p>
+        <span className="text-ink">{heading}</span>
+        {join(m.refs.slice(0, FIRST))}
+        {rest.length ? "" : "."}
+      </p>
+      {rest.length ? (
+        <details className="mt-1">
+          <summary className="cursor-pointer text-ink-faint hover:text-ink">
+            and {rest.length} more
+          </summary>
+          <p className="mt-1">{join(rest)}.</p>
+        </details>
+      ) : null}
+    </div>
+  );
+}
+
 function Faces({
   id,
   name,
@@ -472,12 +620,24 @@ function Tile({
   );
 }
 
-function ExportBar({ cast, picks }: { cast: CastMember[]; picks: Picks }) {
+function ExportBar({
+  cast,
+  speakers,
+  picks,
+}: {
+  cast: CastMember[];
+  speakers: CastMember[];
+  picks: Picks;
+}) {
   const [show, setShow] = useState(false);
   const [copied, setCopied] = useState(false);
-  const byId = useMemo(() => new Map(cast.map((m) => [m.id, m])), [cast]);
+  const byId = useMemo(
+    () => new Map([...cast, ...speakers].map((m) => [m.id, m])),
+    [cast, speakers],
+  );
   const touched = Object.keys(picks).filter((id) => byId.has(id));
   const flagged = touched.filter((id) => picks[id]?.wrong).length;
+  const status = `${touched.length} of ${cast.length + speakers.length} changed, ${flagged} flagged`;
 
   const json = useMemo(() => {
     const out: Record<string, unknown> = {};
@@ -486,6 +646,7 @@ function ExportBar({ cast, picks }: { cast: CastMember[]; picks: Picks }) {
       const p = picks[id];
       if (!m || !p) continue;
       out[id] = {
+        section: m.section === "cast" ? "person" : "speaker",
         name: m.name,
         wears: m.portrait,
         confidence: m.confidence,
@@ -495,6 +656,8 @@ function ExportBar({ cast, picks }: { cast: CastMember[]; picks: Picks }) {
         swapTo: p.pick === "other" ? (p.swapTo ?? null) : null,
         wrong: Boolean(p.wrong),
         note: p.note?.trim() || null,
+        verses: m.refs.length,
+        firstVerse: m.refs[0]?.label ?? null,
       };
     }
     return JSON.stringify(
@@ -502,6 +665,7 @@ function ExportBar({ cast, picks }: { cast: CastMember[]; picks: Picks }) {
         page: "/design/portraits",
         exported: new Date().toISOString(),
         castSize: cast.length,
+        speakersSize: speakers.length,
         touched: Object.keys(out).length,
         flagged,
         picks: out,
@@ -509,7 +673,7 @@ function ExportBar({ cast, picks }: { cast: CastMember[]; picks: Picks }) {
       null,
       2,
     );
-  }, [picks, byId, cast.length, flagged]);
+  }, [picks, byId, cast.length, speakers.length, flagged]);
 
   const copy = async () => {
     await navigator.clipboard.writeText(json);
@@ -532,9 +696,7 @@ function ExportBar({ cast, picks }: { cast: CastMember[]; picks: Picks }) {
 
   return (
     <div className="fixed right-4 bottom-4 z-50 w-[min(26rem,calc(100vw-2rem))] rounded-xl border border-rule bg-surface-raised p-4 shadow-lift">
-      <p className="font-ui text-sm text-ink">
-        {touched.length} of {cast.length} people changed, {flagged} flagged
-      </p>
+      <p className="font-ui text-sm text-ink">{status}</p>
       <div className="mt-3 flex flex-wrap gap-2">
         <button type="button" onClick={copy} className={BUTTON}>
           {copied ? <Check size={14} /> : <Copy size={14} />}
