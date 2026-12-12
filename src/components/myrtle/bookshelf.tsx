@@ -49,7 +49,7 @@ const PLAIN: Record<string, [number, number]> = {
 };
 /** About how long a title runs at the spine's type size, in rem per letter. */
 const REM_PER_CHAR = 0.4;
-function spineSketch(
+export function spineSketch(
   osis: string,
   name: string,
   height: number,

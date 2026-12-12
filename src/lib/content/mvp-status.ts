@@ -847,6 +847,13 @@ export const DESIGN_MOCKS: {
   made: string;
 }[] = [
   {
+    title: "My Journey, rethought",
+    href: "/design/journey-rethink",
+    status: "approved",
+    note: "Road page cut, levels kept: pick a portrait, two or three new ones a level, named people from level 10, never Jesus or God. The row turns over to sets: cards to decks, chapters to books, stamps to passports, each a fan with the latest on top and one progress bar; a leather cover for every book, its words and framing by kind of book; awards for using Myrtle: days in a row, listening, watching, questions answered, reflections, notes, highlights, saved verses, words looked up, places visited",
+    made: "2026-12-12",
+  },
+  {
     title: "Passports on My Journey",
     href: "/design/journey-passports",
     status: "draft",

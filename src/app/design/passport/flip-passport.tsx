@@ -286,8 +286,11 @@ export function Cover({
   title = "The Whole Story",
   look = "whole-story",
   fraction,
+  bar,
 }: {
   arcs: Arc[];
+  /** Where the share bar sits, in cover px from the top, to line up with other covers beside it. */
+  bar?: { top: number; width: number; height: number };
   /** Another path's passport (the shelf on My Journey): its name, look and share stamped. */
   title?: string;
   look?: string;
@@ -369,7 +372,14 @@ export function Cover({
           )}
         </h3>
         {simple ? (
-          <span className="mb-10 mt-auto block h-[6px] w-[9.5rem] overflow-hidden rounded-full bg-[#d4b56a33]">
+          <span
+            className={
+              bar
+                ? "absolute left-1/2 block -translate-x-1/2 overflow-hidden rounded-full bg-[#d4b56a33]"
+                : "mb-10 mt-auto block h-[6px] w-[9.5rem] overflow-hidden rounded-full bg-[#d4b56a33]"
+            }
+            style={bar}
+          >
             <span
               className="block h-full rounded-full"
               style={{ width: `${share * 100}%`, background: FOIL }}
@@ -1350,10 +1360,12 @@ export function PlainCover({
   look,
   fraction,
   seal = null,
+  bar,
 }: {
   title?: string;
   look?: string;
   fraction?: number;
+  bar?: { top: number; width: number; height: number };
   /** The Scholar seal, once the path test is passed. */
   seal?: SealTier | null;
 } = {}) {
@@ -1367,6 +1379,7 @@ export function PlainCover({
         title={title}
         look={look}
         fraction={fraction}
+        bar={bar}
       />
     </div>
   );
