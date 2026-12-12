@@ -1,9 +1,17 @@
 import type { Metadata } from "next";
+import { cardBack } from "@/lib/content/card-back";
+import { visibleBooks } from "@/lib/content/site-content";
 import { journeyProps } from "../journey-props";
 import { JourneyView } from "../journey-view";
 
 export const metadata: Metadata = { title: "Cards · My Journey" };
 
 export default function Page() {
-  return <JourneyView {...journeyProps()} section="cards" />;
+  // each book's card back, for its face-down deck
+  const cardBacks = Object.fromEntries(
+    visibleBooks().map((b) => [b.id, cardBack(b.id)]),
+  );
+  return (
+    <JourneyView {...journeyProps()} cardBacks={cardBacks} section="cards" />
+  );
 }

@@ -48,8 +48,9 @@ import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { canonGenre, GENRE_LABEL } from "@/lib/content/read";
 import type { Award } from "@/lib/content/schema";
 import { addDays, localDay, type Day } from "@/lib/progress/dates";
-import { CollectibleCard } from "@/components/progress/collectible-card";
 import { FixedFace } from "@/components/progress/card-face";
+import { DeckShelf } from "@/components/progress/deck-shelf";
+import type { CardBackView } from "@/lib/content/card-back";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import {
   useFetchedJson,
@@ -120,6 +121,7 @@ const SECTION_TITLE: Record<JourneySection, string> = {
 export function JourneyView({
   covers = {},
   backs = {},
+  cardBacks = {},
   section,
   pathCount = 0,
 }: {
@@ -127,6 +129,8 @@ export function JourneyView({
   covers?: Record<string, BookCoverArt>;
   /** Each book's deck-back stand-ins, by slug. */
   backs?: Record<string, DeckStandins>;
+  /** Each book's card back, by slug (the Cards page's face-down decks). */
+  cardBacks?: Record<string, CardBackView>;
   section?: JourneySection;
   /** How many paths there are to walk (the hub's Paths row). */
   pathCount?: number;
@@ -196,7 +200,7 @@ export function JourneyView({
         </div>
       ) : section === "cards" ? (
         <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
-          <Cards j={j} faces={faces!} />
+          <Cards j={j} faces={faces!} backs={cardBacks} />
         </div>
       ) : section === "books" ? (
         <div className="mt-8 space-y-14 [&>section:first-child>h2:first-child]:sr-only">
@@ -1115,48 +1119,18 @@ function ReviewNow({
 
 /* ---------- cards ---------- */
 
-function Cards({ j, faces }: { j: Journey; faces: CardFaceDisplay[] }) {
-  // The folded books mount only once opened: each shelf fetches its deck.
-  const [allOpen, setAllOpen] = useState(false);
+function Cards({
+  j,
+  faces,
+  backs,
+}: {
+  j: Journey;
+  faces: CardFaceDisplay[];
+  backs: Record<string, CardBackView>;
+}) {
   if (faces.length === 0) return null;
   const standing = new Map(j.cards.map((c) => [c.idea, c]));
-  const books: Array<{ id: string; title: string; faces: CardFaceDisplay[] }> =
-    [];
-  for (const f of faces) {
-    const b = books.at(-1);
-    if (b && b.id === f.book) b.faces.push(f);
-    else books.push({ id: f.book, title: f.bookTitle, faces: [f] });
-  }
   const n = j.collectedCount;
-  const hasCards = (b: (typeof books)[number]) =>
-    b.faces.some((f) => standing.has(f.idea));
-  // Books with collected cards come first; the rest fold away so a reader's
-  // own cards aren't buried under rows of blank backs.
-  const started = books.filter(hasCards);
-  const notYet = books.filter((b) => !hasCards(b));
-  const shelf = (b: (typeof books)[number]) => (
-    <section key={b.id} aria-labelledby={`cards-${b.id}`}>
-      <h3 id={`cards-${b.id}`} className="font-reading text-2xl leading-tight">
-        {b.title}
-      </h3>
-      <ul className="mt-4 grid grid-cols-[repeat(auto-fill,240px)] justify-center gap-x-6 gap-y-8 sm:justify-start">
-        {b.faces.map((f) => {
-          const c = standing.get(f.idea);
-          return (
-            <li key={f.idea}>
-              <CollectibleCard
-                face={f}
-                collected={!!c}
-                strength={c?.strength}
-                practice={c?.practice}
-                heading="h4"
-              />
-            </li>
-          );
-        })}
-      </ul>
-    </section>
-  );
   return (
     <section aria-labelledby="cards">
       <RuledHeading id="cards">Cards</RuledHeading>
@@ -1167,26 +1141,12 @@ function Cards({ j, faces }: { j: Journey; faces: CardFaceDisplay[] }) {
             ? "You've collected your first card."
             : `You've collected ${n} cards.`}{" "}
         <span className="text-ink-muted">
-          Each review you come through gilds a card&apos;s edge a little more.
+          Open a deck to see its cards. Each review you come through gilds a
+          card&apos;s edge a little more.
         </span>
       </p>
-      <div className="mt-6 space-y-10">
-        {started.map(shelf)}
-        {notYet.length > 0 && (
-          <details
-            className="group"
-            onToggle={(e) => setAllOpen(e.currentTarget.open)}
-          >
-            <summary className="cursor-pointer font-ui text-ink-muted underline underline-offset-4">
-              {started.length > 0
-                ? `Cards still to find in ${notYet.length} more ${notYet.length === 1 ? "book" : "books"}`
-                : `See the cards in all ${notYet.length} books`}
-            </summary>
-            {allOpen && (
-              <div className="mt-6 space-y-10">{notYet.map(shelf)}</div>
-            )}
-          </details>
-        )}
+      <div className="mt-8">
+        <DeckShelf faces={faces} backs={backs} standing={standing} />
       </div>
     </section>
   );

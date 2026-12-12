@@ -121,7 +121,7 @@ export function DeckCard({
       <article className={cn("relative", className)} style={{ width }}>
         <Link
           href={`/read/${face.book}/open/${face.idea}`}
-          className="group relative block rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
+          className="group relative block rounded-md bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
         >
           <div
             inert
