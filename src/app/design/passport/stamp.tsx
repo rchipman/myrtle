@@ -479,6 +479,68 @@ function dateWidth(t: string, size: number) {
   return w;
 }
 
+/**
+ * How the ink came off the rubber, laid over a faint clean copy: small gaps where the pad was dry and a
+ * broad patch of lighter pressure. Seeded by
+ * the stamp's id, so each print is uneven in its own way and stays that way.
+ */
+export function InkTransfer({ id, seed }: { id: string; seed: number }) {
+  const s = seed % 997;
+  return (
+    <defs>
+      <filter id={id} x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.4"
+          numOctaves={2}
+          seed={s}
+          result="grain"
+        />
+        <feColorMatrix
+          in="grain"
+          type="matrix"
+          values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -6 0 0 0 4.5"
+          result="speck"
+        />
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.028"
+          numOctaves={1}
+          seed={s + 31}
+          result="wash"
+        />
+        <feColorMatrix
+          in="wash"
+          type="matrix"
+          values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2 0 0 0 1.95"
+          result="press"
+        />
+        <feComposite
+          in="speck"
+          in2="press"
+          operator="arithmetic"
+          k1="1"
+          result="mask"
+        />
+        <feComposite
+          in="SourceGraphic"
+          in2="mask"
+          operator="in"
+          result="print"
+        />
+        {/* A faint clean copy under the print, so every line still reads */}
+        <feComponentTransfer in="SourceGraphic" result="base">
+          <feFuncA type="linear" slope="0.4" />
+        </feComponentTransfer>
+        <feMerge>
+          <feMergeNode in="base" />
+          <feMergeNode in="print" />
+        </feMerge>
+      </filter>
+    </defs>
+  );
+}
+
 export function Stamp({
   id,
   place,
@@ -722,6 +784,7 @@ export function Stamp({
         opacity: state === "ghost" ? 0.6 : 1,
       }}
     >
+      {state === "inked" && <InkTransfer id={`${uid}-ink`} seed={h} />}
       <g
         fill="none"
         stroke={color}
@@ -729,6 +792,7 @@ export function Stamp({
         strokeLinecap="round"
         strokeLinejoin="round"
         style={{ color }}
+        filter={state === "inked" ? `url(#${uid}-ink)` : undefined}
       >
         {rings}
         {words}

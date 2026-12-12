@@ -5,7 +5,7 @@
 
 import type { CSSProperties } from "react";
 import { Flower } from "@/components/myrtle/brand";
-import { hash } from "./stamp";
+import { hash, InkTransfer } from "./stamp";
 
 const FELL = { fontFamily: "var(--font-im-fell), Georgia, serif" };
 const SANS = { fontFamily: "var(--font-geist), system-ui, sans-serif" };
@@ -76,75 +76,78 @@ export function Visa({
       aria-label={`Arc ${n} visa: ${title}, admitted`}
       style={{ transform: `rotate(${tilt}deg)`, opacity: 0.9 }}
     >
-      <g fill="none" stroke={ink}>
-        <rect
-          x={2}
-          y={2}
-          width={w - 4}
-          height={h - 4}
-          rx={4}
-          strokeWidth={2.4}
-        />
-        <rect
-          x={6.5}
-          y={6.5}
-          width={w - 13}
-          height={h - 13}
-          rx={2}
-          strokeWidth={0.9}
-        />
-        <circle cx={36} cy={h / 2} r={20} strokeWidth={1.4} />
-        <circle
-          cx={36}
-          cy={h / 2}
-          r={16.5}
-          strokeWidth={0.7}
-          strokeDasharray="1.6 1.6"
-        />
-        <path
-          d={`M64 22 H${w - 14} M64 ${h - 21} H${w - 14}`}
-          strokeWidth={0.7}
-        />
-      </g>
-      <g fill={ink} textAnchor="middle">
-        <text x={36} y={h / 2 + 6} fontSize={17} style={FELL}>
-          {n}
-        </text>
-        <text
-          x={cx}
-          y={17}
-          fontSize={7.5}
-          letterSpacing={3}
-          fontWeight={600}
-          style={SANS}
-        >
-          ADMITTED
-        </text>
-        {lines.map((t, i) => (
-          <text
-            key={t}
-            x={cx}
-            y={mid + 4.5 + (i - (lines.length - 1) / 2) * 13}
-            fontSize={12}
-            letterSpacing={0.5}
-            style={FELL}
-            {...(fits(t)
-              ? {}
-              : { textLength: room, lengthAdjust: "spacingAndGlyphs" })}
-          >
-            {t}
+      <InkTransfer id={`${id}-ink`} seed={hash(id)} />
+      <g filter={`url(#${id}-ink)`}>
+        <g fill="none" stroke={ink}>
+          <rect
+            x={2}
+            y={2}
+            width={w - 4}
+            height={h - 4}
+            rx={4}
+            strokeWidth={2.4}
+          />
+          <rect
+            x={6.5}
+            y={6.5}
+            width={w - 13}
+            height={h - 13}
+            rx={2}
+            strokeWidth={0.9}
+          />
+          <circle cx={36} cy={h / 2} r={20} strokeWidth={1.4} />
+          <circle
+            cx={36}
+            cy={h / 2}
+            r={16.5}
+            strokeWidth={0.7}
+            strokeDasharray="1.6 1.6"
+          />
+          <path
+            d={`M64 22 H${w - 14} M64 ${h - 21} H${w - 14}`}
+            strokeWidth={0.7}
+          />
+        </g>
+        <g fill={ink} textAnchor="middle">
+          <text x={36} y={h / 2 + 6} fontSize={17} style={FELL}>
+            {n}
           </text>
-        ))}
-        <text
-          x={cx}
-          y={h - 11}
-          fontSize={6.5}
-          letterSpacing={1.6}
-          fontWeight={500}
-          style={SANS}
-        >
-          ARC {n} · THE WHOLE STORY
-        </text>
+          <text
+            x={cx}
+            y={17}
+            fontSize={7.5}
+            letterSpacing={3}
+            fontWeight={600}
+            style={SANS}
+          >
+            ADMITTED
+          </text>
+          {lines.map((t, i) => (
+            <text
+              key={t}
+              x={cx}
+              y={mid + 4.5 + (i - (lines.length - 1) / 2) * 13}
+              fontSize={12}
+              letterSpacing={0.5}
+              style={FELL}
+              {...(fits(t)
+                ? {}
+                : { textLength: room, lengthAdjust: "spacingAndGlyphs" })}
+            >
+              {t}
+            </text>
+          ))}
+          <text
+            x={cx}
+            y={h - 11}
+            fontSize={6.5}
+            letterSpacing={1.6}
+            fontWeight={500}
+            style={SANS}
+          >
+            ARC {n} · THE WHOLE STORY
+          </text>
+        </g>
       </g>
     </svg>
   );

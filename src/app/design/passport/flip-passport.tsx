@@ -220,6 +220,24 @@ function InsideCover() {
   );
 }
 
+// The room an arc page leaves for its stamps once the heading, the visa and
+// the footer are in. A crowded arc gets more columns and smaller cells so the
+// visa always fits; the stamps run a little past their cells and overlap,
+// the way they do in a real passport.
+const GRID_W = 228;
+const GRID_H = 198;
+const OVERLAP = 1.15;
+function fitGrid(n: number) {
+  let best = { cols: 3, cell: 0, size: 0 };
+  for (const cols of [3, 4, 5]) {
+    const rows = Math.ceil(n / cols);
+    const cell = Math.floor(Math.min(GRID_W / cols, GRID_H / rows)) - 2;
+    const size = Math.min(80, Math.round(cell * OVERLAP));
+    if (size > best.size) best = { cols, cell, size };
+  }
+  return best;
+}
+
 function ArcPage({
   arc,
   index,
@@ -234,6 +252,9 @@ function ArcPage({
   visa: boolean;
 }) {
   const c = count(arc);
+  const fit = fitGrid(
+    arc.stops.reduce((k, x) => k + 1 + (x.side?.length ?? 0), 0),
+  );
   return (
     <Paper side={side}>
       <div className="flex h-full flex-col px-4 pb-3 pt-4">
@@ -245,7 +266,13 @@ function ArcPage({
             {arc.books}
           </p>
         </div>
-        <div className="mt-2 grid flex-1 grid-cols-3 content-start items-center justify-items-center gap-x-1 gap-y-1">
+        <div
+          className="mt-2 grid content-start items-center justify-items-center"
+          style={{
+            gridTemplateColumns: `repeat(${fit.cols}, 1fr)`,
+            gridAutoRows: fit.cell,
+          }}
+        >
           {arc.stops.flatMap((x) => {
             const main = (
               <Inking key={x.id} id={x.id} on={fresh === x.id}>
@@ -257,7 +284,7 @@ function ArcPage({
                   frame={FRAME_OF[x.id]}
                   ink={arc.ink}
                   state={x.got ? "inked" : "empty"}
-                  size={80}
+                  size={fit.size}
                 />
               </Inking>
             );
@@ -271,7 +298,7 @@ function ArcPage({
                   frame={FRAME_OF[y.id]}
                   ink={arc.ink}
                   state={y.got ? "inked" : "empty"}
-                  size={58}
+                  size={Math.round(fit.size * 0.72)}
                 />
               </Inking>
             ));
