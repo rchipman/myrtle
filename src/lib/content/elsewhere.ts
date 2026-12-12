@@ -101,7 +101,8 @@ let powersCache: ElsewhereEvent[] | undefined;
  * point on the map and a picture (the sheet's first figure).
  */
 function worldPowers(): ElsewhereEvent[] {
-  if (powersCache) return powersCache;
+  // kept for the process in a build; in dev, read fresh so new sheets show
+  if (powersCache && process.env.NODE_ENV === "production") return powersCache;
   powersCache = getContent()
     .entities.filter((e) => isVisible(e) && sheetTypeOf(e) === "power")
     .flatMap((e) => {
