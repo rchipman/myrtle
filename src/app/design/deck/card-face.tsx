@@ -10,7 +10,7 @@ import { cn } from "@/lib/cn";
 
 /**
  * The key-idea card's face at one fixed size (5:7), so it can share a flip
- * with the card back. Type scales with the card's width (1em = width / 18).
+ * with the card back. Type scales with the card's width (1em = width / 15).
  * `onFit` reports whether everything fits; in the mock an overflowing card
  * gets a red edge.
  *
@@ -46,7 +46,7 @@ export function FixedFace({
     onFit?.(ok);
   }, [face, width, verse, onFit]);
 
-  const art = Math.round(width * 0.26);
+  const art = Math.round(width * 0.22);
   return (
     <div
       className={cn(
@@ -56,7 +56,7 @@ export function FixedFace({
           : "border-rule",
         className,
       )}
-      style={{ width, fontSize: width / 18, padding: "1.1em 1.1em 0.9em" }}
+      style={{ width, fontSize: width / 15, padding: "0.9em 0.9em 0.75em" }}
     >
       {scene && (
         <div
@@ -104,14 +104,14 @@ export function FixedFace({
             <span className="h-px flex-1 bg-gilt/70" />
           </div>
         )}
-        <p className="font-ui text-[0.62em] font-semibold tracking-wide uppercase">
+        <p className="font-ui text-[0.68em] font-semibold tracking-wide uppercase">
           {face.bookTitle}
           {face.arcTitle && ` · ${face.arcTitle}`}
         </p>
-        <h3 className="mt-[0.2em] font-reading text-[1.2em] leading-tight font-medium text-balance">
+        <h3 className="mt-[0.2em] font-reading text-[1.15em] leading-tight font-medium text-balance">
           {face.title}
         </h3>
-        <p className="mt-[0.4em] font-reading text-[0.86em] leading-snug">
+        <p className="mt-[0.4em] font-reading text-[0.9em] leading-snug">
           {face.summary}
         </p>
         {verse && (
@@ -119,7 +119,7 @@ export function FixedFace({
             <VerseRule small />
             <blockquote
               lang="en"
-              className="read-scripture text-[0.86em] leading-snug italic"
+              className="read-scripture text-[0.9em] leading-snug italic"
             >
               <p>
                 <SpeechText
@@ -132,7 +132,7 @@ export function FixedFace({
         )}
       </div>
       {verse && (
-        <p className="relative shrink-0 pt-[0.4em] font-ui text-[0.6em] text-ink-muted">
+        <p className="relative shrink-0 pt-[0.4em] font-ui text-[0.68em] text-ink-muted">
           <cite className="font-semibold text-ink not-italic">
             {face.verse.refLabel}
           </cite>{" "}
