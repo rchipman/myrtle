@@ -89,6 +89,9 @@ function numbers(evs: Ev[]) {
   return `${ns.slice(0, -1).join(", ")} and ${ns.at(-1)}`;
 }
 
+/** Where an event happened; for a power, what it was. */
+const where = (e: ElsewhereEvent) => (e.power ? "Kingdom or empire" : e.place);
+
 export function ElsewhereMap({
   events: given,
   atlasHref,
@@ -148,7 +151,7 @@ export function ElsewhereMap({
           aria-label={
             many
               ? `${numbers(evs)}, ${evs.length} events near ${e.place.split(",").at(-1)!.trim()}`
-              : `${e.n}. ${e.when}, ${e.place}: ${e.title}`
+              : `${e.n}. ${e.when}, ${where(e)}: ${e.title}`
           }
           className="badge -mt-3 -ml-3 grid size-6 place-items-center rounded-full bg-ink font-ui text-xs font-bold text-page tabular-nums ring-2 ring-page transition-[scale] group-hover:scale-125 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink max-lg:-mt-[11px] max-lg:-ml-[11px] max-lg:size-[22px] max-lg:text-[0.6875rem]"
         >
@@ -208,7 +211,7 @@ export function ElsewhereMap({
                       {e.title}
                     </p>
                     <p className="mt-0.5 type-ui-caption text-ink-muted">
-                      {e.place}
+                      {where(e)}
                     </p>
                   </div>
                 </div>
@@ -305,7 +308,7 @@ export function ElsewhereMap({
                 {e.title}
               </p>
               <p className="truncate type-ui-caption text-ink-muted">
-                {e.place}
+                {where(e)}
               </p>
               <ReadMore e={e} />
             </div>

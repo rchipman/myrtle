@@ -399,6 +399,12 @@ export const LocationConfidence = z.enum([
 export const Place = z.object({
   ...entityBase,
   kind: z.literal("place"),
+  /**
+   * A kingdom or empire (sheet type power): the years it lasted, signed, BC
+   * negative. A power with years and a location can show on the
+   * "Elsewhere in the world" maps (Rob, 2026-12-12).
+   */
+  years: z.object({ from: z.number().int(), to: z.number().int() }).optional(),
   location: z
     .object({
       lat: z.number().min(-90).max(90),

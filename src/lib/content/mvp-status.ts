@@ -824,10 +824,10 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       return {
         id: "elsewhere",
         title: "Elsewhere in the world",
-        done: 'Each era and book page has an "Elsewhere in the world" map: numbered dots on a small world map, the Bible\'s lands ringed, the events listed below by number, and dots that would overlap merged into one whose card lists them. No events from the Bible\'s own lands, at most two to a place. Every event shown has its own one sheet, in the sheet layout, sourced beyond Wikipedia and only as long as the sources go, linked as "Read more" from its card and row.',
+        done: 'Each era and book page has an "Elsewhere in the world" map: numbered dots on a small world map, the Bible\'s lands ringed, the events listed below by number, and dots that would overlap merged into one whose card lists them. Up to four great powers of the time (the Maya, the Zhou, the Maurya) before the events, each a glossary entry with a "Kingdom or empire" sheet, so the Atlas and the context pane can use it too. Nothing from the Bible\'s own lands, at most two events to a place, no map for an era with no dates (Creation, Genesis). Every event or power shown has its own one sheet, in the sheet layout, sourced beyond Wikipedia and only as long as the sources go, linked as "Read more" from its card and row.',
         n: shown.filter((e) => e.href).length,
         of: shown.length,
-        detail: `Map live on era and book pages. Sheets written, of the ${shown.length} events shown. Marked draft, checked in the rigor pass (Rob, 2026-12-12)`,
+        detail: `Map live on era and book pages. Sheets written, of the ${shown.length} shown; powers on the maps: ${shown.filter((e) => e.power).length}. Marked draft, checked in the rigor pass (Rob, 2026-12-12)`,
       };
     })(),
   ];

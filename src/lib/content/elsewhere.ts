@@ -3,8 +3,17 @@
  * its map (Rob, 2026-12-12). Server only.
  */
 import { atlasWorldEvents } from "@/lib/atlas";
+import { swapPart } from "@/components/myrtle/art-swap";
+import { glossaryKey } from "@/lib/glossary";
+import { isVisible } from "@/lib/content/load";
+import { sheetTypeOf } from "@/lib/one-sheet";
+import { formatYears } from "@/lib/world-events";
 import type { AtlasWorldEvent } from "@/components/atlas/types";
-import { visibleArcs, visibleBooks } from "@/lib/content/site-content";
+import {
+  getContent,
+  visibleArcs,
+  visibleBooks,
+} from "@/lib/content/site-content";
 import { ERA_YEARS, type EraId } from "@/lib/story";
 
 /**
@@ -19,12 +28,16 @@ const inBibleLands = (e: { lat: number; lon: number }) =>
   e.lat >= BIBLE_LANDS.south &&
   e.lat <= BIBLE_LANDS.north;
 
+/** At most this many powers on one map; events fill the rest. */
+const POWERS = 4;
 /** At most this many events at one place (Rome had six in one era). */
 const PER_PLACE = 2;
 /** Events within this many degrees count as one place. */
 const SAME_PLACE = 1.5;
 
 export type ElsewhereEvent = AtlasWorldEvent & {
+  /** A kingdom or empire of the time, not one event (its glossary sheet). */
+  power?: true;
   /**
    * Its own sheet, once written ("Read more" on the card and the row). None
    * yet: the event one sheets are an MVP row on /status.
@@ -42,6 +55,15 @@ export function elsewhere(
   { n = 12, seed = 0 }: { n?: number; seed?: number } = {},
 ): ElsewhereEvent[] {
   if (!years) return [];
+  // a few great powers of the time first, then events (Rob, 2026-12-12:
+  // "fill the spots with prominent powers as well as events")
+  const powers = spread(
+    worldPowers().filter(
+      (w) => w.to >= years[0] && w.from <= years[1] && !inBibleLands(w),
+    ),
+    POWERS,
+    seed,
+  );
   const near = atlasWorldEvents().filter(
     (w) =>
       w.image &&
@@ -50,18 +72,8 @@ export function elsewhere(
       !inBibleLands(w),
   );
   // spread first, so the cap keeps the events best spaced in time
-  const step = near.length / n;
-  const order =
-    near.length <= n
-      ? near
-      : [
-          ...Array.from(
-            { length: n },
-            (_, i) => near[Math.floor(i * step + (seed % step))],
-          ),
-          ...near,
-        ];
-  const picked: ElsewhereEvent[] = [];
+  const order = [...spread(near, n, seed), ...near];
+  const picked: ElsewhereEvent[] = [...powers];
   for (const w of order) {
     if (picked.length >= n) break;
     if (picked.some((p) => p.id === w.id)) continue;
@@ -73,6 +85,63 @@ export function elsewhere(
   return picked.sort((a, b) => a.from - b.from);
 }
 
+/** `n` items spaced evenly through a list (all of it when it is short). */
+function spread<T>(list: T[], n: number, seed: number): T[] {
+  if (list.length <= n) return list;
+  const step = list.length / n;
+  return Array.from(
+    { length: n },
+    (_, i) => list[Math.floor(i * step + (seed % step))],
+  );
+}
+
+let powersCache: ElsewhereEvent[] | undefined;
+/**
+ * Kingdoms and empires with a glossary sheet, the years they lasted, a
+ * point on the map and a picture (the sheet's first figure).
+ */
+function worldPowers(): ElsewhereEvent[] {
+  if (powersCache) return powersCache;
+  powersCache = getContent()
+    .entities.filter((e) => isVisible(e) && sheetTypeOf(e) === "power")
+    .flatMap((e) => {
+      if (e.kind !== "place" || !e.years || !e.location) return [];
+      const fig = Object.values(e.sheet?.figures ?? {})[0];
+      if (!fig) return [];
+      const { from, to } = e.years;
+      return [
+        {
+          id: `power-${e.id}`,
+          power: true as const,
+          title: e.name,
+          text: e.summary,
+          image: {
+            src: fig.src,
+            alt: fig.alt,
+            title: fig.title,
+            credit: fig.credit,
+            sourceUrl: fig.sourceUrl,
+            focus: fig.focus,
+            ...swapPart(fig),
+          },
+          region: "",
+          realms: [],
+          place: e.name,
+          lat: e.location.lat,
+          lon: e.location.lon,
+          approximate: e.location.confidence !== "certain",
+          from,
+          to,
+          when: formatYears(from, to, true),
+          sources: [],
+          href: `/glossary/${glossaryKey(e.kind, e.id)}`,
+        },
+      ];
+    })
+    .sort((a, b) => a.from - b.from);
+  return powersCache;
+}
+
 /**
  * A book's events: from the span of the eras its stories are set in, its
  * place on the shelf as the seed so two books in one era differ.
@@ -81,7 +150,8 @@ export function elsewhereForBook(bookId: string): ElsewhereEvent[] {
   const books = visibleBooks();
   const at = books.findIndex((b) => b.id === bookId);
   const book = books[at];
-  if (!book) return [];
+  // a book set in an era with no dates (Genesis, at creation) has no map
+  if (!book || !ERA_YEARS[book.storyPlace as EraId]) return [];
   const spans = [
     ...new Set(
       visibleArcs(book.id).map(
