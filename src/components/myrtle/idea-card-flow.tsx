@@ -486,7 +486,8 @@ function DonePage({
           face={face}
           collected
           heading="h3"
-          className="mt-5 w-full max-w-sm text-left"
+          width={300}
+          className="mt-5 text-left"
         />
       )}
       <Link

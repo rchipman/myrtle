@@ -199,11 +199,7 @@ function CheckpointDone({
           </a>
         </div>
       )}
-      {face && (
-        <div className="max-w-xs">
-          <CollectibleCard face={face} collected={earned} heading="h4" />
-        </div>
-      )}
+      {face && <CollectibleCard face={face} collected={earned} heading="h4" />}
       {earned && further && <div className={CARD}>{further}</div>}
     </div>
   );
@@ -349,7 +345,7 @@ function SessionCards({
             : `${capital(count(s.questionsLeft, "question", "questions"))} left to collect ${faces.length === 1 ? "this step's card" : "this step's cards"}. Go through them again whenever you like.`
           : "Answer every question about an idea right to collect its card."}
       </p>
-      <ul className="mt-(--space-4) grid grid-cols-1 gap-(--space-4) sm:grid-cols-2">
+      <ul className="mt-(--space-4) grid grid-cols-[repeat(auto-fill,240px)] justify-center gap-x-6 gap-y-8 sm:justify-start">
         {faces.map((f) => (
           <li key={f.idea}>
             <CollectibleCard

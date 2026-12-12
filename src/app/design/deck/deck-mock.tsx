@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { CardBack } from "@/components/myrtle/card-back";
 import type { CardBackView } from "@/lib/content/card-back";
-import { FixedFace, type DeckFace } from "./card-face";
+import { FixedFace, type DeckFace } from "@/components/progress/card-face";
 
 type Motion = "flip" | "lift" | "tip" | "snap";
 

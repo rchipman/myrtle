@@ -1,6 +1,8 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
+import type { CSSProperties } from "react";
 import { ChevronDown } from "lucide-react";
 import { useLayoutEffect, useRef, useState } from "react";
 import { bookSketchSrc } from "@/components/myrtle/era-sketch";
@@ -18,10 +20,10 @@ import type { Translation } from "@/lib/content/schema";
 import type { SpeechSegment } from "@/lib/speech";
 
 /**
- * A face with its verse heard aloud and in the other translation
- * (quoteExtras, server-side), for the switch and the headphones in the foot.
+ * A card's verse heard aloud and in the other translation (quoteExtras,
+ * server-side; /api/cards/[book]), for the switch and the headphones in the foot.
  */
-export type DeckFace = CardFaceDisplay & {
+export type FaceExtras = {
   listen?: Listen;
   alt?: {
     translation: Translation;
@@ -30,6 +32,9 @@ export type DeckFace = CardFaceDisplay & {
     listen?: Listen;
   };
 };
+
+/** A face carrying its own extras (the deck mock). */
+export type DeckFace = CardFaceDisplay & FaceExtras;
 
 /**
  * The key-idea card's face at one fixed size (5:7), so it can share a flip
@@ -56,6 +61,10 @@ export function FixedFace({
   onFit,
   showOverflow = false,
   scene = true,
+  extras,
+  link = false,
+  heading: H = "h3",
+  edge,
   className,
 }: {
   face: DeckFace;
@@ -65,6 +74,13 @@ export function FixedFace({
   showOverflow?: boolean;
   /** Show the book's sketch faintly along the foot. */
   scene?: boolean;
+  /** The verse's audio and other translation, where the face lacks them. */
+  extras?: FaceExtras;
+  /** The title links to the idea (a tap elsewhere still turns the card). */
+  link?: boolean;
+  heading?: "h2" | "h3" | "h4";
+  /** The gilt edge for the card's strength (CollectibleCard). */
+  edge?: CSSProperties;
   className?: string;
 }) {
   const body = useRef<HTMLDivElement>(null);
@@ -72,12 +88,13 @@ export function FixedFace({
   const [atEnd, setAtEnd] = useState(false);
   const global = useTranslation();
   const [pick, setPick] = useState<Translation | null>(null);
-  const alt = face.alt;
+  const alt = face.alt ?? extras?.alt;
+  const listen = face.listen ?? extras?.listen;
   const shown = alt ? (pick ?? global) : face.translation;
   const words =
     alt && shown === alt.translation
       ? alt
-      : { ...face.verse, translation: face.translation, listen: face.listen };
+      : { ...face.verse, translation: face.translation, listen };
   // Measured again whenever the text reflows (the web font arriving, the
   // other translation), so the "more" chevron shows only on a card that
   // really scrolls.
@@ -112,7 +129,12 @@ export function FixedFace({
           : "border-rule",
         className,
       )}
-      style={{ width, fontSize: width / 15, padding: "0.9em 0.9em 0.75em" }}
+      style={{
+        ...edge,
+        width,
+        fontSize: width / 15,
+        padding: "0.9em 0.9em 0.75em",
+      }}
     >
       {scene && (
         <div
@@ -177,9 +199,20 @@ export function FixedFace({
         >
           {face.arcTitle ?? face.bookTitle}
         </p>
-        <h3 className="mt-[0.2em] font-reading text-[1.15em] leading-tight font-medium text-balance">
-          {face.title}
-        </h3>
+        <H className="mt-[0.2em] font-reading text-[1.15em] leading-tight font-medium text-balance">
+          {link ? (
+            <Link
+              href={face.href}
+              onClick={(e) => e.stopPropagation()}
+              onKeyDown={(e) => e.stopPropagation()}
+              className="decoration-gilt underline-offset-[0.2em] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+            >
+              {face.title}
+            </Link>
+          ) : (
+            face.title
+          )}
+        </H>
         <p className="mt-[0.4em] font-reading text-[0.9em] leading-snug">
           {face.summary}
         </p>

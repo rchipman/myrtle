@@ -2459,3 +2459,32 @@ html[data-player-docked] .panel-toggle-label {
     flex-shrink: 0;
   }
 }
+
+/* A key-idea card lifting as it turns over (components/progress/deck-card.tsx;
+   Rob, 2026-12-11: "lift and flip"). Two names, so each turn restarts it. */
+@keyframes deck-lift-a {
+  0%,
+  100% {
+    transform: none;
+  }
+  45% {
+    transform: translateY(-7%) scale(1.06);
+  }
+}
+@keyframes deck-lift-b {
+  0%,
+  100% {
+    transform: none;
+  }
+  45% {
+    transform: translateY(-7%) scale(1.06);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-deck-card] {
+    animation: none !important;
+  }
+  [data-deck-card] * {
+    transition-duration: 1ms !important;
+  }
+}

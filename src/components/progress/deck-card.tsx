@@ -1,0 +1,218 @@
+"use client";
+
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { useEffect, useState, type CSSProperties } from "react";
+import { CardBack } from "@/components/myrtle/card-back";
+import { Sprig } from "@/components/myrtle/ornament";
+import type { CardFaceDisplay } from "@/lib/card-faces";
+import { cn } from "@/lib/cn";
+import type { DeckView } from "@/lib/content/card-deck";
+import { MAX_STRENGTH } from "@/lib/progress/milestones";
+import { FixedFace } from "./card-face";
+
+/** Each book's deck, fetched once per tab (/api/cards/[book]). */
+const decks = new Map<string, DeckView | null>();
+const pending = new Map<string, Promise<DeckView | null>>();
+
+function loadDeck(book: string): Promise<DeckView | null> {
+  let p = pending.get(book);
+  if (!p) {
+    p = fetch(`/api/cards/${book}`)
+      .then((r) => (r.ok ? (r.json() as Promise<DeckView>) : null))
+      .catch(() => null)
+      .then((d) => {
+        decks.set(book, d);
+        return d;
+      });
+    pending.set(book, p);
+  }
+  return p;
+}
+
+/** A book's card back and its cards' verse audio and other translation. */
+export function useDeck(book: string): DeckView | null | undefined {
+  const [deck, setDeck] = useState(() => decks.get(book));
+  useEffect(() => {
+    let live = true;
+    void loadDeck(book).then((d) => live && setDeck(d));
+    return () => {
+      live = false;
+    };
+  }, [book]);
+  return decks.get(book) ?? deck;
+}
+
+/**
+ * The gilt edge: none at strength 0, then a little more gold with each review
+ * the card came through. `--gilt` is the brand's only gold, so it stays thin.
+ */
+const GILT_SHARE = [0, 40, 70, 100];
+
+function edge(strength: number): CSSProperties | undefined {
+  const s = Math.max(0, Math.min(MAX_STRENGTH, Math.round(strength)));
+  if (s === 0) return undefined;
+  return {
+    borderColor: `color-mix(in srgb, var(--gilt) ${GILT_SHARE[s]}%, var(--rule))`,
+    boxShadow:
+      s === MAX_STRENGTH
+        ? "inset 0 0 0 1px color-mix(in srgb, var(--gilt) 45%, transparent)"
+        : undefined,
+  };
+}
+
+const MS = 760;
+const EASE = "cubic-bezier(.3,.6,.2,1)";
+
+/** The back before the deck arrives: plain, the sprig in the middle. */
+function BlankBack({ width }: { width: number }) {
+  return (
+    <span
+      aria-hidden
+      className="flex aspect-[5/7] items-center justify-center rounded-md border border-rule bg-surface-sunken text-gilt"
+      style={{ width }}
+    >
+      <Sprig className="opacity-60" />
+    </span>
+  );
+}
+
+/**
+ * A key-idea card, the one card everywhere (Rob, 2026-12-11: "we now have
+ * canonical cards for all the books"; sizes by place: 180 small, 240 in a
+ * grid, 300 alone). One size front and back, 5:7.
+ *
+ * Collected, it lies face up (the face: FixedFace, its gilt edge growing with
+ * each review) and a tap lifts and turns it to its book's back and again.
+ * Not collected, it lies face down, with a way to open the idea under it.
+ * The back and the verse's audio and other translation come per book from
+ * /api/cards/[book].
+ */
+export function DeckCard({
+  face,
+  collected,
+  width = 240,
+  strength = 0,
+  practice = false,
+  heading = "h3",
+  className,
+}: {
+  face: CardFaceDisplay;
+  collected: boolean;
+  width?: number;
+  strength?: number;
+  practice?: boolean;
+  heading?: "h2" | "h3" | "h4";
+  className?: string;
+}) {
+  const deck = useDeck(face.book);
+  const [up, setUp] = useState(true);
+  const [turns, setTurns] = useState(0);
+  const back = deck?.back ? (
+    <CardBack back={deck.back} width={width} />
+  ) : (
+    <BlankBack width={width} />
+  );
+  const H = heading;
+
+  if (!collected)
+    return (
+      <article
+        className={cn("flex flex-col gap-2", className)}
+        style={{ width }}
+      >
+        {back}
+        <H className="font-reading text-base leading-snug text-ink-muted">
+          {face.title}
+          <span className="sr-only"> (not yet collected)</span>
+        </H>
+        <Link
+          href={`/read/${face.book}/open/${face.idea}`}
+          className="inline-flex items-center gap-1 self-start font-ui text-xs text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink"
+        >
+          Answer its questions to collect it
+          <ArrowRight aria-hidden className="size-3" />
+          <span className="sr-only">: {face.title}</span>
+        </Link>
+      </article>
+    );
+
+  const s = Math.max(0, Math.min(MAX_STRENGTH, strength));
+  const turn = () => {
+    setTurns((t) => t + 1);
+    setUp((u) => !u);
+  };
+  return (
+    <article className={cn("flex flex-col gap-2", className)} style={{ width }}>
+      {/* Not a <button>: the face holds its own (listen, BSB/KJV, the title link). */}
+      <div
+        role="button"
+        tabIndex={0}
+        data-deck-card=""
+        aria-pressed={!up}
+        aria-label={`Turn ${face.title} ${up ? "over" : "face up"}`}
+        onClick={turn}
+        onKeyDown={(e) => {
+          if (e.target !== e.currentTarget) return;
+          if (e.key !== "Enter" && e.key !== " ") return;
+          e.preventDefault();
+          turn();
+        }}
+        className="block cursor-pointer rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
+        style={{
+          width,
+          perspective: width * 5,
+          animation: turns
+            ? `deck-lift-${turns % 2 ? "a" : "b"} ${MS}ms ${EASE}`
+            : undefined,
+        }}
+      >
+        <div
+          className="relative grid text-left"
+          style={{
+            transformStyle: "preserve-3d",
+            transform: up ? "none" : "rotateY(180deg)",
+            transition: `transform ${MS}ms ${EASE}`,
+          }}
+        >
+          <div
+            inert={!up}
+            style={{ gridArea: "1/1", backfaceVisibility: "hidden" }}
+          >
+            <FixedFace
+              face={face}
+              width={width}
+              extras={deck?.extras[face.idea]}
+              link
+              heading={heading}
+              edge={edge(s)}
+            />
+          </div>
+          <div
+            inert={up}
+            style={{
+              gridArea: "1/1",
+              backfaceVisibility: "hidden",
+              transform: "rotateY(180deg)",
+            }}
+          >
+            {back}
+          </div>
+        </div>
+      </div>
+      {(practice || s > 0) && (
+        <p className="flex items-center gap-1.5 font-ui text-xs text-ink-muted">
+          {practice && (
+            <>
+              <span aria-hidden className="size-1.5 rounded-full bg-ink" />
+              Ready for practice
+            </>
+          )}
+        </p>
+      )}
+      <span className="sr-only">
+        Collected. Strength {s} of {MAX_STRENGTH}.
+      </span>
+    </article>
+  );
+}

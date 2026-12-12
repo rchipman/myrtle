@@ -1096,6 +1096,8 @@ function ReviewNow({
 /* ---------- cards ---------- */
 
 function Cards({ j, faces }: { j: Journey; faces: CardFaceDisplay[] }) {
+  // The folded books mount only once opened: each shelf fetches its deck.
+  const [allOpen, setAllOpen] = useState(false);
   if (faces.length === 0) return null;
   const standing = new Map(j.cards.map((c) => [c.idea, c]));
   const books: Array<{ id: string; title: string; faces: CardFaceDisplay[] }> =
@@ -1117,7 +1119,7 @@ function Cards({ j, faces }: { j: Journey; faces: CardFaceDisplay[] }) {
       <h3 id={`cards-${b.id}`} className="font-reading text-2xl leading-tight">
         {b.title}
       </h3>
-      <ul className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+      <ul className="mt-4 grid grid-cols-[repeat(auto-fill,240px)] justify-center gap-x-6 gap-y-8 sm:justify-start">
         {b.faces.map((f) => {
           const c = standing.get(f.idea);
           return (
@@ -1151,13 +1153,18 @@ function Cards({ j, faces }: { j: Journey; faces: CardFaceDisplay[] }) {
       <div className="mt-6 space-y-10">
         {started.map(shelf)}
         {notYet.length > 0 && (
-          <details className="group">
+          <details
+            className="group"
+            onToggle={(e) => setAllOpen(e.currentTarget.open)}
+          >
             <summary className="cursor-pointer font-ui text-ink-muted underline underline-offset-4">
               {started.length > 0
                 ? `Cards still to find in ${notYet.length} more ${notYet.length === 1 ? "book" : "books"}`
                 : `See the cards in all ${notYet.length} books`}
             </summary>
-            <div className="mt-6 space-y-10">{notYet.map(shelf)}</div>
+            {allOpen && (
+              <div className="mt-6 space-y-10">{notYet.map(shelf)}</div>
+            )}
           </details>
         )}
       </div>

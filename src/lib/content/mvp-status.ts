@@ -908,12 +908,11 @@ export function reviews(): Review[] {
       state: "Waiting on you",
     },
     {
-      title: "Deck and card flip",
-      href: "/design/deck",
+      title: "Deck cards in place",
+      href: "/journey/cards",
       decide:
-        "The card's size. Settled: it turns over with lift and flip, and the front is the ringed portrait, verse with headphones and BSB/KJV, faint scene, and text that scrolls above a fixed sprig foot.",
-      state: "Mock waiting on you",
-      blocks: "the card flip on My Journey and the paths",
+        "Look at the real cards on My Journey, the review, the paths and the end of an idea (240 in grids, 300 alone). Should the home path card's small thumbnails become 180 cards too?",
+      state: "On dev, waiting on you",
     },
     {
       title: "Key-idea check findings",
