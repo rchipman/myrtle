@@ -1,7 +1,7 @@
 {
   "id": "whole-story",
   "title": "The Whole Story",
-  "summary": "The Bible's grand story in order, one short step at a time, from creation to the return from exile, then Mark's Gospel.",
+  "summary": "The Bible's grand story in order, one short step at a time, from creation through Israel's kings and exile to the birth, death and rising of Jesus, then on to the early church and Revelation.",
   "kind": "whole-story",
   "scene": "scene-creation",
   "arcs": [
@@ -56,7 +56,7 @@
       "quizzes": ["good-world-quiz", "garden-and-the-choice-quiz"],
       "reflect": "What do you think it means for every person to be made in God's image?",
       "stamp": {
-        "place": "Eden"
+        "place": "EDEN"
       },
       "claims": [
         {
@@ -101,7 +101,7 @@
       "quizzes": ["flood-and-covenant-quiz", "babel-quiz"],
       "reflect": "Why might a story about many languages matter to readers today?",
       "stamp": {
-        "place": "Shinar"
+        "place": "SHINAR"
       },
       "claims": [
         {
@@ -176,7 +176,7 @@
       "quizzes": ["leave-your-country-quiz", "binding-of-isaac-quiz"],
       "reflect": "Abram left home without knowing where he would end up. What would make that kind of trust possible?",
       "stamp": {
-        "place": "Ur"
+        "place": "UR"
       },
       "claims": [
         {
@@ -266,7 +266,7 @@
       ],
       "reflect": "Jacob gets a new name after a night of struggle. Has a hard time ever changed how you see yourself?",
       "stamp": {
-        "place": "The Jabbok"
+        "place": "THE JABBOK"
       },
       "claims": [
         {
@@ -317,7 +317,7 @@
       "quizzes": ["coat-and-the-pit-quiz", "meant-for-good-quiz"],
       "reflect": "Joseph says God meant for good what his brothers meant for harm. Where have you seen good come out of something hard?",
       "stamp": {
-        "place": "Egypt"
+        "place": "EGYPT"
       },
       "claims": [
         {
@@ -381,7 +381,7 @@
       "quizzes": ["a-new-king-quiz", "burning-bush-quiz"],
       "reflect": "Moses asks God, “Who am I?” before he goes. When have you felt too small for something?",
       "stamp": {
-        "place": "Horeb"
+        "place": "HOREB"
       },
       "claims": [
         {
@@ -474,7 +474,7 @@
       "quizzes": ["passover-lamb-quiz", "through-the-sea-quiz"],
       "reflect": "Israel was told to remember this night every year. Why do you think remembering matters so much?",
       "stamp": {
-        "place": "The Red Sea"
+        "place": "THE RED SEA"
       },
       "claims": [
         {
@@ -548,7 +548,7 @@
       "quizzes": ["ten-words-quiz", "golden-calf-quiz"],
       "reflect": "The Ten Commandments begin with what God has already done. Why might rules start with a rescue?",
       "stamp": {
-        "place": "Sinai"
+        "place": "SINAI"
       },
       "claims": [
         {
@@ -617,7 +617,7 @@
       "quizzes": ["twelve-spies-quiz", "hear-o-israel-quiz"],
       "reflect": "Ten spies saw giants and two saw a good land. What makes people see the same thing so differently?",
       "stamp": {
-        "place": "Kadesh"
+        "place": "KADESH"
       },
       "claims": [
         {
@@ -1428,159 +1428,962 @@
       "status": "draft"
     },
     {
-      "id": "the-beginning-of-the-good-news",
-      "title": "The beginning of the good news",
+      "id": "word-became-flesh",
+      "title": "The Word became flesh",
       "era": "jesus",
-      "recap": "The last steps left God's people home from exile, rebuilding and waiting. The steps for the years in between and for Jesus' birth are still being written, so the path jumps ahead here. Mark's Gospel opens fast, with John in the wilderness and Jesus calling his first followers.",
+      "arc": "the-king-has-come",
+      "when": "About 6 to 4 BC (debated)",
+      "recap": "About four hundred years pass after Nehemiah. Persia falls to Alexander the Great, and Greek kings rule the east. The Maccabees win Judea back for a time, until Rome takes over and makes Herod king. Then, in Herod's days, an angel visits a young woman in Nazareth. Mary and Joseph travel to Bethlehem, and her son is born there. This session opens with John's poem about the Word and follows the shepherds to the manger.",
+      "world": "Luke says a Roman census brought the couple to Bethlehem. The census he names, under Quirinius, is dated about ten years after Herod died, and scholars debate how the two fit. The word often read as \"inn\" may mean a guest room in a family home. Shepherds were looked down on in Jesus' time, yet they hear the news first.",
+      "ideas": ["the-word-became-flesh", "shepherds-and-angels"],
+      "seeIt": {
+        "place": "bethlehem",
+        "ref": "Luke 2:4",
+        "caption": "Joseph goes up from Nazareth to Bethlehem, the town of David, with Mary."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "mary-mother-of-jesus"
+      },
+      "quizzes": ["the-word-became-flesh-quiz", "shepherds-and-angels-quiz"],
+      "reflect": "God came as a baby, and the first to hear were shepherds on night watch. Why might God start with people like them?",
+      "stamp": {
+        "place": "BETHLEHEM"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "When was Jesus born?",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-chronology-of-jesus",
+            "wikipedia-date-of-birth-of-jesus"
+          ],
+          "positions": [
+            {
+              "label": "6 to 4 BC",
+              "text": "Most scholars place the birth between 6 and 4 BC, before Herod's death, usually dated 4 BC.",
+              "sources": [
+                "wikipedia-chronology-of-jesus",
+                "wikipedia-date-of-birth-of-jesus"
+              ]
+            },
+            {
+              "label": "A little later",
+              "text": "Some recent scholars date Herod's death to 1 BC, which would allow a birth a few years later.",
+              "sources": ["wikipedia-herod-the-great"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Alexander conquered Persia in the 330s BC; Greek kings followed; the Maccabees revolted and the Hasmoneans ruled Judea until Rome invaded in 63 BC; Rome's Senate made Herod king, and he took power in 37 BC.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-wars-of-alexander-the-great",
+            "wikipedia-hanukkah",
+            "wikipedia-hasmonean-dynasty",
+            "wikipedia-herod-the-great"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Gabriel is sent to Mary in Nazareth in the days of Herod; Joseph and Mary go to Bethlehem, where Jesus is born and laid in a manger; the Word became flesh; the shepherds find the baby.",
+          "certainty": "scripture",
+          "refs": [
+            "Luke 1:5",
+            "Luke 1:26-27",
+            "Luke 2:4-7",
+            "John 1:1",
+            "John 1:14",
+            "Luke 2:15-16"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "How does Luke's census under Quirinius fit with a birth under Herod?",
+          "certainty": "debated",
+          "refs": ["Luke 2:1-2", "Matt 2:1"],
+          "sources": ["wikipedia-census-of-quirinius"],
+          "positions": [
+            {
+              "label": "Luke erred",
+              "text": "Most critical scholars think Luke confused the census of AD 6 with an earlier date.",
+              "sources": ["wikipedia-census-of-quirinius"]
+            },
+            {
+              "label": "An earlier count",
+              "text": "Some scholars propose an earlier registration or another reading of Luke's Greek that removes the clash.",
+              "sources": ["wikipedia-census-of-quirinius"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Was there no room at an inn, or in a guest room?",
+          "certainty": "debated",
+          "refs": ["Luke 2:7"],
+          "sources": ["wikipedia-nativity-of-jesus", "carlson-kataluma-2010"],
+          "positions": [
+            {
+              "label": "An inn",
+              "text": "The word katalyma has long been read as an inn, the reading of many older translations.",
+              "sources": ["wikipedia-nativity-of-jesus"]
+            },
+            {
+              "label": "A guest room",
+              "text": "The word may mean a room in a private home; Carlson argues it means a place to stay too small for a birth.",
+              "sources": [
+                "wikipedia-nativity-of-jesus",
+                "carlson-kataluma-2010"
+              ]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Shepherds were regarded negatively by Jews in Jesus' time.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-nativity-of-jesus"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "follow-me",
+      "title": "Follow me",
+      "era": "jesus",
+      "arc": "the-king-has-come",
+      "when": "About AD 28",
+      "recap": "About thirty years later, Jesus has grown up in Nazareth. His relative John is baptizing crowds in the Jordan River and calling them to turn back to God. Jesus comes to be baptized, and a voice from heaven calls him the beloved Son. Then he goes north to Galilee, where fishermen work the lake. This session follows Jesus to the river and then to the shore, where he calls Simon, Andrew, James and John to follow him.",
+      "world": "Galilee was ruled by Herod Antipas, a son of Herod the Great, as a client of Rome. In 1986 a fishing boat from about this era was found in the mud by the Sea of Galilee. It shows the kind of boat fishermen like Peter may have used. A disciple did more than learn lessons. He followed his teacher and copied his whole way of life.",
       "ideas": ["baptized-and-named", "follow-me"],
       "seeIt": {
-        "place": "jordan-river",
-        "ref": "Mark 1:9",
-        "caption": "Jesus comes from Nazareth in Galilee and is baptized in the Jordan."
+        "place": "sea-of-galilee",
+        "ref": "Mark 1:16",
+        "caption": "Jesus walks beside the Sea of Galilee and sees Simon and Andrew casting their nets."
       },
       "spotlight": {
         "kind": "person",
         "id": "john-the-baptist"
       },
       "quizzes": ["baptized-and-named-quiz", "follow-me-quiz"],
-      "reflect": "What do you think made those fishermen leave their nets?",
-      "minutes": 15
+      "reflect": "Simon and Andrew left their nets at once. What would be hardest for you to leave behind to follow Jesus?",
+      "stamp": {
+        "place": "GALILEE"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Most scholars date the start of Jesus' ministry to around AD 27 to 29.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-chronology-of-jesus"],
+          "section": "when"
+        },
+        {
+          "text": "Jesus was about thirty when he began; John baptized in the Jordan and called people to repent; the voice from heaven names Jesus the beloved Son; Jesus calls Simon, Andrew, James and John by the sea.",
+          "certainty": "scripture",
+          "refs": [
+            "Luke 3:23",
+            "Luke 1:36",
+            "Mark 1:4-5",
+            "Mark 1:9-11",
+            "Mark 1:14-20"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Herod Antipas, a son of Herod the Great, ruled Galilee and Perea as a client of Rome from 4 BC to AD 39.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-herod-antipas"],
+          "section": "world"
+        },
+        {
+          "text": "The Sea of Galilee Boat, found in 1986, dates to about 50 BC to AD 50 and is the sort of boat used in Jesus' time, with no direct link to him.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-sea-of-galilee-boat"],
+          "section": "world"
+        },
+        {
+          "text": "A disciple followed a teacher and imitated the teacher's whole way of life.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-disciple-christianity"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
     },
     {
-      "id": "authority-and-stories",
-      "title": "Authority and stories",
+      "id": "upside-down-kingdom",
+      "title": "The upside-down kingdom",
       "era": "jesus",
-      "recap": "Last time, Jesus was baptized and called his first disciples. Now crowds pack a house in Capernaum, and Jesus forgives and heals. Then he teaches about God's kingdom in stories.",
-      "ideas": ["forgiveness-and-authority", "stories-of-the-kingdom"],
+      "arc": "the-king-has-come",
+      "when": "About AD 28 to 29",
+      "recap": "Jesus makes Capernaum, a fishing town on the lake, his home base. Crowds come from all over Galilee and beyond. On a hillside he teaches what God's kingdom looks like: the poor in spirit are blessed, enemies are to be loved, and prayer is done in secret. Later, when religious leaders grumble that he eats with sinners, he tells stories of a lost sheep, a lost coin and a lost son. This session hears the Sermon on the Mount and the stories of the lost.",
+      "world": "Capernaum was a fishing village on the north shore of the Sea of Galilee, and Jesus made it the center of his work in Galilee. Tax collectors were hated for their greed and for working with the Roman occupiers, so eating with them was a scandal. In Jesus' story, the father sees his son far off and runs to hug him.",
+      "ideas": ["but-i-tell-you", "lost-and-found"],
       "seeIt": {
-        "place": "capernaum",
-        "ref": "Mark 2:1-4",
-        "caption": "Friends lower a paralyzed man through the roof of a house in Capernaum."
+        "place": "galilee",
+        "ref": "Matt 5:1",
+        "caption": "Seeing the crowds, Jesus goes up on the mountain and sits down to teach."
       },
       "spotlight": {
         "kind": "place",
         "id": "capernaum"
       },
-      "quizzes": [
-        "forgiveness-and-authority-quiz",
-        "stories-of-the-kingdom-quiz"
+      "quizzes": ["but-i-tell-you-quiz", "lost-and-found-quiz"],
+      "reflect": "Jesus said to love your enemies. Who is hard for you to love, and what would one small step look like?",
+      "stamp": {
+        "place": "THE MOUNT"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Most scholars date Jesus' ministry to around AD 27 to 29.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-chronology-of-jesus"],
+          "section": "when"
+        },
+        {
+          "text": "Jesus settles in Capernaum; crowds come from Galilee and beyond; he teaches on the mountain about the poor in spirit, loving enemies and praying in secret; Pharisees and scribes grumble that he eats with sinners, and he tells of the lost sheep, coin and son.",
+          "certainty": "scripture",
+          "refs": [
+            "Matt 4:13",
+            "Matt 4:25",
+            "Matt 5:1-3",
+            "Matt 5:44",
+            "Matt 6:6",
+            "Luke 15:1-32"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Capernaum was a fishing village on the northern shore of the Sea of Galilee, which Jesus chose as the center of his ministry in Galilee.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-capernaum"],
+          "section": "world"
+        },
+        {
+          "text": "Tax collectors were reviled for greed and collaboration with the Roman occupiers.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tax-collector"],
+          "section": "world"
+        },
+        {
+          "text": "The father sees his son far off, runs, and embraces him.",
+          "certainty": "scripture",
+          "refs": ["Luke 15:20"],
+          "section": "world"
+        }
       ],
-      "reflect": "Which of the kingdom stories stays with you, and why?",
-      "minutes": 15
+      "status": "draft"
     },
     {
       "id": "who-do-you-say",
       "title": "Who do you say I am?",
       "era": "jesus",
-      "recap": "Last time, Jesus taught by the lake in parables. Now, near Caesarea Philippi, he asks his disciples who they think he is. Peter answers, and then Jesus says the Messiah must suffer.",
-      "ideas": ["who-do-you-say", "suffering-messiah"],
+      "arc": "the-king-has-come",
+      "when": "About AD 29",
+      "recap": "Far north of the lake, near the town of Caesarea Philippi, Jesus asks his disciples who people say he is. Some say John the Baptist, others Elijah. Peter answers that he is the Christ. Then Jesus begins to teach that he must suffer, be killed and rise again. Later, near Jerusalem, his friend Lazarus dies, and Jesus calls him out of the tomb after four days. This session asks Peter's question and stands at Lazarus's grave.",
+      "world": "Caesarea Philippi sat by a spring at the foot of Mount Hermon. Its cave held shrines to the Greek god Pan, and Herod had built a temple to Augustus nearby. So Jesus asked who he was in a place full of other gods and of Caesar. Bethany, Lazarus's village, was less than two miles from Jerusalem.",
+      "ideas": ["who-do-you-say", "lazarus-come-out"],
       "seeIt": {
         "place": "caesarea-philippi",
         "ref": "Mark 8:27",
-        "caption": "Jesus and his disciples walk to the villages around Caesarea Philippi."
-      },
-      "spotlight": {
-        "kind": "place",
-        "id": "caesarea-philippi"
-      },
-      "quizzes": ["who-do-you-say-quiz", "suffering-messiah-quiz"],
-      "reflect": "Why do you think Peter found the idea of a suffering Messiah so hard to accept?",
-      "minutes": 15
-    },
-    {
-      "id": "the-road-up",
-      "title": "On the road up",
-      "era": "jesus",
-      "recap": "Last time, Peter called Jesus the Messiah. Now three disciples see him changed on a mountain. On the road to Jerusalem, Jesus teaches that the greatest is the one who serves.",
-      "ideas": ["on-the-mountain", "greatness-is-serving"],
-      "seeIt": {
-        "place": "jerusalem",
-        "ref": "Mark 10:32",
-        "caption": "Jesus walks ahead of his disciples on the road up to Jerusalem."
+        "caption": "Jesus and his disciples set out for the villages around Caesarea Philippi."
       },
       "spotlight": {
         "kind": "person",
-        "id": "elijah"
+        "id": "lazarus"
       },
-      "quizzes": ["on-the-mountain-quiz", "greatness-is-serving-quiz"],
-      "reflect": "Where have you seen someone lead by serving?",
-      "minutes": 15
+      "quizzes": ["who-do-you-say-quiz", "lazarus-come-out-quiz"],
+      "reflect": "Jesus asked his friends who they said he was. How would you answer him today?",
+      "stamp": {
+        "place": "CAESAREA"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Most scholars date Jesus' ministry to around AD 27 to 29, ending with his death between AD 30 and 36.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-chronology-of-jesus"],
+          "section": "when"
+        },
+        {
+          "text": "At Caesarea Philippi people say John the Baptist or Elijah; Peter says Jesus is the Christ; Jesus teaches that he must suffer, be killed and rise; Lazarus dies at Bethany and Jesus calls him out after four days.",
+          "certainty": "scripture",
+          "refs": ["Mark 8:27-31", "John 11:1", "John 11:17", "John 11:39-44"],
+          "section": "recap"
+        },
+        {
+          "text": "Banias, at Caesarea Philippi, lies at the foot of Mount Hermon by a spring; its cave held shrines to Pan, and Herod built a temple to Augustus at the site; Philip founded Caesarea Philippi there.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-banias"],
+          "section": "world"
+        },
+        {
+          "text": "Bethany was a little less than two miles from Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["John 11:18"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
     },
     {
-      "id": "king-and-temple",
-      "title": "A king and a temple",
+      "id": "the-cross",
+      "title": "The cross",
       "era": "jesus",
-      "recap": "Last time, Jesus taught about serving on the road to Jerusalem. Now he rides into the city on a colt while crowds shout. The next day he clears the temple courts.",
-      "ideas": ["king-on-a-colt", "house-of-prayer"],
+      "arc": "the-king-has-come",
+      "when": "AD 30 or 33 (debated)",
+      "recap": "Jesus comes to Jerusalem for the Passover, the feast that remembers the escape from Egypt, and crowds of pilgrims fill the city. On his last night he washes his disciples' feet like a servant and gives them a new command to love one another. That night he is arrested, and by morning the governor, Pontius Pilate, hands him over to be crucified outside the city. Before he dies he says that it is finished. This session stays at the table and at the cross.",
+      "world": "Judea was ruled by a Roman governor, Pontius Pilate. A stone found at Caesarea in 1961 bears his name. The high priest Caiaphas was appointed by a Roman governor and held office for about eighteen years. Rome used crucifixion to punish slaves, pirates and enemies of the state. In the Bible, washing a guest's feet was a servant's job.",
+      "ideas": ["he-washed-their-feet", "it-is-finished"],
+      "seeIt": {
+        "place": "golgotha",
+        "ref": "John 19:17",
+        "caption": "Carrying his own cross, Jesus goes out to the Place of the Skull, called Golgotha."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "pontius-pilate"
+      },
+      "quizzes": ["he-washed-their-feet-quiz", "it-is-finished-quiz"],
+      "reflect": "Jesus washed his friends' feet the night before he died. What would it look like for you to serve someone this week?",
+      "stamp": {
+        "place": "GOLGOTHA"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "In what year did Jesus die?",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-chronology-of-jesus",
+            "wikipedia-crucifixion-of-jesus"
+          ],
+          "positions": [
+            {
+              "label": "AD 30",
+              "text": "Many scholars favor a Passover-time death in AD 30; Humphreys and Waddington give 7 April AD 30 as one option.",
+              "sources": ["wikipedia-chronology-of-jesus"]
+            },
+            {
+              "label": "AD 33",
+              "text": "Others favor 3 April AD 33, the date Fotheringham and Schaefer argue for.",
+              "sources": ["wikipedia-chronology-of-jesus"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Many go up to Jerusalem for the Passover; a large crowd greets Jesus; he washes his disciples' feet and gives a new command to love; he is arrested, Pilate hands him over, he is crucified at Golgotha outside the city and says, It is finished.",
+          "certainty": "scripture",
+          "refs": [
+            "Exod 12:14",
+            "John 11:55",
+            "John 12:12-13",
+            "John 13:1-5",
+            "John 13:34",
+            "John 18:12",
+            "John 19:16-20",
+            "John 19:30"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Pontius Pilate was prefect of Judea; a stone naming him was found at Caesarea Maritima in 1961.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-pontius-pilate", "wikipedia-pilate-stone"],
+          "section": "world"
+        },
+        {
+          "text": "Caiaphas was appointed high priest in AD 18 by the Roman prefect Valerius Gratus and served until AD 36.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-caiaphas"],
+          "section": "world"
+        },
+        {
+          "text": "Rome used crucifixion to punish slaves, pirates and enemies of the state.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-crucifixion"],
+          "section": "world"
+        },
+        {
+          "text": "Abigail offers as a servant to wash the feet of David's servants.",
+          "certainty": "scripture",
+          "refs": ["1 Sam 25:41"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "he-is-risen",
+      "title": "He is risen",
+      "era": "jesus",
+      "arc": "the-king-has-come",
+      "when": "On the third day",
+      "recap": "Jesus is buried before the Sabbath in a new tomb cut into rock, and a large stone is rolled across the door. Early on Sunday, women who had followed him from Galilee come with spices. They find the stone rolled away and the tomb empty, and angels tell them that he has risen. Later Jesus meets his followers on a mountain in Galilee and sends them to make disciples of all nations. This session goes to the empty tomb, the heart of Christian faith.",
+      "world": "The Gospels proclaim that Jesus rose from the dead, and Christians believe it. Historians differ on the empty tomb: some think it is likely history, while others doubt it. Women are the first witnesses in every Gospel. Some scholars say women's word counted for less in that world, which makes the story an odd one to invent, while others question that view.",
+      "ideas": ["he-has-risen", "go-and-make-disciples"],
       "seeIt": {
         "place": "jerusalem",
-        "ref": "Mark 11:1",
-        "caption": "Jesus comes near Jerusalem by Bethphage and Bethany, at the Mount of Olives."
+        "ref": "Luke 24:1",
+        "caption": "Early on the first day of the week, the women come to the tomb with the spices they prepared."
       },
       "spotlight": {
-        "kind": "place",
-        "id": "jerusalem-temple"
+        "kind": "person",
+        "id": "mary-magdalene"
       },
-      "quizzes": ["king-on-a-colt-quiz", "house-of-prayer-quiz"],
-      "reflect": "What do you think the crowds expected from a king riding into Jerusalem?",
-      "minutes": 15
+      "quizzes": ["he-has-risen-quiz", "go-and-make-disciples-quiz"],
+      "reflect": "The women ran to tell what they had found, and at first no one believed them. If Jesus really rose, what would change for you?",
+      "stamp": {
+        "place": "THE TOMB"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Jesus is to be crucified and rise again on the third day.",
+          "certainty": "scripture",
+          "refs": ["Luke 24:7"],
+          "section": "when"
+        },
+        {
+          "text": "Jesus is laid in a new rock-cut tomb with a stone at the door before the Sabbath; the women from Galilee come with spices on the first day of the week, find the stone rolled away and the body gone, and are told he has risen; the eleven meet Jesus on a mountain in Galilee and are sent to make disciples of all nations.",
+          "certainty": "scripture",
+          "refs": [
+            "Luke 23:53-56",
+            "Matt 27:60",
+            "Luke 24:1-6",
+            "Matt 28:16-20"
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Was the tomb really found empty?",
+          "certainty": "debated",
+          "sources": ["wikipedia-empty-tomb"],
+          "positions": [
+            {
+              "label": "Likely history",
+              "text": "N. T. Wright and Dale Allison argue the tomb was found empty.",
+              "sources": ["wikipedia-empty-tomb"]
+            },
+            {
+              "label": "Doubted",
+              "text": "Bart Ehrman rejects the empty tomb as history, and Geza Vermes did not read it literally.",
+              "sources": ["wikipedia-empty-tomb"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Did women's testimony count for less, making the story unlikely to be invented?",
+          "certainty": "debated",
+          "refs": ["Luke 24:10-11"],
+          "sources": ["wikipedia-mary-magdalene", "wikipedia-empty-tomb"],
+          "positions": [
+            {
+              "label": "It counted for less",
+              "text": "Ehrman wrote in 2006 that women were seen as unreliable witnesses, and Allison sees women as first witnesses as a sign the story was not made up.",
+              "sources": ["wikipedia-mary-magdalene", "wikipedia-empty-tomb"]
+            },
+            {
+              "label": "Not so simple",
+              "text": "Maurice Casey argued the women fit a long Jewish tradition of heroines, and Ehrman later softened his view.",
+              "sources": ["wikipedia-mary-magdalene"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
     },
     {
-      "id": "love-and-watch",
-      "title": "Love, and keep watch",
-      "era": "jesus",
-      "recap": "Last time, Jesus entered Jerusalem and cleared the temple. Now a scribe asks which command matters most. Then, looking at the temple, Jesus tells his disciples to keep watch.",
-      "ideas": ["greatest-commandment", "keep-watch"],
+      "id": "the-spirit-comes",
+      "title": "The Spirit comes",
+      "era": "early-church",
+      "arc": "to-the-ends-of-the-earth",
+      "when": "About AD 30 to 34",
+      "recap": "Jerusalem, just after the empty tomb. For forty days the risen Jesus appears to his friends. Then he is taken up from the Mount of Olives and tells them to wait in the city. Fifty days after Passover comes the feast of Pentecost, and with it the Holy Spirit. Over the next few years the believers grow from about 120 to thousands. This session follows Peter as he speaks to the crowd, and then Stephen, the first to die for the name of Jesus.",
+      "world": "Pentecost was the Greek name for the Feast of Weeks, a harvest feast held fifty days after Passover. It was one of three feasts when Jewish men came up to Jerusalem, so the city was full of pilgrims from across the empire. Many of them spoke Greek, while people from Galilee and Judea spoke Aramaic. Acts says the Greek-speaking widows felt left out at the daily meal, and Stephen was one of seven chosen to fix it.",
+      "ideas": ["the-day-of-pentecost", "stephen-full-of-grace"],
       "seeIt": {
-        "place": "jerusalem-temple",
-        "ref": "Mark 13:1-3",
-        "caption": "Jesus sits on the Mount of Olives, across from the temple."
-      },
-      "spotlight": {
-        "kind": "theme",
-        "id": "love"
-      },
-      "quizzes": ["greatest-commandment-quiz", "keep-watch-quiz"],
-      "reflect": "Why might Jesus put love for God and love for neighbor side by side?",
-      "minutes": 15
-    },
-    {
-      "id": "supper-and-garden",
-      "title": "Supper and the garden",
-      "era": "jesus",
-      "recap": "Last time, Jesus taught on the Mount of Olives. Now he shares a last supper with his disciples. In Gethsemane he prays, is arrested, and Peter denies knowing him.",
-      "ideas": ["the-last-supper", "gethsemane"],
-      "seeIt": {
-        "place": "gethsemane",
-        "ref": "Mark 14:32",
-        "caption": "Jesus and his disciples go to a place called Gethsemane to pray."
+        "place": "jerusalem",
+        "ref": "Acts 2:5",
+        "caption": "Jerusalem at the feast, full of God-fearing Jews from every nation under heaven."
       },
       "spotlight": {
         "kind": "person",
         "id": "peter"
       },
-      "quizzes": ["the-last-supper-quiz", "gethsemane-quiz"],
-      "reflect": "Peter promised never to fall away, then did. What do you make of Mark telling that story?",
-      "minutes": 15
+      "quizzes": ["the-day-of-pentecost-quiz", "stephen-full-of-grace-quiz"],
+      "reflect": "As the stones fell, Stephen asked God not to hold it against the men throwing them. What would it take to forgive like that?",
+      "stamp": {
+        "place": "PENTECOST"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Most scholars date the crucifixion to AD 30 or 33, so these early years of the church fall in the early 30s.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-crucifixion-of-jesus"],
+          "section": "when"
+        },
+        {
+          "text": "Stephen's death is usually dated to about AD 33 to 36.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-saint-stephen"],
+          "section": "when"
+        },
+        {
+          "text": "Jesus appears for forty days, is taken up from the Mount of Olives, and tells the disciples to wait in Jerusalem; the believers number about 120.",
+          "certainty": "scripture",
+          "refs": ["Acts 1:3-4", "Acts 1:9-12", "Acts 1:15"],
+          "section": "recap"
+        },
+        {
+          "text": "The Spirit comes at Pentecost, and the church grows to thousands.",
+          "certainty": "scripture",
+          "refs": ["Acts 2:1-4", "Acts 2:41", "Acts 4:4"],
+          "section": "recap"
+        },
+        {
+          "text": "Stephen is stoned and asks the Lord not to hold the sin against his killers.",
+          "certainty": "scripture",
+          "refs": ["Acts 7:58-60"],
+          "section": "recap"
+        },
+        {
+          "text": "Pentecost is the Greek name for Shavuot, the Feast of Weeks, a wheat harvest feast held fifty days after Passover and one of the three pilgrimage feasts.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-shavuot", "wikipedia-pentecost"],
+          "section": "world"
+        },
+        {
+          "text": "The Law called men to appear before the Lord at three feasts, including the Feast of Weeks.",
+          "certainty": "scripture",
+          "refs": ["Deut 16:16"],
+          "section": "world"
+        },
+        {
+          "text": "Jews from many lands were in Jerusalem at Pentecost.",
+          "certainty": "scripture",
+          "refs": ["Acts 2:5", "Acts 2:9-11"],
+          "section": "world"
+        },
+        {
+          "text": "Greek was the common language of the eastern Roman world, and Jews of Galilee and Judea spoke Aramaic in daily life.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-koine-greek",
+            "wikipedia-crucifixion-of-jesus"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Greek-speaking believers complained that their widows were overlooked in the daily food, and seven men, Stephen among them, were chosen.",
+          "certainty": "scripture",
+          "refs": ["Acts 6:1-5"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
     },
     {
-      "id": "cross-and-tomb",
-      "title": "The cross and the empty tomb",
-      "era": "jesus",
-      "recap": "Last time, Jesus was arrested in Gethsemane. Now he is tried before Pilate and crucified. On the third day, women come to the tomb and find it empty.",
-      "ideas": ["crucified", "empty-tomb"],
+      "id": "the-door-opens",
+      "title": "The door opens",
+      "era": "early-church",
+      "arc": "to-the-ends-of-the-earth",
+      "when": "About AD 34 to 40",
+      "recap": "Jerusalem, right after Stephen's death. A hard persecution breaks out, and the believers scatter through Judea and Samaria, telling the news as they go. A young Pharisee named Saul goes from house to house dragging them off to prison. Then, on the road to Damascus, Saul meets the risen Jesus. A few years later God sends Peter to a Roman soldier's house. This session follows Saul, and then Peter.",
+      "world": "Caesarea was a new Roman city on the coast, built by Herod the Great with a great harbor and named for the emperor. The Roman governors of Judea ruled from there, and a stone found in its theater in 1961 still bears Pontius Pilate's name. Cornelius was a centurion, an officer over a unit of Roman soldiers. Peter told him it was against the law for a Jew to visit a foreigner's home, and that is the wall that falls in this story.",
+      "ideas": ["the-damascus-road", "peter-and-cornelius"],
       "seeIt": {
-        "place": "golgotha",
-        "ref": "Mark 15:22",
-        "caption": "Jesus is led out to Golgotha, the Place of the Skull."
+        "place": "caesarea",
+        "ref": "Acts 10:24",
+        "caption": "Caesarea, where Cornelius waited for Peter with his relatives and close friends."
       },
       "spotlight": {
-        "kind": "fact",
-        "id": "pilate-stone"
+        "kind": "person",
+        "id": "cornelius"
       },
-      "quizzes": ["crucified-quiz", "empty-tomb-quiz"],
-      "reflect": "Mark's oldest ending stops with the women afraid. Why might a writer end there?",
-      "minutes": 20
+      "quizzes": ["the-damascus-road-quiz", "peter-and-cornelius-quiz"],
+      "reflect": "Peter had to step through a door he had kept shut all his life. Is there a door like that for you?",
+      "stamp": {
+        "place": "CAESAREA"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Paul's conversion is usually placed about four to seven years after the crucifixion, in the mid to late 30s.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-conversion-of-paul"],
+          "section": "when"
+        },
+        {
+          "text": "After Stephen's death the believers scatter through Judea and Samaria, and Saul drags them from their houses to prison.",
+          "certainty": "scripture",
+          "refs": ["Acts 8:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "Saul was a Pharisee who persecuted the church.",
+          "certainty": "scripture",
+          "refs": ["Phil 3:5-6", "Gal 1:13-14"],
+          "section": "recap"
+        },
+        {
+          "text": "Saul meets the risen Jesus on the road to Damascus.",
+          "certainty": "scripture",
+          "refs": ["Acts 9:3-6"],
+          "section": "recap"
+        },
+        {
+          "text": "Herod the Great built Caesarea with a large harbor and named it for Caesar Augustus; it became the seat of the Roman governors of Judea.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-caesarea-maritima"],
+          "section": "world"
+        },
+        {
+          "text": "The Pilate stone, which names Pontius Pilate, was found in the theater at Caesarea in 1961.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-pilate-stone"],
+          "section": "world"
+        },
+        {
+          "text": "A centurion commanded a century, a unit of Roman soldiers.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-centurion"],
+          "section": "world"
+        },
+        {
+          "text": "Cornelius was a centurion, and Peter says it is unlawful for a Jew to associate with a foreigner or visit him.",
+          "certainty": "scripture",
+          "refs": ["Acts 10:1", "Acts 10:28"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "to-rome",
+      "title": "To Rome",
+      "era": "early-church",
+      "arc": "to-the-ends-of-the-earth",
+      "when": "About AD 45 to 65",
+      "recap": "About ten years pass. The church at Antioch sends Saul, now called Paul, and Barnabas out to the nations. Paul plants churches across what is now Turkey and Greece. In Jerusalem the leaders agree that Gentiles need not be circumcised to follow Jesus. Years later Paul is seized in the temple, held two years at Caesarea, and appeals to Caesar. This session follows Paul from Antioch to the end of Acts in Rome.",
+      "world": "Paul traveled on Roman roads and on ships, and he could be understood almost everywhere because Greek was the common language. Sailing was most dangerous from about November to March, which is why the voyage was risky after the Fast. As a Roman citizen Paul had the right to appeal his case. Acts ends with him in Rome under guard, still teaching. It does not tell of his death; by tradition he was killed in Rome under Nero.",
+      "ideas": ["without-hindrance", "i-have-finished-the-race"],
+      "seeIt": {
+        "place": "rome",
+        "ref": "Acts 28:16",
+        "caption": "Rome, where Paul was allowed to live by himself, with a soldier to guard him."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "paul"
+      },
+      "quizzes": ["without-hindrance-quiz", "i-have-finished-the-race-quiz"],
+      "reflect": "Near the end Paul wrote that he had finished the race. What race are you running, and what would finishing well look like?",
+      "stamp": {
+        "place": "ROME"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "The Council of Jerusalem, held after Paul's first journey, is usually dated about AD 48 to 50, and Paul is thought to have died about AD 64 or 65.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-council-of-jerusalem",
+            "wikipedia-paul-the-apostle"
+          ],
+          "refs": ["Acts 14:26-28", "Acts 15:1-2"],
+          "section": "when"
+        },
+        {
+          "text": "The church at Antioch sends Barnabas and Saul out, and Saul is also called Paul.",
+          "certainty": "scripture",
+          "refs": ["Acts 13:1-3", "Acts 13:9"],
+          "section": "recap"
+        },
+        {
+          "text": "The Jerusalem council decides Gentile believers need not be circumcised.",
+          "certainty": "scripture",
+          "refs": ["Acts 15:1-20"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul is seized in the temple, held two years at Caesarea, and appeals to Caesar.",
+          "certainty": "scripture",
+          "refs": ["Acts 21:30-33", "Acts 24:27", "Acts 25:11"],
+          "section": "recap"
+        },
+        {
+          "text": "Koine Greek was the common language across the eastern Roman Empire.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-koine-greek"],
+          "section": "world"
+        },
+        {
+          "text": "Romans treated the months from November to March as the most dangerous for sailing.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mare-clausum"],
+          "section": "world"
+        },
+        {
+          "text": "Luke says sailing had become dangerous because it was after the Fast.",
+          "certainty": "scripture",
+          "refs": ["Acts 27:9"],
+          "section": "world"
+        },
+        {
+          "text": "Roman citizens had the right to appeal court decisions, and Paul claimed his citizenship.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-roman-citizenship"],
+          "refs": ["Acts 22:25-28"],
+          "section": "world"
+        },
+        {
+          "text": "Acts ends with Paul two years in Rome, under guard, teaching boldly and without hindrance.",
+          "certainty": "scripture",
+          "refs": ["Acts 28:16", "Acts 28:30-31"],
+          "section": "world"
+        },
+        {
+          "text": "Early Christian writers say Paul was martyred in Rome under Nero; Acts does not record his death.",
+          "certainty": "tradition",
+          "sources": [
+            "wikipedia-paul-the-apostle",
+            "eusebius-church-history-2"
+          ],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "the-lamb-on-the-throne",
+      "title": "The Lamb on the throne",
+      "era": "early-church",
+      "arc": "all-things-new-arc",
+      "when": "Near AD 95",
+      "recap": "About thirty years pass. By tradition Peter and Paul have both died in Rome under Nero, and in the year 70 Roman armies destroyed the temple in Jerusalem. Now there are churches in many cities of the Roman province of Asia, in what is now Turkey. On the small island of Patmos, a believer named John sees a vision of heaven. This session follows John and the letter he sends to seven churches.",
+      "world": "Revelation opens with letters to seven churches in Asia, and two of them are warned about eating food offered to idols (Revelation 2:14, 2:20). The book speaks in vivid pictures like Daniel's, and many read it as a call not to blend into Roman life. When it was written and how to read it are debated.",
+      "ideas": ["john-on-patmos", "the-scroll-and-the-lamb"],
+      "seeIt": {
+        "place": "patmos",
+        "ref": "Rev 1:9",
+        "caption": "Patmos, the island where John was sent because of the word of God and his testimony about Jesus."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "kingdom-of-god"
+      },
+      "quizzes": ["john-on-patmos-quiz", "the-scroll-and-the-lamb-quiz"],
+      "reflect": "In John's vision the one who wins is a Lamb that was slain. What does that say about what real power looks like?",
+      "stamp": {
+        "place": "PATMOS"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "When Revelation was written is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-book-of-revelation",
+            "eusebius-church-history-3",
+            "wikipedia-preterism"
+          ],
+          "positions": [
+            {
+              "label": "About 95, under Domitian",
+              "text": "The earliest church writers date it to the reign of Domitian, AD 81 to 96, and it is commonly dated to about 95.",
+              "sources": [
+                "wikipedia-book-of-revelation",
+                "eusebius-church-history-3"
+              ]
+            },
+            {
+              "label": "The late 60s, under Nero",
+              "text": "Some date it to the late 60s, after Nero's persecution and before the temple fell in AD 70.",
+              "sources": ["wikipedia-preterism"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Early Christian writers say Peter and Paul were martyred in Rome under Nero.",
+          "certainty": "tradition",
+          "sources": ["eusebius-church-history-2", "wikipedia-saint-peter"],
+          "section": "recap"
+        },
+        {
+          "text": "Roman forces destroyed the Jerusalem temple in AD 70.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-siege-of-jerusalem-70-ce"],
+          "section": "recap"
+        },
+        {
+          "text": "John writes from Patmos to seven churches in the province of Asia.",
+          "certainty": "scripture",
+          "refs": ["Rev 1:4", "Rev 1:9-11"],
+          "section": "recap"
+        },
+        {
+          "text": "The seven churches were in Greek-speaking cities of Anatolia, in what is now Turkey.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-seven-churches-of-asia"],
+          "section": "recap"
+        },
+        {
+          "text": "Who John of Patmos was is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-book-of-revelation"],
+          "positions": [
+            {
+              "label": "John the apostle",
+              "text": "Early church tradition held that he was John the apostle, son of Zebedee.",
+              "sources": ["wikipedia-book-of-revelation"]
+            },
+            {
+              "label": "Another John",
+              "text": "Modern scholarship generally takes a different view, and many think nothing is known of him except that he was a Christian prophet.",
+              "sources": ["wikipedia-book-of-revelation"]
+            }
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Revelation warns churches at Pergamum and Thyatira about eating food sacrificed to idols.",
+          "certainty": "scripture",
+          "refs": ["Rev 2:14", "Rev 2:20"],
+          "section": "world"
+        },
+        {
+          "text": "Revelation is an apocalypse that draws heavily on Daniel, and much modern scholarship reads it as a message to Christians not to blend into Roman imperial culture.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-book-of-revelation"],
+          "section": "world"
+        },
+        {
+          "text": "How much Domitian persecuted Christians is debated; there may have been no empire-wide persecution in his time.",
+          "certainty": "debated",
+          "sources": [
+            "eusebius-church-history-3",
+            "wikipedia-book-of-revelation",
+            "wikipedia-domitian"
+          ],
+          "positions": [
+            {
+              "label": "A time of persecution",
+              "text": "Eusebius describes a persecution of Christians under Domitian.",
+              "sources": ["eusebius-church-history-3"]
+            },
+            {
+              "label": "Local pressure only",
+              "text": "Many historians doubt there was a systematic, empire-wide persecution under Domitian.",
+              "sources": ["wikipedia-book-of-revelation", "wikipedia-domitian"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "How to read Revelation is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-preterism",
+            "wikipedia-futurism-christianity",
+            "wikipedia-idealism-christian-eschatology"
+          ],
+          "positions": [
+            {
+              "label": "Past",
+              "text": "Most of the visions were fulfilled in John's own time, in Rome's persecutions and the fall of Jerusalem.",
+              "sources": ["wikipedia-preterism"]
+            },
+            {
+              "label": "Future",
+              "text": "Most of the visions describe events still to come at the end of the age.",
+              "sources": ["wikipedia-futurism-christianity"]
+            },
+            {
+              "label": "Symbol",
+              "text": "The visions picture the struggle between good and evil in every age, not one set of events.",
+              "sources": ["wikipedia-idealism-christian-eschatology"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "all-things-new",
+      "title": "All things new",
+      "era": "early-church",
+      "arc": "all-things-new-arc",
+      "when": "Beyond history",
+      "recap": "Back at the very start, God walked with people in a garden, and the tree of life grew there. Then the door closed behind them, and the way to the tree was guarded. John's vision goes on past the fall of Babylon to a new heaven and a new earth. A river flows from God's throne, the tree of life grows on its banks, and God makes his home with people. The door is open again. This session follows John to the end of the story.",
+      "world": "Ancient cities shut their gates at night to keep out danger. The gates of the new Jerusalem are never shut, because there is no night there. Many readers hear Babylon as a code name for Rome, the great power of John's day, and First Peter uses it the same way. The river and the tree point back to the garden in Genesis.",
+      "ideas": ["a-new-heaven-and-a-new-earth", "the-tree-of-life"],
+      "seeIt": {
+        "place": "eden",
+        "ref": "Gen 2:9",
+        "caption": "Eden, where the tree of life first grew. In John's vision it grows again, by the river of the water of life."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "creation"
+      },
+      "quizzes": ["a-new-heaven-and-a-new-earth-quiz", "the-tree-of-life-quiz"],
+      "reflect": "The story ends with God making his home with people. What would it mean to you if that were true?",
+      "stamp": {
+        "place": "NEW JERUSALEM"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "God walks in the garden, the tree of life grows in Eden, and after the man and woman are sent out, the way to the tree is guarded.",
+          "certainty": "scripture",
+          "refs": ["Gen 2:9", "Gen 3:8", "Gen 3:23-24"],
+          "section": "recap"
+        },
+        {
+          "text": "John sees Babylon fall, then a new heaven and a new earth, where God dwells with his people.",
+          "certainty": "scripture",
+          "refs": ["Rev 18:2", "Rev 21:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "A river flows from the throne, the tree of life grows on its banks, and those who wash their robes have the right to the tree of life and may enter the city by its gates.",
+          "certainty": "scripture",
+          "refs": ["Rev 22:1-3", "Rev 22:14"],
+          "section": "recap"
+        },
+        {
+          "text": "City gates were kept shut for safety until the sun was hot; the gates of the new Jerusalem are never shut, for there is no night there.",
+          "certainty": "scripture",
+          "refs": ["Neh 7:3", "Rev 21:25"],
+          "section": "world"
+        },
+        {
+          "text": "Babylon in Revelation is widely read as standing for Rome, and 1 Peter uses Babylon the same way.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-whore-of-babylon"],
+          "refs": ["1 Pet 5:13"],
+          "section": "world"
+        },
+        {
+          "text": "A river flowed out of Eden, and the tree of life stood in the garden.",
+          "certainty": "scripture",
+          "refs": ["Gen 2:9-10"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
     }
   ],
   "status": "draft",
@@ -1610,7 +2413,7 @@
       ],
       "reflect": "Job's friends helped most when they sat with him in silence. Why might that be?",
       "stamp": {
-        "place": "Uz"
+        "place": "UZ"
       },
       "claims": [
         {
@@ -1706,7 +2509,7 @@
       "quizzes": ["appointed-feasts-quiz", "day-of-atonement-quiz"],
       "reflect": "Israel's year was built around remembering. What days in your year help you remember what matters?",
       "stamp": {
-        "place": "The tabernacle"
+        "place": "THE TABERNACLE"
       },
       "claims": [
         {
@@ -2275,6 +3078,185 @@
           "text": "Jesus is born in the days of Herod the king, while Caesar Augustus rules.",
           "certainty": "scripture",
           "refs": ["Matt 2:1", "Luke 2:1"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "the-first-christmas",
+      "title": "The first Christmas",
+      "era": "jesus",
+      "arc": "the-king-has-come",
+      "after": "word-became-flesh",
+      "when": "About 6 to 4 BC (debated)",
+      "recap": "This stop steps off the road to tell more of the Christmas story. The angel Gabriel comes to Mary in Nazareth and tells her she will bear a son named Jesus. Mary is pledged to marry Joseph, and she answers that she is the Lord's servant. After Jesus is born in Bethlehem, wise men from the east follow a star to find him and bring gold, frankincense and myrrh. For every step of it, take The Christmas Story path.",
+      "world": "In Jesus' day a pledge to marry was binding, and ending it took a divorce. The wise men, or magi, were probably star-watchers from the east, perhaps priests from Persia. Matthew never says they were kings. Herod was a ruthless king who even put his own sons to death.",
+      "ideas": ["gabriel-and-mary", "wise-men-and-a-star"],
+      "seeIt": {
+        "place": "nazareth",
+        "ref": "Luke 1:26",
+        "caption": "God sends the angel Gabriel to a town in Galilee called Nazareth."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "herod-the-great"
+      },
+      "quizzes": ["gabriel-and-mary-quiz", "wise-men-and-a-star-quiz"],
+      "reflect": "Mary said yes to God before she knew how it would all work out. When have you had to trust without seeing the whole plan?",
+      "stamp": {
+        "place": "NAZARETH"
+      },
+      "minutes": 8,
+      "claims": [
+        {
+          "text": "When was Jesus born?",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-chronology-of-jesus",
+            "wikipedia-date-of-birth-of-jesus"
+          ],
+          "positions": [
+            {
+              "label": "6 to 4 BC",
+              "text": "Most scholars place the birth between 6 and 4 BC, before Herod's death, usually dated 4 BC.",
+              "sources": [
+                "wikipedia-chronology-of-jesus",
+                "wikipedia-date-of-birth-of-jesus"
+              ]
+            },
+            {
+              "label": "A little later",
+              "text": "Some recent scholars date Herod's death to 1 BC, which would allow a birth a few years later.",
+              "sources": ["wikipedia-herod-the-great"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Gabriel tells Mary, pledged to Joseph, that she will bear a son named Jesus, and she calls herself the Lord's servant; magi from the east follow a star to Bethlehem and give gold, frankincense and myrrh.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:26-38", "Matt 2:1-2", "Matt 2:9-11"],
+          "section": "recap"
+        },
+        {
+          "text": "Joseph, pledged to Mary, resolves to divorce her quietly.",
+          "certainty": "scripture",
+          "refs": ["Matt 1:18-19"],
+          "section": "world"
+        },
+        {
+          "text": "The magi were likely Zoroastrian priests from Persia known for watching the stars; nothing in Matthew says they were rulers.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-biblical-magi"],
+          "section": "world"
+        },
+        {
+          "text": "Herod executed members of his own family, including his wife Mariamne and his sons.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-herod-the-great"],
+          "section": "world"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "the-letters",
+      "title": "The Letters",
+      "era": "early-church",
+      "arc": "to-the-ends-of-the-earth",
+      "after": "the-door-opens",
+      "when": "About AD 50 to 100",
+      "recap": "We step off the road here. Alongside the story in Acts, the first believers wrote letters to each other, from about the year 50 to around the year 100. Paul wrote most of them, to young churches he had started or hoped to visit. Who wrote a few, such as the letters to Timothy and Titus and Second Peter, is debated. This side stop follows the letters to Rome and Corinth.",
+      "world": "Paul often spoke his letters aloud while a helper wrote, and one of them, Tertius, even adds his own greeting. Rome had a post service, but only for the government, so friends carried these letters by hand. They were read aloud to churches that met in homes. Corinth was a busy port city, and its church mixed rich and poor, slave and free, which caused trouble at the Lord's Supper.",
+      "ideas": ["righteousness-through-faith", "love-is-patient"],
+      "seeIt": {
+        "place": "corinth",
+        "ref": "Acts 18:11",
+        "caption": "Corinth, where Paul stayed a year and a half, teaching the word of God."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "phoebe-and-the-letter"
+      },
+      "quizzes": ["righteousness-through-faith-quiz", "love-is-patient-quiz"],
+      "reflect": "These letters were first read aloud to a room full of people. Which line would you most want to hear read to you?",
+      "stamp": {
+        "place": "LETTERS"
+      },
+      "minutes": 8,
+      "claims": [
+        {
+          "text": "First Thessalonians is usually dated about AD 49 to 51, and Second Peter is dated as late as AD 150 by some scholars.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-first-thessalonians",
+            "wikipedia-second-epistle-of-peter"
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Who wrote some of the letters is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-pastoral-epistles",
+            "wikipedia-second-epistle-of-peter",
+            "wikipedia-authorship-of-the-pauline-epistles"
+          ],
+          "positions": [
+            {
+              "label": "The named writers",
+              "text": "Church tradition holds that Paul wrote the letters to Timothy and Titus and that Peter wrote Second Peter.",
+              "sources": [
+                "wikipedia-pastoral-epistles",
+                "wikipedia-second-epistle-of-peter"
+              ]
+            },
+            {
+              "label": "Later followers",
+              "text": "Seven of Paul's letters are almost undisputed, but most critical scholars think the Pastoral letters and Second Peter were written later in the names of Paul and Peter.",
+              "sources": [
+                "wikipedia-authorship-of-the-pauline-epistles",
+                "wikipedia-second-epistle-of-peter"
+              ]
+            }
+          ],
+          "section": "recap"
+        },
+        {
+          "text": "Paul's letters went to churches in places such as Rome and Corinth.",
+          "certainty": "scripture",
+          "refs": ["Rom 1:7", "1 Cor 1:2"],
+          "section": "recap"
+        },
+        {
+          "text": "Tertius, who wrote down Romans, adds his own greeting.",
+          "certainty": "scripture",
+          "refs": ["Rom 16:22"],
+          "section": "world"
+        },
+        {
+          "text": "The Roman state courier service was for government use, so most people sent letters with slaves or friends.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cursus-publicus"],
+          "section": "world"
+        },
+        {
+          "text": "Letters were read aloud to the churches, which met in homes.",
+          "certainty": "scripture",
+          "refs": ["Col 4:16", "1 Thess 5:27", "Rom 16:5", "1 Cor 16:19"],
+          "section": "world"
+        },
+        {
+          "text": "Corinth was a major trading city with two ports, Lechaion and Kenchreai.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ancient-corinth"],
+          "section": "world"
+        },
+        {
+          "text": "At Corinth some went hungry at the Lord's Supper while others had plenty; the church held slave and free.",
+          "certainty": "scripture",
+          "refs": ["1 Cor 11:20-22", "1 Cor 12:13"],
           "section": "world"
         }
       ],
