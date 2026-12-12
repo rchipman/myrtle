@@ -57,16 +57,26 @@ export function outsideBibleHints(text: string): string[] {
 }
 
 /** The session fields whose words are the session's own, by claim section name. */
-export const SESSION_TEXT_FIELDS = ["recap", "seeIt", "reflect"] as const;
+export const SESSION_TEXT_FIELDS = [
+  "recap",
+  "when",
+  "world",
+  "seeIt",
+  "reflect",
+] as const;
 export type SessionTextField = (typeof SESSION_TEXT_FIELDS)[number];
 
 /** A session's own text, as [field, text] pairs (a field it lacks is left out). */
 export function sessionText(s: {
   recap: string;
+  when?: string;
+  world?: string;
   seeIt?: { caption: string };
   reflect?: string;
 }): [SessionTextField, string][] {
   const out: [SessionTextField, string][] = [["recap", s.recap]];
+  if (s.when) out.push(["when", s.when]);
+  if (s.world) out.push(["world", s.world]);
   if (s.seeIt) out.push(["seeIt", s.seeIt.caption]);
   if (s.reflect) out.push(["reflect", s.reflect]);
   return out;

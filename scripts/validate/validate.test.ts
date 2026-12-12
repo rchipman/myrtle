@@ -1168,6 +1168,63 @@ describe("content validator", () => {
     expect(errs).toMatch(/claims\.2\.section: "title" is not a session field/);
     expect(errs).toMatch(/claims\.3\.refs\.0: "Ruth 9:99" is not a valid/);
   });
+  it("checks arcs, side stops, the when and world lines and stamps", () => {
+    const STOP = {
+      id: "s1",
+      title: "Elsewhere",
+      era: "conquest-judges",
+      recap: "Last time we met the judges and a land in trouble.",
+      ideas: ["loyal"],
+      minutes: 15,
+    };
+    const pilot = (extra: object) => ({
+      "paths/pilot.json": {
+        id: "pilot",
+        title: "Pilot",
+        summary: "A short test path.",
+        kind: "short",
+        sessions: [STOP],
+        status: "draft",
+        ...extra,
+      },
+    });
+    const errs = run(
+      pilot({
+        arcs: [{ id: "a1", title: "Arc one", award: "no-such-award" }],
+        sessions: [{ ...STOP, arc: "a9" }],
+        sideStops: [
+          {
+            ...STOP,
+            id: "s2",
+            after: "nowhere",
+            stamp: { place: "Moab", drawing: "/art/stamps/missing.svg" },
+          },
+          { ...STOP, id: "s1", after: "s1" },
+        ],
+      }),
+    ).join("\n");
+    expect(errs).toMatch(/arcs\.0\.award: unknown award "no-such-award"/);
+    expect(errs).toMatch(/sessions\.0\.arc: unknown arc "a9"/);
+    expect(errs).toMatch(/sideStops\.0\.after: "nowhere" is not a session/);
+    expect(errs).toMatch(/sideStops\.0\.stamp\.drawing: drawing .* not found/);
+    expect(errs).toMatch(/sideStops\.1\.id: duplicate session "s1"/);
+    // The when and world lines are checked for outside facts like the recap.
+    const warned = warnings(
+      pilot({
+        sideStops: [
+          {
+            ...STOP,
+            id: "s2",
+            after: "s1",
+            when: "About 1100 BC",
+            world: "Archaeologists have found many four-room houses here.",
+          },
+        ],
+      }),
+    ).join("\n");
+    expect(warned).toMatch(/sideStops\.0\.when: .*“1100 BC”/);
+    expect(warned).toMatch(/sideStops\.0\.world: .*“Archaeologists”/);
+  });
   it("warns about ideas on no path, once there is a path", () => {
     expect(warnings()).toEqual([]);
     const PATH = {

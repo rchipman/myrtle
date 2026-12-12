@@ -1152,6 +1152,42 @@ export const Session = z.object({
       status: Status,
     })
     .optional(),
+  /**
+   * Optional: the arc of a path with arcs (The Whole Story's seven), an id
+   * from the path's `arcs`. Side stops take the arc of the stop they branch from.
+   */
+  arc: Id.optional(),
+  /**
+   * Optional: when the session happens, short and approximate, as the
+   * session opens and on its passport stamp: "About 2000 BC", "AD 30",
+   * "Before history". Dates outside the Bible need a claim whose section is
+   * "when" (Rob, 2026-12-11: every session opens on where and when).
+   */
+  when: z.string().min(3).max(40).optional(),
+  /**
+   * Optional: "The world around the story": a few concrete details of daily
+   * life, customs, power and belief that help this part make sense, said
+   * plainly where thin or debated (Rob, 2026-12-11). Sourced claims whose
+   * section is "world".
+   */
+  world: z.string().min(20).max(700).optional(),
+  /**
+   * Optional: the stop's stamp in the path's passport (Rob, 2026-12-11): the
+   * place name inked on it, and a simple line drawing (an SVG under
+   * public/art/stamps/). The date comes from `when`.
+   */
+  stamp: z
+    .object({
+      place: z.string().min(2).max(24),
+      drawing: z
+        .string()
+        .regex(
+          /^\/art\/stamps\/[a-z0-9/_-]+\.svg$/,
+          'drawing is an SVG under public/art/stamps/, like "/art/stamps/ur.svg"',
+        )
+        .optional(),
+    })
+    .optional(),
   /** "Check": quiz ids. Spaced review from earlier sessions is added at runtime. */
   quizzes: z.array(Id).default([]),
   /** "Reflect": one optional question; the answer stays in the browser. */
@@ -1175,6 +1211,13 @@ export const Session = z.object({
 });
 export type Session = z.infer<typeof Session>;
 
+/** A side stop: a session that branches off the road after `after`. */
+export const SideStop = Session.extend({
+  /** The id of the session on the road this stop branches from. */
+  after: Id,
+});
+export type SideStop = z.infer<typeof SideStop>;
+
 export const Path = z.object({
   id: Id,
   title: z.string().min(3),
@@ -1183,6 +1226,27 @@ export const Path = z.object({
   /** A painted scene (content/art/scenes.json) for the path's card. */
   scene: Id.optional(),
   sessions: z.array(Session).min(1),
+  /**
+   * Optional: the path's arcs, in order (The Whole Story's seven). Each
+   * session names its arc; an arc can earn its own award.
+   */
+  arcs: z
+    .array(
+      z.object({
+        id: Id,
+        title: z.string().min(3).max(40),
+        /** An award id (content/journey/awards.json) earned by finishing the arc. */
+        award: Id.optional(),
+      }),
+    )
+    .default([]),
+  /**
+   * Optional detours off the road (Rob, 2026-12-11: "more like a meandering
+   * journey than one on rails"). Each branches after one of `sessions`;
+   * skipping one never blocks the next session or an award. Side stops are
+   * sessions in every other way, with URLs at /path/<id> like the rest.
+   */
+  sideStops: z.array(SideStop).default([]),
   status: Status,
 });
 export type Path = z.infer<typeof Path>;

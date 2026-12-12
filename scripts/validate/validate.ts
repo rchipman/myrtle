@@ -954,8 +954,33 @@ export function validate(
   // Session ids are unique across every path: a session's URL is /path/<id>.
   const sids = new Set<string>();
   for (const p of content.paths) {
-    p.sessions.forEach((s, i) => {
-      const at = `sessions.${i}`;
+    const arcIds = new Set(p.arcs.map((a) => a.id));
+    const roadIds = new Set(p.sessions.map((s) => s.id));
+    p.arcs.forEach((a, i) => {
+      if (a.award && !content.awards.some((w) => w.id === a.award))
+        err(p.file, `arcs.${i}.award`, `unknown award "${a.award}"`);
+    });
+    p.sideStops.forEach((s, i) => {
+      if (!roadIds.has(s.after))
+        err(
+          p.file,
+          `sideStops.${i}.after`,
+          `"${s.after}" is not a session on this path's road`,
+        );
+    });
+    const stops = [
+      ...p.sessions.map((s, i) => [s, `sessions.${i}`] as const),
+      ...p.sideStops.map((s, i) => [s, `sideStops.${i}`] as const),
+    ];
+    stops.forEach(([s, at]) => {
+      if (s.arc && !arcIds.has(s.arc))
+        err(p.file, `${at}.arc`, `unknown arc "${s.arc}"`);
+      if (s.stamp?.drawing && !fileExists(s.stamp.drawing))
+        err(
+          p.file,
+          `${at}.stamp.drawing`,
+          `drawing "${s.stamp.drawing}" not found under public/`,
+        );
       const published = sessionStatus(p.status, s) === "approved";
       if (s.picture) {
         if (!fileExists(s.picture.src))
@@ -1021,6 +1046,7 @@ export function validate(
         );
       }
       prose(p.file, `${at}.recap`, [s.recap]);
+      if (s.world) prose(p.file, `${at}.world`, [s.world]);
       // Its own facts from outside the Bible are sourced claims, held to the
       // key ideas' standard, each naming the field it backs (Rob, 2026-12-11).
       s.claims.forEach((c, j) => {

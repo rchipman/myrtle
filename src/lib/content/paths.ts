@@ -54,7 +54,8 @@ function ideasById() {
   return out;
 }
 
-export type VisiblePath = Omit<Path, "sessions"> & {
+/** Side stops aren't shown yet (the passport and branch build come with The Whole Story rewrite). */
+export type VisiblePath = Omit<Path, "sessions" | "sideStops"> & {
   sessions: SessionWithIdeas[];
 };
 
@@ -77,6 +78,7 @@ export function visiblePath(id: string = PATH_ID): VisiblePath | null {
     kind: path.kind,
     status: path.status,
     ...(path.scene && { scene: path.scene }),
+    arcs: path.arcs,
     sessions,
   };
 }
