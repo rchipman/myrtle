@@ -352,7 +352,12 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 portraits={portraits}
                 idPrefix={`${session.id}-${k.id}`}
                 chips={ideaProse(k, `${session.id}-${k.id}`)}
-                art={ideaCardArt(k.book, k.id, taggedEntities(k.tags))}
+                art={ideaCardArt(
+                  k.book,
+                  k.id,
+                  taggedEntities(k.tags),
+                  k.card?.portrait,
+                )}
                 sources={sourcesById(claimSourceIds(k.claims))}
                 nested
                 withFurther={false}

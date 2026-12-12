@@ -961,7 +961,7 @@ export const NEXT_LIVE: readonly { item: string; state: string }[] = [
   },
   {
     item: "Four new faces: Solomon, Jeremiah, Baruch and Jonah get their own sketch",
-    state: "Drawing; then on the portraits page for you",
+    state: "On dev, on the portraits page for you",
   },
   {
     item: "Click through dev: home, a chapter, a book, an idea, the quiz, the Whole Story and a step",

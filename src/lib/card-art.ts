@@ -21,6 +21,19 @@ export function cardTiles(
     .map((t) => ({ src: t.src, alt: t.alt, kind: "tile" }));
 }
 
+/** A card's own medallion (IdeaCard.portrait), when its art may show. */
+export function ownPortrait(
+  own: { id: string; alt: string } | undefined,
+): CardImage | undefined {
+  const asset = own && getPortrait(own.id);
+  if (!asset || !(asset.review === "approved" || SHOW_DRAFTS)) return undefined;
+  return {
+    src: portraitSrc(asset.id, "medallion"),
+    alt: own.alt,
+    kind: "portrait",
+  };
+}
+
 /** The portrait of the first tagged person or place that has an approved one. */
 export function fallbackPortrait(
   entities: ReadonlyArray<{ kind: string; name: string; portrait?: string }>,
@@ -43,9 +56,10 @@ export function ideaCardArt(
   book: string,
   idea: string,
   entities: ReadonlyArray<{ kind: string; name: string; portrait?: string }>,
+  own?: { id: string; alt: string },
 ): IdeaArt {
   return {
     tiles: cardTiles(book, idea),
-    portrait: fallbackPortrait(entities),
+    portrait: ownPortrait(own) ?? fallbackPortrait(entities),
   };
 }

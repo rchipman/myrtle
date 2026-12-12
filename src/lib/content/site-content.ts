@@ -656,7 +656,12 @@ export function cardFaces(): CardFaceView[] {
           quiz: quiz && quizView(quiz),
           speech: quoteSegments,
           art: idea.card
-            ? ideaCardArt(book.id, idea.id, taggedEntities(idea.tags))
+            ? ideaCardArt(
+                book.id,
+                idea.id,
+                taggedEntities(idea.tags),
+                idea.card.portrait,
+              )
             : undefined,
         });
         return face ? [face] : [];
@@ -690,7 +695,12 @@ function beyondCardFaces(): CardFaceView[] {
       },
       quiz: quiz && quizView(quiz),
       speech: quoteSegments,
-      art: ideaCardArt(era.id, idea.id, taggedEntities(idea.tags)),
+      art: ideaCardArt(
+        era.id,
+        idea.id,
+        taggedEntities(idea.tags),
+        idea.card?.portrait,
+      ),
     });
     return face ? [{ ...face, href: `/path/${step}` }] : [];
   });

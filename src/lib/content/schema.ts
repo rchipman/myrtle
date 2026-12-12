@@ -473,6 +473,10 @@ export const IdeaCard = z.object({
   summary: z.string().min(60).max(200),
   /** Index into the idea's `quotes`; the verse shown on the card face. */
   quote: z.number().int().nonnegative().default(0),
+  /** A medallion for a card whose idea names no one with a portrait (Psalm
+   * 119, the sayings of the wise): an id in content/art/portraits.json and
+   * its alt text. Used before the tagged people's portraits. */
+  portrait: z.object({ id: Id, alt: z.string().min(3) }).optional(),
 });
 export type IdeaCard = z.infer<typeof IdeaCard>;
 

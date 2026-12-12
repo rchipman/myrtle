@@ -4044,6 +4044,74 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09). Drawn from the faceless stand-ins only: with the painting as a reference the first takes kept its face."
+    },
+    {
+      "id": "sketch-solomon",
+      "entity": "person:solomon",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-solomon-v1.png",
+      "accent": "#5B3A6E",
+      "accentName": "deep royal purple",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch so the card has a face of its own, not a stand-in (Rob, 2026-12-11)."
+    },
+    {
+      "id": "sketch-jeremiah",
+      "entity": "person:jeremiah",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-jeremiah-v1.png",
+      "accent": "#5E7186",
+      "accentName": "slate blue",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch so the card has a face of its own, not a stand-in (Rob, 2026-12-11)."
+    },
+    {
+      "id": "sketch-baruch",
+      "entity": "person:baruch",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-baruch-v1.png",
+      "accent": "#2F6F6A",
+      "accentName": "deep teal",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch so the card has a face of its own, not a stand-in (Rob, 2026-12-11)."
+    },
+    {
+      "id": "sketch-jonah",
+      "entity": "person:jonah",
+      "kind": "person",
+      "source": "docs/art/reference/sketch-jonah-v1.png",
+      "accent": "#5E8C76",
+      "accentName": "sea green",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Own sketch so the card has a face of its own, not a stand-in (Rob, 2026-12-11)."
     }
   ]
 }
