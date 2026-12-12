@@ -372,8 +372,10 @@ function main() {
     const personal = new Set(
       eponym.personForm ? (forms.get(eponym.personForm) ?? []) : [],
     );
+    const byHand = new Set(eponym.personRefs ?? []);
     const isMan = (ref: string) =>
       personal.has(ref) ||
+      byHand.has(ref) ||
       ref.startsWith("Gen.") ||
       /^Exod\.1\.[1-6]$/.test(ref);
     const refs = refsOf.get(e.tipnr)!;
@@ -637,7 +639,8 @@ const MIN_VOTES = 10;
 /**
  * Records TIPNR files under an ancestor that also name a people. `person`
  * renames the man (TIPNR calls Jacob "Israel"); `personForm` is the sub-name
- * that always means the man; `people` names the nation.
+ * that always means the man; `people` names the nation; `personRefs` are
+ * verses past Exodus 1 that still mean the man himself.
  */
 const EPONYMS: Record<
   string,
@@ -648,8 +651,36 @@ const EPONYMS: Record<
     peopleAliases?: string[];
     about?: string;
     dropAliases?: string[];
+    personRefs?: string[];
   }
 > = {
+  // Joseph the man, not the tribe: the king who did not know him, his
+  // bones, "Manasseh son of Joseph", and his story retold (Rob, 2026-12-08)
+  "Joseph@Gen.30.24": {
+    personRefs: [
+      "Exod.1.8",
+      "Exod.13.19",
+      "Num.27.1",
+      "Num.32.33",
+      "Num.36.1",
+      "Num.36.12",
+      "Josh.17.1",
+      "Josh.17.2",
+      "Josh.24.32",
+      "1Chr.2.2",
+      "1Chr.5.1",
+      "1Chr.5.2",
+      "1Chr.7.29",
+      "Ps.105.17",
+      "John.4.5",
+      "Acts.7.9",
+      "Acts.7.13",
+      "Acts.7.14",
+      "Acts.7.18",
+      "Heb.11.21",
+      "Heb.11.22",
+    ],
+  },
   "Israel@Gen.25.26": {
     person: "Jacob",
     personForm: "Jacob",
