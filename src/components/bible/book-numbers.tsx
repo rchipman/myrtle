@@ -1,7 +1,9 @@
 import Link from "next/link";
+import { GodMark } from "@/components/myrtle/god-mark";
+import { Portrait } from "@/components/myrtle/portrait";
 import { bibleHref } from "@/lib/bible/bible-href";
 import type { BookStats } from "@/lib/bible/stats";
-import type { BookTally } from "@/lib/content/book-tally";
+import type { BookTally, Tally } from "@/lib/content/book-tally";
 
 const HEADING = "type-ui-heading text-ink";
 const n = (x: number) => x.toLocaleString("en-US");
@@ -12,11 +14,28 @@ const ordinal = (x: number) => {
 };
 /** How much more often, rounded; very large ratios only mean "rare elsewhere". */
 const often = (t: number) => (t >= 20 ? "20× or more" : `${t}×`);
+const pct = (x: number) => `${Math.round(x * 100)}%`;
+
+/** One bar's fill: the book's ink, God's words in their gold. */
+const FILL = "bg-ink-muted/45";
+const GOD_FILL = "bg-(--speech)";
+
+type Row = {
+  label: string;
+  value: string;
+  count: number;
+  face?: Pick<Tally, "portrait" | "god">;
+};
+type List = { title: string; note?: string; rows: Row[]; faces?: boolean };
 
 /**
- * A book by the numbers: counts from the BSB text (src/lib/bible/stats.ts).
- * Single-series bars for chapter lengths, each a link to its chapter with its
- * count in its name; then lists. Counts only, no reading of the book.
+ * A book by the numbers (Rob, 2026-12-12: "needs more visuals"): counts from
+ * the BSB text (src/lib/bible/stats.ts) and its tagged speech and names
+ * (src/lib/content/book-tally.ts). Single-series bars throughout: chapter
+ * lengths as columns, each a link to its chapter; every list as a bar per
+ * row against its own longest; the top voices as a strip per chapter. The
+ * speakers and people wear the faces the reader shows them with, God the
+ * hand from the clouds. Counts only, no reading of the book.
  */
 export function BookNumbers({
   stats: s,
@@ -31,65 +50,91 @@ export function BookNumbers({
   tally?: BookTally;
 }) {
   const max = Math.max(...s.chapters.map((c) => c.words));
-  const facts: Array<[string, string, string?]> = [
-    [
-      "Words",
-      n(s.words),
-      s.rank === 1
-        ? "The longest book of the 66"
-        : `The ${ordinal(s.rank)} longest of the 66 books`,
-    ],
-    ["Verses", n(s.verses), `${s.chapters.length} chapters`],
-    [
-      "Average verse",
-      `${Math.round(s.avgVerse)} words`,
-      `The Bible's average is ${Math.round(s.bibleAvgVerse)}`,
-    ],
+  const spoken = tally && s.words > 0 ? tally.spokenWords / s.words : 0;
+  const facts: Array<{
+    label: string;
+    value: string;
+    note?: string;
+    share?: number;
+  }> = [
+    {
+      label: "Words",
+      value: n(s.words),
+      note:
+        s.rank === 1
+          ? "The longest book of the 66"
+          : `The ${ordinal(s.rank)} longest of the 66 books`,
+    },
+    {
+      label: "Verses",
+      value: n(s.verses),
+      note: `${s.chapters.length} chapters`,
+    },
+    {
+      label: "Average verse",
+      value: `${Math.round(s.avgVerse)} words`,
+      note: `The Bible's average is ${Math.round(s.bibleAvgVerse)}`,
+    },
   ];
+  if (spoken > 0.005)
+    facts.push({
+      label: "Spoken aloud",
+      value: pct(spoken),
+      note: "of the words are someone speaking",
+      share: spoken,
+    });
   if (s.jesusShare)
-    facts.push([
-      "Words of Jesus",
-      `${Math.round(s.jesusShare * 100)}%`,
-      "of the text, as the BSB marks them",
-    ]);
+    facts.push({
+      label: "Words of Jesus",
+      value: pct(s.jesusShare),
+      note: "of the text, as the BSB marks them",
+      share: s.jesusShare,
+    });
+
   const divine = [
     ["LORD", s.divine.lord, "God's personal name, YHWH, in small capitals"],
     ["God", s.divine.god, ""],
     ["Lord", s.divine.lordTitle, "a title, “master”"],
     ["Lord GOD", s.divine.lordGod, "YHWH with “Lord” before it"],
   ] as const;
-  const lists = [
+  const divineMax = Math.max(1, ...divine.map((d) => d[1]));
+
+  const tallied = (t: Tally[], unit: (x: number) => string): Row[] =>
+    t.map((d) => ({
+      label: d.name,
+      value: unit(d.count),
+      count: d.count,
+      face: { portrait: d.portrait, god: d.god },
+    }));
+  const lists: List[] = [
     ...(tally
       ? [
           {
             title: "Who speaks most",
             note: "Words spoken aloud, as the speech is marked.",
-            rows: tally.speakers.map((d) => ({
-              label: d.name,
-              value: `${n(d.count)} words`,
-            })),
+            rows: tallied(tally.speakers, (x) => `${n(x)} words`),
+            faces: true,
           },
           {
             title: "People named most",
             note: "Verses that name them.",
-            rows: tally.people.map((d) => ({
-              label: d.name,
-              value: n(d.count),
-            })),
+            rows: tallied(tally.people, n),
+            faces: true,
           },
           {
             title: "Places named most",
             note: "Verses that name them.",
-            rows: tally.places.map((d) => ({
-              label: d.name,
-              value: n(d.count),
-            })),
+            rows: tallied(tally.places, n),
           },
         ]
       : [
           {
             title: "Names it uses most",
-            rows: s.names.map((d) => ({ label: d.name, value: n(d.count) })),
+            rows: s.names.map((d) => ({
+              label: d.name,
+              value: n(d.count),
+              count: d.count,
+            })),
           },
         ]),
     {
@@ -98,6 +143,7 @@ export function BookNumbers({
       rows: s.distinctive.map((d) => ({
         label: d.word,
         value: `${n(d.count)} times, ${often(d.times)}`,
+        count: d.count,
       })),
     },
     {
@@ -106,9 +152,13 @@ export function BookNumbers({
       rows: s.phrases.map((d) => ({
         label: `“${d.text}”`,
         value: `${n(d.count)}×`,
+        count: d.count,
       })),
     },
   ].filter((l) => l.rows.length > 0);
+
+  const voices = tally?.voices.filter((v) => v.chapters.length > 0) ?? [];
+  const voiceMax = Math.max(1, ...voices.flatMap((v) => v.chapters));
 
   return (
     <section
@@ -123,14 +173,24 @@ export function BookNumbers({
         of the book; a word used often isn&rsquo;t always what a book is about.
       </p>
 
-      <dl className="mt-(--space-4) grid grid-cols-1 gap-(--space-4) sm:grid-cols-2 lg:grid-cols-4">
-        {facts.map(([label, value, note]) => (
-          <div key={label}>
-            <dt className="type-ui-caption text-ink-muted">{label}</dt>
+      <dl className="mt-(--space-4) grid grid-cols-1 gap-(--space-4) sm:grid-cols-2 lg:grid-cols-5">
+        {facts.map((f) => (
+          <div key={f.label}>
+            <dt className="type-ui-caption text-ink-muted">{f.label}</dt>
             <dd className="mt-0.5 font-read text-read-2 leading-read-tight tabular-nums">
-              {value}
+              {f.value}
             </dd>
-            {note && <dd className="type-ui-caption text-ink-muted">{note}</dd>}
+            {f.share !== undefined && (
+              <dd aria-hidden className="mt-1 h-1.5 rounded-full bg-rule/60">
+                <span
+                  className={`block h-full rounded-full ${f.label === "Words of Jesus" ? GOD_FILL : FILL}`}
+                  style={{ width: `${Math.max(2, f.share * 100)}%` }}
+                />
+              </dd>
+            )}
+            {f.note && (
+              <dd className="mt-1 type-ui-caption text-ink-muted">{f.note}</dd>
+            )}
           </div>
         ))}
       </dl>
@@ -164,52 +224,140 @@ export function BookNumbers({
         </figure>
       )}
 
-      <div className="mt-(--space-6) grid grid-cols-1 gap-(--space-6) sm:grid-cols-2 lg:grid-cols-3">
-        {lists.map((l) => (
-          <div key={l.title}>
-            <h3 className="font-sans text-sm font-semibold text-ink">
-              {l.title}
-            </h3>
-            {l.note && (
-              <p className="type-ui-caption text-ink-muted">{l.note}</p>
-            )}
-            <ol className="mt-2 divide-y divide-rule">
-              {l.rows.map((r) => (
-                <li
-                  key={`${r.label}-${r.value}`}
-                  className="flex items-baseline justify-between gap-3 py-1.5"
-                >
-                  <span className="font-read text-read--1">{r.label}</span>
-                  <span className="shrink-0 font-sans text-xs text-ink-muted tabular-nums">
-                    {r.value}
-                  </span>
-                </li>
-              ))}
-            </ol>
+      {voices.length > 0 && s.chapters.length > 1 && (
+        <figure className="mt-(--space-6)">
+          <figcaption className="font-sans text-sm text-ink">
+            Where each voice speaks.{" "}
+            <span className="text-ink-muted">
+              One square per chapter; the darker, the more words.
+            </span>
+          </figcaption>
+          <div className="mt-(--space-3) space-y-1.5">
+            {voices.map((v) => (
+              <div key={v.key} className="flex items-center gap-2.5">
+                <Face face={v} size={28} />
+                <span className="w-28 shrink-0 truncate font-read text-read--1 sm:w-36">
+                  {v.name}
+                </span>
+                <ol className="flex h-6 min-w-0 flex-1 gap-[2px]">
+                  {v.chapters.map((w, i) => (
+                    <li
+                      key={i}
+                      title={`${v.name}, chapter ${i + 1}: ${n(w)} words`}
+                      aria-label={`Chapter ${i + 1}, ${n(w)} words`}
+                      className="min-w-0 flex-1 rounded-[2px] bg-rule/40"
+                    >
+                      {w > 0 && (
+                        <span
+                          className={`block h-full rounded-[2px] ${v.god ? GOD_FILL : "bg-ink"}`}
+                          // a floor so one line still shows; square root so
+                          // a long speech does not drown every short one
+                          style={{
+                            opacity: 0.15 + 0.85 * Math.sqrt(w / voiceMax),
+                          }}
+                        />
+                      )}
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            ))}
           </div>
+        </figure>
+      )}
+
+      <div className="mt-(--space-6) grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-7) sm:grid-cols-2 lg:grid-cols-3">
+        {lists.map((l) => (
+          <BarList key={l.title} list={l} />
         ))}
       </div>
 
-      <div className="mt-(--space-6)">
+      <div className="mt-(--space-7)">
         <h3 className="font-sans text-sm font-semibold text-ink">
           How it names God
         </h3>
-        <dl className="mt-2 grid grid-cols-1 gap-x-(--space-5) gap-y-2 sm:grid-cols-2 lg:grid-cols-4">
+        <dl className="mt-2 grid grid-cols-1 gap-x-(--space-5) gap-y-3 sm:grid-cols-2 lg:grid-cols-4">
           {divine.map(([word, count, note]) => (
             <div key={word}>
-              <dt className="font-read text-read--1">
-                {word}{" "}
+              <dt className="flex items-baseline justify-between gap-3">
+                <span className="font-read text-read--1">{word}</span>
                 <span className="font-sans text-xs text-ink-muted tabular-nums">
                   {n(count)}
                 </span>
               </dt>
+              <dd aria-hidden className="mt-1 h-1.5 rounded-full bg-rule/40">
+                {count > 0 && (
+                  <span
+                    className={`block h-full rounded-full ${GOD_FILL}`}
+                    style={{
+                      width: `${Math.max(2, (count / divineMax) * 100)}%`,
+                    }}
+                  />
+                )}
+              </dd>
               {note && (
-                <dd className="type-ui-caption text-ink-muted">{note}</dd>
+                <dd className="mt-1 type-ui-caption text-ink-muted">{note}</dd>
               )}
             </div>
           ))}
         </dl>
       </div>
     </section>
+  );
+}
+
+/** A list as bars, each against the list's longest, the count beside it. */
+function BarList({ list: l }: { list: List }) {
+  const top = Math.max(1, ...l.rows.map((r) => r.count));
+  return (
+    <div>
+      <h3 className="font-sans text-sm font-semibold text-ink">{l.title}</h3>
+      {l.note && <p className="type-ui-caption text-ink-muted">{l.note}</p>}
+      <ol className="mt-3 space-y-2.5">
+        {l.rows.map((r) => (
+          <li
+            key={`${r.label}-${r.value}`}
+            className="flex items-center gap-2.5"
+          >
+            {l.faces && <Face face={r.face} size={32} />}
+            <div className="min-w-0 flex-1">
+              <div className="flex items-baseline justify-between gap-3">
+                <span className="truncate font-read text-read--1">
+                  {r.label}
+                </span>
+                <span className="shrink-0 font-sans text-xs text-ink-muted tabular-nums">
+                  {r.value}
+                </span>
+              </div>
+              <div aria-hidden className="mt-1 h-1.5 rounded-full bg-rule/40">
+                <span
+                  className={`block h-full rounded-full ${r.face?.god ? GOD_FILL : FILL}`}
+                  style={{ width: `${Math.max(2, (r.count / top) * 100)}%` }}
+                />
+              </div>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+/** Their face as the reader shows it; God the hand; else a quiet blank. */
+function Face({
+  face,
+  size,
+}: {
+  face?: Pick<Tally, "portrait" | "god">;
+  size: number;
+}) {
+  if (face?.god) return <GodMark size={size} />;
+  if (face?.portrait) return <Portrait id={face.portrait} size={size} alt="" />;
+  return (
+    <span
+      aria-hidden
+      className="block shrink-0 rounded-full bg-rule/40"
+      style={{ width: size, height: size }}
+    />
   );
 }

@@ -7,13 +7,33 @@
 import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { chapterNames, nameEntry } from "@/lib/bible/names";
+import { chapterNames, nameEntry, nameLinks } from "@/lib/bible/names";
+import {
+  getPortrait,
+  nameStandInKind,
+  speakerStandInKind,
+  standIn,
+} from "@/lib/art";
+import { isVisible } from "@/lib/content/load";
+import { getContent } from "@/lib/content/site-content";
 
-export type Tally = { name: string; count: number };
+export type Tally = {
+  key: string;
+  name: string;
+  count: number;
+  /** The portrait the reader sees for them elsewhere, when there is one. */
+  portrait?: string;
+  /** God: the hand from the clouds, never a figure. */
+  god?: boolean;
+};
 
 export type BookTally = {
   /** Who speaks most, in words of the BSB text. God counted as "God". */
   speakers: Tally[];
+  /** The top voices' words chapter by chapter (index 0 is chapter 1). */
+  voices: Array<Tally & { chapters: number[] }>;
+  /** Every word spoken aloud in the book, for its share of the whole. */
+  spokenWords: number;
   /** People named in the most verses. */
   people: Tally[];
   /** Places named in the most verses. */
@@ -27,25 +47,64 @@ type SpeechFile = {
 const wordCount = (text: string) =>
   text.match(/[\p{L}\p{N}’']+/gu)?.length ?? 0;
 
-/** Counted by id, so two people who share a name stay apart. */
-const top = (m: Map<string, number>, n: number): Tally[] =>
-  [...m]
-    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-    .slice(0, n)
-    .map(([key, count]) => ({ name: nameOf(key), count }));
-
-const nameOf = (key: string) =>
-  key.startsWith("label:")
-    ? capital(key.slice(6))
-    : key === "lord"
-      ? "God"
-      : (nameEntry(key)?.name ?? key);
-
 const add = (m: Map<string, number>, k: string, n: number) =>
   m.set(k, (m.get(k) ?? 0) + n);
 
 /** Labels read as a name in a list: "the woman" → "The woman". */
 const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
+/** Name-index id → our own entity, where we wrote one. */
+let ours: Map<string, { portrait?: string }> | undefined;
+function ourEntity(indexId: string) {
+  if (!ours) {
+    const links = nameLinks();
+    ours = new Map();
+    for (const e of getContent().entities)
+      if (isVisible(e) && e.kind === "person" && links[e.id])
+        ours.set(links[e.id], e);
+  }
+  return ours.get(indexId);
+}
+
+/** The face they wear in the reader: our portrait, else the stand-in. */
+function faceOf(indexId: string): string | undefined {
+  const own = ourEntity(indexId)?.portrait;
+  if (own && getPortrait(own)) return own;
+  const e = nameEntry(indexId);
+  return e ? standIn(nameStandInKind(e), e.id) : undefined;
+}
+
+/** Counted by key, so two people who share a name stay apart. */
+function top(
+  m: Map<string, number>,
+  n: number,
+  osis: string,
+  faces: boolean,
+): Tally[] {
+  return [...m]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .slice(0, n)
+    .map(([key, count]) => {
+      if (key === "lord") return { key, name: "God", count, god: true };
+      if (key.startsWith("label:")) {
+        const label = key.slice(6);
+        return {
+          key,
+          name: capital(label),
+          count,
+          portrait: faces
+            ? standIn(speakerStandInKind(label, osis))
+            : undefined,
+        };
+      }
+      return {
+        key,
+        name: nameEntry(key)?.name ?? key,
+        count,
+        portrait: faces ? faceOf(key) : undefined,
+      };
+    });
+}
 
 export function bookTally(
   bookId: string,
@@ -54,14 +113,25 @@ export function bookTally(
   n = 8,
 ): BookTally {
   const speakers = new Map<string, number>();
+  const perChapter = new Map<string, number[]>();
+  let spokenWords = 0;
   const dir = join(process.cwd(), "content/speech", bookId);
   if (existsSync(dir))
     for (const f of readdirSync(dir)) {
       if (!f.endsWith(".json")) continue;
       const file = JSON.parse(readFileSync(join(dir, f), "utf8")) as SpeechFile;
+      const ch = Number.parseInt(f, 10);
       for (const q of file.quotes) {
+        const words = wordCount(q.text);
+        spokenWords += words;
         const who = q.who ?? (q.label && `label:${q.label}`);
-        if (who) add(speakers, who, wordCount(q.text));
+        if (!who) continue;
+        add(speakers, who, words);
+        if (ch >= 1 && ch <= chapters) {
+          const row = perChapter.get(who) ?? Array<number>(chapters).fill(0);
+          row[ch - 1] += words;
+          perChapter.set(who, row);
+        }
       }
     }
 
@@ -75,9 +145,15 @@ export function bookTally(
         else if (e?.kind === "place") add(places, id, 1);
       }
 
+  const speaking = top(speakers, n, osis, true);
   return {
-    speakers: top(speakers, n),
-    people: top(people, n),
-    places: top(places, n),
+    speakers: speaking,
+    voices: speaking.slice(0, 5).map((t) => ({
+      ...t,
+      chapters: perChapter.get(t.key) ?? [],
+    })),
+    spokenWords,
+    people: top(people, n, osis, true),
+    places: top(places, n, osis, false),
   };
 }
