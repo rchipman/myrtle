@@ -6,6 +6,8 @@
  * book's name at the top opens the other books ("a way to jump to a
  * different book as well"): choosing one shows its chapters.
  */
+import { useTranslation } from "@/components/myrtle/translation-switch";
+import { applyTranslation } from "@/lib/translation";
 import { useRef, useState } from "react";
 import { ArrowLeft, ChevronDown } from "lucide-react";
 import { BOOKS, BOOK_BY_OSIS } from "@/lib/bible/books";
@@ -31,18 +33,42 @@ export function ChapterJump({
   // the book shown, and whether the list of books is open in its place
   const [shown, setShown] = useState(osis);
   const [books, setBooks] = useState(false);
+  const bible = useTranslation();
   const book = BOOK_BY_OSIS.get(shown)!;
   // a page left stays mounted, hidden: its sheet needs its own name
   const id = `chapters-${osis.toLowerCase()}-${chapter}`;
   const anchor = `--${id}`;
   return (
     <>
+      {/* BSB or KJV, left of Chapters in the same pill (Rob, 2026-12-08) */}
+      <div
+        role="radiogroup"
+        aria-label="Bible text"
+        className="ml-auto inline-flex h-8 shrink-0 translate-y-0.75 items-center rounded-full border border-rule p-0.5"
+      >
+        {(["BSB", "KJV"] as const).map((t) => (
+          <button
+            key={t}
+            type="button"
+            role="radio"
+            aria-checked={bible === t}
+            onClick={() => applyTranslation(t)}
+            className={`inline-flex h-full items-center rounded-full px-2.5 type-ui-label transition-colors focus-visible:outline-2 focus-visible:outline-focus ${
+              bible === t
+                ? "bg-surface-sunken text-ink"
+                : "text-ink-muted hover:text-ink"
+            }`}
+          >
+            {t}
+          </button>
+        ))}
+      </div>
       <button
         type="button"
         popoverTarget={id}
         aria-label={`Chapters of ${name}`}
         style={{ anchorName: anchor } as React.CSSProperties}
-        className="ml-auto inline-flex h-8 shrink-0 translate-y-0.75 items-center gap-1 rounded-full border border-rule px-3 type-ui-label text-ink-muted hover:border-ink hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+        className="inline-flex h-8 shrink-0 translate-y-0.75 items-center gap-1 rounded-full border border-rule px-3 type-ui-label text-ink-muted hover:border-ink hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
       >
         Chapters
         <ChevronDown aria-hidden className="size-3.5" />
