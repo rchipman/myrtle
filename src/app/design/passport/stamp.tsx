@@ -113,6 +113,169 @@ export const DRAWINGS: Record<string, Drawing> = {
       <path d="M8 57 H56" />
     </>
   ),
+  // ---- Arcs 3 and 4
+  jericho: () => (
+    <>
+      <path d="M6 56 H58" />
+      <path d="M10 56 V32 H20 V56 M10 32 v-3 h3 v3 M17 32 v-3 h3 v3" />
+      <path d="M44 56 V34 H54 V56 M44 34 v-3 h3 v3 M51 34 v-3 h3 v3" />
+      <path d="M20 40 H30 L33 44 L36 42 L39 47 L44 45" />
+      <path d="M20 47 H29 M24 40 V47" />
+      <circle cx="33" cy="53" r="2" />
+      <circle cx="38.5" cy="54" r="1.6" />
+      <circle cx="36" cy="49.5" r="1.4" />
+      <path d="M24 15 Q35 18 46 8 L48.5 11 Q36 23 24 19 Z" />
+    </>
+  ),
+  ophrah: () => (
+    <>
+      <path d="M22 56 C14 50 16 37 24 33 H40 C48 37 50 50 42 56 Z" />
+      <path d="M26 33 V28 H38 V33 M20 44 H44" />
+      <path d="M32 27 C27 21 31 15 32 8 C35 15 38 21 32 27 Z" />
+      <path d="M32 24 C30.5 21 32 18 32 15" />
+    </>
+  ),
+  elah: () => (
+    <>
+      <path d="M16 10 C24 22 26 30 28 38 M24 8 C30 20 33 30 34 38" />
+      <path d="M27 38 Q31 47 36 38 Z" />
+      <circle cx="19" cy="54" r="2.4" />
+      <circle cx="26" cy="56" r="2.4" />
+      <circle cx="33" cy="54" r="2.4" />
+      <circle cx="40" cy="56" r="2.4" />
+      <circle cx="47" cy="54" r="2.4" />
+      <path d="M8 59 Q14 57 20 59 T32 59 T44 59 T56 59" />
+    </>
+  ),
+  davidcity: (paper) => (
+    <>
+      <path d="M4 57 Q32 34 60 57" />
+      <path d="M18 46 V34 H46 V46 Z" fill={paper} />
+      <path d="M18 34 v-3 h4 v3 M42 34 v-3 h4 v3" />
+      <path
+        d="M27 34 V23 H37 V34 Z M27 23 v-3 h3 v3 M34 23 v-3 h3 v3"
+        fill={paper}
+      />
+      <path d="M30 46 V40 a2 2 0 0 1 4 0 V46" />
+    </>
+  ),
+  gibeon: () => (
+    <>
+      <path d="M20 56 V42 H44 V56 Z M20 42 v-3 M44 42 v-3" />
+      <path d="M20 49 H44 M32 42 V49 M26 49 V56 M38 49 V56" />
+      <path d="M32 40 C28 35 36 31 32 26 C28 21 34 18 33 14" />
+      <path d="M50 9 a7 7 0 1 0 6 11 a6 6 0 1 1 -6 -11 Z" />
+      <circle cx="12" cy="16" r="1.1" fill="currentColor" />
+      <circle cx="19" cy="9" r="1.1" fill="currentColor" />
+      <circle cx="44" cy="26" r="1.1" fill="currentColor" />
+    </>
+  ),
+  carmel: () => (
+    <>
+      <path d="M20 50 V40 H44 V50 Z M20 45 H44 M28 40 V45 M36 45 V50" />
+      <path d="M26 40 C23 34 27 31 28 26 C30 31 32 34 30 40" />
+      <path d="M35 40 C32 33 36 30 37 24 C40 30 42 34 39 40" />
+      <path d="M42 4 L36 13 H41 L35 22" />
+      <path d="M10 50 Q32 61 54 50" />
+      <path d="M18 53.5 Q22 51.5 26 53.5 T34 53.5 T42 53.5 T48 53" />
+    </>
+  ),
+  samaria: (paper) => (
+    <>
+      <path d="M4 57 Q32 40 60 57" />
+      <path d="M18 48 V36 H46 V48 Z" fill={paper} />
+      <path d="M18 36 V30 H24 V36 M40 36 V30 H46 V36" />
+      <path d="M28 36 C25 30 28 26 29 20 C32 26 34 30 31 36" />
+      <path d="M35 36 C33 32 35 29 36 25 C39 30 39 33 37 36" />
+      <path d="M54 10 L44 20 M54 10 l-1 4.5 M54 10 l-4.5 1" />
+    </>
+  ),
+  babylon: (paper) => (
+    <>
+      <path d="M6 56 H58" />
+      <path d="M12 56 V24 H22 V56 M42 56 V24 H52 V56" />
+      <path d="M12 24 v-3 h3 v3 M19 24 v-3 h3 v3 M42 24 v-3 h3 v3 M49 24 v-3 h3 v3" />
+      <path d="M22 56 V36 a10 10 0 0 1 20 0 V56" fill={paper} />
+      <path d="M22 30 H42 M12 32 H22 M42 32 H52 M12 40 H22 M42 40 H52" />
+      <circle cx="17" cy="47" r="2" />
+      <circle cx="47" cy="47" r="2" />
+      <path d="M27 44 h6 l2 -2 M28 44 v3 M32 44 v3" />
+    </>
+  ),
+  watergate: (paper) => (
+    <>
+      <path d="M6 56 H58" />
+      <path d="M12 56 V24 H52 V56" />
+      <path d="M12 24 v-3 h4 v3 M20 24 v-3 h4 v3 M28 24 v-3 h4 v3 M36 24 v-3 h4 v3 M44 24 v-3 h4 v3" />
+      <path d="M22 56 V40 a10 10 0 0 1 20 0 V56" />
+      <path d="M24 42 H40 V52 H24 Z" fill={paper} />
+      <path d="M24 40.5 V53.5 M40 40.5 V53.5 M27.5 45 H36.5 M27.5 49 H34" />
+    </>
+  ),
+  bethlehem: () => (
+    <>
+      <path d="M24 56 L32 40 L40 56 M29 56 L32 40 L35 56" />
+      <path d="M27.5 45 H36.5" />
+      <path d="M32 40 L24 20 M32 40 L32 16 M32 40 L40 20 M32 40 L19 26 M32 40 L45 26" />
+      <path d="M24 20 q-3 -5 -1 -9 q3 4 1 9 M32 16 q-2 -5 0 -9 q2 4 0 9 M40 20 q1 -5 -1 -9 q-3 4 1 9" />
+      <path d="M19 26 q-5 -3 -6 -7 q5 1 6 7 M45 26 q5 -3 6 -7 q-5 1 -6 7" />
+      <path d="M8 57 H56" />
+    </>
+  ),
+  songbook: () => (
+    <>
+      <path d="M22 52 C13 40 17 25 22 12 M42 52 C51 40 47 25 42 12" />
+      <path d="M19 19 H45" />
+      <path d="M22 52 Q32 60 42 52 Z" />
+      <path d="M27 19 V54 M32 19 V55.5 M37 19 V54" />
+    </>
+  ),
+  wisdom: (paper) => (
+    <>
+      <path d="M18 18 H46 V46 H18 Z" fill={paper} />
+      <path d="M13 15 h5 v34 h-5 Z M46 15 h5 v34 h-5 Z" fill={paper} />
+      <path d="M15.5 15 v-3 M15.5 49 v3 M48.5 15 v-3 M48.5 49 v3" />
+      <path d="M22 25 H42 M22 30 H40 M22 35 H42 M22 40 H35" />
+    </>
+  ),
+  joppa: () => (
+    <>
+      <path d="M10 42 H54 L47 51 H17 Z" />
+      <path d="M32 42 V9 M32 12 L47 37 H32" />
+      <path d="M32 9 l6 2 l-6 2" />
+      <path d="M6 56 Q12 53 18 56 T30 56 T42 56 T54 56 T60 56" />
+    </>
+  ),
+  tekoa: () => (
+    <>
+      <path d="M8 56 H58" />
+      <path d="M14 42 C10 42 10 34 16 34 C16 28 26 28 28 32 C34 30 38 36 34 40 C36 46 28 46 26 44 C22 47 16 46 14 42 Z" />
+      <path d="M34 36 l6 -3 l2 5 l-6 2" />
+      <path d="M18 45 V55 M24 46 V55 M30 45 V55" />
+      <path d="M50 56 V20 a5 5 0 0 0 -10 0 v3" />
+    </>
+  ),
+  susa: () => (
+    <>
+      <path d="M20 30 L23 20 L32 27 L41 20 L44 30 Z M20 30 H44 V35 H20 Z" />
+      <circle cx="23" cy="18.5" r="1.4" />
+      <circle cx="41" cy="18.5" r="1.4" />
+      <path d="M12 56 L48 42" />
+      <circle cx="51" cy="40.8" r="3" />
+    </>
+  ),
+  menorah: () => (
+    <>
+      <path d="M32 50 V20 M24 56 H40 M28 56 L32 50 L36 56" />
+      <path d="M32 44 C14 44 14 30 14 20 M32 44 C50 44 50 30 50 20" />
+      <path d="M32 38 C20 38 20 28 20 20 M32 38 C44 38 44 28 44 20" />
+      <path d="M32 32 C26 32 26 26 26 20 M32 32 C38 32 38 26 38 20" />
+      <path d="M11.5 20 H52.5" />
+      {[14, 20, 26, 32, 38, 44, 50].map((x) => (
+        <path key={x} d={`M${x} 17 c-1.6 -2 -0.4 -4 0 -6 c0.4 2 1.6 4 0 6 Z`} />
+      ))}
+    </>
+  ),
 };
 
 // ---- a stamp, in the book stamp's hand: IM Fell capitals, thin lines, the

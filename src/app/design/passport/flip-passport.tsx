@@ -4,147 +4,14 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Flower } from "@/components/myrtle/brand";
-import { DRAWINGS, INK, PAPER, Stamp, type Frame } from "./stamp";
+import { PAPER, Stamp } from "./stamp";
+import { ARCS, FRAMES, type Arc } from "./arcs";
 
 /**
  * Mock (Rob, 2026-12-11): the passport as a little book you can flip
  * through. The cover tracks the stamps for each arc; inside, one page per
  * arc. Dev only.
  */
-
-type Stop = {
-  id: string;
-  place: string;
-  date: string;
-  drawing?: keyof typeof DRAWINGS;
-  frame?: Frame;
-  got?: boolean;
-  side?: Stop[];
-};
-
-type Arc = {
-  n: string;
-  title: string;
-  books: string;
-  ink: string;
-  stops: Stop[];
-};
-
-const FRAMES: Frame[] = [
-  "seal",
-  "square",
-  "dashed",
-  "diamond",
-  "rings",
-  "circle",
-];
-
-const s = (
-  id: string,
-  place: string,
-  date = "",
-  rest: Partial<Stop> = {},
-): Stop => ({ id, place, date, ...rest });
-
-/** Arcs 1 and 2 as far as the mock reader has come; the rest not reached. */
-const ARCS: Arc[] = [
-  {
-    n: "I",
-    title: "In the Beginning",
-    books: "Genesis",
-    ink: INK.green,
-    stops: [
-      s("eden", "EDEN", "Before history", { drawing: "eden", got: true }),
-      s("babel", "BABEL", "The distant past", { drawing: "babel", got: true }),
-      s("moriah", "MORIAH", "About 2000 BC", { drawing: "moriah", got: true }),
-      s("peniel", "PENIEL", "Jacob's day", { drawing: "peniel", got: true }),
-      s("egypt", "EGYPT", "Joseph's day", {
-        drawing: "egypt",
-        got: true,
-        side: [
-          s("uz", "UZ", "Long ago", {
-            drawing: "uz",
-            frame: "circle",
-            got: true,
-          }),
-        ],
-      }),
-    ],
-  },
-  {
-    n: "II",
-    title: "Out of Egypt",
-    books: "Exodus to Deuteronomy",
-    ink: INK.blue,
-    stops: [
-      s("horeb", "HOREB", "1400s or 1200s BC", { drawing: "horeb", got: true }),
-      s("sea", "THE SEA", "Months later", { drawing: "sea", got: true }),
-      s("sinai", "SINAI", "Three months on", { side: [s("feasts", "FEASTS")] }),
-      s("moab", "MOAB", "Forty years on"),
-    ],
-  },
-  {
-    n: "III",
-    title: "A Land and a King",
-    books: "Joshua to 2 Samuel",
-    ink: INK.bronze,
-    stops: [
-      s("jericho", "JERICHO"),
-      s("judges", "SHILOH", "", { side: [s("ruth", "BETHLEHEM")] }),
-      s("ramah", "RAMAH"),
-      s("zion", "ZION", "", { side: [s("psalms", "PSALMS")] }),
-    ],
-  },
-  {
-    n: "IV",
-    title: "Kingdoms Fall and Rise",
-    books: "1 Kings to Nehemiah",
-    ink: INK.red,
-    stops: [
-      s("temple", "THE TEMPLE", "", { side: [s("wisdom", "WISDOM")] }),
-      s("split", "SHECHEM", "", {
-        side: [s("jonah", "NINEVEH"), s("prophets", "PROPHETS")],
-      }),
-      s("fall", "SAMARIA"),
-      s("exile", "BABYLON"),
-      s("home", "JERUSALEM", "", {
-        side: [s("esther", "SUSA"), s("between", "MODIIN")],
-      }),
-    ],
-  },
-  {
-    n: "V",
-    title: "The King Has Come",
-    books: "The four Gospels",
-    ink: INK.violet,
-    stops: [
-      s("word", "BETHLEHEM", "", { side: [s("christmas", "THE MANGER")] }),
-      s("follow", "GALILEE"),
-      s("kingdom", "THE MOUNT"),
-      s("who", "CAESAREA"),
-      s("cross", "GOLGOTHA"),
-      s("risen", "THE TOMB"),
-    ],
-  },
-  {
-    n: "VI",
-    title: "To the Ends of the Earth",
-    books: "Acts and the letters",
-    ink: INK.silver,
-    stops: [
-      s("spirit", "PENTECOST"),
-      s("door", "ANTIOCH", "", { side: [s("letters", "LETTERS")] }),
-      s("rome", "ROME"),
-    ],
-  },
-  {
-    n: "VII",
-    title: "All Things New",
-    books: "Revelation",
-    ink: INK.gold,
-    stops: [s("lamb", "PATMOS"), s("new", "NEW JERUSALEM")],
-  },
-];
 
 const LEATHER = "#2f4a35";
 const FOIL = "#d4b56a";
