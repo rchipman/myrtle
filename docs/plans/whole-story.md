@@ -6,7 +6,7 @@ then narrate with Gemini and wire the interface to follow the voice.
 
 ## Order of work
 
-1. **Outline** (after the last book, Revelation). One document: the 7 arcs,
+1. **Outline**: agreed 2026-12-11, see docs/plans/whole-story-outline.md (29 sessions, 11 side stops, a passport). Originally: One document: the 7 arcs,
    every session's title, its one-line point, the ideas and verses it draws
    on, its spotlight person or place, its picture, and the thread that ties it
    to the session before and after. Rob reviews and changes it before any
