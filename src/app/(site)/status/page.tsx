@@ -119,17 +119,17 @@ export default async function Page({
 
       <nav
         aria-label="Status sections"
-        className="sticky top-0 z-10 -mx-2 flex flex-wrap gap-1 border-b border-rule bg-surface px-2 py-2"
+        className="sticky top-0 z-20 flex flex-wrap gap-x-6 border-b border-rule bg-page"
       >
         {TABS.map(([id, label]) => (
           <Link
             key={id}
             href={id === "review" ? "/status" : `/status?tab=${id}`}
             aria-current={tab === id ? "page" : undefined}
-            className={`rounded-pill px-4 py-1.5 font-ui text-sm ${
+            className={`-mb-px border-b-2 py-3 font-ui text-sm transition-colors ${
               tab === id
-                ? "bg-ink text-surface"
-                : "text-ink-muted hover:bg-ink/5 hover:text-ink"
+                ? "border-ink font-semibold text-ink"
+                : "border-transparent text-ink-muted hover:border-rule-strong hover:text-ink"
             }`}
           >
             {label}
