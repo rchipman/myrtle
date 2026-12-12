@@ -12,6 +12,7 @@ import type { CSSProperties, ReactElement, ReactNode } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Flower } from "@/components/myrtle/brand";
 import { PAPER, Stamp } from "./stamp";
+import { Visa, WaxSeal } from "./awards";
 import { ARCS, FRAME_OF, type Arc, type Stop } from "./arcs";
 
 /**
@@ -87,7 +88,7 @@ function Leather({
   );
 }
 
-function Cover({ arcs }: { arcs: Arc[] }) {
+function Cover({ arcs, sealed }: { arcs: Arc[]; sealed: boolean }) {
   const total = arcs.reduce((n, a) => n + count(a).got + count(a).sidesGot, 0);
   const of = arcs.reduce((n, a) => n + count(a).main + count(a).sides, 0);
   return (
@@ -113,13 +114,13 @@ function Cover({ arcs }: { arcs: Arc[] }) {
           <g
             style={
               {
-                "--gilt": "transparent",
-                "--flower-line": FOIL,
-                "--flower-heart": FOIL,
+                "--gilt": sealed ? FOIL : "transparent",
+                "--flower-line": sealed ? "#a88a45" : FOIL,
+                "--flower-heart": sealed ? LEATHER : FOIL,
               } as CSSProperties
             }
           >
-            <Flower detail={false} />
+            <Flower detail={sealed} />
           </g>
         </svg>
         <h3
@@ -183,7 +184,7 @@ function Cover({ arcs }: { arcs: Arc[] }) {
           })}
         </ul>
         <p className="mt-auto pb-6 font-ui text-[0.6rem] uppercase tracking-[0.2em] opacity-75">
-          {total} of {of} stamps
+          {sealed ? "Sealed · every step stamped" : `${total} of ${of} stamps`}
         </p>
       </div>
     </Leather>
@@ -224,11 +225,13 @@ function ArcPage({
   index,
   side,
   fresh,
+  visa,
 }: {
   arc: Arc;
   index: number;
   side: "left" | "right";
   fresh: string | null;
+  visa: boolean;
 }) {
   const c = count(arc);
   return (
@@ -274,15 +277,17 @@ function ArcPage({
             ));
             return [main, ...sides];
           })}
-          <div
-            className="grid size-[60px] place-items-center rounded-full border border-dashed text-center font-ui text-[0.5rem] leading-tight"
-            style={{
-              borderColor: c.all ? arc.ink : "#c2b391",
-              color: c.all ? arc.ink : "#a3967a",
-            }}
-          >
-            {c.all ? "Arc award" : "Award"}
-          </div>
+        </div>
+        <div className="mt-auto flex justify-center pb-2">
+          <Inking id={`visa-${arc.n}`} on={fresh === `visa-${arc.n}`}>
+            <Visa
+              id={`visa-${arc.n}`}
+              n={arc.n}
+              title={arc.title}
+              ink={arc.ink}
+              state={visa ? "inked" : "empty"}
+            />
+          </Inking>
         </div>
         <div className="flex justify-between font-ui text-[0.55rem] text-[#a3967a]">
           <span>
@@ -680,6 +685,41 @@ function Endpaper({
   );
 }
 
+function SealPage({
+  sealed,
+  fresh,
+}: {
+  sealed: boolean;
+  fresh: string | null;
+}) {
+  return (
+    <Paper side="right">
+      <div className="flex h-full flex-col items-center justify-center gap-3 px-8 text-center text-[#7a6b4f]">
+        <p className="font-ui text-[0.6rem] uppercase tracking-[0.25em]">
+          {sealed ? "Every step stamped" : "When every step is stamped"}
+        </p>
+        <p
+          className="text-[1.2rem] leading-tight text-[#5e5240]"
+          style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
+        >
+          The Whole Story
+        </p>
+        <Inking id="seal" on={fresh === "seal"}>
+          <WaxSeal
+            id="seal"
+            label="The Whole Story"
+            size={132}
+            state={sealed ? "inked" : "empty"}
+          />
+        </Inking>
+        <p className="font-ui text-[0.6rem] uppercase tracking-[0.2em] text-[#a3967a]">
+          {sealed ? "Sealed 11 December 2026" : "this page takes the seal"}
+        </p>
+      </div>
+    </Paper>
+  );
+}
+
 function BackCover() {
   return (
     <Leather side="left">
@@ -708,11 +748,13 @@ const ORDER = ARCS.flatMap((a, i) =>
     [x, ...(x.side ?? [])].map((y) => ({ id: y.id, arc: i })),
   ),
 );
-const START = new Set(
-  ARCS.flatMap((a) => a.stops.flatMap((x) => [x, ...(x.side ?? [])]))
+const START = new Set([
+  ...ARCS.flatMap((a) => a.stops.flatMap((x) => [x, ...(x.side ?? [])]))
     .filter((x) => x.got)
     .map((x) => x.id),
-);
+  // an arc already finished has its visa
+  ...ARCS.filter((a) => a.stops.every((x) => x.got)).map((a) => `visa-${a.n}`),
+]);
 
 export function FlipPassport() {
   const [got, setGot] = useState<Set<string>>(START);
@@ -731,7 +773,7 @@ export function FlipPassport() {
   });
   const arcs = ARCS.map((a) => ({ ...a, stops: a.stops.map(mark) }));
   const pages: ReactNode[] = [
-    <Cover key="cover" arcs={arcs} />,
+    <Cover key="cover" arcs={arcs} sealed={got.has("seal")} />,
     <InsideCover key="inside" />,
     ...arcs.map((a, i) => (
       <ArcPage
@@ -740,6 +782,7 @@ export function FlipPassport() {
         index={i}
         side={i % 2 === 0 ? "right" : "left"}
         fresh={fresh}
+        visa={got.has(`visa-${a.n}`)}
       />
     )),
     <Endpaper key="notes" side="left">
@@ -750,7 +793,7 @@ export function FlipPassport() {
         The story goes on.
       </p>
     </Endpaper>,
-    <Endpaper key="inside-back" side="right" />,
+    <SealPage key="seal" sealed={got.has("seal")} fresh={fresh} />,
     <BackCover key="back" />,
   ];
   const leaves: [ReactNode, ReactNode][] = [];
@@ -762,16 +805,20 @@ export function FlipPassport() {
   const [moving, setMoving] = useState<number | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
+  // The leaf the book is open at, readable from timers set before a re-render
+  const openRef = useRef(0);
   const go = useCallback(
     (to: number) => {
+      const from = openRef.current;
       const next = Math.max(0, Math.min(n, to));
-      if (next === open) return;
-      setMoving(next > open ? open : next);
+      if (next === from) return;
+      openRef.current = next;
+      setMoving(next > from ? from : next);
       setOpen(next);
       clearTimeout(timer.current);
       timer.current = setTimeout(() => setMoving(null), 750);
     },
-    [n, open],
+    [n],
   );
 
   useEffect(() => {
@@ -784,39 +831,63 @@ export function FlipPassport() {
   }, [go, open]);
 
   // Finish the next step: open to its arc's page (arc i is page i + 2), let
-  // the page settle, then stamp it.
+  // the page settle, then stamp it. If that was the arc's last stop, its visa
+  // is stamped next; if it was the last step of all, the passport turns to
+  // the back and the wax seal is pressed, then it closes on the gold cover.
   const stampTimers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const next = ORDER.find((x) => !got.has(x.id));
-  const finish = () => {
-    if (!next || fresh) return;
-    const page = next.arc + 2;
+  const later = (ms: number, f: () => void) =>
+    stampTimers.current.push(setTimeout(f, ms));
+  /**
+   * Turn from leaf `from` to a page and press one thing into it, starting at
+   * `at` ms; gives back when it's done and the leaf it left the book at.
+   */
+  const press = (
+    at: number,
+    from: number,
+    id: string,
+    page: number,
+    ink: string,
+  ) => {
     const to = Math.floor((page + 1) / 2);
-    const wait = to === open ? 150 : 900;
-    go(to);
-    stampTimers.current.push(
-      setTimeout(() => {
-        // Where the empty spot sits now the page has turned
-        const spot = stage.current?.querySelector(`[data-stamp="${next.id}"]`);
-        const box = stage.current?.getBoundingClientRect();
-        const r = spot?.getBoundingClientRect();
-        if (r && box)
-          setHit({
-            x: r.left - box.left + r.width / 2,
-            y: r.top - box.top + r.height / 2,
-            size: r.width,
-            ink: ARCS[next.arc].ink,
-          });
-        setFresh(next.id);
-        setGot((g) => new Set(g).add(next.id));
-      }, wait),
-      setTimeout(
-        () => {
-          setFresh(null);
-          setHit(null);
-        },
-        wait + STAMP_MS + 50,
-      ),
-    );
+    const wait = at + (to === from ? 150 : 900);
+    later(at, () => go(to));
+    later(wait, () => {
+      const spot = stage.current?.querySelector(`[data-stamp="${id}"]`);
+      const box = stage.current?.getBoundingClientRect();
+      const r = spot?.getBoundingClientRect();
+      if (r && box)
+        setHit({
+          x: r.left - box.left + r.width / 2,
+          y: r.top - box.top + r.height / 2,
+          size: Math.min(r.width, r.height * 1.5),
+          ink,
+        });
+      setFresh(id);
+      setGot((g) => new Set(g).add(id));
+    });
+    later(wait + STAMP_MS + 50, () => {
+      setFresh(null);
+      setHit(null);
+    });
+    return { t: wait + STAMP_MS + 250, leaf: to };
+  };
+  const [busy, setBusy] = useState(false);
+  const finish = () => {
+    if (!next || busy) return;
+    const arc = ARCS[next.arc];
+    const done = new Set(got).add(next.id);
+    let p = press(0, open, next.id, next.arc + 2, arc.ink);
+    if (arc.stops.every((x) => done.has(x.id)) && !got.has(`visa-${arc.n}`))
+      p = press(p.t, p.leaf, `visa-${arc.n}`, next.arc + 2, arc.ink);
+    let t = p.t;
+    if (ORDER.every((x) => done.has(x.id))) {
+      t = press(t, p.leaf, "seal", ARCS.length + 3, "#8e2a20").t;
+      later(t + 400, () => go(0));
+      t += 1300;
+    }
+    setBusy(true);
+    later(t, () => setBusy(false));
   };
   useEffect(() => () => stampTimers.current.forEach(clearTimeout), []);
 
@@ -830,10 +901,25 @@ export function FlipPassport() {
         <button
           type="button"
           onClick={finish}
-          disabled={!next || !!fresh}
+          disabled={!next || busy}
           className="rounded-full bg-[#2f4a35] px-4 py-1.5 text-[#f6eedd] disabled:opacity-40"
         >
           {next ? "Finish the next step" : "Every step stamped"}
+        </button>
+        <button
+          type="button"
+          disabled={busy || !next}
+          onClick={() => {
+            const rest = ORDER.filter((x) => !got.has(x.id)).slice(0, -1);
+            const g = new Set(got);
+            for (const x of rest) g.add(x.id);
+            for (const a of ARCS)
+              if (a.stops.every((x) => g.has(x.id))) g.add(`visa-${a.n}`);
+            setGot(g);
+          }}
+          className="rounded-full border border-rule px-3 py-1.5 text-ink-muted disabled:opacity-40"
+        >
+          Skip to the last step
         </button>
         <button
           type="button"
