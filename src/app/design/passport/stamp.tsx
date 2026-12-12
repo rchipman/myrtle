@@ -341,7 +341,16 @@ export function Stamp({
     style: { fontFamily: "var(--font-im-fell), Georgia, serif" },
   };
   const placeText = { ...face, fontSize: 14, letterSpacing: 1 };
-  const dateText = { ...face, fontSize: 10, letterSpacing: 0.8 };
+  // Numbers read cleaner in a plain sans than in IM Fell's old-style figures
+  const dateText = {
+    ...face,
+    fontSize: 8.5,
+    letterSpacing: 1.1,
+    fontWeight: 500,
+    style: { fontFamily: "var(--font-geist), system-ui, sans-serif" },
+  };
+  // Ranges get a dash: "1200 to 1050 BC" stamps as "1200–1050 BC"
+  const dateLine = date.replace(/(\d)\s+to\s+(\d)/gi, "$1–$2").toUpperCase();
 
   // The outline, also used for the empty space.
   const r = 47;
@@ -413,7 +422,7 @@ export function Stamp({
           dominantBaseline="central"
         >
           <textPath href={`#${uid}-foot`} startOffset="50%">
-            {date.toUpperCase()}
+            {dateLine}
           </textPath>
         </text>
       </>
@@ -475,8 +484,14 @@ export function Stamp({
         <text {...placeText} x="60" y="64.5" {...fit(place.length, 9)}>
           {place}
         </text>
-        <text {...dateText} fontSize={8} x="60" y="84" {...fit(date.length, 9)}>
-          {date.toUpperCase()}
+        <text
+          {...dateText}
+          fontSize={8}
+          x="60"
+          y="84"
+          {...fit(dateLine.length, 9)}
+        >
+          {dateLine}
         </text>
       </>
     ) : (
@@ -484,8 +499,8 @@ export function Stamp({
         <text {...placeText} x="60" y="28">
           {place}
         </text>
-        <text {...dateText} x="60" y="100" {...fit(date.length, 13)}>
-          {date.toUpperCase()}
+        <text {...dateText} x="60" y="100" {...fit(dateLine.length, 13)}>
+          {dateLine}
         </text>
       </>
     );
