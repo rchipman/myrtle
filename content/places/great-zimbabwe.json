@@ -1,0 +1,96 @@
+{
+  "kind": "place",
+  "id": "great-zimbabwe",
+  "name": "Great Zimbabwe",
+  "say": { "respell": "zim-BAHB-way" },
+  "aliases": ["Kingdom of Zimbabwe", "Zimbabwe ruins"],
+  "placeholder": "crowd",
+  "summary": "A great stone city in southern Africa, built by ancestors of the Shona people from about 1100 to 1450. It grew rich on gold and cattle and gave its name to the country of Zimbabwe.",
+  "years": { "from": 1100, "to": 1450 },
+  "tags": {},
+  "location": {
+    "lat": -20.27,
+    "lon": 30.93,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Great Zimbabwe was the capital of a Shona trading kingdom in southern Africa, near the modern town of Masvingo.[^wikipedia-great-zimbabwe][^natgeo-education-great-zimbabwe] People lived there from about 1100, and over some 300 years they built great walls of stone without mortar.[^natgeo-education-great-zimbabwe][^wikipedia-great-zimbabwe] Its rulers grew rich on gold carried to the Indian Ocean coast. Colonial-era writers claimed that foreigners had built it, but that claim was false: it is the work of African builders, ancestors of the Shona.[^wikipedia-great-zimbabwe][^wikipedia-karl-mauch]"
+      ],
+      "period": [
+        "Ancestors of the Shona settled the site from about 1000, and big building work began in the 1000s and went on for more than 300 years.[^wikipedia-great-zimbabwe] In the 1200s it became the capital of the Kingdom of Zimbabwe, and around 1300 it took over from Mapungubwe as the main trading center of the region.[^wikipedia-great-zimbabwe] The city was largely abandoned during the 1400s.[^natgeo-education-great-zimbabwe]"
+      ],
+      "capital": [
+        "The stone city covers about 7 square kilometers.[^wikipedia-great-zimbabwe] It has three main parts: the Hill Complex, used from the 1000s to the 1200s; the Great Enclosure, from the 1200s to the 1400s; and the Valley Complex, from the 1300s to the 1500s.[^wikipedia-great-zimbabwe]",
+        "The Great Enclosure is a ring of dry-stone wall about 250 meters around and up to 11 meters high.[^wikipedia-great-zimbabwe] Inside stands a solid cone-shaped tower about 9 meters tall.[^wikipedia-great-zimbabwe] Scholars are not sure what the enclosure was for; suggestions include a royal home and a place to store grain.[^natgeo-education-great-zimbabwe]"
+      ],
+      "trade": [
+        "Great Zimbabwe controlled the routes that carried gold from the Zimbabwean plateau to the Swahili coast, where gold and ivory went into the Indian Ocean trade through ports such as Sofala.[^wikipedia-great-zimbabwe] Pottery from China and Persia, glass beads and Arab coins have been found in the ruins.[^natgeo-education-great-zimbabwe][^wikipedia-great-zimbabwe] Crucibles and tools show that gold was worked on the site.[^wikipedia-great-zimbabwe]"
+      ],
+      "culture": [
+        "Eight birds carved from soapstone once stood on pillars at the site. They probably show the bateleur eagle.[^wikipedia-great-zimbabwe] Some were taken away in colonial times, and most have since been returned to Zimbabwe.[^wikipedia-great-zimbabwe]"
+      ],
+      "fall": [
+        "No one knows for sure why the city was abandoned.[^natgeo-education-great-zimbabwe] Ideas include worn-out land, water running short and a fall in the demand for gold in the 1400s.[^wikipedia-great-zimbabwe] Shona tradition links the decline to a shortage of salt, and Korekore tradition says that a royal named Nyatsimba Mutota led people north and founded the Mutapa kingdom.[^wikipedia-great-zimbabwe]"
+      ],
+      "survives": [
+        "The German explorer Karl Mauch reached the ruins in 1871. He believed he had found Ophir, the land of gold in the Bible, and doubted that local people could have built it.[^wikipedia-karl-mauch] Other colonial writers credited Phoenicians, Arabs or Jews, because European settlers thought the city too advanced to have been built by Africans.[^wikipedia-great-zimbabwe][^natgeo-education-great-zimbabwe] These claims were false. The white Rhodesian government later pressed archaeologists to deny that Africans had built the site.[^wikipedia-great-zimbabwe]",
+        "In 1905 and 1906 the archaeologist David Randall-MacIver made the first detailed study of the site. He found nothing that was not African and concluded that local people had built it.[^wikipedia-david-randall-maciver] By the 1950s its African origin was the settled view of scholars.[^wikipedia-great-zimbabwe] UNESCO listed it as a World Heritage Site in 1986.[^wikipedia-great-zimbabwe]"
+      ],
+      "today": [
+        "When Zimbabwe became independent in 1980, the new country took its name from the site. Zimbabwe means \"stone houses\" in Shona.[^wikipedia-great-zimbabwe][^natgeo-education-great-zimbabwe] The Zimbabwe bird is on the national flag.[^natgeo-education-great-zimbabwe]"
+      ]
+    },
+    "hover": {
+      "capital": "Great Zimbabwe, near Masvingo",
+      "gifts": "Great stone walls without mortar"
+    },
+    "eras": {
+      "after-the-bible": "Stone city of the Shona gold trade"
+    },
+    "stats": {
+      "capital": [
+        {
+          "value": "7.2 km²",
+          "label": "covered by the stone city",
+          "source": "wikipedia-great-zimbabwe"
+        },
+        {
+          "value": "11 m",
+          "label": "highest wall of the Great Enclosure",
+          "source": "wikipedia-great-zimbabwe"
+        },
+        {
+          "value": "10,000–20,000",
+          "label": "people living there, by one estimate",
+          "source": "natgeo-education-great-zimbabwe"
+        }
+      ]
+    },
+    "callouts": {
+      "capital": {
+        "kind": "in-dispute",
+        "text": "How many people lived there? Older estimates say as many as 18,000; a more recent survey concluded that the city probably never had more than 10,000.[^wikipedia-great-zimbabwe]"
+      },
+      "survives": {
+        "kind": "did-you-know",
+        "text": "Rhodesian officials pointed to Persian bowls and Chinese celadon found at the site as signs of foreign builders. In fact they were trade goods, carried inland from the Swahili ports of the coast.[^wikipedia-great-zimbabwe]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/great-zimbabwe/picture.webp",
+        "alt": "A tall curved wall of small, neatly fitted grey stones, with a zigzag band near the top, rising beside a field of long green grass under a blue sky.",
+        "title": "Outer wall of the Great Enclosure, 1200s to 1300s, Great Zimbabwe, Masvingo, Zimbabwe",
+        "credit": "Photo: Jens Klinzing, CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wall_of_the_great_enclosure,_Great_Zimbabwe.JPG",
+        "focus": [0.7, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}

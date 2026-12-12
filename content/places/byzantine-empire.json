@@ -1,0 +1,128 @@
+{
+  "kind": "place",
+  "id": "byzantine-empire",
+  "name": "Byzantine Empire",
+  "say": {
+    "respell": "BIZ-un-teen"
+  },
+  "aliases": [
+    "Byzantium",
+    "Eastern Roman Empire",
+    "Byzantines",
+    "Constantinople",
+    "Romaioi"
+  ],
+  "placeholder": "group-greco-roman",
+  "summary": "The eastern half of the Roman Empire, ruled from Constantinople from 330 to 1453. It was Christian, spoke Greek, held the Holy Land until the 630s and kept the Bible's oldest great codices.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": ["jerusalem", "mount-sinai", "rome"]
+  },
+  "years": {
+    "from": 330,
+    "to": 1453
+  },
+  "location": {
+    "lat": 41.01,
+    "lon": 28.98,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Byzantine Empire was the Roman Empire in the east, which lived on for almost a thousand years after Rome itself fell in the west.[^wikipedia-byzantine-empire] Its people never called themselves Byzantines: they called themselves Romans, and the name \"Byzantine\" was coined only after the empire ended.[^wikipedia-byzantine-empire] From its capital, Constantinople, it shaped the Christian church, from the Nicene Creed to icons, and handed down Roman law and Greek learning.[^ebsco-byzantine-empire][^wikipedia-byzantine-empire] It ended when the Ottoman Turks took Constantinople on 29 May 1453.[^wikipedia-byzantine-empire]"
+      ],
+      "period": [
+        "Constantine the Great, who ruled from 324 to 337, rebuilt the old Greek town of Byzantium as \"New Rome\", later called Constantinople, and dedicated it as his capital on 11 May 330.[^wikipedia-byzantine-empire][^ebsco-byzantine-empire] Theodosius I, who died in 395, made Christianity the state religion of the empire.[^wikipedia-byzantine-empire] After the last emperor in the west was removed in 476, the eastern empire carried on alone.[^wikipedia-byzantine-empire]"
+      ],
+      "height": [
+        "Justinian I, who ruled from 527 to 565, rewrote Roman law as the Corpus Juris Civilis and his armies briefly won back North Africa and much of Italy.[^wikipedia-byzantine-empire] As many as 27 million people lived in the empire at its peak, in 540.[^wikipedia-byzantine-empire] From about 541, a deadly plague killed a large share of the people and badly weakened the state.[^wikipedia-byzantine-empire]"
+      ],
+      "capital": [
+        "Constantinople, today's Istanbul, stood on the strait between Europe and Asia.[^wikipedia-byzantine-empire] It was guarded on its land side by the Theodosian Walls, built under Theodosius II in the 400s.[^wikipedia-byzantine-empire] It stayed the largest and wealthiest city in Europe until the 13th century.[^wikipedia-byzantine-empire] Justinian rebuilt its great church, the Hagia Sophia, after riots in 532; finished in 537, it was the largest church in the world for more than five hundred years.[^wikipedia-hagia-sophia]"
+      ],
+      "israel": [
+        "The Holy Land was part of the empire for three centuries. In about 325 Constantine had the tomb believed to be Jesus' uncovered in Jerusalem, and the Church of the Holy Sepulchre was built over it.[^wikipedia-church-of-the-holy-sepulchre] The Madaba Map, a 6th-century floor mosaic in Jordan, is the oldest surviving map of the Holy Land and Jerusalem.[^wikipedia-madaba-map]",
+        "In 614 the Persians took Jerusalem and carried off the relic believed to be the True Cross.[^wikipedia-sasanian-conquest-of-jerusalem] Emperor Heraclius beat Persia in 627, but the Arab armies came next: they besieged Jerusalem from late 636, and Patriarch Sophronius surrendered the city to Caliph Umar in 637 or 638.[^wikipedia-byzantine-empire][^wikipedia-muslim-conquest-of-jerusalem]"
+      ],
+      "religion": [
+        "Constantine called the Council of Nicaea in 325, where at least 200 bishops agreed on the Nicene Creed, still said in many churches today.[^wikipedia-first-council-of-nicaea][^ebsco-byzantine-empire] From about 726 to 843 the empire fought over icons, painted images of Christ and the saints: some emperors banned them, reading the commandment against \"graven images\" as forbidding them (Exodus 20:4).[^wikipedia-byzantine-iconoclasm]",
+        "In 843 the empress Theodora restored the honoring of icons for good.[^wikipedia-byzantine-empire] The Greek church of the east and the Latin church of the west drifted apart, and they split in the East–West Schism of 1054.[^wikipedia-byzantine-empire]"
+      ],
+      "language": [
+        "The empire's people spoke Greek, and Greek slowly replaced Latin in government; by about 640, under Heraclius, it was the official language.[^wikipedia-byzantine-empire][^ebsco-byzantine-empire]"
+      ],
+      "army": [
+        "Its fleet used Greek fire, a burning liquid that water could not put out, to beat back Arab attacks on Constantinople in the 670s.[^wikipedia-byzantine-empire] Emperor Leo III held off another great Arab siege in 717 to 718.[^wikipedia-byzantine-empire]"
+      ],
+      "gifts": [
+        "Justinian's law code became a model for the law of later Europe and, in time, the Americas.[^ebsco-byzantine-empire] Greek Bibles were copied in the empire; the Codex Sinaiticus, from the mid 4th century, holds the oldest complete New Testament.[^wikipedia-codex-sinaiticus] Its illuminated manuscripts and purple-dyed silks were prized in Western Europe.[^wikipedia-byzantine-empire]"
+      ],
+      "fall": [
+        "The Arab conquests of the 630s and 640s took Syria, the Holy Land and Egypt, and by 641 the empire had lost about three quarters of its income.[^wikipedia-byzantine-empire] In 1204 the knights of the Fourth Crusade sacked Constantinople; the Byzantines took it back in 1261, but the empire never fully recovered.[^wikipedia-byzantine-empire] Sultan Mehmed II besieged the city in 1453, and it fell on 29 May; the last emperor, Constantine XI, died in the fighting.[^wikipedia-byzantine-empire]"
+      ],
+      "survives": [
+        "Saint Catherine's Monastery at the foot of Mount Sinai was built on Justinian's orders between about 548 and 565 and is the oldest Christian monastery still lived in.[^wikipedia-saint-catherines-monastery] Its library holds the oldest known icon of Christ Pantocrator, \"Christ, Ruler of All\".[^wikipedia-saint-catherines-monastery] The Codex Sinaiticus was found there in 1844, and most of it is now in the British Library.[^wikipedia-codex-sinaiticus]"
+      ],
+      "today": [
+        "The Eastern Orthodox churches carry on the faith and worship of Byzantium to the present day.[^ebsco-byzantine-empire] The Hagia Sophia became a mosque after 1453.[^wikipedia-hagia-sophia]"
+      ]
+    },
+    "hover": {
+      "capital": "Constantinople (Istanbul)",
+      "gifts": "Nicene Creed, icons, Roman law"
+    },
+    "eras": {
+      "after-the-bible": "Christian Rome in the east"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "27 million",
+          "label": "people at the empire's peak, in 540",
+          "source": "wikipedia-byzantine-empire"
+        }
+      ],
+      "capital": [
+        {
+          "value": "537",
+          "label": "Hagia Sophia done; largest church for 500 years",
+          "source": "wikipedia-hagia-sophia"
+        }
+      ],
+      "fall": [
+        {
+          "value": "29 May 1453",
+          "label": "Constantinople falls to the Ottomans",
+          "source": "wikipedia-byzantine-empire"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "When did the Byzantine Empire begin? There is no agreed date. Scholars tied to Greece or the Orthodox church usually say the early 300s, with Constantine, while some historians of late antiquity start it in the 7th or 8th century.[^wikipedia-byzantine-empire]"
+      },
+      "survives": {
+        "kind": "look-closer",
+        "text": "Constantin von Tischendorf found the Codex Sinaiticus at Saint Catherine's in 1844. It is the oldest manuscript that holds the whole New Testament.[^wikipedia-codex-sinaiticus] The monastery was built around what is claimed to be the burning bush seen by Moses (Exodus 3:2).[^wikipedia-saint-catherines-monastery]"
+      }
+    },
+    "figures": {
+      "height": {
+        "src": "/art/sheets/byzantine-empire/picture.webp",
+        "alt": "A wall mosaic glittering with gold: Emperor Justinian, crowned and haloed, in a purple robe, holds a golden bowl. Beside him stand a bishop labeled MAXIMIANVS holding a cross, priests in white and soldiers with spears and a shield marked with the letters of Christ's name.",
+        "title": "Justinian and his court, mosaic in the Basilica of San Vitale, consecrated 547, Ravenna, Italy",
+        "credit": "Photo: Steven Zucker, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Justinian_mosaic,_San_Vitale,_consecrated_547,_Ravenna,_Italy.jpg",
+        "focus": [0.48, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}

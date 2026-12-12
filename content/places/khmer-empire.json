@@ -1,0 +1,108 @@
+{
+  "kind": "place",
+  "id": "khmer-empire",
+  "name": "Khmer Empire",
+  "say": {
+    "respell": "kuh-MEER"
+  },
+  "aliases": ["Khmer", "Angkor", "Angkorian Empire", "Kambuja", "Cambodia"],
+  "placeholder": "king-foreign",
+  "summary": "The empire of the Khmer kings of Angkor, in what is now Cambodia, from 802 to 1431. Its kings built Angkor Wat, the largest religious monument in the world, and a vast system of reservoirs.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": []
+  },
+  "years": {
+    "from": 802,
+    "to": 1431
+  },
+  "location": {
+    "lat": 13.41,
+    "lon": 103.87,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Khmer Empire was a great kingdom of mainland Southeast Asia, centered on what is now northern Cambodia, that lasted from 802 to 1431.[^wikipedia-khmer-empire] At its height it ruled or held as vassals most of mainland Southeast Asia.[^wikipedia-khmer-empire] Its capital, Angkor, was a city of temples, canals and huge reservoirs, and its kings built Angkor Wat, the largest religious monument in the world.[^wikipedia-khmer-empire][^wikipedia-angkor-wat] Its kings first honored Hindu gods and later turned to Buddhism.[^natgeo-angkor-wat]"
+      ],
+      "period": [
+        "The empire grew out of an older Khmer state called Chenla. Its people called their land Kambuja, the root of the modern name Kampuchea.[^wikipedia-khmer-empire] In 802 the prince Jayavarman II held a sacred rite on a mountain in the Phnom Kulen hills. There he named himself chakravartin, \"universal ruler\", and devaraja, \"god-king\".[^wikipedia-khmer-empire][^nla-rise-of-angkor] Later kings used the god-king title to show that their power came from heaven.[^nla-rise-of-angkor]"
+      ],
+      "capital": [
+        "King Yasovarman I, who ruled from 889 to 915, founded a new capital, Yasodharapura, the first city of the Angkor area.[^wikipedia-khmer-empire][^nla-rise-of-angkor] Angkor was the capital, with only short breaks, until 1431.[^nla-rise-of-angkor] Satellite images show that its network of canals and reservoirs made it the most extensive city complex of the world before the industrial age, at its peak in the 11th to 13th centuries.[^wikipedia-khmer-empire] Estimates of its people run from about 750,000 to more than a million.[^natgeo-angkor-wat][^nla-rise-of-angkor]"
+      ],
+      "leaders": [
+        "Suryavarman II, who ruled from 1113 to about 1150, began Angkor Wat, probably as his own funeral temple; it seems to have been finished only after his death.[^natgeo-angkor-wat][^wikipedia-angkor-wat] Jayavarman VII took the throne in 1181 after an invasion from Champa, a rival kingdom in what is now central Vietnam, and drove the invaders out.[^natgeo-angkor-wat][^wikipedia-khmer-empire] He built the walled city of Angkor Thom, with the Bayon temple at its center, and many think the giant carved faces on the Bayon's towers are his own.[^natgeo-angkor-wat]",
+        "Jayavarman VII also laid roads with rest houses for travelers and set up 102 hospitals across the realm.[^wikipedia-khmer-empire]"
+      ],
+      "religion": [
+        "Angkor Wat was built as a model of Mount Meru, the home of the Hindu gods: its towers are the mountain's peaks, and its moat, about three miles long, stands for the oceans at the edge of the world.[^natgeo-angkor-wat] Under Jayavarman VII, Buddhism became the state religion, and in the 1300s Angkor Wat was rededicated as a Buddhist temple, though its Hindu carvings were kept.[^natgeo-angkor-wat] A later king followed Theravada Buddhism, a school that had come from Sri Lanka and spread through most of the region.[^wikipedia-khmer-empire]"
+      ],
+      "language": [
+        "Khmer kings set up inscriptions in Sanskrit and in Old Khmer; the last Sanskrit inscription is dated 1327.[^wikipedia-khmer-empire]"
+      ],
+      "gifts": [
+        "The Khmer were masters of water management: Yasovarman I completed the East Baray, a huge reservoir, and later kings added more.[^nla-rise-of-angkor][^wikipedia-khmer-empire] The walls of Angkor Wat are covered with carved scenes of Hindu gods and Khmer life, and with carved female spirits called devatas.[^natgeo-angkor-wat][^wikipedia-angkor-wat]"
+      ],
+      "fall": [
+        "A Chinese diplomat, Zhou Daguan, came to Angkor in 1296 and wrote that a recent war with the Siamese had left the country \"utterly devastated\".[^wikipedia-khmer-empire] Traditionally the empire ends in 1431, when the Siamese kingdom of Ayutthaya took Angkor.[^wikipedia-khmer-empire] The Khmer kings moved south toward Phnom Penh in the 1430s.[^natgeo-angkor-wat] Researchers have found that strong monsoon rains followed by severe drought damaged Angkor's water system, though scholars still debate how much each cause mattered.[^wikipedia-khmer-empire]"
+      ],
+      "today": [
+        "Angkor Wat itself was never abandoned; the French explorer Henri Mouhot's visit in 1859 made it famous in Europe.[^natgeo-angkor-wat] Angkor became a UNESCO World Heritage Site in 1992, and Angkor Wat appears on Cambodia's national flag.[^wikipedia-angkor-wat]"
+      ]
+    },
+    "hover": {
+      "capital": "Angkor (Yasodharapura)",
+      "gifts": "Angkor Wat; great reservoirs"
+    },
+    "eras": {
+      "after-the-bible": "Angkor's temple-builder kings"
+    },
+    "stats": {
+      "religion": [
+        {
+          "value": "400 acres",
+          "label": "covered by the Angkor Wat complex",
+          "source": "natgeo-angkor-wat"
+        }
+      ],
+      "leaders": [
+        {
+          "value": "102",
+          "label": "hospitals founded by Jayavarman VII",
+          "source": "wikipedia-khmer-empire"
+        }
+      ],
+      "capital": [
+        {
+          "value": "750,000+",
+          "label": "people in Angkor at its peak, by one estimate",
+          "source": "natgeo-angkor-wat"
+        }
+      ]
+    },
+    "callouts": {
+      "fall": {
+        "kind": "in-dispute",
+        "text": "Why did Angkor decline? Historians have proposed the change from Hinduism to Theravada Buddhism, fights among princes, revolts, foreign invasion, plague and the breakdown of the water system, and they do not agree on the main cause.[^wikipedia-khmer-empire]"
+      }
+    },
+    "figures": {
+      "religion": {
+        "src": "/art/sheets/khmer-empire/picture.webp",
+        "alt": "Angkor Wat at dawn, seen across a lily-covered pool: the temple's pointed towers stand as dark shapes against a bright, cloudy sky, reflected in the still water.",
+        "title": "Angkor Wat at sunrise, 12th century, Siem Reap, Cambodia",
+        "credit": "Photo: shankar s., CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_sweeping_panorama_of_the_Angkor_Wat_(pre-)_sunrise_scene_(50232886447).jpg",
+        "focus": [0.55, 0.55],
+        "status": "draft"
+      }
+    }
+  }
+}

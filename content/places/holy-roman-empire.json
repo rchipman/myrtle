@@ -1,0 +1,134 @@
+{
+  "kind": "place",
+  "id": "holy-roman-empire",
+  "name": "Holy Roman Empire",
+  "say": {
+    "respell": "HOH-lee ROH-mun EM-pire"
+  },
+  "aliases": [
+    "Holy Roman Empire of the German Nation",
+    "Holy Roman Emperor",
+    "Reich"
+  ],
+  "placeholder": "king",
+  "summary": "A union of hundreds of lands in central Europe, mostly German, under an elected emperor. It lasted from 962 to 1806, and the Gutenberg Bible and Luther's Bible were made inside it.",
+  "years": {
+    "from": 962,
+    "to": 1806
+  },
+  "tags": {},
+  "location": {
+    "lat": 50.11,
+    "lon": 8.68,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Holy Roman Empire was a union of many lands in central Europe, most of them German-speaking, under an emperor chosen by a small group of princes and archbishops.[^wikipedia-holy-roman-empire] Its emperors saw themselves as the heirs of Charlemagne and of the old Roman emperors.[^lumen-rise-of-the-holy-roman-empire] It began when the pope crowned the German king Otto I in Rome in 962, and it lasted until 1806.[^deutschlandmuseum-holy-roman-empire-962] Two great moments for the printed Bible happened inside it: the Gutenberg Bible, printed at Mainz in about 1455, and Martin Luther's German Bible.[^wikipedia-gutenberg-bible][^wikipedia-luther-bible]"
+      ],
+      "period": [
+        "Pope Leo III crowned the Frankish king Charlemagne emperor on Christmas Day 800, and later emperors looked back to him.[^wikipedia-holy-roman-empire] The empire's unbroken line is usually counted from 2 February 962, when Pope John XII crowned Otto I in Rome.[^wikipedia-holy-roman-empire][^deutschlandmuseum-holy-roman-empire-962]",
+        "Otto had made his name by beating the Magyars at the Battle of Lechfeld in 955, which ended their raids into western Europe.[^lumen-rise-of-the-holy-roman-empire] His crowning tied the affairs of the German kingdom to Italy and to the popes. Otto's own last years were marked by conflicts with the papacy.[^lumen-rise-of-the-holy-roman-empire]"
+      ],
+      "height": [
+        "In about 1150 the empire covered some 1.1 million square kilometers.[^wikipedia-holy-roman-empire] It stretched across present-day Germany and parts of what are now France, Italy and the Czech Republic.[^deutschlandmuseum-holy-roman-empire-962]",
+        "Charles V, emperor from 1519 to 1556, was the last emperor to be crowned by a pope, in 1530.[^wikipedia-holy-roman-empire]"
+      ],
+      "capital": [
+        "The empire had no fixed capital. Kings were elected at Frankfurt and crowned at Aachen, and some went on to Rome to be crowned emperor by the pope.[^wikipedia-holy-roman-empire]",
+        "Charles IV made Prague the seat of the emperor in the 1300s, and Rudolf II lived there too. In the middle of the 1500s Ferdinand I moved his main home to Vienna, the seat of his own Habsburg lands, though Vienna never became the empire's capital.[^wikipedia-holy-roman-empire]"
+      ],
+      "government": [
+        "The emperor was elected. The Golden Bull of 1356, issued by Charles IV, limited the electors to seven: the King of Bohemia, the Count Palatine of the Rhine, the Duke of Saxony, the Margrave of Brandenburg and the archbishops of Mainz, Cologne and Trier.[^wikipedia-holy-roman-empire] From then on a majority of them could choose the emperor, and the system lasted until 1806.[^wikipedia-holy-roman-empire]",
+        "The empire was divided into dozens, and later hundreds, of separate lands, each with its own ruler. Historians have counted about 1,500 imperial estates in all.[^wikipedia-holy-roman-empire] They met in the Imperial Diet, which was not a parliament as we know one today; it sat in three councils, the first made up of the electors.[^wikipedia-holy-roman-empire]"
+      ],
+      "religion": [
+        "In 1517 Martin Luther began the Protestant Reformation, and the empire split along religious lines.[^wikipedia-holy-roman-empire] The Peace of Augsburg in 1555 let each ruler choose Catholic or Lutheran faith for his land, a rule later summed up as \"whose realm, his religion\". Calvinists and other groups were left out.[^wikipedia-holy-roman-empire]",
+        "The Thirty Years' War, from 1618 to 1648, devastated the empire, and France and Sweden stepped in and took land.[^wikipedia-holy-roman-empire] The Peace of Westphalia in 1648 recognized Calvinism and fixed each territory's religion as it had stood on 1 January 1624.[^wikipedia-holy-roman-empire]"
+      ],
+      "gifts": [
+        "The Gutenberg Bible was printed in Mainz in the 1450s, with finished copies ready by about 1455.[^wikipedia-gutenberg-bible] It was the first major book in Europe printed with metal movable type, and it began a revolution in how books were made. It is a Latin Bible, the Vulgate.[^wikipedia-gutenberg-bible] Somewhere between 160 and 185 copies were printed; 49 survive at least in large part, 21 of them complete.[^wikipedia-gutenberg-bible]",
+        "After the Diet of Worms condemned him in 1521, Luther hid at the Wartburg castle.[^1517-luthers-september-testament] There, in about eleven weeks, he translated the New Testament into German, working from the new Greek text of Erasmus.[^1517-luthers-september-testament][^wikipedia-luther-bible] It was printed in September 1522, and the whole Bible followed in 1534, printed at Wittenberg by Hans Lufft.[^wikipedia-luther-bible] Luther's Bible helped shape a common written German across the empire's many dialects.[^wikipedia-luther-bible]"
+      ],
+      "fall": [
+        "The Peace of Westphalia in 1648 confirmed that Switzerland and the northern Netherlands were no longer part of the empire, and the emperor's power over the princes grew weaker.[^wikipedia-holy-roman-empire]",
+        "In 1806 Napoleon set up the Confederation of the Rhine out of German states. On 6 August 1806 the last emperor, Francis II, gave up the crown and dissolved the empire.[^wikipedia-holy-roman-empire]"
+      ],
+      "survives": [
+        "The imperial crown is kept in the Imperial Treasury at the Hofburg palace in Vienna.[^wikipedia-imperial-crown-hre] It is made of eight hinged gold plates set with about 144 precious stones and as many pearls. It is traditionally dated to about 962, though some historians think it was made in the 1000s or 1100s.[^wikipedia-imperial-crown-hre]"
+      ],
+      "today": [
+        "The empire's lands now lie mostly in Germany, Austria, the Czech Republic, Switzerland, Belgium, the Netherlands, Luxembourg, Liechtenstein, Slovenia, eastern France, northern and central Italy and western Poland.[^wikipedia-holy-roman-empire]"
+      ]
+    },
+    "hover": {
+      "capital": "None fixed: Frankfurt, Aachen",
+      "gifts": "Gutenberg's Bible; Luther's Bible"
+    },
+    "eras": {
+      "after-the-bible": "Emperors chosen by German princes"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "1.1M km²",
+          "label": "in about 1150",
+          "source": "wikipedia-holy-roman-empire"
+        },
+        {
+          "value": "844 years",
+          "label": "from Otto I's crowning to 1806",
+          "source": "deutschlandmuseum-holy-roman-empire-962"
+        }
+      ],
+      "government": [
+        {
+          "value": "7",
+          "label": "electors under the Golden Bull of 1356",
+          "source": "wikipedia-holy-roman-empire"
+        }
+      ],
+      "gifts": [
+        {
+          "value": "49",
+          "label": "Gutenberg Bibles that survive, 21 complete",
+          "source": "wikipedia-gutenberg-bible"
+        },
+        {
+          "value": "11 weeks",
+          "label": "for Luther's first draft of the New Testament",
+          "source": "wikipedia-luther-bible"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "When did it begin? Some historians start the empire with Charlemagne's crowning in 800; most count its unbroken line from Otto I's crowning in 962.[^wikipedia-holy-roman-empire][^deutschlandmuseum-holy-roman-empire-962]"
+      },
+      "fall": {
+        "kind": "did-you-know",
+        "text": "Voltaire joked that the Holy Roman Empire was \"in no way holy, nor Roman, nor an empire.\"[^wikipedia-holy-roman-empire]"
+      },
+      "survives": {
+        "kind": "look-closer",
+        "text": "Four enamel plates on the crown show Bible scenes: King David, King Solomon, the prophet Isaiah with King Hezekiah, and Christ in majesty.[^wikipedia-imperial-crown-hre]"
+      }
+    },
+    "figures": {
+      "survives": {
+        "src": "/art/sheets/holy-roman-empire/picture.webp",
+        "alt": "A gold crown made of rounded plates, crowded with large red, green and violet gems and rows of pearls, with a gold cross standing on the front and small painted figures on the side plates.",
+        "title": "Imperial Crown of the Holy Roman Empire, about 962 or later, Imperial Treasury, Hofburg, Vienna",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imperial_Crown_of_the_Holy_Roman_Empire.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

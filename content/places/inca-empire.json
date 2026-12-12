@@ -1,0 +1,102 @@
+{
+  "kind": "place",
+  "id": "inca-empire",
+  "name": "Inca Empire",
+  "say": {
+    "respell": "ING-kuh"
+  },
+  "aliases": ["Inca", "Inka", "Incas", "Tawantinsuyu"],
+  "placeholder": "king-foreign",
+  "summary": "The largest empire of the Americas before Columbus, ruled from Cusco in the Andes from 1438 until the Spanish conquest in 1533. It was joined by a great network of mountain roads.",
+  "years": {
+    "from": 1438,
+    "to": 1533
+  },
+  "tags": {},
+  "location": {
+    "lat": -13.52,
+    "lon": -71.97,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Inca Empire was the largest empire in the Americas before Europeans arrived.[^wikipedia-inca-empire] Its people called it Tawantinsuyu, \"the land of four parts\", and ruled it from Cusco, high in the Andes of Peru.[^wikipedia-inca-empire] In less than a century it spread along the mountains from modern Ecuador to Chile, held together by thousands of kilometers of roads.[^wikipedia-inca-empire][^americanindian-great-inka-road] It fell to Spanish invaders under Francisco Pizarro between 1532 and 1533, weakened by smallpox and civil war.[^wikipedia-inca-empire]"
+      ],
+      "period": [
+        "The Inca state formed around Cusco in about 1200 to 1300.[^natgeo-inca-empire] Its rise to empire began in 1438 under Pachacuti, whose name means \"he who remakes the world\".[^natgeo-kids-inca-civilization][^natgeo-inca-empire] He and his heirs conquered peoples up and down the Andes, and they often moved whole conquered groups to new lands.[^wikipedia-inca-empire][^natgeo-inca-empire]"
+      ],
+      "height": [
+        "By about 1525 the empire covered some 2 million square kilometers, with perhaps 12 million people, though estimates range from 6 to 14 million.[^wikipedia-inca-empire] Those people spoke about 30 languages.[^natgeo-kids-inca-civilization]"
+      ],
+      "capital": [
+        "Cusco was the capital and the center of the empire's four parts, and all roads led there.[^americanindian-great-inka-road] The mountain estate of Machu Picchu is thought to have been built for Pachacuti, in about 1450.[^wikipedia-inca-empire][^natgeo-kids-inca-civilization] It was hardly known to the outside world until 1911.[^natgeo-kids-inca-civilization]"
+      ],
+      "government": [
+        "The emperor, the Sapa Inca, was honored as the son of the Sun.[^wikipedia-inca-empire] The empire ran largely without money or markets.[^wikipedia-inca-empire] Instead people paid tax in work, called mit'a, farming state lands and building roads and terraces.[^wikipedia-inca-empire] State storehouses kept enough food to last three to seven years.[^natgeo-inca-empire]",
+        "The Inca had no writing. Officials kept records on quipus, cords tied with knots that tracked numbers such as the goods in the storehouses.[^natgeo-kids-inca-civilization][^natgeo-inca-empire]"
+      ],
+      "religion": [
+        "The Inca worshipped Inti, the sun god, along with other gods and holy places.[^wikipedia-inca-empire] At major events such as the death of an emperor, they sacrificed children, a rite called capacocha.[^wikipedia-inca-empire]"
+      ],
+      "gifts": [
+        "The Inca road system, the Qhapaq Ñan, ran about 40,000 kilometers, with two main roads running north to south.[^wikipedia-inca-road-system] Relay runners called chasquis carried messages along it, and rest houses called tambos stood about a day's walk apart.[^wikipedia-inca-road-system]",
+        "Bridges of woven grass rope crossed deep gorges. One over the Apurímac River was about 45 meters long and was rebuilt about every two years.[^wikipedia-inca-road-system] Parts of the roads are still walked today by Quechua communities.[^americanindian-great-inka-road]"
+      ],
+      "fall": [
+        "Smallpox and other diseases from Europe spread ahead of the Spanish, and an epidemic in the 1520s probably killed the emperor Huayna Capac.[^wikipedia-inca-empire] His sons Huáscar and Atahualpa then fought a civil war, which Atahualpa won.[^wikipedia-inca-empire] In 1532 Pizarro captured Atahualpa at Cajamarca, and in 1533 the Spanish executed him.[^wikipedia-inca-empire] Inca rulers held out in the forests of Vilcabamba until 1572.[^wikipedia-inca-empire]"
+      ],
+      "today": [
+        "Quechua, the empire's main language, is still spoken by more than 8 million people.[^natgeo-kids-inca-civilization] The Qhapaq Ñan became a World Heritage Site in 2014, shared by six countries: Colombia, Ecuador, Peru, Bolivia, Chile and Argentina.[^wikipedia-inca-road-system]"
+      ]
+    },
+    "hover": {
+      "capital": "Cusco, in the Andes of Peru",
+      "gifts": "40,000 km of mountain roads"
+    },
+    "eras": {
+      "after-the-bible": "Andes empire of roads and terraces"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "2M km²",
+          "label": "at its height, about 1525",
+          "source": "wikipedia-inca-empire"
+        },
+        {
+          "value": "about 12M",
+          "label": "people, by a middle estimate",
+          "source": "wikipedia-inca-empire"
+        }
+      ],
+      "gifts": [
+        {
+          "value": "40,000 km",
+          "label": "of Inca roads",
+          "source": "wikipedia-inca-road-system"
+        }
+      ]
+    },
+    "callouts": {
+      "gifts": {
+        "kind": "in-dispute",
+        "text": "How long was the road network? Estimates range from about 23,000 to 60,000 kilometers, depending on what is counted as an Inca road.[^wikipedia-inca-road-system]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/inca-empire/picture.webp",
+        "alt": "Roofless grey stone houses and green terraces stepping down a mountain ridge, with a steep forested peak rising behind under a cloudy sky.",
+        "title": "Machu Picchu, built about 1450, Cusco Region, Peru",
+        "credit": "Photo: Diego Delso, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Perú,_2015-07-30,_DD_47.JPG",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

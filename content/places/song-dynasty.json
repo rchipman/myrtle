@@ -1,0 +1,111 @@
+{
+  "kind": "place",
+  "id": "song-dynasty",
+  "name": "Song dynasty",
+  "say": {
+    "respell": "SOONG"
+  },
+  "aliases": ["Song", "Sung", "Song China", "Northern Song", "Southern Song"],
+  "placeholder": "king-foreign",
+  "summary": "The dynasty that ruled China from 960 to 1279, first from Kaifeng, then from Hangzhou. It issued the world's first paper money, printed with movable type and first wrote down the formula for gunpowder.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": []
+  },
+  "years": {
+    "from": 960,
+    "to": 1279
+  },
+  "location": {
+    "lat": 34.8,
+    "lon": 114.31,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Song dynasty ruled China from 960 to 1279, an age of booming trade, great cities and new inventions.[^wikipedia-song-dynasty][^smithsonian-song-dynasty] It was the first government in the world to issue paper money, and under it gunpowder weapons, the compass and movable type printing all appear in the records.[^wikipedia-song-dynasty] Scholar-officials chosen by examination, not warrior nobles, ran the state.[^wikipedia-song-dynasty] After losing the north to the Jin in 1127, the Song ruled the south until the Mongols conquered it in 1279.[^wikipedia-song-dynasty]"
+      ],
+      "period": [
+        "Zhao Kuangyin, known as Emperor Taizu, founded the dynasty in 960.[^smithsonian-song-dynasty] Historians divide its story in two: the Northern Song, with its capital at Bianjing, now Kaifeng, from 960 to 1127; and the Southern Song, from 1127 to 1279, after the Jurchen people of the Jin dynasty took the north.[^wikipedia-song-dynasty][^smithsonian-song-dynasty]"
+      ],
+      "height": [
+        "The Northern Song is estimated to have had about 90 million people.[^wikipedia-song-dynasty] Kaifeng and Hangzhou each had more than a million people, among the largest cities in the world at the time.[^wikipedia-song-dynasty] The Song swung between war and diplomacy with its northern neighbors, the Khitan Liao and the Tangut Western Xia; the Chanyuan Treaty of 1005 ended the border fighting with the Liao, and the Song accepted the Liao as its equal.[^wikipedia-song-dynasty]"
+      ],
+      "capital": [
+        "Kaifeng, on the Yellow River plain, was the capital of the Northern Song.[^wikipedia-song-dynasty] After the Jurchens took Kaifeng in 1126, the court moved south and made Lin'an, today's Hangzhou, its capital.[^smithsonian-song-dynasty][^wikipedia-song-dynasty]"
+      ],
+      "government": [
+        "China had used exams to choose officials before, but under the Song they mattered far more. Power passed from soldiers and nobles to scholars who passed the exams.[^wikipedia-song-dynasty] At court, reformers and conservatives fought hard. The chief minister Wang Anshi pushed through new policies, and the poet Su Shi was jailed and sent away for criticizing them.[^wikipedia-song-dynasty]"
+      ],
+      "religion": [
+        "The philosopher Zhu Xi, who lived from 1130 to 1200, gave Confucian teaching a new shape, called Neo-Confucianism, around a set of texts called the Four Books.[^wikipedia-song-dynasty][^asianart-song-intro] From 1241 the Four Books and Zhu Xi's commentary were required study for the civil service examinations.[^wikipedia-song-dynasty]"
+      ],
+      "culture": [
+        "Song painters made grand landscapes, and potters created new glazes and fine porcelain.[^asianart-song-intro][^smithsonian-song-dynasty] The court painter Zhang Zeduan painted a long, crowded scroll of city life, Along the River During the Qingming Festival.[^wikipedia-song-dynasty]"
+      ],
+      "trade": [
+        "Trade boomed in the Song period, and new sea ports in the south linked China with the wider world.[^smithsonian-song-dynasty][^asianart-song-intro] The world's first government paper money was issued in the 1120s, and by 1175 the money factory at Hangzhou employed more than a thousand workers a day.[^smithsonian-song-dynasty][^wikipedia-song-dynasty]"
+      ],
+      "gifts": [
+        "The first surviving written formula for gunpowder comes from the Song, along with early gunpowder weapons such as fire arrows, bombs and the fire lance.[^wikipedia-song-dynasty] Song scholars were the first to record using a compass to find true north.[^wikipedia-song-dynasty] Movable type printing was invented in the 11th century, around 1040.[^wikipedia-song-dynasty][^asianart-song-intro] Shen Kuo, who lived from 1031 to 1095, was one of its great minds: a scientist, a general and a statesman.[^wikipedia-song-dynasty]"
+      ],
+      "army": [
+        "The Song was the first Chinese government to keep a permanent standing navy.[^wikipedia-song-dynasty]"
+      ],
+      "fall": [
+        "The Mongols conquered the Jin in 1234 and then turned on the Southern Song.[^wikipedia-song-dynasty] Kublai Khan founded the Yuan dynasty in 1271, and his armies destroyed the last Song forces at the Battle of Yamen in 1279, reuniting China under Mongol rule.[^wikipedia-song-dynasty]"
+      ]
+    },
+    "hover": {
+      "capital": "Kaifeng, then Hangzhou",
+      "gifts": "Paper money, compass, movable type"
+    },
+    "eras": {
+      "after-the-bible": "China's age of paper money and print"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "90 million",
+          "label": "people in the Northern Song, an estimate",
+          "source": "wikipedia-song-dynasty"
+        },
+        {
+          "value": "1 million+",
+          "label": "people each in Kaifeng and Hangzhou",
+          "source": "wikipedia-song-dynasty"
+        }
+      ],
+      "trade": [
+        {
+          "value": "1120s",
+          "label": "the first government paper money",
+          "source": "smithsonian-song-dynasty"
+        }
+      ]
+    },
+    "callouts": {
+      "religion": {
+        "kind": "in-dispute",
+        "text": "A small Jewish community lived in Kaifeng for centuries, perhaps about 2,500 people at first, and kept Jewish customs far from other Jews. When they arrived and where they came from are fiercely debated by experts.[^wikipedia-kaifeng-jews]"
+      }
+    },
+    "figures": {
+      "culture": {
+        "src": "/art/sheets/song-dynasty/picture.webp",
+        "alt": "A detail of a long painted scroll in soft browns: crowds of tiny people, carts and porters cross a high arched wooden bridge over a river, while boats pass beneath and shops with umbrellas line the bank.",
+        "title": "Along the River During the Qingming Festival (detail), attributed to Zhang Zeduan, 12th century",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg",
+        "focus": [0.6, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}

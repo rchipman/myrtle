@@ -1,0 +1,103 @@
+{
+  "kind": "place",
+  "id": "gupta-empire",
+  "name": "Gupta Empire",
+  "say": {
+    "respell": "GOOP-tuh"
+  },
+  "aliases": ["Gupta", "Guptas", "Gupta dynasty", "Gupta India"],
+  "placeholder": "king-foreign",
+  "summary": "An empire across northern India from about 320 to 550, remembered for Sanskrit poetry, Hindu and Buddhist art, and the mathematics of Aryabhata.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": []
+  },
+  "years": {
+    "from": 320,
+    "to": 550
+  },
+  "location": {
+    "lat": 25.61,
+    "lon": 85.14,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Gupta Empire ruled much of northern India from the early 300s to the mid 500s AD.[^wikipedia-gupta-empire] It is often called India's \"Golden Age\" for its poetry, science and art, though some historians question that label.[^wikipedia-gupta-empire] Its rulers were Hindu, but they were tolerant of other faiths.[^wikipedia-gupta-empire] Invasions by Huna peoples from Central Asia helped bring it down by about 550.[^ebsco-gupta-dynasty]"
+      ],
+      "period": [
+        "The family came from somewhere on the plain of the Ganges River. Scholars have named three regions as its home: eastern Uttar Pradesh, Magadha and Bengal.[^wikipedia-gupta-empire] Chandragupta I began to rule in about 320. He took the title \"King of Great Kings\". He married a princess named Kumaradevi, and the match may have helped him gain power.[^wikipedia-gupta-empire]"
+      ],
+      "height": [
+        "Samudragupta took the throne in about 335 or 350. He fought from the north as far south as Kanchi. A poem by his court writer Harisena, carved on the Allahabad Pillar, lists his wins, though it probably makes some deals sound like surrender.[^wikipedia-gupta-empire] His son Chandragupta II, who ruled from about 375 to 415, defeated the Western Kshatrapas of western India by 409 and brought the empire to its height.[^wikipedia-gupta-empire][^ebsco-gupta-dynasty]"
+      ],
+      "capital": [
+        "Pataliputra, on the Ganges near modern Patna, is usually named as the Gupta capital, though historians are not certain it was.[^wikipedia-gupta-empire] Under Chandragupta II, Ujjayini in central India served as a second capital.[^ebsco-gupta-dynasty]"
+      ],
+      "leaders": [
+        "Samudragupta's gold coins show him playing a veena, a stringed instrument.[^wikipedia-gupta-empire] The Chinese Buddhist monk Faxian traveled in India from about 400 to 411, in Chandragupta II's reign, and praised the mildness of its government.[^ebsco-gupta-dynasty][^wikipedia-gupta-empire]"
+      ],
+      "religion": [
+        "The Gupta kings followed Hinduism, and the Brahmin priests flourished, yet the kings were tolerant of people of other faiths.[^wikipedia-gupta-empire] The great Hindu epics, the Mahabharata and the Ramayana, reached their settled form in this period.[^wikipedia-gupta-empire]"
+      ],
+      "culture": [
+        "The poet Kalidasa wrote some of the most admired works in Sanskrit at this time.[^wikipedia-gupta-empire] The Buddhist cave paintings at Ajanta are counted among the greatest surviving paintings of any ancient civilization.[^ebsco-gupta-dynasty]"
+      ],
+      "trade": [
+        "The empire traded through ports on India's west coast with lands across the Arabian Sea.[^ebsco-gupta-dynasty]"
+      ],
+      "gifts": [
+        "The astronomer and mathematician Aryabhata, born in 476, finished his book, the Aryabhatiya, in 499, when he was 23.[^wikipedia-aryabhata] His work clearly uses the place-value system of numbers, and he seems to explain the daily motion of the sky by the Earth's rotation.[^wikipedia-aryabhata] He also worked on a close value for pi.[^wikipedia-aryabhata]"
+      ],
+      "fall": [
+        "The empire lost land and authority to its own former vassals, while Huna invaders, the Kidarites and the Alchon Huns, invaded from Central Asia.[^wikipedia-gupta-empire] The Huna raids were the death blow, and the empire was gone by about 550.[^ebsco-gupta-dynasty]"
+      ]
+    },
+    "hover": {
+      "capital": "Pataliputra; Ujjayini",
+      "gifts": "Aryabhata's math; Kalidasa's poems"
+    },
+    "eras": {
+      "after-the-bible": "India's \"classical age\" of Sanskrit"
+    },
+    "stats": {
+      "gifts": [
+        {
+          "value": "499",
+          "label": "the year Aryabhata finished the Aryabhatiya",
+          "source": "wikipedia-aryabhata"
+        }
+      ],
+      "leaders": [
+        {
+          "value": "400–411",
+          "label": "Faxian's travels in Gupta India",
+          "source": "ebsco-gupta-dynasty"
+        }
+      ]
+    },
+    "callouts": {
+      "short": {
+        "kind": "in-dispute",
+        "text": "A golden age? The Gupta period has long been called India's Golden Age, but some historians dispute the label.[^wikipedia-gupta-empire] Even its capital is debated: Pataliputra is the usual answer, but it is not certain.[^wikipedia-gupta-empire]"
+      }
+    },
+    "figures": {
+      "culture": {
+        "src": "/art/sheets/gupta-empire/picture.webp",
+        "alt": "A sandstone head of the Buddha with calm, half-closed eyes, a slight smile, long earlobes and hair carved in small snail-shell curls, on a plain block against a warm ochre wall.",
+        "title": "Head of the Buddha, Gupta period, 5th century AD, from Sarnath, Uttar Pradesh",
+        "credit": "Photo: Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buddha_Head,_Gupta,_5th_Century_AD,_Sarnath,_Uttar_Pradesh.jpg",
+        "focus": [0.5, 0.4],
+        "status": "draft"
+      }
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "kind": "place",
+  "id": "carolingian-empire",
+  "name": "Carolingian Empire (Franks)",
+  "say": {
+    "respell": "kair-uh-LIN-jee-un"
+  },
+  "aliases": [
+    "Carolingians",
+    "Franks",
+    "Frankish Empire",
+    "Charlemagne's empire",
+    "Francia"
+  ],
+  "placeholder": "king",
+  "summary": "The empire of the Franks under Charlemagne and his heirs, from 751 to 887, in what are now France, Germany and Italy. Its scholars corrected the Latin Bible and gave us our lowercase letters.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": ["rome"]
+  },
+  "years": {
+    "from": 751,
+    "to": 887
+  },
+  "location": {
+    "lat": 50.78,
+    "lon": 6.08,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Carolingians were a family of Frankish kings who ruled much of Western Europe from 751, and from 800 as emperors.[^wikipedia-carolingian-empire] Its greatest ruler, Charlemagne, was crowned emperor in Rome by Pope Leo III in 800.[^wikipedia-carolingian-empire] His court led a revival of learning: scholars corrected the Latin Bible and spread a clear new handwriting, the ancestor of the lowercase letters on this page.[^wikipedia-alcuin][^wikipedia-carolingian-minuscule] After civil wars among his grandsons the empire split, and it ended for good in 888.[^wikipedia-carolingian-empire]"
+      ],
+      "period": [
+        "Charles Martel, Charlemagne's grandfather, ruled the Franks without the title of king, and he defeated a Muslim army at the Battle of Tours in 732.[^wikipedia-carolingian-empire] His son Pepin III took the title king, and the family ruled as kings of the Franks from 751.[^wikipedia-carolingian-empire]"
+      ],
+      "height": [
+        "Charlemagne became king in 768, conquered the Lombard kingdom of Italy in 774 and was crowned emperor in 800, the first emperor in the West in some three hundred years.[^wikipedia-carolingian-empire][^wikipedia-charlemagne] The empire held roughly 10 to 20 million people.[^wikipedia-carolingian-empire]"
+      ],
+      "capital": [
+        "The heart of the empire was Francia, the land between the Loire and the Rhine.[^wikipedia-carolingian-empire] Charlemagne made Aachen, in today's western Germany, his main home, and his palace chapel there, begun about 796, is now part of Aachen Cathedral, where he is buried.[^wikipedia-carolingian-empire][^wikipedia-charlemagne]"
+      ],
+      "leaders": [
+        "Charlemagne, who lived from about 748 to 814, is sometimes called the \"Father of Europe\".[^wikipedia-charlemagne] He fought the Saxons for about thirty years, from 772 to 804, and forced them to accept Christianity; in 782 his men killed a large number of Saxon prisoners at Verden.[^wikipedia-carolingian-empire][^wikipedia-charlemagne] His son Louis the Pious succeeded him in 814.[^wikipedia-carolingian-empire]"
+      ],
+      "religion": [
+        "Alcuin of York, an English scholar, ran the palace school at Aachen from 782 and became abbot of St Martin's at Tours in 796.[^wikipedia-alcuin][^chi-alcuin-charlemagne] He worked to correct the text of the Latin Vulgate Bible, trying to recover the text as Jerome had first made it.[^wikipedia-alcuin] At least four Bibles were made at Tours under his direction, probably between 799 and 801.[^wikipedia-alcuin]",
+        "Tours became known for large one-volume Bibles, called pandects, written in the new minuscule script; Alcuin died in 804.[^chi-alcuin-charlemagne] One later Tours Bible, the Moutier-Grandval Bible, made about 830 to 860, holds the whole Vulgate as Alcuin revised it; it has 449 leaves and is now in the British Library.[^hoi-moutier-grandval-bible]"
+      ],
+      "culture": [
+        "The revival of learning under Charlemagne is called the Carolingian Renaissance.[^wikipedia-charlemagne] Charlemagne himself never fully learned to read and write, but he understood the value of a single clear script for running his empire.[^wikipedia-carolingian-minuscule]"
+      ],
+      "gifts": [
+        "Carolingian minuscule was a clear, even style of handwriting. It put spaces between words, used more punctuation and kept capital letters for titles.[^wikipedia-carolingian-minuscule] Monks worked it out in many abbeys, such as Corbie. The form used at Tours, in Bibles copied far and wide, helped set the standard.[^wikipedia-carolingian-minuscule] Scholars in Renaissance Italy revived it as a script called humanist minuscule. Through that script it is the ancestor of most modern typefaces, such as Times New Roman.[^wikipedia-carolingian-minuscule]"
+      ],
+      "fall": [
+        "After Louis the Pious died, his sons fought a civil war from 840 to 843, and the Treaty of Verdun in 843 split the empire into separate kingdoms.[^wikipedia-carolingian-empire] Charles the Fat reunited them in 884, but the Frankish nobles removed him in 887, and when he died in 888 the empire fell apart.[^wikipedia-carolingian-empire]"
+      ]
+    },
+    "hover": {
+      "capital": "Aachen, in Francia",
+      "gifts": "Lowercase letters; a corrected Bible"
+    },
+    "eras": {
+      "after-the-bible": "Charlemagne crowned emperor in 800"
+    },
+    "stats": {
+      "religion": [
+        {
+          "value": "799–801",
+          "label": "Alcuin's Bibles made at Tours",
+          "source": "wikipedia-alcuin"
+        }
+      ],
+      "height": [
+        {
+          "value": "10–20 million",
+          "label": "people in the empire",
+          "source": "wikipedia-carolingian-empire"
+        }
+      ]
+    },
+    "callouts": {
+      "gifts": {
+        "kind": "did-you-know",
+        "text": "The small letters you are reading descend from Carolingian minuscule, by way of the humanist script of Renaissance Italy.[^wikipedia-carolingian-minuscule]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/carolingian-empire/picture.webp",
+        "alt": "A large stone cathedral seen from a sunny square: a grey eight-sided dome at the center, a tall Gothic choir with long windows to the right and a pointed spire tower behind, with older town buildings on either side.",
+        "title": "Aachen Cathedral, built around Charlemagne's Palatine Chapel (begun about 796), Aachen, Germany",
+        "credit": "Photo: Jim Linwood, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aachen_Cathedral_And_Palatine_Chapel,_Germany.jpg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}

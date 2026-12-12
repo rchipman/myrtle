@@ -1,0 +1,111 @@
+{
+  "kind": "place",
+  "id": "mali-empire",
+  "name": "Mali Empire",
+  "say": {
+    "respell": "MAH-lee"
+  },
+  "aliases": ["Mali", "Manden", "Manden Kurufaba"],
+  "placeholder": "king-foreign",
+  "summary": "A West African empire founded by Sundiata Keita in about 1235. Rich in gold and salt, it is famous for Mansa Musa's pilgrimage to Mecca and for the scholars of Timbuktu.",
+  "years": {
+    "from": 1235,
+    "to": 1610
+  },
+  "tags": {},
+  "location": {
+    "lat": 11.38,
+    "lon": -8.38,
+    "confidence": "uncertain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Mali Empire was the largest empire West Africa had seen, spread along the upper Niger River.[^wikipedia-mali-empire] It began in about 1235, when Sundiata Keita beat the king of the Sosso at the Battle of Kirina.[^wikipedia-mali-empire] Its wealth came from gold and salt, and its most famous ruler, Mansa Musa, made a pilgrimage to Mecca in 1324 that was talked about for centuries.[^natgeo-education-mali-empire][^wikipedia-mansa-musa] It slowly broke apart in the 1400s and 1500s.[^wikipedia-mali-empire]"
+      ],
+      "period": [
+        "Sundiata Keita, who lived from about 1214 to about 1255, led an alliance that defeated the Sosso king Soumaoro Kanté at Kirina, around 1235.[^wikipedia-mali-empire] Much of what we know of these years comes from oral tradition kept by griots, the singers and keepers of history.[^wikipedia-mali-empire] After Sundiata, Mali's rulers took the title mansa.[^wikipedia-mali-empire]"
+      ],
+      "height": [
+        "Mansa Musa ruled from about 1312 to about 1337. With his large army he is said to have doubled the empire's land.[^wikipedia-mansa-musa][^natgeo-education-mali-empire] By about 1350 Mali covered some 1.3 million square kilometers.[^wikipedia-mali-empire]"
+      ],
+      "capital": [
+        "Where the capital stood is still debated. Niani, in modern Guinea, has long been proposed, but digs there have found no firm sign of a royal palace. Some historians think the court moved with the king.[^wikipedia-mali-empire]",
+        "Timbuktu, taken into the empire in 1324, became a famous center of learning.[^wikipedia-mali-empire][^natgeo-education-mali-empire] Mansa Musa had the Djinguereber Mosque built there in 1327.[^wikipedia-mansa-musa]"
+      ],
+      "government": [
+        "At the founding assembly a charter called the Kouroukan Fouga was drawn up, which served the new state as a kind of constitution.[^wikipedia-mali-empire] The mansa owned all gold nuggets found in the empire.[^wikipedia-mali-empire]"
+      ],
+      "religion": [
+        "Mali's rulers were Muslim. Many of their people mixed Islam with older African beliefs, and Islam was stronger in the north.[^wikipedia-mali-empire] Under Mansa Musa, Timbuktu drew scholars of law, the stars and numbers to the Sankore school.[^wikipedia-mansa-musa]"
+      ],
+      "trade": [
+        "Gold, salt and copper made Mali rich. In the 1300s and 1400s it supplied perhaps half to two thirds of the gold of Europe, Africa and Asia.[^wikipedia-mali-empire] Salt dug at Taghaza in the Sahara was carried south, where it was worth far more.[^wikipedia-mali-empire]",
+        "Camel caravans carried West African gold across the Sahara to North Africa, the Middle East and Europe. The gold was prized for its purity and was used to mint coins.[^block-museum-caravans-of-gold] Enslaved people were also traded along these routes.[^block-museum-caravans-of-gold]"
+      ],
+      "leaders": [
+        "On his pilgrimage to Mecca in 1324 and 1325, Mansa Musa traveled with a huge company and gave away great amounts of gold.[^wikipedia-mansa-musa][^natgeo-education-mali-empire] The writer al-Umari said Musa's spending lowered the value of gold in Egypt, though one modern historian argues the change was within normal ups and downs.[^wikipedia-mansa-musa]",
+        "News of his wealth reached Europe. The Catalan Atlas, a map made on Mallorca in 1375, shows him wearing a gold crown and holding gold in his hand.[^block-museum-caravans-of-gold][^natgeo-education-mali-empire]"
+      ],
+      "army": [
+        "Mali's standing army is recorded at about 100,000 men, about 10,000 of them on horseback.[^wikipedia-mali-empire]"
+      ],
+      "fall": [
+        "After Mansa Sulayman died in 1360, short reigns and coups weakened the state.[^wikipedia-mali-empire] The Tuareg took Timbuktu in 1433 or 1434, and the Songhai took it in 1468.[^wikipedia-mali-empire] In 1599 Mali lost a battle at Djenné and broke into smaller states.[^wikipedia-mali-empire]"
+      ],
+      "today": [
+        "The modern country of Mali takes its name from the old empire.[^wikipedia-mali-empire] Its lands now lie in ten countries, among them Mali, Senegal, Guinea and Gambia.[^wikipedia-mali-empire]"
+      ]
+    },
+    "hover": {
+      "capital": "Disputed; perhaps Niani",
+      "gifts": "Timbuktu, a city of scholars"
+    },
+    "eras": {
+      "after-the-bible": "West Africa's empire of gold"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "1.3M km²",
+          "label": "at its height, about 1350",
+          "source": "wikipedia-mali-empire"
+        }
+      ],
+      "trade": [
+        {
+          "value": "1/2 to 2/3",
+          "label": "of the Old World's gold, by one estimate",
+          "source": "wikipedia-mali-empire"
+        }
+      ],
+      "army": [
+        {
+          "value": "100,000",
+          "label": "soldiers, about 10,000 of them riders",
+          "source": "wikipedia-mali-empire"
+        }
+      ]
+    },
+    "callouts": {
+      "leaders": {
+        "kind": "in-dispute",
+        "text": "Was Mansa Musa the richest person ever? He is often called that, but historians say his wealth cannot be measured, and modern dollar figures for it are guesswork. The huge numbers given for his caravan come from later writers and are not exact counts.[^wikipedia-mansa-musa]"
+      }
+    },
+    "figures": {
+      "religion": {
+        "src": "/art/sheets/mali-empire/picture.webp",
+        "alt": "A mud-brick mosque tower shaped like a stepped pyramid, with wooden beams sticking out of its walls, above a mud wall with a studded wooden door. Three women in bright clothes walk past carrying bowls on their heads.",
+        "title": "Sankore Mosque, Timbuktu, Mali, as it stands today",
+        "credit": "Photo: Dr. Ondřej Havelka (cestovatel), CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sankore_Madrasah.jpg",
+        "focus": [0.5, 0.35],
+        "status": "draft"
+      }
+    }
+  }
+}

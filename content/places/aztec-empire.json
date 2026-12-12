@@ -1,0 +1,101 @@
+{
+  "kind": "place",
+  "id": "aztec-empire",
+  "name": "Aztec Empire",
+  "say": {
+    "respell": "AZ-tek"
+  },
+  "aliases": ["Aztecs", "Mexica", "Triple Alliance", "Tenochtitlan"],
+  "placeholder": "king-foreign",
+  "summary": "Three city-states in the Valley of Mexico, led by Tenochtitlan. Together they ruled much of central Mexico from 1428 until the Spanish took it in 1521.",
+  "years": {
+    "from": 1428,
+    "to": 1521
+  },
+  "tags": {},
+  "location": {
+    "lat": 19.43,
+    "lon": -99.13,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Aztec Empire was an alliance of three city-states in the Valley of Mexico: Tenochtitlan, Tetzcoco and Tlacopan.[^wikipedia-aztec-empire] Formed in 1428, and led by the Mexica of Tenochtitlan, it came to rule much of central Mexico through tribute rather than direct rule.[^wikipedia-aztec-empire] Its capital was an island city in a lake, one of the great cities of its day.[^natgeo-education-tenochtitlan] It fell in 1521 to Spanish soldiers under Hernán Cortés and their many Indigenous allies.[^wikipedia-aztec-empire]"
+      ],
+      "period": [
+        "The Mexica founded Tenochtitlan in about 1325.[^natgeo-education-tenochtitlan] In 1428, under their ruler Itzcoatl, they joined Tetzcoco and Tlacopan to defeat the city of Azcapotzalco, to which they had paid tribute.[^wikipedia-aztec-empire] Over the next ninety years the alliance conquered much of central and southern Mexico.[^wikipedia-aztec-empire]"
+      ],
+      "height": [
+        "By 1520 the empire covered about 220,000 square kilometers and held perhaps 6 million people, in 38 tribute-paying provinces.[^wikipedia-aztec-empire]"
+      ],
+      "capital": [
+        "Tenochtitlan stood on islands in Lake Texcoco, joined to the shore by causeways that also served as dikes.[^natgeo-education-tenochtitlan] Farmers grew food on chinampas, small plots built up from the lake bed.[^natgeo-education-tenochtitlan] At the center rose the Templo Mayor, a great pyramid crowned by two temples, one to the rain god Tlaloc and one to the war god Huitzilopochtli.[^natgeo-education-tenochtitlan]",
+        "The Mexica told that they built their city where they saw an eagle on a cactus eating a snake.[^natgeo-education-tenochtitlan]"
+      ],
+      "government": [
+        "The ruler of Tenochtitlan, the Huey Tlatoani or \"great speaker\", led the alliance.[^wikipedia-aztec-empire] Conquered cities usually kept their own rulers, as long as they paid tribute twice a year.[^wikipedia-aztec-empire]"
+      ],
+      "religion": [
+        "The Mexica worshipped many gods. Huitzilopochtli, god of war and the sun, was the patron of Tenochtitlan, and Tlaloc brought the rain.[^wikipedia-aztec-empire] They believed the gods needed human blood to keep the world going, and they killed many people, mostly prisoners of war, as sacrifices at their temples.[^wikipedia-aztec-empire] Wars called \"flower wars\" were fought partly to take captives for this.[^wikipedia-aztec-empire]"
+      ],
+      "language": [
+        "The common language of the empire was Classical Nahuatl, used across the region by many peoples.[^wikipedia-aztec-empire]"
+      ],
+      "fall": [
+        "Hernán Cortés landed in 1519 with about 630 men.[^wikipedia-aztec-empire] He gained thousands of allies among peoples who resented Aztec rule, above all the Tlaxcalans.[^wikipedia-aztec-empire] Smallpox, brought from Europe, killed more than half the people of the region, including the new emperor Cuitláhuac.[^wikipedia-aztec-empire] After a siege of 93 days, Tenochtitlan surrendered on 13 August 1521.[^natgeo-education-tenochtitlan][^wikipedia-aztec-empire]"
+      ],
+      "survives": [
+        "The Spanish built Mexico City on the ruins of Tenochtitlan and later drained the lake.[^natgeo-education-tenochtitlan] The Sun Stone, a carved disc about 3.6 meters across and weighing about 24 tonnes, was found buried under the city's main square in 1790.[^wikipedia-aztec-calendar-stone] It was probably carved between 1502 and 1521 and now stands in the National Museum of Anthropology.[^wikipedia-aztec-calendar-stone]"
+      ]
+    },
+    "hover": {
+      "capital": "Tenochtitlan, now Mexico City",
+      "gifts": "Island city of causeways"
+    },
+    "eras": {
+      "after-the-bible": "Island capital in a Mexican lake"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "220,000 km²",
+          "label": "at its height, in 1520",
+          "source": "wikipedia-aztec-empire"
+        },
+        {
+          "value": "about 6M",
+          "label": "people under its rule",
+          "source": "wikipedia-aztec-empire"
+        }
+      ],
+      "fall": [
+        {
+          "value": "93 days",
+          "label": "the siege of Tenochtitlan lasted",
+          "source": "natgeo-education-tenochtitlan"
+        }
+      ]
+    },
+    "callouts": {
+      "survives": {
+        "kind": "in-dispute",
+        "text": "Whose face is in the middle of the Sun Stone? It is often said to be the sun god Tonatiuh, but some scholars see the earth goddess Tlaltecuhtli or the fire god Xiuhtecuhtli. And despite its popular name, it was not a working calendar.[^wikipedia-aztec-calendar-stone]"
+      }
+    },
+    "figures": {
+      "survives": {
+        "src": "/art/sheets/aztec-empire/picture.webp",
+        "alt": "A huge round grey stone disc carved in rings of signs and patterns around a face in the center with its tongue out.",
+        "title": "The Sun Stone (Aztec Calendar Stone), about 1502 to 1521, National Museum of Anthropology, Mexico City",
+        "credit": "Photo: Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aztec_Sun_Stone_or_Calendar_Stone.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "kind": "place",
+  "id": "tang-dynasty",
+  "name": "Tang dynasty",
+  "say": {
+    "respell": "TAHNG"
+  },
+  "aliases": ["Tang", "Tang China", "Tang Empire", "T'ang"],
+  "placeholder": "king-foreign",
+  "summary": "The dynasty that ruled China from 618 to 907, from Chang'an, the largest city in the world. Poetry, Buddhism and Silk Road trade flourished, and Christians from the west reached China in 635.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": []
+  },
+  "years": {
+    "from": 618,
+    "to": 907
+  },
+  "location": {
+    "lat": 34.27,
+    "lon": 108.94,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Tang dynasty ruled China from 618 to 907 and is often called a golden age of Chinese culture.[^wikipedia-tang-dynasty][^smithsonian-tang-dynasty] Its capital, Chang'an, was the largest city in the world and the eastern end of the Silk Road, full of merchants and travelers from across Asia.[^wikipedia-tang-dynasty][^asianart-tang-intro] Poetry, painting and Buddhism flourished, and woodblock printing was developed.[^wikipedia-tang-dynasty] A great rebellion in the 750s broke the dynasty's strength, and it ended in 907.[^wikipedia-tang-dynasty]"
+      ],
+      "period": [
+        "Li Yuan, known as Emperor Gaozu, founded the dynasty in 618.[^wikipedia-tang-dynasty] From 690 to 705 the Tang line was interrupted when Wu Zetian took the throne for herself; she was the only woman ever to rule China as emperor in her own right.[^wikipedia-tang-dynasty]"
+      ],
+      "height": [
+        "Censuses of the 7th and 8th centuries counted about 50 million people, and the population grew to an estimated 80 million by the dynasty's end.[^wikipedia-tang-dynasty] Tang culture had a strong influence on its neighbors, including Japan and Korea.[^wikipedia-tang-dynasty] The empire's power in Central Asia was checked at the Battle of Talas in 751.[^wikipedia-tang-dynasty]"
+      ],
+      "capital": [
+        "Chang'an, today's Xi'an, was the most populous city in the world for much of the Tang period.[^wikipedia-tang-dynasty] Its main streets divided it into 108 walled wards, each with four gates.[^wikipedia-tang-dynasty] Chang'an and the second capital, Luoyang, were crowded with foreigners.[^smithsonian-tang-dynasty]"
+      ],
+      "leaders": [
+        "Emperor Taizong, who ruled from 626 to 649, seized the throne by killing two brothers and pushing aside his father, yet he became known as a capable ruler who listened to wise advisers.[^wikipedia-tang-dynasty] The Turks accepted him as their khagan, or great khan, as well as China's \"Son of Heaven\".[^wikipedia-tang-dynasty]"
+      ],
+      "government": [
+        "The Tang chose many officials through standard examinations as well as by recommendation, building a class of scholar-officials.[^wikipedia-tang-dynasty]"
+      ],
+      "religion": [
+        "Buddhism was a major force in Tang life, but in the 840s Emperor Wuzong moved to suppress it, and it declined in influence.[^wikipedia-tang-dynasty]",
+        "Christianity reached China under the Tang. A stone tablet set up in 781, the Xi'an Stele, says that a missionary named Alopen came from Daqin, the Roman east, in 635, bringing sacred books and images, and that Emperor Taizong recognized the faith.[^wikipedia-xian-stele]",
+        "The stele calls the faith the \"Luminous Religion\", and it was written by a monk of the Church of the East named Jingjing, or Adam.[^wikipedia-xian-stele] Its text is in Chinese and in Syriac, and the Syriac lists the names of 128 believers.[^wikipedia-xian-stele][^uw-nestorian-stele] The stone was probably buried during the persecution of 845, which also struck Christians, and dug up between 1621 and 1625.[^wikipedia-xian-stele]"
+      ],
+      "culture": [
+        "Li Bai, Du Fu and Wang Wei, among China's most famous poets, all wrote in the Tang age.[^wikipedia-tang-dynasty][^asianart-tang-intro] Poetry, painting and calligraphy, the \"three perfections\", were prized together, and potters made lively tomb figures in a three-colored glaze called sancai.[^smithsonian-tang-dynasty]"
+      ],
+      "trade": [
+        "The Silk Road was safer under the Tang than before, and goods and travelers moved along it between China and Central Asia.[^smithsonian-tang-dynasty] At sea, trade routes ran from Guangzhou past Malacca to Sri Lanka, India and on to the Euphrates River.[^wikipedia-tang-dynasty]"
+      ],
+      "gifts": [
+        "Woodblock printing developed in the Tang period.[^wikipedia-tang-dynasty] Its poets filled the famous collection Three Hundred Tang Poems, a classic of Chinese literature.[^wikipedia-tang-dynasty]"
+      ],
+      "fall": [
+        "The general An Lushan rebelled in 755, and the fighting lasted until 763, wrecking the empire's prosperity and weakening the court.[^wikipedia-tang-dynasty] Regional military governors then held more and more power.[^wikipedia-tang-dynasty] The rebellion of Huang Chao, from 874 to 884, devastated both north and south and sacked Chang'an and Luoyang.[^wikipedia-tang-dynasty] In 901 the warlord Zhu Wen seized Chang'an and the imperial family, and the dynasty ended in 907.[^wikipedia-tang-dynasty]"
+      ],
+      "survives": [
+        "The Xi'an Stele, 279 centimeters tall, now stands in the Stele Forest museum in Xi'an.[^wikipedia-xian-stele]"
+      ]
+    },
+    "hover": {
+      "capital": "Chang'an (Xi'an); Luoyang",
+      "gifts": "Tang poetry; woodblock printing"
+    },
+    "eras": {
+      "after-the-bible": "China's golden age; Christians come"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "50–80 million",
+          "label": "people, from early censuses to the end",
+          "source": "wikipedia-tang-dynasty"
+        }
+      ],
+      "religion": [
+        {
+          "value": "635",
+          "label": "Alopen brings Christianity to Chang'an",
+          "source": "wikipedia-xian-stele"
+        },
+        {
+          "value": "781",
+          "label": "the Xi'an Stele is set up",
+          "source": "wikipedia-xian-stele"
+        }
+      ],
+      "capital": [
+        {
+          "value": "108",
+          "label": "walled wards in Chang'an",
+          "source": "wikipedia-tang-dynasty"
+        }
+      ]
+    },
+    "callouts": {
+      "religion": {
+        "kind": "look-closer",
+        "text": "The Xi'an Stele was once called the \"Nestorian Stele\", but its makers belonged to the Church of the East, whose missionaries came from the Syriac-speaking churches of the west. It records about 150 years of Christian communities in several cities of northern China.[^wikipedia-xian-stele]"
+      }
+    },
+    "figures": {
+      "culture": {
+        "src": "/art/sheets/tang-dynasty/picture.webp",
+        "alt": "Black-and-white photograph of a glazed pottery camel with two humps, standing on a small base with its head raised and mouth open, as if calling out.",
+        "title": "Camel, sancai-glazed earthenware, Tang dynasty, Metropolitan Museum of Art",
+        "credit": "The Metropolitan Museum of Art, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%94%90_%E4%B8%89%E5%BD%A9%E9%A7%B1%E9%A7%9D%E4%BF%91-Camel_MET_67_43_1.jpeg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "kind": "place",
+  "id": "ottoman-empire",
+  "name": "Ottoman Empire",
+  "say": {
+    "respell": "OT-uh-mun EM-pire"
+  },
+  "aliases": ["Ottomans", "Ottoman Turks", "Sublime Porte"],
+  "placeholder": "king-foreign",
+  "summary": "A Turkish Muslim empire founded by Osman I in about 1299. From Constantinople, taken in 1453, it ruled much of southeast Europe, the Middle East and North Africa, and held Jerusalem for 400 years.",
+  "years": {
+    "from": 1299,
+    "to": 1922
+  },
+  "tags": {
+    "places": ["jerusalem"]
+  },
+  "location": {
+    "lat": 41.01,
+    "lon": 28.98,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Ottoman Empire began in about 1299 as a small Turkish state in northwest Anatolia, led by Osman I.[^wikipedia-ottoman-empire] In 1453 Mehmed II took Constantinople, ending the Byzantine Empire, and made the city his capital.[^wikipedia-ottoman-empire] At its height the empire ruled southeast Europe, the Middle East and North Africa, and from 1517 it held Jerusalem.[^wikipedia-ottoman-empire][^wikipedia-ottoman-syria] It lasted until 1922, when the sultanate was abolished after the First World War.[^wikipedia-ottoman-empire]"
+      ],
+      "period": [
+        "Osman's son Orhan took Bursa in 1326 and made it his capital.[^wikipedia-ottoman-empire] On 29 May 1453 Mehmed II captured Constantinople after a siege.[^wikipedia-ottoman-empire] In 1516 and 1517 Selim I defeated the Mamluk sultans of Egypt, adding Syria, Egypt and the holy cities of Arabia, and the Ottoman sultan took the title of caliph.[^wikipedia-ottoman-empire][^wikipedia-ottoman-syria]"
+      ],
+      "height": [
+        "Under Suleiman the Magnificent, who ruled from 1520 to 1566, the empire took Belgrade in 1521 and won much of Hungary at Mohács in 1526, but failed to take Vienna in 1529.[^wikipedia-ottoman-empire] By 1683 it covered some 5.2 million square kilometers, and in 1600 it had about 22 million people.[^wikipedia-ottoman-empire]"
+      ],
+      "capital": [
+        "After 1453 Constantinople, now Istanbul, was the capital.[^wikipedia-ottoman-empire] From 1465 the sultans lived in Topkapı Palace.[^wikipedia-ottoman-empire] On the city's Third Hill, the architect Mimar Sinan built the Süleymaniye Mosque for Suleiman between 1550 and 1557. Suleiman is buried beside it.[^wikipedia-suleymaniye-mosque]"
+      ],
+      "government": [
+        "The sultan ruled with a grand vizier and an imperial council called the Divan.[^wikipedia-ottoman-empire] The state recruited Christian boys from the Balkans, a practice called the devshirme. They were taken from their families, made Muslim and trained as soldiers or officials, and some rose to the highest offices.[^wikipedia-ottoman-empire] Its elite troops, the Janissaries, lasted until 1826.[^wikipedia-ottoman-empire]",
+        "Law combined Islamic sharia with the sultan's own laws, called qanun.[^wikipedia-ottoman-empire]"
+      ],
+      "religion": [
+        "The empire was Muslim, but it ruled many Christians and Jews. Religious communities, later called millets, ran many of their own affairs.[^wikipedia-ottoman-empire] Mehmed II let the Orthodox Church keep its own leadership.[^wikipedia-ottoman-empire] After Jews were driven out of Spain in 1492, Ottoman sultans welcomed many of them into the empire.[^wikipedia-ottoman-empire][^bu-zank-ottoman-jerusalem]"
+      ],
+      "israel": [
+        "Selim I's victory over the Mamluks in 1516 and 1517 brought the Holy Land under Ottoman rule, and Jerusalem was taken almost without a fight.[^wikipedia-ottoman-syria][^cojs-ottoman-jerusalem] It was governed as a district under Damascus.[^wikipedia-ottoman-syria]",
+        "Suleiman rebuilt the walls of Jerusalem between 1537 and 1541. They run about 4 kilometers with 34 towers, and they are the walls of the Old City that stand today.[^wikipedia-walls-of-jerusalem] He also repaired the aqueducts and built public fountains.[^cojs-ottoman-jerusalem]",
+        "Muslims, Christians and Jews all lived in the city. Christians and Jews paid a special tax but ran their own community affairs, and Jews were free to practice their faith.[^cojs-ottoman-jerusalem] Jews who had fled Spain settled in Jerusalem, Safed and Tiberias, and Safed became a great center of Jewish learning.[^cojs-ottoman-jerusalem][^bu-zank-ottoman-jerusalem] There were also limits and losses: the Franciscans were expelled from their house on Mount Zion in 1551, and the Ramban synagogue was later made into a mosque.[^cojs-ottoman-jerusalem]",
+        "Ottoman rule of Jerusalem lasted 400 years. It ended on 11 December 1917, when the British general Edmund Allenby entered the Old City on foot through the Jaffa Gate.[^wikipedia-battle-of-jerusalem-1917]"
+      ],
+      "language": [
+        "The official language was Ottoman Turkish, written in Arabic script until 1928. Arabic, Persian and Greek were also widely used.[^wikipedia-ottoman-empire]"
+      ],
+      "fall": [
+        "After the Ottomans failed to take Vienna in 1683, the empire slowly lost ground in Europe.[^wikipedia-ottoman-empire] It fought on the losing side of the First World War. The sultanate was abolished on 1 November 1922, the Republic of Turkey was declared in 1923, and the caliphate was abolished in 1924.[^wikipedia-ottoman-empire]"
+      ],
+      "today": [
+        "Many modern countries were once Ottoman lands, among them Turkey, Greece, Bulgaria, Romania, Serbia, Albania, Iraq, Egypt and Algeria.[^wikipedia-ottoman-empire] The coffeehouse spread through the empire and on to Europe.[^wikipedia-ottoman-empire]"
+      ]
+    },
+    "hover": {
+      "then": "Ruled Jerusalem 1517 to 1917",
+      "capital": "Constantinople (Istanbul)",
+      "gifts": "Jerusalem's Old City walls"
+    },
+    "eras": {
+      "after-the-bible": "Sultans who held Jerusalem"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "5.2M km²",
+          "label": "at its largest, in 1683",
+          "source": "wikipedia-ottoman-empire"
+        },
+        {
+          "value": "about 22M",
+          "label": "people in the empire in 1600",
+          "source": "wikipedia-ottoman-empire"
+        }
+      ],
+      "israel": [
+        {
+          "value": "400 years",
+          "label": "of Ottoman rule in Jerusalem, 1517 to 1917",
+          "source": "wikipedia-battle-of-jerusalem-1917"
+        },
+        {
+          "value": "34",
+          "label": "towers on Suleiman's walls of Jerusalem",
+          "source": "wikipedia-walls-of-jerusalem"
+        }
+      ]
+    },
+    "callouts": {
+      "israel": {
+        "kind": "look-closer",
+        "text": "The Old City walls you see in photos of Jerusalem today are Suleiman's, built between 1537 and 1541. They are about 12 meters high, and seven of their main gates are still open.[^wikipedia-walls-of-jerusalem]"
+      },
+      "capital": {
+        "kind": "did-you-know",
+        "text": "The great dome of the Süleymaniye Mosque rises about 53 meters. Around it Sinan built schools, a kitchen for the poor and a hospital.[^wikipedia-suleymaniye-mosque]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/ottoman-empire/picture.webp",
+        "alt": "Grey domes and a tall slender minaret of a great mosque, seen at the end of a narrow sloping street of stone and old houses.",
+        "title": "Süleymaniye Mosque, built by Mimar Sinan 1550 to 1557, Istanbul",
+        "credit": "Photo: Arild Vågen, CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Süleymaniye_Mosque_February_2013_04.jpg",
+        "focus": [0.5, 0.35],
+        "status": "draft"
+      }
+    }
+  }
+}

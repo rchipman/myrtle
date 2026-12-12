@@ -1,0 +1,133 @@
+{
+  "kind": "place",
+  "id": "classic-maya",
+  "name": "Classic Maya",
+  "say": {
+    "respell": "MY-uh"
+  },
+  "aliases": [
+    "Maya",
+    "Mayans",
+    "Maya city-states",
+    "Tikal",
+    "Calakmul",
+    "Copán",
+    "Palenque"
+  ],
+  "placeholder": "king-foreign",
+  "summary": "The Maya city-states of the forests of southern Mexico and Central America at their peak, from about 250 to 900. Divine kings ruled Tikal, Calakmul, Copán, Palenque and many other cities.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": ["teotihuacan"]
+  },
+  "years": {
+    "from": 250,
+    "to": 900
+  },
+  "location": {
+    "lat": 17.22,
+    "lon": -89.62,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Classic Maya were not one empire but many city-states, each with its own king, spread across the forests of what are now southern Mexico, Guatemala, Belize and Honduras.[^wikipedia-maya-civilization] Between about 250 and 900, they raised great stone temples and palaces and carved dated monuments in the most developed writing system of the ancient Americas.[^wikipedia-maya-civilization] Two great cities, Tikal and Calakmul, led rival networks of allies and fought for centuries.[^wikipedia-maya-civilization] In the 800s the southern cities fell silent one by one, though the Maya people themselves did not disappear.[^wikipedia-maya-civilization]"
+      ],
+      "period": [
+        "The Classic period follows the Preclassic and begins about 250.[^wikipedia-maya-civilization] Historians define it by one habit: lowland Maya cities raised stone monuments dated in the Long Count calendar.[^wikipedia-maya-civilization] The last Long Count date was carved at Toniná in 909, as the period came to an end.[^wikipedia-maya-civilization]"
+      ],
+      "height": [
+        "Maya politics have been compared to those of ancient Greece. There were many city-states, tied by shifting friendships and feuds.[^wikipedia-maya-civilization] In 2018 a laser survey from the air, called lidar, mapped about 2,100 square kilometers of northern Guatemala. It found more than 60,000 houses, palaces, raised roads and other works hidden under the forest.[^natgeo-maya-lidar] The team thinks the Maya lands may have held 10 to 15 million people at their peak. The old guess was about 5 million.[^natgeo-maya-lidar]"
+      ],
+      "capital": [
+        "There was no single capital. Tikal, in northern Guatemala, covered more than 16 square kilometers, and estimates of its people range from 10,000 to as many as 90,000.[^wikipedia-tikal] Its great rival, Calakmul, was another powerful city of the same Petén Basin.[^wikipedia-maya-civilization] In the west, Palenque and Yaxchilan were the strongest cities on the Usumacinta River, and in the southeast Copán was the most important city.[^wikipedia-maya-civilization] Causeways linked nearly all the cities the 2018 survey studied, and they were wide enough to suggest heavy traffic.[^natgeo-maya-lidar]"
+      ],
+      "leaders": [
+        "Jasaw Chan K'awiil I of Tikal set up the first dated monument at the city in 120 years in 682, ending a long period of weakness.[^wikipedia-tikal] When he died he was buried in Temple I, a pyramid 47 meters high finished around 740 to 750.[^wikipedia-tikal] In 648 Yuknoom Ch'een II of Calakmul captured B'alaj Chan K'awiil, a Tikal prince who ruled the outpost of Dos Pilas, and the prince then served Calakmul as a loyal ally.[^wikipedia-maya-civilization]"
+      ],
+      "government": [
+        "Each city was ruled by a \"divine king\", who was believed to stand between people and the supernatural world.[^wikipedia-maya-civilization] By the Late Classic the nobility had grown larger and the king's power was less exclusive.[^wikipedia-maya-civilization] Lesser cities joined the alliance network of Tikal or Calakmul and gained prestige from the tie.[^wikipedia-maya-civilization]"
+      ],
+      "religion": [
+        "The Maya kept several interlocking ritual calendars and watched the sky closely.[^wikipedia-maya-civilization] As part of their religion they practiced human sacrifice.[^wikipedia-maya-civilization]"
+      ],
+      "language": [
+        "Maya writing is the most developed writing system known from the Americas before Columbus.[^wikipedia-maya-civilization] Scholars worked out its calendar in the early 1900s. The big breakthroughs in reading the texts came late in the century, led by Heinrich Berlin, Tatiana Proskouriakoff and Yuri Knorozov.[^wikipedia-maya-civilization]"
+      ],
+      "army": [
+        "In 378, a war leader named Siyaj K'ak' arrived from the great Mexican city of Teotihuacan, removed Tikal's king and set up a new dynasty backed by Teotihuacan.[^wikipedia-maya-civilization] In 562 Calakmul and Caracol defeated Tikal, and its king seems to have been captured and sacrificed.[^wikipedia-tikal] The 2018 survey found defensive works surprisingly common, which suggests war was large-scale, planned and long-lasting.[^natgeo-maya-lidar]"
+      ],
+      "gifts": [
+        "Maya mathematics used one of the earliest known written zeros in human history.[^wikipedia-maya-civilization] Maya artists worked in jade, obsidian, ceramics, stucco, carved stone and painted murals.[^wikipedia-maya-civilization]"
+      ],
+      "fall": [
+        "In the 9th century the southern lowland cities went through a collapse: civil wars, abandoned cities and a shift of people to the north.[^wikipedia-maya-civilization] No single theory explains it, but scholars point to constant warfare, overpopulation and damage to the land, and drought.[^wikipedia-maya-civilization] Lake records and other climate studies show severe droughts at this time, and in the 21st century drought has become the leading explanation.[^wikipedia-classic-maya-collapse] Tikal itself was abandoned by the end of the 10th century.[^wikipedia-tikal]"
+      ],
+      "today": [
+        "Tikal is now a national park and a UNESCO World Heritage Site, declared in 1979.[^wikipedia-tikal] The Maya people live on: more than 6 million Maya speak more than 28 Mayan languages in nearly the same lands, and some highland towns still keep the 260-day ritual calendar.[^wikipedia-maya-civilization]"
+      ]
+    },
+    "hover": {
+      "capital": "Tikal, Calakmul, Copán, Palenque",
+      "gifts": "Written zero; the Maya script"
+    },
+    "eras": {
+      "after-the-bible": "Rival city-states; Tikal, Calakmul"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "60,000+",
+          "label": "structures found by lidar in 2018",
+          "source": "natgeo-maya-lidar"
+        },
+        {
+          "value": "10–15 million",
+          "label": "people at the peak, a new estimate",
+          "source": "natgeo-maya-lidar"
+        }
+      ],
+      "leaders": [
+        {
+          "value": "47 m",
+          "label": "height of Temple I at Tikal",
+          "source": "wikipedia-tikal"
+        }
+      ],
+      "period": [
+        {
+          "value": "909",
+          "label": "the last Long Count date, at Toniná",
+          "source": "wikipedia-maya-civilization"
+        }
+      ]
+    },
+    "callouts": {
+      "fall": {
+        "kind": "in-dispute",
+        "text": "Why did the southern cities empty? Scholars still disagree. War, too many people for the land, and drought are all proposed, and drought has gained the most support in recent years.[^wikipedia-classic-maya-collapse]"
+      },
+      "height": {
+        "kind": "look-closer",
+        "text": "The lidar survey changed the picture of the Maya. Work on the ground had suggested small city-states with few people. In fact, the size of the region and the number of its people had been \"grossly underestimated\".[^natgeo-maya-lidar]"
+      }
+    },
+    "figures": {
+      "leaders": {
+        "src": "/art/sheets/classic-maya/picture.webp",
+        "alt": "A steep stone pyramid of stacked terraces rises above a mown lawn, with a narrow stairway up its front and a small temple room with a doorway on top. Trees and smaller ruins stand at the sides under a cloudy blue sky.",
+        "title": "Temple I (Temple of the Great Jaguar), about 740 to 750, Tikal, Guatemala",
+        "credit": "Photo: Kaldari, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tikal_Temple_I_01.jpg",
+        "focus": [0.45, 0.4],
+        "status": "draft"
+      }
+    }
+  }
+}
