@@ -11,6 +11,7 @@
  * and God's mark). Where each shows is worked out with the same functions
  * the pages use.
  */
+import { bibleHref } from "@/lib/bible/bible-href";
 import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -87,7 +88,7 @@ export type ArtUses = { links: ArtUse[]; counts: ArtCount[] };
 const chapterHref = (osis: string, chapter: number, verse?: number) => {
   const book = BOOK_BY_OSIS.get(osis);
   return book
-    ? `/bible/${bookSlug(book)}/${chapter}${verse ? `#v${verse}` : ""}`
+    ? `${bibleHref(book.osis, chapter)}${verse ? `#bsb-v${verse}` : ""}`
     : undefined;
 };
 const chapterLabel = (osis: string, chapter: number) =>

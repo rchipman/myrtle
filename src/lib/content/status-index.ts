@@ -5,6 +5,7 @@
  * by type of thing ... like a index"). Read from the content files when the
  * page renders, like the matrix.
  */
+import { bibleHref } from "@/lib/bible/bible-href";
 import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -141,7 +142,7 @@ export function statusIndex(): IndexItem[] {
       items.push({
         type: "chapter",
         title: `${b.name} ${n}`,
-        href: `/bible/${slug}/${n}`,
+        href: bibleHref(b.osis, n),
         books: [b.osis],
         has,
         draft: cue ? isDraft(cue) : true,

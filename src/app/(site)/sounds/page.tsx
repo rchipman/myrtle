@@ -1,9 +1,10 @@
+import { bibleHref } from "@/lib/bible/bible-href";
 import type { Metadata } from "next";
 import {
   SoundLibrary,
   type LibraryClip,
 } from "@/components/myrtle/sound-library";
-import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
+import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { allBeds } from "@/lib/content/sound-beds";
 
 export const metadata: Metadata = {
@@ -39,7 +40,7 @@ export default function Page() {
         ? [
             {
               label: `${book.name} ${n}`,
-              href: `/bible/${bookSlug(book)}/${n}`,
+              href: bibleHref(book.osis, Number(n)),
             },
           ]
         : [];

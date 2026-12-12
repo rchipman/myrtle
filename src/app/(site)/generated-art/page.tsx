@@ -1,3 +1,4 @@
+import { bibleHref } from "@/lib/bible/bible-href";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -6,7 +7,7 @@ import { Portrait } from "@/components/myrtle/portrait";
 import { OpenOnHash } from "@/components/myrtle/open-on-hash";
 import { ScenePreview } from "@/components/myrtle/scene-preview";
 import { allPortraits, portraitShelf, type PortraitShelf } from "@/lib/art";
-import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
+import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { sceneUses } from "@/lib/content/chapter-scenes";
 import type { ImageModel } from "@/lib/content/schema";
 import { getContent } from "@/lib/content/site-content";
@@ -158,10 +159,10 @@ export default async function Page() {
         return [
           {
             label: `${book.name} ${chapter}:${verses}`,
-            href: `/bible/${bookSlug(book)}/${chapter}#v${from}`,
+            href: `${bibleHref(book.osis, chapter)}#bsb-v${from}`,
             book: book.name,
             chapter,
-            chapterHref: `/bible/${bookSlug(book)}/${chapter}`,
+            chapterHref: bibleHref(book.osis, chapter),
           },
         ];
       });
