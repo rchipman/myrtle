@@ -949,6 +949,14 @@ export const NEXT_LIVE: readonly { item: string; state: string }[] = [
     state: "On dev, ready",
   },
   {
+    item: "Passports live: the Whole Story and each path get theirs, and My Journey shows them",
+    state: "Mock My Journey first",
+  },
+  {
+    item: "Key-idea cards flip: the card back on the deck and in My Journey, one card size, every idea checked to fit",
+    state: "Mock first",
+  },
+  {
     item: "Click through dev: home, a chapter, a book, an idea, the quiz, the Whole Story and a step",
     state: "To do before the build",
   },
