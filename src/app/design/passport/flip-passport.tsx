@@ -1035,40 +1035,14 @@ function Endpaper({
 function DonePage({
   done,
   fresh,
-  leather = false,
+  side = "right",
 }: {
   done: boolean;
   fresh: string | null;
-  leather?: boolean;
+  side?: "left" | "right";
 }) {
-  if (leather)
-    return (
-      <Lining side="right">
-        <div className="flex h-full flex-col items-center justify-center gap-3 px-8 text-center">
-          <p className="font-ui text-[0.6rem] uppercase tracking-[0.25em] opacity-80">
-            {done ? "Every step stamped" : "When every step is stamped"}
-          </p>
-          <p
-            className="text-[1.2rem] leading-tight"
-            style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
-          >
-            The Whole Story
-          </p>
-          {/* pressed in foil, not ink, on the leather */}
-          <Inking id="done" on={fresh === "done"}>
-            <PathStamp
-              id="done"
-              name="The Whole Story"
-              ink={FOIL}
-              size={150}
-              state={done ? "inked" : "empty"}
-            />
-          </Inking>
-        </div>
-      </Lining>
-    );
   return (
-    <Paper side="right">
+    <Paper side={side}>
       <div className="flex h-full flex-col items-center justify-center gap-3 px-8 text-center text-[#7a6b4f]">
         <p className="font-ui text-[0.6rem] uppercase tracking-[0.25em]">
           {done ? "Every step stamped" : "When every step is stamped"}
@@ -1199,15 +1173,36 @@ export function FlipPassport({
         visa={got.has(`visa-${a.n}`)}
       />
     )),
-    <Endpaper key="notes" side="left" leather={bare}>
-      <p
-        className="text-[0.95rem]"
-        style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
-      >
-        The story goes on.
-      </p>
-    </Endpaper>,
-    <DonePage key="done" done={got.has("done")} fresh={fresh} leather={bare} />,
+    // home card (bare): the stamp's page is the last paper page, and only
+    // the inside back cover facing it is leather (Rob, 2026-12-12)
+    ...(bare
+      ? [
+          <DonePage
+            key="done"
+            done={got.has("done")}
+            fresh={fresh}
+            side="left"
+          />,
+          <Endpaper key="notes" side="right" leather>
+            <p
+              className="text-[0.95rem]"
+              style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
+            >
+              The story goes on.
+            </p>
+          </Endpaper>,
+        ]
+      : [
+          <Endpaper key="notes" side="left">
+            <p
+              className="text-[0.95rem]"
+              style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
+            >
+              The story goes on.
+            </p>
+          </Endpaper>,
+          <DonePage key="done" done={got.has("done")} fresh={fresh} />,
+        ]),
     <BackCover key="back" />,
   ];
   const leaves: [ReactNode, ReactNode][] = [];
@@ -1389,7 +1384,10 @@ export function FlipPassport({
       )}
       <div ref={stage} className="relative">
         {hit && <HandStamp {...hit} />}
-        <div className="overflow-x-auto pb-2">
+        {/* a turning leaf leans out past the page's height: the scroller
+            would clip it, so the home card's passport has none, and the
+            mock's leaves it room above and below (Rob, 2026-12-12) */}
+        <div className={bare ? "" : "-my-10 overflow-x-auto py-10"}>
           <div
             style={{ width: W * 2, height: H, perspective: 2000 }}
             className="relative"
@@ -1429,6 +1427,17 @@ export function FlipPassport({
                       }}
                     >
                       {front}
+                      {/* turning away from the light: the free edge darkens as it lifts */}
+                      <span
+                        aria-hidden
+                        className="pointer-events-none absolute inset-0"
+                        style={{
+                          background:
+                            "linear-gradient(to right, rgba(60,40,10,.04), rgba(60,40,10,.32))",
+                          opacity: turned ? 1 : 0,
+                          transition: "opacity .7s cubic-bezier(.3,.1,.25,1)",
+                        }}
+                      />
                     </button>
                     <button
                       type="button"
@@ -1441,6 +1450,17 @@ export function FlipPassport({
                       }}
                     >
                       {back}
+                      {/* and lightens again as it lands */}
+                      <span
+                        aria-hidden
+                        className="pointer-events-none absolute inset-0"
+                        style={{
+                          background:
+                            "linear-gradient(to left, rgba(60,40,10,.04), rgba(60,40,10,.32))",
+                          opacity: turned ? 0 : 1,
+                          transition: "opacity .7s cubic-bezier(.3,.1,.25,1)",
+                        }}
+                      />
                     </button>
                   </div>
                 );
