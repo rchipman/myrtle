@@ -239,7 +239,7 @@ function ArcPage({
         <div className="mt-2 grid flex-1 grid-cols-3 content-start items-center justify-items-center gap-x-1 gap-y-1">
           {arc.stops.flatMap((x) => {
             const main = (
-              <Inking key={x.id} on={fresh === x.id} size={80} ink={arc.ink}>
+              <Inking key={x.id} id={x.id} on={fresh === x.id}>
                 <Stamp
                   id={`fp-${x.id}`}
                   place={x.place}
@@ -253,7 +253,7 @@ function ArcPage({
               </Inking>
             );
             const sides = (x.side ?? []).map((y) => (
-              <Inking key={y.id} on={fresh === y.id} size={58} ink={arc.ink}>
+              <Inking key={y.id} id={y.id} on={fresh === y.id}>
                 <Stamp
                   id={`fp-${y.id}`}
                   place={y.place}
@@ -290,30 +290,41 @@ function ArcPage({
   );
 }
 
-// ---- the stamping: a wooden hand stamp drops, presses, lifts away, and the
-// ink is there. Reduced motion: the ink simply fades in.
+// ---- the stamping: a wooden hand stamp, built in 3D, drops onto the page,
+// presses, lifts away, and the ink is there. Reduced motion: the ink simply
+// fades in and the hand stamp stays away.
+
+const STAMP_MS = 1600;
 
 const STAMPING = `
-@keyframes ps-hand {
-  0% { transform: translate(-50%, -150%) rotate(-8deg); opacity: 0 }
-  14% { opacity: 1 }
-  38% { transform: translate(-50%, -6%) rotate(0deg) }
-  44% { transform: translate(-50%, 0) scaleY(.95) }
-  54% { transform: translate(-50%, -4%) rotate(0deg); opacity: 1 }
-  100% { transform: translate(-50%, -170%) rotate(6deg); opacity: 0 }
+@keyframes ps-3d {
+  0% { transform: translateZ(300px) rotateX(24deg) rotateY(-16deg) rotateZ(-8deg) }
+  36% { transform: translateZ(10px) rotateX(3deg) rotateY(-2deg) rotateZ(0deg) }
+  42% { transform: translateZ(-1px) rotateX(0deg) rotateY(0deg) }
+  52% { transform: translateZ(0px) }
+  62% { transform: translateZ(36px) rotateX(-6deg) rotateY(3deg) }
+  100% { transform: translateZ(360px) rotateX(-22deg) rotateY(14deg) rotateZ(6deg) }
+}
+@keyframes ps-3d-fade {
+  0% { opacity: 0 } 10%, 70% { opacity: 1 } 100% { opacity: 0 }
+}
+@keyframes ps-shadow {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(1.6) }
+  36%, 52% { opacity: .45; transform: translate(-50%, -50%) scale(1) }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.8) }
 }
 @keyframes ps-ink {
-  0%, 42% { opacity: 0; transform: scale(1.06); filter: blur(1.2px) }
-  50% { opacity: .95; transform: scale(1.02); filter: blur(.5px) }
+  0%, 40% { opacity: 0; transform: scale(1.06); filter: blur(1.2px) }
+  48% { opacity: .95; transform: scale(1.02); filter: blur(.5px) }
   100% { opacity: 1; transform: scale(1); filter: blur(0) }
 }
 @keyframes ps-thud {
-  0%, 42% { transform: none }
-  46% { transform: translateY(1.5px) }
-  56%, 100% { transform: none }
+  0%, 40% { transform: none }
+  44% { transform: translateY(1.5px) }
+  54%, 100% { transform: none }
 }
 @media (prefers-reduced-motion: reduce) {
-  .ps-hand { display: none }
+  .ps-3d { display: none }
   .ps-ink { animation: ps-fade .6s ease both !important }
   .ps-thud { animation: none !important }
 }
@@ -321,47 +332,186 @@ const STAMPING = `
 `;
 
 function Inking({
+  id,
   on,
-  size,
-  ink,
   children,
 }: {
+  id: string;
   on: boolean;
-  size: number;
-  ink: string;
   children: ReactNode;
 }) {
-  if (!on) return <>{children}</>;
-  const w = size * 0.92;
   return (
     <div
-      className="ps-thud relative"
-      style={{ animation: "ps-thud 1.5s both" }}
+      data-stamp={id}
+      className={on ? "ps-thud" : undefined}
+      style={on ? { animation: `ps-thud ${STAMP_MS}ms both` } : undefined}
     >
       <div
-        className="ps-ink"
-        style={{ animation: "ps-ink 1.5s ease-out both" }}
+        className={on ? "ps-ink" : undefined}
+        style={
+          on ? { animation: `ps-ink ${STAMP_MS}ms ease-out both` } : undefined
+        }
       >
         {children}
       </div>
-      <svg
-        aria-hidden
-        className="ps-hand pointer-events-none absolute bottom-[4%] left-1/2 z-10"
-        viewBox="0 0 60 80"
-        width={w}
-        height={w * (80 / 60)}
+    </div>
+  );
+}
+
+// Light from the front left: a face turned toward it is paler
+function shade(angle: number, hue: number, sat: number, light: number) {
+  const nx = Math.sin((angle * Math.PI) / 180);
+  const ny = Math.cos((angle * Math.PI) / 180);
+  const lit = Math.max(0, nx * -0.45 + ny * 0.9);
+  return `hsl(${hue} ${sat}% ${light * (0.55 + 0.6 * lit)}%)`;
+}
+
+/** A round post standing up off the page: strips round the side, a disc on top. */
+function Cylinder({
+  r,
+  z,
+  h,
+  hue,
+  sat,
+  light,
+  top,
+  n = 20,
+}: {
+  r: number;
+  z: number;
+  h: number;
+  hue: number;
+  sat: number;
+  light: number;
+  top?: string;
+  n?: number;
+}) {
+  const s = 2 * r * Math.tan(Math.PI / n) * 1.04;
+  const face: CSSProperties = {
+    position: "absolute",
+    backfaceVisibility: "visible",
+  };
+  return (
+    <>
+      {Array.from({ length: n }, (_, i) => {
+        const a = (360 / n) * i;
+        return (
+          <div
+            key={i}
+            style={{
+              ...face,
+              left: -s / 2,
+              top: -h / 2,
+              width: s,
+              height: h,
+              background: shade(a, hue, sat, light),
+              transform: `translateZ(${z + h / 2}px) rotateZ(${a}deg) translateY(${r}px) rotateX(90deg)`,
+            }}
+          />
+        );
+      })}
+      <div
         style={{
-          animation: "ps-hand 1.5s cubic-bezier(.45,.05,.3,1) both",
-          filter: "drop-shadow(0 6px 6px rgba(40,25,10,.35))",
+          ...face,
+          left: -r,
+          top: -r,
+          width: 2 * r,
+          height: 2 * r,
+          borderRadius: "50%",
+          background:
+            top ??
+            `radial-gradient(circle at 38% 34%, hsl(${hue} ${sat}% ${light * 1.25}%), hsl(${hue} ${sat}% ${light * 0.85}%))`,
+          transform: `translateZ(${z + h}px)`,
+        }}
+      />
+    </>
+  );
+}
+
+/** The hand stamp, over the spot it will ink; size is the stamp's width. */
+function HandStamp({
+  x,
+  y,
+  size,
+  ink,
+}: {
+  x: number;
+  y: number;
+  size: number;
+  ink: string;
+}) {
+  const w = size;
+  const pad = 3;
+  const base = w * 0.2;
+  const neck = w * 0.34;
+  return (
+    <div
+      aria-hidden
+      className="ps-3d pointer-events-none absolute z-[200]"
+      style={{
+        left: x - w / 2,
+        top: y - w / 2,
+        width: w,
+        height: w,
+        perspective: 520,
+        perspectiveOrigin: "50% 260%",
+        animation: `ps-3d-fade ${STAMP_MS}ms both`,
+      }}
+    >
+      <div
+        className="absolute left-1/2 top-1/2 rounded-full"
+        style={{
+          width: w * 0.95,
+          height: w * 0.95,
+          background:
+            "radial-gradient(closest-side, rgba(40,25,10,.55), rgba(40,25,10,0))",
+          animation: `ps-shadow ${STAMP_MS}ms both`,
+        }}
+      />
+      <div
+        className="absolute left-1/2 top-1/2"
+        style={{
+          transformStyle: "preserve-3d",
+          animation: `ps-3d ${STAMP_MS}ms cubic-bezier(.45,.05,.3,1) both`,
         }}
       >
-        <ellipse cx="30" cy="11" rx="10" ry="9" fill="#8a5a33" />
-        <ellipse cx="27" cy="8" rx="4" ry="3" fill="#a87447" />
-        <path d="M25 18 h10 l2 22 h-14 Z" fill="#74492a" />
-        <rect x="6" y="40" width="48" height="26" rx="3" fill="#8a5a33" />
-        <rect x="6" y="40" width="48" height="6" rx="3" fill="#a87447" />
-        <rect x="4" y="66" width="52" height="10" rx="2" fill={ink} />
-      </svg>
+        {/* rubber, block, collar, neck, knob */}
+        <Cylinder
+          r={w * 0.47}
+          z={0}
+          h={pad}
+          hue={0}
+          sat={0}
+          light={22}
+          top={ink}
+        />
+        <Cylinder r={w * 0.47} z={pad} h={base} hue={28} sat={46} light={38} />
+        <Cylinder
+          r={w * 0.2}
+          z={pad + base}
+          h={4}
+          hue={28}
+          sat={40}
+          light={28}
+        />
+        <Cylinder
+          r={w * 0.085}
+          z={pad + base + 4}
+          h={neck}
+          hue={26}
+          sat={40}
+          light={34}
+          n={12}
+        />
+        <Cylinder
+          r={w * 0.17}
+          z={pad + base + 4 + neck}
+          h={w * 0.16}
+          hue={28}
+          sat={48}
+          light={40}
+        />
+      </div>
     </div>
   );
 }
@@ -419,6 +569,13 @@ const START = new Set(
 export function FlipPassport() {
   const [got, setGot] = useState<Set<string>>(START);
   const [fresh, setFresh] = useState<string | null>(null);
+  const [hit, setHit] = useState<{
+    x: number;
+    y: number;
+    size: number;
+    ink: string;
+  } | null>(null);
+  const stage = useRef<HTMLDivElement>(null);
   const mark = (x: Stop): Stop => ({
     ...x,
     got: got.has(x.id),
@@ -490,10 +647,27 @@ export function FlipPassport() {
     go(to);
     stampTimers.current.push(
       setTimeout(() => {
+        // Where the empty spot sits now the page has turned
+        const spot = stage.current?.querySelector(`[data-stamp="${next.id}"]`);
+        const box = stage.current?.getBoundingClientRect();
+        const r = spot?.getBoundingClientRect();
+        if (r && box)
+          setHit({
+            x: r.left - box.left + r.width / 2,
+            y: r.top - box.top + r.height / 2,
+            size: r.width,
+            ink: ARCS[next.arc].ink,
+          });
         setFresh(next.id);
         setGot((g) => new Set(g).add(next.id));
       }, wait),
-      setTimeout(() => setFresh(null), wait + 1600),
+      setTimeout(
+        () => {
+          setFresh(null);
+          setHit(null);
+        },
+        wait + STAMP_MS + 50,
+      ),
     );
   };
   useEffect(() => () => stampTimers.current.forEach(clearTimeout), []);
@@ -524,62 +698,65 @@ export function FlipPassport() {
           Reset
         </button>
       </div>
-      <div className="overflow-x-auto pb-2">
-        <div
-          style={{ width: W * 2, height: H, perspective: 2000 }}
-          className="relative"
-        >
+      <div ref={stage} className="relative">
+        {hit && <HandStamp {...hit} />}
+        <div className="overflow-x-auto pb-2">
           <div
-            className="absolute inset-0"
-            style={{
-              transform: `translateX(${shift}px)`,
-              transition: "transform .7s ease",
-              transformStyle: "preserve-3d",
-            }}
+            style={{ width: W * 2, height: H, perspective: 2000 }}
+            className="relative"
           >
-            {leaves.map(([front, back], i) => {
-              const turned = i < open;
-              return (
-                <div
-                  key={i}
-                  className="absolute top-0"
-                  style={{
-                    left: W,
-                    width: W,
-                    height: H,
-                    transformOrigin: "left center",
-                    transformStyle: "preserve-3d",
-                    transform: `rotateY(${turned ? -180 : 0}deg)`,
-                    transition: "transform .7s cubic-bezier(.3,.1,.25,1)",
-                    zIndex: moving === i ? 100 : turned ? i + 1 : n - i,
-                  }}
-                >
-                  <button
-                    type="button"
-                    aria-label="Turn the page"
-                    onClick={() => go(i + 1)}
-                    className="absolute inset-0 cursor-pointer text-left"
+            <div
+              className="absolute inset-0"
+              style={{
+                transform: `translateX(${shift}px)`,
+                transition: "transform .7s ease",
+                transformStyle: "preserve-3d",
+              }}
+            >
+              {leaves.map(([front, back], i) => {
+                const turned = i < open;
+                return (
+                  <div
+                    key={i}
+                    className="absolute top-0"
                     style={{
-                      backfaceVisibility: "hidden",
+                      left: W,
+                      width: W,
+                      height: H,
+                      transformOrigin: "left center",
+                      transformStyle: "preserve-3d",
+                      transform: `rotateY(${turned ? -180 : 0}deg)`,
+                      transition: "transform .7s cubic-bezier(.3,.1,.25,1)",
+                      zIndex: moving === i ? 100 : turned ? i + 1 : n - i,
                     }}
                   >
-                    {front}
-                  </button>
-                  <button
-                    type="button"
-                    aria-label="Turn back"
-                    onClick={() => go(i)}
-                    className="absolute inset-0 cursor-pointer text-left"
-                    style={{
-                      backfaceVisibility: "hidden",
-                      transform: "rotateY(180deg)",
-                    }}
-                  >
-                    {back}
-                  </button>
-                </div>
-              );
-            })}
+                    <button
+                      type="button"
+                      aria-label="Turn the page"
+                      onClick={() => go(i + 1)}
+                      className="absolute inset-0 cursor-pointer text-left"
+                      style={{
+                        backfaceVisibility: "hidden",
+                      }}
+                    >
+                      {front}
+                    </button>
+                    <button
+                      type="button"
+                      aria-label="Turn back"
+                      onClick={() => go(i)}
+                      className="absolute inset-0 cursor-pointer text-left"
+                      style={{
+                        backfaceVisibility: "hidden",
+                        transform: "rotateY(180deg)",
+                      }}
+                    >
+                      {back}
+                    </button>
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </div>
       </div>
