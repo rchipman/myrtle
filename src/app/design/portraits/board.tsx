@@ -48,6 +48,8 @@ export type CastMember = {
   needsNew: string | null;
   /** How many tagged lines they speak, and in which verses. */
   lines: number;
+  /** Words in those lines: the "most words" sort ranks by it. */
+  words: number;
   refs: Ref[];
   /** A speaker named only by a label, not by a name. */
   label?: boolean;
@@ -207,20 +209,22 @@ export function PortraitBoard({
   const [section, setSection] = useState<CastMember["section"]>("cast");
   const [filter, setFilter] = useState<Filter>("all");
   const [query, setQuery] = useState("");
+  const [order, setOrder] = useState<"shaky" | "words">("shaky");
   const [limit, setLimit] = useState(PAGE);
   const list = section === "cast" ? cast : speakers;
 
-  // shakiest pick first; among equals, those heard most
+  // shakiest pick first (among equals, those heard most), or most words first
   const sorted = useMemo(
     () =>
-      [...list].sort(
-        (a, b) =>
-          pickScore(a) - pickScore(b) ||
-          (a.confidence ?? -1) - (b.confidence ?? -1) ||
-          b.lines - a.lines ||
-          a.name.localeCompare(b.name),
+      [...list].sort((a, b) =>
+        order === "words"
+          ? b.words - a.words || a.name.localeCompare(b.name)
+          : pickScore(a) - pickScore(b) ||
+            (a.confidence ?? -1) - (b.confidence ?? -1) ||
+            b.lines - a.lines ||
+            a.name.localeCompare(b.name),
       ),
-    [list],
+    [list, order],
   );
 
   const counts = useMemo(() => {
@@ -317,6 +321,20 @@ export function PortraitBoard({
             {f.label}
           </button>
         ))}
+        <label className="ml-auto flex items-center gap-2 text-ink-muted">
+          Sort
+          <select
+            value={order}
+            onChange={(e) => {
+              setOrder(e.target.value as "shaky" | "words");
+              setLimit(PAGE);
+            }}
+            className="rounded-full border border-rule bg-page px-3 py-1.5 text-ink focus:border-ink focus:outline-none"
+          >
+            <option value="shaky">Shakiest first</option>
+            <option value="words">Most words spoken</option>
+          </select>
+        </label>
         <input
           type="search"
           value={query}
@@ -325,7 +343,7 @@ export function PortraitBoard({
             setLimit(PAGE);
           }}
           placeholder="Find a name, a stand-in or a book"
-          className="ml-auto w-64 rounded-full border border-rule bg-page px-3 py-1.5 text-ink placeholder:text-ink-faint focus:border-ink focus:outline-none"
+          className="w-64 rounded-full border border-rule bg-page px-3 py-1.5 text-ink placeholder:text-ink-faint focus:border-ink focus:outline-none"
         />
       </div>
       <p className="mb-6 font-ui text-sm text-ink-muted">{summary}</p>
@@ -569,7 +587,7 @@ function Verses({ m }: { m: CastMember }) {
       </span>
     ));
   const rest = m.refs.slice(FIRST);
-  const heading = `Speaks ${m.lines} ${m.lines === 1 ? "line" : "lines"} in ${m.refs.length} ${m.refs.length === 1 ? "verse" : "verses"}: `;
+  const heading = `Speaks ${m.words.toLocaleString("en-US")} ${m.words === 1 ? "word" : "words"} in ${m.lines} ${m.lines === 1 ? "line" : "lines"}, in ${m.refs.length} ${m.refs.length === 1 ? "verse" : "verses"}: `;
   return (
     <div className="mt-2 font-ui text-xs text-ink-muted">
       <p>

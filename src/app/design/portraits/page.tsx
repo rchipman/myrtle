@@ -100,7 +100,12 @@ function ratings(file: string): RatingsFile {
 const NO_FIGURE =
   /^(God\b|the LORD\b|the Lord\b|the (Holy )?Spirit\b|the wisdom of God|Scripture|the psalmist|the Book|you\b|those\b|people speaking|God’s|God's)/;
 
-type Quote = { from: [number, number]; who?: string; label?: string };
+type Quote = {
+  from: [number, number];
+  text: string;
+  who?: string;
+  label?: string;
+};
 type SpeechFile = { chapter: number; quotes: Quote[] };
 type RawRef = { osis: string; chapter: number; verse: number };
 type Spoken = {
@@ -110,7 +115,12 @@ type Spoken = {
   label: boolean;
   wears: string | null;
   refs: RawRef[];
+  words: number;
 };
+
+/** Words in one tagged quote, for the "words spoken" count and sort. */
+const wordCount = (text: string) =>
+  text.match(/[\p{L}\p{N}’']+/gu)?.length ?? 0;
 
 const ORDER = new Map(BOOKS.map((b, i) => [b.osis, i]));
 
@@ -156,6 +166,7 @@ function speech() {
       linked.set(links[e.id], e.id);
 
   const castRefs = new Map<string, RawRef[]>();
+  const castWords = new Map<string, number>();
   const spoken = new Map<string, Spoken>();
   const dir = join(process.cwd(), "content/speech");
   for (const book of readdirSync(dir)) {
@@ -173,6 +184,7 @@ function speech() {
           const ours = linked.get(q.who);
           if (ours) {
             castRefs.set(ours, [...(castRefs.get(ours) ?? []), ref]);
+            castWords.set(ours, (castWords.get(ours) ?? 0) + wordCount(q.text));
             continue;
           }
           const e = nameEntry(q.who);
@@ -185,8 +197,10 @@ function speech() {
             label: false,
             wears: standIn(nameStandInKind(e), e.id) ?? null,
             refs: [],
+            words: 0,
           };
           s.refs.push(ref);
+          s.words += wordCount(q.text);
           spoken.set(key, s);
         } else if (q.label) {
           if (NO_FIGURE.test(q.label)) continue;
@@ -199,14 +213,16 @@ function speech() {
             label: true,
             wears,
             refs: [],
+            words: 0,
           };
           s.refs.push(ref);
+          s.words += wordCount(q.text);
           spoken.set(key, s);
         }
       }
     }
   }
-  return { castRefs, spoken: [...spoken.values()] };
+  return { castRefs, castWords, spoken: [...spoken.values()] };
 }
 
 function load() {
@@ -214,7 +230,7 @@ function load() {
   const { rated: speakersRated, ratings: bySpeaker } = ratings(
     "speaker-ratings.json",
   );
-  const { castRefs, spoken } = speech();
+  const { castRefs, castWords, spoken } = speech();
   const people = getContent().entities.filter((e) => e.kind === "person");
   const worn = new Map<string, number>();
   const wears = (portrait: string | undefined) =>
@@ -259,6 +275,7 @@ function load() {
       suggestWhy: r?.suggestWhy ?? null,
       needsNew: r?.needsNew ?? null,
       lines: castRefs.get(e.id)?.length ?? 0,
+      words: castWords.get(e.id) ?? 0,
       refs,
     };
   });
@@ -285,6 +302,7 @@ function load() {
       suggestWhy: r?.suggestWhy ?? null,
       needsNew: r?.needsNew ?? null,
       lines: s.refs.length,
+      words: s.words,
       refs: verses(s.refs),
       label: s.label,
     };
