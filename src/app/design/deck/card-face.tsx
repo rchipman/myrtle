@@ -61,7 +61,7 @@ export function FixedFace({
       {scene && (
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-[30%] opacity-25 mix-blend-multiply ink:opacity-15 ink:mix-blend-screen [html[data-ai-art=off]_&]:hidden"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[30%] opacity-15 mix-blend-multiply ink:opacity-10 ink:mix-blend-screen [html[data-ai-art=off]_&]:hidden"
           style={{
             maskImage: "linear-gradient(to top, #000 35%, transparent)",
           }}
