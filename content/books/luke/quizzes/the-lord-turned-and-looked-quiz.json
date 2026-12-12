@@ -1,0 +1,64 @@
+{
+  "id": "the-lord-turned-and-looked-quiz",
+  "idea": "the-lord-turned-and-looked",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was Peter when the servant girl recognized him?",
+      "choices": [
+        "At the gate of the temple",
+        "Sitting by a fire in the courtyard",
+        "In the garden on the Mount of Olives",
+        "Outside Pilate's headquarters"
+      ],
+      "answer": 1,
+      "explanation": "When those present had kindled a fire in the middle of the courtyard and sat down together, Peter sat down among them.",
+      "ref": "Luke 22:55",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did the last man insist Peter had been with Jesus?",
+      "choices": [
+        "He had seen him in the garden",
+        "Peter carried a sword",
+        "Peter was a Galilean too",
+        "Peter had been in the temple with him"
+      ],
+      "answer": 2,
+      "explanation": "“Certainly this man was with Him, for he too is a Galilean.”",
+      "ref": "Luke 22:59",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What happened as the rooster crowed?",
+      "choices": [
+        "The Lord turned and looked at Peter",
+        "The guards arrested Peter",
+        "Peter ran to the tomb",
+        "Peter drew his sword"
+      ],
+      "answer": 0,
+      "explanation": "And the Lord turned and looked at Peter. Then Peter remembered the word that the Lord had spoken to him.",
+      "ref": "Luke 22:61",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did Pilate send Jesus to Herod?",
+      "choices": [
+        "Herod was the high priest",
+        "Herod had asked to judge him",
+        "Pilate was leaving for Rome",
+        "Jesus was a Galilean, under Herod's jurisdiction"
+      ],
+      "answer": 3,
+      "explanation": "Learning that Jesus was under Herod's jurisdiction, he sent Him to Herod, who himself was in Jerusalem at that time.",
+      "ref": "Luke 23:7",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

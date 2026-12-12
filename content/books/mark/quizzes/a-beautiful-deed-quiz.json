@@ -1,0 +1,64 @@
+{
+  "id": "a-beautiful-deed-quiz",
+  "idea": "a-beautiful-deed",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Where was Jesus eating when the woman came with the perfume?",
+      "choices": [
+        "In the upper room in Jerusalem",
+        "In the home of Simon the Leper in Bethany",
+        "In Peter's house in Capernaum",
+        "In the temple courts"
+      ],
+      "answer": 1,
+      "explanation": "While Jesus was in Bethany reclining at the table in the home of Simon the Leper, a woman came with an alabaster jar of expensive perfume.",
+      "ref": "Mark 14:3",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why were some at the table angry with her?",
+      "choices": [
+        "She had come in without being invited",
+        "She spoke during the meal",
+        "The perfume could have been sold and the money given to the poor",
+        "She was not from Bethany"
+      ],
+      "answer": 2,
+      "explanation": "“It could have been sold for over three hundred denarii and the money given to the poor.” And they scolded her.",
+      "ref": "Mark 14:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say she had done?",
+      "choices": [
+        "Anointed his body in advance of his burial",
+        "Made him king",
+        "Broken the Law",
+        "Wasted what belonged to the poor"
+      ],
+      "answer": 0,
+      "explanation": "“She has done what she could to anoint My body in advance of My burial.”",
+      "ref": "Mark 14:8",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Judas Iscariot do next?",
+      "choices": [
+        "He left Jerusalem for Galilee",
+        "He bought more perfume",
+        "He told Simon to send the woman away",
+        "He went to the chief priests to betray Jesus"
+      ],
+      "answer": 3,
+      "explanation": "Then Judas Iscariot, one of the Twelve, went to the chief priests to betray Jesus to them.",
+      "ref": "Mark 14:10",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

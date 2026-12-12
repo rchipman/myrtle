@@ -1,0 +1,664 @@
+{
+  "id": "easter-week",
+  "title": "Easter Week",
+  "summary": "The last week of Jesus' life, read in all four Gospels day by day: the ride into Jerusalem, the upper room, the garden, the trials, the cross, the sealed tomb and the Sunday that changed everything.",
+  "kind": "topic",
+  "scene": "scene-empty-tomb",
+  "sessions": [
+    {
+      "id": "hosanna",
+      "title": "Hosanna",
+      "era": "jesus",
+      "when": "AD 30 or 33 (debated)",
+      "recap": "It is spring, a few days before the Passover, after about three years of Jesus teaching in Galilee and Judea. Coming up from Jericho with crowds of pilgrims, he stops near Bethphage and Bethany on the Mount of Olives and sends two disciples for a young donkey. He rides it down toward Jerusalem. People spread cloaks and branches on the road and shout Hosanna. He enters the city, looks around the temple, and goes back to Bethany for the night.",
+      "world": "Jerusalem filled with pilgrims at Passover, the feast that remembered the way out of Egypt. Hosanna means save us, and the crowd's words come from Psalm 118, one of the psalms sung at the feast. A king on a warhorse came for battle; a donkey meant he came in peace, as Zechariah had pictured. Only John mentions palm branches. Churches still remember this day as Palm Sunday.",
+      "ideas": ["king-on-a-colt"],
+      "seeIt": {
+        "place": "mount-of-olives",
+        "ref": "Mark 11:1",
+        "caption": "The Mount of Olives, where Jesus sent for the colt and rode down toward the city."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "messiah"
+      },
+      "quizzes": ["king-on-a-colt-quiz"],
+      "reflect": "The crowd wanted a king who would save them. What do you hope Jesus will save you from, or for?",
+      "stamp": {
+        "place": "THE MOUNT OF OLIVES"
+      },
+      "claims": [
+        {
+          "text": "Near Bethphage and Bethany at the Mount of Olives Jesus sent two disciples for a colt, rode it into Jerusalem while people spread cloaks and branches and shouted Hosanna, looked around the temple and went out to Bethany.",
+          "certainty": "scripture",
+          "refs": ["Mark 11:1-11"],
+          "section": "recap"
+        },
+        {
+          "text": "In what year did Jesus die?",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-chronology-of-jesus",
+            "wikipedia-crucifixion-of-jesus"
+          ],
+          "positions": [
+            {
+              "label": "AD 30",
+              "text": "Many scholars favor a Passover-time death in AD 30; Humphreys and Waddington give 7 April AD 30 as one option.",
+              "sources": ["wikipedia-chronology-of-jesus"]
+            },
+            {
+              "label": "AD 33",
+              "text": "Others favor 3 April AD 33, the date Fotheringham and Schaefer argue for.",
+              "sources": ["wikipedia-chronology-of-jesus"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Hosanna is a cry meaning save us, taken from Psalm 118, part of the Hallel sung at the great feasts.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-hosanna",
+            "wikipedia-triumphal-entry-into-jerusalem"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Matthew links the entry to the prophecy of a king coming humbly on a donkey; a donkey signaled arrival in peace rather than war.",
+          "certainty": "consensus",
+          "refs": ["Matt 21:4-5", "Zech 9:9"],
+          "sources": ["wikipedia-triumphal-entry-into-jerusalem"],
+          "section": "world"
+        },
+        {
+          "text": "Only John mentions palm branches; Christians remember the entry on Palm Sunday.",
+          "certainty": "consensus",
+          "refs": ["John 12:13"],
+          "sources": [
+            "wikipedia-triumphal-entry-into-jerusalem",
+            "wikipedia-holy-week"
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 10,
+      "status": "draft"
+    },
+    {
+      "id": "the-temple-cleared",
+      "title": "A house of prayer",
+      "era": "jesus",
+      "when": "The next day",
+      "recap": "The next morning Jesus walks back into Jerusalem from Bethany. In the temple courts he drives out the buyers and sellers. He tips over the tables of the money changers and the seats of those selling doves. Then he teaches from the prophets: My house will be a house of prayer for all the nations, but you have made it a den of robbers. The chief priests and scribes start looking for a way to kill him, for the crowd loves his teaching.",
+      "world": "Herod the Great had rebuilt the temple on a huge scale. Pilgrims needed animals for sacrifice and had to pay the temple tax in an approved coin, so money changers swapped Greek and Roman money for shekels, and sellers offered doves, the offering of the poor. All this went on in the outer court, the one place where non-Jews could come to pray. Jesus quotes Isaiah, who says the house is for all nations. John tells of a clearing early in Jesus' ministry; some scholars think there were two.",
+      "ideas": ["house-of-prayer"],
+      "seeIt": {
+        "place": "jerusalem-temple",
+        "ref": "Mark 11:15",
+        "caption": "The temple courts, where Jesus overturned the tables of the money changers."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "jerusalem-temple"
+      },
+      "quizzes": ["house-of-prayer-quiz"],
+      "reflect": "Jesus cleared space so that people of every nation could pray. What crowds out prayer in your own life?",
+      "stamp": {
+        "place": "THE TEMPLE"
+      },
+      "claims": [
+        {
+          "text": "The next day Jesus entered the temple courts, drove out those buying and selling, overturned the money changers' tables, quoted the prophets about a house of prayer for all nations, and the chief priests and scribes looked for a way to kill him.",
+          "certainty": "scripture",
+          "refs": ["Mark 11:12-19", "Isa 56:7"],
+          "section": "recap"
+        },
+        {
+          "text": "Money changers exchanged the Greek and Roman money pilgrims carried for coins accepted for the temple tax, and doves were sold for the offerings of the poor.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cleansing-of-the-temple"],
+          "section": "world"
+        },
+        {
+          "text": "Herod the Great rebuilt and greatly enlarged the Second Temple.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-second-temple"],
+          "section": "world"
+        },
+        {
+          "text": "John tells of a clearing early in Jesus' ministry, while Matthew, Mark and Luke set it in the last week; some scholars think these are two separate events.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cleansing-of-the-temple"],
+          "refs": ["John 2:13-16", "Mark 11:15-17"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10,
+      "status": "draft"
+    },
+    {
+      "id": "a-beautiful-deed",
+      "title": "A beautiful deed",
+      "era": "jesus",
+      "when": "Two days before Passover",
+      "recap": "For the next two days Jesus teaches in the temple courts by day and goes out to the Mount of Olives at night. Leaders test him with questions about taxes to Caesar and the greatest commandment. Two days before the Passover, the chief priests and scribes plot to arrest him quietly. That evening in Bethany, at Simon the Leper's table, a woman pours costly nard on his head. Jesus calls it a beautiful deed, done for his burial. Then Judas Iscariot goes to the chief priests to hand him over.",
+      "world": "Bethany was a village on the far slope of the Mount of Olives, a short walk from the city, where Jesus stayed during the feast. Perfume of pure nard came from a plant of the far Himalayas, and this jar was worth about a year's wages. John tells a similar story, six days before Passover, and names the woman as Mary of Bethany. In church tradition the Wednesday of this week, when Judas made his bargain, is sometimes called Spy Wednesday.",
+      "ideas": ["greatest-commandment", "a-beautiful-deed"],
+      "seeIt": {
+        "place": "bethany",
+        "ref": "Mark 14:3",
+        "caption": "Bethany, where a woman poured nard on Jesus at Simon the Leper's table."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "judas-iscariot"
+      },
+      "quizzes": ["greatest-commandment-quiz", "a-beautiful-deed-quiz"],
+      "reflect": "Some called her gift a waste; Jesus called it beautiful. What would a beautiful deed for him look like for you?",
+      "stamp": {
+        "place": "BETHANY"
+      },
+      "claims": [
+        {
+          "text": "Jesus taught in the temple by day and spent the nights on the Mount of Olives; he was questioned about taxes to Caesar and the greatest commandment.",
+          "certainty": "scripture",
+          "refs": ["Luke 21:37-38", "Mark 12:13-17", "Mark 12:28-34"],
+          "section": "recap"
+        },
+        {
+          "text": "Two days before the Passover the chief priests and scribes plotted; a woman anointed Jesus at Simon the Leper's house in Bethany; Judas went to the chief priests.",
+          "certainty": "scripture",
+          "refs": ["Mark 14:1-11"],
+          "section": "recap"
+        },
+        {
+          "text": "The perfume's cost is described as more than a year's wages; in John the woman is Mary of Bethany.",
+          "certainty": "consensus",
+          "refs": ["John 12:1-8"],
+          "sources": ["wikipedia-anointing-of-jesus"],
+          "section": "world"
+        },
+        {
+          "text": "Spikenard is an aromatic oil from a flowering plant of the Himalayas.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-spikenard"],
+          "section": "world"
+        },
+        {
+          "text": "The Wednesday of Holy Week, remembered for Judas's bargain, is sometimes called Spy Wednesday.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-holy-week"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12,
+      "status": "draft"
+    },
+    {
+      "id": "the-upper-room",
+      "title": "The upper room",
+      "era": "jesus",
+      "when": "Thursday evening",
+      "recap": "On the first day of the Feast of Unleavened Bread, when the Passover lambs are killed, Jesus sends two disciples into the city to follow a man carrying a jar of water. They find a large upper room, ready. That evening Jesus eats with the Twelve. He washes their feet, tells them one of them will betray him, and gives them bread and a cup: this is my body, this is my blood of the covenant. They sing a hymn and go out to the Mount of Olives.",
+      "world": "Passover lambs were killed in the temple courts on the afternoon of 14 Nisan and eaten that night, with unleavened bread and songs from the Psalms. Washing feet was the work of a servant, so Peter at first refuses. That night Jesus gives them a new command: love one another. Christians remember this evening as Maundy Thursday, and some churches still wash feet on that night.",
+      "ideas": ["the-last-supper", "he-washed-their-feet"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Mark 14:13",
+        "caption": "Jerusalem, where Jesus ate the Passover with the Twelve in an upper room."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "passover"
+      },
+      "quizzes": ["the-last-supper-quiz", "he-washed-their-feet-quiz"],
+      "reflect": "Jesus took a servant's place at his friends' feet. Whose feet might you wash this week?",
+      "stamp": {
+        "place": "THE UPPER ROOM"
+      },
+      "claims": [
+        {
+          "text": "On the day the Passover lamb was sacrificed, disciples prepared the meal in a large upper room; Jesus ate with the Twelve, spoke of his betrayer, gave the bread and cup, and they went out to the Mount of Olives after a hymn.",
+          "certainty": "scripture",
+          "refs": ["Mark 14:12-26"],
+          "section": "recap"
+        },
+        {
+          "text": "Before the Passover Jesus washed his disciples' feet and gave them a new command to love one another.",
+          "certainty": "scripture",
+          "refs": ["John 13:1-15", "John 13:34"],
+          "section": "recap"
+        },
+        {
+          "text": "Passover lambs were slaughtered in the temple on the afternoon of 14 Nisan and eaten that night.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-passover-sacrifice"],
+          "section": "world"
+        },
+        {
+          "text": "Maundy Thursday commemorates the Last Supper, and some churches keep a foot-washing ceremony that day.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-holy-week"],
+          "section": "world"
+        },
+        {
+          "text": "Was the Last Supper a Passover meal?",
+          "certainty": "debated",
+          "sources": ["wikipedia-last-supper", "wikipedia-chronology-of-jesus"],
+          "positions": [
+            {
+              "label": "Yes",
+              "text": "Matthew, Mark and Luke describe it as the Passover meal, putting the crucifixion on 15 Nisan.",
+              "sources": ["wikipedia-last-supper"]
+            },
+            {
+              "label": "The day before",
+              "text": "John puts the crucifixion on 14 Nisan, as the lambs were killed, so the supper came the evening before; scholars such as Humphreys propose ways the accounts may fit together.",
+              "sources": [
+                "wikipedia-last-supper",
+                "wikipedia-chronology-of-jesus"
+              ]
+            }
+          ],
+          "refs": ["Mark 14:12", "John 18:28", "John 19:14"],
+          "section": "when"
+        }
+      ],
+      "minutes": 12,
+      "status": "draft"
+    },
+    {
+      "id": "the-garden-at-night",
+      "title": "Not my will",
+      "era": "jesus",
+      "when": "Thursday night",
+      "recap": "Later that same night Jesus crosses the Kidron Valley to an olive grove called Gethsemane. He asks Peter, James and John to keep watch, goes a little farther, and prays: Abba, Father, take this cup from me, yet not what I will, but what you will. Three times he finds them asleep. Then Judas arrives with a crowd armed with swords and clubs, sent by the chief priests, scribes and elders. Judas greets him with a kiss, they seize him, and all the disciples flee.",
+      "world": "Gethsemane means oil press, and the garden lay at the foot of the Mount of Olives, across the Kidron Valley from the temple. Luke says Jesus often went to the Mount of Olives, which is how Judas knew where to find him. The exact spot is not known.",
+      "ideas": ["gethsemane"],
+      "seeIt": {
+        "place": "gethsemane",
+        "ref": "Mark 14:32",
+        "caption": "Gethsemane, the olive grove where Jesus prayed and was arrested."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "gethsemane"
+      },
+      "quizzes": ["gethsemane-quiz"],
+      "reflect": "Jesus prayed honestly, then said, Not what I will. What would it mean to pray that way about something you face?",
+      "stamp": {
+        "place": "GETHSEMANE"
+      },
+      "claims": [
+        {
+          "text": "Jesus prayed in Gethsemane while the disciples slept; Judas came with a crowd sent by the chief priests, scribes and elders, kissed him, and Jesus was arrested as everyone fled.",
+          "certainty": "scripture",
+          "refs": ["Mark 14:32-50", "John 18:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "Gethsemane means oil press; it lies at the foot of the Mount of Olives, and its exact site is uncertain.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-gethsemane"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus often went to the Mount of Olives, and Judas knew the place.",
+          "certainty": "scripture",
+          "refs": ["Luke 22:39", "John 18:2"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10,
+      "status": "draft"
+    },
+    {
+      "id": "trials-at-dawn",
+      "title": "The rooster crows",
+      "era": "jesus",
+      "when": "Before dawn on Friday",
+      "recap": "Through the rest of the night Jesus is questioned at the high priest's house while Peter waits by a fire in the courtyard and three times denies knowing him. At daybreak the council meets and sends Jesus to Pilate, the Roman governor. Pilate sends him to Herod Antipas and back again. Pilate offers to release him, but the chief priests stir up the crowd to ask for Barabbas, and Pilate, wishing to satisfy the crowd, hands Jesus over to be crucified.",
+      "world": "John says the council had no right to execute anyone, so they brought Jesus to Pilate, prefect of Judea for about ten years. He lived at Caesarea on the coast and came up for the feasts to keep order. A stone carved with his name was found at Caesarea in 1961. The Gospels name those who acted: the chief priests, the council, Pilate and a crowd that morning, not a whole people.",
+      "ideas": ["the-lord-turned-and-looked", "what-is-truth"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "John 18:28",
+        "caption": "Jerusalem, where Jesus was led from the high priest to Pilate's headquarters at dawn."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "pontius-pilate"
+      },
+      "quizzes": ["the-lord-turned-and-looked-quiz", "what-is-truth-quiz"],
+      "reflect": "Peter failed, and Jesus looked at him. When you have failed, what do you imagine is in that look?",
+      "stamp": {
+        "place": "THE PRAETORIUM"
+      },
+      "claims": [
+        {
+          "text": "Peter denied Jesus three times in the high priest's courtyard; at daybreak the council led Jesus to Pilate, who sent him to Herod and back.",
+          "certainty": "scripture",
+          "refs": ["Luke 22:54-71", "Luke 23:1-12"],
+          "section": "recap"
+        },
+        {
+          "text": "The chief priests stirred up the crowd to ask for Barabbas, and Pilate, wishing to satisfy the crowd, had Jesus flogged and handed over to be crucified.",
+          "certainty": "scripture",
+          "refs": ["Mark 15:6-15"],
+          "section": "recap"
+        },
+        {
+          "text": "The council told Pilate it was not permitted to execute anyone.",
+          "certainty": "scripture",
+          "refs": ["John 18:31"],
+          "section": "world"
+        },
+        {
+          "text": "Pilate was prefect of Judea from about 26 to 36, was based at Caesarea, and came to Jerusalem for the feasts; the Pilate Stone naming him was found at Caesarea in 1961.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-pontius-pilate", "wikipedia-pilate-stone"],
+          "section": "world"
+        },
+        {
+          "text": "How the hearings went is told differently in each Gospel.",
+          "certainty": "debated",
+          "sources": ["wikipedia-sanhedrin-trial-of-jesus"],
+          "positions": [
+            {
+              "label": "Same outline",
+              "text": "The Gospels differ in details, such as Annas only in John and Herod only in Luke, but agree on the general structure: the high priest's council, then Pilate.",
+              "sources": ["wikipedia-sanhedrin-trial-of-jesus"]
+            },
+            {
+              "label": "Shaped later",
+              "text": "Some scholars question how far the accounts are historical, seeing in them the later conflict between the early church and the synagogue.",
+              "sources": ["wikipedia-sanhedrin-trial-of-jesus"]
+            }
+          ],
+          "refs": ["John 18:13", "John 18:24", "Mark 15:1", "Luke 23:7"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12,
+      "status": "draft"
+    },
+    {
+      "id": "the-place-of-the-skull",
+      "title": "It is finished",
+      "era": "jesus",
+      "when": "Friday, about 9 am to 3 pm",
+      "recap": "That same morning soldiers lead Jesus out of the city, making Simon of Cyrene carry his cross, to a place called Golgotha, the Place of the Skull. They crucify him at the third hour, about nine in the morning, between two criminals, under a sign reading The King of the Jews. He prays, Father, forgive them. Darkness covers the land from noon until three. Then Jesus says, It is finished, and breathes his last. Women who followed him from Galilee watch from a distance.",
+      "world": "Crucifixion was a Roman punishment for slaves, rebels and enemies of the state, meant to shame and to warn, and it was not used on Roman citizens. Golgotha lay outside the city walls, near a road where many would pass, and the sign was written in Aramaic, Latin and Greek. In 1968 a heel bone with an iron nail still in it was found in a Jerusalem tomb, from a man named Jehohanan. Christians call this day Good Friday.",
+      "ideas": ["father-forgive-them", "it-is-finished"],
+      "seeIt": {
+        "place": "golgotha",
+        "ref": "John 19:17",
+        "caption": "Golgotha, the Place of the Skull, just outside the city walls."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "forgiveness"
+      },
+      "quizzes": ["father-forgive-them-quiz", "it-is-finished-quiz"],
+      "reflect": "Jesus prayed for the very people crucifying him. Who is hardest for you to forgive, and what would it take?",
+      "stamp": {
+        "place": "GOLGOTHA"
+      },
+      "claims": [
+        {
+          "text": "Simon of Cyrene carried the cross; Jesus was crucified at Golgotha at the third hour under the charge The King of the Jews; darkness came from the sixth to the ninth hour.",
+          "certainty": "scripture",
+          "refs": ["Mark 15:21-34"],
+          "section": "recap"
+        },
+        {
+          "text": "Jesus prayed, Father, forgive them, said It is finished, and died; women who had followed him from Galilee watched from a distance.",
+          "certainty": "scripture",
+          "refs": ["Luke 23:34", "John 19:30", "Mark 15:40-41"],
+          "section": "recap"
+        },
+        {
+          "text": "Crucifixion was a Roman punishment used for slaves, rebels and enemies of the state, intended to deter and humiliate, and was generally not used on Roman citizens.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-crucifixion"],
+          "section": "world"
+        },
+        {
+          "text": "The place was near the city, and the sign was written in Aramaic, Latin and Greek.",
+          "certainty": "scripture",
+          "refs": ["John 19:19-20"],
+          "section": "world"
+        },
+        {
+          "text": "In 1968 the heel bone of a crucified man named Jehohanan, with a nail through it, was found at Giv'at ha-Mivtar in Jerusalem.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-crucifixion"],
+          "section": "world"
+        },
+        {
+          "text": "Christians remember the crucifixion on Good Friday.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-holy-week"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12,
+      "status": "draft"
+    },
+    {
+      "id": "the-sabbath-of-the-tomb",
+      "title": "A sealed tomb",
+      "era": "jesus",
+      "when": "Friday evening to Saturday",
+      "recap": "Late Friday afternoon, as the Sabbath draws near, Joseph of Arimathea asks Pilate for the body. He wraps it in linen and lays it in his own new tomb cut in the rock, and rolls a great stone across the door. Mary Magdalene and the other Mary sit opposite and watch. On Saturday the chief priests and Pharisees ask Pilate for a guard; the stone is sealed and soldiers posted. The women rest on the Sabbath, according to the commandment.",
+      "world": "The Sabbath ran from sunset Friday to sunset Saturday, a day of rest from all work, so the burial was hurried before dark. Rich families cut tombs into the rock, with a heavy stone to close the door. Christians call this quiet day Holy Saturday. Where the tomb was is debated: most churches hold to the site now inside the Church of the Holy Sepulchre, while some Protestants visit the Garden Tomb north of the Damascus Gate.",
+      "ideas": ["a-sealed-tomb"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "John 19:41-42",
+        "caption": "Jerusalem, where Jesus was laid in a new tomb in a garden near the place he was crucified."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "joseph-of-arimathea"
+      },
+      "quizzes": ["a-sealed-tomb-quiz"],
+      "reflect": "The disciples spent this whole day not knowing what came next. How do you wait when God seems silent?",
+      "stamp": {
+        "place": "THE TOMB"
+      },
+      "claims": [
+        {
+          "text": "Joseph of Arimathea laid the body in his own new tomb cut in rock and rolled a stone across the entrance; the women watched; the chief priests and Pharisees had the stone sealed and a guard posted.",
+          "certainty": "scripture",
+          "refs": ["Matt 27:57-66", "Mark 15:42-47"],
+          "section": "recap"
+        },
+        {
+          "text": "The women prepared spices and rested on the Sabbath according to the commandment.",
+          "certainty": "scripture",
+          "refs": ["Luke 23:56"],
+          "section": "recap"
+        },
+        {
+          "text": "The Sabbath begins Friday at sundown and ends Saturday at sundown.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-sabbath"],
+          "section": "world"
+        },
+        {
+          "text": "The tomb was new, cut in the rock, in a garden near the place of crucifixion.",
+          "certainty": "scripture",
+          "refs": ["Matt 27:60", "John 19:41-42"],
+          "section": "world"
+        },
+        {
+          "text": "The Saturday before Easter is called Holy Saturday.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-holy-week"],
+          "section": "world"
+        },
+        {
+          "text": "Where was Jesus buried?",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-church-of-the-holy-sepulchre",
+            "wikipedia-garden-tomb"
+          ],
+          "positions": [
+            {
+              "label": "Church of the Holy Sepulchre",
+              "text": "The traditional site, honored since the 300s and held by the Catholic, Orthodox and Lutheran churches; archaeologist Dan Bahat concludes the area was outside the walls in Jesus' time.",
+              "sources": [
+                "wikipedia-church-of-the-holy-sepulchre",
+                "wikipedia-garden-tomb"
+              ]
+            },
+            {
+              "label": "The Garden Tomb",
+              "text": "Proposed in the 1800s and popular with some Protestants; archaeologist Gabriel Barkay dates the tomb there to the 700s or 600s BC, so it would not have been new.",
+              "sources": ["wikipedia-garden-tomb"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 10,
+      "status": "draft"
+    },
+    {
+      "id": "the-stone-rolled-away",
+      "title": "I have seen the Lord",
+      "era": "jesus",
+      "when": "Sunday, at dawn",
+      "recap": "Very early on the first day of the week, once the Sabbath is over, Mary Magdalene and other women come to the tomb with spices. The stone has been rolled away. A messenger in white tells them Jesus has risen. Peter and another disciple run and find only the linen cloths. Mary stays, weeping outside. A man she takes for the gardener says her name, Mary, and she knows him. She goes to the disciples and tells them, I have seen the Lord.",
+      "world": "Each Gospel tells the morning its own way. Mark has three women and a young man in white. Matthew has an angel and an earthquake, and only he tells of the guard. Luke has two men. John follows Mary alone. All four name her at the tomb. The oldest copies of Mark end at 16:8, with the women afraid. Most scholars think the verses after that were added later. Christians keep this day as Easter.",
+      "ideas": ["empty-tomb", "i-have-seen-the-lord"],
+      "seeIt": {
+        "place": "golgotha",
+        "ref": "John 19:41",
+        "caption": "The place of crucifixion, with a garden and a new tomb nearby."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "mary-magdalene"
+      },
+      "quizzes": ["empty-tomb-quiz", "i-have-seen-the-lord-quiz"],
+      "reflect": "Mary knew Jesus the moment he said her name. What would you hope to hear if he said yours?",
+      "stamp": {
+        "place": "THE GARDEN"
+      },
+      "claims": [
+        {
+          "text": "After the Sabbath, early on the first day of the week, women came to the tomb with spices and found the stone rolled away; a young man in white said Jesus had risen.",
+          "certainty": "scripture",
+          "refs": ["Mark 16:1-8"],
+          "section": "recap"
+        },
+        {
+          "text": "Peter and the other disciple saw the linen cloths; Jesus spoke Mary's name, and she told the disciples, I have seen the Lord.",
+          "certainty": "scripture",
+          "refs": ["John 20:1-18"],
+          "section": "recap"
+        },
+        {
+          "text": "The Gospels differ in details: one young man, an angel, two men, or two angels.",
+          "certainty": "scripture",
+          "refs": ["Mark 16:5", "Matt 28:2", "Luke 24:4", "John 20:12"],
+          "section": "world"
+        },
+        {
+          "text": "Christians celebrate the resurrection at Easter.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-holy-week"],
+          "section": "world"
+        },
+        {
+          "text": "Only Matthew includes the guard at the tomb.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-empty-tomb"],
+          "section": "world"
+        },
+        {
+          "text": "Does Mark end at 16:8?",
+          "certainty": "debated",
+          "sources": ["wikipedia-mark-16"],
+          "positions": [
+            {
+              "label": "Ends at 16:8",
+              "text": "The oldest manuscripts end at 16:8, and most scholars think verses 9 to 20 were added later.",
+              "sources": ["wikipedia-mark-16"]
+            },
+            {
+              "label": "Longer ending",
+              "text": "Some scholars and churches defend verses 9 to 20 as part of the original Gospel.",
+              "sources": ["wikipedia-mark-16"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 12,
+      "status": "draft"
+    },
+    {
+      "id": "the-road-to-emmaus",
+      "title": "Hearts burning",
+      "era": "jesus",
+      "when": "Sunday evening",
+      "recap": "That same afternoon two followers, one named Cleopas, walk from Jerusalem to a village called Emmaus. A stranger joins them and, beginning with Moses and all the Prophets, explains what the Scriptures say about the Christ. At supper he breaks the bread, they know him, and he is gone. They hurry back that night and find the disciples saying, The Lord has indeed risen. Then Jesus stands among them. A week later Thomas, who doubted, sees him and says, My Lord and my God.",
+      "world": "Luke says Emmaus was about seven miles from Jerusalem. Some old copies give a much longer distance. No one knows for sure which village it was. Emmaus Nicopolis, Abu Ghosh and el-Qubeibeh are a few of the places people have named.",
+      "ideas": ["beginning-with-moses", "my-lord-and-my-god"],
+      "seeIt": {
+        "place": "emmaus",
+        "ref": "Luke 24:13",
+        "caption": "Emmaus, where two disciples knew Jesus in the breaking of the bread."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "resurrection"
+      },
+      "quizzes": ["beginning-with-moses-quiz", "my-lord-and-my-god-quiz"],
+      "reflect": "They did not know him on the road until he broke the bread. Where have you noticed God only looking back?",
+      "stamp": {
+        "place": "EMMAUS"
+      },
+      "claims": [
+        {
+          "text": "Two disciples walking to Emmaus met Jesus, who explained the Scriptures beginning with Moses; they knew him at the breaking of bread and returned to Jerusalem, where the disciples said the Lord had appeared to Simon.",
+          "certainty": "scripture",
+          "refs": ["Luke 24:13-35"],
+          "section": "recap"
+        },
+        {
+          "text": "Jesus stood among the disciples that evening; a week later Thomas said, My Lord and my God.",
+          "certainty": "scripture",
+          "refs": ["Luke 24:36", "John 20:19-29"],
+          "section": "recap"
+        },
+        {
+          "text": "Where was Emmaus?",
+          "certainty": "debated",
+          "sources": ["wikipedia-emmaus"],
+          "positions": [
+            {
+              "label": "Emmaus Nicopolis",
+              "text": "An ancient town about 160 stadia from Jerusalem, matching some manuscripts and favored by early writers such as Eusebius and Jerome.",
+              "sources": ["wikipedia-emmaus"]
+            },
+            {
+              "label": "A nearer village",
+              "text": "Most manuscripts say about 60 stadia, so others point to closer sites such as Abu Ghosh, el-Qubeibeh or Motza.",
+              "sources": ["wikipedia-emmaus"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 10,
+      "status": "draft"
+    }
+  ],
+  "status": "draft"
+}

@@ -2900,6 +2900,26 @@
     "status": "draft"
   },
   {
+    "id": "path-easter-week",
+    "title": "The Lord has risen",
+    "kind": "path",
+    "rule": {
+      "type": "path-complete",
+      "path": "easter-week"
+    },
+    "summary": "You walked the last week of Jesus' life day by day, from the palm road to the Emmaus road.",
+    "meaning": [
+      "Easter Week reads the four Gospels side by side, in the order things happened: a king on a donkey, a cleared temple, a jar of nard, a meal and a basin of water, a garden at night, a rooster at dawn, a cross, a sealed tomb, and an empty one.",
+      "That Sunday the women found the tomb empty, and by nightfall the friends back from Emmaus heard the news already spreading among the disciples in Jerusalem."
+    ],
+    "quote": {
+      "ref": "Luke 24:34",
+      "translation": "BSB",
+      "text": "and saying, “The Lord has indeed risen and has appeared to Simon!”"
+    },
+    "status": "draft"
+  },
+  {
     "id": "margin-notes-1",
     "title": "A note in the margin",
     "kind": "marks",

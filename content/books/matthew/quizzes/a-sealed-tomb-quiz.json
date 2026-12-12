@@ -1,0 +1,64 @@
+{
+  "id": "a-sealed-tomb-quiz",
+  "idea": "a-sealed-tomb",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who asked Pilate for the body of Jesus?",
+      "choices": [
+        "Peter",
+        "Caiaphas",
+        "Joseph, a rich man from Arimathea",
+        "The centurion"
+      ],
+      "answer": 2,
+      "explanation": "There came a rich man from Arimathea named Joseph, who himself was a disciple of Jesus. He went to Pilate to ask for the body of Jesus.",
+      "ref": "Matt 27:57-58",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who sat opposite the tomb?",
+      "choices": [
+        "Mary Magdalene and the other Mary",
+        "Peter and John",
+        "The chief priests",
+        "Nobody stayed"
+      ],
+      "answer": 0,
+      "explanation": "Mary Magdalene and the other Mary were sitting there opposite the tomb.",
+      "ref": "Matt 27:61",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the chief priests and Pharisees say they feared?",
+      "choices": [
+        "That the crowds would riot",
+        "That the disciples would steal the body and say he had risen",
+        "That Pilate would release Barabbas",
+        "That the Sabbath would be broken"
+      ],
+      "answer": 1,
+      "explanation": "“Otherwise, His disciples may come and steal Him away and tell the people He has risen from the dead.”",
+      "ref": "Matt 27:64",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How did they make the tomb secure?",
+      "choices": [
+        "They filled it with earth",
+        "They moved the body to another tomb",
+        "They locked a gate in front of it",
+        "They sealed the stone and posted the guard"
+      ],
+      "answer": 3,
+      "explanation": "So they went and secured the tomb by sealing the stone and posting the guard.",
+      "ref": "Matt 27:66",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

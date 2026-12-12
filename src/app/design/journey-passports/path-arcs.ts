@@ -172,22 +172,41 @@ const WOMEN = [
 
 const PARABLES = [
   part("I", "By the Lake", "Mark 4, Matthew 13", INK.green, [
-    ["the-sower", "THE LAKE", "In Galilee", "tekoa"],
-    ["weeds-and-wheat", "GALILEE", "In Galilee", "wisdom"],
-    ["treasure-and-pearl", "GALILEE", "In Galilee", "keys"],
-    ["who-is-my-neighbor", "THE JERICHO ROAD", "On the road", "jericho"],
+    ["the-sower", "THE LAKESHORE", "In Galilee", "tekoa"],
+    ["weeds-and-wheat", "THE WHEAT FIELD", "In Galilee", "wisdom"],
+    ["treasure-and-pearl", "THE HIDDEN TREASURE", "In Galilee", "keys"],
+    ["who-is-my-neighbor", "JERICHO ROAD", "On the road", "jericho"],
   ]),
   part("II", "Lost and Found", "Luke 12 to 15, Matthew 18", INK.blue, [
-    ["rich-toward-god", "JUDEA", "On the road", "songbook"],
-    ["one-lost-sheep", "JUDEA", "On the road", "tekoa"],
-    ["the-father-runs", "JUDEA", "On the road", "arch"],
+    ["rich-toward-god", "THE BIGGER BARNS", "On the road", "songbook"],
+    ["one-lost-sheep", "THE OPEN PASTURE", "On the road", "tekoa"],
+    ["the-father-runs", "THE FATHER'S HOUSE", "On the road", "arch"],
     ["seventy-seven-times", "CAPERNAUM", "In Galilee", "fish"],
   ]),
   part("III", "The Last Days", "Luke 16 to 18, Matthew 20, 25", INK.gold, [
-    ["the-eleventh-hour", "JUDEA", "On the road", "lily"],
-    ["a-great-chasm", "JUDEA", "On the road", "uz"],
+    ["the-eleventh-hour", "THE VINEYARD", "On the road", "lily"],
+    ["a-great-chasm", "THE RICH MAN'S GATE", "On the road", "uz"],
     ["two-men-at-prayer", "THE TEMPLE", "On the road", "menorah"],
     ["well-done", "MOUNT OF OLIVES", "His last week", "mount"],
+  ]),
+];
+
+const EASTER = [
+  part("I", "Into the City", "Mark 11, Mark 14, John 12", INK.green, [
+    ["hosanna", "THE MOUNT OF OLIVES", "Sunday", "mount"],
+    ["the-temple-cleared", "THE TEMPLE", "Monday", "menorah"],
+    ["a-beautiful-deed", "BETHANY", "Wednesday", "lily"],
+  ]),
+  part("II", "The Longest Night", "Mark 14, Luke 22 to 23, John 13, 18", INK.violet, [
+    ["the-upper-room", "THE UPPER ROOM", "Thursday evening", "songbook"],
+    ["the-garden-at-night", "GETHSEMANE", "Thursday night", "wisdom"],
+    ["trials-at-dawn", "THE PRAETORIUM", "Friday dawn", "keys"],
+  ]),
+  part("III", "Three Days", "Mark 15 to 16, Matt 27, Luke 23 to 24, John 19 to 20", INK.gold, [
+    ["the-place-of-the-skull", "GOLGOTHA", "Friday", "golgotha"],
+    ["the-sabbath-of-the-tomb", "THE TOMB", "Saturday", "tomb"],
+    ["the-stone-rolled-away", "THE GARDEN", "Sunday dawn", "lily"],
+    ["the-road-to-emmaus", "EMMAUS", "Sunday evening", "fish"],
   ]),
 ];
 
@@ -198,6 +217,7 @@ const PARTS: Record<string, Arc[]> = {
   "how-we-got-the-bible": reached(HOW_WE_GOT, 0),
   "women-of-the-bible": reached(WOMEN, 0),
   "the-parables": reached(PARABLES, 0),
+  "easter-week": reached(EASTER, 0),
 };
 
 /**
