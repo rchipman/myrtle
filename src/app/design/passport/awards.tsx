@@ -335,18 +335,24 @@ export function WaxSeal({
           {bare ? "" : ringText}
         </textPath>
       </text>
+      {bare && <InkTransfer id={`${uid}-fink`} seed={hash(id) + 7} />}
       <g
-        transform={`translate(60 60) scale(${bare ? 1.3 : 0.72})`}
-        style={
-          {
-            "--gilt": gild?.metal ?? "#b8463a",
-            "--flower-line": press,
-            "--flower-heart": press,
-            filter: "drop-shadow(-.6px -.6px 0 rgba(255,200,180,.35))",
-          } as CSSProperties
-        }
+        filter={bare ? `url(#${uid}-fink)` : undefined}
+        opacity={bare ? 0.8 : undefined}
       >
-        <Flower />
+        <g
+          transform={`translate(60 60) scale(${bare ? 1.3 : 0.72})`}
+          style={
+            {
+              "--gilt": gild?.metal ?? "#b8463a",
+              "--flower-line": press,
+              "--flower-heart": press,
+              filter: "drop-shadow(-.6px -.6px 0 rgba(255,200,180,.35))",
+            } as CSSProperties
+          }
+        >
+          <Flower />
+        </g>
       </g>
       {/* light catching the top of the wax */}
       <path
@@ -478,6 +484,7 @@ export function RibbonSeal({
         className="absolute inset-0 overflow-visible"
         aria-hidden
       >
+        <InkTransfer id={`${id}-fink`} seed={hash(id) + 7} />
         <defs>
           <linearGradient id={`${id}-rb`} x1="0" x2="1">
             <stop offset="0" stopColor={r.dark} />
@@ -551,6 +558,7 @@ export function RibbonSeal({
               earned
               tilt={0}
               bare
+              emblemInk={`url(#${id}-fink)`}
               size={Math.round(size * 0.84)}
             />
           </div>

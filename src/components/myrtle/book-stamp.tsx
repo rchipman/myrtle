@@ -38,6 +38,7 @@ export function BookStamp({
   face = "fell",
   tilt = kind === "stamp" ? -stampTilt(book) : 0,
   bare = false,
+  emblemInk,
   palette,
   disc = false,
   dashed = false,
@@ -64,6 +65,8 @@ export function BookStamp({
   tilt?: number;
   /** Rings and emblem only, no name: for a seal drawn too small to read. */
   bare?: boolean;
+  /** A filter url to press the flower unevenly, as ink; it also prints a little faint. */
+  emblemInk?: string;
   className?: string;
 }) {
   const id = useId().replace(/:/g, "");
@@ -189,6 +192,8 @@ export function BookStamp({
       ) : (
         <g
           transform="translate(60 58) scale(1.4)"
+          filter={emblemInk}
+          opacity={emblemInk ? 0.8 : undefined}
           style={
             {
               "--gilt": m.petal,
@@ -349,12 +354,15 @@ export function BookAward({
   size,
   tilt,
   bare,
+  emblemInk,
   className,
 }: {
   book: string;
   label?: string;
   /** No name round the rim, only the rings and flower. */
   bare?: boolean;
+  /** A filter url to press the flower unevenly. */
+  emblemInk?: string;
   /** Override the stamp's own tilt, e.g. 0 when something else turns it. */
   tilt?: number;
   /** The seal's tier, for a tested book; none for a stamp. */
@@ -390,6 +398,7 @@ export function BookAward({
         size={size}
         tilt={tilt}
         bare={bare}
+        emblemInk={emblemInk}
         className={cn(!earned && "opacity-35 grayscale", className)}
       />
     );
