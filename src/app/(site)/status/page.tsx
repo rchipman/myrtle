@@ -78,6 +78,9 @@ function cellHref(id: ColumnId, r: { osis: string; slug: string }) {
   return find(p.toString());
 }
 
+/** Read from disk per request and hidden from readers, so it may block. */
+export const instant = false;
+
 const TABS = [
   ["review", "To review"],
   ["goals", "Goals"],
@@ -125,6 +128,8 @@ export default async function Page({
           <Link
             key={id}
             href={id === "review" ? "/status" : `/status?tab=${id}`}
+            // Goals and Books take minutes to count: never fetch them unasked.
+            prefetch={false}
             aria-current={tab === id ? "page" : undefined}
             className={`-mb-px border-b-2 py-3 font-ui text-sm transition-colors ${
               tab === id
