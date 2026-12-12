@@ -7,6 +7,7 @@ import { cn } from "@/lib/cn";
 import { PAPER, Stamp } from "../passport/stamp";
 import { PathStamp } from "../passport/awards";
 import { Cover } from "../passport/flip-passport";
+import { MiniPassport } from "./passport-modal";
 import { ARCS, FRAME_OF, type Arc } from "../passport/arcs";
 
 /**
@@ -79,7 +80,7 @@ function Buttons() {
         Continue <span aria-hidden>→</span>
       </span>
       <span className="type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4">
-        Open the passport
+        All {STEPS} steps
       </span>
     </div>
   );
@@ -199,7 +200,11 @@ function Closed({ n }: { n: number }) {
               <p className="font-ui text-[0.7rem] leading-snug text-[#7a6b4f]">
                 <span className="uppercase tracking-[0.14em]">Next stamp</span>
                 <br />
-                Finish this step to stamp {next.place.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase())} in Arc {arc.n}
+                Finish this step to stamp{" "}
+                {next.place
+                  .toLowerCase()
+                  .replace(/\b\w/g, (c) => c.toUpperCase())}{" "}
+                in Arc {arc.n}
               </p>
             </div>
           )}
@@ -211,7 +216,83 @@ function Closed({ n }: { n: number }) {
   );
 }
 
-function Row({ title, note, children }: { title: string; note: ReactNode; children: ReactNode }) {
+/** C: the painting, then a small plain passport that opens to flip through, beside the stamp waiting. */
+function Small({ n }: { n: number }) {
+  const { arcs, arc, next } = at(n);
+  const all = arcs.flatMap((a) =>
+    a.stops.flatMap((x) => [x, ...(x.side ?? [])]),
+  );
+  const painting = pathPlain("whole-story");
+  return (
+    <section className={cn(CARD, "flex flex-col")}>
+      {painting && (
+        <figure className="-mx-2 -mt-2">
+          <div className="relative aspect-[3/1] w-full overflow-hidden">
+            <Image
+              src={painting.src}
+              alt={painting.alt}
+              fill
+              sizes="36rem"
+              className="object-cover"
+            />
+          </div>
+          <figcaption className="mx-2 mt-(--space-1) truncate type-ui-caption text-ink-muted">
+            {painting.title}
+          </figcaption>
+        </figure>
+      )}
+      <div className="mt-(--space-3)">
+        <Head n={n} />
+      </div>
+      <div className="mt-(--space-4) flex items-center gap-(--space-4)">
+        <MiniPassport
+          name="The Whole Story"
+          got={all.filter((x) => x.got).length}
+          of={all.length}
+          openAt={2}
+        />
+        {next && (
+          <div className="flex min-w-0 items-center gap-2">
+            <Stamp
+              id={`hp-c-${n}-${next.id}`}
+              place={next.place}
+              date={next.date}
+              drawing={next.drawing ?? "uz"}
+              frame={FRAME_OF[next.id]}
+              ink={arc.ink}
+              state="ghost"
+              size={76}
+            />
+            <p className="type-ui-caption text-ink-muted">
+              <span className="text-ink">Next stamp</span>
+              <br />
+              Finish this step to stamp{" "}
+              {next.place
+                .toLowerCase()
+                .replace(/\b\w/g, (c) => c.toUpperCase())}
+              <br />
+              <span className="tabular-nums">
+                {all.filter((x) => x.got).length} of {all.length} stamps
+              </span>
+            </p>
+          </div>
+        )}
+      </div>
+      <Award />
+      <Buttons />
+    </section>
+  );
+}
+
+function Row({
+  title,
+  note,
+  children,
+}: {
+  title: string;
+  note: ReactNode;
+  children: ReactNode;
+}) {
   return (
     <section className="space-y-4">
       <div className="max-w-prose space-y-1">
@@ -223,9 +304,19 @@ function Row({ title, note, children }: { title: string; note: ReactNode; childr
   );
 }
 
-const W = ({ w, label, children }: { w: string; label: string; children: ReactNode }) => (
+const W = ({
+  w,
+  label,
+  children,
+}: {
+  w: string;
+  label: string;
+  children: ReactNode;
+}) => (
   <div className="space-y-2" style={{ width: w }}>
-    <p className="font-ui text-xs uppercase tracking-[0.14em] text-ink-muted">{label}</p>
+    <p className="font-ui text-xs uppercase tracking-[0.14em] text-ink-muted">
+      {label}
+    </p>
     {children}
   </div>
 );
@@ -239,15 +330,27 @@ export default function HomePathMock() {
         <h1 className="type-headline-m">The home path card, as a passport</h1>
         <p className="font-reading text-lg text-ink-muted">
           The home card stops showing this step&apos;s cards and shows the
-          path&apos;s passport instead: the stamps you have, and the one
-          waiting for this step. The cards stay on My Journey and the Cards
-          page. The award line becomes the empty &ldquo;path complete&rdquo;
-          stamp from the back page.
+          path&apos;s passport instead: the stamps you have, and the one waiting
+          for this step. The cards stay on My Journey and the Cards page. The
+          award line becomes the empty &ldquo;path complete&rdquo; stamp from
+          the back page.
         </p>
       </header>
 
       <Row
-        title="A · The painting, then this arc's page"
+        title="C · A small passport that opens"
+        note="The painting stays. A small, plain cover (the flower, the path's name, one foil line for the stamps so far) sits beside the stamp this step will give you. Click the cover: the whole passport opens in a modal at your arc, to flip through. The reader here is on step 8, as in the passport mock."
+      >
+        <W w="36rem" label="Step 8, home width">
+          <Small n={8} />
+        </W>
+        <W w="22rem" label="Step 8, phone">
+          <Small n={8} />
+        </W>
+      </Row>
+
+      <Row
+        title="A · The painting, then this arc's page (earlier)"
         note="Keeps the Whole Story painting. Under the step, the passport open at the arc you are in: stamps you have in ink, the next one in grey, the rest as outlines."
       >
         <W w="36rem" label="Step 2, home width">
@@ -259,7 +362,7 @@ export default function HomePathMock() {
       </Row>
 
       <Row
-        title="B · The passport is the picture"
+        title="B · The passport is the picture (earlier)"
         note="No painting. The closed passport, whose cover tracks every arc, sits beside the step, with the stamp this step will give you."
       >
         <W w="36rem" label="Step 2, home width">

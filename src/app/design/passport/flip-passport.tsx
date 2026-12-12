@@ -1013,12 +1013,20 @@ const START = new Set([
   ),
 ]);
 
-export function FlipPassport() {
+export function FlipPassport({
+  bare = false,
+  openAt = 0,
+}: {
+  /** Without the mock's demo buttons (finish a step, path test), as in the home card's modal. */
+  bare?: boolean;
+  /** The spread to open at: 0 the cover, 2 Arc II on the left. */
+  openAt?: number;
+} = {}) {
   const [got, setGot] = useState<Set<string>>(START);
   // Explorer takes no test; in Scholar mode the path test decides the seal,
   // as a book's test does (Rob, 2026-12-11): 80% bronze, 90% silver, every
   // answer gold.
-  const [tier, setTier] = useState<SealTier | null>("gold");
+  const [tier, setTier] = useState<SealTier | null>(bare ? null : "gold");
   const [fresh, setFresh] = useState<string | null>(null);
   const [hit, setHit] = useState<{
     x: number;
@@ -1068,12 +1076,12 @@ export function FlipPassport() {
     leaves.push([pages[i], pages[i + 1]]);
   const n = leaves.length;
 
-  const [open, setOpen] = useState(0); // leaves turned
+  const [open, setOpen] = useState(openAt); // leaves turned
   const [moving, setMoving] = useState<number | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
   // The leaf the book is open at, readable from timers set before a re-render
-  const openRef = useRef(0);
+  const openRef = useRef(openAt);
   const go = useCallback(
     (to: number) => {
       const from = openRef.current;
@@ -1177,62 +1185,66 @@ export function FlipPassport() {
   return (
     <div className="flex flex-col items-center gap-4">
       <style>{STAMPING}</style>
-      <div className="flex flex-wrap items-center justify-center gap-2 font-ui text-sm">
-        <button
-          type="button"
-          onClick={finish}
-          disabled={!next || busy}
-          className="rounded-full bg-[#2f4a35] px-4 py-1.5 text-[#f6eedd] disabled:opacity-40"
-        >
-          {next ? "Finish the next step" : "Every step stamped"}
-        </button>
-        <button
-          type="button"
-          disabled={busy || !next}
-          onClick={() => {
-            const rest = ORDER.filter((x) => !got.has(x.id)).slice(0, -1);
-            const g = new Set(got);
-            for (const x of rest) g.add(x.id);
-            for (const a of ARCS)
-              if (pageIds(a).every((id) => g.has(id))) g.add(`visa-${a.n}`);
-            setGot(g);
-          }}
-          className="rounded-full border border-rule px-3 py-1.5 text-ink-muted disabled:opacity-40"
-        >
-          Skip to the last step
-        </button>
-        <button
-          type="button"
-          onClick={() => {
-            setGot(START);
-            go(0);
-          }}
-          className="rounded-full border border-rule px-3 py-1.5 text-ink-muted"
-        >
-          Reset
-        </button>
-      </div>
-      <div className="flex flex-wrap items-center justify-center gap-1.5 font-ui text-xs text-ink-muted">
-        <span className="mr-1">Path test:</span>
-        {(
-          [
-            [null, "Explorer, no seal"],
-            ["bronze", "Scholar 80%+"],
-            ["silver", "Scholar 90%+"],
-            ["gold", "Scholar 100%"],
-          ] as const
-        ).map(([t, name]) => (
-          <button
-            key={name}
-            type="button"
-            disabled={busy}
-            onClick={() => setTier(t)}
-            className={`rounded-full border px-2.5 py-1 ${tier === t ? "border-ink bg-ink text-paper" : "border-rule"}`}
-          >
-            {name}
-          </button>
-        ))}
-      </div>
+      {!bare && (
+        <>
+          <div className="flex flex-wrap items-center justify-center gap-2 font-ui text-sm">
+            <button
+              type="button"
+              onClick={finish}
+              disabled={!next || busy}
+              className="rounded-full bg-[#2f4a35] px-4 py-1.5 text-[#f6eedd] disabled:opacity-40"
+            >
+              {next ? "Finish the next step" : "Every step stamped"}
+            </button>
+            <button
+              type="button"
+              disabled={busy || !next}
+              onClick={() => {
+                const rest = ORDER.filter((x) => !got.has(x.id)).slice(0, -1);
+                const g = new Set(got);
+                for (const x of rest) g.add(x.id);
+                for (const a of ARCS)
+                  if (pageIds(a).every((id) => g.has(id))) g.add(`visa-${a.n}`);
+                setGot(g);
+              }}
+              className="rounded-full border border-rule px-3 py-1.5 text-ink-muted disabled:opacity-40"
+            >
+              Skip to the last step
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setGot(START);
+                go(0);
+              }}
+              className="rounded-full border border-rule px-3 py-1.5 text-ink-muted"
+            >
+              Reset
+            </button>
+          </div>
+          <div className="flex flex-wrap items-center justify-center gap-1.5 font-ui text-xs text-ink-muted">
+            <span className="mr-1">Path test:</span>
+            {(
+              [
+                [null, "Explorer, no seal"],
+                ["bronze", "Scholar 80%+"],
+                ["silver", "Scholar 90%+"],
+                ["gold", "Scholar 100%"],
+              ] as const
+            ).map(([t, name]) => (
+              <button
+                key={name}
+                type="button"
+                disabled={busy}
+                onClick={() => setTier(t)}
+                className={`rounded-full border px-2.5 py-1 ${tier === t ? "border-ink bg-ink text-paper" : "border-rule"}`}
+              >
+                {name}
+              </button>
+            ))}
+          </div>
+        </>
+      )}
       <div ref={stage} className="relative">
         {hit && <HandStamp {...hit} />}
         <div className="overflow-x-auto pb-2">
