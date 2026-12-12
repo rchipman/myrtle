@@ -78,12 +78,28 @@ export function FixedFace({
     alt && shown === alt.translation
       ? alt
       : { ...face.verse, translation: face.translation, listen: face.listen };
+  // Measured again whenever the text reflows (the web font arriving, the
+  // other translation), so the "more" chevron shows only on a card that
+  // really scrolls.
   useLayoutEffect(() => {
     const el = body.current;
     if (!el) return;
-    const ok = el.scrollHeight <= el.clientHeight + 1;
-    setFits(ok);
-    onFit?.(ok);
+    const measure = () => {
+      const ok = el.scrollHeight <= el.clientHeight + 2;
+      setFits(ok);
+      setAtEnd(el.scrollTop + el.clientHeight >= el.scrollHeight - 2);
+      onFit?.(ok);
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    for (const c of el.children) ro.observe(c);
+    let live = true;
+    void document.fonts?.ready.then(() => live && measure());
+    return () => {
+      live = false;
+      ro.disconnect();
+    };
   }, [face, width, verse, onFit, shown]);
 
   const art = Math.round(width * 0.22);
