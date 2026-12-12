@@ -17,8 +17,9 @@ export const metadata: Metadata = {
 };
 
 /**
- * Mock (Rob, 2026-12-12): an era's "Elsewhere in the world" as an
- * infographic. A small world map, the Bible's lands marked, a dot for each
+ * Mock (Rob, 2026-12-12): an era's "Elsewhere in the world" on a small
+ * world map, a dot per event, its card on hover, focus or tap (the leader-line
+ * infographic was too busy). A small world map, the Bible's lands marked, a dot for each
  * event, and a leader line from each dot to its card above or below the map.
  * Phones get the map with numbered dots and a numbered list. Dev only;
  * nothing here is wired in.
@@ -29,8 +30,7 @@ const WIN = { west: -130, east: 155, north: 60, south: -40 };
 const W = 1200;
 const S = W / (WIN.east - WIN.west);
 const MAP_H = (WIN.north - WIN.south) * S;
-/** Room above and below the map for the lines to leave their cards. */
-const GAP = 64;
+const GAP = 0;
 const H = MAP_H + GAP * 2;
 const at = (lon: number, lat: number): [number, number] => [
   (lon - WIN.west) * S,
@@ -86,14 +86,8 @@ export default async function Page({
       const [x, y] = at(w.lon, w.lat);
       return { ...w, n: i + 1, x, y };
     });
-  // the northern half hangs above the map, the southern below, each west to east
-  const byLat = [...events].sort((a, b) => b.lat - a.lat);
-  const half = Math.ceil(events.length / 2);
-  const top = byLat.slice(0, half).sort((a, b) => a.lon - b.lon);
-  const bottom = byLat.slice(half).sort((a, b) => a.lon - b.lon);
   const land = landPath();
   const [hx, hy] = at(...HOLY_LAND);
-  const colX = (i: number, n: number) => ((i + 0.5) / n) * W;
 
   // phones: the map cut to the events, numbers big enough to read, pushed
   // apart where they crowd, each with a tick back to its true spot
@@ -123,78 +117,22 @@ export default async function Page({
         b.y += (dy / d) * push;
       }
 
-  // hovering a card lights its line and dot
-  const hover = events
-    .map(
-      (e) =>
-        `.wb:has([data-ev="${e.id}"]:hover) [data-line="${e.id}"]{stroke:var(--color-ink);stroke-width:2;opacity:1}` +
-        `.wb:has([data-ev="${e.id}"]:hover) [data-dot="${e.id}"]{r:7}`,
-    )
-    .join("");
-
-  const card = (e: Ev, below: boolean) => (
-    <li
-      key={e.id}
-      data-ev={e.id}
-      className={cn(
-        "flex flex-col items-center px-1.5 text-center",
-        below ? "justify-start" : "justify-end",
-      )}
-    >
-      {below && <Stub />}
-      <Thumb e={e} />
-      <p className="mt-1.5 type-kicker text-ink tabular-nums">{e.when}</p>
-      <p className="mt-0.5 line-clamp-3 font-read text-read--1 leading-snug font-medium text-balance text-ink">
-        {e.title}
-      </p>
-      <p className="mt-0.5 line-clamp-1 type-ui-caption text-ink-muted">
-        {e.place}
-      </p>
-      {!below && <Stub />}
-    </li>
-  );
-
-  /**
-   * Right-angle leaders: down from the card to the line's own track in the
-   * strip between cards and map, along it, then straight to the dot. Lines
-   * heading right take tracks nearer the cards the further right their card
-   * sits, lines heading left the reverse, so no two cross.
-   */
-  const lines = (band: Ev[], below: boolean) => {
-    const cards = band.map((e, i) => ({ e, x: colX(i, band.length) }));
-    const right = cards.filter((c) => c.e.x >= c.x).sort((a, b) => a.x - b.x);
-    const left = cards.filter((c) => c.e.x < c.x).sort((a, b) => b.x - a.x);
-    const lane = new Map<string, number>();
-    // further from the cards = lower lane number; the first in each list is deepest
-    right.forEach((c, i) => lane.set(c.e.id, right.length - i));
-    left.forEach((c, i) => lane.set(c.e.id, left.length - i));
-    const n = Math.max(right.length, left.length, 1);
-    const step = (GAP - 14) / (n + 1);
-    return cards.map(({ e, x }) => {
-      const k = lane.get(e.id)!;
-      // lane 1 sits nearest the map
-      const off = 7 + step * (n + 1 - k);
-      const yTrack = below ? H - off : off;
-      const y0 = below ? H : 0;
-      return (
-        <path
-          key={e.id}
-          data-line={e.id}
-          d={`M${x} ${y0}V${yTrack}H${e.x}V${e.y}`}
-          className="stroke-ink-muted"
-          strokeWidth={1}
-          opacity={0.6}
-          fill="none"
-          strokeLinejoin="round"
-          vectorEffect="non-scaling-stroke"
-        />
-      );
-    });
-  };
+  // laptops: a dot per place the reader can hover, tab to or tap; events
+  // too close to point at apart (Rome, five times) share one dot, with a count
+  const spots: { evs: Ev[]; x: number; y: number }[] = [];
+  for (const e of events) {
+    const g = spots.find((g) => Math.hypot(g.x - e.x, g.y - e.y) < 22);
+    if (g) {
+      g.evs.push(e);
+      g.x = g.evs.reduce((t, v) => t + v.x, 0) / g.evs.length;
+      g.y = g.evs.reduce((t, v) => t + v.y, 0) / g.evs.length;
+    } else spots.push({ evs: [e], x: e.x, y: e.y });
+  }
 
   const map = (numbered: boolean) => (
     <svg
       viewBox={numbered ? `${cx0} ${cy0} ${cw} ${ch}` : `0 0 ${W} ${H}`}
+      aria-hidden={!numbered || undefined}
       className="block h-auto w-full"
       role="img"
       aria-label={`World map with ${events.length} events from the same years as ${door.label}, and the Bible's lands marked.`}
@@ -245,10 +183,8 @@ export default async function Page({
           The Bible&rsquo;s story
         </text>
       )}
-      {!numbered && lines(top, false)}
-      {!numbered && lines(bottom, true)}
-      {events.map((e) =>
-        numbered ? (
+      {numbered &&
+        events.map((e) => (
           <g key={e.id}>
             <path
               d={`M${e.x} ${e.y}L${badges[e.n - 1].x} ${badges[e.n - 1].y}`}
@@ -275,18 +211,7 @@ export default async function Page({
               {e.n}
             </text>
           </g>
-        ) : (
-          <circle
-            key={e.id}
-            data-dot={e.id}
-            cx={e.x}
-            cy={e.y}
-            r={5}
-            className="fill-ink stroke-page transition-[r]"
-            strokeWidth={2}
-          />
-        ),
-      )}
+        ))}
     </svg>
   );
 
@@ -295,16 +220,15 @@ export default async function Page({
       <h1 className="type-headline-l">Elsewhere in the world, on a map</h1>
       <div className="mt-2 max-w-prose space-y-2 font-ui text-ink-muted">
         <p>
-          The era&rsquo;s world events on one small world map. The Bible&rsquo;s
-          lands get the ringed mark; each event is a dot, and a thin line runs
-          from it to its card. Northern events hang above the map, southern ones
-          below, each row west to east so the lines never cross. Hover a card to
-          light its line.
+          The era&rsquo;s world events as dots on a small world map, the
+          Bible&rsquo;s lands ringed. Point at a dot, tab to it or tap it, and
+          its card opens beside it. Dots at one spot fan out so each can be
+          reached. A link opens the same events on the Atlas&rsquo;s live map.
         </p>
         <p>
-          Narrower than a laptop, the lines get too cramped, so the dots carry
-          numbers and the cards become a numbered list under the map. Same
-          events as the era pages show today (up to 12, each with a picture).
+          On phones the dots carry numbers and the cards are a numbered list
+          under the map. Same events as the era pages show today (up to 12, each
+          with a picture). Server-drawn: no map library, no tiles.
         </p>
       </div>
       <nav className="mt-4 flex flex-wrap gap-2 font-ui text-sm">
@@ -327,22 +251,116 @@ export default async function Page({
       <section className="mt-8">
         <h2 className="type-headline-s">Elsewhere in the world</h2>
 
-        {/* laptops and up: the infographic */}
-        <div className="wb mt-4 hidden rounded-md border border-rule bg-surface-raised p-4 shadow-raised lg:block">
-          <style>{hover}</style>
-          <ol
-            className="grid"
-            style={{ gridTemplateColumns: `repeat(${top.length}, 1fr)` }}
-          >
-            {top.map((e) => card(e, false))}
-          </ol>
-          {map(false)}
-          <ol
-            className="grid"
-            style={{ gridTemplateColumns: `repeat(${bottom.length}, 1fr)` }}
-          >
-            {bottom.map((e) => card(e, true))}
-          </ol>
+        {/* laptops and up: the map, a dot per event, its card on hover, focus or tap */}
+        <div className="mt-4 hidden lg:block">
+          <div className="relative rounded-md border border-rule bg-surface-raised">
+            {map(false)}
+            <ul>
+              {spots.map(({ evs, x, y }) => {
+                const left = (x / W) * 100;
+                const top = (y / H) * 100;
+                const [e] = evs;
+                const many = evs.length > 1;
+                return (
+                  <li
+                    key={e.id}
+                    className="group absolute focus-within:z-20 hover:z-20"
+                    style={{ left: `${left}%`, top: `${top}%` }}
+                  >
+                    <button
+                      type="button"
+                      aria-label={evs
+                        .map((v) => `${v.when}, ${v.place}: ${v.title}`)
+                        .join(". ")}
+                      className="-mt-3 -ml-3 grid size-6 cursor-pointer place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-ink"
+                    >
+                      {many ? (
+                        <span className="grid size-5 place-items-center rounded-full bg-ink font-ui text-[0.6875rem] font-bold text-page tabular-nums ring-2 ring-page transition-transform group-focus-within:scale-125 group-hover:scale-125">
+                          {evs.length}
+                        </span>
+                      ) : (
+                        <span className="block size-2.5 rounded-full bg-ink ring-2 ring-page transition-transform group-focus-within:scale-150 group-hover:scale-150" />
+                      )}
+                    </button>
+                    <div
+                      className={cn(
+                        "pointer-events-none invisible absolute w-80 rounded-md border border-rule bg-surface-raised p-3 opacity-0 shadow-raised transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100",
+                        top < 45 ? "top-4" : "bottom-4",
+                        left < 20
+                          ? "-left-4"
+                          : left > 80
+                            ? "-right-4"
+                            : "left-0 -translate-x-1/2",
+                      )}
+                    >
+                      {many ? (
+                        <>
+                          <p className="type-kicker text-ink">
+                            {evs.length} events near{" "}
+                            {
+                              evs
+                                .map((v) => v.place.split(",").at(-1)!.trim())
+                                .sort((a, b) => a.length - b.length)[0]
+                            }
+                          </p>
+                          <ul className="mt-2 space-y-2">
+                            {evs.map((v) => (
+                              <li
+                                key={v.id}
+                                className="flex items-center gap-3"
+                              >
+                                <Thumb e={v} small />
+                                <div className="min-w-0">
+                                  <p className="type-kicker text-ink-muted tabular-nums">
+                                    {v.when}
+                                  </p>
+                                  <p className="font-read text-read--1 leading-snug font-medium text-ink">
+                                    {v.title}
+                                  </p>
+                                </div>
+                              </li>
+                            ))}
+                          </ul>
+                        </>
+                      ) : (
+                        <>
+                          <div className="flex items-start gap-3">
+                            <Thumb e={e} />
+                            <div className="min-w-0">
+                              <p className="type-kicker text-ink tabular-nums">
+                                {e.when}
+                              </p>
+                              <p className="mt-0.5 font-read text-read--1 leading-snug font-medium text-balance text-ink">
+                                {e.title}
+                              </p>
+                              <p className="mt-0.5 type-ui-caption text-ink-muted">
+                                {e.place}
+                              </p>
+                            </div>
+                          </div>
+                          <p className="mt-2 line-clamp-4 font-read text-read--1 leading-snug text-pretty text-ink-muted">
+                            {e.text}
+                          </p>
+                        </>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+          <p className="mt-2 flex justify-between type-ui-caption text-ink-muted">
+            <span>
+              {events.length} events from the same years. Point at a dot, tab to
+              it or tap it to read it.
+            </span>
+            <Link
+              href={`/atlas?era=${era}&world=1`}
+              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            >
+              See them in the Atlas
+            </Link>
+          </p>
         </div>
 
         {/* phones and tablets: numbered map and list */}
@@ -374,19 +392,21 @@ export default async function Page({
   );
 }
 
-function Stub() {
-  return <span aria-hidden className="block h-2" />;
-}
-
-function Thumb({ e }: { e: Ev }) {
+function Thumb({ e, small }: { e: Ev; small?: boolean }) {
   return (
-    <span className="relative block size-14 shrink-0 overflow-hidden rounded-full border border-rule bg-surface-sunken">
+    <span
+      className={cn(
+        "relative block shrink-0",
+        small ? "size-10" : "size-14",
+        "overflow-hidden rounded-full border border-rule bg-surface-sunken",
+      )}
+    >
       {e.image && (
         <Image
           src={e.image.src}
           alt={e.image.alt}
           fill
-          sizes="56px"
+          sizes={small ? "40px" : "56px"}
           className="object-cover"
           style={
             e.image.focus
