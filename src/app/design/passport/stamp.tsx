@@ -135,16 +135,20 @@ export const DRAWINGS: Record<string, Drawing> = {
       <path d="M32 24 C30.5 21 32 18 32 15" />
     </>
   ),
+  // Elah: David's shepherd's crook, a stone flying from the sling, and the
+  // five smooth stones from the brook (1 Samuel 17:40)
   elah: () => (
     <>
-      <path d="M16 10 C24 22 26 30 28 38 M24 8 C30 20 33 30 34 38" />
-      <path d="M27 38 Q31 47 36 38 Z" />
-      <circle cx="19" cy="54" r="2.4" />
-      <circle cx="26" cy="56" r="2.4" />
-      <circle cx="33" cy="54" r="2.4" />
-      <circle cx="40" cy="56" r="2.4" />
-      <circle cx="47" cy="54" r="2.4" />
-      <path d="M8 59 Q14 57 20 59 T32 59 T44 59 T56 59" />
+      <path d="M13 52 V20 Q13 10 21 10 Q28 10 28 17" />
+      <circle cx="49" cy="15" r="3.2" />
+      <path d="M26 30 Q35 21 43 18 M30 36 Q39 28 45 23" />
+      <ellipse cx="22" cy="49" rx="3.4" ry="2.4" />
+      <ellipse cx="30" cy="47" rx="3" ry="2.2" />
+      <ellipse cx="38" cy="49" rx="3.4" ry="2.4" />
+      <ellipse cx="46" cy="47" rx="3" ry="2.2" />
+      <ellipse cx="53" cy="49.5" rx="3" ry="2.2" />
+      <path d="M6 56 Q12 54 18 56 T30 56 T42 56 T58 56" />
+      <path d="M12 60.5 Q18 58.5 24 60.5 T36 60.5 T50 60.5" />
     </>
   ),
   davidcity: (paper) => (
