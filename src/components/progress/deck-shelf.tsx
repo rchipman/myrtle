@@ -328,37 +328,72 @@ export function DeckShelf({
     { id: "beyond", label: "Beyond the Bible" },
   ] as const;
   const shown = decks.find((d) => d.id === open);
+  const gotIn = (d: Deck) => d.faces.filter((f) => standing.has(f.idea)).length;
+  const started = decks.filter((d) => gotIn(d) > 0).length;
+  // Only the decks begun, unless asked or none are (Rob, 2026-12-11).
+  const [all, setAll] = useState(false);
+  const showAll = all || started === 0;
   return (
-    <div className="flex flex-wrap gap-x-12 gap-y-10">
-      {shelves.map((era) => {
-        const mine = decks.filter((d) => eraOf(d) === era.id);
-        if (mine.length === 0) return null;
-        return (
-          <section key={era.id} aria-labelledby={`deck-era-${era.id}`}>
-            <h3 id={`deck-era-${era.id}`} className="type-kicker text-ink">
-              {era.label}
-            </h3>
-            <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-6 [&>li>button]:p-0">
-              {mine.map((d) => (
-                <Stack
-                  key={d.id}
-                  deck={d}
-                  got={d.faces.filter((f) => standing.has(f.idea)).length}
-                  onOpen={() => setOpen(d.id)}
-                />
-              ))}
-            </ul>
-          </section>
-        );
-      })}
-      {shown && (
-        <Spread
-          key={shown.id}
-          deck={shown}
-          standing={standing}
-          onClose={() => setOpen(null)}
-        />
+    <div>
+      {started > 0 && started < decks.length && (
+        <div className="mb-8 flex items-center gap-3 font-ui text-sm">
+          <button
+            type="button"
+            role="switch"
+            aria-checked={all}
+            aria-labelledby="deck-all-label"
+            onClick={() => setAll((a) => !a)}
+            className={cn(
+              "inline-flex h-8 w-14 shrink-0 items-center rounded-pill border border-rule bg-surface-raised p-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+              all && "border-ink",
+            )}
+          >
+            <span
+              aria-hidden
+              className={cn(
+                "size-6 rounded-full transition-transform motion-reduce:transition-none",
+                all ? "translate-x-6 bg-ink" : "bg-rule",
+              )}
+            />
+          </button>
+          <span id="deck-all-label">
+            Show the decks you haven&apos;t started ({decks.length - started})
+          </span>
+        </div>
       )}
+      <div className="flex flex-wrap gap-x-12 gap-y-10">
+        {shelves.map((era) => {
+          const mine = decks.filter(
+            (d) => eraOf(d) === era.id && (showAll || gotIn(d) > 0),
+          );
+          if (mine.length === 0) return null;
+          return (
+            <section key={era.id} aria-labelledby={`deck-era-${era.id}`}>
+              <h3 id={`deck-era-${era.id}`} className="type-kicker text-ink">
+                {era.label}
+              </h3>
+              <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-6 [&>li>button]:p-0">
+                {mine.map((d) => (
+                  <Stack
+                    key={d.id}
+                    deck={d}
+                    got={gotIn(d)}
+                    onOpen={() => setOpen(d.id)}
+                  />
+                ))}
+              </ul>
+            </section>
+          );
+        })}
+        {shown && (
+          <Spread
+            key={shown.id}
+            deck={shown}
+            standing={standing}
+            onClose={() => setOpen(null)}
+          />
+        )}
+      </div>
     </div>
   );
 }

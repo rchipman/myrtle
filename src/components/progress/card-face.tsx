@@ -218,7 +218,7 @@ export function FixedFace({
         </p>
         {verse && (
           <figure className="relative mt-[0.6em] pt-[0.6em]">
-            <VerseRule small />
+            <VerseRule small fluid />
             <blockquote
               lang="en"
               className="read-scripture text-[0.9em] leading-snug italic"

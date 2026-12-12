@@ -52,10 +52,14 @@ export const QUOTE_ICONS: Record<QuoteKind, LucideIcon> = {
  */
 export function VerseRule({
   small = false,
+  fluid = false,
   kind = "bible",
   portrait,
 }: {
   small?: boolean;
+  /** Size the icon and gap in em, so it scales with a card whose type
+   * scales with its width (CardFace). */
+  fluid?: boolean;
   kind?: QuoteKind;
   /** A person's quote: their portrait id, shown as a medallion in place of
    * the icon. */
@@ -65,14 +69,20 @@ export function VerseRule({
   return (
     <span
       aria-hidden
-      className="absolute inset-x-0 top-0 flex -translate-y-1/2 items-center gap-3"
+      className={cn(
+        "absolute inset-x-0 top-0 flex -translate-y-1/2 items-center",
+        fluid ? "gap-[0.6em]" : "gap-3",
+      )}
     >
       <span className="h-px flex-1 bg-rule" />
       {portrait && kind === "person" ? (
         <Portrait id={portrait} size={small ? 28 : 36} variant="bust" />
       ) : (
         <Icon
-          className={cn("text-ink-muted", small ? "size-4" : "size-5")}
+          className={cn(
+            "text-ink-muted",
+            fluid ? "size-[0.8em]" : small ? "size-4" : "size-5",
+          )}
           strokeWidth={1.5}
         />
       )}
