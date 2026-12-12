@@ -17,24 +17,21 @@ export const metadata: Metadata = {
 };
 
 /**
- * Mock (Rob, 2026-12-12): an era's "Elsewhere in the world" on a small
- * world map, a dot per event, its card on hover, focus or tap (the leader-line
- * infographic was too busy). A small world map, the Bible's lands marked, a dot for each
- * event, and a leader line from each dot to its card above or below the map.
- * Phones get the map with numbered dots and a numbered list. Dev only;
- * nothing here is wired in.
+ * Mock (Rob, 2026-12-12): an era's "Elsewhere in the world" as numbered
+ * dots on a small world map, the Bible's lands ringed, and the events listed
+ * below by number, on every screen. Pointing at a number opens its card and
+ * marks its row; pointing at a row marks its number. (Tried first: leader
+ * lines to cards round the map, too busy; bare dots with hover cards, nothing
+ * to scan.) Dev only; nothing here is wired in.
  */
 
-/** The window of the world shown: the Americas to Japan, Peru to Scotland. */
+/** The window of the world: the Americas to Japan, Peru to Scotland. */
 const WIN = { west: -130, east: 155, north: 60, south: -40 };
 const W = 1200;
 const S = W / (WIN.east - WIN.west);
-const MAP_H = (WIN.north - WIN.south) * S;
-const GAP = 0;
-const H = MAP_H + GAP * 2;
 const at = (lon: number, lat: number): [number, number] => [
   (lon - WIN.west) * S,
-  GAP + (WIN.north - lat) * S,
+  (WIN.north - lat) * S,
 ];
 /** Where the Bible's story happens, marked on every era's map. */
 const HOLY_LAND: [number, number] = [35.2, 31.8];
@@ -65,6 +62,44 @@ function landPath() {
 }
 
 type Ev = EraDoor["world"][number] & { n: number; x: number; y: number };
+type Pt = { x: number; y: number };
+
+/** Badges of radius r (map units) pushed apart where they crowd. */
+function spread(events: Ev[], r: number): Pt[] {
+  // events at one spot start in a row in number order, so they stay in order
+  const b = events.map((e) => ({ x: e.x, y: e.y }));
+  const groups: number[][] = [];
+  events.forEach((e, i) => {
+    const g = groups.find((g) =>
+      g.some((j) => Math.hypot(events[j].x - e.x, events[j].y - e.y) < r * 2),
+    );
+    if (g) g.push(i);
+    else groups.push([i]);
+  });
+  for (const g of groups) {
+    const cx = g.reduce((t, i) => t + events[i].x, 0) / g.length;
+    const cy = g.reduce((t, i) => t + events[i].y, 0) / g.length;
+    g.forEach((i, k) => {
+      b[i].x = cx + (k - (g.length - 1) / 2) * r * 2.3;
+      b[i].y = cy;
+    });
+  }
+  for (let k = 0; k < 160; k++)
+    for (let i = 0; i < b.length; i++)
+      for (let j = i + 1; j < b.length; j++) {
+        let dx = b[j].x - b[i].x;
+        let dy = b[j].y - b[i].y;
+        let d = Math.hypot(dx, dy);
+        if (d >= r * 2.2) continue;
+        if (d < 0.01) [dx, dy, d] = [Math.cos(i + j), Math.sin(i + j), 1];
+        const push = (r * 2.2 - d) / 2;
+        b[i].x -= (dx / d) * push;
+        b[i].y -= (dy / d) * push;
+        b[j].x += (dx / d) * push;
+        b[j].y += (dy / d) * push;
+      }
+  return b;
+}
 
 export default async function Page({
   searchParams,
@@ -79,9 +114,12 @@ export default async function Page({
   const door = eraDoor(era);
   if (!door) notFound();
 
-  // numbered west to east, the order the eye reads the map
+  // numbered west to east, the order the eye reads the map;
   const events: Ev[] = [...door.world]
-    .sort((a, b) => a.lon - b.lon)
+    // events within 3° share a slot so their numbers run together (Rome)
+    .sort(
+      (a, b) => Math.round(a.lon / 3) - Math.round(b.lon / 3) || b.lat - a.lat,
+    )
     .map((w, i) => {
       const [x, y] = at(w.lon, w.lat);
       return { ...w, n: i + 1, x, y };
@@ -89,146 +127,111 @@ export default async function Page({
   const land = landPath();
   const [hx, hy] = at(...HOLY_LAND);
 
-  // phones: the map cut to the events, numbers big enough to read, pushed
-  // apart where they crowd, each with a tick back to its true spot
+  // the map cut to the events (and the Bible's lands), at least 2:1
   const xs = [...events.map((e) => e.x), hx];
   const ys = [...events.map((e) => e.y), hy];
-  const cx0 = Math.max(0, Math.min(...xs) - 50);
-  const cx1 = Math.min(W, Math.max(...xs) + 50);
-  const cw = cx1 - cx0;
-  const ch = Math.max(cw / 1.5, Math.max(...ys) - Math.min(...ys) + 100);
-  const cy0 = Math.max(0, (Math.min(...ys) + Math.max(...ys)) / 2 - ch / 2);
-  const R = cw * 0.032;
-  const badges = events.map((e) => ({ x: e.x, y: e.y }));
-  for (let k = 0; k < 120; k++)
-    for (let i = 0; i < badges.length; i++)
-      for (let j = i + 1; j < badges.length; j++) {
-        const a = badges[i];
-        const b = badges[j];
-        let dx = b.x - a.x;
-        let dy = b.y - a.y;
-        let d = Math.hypot(dx, dy);
-        if (d >= R * 2.15) continue;
-        if (d < 0.01) [dx, dy, d] = [Math.cos(i + j), Math.sin(i + j), 1];
-        const push = (R * 2.15 - d) / 2;
-        a.x -= (dx / d) * push;
-        a.y -= (dy / d) * push;
-        b.x += (dx / d) * push;
-        b.y += (dy / d) * push;
-      }
+  const x0 = Math.max(0, Math.min(...xs) - 60);
+  const x1 = Math.min(W, Math.max(...xs) + 60);
+  const cw = x1 - x0;
+  const ch = Math.max(cw / 2, Math.max(...ys) - Math.min(...ys) + 120);
+  const y0 = Math.max(0, (Math.min(...ys) + Math.max(...ys)) / 2 - ch / 2);
+  // badges are 24px across on a ~1000px map, 22px on a ~340px phone map
+  const wide = spread(events, (12 / 1000) * cw);
+  const narrow = spread(events, (11 / 340) * cw);
+  const pct = (p: Pt) => ({
+    left: `${((p.x - x0) / cw) * 100}%`,
+    top: `${((p.y - y0) / ch) * 100}%`,
+  });
 
-  // laptops: a dot per place the reader can hover, tab to or tap; events
-  // too close to point at apart (Rome, five times) share one dot, with a count
-  const spots: { evs: Ev[]; x: number; y: number }[] = [];
-  for (const e of events) {
-    const g = spots.find((g) => Math.hypot(g.x - e.x, g.y - e.y) < 22);
-    if (g) {
-      g.evs.push(e);
-      g.x = g.evs.reduce((t, v) => t + v.x, 0) / g.evs.length;
-      g.y = g.evs.reduce((t, v) => t + v.y, 0) / g.evs.length;
-    } else spots.push({ evs: [e], x: e.x, y: e.y });
-  }
+  // pointing at a number marks its row; pointing at a row marks its number
+  const link = events
+    .map(
+      (e) =>
+        `.wm:has([data-ev="${e.id}"]:is(:hover,:focus-within)) [data-row="${e.id}"]{background:var(--color-surface-sunken)}` +
+        `.wm:has([data-row="${e.id}"]:hover) [data-ev="${e.id}"] .badge{scale:1.25}`,
+    )
+    .join("");
 
-  const map = (numbered: boolean) => (
-    <svg
-      viewBox={numbered ? `${cx0} ${cy0} ${cw} ${ch}` : `0 0 ${W} ${H}`}
-      aria-hidden={!numbered || undefined}
-      className="block h-auto w-full"
-      role="img"
-      aria-label={`World map with ${events.length} events from the same years as ${door.label}, and the Bible's lands marked.`}
-    >
-      {/* graticule, every 30 degrees, as on an old chart */}
-      <g className="stroke-rule" strokeWidth={0.6} strokeDasharray="2 5">
-        {[-120, -90, -60, -30, 0, 30, 60, 90, 120, 150].map((lon) => (
+  const ticks = (b: Pt[], className: string) => (
+    <g className={className}>
+      {events.map((e, i) => (
+        <g key={e.id}>
           <path
-            key={lon}
-            d={`M${at(lon, 0)[0]} ${GAP}V${GAP + MAP_H}`}
+            d={`M${e.x} ${e.y}L${b[i].x} ${b[i].y}`}
+            className="stroke-ink"
+            strokeWidth={1}
             vectorEffect="non-scaling-stroke"
           />
-        ))}
-        {[-30, 0, 30].map((lat) => (
-          <path
-            key={lat}
-            d={`M0 ${at(0, lat)[1]}H${W}`}
-            vectorEffect="non-scaling-stroke"
-          />
-        ))}
-      </g>
-      <path
-        d={land}
-        fill="var(--color-map-land)"
-        className="stroke-rule-strong"
-        strokeWidth={0.6}
-        vectorEffect="non-scaling-stroke"
-      />
-      {/* the Bible's lands: the one mark that is not an event */}
-      <circle
-        cx={hx}
-        cy={hy}
-        r={numbered ? R * 1.3 : 20}
-        fill="none"
-        className="stroke-ink"
-        strokeWidth={1}
-        strokeDasharray="3 3"
-      />
-      <circle cx={hx} cy={hy} r={numbered ? R * 0.4 : 6} className="fill-ink" />
-      {!numbered && (
-        <text
-          x={hx + 24}
-          y={hy + 34}
-          className="fill-ink font-ui"
-          fontSize={15}
-          fontWeight={600}
-        >
-          The Bible&rsquo;s story
-        </text>
-      )}
-      {numbered &&
-        events.map((e) => (
-          <g key={e.id}>
-            <path
-              d={`M${e.x} ${e.y}L${badges[e.n - 1].x} ${badges[e.n - 1].y}`}
-              className="stroke-ink"
-              strokeWidth={1}
-              vectorEffect="non-scaling-stroke"
-            />
-            <circle cx={e.x} cy={e.y} r={R * 0.2} className="fill-ink" />
-            <circle
-              cx={badges[e.n - 1].x}
-              cy={badges[e.n - 1].y}
-              r={R}
-              className="fill-ink stroke-page"
-              strokeWidth={R * 0.15}
-            />
-            <text
-              x={badges[e.n - 1].x}
-              y={badges[e.n - 1].y + R * 0.38}
-              textAnchor="middle"
-              className="fill-page font-ui tabular-nums"
-              fontSize={R * 1.1}
-              fontWeight={700}
-            >
-              {e.n}
-            </text>
-          </g>
-        ))}
-    </svg>
+          <circle cx={e.x} cy={e.y} r={cw * 0.004} className="fill-ink" />
+        </g>
+      ))}
+    </g>
   );
+
+  const badge = (e: Ev, p: Pt, withCard: boolean) => {
+    const left = ((p.x - x0) / cw) * 100;
+    const top = ((p.y - y0) / ch) * 100;
+    return (
+      <li
+        key={e.id}
+        data-ev={e.id}
+        className="group absolute focus-within:z-20 hover:z-20"
+        style={pct(p)}
+      >
+        <a
+          href={`#ev-${e.id}`}
+          aria-label={`${e.n}. ${e.when}, ${e.place}: ${e.title}`}
+          className="badge -mt-3 -ml-3 grid size-6 place-items-center rounded-full bg-ink font-ui text-xs font-bold text-page tabular-nums ring-2 ring-page transition-[scale] group-hover:scale-125 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink max-lg:-mt-[11px] max-lg:-ml-[11px] max-lg:size-[22px] max-lg:text-[0.6875rem]"
+        >
+          {e.n}
+        </a>
+        {withCard && (
+          <div
+            className={cn(
+              "pointer-events-none invisible absolute w-80 rounded-md border border-rule bg-surface-raised p-3 opacity-0 shadow-raised transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100",
+              top < 50 ? "top-5" : "bottom-5",
+              left < 22
+                ? "-left-3"
+                : left > 78
+                  ? "-right-3"
+                  : "left-0 -translate-x-1/2",
+            )}
+          >
+            <div className="flex items-start gap-3">
+              <Thumb e={e} />
+              <div className="min-w-0">
+                <p className="type-kicker text-ink tabular-nums">{e.when}</p>
+                <p className="mt-0.5 font-read text-read--1 leading-snug font-medium text-balance text-ink">
+                  {e.title}
+                </p>
+                <p className="mt-0.5 type-ui-caption text-ink-muted">
+                  {e.place}
+                </p>
+              </div>
+            </div>
+            <p className="mt-2 line-clamp-4 font-read text-read--1 leading-snug text-pretty text-ink-muted">
+              {e.text}
+            </p>
+          </div>
+        )}
+      </li>
+    );
+  };
 
   return (
     <main className="mx-auto max-w-6xl px-6 py-10">
       <h1 className="type-headline-l">Elsewhere in the world, on a map</h1>
       <div className="mt-2 max-w-prose space-y-2 font-ui text-ink-muted">
         <p>
-          The era&rsquo;s world events as dots on a small world map, the
-          Bible&rsquo;s lands ringed. Point at a dot, tab to it or tap it, and
-          its card opens beside it. Dots at one spot fan out so each can be
-          reached. A link opens the same events on the Atlas&rsquo;s live map.
+          One layout on every screen: the era&rsquo;s world events as numbered
+          dots on a small world map, the Bible&rsquo;s lands ringed, and the
+          events listed below by number. Where numbers crowd they move apart,
+          each with a short tick back to its true spot.
         </p>
         <p>
-          On phones the dots carry numbers and the cards are a numbered list
-          under the map. Same events as the era pages show today (up to 12, each
-          with a picture). Server-drawn: no map library, no tiles.
+          On a laptop, point at a number (or tab to it) and its card opens there
+          while its row is marked below; point at a row and its number grows. On
+          a phone, tapping a number jumps to its row.
         </p>
       </div>
       <nav className="mt-4 flex flex-wrap gap-2 font-ui text-sm">
@@ -248,145 +251,99 @@ export default async function Page({
         ))}
       </nav>
 
-      <section className="mt-8">
+      <section className="wm mt-8">
+        <style>{link}</style>
         <h2 className="type-headline-s">Elsewhere in the world</h2>
-
-        {/* laptops and up: the map, a dot per event, its card on hover, focus or tap */}
-        <div className="mt-4 hidden lg:block">
-          <div className="relative rounded-md border border-rule bg-surface-raised">
-            {map(false)}
-            <ul>
-              {spots.map(({ evs, x, y }) => {
-                const left = (x / W) * 100;
-                const top = (y / H) * 100;
-                const [e] = evs;
-                const many = evs.length > 1;
-                return (
-                  <li
-                    key={e.id}
-                    className="group absolute focus-within:z-20 hover:z-20"
-                    style={{ left: `${left}%`, top: `${top}%` }}
-                  >
-                    <button
-                      type="button"
-                      aria-label={evs
-                        .map((v) => `${v.when}, ${v.place}: ${v.title}`)
-                        .join(". ")}
-                      className="-mt-3 -ml-3 grid size-6 cursor-pointer place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-ink"
-                    >
-                      {many ? (
-                        <span className="grid size-5 place-items-center rounded-full bg-ink font-ui text-[0.6875rem] font-bold text-page tabular-nums ring-2 ring-page transition-transform group-focus-within:scale-125 group-hover:scale-125">
-                          {evs.length}
-                        </span>
-                      ) : (
-                        <span className="block size-2.5 rounded-full bg-ink ring-2 ring-page transition-transform group-focus-within:scale-150 group-hover:scale-150" />
-                      )}
-                    </button>
-                    <div
-                      className={cn(
-                        "pointer-events-none invisible absolute w-80 rounded-md border border-rule bg-surface-raised p-3 opacity-0 shadow-raised transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100",
-                        top < 45 ? "top-4" : "bottom-4",
-                        left < 20
-                          ? "-left-4"
-                          : left > 80
-                            ? "-right-4"
-                            : "left-0 -translate-x-1/2",
-                      )}
-                    >
-                      {many ? (
-                        <>
-                          <p className="type-kicker text-ink">
-                            {evs.length} events near{" "}
-                            {
-                              evs
-                                .map((v) => v.place.split(",").at(-1)!.trim())
-                                .sort((a, b) => a.length - b.length)[0]
-                            }
-                          </p>
-                          <ul className="mt-2 space-y-2">
-                            {evs.map((v) => (
-                              <li
-                                key={v.id}
-                                className="flex items-center gap-3"
-                              >
-                                <Thumb e={v} small />
-                                <div className="min-w-0">
-                                  <p className="type-kicker text-ink-muted tabular-nums">
-                                    {v.when}
-                                  </p>
-                                  <p className="font-read text-read--1 leading-snug font-medium text-ink">
-                                    {v.title}
-                                  </p>
-                                </div>
-                              </li>
-                            ))}
-                          </ul>
-                        </>
-                      ) : (
-                        <>
-                          <div className="flex items-start gap-3">
-                            <Thumb e={e} />
-                            <div className="min-w-0">
-                              <p className="type-kicker text-ink tabular-nums">
-                                {e.when}
-                              </p>
-                              <p className="mt-0.5 font-read text-read--1 leading-snug font-medium text-balance text-ink">
-                                {e.title}
-                              </p>
-                              <p className="mt-0.5 type-ui-caption text-ink-muted">
-                                {e.place}
-                              </p>
-                            </div>
-                          </div>
-                          <p className="mt-2 line-clamp-4 font-read text-read--1 leading-snug text-pretty text-ink-muted">
-                            {e.text}
-                          </p>
-                        </>
-                      )}
-                    </div>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-          <p className="mt-2 flex justify-between type-ui-caption text-ink-muted">
-            <span>
-              {events.length} events from the same years. Point at a dot, tab to
-              it or tap it to read it.
-            </span>
-            <Link
-              href={`/atlas?era=${era}&world=1`}
-              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+        <div
+          className="relative mt-4 rounded-md border border-rule bg-surface-raised"
+          style={{ aspectRatio: `${cw} / ${ch}` }}
+        >
+          <svg
+            viewBox={`${x0} ${y0} ${cw} ${ch}`}
+            className="absolute inset-0 size-full overflow-hidden rounded-md"
+            aria-hidden
+          >
+            <g className="stroke-rule" strokeWidth={0.6} strokeDasharray="2 5">
+              {[-120, -90, -60, -30, 0, 30, 60, 90, 120, 150].map((lon) => (
+                <path
+                  key={lon}
+                  d={`M${at(lon, 0)[0]} 0V${at(0, WIN.south)[1]}`}
+                  vectorEffect="non-scaling-stroke"
+                />
+              ))}
+              {[-30, 0, 30].map((lat) => (
+                <path
+                  key={lat}
+                  d={`M0 ${at(0, lat)[1]}H${W}`}
+                  vectorEffect="non-scaling-stroke"
+                />
+              ))}
+            </g>
+            <path
+              d={land}
+              fill="var(--color-map-land)"
+              className="stroke-rule-strong"
+              strokeWidth={0.6}
+              vectorEffect="non-scaling-stroke"
+            />
+            {/* the Bible's lands: the one mark that is not an event */}
+            <circle
+              cx={hx}
+              cy={hy}
+              r={cw * 0.022}
+              fill="none"
+              className="stroke-ink"
+              strokeWidth={1}
+              strokeDasharray="3 3"
+              vectorEffect="non-scaling-stroke"
+            />
+            <circle cx={hx} cy={hy} r={cw * 0.006} className="fill-ink" />
+            {ticks(wide, "max-lg:hidden")}
+            {ticks(narrow, "lg:hidden")}
+          </svg>
+          <ul className="max-lg:hidden">
+            {events.map((e, i) => badge(e, wide[i], true))}
+          </ul>
+          <ul className="lg:hidden">
+            {events.map((e, i) => badge(e, narrow[i], false))}
+          </ul>
+        </div>
+        <p className="mt-2 flex flex-wrap justify-between gap-2 type-ui-caption text-ink-muted">
+          <span className="inline-flex items-center gap-1.5">
+            <span className="inline-block size-3 rounded-full border border-dashed border-ink" />
+            The Bible&rsquo;s story
+          </span>
+          <Link
+            href={`/atlas?era=${era}&world=1`}
+            className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          >
+            See them in the Atlas
+          </Link>
+        </p>
+        <ol className="mt-4 grid grid-cols-1 gap-1 md:grid-cols-2 lg:grid-cols-3">
+          {events.map((e) => (
+            <li
+              key={e.id}
+              id={`ev-${e.id}`}
+              data-row={e.id}
+              className="flex scroll-mt-28 items-center gap-3 rounded-md p-2 transition-colors"
             >
-              See them in the Atlas
-            </Link>
-          </p>
-        </div>
-
-        {/* phones and tablets: numbered map and list */}
-        <div className="mt-4 lg:hidden">
-          <div className="overflow-hidden rounded-md border border-rule bg-surface-raised">
-            {map(true)}
-          </div>
-          <ol className="mt-4 space-y-3">
-            {events.map((e) => (
-              <li key={e.id} className="flex items-center gap-3">
-                <span className="grid size-7 shrink-0 place-items-center rounded-full bg-ink font-ui text-sm font-bold text-page tabular-nums">
-                  {e.n}
-                </span>
-                <Thumb e={e} />
-                <div className="min-w-0">
-                  <p className="type-kicker text-ink tabular-nums">
-                    {e.when} · {e.place}
-                  </p>
-                  <p className="font-read text-read--1 leading-snug font-medium text-ink">
-                    {e.title}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </div>
+              <span className="grid size-6 shrink-0 place-items-center rounded-full bg-ink font-ui text-xs font-bold text-page tabular-nums">
+                {e.n}
+              </span>
+              <Thumb e={e} />
+              <div className="min-w-0">
+                <p className="type-kicker text-ink tabular-nums">{e.when}</p>
+                <p className="font-read text-read--1 leading-snug font-medium text-balance text-ink">
+                  {e.title}
+                </p>
+                <p className="truncate type-ui-caption text-ink-muted">
+                  {e.place}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
       </section>
     </main>
   );
