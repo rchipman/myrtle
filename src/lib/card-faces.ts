@@ -64,6 +64,7 @@ export function buildCardFace({
     verse: {
       text: quote.text,
       refLabel: refLabel(quote.ref),
+      ref: quote.ref,
       ...(segments && { segments }),
     },
     translation: quote.translation,

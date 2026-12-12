@@ -20,6 +20,8 @@ export type CardFace = {
   verse: {
     text: string;
     refLabel: string;
+    /** The reference as the content gives it, for the other translation and the audio. */
+    ref?: string;
     /** Words of God and of Jesus in the verse, for the gold. */
     segments?: SpeechSegment[];
   };

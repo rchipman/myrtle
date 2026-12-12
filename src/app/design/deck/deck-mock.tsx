@@ -2,9 +2,8 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { CardBack } from "@/components/myrtle/card-back";
-import type { CardFaceDisplay } from "@/lib/card-faces";
 import type { CardBackView } from "@/lib/content/card-back";
-import { FixedFace } from "./card-face";
+import { FixedFace, type DeckFace } from "./card-face";
 
 type Motion = "flip" | "lift" | "tip" | "snap";
 
@@ -75,7 +74,7 @@ function FlipCard({
   onToggle,
   dealDelay,
 }: {
-  face: CardFaceDisplay;
+  face: DeckFace;
   back: CardBackView;
   width: number;
   up: boolean;
@@ -86,6 +85,10 @@ function FlipCard({
 }) {
   const m = MOTIONS[motion];
   const [turns, setTurns] = useState(0);
+  const turn = () => {
+    setTurns((t) => t + 1);
+    onToggle();
+  };
   return (
     <div
       className="deck-anim"
@@ -97,15 +100,19 @@ function FlipCard({
           : undefined
       }
     >
-      <button
-        type="button"
+      {/* Not a <button>: the face holds its own buttons (listen, BSB/KJV). */}
+      <div
+        role="button"
+        tabIndex={0}
         aria-pressed={up}
         aria-label={`${face.title}: turn ${up ? "face down" : "face up"}`}
-        onClick={() => {
-          setTurns((t) => t + 1);
-          onToggle();
+        onClick={turn}
+        onKeyDown={(e) => {
+          if (e.key !== "Enter" && e.key !== " ") return;
+          e.preventDefault();
+          turn();
         }}
-        className="block rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
+        className="block cursor-pointer rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
         style={{
           width,
           perspective: width * 5,
@@ -123,10 +130,14 @@ function FlipCard({
             transition: `transform ${m.ms}ms ${m.ease}`,
           }}
         >
-          <div style={{ gridArea: "1/1", backfaceVisibility: "hidden" }}>
+          <div
+            inert={up}
+            style={{ gridArea: "1/1", backfaceVisibility: "hidden" }}
+          >
             <CardBack back={back} width={width} />
           </div>
           <div
+            inert={!up}
             style={{
               gridArea: "1/1",
               backfaceVisibility: "hidden",
@@ -136,7 +147,7 @@ function FlipCard({
             <FixedFace face={face} width={width} verse={verse} />
           </div>
         </div>
-      </button>
+      </div>
     </div>
   );
 }
@@ -181,7 +192,7 @@ export function DeckMock({
   books,
   backs,
 }: {
-  faces: CardFaceDisplay[];
+  faces: DeckFace[];
   books: { id: string; title: string }[];
   backs: Record<string, CardBackView>;
 }) {
@@ -199,7 +210,7 @@ export function DeckMock({
     [faces, book],
   );
   const back = backs[book];
-  const key = (f: CardFaceDisplay) => `${f.book}/${f.idea}`;
+  const key = (f: DeckFace) => `${f.book}/${f.idea}`;
 
   const choose = (id: string) => {
     setBook(id);

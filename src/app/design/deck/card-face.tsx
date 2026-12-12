@@ -5,10 +5,31 @@ import { ChevronDown } from "lucide-react";
 import { useLayoutEffect, useRef, useState } from "react";
 import { bookSketchSrc } from "@/components/myrtle/era-sketch";
 import { Sprig } from "@/components/myrtle/ornament";
+import { ListenButton, type Listen } from "@/components/myrtle/quote-block";
+import {
+  TranslationSwitch,
+  useTranslation,
+} from "@/components/myrtle/translation-switch";
 import { SpeechText } from "@/components/myrtle/speech-text";
 import { VerseRule } from "@/components/myrtle/verse-rule";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { cn } from "@/lib/cn";
+import type { Translation } from "@/lib/content/schema";
+import type { SpeechSegment } from "@/lib/speech";
+
+/**
+ * A face with its verse heard aloud and in the other translation
+ * (quoteExtras, server-side), for the switch and the headphones in the foot.
+ */
+export type DeckFace = CardFaceDisplay & {
+  listen?: Listen;
+  alt?: {
+    translation: Translation;
+    text: string;
+    segments?: SpeechSegment[];
+    listen?: Listen;
+  };
+};
 
 /**
  * The key-idea card's face at one fixed size (5:7), so it can share a flip
@@ -23,6 +44,10 @@ import { cn } from "@/lib/cn";
  * The portrait sits in a gilt ring on a gilt rule that the ring breaks, with
  * no soft edge (Rob, 2026-12-11), and the book's sketch, the one on its
  * overview, shows faintly along the foot (hidden with AI art off).
+ *
+ * The foot carries the verse's headphones and a BSB/KJV switch (Rob,
+ * 2026-12-11), following the reader's site-wide choice until flipped here.
+ * A tap on either does not turn the card over.
  */
 export function FixedFace({
   face,
@@ -33,7 +58,7 @@ export function FixedFace({
   scene = true,
   className,
 }: {
-  face: CardFaceDisplay;
+  face: DeckFace;
   width: number;
   verse?: boolean;
   onFit?: (fits: boolean) => void;
@@ -45,13 +70,21 @@ export function FixedFace({
   const body = useRef<HTMLDivElement>(null);
   const [fits, setFits] = useState(true);
   const [atEnd, setAtEnd] = useState(false);
+  const global = useTranslation();
+  const [pick, setPick] = useState<Translation | null>(null);
+  const alt = face.alt;
+  const shown = alt ? (pick ?? global) : face.translation;
+  const words =
+    alt && shown === alt.translation
+      ? alt
+      : { ...face.verse, translation: face.translation, listen: face.listen };
   useLayoutEffect(() => {
     const el = body.current;
     if (!el) return;
     const ok = el.scrollHeight <= el.clientHeight + 1;
     setFits(ok);
     onFit?.(ok);
-  }, [face, width, verse, onFit]);
+  }, [face, width, verse, onFit, shown]);
 
   const art = Math.round(width * 0.22);
   return (
@@ -120,9 +153,13 @@ export function FixedFace({
             "color-mix(in srgb, var(--gilt) 60%, transparent) transparent",
         }}
       >
-        <p className="type-kicker text-ink" style={{ fontSize: "0.95em" }}>
-          {face.bookTitle}
-          {face.arcTitle && ` · ${face.arcTitle}`}
+        {/* The arc alone: the verse's reference and the deck's back name the
+            book (Rob, 2026-12-11). Beyond cards have no arc: their era. */}
+        <p
+          className="type-kicker leading-tight text-ink"
+          style={{ fontSize: "0.95em" }}
+        >
+          {face.arcTitle ?? face.bookTitle}
         </p>
         <h3 className="mt-[0.2em] font-reading text-[1.15em] leading-tight font-medium text-balance">
           {face.title}
@@ -138,10 +175,7 @@ export function FixedFace({
               className="read-scripture text-[0.9em] leading-snug italic"
             >
               <p>
-                <SpeechText
-                  text={face.verse.text}
-                  segments={face.verse.segments}
-                />
+                <SpeechText text={words.text} segments={words.segments} />
               </p>
             </blockquote>
           </figure>
@@ -149,12 +183,34 @@ export function FixedFace({
       </div>
       <footer className="relative shrink-0 pt-[0.5em]">
         {verse && (
-          <p className="pb-[0.35em] font-ui text-[0.68em] text-ink-muted">
+          <div
+            className="flex items-center gap-[0.4em] pb-[0.35em] font-ui text-[0.68em] text-ink-muted"
+            // the controls work without turning the card over
+            onClick={(e) => e.stopPropagation()}
+            onKeyDown={(e) => e.stopPropagation()}
+          >
             <cite className="font-semibold text-ink not-italic">
               {face.verse.refLabel}
-            </cite>{" "}
-            ({face.translation})
-          </p>
+            </cite>
+            {!alt && <span>({face.translation})</span>}
+            {words.listen && (
+              <ListenButton
+                key={shown}
+                compact
+                listen={words.listen}
+                label={face.verse.refLabel}
+              />
+            )}
+            {alt && (
+              <TranslationSwitch
+                fluid
+                label={`Translation for ${face.verse.refLabel}`}
+                value={shown}
+                onChange={setPick}
+                className="ml-auto"
+              />
+            )}
+          </div>
         )}
         <div className="flex items-center gap-[0.3em] text-gilt">
           <span className="h-px flex-1 bg-gilt/70" />
@@ -164,7 +220,7 @@ export function FixedFace({
         {!fits && !atEnd && (
           <ChevronDown
             aria-hidden
-            className="absolute right-0 bottom-[0.9em] size-[0.9em] animate-bounce text-ink-muted motion-reduce:animate-none"
+            className="absolute -top-[0.9em] left-1/2 -ml-[0.55em] size-[1.1em] animate-bounce rounded-full bg-surface-raised p-[0.1em] text-ink-muted shadow-sm motion-reduce:animate-none"
           />
         )}
       </footer>

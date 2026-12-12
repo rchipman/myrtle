@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { displayFace } from "@/lib/card-faces";
 import { cardBack } from "@/lib/content/card-back";
+import { quoteExtras } from "@/lib/content/quote-listen";
 import { cardFaces, visibleBooks } from "@/lib/content/site-content";
 import { DeckMock } from "./deck-mock";
 
@@ -13,7 +14,22 @@ import { DeckMock } from "./deck-mock";
  */
 export default function Page() {
   if (process.env.NODE_ENV === "production") notFound();
-  const faces = cardFaces().map(displayFace);
+  // Each verse heard aloud and in the other translation, for the card's foot.
+  const faces = cardFaces()
+    .map(displayFace)
+    .map((f) => {
+      if (!f.verse.ref) return f;
+      const x = quoteExtras({
+        ref: f.verse.ref,
+        translation: f.translation,
+        text: f.verse.text,
+      });
+      return {
+        ...f,
+        ...(x.listen && { listen: x.listen }),
+        ...(x.alt && { alt: x.alt }),
+      };
+    });
   const books = visibleBooks().map((b) => ({ id: b.id, title: b.title }));
   const backs = Object.fromEntries(books.map((b) => [b.id, cardBack(b.id)]));
   return (

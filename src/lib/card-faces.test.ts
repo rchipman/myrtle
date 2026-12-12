@@ -48,7 +48,11 @@ const portrait: CardImage = {
 describe("buildCardFace", () => {
   it("builds the face from card.quote, the arc and the quiz", () => {
     const f = buildCardFace({ book, idea, quiz })!;
-    expect(f.verse).toEqual({ text: "Second quote.", refLabel: "Ruth 4:10" });
+    expect(f.verse).toEqual({
+      text: "Second quote.",
+      refLabel: "Ruth 4:10",
+      ref: "Ruth 4:10",
+    });
     expect(f.translation).toBe("BSB");
     expect(f.arcTitle).toBe("Redeemed");
     expect(f.bookTitle).toBe("Ruth");

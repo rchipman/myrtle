@@ -36,7 +36,7 @@ export type QuoteView = {
 };
 
 /** The shape of quoteListen (src/lib/content/quote-listen.ts). */
-type Listen = {
+export type Listen = {
   src: string;
   narrator: string;
   start: number;
@@ -194,7 +194,18 @@ let stopCurrent: (() => void) | null = null;
  * mix from the reading player: the narration's level, and the music and
  * scene sounds of that stretch of the chapter (Rob, 2026-12-09).
  */
-function ListenButton({ listen, label }: { listen: Listen; label: string }) {
+export function ListenButton({
+  listen,
+  label,
+  compact = false,
+  className,
+}: {
+  listen: Listen;
+  label: string;
+  /** The headphones alone, sized to the text around it (the card's foot). */
+  compact?: boolean;
+  className?: string;
+}) {
   const el = useRef<HTMLAudioElement | null>(null);
   const [playing, setPlaying] = useState(false);
   const [mix, setMix] = useState<Mix | null>(null);
@@ -259,14 +270,22 @@ function ListenButton({ listen, label }: { listen: Listen; label: string }) {
       aria-pressed={playing}
       aria-label={`${playing ? "Stop" : "Listen to"} ${label}`}
       title={`Read by ${listen.narrator}`}
-      className="inline-flex items-center gap-1 rounded-full px-1.5 py-0.5 text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+      className={cn(
+        "inline-flex items-center gap-1 rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+        compact ? "p-[0.3em]" : "px-1.5 py-0.5",
+        playing && compact && "text-ink",
+        className,
+      )}
     >
       {playing ? (
-        <Pause aria-hidden className="size-3.5" />
+        <Pause aria-hidden className={compact ? "size-[1.25em]" : "size-3.5"} />
       ) : (
-        <Headphones aria-hidden className="size-3.5" />
+        <Headphones
+          aria-hidden
+          className={compact ? "size-[1.25em]" : "size-3.5"}
+        />
       )}
-      {playing ? "Stop" : "Listen"}
+      {!compact && (playing ? "Stop" : "Listen")}
     </button>
   );
 }
