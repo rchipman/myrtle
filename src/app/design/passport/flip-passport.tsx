@@ -370,13 +370,13 @@ function shade(angle: number, hue: number, sat: number, light: number) {
 // lines laid out once and slid along strip by strip so it wraps unbroken.
 // On the flat tops it is end grain: rings, set off-centre like a real cut.
 const GRAIN_SIDE = [
-  "repeating-linear-gradient(90deg, rgba(50,22,6,0) 0 1.6px, rgba(50,22,6,.24) 1.6px 2.2px, rgba(50,22,6,0) 2.2px 4.1px, rgba(50,22,6,.13) 4.1px 4.6px, rgba(50,22,6,0) 4.6px 7.3px)",
-  "repeating-linear-gradient(90deg, rgba(255,225,180,0) 0 5px, rgba(255,225,180,.12) 5px 6.6px, rgba(255,225,180,0) 6.6px 11.9px)",
-  "repeating-linear-gradient(90deg, rgba(50,22,6,0) 0 13px, rgba(50,22,6,.18) 13px 14.8px, rgba(50,22,6,0) 14.8px 29px)",
+  "repeating-linear-gradient(90deg, rgba(50,22,6,0) 0 1.6px, rgba(50,22,6,0.108) 1.6px 2.2px, rgba(50,22,6,0) 2.2px 4.1px, rgba(50,22,6,0.059) 4.1px 4.6px, rgba(50,22,6,0) 4.6px 7.3px)",
+  "repeating-linear-gradient(90deg, rgba(255,225,180,0) 0 5px, rgba(255,225,180,0.054) 5px 6.6px, rgba(255,225,180,0) 6.6px 11.9px)",
+  "repeating-linear-gradient(90deg, rgba(50,22,6,0) 0 13px, rgba(50,22,6,0.081) 13px 14.8px, rgba(50,22,6,0) 14.8px 29px)",
 ].join(", ");
 const GRAIN_END = [
-  "repeating-radial-gradient(ellipse 120% 100% at 30% 68%, rgba(50,22,6,0) 0 1.8px, rgba(50,22,6,.17) 2.2px 2.7px, rgba(50,22,6,0) 3.1px 4.4px)",
-  "repeating-radial-gradient(ellipse 120% 100% at 30% 68%, rgba(255,225,180,0) 0 5px, rgba(255,225,180,.08) 5.5px 7px, rgba(255,225,180,0) 7.5px 11px)",
+  "repeating-radial-gradient(ellipse 120% 100% at 30% 68%, rgba(50,22,6,0) 0 1.8px, rgba(50,22,6,0.077) 2.2px 2.7px, rgba(50,22,6,0) 3.1px 4.4px)",
+  "repeating-radial-gradient(ellipse 120% 100% at 30% 68%, rgba(255,225,180,0) 0 5px, rgba(255,225,180,0.036) 5.5px 7px, rgba(255,225,180,0) 7.5px 11px)",
 ].join(", ");
 
 /** A round post standing up off the page: strips round the side, a disc on top. */
