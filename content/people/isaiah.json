@@ -29,11 +29,164 @@
       "text": "Isaiah was active in Jerusalem in the second half of the 8th century BC, while Assyria was the great power.",
       "certainty": "consensus",
       "sources": ["wikipedia-isaiah"]
+    },
+    {
+      "text": "In the year King Uzziah died, Isaiah saw the Lord on a throne in the temple and answered, Here am I. Send me!",
+      "certainty": "scripture",
+      "refs": ["Isa 6:1-8"],
+      "section": "story"
+    },
+    {
+      "text": "Isaiah's wife is called the prophetess, and his sons were given sign names, Shear-jashub and Maher-shalal-hash-baz.",
+      "certainty": "scripture",
+      "refs": ["Isa 7:3", "Isa 8:3"],
+      "section": "family"
+    },
+    {
+      "text": "Isaiah told Hezekiah that God had heard his prayer about Sennacherib king of Assyria.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:20"],
+      "section": "story"
+    },
+    {
+      "text": "Isaiah walked naked and barefoot for three years as a sign against Egypt and Cush.",
+      "certainty": "scripture",
+      "refs": ["Isa 20:2-3"],
+      "section": "character"
+    },
+    {
+      "text": "The Talmud says Isaiah was sawn in two on the orders of King Manasseh; the Ascension of Isaiah, a later Christian text, also tells of his martyrdom.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-isaiah"],
+      "section": "end"
+    },
+    {
+      "text": "Who wrote the book of Isaiah is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-deutero-isaiah", "wikipedia-book-of-isaiah"],
+      "section": "words",
+      "positions": [
+        {
+          "label": "One prophet",
+          "text": "Jewish and Christian tradition held that Isaiah son of Amoz wrote all 66 chapters. Few scholars today hold this, though many now stress the book's unity.",
+          "sources": ["wikipedia-isaiah", "wikipedia-book-of-isaiah"]
+        },
+        {
+          "label": "Several hands",
+          "text": "Since Johann Döderlein in 1775, most scholars have seen chapters 40 to 55 as the work of a later prophet near the end of the Babylonian exile, and 56 to 66 as later still.",
+          "sources": ["wikipedia-deutero-isaiah", "wikipedia-book-of-isaiah"]
+        }
+      ]
+    },
+    {
+      "text": "A clay seal impression found in Jerusalem may name the prophet Isaiah, but the reading is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-isaiah-bulla"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "The prophet's seal",
+          "text": "Eilat Mazar and others read it as belonging to Isaiah the prophet, found near a seal of King Hezekiah.",
+          "sources": ["wikipedia-isaiah-bulla"]
+        },
+        {
+          "label": "Too broken to tell",
+          "text": "Christopher Rollston notes that Isaiah was a common name and the surviving letters do not clearly spell prophet, so the seal may belong to another Isaiah.",
+          "sources": ["wikipedia-isaiah-bulla"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["Isa 1:1", "Isa 6:1-8", "Isa 7:1-14"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Isaiah is the prophet of Jerusalem who saw the Lord on a throne and answered, “Here am I. Send me!” (Isaiah 6:8). He advised the kings of Judah through the threat of Assyria. The book that bears his name is one of the most quoted in the New Testament. Many scholars think its later chapters come from prophets who followed him.[^wikipedia-deutero-isaiah]"
+      ],
+      "when-where": [
+        "Isaiah lived in Jerusalem and worked under four kings of Judah: Uzziah, Jotham, Ahaz and Hezekiah (Isaiah 1:1). He probably began in the 740s BC and may have prophesied for as long as 64 years.[^wikipedia-isaiah]",
+        "His time was ruled by the rise of Assyria. He lived through the fall of the northern kingdom and Sennacherib's march on Judah, about 701 BC.[^wikipedia-sennacherib]"
+      ],
+      "family": [
+        "Isaiah was the son of Amoz (Isaiah 1:1). His wife is called “the prophetess” (Isaiah 8:3).[^wikipedia-isaiah]",
+        "Two of his sons carried messages in their names. Shear-jashub (Isaiah 7:3) means “a remnant will return”, words Isaiah uses again in Isaiah 10:21.[^wikipedia-isaiah] Maher-shalal-hash-baz was named as a sign that Assyria would soon plunder Judah's enemies (Isaiah 8:3-4)."
+      ],
+      "role": [
+        "Isaiah is a prophet and a royal adviser. He met kings face to face, warned them, and comforted them. He told Ahaz to trust God instead of foreign allies (Isaiah 7), and he stood by Hezekiah when Assyria came (2 Kings 19).",
+        "He also wrote history: Chronicles says he recorded the acts of King Uzziah and of Hezekiah (2 Chronicles 26:22; 32:32)."
+      ],
+      "story": [
+        "“In the year that King Uzziah died”, Isaiah saw the Lord in the temple (Isaiah 6:1). He cried that he was “a man of unclean lips”, and a seraph touched his mouth with a burning coal (Isaiah 6:5-7). Then he heard God ask whom to send.",
+        "When Syria and Israel threatened Jerusalem, he gave King Ahaz the sign of a child named Immanuel (Isaiah 7:14). Later, when Sennacherib's army stood before Jerusalem, Isaiah told Hezekiah that God had heard his prayer (2 Kings 19:20). He also told the sick king he would recover, with a shadow on the steps going back as a sign (2 Kings 20:1-11)."
+      ],
+      "words": [
+        "Isaiah's words are some of the best known in the Bible: “They will beat their swords into plowshares” (Isaiah 2:4) and “For unto us a child is born” (Isaiah 9:6). Later chapters open with “Comfort, comfort My people” (Isaiah 40:1).",
+        "Tradition credits him with the whole book. Since the late 1700s, most scholars have seen chapters 40 to 55 and 56 to 66 as the work of later prophets, partly because they name Cyrus of Persia, who rose to power about 559 BC (Isaiah 45:1).[^wikipedia-deutero-isaiah][^wikipedia-book-of-isaiah]"
+      ],
+      "character": [
+        "Isaiah is bold and willing. He volunteers for God's errand before he knows what it is (Isaiah 6:8). He also acted out his message: for three years he went “naked and barefoot” as a sign against Egypt (Isaiah 20:2-3).",
+        "He was at home in the royal court, yet he spoke up for “the fatherless” and “the widow” and against empty worship (Isaiah 1:11-17)."
+      ],
+      "end": [
+        "The Bible does not tell how Isaiah died. The Talmud says King Manasseh had him sawn in two.[^wikipedia-isaiah] The Ascension of Isaiah, a Christian text written between the late 1st and early 3rd centuries, also tells of his martyrdom.[^wikipedia-isaiah]",
+        "Hebrews mentions people of faith who were “sawed in two” (Hebrews 11:37), and many readers link that line to Isaiah."
+      ],
+      "later": [
+        "Jesus read from the scroll of Isaiah in the synagogue at Nazareth (Luke 4:17-18). The gospels hear John the Baptist in Isaiah's “voice of one calling in the wilderness” (Matthew 3:3). The earliest Christians read the suffering servant of Isaiah 53 as a picture of Jesus' death (Acts 8:30-35).[^wikipedia-book-of-isaiah]",
+        "Isaiah is not named in the Quran, but Muslim writings honor him as a prophet.[^wikipedia-isaiah]"
+      ],
+      "outside": [
+        "The Great Isaiah Scroll, found at Qumran in 1947, is a complete copy of the book made about 125 BC. Written on 17 sheets and about 24 feet long, it is about a thousand years older than the copies known before.[^wikipedia-great-isaiah-scroll]",
+        "In 2018 Eilat Mazar published a small clay seal impression found in Jerusalem, near one of King Hezekiah. It reads “belonging to Isaiah” and may add “prophet”, but part of the word is missing, and scholars disagree.[^wikipedia-isaiah-bulla]"
+      ],
+      "art": [
+        "Michelangelo painted Isaiah among the prophets on the Sistine Chapel ceiling in Rome.[^wikipedia-isaiah] The Great Isaiah Scroll is shown today at the Shrine of the Book in the Israel Museum, Jerusalem.[^wikipedia-great-isaiah-scroll]"
+      ],
+      "questions": [
+        "Isaiah said “Send me!” before he knew the task. What makes someone that willing?",
+        "Why might the picture of swords beaten into plowshares still speak to people today?",
+        "Does it change how you read the book to know scholars debate who wrote its later chapters?"
+      ]
+    },
+    "hover": {
+      "role": "Prophet to Judah's kings",
+      "when-where": "Jerusalem, 8th century BC",
+      "story": "Saw the Lord; said Send me"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "4",
+          "label": "kings of Judah in his time (Isaiah 1:1)",
+          "source": "wikipedia-isaiah"
+        }
+      ],
+      "outside": [
+        {
+          "value": "~125 BC",
+          "label": "Great Isaiah Scroll copied",
+          "source": "wikipedia-great-isaiah-scroll"
+        },
+        {
+          "value": "24 ft",
+          "label": "length of the scroll",
+          "source": "wikipedia-great-isaiah-scroll"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Is this Isaiah's own seal? The clay impression reads “belonging to Isaiah” and was found near one of King Hezekiah. But the next word is broken, and Isaiah was a common name, so it may not be the prophet at all.[^wikipedia-isaiah-bulla]"
+      },
+      "words": {
+        "kind": "look-closer",
+        "text": "Isaiah 45 names Cyrus of Persia, who rose to power about 559 BC, long after Isaiah's day. This is one reason most scholars think chapters 40 to 55 come from a later prophet. The traditional view holds that one man wrote all 66 chapters.[^wikipedia-book-of-isaiah][^wikipedia-isaiah]"
+      }
+    }
+  }
 }

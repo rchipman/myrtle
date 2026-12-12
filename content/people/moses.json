@@ -19,7 +19,161 @@
       "text": "Moses led the Israelites out of Egypt.",
       "certainty": "scripture",
       "refs": ["Exod 12:50-51"]
+    },
+    {
+      "text": "Moses was born to Amram and Jochebed of the tribe of Levi. Aaron was his brother.",
+      "certainty": "scripture",
+      "refs": ["Exod 6:20"],
+      "section": "family"
+    },
+    {
+      "text": "Pharaoh's daughter found him in a basket on the Nile, raised him as her son, and named him.",
+      "certainty": "scripture",
+      "refs": ["Exod 2:1-10"],
+      "section": "story"
+    },
+    {
+      "text": "Moses killed an Egyptian who was beating a Hebrew, fled to Midian, and married Zipporah, who bore Gershom.",
+      "certainty": "scripture",
+      "refs": ["Exod 2:11-22"],
+      "section": "story"
+    },
+    {
+      "text": "God called Moses from a burning bush and gave His name as I AM WHO I AM.",
+      "certainty": "scripture",
+      "refs": ["Exod 3:1-14"],
+      "section": "story"
+    },
+    {
+      "text": "Moses was eighty when he spoke to Pharaoh and a hundred and twenty when he died; no one knows where his grave is.",
+      "certainty": "scripture",
+      "refs": ["Exod 7:7", "Deut 34:5-7"],
+      "section": "end"
+    },
+    {
+      "text": "Moses was barred from entering the promised land after he struck the rock at Meribah.",
+      "certainty": "scripture",
+      "refs": ["Num 20:10-12"],
+      "section": "end"
+    },
+    {
+      "text": "Jewish and Christian tradition long held Moses to be the author of the Torah, the first five books of the Bible.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-moses"],
+      "section": "role"
+    },
+    {
+      "text": "Moses is named more often in the Quran than any other person.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-moses"],
+      "section": "later"
+    },
+    {
+      "text": "How the Exodus story relates to history is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-the-exodus", "wikipedia-moses"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A small historical core",
+          "text": "Many scholars think some memory lies behind the story, perhaps a small group leaving Egypt, often placed in the 13th century BC.",
+          "sources": ["wikipedia-the-exodus"]
+        },
+        {
+          "label": "The biblical count",
+          "text": "Counting back from 1 Kings 6:1 gives a date of about 1446 BC, a reading many traditional scholars hold.",
+          "sources": ["bas-dating-the-exodus"]
+        },
+        {
+          "label": "No recoverable history",
+          "text": "Many scholars doubt that Moses or the Exodus can be traced in history, since no Egyptian text of the time mentions them.",
+          "sources": ["wikipedia-moses", "wikipedia-the-exodus"]
+        }
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Moses is the man who led Israel out of slavery in Egypt, through the wilderness, and to the edge of the promised land. In the Bible he speaks with God “face to face” and receives the law at Mount Sinai (Exodus 33:11). Jewish and Christian tradition credited him with the first five books of the Bible.[^wikipedia-moses] He is honored as a prophet in Judaism, Christianity and Islam."
+      ],
+      "when-where": [
+        "The Bible sets Moses' life in Egypt, Midian and the wilderness of Sinai, ending on Mount Nebo in Moab, across the Jordan from Jericho (Deuteronomy 34:1). It gives no pharaoh's name, so dates depend on how one reads the story.[^wikipedia-the-exodus]",
+        "Counting back from 1 Kings 6:1 gives about 1446 BC for the Exodus.[^bas-dating-the-exodus] Scholars who see a historical core more often point to the 13th century BC, in the days of Ramesses II.[^wikipedia-the-exodus] A later Jewish chronicle, Seder Olam Rabbah, gave his life as 1391 to 1271 BC.[^wikipedia-moses]"
+      ],
+      "family": [
+        "Moses was a Levite, the son of Amram and Jochebed (Exodus 6:20). His brother Aaron became the first high priest, and his sister Miriam led the women in song after the sea crossing (Exodus 15:20).",
+        "In Midian he married Zipporah, a daughter of the priest Jethro. They had two sons, Gershom and Eliezer (Exodus 2:21-22; 18:3-4). His name is explained in Exodus as “I drew him out of the water” (Exodus 2:10). Many scholars also link it to an Egyptian word for child, as in the name Thutmose.[^wikipedia-moses]"
+      ],
+      "role": [
+        "Moses is a leader, a lawgiver and a prophet. He speaks for God before Pharaoh, leads the people out, receives the commandments at Sinai, and judges their disputes. Deuteronomy closes by saying no prophet has risen in Israel like him (Deuteronomy 34:10).",
+        "Jewish tradition calls him Moshe Rabbenu, “Moses our teacher”.[^wikipedia-moses] Tradition long held that he wrote the Torah. Most modern scholars think those books grew over a long time from several sources.[^wikipedia-moses]"
+      ],
+      "story": [
+        "Moses was born while Pharaoh was ordering Hebrew baby boys killed. His mother hid him in a basket on the Nile, and Pharaoh's daughter found him and raised him as her own (Exodus 2:1-10). As a grown man he killed an Egyptian who was beating a Hebrew, then fled to Midian (Exodus 2:11-15).",
+        "There God spoke from a burning bush and sent him back to Pharaoh (Exodus 3:1-10). After ten plagues, Israel left Egypt and crossed the sea on dry ground. At Sinai Moses received the law. When the people made a golden calf, he broke the tablets, then pleaded for them (Exodus 32:19, 32:32).",
+        "For forty years he led them through the wilderness. Because he struck the rock at Meribah instead of speaking to it, God told him he would not bring the people into the land (Numbers 20:10-12)."
+      ],
+      "words": [
+        "At the burning bush Moses asked, “Who am I, that I should go to Pharaoh” (Exodus 3:11). He pleaded that he was “slow of speech and tongue” (Exodus 4:10). God's answer to his question about His name was “I AM WHO I AM” (Exodus 3:14).",
+        "His message to Pharaoh came in God's words: “Let My people go” (Exodus 5:1). After the golden calf, he offered himself for the people: “please blot me out of the book” (Exodus 32:32)."
+      ],
+      "character": [
+        "The Bible shows Moses as unwilling at first, quick to anger, and loyal to a fault. Numbers calls him “a very humble man” (Numbers 12:3), yet he killed a man in anger and smashed the tablets.",
+        "A Jewish tradition explains his slow speech. As a baby he reached for a burning coal and put it to his mouth, which left him with a stammer.[^jewish-encyclopedia-moses]"
+      ],
+      "end": [
+        "Moses climbed Mount Nebo and saw the land he would not enter. He died there at a hundred and twenty, “yet his eyes were not weak” (Deuteronomy 34:7). God buried him in Moab, and “no one to this day knows the location of his grave” (Deuteronomy 34:6).",
+        "Rabbinic tradition held that he died on the seventh of Adar, the same day he was born.[^jewish-encyclopedia-moses] Some Muslim tradition places his tomb at Nabi Musa, near Jericho.[^wikipedia-moses]"
+      ],
+      "later": [
+        "Moses promised that God would raise up “a prophet like me” (Deuteronomy 18:15). The New Testament names him more than any other Old Testament figure. He appears with Elijah beside Jesus at the Transfiguration (Matthew 17:3).[^wikipedia-moses] Stephen says he was “educated in all the wisdom of the Egyptians” (Acts 7:22).",
+        "In Islam Musa is a major prophet, named in the Quran more than any other person.[^wikipedia-moses] Enslaved Americans sang “Go Down, Moses”. Harriet Tubman's 1869 biography quotes her saying she used it as a code song.[^wikipedia-go-down-moses]"
+      ],
+      "outside": [
+        "No Egyptian source of his time mentions Moses, and no source outside the Bible points clearly to him.[^wikipedia-moses] Many scholars doubt he can be traced as a historical person. Others think a real leader lies behind the story.[^wikipedia-moses]",
+        "On the Exodus, most scholars do not read the books as an exact record. Many think some memory may lie behind it, perhaps a group of a few hundred to a few thousand people leaving Egypt.[^wikipedia-the-exodus] Pilgrims climb Jebel Musa, the traditional Mount Sinai, beside the 6th-century Saint Catherine's Monastery.[^wikipedia-mount-sinai]"
+      ],
+      "art": [
+        "Michelangelo carved his Moses about 1513 to 1515 for the tomb of Pope Julius II. It sits in San Pietro in Vincoli, Rome.[^wikipedia-moses-michelangelo] It has horns because the Latin Vulgate read the shining of Moses' face in Exodus 34 as “horned”.[^wikipedia-horns-of-moses]",
+        "Rembrandt painted Moses Breaking the Tablets of the Law in 1659; it hangs in Berlin.[^wikipedia-moses-breaking-the-tablets] On film, Charlton Heston played him in The Ten Commandments (1956), and DreamWorks told his story in The Prince of Egypt (1998).[^wikipedia-moses]"
+      ],
+      "questions": [
+        "Moses argued with God at the bush and pleaded with God after the golden calf. What does it say that the Bible keeps those arguments in his story?",
+        "He led the people for forty years and still did not enter the land. How do you read the end of his life: as a punishment, a mercy, or both?"
+      ]
+    },
+    "hover": {
+      "role": "Prophet, lawgiver, leader",
+      "when-where": "Egypt, Sinai, wilderness",
+      "story": "Led Israel out of Egypt"
+    },
+    "stats": {
+      "end": [
+        {
+          "value": "120",
+          "label": "years, his age at death (Deuteronomy 34:7)",
+          "source": "wikipedia-moses"
+        }
+      ],
+      "art": [
+        {
+          "value": "~1513-1515",
+          "label": "Michelangelo's Moses carved",
+          "source": "wikipedia-moses-michelangelo"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "in-dispute",
+        "text": "When was the Exodus? Counting from 1 Kings 6:1 gives about 1446 BC.[^bas-dating-the-exodus] Scholars who see a real core often point to the 13th century BC. Many others doubt it can be dated at all.[^wikipedia-the-exodus]"
+      },
+      "art": {
+        "kind": "look-closer",
+        "text": "Why does Michelangelo's Moses have horns? The Hebrew says his face shone. The Latin Vulgate read the word as “horned”, and artists followed it for centuries.[^wikipedia-horns-of-moses]"
+      }
+    }
+  }
 }

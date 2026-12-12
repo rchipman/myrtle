@@ -19,6 +19,72 @@
       "text": "David was the son of Jesse of Bethlehem and the grandson of Obed, so Ruth was his great-grandmother.",
       "certainty": "scripture",
       "refs": ["Ruth 4:17", "Ruth 4:22", "1 Sam 16:1"]
+    },
+    {
+      "text": "Samuel anointed David, the youngest son of Jesse of Bethlehem, as the future king.",
+      "certainty": "scripture",
+      "refs": ["1Sam 16:11-13"],
+      "section": "story"
+    },
+    {
+      "text": "David killed the Philistine champion Goliath with a sling and a stone.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:45-50"],
+      "section": "story"
+    },
+    {
+      "text": "David became king at thirty and reigned forty years, seven and a half in Hebron and thirty-three in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["2Sam 5:4-5"],
+      "section": "when-where"
+    },
+    {
+      "text": "David slept with Bathsheba, the wife of Uriah, and then arranged for Uriah to be killed in battle. The prophet Nathan confronted him.",
+      "certainty": "scripture",
+      "refs": ["2Sam 11:2-4", "2Sam 11:14-15", "2Sam 12:7-13"],
+      "section": "story"
+    },
+    {
+      "text": "God promised through Nathan that David's house and throne would endure forever.",
+      "certainty": "scripture",
+      "refs": ["2Sam 7:16"],
+      "section": "role"
+    },
+    {
+      "text": "David died and was buried in the City of David.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 2:10-11"],
+      "section": "end"
+    },
+    {
+      "text": "The Tel Dan stele, found in 1993 and 1994 and usually dated to the 9th century BC, holds the earliest widely accepted mention of the house of David outside the Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-dan-stele", "wikipedia-david"],
+      "section": "outside"
+    },
+    {
+      "text": "How large David's kingdom was is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-david"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A small chiefdom",
+          "text": "Israel Finkelstein and Neil Asher Silberman see David as the chief of a small hill-country realm.",
+          "sources": ["wikipedia-david"]
+        },
+        {
+          "label": "A state taking shape",
+          "text": "Amihai Mazar and the diggers at Khirbet Qeiyafa argue for an early kingdom with real towns in the 10th century BC.",
+          "sources": ["wikipedia-david"]
+        }
+      ]
+    },
+    {
+      "text": "Almost half the Psalms carry the heading of David, though none can be credited to him with certainty.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-david"],
+      "section": "words"
     }
   ],
   "tags": {
@@ -27,5 +93,96 @@
     "places": ["bethlehem"],
     "themes": []
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "David is the shepherd boy who became Israel's greatest king. He killed Goliath, served and fled from King Saul, and made Jerusalem his capital. The Bible calls him “a man after His own heart” (1 Samuel 13:14), yet it also tells his worst failures in full. Almost half the Psalms bear his name.[^wikipedia-david]"
+      ],
+      "when-where": [
+        "David came from Bethlehem in Judah (1 Samuel 17:12). He reigned seven and a half years in Hebron and thirty-three in Jerusalem (2 Samuel 5:4-5).",
+        "Scholars place him in the 10th or 9th century BC. Apart from the Bible, little points to the traditional date of about 1000 BC.[^wikipedia-david]"
+      ],
+      "family": [
+        "David was the youngest of Jesse's eight sons and a great-grandson of Ruth and Boaz (Ruth 4:17, 22). He married at least eight wives, among them Michal, Abigail and Bathsheba, and had at least eighteen children.[^wikipedia-david]",
+        "His sons brought him grief. Amnon forced himself on his half-sister Tamar, and Absalom later rose against his father (2 Samuel 13 to 18). Solomon, Bathsheba's son, took the throne after him (2 Samuel 12:24). His name is usually read as “beloved”.[^wikipedia-david]"
+      ],
+      "role": [
+        "David is the shepherd king, a warrior, a poet and a musician. He united the tribes, took Jerusalem, and brought the ark there with dancing (2 Samuel 6:14).",
+        "God promised through Nathan that his “throne will be established forever” (2 Samuel 7:16). That promise shaped later hope for a king from David's line, the Messiah.[^wikipedia-davidic-line] David wanted to build the temple, but was told he had “shed much blood” (1 Chronicles 22:8)."
+      ],
+      "story": [
+        "Samuel anointed the young shepherd while Saul still reigned (1 Samuel 16:11-13). David came to court as a harpist, then killed Goliath with a sling (1 Samuel 17). In the Hebrew text, 2 Samuel 21:19 says Elhanan of Bethlehem killed Goliath. Many translations, the BSB among them, follow 1 Chronicles 20:5 and read “the brother of Goliath”.[^wikipedia-goliath]",
+        "Saul grew jealous and hunted him. Twice David spared Saul's life, calling him “the LORD's anointed” (1 Samuel 24:6). After Saul died, David became king, first of Judah and then of all Israel.",
+        "At the height of his power David slept with Bathsheba, Uriah's wife, and arranged Uriah's death in battle (2 Samuel 11). The prophet Nathan told him, “You are that man!” (2 Samuel 12:7). His later years brought Absalom's revolt and much sorrow."
+      ],
+      "words": [
+        "Facing Goliath, David said, “I come against you in the name of the LORD of Hosts” (1 Samuel 17:45). When Nathan exposed him, he answered simply, “I have sinned against the LORD” (2 Samuel 12:13).",
+        "For Absalom he wept, “O my son Absalom! My son, my son” (2 Samuel 18:33). Psalm 23 opens, “The LORD is my shepherd; I shall not want” (Psalm 23:1). Almost half the Psalms are headed as his, though none can be credited to him with certainty.[^wikipedia-david]"
+      ],
+      "character": [
+        "David is brave, loyal and full of feeling, and also capable of great wrong. He mourned Saul and Jonathan with a famous lament (2 Samuel 1:26). His friendship with Jonathan has been read in different ways.[^wikipedia-david-and-jonathan]",
+        "Rabbinic writers saw his sin as an example of the power of repentance.[^jewish-encyclopedia-david] One rabbinic story says a harp over his bed played at midnight and woke him to study.[^jewish-encyclopedia-david]"
+      ],
+      "end": [
+        "In old age David named Solomon as king. He died after forty years on the throne and was buried in the City of David (1 Kings 2:10-11).",
+        "Rabbinic tradition says he died on a Sabbath that fell on the feast of Weeks.[^jewish-encyclopedia-david] Pilgrims visit David's Tomb on Mount Zion, a tradition from about the 9th century AD. It is not thought to be the real grave, since the Bible places his burial in the City of David.[^wikipedia-davids-tomb]"
+      ],
+      "later": [
+        "The prophets spoke of a coming king from David's line. Matthew opens by calling Jesus “the son of David” (Matthew 1:1), and both Matthew and Luke trace Jesus to him.[^wikipedia-david] Paul quotes God calling David “a man after My own heart” (Acts 13:22).",
+        "In Islam Dawud is a prophet and king to whom God gave the Psalms, the Zabur.[^wikipedia-david] In medieval Europe he was one of the Nine Worthies, the model heroes of chivalry.[^wikipedia-nine-worthies]"
+      ],
+      "outside": [
+        "The Tel Dan stele, found in 1993 and 1994, is an Aramaic victory stone from the 9th century BC. Most scholars read a line on it as “House of David”, the earliest widely accepted mention of his name outside the Bible.[^wikipedia-tel-dan-stele] A similar reading on the Mesha stele is less certain.[^wikipedia-david]",
+        "How large his kingdom was is debated. Israel Finkelstein sees a small chiefdom. Amihai Mazar sees a state taking shape, and the town found at Khirbet Qeiyafa is argued both ways.[^wikipedia-david]"
+      ],
+      "art": [
+        "Michelangelo carved his marble David between 1501 and 1504. It stands 5.17 m tall and was moved to the Galleria dell'Accademia in Florence in 1873.[^wikipedia-david-michelangelo] Donatello and Bernini also made famous Davids.[^wikipedia-david]",
+        "Handel wrote the oratorio Saul (1738), and Arthur Honegger wrote Le Roi David (1921).[^wikipedia-david]"
+      ],
+      "questions": [
+        "The Bible calls David a man after God's own heart and also tells of Bathsheba and Uriah. How do both fit in one life?",
+        "David spared Saul twice when he could have killed him. Why do you think he held back?",
+        "Which matters more in David's story, his courage or his repentance?"
+      ]
+    },
+    "hover": {
+      "role": "Shepherd, warrior, king, poet",
+      "when-where": "Bethlehem, Hebron, Jerusalem",
+      "story": "Beat Goliath; became king"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "40",
+          "label": "years as king (2 Samuel 5:4)",
+          "source": "wikipedia-david"
+        }
+      ],
+      "art": [
+        {
+          "value": "5.17 m",
+          "label": "height of Michelangelo's David",
+          "source": "wikipedia-david-michelangelo"
+        }
+      ],
+      "outside": [
+        {
+          "value": "1993",
+          "label": "Tel Dan stele found",
+          "source": "wikipedia-tel-dan-stele"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Who killed Goliath? 1 Samuel 17 says David. The Hebrew of 2 Samuel 21:19 names Elhanan of Bethlehem, and 1 Chronicles 20:5 says Elhanan killed Goliath's brother. Many scholars think the Elhanan account is the older one.[^wikipedia-goliath]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Was David a great king or a hill chief? Finkelstein sees a small chiefdom. Mazar and the diggers at Khirbet Qeiyafa argue for an early kingdom with real towns.[^wikipedia-david]"
+      }
+    }
+  }
 }

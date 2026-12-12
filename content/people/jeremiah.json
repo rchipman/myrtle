@@ -39,6 +39,60 @@
       "text": "Jeremiah 26 is set at the start of the reign of Jehoiakim, who ruled from about 609 to 598 BC.",
       "certainty": "consensus",
       "sources": ["wikipedia-jeremiah-26"]
+    },
+    {
+      "text": "The word of the LORD first came to Jeremiah in the thirteenth year of King Josiah, and his work went on until Jerusalem went into exile.",
+      "certainty": "scripture",
+      "refs": ["Jer 1:2-3"],
+      "section": "when-where"
+    },
+    {
+      "text": "God told Jeremiah not to marry or have children in that place.",
+      "certainty": "scripture",
+      "refs": ["Jer 16:2"],
+      "section": "family"
+    },
+    {
+      "text": "Jeremiah dictated his prophecies to Baruch son of Neriah, and King Jehoiakim cut up the scroll and burned it.",
+      "certainty": "scripture",
+      "refs": ["Jer 36:4", "Jer 36:23"],
+      "section": "story"
+    },
+    {
+      "text": "Officials lowered Jeremiah into a muddy cistern, and Ebed-melech the Cushite pulled him out.",
+      "certainty": "scripture",
+      "refs": ["Jer 38:6-13"],
+      "section": "story"
+    },
+    {
+      "text": "Jeremiah promised a new covenant written on the heart, a passage Hebrews quotes.",
+      "certainty": "scripture",
+      "refs": ["Jer 31:31-33", "Heb 8:8"],
+      "section": "words"
+    },
+    {
+      "text": "After Jerusalem fell, Judeans who fled to Egypt took Jeremiah and Baruch with them as far as Tahpanhes.",
+      "certainty": "scripture",
+      "refs": ["Jer 43:6-7"],
+      "section": "end"
+    },
+    {
+      "text": "Jeremiah was called about 626 BC and prophesied until after Jerusalem fell in 587 BC; there is no authentic record of his death.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jeremiah"],
+      "section": "when-where"
+    },
+    {
+      "text": "A Christian tradition says Jeremiah was stoned by his own people in Egypt.",
+      "certainty": "tradition",
+      "sources": ["jewish-encyclopedia-jeremiah"],
+      "section": "end"
+    },
+    {
+      "text": "Jewish tradition credits Jeremiah with the book of Lamentations; many scholars think it may be a collection of laments by several hands.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-jeremiah"],
+      "section": "words"
     }
   ],
   "tags": {
@@ -46,5 +100,93 @@
     "people": ["micah-jer-26-18", "hezekiah"],
     "places": ["jerusalem", "babylon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jeremiah is the prophet who warned Jerusalem for some forty years that it would fall, and then lived to see it happen. He was beaten, jailed and thrown into a muddy cistern for his message. Because of his grief he is called “the weeping prophet”.[^wikipedia-jeremiah] He also spoke of a “new covenant” written on the heart (Jeremiah 31:31-33)."
+      ],
+      "when-where": [
+        "Jeremiah came from Anathoth, a priests' town in the land of Benjamin, a few miles north of Jerusalem (Jeremiah 1:1).[^jewish-encyclopedia-jeremiah] He was called in the thirteenth year of King Josiah, about 626 BC, and worked until after the fall of Jerusalem, about 587 BC.[^wikipedia-jeremiah]",
+        "His years spanned the last five kings of Judah and the rise of Babylon under Nebuchadnezzar. He ended his life in Egypt (Jeremiah 43:6-7)."
+      ],
+      "family": [
+        "Jeremiah was the son of Hilkiah, one of the priests of Anathoth (Jeremiah 1:1). God told him not to marry or have children, as a sign of the hard days to come (Jeremiah 16:2).",
+        "His own townsmen plotted against him (Jeremiah 11:21). His cousin Hanamel sold him a family field, a deal Jeremiah made as a sign of hope (Jeremiah 32:9). A rabbinic tradition said he came from the line of Rahab and Joshua.[^jewish-encyclopedia-jeremiah]"
+      ],
+      "role": [
+        "Jeremiah is a prophet who brought hard news. He told kings and priests that the temple would not save them (Jeremiah 7:4) and urged Judah to submit to Babylon.",
+        "He acted out his messages: he smashed a clay jar, wore an ox yoke, and bought a field while the city was under siege (Jeremiah 19:10; 27:2; 32:9). His scribe Baruch wrote down his words (Jeremiah 36:4)."
+      ],
+      "story": [
+        "Called as a young man, Jeremiah protested, “I am only a child!” (Jeremiah 1:6). A temple official had him beaten and put in the stocks (Jeremiah 20:2). The prophet Hananiah broke the yoke off his neck to deny his warning (Jeremiah 28:10).",
+        "King Jehoiakim had Jeremiah's scroll read to him, cut it up column by column, and burned it (Jeremiah 36:23). Jeremiah dictated it again. During the siege, officials lowered him into a cistern, where he “sank down into the mud” (Jeremiah 38:6). A palace official, Ebed-melech the Cushite, pulled him out (Jeremiah 38:7-13).",
+        "When Jerusalem fell, the Babylonians set him free (Jeremiah 39:11-14). After the governor Gedaliah was murdered, the people fled to Egypt and took Jeremiah with them (Jeremiah 43:6-7)."
+      ],
+      "words": [
+        "God's call to him began, “Before I formed you in the womb I knew you” (Jeremiah 1:5). To the exiles he wrote, “Seek the prosperity of the city” where they lived (Jeremiah 29:7), and passed on God's promise of “a future and a hope” (Jeremiah 29:11).",
+        "He spoke of a new covenant: “I will put My law in their minds” (Jeremiah 31:33). Jewish tradition also credits him with Lamentations. Many scholars think that book may be a collection of laments by several hands.[^wikipedia-jeremiah]"
+      ],
+      "character": [
+        "Jeremiah is honest about his pain. He cursed the day he was born (Jeremiah 20:14). Yet he could not stay silent: God's word was “a fire burning in my heart” (Jeremiah 20:9).",
+        "He grieved for the people he warned. The English word “jeremiad”, a long, mournful complaint, comes from his name through the French.[^wikipedia-jeremiah]"
+      ],
+      "end": [
+        "Jeremiah's last words in the Bible are spoken in Egypt (Jeremiah 44). No reliable record of his death survives.[^wikipedia-jeremiah]",
+        "A Christian tradition says his own people stoned him there because he rebuked them. A Jewish chronicle, Seder Olam, says instead that he was carried to Babylon.[^jewish-encyclopedia-jeremiah]"
+      ],
+      "later": [
+        "Daniel read Jeremiah's prophecy of seventy years of exile (Daniel 9:2). Matthew quotes him on Rachel weeping for her children (Matthew 2:17-18), and some people thought Jesus might be Jeremiah come back (Matthew 16:14).",
+        "Hebrews quotes his new covenant at length (Hebrews 8:8-12). 2 Maccabees tells a later story that Jeremiah hid the tent and the ark in a cave.[^jewish-encyclopedia-jeremiah] Islam also honors him as a prophet.[^wikipedia-jeremiah]"
+      ],
+      "outside": [
+        "Eilat Mazar found clay seal impressions in the City of David naming Jehucal son of Shelemiah and Gedaliah son of Pashhur. Both men appear in Jeremiah 38:1, where the BSB spells the first name Jucal.[^wikipedia-jeremiah]",
+        "The Lachish letters, found in 1935, are army notes from about 590 BC. One writer says he is watching for the fire signals of Lachish because he cannot see Azekah. Jeremiah 34:7 names Lachish and Azekah as the last walled towns left in Judah.[^wikipedia-lachish-letters] Two clay seal impressions reading “Berachyahu son of Neriyahu the scribe”, which could be Baruch, surfaced on the antiquities market. Most scholars now think they are forgeries.[^wikipedia-baruch-ben-neriah]"
+      ],
+      "art": [
+        "Rembrandt painted Jeremiah Lamenting the Destruction of Jerusalem about 1630. The old prophet sits in the dark, leaning on his hand, while the city burns behind him. It hangs in the Rijksmuseum in Amsterdam.[^wikipedia-jeremiah-lamenting-the-destruction-of-jerusalem]"
+      ],
+      "questions": [
+        "Jeremiah bought a field while the enemy surrounded the city. What does it look like to act on hope in a hopeless time?",
+        "He told the exiles to seek the good of Babylon. Why might that have been hard to hear?",
+        "Jeremiah cursed his birthday but kept speaking. What keeps a person going when the work hurts?"
+      ]
+    },
+    "hover": {
+      "role": "Prophet of Jerusalem's fall",
+      "when-where": "Anathoth, Jerusalem, Egypt",
+      "story": "Warned, jailed, then exiled"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "~626 BC",
+          "label": "called, in Josiah's 13th year",
+          "source": "wikipedia-jeremiah"
+        },
+        {
+          "value": "587 BC",
+          "label": "Jerusalem falls in his lifetime",
+          "source": "wikipedia-jeremiah"
+        }
+      ],
+      "later": [
+        {
+          "value": "~40",
+          "label": "quotations of his book in the New Testament",
+          "source": "wikipedia-jeremiah"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "look-closer",
+        "text": "Jeremiah 38:1 names the officials who wanted him dead, among them Jucal (Jehucal) son of Shelemiah and Gedaliah son of Pashhur. Clay seal impressions bearing both names have been dug up in Jerusalem.[^wikipedia-jeremiah]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "The New Testament quotes Jeremiah about forty times, and most of them appear in Revelation 18, on the fall of Babylon.[^wikipedia-jeremiah]"
+      }
+    }
+  }
 }

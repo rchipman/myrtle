@@ -40,6 +40,66 @@
       "text": "2 Peter calls Paul “our beloved brother” and says some parts of his letters are hard to understand. It places them beside “the rest of the Scriptures.”",
       "certainty": "scripture",
       "refs": ["2Pet 3:15-16"]
+    },
+    {
+      "text": "Saul held the coats of those who stoned Stephen and then set out to destroy the church.",
+      "certainty": "scripture",
+      "refs": ["Acts 7:58", "Acts 8:3"],
+      "section": "story"
+    },
+    {
+      "text": "On the road to Damascus Saul saw a light from heaven and heard Jesus ask why he was persecuting Him.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:3-6"],
+      "section": "story"
+    },
+    {
+      "text": "Paul was a Jew from Tarsus, of the tribe of Benjamin, a Pharisee trained under Gamaliel, and a Roman citizen from birth.",
+      "certainty": "scripture",
+      "refs": ["Acts 22:3", "Acts 22:28", "Phil 3:5"],
+      "section": "family"
+    },
+    {
+      "text": "Paul worked as a tentmaker.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:3"],
+      "section": "role"
+    },
+    {
+      "text": "Acts ends with Paul under guard in Rome for two years, still preaching.",
+      "certainty": "scripture",
+      "refs": ["Acts 28:30-31"],
+      "section": "end"
+    },
+    {
+      "text": "Early Christian writers held that Paul was put to death in Rome under Nero; later writers said he was beheaded.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-paul-the-apostle"],
+      "section": "end"
+    },
+    {
+      "text": "Which letters Paul wrote himself is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-authorship-of-the-pauline-epistles"],
+      "section": "words",
+      "positions": [
+        {
+          "label": "Seven undisputed",
+          "text": "Most scholars accept seven letters as Paul's own: Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians and Philemon. They question some or all of the other six.",
+          "sources": ["wikipedia-authorship-of-the-pauline-epistles"]
+        },
+        {
+          "label": "All thirteen",
+          "text": "Church tradition held that Paul wrote all thirteen letters that bear his name, and doubts about some of them only became common in the 19th century.",
+          "sources": ["wikipedia-authorship-of-the-pauline-epistles"]
+        }
+      ]
+    },
+    {
+      "text": "Paul was probably born between 5 BC and AD 5, and his conversion is usually dated between 31 and 36.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-paul-the-apostle", "wikipedia-conversion-of-paul"],
+      "section": "when-where"
     }
   ],
   "status": "draft",
@@ -52,5 +112,82 @@
       "2Pet 3:15-16"
     ],
     "people": ["peter"]
+  },
+  "sheet": {
+    "sections": {
+      "short": [
+        "Paul is the man who hunted the first Christians and then became their best-known missionary. After a vision of Jesus on the road to Damascus, he carried the message across the Roman world. Thirteen New Testament letters bear his name, and most scholars accept at least seven as his own.[^wikipedia-authorship-of-the-pauline-epistles] Tradition says he died in Rome under Nero.[^wikipedia-paul-the-apostle]"
+      ],
+      "when-where": [
+        "Paul was born in Tarsus, a city in what is now southern Turkey (Acts 22:3). He was probably born between 5 BC and AD 5. His conversion is usually dated between 31 and 36.[^wikipedia-paul-the-apostle]",
+        "Acts follows him on three long journeys through Syria, Asia Minor, Greece and the islands, then to Rome as a prisoner. He probably died there about the year 64 or 65.[^wikipedia-paul-the-apostle]"
+      ],
+      "family": [
+        "Paul called himself “of the tribe of Benjamin; a Hebrew of Hebrews” and a Pharisee (Philippians 3:5). He studied in Jerusalem “at the feet of Gamaliel” (Acts 22:3). He told a Roman officer, “I was born a citizen” (Acts 22:28), and most scholars accept that he held Roman citizenship.[^wikipedia-paul-the-apostle]",
+        "Acts says his sister's son once warned him of a plot (Acts 23:16). His Hebrew name was Saul, and Paulus is a Latin name meaning “small”. He likely carried both names from the start, rather than changing names when he converted.[^wikipedia-paul-the-apostle]"
+      ],
+      "role": [
+        "Paul is an apostle, a missionary and a letter writer. He planted churches in cities like Philippi, Corinth and Ephesus, then wrote to guide them. He called himself an apostle to the Gentiles, the non-Jewish nations (Romans 11:13).",
+        "He paid his own way by making tents (Acts 18:3). He argued that Gentile believers did not need to keep the Jewish law to belong, a stand that led him to oppose Peter to his face at Antioch (Galatians 2:11)."
+      ],
+      "story": [
+        "Paul first appears as a young man named Saul, guarding the coats of those who stoned Stephen (Acts 7:58). He then went house to house dragging believers off to prison (Acts 8:3).",
+        "On the road to Damascus a light blinded him, and a voice asked, “Saul, Saul, why do you persecute Me?” (Acts 9:4). After three days he was healed and baptized. He went on to preach the faith he had tried to destroy.",
+        "His journeys brought beatings, prison and shipwreck (2 Corinthians 11:25). Arrested in Jerusalem, he appealed to Caesar and was sent to Rome. Acts ends with him there for two years, preaching “boldly and freely” (Acts 28:30-31)."
+      ],
+      "words": [
+        "Paul's letters hold some of the Bible's best-known lines. He wrote, “I have been crucified with Christ” (Galatians 2:20), and “There is neither Jew nor Greek” (Galatians 3:28).",
+        "His chapter on love ends, “the greatest of these is love” (1 Corinthians 13:13). Which letters are his own is debated. Most scholars accept seven, and church tradition holds all thirteen.[^wikipedia-authorship-of-the-pauline-epistles]"
+      ],
+      "character": [
+        "Paul was driven, blunt and tireless. He called himself “the least of the apostles” because he had persecuted the church (1 Corinthians 15:9). He quarreled with Barnabas so sharply that they split up (Acts 15:39).",
+        "An early text, the Acts of Paul, pictures him as “A man of small stature, with a bald head” and crooked legs. It was written long after his death.[^wikipedia-paul-the-apostle]"
+      ],
+      "end": [
+        "The Bible does not tell how Paul died. Early writers such as Clement of Rome said he was a martyr, and Eusebius placed his death under Nero. Jerome and others said he was beheaded.[^wikipedia-paul-the-apostle]",
+        "He is honored at the Basilica of Saint Paul Outside the Walls in Rome. In 2009 Pope Benedict XVI said bone fragments in the tomb there dated to the 1st or 2nd century. That fits the tradition, but it cannot prove whose bones they are.[^wikipedia-paul-the-apostle]"
+      ],
+      "later": [
+        "Paul's letters were gathered and read across the churches early on. 2 Peter already speaks of “all his letters” and admits that some parts are “hard to understand” (2 Peter 3:16).",
+        "Churches honor him together with Peter on 29 June.[^wikipedia-paul-the-apostle] In 2009 the Vatican said it had found the earliest known image of Paul, from the early 4th century, in a catacomb in Rome.[^wikipedia-paul-the-apostle]"
+      ],
+      "art": [
+        "Caravaggio painted The Conversion on the Way to Damascus in 1601 for the Cerasi Chapel in Santa Maria del Popolo, Rome. It faces his Crucifixion of Saint Peter across the same chapel.[^wikipedia-crucifixion-of-saint-peter-caravaggio] Artists often show Paul with a sword and a book.[^wikipedia-paul-the-apostle]"
+      ],
+      "questions": [
+        "Paul went from hunting believers to leading them. What do you think changed him so completely?",
+        "He argued hard with Peter and Barnabas. Is open disagreement a strength or a weakness among friends?",
+        "Which line from his letters stays with you, and why?"
+      ]
+    },
+    "hover": {
+      "role": "Apostle to the Gentiles",
+      "when-where": "Tarsus, the Roman world, Rome",
+      "story": "Persecutor turned missionary"
+    },
+    "stats": {
+      "words": [
+        {
+          "value": "13",
+          "label": "New Testament letters that bear his name",
+          "source": "wikipedia-authorship-of-the-pauline-epistles"
+        },
+        {
+          "value": "7",
+          "label": "accepted as his own by most scholars",
+          "source": "wikipedia-authorship-of-the-pauline-epistles"
+        }
+      ]
+    },
+    "callouts": {
+      "words": {
+        "kind": "in-dispute",
+        "text": "Did Paul write all thirteen letters? Most scholars accept seven as his own and question some or all of the rest. Church tradition holds all thirteen.[^wikipedia-authorship-of-the-pauline-epistles]"
+      },
+      "family": {
+        "kind": "did-you-know",
+        "text": "Paul did not swap Saul for Paul when he converted. Saul was his Hebrew name and Paulus a Latin one, for speaking with a Greek and Roman audience. Acts first calls him Paul in 13:9.[^wikipedia-paul-the-apostle]"
+      }
+    }
   }
 }

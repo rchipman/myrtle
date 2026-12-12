@@ -72,6 +72,83 @@
           "sources": ["wikipedia-second-epistle-of-peter"]
         }
       ]
+    },
+    {
+      "text": "Simon and his brother Andrew were fishermen when Jesus called them to follow Him.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:16-18"],
+      "section": "story"
+    },
+    {
+      "text": "Peter came from Bethsaida, had a home in Capernaum, and was married; Jesus healed his mother-in-law.",
+      "certainty": "scripture",
+      "refs": ["John 1:44", "Mark 1:29-31", "1Cor 9:5"],
+      "section": "family"
+    },
+    {
+      "text": "Peter declared that Jesus was the Christ, and Jesus said He would build His church on this rock.",
+      "certainty": "scripture",
+      "refs": ["Matt 16:16-19"],
+      "section": "role"
+    },
+    {
+      "text": "The risen Jesus asked Peter three times whether he loved Him and told him to feed His sheep.",
+      "certainty": "scripture",
+      "refs": ["John 21:15-17"],
+      "section": "story"
+    },
+    {
+      "text": "Peter preached at Pentecost, and about three thousand were baptized that day.",
+      "certainty": "scripture",
+      "refs": ["Acts 2:14", "Acts 2:41"],
+      "section": "story"
+    },
+    {
+      "text": "Origen, quoted by Eusebius, said Peter was crucified at Rome head downward, as he himself had asked.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-saint-peter", "eusebius-church-history-3"],
+      "section": "end"
+    },
+    {
+      "text": "What Jesus meant by calling Peter the rock is read differently by the churches.",
+      "certainty": "debated",
+      "sources": ["wikipedia-primacy-of-peter"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "Catholic",
+          "text": "The Catholic Church teaches that Jesus made Peter the head of the apostles and that the pope is his successor.",
+          "sources": ["ccc-peter-primacy", "wikipedia-primacy-of-peter"]
+        },
+        {
+          "label": "Orthodox",
+          "text": "Orthodox churches honor Peter as first among the apostles, a primacy of honor rather than of rule.",
+          "sources": ["wikipedia-primacy-of-peter"]
+        },
+        {
+          "label": "Protestant",
+          "text": "Many Protestants read the rock as Peter's confession of faith in Jesus, not an office passed down.",
+          "sources": ["wikipedia-primacy-of-peter"]
+        }
+      ]
+    },
+    {
+      "text": "Bones found under Saint Peter's Basilica were announced as Peter's in 1968, but not everyone is convinced.",
+      "certainty": "debated",
+      "sources": ["wikipedia-saint-peters-tomb"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "His bones",
+          "text": "Margherita Guarducci identified bones from a wall niche as Peter's, and Pope Paul VI said in 1968 they had been identified convincingly.",
+          "sources": ["wikipedia-saint-peters-tomb"]
+        },
+        {
+          "label": "Not proven",
+          "text": "Antonio Ferrua, who led the dig, was not convinced, and Pius XII had said in 1950 that no bones could be confirmed with certainty.",
+          "sources": ["wikipedia-saint-peters-tomb"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -88,5 +165,93 @@
     "people": ["jesus", "john-mark", "silas", "paul"],
     "places": ["babylon", "rome"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Peter is the fisherman who became the leader of Jesus' twelve disciples. He was bold, quick to speak, and sometimes wrong: he called Jesus the Christ, then denied knowing Him three times on the night of the arrest. After the resurrection he led the first church in Jerusalem. Tradition says he died on a cross in Rome under Nero.[^wikipedia-saint-peter]"
+      ],
+      "when-where": [
+        "Peter grew up in Bethsaida on the Sea of Galilee and later lived in Capernaum (John 1:44; Mark 1:29). He followed Jesus in Galilee and Jerusalem, then led the believers in Jerusalem.",
+        "Acts takes him to Samaria, Lydda, Joppa and Caesarea. Paul met him at Antioch (Galatians 2:11). Tradition places his death in Rome, in the 60s of the first century.[^wikipedia-saint-peter]"
+      ],
+      "family": [
+        "His given name was Simon, son of Jonah or John (John 1:42). His brother Andrew brought him to Jesus. Peter was married: Jesus healed his mother-in-law, and Paul says Cephas took a believing wife on his travels (Mark 1:30; 1 Corinthians 9:5). The gospels say nothing more about his wife.[^wikipedia-saint-peter]",
+        "Jesus gave him the name Cephas, from the Aramaic for “rock”; Peter is the Greek form (John 1:42).[^wikipedia-saint-peter]"
+      ],
+      "role": [
+        "Peter is a disciple, an apostle and a leader. He heads every list of the Twelve, and with James and John he saw the Transfiguration (Mark 9:2). When he called Jesus “the Christ, the Son of the living God”, Jesus answered, “on this rock I will build My church” (Matthew 16:16-18).",
+        "In Acts he speaks for the apostles, preaches the first sermon at Pentecost, and is first to welcome a Gentile household, that of Cornelius (Acts 10). Early tradition also links him to Mark's Gospel.[^eusebius-church-history-3]"
+      ],
+      "story": [
+        "Jesus found Simon fishing and said, “Come, follow Me” (Mark 1:17). Peter once walked on the water toward Jesus, then began to sink (Matthew 14:28-31). When Jesus spoke of His death, Peter rebuked Him and was told, “Get behind Me, Satan!” (Mark 8:33).",
+        "On the night of the arrest Peter cut off a servant's ear (John 18:10). Hours later he denied knowing Jesus three times, and when the rooster crowed “he broke down and wept” (Mark 14:72).",
+        "The risen Jesus appeared to him (1 Corinthians 15:5) and asked him three times, “do you love Me?” (John 21:15-17). At Pentecost Peter preached, and about three thousand were baptized (Acts 2:41). He was jailed and freed by an angel (Acts 12:7)."
+      ],
+      "words": [
+        "When many walked away, Peter said, “Lord, to whom would we go?” (John 6:68). Meeting a lame man at the temple gate, he said, “Silver or gold I do not have” (Acts 3:6).",
+        "In the house of Cornelius he said, “God does not show favoritism” (Acts 10:34). Two New Testament letters bear his name. Whether he wrote them himself is debated.[^wikipedia-first-epistle-of-peter][^wikipedia-second-epistle-of-peter]"
+      ],
+      "character": [
+        "Peter is eager and impulsive, the first to speak and the first to act. He leaps out of a boat and draws a sword. He also fails in public, and the gospels do not hide it.",
+        "The council in Jerusalem saw him and John as “unschooled, ordinary men” who spoke with great boldness (Acts 4:13). Paul opposed him at Antioch for drawing back from eating with Gentiles (Galatians 2:11-12)."
+      ],
+      "end": [
+        "Jesus told Peter that when he was old someone would lead him “where you do not want to go” (John 21:18). The New Testament does not tell how he died.",
+        "Origen, quoted by Eusebius, said Peter was crucified at Rome “with his head downwards”, as he himself had asked.[^wikipedia-saint-peter] Jerome and Eusebius dated his death to about the year 67 or 68.[^wikipedia-saint-peter] The story of Quo vadis, in which Peter meets Jesus while fleeing Rome, comes from the 2nd-century Acts of Peter.[^wikipedia-saint-peter]"
+      ],
+      "later": [
+        "The Catholic Church sees the pope as Peter's successor as bishop of Rome. Orthodox churches give Peter a primacy of honor. Many Protestants read the rock as his confession of faith.[^wikipedia-primacy-of-peter]",
+        "In art he holds the keys of the kingdom of heaven (Matthew 16:19). Churches honor him with Paul on 29 June.[^wikipedia-saint-peter] A Franciscan church at Capernaum stands over the traditional site of his house.[^wikipedia-saint-peter]"
+      ],
+      "outside": [
+        "Tradition places Peter's grave under the high altar of Saint Peter's Basilica. In 1939 workmen found an ancient burial area beneath the church, which was dug for ten years.[^wikipedia-saint-peters-tomb]",
+        "Pius XII said in 1950 that no bones could be confirmed as Peter's with certainty. Later, Margherita Guarducci identified bones from a wall niche, and in 1968 Paul VI said they had been identified convincingly. Antonio Ferrua, who led the dig, was not convinced.[^wikipedia-saint-peters-tomb]"
+      ],
+      "art": [
+        "Caravaggio painted the Crucifixion of Saint Peter in 1601 for the Cerasi Chapel in Santa Maria del Popolo, Rome. It shows three men straining to raise the cross with Peter upside down.[^wikipedia-crucifixion-of-saint-peter-caravaggio] Artists often show Peter with keys, and sometimes with a rooster.[^wikipedia-saint-peter]"
+      ],
+      "questions": [
+        "Peter denied Jesus three times, and Jesus later asked him three times about his love. What do you make of that echo?",
+        "Why do you think the gospels keep Peter's failures in the story of the church's first leader?",
+        "Peter changed his mind about Gentiles at Cornelius' house. What helps a person change a deep belief?"
+      ]
+    },
+    "hover": {
+      "role": "Fisherman, apostle, leader",
+      "when-where": "Galilee, Jerusalem, Rome",
+      "story": "Denied Jesus, then led the church"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "3,000",
+          "label": "baptized after his Pentecost sermon (Acts 2:41)",
+          "source": "wikipedia-saint-peter"
+        }
+      ],
+      "outside": [
+        {
+          "value": "1939",
+          "label": "burial area found under Saint Peter's",
+          "source": "wikipedia-saint-peters-tomb"
+        },
+        {
+          "value": "1968",
+          "label": "bones announced as Peter's",
+          "source": "wikipedia-saint-peters-tomb"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "did-you-know",
+        "text": "“Quo vadis?” means “Where are you going?” In the 2nd-century Acts of Peter, Peter flees Rome, meets Jesus on the road, asks this, and turns back to die.[^wikipedia-saint-peter]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Are the bones under Saint Peter's really his? Paul VI said in 1968 they had been identified convincingly. Antonio Ferrua, who led the dig, was not convinced. Many accept the site itself as his first burial place.[^wikipedia-saint-peters-tomb]"
+      }
+    }
+  }
 }

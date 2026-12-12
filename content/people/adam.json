@@ -60,6 +60,54 @@
           "sources": ["wikipedia-adam-and-eve"]
         }
       ]
+    },
+    {
+      "text": "God put the man in Eden to work and keep it, and told him not to eat from the tree of the knowledge of good and evil.",
+      "certainty": "scripture",
+      "refs": ["Gen 2:15-17"],
+      "section": "story"
+    },
+    {
+      "text": "The man named the animals, and when the woman was made from his side he called her bone of his bones.",
+      "certainty": "scripture",
+      "refs": ["Gen 2:19-23"],
+      "section": "story"
+    },
+    {
+      "text": "Adam ate the fruit his wife gave him, hid from God, and was sent out of the garden to work the ground.",
+      "certainty": "scripture",
+      "refs": ["Gen 3:6-12", "Gen 3:17-24"],
+      "section": "story"
+    },
+    {
+      "text": "Adam and Eve had sons Cain, Abel and Seth, and other sons and daughters.",
+      "certainty": "scripture",
+      "refs": ["Gen 4:1-2", "Gen 4:25", "Gen 5:3-4"],
+      "section": "family"
+    },
+    {
+      "text": "Paul says that as in Adam all die, so in Christ all will be made alive, and calls Jesus the last Adam.",
+      "certainty": "scripture",
+      "refs": ["1Cor 15:22", "1Cor 15:45"],
+      "section": "later"
+    },
+    {
+      "text": "In Islam Adam is the first human and the first prophet; God forgave him, so people are not seen as born in inherited sin.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-adam-in-islam"],
+      "section": "later"
+    },
+    {
+      "text": "Western Christian teaching of original sin traces humanity's fallen state to Adam's first sin.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-original-sin", "vatican-catechism-fall"],
+      "section": "later"
+    },
+    {
+      "text": "The opening chapters of Genesis reached something like their current form in the 5th century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-adam-and-eve"],
+      "section": "outside"
     }
   ],
   "tags": {
@@ -68,5 +116,89 @@
     "places": ["eden"],
     "themes": ["creation", "the-fall", "image-of-god"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Adam is the first man in the Bible. God formed him “from the dust of the ground” and breathed life into him (Genesis 2:7). He lived in the garden of Eden with Eve until they ate the forbidden fruit and were sent out. Christians, Jews and Muslims all trace humanity back to him, though they read his story in different ways.[^wikipedia-adam]"
+      ],
+      "when-where": [
+        "Genesis places Adam in the garden of Eden, “in the east”, near four rivers that include the Tigris and the Euphrates (Genesis 2:8-14). When he was sent out to work the ground, God set cherubim on the east side of the garden to guard the way back (Genesis 3:23-24).",
+        "The Bible gives no date. Genesis 5 counts generations from Adam to Noah, and says Adam lived 930 years (Genesis 5:5)."
+      ],
+      "family": [
+        "God made the woman from the man's side, and Adam named her Eve, “the mother of all the living” (Genesis 3:20). Their first sons were Cain and Abel. Cain killed Abel, and later Seth was born (Genesis 4:1-2, 25).",
+        "Genesis says Adam had other sons and daughters as well (Genesis 5:4). Luke's family line of Jesus ends with “the son of Adam, the son of God” (Luke 3:38)."
+      ],
+      "role": [
+        "Adam is the first human, made “in the image of God” along with the woman (Genesis 1:27). He is given work: to tend the garden and to name the animals (Genesis 2:15, 20).",
+        "In Hebrew, adam means “man” or “humankind”, and it echoes adamah, “ground”.[^wikipedia-adam-and-eve] So his story is often read as the story of every person, as well as of one man."
+      ],
+      "story": [
+        "God placed Adam in Eden and told him not to eat from the tree of the knowledge of good and evil (Genesis 2:17). Finding no fit partner among the animals, God made the woman, and Adam said, “This is now bone of my bones” (Genesis 2:23).",
+        "The serpent tempted the woman. She ate the fruit and gave some to her husband, “and he ate it” (Genesis 3:6). They hid. When God called, Adam blamed the woman God had given him (Genesis 3:12).",
+        "God told Adam that the ground would be hard to work and that he would return to dust (Genesis 3:17-19). He made them clothes of skin and sent them out of the garden (Genesis 3:21-24)."
+      ],
+      "words": [
+        "Adam's first recorded words are a poem of welcome: “This is now bone of my bones and flesh of my flesh” (Genesis 2:23). After eating the fruit, he told God, “I was afraid because I was naked; so I hid myself” (Genesis 3:10).",
+        "God's words to him at the end are some of the Bible's best known: “For dust you are, and to dust you shall return” (Genesis 3:19)."
+      ],
+      "character": [
+        "Genesis tells us little about Adam's inner life. He names, works and welcomes, then hides and shifts the blame (Genesis 3:10-12).",
+        "Later Jewish writings filled in more. The Life of Adam and Eve tells how Adam repented in exile and was brought at last to the heavenly paradise.[^wikipedia-adam] A rabbinic story says God gathered dust from the four corners of the earth to make him.[^wikipedia-adam]"
+      ],
+      "end": [
+        "Adam lived 930 years, “and then he died” (Genesis 5:5). The Bible does not say where he was buried.",
+        "The Apocalypse of Moses, with material probably from the 1st century AD, said Adam was made and buried where the temple altar later stood. Early Christians moved the grave to Golgotha, so that Christ's cross stood over the first man's grave. The idea was current by Origen's time, in the early 3rd century.[^wikipedia-adam]"
+      ],
+      "later": [
+        "Paul set Adam beside Christ: “as in Adam all die, so in Christ all will be made alive” (1 Corinthians 15:22). He calls Jesus “the last Adam” (1 Corinthians 15:45). Western Christian teaching on original sin traces humanity's fallen state to Adam.[^wikipedia-original-sin][^vatican-catechism-fall]",
+        "In Islam Adam is the first human and the first prophet. God taught him the names of all things, and all the angels bowed to him except Iblis. Because God forgave Adam, Islam does not see people as born in inherited sin.[^wikipedia-adam-in-islam]"
+      ],
+      "outside": [
+        "No evidence outside the Bible bears on Adam. Scholars think the opening chapters of Genesis reached something like their current form in the 5th century BC.[^wikipedia-adam-and-eve]",
+        "Whether Adam was one historical person is debated. Many Christians read Adam and Eve as the real first parents. Others, including many scholars, read them as a picture of humanity.[^wikipedia-adam-and-eve][^vatican-catechism-fall]"
+      ],
+      "art": [
+        "Michelangelo painted The Creation of Adam on the Sistine Chapel ceiling between 1508 and 1512. God reaches out to Adam, and their fingers almost touch. It is one of the most copied religious paintings in the world.[^wikipedia-the-creation-of-adam]",
+        "Albrecht Dürer made a famous engraving of Adam and Eve in 1504.[^wikipedia-adam-and-eve] John Milton's 17th-century poem Paradise Lost retells their story at great length.[^wikipedia-adam-and-eve]"
+      ],
+      "questions": [
+        "When God called, Adam blamed the woman. Why do you think blame comes so easily?",
+        "Adam's name means human. Does it change the story to read it as being about everyone?",
+        "Paul compares Adam and Jesus. What does he think each one passed on?"
+      ]
+    },
+    "hover": {
+      "role": "The first man",
+      "when-where": "The garden of Eden",
+      "story": "Ate the fruit; left Eden"
+    },
+    "stats": {
+      "end": [
+        {
+          "value": "930",
+          "label": "years, his age at death (Genesis 5:5)",
+          "source": "wikipedia-adam"
+        }
+      ],
+      "art": [
+        {
+          "value": "1508-1512",
+          "label": "Sistine ceiling painted",
+          "source": "wikipedia-the-creation-of-adam"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "did-you-know",
+        "text": "Why Golgotha? An early Christian tradition held that Adam was buried there, right where Jesus would die. One telling said Christ's blood ran down and brought the first man back to life.[^wikipedia-adam]"
+      },
+      "art": {
+        "kind": "look-closer",
+        "text": "In The Creation of Adam, look at the gap between the two fingers. They do not quite touch. Adam's body is already made; the moment shown is the spark of life passing to him.[^wikipedia-the-creation-of-adam]"
+      }
+    }
+  }
 }

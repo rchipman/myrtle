@@ -30,6 +30,60 @@
       "text": "Jacob had twelve sons.",
       "certainty": "scripture",
       "refs": ["Gen 35:22-26"]
+    },
+    {
+      "text": "Jacob was born holding his twin brother Esau's heel, and his name was tied to that.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:26"],
+      "section": "family"
+    },
+    {
+      "text": "Jacob bought Esau's birthright for a meal, then posed as Esau to receive Isaac's blessing.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:29-34", "Gen 27:18-29"],
+      "section": "story"
+    },
+    {
+      "text": "At Bethel Jacob dreamed of a stairway or ladder reaching to heaven, with God's angels going up and down.",
+      "certainty": "scripture",
+      "refs": ["Gen 28:10-17"],
+      "section": "story"
+    },
+    {
+      "text": "Jacob served Laban seven years for Rachel, was given Leah first, and served seven more for Rachel.",
+      "certainty": "scripture",
+      "refs": ["Gen 29:18-30"],
+      "section": "family"
+    },
+    {
+      "text": "Jacob lived his last seventeen years in Egypt, died at 147, and was buried in the cave at Machpelah.",
+      "certainty": "scripture",
+      "refs": ["Gen 47:28", "Gen 49:29-33", "Gen 50:13"],
+      "section": "end"
+    },
+    {
+      "text": "Jacob is named sixteen times in the Quran, where he is a prophet called Yaqub.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jacob"],
+      "section": "later"
+    },
+    {
+      "text": "Whether Jacob can be placed in history is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-jacob", "wikipedia-patriarchal-age"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Early memory",
+          "text": "W. F. Albright and others once set the patriarchs in the early 2nd millennium BC, about the 19th century BC.",
+          "sources": ["wikipedia-jacob", "wikipedia-patriarchal-age"]
+        },
+        {
+          "label": "Late writing",
+          "text": "Scholars such as Thomas L. Thompson see the stories as written much later, in the 6th and 5th centuries BC. William Dever wrote that archaeologists have given up hope of placing the patriarchs in history.",
+          "sources": ["wikipedia-jacob"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -47,5 +101,89 @@
     "places": ["bethel", "haran", "egypt"],
     "themes": ["blessing", "promise"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jacob is the grandson of Abraham whose twelve sons became the twelve tribes of Israel. He was a schemer who took his brother's birthright and blessing, then was tricked in turn by his uncle Laban. After wrestling through the night with a mysterious man, he received a new name, Israel (Genesis 32:28). The whole people would carry that name."
+      ],
+      "when-where": [
+        "Jacob's story moves from Beersheba in southern Canaan to Haran in upper Mesopotamia, where he lived for twenty years, then back to Canaan and finally to Egypt (Genesis 28:10; 31:41; 46:6).",
+        "Genesis gives no dates that can be checked. Older scholars placed the patriarchs early in the 2nd millennium BC. Many scholars today think the stories were written much later.[^wikipedia-jacob]"
+      ],
+      "family": [
+        "Jacob was the younger twin of Esau, born to Isaac and Rebekah. He came out “grasping Esau's heel” (Genesis 25:26), and his name is tied to the Hebrew word for heel.[^wikipedia-jacob]",
+        "He married two sisters, Leah and Rachel, and had children with them and their servants Bilhah and Zilpah. He had twelve sons and a daughter, Dinah (Genesis 35:22-26; 34:1). Rachel died giving birth to Benjamin and was buried near Bethlehem (Genesis 35:19)."
+      ],
+      "role": [
+        "Jacob is the third of Israel's founding fathers, after Abraham and Isaac. God repeats to him the promise of land and descendants first given to Abraham (Genesis 28:13-14; 35:11-12).",
+        "His new name, Israel, became the name of the nation, and his sons gave their names to its tribes. At the burning bush God calls Himself “the God of Jacob” along with Abraham and Isaac (Exodus 3:6)."
+      ],
+      "story": [
+        "Jacob bought Esau's birthright for a bowl of stew (Genesis 25:33). Later, dressed in Esau's clothes, he told his blind father, “I am Esau, your firstborn” (Genesis 27:19), and took the blessing. Esau vowed to kill him, so Jacob fled.",
+        "On the way he dreamed of a ladder reaching to heaven, with angels going up and down (Genesis 28:12). In Haran he worked seven years for Rachel, but Laban gave him Leah first (Genesis 29:25). He worked seven more years for Rachel.",
+        "Coming home, he wrestled all night with a man who renamed him Israel (Genesis 32:24-28). The next day Esau ran to meet him, “and they both wept” (Genesis 33:4). Years later his favoritism toward Joseph split the family."
+      ],
+      "words": [
+        "Waking from his dream, Jacob said, “Surely the LORD is in this place, and I was unaware of it” (Genesis 28:16). Wrestling at dawn, he refused to let go: “I will not let you go unless you bless me” (Genesis 32:26).",
+        "Before Pharaoh, as an old man, he said, “My years have been few and hard” (Genesis 47:9)."
+      ],
+      "character": [
+        "Jacob is clever, stubborn and often afraid. He deceives his father and is deceived by his uncle and later by his own sons. He loved Rachel so much that seven years of work “seemed but a few days” (Genesis 29:20).",
+        "When he thought Joseph was dead, “he refused to be comforted” (Genesis 37:35). Jewish tradition remembered him as a quiet student who spent his youth in the school of Shem and Eber.[^jewish-encyclopedia-jacob]"
+      ],
+      "end": [
+        "Jacob moved to Egypt in old age to join Joseph and lived there seventeen years. He died at 147 after blessing his sons (Genesis 47:28; 49:33). His sons carried him back to Canaan and buried him in the cave at Machpelah, where Abraham and Isaac lay (Genesis 50:13).",
+        "The Cave of the Patriarchs in Hebron, inside a great wall from the time of Herod, is honored as that tomb. It is holy to Jews, Christians and Muslims and is divided into a synagogue and a mosque.[^wikipedia-cave-of-the-patriarchs]"
+      ],
+      "later": [
+        "The prophet Hosea recalled that Jacob “grasped his brother's heel” and “wrestled with God” (Hosea 12:3). In the New Testament, Paul quotes, “Jacob I loved, but Esau I hated” (Romans 9:13), and Hebrews remembers him blessing Joseph's sons (Hebrews 11:21).",
+        "In Islam Yaqub is a prophet, named sixteen times in the Quran. Muslim tradition does not accept the story of the stolen blessing.[^wikipedia-jacob]"
+      ],
+      "outside": [
+        "No source outside the Bible names Jacob. A place called Yaqub-har appears in a list by Pharaoh Thutmose III, but the reading is uncertain.[^wikipedia-jacob]",
+        "Whether Jacob can be placed in history is debated. Albright once set the patriarchs early in the 2nd millennium BC. Thomas L. Thompson sees the stories as written in the 6th and 5th centuries BC, and William Dever wrote that archaeologists have given up hope of placing them in history.[^wikipedia-jacob][^wikipedia-patriarchal-age]"
+      ],
+      "art": [
+        "Jacob's ladder and his wrestling match are favorite scenes in art. William Blake drew Jacob's Dream about 1800, and Eugène Delacroix painted Jacob Wrestling with the Angel.[^wikipedia-jacob]",
+        "Paul Gauguin's Vision After the Sermon (1888) shows Breton women picturing the wrestling match on a field of red. It hangs in the Scottish National Gallery in Edinburgh.[^wikipedia-vision-after-the-sermon]"
+      ],
+      "questions": [
+        "Jacob deceives and is deceived. Does the story treat his trickery as wrong, as clever, or as both?",
+        "Why do you think Jacob asks for a blessing from the man he is wrestling?",
+        "Esau ran to meet Jacob and wept. What makes that kind of reunion possible after so much harm?"
+      ]
+    },
+    "hover": {
+      "role": "Patriarch, father of 12 tribes",
+      "when-where": "Canaan, Haran, then Egypt",
+      "story": "Wrestled God; renamed Israel"
+    },
+    "stats": {
+      "end": [
+        {
+          "value": "147",
+          "label": "years, his age at death (Genesis 47:28)",
+          "source": "wikipedia-jacob"
+        }
+      ],
+      "later": [
+        {
+          "value": "16",
+          "label": "times he is named in the Quran",
+          "source": "wikipedia-jacob"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Who wrestled Jacob? Genesis calls him “a man”, yet Jacob says he saw God face to face (Genesis 32:30). Rabbinic writers suggested Esau's guardian angel, or the angel Michael.[^jewish-encyclopedia-jacob]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "Gauguin painted the wrestling match as a vision seen by women leaving church in Brittany. He made the ground a flat bright red, a bold step away from painting nature as it looks.[^wikipedia-vision-after-the-sermon]"
+      }
+    }
+  }
 }
