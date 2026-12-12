@@ -679,6 +679,45 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         detail: `${cc} stops with CC art, ${sketched} with a sketch, across ${paths.length} paths`,
       };
     })(),
+    (() => {
+      // Each award's look: true once Rob's design is built and shown to readers.
+      const looks: [string, boolean][] = [
+        ["book stamp (Explorer)", true],
+        ["book seals (Scholar: bronze, silver, gold wax)", true],
+        ["testament and Bible awards", false],
+        ["path awards", false],
+        ["Whole Story arc awards", false],
+        ["Whole Story award (placeholder)", false],
+      ];
+      const done = looks.filter(([, d]) => d);
+      return {
+        id: "award-looks",
+        title: "Every award has its look",
+        done: "Each award a reader can earn has a finished design from the stamp and seal family, set with Rob before it is built: book stamp and seals, testament and Bible awards, an award per path, and on The Whole Story an award per arc plus the final one.",
+        n: done.length,
+        of: looks.length,
+        detail: `Done: ${done.map(([l]) => l).join(", ")}. To design: ${looks
+          .filter(([, d]) => !d)
+          .map(([l]) => l)
+          .join(", ")}`,
+      };
+    })(),
+    (() => {
+      type Stop = { stamp?: { drawing?: string } };
+      const steps = paths.flatMap((p) => [
+        ...((p.sessions ?? []) as Stop[]),
+        ...(((p as { sideStops?: Stop[] }).sideStops ?? []) as Stop[]),
+      ]);
+      const drawn = steps.filter((s) => s.stamp?.drawing).length;
+      return {
+        id: "passports",
+        title: "A passport for every path",
+        done: "Each path is a little flippable passport, and every step (side stops too) stamps a page with its place, its date and a line drawing. The cover tracks the stamps per arc. Mock at /design/passport; Rob approved the drawings and the book 2026-12-11.",
+        n: drawn,
+        of: steps.length,
+        detail: `${drawn} of ${steps.length} steps have a stamp drawing; the passport is a mock, not yet on the path pages or My Journey`,
+      };
+    })(),
     {
       id: "beyond",
       title: "Beyond: 5 to 8 more paths",
