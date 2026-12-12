@@ -4,211 +4,115 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        5,
-        64
-      ],
-      "to": [
-        5,
-        95
-      ],
+      "from": [5, 64],
+      "to": [5, 95],
       "text": "Son, thy sins be forgiven thee.",
       "who": "jesus"
     },
     {
       "id": "q2",
-      "from": [
-        7,
-        0
-      ],
-      "to": [
-        7,
-        76
-      ],
+      "from": [7, 0],
+      "to": [7, 76],
       "text": "Why doth this man thus speak blasphemies? who can forgive sins but God only?",
       "label": "the scribes"
     },
     {
       "id": "q3",
-      "from": [
-        8,
-        111
-      ],
-      "to": [
-        8,
-        153
-      ],
+      "from": [8, 111],
+      "to": [8, 153],
       "text": "Why reason ye these things in your hearts?",
       "who": "jesus"
     },
     {
       "id": "q4",
-      "from": [
-        9,
-        0
-      ],
-      "to": [
-        10,
-        76
-      ],
+      "from": [9, 0],
+      "to": [10, 76],
       "text": "Whether is it easier to say to the sick of the palsy, Thy sins be forgiven thee; or to say, Arise, and take up thy bed, and walk? But that ye may know that the Son of man hath power on earth to forgive sins",
       "who": "jesus"
     },
     {
       "id": "q5",
-      "from": [
-        9,
-        54
-      ],
-      "to": [
-        9,
-        79
-      ],
+      "from": [9, 54],
+      "to": [9, 79],
       "text": "Thy sins be forgiven thee",
       "who": "jesus",
       "within": "q4"
     },
     {
       "id": "q6",
-      "from": [
-        9,
-        92
-      ],
-      "to": [
-        9,
-        129
-      ],
+      "from": [9, 92],
+      "to": [9, 129],
       "text": "Arise, and take up thy bed, and walk?",
       "who": "jesus",
       "within": "q4"
     },
     {
       "id": "q7",
-      "from": [
-        11,
-        0
-      ],
-      "to": [
-        11,
-        77
-      ],
+      "from": [11, 0],
+      "to": [11, 77],
       "text": "I say unto thee, Arise, and take up thy bed, and go thy way into thine house.",
       "who": "jesus"
     },
     {
       "id": "q8",
-      "from": [
-        12,
-        138
-      ],
-      "to": [
-        12,
-        170
-      ],
+      "from": [12, 138],
+      "to": [12, 170],
       "text": "We never saw it on this fashion.",
       "label": "the crowd"
     },
     {
       "id": "q9",
-      "from": [
-        14,
-        105
-      ],
-      "to": [
-        14,
-        115
-      ],
+      "from": [14, 105],
+      "to": [14, 115],
       "text": "Follow me.",
       "who": "jesus"
     },
     {
       "id": "q10",
-      "from": [
-        16,
-        105
-      ],
-      "to": [
-        16,
-        170
-      ],
+      "from": [16, 105],
+      "to": [16, 170],
       "text": "How is it that he eateth and drinketh with publicans and sinners?",
       "label": "the scribes who were Pharisees"
     },
     {
       "id": "q11",
-      "from": [
-        17,
-        41
-      ],
-      "to": [
-        17,
-        176
-      ],
+      "from": [17, 41],
+      "to": [17, 176],
       "text": "They that are whole have no need of the physician, but they that are sick: I came not to call the righteous, but sinners to repentance.",
       "who": "jesus"
     },
     {
       "id": "q12",
-      "from": [
-        18,
-        93
-      ],
-      "to": [
-        18,
-        176
-      ],
+      "from": [18, 93],
+      "to": [18, 176],
       "text": "Why do the disciples of John and of the Pharisees fast, but thy disciples fast not?",
       "label": "some people"
     },
     {
       "id": "q13",
-      "from": [
-        19,
-        26
-      ],
-      "to": [
-        22,
-        187
-      ],
+      "from": [19, 26],
+      "to": [22, 187],
       "text": "Can the children of the bridechamber fast, while the bridegroom is with them? as long as they have the bridegroom with them, they cannot fast. But the days will come, when the bridegroom shall be taken away from them, and then shall they fast in those days. No man also seweth a piece of new cloth on an old garment: else the new piece that filled it up taketh away from the old, and the rent is made worse. And no man putteth new wine into old bottles: else the new wine doth burst the bottles, and the wine is spilled, and the bottles will be marred: but new wine must be put into new bottles.",
       "who": "jesus"
     },
     {
       "id": "q14",
-      "from": [
-        24,
-        33
-      ],
-      "to": [
-        24,
-        97
-      ],
+      "from": [24, 33],
+      "to": [24, 97],
       "text": "Behold, why do they on the sabbath day that which is not lawful?",
       "label": "the Pharisees"
     },
     {
       "id": "q15",
-      "from": [
-        25,
-        23
-      ],
-      "to": [
-        26,
-        192
-      ],
+      "from": [25, 23],
+      "to": [26, 192],
       "text": "Have ye never read what David did, when he had need, and was an hungred, he, and they that were with him? How he went into the house of God in the days of Abiathar the high priest, and did eat the shewbread, which is not lawful to eat but for the priests, and gave also to them which were with him?",
       "who": "jesus"
     },
     {
       "id": "q16",
-      "from": [
-        27,
-        23
-      ],
-      "to": [
-        28,
-        53
-      ],
+      "from": [27, 23],
+      "to": [28, 53],
       "text": "The sabbath was made for man, and not man for the sabbath: Therefore the Son of man is Lord also of the sabbath.",
       "who": "jesus"
     }

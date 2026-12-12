@@ -4,316 +4,172 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        111
-      ],
-      "to": [
-        2,
-        161
-      ],
+      "from": [2, 111],
+      "to": [2, 161],
       "text": "They have taken away the Lord out of the sepulchre",
       "who": "mary-magdalene"
     },
     {
       "id": "q2",
-      "from": [
-        2,
-        163
-      ],
-      "to": [
-        2,
-        204
-      ],
+      "from": [2, 163],
+      "to": [2, 204],
       "text": "and we know not where they have laid him.",
       "who": "mary-magdalene"
     },
     {
       "id": "q3",
-      "from": [
-        13,
-        23
-      ],
-      "to": [
-        13,
-        47
-      ],
+      "from": [13, 23],
+      "to": [13, 47],
       "text": "Woman, why weepest thou?",
       "label": "the two angels"
     },
     {
       "id": "q4",
-      "from": [
-        13,
-        69
-      ],
-      "to": [
-        13,
-        105
-      ],
+      "from": [13, 69],
+      "to": [13, 105],
       "text": "Because they have taken away my Lord",
       "who": "mary-magdalene"
     },
     {
       "id": "q5",
-      "from": [
-        13,
-        107
-      ],
-      "to": [
-        13,
-        147
-      ],
+      "from": [13, 107],
+      "to": [13, 147],
       "text": "and I know not where they have laid him.",
       "who": "mary-magdalene"
     },
     {
       "id": "q6",
-      "from": [
-        15,
-        22
-      ],
-      "to": [
-        15,
-        46
-      ],
+      "from": [15, 22],
+      "to": [15, 46],
       "text": "Woman, why weepest thou?",
       "who": "jesus"
     },
     {
       "id": "q7",
-      "from": [
-        15,
-        47
-      ],
-      "to": [
-        15,
-        65
-      ],
+      "from": [15, 47],
+      "to": [15, 65],
       "text": "whom seekest thou?",
       "who": "jesus",
       "unsure": true
     },
     {
       "id": "q8",
-      "from": [
-        15,
-        121
-      ],
-      "to": [
-        15,
-        215
-      ],
+      "from": [15, 121],
+      "to": [15, 215],
       "text": "Sir, if thou have borne him hence, tell me where thou hast laid him, and I will take him away.",
       "who": "mary-magdalene"
     },
     {
       "id": "q9",
-      "from": [
-        16,
-        22
-      ],
-      "to": [
-        16,
-        27
-      ],
+      "from": [16, 22],
+      "to": [16, 27],
       "text": "Mary.",
       "who": "jesus"
     },
     {
       "id": "q10",
-      "from": [
-        16,
-        68
-      ],
-      "to": [
-        16,
-        75
-      ],
+      "from": [16, 68],
+      "to": [16, 75],
       "text": "Rabboni",
       "who": "mary-magdalene"
     },
     {
       "id": "q11",
-      "from": [
-        16,
-        94
-      ],
-      "to": [
-        16,
-        101
-      ],
+      "from": [16, 94],
+      "to": [16, 101],
       "text": "Master.",
       "label": "the narrator"
     },
     {
       "id": "q12",
-      "from": [
-        17,
-        22
-      ],
-      "to": [
-        17,
-        34
-      ],
+      "from": [17, 22],
+      "to": [17, 34],
       "text": "Touch me not",
       "who": "jesus"
     },
     {
       "id": "q13",
-      "from": [
-        17,
-        36
-      ],
-      "to": [
-        17,
-        188
-      ],
+      "from": [17, 36],
+      "to": [17, 188],
       "text": "for I am not yet ascended to my Father: but go to my brethren, and say unto them, I ascend unto my Father, and your Father; and to my God, and your God.",
       "who": "jesus"
     },
     {
       "id": "q14",
-      "from": [
-        17,
-        118
-      ],
-      "to": [
-        17,
-        188
-      ],
+      "from": [17, 118],
+      "to": [17, 188],
       "text": "I ascend unto my Father, and your Father; and to my God, and your God.",
       "who": "jesus",
       "within": "q13"
     },
     {
       "id": "q15",
-      "from": [
-        18,
-        71
-      ],
-      "to": [
-        18,
-        116
-      ],
+      "from": [18, 71],
+      "to": [18, 116],
       "text": "and that he had spoken these things unto her.",
       "who": "mary-magdalene",
       "unsure": true
     },
     {
       "id": "q16",
-      "from": [
-        19,
-        201
-      ],
-      "to": [
-        19,
-        219
-      ],
+      "from": [19, 201],
+      "to": [19, 219],
       "text": "Peace be unto you.",
       "who": "jesus"
     },
     {
       "id": "q17",
-      "from": [
-        21,
-        31
-      ],
-      "to": [
-        21,
-        96
-      ],
+      "from": [21, 31],
+      "to": [21, 96],
       "text": "Peace be unto you: as my Father hath sent me, even so send I you.",
       "who": "jesus"
     },
     {
       "id": "q18",
-      "from": [
-        22,
-        69
-      ],
-      "to": [
-        23,
-        108
-      ],
+      "from": [22, 69],
+      "to": [23, 108],
       "text": "Receive ye the Holy Ghost: Whose soever sins ye remit, they are remitted unto them; and whose soever sins ye retain, they are retained.",
       "who": "jesus"
     },
     {
       "id": "q19",
-      "from": [
-        25,
-        45
-      ],
-      "to": [
-        25,
-        67
-      ],
+      "from": [25, 45],
+      "to": [25, 67],
       "text": "We have seen the Lord.",
       "label": "the other disciples"
     },
     {
       "id": "q20",
-      "from": [
-        25,
-        91
-      ],
-      "to": [
-        25,
-        247
-      ],
+      "from": [25, 91],
+      "to": [25, 247],
       "text": "Except I shall see in his hands the print of the nails, and put my finger into the print of the nails, and thrust my hand into his side, I will not believe.",
       "who": "thomas"
     },
     {
       "id": "q21",
-      "from": [
-        26,
-        149
-      ],
-      "to": [
-        26,
-        167
-      ],
+      "from": [26, 149],
+      "to": [26, 167],
       "text": "Peace be unto you.",
       "who": "jesus"
     },
     {
       "id": "q22",
-      "from": [
-        27,
-        25
-      ],
-      "to": [
-        27,
-        162
-      ],
+      "from": [27, 25],
+      "to": [27, 162],
       "text": "Reach hither thy finger, and behold my hands; and reach hither thy hand, and thrust it into my side: and be not faithless, but believing.",
       "who": "jesus"
     },
     {
       "id": "q23",
-      "from": [
-        28,
-        39
-      ],
-      "to": [
-        28,
-        58
-      ],
+      "from": [28, 39],
+      "to": [28, 58],
       "text": "My Lord and my God.",
       "who": "thomas"
     },
     {
       "id": "q24",
-      "from": [
-        29,
-        22
-      ],
-      "to": [
-        29,
-        136
-      ],
+      "from": [29, 22],
+      "to": [29, 136],
       "text": "Thomas, because thou hast seen me, thou hast believed: blessed are they that have not seen, and yet have believed.",
       "who": "jesus"
     }

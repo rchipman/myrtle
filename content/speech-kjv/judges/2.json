@@ -4,41 +4,23 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        66
-      ],
-      "to": [
-        3,
-        150
-      ],
+      "from": [1, 66],
+      "to": [3, 150],
       "text": "I made you to go up out of Egypt, and have brought you unto the land which I sware unto your fathers; and I said, I will never break my covenant with you. And ye shall make no league with the inhabitants of this land; ye shall throw down their altars: but ye have not obeyed my voice: why have ye done this? Wherefore I also said, I will not drive them out from before you; but they shall be as thorns in your sides, and their gods shall be a snare unto you.",
       "label": "the angel of the LORD"
     },
     {
       "id": "q2",
-      "from": [
-        1,
-        180
-      ],
-      "to": [
-        2,
-        95
-      ],
+      "from": [1, 180],
+      "to": [2, 95],
       "text": "I will never break my covenant with you. And ye shall make no league with the inhabitants of this land; ye shall throw down their altars",
       "label": "the angel of the LORD",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        20,
-        63
-      ],
-      "to": [
-        22,
-        135
-      ],
+      "from": [20, 63],
+      "to": [22, 135],
       "text": "Because that this people hath transgressed my covenant which I commanded their fathers, and have not hearkened unto my voice; I also will not henceforth drive out any from before them of the nations which Joshua left when he died: That through them I may prove Israel, whether they will keep the way of the LORD to walk therein, as their fathers did keep it, or not.",
       "who": "lord"
     }

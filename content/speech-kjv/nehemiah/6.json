@@ -4,108 +4,60 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        48
-      ],
-      "to": [
-        2,
-        123
-      ],
+      "from": [2, 48],
+      "to": [2, 123],
       "text": "Come, let us meet together in some one of the villages in the plain of Ono.",
       "who": "sanballat",
       "label": "Sanballat and Geshem"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        41
-      ],
-      "to": [
-        3,
-        161
-      ],
+      "from": [3, 41],
+      "to": [3, 161],
       "text": "I am doing a great work, so that I cannot come down: why should the work cease, whilst I leave it, and come down to you?",
       "who": "nehemiah"
     },
     {
       "id": "q3",
-      "from": [
-        6,
-        0
-      ],
-      "to": [
-        7,
-        224
-      ],
+      "from": [6, 0],
+      "to": [7, 224],
       "text": "Wherein was written, It is reported among the heathen, and Gashmu saith it, that thou and the Jews think to rebel: for which cause thou buildest the wall, that thou mayest be their king, according to these words. And thou hast also appointed prophets to preach of thee at Jerusalem, saying, There is a king in Judah: and now shall it be reported to the king according to these words. Come now therefore, and let us take counsel together.",
       "who": "sanballat"
     },
     {
       "id": "q4",
-      "from": [
-        7,
-        78
-      ],
-      "to": [
-        7,
-        102
-      ],
+      "from": [7, 78],
+      "to": [7, 102],
       "text": "There is a king in Judah",
       "label": "prophets, in the rumor",
       "within": "q3"
     },
     {
       "id": "q5",
-      "from": [
-        8,
-        76
-      ],
-      "to": [
-        8,
-        122
-      ],
+      "from": [8, 76],
+      "to": [8, 122],
       "text": "but thou feignest them out of thine own heart.",
       "who": "nehemiah"
     },
     {
       "id": "q6",
-      "from": [
-        9,
-        37
-      ],
-      "to": [
-        9,
-        102
-      ],
+      "from": [9, 37],
+      "to": [9, 102],
       "text": "Their hands shall be weakened from the work, that it be not done.",
       "label": "the enemies",
       "unsure": true
     },
     {
       "id": "q7",
-      "from": [
-        10,
-        116
-      ],
-      "to": [
-        10,
-        297
-      ],
+      "from": [10, 116],
+      "to": [10, 297],
       "text": "Let us meet together in the house of God, within the temple, and let us shut the doors of the temple: for they will come to slay thee; yea, in the night will they come to slay thee.",
       "who": "shemaiah-neh-6-10"
     },
     {
       "id": "q8",
-      "from": [
-        11,
-        12
-      ],
-      "to": [
-        11,
-        140
-      ],
+      "from": [11, 12],
+      "to": [11, 140],
       "text": "Should such a man as I flee? and who is there, that, being as I am, would go into the temple to save his life? I will not go in.",
       "who": "nehemiah"
     }

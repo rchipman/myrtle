@@ -4,348 +4,192 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        21
-      ],
-      "to": [
-        3,
-        124
-      ],
+      "from": [2, 21],
+      "to": [3, 124],
       "text": "Go your way into the village over against you: and as soon as ye be entered into it, ye shall find a colt tied, whereon never man sat; loose him, and bring him. And if any man say unto you, Why do ye this? say ye that the Lord hath need of him; and straightway he will send him hither.",
       "who": "jesus"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        29
-      ],
-      "to": [
-        3,
-        44
-      ],
+      "from": [3, 29],
+      "to": [3, 44],
       "text": "Why do ye this?",
       "label": "anyone who asks",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        3,
-        45
-      ],
-      "to": [
-        3,
-        124
-      ],
+      "from": [3, 45],
+      "to": [3, 124],
       "text": "say ye that the Lord hath need of him; and straightway he will send him hither.",
       "who": "jesus",
       "within": "q1"
     },
     {
       "id": "q4",
-      "from": [
-        5,
-        53
-      ],
-      "to": [
-        5,
-        82
-      ],
+      "from": [5, 53],
+      "to": [5, 82],
       "text": "What do ye, loosing the colt?",
       "label": "some bystanders"
     },
     {
       "id": "q5",
-      "from": [
-        9,
-        66
-      ],
-      "to": [
-        9,
-        73
-      ],
+      "from": [9, 66],
+      "to": [9, 73],
       "text": "Hosanna",
       "label": "the crowd"
     },
     {
       "id": "q6",
-      "from": [
-        9,
-        75
-      ],
-      "to": [
-        9,
-        125
-      ],
+      "from": [9, 75],
+      "to": [9, 125],
       "text": "Blessed is he that cometh in the name of the Lord:",
       "label": "the crowd"
     },
     {
       "id": "q7",
-      "from": [
-        10,
-        0
-      ],
-      "to": [
-        10,
-        79
-      ],
+      "from": [10, 0],
+      "to": [10, 79],
       "text": "Blessed be the kingdom of our father David, that cometh in the name of the Lord",
       "label": "the crowd"
     },
     {
       "id": "q8",
-      "from": [
-        10,
-        81
-      ],
-      "to": [
-        10,
-        104
-      ],
+      "from": [10, 81],
+      "to": [10, 104],
       "text": "Hosanna in the highest.",
       "label": "the crowd"
     },
     {
       "id": "q9",
-      "from": [
-        14,
-        37
-      ],
-      "to": [
-        14,
-        81
-      ],
+      "from": [14, 37],
+      "to": [14, 81],
       "text": "No man eat fruit of thee hereafter for ever.",
       "who": "jesus"
     },
     {
       "id": "q10",
-      "from": [
-        17,
-        52
-      ],
-      "to": [
-        17,
-        150
-      ],
+      "from": [17, 52],
+      "to": [17, 150],
       "text": "My house shall be called of all nations the house of prayer? but ye have made it a den of thieves.",
       "who": "jesus",
       "unsure": true
     },
     {
       "id": "q11",
-      "from": [
-        17,
-        52
-      ],
-      "to": [
-        17,
-        112
-      ],
+      "from": [17, 52],
+      "to": [17, 112],
       "text": "My house shall be called of all nations the house of prayer?",
       "who": "lord",
       "within": "q10"
     },
     {
       "id": "q12",
-      "from": [
-        17,
-        113
-      ],
-      "to": [
-        17,
-        150
-      ],
+      "from": [17, 113],
+      "to": [17, 150],
       "text": "but ye have made it a den of thieves.",
       "who": "lord",
       "within": "q10"
     },
     {
       "id": "q13",
-      "from": [
-        21,
-        49
-      ],
-      "to": [
-        21,
-        115
-      ],
+      "from": [21, 49],
+      "to": [21, 115],
       "text": "Master, behold, the fig tree which thou cursedst is withered away.",
       "who": "peter"
     },
     {
       "id": "q14",
-      "from": [
-        22,
-        37
-      ],
-      "to": [
-        22,
-        55
-      ],
+      "from": [22, 37],
+      "to": [22, 55],
       "text": "Have faith in God.",
       "who": "jesus"
     },
     {
       "id": "q15",
-      "from": [
-        23,
-        0
-      ],
-      "to": [
-        25,
-        139
-      ],
+      "from": [23, 0],
+      "to": [25, 139],
       "text": "For verily I say unto you, That whosoever shall say unto this mountain, Be thou removed, and be thou cast into the sea; and shall not doubt in his heart, but shall believe that those things which he saith shall come to pass; he shall have whatsoever he saith. Therefore I say unto you, What things soever ye desire, when ye pray, believe that ye receive them, and ye shall have them. And when ye stand praying, forgive, if ye have ought against any: that your Father also which is in heaven may forgive you your trespasses.",
       "who": "jesus"
     },
     {
       "id": "q16",
-      "from": [
-        23,
-        72
-      ],
-      "to": [
-        23,
-        118
-      ],
+      "from": [23, 72],
+      "to": [23, 118],
       "text": "Be thou removed, and be thou cast into the sea",
       "label": "someone with faith",
       "within": "q15"
     },
     {
       "id": "q17",
-      "from": [
-        28,
-        18
-      ],
-      "to": [
-        28,
-        60
-      ],
+      "from": [28, 18],
+      "to": [28, 60],
       "text": "By what authority doest thou these things?",
       "label": "the chief priests, scribes and elders"
     },
     {
       "id": "q18",
-      "from": [
-        28,
-        61
-      ],
-      "to": [
-        28,
-        113
-      ],
+      "from": [28, 61],
+      "to": [28, 113],
       "text": "and who gave thee this authority to do these things?",
       "label": "the chief priests, scribes and elders"
     },
     {
       "id": "q19",
-      "from": [
-        29,
-        39
-      ],
-      "to": [
-        29,
-        74
-      ],
+      "from": [29, 39],
+      "to": [29, 74],
       "text": "I will also ask of you one question",
       "who": "jesus"
     },
     {
       "id": "q20",
-      "from": [
-        29,
-        91
-      ],
-      "to": [
-        30,
-        62
-      ],
+      "from": [29, 91],
+      "to": [30, 62],
       "text": "and I will tell you by what authority I do these things. The baptism of John, was it from heaven, or of men? answer me.",
       "who": "jesus"
     },
     {
       "id": "q21",
-      "from": [
-        31,
-        43
-      ],
-      "to": [
-        32,
-        27
-      ],
+      "from": [31, 43],
+      "to": [32, 27],
       "text": "If we shall say, From heaven; he will say, Why then did ye not believe him? But if we shall say, Of men",
       "label": "the chief priests, scribes and elders"
     },
     {
       "id": "q22",
-      "from": [
-        31,
-        60
-      ],
-      "to": [
-        31,
-        71
-      ],
+      "from": [31, 60],
+      "to": [31, 71],
       "text": "From heaven",
       "label": "the chief priests, scribes and elders",
       "within": "q21"
     },
     {
       "id": "q23",
-      "from": [
-        31,
-        86
-      ],
-      "to": [
-        31,
-        118
-      ],
+      "from": [31, 86],
+      "to": [31, 118],
       "text": "Why then did ye not believe him?",
       "label": "Jesus, as they imagine it",
       "within": "q21"
     },
     {
       "id": "q24",
-      "from": [
-        32,
-        21
-      ],
-      "to": [
-        32,
-        27
-      ],
+      "from": [32, 21],
+      "to": [32, 27],
       "text": "Of men",
       "label": "the chief priests, scribes and elders",
       "within": "q21"
     },
     {
       "id": "q25",
-      "from": [
-        33,
-        39
-      ],
-      "to": [
-        33,
-        54
-      ],
+      "from": [33, 39],
+      "to": [33, 54],
       "text": "We cannot tell.",
       "label": "the chief priests, scribes and elders"
     },
     {
       "id": "q26",
-      "from": [
-        33,
-        92
-      ],
-      "to": [
-        33,
-        150
-      ],
+      "from": [33, 92],
+      "to": [33, 150],
       "text": "Neither do I tell you by what authority I do these things.",
       "who": "jesus"
     }

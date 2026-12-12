@@ -4,40 +4,22 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        3,
-        32
-      ],
-      "to": [
-        3,
-        96
-      ],
+      "from": [3, 32],
+      "to": [3, 96],
       "text": "Who shall roll us away the stone from the door of the sepulchre?",
       "label": "the women"
     },
     {
       "id": "q2",
-      "from": [
-        6,
-        24
-      ],
-      "to": [
-        7,
-        129
-      ],
+      "from": [6, 24],
+      "to": [7, 129],
       "text": "Be not affrighted: Ye seek Jesus of Nazareth, which was crucified: he is risen; he is not here: behold the place where they laid him. But go your way, tell his disciples and Peter that he goeth before you into Galilee: there shall ye see him, as he said unto you.",
       "label": "a young man in white"
     },
     {
       "id": "q3",
-      "from": [
-        7,
-        17
-      ],
-      "to": [
-        7,
-        129
-      ],
+      "from": [7, 17],
+      "to": [7, 129],
       "text": "tell his disciples and Peter that he goeth before you into Galilee: there shall ye see him, as he said unto you.",
       "label": "a young man in white",
       "within": "q2",
@@ -45,14 +27,8 @@
     },
     {
       "id": "q4",
-      "from": [
-        15,
-        23
-      ],
-      "to": [
-        18,
-        146
-      ],
+      "from": [15, 23],
+      "to": [18, 146],
       "text": "Go ye into all the world, and preach the gospel to every creature. He that believeth and is baptized shall be saved; but he that believeth not shall be damned. And these signs shall follow them that believe; In my name shall they cast out devils; they shall speak with new tongues; They shall take up serpents; and if they drink any deadly thing, it shall not hurt them; they shall lay hands on the sick, and they shall recover.",
       "who": "jesus"
     }

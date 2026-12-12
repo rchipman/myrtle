@@ -4,188 +4,104 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        36
-      ],
-      "to": [
-        2,
-        52
-      ],
+      "from": [2, 36],
+      "to": [2, 52],
       "text": "She is my sister",
       "who": "abraham"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        64
-      ],
-      "to": [
-        3,
-        158
-      ],
+      "from": [3, 64],
+      "to": [3, 158],
       "text": "Behold, thou art but a dead man, for the woman which thou hast taken; for she is a man’s wife.",
       "who": "lord"
     },
     {
       "id": "q3",
-      "from": [
-        4,
-        50
-      ],
-      "to": [
-        5,
-        161
-      ],
+      "from": [4, 50],
+      "to": [5, 161],
       "text": "Lord, wilt thou slay also a righteous nation? Said he not unto me, She is my sister? and she, even she herself said, He is my brother: in the integrity of my heart and innocency of my hands have I done this.",
       "who": "abimelech-gen-20-2"
     },
     {
       "id": "q4",
-      "from": [
-        5,
-        21
-      ],
-      "to": [
-        5,
-        38
-      ],
+      "from": [5, 21],
+      "to": [5, 38],
       "text": "She is my sister?",
       "who": "abraham",
       "within": "q3"
     },
     {
       "id": "q5",
-      "from": [
-        5,
-        71
-      ],
-      "to": [
-        5,
-        87
-      ],
+      "from": [5, 71],
+      "to": [5, 87],
       "text": "He is my brother",
       "who": "sarah",
       "within": "q3"
     },
     {
       "id": "q6",
-      "from": [
-        6,
-        34
-      ],
-      "to": [
-        7,
-        206
-      ],
+      "from": [6, 34],
+      "to": [7, 206],
       "text": "Yea, I know that thou didst this in the integrity of thy heart; for I also withheld thee from sinning against me: therefore suffered I thee not to touch her. Now therefore restore the man his wife; for he is a prophet, and he shall pray for thee, and thou shalt live: and if thou restore her not, know thou that thou shalt surely die, thou, and all that are thine.",
       "who": "lord"
     },
     {
       "id": "q7",
-      "from": [
-        9,
-        50
-      ],
-      "to": [
-        9,
-        225
-      ],
+      "from": [9, 50],
+      "to": [9, 225],
       "text": "What hast thou done unto us? and what have I offended thee, that thou hast brought on me and on my kingdom a great sin? thou hast done deeds unto me that ought not to be done.",
       "who": "abimelech-gen-20-2"
     },
     {
       "id": "q8",
-      "from": [
-        10,
-        33
-      ],
-      "to": [
-        10,
-        82
-      ],
+      "from": [10, 33],
+      "to": [10, 82],
       "text": "What sawest thou, that thou hast done this thing?",
       "who": "abimelech-gen-20-2"
     },
     {
       "id": "q9",
-      "from": [
-        11,
-        18
-      ],
-      "to": [
-        13,
-        214
-      ],
+      "from": [11, 18],
+      "to": [13, 214],
       "text": "Because I thought, Surely the fear of God is not in this place; and they will slay me for my wife’s sake. And yet indeed she is my sister; she is the daughter of my father, but not the daughter of my mother; and she became my wife. And it came to pass, when God caused me to wander from my father’s house, that I said unto her, This is thy kindness which thou shalt shew unto me; at every place whither we shall come, say of me, He is my brother.",
       "who": "abraham"
     },
     {
       "id": "q10",
-      "from": [
-        11,
-        18
-      ],
-      "to": [
-        11,
-        123
-      ],
+      "from": [11, 18],
+      "to": [11, 123],
       "text": "Because I thought, Surely the fear of God is not in this place; and they will slay me for my wife’s sake.",
       "who": "abraham",
       "within": "q9"
     },
     {
       "id": "q11",
-      "from": [
-        13,
-        96
-      ],
-      "to": [
-        13,
-        214
-      ],
+      "from": [13, 96],
+      "to": [13, 214],
       "text": "This is thy kindness which thou shalt shew unto me; at every place whither we shall come, say of me, He is my brother.",
       "who": "abraham",
       "within": "q9"
     },
     {
       "id": "q12",
-      "from": [
-        13,
-        197
-      ],
-      "to": [
-        13,
-        214
-      ],
+      "from": [13, 197],
+      "to": [13, 214],
       "text": "He is my brother.",
       "who": "sarah",
       "within": "q11"
     },
     {
       "id": "q13",
-      "from": [
-        15,
-        20
-      ],
-      "to": [
-        15,
-        81
-      ],
+      "from": [15, 20],
+      "to": [15, 81],
       "text": "Behold, my land is before thee: dwell where it pleaseth thee.",
       "who": "abimelech-gen-20-2"
     },
     {
       "id": "q14",
-      "from": [
-        16,
-        24
-      ],
-      "to": [
-        16,
-        203
-      ],
+      "from": [16, 24],
+      "to": [16, 203],
       "text": "Behold, I have given thy brother a thousand pieces of silver: behold, he is to thee a covering of the eyes, unto all that are with thee, and with all other: thus she was reproved.",
       "who": "abimelech-gen-20-2"
     }

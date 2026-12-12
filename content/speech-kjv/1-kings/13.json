@@ -4,321 +4,177 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        103
-      ],
-      "to": [
-        2,
-        304
-      ],
+      "from": [2, 103],
+      "to": [2, 304],
       "text": "Behold, a child shall be born unto the house of David, Josiah by name; and upon thee shall he offer the priests of the high places that burn incense upon thee, and men’s bones shall be burnt upon thee.",
       "label": "the man of God from Judah"
     },
     {
       "id": "q2",
-      "from": [
-        2,
-        103
-      ],
-      "to": [
-        2,
-        304
-      ],
+      "from": [2, 103],
+      "to": [2, 304],
       "text": "Behold, a child shall be born unto the house of David, Josiah by name; and upon thee shall he offer the priests of the high places that burn incense upon thee, and men’s bones shall be burnt upon thee.",
       "who": "lord",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        3,
-        41
-      ],
-      "to": [
-        3,
-        170
-      ],
+      "from": [3, 41],
+      "to": [3, 170],
       "text": "This is the sign which the LORD hath spoken; Behold, the altar shall be rent, and the ashes that are upon it shall be poured out.",
       "label": "the man of God from Judah",
       "unsure": true
     },
     {
       "id": "q4",
-      "from": [
-        3,
-        86
-      ],
-      "to": [
-        3,
-        170
-      ],
+      "from": [3, 86],
+      "to": [3, 170],
       "text": "Behold, the altar shall be rent, and the ashes that are upon it shall be poured out.",
       "who": "lord",
       "within": "q3"
     },
     {
       "id": "q5",
-      "from": [
-        4,
-        173
-      ],
-      "to": [
-        4,
-        189
-      ],
+      "from": [4, 173],
+      "to": [4, 189],
       "text": "Lay hold on him.",
       "who": "jeroboam"
     },
     {
       "id": "q6",
-      "from": [
-        6,
-        52
-      ],
-      "to": [
-        6,
-        149
-      ],
+      "from": [6, 52],
+      "to": [6, 149],
       "text": "Intreat now the face of the LORD thy God, and pray for me, that my hand may be restored me again.",
       "who": "jeroboam"
     },
     {
       "id": "q7",
-      "from": [
-        7,
-        39
-      ],
-      "to": [
-        7,
-        109
-      ],
+      "from": [7, 39],
+      "to": [7, 109],
       "text": "Come home with me, and refresh thyself, and I will give thee a reward.",
       "who": "jeroboam"
     },
     {
       "id": "q8",
-      "from": [
-        8,
-        39
-      ],
-      "to": [
-        9,
-        137
-      ],
+      "from": [8, 39],
+      "to": [9, 137],
       "text": "If thou wilt give me half thine house, I will not go in with thee, neither will I eat bread nor drink water in this place: For so was it charged me by the word of the LORD, saying, Eat no bread, nor drink water, nor turn again by the same way that thou camest.",
       "label": "the man of God from Judah"
     },
     {
       "id": "q9",
-      "from": [
-        9,
-        58
-      ],
-      "to": [
-        9,
-        137
-      ],
+      "from": [9, 58],
+      "to": [9, 137],
       "text": "Eat no bread, nor drink water, nor turn again by the same way that thou camest.",
       "who": "lord",
       "within": "q8"
     },
     {
       "id": "q10",
-      "from": [
-        12,
-        33
-      ],
-      "to": [
-        12,
-        50
-      ],
+      "from": [12, 33],
+      "to": [12, 50],
       "text": "What way went he?",
       "label": "the old prophet of Bethel"
     },
     {
       "id": "q11",
-      "from": [
-        13,
-        27
-      ],
-      "to": [
-        13,
-        45
-      ],
+      "from": [13, 27],
+      "to": [13, 45],
       "text": "Saddle me the ass.",
       "label": "the old prophet of Bethel"
     },
     {
       "id": "q12",
-      "from": [
-        14,
-        89
-      ],
-      "to": [
-        14,
-        136
-      ],
+      "from": [14, 89],
+      "to": [14, 136],
       "text": "Art thou the man of God that camest from Judah?",
       "label": "the old prophet of Bethel"
     },
     {
       "id": "q13",
-      "from": [
-        14,
-        150
-      ],
-      "to": [
-        14,
-        155
-      ],
+      "from": [14, 150],
+      "to": [14, 155],
       "text": "I am.",
       "label": "the man of God from Judah"
     },
     {
       "id": "q14",
-      "from": [
-        15,
-        23
-      ],
-      "to": [
-        15,
-        56
-      ],
+      "from": [15, 23],
+      "to": [15, 56],
       "text": "Come home with me, and eat bread.",
       "label": "the old prophet of Bethel"
     },
     {
       "id": "q15",
-      "from": [
-        16,
-        13
-      ],
-      "to": [
-        17,
-        143
-      ],
+      "from": [16, 13],
+      "to": [17, 143],
       "text": "I may not return with thee, nor go in with thee: neither will I eat bread nor drink water with thee in this place: For it was said to me by the word of the LORD, Thou shalt eat no bread nor drink water there, nor turn again to go by the way that thou camest.",
       "label": "the man of God from Judah"
     },
     {
       "id": "q16",
-      "from": [
-        17,
-        47
-      ],
-      "to": [
-        17,
-        143
-      ],
+      "from": [17, 47],
+      "to": [17, 143],
       "text": "Thou shalt eat no bread nor drink water there, nor turn again to go by the way that thou camest.",
       "who": "lord",
       "within": "q15"
     },
     {
       "id": "q17",
-      "from": [
-        18,
-        18
-      ],
-      "to": [
-        18,
-        192
-      ],
+      "from": [18, 18],
+      "to": [18, 192],
       "text": "I am a prophet also as thou art; and an angel spake unto me by the word of the LORD, saying, Bring him back with thee into thine house, that he may eat bread and drink water.",
       "label": "the old prophet of Bethel",
       "unsure": true
     },
     {
       "id": "q18",
-      "from": [
-        18,
-        111
-      ],
-      "to": [
-        18,
-        192
-      ],
+      "from": [18, 111],
+      "to": [18, 192],
       "text": "Bring him back with thee into thine house, that he may eat bread and drink water.",
       "label": "an angel, as the old prophet claims",
       "within": "q17"
     },
     {
       "id": "q19",
-      "from": [
-        21,
-        63
-      ],
-      "to": [
-        22,
-        202
-      ],
+      "from": [21, 63],
+      "to": [22, 202],
       "text": "Thus saith the LORD, Forasmuch as thou hast disobeyed the mouth of the LORD, and hast not kept the commandment which the LORD thy God commanded thee, But camest back, and hast eaten bread and drunk water in the place, of the which the Lord did say to thee, Eat no bread, and drink no water; thy carcase shall not come unto the sepulchre of thy fathers.",
       "label": "the old prophet of Bethel"
     },
     {
       "id": "q20",
-      "from": [
-        21,
-        84
-      ],
-      "to": [
-        22,
-        202
-      ],
+      "from": [21, 84],
+      "to": [22, 202],
       "text": "Forasmuch as thou hast disobeyed the mouth of the LORD, and hast not kept the commandment which the LORD thy God commanded thee, But camest back, and hast eaten bread and drunk water in the place, of the which the Lord did say to thee, Eat no bread, and drink no water; thy carcase shall not come unto the sepulchre of thy fathers.",
       "who": "lord",
       "within": "q19"
     },
     {
       "id": "q21",
-      "from": [
-        26,
-        80
-      ],
-      "to": [
-        26,
-        297
-      ],
+      "from": [26, 80],
+      "to": [26, 297],
       "text": "It is the man of God, who was disobedient unto the word of the LORD: therefore the LORD hath delivered him unto the lion, which hath torn him, and slain him, according to the word of the LORD, which he spake unto him.",
       "label": "the old prophet of Bethel"
     },
     {
       "id": "q22",
-      "from": [
-        27,
-        34
-      ],
-      "to": [
-        27,
-        52
-      ],
+      "from": [27, 34],
+      "to": [27, 52],
       "text": "Saddle me the ass.",
       "label": "the old prophet of Bethel"
     },
     {
       "id": "q23",
-      "from": [
-        30,
-        77
-      ],
-      "to": [
-        30,
-        94
-      ],
+      "from": [30, 77],
+      "to": [30, 94],
       "text": "Alas, my brother!",
       "label": "the mourners"
     },
     {
       "id": "q24",
-      "from": [
-        31,
-        81
-      ],
-      "to": [
-        32,
-        192
-      ],
+      "from": [31, 81],
+      "to": [32, 192],
       "text": "When I am dead, then bury me in the sepulchre wherein the man of God is buried; lay my bones beside his bones: For the saying which he cried by the word of the LORD against the altar in Beth-el, and against all the houses of the high places which are in the cities of Samaria, shall surely come to pass.",
       "label": "the old prophet of Bethel"
     }

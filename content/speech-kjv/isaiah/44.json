@@ -4,148 +4,82 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        89
-      ],
-      "to": [
-        5,
-        184
-      ],
+      "from": [2, 89],
+      "to": [5, 184],
       "text": "Fear not, O Jacob, my servant; and thou, Jesurun, whom I have chosen. For I will pour water upon him that is thirsty, and floods upon the dry ground: I will pour my spirit upon thy seed, and my blessing upon thine offspring: And they shall spring up as among the grass, as willows by the water courses. One shall say, I am the LORD’s; and another shall call himself by the name of Jacob; and another shall subscribe with his hand unto the LORD, and surname himself by the name of Israel.",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q2",
-      "from": [
-        5,
-        15
-      ],
-      "to": [
-        5,
-        30
-      ],
+      "from": [5, 15],
+      "to": [5, 30],
       "text": "I am the LORD’s",
       "label": "one of Jacob's descendants",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        5,
-        132
-      ],
-      "to": [
-        5,
-        140
-      ],
+      "from": [5, 132],
+      "to": [5, 140],
       "text": "the LORD",
       "label": "one of Jacob's descendants",
       "within": "q1"
     },
     {
       "id": "q4",
-      "from": [
-        6,
-        76
-      ],
-      "to": [
-        8,
-        180
-      ],
+      "from": [6, 76],
+      "to": [8, 180],
       "text": "I am the first, and I am the last; and beside me there is no God. And who, as I, shall call, and shall declare it, and set it in order for me, since I appointed the ancient people? and the things that are coming, and shall come, let them shew unto them. Fear ye not, neither be afraid: have not I told thee from that time, and have declared it? ye are even my witnesses. Is there a God beside me? yea, there is no God; I know not any.",
       "who": "lord"
     },
     {
       "id": "q5",
-      "from": [
-        16,
-        145
-      ],
-      "to": [
-        16,
-        182
-      ],
+      "from": [16, 145],
+      "to": [16, 182],
       "text": "Aha, I am warm, I have seen the fire:",
       "label": "the idol maker"
     },
     {
       "id": "q6",
-      "from": [
-        17,
-        141
-      ],
-      "to": [
-        17,
-        173
-      ],
+      "from": [17, 141],
+      "to": [17, 173],
       "text": "Deliver me; for thou art my god.",
       "label": "the idol maker"
     },
     {
       "id": "q7",
-      "from": [
-        19,
-        88
-      ],
-      "to": [
-        19,
-        309
-      ],
+      "from": [19, 88],
+      "to": [19, 309],
       "text": "I have burned part of it in the fire; yea, also I have baked bread upon the coals thereof; I have roasted flesh, and eaten it: and shall I make the residue thereof an abomination? shall I fall down to the stock of a tree?",
       "label": "the idol maker"
     },
     {
       "id": "q8",
-      "from": [
-        20,
-        103
-      ],
-      "to": [
-        20,
-        139
-      ],
+      "from": [20, 103],
+      "to": [20, 139],
       "text": "Is there not a lie in my right hand?",
       "label": "the idol maker"
     },
     {
       "id": "q9",
-      "from": [
-        24,
-        74
-      ],
-      "to": [
-        28,
-        170
-      ],
+      "from": [24, 74],
+      "to": [28, 170],
       "text": "I am the LORD that maketh all things; that stretcheth forth the heavens alone; that spreadeth abroad the earth by myself; That frustrateth the tokens of the liars, and maketh diviners mad; that turneth wise men backward, and maketh their knowledge foolish; That confirmeth the word of his servant, and performeth the counsel of his messengers; that saith to Jerusalem, Thou shalt be inhabited; and to the cities of Judah, Ye shall be built, and I will raise up the decayed places thereof: That saith to the deep, Be dry, and I will dry up thy rivers: That saith of Cyrus, He is my shepherd, and shall perform all my pleasure: even saying to Jerusalem, Thou shalt be built; and to the temple, Thy foundation shall be laid.",
       "who": "lord"
     },
     {
       "id": "q10",
-      "from": [
-        26,
-        112
-      ],
-      "to": [
-        26,
-        135
-      ],
+      "from": [26, 112],
+      "to": [26, 135],
       "text": "Thou shalt be inhabited",
       "who": "lord",
       "within": "q9"
     },
     {
       "id": "q11",
-      "from": [
-        26,
-        165
-      ],
-      "to": [
-        26,
-        231
-      ],
+      "from": [26, 165],
+      "to": [26, 231],
       "text": "Ye shall be built, and I will raise up the decayed places thereof:",
       "who": "lord",
       "within": "q9",
@@ -153,42 +87,24 @@
     },
     {
       "id": "q12",
-      "from": [
-        27,
-        24
-      ],
-      "to": [
-        27,
-        61
-      ],
+      "from": [27, 24],
+      "to": [27, 61],
       "text": "Be dry, and I will dry up thy rivers:",
       "who": "lord",
       "within": "q9"
     },
     {
       "id": "q13",
-      "from": [
-        28,
-        21
-      ],
-      "to": [
-        28,
-        73
-      ],
+      "from": [28, 21],
+      "to": [28, 73],
       "text": "He is my shepherd, and shall perform all my pleasure",
       "who": "lord",
       "within": "q9"
     },
     {
       "id": "q14",
-      "from": [
-        28,
-        101
-      ],
-      "to": [
-        28,
-        120
-      ],
+      "from": [28, 101],
+      "to": [28, 120],
       "text": "Thou shalt be built",
       "who": "lord",
       "within": "q9",
@@ -196,14 +112,8 @@
     },
     {
       "id": "q15",
-      "from": [
-        28,
-        141
-      ],
-      "to": [
-        28,
-        170
-      ],
+      "from": [28, 141],
+      "to": [28, 170],
       "text": "Thy foundation shall be laid.",
       "who": "lord",
       "within": "q9",

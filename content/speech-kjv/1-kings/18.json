@@ -4,79 +4,43 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        105
-      ],
-      "to": [
-        1,
-        169
-      ],
+      "from": [1, 105],
+      "to": [1, 169],
       "text": "Go, shew thyself unto Ahab; and I will send rain upon the earth.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        5,
-        28
-      ],
-      "to": [
-        5,
-        195
-      ],
+      "from": [5, 28],
+      "to": [5, 195],
       "text": "Go into the land, unto all fountains of water, and unto all brooks: peradventure we may find grass to save the horses and mules alive, that we lose not all the beasts.",
       "who": "ahab"
     },
     {
       "id": "q3",
-      "from": [
-        7,
-        104
-      ],
-      "to": [
-        7,
-        133
-      ],
+      "from": [7, 104],
+      "to": [7, 133],
       "text": "Art thou that my lord Elijah?",
       "who": "obadiah"
     },
     {
       "id": "q4",
-      "from": [
-        8,
-        21
-      ],
-      "to": [
-        8,
-        25
-      ],
+      "from": [8, 21],
+      "to": [8, 25],
       "text": "I am",
       "who": "elijah"
     },
     {
       "id": "q5",
-      "from": [
-        8,
-        27
-      ],
-      "to": [
-        8,
-        69
-      ],
+      "from": [8, 27],
+      "to": [8, 69],
       "text": "go, tell thy lord, Behold, Elijah is here.",
       "who": "elijah"
     },
     {
       "id": "q6",
-      "from": [
-        8,
-        54
-      ],
-      "to": [
-        8,
-        69
-      ],
+      "from": [8, 54],
+      "to": [8, 69],
       "text": "Elijah is here.",
       "who": "obadiah",
       "within": "q5",
@@ -84,55 +48,31 @@
     },
     {
       "id": "q7",
-      "from": [
-        9,
-        13
-      ],
-      "to": [
-        14,
-        85
-      ],
+      "from": [9, 13],
+      "to": [14, 85],
       "text": "What have I sinned, that thou wouldest deliver thy servant into the hand of Ahab, to slay me? As the LORD thy God liveth, there is no nation or kingdom, whither my lord hath not sent to seek thee: and when they said, He is not there; he took an oath of the kingdom and nation, that they found thee not. And now thou sayest, Go, tell thy lord, Behold, Elijah is here. And it shall come to pass, as soon as I am gone from thee, that the Spirit of the LORD shall carry thee whither I know not; and so when I come and tell Ahab, and he cannot find thee, he shall slay me: but I thy servant fear the LORD from my youth. Was it not told my lord what I did when Jezebel slew the prophets of the LORD, how I hid an hundred men of the LORD’s prophets by fifty in a cave, and fed them with bread and water? And now thou sayest, Go, tell thy lord, Behold, Elijah is here: and he shall slay me.",
       "who": "obadiah"
     },
     {
       "id": "q8",
-      "from": [
-        10,
-        123
-      ],
-      "to": [
-        10,
-        138
-      ],
+      "from": [10, 123],
+      "to": [10, 138],
       "text": "He is not there",
       "label": "the nations and kingdoms",
       "within": "q7"
     },
     {
       "id": "q9",
-      "from": [
-        11,
-        21
-      ],
-      "to": [
-        11,
-        63
-      ],
+      "from": [11, 21],
+      "to": [11, 63],
       "text": "Go, tell thy lord, Behold, Elijah is here.",
       "who": "elijah",
       "within": "q7"
     },
     {
       "id": "q10",
-      "from": [
-        14,
-        21
-      ],
-      "to": [
-        14,
-        62
-      ],
+      "from": [14, 21],
+      "to": [14, 62],
       "text": "Go, tell thy lord, Behold, Elijah is here",
       "who": "elijah",
       "within": "q7",
@@ -140,326 +80,176 @@
     },
     {
       "id": "q11",
-      "from": [
-        15,
-        17
-      ],
-      "to": [
-        15,
-        109
-      ],
+      "from": [15, 17],
+      "to": [15, 109],
       "text": "As the LORD of hosts liveth, before whom I stand, I will surely shew myself unto him to day.",
       "who": "elijah"
     },
     {
       "id": "q12",
-      "from": [
-        17,
-        68
-      ],
-      "to": [
-        17,
-        102
-      ],
+      "from": [17, 68],
+      "to": [17, 102],
       "text": "Art thou he that troubleth Israel?",
       "who": "ahab"
     },
     {
       "id": "q13",
-      "from": [
-        18,
-        17
-      ],
-      "to": [
-        18,
-        43
-      ],
+      "from": [18, 17],
+      "to": [18, 43],
       "text": "I have not troubled Israel",
       "who": "elijah"
     },
     {
       "id": "q14",
-      "from": [
-        18,
-        45
-      ],
-      "to": [
-        19,
-        190
-      ],
+      "from": [18, 45],
+      "to": [19, 190],
       "text": "but thou, and thy father’s house, in that ye have forsaken the commandments of the LORD, and thou hast followed Baalim. Now therefore send, and gather to me all Israel unto mount Carmel, and the prophets of Baal four hundred and fifty, and the prophets of the groves four hundred, which eat at Jezebel’s table.",
       "who": "elijah"
     },
     {
       "id": "q15",
-      "from": [
-        21,
-        47
-      ],
-      "to": [
-        21,
-        147
-      ],
+      "from": [21, 47],
+      "to": [21, 147],
       "text": "How long halt ye between two opinions? if the LORD be God, follow him: but if Baal, then follow him.",
       "who": "elijah"
     },
     {
       "id": "q16",
-      "from": [
-        22,
-        34
-      ],
-      "to": [
-        24,
-        130
-      ],
+      "from": [22, 34],
+      "to": [24, 130],
       "text": "I, even I only, remain a prophet of the LORD; but Baal’s prophets are four hundred and fifty men. Let them therefore give us two bullocks; and let them choose one bullock for themselves, and cut it in pieces, and lay it on wood, and put no fire under: and I will dress the other bullock, and lay it on wood, and put no fire under: And call ye on the name of your gods, and I will call on the name of the LORD: and the God that answereth by fire, let him be God.",
       "who": "elijah"
     },
     {
       "id": "q17",
-      "from": [
-        24,
-        169
-      ],
-      "to": [
-        24,
-        187
-      ],
+      "from": [24, 169],
+      "to": [24, 187],
       "text": "It is well spoken.",
       "label": "the people"
     },
     {
       "id": "q18",
-      "from": [
-        25,
-        43
-      ],
-      "to": [
-        25,
-        176
-      ],
+      "from": [25, 43],
+      "to": [25, 176],
       "text": "Choose you one bullock for yourselves, and dress it first; for ye are many; and call on the name of your gods, but put no fire under.",
       "who": "elijah"
     },
     {
       "id": "q19",
-      "from": [
-        26,
-        138
-      ],
-      "to": [
-        26,
-        154
-      ],
+      "from": [26, 138],
+      "to": [26, 154],
       "text": "O Baal, hear us.",
       "label": "the prophets of Baal"
     },
     {
       "id": "q20",
-      "from": [
-        27,
-        64
-      ],
-      "to": [
-        27,
-        204
-      ],
+      "from": [27, 64],
+      "to": [27, 204],
       "text": "Cry aloud: for he is a god; either he is talking, or he is pursuing, or he is in a journey, or peradventure he sleepeth, and must be awaked.",
       "who": "elijah"
     },
     {
       "id": "q21",
-      "from": [
-        30,
-        37
-      ],
-      "to": [
-        30,
-        55
-      ],
+      "from": [30, 37],
+      "to": [30, 55],
       "text": "Come near unto me.",
       "who": "elijah"
     },
     {
       "id": "q22",
-      "from": [
-        31,
-        136
-      ],
-      "to": [
-        31,
-        161
-      ],
+      "from": [31, 136],
+      "to": [31, 161],
       "text": "Israel shall be thy name:",
       "who": "lord"
     },
     {
       "id": "q23",
-      "from": [
-        34,
-        13
-      ],
-      "to": [
-        34,
-        35
-      ],
+      "from": [34, 13],
+      "to": [34, 35],
       "text": "Do it the second time.",
       "who": "elijah"
     },
     {
       "id": "q24",
-      "from": [
-        34,
-        36
-      ],
-      "to": [
-        34,
-        68
-      ],
+      "from": [34, 36],
+      "to": [34, 68],
       "text": "And they did it the second time.",
       "who": "elijah"
     },
     {
       "id": "q25",
-      "from": [
-        34,
-        82
-      ],
-      "to": [
-        34,
-        103
-      ],
+      "from": [34, 82],
+      "to": [34, 103],
       "text": "Do it the third time.",
       "who": "elijah"
     },
     {
       "id": "q26",
-      "from": [
-        36,
-        119
-      ],
-      "to": [
-        37,
-        129
-      ],
+      "from": [36, 119],
+      "to": [37, 129],
       "text": "LORD God of Abraham, Isaac, and of Israel, let it be known this day that thou art God in Israel, and that I am thy servant, and that I have done all these things at thy word. Hear me, O LORD, hear me, that this people may know that thou art the LORD God, and that thou hast turned their heart back again.",
       "who": "elijah"
     },
     {
       "id": "q27",
-      "from": [
-        39,
-        73
-      ],
-      "to": [
-        39,
-        122
-      ],
+      "from": [39, 73],
+      "to": [39, 122],
       "text": "The LORD, he is the God; the LORD, he is the God.",
       "label": "the people"
     },
     {
       "id": "q28",
-      "from": [
-        40,
-        27
-      ],
-      "to": [
-        40,
-        81
-      ],
+      "from": [40, 27],
+      "to": [40, 81],
       "text": "Take the prophets of Baal; let not one of them escape.",
       "who": "elijah"
     },
     {
       "id": "q29",
-      "from": [
-        41,
-        27
-      ],
-      "to": [
-        41,
-        97
-      ],
+      "from": [41, 27],
+      "to": [41, 97],
       "text": "Get thee up, eat and drink; for there is a sound of abundance of rain.",
       "who": "elijah"
     },
     {
       "id": "q30",
-      "from": [
-        43,
-        25
-      ],
-      "to": [
-        43,
-        56
-      ],
+      "from": [43, 25],
+      "to": [43, 56],
       "text": "Go up now, look toward the sea.",
       "who": "elijah"
     },
     {
       "id": "q31",
-      "from": [
-        43,
-        95
-      ],
-      "to": [
-        43,
-        112
-      ],
+      "from": [43, 95],
+      "to": [43, 112],
       "text": "There is nothing.",
       "label": "Elijah’s servant"
     },
     {
       "id": "q32",
-      "from": [
-        43,
-        126
-      ],
-      "to": [
-        43,
-        147
-      ],
+      "from": [43, 126],
+      "to": [43, 147],
       "text": "Go again seven times.",
       "who": "elijah"
     },
     {
       "id": "q33",
-      "from": [
-        44,
-        55
-      ],
-      "to": [
-        44,
-        126
-      ],
+      "from": [44, 55],
+      "to": [44, 126],
       "text": "Behold, there ariseth a little cloud out of the sea, like a man’s hand.",
       "label": "Elijah’s servant"
     },
     {
       "id": "q34",
-      "from": [
-        44,
-        162
-      ],
-      "to": [
-        44,
-        230
-      ],
+      "from": [44, 162],
+      "to": [44, 230],
       "text": "Prepare thy chariot, and get thee down, that the rain stop thee not.",
       "who": "elijah"
     },
     {
       "id": "q35",
-      "from": [
-        44,
-        162
-      ],
-      "to": [
-        44,
-        230
-      ],
+      "from": [44, 162],
+      "to": [44, 230],
       "text": "Prepare thy chariot, and get thee down, that the rain stop thee not.",
       "who": "elijah",
       "within": "q34"

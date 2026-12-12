@@ -4,95 +4,53 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        5,
-        42
-      ],
-      "to": [
-        5,
-        145
-      ],
+      "from": [5, 42],
+      "to": [5, 145],
       "text": "Why walk not thy disciples according to the tradition of the elders, but eat bread with unwashen hands?",
       "label": "the Pharisees and scribes"
     },
     {
       "id": "q2",
-      "from": [
-        6,
-        32
-      ],
-      "to": [
-        8,
-        142
-      ],
+      "from": [6, 32],
+      "to": [8, 142],
       "text": "Well hath Esaias prophesied of you hypocrites, as it is written, This people honoureth me with their lips, but their heart is far from me. Howbeit in vain do they worship me, teaching for doctrines the commandments of men. For laying aside the commandment of God, ye hold the tradition of men, as the washing of pots and cups: and many other such like things ye do.",
       "who": "jesus"
     },
     {
       "id": "q3",
-      "from": [
-        6,
-        97
-      ],
-      "to": [
-        7,
-        83
-      ],
+      "from": [6, 97],
+      "to": [7, 83],
       "text": "This people honoureth me with their lips, but their heart is far from me. Howbeit in vain do they worship me, teaching for doctrines the commandments of men.",
       "who": "lord",
       "within": "q2"
     },
     {
       "id": "q4",
-      "from": [
-        9,
-        23
-      ],
-      "to": [
-        13,
-        119
-      ],
+      "from": [9, 23],
+      "to": [13, 119],
       "text": "Full well ye reject the commandment of God, that ye may keep your own tradition. For Moses said, Honour thy father and thy mother; and, Whoso curseth father or mother, let him die the death: But ye say, If a man shall say to his father or mother, It is Corban, that is to say, a gift, by whatsoever thou mightest be profited by me; he shall be free. And ye suffer him no more to do ought for his father or his mother; Making the word of God of none effect through your tradition, which ye have delivered: and many such like things do ye.",
       "who": "jesus"
     },
     {
       "id": "q5",
-      "from": [
-        10,
-        16
-      ],
-      "to": [
-        10,
-        53
-      ],
+      "from": [10, 16],
+      "to": [10, 53],
       "text": "Honour thy father and thy mother; and",
       "who": "moses",
       "within": "q4"
     },
     {
       "id": "q6",
-      "from": [
-        10,
-        55
-      ],
-      "to": [
-        10,
-        109
-      ],
+      "from": [10, 55],
+      "to": [10, 109],
       "text": "Whoso curseth father or mother, let him die the death:",
       "who": "moses",
       "within": "q4"
     },
     {
       "id": "q7",
-      "from": [
-        11,
-        86
-      ],
-      "to": [
-        11,
-        139
-      ],
+      "from": [11, 86],
+      "to": [11, 139],
       "text": "a gift, by whatsoever thou mightest be profited by me",
       "label": "a son",
       "within": "q4",
@@ -100,158 +58,86 @@
     },
     {
       "id": "q8",
-      "from": [
-        14,
-        67
-      ],
-      "to": [
-        15,
-        149
-      ],
+      "from": [14, 67],
+      "to": [15, 149],
       "text": "Hearken unto me every one of you, and understand: There is nothing from without a man, that entering into him can defile him: but the things which come out of him, those are they that defile the man.",
       "who": "jesus"
     },
     {
       "id": "q9",
-      "from": [
-        18,
-        24
-      ],
-      "to": [
-        18,
-        61
-      ],
+      "from": [18, 24],
+      "to": [18, 61],
       "text": "Are ye so without understanding also?",
       "who": "jesus"
     },
     {
       "id": "q10",
-      "from": [
-        18,
-        62
-      ],
-      "to": [
-        19,
-        110
-      ],
+      "from": [18, 62],
+      "to": [19, 110],
       "text": "Do ye not perceive, that whatsoever thing from without entereth into the man, it cannot defile him; Because it entereth not into his heart, but into the belly, and goeth out into the draught, purging all meats?",
       "who": "jesus"
     },
     {
       "id": "q11",
-      "from": [
-        20,
-        13
-      ],
-      "to": [
-        23,
-        59
-      ],
+      "from": [20, 13],
+      "to": [23, 59],
       "text": "That which cometh out of the man, that defileth the man. For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders, Thefts, covetousness, wickedness, deceit, lasciviousness, an evil eye, blasphemy, pride, foolishness: All these evil things come from within, and defile the man.",
       "who": "jesus"
     },
     {
       "id": "q12",
-      "from": [
-        27,
-        25
-      ],
-      "to": [
-        27,
-        57
-      ],
+      "from": [27, 25],
+      "to": [27, 57],
       "text": "Let the children first be filled",
       "who": "jesus"
     },
     {
       "id": "q13",
-      "from": [
-        27,
-        59
-      ],
-      "to": [
-        27,
-        137
-      ],
+      "from": [27, 59],
+      "to": [27, 137],
       "text": "for it is not meet to take the children’s bread, and to cast it unto the dogs.",
       "who": "jesus"
     },
     {
       "id": "q14",
-      "from": [
-        28,
-        36
-      ],
-      "to": [
-        28,
-        45
-      ],
+      "from": [28, 36],
+      "to": [28, 45],
       "text": "Yes, Lord",
       "label": "the Syrophoenician woman"
     },
     {
       "id": "q15",
-      "from": [
-        28,
-        47
-      ],
-      "to": [
-        28,
-        105
-      ],
+      "from": [28, 47],
+      "to": [28, 105],
       "text": "yet the dogs under the table eat of the children’s crumbs.",
       "label": "the Syrophoenician woman"
     },
     {
       "id": "q16",
-      "from": [
-        29,
-        50
-      ],
-      "to": [
-        29,
-        88
-      ],
+      "from": [29, 50],
+      "to": [29, 88],
       "text": "the devil is gone out of thy daughter.",
       "who": "jesus",
       "unsure": true
     },
     {
       "id": "q17",
-      "from": [
-        34,
-        57
-      ],
-      "to": [
-        34,
-        66
-      ],
+      "from": [34, 57],
+      "to": [34, 66],
       "text": "Ephphatha",
       "who": "jesus"
     },
     {
       "id": "q18",
-      "from": [
-        34,
-        68
-      ],
-      "to": [
-        34,
-        87
-      ],
+      "from": [34, 68],
+      "to": [34, 87],
       "text": "that is, Be opened.",
       "who": "jesus"
     },
     {
       "id": "q19",
-      "from": [
-        37,
-        44
-      ],
-      "to": [
-        37,
-        129
-      ],
+      "from": [37, 44],
+      "to": [37, 129],
       "text": "He hath done all things well: he maketh both the deaf to hear, and the dumb to speak.",
       "label": "the people"
     }

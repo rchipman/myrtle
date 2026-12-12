@@ -4,335 +4,185 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        0
-      ],
-      "to": [
-        14,
-        40
-      ],
+      "from": [2, 0],
+      "to": [14, 40],
       "text": "The kingdom of heaven is like unto a certain king, which made a marriage for his son, And sent forth his servants to call them that were bidden to the wedding: and they would not come. Again, he sent forth other servants, saying, Tell them which are bidden, Behold, I have prepared my dinner: my oxen and my fatlings are killed, and all things are ready: come unto the marriage. But they made light of it, and went their ways, one to his farm, another to his merchandise: And the remnant took his servants, and entreated them spitefully, and slew them. But when the king heard thereof, he was wroth: and he sent forth his armies, and destroyed those murderers, and burned up their city. Then saith he to his servants, The wedding is ready, but they which were bidden were not worthy. Go ye therefore into the highways, and as many as ye shall find, bid to the marriage. So those servants went out into the highways, and gathered together all as many as they found, both bad and good: and the wedding was furnished with guests. And when the king came in to see the guests, he saw there a man which had not on a wedding garment: And he saith unto him, Friend, how camest thou in hither not having a wedding garment? And he was speechless. Then said the king to the servants, Bind him hand and foot, and take him away, and cast him into outer darkness; there shall be weeping and gnashing of teeth. For many are called, but few are chosen.",
       "who": "jesus"
     },
     {
       "id": "q2",
-      "from": [
-        4,
-        45
-      ],
-      "to": [
-        4,
-        193
-      ],
+      "from": [4, 45],
+      "to": [4, 193],
       "text": "Tell them which are bidden, Behold, I have prepared my dinner: my oxen and my fatlings are killed, and all things are ready: come unto the marriage.",
       "label": "the king",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        8,
-        31
-      ],
-      "to": [
-        9,
-        85
-      ],
+      "from": [8, 31],
+      "to": [9, 85],
       "text": "The wedding is ready, but they which were bidden were not worthy. Go ye therefore into the highways, and as many as ye shall find, bid to the marriage.",
       "label": "the king",
       "within": "q1"
     },
     {
       "id": "q4",
-      "from": [
-        12,
-        23
-      ],
-      "to": [
-        12,
-        29
-      ],
+      "from": [12, 23],
+      "to": [12, 29],
       "text": "Friend",
       "label": "the king",
       "within": "q1"
     },
     {
       "id": "q5",
-      "from": [
-        12,
-        31
-      ],
-      "to": [
-        12,
-        86
-      ],
+      "from": [12, 31],
+      "to": [12, 86],
       "text": "how camest thou in hither not having a wedding garment?",
       "label": "the king",
       "within": "q1"
     },
     {
       "id": "q6",
-      "from": [
-        13,
-        36
-      ],
-      "to": [
-        13,
-        158
-      ],
+      "from": [13, 36],
+      "to": [13, 158],
       "text": "Bind him hand and foot, and take him away, and cast him into outer darkness; there shall be weeping and gnashing of teeth.",
       "label": "the king",
       "within": "q1"
     },
     {
       "id": "q7",
-      "from": [
-        16,
-        71
-      ],
-      "to": [
-        16,
-        77
-      ],
+      "from": [16, 71],
+      "to": [16, 77],
       "text": "Master",
       "label": "the Pharisees' disciples and the Herodians"
     },
     {
       "id": "q8",
-      "from": [
-        16,
-        79
-      ],
-      "to": [
-        17,
-        88
-      ],
+      "from": [16, 79],
+      "to": [17, 88],
       "text": "we know that thou art true, and teachest the way of God in truth, neither carest thou for any man: for thou regardest not the person of men. Tell us therefore, What thinkest thou? Is it lawful to give tribute unto Caesar, or not?",
       "label": "the Pharisees' disciples and the Herodians"
     },
     {
       "id": "q9",
-      "from": [
-        18,
-        48
-      ],
-      "to": [
-        19,
-        26
-      ],
+      "from": [18, 48],
+      "to": [19, 26],
       "text": "Why tempt ye me, ye hypocrites? Shew me the tribute money.",
       "who": "jesus"
     },
     {
       "id": "q10",
-      "from": [
-        20,
-        0
-      ],
-      "to": [
-        20,
-        22
-      ],
+      "from": [20, 0],
+      "to": [20, 22],
       "text": "And he saith unto them",
       "who": "jesus",
       "unsure": true
     },
     {
       "id": "q11",
-      "from": [
-        20,
-        24
-      ],
-      "to": [
-        20,
-        63
-      ],
+      "from": [20, 24],
+      "to": [20, 63],
       "text": "Whose is this image and superscription?",
       "who": "jesus"
     },
     {
       "id": "q12",
-      "from": [
-        21,
-        19
-      ],
-      "to": [
-        21,
-        27
-      ],
+      "from": [21, 19],
+      "to": [21, 27],
       "text": "Cæsar’s.",
       "label": "the Pharisees' disciples and the Herodians"
     },
     {
       "id": "q13",
-      "from": [
-        21,
-        53
-      ],
-      "to": [
-        21,
-        150
-      ],
+      "from": [21, 53],
+      "to": [21, 150],
       "text": "Render therefore unto Cæsar the things which are Cæsar’s; and unto God the things that are God’s.",
       "who": "jesus"
     },
     {
       "id": "q14",
-      "from": [
-        24,
-        8
-      ],
-      "to": [
-        24,
-        14
-      ],
+      "from": [24, 8],
+      "to": [24, 14],
       "text": "Master",
       "label": "the Sadducees"
     },
     {
       "id": "q15",
-      "from": [
-        24,
-        28
-      ],
-      "to": [
-        28,
-        89
-      ],
+      "from": [24, 28],
+      "to": [28, 89],
       "text": "If a man die, having no children, his brother shall marry his wife, and raise up seed unto his brother. Now there were with us seven brethren: and the first, when he had married a wife, deceased, and, having no issue, left his wife unto his brother: Likewise the second also, and the third, unto the seventh. And last of all the woman died also. Therefore in the resurrection whose wife shall she be of the seven? for they all had her.",
       "label": "the Sadducees"
     },
     {
       "id": "q16",
-      "from": [
-        29,
-        35
-      ],
-      "to": [
-        32,
-        119
-      ],
+      "from": [29, 35],
+      "to": [32, 119],
       "text": "Ye do err, not knowing the scriptures, nor the power of God. For in the resurrection they neither marry, nor are given in marriage, but are as the angels of God in heaven. But as touching the resurrection of the dead, have ye not read that which was spoken unto you by God, saying, I am the God of Abraham, and the God of Isaac, and the God of Jacob? God is not the God of the dead, but of the living.",
       "who": "jesus"
     },
     {
       "id": "q17",
-      "from": [
-        32,
-        0
-      ],
-      "to": [
-        32,
-        68
-      ],
+      "from": [32, 0],
+      "to": [32, 68],
       "text": "I am the God of Abraham, and the God of Isaac, and the God of Jacob?",
       "who": "lord",
       "within": "q16"
     },
     {
       "id": "q18",
-      "from": [
-        36,
-        0
-      ],
-      "to": [
-        36,
-        50
-      ],
+      "from": [36, 0],
+      "to": [36, 50],
       "text": "Master, which is the great commandment in the law?",
       "label": "an expert in the law"
     },
     {
       "id": "q19",
-      "from": [
-        37,
-        21
-      ],
-      "to": [
-        40,
-        60
-      ],
+      "from": [37, 21],
+      "to": [40, 60],
       "text": "Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind. This is the first and great commandment. And the second is like unto it, Thou shalt love thy neighbour as thyself. On these two commandments hang all the law and the prophets.",
       "who": "jesus"
     },
     {
       "id": "q20",
-      "from": [
-        37,
-        21
-      ],
-      "to": [
-        37,
-        119
-      ],
+      "from": [37, 21],
+      "to": [37, 119],
       "text": "Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind.",
       "who": "moses",
       "within": "q19"
     },
     {
       "id": "q21",
-      "from": [
-        39,
-        32
-      ],
-      "to": [
-        39,
-        73
-      ],
+      "from": [39, 32],
+      "to": [39, 73],
       "text": "Thou shalt love thy neighbour as thyself.",
       "who": "lord",
       "within": "q19"
     },
     {
       "id": "q22",
-      "from": [
-        42,
-        8
-      ],
-      "to": [
-        42,
-        49
-      ],
+      "from": [42, 8],
+      "to": [42, 49],
       "text": "What think ye of Christ? whose son is he?",
       "who": "jesus"
     },
     {
       "id": "q23",
-      "from": [
-        42,
-        80
-      ],
-      "to": [
-        42,
-        85
-      ],
+      "from": [42, 80],
+      "to": [42, 85],
       "text": "David",
       "label": "the Pharisees"
     },
     {
       "id": "q24",
-      "from": [
-        43,
-        20
-      ],
-      "to": [
-        45,
-        47
-      ],
+      "from": [43, 20],
+      "to": [45, 47],
       "text": "How then doth David in spirit call him Lord, saying, The LORD said unto my Lord, Sit thou on my right hand, till I make thine enemies thy footstool? If David then call him Lord, how is he his son?",
       "who": "jesus"
     },
     {
       "id": "q25",
-      "from": [
-        43,
-        65
-      ],
-      "to": [
-        43,
-        72
-      ],
+      "from": [43, 65],
+      "to": [43, 72],
       "text": "saying,",
       "who": "david",
       "within": "q24",
@@ -340,42 +190,24 @@
     },
     {
       "id": "q26",
-      "from": [
-        44,
-        0
-      ],
-      "to": [
-        44,
-        95
-      ],
+      "from": [44, 0],
+      "to": [44, 95],
       "text": "The LORD said unto my Lord, Sit thou on my right hand, till I make thine enemies thy footstool?",
       "who": "david",
       "within": "q24"
     },
     {
       "id": "q27",
-      "from": [
-        44,
-        28
-      ],
-      "to": [
-        44,
-        95
-      ],
+      "from": [44, 28],
+      "to": [44, 95],
       "text": "Sit thou on my right hand, till I make thine enemies thy footstool?",
       "who": "lord",
       "within": "q26"
     },
     {
       "id": "q28",
-      "from": [
-        45,
-        23
-      ],
-      "to": [
-        45,
-        27
-      ],
+      "from": [45, 23],
+      "to": [45, 27],
       "text": "Lord",
       "who": "david",
       "within": "q24"

@@ -4,82 +4,46 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        3,
-        31
-      ],
-      "to": [
-        4,
-        238
-      ],
+      "from": [3, 31],
+      "to": [4, 238],
       "text": "Behold, against this family do I devise an evil, from which ye shall not remove your necks; neither shall ye go haughtily: for this time is evil. In that day shall one take up a parable against you, and lament with a doleful lamentation, and say, We be utterly spoiled: he hath changed the portion of my people: how hath he removed it from me! turning away he hath divided our fields.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        4,
-        101
-      ],
-      "to": [
-        4,
-        238
-      ],
+      "from": [4, 101],
+      "to": [4, 238],
       "text": "We be utterly spoiled: he hath changed the portion of my people: how hath he removed it from me! turning away he hath divided our fields.",
       "label": "the people",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        6,
-        0
-      ],
-      "to": [
-        6,
-        15
-      ],
+      "from": [6, 0],
+      "to": [6, 15],
       "text": "Prophesy ye not",
       "label": "the false preachers",
       "unsure": true
     },
     {
       "id": "q4",
-      "from": [
-        6,
-        49
-      ],
-      "to": [
-        6,
-        113
-      ],
+      "from": [6, 49],
+      "to": [6, 113],
       "text": "they shall not prophesy to them, that they shall not take shame.",
       "label": "the false preachers"
     },
     {
       "id": "q5",
-      "from": [
-        7,
-        42
-      ],
-      "to": [
-        7,
-        101
-      ],
+      "from": [7, 42],
+      "to": [7, 101],
       "text": "is the spirit of the LORD straitened? are these his doings?",
       "label": "the house of Jacob",
       "unsure": true
     },
     {
       "id": "q6",
-      "from": [
-        11,
-        61
-      ],
-      "to": [
-        11,
-        114
-      ],
+      "from": [11, 61],
+      "to": [11, 114],
       "text": "I will prophesy unto thee of wine and of strong drink",
       "label": "a man of wind"
     }

@@ -4,171 +4,93 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        3,
-        19
-      ],
-      "to": [
-        3,
-        79
-      ],
+      "from": [3, 19],
+      "to": [3, 79],
       "text": "What honour and dignity hath been done to Mordecai for this?",
       "who": "ahasuerus"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        136
-      ],
-      "to": [
-        3,
-        166
-      ],
+      "from": [3, 136],
+      "to": [3, 166],
       "text": "There is nothing done for him.",
       "label": "the king's attendants"
     },
     {
       "id": "q3",
-      "from": [
-        4,
-        19
-      ],
-      "to": [
-        4,
-        39
-      ],
+      "from": [4, 19],
+      "to": [4, 39],
       "text": "Who is in the court?",
       "who": "ahasuerus"
     },
     {
       "id": "q4",
-      "from": [
-        5,
-        39
-      ],
-      "to": [
-        5,
-        75
-      ],
+      "from": [5, 39],
+      "to": [5, 75],
       "text": "Behold, Haman standeth in the court.",
       "label": "the king's attendants"
     },
     {
       "id": "q5",
-      "from": [
-        5,
-        95
-      ],
-      "to": [
-        5,
-        111
-      ],
+      "from": [5, 95],
+      "to": [5, 111],
       "text": "Let him come in.",
       "who": "ahasuerus"
     },
     {
       "id": "q6",
-      "from": [
-        6,
-        46
-      ],
-      "to": [
-        6,
-        113
-      ],
+      "from": [6, 46],
+      "to": [6, 113],
       "text": "What shall be done unto the man whom the king delighteth to honour?",
       "who": "ahasuerus"
     },
     {
       "id": "q7",
-      "from": [
-        6,
-        146
-      ],
-      "to": [
-        6,
-        210
-      ],
+      "from": [6, 146],
+      "to": [6, 210],
       "text": "To whom would the king delight to do honour more than to myself?",
       "who": "haman"
     },
     {
       "id": "q8",
-      "from": [
-        7,
-        29
-      ],
-      "to": [
-        9,
-        320
-      ],
+      "from": [7, 29],
+      "to": [9, 320],
       "text": "For the man whom the king delighteth to honour, Let the royal apparel be brought which the king useth to wear, and the horse that the king rideth upon, and the crown royal which is set upon his head: And let this apparel and horse be delivered to the hand of one of the king’s most noble princes, that they may array the man withal whom the king delighteth to honour, and bring him on horseback through the street of the city, and proclaim before him, Thus shall it be done to the man whom the king delighteth to honour.",
       "who": "haman"
     },
     {
       "id": "q9",
-      "from": [
-        9,
-        252
-      ],
-      "to": [
-        9,
-        320
-      ],
+      "from": [9, 252],
+      "to": [9, 320],
       "text": "Thus shall it be done to the man whom the king delighteth to honour.",
       "label": "the herald Haman proposes",
       "within": "q8"
     },
     {
       "id": "q10",
-      "from": [
-        10,
-        29
-      ],
-      "to": [
-        10,
-        39
-      ],
+      "from": [10, 29],
+      "to": [10, 39],
       "text": "Make haste",
       "who": "ahasuerus"
     },
     {
       "id": "q11",
-      "from": [
-        10,
-        96
-      ],
-      "to": [
-        10,
-        211
-      ],
+      "from": [10, 96],
+      "to": [10, 211],
       "text": "and do even so to Mordecai the Jew, that sitteth at the king’s gate: let nothing fail of all that thou hast spoken.",
       "who": "ahasuerus"
     },
     {
       "id": "q12",
-      "from": [
-        11,
-        153
-      ],
-      "to": [
-        11,
-        223
-      ],
+      "from": [11, 153],
+      "to": [11, 223],
       "text": "Thus shall it be done unto the man whom the king delighteth to honour.",
       "who": "haman"
     },
     {
       "id": "q13",
-      "from": [
-        13,
-        139
-      ],
-      "to": [
-        13,
-        285
-      ],
+      "from": [13, 139],
+      "to": [13, 285],
       "text": "If Mordecai be of the seed of the Jews, before whom thou hast begun to fall, thou shalt not prevail against him, but shalt surely fall before him.",
       "label": "Zeresh and Haman's advisers"
     }

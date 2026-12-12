@@ -4,67 +4,37 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        10,
-        20
-      ],
-      "to": [
-        10,
-        144
-      ],
+      "from": [10, 20],
+      "to": [10, 144],
       "text": "Sirs, I perceive that this voyage will be with hurt and much damage, not only of the lading and ship, but also of our lives.",
       "who": "paul"
     },
     {
       "id": "q2",
-      "from": [
-        21,
-        75
-      ],
-      "to": [
-        26,
-        46
-      ],
+      "from": [21, 75],
+      "to": [26, 46],
       "text": "Sirs, ye should have hearkened unto me, and not have loosed from Crete, and to have gained this harm and loss. And now I exhort you to be of good cheer: for there shall be no loss of any man’s life among you, but of the ship. For there stood by me this night the angel of God, whose I am, and whom I serve, Saying, Fear not, Paul; thou must be brought before Cæsar: and, lo, God hath given thee all them that sail with thee. Wherefore, sirs, be of good cheer: for I believe God, that it shall be even as it was told me. Howbeit we must be cast upon a certain island.",
       "who": "paul"
     },
     {
       "id": "q3",
-      "from": [
-        24,
-        8
-      ],
-      "to": [
-        24,
-        117
-      ],
+      "from": [24, 8],
+      "to": [24, 117],
       "text": "Fear not, Paul; thou must be brought before Cæsar: and, lo, God hath given thee all them that sail with thee.",
       "label": "an angel of God",
       "within": "q2"
     },
     {
       "id": "q4",
-      "from": [
-        31,
-        48
-      ],
-      "to": [
-        31,
-        99
-      ],
+      "from": [31, 48],
+      "to": [31, 99],
       "text": "Except these abide in the ship, ye cannot be saved.",
       "who": "paul"
     },
     {
       "id": "q5",
-      "from": [
-        33,
-        78
-      ],
-      "to": [
-        34,
-        130
-      ],
+      "from": [33, 78],
+      "to": [34, 130],
       "text": "This day is the fourteenth day that ye have tarried and continued fasting, having taken nothing. Wherefore I pray you to take some meat: for this is for your health: for there shall not an hair fall from the head of any of you.",
       "who": "paul"
     }

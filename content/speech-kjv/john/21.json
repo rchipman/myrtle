@@ -4,354 +4,192 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        3,
-        29
-      ],
-      "to": [
-        3,
-        44
-      ],
+      "from": [3, 29],
+      "to": [3, 44],
       "text": "I go a fishing.",
       "who": "peter"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        64
-      ],
-      "to": [
-        3,
-        85
-      ],
+      "from": [3, 64],
+      "to": [3, 85],
       "text": "We also go with thee.",
       "label": "the other disciples"
     },
     {
       "id": "q3",
-      "from": [
-        5,
-        28
-      ],
-      "to": [
-        5,
-        55
-      ],
+      "from": [5, 28],
+      "to": [5, 55],
       "text": "Children, have ye any meat?",
       "who": "jesus"
     },
     {
       "id": "q4",
-      "from": [
-        5,
-        75
-      ],
-      "to": [
-        5,
-        78
-      ],
+      "from": [5, 75],
+      "to": [5, 78],
       "text": "No.",
       "label": "the disciples"
     },
     {
       "id": "q5",
-      "from": [
-        6,
-        23
-      ],
-      "to": [
-        6,
-        85
-      ],
+      "from": [6, 23],
+      "to": [6, 85],
       "text": "Cast the net on the right side of the ship, and ye shall find.",
       "who": "jesus",
       "unsure": true
     },
     {
       "id": "q6",
-      "from": [
-        7,
-        59
-      ],
-      "to": [
-        7,
-        74
-      ],
+      "from": [7, 59],
+      "to": [7, 74],
       "text": "It is the Lord.",
       "label": "the disciple whom Jesus loved"
     },
     {
       "id": "q7",
-      "from": [
-        10,
-        23
-      ],
-      "to": [
-        10,
-        66
-      ],
+      "from": [10, 23],
+      "to": [10, 66],
       "text": "Bring of the fish which ye have now caught.",
       "who": "jesus"
     },
     {
       "id": "q8",
-      "from": [
-        12,
-        23
-      ],
-      "to": [
-        12,
-        37
-      ],
+      "from": [12, 23],
+      "to": [12, 37],
       "text": "Come and dine.",
       "who": "jesus"
     },
     {
       "id": "q9",
-      "from": [
-        12,
-        79
-      ],
-      "to": [
-        12,
-        92
-      ],
+      "from": [12, 79],
+      "to": [12, 92],
       "text": "Who art thou?",
       "label": "the disciples",
       "unsure": true
     },
     {
       "id": "q10",
-      "from": [
-        15,
-        52
-      ],
-      "to": [
-        15,
-        104
-      ],
+      "from": [15, 52],
+      "to": [15, 104],
       "text": "Simon, son of Jonas, lovest thou me more than these?",
       "who": "jesus"
     },
     {
       "id": "q11",
-      "from": [
-        15,
-        124
-      ],
-      "to": [
-        15,
-        133
-      ],
+      "from": [15, 124],
+      "to": [15, 133],
       "text": "Yea, Lord",
       "who": "peter"
     },
     {
       "id": "q12",
-      "from": [
-        15,
-        135
-      ],
-      "to": [
-        15,
-        165
-      ],
+      "from": [15, 135],
+      "to": [15, 165],
       "text": "thou knowest that I love thee.",
       "who": "peter"
     },
     {
       "id": "q13",
-      "from": [
-        15,
-        185
-      ],
-      "to": [
-        15,
-        199
-      ],
+      "from": [15, 185],
+      "to": [15, 199],
       "text": "Feed my lambs.",
       "who": "jesus"
     },
     {
       "id": "q14",
-      "from": [
-        16,
-        39
-      ],
-      "to": [
-        16,
-        75
-      ],
+      "from": [16, 39],
+      "to": [16, 75],
       "text": "Simon, son of Jonas, lovest thou me?",
       "who": "jesus"
     },
     {
       "id": "q15",
-      "from": [
-        16,
-        95
-      ],
-      "to": [
-        16,
-        104
-      ],
+      "from": [16, 95],
+      "to": [16, 104],
       "text": "Yea, Lord",
       "who": "peter"
     },
     {
       "id": "q16",
-      "from": [
-        16,
-        106
-      ],
-      "to": [
-        16,
-        136
-      ],
+      "from": [16, 106],
+      "to": [16, 136],
       "text": "thou knowest that I love thee.",
       "who": "peter"
     },
     {
       "id": "q17",
-      "from": [
-        16,
-        156
-      ],
-      "to": [
-        16,
-        170
-      ],
+      "from": [16, 156],
+      "to": [16, 170],
       "text": "Feed my sheep.",
       "who": "jesus"
     },
     {
       "id": "q18",
-      "from": [
-        17,
-        34
-      ],
-      "to": [
-        17,
-        70
-      ],
+      "from": [17, 34],
+      "to": [17, 70],
       "text": "Simon, son of Jonas, lovest thou me?",
       "who": "jesus"
     },
     {
       "id": "q19",
-      "from": [
-        17,
-        130
-      ],
-      "to": [
-        17,
-        145
-      ],
+      "from": [17, 130],
+      "to": [17, 145],
       "text": "Lovest thou me?",
       "who": "jesus"
     },
     {
       "id": "q20",
-      "from": [
-        17,
-        168
-      ],
-      "to": [
-        17,
-        197
-      ],
+      "from": [17, 168],
+      "to": [17, 197],
       "text": "Lord, thou knowest all things",
       "who": "peter"
     },
     {
       "id": "q21",
-      "from": [
-        17,
-        199
-      ],
-      "to": [
-        17,
-        229
-      ],
+      "from": [17, 199],
+      "to": [17, 229],
       "text": "thou knowest that I love thee.",
       "who": "peter"
     },
     {
       "id": "q22",
-      "from": [
-        17,
-        252
-      ],
-      "to": [
-        18,
-        248
-      ],
+      "from": [17, 252],
+      "to": [18, 248],
       "text": "Feed my sheep. Verily, verily, I say unto thee, When thou wast young, thou girdedst thyself, and walkedst whither thou wouldest: but when thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and carry thee whither thou wouldest not.",
       "who": "jesus"
     },
     {
       "id": "q23",
-      "from": [
-        19,
-        111
-      ],
-      "to": [
-        19,
-        121
-      ],
+      "from": [19, 111],
+      "to": [19, 121],
       "text": "Follow me.",
       "who": "jesus"
     },
     {
       "id": "q24",
-      "from": [
-        20,
-        127
-      ],
-      "to": [
-        20,
-        165
-      ],
+      "from": [20, 127],
+      "to": [20, 165],
       "text": "Lord, which is he that betrayeth thee?",
       "label": "the disciple whom Jesus loved"
     },
     {
       "id": "q25",
-      "from": [
-        21,
-        33
-      ],
-      "to": [
-        21,
-        66
-      ],
+      "from": [21, 33],
+      "to": [21, 66],
       "text": "Lord, and what shall this man do?",
       "who": "peter"
     },
     {
       "id": "q26",
-      "from": [
-        22,
-        22
-      ],
-      "to": [
-        22,
-        96
-      ],
+      "from": [22, 22],
+      "to": [22, 96],
       "text": "If I will that he tarry till I come, what is that to thee? follow thou me.",
       "who": "jesus"
     },
     {
       "id": "q27",
-      "from": [
-        23,
-        113
-      ],
-      "to": [
-        23,
-        194
-      ],
+      "from": [23, 113],
+      "to": [23, 194],
       "text": "He shall not die; but, If I will that he tarry till I come, what is that to thee?",
       "who": "jesus",
       "unsure": true

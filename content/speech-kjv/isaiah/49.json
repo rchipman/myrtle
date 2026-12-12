@@ -4,94 +4,52 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        3,
-        18
-      ],
-      "to": [
-        3,
-        77
-      ],
+      "from": [3, 18],
+      "to": [3, 77],
       "text": "Thou art my servant, O Israel, in whom I will be glorified.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        4,
-        13
-      ],
-      "to": [
-        4,
-        153
-      ],
+      "from": [4, 13],
+      "to": [4, 153],
       "text": "I have laboured in vain, I have spent my strength for nought, and in vain: yet surely my judgment is with the LORD, and my work with my God.",
       "label": "the Servant"
     },
     {
       "id": "q3",
-      "from": [
-        6,
-        13
-      ],
-      "to": [
-        6,
-        250
-      ],
+      "from": [6, 13],
+      "to": [6, 250],
       "text": "It is a light thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth.",
       "who": "lord"
     },
     {
       "id": "q4",
-      "from": [
-        7,
-        148
-      ],
-      "to": [
-        7,
-        294
-      ],
+      "from": [7, 148],
+      "to": [7, 294],
       "text": "Kings shall see and arise, princes also shall worship, because of the LORD that is faithful, and the Holy One of Israel, and he shall choose thee.",
       "who": "lord"
     },
     {
       "id": "q5",
-      "from": [
-        8,
-        21
-      ],
-      "to": [
-        12,
-        117
-      ],
+      "from": [8, 21],
+      "to": [12, 117],
       "text": "In an acceptable time have I heard thee, and in a day of salvation have I helped thee: and I will preserve thee, and give thee for a covenant of the people, to establish the earth, to cause to inherit the desolate heritages; That thou mayest say to the prisoners, Go forth; to them that are in darkness, Shew yourselves. They shall feed in the ways, and their pastures shall be in all high places. They shall not hunger nor thirst; neither shall the heat nor sun smite them: for he that hath mercy on them shall lead them, even by the springs of water shall he guide them. And I will make all my mountains a way, and my highways shall be exalted. Behold, these shall come from far: and, lo, these from the north and from the west; and these from the land of Sinim.",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q6",
-      "from": [
-        9,
-        39
-      ],
-      "to": [
-        9,
-        47
-      ],
+      "from": [9, 39],
+      "to": [9, 47],
       "text": "Go forth",
       "who": "lord",
       "within": "q5"
     },
     {
       "id": "q7",
-      "from": [
-        9,
-        79
-      ],
-      "to": [
-        9,
-        95
-      ],
+      "from": [9, 79],
+      "to": [9, 95],
       "text": "Shew yourselves.",
       "who": "lord",
       "within": "q5",
@@ -99,68 +57,38 @@
     },
     {
       "id": "q8",
-      "from": [
-        14,
-        15
-      ],
-      "to": [
-        14,
-        72
-      ],
+      "from": [14, 15],
+      "to": [14, 72],
       "text": "The LORD hath forsaken me, and my Lord hath forgotten me.",
       "who": "jerusalem",
       "label": "Zion"
     },
     {
       "id": "q9",
-      "from": [
-        15,
-        0
-      ],
-      "to": [
-        18,
-        109
-      ],
+      "from": [15, 0],
+      "to": [18, 109],
       "text": "Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee. Behold, I have graven thee upon the palms of my hands; thy walls are continually before me. Thy children shall make haste; thy destroyers and they that made thee waste shall go forth of thee. Lift up thine eyes round about, and behold: all these gather themselves together, and come to thee. As I live",
       "who": "lord"
     },
     {
       "id": "q10",
-      "from": [
-        18,
-        127
-      ],
-      "to": [
-        21,
-        233
-      ],
+      "from": [18, 127],
+      "to": [21, 233],
       "text": "thou shalt surely clothe thee with them all, as with an ornament, and bind them on thee, as a bride doeth. For thy waste and thy desolate places, and the land of thy destruction, shall even now be too narrow by reason of the inhabitants, and they that swallowed thee up shall be far away. The children which thou shalt have, after thou hast lost the other, shall say again in thine ears, The place is too strait for me: give place to me that I may dwell. Then shalt thou say in thine heart, Who hath begotten me these, seeing I have lost my children, and am desolate, a captive, and removing to and fro? and who hath brought up these? Behold, I was left alone; these, where had they been?",
       "who": "lord"
     },
     {
       "id": "q11",
-      "from": [
-        20,
-        99
-      ],
-      "to": [
-        20,
-        165
-      ],
+      "from": [20, 99],
+      "to": [20, 165],
       "text": "The place is too strait for me: give place to me that I may dwell.",
       "label": "Zion's children",
       "within": "q10"
     },
     {
       "id": "q12",
-      "from": [
-        21,
-        36
-      ],
-      "to": [
-        21,
-        233
-      ],
+      "from": [21, 36],
+      "to": [21, 233],
       "text": "Who hath begotten me these, seeing I have lost my children, and am desolate, a captive, and removing to and fro? and who hath brought up these? Behold, I was left alone; these, where had they been?",
       "who": "jerusalem",
       "label": "Zion",
@@ -168,28 +96,16 @@
     },
     {
       "id": "q13",
-      "from": [
-        22,
-        25
-      ],
-      "to": [
-        23,
-        261
-      ],
+      "from": [22, 25],
+      "to": [23, 261],
       "text": "Behold, I will lift up mine hand to the Gentiles, and set up my standard to the people: and they shall bring thy sons in their arms, and thy daughters shall be carried upon their shoulders. And kings shall be thy nursing fathers, and their queens thy nursing mothers: they shall bow down to thee with their face toward the earth, and lick up the dust of thy feet; and thou shalt know that I am the LORD: for they shall not be ashamed that wait for me.",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q14",
-      "from": [
-        25,
-        25
-      ],
-      "to": [
-        26,
-        227
-      ],
+      "from": [25, 25],
+      "to": [26, 227],
       "text": "Even the captives of the mighty shall be taken away, and the prey of the terrible shall be delivered: for I will contend with him that contendeth with thee, and I will save thy children. And I will feed them that oppress thee with their own flesh; and they shall be drunken with their own blood, as with sweet wine: and all flesh shall know that I the LORD am thy Saviour and thy Redeemer, the mighty One of Jacob.",
       "who": "lord"
     }

@@ -4,40 +4,22 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        5,
-        0
-      ],
-      "to": [
-        5,
-        25
-      ],
+      "from": [5, 0],
+      "to": [5, 25],
       "text": "Behold, I am against thee",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        5,
-        52
-      ],
-      "to": [
-        7,
-        176
-      ],
+      "from": [5, 52],
+      "to": [7, 176],
       "text": "and I will discover thy skirts upon thy face, and I will shew the nations thy nakedness, and the kingdoms thy shame. And I will cast abominable filth upon thee, and make thee vile, and will set thee as a gazingstock. And it shall come to pass, that all they that look upon thee shall flee from thee, and say, Nineveh is laid waste: who will bemoan her? whence shall I seek comforters for thee?",
       "who": "lord"
     },
     {
       "id": "q3",
-      "from": [
-        7,
-        92
-      ],
-      "to": [
-        7,
-        135
-      ],
+      "from": [7, 92],
+      "to": [7, 135],
       "text": "Nineveh is laid waste: who will bemoan her?",
       "label": "all who see Nineveh",
       "within": "q2"

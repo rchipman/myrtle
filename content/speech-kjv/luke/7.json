@@ -4,371 +4,203 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        4,
-        66
-      ],
-      "to": [
-        5,
-        59
-      ],
+      "from": [4, 66],
+      "to": [5, 59],
       "text": "That he was worthy for whom he should do this: For he loveth our nation, and he hath built us a synagogue.",
       "label": "the Jewish elders"
     },
     {
       "id": "q2",
-      "from": [
-        6,
-        123
-      ],
-      "to": [
-        8,
-        186
-      ],
+      "from": [6, 123],
+      "to": [8, 186],
       "text": "Lord, trouble not thyself: for I am not worthy that thou shouldest enter under my roof: Wherefore neither thought I myself worthy to come unto thee: but say in a word, and my servant shall be healed. For I also am a man set under authority, having under me soldiers, and I say unto one, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doeth it.",
       "label": "the centurion"
     },
     {
       "id": "q3",
-      "from": [
-        9,
-        118
-      ],
-      "to": [
-        9,
-        185
-      ],
+      "from": [9, 118],
+      "to": [9, 185],
       "text": "I say unto you, I have not found so great faith, no, not in Israel.",
       "who": "jesus"
     },
     {
       "id": "q4",
-      "from": [
-        13,
-        72
-      ],
-      "to": [
-        13,
-        81
-      ],
+      "from": [13, 72],
+      "to": [13, 81],
       "text": "Weep not.",
       "who": "jesus"
     },
     {
       "id": "q5",
-      "from": [
-        14,
-        83
-      ],
-      "to": [
-        14,
-        92
-      ],
+      "from": [14, 83],
+      "to": [14, 92],
       "text": "Young man",
       "who": "jesus"
     },
     {
       "id": "q6",
-      "from": [
-        14,
-        94
-      ],
-      "to": [
-        14,
-        117
-      ],
+      "from": [14, 94],
+      "to": [14, 117],
       "text": "I say unto thee, Arise.",
       "who": "jesus",
       "unsure": true
     },
     {
       "id": "q7",
-      "from": [
-        16,
-        62
-      ],
-      "to": [
-        16,
-        108
-      ],
+      "from": [16, 62],
+      "to": [16, 108],
       "text": "That a great prophet is risen up among us; and",
       "label": "the crowd"
     },
     {
       "id": "q8",
-      "from": [
-        16,
-        110
-      ],
-      "to": [
-        16,
-        143
-      ],
+      "from": [16, 110],
+      "to": [16, 143],
       "text": "That God hath visited his people.",
       "label": "the crowd"
     },
     {
       "id": "q9",
-      "from": [
-        19,
-        75
-      ],
-      "to": [
-        19,
-        128
-      ],
+      "from": [19, 75],
+      "to": [19, 128],
       "text": "Art thou he that should come? or look we for another?",
       "who": "john"
     },
     {
       "id": "q10",
-      "from": [
-        20,
-        44
-      ],
-      "to": [
-        20,
-        142
-      ],
+      "from": [20, 44],
+      "to": [20, 142],
       "text": "John Baptist hath sent us unto thee, saying, Art thou he that should come? or look we for another?",
       "label": "John's disciples"
     },
     {
       "id": "q11",
-      "from": [
-        20,
-        89
-      ],
-      "to": [
-        20,
-        142
-      ],
+      "from": [20, 89],
+      "to": [20, 142],
       "text": "Art thou he that should come? or look we for another?",
       "who": "john",
       "within": "q10"
     },
     {
       "id": "q12",
-      "from": [
-        22,
-        37
-      ],
-      "to": [
-        23,
-        57
-      ],
+      "from": [22, 37],
+      "to": [23, 57],
       "text": "Go your way, and tell John what things ye have seen and heard; how that the blind see, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, to the poor the gospel is preached. And blessed is he, whosoever shall not be offended in me.",
       "who": "jesus"
     },
     {
       "id": "q13",
-      "from": [
-        24,
-        98
-      ],
-      "to": [
-        28,
-        171
-      ],
+      "from": [24, 98],
+      "to": [28, 171],
       "text": "What went ye out into the wilderness for to see? A reed shaken with the wind? But what went ye out for to see? A man clothed in soft raiment? Behold, they which are gorgeously apparelled, and live delicately, are in kings’ courts. But what went ye out for to see? A prophet? Yea, I say unto you, and much more than a prophet. This is he, of whom it is written, Behold, I send my messenger before thy face, which shall prepare thy way before thee. For I say unto you, Among those that are born of women there is not a greater prophet than John the Baptist: but he that is least in the kingdom of God is greater than he.",
       "who": "jesus"
     },
     {
       "id": "q14",
-      "from": [
-        27,
-        35
-      ],
-      "to": [
-        27,
-        120
-      ],
+      "from": [27, 35],
+      "to": [27, 120],
       "text": "Behold, I send my messenger before thy face, which shall prepare thy way before thee.",
       "who": "lord",
       "within": "q13"
     },
     {
       "id": "q15",
-      "from": [
-        31,
-        19
-      ],
-      "to": [
-        35,
-        44
-      ],
+      "from": [31, 19],
+      "to": [35, 44],
       "text": "Whereunto then shall I liken the men of this generation? and to what are they like? They are like unto children sitting in the marketplace, and calling one to another, and saying, We have piped unto you, and ye have not danced; we have mourned to you, and ye have not wept. For John the Baptist came neither eating bread nor drinking wine; and ye say, He hath a devil. The Son of man is come eating and drinking; and ye say, Behold a gluttonous man, and a winebibber, a friend of publicans and sinners! But wisdom is justified of all her children.",
       "who": "jesus"
     },
     {
       "id": "q16",
-      "from": [
-        32,
-        96
-      ],
-      "to": [
-        32,
-        189
-      ],
+      "from": [32, 96],
+      "to": [32, 189],
       "text": "We have piped unto you, and ye have not danced; we have mourned to you, and ye have not wept.",
       "label": "the children in the marketplace",
       "within": "q15"
     },
     {
       "id": "q17",
-      "from": [
-        33,
-        78
-      ],
-      "to": [
-        33,
-        94
-      ],
+      "from": [33, 78],
+      "to": [33, 94],
       "text": "He hath a devil.",
       "label": "this generation",
       "within": "q15"
     },
     {
       "id": "q18",
-      "from": [
-        34,
-        56
-      ],
-      "to": [
-        34,
-        133
-      ],
+      "from": [34, 56],
+      "to": [34, 133],
       "text": "Behold a gluttonous man, and a winebibber, a friend of publicans and sinners!",
       "label": "this generation",
       "within": "q15"
     },
     {
       "id": "q19",
-      "from": [
-        39,
-        84
-      ],
-      "to": [
-        39,
-        209
-      ],
+      "from": [39, 84],
+      "to": [39, 209],
       "text": "This man, if he were a prophet, would have known who and what manner of woman this is that toucheth him: for she is a sinner.",
       "label": "Simon the Pharisee"
     },
     {
       "id": "q20",
-      "from": [
-        40,
-        35
-      ],
-      "to": [
-        40,
-        75
-      ],
+      "from": [40, 35],
+      "to": [40, 75],
       "text": "Simon, I have somewhat to say unto thee.",
       "who": "jesus"
     },
     {
       "id": "q21",
-      "from": [
-        40,
-        90
-      ],
-      "to": [
-        40,
-        105
-      ],
+      "from": [40, 90],
+      "to": [40, 105],
       "text": "Master, say on.",
       "label": "Simon the Pharisee"
     },
     {
       "id": "q22",
-      "from": [
-        41,
-        0
-      ],
-      "to": [
-        42,
-        116
-      ],
+      "from": [41, 0],
+      "to": [42, 116],
       "text": "There was a certain creditor which had two debtors: the one owed five hundred pence, and the other fifty. And when they had nothing to pay, he frankly forgave them both. Tell me therefore, which of them will love him most?",
       "who": "jesus"
     },
     {
       "id": "q23",
-      "from": [
-        43,
-        25
-      ],
-      "to": [
-        43,
-        68
-      ],
+      "from": [43, 25],
+      "to": [43, 68],
       "text": "I suppose that he, to whom he forgave most.",
       "label": "Simon the Pharisee"
     },
     {
       "id": "q24",
-      "from": [
-        43,
-        91
-      ],
-      "to": [
-        43,
-        116
-      ],
+      "from": [43, 91],
+      "to": [43, 116],
       "text": "Thou hast rightly judged.",
       "who": "jesus"
     },
     {
       "id": "q25",
-      "from": [
-        44,
-        49
-      ],
-      "to": [
-        47,
-        142
-      ],
+      "from": [44, 49],
+      "to": [47, 142],
       "text": "Seest thou this woman? I entered into thine house, thou gavest me no water for my feet: but she hath washed my feet with tears, and wiped them with the hairs of her head. Thou gavest me no kiss: but this woman since the time I came in hath not ceased to kiss my feet. My head with oil thou didst not anoint: but this woman hath anointed my feet with ointment. Wherefore I say unto thee, Her sins, which are many, are forgiven; for she loved much: but to whom little is forgiven, the same loveth little.",
       "who": "jesus"
     },
     {
       "id": "q26",
-      "from": [
-        48,
-        22
-      ],
-      "to": [
-        48,
-        44
-      ],
+      "from": [48, 22],
+      "to": [48, 44],
       "text": "Thy sins are forgiven.",
       "who": "jesus"
     },
     {
       "id": "q27",
-      "from": [
-        49,
-        67
-      ],
-      "to": [
-        49,
-        104
-      ],
+      "from": [49, 67],
+      "to": [49, 104],
       "text": "Who is this that forgiveth sins also?",
       "label": "those at the table"
     },
     {
       "id": "q28",
-      "from": [
-        50,
-        26
-      ],
-      "to": [
-        50,
-        65
-      ],
+      "from": [50, 26],
+      "to": [50, 65],
       "text": "Thy faith hath saved thee; go in peace.",
       "who": "jesus"
     }

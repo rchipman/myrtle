@@ -4,479 +4,263 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        38
-      ],
-      "to": [
-        2,
-        220
-      ],
+      "from": [2, 38],
+      "to": [2, 220],
       "text": "Let there be sought for my lord the king a young virgin: and let her stand before the king, and let her cherish him, and let her lie in thy bosom, that my lord the king may get heat.",
       "label": "David’s servants"
     },
     {
       "id": "q2",
-      "from": [
-        5,
-        58
-      ],
-      "to": [
-        5,
-        72
-      ],
+      "from": [5, 58],
+      "to": [5, 72],
       "text": "I will be king",
       "who": "adonijah"
     },
     {
       "id": "q3",
-      "from": [
-        6,
-        61
-      ],
-      "to": [
-        6,
-        83
-      ],
+      "from": [6, 61],
+      "to": [6, 83],
       "text": "Why hast thou done so?",
       "who": "david"
     },
     {
       "id": "q4",
-      "from": [
-        11,
-        70
-      ],
-      "to": [
-        14,
-        106
-      ],
+      "from": [11, 70],
+      "to": [14, 106],
       "text": "Hast thou not heard that Adonijah the son of Haggith doth reign, and David our lord knoweth it not? Now therefore come, let me, I pray thee, give thee counsel, that thou mayest save thine own life, and the life of thy son Solomon. Go and get thee in unto king David, and say unto him, Didst not thou, my lord, O king, swear unto thine handmaid, saying, Assuredly Solomon thy son shall reign after me, and he shall sit upon my throne? why then doth Adonijah reign? Behold, while thou yet talkest there with the king, I also will come in after thee, and confirm thy words.",
       "who": "nathan"
     },
     {
       "id": "q5",
-      "from": [
-        13,
-        122
-      ],
-      "to": [
-        13,
-        232
-      ],
+      "from": [13, 122],
+      "to": [13, 232],
       "text": "Assuredly Solomon thy son shall reign after me, and he shall sit upon my throne? why then doth Adonijah reign?",
       "who": "bathsheba",
       "within": "q4"
     },
     {
       "id": "q6",
-      "from": [
-        13,
-        122
-      ],
-      "to": [
-        13,
-        202
-      ],
+      "from": [13, 122],
+      "to": [13, 202],
       "text": "Assuredly Solomon thy son shall reign after me, and he shall sit upon my throne?",
       "who": "david",
       "within": "q5"
     },
     {
       "id": "q7",
-      "from": [
-        16,
-        74
-      ],
-      "to": [
-        16,
-        93
-      ],
+      "from": [16, 74],
+      "to": [16, 93],
       "text": "What wouldest thou?",
       "who": "david"
     },
     {
       "id": "q8",
-      "from": [
-        17,
-        23
-      ],
-      "to": [
-        17,
-        30
-      ],
+      "from": [17, 23],
+      "to": [17, 30],
       "text": "My lord",
       "who": "bathsheba"
     },
     {
       "id": "q9",
-      "from": [
-        17,
-        32
-      ],
-      "to": [
-        21,
-        138
-      ],
+      "from": [17, 32],
+      "to": [21, 138],
       "text": "thou swarest by the LORD thy God unto thine handmaid, saying, Assuredly Solomon thy son shall reign after me, and he shall sit upon my throne. And now, behold, Adonijah reigneth; and now, my lord the king, thou knowest it not: And he hath slain oxen and fat cattle and sheep in abundance, and hath called all the sons of the king, and Abiathar the priest, and Joab the captain of the host: but Solomon thy servant hath he not called. And thou, my lord, O king, the eyes of all Israel are upon thee, that thou shouldest tell them who shall sit on the throne of my lord the king after him. Otherwise it shall come to pass, when my lord the king shall sleep with his fathers, that I and my son Solomon shall be counted offenders.",
       "who": "bathsheba"
     },
     {
       "id": "q10",
-      "from": [
-        17,
-        94
-      ],
-      "to": [
-        17,
-        174
-      ],
+      "from": [17, 94],
+      "to": [17, 174],
       "text": "Assuredly Solomon thy son shall reign after me, and he shall sit upon my throne.",
       "who": "david",
       "within": "q9"
     },
     {
       "id": "q11",
-      "from": [
-        23,
-        32
-      ],
-      "to": [
-        23,
-        58
-      ],
+      "from": [23, 32],
+      "to": [23, 58],
       "text": "Behold Nathan the prophet.",
       "label": "the king’s servants"
     },
     {
       "id": "q12",
-      "from": [
-        24,
-        17
-      ],
-      "to": [
-        24,
-        32
-      ],
+      "from": [24, 17],
+      "to": [24, 32],
       "text": "My lord, O king",
       "who": "nathan"
     },
     {
       "id": "q13",
-      "from": [
-        24,
-        34
-      ],
-      "to": [
-        27,
-        145
-      ],
+      "from": [24, 34],
+      "to": [27, 145],
       "text": "hast thou said, Adonijah shall reign after me, and he shall sit upon my throne? For he is gone down this day, and hath slain oxen and fat cattle and sheep in abundance, and hath called all the king’s sons, and the captains of the host, and Abiathar the priest; and, behold, they eat and drink before him, and say, God save king Adonijah. But me, even me thy servant, and Zadok the priest, and Benaiah the son of Jehoiada, and thy servant Solomon, hath he not called. Is this thing done by my lord the king, and thou hast not shewed it unto thy servant, who should sit on the throne of my lord the king after him?",
       "who": "nathan"
     },
     {
       "id": "q14",
-      "from": [
-        24,
-        50
-      ],
-      "to": [
-        24,
-        113
-      ],
+      "from": [24, 50],
+      "to": [24, 113],
       "text": "Adonijah shall reign after me, and he shall sit upon my throne?",
       "who": "david",
       "within": "q13"
     },
     {
       "id": "q15",
-      "from": [
-        25,
-        234
-      ],
-      "to": [
-        25,
-        257
-      ],
+      "from": [25, 234],
+      "to": [25, 257],
       "text": "God save king Adonijah.",
       "label": "Adonijah’s guests",
       "within": "q13"
     },
     {
       "id": "q16",
-      "from": [
-        28,
-        35
-      ],
-      "to": [
-        28,
-        54
-      ],
+      "from": [28, 35],
+      "to": [28, 54],
       "text": "Call me Bath-sheba.",
       "who": "david"
     },
     {
       "id": "q17",
-      "from": [
-        29,
-        30
-      ],
-      "to": [
-        30,
-        191
-      ],
+      "from": [29, 30],
+      "to": [30, 191],
       "text": "As the LORD liveth, that hath redeemed my soul out of all distress, Even as I sware unto thee by the LORD God of Israel, saying, Assuredly Solomon thy son shall reign after me, and he shall sit upon my throne in my stead; even so will I certainly do this day.",
       "who": "david"
     },
     {
       "id": "q18",
-      "from": [
-        31,
-        91
-      ],
-      "to": [
-        31,
-        128
-      ],
+      "from": [31, 91],
+      "to": [31, 128],
       "text": "Let my lord king David live for ever.",
       "who": "bathsheba"
     },
     {
       "id": "q19",
-      "from": [
-        32,
-        21
-      ],
-      "to": [
-        32,
-        103
-      ],
+      "from": [32, 21],
+      "to": [32, 103],
       "text": "Call me Zadok the priest, and Nathan the prophet, and Benaiah the son of Jehoiada.",
       "who": "david"
     },
     {
       "id": "q20",
-      "from": [
-        33,
-        30
-      ],
-      "to": [
-        33,
-        69
-      ],
+      "from": [33, 30],
+      "to": [33, 69],
       "text": "Take with you the servants of your lord",
       "who": "david"
     },
     {
       "id": "q21",
-      "from": [
-        33,
-        71
-      ],
-      "to": [
-        35,
-        172
-      ],
+      "from": [33, 71],
+      "to": [35, 172],
       "text": "and cause Solomon my son to ride upon mine own mule, and bring him down to Gihon: And let Zadok the priest and Nathan the prophet anoint him there king over Israel: and blow ye with the trumpet, and say, God save king Solomon. Then ye shall come up after him, that he may come and sit upon my throne; for he shall be king in my stead: and I have appointed him to be ruler over Israel and over Judah.",
       "who": "david"
     },
     {
       "id": "q22",
-      "from": [
-        34,
-        122
-      ],
-      "to": [
-        34,
-        144
-      ],
+      "from": [34, 122],
+      "to": [34, 144],
       "text": "God save king Solomon.",
       "label": "Zadok and Nathan",
       "within": "q21"
     },
     {
       "id": "q23",
-      "from": [
-        36,
-        61
-      ],
-      "to": [
-        36,
-        65
-      ],
+      "from": [36, 61],
+      "to": [36, 65],
       "text": "Amen",
       "who": "benaiah"
     },
     {
       "id": "q24",
-      "from": [
-        36,
-        67
-      ],
-      "to": [
-        37,
-        139
-      ],
+      "from": [36, 67],
+      "to": [37, 139],
       "text": "the LORD God of my lord the king say so too. As the LORD hath been with my lord the king, even so be he with Solomon, and make his throne greater than the throne of my lord king David.",
       "who": "benaiah"
     },
     {
       "id": "q25",
-      "from": [
-        39,
-        138
-      ],
-      "to": [
-        39,
-        160
-      ],
+      "from": [39, 138],
+      "to": [39, 160],
       "text": "God save king Solomon.",
       "label": "the people"
     },
     {
       "id": "q26",
-      "from": [
-        41,
-        150
-      ],
-      "to": [
-        41,
-        205
-      ],
+      "from": [41, 150],
+      "to": [41, 205],
       "text": "Wherefore is this noise of the city being in an uproar?",
       "who": "joab"
     },
     {
       "id": "q27",
-      "from": [
-        42,
-        106
-      ],
-      "to": [
-        42,
-        113
-      ],
+      "from": [42, 106],
+      "to": [42, 113],
       "text": "Come in",
       "who": "adonijah"
     },
     {
       "id": "q28",
-      "from": [
-        42,
-        115
-      ],
-      "to": [
-        42,
-        169
-      ],
+      "from": [42, 115],
+      "to": [42, 169],
       "text": "for thou art a valiant man, and bringest good tidings.",
       "who": "adonijah"
     },
     {
       "id": "q29",
-      "from": [
-        43,
-        0
-      ],
-      "to": [
-        43,
-        42
-      ],
+      "from": [43, 0],
+      "to": [43, 42],
       "text": "And Jonathan answered and said to Adonijah",
       "who": "jonathan-2sam-15-27",
       "unsure": true
     },
     {
       "id": "q30",
-      "from": [
-        43,
-        44
-      ],
-      "to": [
-        48,
-        140
-      ],
+      "from": [43, 44],
+      "to": [48, 140],
       "text": "Verily our lord king David hath made Solomon king. And the king hath sent with him Zadok the priest, and Nathan the prophet, and Benaiah the son of Jehoiada, and the Cherethites, and the Pelethites, and they have caused him to ride upon the king’s mule: And Zadok the priest and Nathan the prophet have anointed him king in Gihon: and they are come up from thence rejoicing, so that the city rang again. This is the noise that ye have heard. And also Solomon sitteth on the throne of the kingdom. And moreover the king’s servants came to bless our lord king David, saying, God make the name of Solomon better than thy name, and make his throne greater than thy throne. And the king bowed himself upon the bed. And also thus said the king, Blessed be the LORD God of Israel, which hath given one to sit on my throne this day, mine eyes even seeing it.",
       "who": "jonathan-2sam-15-27"
     },
     {
       "id": "q31",
-      "from": [
-        47,
-        76
-      ],
-      "to": [
-        47,
-        171
-      ],
+      "from": [47, 76],
+      "to": [47, 171],
       "text": "God make the name of Solomon better than thy name, and make his throne greater than thy throne.",
       "label": "the king’s servants",
       "within": "q30"
     },
     {
       "id": "q32",
-      "from": [
-        48,
-        29
-      ],
-      "to": [
-        48,
-        140
-      ],
+      "from": [48, 29],
+      "to": [48, 140],
       "text": "Blessed be the LORD God of Israel, which hath given one to sit on my throne this day, mine eyes even seeing it.",
       "who": "david",
       "within": "q30"
     },
     {
       "id": "q33",
-      "from": [
-        51,
-        33
-      ],
-      "to": [
-        51,
-        223
-      ],
+      "from": [51, 33],
+      "to": [51, 223],
       "text": "Behold, Adonijah feareth king Solomon: for, lo, he hath caught hold on the horns of the altar, saying, Let king Solomon swear unto me to day that he will not slay his servant with the sword.",
       "label": "a messenger"
     },
     {
       "id": "q34",
-      "from": [
-        51,
-        136
-      ],
-      "to": [
-        51,
-        223
-      ],
+      "from": [51, 136],
+      "to": [51, 223],
       "text": "Let king Solomon swear unto me to day that he will not slay his servant with the sword.",
       "who": "adonijah",
       "within": "q33"
     },
     {
       "id": "q35",
-      "from": [
-        52,
-        18
-      ],
-      "to": [
-        52,
-        160
-      ],
+      "from": [52, 18],
+      "to": [52, 160],
       "text": "If he will shew himself a worthy man, there shall not an hair of him fall to the earth: but if wickedness shall be found in him, he shall die.",
       "who": "solomon"
     },
     {
       "id": "q36",
-      "from": [
-        53,
-        138
-      ],
-      "to": [
-        53,
-        156
-      ],
+      "from": [53, 138],
+      "to": [53, 156],
       "text": "Go to thine house.",
       "who": "solomon"
     }

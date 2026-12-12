@@ -4,474 +4,258 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        240
-      ],
-      "to": [
-        2,
-        284
-      ],
+      "from": [2, 240],
+      "to": [2, 284],
       "text": "I will surely go forth with you myself also.",
       "who": "david"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        25
-      ],
-      "to": [
-        3,
-        255
-      ],
+      "from": [3, 25],
+      "to": [3, 255],
       "text": "Thou shalt not go forth: for if we flee away, they will not care for us; neither if half of us die, will they care for us: but now thou art worth ten thousand of us: therefore now it is better that thou succour us out of the city.",
       "label": "the troops"
     },
     {
       "id": "q3",
-      "from": [
-        4,
-        29
-      ],
-      "to": [
-        4,
-        61
-      ],
+      "from": [4, 29],
+      "to": [4, 61],
       "text": "What seemeth you best I will do.",
       "who": "david"
     },
     {
       "id": "q4",
-      "from": [
-        5,
-        59
-      ],
-      "to": [
-        5,
-        121
-      ],
+      "from": [5, 59],
+      "to": [5, 121],
       "text": "Deal gently for my sake with the young man, even with Absalom.",
       "who": "david",
       "unsure": true
     },
     {
       "id": "q5",
-      "from": [
-        10,
-        51
-      ],
-      "to": [
-        10,
-        90
-      ],
+      "from": [10, 51],
+      "to": [10, 90],
       "text": "Behold, I saw Absalom hanged in an oak.",
       "label": "a soldier"
     },
     {
       "id": "q6",
-      "from": [
-        11,
-        42
-      ],
-      "to": [
-        11,
-        70
-      ],
+      "from": [11, 42],
+      "to": [11, 70],
       "text": "And, behold, thou sawest him",
       "who": "joab"
     },
     {
       "id": "q7",
-      "from": [
-        11,
-        72
-      ],
-      "to": [
-        11,
-        190
-      ],
+      "from": [11, 72],
+      "to": [11, 190],
       "text": "and why didst thou not smite him there to the ground? and I would have given thee ten shekels of silver, and a girdle.",
       "who": "joab"
     },
     {
       "id": "q8",
-      "from": [
-        12,
-        28
-      ],
-      "to": [
-        13,
-        161
-      ],
+      "from": [12, 28],
+      "to": [13, 161],
       "text": "Though I should receive a thousand shekels of silver in mine hand, yet would I not put forth mine hand against the king’s son: for in our hearing the king charged thee and Abishai and Ittai, saying, Beware that none touch the young man Absalom. Otherwise I should have wrought falsehood against mine own life: for there is no matter hid from the king, and thou thyself wouldest have set thyself against me.",
       "label": "a soldier"
     },
     {
       "id": "q9",
-      "from": [
-        12,
-        227
-      ],
-      "to": [
-        12,
-        272
-      ],
+      "from": [12, 227],
+      "to": [12, 272],
       "text": "Beware that none touch the young man Absalom.",
       "who": "david",
       "within": "q8"
     },
     {
       "id": "q10",
-      "from": [
-        14,
-        16
-      ],
-      "to": [
-        14,
-        47
-      ],
+      "from": [14, 16],
+      "to": [14, 47],
       "text": "I may not tarry thus with thee.",
       "who": "joab"
     },
     {
       "id": "q11",
-      "from": [
-        18,
-        116
-      ],
-      "to": [
-        18,
-        160
-      ],
+      "from": [18, 116],
+      "to": [18, 160],
       "text": "I have no son to keep my name in remembrance",
       "who": "absalom"
     },
     {
       "id": "q12",
-      "from": [
-        19,
-        36
-      ],
-      "to": [
-        19,
-        129
-      ],
+      "from": [19, 36],
+      "to": [19, 129],
       "text": "Let me now run, and bear the king tidings, how that the LORD hath avenged him of his enemies.",
       "who": "ahimaaz"
     },
     {
       "id": "q13",
-      "from": [
-        20,
-        24
-      ],
-      "to": [
-        20,
-        175
-      ],
+      "from": [20, 24],
+      "to": [20, 175],
       "text": "Thou shalt not bear tidings this day, but thou shalt bear tidings another day: but this day thou shalt bear no tidings, because the king’s son is dead.",
       "who": "joab"
     },
     {
       "id": "q14",
-      "from": [
-        21,
-        25
-      ],
-      "to": [
-        21,
-        62
-      ],
+      "from": [21, 25],
+      "to": [21, 62],
       "text": "Go tell the king what thou hast seen.",
       "who": "joab"
     },
     {
       "id": "q15",
-      "from": [
-        22,
-        54
-      ],
-      "to": [
-        22,
-        88
-      ],
+      "from": [22, 54],
+      "to": [22, 88],
       "text": "But howsoever, let me, I pray thee",
       "who": "ahimaaz",
       "unsure": true
     },
     {
       "id": "q16",
-      "from": [
-        22,
-        90
-      ],
-      "to": [
-        22,
-        111
-      ],
+      "from": [22, 90],
+      "to": [22, 111],
       "text": "also run after Cushi.",
       "who": "joab",
       "unsure": true
     },
     {
       "id": "q17",
-      "from": [
-        22,
-        127
-      ],
-      "to": [
-        22,
-        199
-      ],
+      "from": [22, 127],
+      "to": [22, 199],
       "text": "Wherefore wilt thou run, my son, seeing that thou hast no tidings ready?",
       "who": "joab"
     },
     {
       "id": "q18",
-      "from": [
-        23,
-        24
-      ],
-      "to": [
-        23,
-        35
-      ],
+      "from": [23, 24],
+      "to": [23, 35],
       "text": "let me run.",
       "who": "ahimaaz"
     },
     {
       "id": "q19",
-      "from": [
-        23,
-        58
-      ],
-      "to": [
-        23,
-        62
-      ],
+      "from": [23, 58],
+      "to": [23, 62],
       "text": "Run.",
       "who": "joab"
     },
     {
       "id": "q20",
-      "from": [
-        25,
-        62
-      ],
-      "to": [
-        25,
-        76
-      ],
+      "from": [25, 62],
+      "to": [25, 76],
       "text": "If he be alone",
       "who": "david"
     },
     {
       "id": "q21",
-      "from": [
-        25,
-        78
-      ],
-      "to": [
-        25,
-        108
-      ],
+      "from": [25, 78],
+      "to": [25, 108],
       "text": "there is tidings in his mouth.",
       "who": "david",
       "unsure": true
     },
     {
       "id": "q22",
-      "from": [
-        26,
-        93
-      ],
-      "to": [
-        26,
-        126
-      ],
+      "from": [26, 93],
+      "to": [26, 126],
       "text": "Behold another man running alone.",
       "label": "the watchman"
     },
     {
       "id": "q23",
-      "from": [
-        26,
-        146
-      ],
-      "to": [
-        26,
-        171
-      ],
+      "from": [26, 146],
+      "to": [26, 171],
       "text": "He also bringeth tidings.",
       "who": "david"
     },
     {
       "id": "q24",
-      "from": [
-        27,
-        23
-      ],
-      "to": [
-        27,
-        111
-      ],
+      "from": [27, 23],
+      "to": [27, 111],
       "text": "Me thinketh the running of the foremost is like the running of Ahimaaz the son of Zadok.",
       "label": "the watchman"
     },
     {
       "id": "q25",
-      "from": [
-        27,
-        131
-      ],
-      "to": [
-        27,
-        147
-      ],
+      "from": [27, 131],
+      "to": [27, 147],
       "text": "He is a good man",
       "who": "david"
     },
     {
       "id": "q26",
-      "from": [
-        27,
-        149
-      ],
-      "to": [
-        27,
-        178
-      ],
+      "from": [27, 149],
+      "to": [27, 178],
       "text": "and cometh with good tidings.",
       "who": "david"
     },
     {
       "id": "q27",
-      "from": [
-        28,
-        44
-      ],
-      "to": [
-        28,
-        56
-      ],
+      "from": [28, 44],
+      "to": [28, 56],
       "text": "All is well.",
       "who": "ahimaaz"
     },
     {
       "id": "q28",
-      "from": [
-        28,
-        128
-      ],
-      "to": [
-        28,
-        240
-      ],
+      "from": [28, 128],
+      "to": [28, 240],
       "text": "Blessed be the LORD thy God, which hath delivered up the men that lifted up their hand against my lord the king.",
       "who": "ahimaaz"
     },
     {
       "id": "q29",
-      "from": [
-        29,
-        19
-      ],
-      "to": [
-        29,
-        49
-      ],
+      "from": [29, 19],
+      "to": [29, 49],
       "text": "Is the young man Absalom safe?",
       "who": "david"
     },
     {
       "id": "q30",
-      "from": [
-        29,
-        72
-      ],
-      "to": [
-        29,
-        176
-      ],
+      "from": [29, 72],
+      "to": [29, 176],
       "text": "When Joab sent the king’s servant, and me thy servant, I saw a great tumult, but I knew not what it was.",
       "who": "ahimaaz"
     },
     {
       "id": "q31",
-      "from": [
-        30,
-        28
-      ],
-      "to": [
-        30,
-        38
-      ],
+      "from": [30, 28],
+      "to": [30, 38],
       "text": "Turn aside",
       "who": "david"
     },
     {
       "id": "q32",
-      "from": [
-        30,
-        40
-      ],
-      "to": [
-        30,
-        55
-      ],
+      "from": [30, 40],
+      "to": [30, 55],
       "text": "and stand here.",
       "who": "david"
     },
     {
       "id": "q33",
-      "from": [
-        31,
-        41
-      ],
-      "to": [
-        31,
-        146
-      ],
+      "from": [31, 41],
+      "to": [31, 146],
       "text": "Tidings, my lord the king: for the LORD hath avenged thee this day of all them that rose up against thee.",
       "label": "the Cushite"
     },
     {
       "id": "q34",
-      "from": [
-        32,
-        30
-      ],
-      "to": [
-        32,
-        60
-      ],
+      "from": [32, 30],
+      "to": [32, 60],
       "text": "Is the young man Absalom safe?",
       "who": "david"
     },
     {
       "id": "q35",
-      "from": [
-        32,
-        81
-      ],
-      "to": [
-        32,
-        186
-      ],
+      "from": [32, 81],
+      "to": [32, 186],
       "text": "The enemies of my lord the king, and all that rise against thee to do thee hurt, be as that young man is.",
       "label": "the Cushite"
     },
     {
       "id": "q36",
-      "from": [
-        33,
-        111
-      ],
-      "to": [
-        33,
-        210
-      ],
+      "from": [33, 111],
+      "to": [33, 210],
       "text": "O my son Absalom, my son, my son Absalom! would God I had died for thee, O Absalom, my son, my son!",
       "who": "david"
     }

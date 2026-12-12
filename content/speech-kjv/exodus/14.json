@@ -4,135 +4,75 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        0
-      ],
-      "to": [
-        4,
-        175
-      ],
+      "from": [2, 0],
+      "to": [4, 175],
       "text": "Speak unto the children of Israel, that they turn and encamp before Pi-hahiroth, between Migdol and the sea, over against Baal-zephon: before it shall ye encamp by the sea. For Pharaoh will say of the children of Israel, They are entangled in the land, the wilderness hath shut them in. And I will harden Pharaoh’s heart, that he shall follow after them; and I will be honoured upon Pharaoh, and upon all his host; that the Egyptians may know that I am the LORD.",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        48
-      ],
-      "to": [
-        3,
-        113
-      ],
+      "from": [3, 48],
+      "to": [3, 113],
       "text": "They are entangled in the land, the wilderness hath shut them in.",
       "who": "pharaoh",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        5,
-        147
-      ],
-      "to": [
-        5,
-        213
-      ],
+      "from": [5, 147],
+      "to": [5, 213],
       "text": "Why have we done this, that we have let Israel go from serving us?",
       "who": "pharaoh",
       "label": "Pharaoh and his officials"
     },
     {
       "id": "q4",
-      "from": [
-        11,
-        26
-      ],
-      "to": [
-        12,
-        204
-      ],
+      "from": [11, 26],
+      "to": [12, 204],
       "text": "Because there were no graves in Egypt, hast thou taken us away to die in the wilderness? wherefore hast thou dealt thus with us, to carry us forth out of Egypt? Is not this the word that we did tell thee in Egypt, saying, Let us alone, that we may serve the Egyptians? For it had been better for us to serve the Egyptians, than that we should die in the wilderness.",
       "label": "the Israelites"
     },
     {
       "id": "q5",
-      "from": [
-        12,
-        61
-      ],
-      "to": [
-        12,
-        107
-      ],
+      "from": [12, 61],
+      "to": [12, 107],
       "text": "Let us alone, that we may serve the Egyptians?",
       "label": "the Israelites",
       "within": "q4"
     },
     {
       "id": "q6",
-      "from": [
-        13,
-        32
-      ],
-      "to": [
-        14,
-        59
-      ],
+      "from": [13, 32],
+      "to": [14, 59],
       "text": "Fear ye not, stand still, and see the salvation of the LORD, which he will shew to you to day: for the Egyptians whom ye have seen to day, ye shall see them again no more for ever. The LORD shall fight for you, and ye shall hold your peace.",
       "who": "moses"
     },
     {
       "id": "q7",
-      "from": [
-        15,
-        30
-      ],
-      "to": [
-        18,
-        133
-      ],
+      "from": [15, 30],
+      "to": [18, 133],
       "text": "Wherefore criest thou unto me? speak unto the children of Israel, that they go forward: But lift thou up thy rod, and stretch out thine hand over the sea, and divide it: and the children of Israel shall go on dry ground through the midst of the sea. And I, behold, I will harden the hearts of the Egyptians, and they shall follow them: and I will get me honour upon Pharaoh, and upon all his host, upon his chariots, and upon his horsemen. And the Egyptians shall know that I am the LORD, when I have gotten me honour upon Pharaoh, upon his chariots, and upon his horsemen.",
       "who": "lord"
     },
     {
       "id": "q8",
-      "from": [
-        25,
-        93
-      ],
-      "to": [
-        25,
-        128
-      ],
+      "from": [25, 93],
+      "to": [25, 128],
       "text": "Let us flee from the face of Israel",
       "label": "the Egyptians"
     },
     {
       "id": "q9",
-      "from": [
-        25,
-        130
-      ],
-      "to": [
-        25,
-        183
-      ],
+      "from": [25, 130],
+      "to": [25, 183],
       "text": "for the LORD fighteth for them against the Egyptians.",
       "label": "the Egyptians"
     },
     {
       "id": "q10",
-      "from": [
-        26,
-        30
-      ],
-      "to": [
-        26,
-        163
-      ],
+      "from": [26, 30],
+      "to": [26, 163],
       "text": "Stretch out thine hand over the sea, that the waters may come again upon the Egyptians, upon their chariots, and upon their horsemen.",
       "who": "lord"
     }

@@ -4,79 +4,43 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        77
-      ],
-      "to": [
-        3,
-        56
-      ],
+      "from": [2, 77],
+      "to": [3, 56],
       "text": "I pray thee, feign thyself to be a mourner, and put on now mourning apparel, and anoint not thyself with oil, but be as a woman that had a long time mourned for the dead: And come to the king, and speak on this manner unto him.",
       "who": "joab"
     },
     {
       "id": "q2",
-      "from": [
-        4,
-        113
-      ],
-      "to": [
-        4,
-        126
-      ],
+      "from": [4, 113],
+      "to": [4, 126],
       "text": "Help, O king.",
       "label": "the woman of Tekoa"
     },
     {
       "id": "q3",
-      "from": [
-        5,
-        28
-      ],
-      "to": [
-        5,
-        45
-      ],
+      "from": [5, 28],
+      "to": [5, 45],
       "text": "What aileth thee?",
       "who": "david"
     },
     {
       "id": "q4",
-      "from": [
-        5,
-        69
-      ],
-      "to": [
-        5,
-        75
-      ],
+      "from": [5, 69],
+      "to": [5, 75],
       "text": "indeed",
       "label": "the woman of Tekoa"
     },
     {
       "id": "q5",
-      "from": [
-        5,
-        91
-      ],
-      "to": [
-        7,
-        337
-      ],
+      "from": [5, 91],
+      "to": [7, 337],
       "text": "and mine husband is dead. And thy handmaid had two sons, and they two strove together in the field, and there was none to part them, but the one smote the other, and slew him. And, behold, the whole family is risen against thine handmaid, and they said, Deliver him that smote his brother, that we may kill him, for the life of his brother whom he slew; and we will destroy the heir also: and so they shall quench my coal which is left, and shall not leave to my husband neither name nor remainder upon the earth.",
       "label": "the woman of Tekoa"
     },
     {
       "id": "q6",
-      "from": [
-        7,
-        78
-      ],
-      "to": [
-        7,
-        211
-      ],
+      "from": [7, 78],
+      "to": [7, 211],
       "text": "Deliver him that smote his brother, that we may kill him, for the life of his brother whom he slew; and we will destroy the heir also",
       "label": "the clan",
       "within": "q5",
@@ -84,356 +48,194 @@
     },
     {
       "id": "q7",
-      "from": [
-        8,
-        34
-      ],
-      "to": [
-        8,
-        51
-      ],
+      "from": [8, 34],
+      "to": [8, 51],
       "text": "Go to thine house",
       "who": "david"
     },
     {
       "id": "q8",
-      "from": [
-        8,
-        53
-      ],
-      "to": [
-        8,
-        92
-      ],
+      "from": [8, 53],
+      "to": [8, 92],
       "text": "and I will give charge concerning thee.",
       "who": "david"
     },
     {
       "id": "q9",
-      "from": [
-        9,
-        44
-      ],
-      "to": [
-        9,
-        151
-      ],
+      "from": [9, 44],
+      "to": [9, 151],
       "text": "My lord, O king, the iniquity be on me, and on my father’s house: and the king and his throne be guiltless.",
       "label": "the woman of Tekoa"
     },
     {
       "id": "q10",
-      "from": [
-        10,
-        52
-      ],
-      "to": [
-        10,
-        67
-      ],
+      "from": [10, 52],
+      "to": [10, 67],
       "text": "bring him to me",
       "who": "david"
     },
     {
       "id": "q11",
-      "from": [
-        10,
-        69
-      ],
-      "to": [
-        10,
-        106
-      ],
+      "from": [10, 69],
+      "to": [10, 106],
       "text": "and he shall not touch thee any more.",
       "who": "david",
       "unsure": true
     },
     {
       "id": "q12",
-      "from": [
-        11,
-        15
-      ],
-      "to": [
-        11,
-        26
-      ],
+      "from": [11, 15],
+      "to": [11, 26],
       "text": "I pray thee",
       "label": "the woman of Tekoa"
     },
     {
       "id": "q13",
-      "from": [
-        11,
-        28
-      ],
-      "to": [
-        11,
-        167
-      ],
+      "from": [11, 28],
+      "to": [11, 167],
       "text": "let the king remember the LORD thy God, that thou wouldest not suffer the revengers of blood to destroy any more, lest they destroy my son.",
       "label": "the woman of Tekoa"
     },
     {
       "id": "q14",
-      "from": [
-        11,
-        181
-      ],
-      "to": [
-        11,
-        199
-      ],
+      "from": [11, 181],
+      "to": [11, 199],
       "text": "As the LORD liveth",
       "who": "david"
     },
     {
       "id": "q15",
-      "from": [
-        11,
-        201
-      ],
-      "to": [
-        11,
-        255
-      ],
+      "from": [11, 201],
+      "to": [11, 255],
       "text": "there shall not one hair of thy son fall to the earth.",
       "who": "david"
     },
     {
       "id": "q16",
-      "from": [
-        12,
-        21
-      ],
-      "to": [
-        12,
-        91
-      ],
+      "from": [12, 21],
+      "to": [12, 91],
       "text": "Let thine handmaid, I pray thee, speak one word unto my lord the king.",
       "label": "the woman of Tekoa"
     },
     {
       "id": "q17",
-      "from": [
-        12,
-        105
-      ],
-      "to": [
-        12,
-        112
-      ],
+      "from": [12, 105],
+      "to": [12, 112],
       "text": "Say on.",
       "who": "david"
     },
     {
       "id": "q18",
-      "from": [
-        13,
-        20
-      ],
-      "to": [
-        17,
-        198
-      ],
+      "from": [13, 20],
+      "to": [17, 198],
       "text": "Wherefore then hast thou thought such a thing against the people of God? for the king doth speak this thing as one which is faulty, in that the king doth not fetch home again his banished. For we must needs die, and are as water spilt on the ground, which cannot be gathered up again; neither doth God respect any person: yet doth he devise means, that his banished be not expelled from him. Now therefore that I am come to speak of this thing unto my lord the king, it is because the people have made me afraid: and thy handmaid said, I will now speak unto the king; it may be that the king will perform the request of his handmaid. For the king will hear, to deliver his handmaid out of the hand of the man that would destroy me and my son together out of the inheritance of God. Then thine handmaid said, The word of my lord the king shall now be comfortable: for as an angel of God, so is my lord the king to discern good and bad: therefore the LORD thy God will be with thee.",
       "label": "the woman of Tekoa"
     },
     {
       "id": "q19",
-      "from": [
-        15,
-        176
-      ],
-      "to": [
-        16,
-        147
-      ],
+      "from": [15, 176],
+      "to": [16, 147],
       "text": "it may be that the king will perform the request of his handmaid. For the king will hear, to deliver his handmaid out of the hand of the man that would destroy me and my son together out of the inheritance of God.",
       "label": "the woman of Tekoa",
       "within": "q18"
     },
     {
       "id": "q20",
-      "from": [
-        17,
-        26
-      ],
-      "to": [
-        17,
-        198
-      ],
+      "from": [17, 26],
+      "to": [17, 198],
       "text": "The word of my lord the king shall now be comfortable: for as an angel of God, so is my lord the king to discern good and bad: therefore the LORD thy God will be with thee.",
       "label": "the woman of Tekoa",
       "within": "q18"
     },
     {
       "id": "q21",
-      "from": [
-        18,
-        48
-      ],
-      "to": [
-        18,
-        111
-      ],
+      "from": [18, 48],
+      "to": [18, 111],
       "text": "Hide not from me, I pray thee, the thing that I shall ask thee.",
       "who": "david"
     },
     {
       "id": "q22",
-      "from": [
-        18,
-        132
-      ],
-      "to": [
-        18,
-        163
-      ],
+      "from": [18, 132],
+      "to": [18, 163],
       "text": "Let my lord the king now speak.",
       "label": "the woman of Tekoa"
     },
     {
       "id": "q23",
-      "from": [
-        19,
-        19
-      ],
-      "to": [
-        19,
-        65
-      ],
+      "from": [19, 19],
+      "to": [19, 65],
       "text": "Is not the hand of Joab with thee in all this?",
       "who": "david"
     },
     {
       "id": "q24",
-      "from": [
-        19,
-        99
-      ],
-      "to": [
-        20,
-        180
-      ],
+      "from": [19, 99],
+      "to": [20, 180],
       "text": "As thy soul liveth, my lord the king, none can turn to the right hand or to the left from ought that my lord the king hath spoken: for thy servant Joab, he bade me, and he put all these words in the mouth of thine handmaid: To fetch about this form of speech hath thy servant Joab done this thing: and my lord is wise, according to the wisdom of an angel of God, to know all things that are in the earth.",
       "label": "the woman of Tekoa"
     },
     {
       "id": "q25",
-      "from": [
-        21,
-        29
-      ],
-      "to": [
-        21,
-        113
-      ],
+      "from": [21, 29],
+      "to": [21, 113],
       "text": "Behold now, I have done this thing: go therefore, bring the young man Absalom again.",
       "who": "david"
     },
     {
       "id": "q26",
-      "from": [
-        22,
-        41
-      ],
-      "to": [
-        22,
-        58
-      ],
+      "from": [22, 41],
+      "to": [22, 58],
       "text": "and bowed himself",
       "who": "joab",
       "unsure": true
     },
     {
       "id": "q27",
-      "from": [
-        22,
-        97
-      ],
-      "to": [
-        22,
-        238
-      ],
+      "from": [22, 97],
+      "to": [22, 238],
       "text": "To day thy servant knoweth that I have found grace in thy sight, my lord, O king, in that the king hath fulfilled the request of his servant.",
       "who": "joab"
     },
     {
       "id": "q28",
-      "from": [
-        24,
-        19
-      ],
-      "to": [
-        24,
-        78
-      ],
+      "from": [24, 19],
+      "to": [24, 78],
       "text": "Let him turn to his own house, and let him not see my face.",
       "who": "david"
     },
     {
       "id": "q29",
-      "from": [
-        30,
-        37
-      ],
-      "to": [
-        30,
-        117
-      ],
+      "from": [30, 37],
+      "to": [30, 117],
       "text": "See, Joab’s field is near mine, and he hath barley there; go and set it on fire.",
       "who": "absalom"
     },
     {
       "id": "q30",
-      "from": [
-        31,
-        72
-      ],
-      "to": [
-        31,
-        121
-      ],
+      "from": [31, 72],
+      "to": [31, 121],
       "text": "Wherefore have thy servants set my field on fire?",
       "who": "joab"
     },
     {
       "id": "q31",
-      "from": [
-        32,
-        27
-      ],
-      "to": [
-        32,
-        33
-      ],
+      "from": [32, 27],
+      "to": [32, 33],
       "text": "Behold",
       "who": "absalom"
     },
     {
       "id": "q32",
-      "from": [
-        32,
-        61
-      ],
-      "to": [
-        32,
-        293
-      ],
+      "from": [32, 61],
+      "to": [32, 293],
       "text": "Come hither, that I may send thee to the king, to say, Wherefore am I come from Geshur? it had been good for me to have been there still: now therefore let me see the king’s face; and if there be any iniquity in me, let him kill me.",
       "who": "absalom"
     },
     {
       "id": "q33",
-      "from": [
-        32,
-        116
-      ],
-      "to": [
-        32,
-        197
-      ],
+      "from": [32, 116],
+      "to": [32, 197],
       "text": "Wherefore am I come from Geshur? it had been good for me to have been there still",
       "who": "absalom",
       "within": "q32"

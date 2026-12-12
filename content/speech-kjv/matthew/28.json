@@ -4,27 +4,15 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        5,
-        48
-      ],
-      "to": [
-        7,
-        162
-      ],
+      "from": [5, 48],
+      "to": [7, 162],
       "text": "Fear not ye: for I know that ye seek Jesus, which was crucified. He is not here: for he is risen, as he said. Come, see the place where the Lord lay. And go quickly, and tell his disciples that he is risen from the dead; and, behold, he goeth before you into Galilee; there shall ye see him: lo, I have told you.",
       "label": "an angel of the Lord"
     },
     {
       "id": "q2",
-      "from": [
-        7,
-        16
-      ],
-      "to": [
-        7,
-        140
-      ],
+      "from": [7, 16],
+      "to": [7, 140],
       "text": "and tell his disciples that he is risen from the dead; and, behold, he goeth before you into Galilee; there shall ye see him",
       "label": "an angel of the Lord",
       "within": "q1",
@@ -32,80 +20,44 @@
     },
     {
       "id": "q3",
-      "from": [
-        9,
-        72
-      ],
-      "to": [
-        9,
-        81
-      ],
+      "from": [9, 72],
+      "to": [9, 81],
       "text": "All hail.",
       "who": "jesus"
     },
     {
       "id": "q4",
-      "from": [
-        10,
-        27
-      ],
-      "to": [
-        10,
-        40
-      ],
+      "from": [10, 27],
+      "to": [10, 40],
       "text": "Be not afraid",
       "who": "jesus"
     },
     {
       "id": "q5",
-      "from": [
-        10,
-        42
-      ],
-      "to": [
-        10,
-        117
-      ],
+      "from": [10, 42],
+      "to": [10, 117],
       "text": "go tell my brethren that they go into Galilee, and there shall they see me.",
       "who": "jesus"
     },
     {
       "id": "q6",
-      "from": [
-        13,
-        8
-      ],
-      "to": [
-        14,
-        78
-      ],
+      "from": [13, 8],
+      "to": [14, 78],
       "text": "Say ye, His disciples came by night, and stole him away while we slept. And if this come to the governor’s ears, we will persuade him, and secure you.",
       "label": "the chief priests and elders"
     },
     {
       "id": "q7",
-      "from": [
-        13,
-        16
-      ],
-      "to": [
-        13,
-        79
-      ],
+      "from": [13, 16],
+      "to": [13, 79],
       "text": "His disciples came by night, and stole him away while we slept.",
       "label": "the chief priests and elders",
       "within": "q6"
     },
     {
       "id": "q8",
-      "from": [
-        18,
-        44
-      ],
-      "to": [
-        20,
-        136
-      ],
+      "from": [18, 44],
+      "to": [20, 136],
       "text": "All power is given unto me in heaven and in earth. Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.",
       "who": "jesus"
     }

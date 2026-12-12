@@ -4,174 +4,96 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        39
-      ],
-      "to": [
-        3,
-        133
-      ],
+      "from": [1, 39],
+      "to": [3, 133],
       "text": "Let me now choose out twelve thousand men, and I will arise and pursue after David this night: And I will come upon him while he is weary and weak handed, and will make him afraid: and all the people that are with him shall flee; and I will smite the king only: And I will bring back all the people unto thee: the man whom thou seekest is as if all returned: so all the people shall be in peace.",
       "who": "ahithophel"
     },
     {
       "id": "q2",
-      "from": [
-        5,
-        19
-      ],
-      "to": [
-        5,
-        92
-      ],
+      "from": [5, 19],
+      "to": [5, 92],
       "text": "Call now Hushai the Archite also, and let us hear likewise what he saith.",
       "who": "absalom"
     },
     {
       "id": "q3",
-      "from": [
-        6,
-        69
-      ],
-      "to": [
-        6,
-        160
-      ],
+      "from": [6, 69],
+      "to": [6, 160],
       "text": "Ahithophel hath spoken after this manner: shall we do after his saying? if not; speak thou.",
       "who": "absalom",
       "unsure": true
     },
     {
       "id": "q4",
-      "from": [
-        7,
-        30
-      ],
-      "to": [
-        7,
-        94
-      ],
+      "from": [7, 30],
+      "to": [7, 94],
       "text": "The counsel that Ahithophel hath given is not good at this time.",
       "who": "hushai"
     },
     {
       "id": "q5",
-      "from": [
-        8,
-        18
-      ],
-      "to": [
-        13,
-        170
-      ],
+      "from": [8, 18],
+      "to": [13, 170],
       "text": "thou knowest thy father and his men, that they be mighty men, and they be chafed in their minds, as a bear robbed of her whelps in the field: and thy father is a man of war, and will not lodge with the people. Behold, he is hid now in some pit, or in some other place: and it will come to pass, when some of them be overthrown at the first, that whosoever heareth it will say, There is a slaughter among the people that follow Absalom. And he also that is valiant, whose heart is as the heart of a lion, shall utterly melt: for all Israel knoweth that thy father is a mighty man, and they which be with him are valiant men. Therefore I counsel that all Israel be generally gathered unto thee, from Dan even to Beer-sheba, as the sand that is by the sea for multitude; and that thou go to battle in thine own person. So shall we come upon him in some place where he shall be found, and we will light upon him as the dew falleth on the ground: and of him and of all the men that are with him there shall not be left so much as one. Moreover, if he be gotten into a city, then shall all Israel bring ropes to that city, and we will draw it into the river, until there be not one small stone found there.",
       "who": "hushai"
     },
     {
       "id": "q6",
-      "from": [
-        9,
-        167
-      ],
-      "to": [
-        9,
-        225
-      ],
+      "from": [9, 167],
+      "to": [9, 225],
       "text": "There is a slaughter among the people that follow Absalom.",
       "label": "whoever hears",
       "within": "q5"
     },
     {
       "id": "q7",
-      "from": [
-        14,
-        44
-      ],
-      "to": [
-        14,
-        119
-      ],
+      "from": [14, 44],
+      "to": [14, 119],
       "text": "The counsel of Hushai the Archite is better than the counsel of Ahithophel.",
       "label": "Absalom and the men of Israel"
     },
     {
       "id": "q8",
-      "from": [
-        15,
-        57
-      ],
-      "to": [
-        16,
-        198
-      ],
+      "from": [15, 57],
+      "to": [16, 198],
       "text": "Thus and thus did Ahithophel counsel Absalom and the elders of Israel; and thus and thus have I counselled. Now therefore send quickly, and tell David, saying, Lodge not this night in the plains of the wilderness, but speedily pass over; lest the king be swallowed up, and all the people that are with him.",
       "who": "hushai"
     },
     {
       "id": "q9",
-      "from": [
-        16,
-        52
-      ],
-      "to": [
-        16,
-        198
-      ],
+      "from": [16, 52],
+      "to": [16, 198],
       "text": "Lodge not this night in the plains of the wilderness, but speedily pass over; lest the king be swallowed up, and all the people that are with him.",
       "who": "hushai",
       "within": "q8"
     },
     {
       "id": "q10",
-      "from": [
-        20,
-        71
-      ],
-      "to": [
-        20,
-        101
-      ],
+      "from": [20, 71],
+      "to": [20, 101],
       "text": "Where is Ahimaaz and Jonathan?",
       "label": "Absalom's servants"
     },
     {
       "id": "q11",
-      "from": [
-        20,
-        132
-      ],
-      "to": [
-        20,
-        169
-      ],
+      "from": [20, 132],
+      "to": [20, 169],
       "text": "They be gone over the brook of water.",
       "label": "the woman of Bahurim"
     },
     {
       "id": "q12",
-      "from": [
-        21,
-        133
-      ],
-      "to": [
-        21,
-        221
-      ],
+      "from": [21, 133],
+      "to": [21, 221],
       "text": "Arise, and pass quickly over the water: for thus hath Ahithophel counselled against you.",
       "who": "ahimaaz",
       "label": "Ahimaaz and Jonathan"
     },
     {
       "id": "q13",
-      "from": [
-        29,
-        127
-      ],
-      "to": [
-        29,
-        191
-      ],
+      "from": [29, 127],
+      "to": [29, 191],
       "text": "The people is hungry, and weary, and thirsty, in the wilderness.",
       "label": "Shobi, Machir and Barzillai"
     }

@@ -4,80 +4,44 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        3,
-        161
-      ],
-      "to": [
-        3,
-        182
-      ],
+      "from": [3, 161],
+      "to": [3, 182],
       "text": "Let the Hebrews hear.",
       "who": "saul"
     },
     {
       "id": "q2",
-      "from": [
-        4,
-        0
-      ],
-      "to": [
-        4,
-        143
-      ],
+      "from": [4, 0],
+      "to": [4, 143],
       "text": "And all Israel heard say that Saul had smitten a garrison of the Philistines, and that Israel also was had in abomination with the Philistines.",
       "who": "israel",
       "label": "word throughout Israel"
     },
     {
       "id": "q3",
-      "from": [
-        9,
-        15
-      ],
-      "to": [
-        9,
-        72
-      ],
+      "from": [9, 15],
+      "to": [9, 72],
       "text": "Bring hither a burnt offering to me, and peace offerings.",
       "who": "saul"
     },
     {
       "id": "q4",
-      "from": [
-        11,
-        17
-      ],
-      "to": [
-        11,
-        37
-      ],
+      "from": [11, 17],
+      "to": [11, 37],
       "text": "What hast thou done?",
       "who": "samuel"
     },
     {
       "id": "q5",
-      "from": [
-        11,
-        53
-      ],
-      "to": [
-        12,
-        176
-      ],
+      "from": [11, 53],
+      "to": [12, 176],
       "text": "Because I saw that the people were scattered from me, and that thou camest not within the days appointed, and that the Philistines gathered themselves together at Michmash; Therefore said I, The Philistines will come down now upon me to Gilgal, and I have not made supplication unto the LORD: I forced myself therefore, and offered a burnt offering.",
       "who": "saul"
     },
     {
       "id": "q6",
-      "from": [
-        12,
-        18
-      ],
-      "to": [
-        12,
-        118
-      ],
+      "from": [12, 18],
+      "to": [12, 118],
       "text": "The Philistines will come down now upon me to Gilgal, and I have not made supplication unto the LORD",
       "who": "saul",
       "within": "q5",
@@ -85,40 +49,22 @@
     },
     {
       "id": "q7",
-      "from": [
-        13,
-        25
-      ],
-      "to": [
-        13,
-        49
-      ],
+      "from": [13, 25],
+      "to": [13, 49],
       "text": "Thou hast done foolishly",
       "who": "samuel"
     },
     {
       "id": "q8",
-      "from": [
-        13,
-        51
-      ],
-      "to": [
-        14,
-        217
-      ],
+      "from": [13, 51],
+      "to": [14, 217],
       "text": "thou hast not kept the commandment of the LORD thy God, which he commanded thee: for now would the LORD have established thy kingdom upon Israel for ever. But now thy kingdom shall not continue: the LORD hath sought him a man after his own heart, and the LORD hath commanded him to be captain over his people, because thou hast not kept that which the LORD commanded thee.",
       "who": "samuel"
     },
     {
       "id": "q9",
-      "from": [
-        19,
-        90
-      ],
-      "to": [
-        19,
-        134
-      ],
+      "from": [19, 90],
+      "to": [19, 134],
       "text": "Lest the Hebrews make them swords or spears:",
       "who": "philistia",
       "label": "the Philistines"

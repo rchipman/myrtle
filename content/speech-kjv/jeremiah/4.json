@@ -4,40 +4,22 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        0
-      ],
-      "to": [
-        1,
-        29
-      ],
+      "from": [1, 0],
+      "to": [1, 29],
       "text": "If thou wilt return, O Israel",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        1,
-        47
-      ],
-      "to": [
-        2,
-        159
-      ],
+      "from": [1, 47],
+      "to": [2, 159],
       "text": "return unto me: and if thou wilt put away thine abominations out of my sight, then shalt thou not remove. And thou shalt swear, The LORD liveth, in truth, in judgment, and in righteousness; and the nations shall bless themselves in him, and in him shall they glory.",
       "who": "lord"
     },
     {
       "id": "q3",
-      "from": [
-        2,
-        22
-      ],
-      "to": [
-        2,
-        37
-      ],
+      "from": [2, 22],
+      "to": [2, 37],
       "text": "The LORD liveth",
       "label": "Israel",
       "within": "q2",
@@ -45,173 +27,95 @@
     },
     {
       "id": "q4",
-      "from": [
-        3,
-        59
-      ],
-      "to": [
-        4,
-        228
-      ],
+      "from": [3, 59],
+      "to": [4, 228],
       "text": "Break up your fallow ground, and sow not among thorns. Circumcise yourselves to the LORD, and take away the foreskins of your heart, ye men of Judah and inhabitants of Jerusalem: lest my fury come forth like fire, and burn that none can quench it, because of the evil of your doings.",
       "who": "lord"
     },
     {
       "id": "q5",
-      "from": [
-        5,
-        120
-      ],
-      "to": [
-        8,
-        111
-      ],
+      "from": [5, 120],
+      "to": [8, 111],
       "text": "Assemble yourselves, and let us go into the defenced cities. Set up the standard toward Zion: retire, stay not: for I will bring evil from the north, and a great destruction. The lion is come up from his thicket, and the destroyer of the Gentiles is on his way; he is gone forth from his place to make thy land desolate; and thy cities shall be laid waste, without an inhabitant. For this gird you with sackcloth, lament and howl: for the fierce anger of the LORD is not turned back from us.",
       "who": "lord"
     },
     {
       "id": "q6",
-      "from": [
-        5,
-        120
-      ],
-      "to": [
-        5,
-        180
-      ],
+      "from": [5, 120],
+      "to": [5, 180],
       "text": "Assemble yourselves, and let us go into the defenced cities.",
       "label": "the people of Judah",
       "within": "q5"
     },
     {
       "id": "q7",
-      "from": [
-        9,
-        0
-      ],
-      "to": [
-        9,
-        37
-      ],
+      "from": [9, 0],
+      "to": [9, 37],
       "text": "And it shall come to pass at that day",
       "who": "lord"
     },
     {
       "id": "q8",
-      "from": [
-        9,
-        55
-      ],
-      "to": [
-        9,
-        193
-      ],
+      "from": [9, 55],
+      "to": [9, 193],
       "text": "that the heart of the king shall perish, and the heart of the princes; and the priests shall be astonished, and the prophets shall wonder.",
       "who": "lord"
     },
     {
       "id": "q9",
-      "from": [
-        10,
-        13
-      ],
-      "to": [
-        10,
-        158
-      ],
+      "from": [10, 13],
+      "to": [10, 158],
       "text": "Ah, Lord GOD! surely thou hast greatly deceived this people and Jerusalem, saying, Ye shall have peace; whereas the sword reacheth unto the soul.",
       "who": "jeremiah"
     },
     {
       "id": "q10",
-      "from": [
-        10,
-        96
-      ],
-      "to": [
-        10,
-        115
-      ],
+      "from": [10, 96],
+      "to": [10, 115],
       "text": "Ye shall have peace",
       "label": "the prophets of peace",
       "within": "q9"
     },
     {
       "id": "q11",
-      "from": [
-        11,
-        63
-      ],
-      "to": [
-        12,
-        98
-      ],
+      "from": [11, 63],
+      "to": [12, 98],
       "text": "A dry wind of the high places in the wilderness toward the daughter of my people, not to fan, nor to cleanse, Even a full wind from those places shall come unto me: now also will I give sentence against them.",
       "who": "lord"
     },
     {
       "id": "q12",
-      "from": [
-        16,
-        40
-      ],
-      "to": [
-        17,
-        100
-      ],
+      "from": [16, 40],
+      "to": [17, 100],
       "text": "publish against Jerusalem, that watchers come from a far country, and give out their voice against the cities of Judah. As keepers of a field, are they against her round about; because she hath been rebellious against me",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q13",
-      "from": [
-        18,
-        0
-      ],
-      "to": [
-        18,
-        144
-      ],
+      "from": [18, 0],
+      "to": [18, 144],
       "text": "Thy way and thy doings have procured these things unto thee; this is thy wickedness, because it is bitter, because it reacheth unto thine heart.",
       "who": "lord"
     },
     {
       "id": "q14",
-      "from": [
-        22,
-        0
-      ],
-      "to": [
-        22,
-        175
-      ],
+      "from": [22, 0],
+      "to": [22, 175],
       "text": "For my people is foolish, they have not known me; they are sottish children, and they have none understanding: they are wise to do evil, but to do good they have no knowledge.",
       "who": "lord"
     },
     {
       "id": "q15",
-      "from": [
-        27,
-        29
-      ],
-      "to": [
-        28,
-        164
-      ],
+      "from": [27, 29],
+      "to": [28, 164],
       "text": "The whole land shall be desolate; yet will I not make a full end. For this shall the earth mourn, and the heavens above be black: because I have spoken it, I have purposed it, and will not repent, neither will I turn back from it.",
       "who": "lord"
     },
     {
       "id": "q16",
-      "from": [
-        31,
-        207
-      ],
-      "to": [
-        31,
-        266
-      ],
+      "from": [31, 207],
+      "to": [31, 266],
       "text": "Woe is me now! for my soul is wearied because of murderers.",
       "label": "the Daughter of Zion"
     }

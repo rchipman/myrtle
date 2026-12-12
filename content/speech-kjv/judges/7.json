@@ -4,68 +4,38 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        31
-      ],
-      "to": [
-        3,
-        148
-      ],
+      "from": [2, 31],
+      "to": [3, 148],
       "text": "The people that are with thee are too many for me to give the Midianites into their hands, lest Israel vaunt themselves against me, saying, Mine own hand hath saved me. Now therefore go to, proclaim in the ears of the people, saying, Whosoever is fearful and afraid, let him return and depart early from mount Gilead.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        2,
-        171
-      ],
-      "to": [
-        2,
-        199
-      ],
+      "from": [2, 171],
+      "to": [2, 199],
       "text": "Mine own hand hath saved me.",
       "who": "israel",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        3,
-        65
-      ],
-      "to": [
-        3,
-        148
-      ],
+      "from": [3, 65],
+      "to": [3, 148],
       "text": "Whosoever is fearful and afraid, let him return and depart early from mount Gilead.",
       "who": "lord",
       "within": "q1"
     },
     {
       "id": "q4",
-      "from": [
-        4,
-        31
-      ],
-      "to": [
-        4,
-        315
-      ],
+      "from": [4, 31],
+      "to": [4, 315],
       "text": "The people are yet too many; bring them down unto the water, and I will try them for thee there: and it shall be, that of whom I say unto thee, This shall go with thee, the same shall go with thee; and of whomsoever I say unto thee, This shall not go with thee, the same shall not go.",
       "who": "lord"
     },
     {
       "id": "q5",
-      "from": [
-        4,
-        175
-      ],
-      "to": [
-        4,
-        198
-      ],
+      "from": [4, 175],
+      "to": [4, 198],
       "text": "This shall go with thee",
       "who": "lord",
       "within": "q4",
@@ -73,172 +43,94 @@
     },
     {
       "id": "q6",
-      "from": [
-        4,
-        264
-      ],
-      "to": [
-        4,
-        315
-      ],
+      "from": [4, 264],
+      "to": [4, 315],
       "text": "This shall not go with thee, the same shall not go.",
       "who": "lord",
       "within": "q4"
     },
     {
       "id": "q7",
-      "from": [
-        5,
-        77
-      ],
-      "to": [
-        5,
-        239
-      ],
+      "from": [5, 77],
+      "to": [5, 239],
       "text": "Every one that lappeth of the water with his tongue, as a dog lappeth, him shalt thou set by himself; likewise every one that boweth down upon his knees to drink.",
       "who": "lord"
     },
     {
       "id": "q8",
-      "from": [
-        7,
-        31
-      ],
-      "to": [
-        7,
-        186
-      ],
+      "from": [7, 31],
+      "to": [7, 186],
       "text": "By the three hundred men that lapped will I save you, and deliver the Midianites into thine hand: and let all the other people go every man unto his place.",
       "who": "lord"
     },
     {
       "id": "q9",
-      "from": [
-        9,
-        65
-      ],
-      "to": [
-        11,
-        108
-      ],
+      "from": [9, 65],
+      "to": [11, 108],
       "text": "Arise, get thee down unto the host; for I have delivered it into thine hand. But if thou fear to go down, go thou with Phurah thy servant down to the host: And thou shalt hear what they say; and afterward shall thine hands be strengthened to go down unto the host.",
       "who": "lord"
     },
     {
       "id": "q10",
-      "from": [
-        13,
-        95
-      ],
-      "to": [
-        13,
-        129
-      ],
+      "from": [13, 95],
+      "to": [13, 129],
       "text": "Behold, I dreamed a dream, and, lo",
       "label": "a Midianite soldier"
     },
     {
       "id": "q11",
-      "from": [
-        13,
-        131
-      ],
-      "to": [
-        13,
-        279
-      ],
+      "from": [13, 131],
+      "to": [13, 279],
       "text": "a cake of barley bread tumbled into the host of Midian, and came unto a tent, and smote it that it fell, and overturned it, that the tent lay along.",
       "label": "a Midianite soldier"
     },
     {
       "id": "q12",
-      "from": [
-        14,
-        34
-      ],
-      "to": [
-        14,
-        177
-      ],
+      "from": [14, 34],
+      "to": [14, 177],
       "text": "This is nothing else save the sword of Gideon the son of Joash, a man of Israel: for into his hand hath God delivered Midian, and all the host.",
       "label": "his friend"
     },
     {
       "id": "q13",
-      "from": [
-        15,
-        159
-      ],
-      "to": [
-        15,
-        228
-      ],
+      "from": [15, 159],
+      "to": [15, 228],
       "text": "Arise; for the LORD hath delivered into your hand the host of Midian.",
       "who": "gideon"
     },
     {
       "id": "q14",
-      "from": [
-        17,
-        23
-      ],
-      "to": [
-        17,
-        63
-      ],
+      "from": [17, 23],
+      "to": [17, 63],
       "text": "Look on me, and do likewise: and, behold",
       "who": "gideon"
     },
     {
       "id": "q15",
-      "from": [
-        17,
-        65
-      ],
-      "to": [
-        18,
-        164
-      ],
+      "from": [17, 65],
+      "to": [18, 164],
       "text": "when I come to the outside of the camp, it shall be that, as I do, so shall ye do. When I blow with a trumpet, I and all that are with me, then blow ye the trumpets also on every side of all the camp, and say, The sword of the LORD, and of Gideon.",
       "who": "gideon"
     },
     {
       "id": "q16",
-      "from": [
-        18,
-        127
-      ],
-      "to": [
-        18,
-        164
-      ],
+      "from": [18, 127],
+      "to": [18, 164],
       "text": "The sword of the LORD, and of Gideon.",
       "who": "gideon",
       "within": "q15"
     },
     {
       "id": "q17",
-      "from": [
-        20,
-        177
-      ],
-      "to": [
-        20,
-        214
-      ],
+      "from": [20, 177],
+      "to": [20, 214],
       "text": "The sword of the LORD, and of Gideon.",
       "label": "Gideon's three hundred"
     },
     {
       "id": "q18",
-      "from": [
-        24,
-        65
-      ],
-      "to": [
-        24,
-        158
-      ],
+      "from": [24, 65],
+      "to": [24, 158],
       "text": "Come down against the Midianites, and take before them the waters unto Beth-barah and Jordan.",
       "who": "gideon"
     }

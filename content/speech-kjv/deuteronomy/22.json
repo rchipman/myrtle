@@ -4,40 +4,22 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        14,
-        87
-      ],
-      "to": [
-        14,
-        153
-      ],
+      "from": [14, 87],
+      "to": [14, 153],
       "text": "I took this woman, and when I came to her, I found her not a maid:",
       "label": "the husband"
     },
     {
       "id": "q2",
-      "from": [
-        16,
-        51
-      ],
-      "to": [
-        17,
-        153
-      ],
+      "from": [16, 51],
+      "to": [17, 153],
       "text": "I gave my daughter unto this man to wife, and he hateth her; And, lo, he hath given occasions of speech against her, saying, I found not thy daughter a maid; and yet these are the tokens of my daughter’s virginity.",
       "label": "the girl's father"
     },
     {
       "id": "q3",
-      "from": [
-        17,
-        64
-      ],
-      "to": [
-        17,
-        95
-      ],
+      "from": [17, 64],
+      "to": [17, 95],
       "text": "I found not thy daughter a maid",
       "label": "the husband",
       "within": "q2",

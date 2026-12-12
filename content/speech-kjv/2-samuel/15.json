@@ -4,225 +4,123 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        192
-      ],
-      "to": [
-        2,
-        214
-      ],
+      "from": [2, 192],
+      "to": [2, 214],
       "text": "Of what city art thou?",
       "who": "absalom"
     },
     {
       "id": "q2",
-      "from": [
-        2,
-        228
-      ],
-      "to": [
-        2,
-        274
-      ],
+      "from": [2, 228],
+      "to": [2, 274],
       "text": "Thy servant is of one of the tribes of Israel.",
       "label": "a petitioner"
     },
     {
       "id": "q3",
-      "from": [
-        3,
-        27
-      ],
-      "to": [
-        3,
-        117
-      ],
+      "from": [3, 27],
+      "to": [3, 117],
       "text": "See, thy matters are good and right; but there is no man deputed of the king to hear thee.",
       "who": "absalom"
     },
     {
       "id": "q4",
-      "from": [
-        4,
-        23
-      ],
-      "to": [
-        4,
-        153
-      ],
+      "from": [4, 23],
+      "to": [4, 153],
       "text": "Oh that I were made judge in the land, that every man which hath any suit or cause might come unto me, and I would do him justice!",
       "who": "absalom"
     },
     {
       "id": "q5",
-      "from": [
-        7,
-        72
-      ],
-      "to": [
-        8,
-        151
-      ],
+      "from": [7, 72],
+      "to": [8, 151],
       "text": "I pray thee, let me go and pay my vow, which I have vowed unto the LORD, in Hebron. For thy servant vowed a vow while I abode at Geshur in Syria, saying, If the LORD shall bring me again indeed to Jerusalem, then I will serve the LORD.",
       "who": "absalom"
     },
     {
       "id": "q6",
-      "from": [
-        8,
-        70
-      ],
-      "to": [
-        8,
-        151
-      ],
+      "from": [8, 70],
+      "to": [8, 151],
       "text": "If the LORD shall bring me again indeed to Jerusalem, then I will serve the LORD.",
       "who": "absalom",
       "within": "q5"
     },
     {
       "id": "q7",
-      "from": [
-        9,
-        28
-      ],
-      "to": [
-        9,
-        40
-      ],
+      "from": [9, 28],
+      "to": [9, 40],
       "text": "Go in peace.",
       "who": "david"
     },
     {
       "id": "q8",
-      "from": [
-        10,
-        68
-      ],
-      "to": [
-        10,
-        159
-      ],
+      "from": [10, 68],
+      "to": [10, 159],
       "text": "As soon as ye hear the sound of the trumpet, then ye shall say, Absalom reigneth in Hebron.",
       "who": "absalom"
     },
     {
       "id": "q9",
-      "from": [
-        10,
-        132
-      ],
-      "to": [
-        10,
-        159
-      ],
+      "from": [10, 132],
+      "to": [10, 159],
       "text": "Absalom reigneth in Hebron.",
       "who": "absalom",
       "within": "q8"
     },
     {
       "id": "q10",
-      "from": [
-        13,
-        45
-      ],
-      "to": [
-        13,
-        95
-      ],
+      "from": [13, 45],
+      "to": [13, 95],
       "text": "The hearts of the men of Israel are after Absalom.",
       "label": "a messenger"
     },
     {
       "id": "q11",
-      "from": [
-        14,
-        70
-      ],
-      "to": [
-        14,
-        259
-      ],
+      "from": [14, 70],
+      "to": [14, 259],
       "text": "Arise, and let us flee; for we shall not else escape from Absalom: make speed to depart, lest he overtake us suddenly, and bring evil upon us, and smite the city with the edge of the sword.",
       "who": "david",
       "unsure": true
     },
     {
       "id": "q12",
-      "from": [
-        15,
-        44
-      ],
-      "to": [
-        15,
-        123
-      ],
+      "from": [15, 44],
+      "to": [15, 123],
       "text": "Behold, thy servants are ready to do whatsoever my lord the king shall appoint.",
       "label": "the king's servants"
     },
     {
       "id": "q13",
-      "from": [
-        19,
-        41
-      ],
-      "to": [
-        20,
-        184
-      ],
+      "from": [19, 41],
+      "to": [20, 184],
       "text": "Wherefore goest thou also with us? return to thy place, and abide with the king: for thou art a stranger, and also an exile. Whereas thou camest but yesterday, should I this day make thee go up and down with us? seeing I go whither I may, return thou, and take back thy brethren: mercy and truth be with thee.",
       "who": "david"
     },
     {
       "id": "q14",
-      "from": [
-        21,
-        39
-      ],
-      "to": [
-        21,
-        201
-      ],
+      "from": [21, 39],
+      "to": [21, 201],
       "text": "As the LORD liveth, and as my lord the king liveth, surely in what place my lord the king shall be, whether in death or life, even there also will thy servant be.",
       "who": "ittai"
     },
     {
       "id": "q15",
-      "from": [
-        22,
-        25
-      ],
-      "to": [
-        22,
-        42
-      ],
+      "from": [22, 25],
+      "to": [22, 42],
       "text": "Go and pass over.",
       "who": "david"
     },
     {
       "id": "q16",
-      "from": [
-        25,
-        30
-      ],
-      "to": [
-        26,
-        108
-      ],
+      "from": [25, 30],
+      "to": [26, 108],
       "text": "Carry back the ark of God into the city: if I shall find favour in the eyes of the LORD, he will bring me again, and shew me both it, and his habitation: But if he thus say, I have no delight in thee; behold, here am I, let him do to me as seemeth good unto him.",
       "who": "david"
     },
     {
       "id": "q17",
-      "from": [
-        26,
-        20
-      ],
-      "to": [
-        26,
-        45
-      ],
+      "from": [26, 20],
+      "to": [26, 45],
       "text": "I have no delight in thee",
       "who": "lord",
       "within": "q16",
@@ -230,66 +128,36 @@
     },
     {
       "id": "q18",
-      "from": [
-        27,
-        42
-      ],
-      "to": [
-        28,
-        95
-      ],
+      "from": [27, 42],
+      "to": [28, 95],
       "text": "Art not thou a seer? return into the city in peace, and your two sons with you, Ahimaaz thy son, and Jonathan the son of Abiathar. See, I will tarry in the plain of the wilderness, until there come word from you to certify me.",
       "who": "david"
     },
     {
       "id": "q19",
-      "from": [
-        31,
-        28
-      ],
-      "to": [
-        31,
-        78
-      ],
+      "from": [31, 28],
+      "to": [31, 78],
       "text": "Ahithophel is among the conspirators with Absalom.",
       "label": "someone"
     },
     {
       "id": "q20",
-      "from": [
-        31,
-        95
-      ],
-      "to": [
-        31,
-        164
-      ],
+      "from": [31, 95],
+      "to": [31, 164],
       "text": "O LORD, I pray thee, turn the counsel of Ahithophel into foolishness.",
       "who": "david"
     },
     {
       "id": "q21",
-      "from": [
-        33,
-        22
-      ],
-      "to": [
-        36,
-        163
-      ],
+      "from": [33, 22],
+      "to": [36, 163],
       "text": "If thou passest on with me, then thou shalt be a burden unto me: But if thou return to the city, and say unto Absalom, I will be thy servant, O king; as I have been thy father’s servant hitherto, so will I now also be thy servant: then mayest thou for me defeat the counsel of Ahithophel. And hast thou not there with thee Zadok and Abiathar the priests? therefore it shall be, that what thing soever thou shalt hear out of the king’s house, thou shalt tell it to Zadok and Abiathar the priests. Behold, they have there with them their two sons, Ahimaaz Zadok’s son, and Jonathan Abiathar’s son; and by them ye shall send unto me every thing that ye can hear.",
       "who": "david"
     },
     {
       "id": "q22",
-      "from": [
-        34,
-        54
-      ],
-      "to": [
-        34,
-        164
-      ],
+      "from": [34, 54],
+      "to": [34, 164],
       "text": "I will be thy servant, O king; as I have been thy father’s servant hitherto, so will I now also be thy servant",
       "who": "david",
       "within": "q21"

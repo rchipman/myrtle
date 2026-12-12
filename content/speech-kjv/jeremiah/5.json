@@ -4,214 +4,118 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        0
-      ],
-      "to": [
-        2,
-        64
-      ],
+      "from": [1, 0],
+      "to": [2, 64],
       "text": "Run ye to and fro through the streets of Jerusalem, and see now, and know, and seek in the broad places thereof, if ye can find a man, if there be any that executeth judgment, that seeketh the truth; and I will pardon it. And though they say, The LORD liveth; surely they swear falsely.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        2,
-        21
-      ],
-      "to": [
-        2,
-        64
-      ],
+      "from": [2, 21],
+      "to": [2, 64],
       "text": "The LORD liveth; surely they swear falsely.",
       "label": "the people of Jerusalem",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        4,
-        18
-      ],
-      "to": [
-        5,
-        130
-      ],
+      "from": [4, 18],
+      "to": [5, 130],
       "text": "Surely these are poor; they are foolish: for they know not the way of the LORD, nor the judgment of their God. I will get me unto the great men, and will speak unto them; for they have known the way of the LORD, and the judgment of their God",
       "who": "jeremiah"
     },
     {
       "id": "q4",
-      "from": [
-        7,
-        0
-      ],
-      "to": [
-        9,
-        35
-      ],
+      "from": [7, 0],
+      "to": [9, 35],
       "text": "How shall I pardon thee for this? thy children have forsaken me, and sworn by them that are no gods: when I had fed them to the full, they then committed adultery, and assembled themselves by troops in the harlots’ houses. They were as fed horses in the morning: every one neighed after his neighbour’s wife. Shall I not visit for these things?",
       "who": "lord"
     },
     {
       "id": "q5",
-      "from": [
-        9,
-        52
-      ],
-      "to": [
-        11,
-        87
-      ],
+      "from": [9, 52],
+      "to": [11, 87],
       "text": "and shall not my soul be avenged on such a nation as this? Go ye up upon her walls, and destroy; but make not a full end: take away her battlements; for they are not the LORD’s. For the house of Israel and the house of Judah have dealt very treacherously against me",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q6",
-      "from": [
-        12,
-        37
-      ],
-      "to": [
-        13,
-        97
-      ],
+      "from": [12, 37],
+      "to": [13, 97],
       "text": "It is not he; neither shall evil come upon us; neither shall we see sword nor famine: And the prophets shall become wind, and the word is not in them: thus shall it be done unto them.",
       "label": "the houses of Israel and Judah"
     },
     {
       "id": "q7",
-      "from": [
-        14,
-        44
-      ],
-      "to": [
-        15,
-        62
-      ],
+      "from": [14, 44],
+      "to": [15, 62],
       "text": "Because ye speak this word, behold, I will make my words in thy mouth fire, and this people wood, and it shall devour them. Lo, I will bring a nation upon you from far, O house of Israel",
       "who": "lord"
     },
     {
       "id": "q8",
-      "from": [
-        15,
-        80
-      ],
-      "to": [
-        17,
-        270
-      ],
+      "from": [15, 80],
+      "to": [17, 270],
       "text": "it is a mighty nation, it is an ancient nation, a nation whose language thou knowest not, neither understandest what they say. Their quiver is as an open sepulchre, they are all mighty men. And they shall eat up thine harvest, and thy bread, which thy sons and thy daughters should eat: they shall eat up thy flocks and thine herds: they shall eat up thy vines and thy fig trees: they shall impoverish thy fenced cities, wherein thou trustedst, with the sword.",
       "who": "lord"
     },
     {
       "id": "q9",
-      "from": [
-        18,
-        0
-      ],
-      "to": [
-        18,
-        26
-      ],
+      "from": [18, 0],
+      "to": [18, 26],
       "text": "Nevertheless in those days",
       "who": "lord"
     },
     {
       "id": "q10",
-      "from": [
-        18,
-        44
-      ],
-      "to": [
-        19,
-        257
-      ],
+      "from": [18, 44],
+      "to": [19, 257],
       "text": "I will not make a full end with you. And it shall come to pass, when ye shall say, Wherefore doeth the LORD our God all these things unto us? then shalt thou answer them, Like as ye have forsaken me, and served strange gods in your land, so shall ye serve strangers in a land that is not yours.",
       "who": "lord"
     },
     {
       "id": "q11",
-      "from": [
-        19,
-        46
-      ],
-      "to": [
-        19,
-        104
-      ],
+      "from": [19, 46],
+      "to": [19, 104],
       "text": "Wherefore doeth the LORD our God all these things unto us?",
       "label": "the people",
       "within": "q10"
     },
     {
       "id": "q12",
-      "from": [
-        19,
-        134
-      ],
-      "to": [
-        19,
-        257
-      ],
+      "from": [19, 134],
+      "to": [19, 257],
       "text": "Like as ye have forsaken me, and served strange gods in your land, so shall ye serve strangers in a land that is not yours.",
       "who": "lord",
       "within": "q10"
     },
     {
       "id": "q13",
-      "from": [
-        21,
-        0
-      ],
-      "to": [
-        22,
-        15
-      ],
+      "from": [21, 0],
+      "to": [22, 15],
       "text": "Hear now this, O foolish people, and without understanding; which have eyes, and see not; which have ears, and hear not: Fear ye not me?",
       "who": "lord"
     },
     {
       "id": "q14",
-      "from": [
-        22,
-        32
-      ],
-      "to": [
-        29,
-        35
-      ],
+      "from": [22, 32],
+      "to": [29, 35],
       "text": "will ye not tremble at my presence, which have placed the sand for the bound of the sea by a perpetual decree, that it cannot pass it: and though the waves thereof toss themselves, yet can they not prevail; though they roar, yet can they not pass over it? But this people hath a revolting and a rebellious heart; they are revolted and gone. Neither say they in their heart, Let us now fear the LORD our God, that giveth rain, both the former and the latter, in his season: he reserveth unto us the appointed weeks of the harvest. Your iniquities have turned away these things, and your sins have withholden good things from you. For among my people are found wicked men: they lay wait, as he that setteth snares; they set a trap, they catch men. As a cage is full of birds, so are their houses full of deceit: therefore they are become great, and waxen rich. They are waxen fat, they shine: yea, they overpass the deeds of the wicked: they judge not the cause, the cause of the fatherless, yet they prosper; and the right of the needy do they not judge. Shall I not visit for these things?",
       "who": "lord"
     },
     {
       "id": "q15",
-      "from": [
-        24,
-        33
-      ],
-      "to": [
-        24,
-        188
-      ],
+      "from": [24, 33],
+      "to": [24, 188],
       "text": "Let us now fear the LORD our God, that giveth rain, both the former and the latter, in his season: he reserveth unto us the appointed weeks of the harvest.",
       "label": "the people",
       "within": "q14"
     },
     {
       "id": "q16",
-      "from": [
-        29,
-        52
-      ],
-      "to": [
-        31,
-        146
-      ],
+      "from": [29, 52],
+      "to": [31, 146],
       "text": "shall not my soul be avenged on such a nation as this? A wonderful and horrible thing is committed in the land; The prophets prophesy falsely, and the priests bear rule by their means; and my people love to have it so: and what will ye do in the end thereof?",
       "who": "lord"
     }

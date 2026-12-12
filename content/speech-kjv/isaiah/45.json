@@ -4,152 +4,86 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        0
-      ],
-      "to": [
-        10,
-        108
-      ],
+      "from": [2, 0],
+      "to": [10, 108],
       "text": "I will go before thee, and make the crooked places straight: I will break in pieces the gates of brass, and cut in sunder the bars of iron: And I will give thee the treasures of darkness, and hidden riches of secret places, that thou mayest know that I, the LORD, which call thee by thy name, am the God of Israel. For Jacob my servant’s sake, and Israel mine elect, I have even called thee by thy name: I have surnamed thee, though thou hast not known me. I am the LORD, and there is none else, there is no God beside me: I girded thee, though thou hast not known me: That they may know from the rising of the sun, and from the west, that there is none beside me. I am the LORD, and there is none else. I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things. Drop down, ye heavens, from above, and let the skies pour down righteousness: let the earth open, and let them bring forth salvation, and let righteousness spring up together; I the LORD have created it. Woe unto him that striveth with his Maker! Let the potsherd strive with the potsherds of the earth. Shall the clay say to him that fashioneth it, What makest thou? or thy work, He hath no hands? Woe unto him that saith unto his father, What begettest thou? or to the woman, What hast thou brought forth?",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        9,
-        146
-      ],
-      "to": [
-        9,
-        175
-      ],
+      "from": [9, 146],
+      "to": [9, 175],
       "text": "What makest thou? or thy work",
       "label": "the clay",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        9,
-        177
-      ],
-      "to": [
-        9,
-        194
-      ],
+      "from": [9, 177],
+      "to": [9, 194],
       "text": "He hath no hands?",
       "label": "the clay",
       "within": "q1"
     },
     {
       "id": "q4",
-      "from": [
-        10,
-        41
-      ],
-      "to": [
-        10,
-        77
-      ],
+      "from": [10, 41],
+      "to": [10, 77],
       "text": "What begettest thou? or to the woman",
       "label": "a child",
       "within": "q1"
     },
     {
       "id": "q5",
-      "from": [
-        10,
-        79
-      ],
-      "to": [
-        10,
-        108
-      ],
+      "from": [10, 79],
+      "to": [10, 108],
       "text": "What hast thou brought forth?",
       "label": "a child",
       "within": "q1"
     },
     {
       "id": "q6",
-      "from": [
-        11,
-        60
-      ],
-      "to": [
-        13,
-        178
-      ],
+      "from": [11, 60],
+      "to": [13, 178],
       "text": "Ask me of things to come concerning my sons, and concerning the work of my hands command ye me. I have made the earth, and created man upon it: I, even my hands, have stretched out the heavens, and all their host have I commanded. I have raised him up in righteousness, and I will direct all his ways: he shall build my city, and he shall let go my captives, not for price nor reward, saith the LORD of hosts.",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q7",
-      "from": [
-        14,
-        21
-      ],
-      "to": [
-        14,
-        365
-      ],
+      "from": [14, 21],
+      "to": [14, 365],
       "text": "The labour of Egypt, and merchandise of Ethiopia and of the Sabeans, men of stature, shall come over unto thee, and they shall be thine: they shall come after thee; in chains they shall come over, and they shall fall down unto thee, they shall make supplication unto thee, saying, Surely God is in thee; and there is none else, there is no God.",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q8",
-      "from": [
-        14,
-        302
-      ],
-      "to": [
-        14,
-        365
-      ],
+      "from": [14, 302],
+      "to": [14, 365],
       "text": "Surely God is in thee; and there is none else, there is no God.",
       "label": "Egypt, Cush, and the Sabeans",
       "within": "q7"
     },
     {
       "id": "q9",
-      "from": [
-        18,
-        178
-      ],
-      "to": [
-        24,
-        68
-      ],
+      "from": [18, 178],
+      "to": [24, 68],
       "text": "I am the LORD; and there is none else. I have not spoken in secret, in a dark place of the earth: I said not unto the seed of Jacob, Seek ye me in vain: I the LORD speak righteousness, I declare things that are right. Assemble yourselves and come; draw near together, ye that are escaped of the nations: they have no knowledge that set up the wood of their graven image, and pray unto a god that cannot save. Tell ye, and bring them near; yea, let them take counsel together: who hath declared this from ancient time? who hath told it from that time? have not I the LORD? and there is no God else beside me; a just God and a Saviour; there is none beside me. Look unto me, and be ye saved, all the ends of the earth: for I am God, and there is none else. I have sworn by myself, the word is gone out of my mouth in righteousness, and shall not return, That unto me every knee shall bow, every tongue shall swear. Surely, shall one say, in the LORD have I righteousness and strength",
       "who": "lord"
     },
     {
       "id": "q10",
-      "from": [
-        19,
-        94
-      ],
-      "to": [
-        19,
-        112
-      ],
+      "from": [19, 94],
+      "to": [19, 112],
       "text": "Seek ye me in vain",
       "who": "lord",
       "within": "q9"
     },
     {
       "id": "q11",
-      "from": [
-        24,
-        23
-      ],
-      "to": [
-        24,
-        68
-      ],
+      "from": [24, 23],
+      "to": [24, 68],
       "text": "in the LORD have I righteousness and strength",
       "label": "every tongue",
       "within": "q9"

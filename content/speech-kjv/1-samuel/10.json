@@ -4,199 +4,109 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        87
-      ],
-      "to": [
-        8,
-        242
-      ],
+      "from": [1, 87],
+      "to": [8, 242],
       "text": "Is it not because the LORD hath anointed thee to be captain over his inheritance? When thou art departed from me to day, then thou shalt find two men by Rachel’s sepulchre in the border of Benjamin at Zelzah; and they will say unto thee, The asses which thou wentest to seek are found: and, lo, thy father hath left the care of the asses, and sorroweth for you, saying, What shall I do for my son? Then shalt thou go on forward from thence, and thou shalt come to the plain of Tabor, and there shall meet thee three men going up to God to Beth-el, one carrying three kids, and another carrying three loaves of bread, and another carrying a bottle of wine: And they will salute thee, and give thee two loaves of bread; which thou shalt receive of their hands. After that thou shalt come to the hill of God, where is the garrison of the Philistines: and it shall come to pass, when thou art come thither to the city, that thou shalt meet a company of prophets coming down from the high place with a psaltery, and a tabret, and a pipe, and a harp, before them; and they shall prophesy: And the Spirit of the LORD will come upon thee, and thou shalt prophesy with them, and shalt be turned into another man. And let it be, when these signs are come unto thee, that thou do as occasion serve thee; for God is with thee. And thou shalt go down before me to Gilgal; and, behold, I will come down unto thee, to offer burnt offerings, and to sacrifice sacrifices of peace offerings: seven days shalt thou tarry, till I come to thee, and shew thee what thou shalt do.",
       "who": "samuel"
     },
     {
       "id": "q2",
-      "from": [
-        2,
-        156
-      ],
-      "to": [
-        2,
-        315
-      ],
+      "from": [2, 156],
+      "to": [2, 315],
       "text": "The asses which thou wentest to seek are found: and, lo, thy father hath left the care of the asses, and sorroweth for you, saying, What shall I do for my son?",
       "label": "two men near Rachel’s tomb",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        2,
-        288
-      ],
-      "to": [
-        2,
-        315
-      ],
+      "from": [2, 288],
+      "to": [2, 315],
       "text": "What shall I do for my son?",
       "who": "kish",
       "within": "q2"
     },
     {
       "id": "q4",
-      "from": [
-        11,
-        144
-      ],
-      "to": [
-        11,
-        224
-      ],
+      "from": [11, 144],
+      "to": [11, 224],
       "text": "What is this that is come unto the son of Kish? Is Saul also among the prophets?",
       "label": "those who had known Saul"
     },
     {
       "id": "q5",
-      "from": [
-        12,
-        45
-      ],
-      "to": [
-        12,
-        69
-      ],
+      "from": [12, 45],
+      "to": [12, 69],
       "text": "But who is their father?",
       "label": "a man who lived there"
     },
     {
       "id": "q6",
-      "from": [
-        12,
-        101
-      ],
-      "to": [
-        12,
-        133
-      ],
+      "from": [12, 101],
+      "to": [12, 133],
       "text": "Is Saul also among the prophets?",
       "label": "a saying in Israel"
     },
     {
       "id": "q7",
-      "from": [
-        14,
-        51
-      ],
-      "to": [
-        14,
-        67
-      ],
+      "from": [14, 51],
+      "to": [14, 67],
       "text": "Whither went ye?",
       "label": "Saul’s uncle"
     },
     {
       "id": "q8",
-      "from": [
-        14,
-        81
-      ],
-      "to": [
-        14,
-        98
-      ],
+      "from": [14, 81],
+      "to": [14, 98],
       "text": "To seek the asses",
       "who": "saul"
     },
     {
       "id": "q9",
-      "from": [
-        14,
-        100
-      ],
-      "to": [
-        14,
-        159
-      ],
+      "from": [14, 100],
+      "to": [14, 159],
       "text": "and when we saw that they were no where, we came to Samuel.",
       "who": "saul"
     },
     {
       "id": "q10",
-      "from": [
-        15,
-        23
-      ],
-      "to": [
-        15,
-        30
-      ],
+      "from": [15, 23],
+      "to": [15, 30],
       "text": "Tell me",
       "label": "Saul’s uncle"
     },
     {
       "id": "q11",
-      "from": [
-        15,
-        32
-      ],
-      "to": [
-        15,
-        71
-      ],
+      "from": [15, 32],
+      "to": [15, 71],
       "text": "I pray thee, what Samuel said unto you.",
       "label": "Saul’s uncle"
     },
     {
       "id": "q12",
-      "from": [
-        16,
-        30
-      ],
-      "to": [
-        16,
-        75
-      ],
+      "from": [16, 30],
+      "to": [16, 75],
       "text": "He told us plainly that the asses were found.",
       "who": "saul"
     },
     {
       "id": "q13",
-      "from": [
-        18,
-        38
-      ],
-      "to": [
-        19,
-        256
-      ],
+      "from": [18, 38],
+      "to": [19, 256],
       "text": "Thus saith the LORD God of Israel, I brought up Israel out of Egypt, and delivered you out of the hand of the Egyptians, and out of the hand of all kingdoms, and of them that oppressed you: And ye have this day rejected your God, who himself saved you out of all your adversities and your tribulations; and ye have said unto him, Nay, but set a king over us. Now therefore present yourselves before the LORD by your tribes, and by your thousands.",
       "who": "samuel"
     },
     {
       "id": "q14",
-      "from": [
-        18,
-        73
-      ],
-      "to": [
-        18,
-        227
-      ],
+      "from": [18, 73],
+      "to": [18, 227],
       "text": "I brought up Israel out of Egypt, and delivered you out of the hand of the Egyptians, and out of the hand of all kingdoms, and of them that oppressed you:",
       "who": "lord",
       "within": "q13"
     },
     {
       "id": "q15",
-      "from": [
-        19,
-        140
-      ],
-      "to": [
-        19,
-        168
-      ],
+      "from": [19, 140],
+      "to": [19, 168],
       "text": "Nay, but set a king over us.",
       "who": "israel",
       "label": "the people",
@@ -204,68 +114,38 @@
     },
     {
       "id": "q16",
-      "from": [
-        22,
-        45
-      ],
-      "to": [
-        22,
-        80
-      ],
+      "from": [22, 45],
+      "to": [22, 80],
       "text": "if the man should yet come thither.",
       "who": "israel",
       "label": "the people"
     },
     {
       "id": "q17",
-      "from": [
-        22,
-        104
-      ],
-      "to": [
-        22,
-        148
-      ],
+      "from": [22, 104],
+      "to": [22, 148],
       "text": "Behold, he hath hid himself among the stuff.",
       "who": "lord"
     },
     {
       "id": "q18",
-      "from": [
-        24,
-        35
-      ],
-      "to": [
-        24,
-        122
-      ],
+      "from": [24, 35],
+      "to": [24, 122],
       "text": "See ye him whom the LORD hath chosen, that there is none like him among all the people?",
       "who": "samuel"
     },
     {
       "id": "q19",
-      "from": [
-        24,
-        161
-      ],
-      "to": [
-        24,
-        179
-      ],
+      "from": [24, 161],
+      "to": [24, 179],
       "text": "God save the king.",
       "who": "israel",
       "label": "the people"
     },
     {
       "id": "q20",
-      "from": [
-        27,
-        33
-      ],
-      "to": [
-        27,
-        60
-      ],
+      "from": [27, 33],
+      "to": [27, 60],
       "text": "How shall this man save us?",
       "label": "some troublemakers"
     }

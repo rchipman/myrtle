@@ -4,161 +4,89 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        3,
-        86
-      ],
-      "to": [
-        6,
-        137
-      ],
+      "from": [3, 86],
+      "to": [6, 137],
       "text": "Thus shalt thou say to the house of Jacob, and tell the children of Israel; Ye have seen what I did unto the Egyptians, and how I bare you on eagles’ wings, and brought you unto myself. Now therefore, if ye will obey my voice indeed, and keep my covenant, then ye shall be a peculiar treasure unto me above all people: for all the earth is mine: And ye shall be unto me a kingdom of priests, and an holy nation. These are the words which thou shalt speak unto the children of Israel.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        4,
-        0
-      ],
-      "to": [
-        6,
-        65
-      ],
+      "from": [4, 0],
+      "to": [6, 65],
       "text": "Ye have seen what I did unto the Egyptians, and how I bare you on eagles’ wings, and brought you unto myself. Now therefore, if ye will obey my voice indeed, and keep my covenant, then ye shall be a peculiar treasure unto me above all people: for all the earth is mine: And ye shall be unto me a kingdom of priests, and an holy nation.",
       "who": "lord",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        8,
-        48
-      ],
-      "to": [
-        8,
-        89
-      ],
+      "from": [8, 48],
+      "to": [8, 89],
       "text": "All that the LORD hath spoken we will do.",
       "label": "the people"
     },
     {
       "id": "q4",
-      "from": [
-        9,
-        30
-      ],
-      "to": [
-        9,
-        144
-      ],
+      "from": [9, 30],
+      "to": [9, 144],
       "text": "Lo, I come unto thee in a thick cloud, that the people may hear when I speak with thee, and believe thee for ever.",
       "who": "lord"
     },
     {
       "id": "q5",
-      "from": [
-        10,
-        30
-      ],
-      "to": [
-        13,
-        193
-      ],
+      "from": [10, 30],
+      "to": [13, 193],
       "text": "Go unto the people, and sanctify them to day and to morrow, and let them wash their clothes, And be ready against the third day: for the third day the LORD will come down in the sight of all the people upon mount Sinai. And thou shalt set bounds unto the people round about, saying, Take heed to yourselves, that ye go not up into the mount, or touch the border of it: whosoever toucheth the mount shall be surely put to death: There shall not an hand touch it, but he shall surely be stoned, or shot through; whether it be beast or man, it shall not live: when the trumpet soundeth long, they shall come up to the mount.",
       "who": "lord"
     },
     {
       "id": "q6",
-      "from": [
-        12,
-        63
-      ],
-      "to": [
-        13,
-        127
-      ],
+      "from": [12, 63],
+      "to": [13, 127],
       "text": "Take heed to yourselves, that ye go not up into the mount, or touch the border of it: whosoever toucheth the mount shall be surely put to death: There shall not an hand touch it, but he shall surely be stoned, or shot through; whether it be beast or man, it shall not live",
       "who": "lord",
       "within": "q5"
     },
     {
       "id": "q7",
-      "from": [
-        15,
-        29
-      ],
-      "to": [
-        15,
-        59
-      ],
+      "from": [15, 29],
+      "to": [15, 59],
       "text": "Be ready against the third day",
       "who": "moses"
     },
     {
       "id": "q8",
-      "from": [
-        15,
-        61
-      ],
-      "to": [
-        15,
-        84
-      ],
+      "from": [15, 61],
+      "to": [15, 84],
       "text": "come not at your wives.",
       "who": "moses",
       "unsure": true
     },
     {
       "id": "q9",
-      "from": [
-        21,
-        30
-      ],
-      "to": [
-        22,
-        112
-      ],
+      "from": [21, 30],
+      "to": [22, 112],
       "text": "Go down, charge the people, lest they break through unto the LORD to gaze, and many of them perish. And let the priests also, which come near to the LORD, sanctify themselves, lest the LORD break forth upon them.",
       "who": "lord"
     },
     {
       "id": "q10",
-      "from": [
-        23,
-        30
-      ],
-      "to": [
-        23,
-        147
-      ],
+      "from": [23, 30],
+      "to": [23, 147],
       "text": "The people cannot come up to mount Sinai: for thou chargedst us, saying, Set bounds about the mount, and sanctify it.",
       "who": "moses"
     },
     {
       "id": "q11",
-      "from": [
-        23,
-        103
-      ],
-      "to": [
-        23,
-        147
-      ],
+      "from": [23, 103],
+      "to": [23, 147],
       "text": "Set bounds about the mount, and sanctify it.",
       "who": "lord",
       "within": "q10"
     },
     {
       "id": "q12",
-      "from": [
-        24,
-        28
-      ],
-      "to": [
-        24,
-        209
-      ],
+      "from": [24, 28],
+      "to": [24, 209],
       "text": "Away, get thee down, and thou shalt come up, thou, and Aaron with thee: but let not the priests and the people break through to come up unto the LORD, lest he break forth upon them.",
       "who": "lord"
     }

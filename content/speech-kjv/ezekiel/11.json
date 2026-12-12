@@ -4,109 +4,61 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        22
-      ],
-      "to": [
-        4,
-        56
-      ],
+      "from": [2, 22],
+      "to": [4, 56],
       "text": "Son of man, these are the men that devise mischief, and give wicked counsel in this city: Which say, It is not near; let us build houses: this city is the caldron, and we be the flesh. Therefore prophesy against them, prophesy, O son of man.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        11
-      ],
-      "to": [
-        3,
-        94
-      ],
+      "from": [3, 11],
+      "to": [3, 94],
       "text": "It is not near; let us build houses: this city is the caldron, and we be the flesh.",
       "label": "the leaders of Jerusalem",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        5,
-        106
-      ],
-      "to": [
-        12,
-        180
-      ],
+      "from": [5, 106],
+      "to": [12, 180],
       "text": "O house of Israel: for I know the things that come into your mind, every one of them. Ye have multiplied your slain in this city, and ye have filled the streets thereof with the slain. Therefore thus saith the Lord GOD; Your slain whom ye have laid in the midst of it, they are the flesh, and this city is the caldron: but I will bring you forth out of the midst of it. Ye have feared the sword; and I will bring a sword upon you, saith the Lord GOD. And I will bring you out of the midst thereof, and deliver you into the hands of strangers, and will execute judgments among you. Ye shall fall by the sword; I will judge you in the border of Israel; and ye shall know that I am the LORD. This city shall not be your caldron, neither shall ye be the flesh in the midst thereof; but I will judge you in the border of Israel: And ye shall know that I am the LORD: for ye have not walked in my statutes, neither executed my judgments, but have done after the manners of the heathen that are round about you.",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q4",
-      "from": [
-        13,
-        149
-      ],
-      "to": [
-        13,
-        213
-      ],
+      "from": [13, 149],
+      "to": [13, 213],
       "text": "Ah Lord GOD! wilt thou make a full end of the remnant of Israel?",
       "who": "ezekiel"
     },
     {
       "id": "q5",
-      "from": [
-        15,
-        0
-      ],
-      "to": [
-        21,
-        172
-      ],
+      "from": [15, 0],
+      "to": [21, 172],
       "text": "Son of man, thy brethren, even thy brethren, the men of thy kindred, and all the house of Israel wholly, are they unto whom the inhabitants of Jerusalem have said, Get you far from the LORD: unto us is this land given in possession. Therefore say, Thus saith the Lord GOD; Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them as a little sanctuary in the countries where they shall come. Therefore say, Thus saith the Lord GOD; I will even gather you from the people, and assemble you out of the countries where ye have been scattered, and I will give you the land of Israel. And they shall come thither, and they shall take away all the detestable things thereof and all the abominations thereof from thence. And I will give them one heart, and I will put a new spirit within you; and I will take the stony heart out of their flesh, and will give them an heart of flesh: That they may walk in my statutes, and keep mine ordinances, and do them: and they shall be my people, and I will be their God. But as for them whose heart walketh after the heart of their detestable things and their abominations, I will recompense their way upon their own heads, saith the Lord GOD.",
       "who": "lord"
     },
     {
       "id": "q6",
-      "from": [
-        15,
-        164
-      ],
-      "to": [
-        15,
-        232
-      ],
+      "from": [15, 164],
+      "to": [15, 232],
       "text": "Get you far from the LORD: unto us is this land given in possession.",
       "label": "the people of Jerusalem",
       "within": "q5"
     },
     {
       "id": "q7",
-      "from": [
-        16,
-        40
-      ],
-      "to": [
-        16,
-        232
-      ],
+      "from": [16, 40],
+      "to": [16, 232],
       "text": "Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them as a little sanctuary in the countries where they shall come.",
       "who": "lord",
       "within": "q5"
     },
     {
       "id": "q8",
-      "from": [
-        17,
-        40
-      ],
-      "to": [
-        17,
-        187
-      ],
+      "from": [17, 40],
+      "to": [17, 187],
       "text": "I will even gather you from the people, and assemble you out of the countries where ye have been scattered, and I will give you the land of Israel.",
       "who": "lord",
       "within": "q5"

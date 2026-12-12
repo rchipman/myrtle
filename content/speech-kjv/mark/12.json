@@ -4,227 +4,125 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        45
-      ],
-      "to": [
-        11,
-        60
-      ],
+      "from": [1, 45],
+      "to": [11, 60],
       "text": "A certain man planted a vineyard, and set an hedge about it, and digged a place for the winefat, and built a tower, and let it out to husbandmen, and went into a far country. And at the season he sent to the husbandmen a servant, that he might receive from the husbandmen of the fruit of the vineyard. And they caught him, and beat him, and sent him away empty. And again he sent unto them another servant; and at him they cast stones, and wounded him in the head, and sent him away shamefully handled. And again he sent another; and him they killed, and many others; beating some, and killing some. Having yet therefore one son, his wellbeloved, he sent him also last unto them, saying, They will reverence my son. But those husbandmen said among themselves, This is the heir; come, let us kill him, and the inheritance shall be ours. And they took him, and killed him, and cast him out of the vineyard. What shall therefore the lord of the vineyard do? he will come and destroy the husbandmen, and will give the vineyard unto others. And have ye not read this scripture; The stone which the builders rejected is become the head of the corner: This was the Lord’s doing, and it is marvellous in our eyes?",
       "who": "jesus"
     },
     {
       "id": "q2",
-      "from": [
-        6,
-        88
-      ],
-      "to": [
-        6,
-        115
-      ],
+      "from": [6, 88],
+      "to": [6, 115],
       "text": "They will reverence my son.",
       "label": "the vineyard owner",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        7,
-        44
-      ],
-      "to": [
-        7,
-        119
-      ],
+      "from": [7, 44],
+      "to": [7, 119],
       "text": "This is the heir; come, let us kill him, and the inheritance shall be ours.",
       "label": "the tenants",
       "within": "q1"
     },
     {
       "id": "q4",
-      "from": [
-        10,
-        37
-      ],
-      "to": [
-        11,
-        60
-      ],
+      "from": [10, 37],
+      "to": [11, 60],
       "text": "The stone which the builders rejected is become the head of the corner: This was the Lord’s doing, and it is marvellous in our eyes?",
       "label": "the psalmist",
       "within": "q1"
     },
     {
       "id": "q5",
-      "from": [
-        14,
-        44
-      ],
-      "to": [
-        14,
-        50
-      ],
+      "from": [14, 44],
+      "to": [14, 50],
       "text": "Master",
       "label": "the Pharisees and Herodians"
     },
     {
       "id": "q6",
-      "from": [
-        14,
-        52
-      ],
-      "to": [
-        14,
-        229
-      ],
+      "from": [14, 52],
+      "to": [14, 229],
       "text": "we know that thou art true, and carest for no man: for thou regardest not the person of men, but teachest the way of God in truth: Is it lawful to give tribute to Cæsar, or not?",
       "label": "the Pharisees and Herodians"
     },
     {
       "id": "q7",
-      "from": [
-        15,
-        86
-      ],
-      "to": [
-        15,
-        139
-      ],
+      "from": [15, 86],
+      "to": [15, 139],
       "text": "Why tempt ye me? bring me a penny, that I may see it.",
       "who": "jesus"
     },
     {
       "id": "q8",
-      "from": [
-        16,
-        45
-      ],
-      "to": [
-        16,
-        84
-      ],
+      "from": [16, 45],
+      "to": [16, 84],
       "text": "Whose is this image and superscription?",
       "who": "jesus"
     },
     {
       "id": "q9",
-      "from": [
-        16,
-        109
-      ],
-      "to": [
-        16,
-        117
-      ],
+      "from": [16, 109],
+      "to": [16, 117],
       "text": "Cæsar’s.",
       "label": "the Pharisees and Herodians"
     },
     {
       "id": "q10",
-      "from": [
-        17,
-        36
-      ],
-      "to": [
-        17,
-        118
-      ],
+      "from": [17, 36],
+      "to": [17, 118],
       "text": "Render to Cæsar the things that are Cæsar’s, and to God the things that are God’s.",
       "who": "jesus"
     },
     {
       "id": "q11",
-      "from": [
-        19,
-        29
-      ],
-      "to": [
-        23,
-        116
-      ],
+      "from": [19, 29],
+      "to": [23, 116],
       "text": "If a man’s brother die, and leave his wife behind him, and leave no children, that his brother should take his wife, and raise up seed unto his brother. Now there were seven brethren: and the first took a wife, and dying left no seed. And the second took her, and died, neither left he any seed: and the third likewise. And the seven had her, and left no seed: last of all the woman died also. In the resurrection therefore, when they shall rise, whose wife shall she be of them? for the seven had her to wife.",
       "label": "the Sadducees"
     },
     {
       "id": "q12",
-      "from": [
-        24,
-        36
-      ],
-      "to": [
-        27,
-        86
-      ],
+      "from": [24, 36],
+      "to": [27, 86],
       "text": "Do ye not therefore err, because ye know not the scriptures, neither the power of God? For when they shall rise from the dead, they neither marry, nor are given in marriage; but are as the angels which are in heaven. And as touching the dead, that they rise: have ye not read in the book of Moses, how in the bush God spake unto him, saying, I am the God of Abraham, and the God of Isaac, and the God of Jacob? He is not the God of the dead, but the God of the living: ye therefore do greatly err.",
       "who": "jesus"
     },
     {
       "id": "q13",
-      "from": [
-        26,
-        125
-      ],
-      "to": [
-        26,
-        193
-      ],
+      "from": [26, 125],
+      "to": [26, 193],
       "text": "I am the God of Abraham, and the God of Isaac, and the God of Jacob?",
       "who": "lord",
       "within": "q12"
     },
     {
       "id": "q14",
-      "from": [
-        28,
-        129
-      ],
-      "to": [
-        28,
-        167
-      ],
+      "from": [28, 129],
+      "to": [28, 167],
       "text": "Which is the first commandment of all?",
       "label": "the scribe"
     },
     {
       "id": "q15",
-      "from": [
-        29,
-        24
-      ],
-      "to": [
-        31,
-        130
-      ],
+      "from": [29, 24],
+      "to": [31, 130],
       "text": "The first of all the commandments is, Hear, O Israel; The Lord our God is one Lord: And thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind, and with all thy strength: this is the first commandment. And the second is like, namely this, Thou shalt love thy neighbour as thyself. There is none other commandment greater than these.",
       "who": "jesus"
     },
     {
       "id": "q16",
-      "from": [
-        29,
-        24
-      ],
-      "to": [
-        30,
-        160
-      ],
+      "from": [29, 24],
+      "to": [30, 160],
       "text": "The first of all the commandments is, Hear, O Israel; The Lord our God is one Lord: And thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind, and with all thy strength: this is the first commandment.",
       "who": "moses",
       "within": "q15"
     },
     {
       "id": "q17",
-      "from": [
-        31,
-        37
-      ],
-      "to": [
-        31,
-        78
-      ],
+      "from": [31, 37],
+      "to": [31, 78],
       "text": "Thou shalt love thy neighbour as thyself.",
       "who": "lord",
       "within": "q15",
@@ -232,122 +130,68 @@
     },
     {
       "id": "q18",
-      "from": [
-        32,
-        30
-      ],
-      "to": [
-        32,
-        42
-      ],
+      "from": [32, 30],
+      "to": [32, 42],
       "text": "Well, Master",
       "label": "the scribe",
       "unsure": true
     },
     {
       "id": "q19",
-      "from": [
-        32,
-        70
-      ],
-      "to": [
-        33,
-        210
-      ],
+      "from": [32, 70],
+      "to": [33, 210],
       "text": "for there is one God; and there is none other but he: And to love him with all the heart, and with all the understanding, and with all the soul, and with all the strength, and to love his neighbour as himself, is more than all whole burnt offerings and sacrifices.",
       "label": "the scribe"
     },
     {
       "id": "q20",
-      "from": [
-        34,
-        66
-      ],
-      "to": [
-        34,
-        107
-      ],
+      "from": [34, 66],
+      "to": [34, 107],
       "text": "Thou art not far from the kingdom of God.",
       "who": "jesus"
     },
     {
       "id": "q21",
-      "from": [
-        35,
-        60
-      ],
-      "to": [
-        37,
-        72
-      ],
+      "from": [35, 60],
+      "to": [37, 72],
       "text": "How say the scribes that Christ is the Son of David? For David himself said by the Holy Ghost, The LORD said to my Lord, Sit thou on my right hand, till I make thine enemies thy footstool. David therefore himself calleth him Lord; and whence is he then his son?",
       "who": "jesus"
     },
     {
       "id": "q22",
-      "from": [
-        36,
-        42
-      ],
-      "to": [
-        36,
-        135
-      ],
+      "from": [36, 42],
+      "to": [36, 135],
       "text": "The LORD said to my Lord, Sit thou on my right hand, till I make thine enemies thy footstool.",
       "who": "david",
       "within": "q21"
     },
     {
       "id": "q23",
-      "from": [
-        36,
-        68
-      ],
-      "to": [
-        36,
-        135
-      ],
+      "from": [36, 68],
+      "to": [36, 135],
       "text": "Sit thou on my right hand, till I make thine enemies thy footstool.",
       "who": "lord",
       "within": "q22"
     },
     {
       "id": "q24",
-      "from": [
-        37,
-        36
-      ],
-      "to": [
-        37,
-        40
-      ],
+      "from": [37, 36],
+      "to": [37, 40],
       "text": "Lord",
       "who": "david",
       "within": "q21"
     },
     {
       "id": "q25",
-      "from": [
-        38,
-        39
-      ],
-      "to": [
-        40,
-        105
-      ],
+      "from": [38, 39],
+      "to": [40, 105],
       "text": "Beware of the scribes, which love to go in long clothing, and love salutations in the marketplaces, And the chief seats in the synagogues, and the uppermost rooms at feasts: Which devour widows’ houses, and for a pretence make long prayers: these shall receive greater damnation.",
       "who": "jesus"
     },
     {
       "id": "q26",
-      "from": [
-        43,
-        59
-      ],
-      "to": [
-        44,
-        115
-      ],
+      "from": [43, 59],
+      "to": [44, 115],
       "text": "Verily I say unto you, That this poor widow hath cast more in, than all they which have cast into the treasury: For all they did cast in of their abundance; but she of her want did cast in all that she had, even all her living.",
       "who": "jesus"
     }

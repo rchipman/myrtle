@@ -4,133 +4,73 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        145
-      ],
-      "to": [
-        1,
-        298
-      ],
+      "from": [1, 145],
+      "to": [1, 298],
       "text": "Up, make us gods, which shall go before us; for as for this Moses, the man that brought us up out of the land of Egypt, we wot not what is become of him.",
       "label": "the people"
     },
     {
       "id": "q2",
-      "from": [
-        2,
-        26
-      ],
-      "to": [
-        2,
-        154
-      ],
+      "from": [2, 26],
+      "to": [2, 154],
       "text": "Break off the golden earrings, which are in the ears of your wives, of your sons, and of your daughters, and bring them unto me.",
       "who": "aaron"
     },
     {
       "id": "q3",
-      "from": [
-        4,
-        125
-      ],
-      "to": [
-        4,
-        201
-      ],
+      "from": [4, 125],
+      "to": [4, 201],
       "text": "These be thy gods, O Israel, which brought thee up out of the land of Egypt.",
       "label": "the people"
     },
     {
       "id": "q4",
-      "from": [
-        5,
-        91
-      ],
-      "to": [
-        5,
-        124
-      ],
+      "from": [5, 91],
+      "to": [5, 124],
       "text": "To morrow is a feast to the LORD.",
       "who": "aaron"
     },
     {
       "id": "q5",
-      "from": [
-        7,
-        30
-      ],
-      "to": [
-        8,
-        251
-      ],
+      "from": [7, 30],
+      "to": [8, 251],
       "text": "Go, get thee down; for thy people, which thou broughtest out of the land of Egypt, have corrupted themselves: They have turned aside quickly out of the way which I commanded them: they have made them a molten calf, and have worshipped it, and have sacrificed thereunto, and said, These be thy gods, O Israel, which have brought thee up out of the land of Egypt.",
       "who": "lord"
     },
     {
       "id": "q6",
-      "from": [
-        8,
-        170
-      ],
-      "to": [
-        8,
-        251
-      ],
+      "from": [8, 170],
+      "to": [8, 251],
       "text": "These be thy gods, O Israel, which have brought thee up out of the land of Egypt.",
       "label": "the people",
       "within": "q5"
     },
     {
       "id": "q7",
-      "from": [
-        9,
-        30
-      ],
-      "to": [
-        10,
-        136
-      ],
+      "from": [9, 30],
+      "to": [10, 136],
       "text": "I have seen this people, and, behold, it is a stiffnecked people: Now therefore let me alone, that my wrath may wax hot against them, and that I may consume them: and I will make of thee a great nation.",
       "who": "lord"
     },
     {
       "id": "q8",
-      "from": [
-        11,
-        47
-      ],
-      "to": [
-        13,
-        266
-      ],
+      "from": [11, 47],
+      "to": [13, 266],
       "text": "LORD, why doth thy wrath wax hot against thy people, which thou hast brought forth out of the land of Egypt with great power, and with a mighty hand? Wherefore should the Egyptians speak, and say, For mischief did he bring them out, to slay them in the mountains, and to consume them from the face of the earth? Turn from thy fierce wrath, and repent of this evil against thy people. Remember Abraham, Isaac, and Israel, thy servants, to whom thou swarest by thine own self, and saidst unto them, I will multiply your seed as the stars of heaven, and all this land that I have spoken of will I give unto your seed, and they shall inherit it for ever.",
       "who": "moses"
     },
     {
       "id": "q9",
-      "from": [
-        12,
-        47
-      ],
-      "to": [
-        12,
-        161
-      ],
+      "from": [12, 47],
+      "to": [12, 161],
       "text": "For mischief did he bring them out, to slay them in the mountains, and to consume them from the face of the earth?",
       "label": "the Egyptians",
       "within": "q8"
     },
     {
       "id": "q10",
-      "from": [
-        13,
-        113
-      ],
-      "to": [
-        13,
-        266
-      ],
+      "from": [13, 113],
+      "to": [13, 266],
       "text": "I will multiply your seed as the stars of heaven, and all this land that I have spoken of will I give unto your seed, and they shall inherit it for ever.",
       "who": "lord",
       "within": "q8",
@@ -138,199 +78,109 @@
     },
     {
       "id": "q11",
-      "from": [
-        17,
-        83
-      ],
-      "to": [
-        17,
-        119
-      ],
+      "from": [17, 83],
+      "to": [17, 119],
       "text": "There is a noise of war in the camp.",
       "who": "joshua"
     },
     {
       "id": "q12",
-      "from": [
-        18,
-        13
-      ],
-      "to": [
-        18,
-        168
-      ],
+      "from": [18, 13],
+      "to": [18, 168],
       "text": "It is not the voice of them that shout for mastery, neither is it the voice of them that cry for being overcome: but the noise of them that sing do I hear.",
       "who": "moses"
     },
     {
       "id": "q13",
-      "from": [
-        21,
-        27
-      ],
-      "to": [
-        21,
-        57
-      ],
+      "from": [21, 27],
+      "to": [21, 57],
       "text": "What did this people unto thee",
       "who": "moses"
     },
     {
       "id": "q14",
-      "from": [
-        21,
-        59
-      ],
-      "to": [
-        21,
-        107
-      ],
+      "from": [21, 59],
+      "to": [21, 107],
       "text": "that thou hast brought so great a sin upon them?",
       "who": "moses"
     },
     {
       "id": "q15",
-      "from": [
-        22,
-        16
-      ],
-      "to": [
-        22,
-        52
-      ],
+      "from": [22, 16],
+      "to": [22, 52],
       "text": "Let not the anger of my lord wax hot",
       "who": "aaron"
     },
     {
       "id": "q16",
-      "from": [
-        22,
-        54
-      ],
-      "to": [
-        24,
-        149
-      ],
+      "from": [22, 54],
+      "to": [24, 149],
       "text": "thou knowest the people, that they are set on mischief. For they said unto me, Make us gods, which shall go before us: for as for this Moses, the man that brought us up out of the land of Egypt, we wot not what is become of him. And I said unto them, Whosoever hath any gold, let them break it off. So they gave it me: then I cast it into the fire, and there came out this calf.",
       "who": "aaron"
     },
     {
       "id": "q17",
-      "from": [
-        23,
-        23
-      ],
-      "to": [
-        23,
-        172
-      ],
+      "from": [23, 23],
+      "to": [23, 172],
       "text": "Make us gods, which shall go before us: for as for this Moses, the man that brought us up out of the land of Egypt, we wot not what is become of him.",
       "label": "the people",
       "within": "q16"
     },
     {
       "id": "q18",
-      "from": [
-        24,
-        22
-      ],
-      "to": [
-        24,
-        69
-      ],
+      "from": [24, 22],
+      "to": [24, 69],
       "text": "Whosoever hath any gold, let them break it off.",
       "who": "aaron",
       "within": "q16"
     },
     {
       "id": "q19",
-      "from": [
-        26,
-        52
-      ],
-      "to": [
-        26,
-        100
-      ],
+      "from": [26, 52],
+      "to": [26, 100],
       "text": "Who is on the LORD’s side? let him come unto me.",
       "who": "moses"
     },
     {
       "id": "q20",
-      "from": [
-        27,
-        23
-      ],
-      "to": [
-        27,
-        241
-      ],
+      "from": [27, 23],
+      "to": [27, 241],
       "text": "Thus saith the LORD God of Israel, Put every man his sword by his side, and go in and out from gate to gate throughout the camp, and slay every man his brother, and every man his companion, and every man his neighbour.",
       "who": "moses"
     },
     {
       "id": "q21",
-      "from": [
-        27,
-        58
-      ],
-      "to": [
-        27,
-        241
-      ],
+      "from": [27, 58],
+      "to": [27, 241],
       "text": "Put every man his sword by his side, and go in and out from gate to gate throughout the camp, and slay every man his brother, and every man his companion, and every man his neighbour.",
       "who": "lord",
       "within": "q20"
     },
     {
       "id": "q22",
-      "from": [
-        29,
-        20
-      ],
-      "to": [
-        29,
-        161
-      ],
+      "from": [29, 20],
+      "to": [29, 161],
       "text": "Consecrate yourselves to day to the LORD, even every man upon his son, and upon his brother; that he may bestow upon you a blessing this day.",
       "who": "moses"
     },
     {
       "id": "q23",
-      "from": [
-        30,
-        68
-      ],
-      "to": [
-        30,
-        184
-      ],
+      "from": [30, 68],
+      "to": [30, 184],
       "text": "Ye have sinned a great sin: and now I will go up unto the LORD; peradventure I shall make an atonement for your sin.",
       "who": "moses"
     },
     {
       "id": "q24",
-      "from": [
-        31,
-        44
-      ],
-      "to": [
-        32,
-        116
-      ],
+      "from": [31, 44],
+      "to": [32, 116],
       "text": "Oh, this people have sinned a great sin, and have made them gods of gold. Yet now, if thou wilt forgive their sin—; and if not, blot me, I pray thee, out of thy book which thou hast written.",
       "who": "moses"
     },
     {
       "id": "q25",
-      "from": [
-        33,
-        30
-      ],
-      "to": [
-        34,
-        194
-      ],
+      "from": [33, 30],
+      "to": [34, 194],
       "text": "Whosoever hath sinned against me, him will I blot out of my book. Therefore now go, lead the people unto the place of which I have spoken unto thee: behold, mine Angel shall go before thee: nevertheless in the day when I visit I will visit their sin upon them.",
       "who": "lord"
     }

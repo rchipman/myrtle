@@ -4,83 +4,47 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        77
-      ],
-      "to": [
-        2,
-        98
-      ],
+      "from": [2, 77],
+      "to": [2, 98],
       "text": "King of righteousness",
       "label": "the name’s meaning"
     },
     {
       "id": "q2",
-      "from": [
-        2,
-        120
-      ],
-      "to": [
-        2,
-        133
-      ],
+      "from": [2, 120],
+      "to": [2, 133],
       "text": "King of Salem",
       "label": "the title",
       "unsure": true
     },
     {
       "id": "q3",
-      "from": [
-        2,
-        145
-      ],
-      "to": [
-        2,
-        159
-      ],
+      "from": [2, 145],
+      "to": [2, 159],
       "text": "King of peace;",
       "label": "the title’s meaning",
       "unsure": true
     },
     {
       "id": "q4",
-      "from": [
-        17,
-        19
-      ],
-      "to": [
-        17,
-        77
-      ],
+      "from": [17, 19],
+      "to": [17, 77],
       "text": "Thou art a priest for ever after the order of Melchisedec.",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q5",
-      "from": [
-        21,
-        131
-      ],
-      "to": [
-        21,
-        190
-      ],
+      "from": [21, 131],
+      "to": [21, 190],
       "text": "Thou art a priest for ever after the order of Melchisedec:)",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q6",
-      "from": [
-        21,
-        131
-      ],
-      "to": [
-        21,
-        190
-      ],
+      "from": [21, 131],
+      "to": [21, 190],
       "text": "Thou art a priest for ever after the order of Melchisedec:)",
       "who": "lord",
       "within": "q5",

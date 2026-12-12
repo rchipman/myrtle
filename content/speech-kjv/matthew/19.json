@@ -4,40 +4,22 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        3,
-        69
-      ],
-      "to": [
-        3,
-        129
-      ],
+      "from": [3, 69],
+      "to": [3, 129],
       "text": "Is it lawful for a man to put away his wife for every cause?",
       "label": "some Pharisees"
     },
     {
       "id": "q2",
-      "from": [
-        4,
-        36
-      ],
-      "to": [
-        6,
-        114
-      ],
+      "from": [4, 36],
+      "to": [6, 114],
       "text": "Have ye not read, that he which made them at the beginning made them male and female, And said, For this cause shall a man leave father and mother, and shall cleave to his wife: and they twain shall be one flesh? Wherefore they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder.",
       "who": "jesus"
     },
     {
       "id": "q3",
-      "from": [
-        4,
-        54
-      ],
-      "to": [
-        4,
-        121
-      ],
+      "from": [4, 54],
+      "to": [4, 121],
       "text": "that he which made them at the beginning made them male and female,",
       "label": "Scripture",
       "within": "q2",
@@ -45,303 +27,165 @@
     },
     {
       "id": "q4",
-      "from": [
-        5,
-        10
-      ],
-      "to": [
-        5,
-        126
-      ],
+      "from": [5, 10],
+      "to": [5, 126],
       "text": "For this cause shall a man leave father and mother, and shall cleave to his wife: and they twain shall be one flesh?",
       "who": "lord",
       "within": "q2"
     },
     {
       "id": "q5",
-      "from": [
-        7,
-        0
-      ],
-      "to": [
-        7,
-        17
-      ],
+      "from": [7, 0],
+      "to": [7, 17],
       "text": "They say unto him",
       "label": "the Pharisees",
       "unsure": true
     },
     {
       "id": "q6",
-      "from": [
-        7,
-        19
-      ],
-      "to": [
-        7,
-        100
-      ],
+      "from": [7, 19],
+      "to": [7, 100],
       "text": "Why did Moses then command to give a writing of divorcement, and to put her away?",
       "label": "the Pharisees"
     },
     {
       "id": "q7",
-      "from": [
-        8,
-        20
-      ],
-      "to": [
-        9,
-        193
-      ],
+      "from": [8, 20],
+      "to": [9, 193],
       "text": "Moses because of the hardness of your hearts suffered you to put away your wives: but from the beginning it was not so. And I say unto you, Whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and whoso marrieth her which is put away doth commit adultery.",
       "who": "jesus"
     },
     {
       "id": "q8",
-      "from": [
-        10,
-        28
-      ],
-      "to": [
-        10,
-        96
-      ],
+      "from": [10, 28],
+      "to": [10, 96],
       "text": "If the case of the man be so with his wife, it is not good to marry.",
       "label": "the disciples"
     },
     {
       "id": "q9",
-      "from": [
-        11,
-        23
-      ],
-      "to": [
-        11,
-        57
-      ],
+      "from": [11, 23],
+      "to": [11, 57],
       "text": "All men cannot receive this saying",
       "who": "jesus"
     },
     {
       "id": "q10",
-      "from": [
-        11,
-        59
-      ],
-      "to": [
-        12,
-        274
-      ],
+      "from": [11, 59],
+      "to": [12, 274],
       "text": "save they to whom it is given. For there are some eunuchs, which were so born from their mother’s womb: and there are some eunuchs, which were made eunuchs of men: and there be eunuchs, which have made themselves eunuchs for the kingdom of heaven’s sake. He that is able to receive it, let him receive it.",
       "who": "jesus"
     },
     {
       "id": "q11",
-      "from": [
-        14,
-        16
-      ],
-      "to": [
-        14,
-        115
-      ],
+      "from": [14, 16],
+      "to": [14, 115],
       "text": "Suffer little children, and forbid them not, to come unto me: for of such is the kingdom of heaven.",
       "who": "jesus"
     },
     {
       "id": "q12",
-      "from": [
-        16,
-        41
-      ],
-      "to": [
-        16,
-        111
-      ],
+      "from": [16, 41],
+      "to": [16, 111],
       "text": "Good Master, what good thing shall I do, that I may have eternal life?",
       "label": "the young man"
     },
     {
       "id": "q13",
-      "from": [
-        17,
-        22
-      ],
-      "to": [
-        17,
-        47
-      ],
+      "from": [17, 22],
+      "to": [17, 47],
       "text": "Why callest thou me good?",
       "who": "jesus"
     },
     {
       "id": "q14",
-      "from": [
-        17,
-        48
-      ],
-      "to": [
-        17,
-        146
-      ],
+      "from": [17, 48],
+      "to": [17, 146],
       "text": "there is none good but one, that is, God: but if thou wilt enter into life, keep the commandments.",
       "who": "jesus"
     },
     {
       "id": "q15",
-      "from": [
-        18,
-        19
-      ],
-      "to": [
-        18,
-        25
-      ],
+      "from": [18, 19],
+      "to": [18, 25],
       "text": "Which?",
       "label": "the young man"
     },
     {
       "id": "q16",
-      "from": [
-        18,
-        38
-      ],
-      "to": [
-        19,
-        80
-      ],
+      "from": [18, 38],
+      "to": [19, 80],
       "text": "Thou shalt do no murder, Thou shalt not commit adultery, Thou shalt not steal, Thou shalt not bear false witness, Honour thy father and thy mother: and, Thou shalt love thy neighbour as thyself.",
       "who": "jesus"
     },
     {
       "id": "q17",
-      "from": [
-        18,
-        38
-      ],
-      "to": [
-        19,
-        80
-      ],
+      "from": [18, 38],
+      "to": [19, 80],
       "text": "Thou shalt do no murder, Thou shalt not commit adultery, Thou shalt not steal, Thou shalt not bear false witness, Honour thy father and thy mother: and, Thou shalt love thy neighbour as thyself.",
       "who": "lord",
       "within": "q16"
     },
     {
       "id": "q18",
-      "from": [
-        20,
-        30
-      ],
-      "to": [
-        20,
-        75
-      ],
+      "from": [20, 30],
+      "to": [20, 75],
       "text": "All these things have I kept from my youth up",
       "label": "the young man"
     },
     {
       "id": "q19",
-      "from": [
-        20,
-        77
-      ],
-      "to": [
-        20,
-        93
-      ],
+      "from": [20, 77],
+      "to": [20, 93],
       "text": "what lack I yet?",
       "label": "the young man"
     },
     {
       "id": "q20",
-      "from": [
-        21,
-        21
-      ],
-      "to": [
-        21,
-        159
-      ],
+      "from": [21, 21],
+      "to": [21, 159],
       "text": "If thou wilt be perfect, go and sell that thou hast, and give to the poor, and thou shalt have treasure in heaven: and come and follow me.",
       "who": "jesus"
     },
     {
       "id": "q21",
-      "from": [
-        23,
-        36
-      ],
-      "to": [
-        24,
-        139
-      ],
+      "from": [23, 36],
+      "to": [24, 139],
       "text": "Verily I say unto you, That a rich man shall hardly enter into the kingdom of heaven. And again I say unto you, It is easier for a camel to go through the eye of a needle, than for a rich man to enter into the kingdom of God.",
       "who": "jesus"
     },
     {
       "id": "q22",
-      "from": [
-        25,
-        67
-      ],
-      "to": [
-        25,
-        89
-      ],
+      "from": [25, 67],
+      "to": [25, 89],
       "text": "Who then can be saved?",
       "label": "the disciples"
     },
     {
       "id": "q23",
-      "from": [
-        26,
-        43
-      ],
-      "to": [
-        26,
-        109
-      ],
+      "from": [26, 43],
+      "to": [26, 109],
       "text": "With men this is impossible; but with God all things are possible.",
       "who": "jesus"
     },
     {
       "id": "q24",
-      "from": [
-        27,
-        39
-      ],
-      "to": [
-        27,
-        45
-      ],
+      "from": [27, 39],
+      "to": [27, 45],
       "text": "Behold",
       "who": "peter"
     },
     {
       "id": "q25",
-      "from": [
-        27,
-        47
-      ],
-      "to": [
-        27,
-        117
-      ],
+      "from": [27, 47],
+      "to": [27, 117],
       "text": "we have forsaken all, and followed thee; what shall we have therefore?",
       "who": "peter"
     },
     {
       "id": "q26",
-      "from": [
-        28,
-        26
-      ],
-      "to": [
-        30,
-        67
-      ],
+      "from": [28, 26],
+      "to": [30, 67],
       "text": "Verily I say unto you, That ye which have followed me, in the regeneration when the Son of man shall sit in the throne of his glory, ye also shall sit upon twelve thrones, judging the twelve tribes of Israel. And every one that hath forsaken houses, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my name’s sake, shall receive an hundredfold, and shall inherit everlasting life. But many that are first shall be last; and the last shall be first.",
       "who": "jesus"
     }

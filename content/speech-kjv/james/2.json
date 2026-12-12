@@ -4,120 +4,66 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        3,
-        76
-      ],
-      "to": [
-        3,
-        105
-      ],
+      "from": [3, 76],
+      "to": [3, 105],
       "text": "Sit thou here in a good place",
       "label": "the church members"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        128
-      ],
-      "to": [
-        3,
-        144
-      ],
+      "from": [3, 128],
+      "to": [3, 144],
       "text": "Stand thou there",
       "label": "the church members"
     },
     {
       "id": "q3",
-      "from": [
-        3,
-        146
-      ],
-      "to": [
-        3,
-        177
-      ],
+      "from": [3, 146],
+      "to": [3, 177],
       "text": "or sit here under my footstool:",
       "label": "the church members"
     },
     {
       "id": "q4",
-      "from": [
-        8,
-        55
-      ],
-      "to": [
-        8,
-        95
-      ],
+      "from": [8, 55],
+      "to": [8, 95],
       "text": "Thou shalt love thy neighbour as thyself",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q5",
-      "from": [
-        11,
-        18
-      ],
-      "to": [
-        11,
-        40
-      ],
+      "from": [11, 18],
+      "to": [11, 40],
       "text": "Do not commit adultery",
       "who": "lord"
     },
     {
       "id": "q6",
-      "from": [
-        11,
-        53
-      ],
-      "to": [
-        11,
-        65
-      ],
+      "from": [11, 53],
+      "to": [11, 65],
       "text": "Do not kill.",
       "who": "lord"
     },
     {
       "id": "q7",
-      "from": [
-        16,
-        30
-      ],
-      "to": [
-        16,
-        70
-      ],
+      "from": [16, 30],
+      "to": [16, 70],
       "text": "Depart in peace, be ye warmed and filled",
       "label": "a believer who does nothing",
       "unsure": true
     },
     {
       "id": "q8",
-      "from": [
-        18,
-        20
-      ],
-      "to": [
-        18,
-        53
-      ],
+      "from": [18, 20],
+      "to": [18, 53],
       "text": "Thou hast faith, and I have works",
       "label": "the objector"
     },
     {
       "id": "q9",
-      "from": [
-        23,
-        45
-      ],
-      "to": [
-        23,
-        112
-      ],
+      "from": [23, 45],
+      "to": [23, 112],
       "text": "Abraham believed God, and it was imputed unto him for righteousness",
       "label": "Scripture"
     }

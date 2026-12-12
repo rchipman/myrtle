@@ -4,80 +4,44 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        87
-      ],
-      "to": [
-        1,
-        121
-      ],
+      "from": [1, 87],
+      "to": [1, 121],
       "text": "Cause every man to go out from me.",
       "who": "joseph"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        35
-      ],
-      "to": [
-        3,
-        72
-      ],
+      "from": [3, 35],
+      "to": [3, 72],
       "text": "I am Joseph; doth my father yet live?",
       "who": "joseph"
     },
     {
       "id": "q3",
-      "from": [
-        4,
-        35
-      ],
-      "to": [
-        4,
-        50
-      ],
+      "from": [4, 35],
+      "to": [4, 50],
       "text": "Come near to me",
       "who": "joseph",
       "unsure": true
     },
     {
       "id": "q4",
-      "from": [
-        4,
-        97
-      ],
-      "to": [
-        4,
-        121
-      ],
+      "from": [4, 97],
+      "to": [4, 121],
       "text": "I am Joseph your brother",
       "who": "joseph"
     },
     {
       "id": "q5",
-      "from": [
-        4,
-        123
-      ],
-      "to": [
-        13,
-        135
-      ],
+      "from": [4, 123],
+      "to": [13, 135],
       "text": "whom ye sold into Egypt. Now therefore be not grieved, nor angry with yourselves, that ye sold me hither: for God did send me before you to preserve life. For these two years hath the famine been in the land: and yet there are five years, in the which there shall neither be earing nor harvest. And God sent me before you to preserve you a posterity in the earth, and to save your lives by a great deliverance. So now it was not you that sent me hither, but God: and he hath made me a father to Pharaoh, and lord of all his house, and a ruler throughout all the land of Egypt. Haste ye, and go up to my father, and say unto him, Thus saith thy son Joseph, God hath made me lord of all Egypt: come down unto me, tarry not: And thou shalt dwell in the land of Goshen, and thou shalt be near unto me, thou, and thy children, and thy children’s children, and thy flocks, and thy herds, and all that thou hast: And there will I nourish thee; for yet there are five years of famine; lest thou, and thy household, and all that thou hast, come to poverty. And, behold, your eyes see, and the eyes of my brother Benjamin, that it is my mouth that speaketh unto you. And ye shall tell my father of all my glory in Egypt, and of all that ye have seen; and ye shall haste and bring down my father hither.",
       "who": "joseph"
     },
     {
       "id": "q6",
-      "from": [
-        9,
-        52
-      ],
-      "to": [
-        11,
-        141
-      ],
+      "from": [9, 52],
+      "to": [11, 141],
       "text": "Thus saith thy son Joseph, God hath made me lord of all Egypt: come down unto me, tarry not: And thou shalt dwell in the land of Goshen, and thou shalt be near unto me, thou, and thy children, and thy children’s children, and thy flocks, and thy herds, and all that thou hast: And there will I nourish thee; for yet there are five years of famine; lest thou, and thy household, and all that thou hast, come to poverty.",
       "who": "joseph",
       "within": "q5",
@@ -85,107 +49,59 @@
     },
     {
       "id": "q7",
-      "from": [
-        17,
-        30
-      ],
-      "to": [
-        20,
-        75
-      ],
+      "from": [17, 30],
+      "to": [20, 75],
       "text": "Say unto thy brethren, This do ye; lade your beasts, and go, get you unto the land of Canaan; And take your father and your households, and come unto me: and I will give you the good of the land of Egypt, and ye shall eat the fat of the land. Now thou art commanded, this do ye; take you wagons out of the land of Egypt for your little ones, and for your wives, and bring your father, and come. Also regard not your stuff; for the good of all the land of Egypt is yours.",
       "who": "pharaoh-gen-37-36"
     },
     {
       "id": "q8",
-      "from": [
-        17,
-        53
-      ],
-      "to": [
-        18,
-        148
-      ],
+      "from": [17, 53],
+      "to": [18, 148],
       "text": "This do ye; lade your beasts, and go, get you unto the land of Canaan; And take your father and your households, and come unto me: and I will give you the good of the land of Egypt, and ye shall eat the fat of the land.",
       "who": "pharaoh-gen-37-36",
       "within": "q7"
     },
     {
       "id": "q9",
-      "from": [
-        19,
-        0
-      ],
-      "to": [
-        20,
-        75
-      ],
+      "from": [19, 0],
+      "to": [20, 75],
       "text": "Now thou art commanded, this do ye; take you wagons out of the land of Egypt for your little ones, and for your wives, and bring your father, and come. Also regard not your stuff; for the good of all the land of Egypt is yours.",
       "who": "pharaoh-gen-37-36",
       "within": "q7"
     },
     {
       "id": "q10",
-      "from": [
-        24,
-        72
-      ],
-      "to": [
-        24,
-        108
-      ],
+      "from": [24, 72],
+      "to": [24, 108],
       "text": "See that ye fall not out by the way.",
       "who": "joseph"
     },
     {
       "id": "q11",
-      "from": [
-        26,
-        22
-      ],
-      "to": [
-        26,
-        41
-      ],
+      "from": [26, 22],
+      "to": [26, 41],
       "text": "Joseph is yet alive",
       "label": "Joseph's brothers"
     },
     {
       "id": "q12",
-      "from": [
-        26,
-        43
-      ],
-      "to": [
-        26,
-        89
-      ],
+      "from": [26, 43],
+      "to": [26, 89],
       "text": "and he is governor over all the land of Egypt.",
       "label": "Joseph's brothers"
     },
     {
       "id": "q13",
-      "from": [
-        28,
-        17
-      ],
-      "to": [
-        28,
-        29
-      ],
+      "from": [28, 17],
+      "to": [28, 29],
       "text": "It is enough",
       "who": "jacob"
     },
     {
       "id": "q14",
-      "from": [
-        28,
-        31
-      ],
-      "to": [
-        28,
-        94
-      ],
+      "from": [28, 31],
+      "to": [28, 94],
       "text": "Joseph my son is yet alive: I will go and see him before I die.",
       "who": "jacob"
     }

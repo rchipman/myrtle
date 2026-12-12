@@ -4,81 +4,45 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        4,
-        137
-      ],
-      "to": [
-        4,
-        195
-      ],
+      "from": [4, 137],
+      "to": [4, 195],
       "text": "Why should the kings of Assyria come, and find much water?",
       "label": "the people"
     },
     {
       "id": "q2",
-      "from": [
-        7,
-        0
-      ],
-      "to": [
-        8,
-        98
-      ],
+      "from": [7, 0],
+      "to": [8, 98],
       "text": "Be strong and courageous, be not afraid nor dismayed for the king of Assyria, nor for all the multitude that is with him: for there be more with us than with him: With him is an arm of flesh; but with us is the LORD our God to help us, and to fight our battles.",
       "who": "hezekiah"
     },
     {
       "id": "q3",
-      "from": [
-        10,
-        0
-      ],
-      "to": [
-        15,
-        280
-      ],
+      "from": [10, 0],
+      "to": [15, 280],
       "text": "Thus saith Sennacherib king of Assyria, Whereon do ye trust, that ye abide in the siege in Jerusalem? Doth not Hezekiah persuade you to give over yourselves to die by famine and by thirst, saying, The LORD our God shall deliver us out of the hand of the king of Assyria? Hath not the same Hezekiah taken away his high places and his altars, and commanded Judah and Jerusalem, saying, Ye shall worship before one altar, and burn incense upon it? Know ye not what I and my fathers have done unto all the people of other lands? were the gods of the nations of those lands any ways able to deliver their lands out of mine hand? Who was there among all the gods of those nations that my fathers utterly destroyed, that could deliver his people out of mine hand, that your God should be able to deliver you out of mine hand? Now therefore let not Hezekiah deceive you, nor persuade you on this manner, neither yet believe him: for no god of any nation or kingdom was able to deliver his people out of mine hand, and out of the hand of my fathers: how much less shall your God deliver you out of mine hand?",
       "who": "sennacherib"
     },
     {
       "id": "q4",
-      "from": [
-        11,
-        95
-      ],
-      "to": [
-        11,
-        168
-      ],
+      "from": [11, 95],
+      "to": [11, 168],
       "text": "The LORD our God shall deliver us out of the hand of the king of Assyria?",
       "who": "hezekiah",
       "within": "q3"
     },
     {
       "id": "q5",
-      "from": [
-        12,
-        113
-      ],
-      "to": [
-        12,
-        173
-      ],
+      "from": [12, 113],
+      "to": [12, 173],
       "text": "Ye shall worship before one altar, and burn incense upon it?",
       "who": "hezekiah",
       "within": "q3"
     },
     {
       "id": "q6",
-      "from": [
-        17,
-        91
-      ],
-      "to": [
-        17,
-        252
-      ],
+      "from": [17, 91],
+      "to": [17, 252],
       "text": "As the gods of the nations of other lands have not delivered their people out of mine hand, so shall not the God of Hezekiah deliver his people out of mine hand.",
       "who": "sennacherib"
     }

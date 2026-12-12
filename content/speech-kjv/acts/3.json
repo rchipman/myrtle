@@ -4,67 +4,37 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        4,
-        56
-      ],
-      "to": [
-        4,
-        67
-      ],
+      "from": [4, 56],
+      "to": [4, 67],
       "text": "Look on us.",
       "who": "peter"
     },
     {
       "id": "q2",
-      "from": [
-        6,
-        17
-      ],
-      "to": [
-        6,
-        135
-      ],
+      "from": [6, 17],
+      "to": [6, 135],
       "text": "Silver and gold have I none; but such as I have give I thee: In the name of Jesus Christ of Nazareth rise up and walk.",
       "who": "peter"
     },
     {
       "id": "q3",
-      "from": [
-        12,
-        52
-      ],
-      "to": [
-        26,
-        128
-      ],
+      "from": [12, 52],
+      "to": [26, 128],
       "text": "Ye men of Israel, why marvel ye at this? or why look ye so earnestly on us, as though by our own power or holiness we had made this man to walk? The God of Abraham, and of Isaac, and of Jacob, the God of our fathers, hath glorified his Son Jesus; whom ye delivered up, and denied him in the presence of Pilate, when he was determined to let him go. But ye denied the Holy One and the Just, and desired a murderer to be granted unto you; And killed the Prince of life, whom God hath raised from the dead; whereof we are witnesses. And his name through faith in his name hath made this man strong, whom ye see and know: yea, the faith which is by him hath given him this perfect soundness in the presence of you all. And now, brethren, I wot that through ignorance ye did it, as did also your rulers. But those things, which God before had shewed by the mouth of all his prophets, that Christ should suffer, he hath so fulfilled. Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord; And he shall send Jesus Christ, which before was preached unto you: Whom the heaven must receive until the times of restitution of all things, which God hath spoken by the mouth of all his holy prophets since the world began. For Moses truly said unto the fathers, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear in all things whatsoever he shall say unto you. And it shall come to pass, that every soul, which will not hear that prophet, shall be destroyed from among the people. Yea, and all the prophets from Samuel and those that follow after, as many as have spoken, have likewise foretold of these days. Ye are the children of the prophets, and of the covenant which God made with our fathers, saying unto Abraham, And in thy seed shall all the kindreds of the earth be blessed. Unto you first God, having raised up his Son Jesus, sent him to bless you, in turning away every one of you from his iniquities.",
       "who": "peter"
     },
     {
       "id": "q4",
-      "from": [
-        22,
-        39
-      ],
-      "to": [
-        23,
-        119
-      ],
+      "from": [22, 39],
+      "to": [23, 119],
       "text": "A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear in all things whatsoever he shall say unto you. And it shall come to pass, that every soul, which will not hear that prophet, shall be destroyed from among the people.",
       "who": "moses",
       "within": "q3"
     },
     {
       "id": "q5",
-      "from": [
-        25,
-        111
-      ],
-      "to": [
-        25,
-        174
-      ],
+      "from": [25, 111],
+      "to": [25, 174],
       "text": "And in thy seed shall all the kindreds of the earth be blessed.",
       "who": "lord",
       "within": "q3"

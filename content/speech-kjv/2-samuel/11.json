@@ -4,226 +4,124 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        3,
-        59
-      ],
-      "to": [
-        3,
-        136
-      ],
+      "from": [3, 59],
+      "to": [3, 136],
       "text": "Is not this Bath-sheba, the daughter of Eliam, the wife of Uriah the Hittite?",
       "label": "someone"
     },
     {
       "id": "q2",
-      "from": [
-        5,
-        60
-      ],
-      "to": [
-        5,
-        76
-      ],
+      "from": [5, 60],
+      "to": [5, 76],
       "text": "I am with child.",
       "who": "bathsheba"
     },
     {
       "id": "q3",
-      "from": [
-        6,
-        32
-      ],
-      "to": [
-        6,
-        58
-      ],
+      "from": [6, 32],
+      "to": [6, 58],
       "text": "Send me Uriah the Hittite.",
       "who": "david"
     },
     {
       "id": "q4",
-      "from": [
-        8,
-        25
-      ],
-      "to": [
-        8,
-        65
-      ],
+      "from": [8, 25],
+      "to": [8, 65],
       "text": "Go down to thy house, and wash thy feet.",
       "who": "david"
     },
     {
       "id": "q5",
-      "from": [
-        10,
-        38
-      ],
-      "to": [
-        10,
-        72
-      ],
+      "from": [10, 38],
+      "to": [10, 72],
       "text": "Uriah went not down unto his house",
       "label": "someone"
     },
     {
       "id": "q6",
-      "from": [
-        10,
-        97
-      ],
-      "to": [
-        10,
-        130
-      ],
+      "from": [10, 97],
+      "to": [10, 130],
       "text": "Camest thou not from thy journey?",
       "who": "david"
     },
     {
       "id": "q7",
-      "from": [
-        10,
-        131
-      ],
-      "to": [
-        10,
-        180
-      ],
+      "from": [10, 131],
+      "to": [10, 180],
       "text": "why then didst thou not go down unto thine house?",
       "who": "david"
     },
     {
       "id": "q8",
-      "from": [
-        11,
-        27
-      ],
-      "to": [
-        11,
-        299
-      ],
+      "from": [11, 27],
+      "to": [11, 299],
       "text": "The ark, and Israel, and Judah, abide in tents; and my lord Joab, and the servants of my lord, are encamped in the open fields; shall I then go into mine house, to eat and to drink, and to lie with my wife? as thou livest, and as thy soul liveth, I will not do this thing.",
       "who": "uriah"
     },
     {
       "id": "q9",
-      "from": [
-        12,
-        25
-      ],
-      "to": [
-        12,
-        47
-      ],
+      "from": [12, 25],
+      "to": [12, 47],
       "text": "Tarry here to day also",
       "who": "david"
     },
     {
       "id": "q10",
-      "from": [
-        12,
-        49
-      ],
-      "to": [
-        12,
-        86
-      ],
+      "from": [12, 49],
+      "to": [12, 86],
       "text": "and to morrow I will let thee depart.",
       "who": "david",
       "unsure": true
     },
     {
       "id": "q11",
-      "from": [
-        15,
-        36
-      ],
-      "to": [
-        15,
-        145
-      ],
+      "from": [15, 36],
+      "to": [15, 145],
       "text": "Set ye Uriah in the forefront of the hottest battle, and retire ye from him, that he may be smitten, and die.",
       "who": "david",
       "label": "David's letter"
     },
     {
       "id": "q12",
-      "from": [
-        19,
-        35
-      ],
-      "to": [
-        21,
-        222
-      ],
+      "from": [19, 35],
+      "to": [21, 222],
       "text": "When thou hast made an end of telling the matters of the war unto the king, And if so be that the king’s wrath arise, and he say unto thee, Wherefore approached ye so nigh unto the city when ye did fight? knew ye not that they would shoot from the wall? Who smote Abimelech the son of Jerubbesheth? did not a woman cast a piece of a millstone upon him from the wall, that he died in Thebez? why went ye nigh the wall? then say thou, Thy servant Uriah the Hittite is dead also.",
       "who": "joab"
     },
     {
       "id": "q13",
-      "from": [
-        20,
-        64
-      ],
-      "to": [
-        21,
-        163
-      ],
+      "from": [20, 64],
+      "to": [21, 163],
       "text": "Wherefore approached ye so nigh unto the city when ye did fight? knew ye not that they would shoot from the wall? Who smote Abimelech the son of Jerubbesheth? did not a woman cast a piece of a millstone upon him from the wall, that he died in Thebez? why went ye nigh the wall?",
       "who": "david",
       "within": "q12"
     },
     {
       "id": "q14",
-      "from": [
-        21,
-        179
-      ],
-      "to": [
-        21,
-        222
-      ],
+      "from": [21, 179],
+      "to": [21, 222],
       "text": "Thy servant Uriah the Hittite is dead also.",
       "who": "joab",
       "within": "q12"
     },
     {
       "id": "q15",
-      "from": [
-        23,
-        35
-      ],
-      "to": [
-        24,
-        147
-      ],
+      "from": [23, 35],
+      "to": [24, 147],
       "text": "Surely the men prevailed against us, and came out unto us into the field, and we were upon them even unto the entering of the gate. And the shooters shot from off the wall upon thy servants; and some of the king’s servants be dead, and thy servant Uriah the Hittite is dead also.",
       "label": "the messenger"
     },
     {
       "id": "q16",
-      "from": [
-        25,
-        36
-      ],
-      "to": [
-        25,
-        237
-      ],
+      "from": [25, 36],
+      "to": [25, 237],
       "text": "Thus shalt thou say unto Joab, Let not this thing displease thee, for the sword devoureth one as well as another: make thy battle more strong against the city, and overthrow it: and encourage thou him.",
       "who": "david"
     },
     {
       "id": "q17",
-      "from": [
-        25,
-        67
-      ],
-      "to": [
-        25,
-        212
-      ],
+      "from": [25, 67],
+      "to": [25, 212],
       "text": "Let not this thing displease thee, for the sword devoureth one as well as another: make thy battle more strong against the city, and overthrow it",
       "who": "david",
       "within": "q16",

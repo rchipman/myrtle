@@ -4,146 +4,80 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        3,
-        8
-      ],
-      "to": [
-        3,
-        123
-      ],
+      "from": [3, 8],
+      "to": [3, 123],
       "text": "Hurt not the earth, neither the sea, nor the trees, till we have sealed the servants of our God in their foreheads.",
       "label": "an angel from the east"
     },
     {
       "id": "q2",
-      "from": [
-        10,
-        37
-      ],
-      "to": [
-        10,
-        107
-      ],
+      "from": [10, 37],
+      "to": [10, 107],
       "text": "Salvation to our God which sitteth upon the throne, and unto the Lamb.",
       "label": "the great multitude"
     },
     {
       "id": "q3",
-      "from": [
-        12,
-        8
-      ],
-      "to": [
-        12,
-        139
-      ],
+      "from": [12, 8],
+      "to": [12, 139],
       "text": "Amen: Blessing, and glory, and wisdom, and thanksgiving, and honour, and power, and might, be unto our God for ever and ever. Amen.",
       "label": "all the angels"
     },
     {
       "id": "q4",
-      "from": [
-        13,
-        48
-      ],
-      "to": [
-        13,
-        96
-      ],
+      "from": [13, 48],
+      "to": [13, 96],
       "text": "What are these which are arrayed in white robes?",
       "label": "one of the elders"
     },
     {
       "id": "q5",
-      "from": [
-        13,
-        97
-      ],
-      "to": [
-        13,
-        118
-      ],
+      "from": [13, 97],
+      "to": [13, 118],
       "text": "and whence came they?",
       "label": "one of the elders"
     },
     {
       "id": "q6",
-      "from": [
-        14,
-        21
-      ],
-      "to": [
-        14,
-        24
-      ],
+      "from": [14, 21],
+      "to": [14, 24],
       "text": "Sir",
       "who": "john-matt-4-21"
     },
     {
       "id": "q7",
-      "from": [
-        14,
-        26
-      ],
-      "to": [
-        14,
-        39
-      ],
+      "from": [14, 26],
+      "to": [14, 39],
       "text": "thou knowest.",
       "who": "john-matt-4-21"
     },
     {
       "id": "q8",
-      "from": [
-        14,
-        59
-      ],
-      "to": [
-        17,
-        169
-      ],
+      "from": [14, 59],
+      "to": [17, 169],
       "text": "These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb. Therefore are they before the throne of God, and serve him day and night in his temple: and he that sitteth on the throne shall dwell among them. They shall hunger no more, neither thirst any more; neither shall the sun light on them, nor any heat. For the Lamb which is in the midst of the throne shall feed them, and shall lead them unto living fountains of waters: and God shall wipe away all tears from their eyes.",
       "label": "one of the elders"
     },
     {
       "id": "q9",
-      "from": [
-        16,
-        0
-      ],
-      "to": [
-        16,
-        102
-      ],
+      "from": [16, 0],
+      "to": [16, 102],
       "text": "They shall hunger no more, neither thirst any more; neither shall the sun light on them, nor any heat.",
       "label": "one of the elders",
       "within": "q8"
     },
     {
       "id": "q10",
-      "from": [
-        17,
-        66
-      ],
-      "to": [
-        17,
-        117
-      ],
+      "from": [17, 66],
+      "to": [17, 117],
       "text": "and shall lead them unto living fountains of waters",
       "label": "one of the elders",
       "within": "q8"
     },
     {
       "id": "q11",
-      "from": [
-        17,
-        119
-      ],
-      "to": [
-        17,
-        169
-      ],
+      "from": [17, 119],
+      "to": [17, 169],
       "text": "and God shall wipe away all tears from their eyes.",
       "label": "one of the elders",
       "within": "q8"

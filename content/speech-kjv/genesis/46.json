@@ -4,120 +4,66 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        65
-      ],
-      "to": [
-        2,
-        78
-      ],
+      "from": [2, 65],
+      "to": [2, 78],
       "text": "Jacob, Jacob.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        2,
-        92
-      ],
-      "to": [
-        2,
-        102
-      ],
+      "from": [2, 92],
+      "to": [2, 102],
       "text": "Here am I.",
       "who": "jacob"
     },
     {
       "id": "q3",
-      "from": [
-        3,
-        13
-      ],
-      "to": [
-        3,
-        21
-      ],
+      "from": [3, 13],
+      "to": [3, 21],
       "text": "I am God",
       "who": "lord"
     },
     {
       "id": "q4",
-      "from": [
-        3,
-        23
-      ],
-      "to": [
-        4,
-        127
-      ],
+      "from": [3, 23],
+      "to": [4, 127],
       "text": "the God of thy father: fear not to go down into Egypt; for I will there make of thee a great nation: I will go down with thee into Egypt; and I will also surely bring thee up again: and Joseph shall put his hand upon thine eyes.",
       "who": "lord"
     },
     {
       "id": "q5",
-      "from": [
-        30,
-        29
-      ],
-      "to": [
-        30,
-        100
-      ],
+      "from": [30, 29],
+      "to": [30, 100],
       "text": "Now let me die, since I have seen thy face, because thou art yet alive.",
       "who": "jacob"
     },
     {
       "id": "q6",
-      "from": [
-        31,
-        114
-      ],
-      "to": [
-        34,
-        221
-      ],
+      "from": [31, 114],
+      "to": [34, 221],
       "text": "My brethren, and my father’s house, which were in the land of Canaan, are come unto me; And the men are shepherds, for their trade hath been to feed cattle; and they have brought their flocks, and their herds, and all that they have. And it shall come to pass, when Pharaoh shall call you, and shall say, What is your occupation? That ye shall say, Thy servants’ trade hath been about cattle from our youth even until now, both we, and also our fathers: that ye may dwell in the land of Goshen; for every shepherd is an abomination unto the Egyptians.",
       "who": "joseph"
     },
     {
       "id": "q7",
-      "from": [
-        31,
-        114
-      ],
-      "to": [
-        32,
-        145
-      ],
+      "from": [31, 114],
+      "to": [32, 145],
       "text": "My brethren, and my father’s house, which were in the land of Canaan, are come unto me; And the men are shepherds, for their trade hath been to feed cattle; and they have brought their flocks, and their herds, and all that they have.",
       "who": "joseph",
       "within": "q6"
     },
     {
       "id": "q8",
-      "from": [
-        33,
-        71
-      ],
-      "to": [
-        33,
-        95
-      ],
+      "from": [33, 71],
+      "to": [33, 95],
       "text": "What is your occupation?",
       "who": "pharaoh-gen-37-36",
       "within": "q6"
     },
     {
       "id": "q9",
-      "from": [
-        34,
-        19
-      ],
-      "to": [
-        34,
-        122
-      ],
+      "from": [34, 19],
+      "to": [34, 122],
       "text": "Thy servants’ trade hath been about cattle from our youth even until now, both we, and also our fathers",
       "label": "Joseph's brothers",
       "within": "q6"

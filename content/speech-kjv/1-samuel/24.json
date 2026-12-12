@@ -4,148 +4,82 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        106
-      ],
-      "to": [
-        1,
-        152
-      ],
+      "from": [1, 106],
+      "to": [1, 152],
       "text": "Behold, David is in the wilderness of En-gedi.",
       "label": "a report to Saul"
     },
     {
       "id": "q2",
-      "from": [
-        4,
-        36
-      ],
-      "to": [
-        4,
-        196
-      ],
+      "from": [4, 36],
+      "to": [4, 196],
       "text": "Behold the day of which the LORD said unto thee, Behold, I will deliver thine enemy into thine hand, that thou mayest do to him as it shall seem good unto thee.",
       "label": "David’s men"
     },
     {
       "id": "q3",
-      "from": [
-        4,
-        85
-      ],
-      "to": [
-        4,
-        196
-      ],
+      "from": [4, 85],
+      "to": [4, 196],
       "text": "Behold, I will deliver thine enemy into thine hand, that thou mayest do to him as it shall seem good unto thee.",
       "label": "David’s men",
       "within": "q2"
     },
     {
       "id": "q4",
-      "from": [
-        6,
-        26
-      ],
-      "to": [
-        6,
-        185
-      ],
+      "from": [6, 26],
+      "to": [6, 185],
       "text": "The LORD forbid that I should do this thing unto my master, the LORD’s anointed, to stretch forth mine hand against him, seeing he is the anointed of the LORD.",
       "who": "david"
     },
     {
       "id": "q5",
-      "from": [
-        8,
-        84
-      ],
-      "to": [
-        8,
-        101
-      ],
+      "from": [8, 84],
+      "to": [8, 101],
       "text": "My lord the king.",
       "who": "david"
     },
     {
       "id": "q6",
-      "from": [
-        9,
-        24
-      ],
-      "to": [
-        15,
-        122
-      ],
+      "from": [9, 24],
+      "to": [15, 122],
       "text": "Wherefore hearest thou men’s words, saying, Behold, David seeketh thy hurt? Behold, this day thine eyes have seen how that the LORD had delivered thee to day into mine hand in the cave: and some bade me kill thee: but mine eye spared thee; and I said, I will not put forth mine hand against my lord; for he is the LORD’s anointed. Moreover, my father, see, yea, see the skirt of thy robe in my hand: for in that I cut off the skirt of thy robe, and killed thee not, know thou and see that there is neither evil nor transgression in mine hand, and I have not sinned against thee; yet thou huntest my soul to take it. The LORD judge between me and thee, and the LORD avenge me of thee: but mine hand shall not be upon thee. As saith the proverb of the ancients, Wickedness proceedeth from the wicked: but mine hand shall not be upon thee. After whom is the king of Israel come out? after whom dost thou pursue? after a dead dog, after a flea. The LORD therefore be judge, and judge between me and thee, and see, and plead my cause, and deliver me out of thine hand.",
       "who": "david"
     },
     {
       "id": "q7",
-      "from": [
-        9,
-        68
-      ],
-      "to": [
-        9,
-        99
-      ],
+      "from": [9, 68],
+      "to": [9, 99],
       "text": "Behold, David seeketh thy hurt?",
       "who": "david",
       "within": "q6"
     },
     {
       "id": "q8",
-      "from": [
-        10,
-        176
-      ],
-      "to": [
-        10,
-        254
-      ],
+      "from": [10, 176],
+      "to": [10, 254],
       "text": "I will not put forth mine hand against my lord; for he is the LORD’s anointed.",
       "who": "david",
       "within": "q6"
     },
     {
       "id": "q9",
-      "from": [
-        13,
-        38
-      ],
-      "to": [
-        13,
-        75
-      ],
+      "from": [13, 38],
+      "to": [13, 75],
       "text": "Wickedness proceedeth from the wicked",
       "who": "david",
       "within": "q6"
     },
     {
       "id": "q10",
-      "from": [
-        16,
-        99
-      ],
-      "to": [
-        16,
-        131
-      ],
+      "from": [16, 99],
+      "to": [16, 131],
       "text": "Is this thy voice, my son David?",
       "who": "saul"
     },
     {
       "id": "q11",
-      "from": [
-        17,
-        22
-      ],
-      "to": [
-        21,
-        150
-      ],
+      "from": [17, 22],
+      "to": [21, 150],
       "text": "Thou art more righteous than I: for thou hast rewarded me good, whereas I have rewarded thee evil. And thou hast shewed this day how that thou hast dealt well with me: forasmuch as when the LORD had delivered me into thine hand, thou killedst me not. For if a man find his enemy, will he let him go well away? wherefore the LORD reward thee good for that thou hast done unto me this day. And now, behold, I know well that thou shalt surely be king, and that the kingdom of Israel shall be established in thine hand. Swear now therefore unto me by the LORD, that thou wilt not cut off my seed after me, and that thou wilt not destroy my name out of my father’s house.",
       "who": "saul"
     }

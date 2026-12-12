@@ -4,40 +4,22 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        34
-      ],
-      "to": [
-        2,
-        52
-      ],
+      "from": [2, 34],
+      "to": [2, 52],
       "text": "This is God’s host",
       "who": "jacob"
     },
     {
       "id": "q2",
-      "from": [
-        4,
-        31
-      ],
-      "to": [
-        5,
-        140
-      ],
+      "from": [4, 31],
+      "to": [5, 140],
       "text": "Thus shall ye speak unto my lord Esau; Thy servant Jacob saith thus, I have sojourned with Laban, and stayed there until now: And I have oxen, and asses, flocks, and menservants, and womenservants: and I have sent to tell my lord, that I may find grace in thy sight.",
       "who": "jacob"
     },
     {
       "id": "q3",
-      "from": [
-        4,
-        100
-      ],
-      "to": [
-        5,
-        140
-      ],
+      "from": [4, 100],
+      "to": [5, 140],
       "text": "I have sojourned with Laban, and stayed there until now: And I have oxen, and asses, flocks, and menservants, and womenservants: and I have sent to tell my lord, that I may find grace in thy sight.",
       "who": "jacob",
       "within": "q2",
@@ -45,266 +27,146 @@
     },
     {
       "id": "q4",
-      "from": [
-        6,
-        46
-      ],
-      "to": [
-        6,
-        138
-      ],
+      "from": [6, 46],
+      "to": [6, 138],
       "text": "We came to thy brother Esau, and also he cometh to meet thee, and four hundred men with him.",
       "label": "the messengers"
     },
     {
       "id": "q5",
-      "from": [
-        8,
-        10
-      ],
-      "to": [
-        8,
-        107
-      ],
+      "from": [8, 10],
+      "to": [8, 107],
       "text": "If Esau come to the one company, and smite it, then the other company which is left shall escape.",
       "who": "jacob"
     },
     {
       "id": "q6",
-      "from": [
-        9,
-        16
-      ],
-      "to": [
-        12,
-        126
-      ],
+      "from": [9, 16],
+      "to": [12, 126],
       "text": "O God of my father Abraham, and God of my father Isaac, the LORD which saidst unto me, Return unto thy country, and to thy kindred, and I will deal well with thee: I am not worthy of the least of all the mercies, and of all the truth, which thou hast shewed unto thy servant; for with my staff I passed over this Jordan; and now I am become two bands. Deliver me, I pray thee, from the hand of my brother, from the hand of Esau: for I fear him, lest he will come and smite me, and the mother with the children. And thou saidst, I will surely do thee good, and make thy seed as the sand of the sea, which cannot be numbered for multitude.",
       "who": "jacob"
     },
     {
       "id": "q7",
-      "from": [
-        9,
-        103
-      ],
-      "to": [
-        9,
-        179
-      ],
+      "from": [9, 103],
+      "to": [9, 179],
       "text": "Return unto thy country, and to thy kindred, and I will deal well with thee:",
       "who": "lord",
       "within": "q6"
     },
     {
       "id": "q8",
-      "from": [
-        12,
-        0
-      ],
-      "to": [
-        12,
-        126
-      ],
+      "from": [12, 0],
+      "to": [12, 126],
       "text": "And thou saidst, I will surely do thee good, and make thy seed as the sand of the sea, which cannot be numbered for multitude.",
       "who": "lord",
       "within": "q6"
     },
     {
       "id": "q9",
-      "from": [
-        16,
-        108
-      ],
-      "to": [
-        16,
-        169
-      ],
+      "from": [16, 108],
+      "to": [16, 169],
       "text": "Pass over before me, and put a space betwixt drove and drove.",
       "who": "jacob"
     },
     {
       "id": "q10",
-      "from": [
-        17,
-        39
-      ],
-      "to": [
-        18,
-        124
-      ],
+      "from": [17, 39],
+      "to": [18, 124],
       "text": "When Esau my brother meeteth thee, and asketh thee, saying, Whose art thou? and whither goest thou? and whose are these before thee? Then thou shalt say, They be thy servant Jacob’s; it is a present sent unto my lord Esau: and, behold, also he is behind us.",
       "who": "jacob"
     },
     {
       "id": "q11",
-      "from": [
-        17,
-        99
-      ],
-      "to": [
-        17,
-        171
-      ],
+      "from": [17, 99],
+      "to": [17, 171],
       "text": "Whose art thou? and whither goest thou? and whose are these before thee?",
       "who": "esau",
       "within": "q10"
     },
     {
       "id": "q12",
-      "from": [
-        18,
-        21
-      ],
-      "to": [
-        18,
-        124
-      ],
+      "from": [18, 21],
+      "to": [18, 124],
       "text": "They be thy servant Jacob’s; it is a present sent unto my lord Esau: and, behold, also he is behind us.",
       "who": "jacob",
       "within": "q10"
     },
     {
       "id": "q13",
-      "from": [
-        19,
-        89
-      ],
-      "to": [
-        20,
-        60
-      ],
+      "from": [19, 89],
+      "to": [20, 60],
       "text": "On this manner shall ye speak unto Esau, when ye find him. And say ye moreover, Behold, thy servant Jacob is behind us.",
       "who": "jacob"
     },
     {
       "id": "q14",
-      "from": [
-        20,
-        21
-      ],
-      "to": [
-        20,
-        60
-      ],
+      "from": [20, 21],
+      "to": [20, 60],
       "text": "Behold, thy servant Jacob is behind us.",
       "who": "jacob",
       "within": "q13"
     },
     {
       "id": "q15",
-      "from": [
-        20,
-        74
-      ],
-      "to": [
-        20,
-        201
-      ],
+      "from": [20, 74],
+      "to": [20, 201],
       "text": "I will appease him with the present that goeth before me, and afterward I will see his face; peradventure he will accept of me.",
       "who": "jacob"
     },
     {
       "id": "q16",
-      "from": [
-        26,
-        13
-      ],
-      "to": [
-        26,
-        45
-      ],
+      "from": [26, 13],
+      "to": [26, 45],
       "text": "Let me go, for the day breaketh.",
       "label": "the man who wrestles Jacob"
     },
     {
       "id": "q17",
-      "from": [
-        26,
-        59
-      ],
-      "to": [
-        26,
-        104
-      ],
+      "from": [26, 59],
+      "to": [26, 104],
       "text": "I will not let thee go, except thou bless me.",
       "who": "jacob"
     },
     {
       "id": "q18",
-      "from": [
-        27,
-        22
-      ],
-      "to": [
-        27,
-        39
-      ],
+      "from": [27, 22],
+      "to": [27, 39],
       "text": "What is thy name?",
       "label": "the man who wrestles Jacob"
     },
     {
       "id": "q19",
-      "from": [
-        27,
-        53
-      ],
-      "to": [
-        27,
-        59
-      ],
+      "from": [27, 53],
+      "to": [27, 59],
       "text": "Jacob.",
       "who": "jacob"
     },
     {
       "id": "q20",
-      "from": [
-        28,
-        13
-      ],
-      "to": [
-        28,
-        139
-      ],
+      "from": [28, 13],
+      "to": [28, 139],
       "text": "Thy name shall be called no more Jacob, but Israel: for as a prince hast thou power with God and with men, and hast prevailed.",
       "label": "the man who wrestles Jacob"
     },
     {
       "id": "q21",
-      "from": [
-        29,
-        31
-      ],
-      "to": [
-        29,
-        62
-      ],
+      "from": [29, 31],
+      "to": [29, 62],
       "text": "Tell me, I pray thee, thy name.",
       "who": "jacob"
     },
     {
       "id": "q22",
-      "from": [
-        29,
-        76
-      ],
-      "to": [
-        29,
-        125
-      ],
+      "from": [29, 76],
+      "to": [29, 125],
       "text": "Wherefore is it that thou dost ask after my name?",
       "label": "the man who wrestles Jacob"
     },
     {
       "id": "q23",
-      "from": [
-        30,
-        47
-      ],
-      "to": [
-        30,
-        106
-      ],
+      "from": [30, 47],
+      "to": [30, 106],
       "text": "for I have seen God face to face, and my life is preserved.",
       "who": "jacob"
     }

@@ -4,147 +4,81 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        6,
-        143
-      ],
-      "to": [
-        7,
-        159
-      ],
+      "from": [6, 143],
+      "to": [7, 159],
       "text": "Go and draw toward mount Tabor, and take with thee ten thousand men of the children of Naphtali and of the children of Zebulun? And I will draw unto thee to the river Kishon Sisera, the captain of Jabin’s army, with his chariots and his multitude; and I will deliver him into thine hand.",
       "who": "deborah"
     },
     {
       "id": "q2",
-      "from": [
-        6,
-        143
-      ],
-      "to": [
-        7,
-        159
-      ],
+      "from": [6, 143],
+      "to": [7, 159],
       "text": "Go and draw toward mount Tabor, and take with thee ten thousand men of the children of Naphtali and of the children of Zebulun? And I will draw unto thee to the river Kishon Sisera, the captain of Jabin’s army, with his chariots and his multitude; and I will deliver him into thine hand.",
       "who": "lord",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        8,
-        25
-      ],
-      "to": [
-        8,
-        118
-      ],
+      "from": [8, 25],
+      "to": [8, 118],
       "text": "If thou wilt go with me, then I will go: but if thou wilt not go with me, then I will not go.",
       "who": "barak"
     },
     {
       "id": "q4",
-      "from": [
-        9,
-        14
-      ],
-      "to": [
-        9,
-        40
-      ],
+      "from": [9, 14],
+      "to": [9, 40],
       "text": "I will surely go with thee",
       "who": "deborah"
     },
     {
       "id": "q5",
-      "from": [
-        9,
-        42
-      ],
-      "to": [
-        9,
-        174
-      ],
+      "from": [9, 42],
+      "to": [9, 174],
       "text": "notwithstanding the journey that thou takest shall not be for thine honour; for the LORD shall sell Sisera into the hand of a woman.",
       "who": "deborah"
     },
     {
       "id": "q6",
-      "from": [
-        14,
-        29
-      ],
-      "to": [
-        14,
-        147
-      ],
+      "from": [14, 29],
+      "to": [14, 147],
       "text": "Up; for this is the day in which the LORD hath delivered Sisera into thine hand: is not the LORD gone out before thee?",
       "who": "deborah"
     },
     {
       "id": "q7",
-      "from": [
-        18,
-        53
-      ],
-      "to": [
-        18,
-        95
-      ],
+      "from": [18, 53],
+      "to": [18, 95],
       "text": "Turn in, my lord, turn in to me; fear not.",
       "who": "jael",
       "unsure": true
     },
     {
       "id": "q8",
-      "from": [
-        19,
-        22
-      ],
-      "to": [
-        19,
-        86
-      ],
+      "from": [19, 22],
+      "to": [19, 86],
       "text": "Give me, I pray thee, a little water to drink; for I am thirsty.",
       "who": "sisera"
     },
     {
       "id": "q9",
-      "from": [
-        20,
-        24
-      ],
-      "to": [
-        20,
-        53
-      ],
+      "from": [20, 24],
+      "to": [20, 53],
       "text": "Stand in the door of the tent",
       "who": "sisera",
       "unsure": true
     },
     {
       "id": "q10",
-      "from": [
-        20,
-        125
-      ],
-      "to": [
-        20,
-        147
-      ],
+      "from": [20, 125],
+      "to": [20, 147],
       "text": "Is there any man here?",
       "who": "sisera"
     },
     {
       "id": "q11",
-      "from": [
-        20,
-        125
-      ],
-      "to": [
-        20,
-        147
-      ],
+      "from": [20, 125],
+      "to": [20, 147],
       "text": "Is there any man here?",
       "label": "someone at the door",
       "within": "q10",
@@ -152,14 +86,8 @@
     },
     {
       "id": "q13",
-      "from": [
-        22,
-        84
-      ],
-      "to": [
-        22,
-        137
-      ],
+      "from": [22, 84],
+      "to": [22, 137],
       "text": "Come, and I will shew thee the man whom thou seekest.",
       "who": "jael"
     }

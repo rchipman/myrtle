@@ -4,135 +4,75 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        0
-      ],
-      "to": [
-        3,
-        248
-      ],
+      "from": [2, 0],
+      "to": [3, 248],
       "text": "Take you twelve men out of the people, out of every tribe a man, And command ye them, saying, Take you hence out of the midst of Jordan, out of the place where the priests’ feet stood firm, twelve stones, and ye shall carry them over with you, and leave them in the lodging place, where ye shall lodge this night.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        29
-      ],
-      "to": [
-        3,
-        248
-      ],
+      "from": [3, 29],
+      "to": [3, 248],
       "text": "Take you hence out of the midst of Jordan, out of the place where the priests’ feet stood firm, twelve stones, and ye shall carry them over with you, and leave them in the lodging place, where ye shall lodge this night.",
       "who": "lord",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        5,
-        27
-      ],
-      "to": [
-        7,
-        251
-      ],
+      "from": [5, 27],
+      "to": [7, 251],
       "text": "Pass over before the ark of the LORD your God into the midst of Jordan, and take ye up every man of you a stone upon his shoulder, according unto the number of the tribes of the children of Israel: That this may be a sign among you, that when your children ask their fathers in time to come, saying, What mean ye by these stones? Then ye shall answer them, That the waters of Jordan were cut off before the ark of the covenant of the LORD; when it passed over Jordan, the waters of Jordan were cut off: and these stones shall be for a memorial unto the children of Israel for ever.",
       "who": "joshua"
     },
     {
       "id": "q4",
-      "from": [
-        6,
-        102
-      ],
-      "to": [
-        6,
-        131
-      ],
+      "from": [6, 102],
+      "to": [6, 131],
       "text": "What mean ye by these stones?",
       "label": "your children",
       "within": "q3"
     },
     {
       "id": "q5",
-      "from": [
-        7,
-        27
-      ],
-      "to": [
-        7,
-        171
-      ],
+      "from": [7, 27],
+      "to": [7, 171],
       "text": "That the waters of Jordan were cut off before the ark of the covenant of the LORD; when it passed over Jordan, the waters of Jordan were cut off",
       "who": "joshua",
       "within": "q3"
     },
     {
       "id": "q6",
-      "from": [
-        16,
-        0
-      ],
-      "to": [
-        16,
-        88
-      ],
+      "from": [16, 0],
+      "to": [16, 88],
       "text": "Command the priests that bear the ark of the testimony, that they come up out of Jordan.",
       "who": "lord"
     },
     {
       "id": "q7",
-      "from": [
-        17,
-        48
-      ],
-      "to": [
-        17,
-        73
-      ],
+      "from": [17, 48],
+      "to": [17, 73],
       "text": "Come ye up out of Jordan.",
       "who": "joshua"
     },
     {
       "id": "q8",
-      "from": [
-        21,
-        50
-      ],
-      "to": [
-        24,
-        131
-      ],
+      "from": [21, 50],
+      "to": [24, 131],
       "text": "When your children shall ask their fathers in time to come, saying, What mean these stones? Then ye shall let your children know, saying, Israel came over this Jordan on dry land. For the LORD your God dried up the waters of Jordan from before you, until ye were passed over, as the LORD your God did to the Red sea, which he dried up from before us, until we were gone over: That all the people of the earth might know the hand of the LORD, that it is mighty: that ye might fear the LORD your God for ever.",
       "who": "joshua"
     },
     {
       "id": "q9",
-      "from": [
-        21,
-        118
-      ],
-      "to": [
-        21,
-        141
-      ],
+      "from": [21, 118],
+      "to": [21, 141],
       "text": "What mean these stones?",
       "label": "your children",
       "within": "q8"
     },
     {
       "id": "q10",
-      "from": [
-        22,
-        46
-      ],
-      "to": [
-        22,
-        87
-      ],
+      "from": [22, 46],
+      "to": [22, 87],
       "text": "Israel came over this Jordan on dry land.",
       "who": "joshua",
       "within": "q8"

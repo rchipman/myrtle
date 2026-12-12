@@ -4,69 +4,39 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        66
-      ],
-      "to": [
-        8,
-        76
-      ],
+      "from": [1, 66],
+      "to": [8, 76],
       "text": "Keep all the commandments which I command you this day. And it shall be on the day when ye shall pass over Jordan unto the land which the LORD thy God giveth thee, that thou shalt set thee up great stones, and plaister them with plaister: And thou shalt write upon them all the words of this law, when thou art passed over, that thou mayest go in unto the land which the LORD thy God giveth thee, a land that floweth with milk and honey; as the LORD God of thy fathers hath promised thee. Therefore it shall be when ye be gone over Jordan, that ye shall set up these stones, which I command you this day, in mount Ebal, and thou shalt plaister them with plaister. And there shalt thou build an altar unto the LORD thy God, an altar of stones: thou shalt not lift up any iron tool upon them. Thou shalt build the altar of the LORD thy God of whole stones: and thou shalt offer burnt offerings thereon unto the LORD thy God: And thou shalt offer peace offerings, and shalt eat there, and rejoice before the LORD thy God. And thou shalt write upon the stones all the words of this law very plainly.",
       "who": "moses",
       "label": "Moses and the elders"
     },
     {
       "id": "q2",
-      "from": [
-        9,
-        69
-      ],
-      "to": [
-        10,
-        129
-      ],
+      "from": [9, 69],
+      "to": [10, 129],
       "text": "Take heed, and hearken, O Israel; this day thou art become the people of the LORD thy God. Thou shalt therefore obey the voice of the LORD thy God, and do his commandments and his statutes, which I command thee this day.",
       "who": "moses",
       "label": "Moses and the Levitical priests"
     },
     {
       "id": "q3",
-      "from": [
-        12,
-        0
-      ],
-      "to": [
-        26,
-        106
-      ],
+      "from": [12, 0],
+      "to": [26, 106],
       "text": "These shall stand upon mount Gerizim to bless the people, when ye are come over Jordan; Simeon, and Levi, and Judah, and Issachar, and Joseph, and Benjamin: And these shall stand upon mount Ebal to curse; Reuben, Gad, and Asher, and Zebulun, Dan, and Naphtali. And the Levites shall speak, and say unto all the men of Israel with a loud voice, Cursed be the man that maketh any graven or molten image, an abomination unto the LORD, the work of the hands of the craftsman, and putteth it in a secret place. And all the people shall answer and say, Amen. Cursed be he that setteth light by his father or his mother. And all the people shall say, Amen. Cursed be he that removeth his neighbour’s landmark. And all the people shall say, Amen. Cursed be he that maketh the blind to wander out of the way. And all the people shall say, Amen. Cursed be he that perverteth the judgment of the stranger, fatherless, and widow. And all the people shall say, Amen. Cursed be he that lieth with his father’s wife; because he uncovereth his father’s skirt. And all the people shall say, Amen. Cursed be he that lieth with any manner of beast. And all the people shall say, Amen. Cursed be he that lieth with his sister, the daughter of his father, or the daughter of his mother. And all the people shall say, Amen. Cursed be he that lieth with his mother in law. And all the people shall say, Amen. Cursed be he that smiteth his neighbour secretly. And all the people shall say, Amen. Cursed be he that taketh reward to slay an innocent person. And all the people shall say, Amen. Cursed be he that confirmeth not all the words of this law to do them. And all the people shall say, Amen.",
       "who": "moses"
     },
     {
       "id": "q4",
-      "from": [
-        15,
-        0
-      ],
-      "to": [
-        15,
-        161
-      ],
+      "from": [15, 0],
+      "to": [15, 161],
       "text": "Cursed be the man that maketh any graven or molten image, an abomination unto the LORD, the work of the hands of the craftsman, and putteth it in a secret place.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q5",
-      "from": [
-        15,
-        203
-      ],
-      "to": [
-        15,
-        208
-      ],
+      "from": [15, 203],
+      "to": [15, 208],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",
@@ -74,28 +44,16 @@
     },
     {
       "id": "q6",
-      "from": [
-        16,
-        0
-      ],
-      "to": [
-        16,
-        60
-      ],
+      "from": [16, 0],
+      "to": [16, 60],
       "text": "Cursed be he that setteth light by his father or his mother.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q7",
-      "from": [
-        16,
-        91
-      ],
-      "to": [
-        16,
-        96
-      ],
+      "from": [16, 91],
+      "to": [16, 96],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",
@@ -103,28 +61,16 @@
     },
     {
       "id": "q8",
-      "from": [
-        17,
-        0
-      ],
-      "to": [
-        17,
-        52
-      ],
+      "from": [17, 0],
+      "to": [17, 52],
       "text": "Cursed be he that removeth his neighbour’s landmark.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q9",
-      "from": [
-        17,
-        83
-      ],
-      "to": [
-        17,
-        88
-      ],
+      "from": [17, 83],
+      "to": [17, 88],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",
@@ -132,28 +78,16 @@
     },
     {
       "id": "q10",
-      "from": [
-        18,
-        0
-      ],
-      "to": [
-        18,
-        60
-      ],
+      "from": [18, 0],
+      "to": [18, 60],
       "text": "Cursed be he that maketh the blind to wander out of the way.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q11",
-      "from": [
-        18,
-        91
-      ],
-      "to": [
-        18,
-        96
-      ],
+      "from": [18, 91],
+      "to": [18, 96],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",
@@ -161,28 +95,16 @@
     },
     {
       "id": "q12",
-      "from": [
-        19,
-        0
-      ],
-      "to": [
-        19,
-        81
-      ],
+      "from": [19, 0],
+      "to": [19, 81],
       "text": "Cursed be he that perverteth the judgment of the stranger, fatherless, and widow.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q13",
-      "from": [
-        19,
-        112
-      ],
-      "to": [
-        19,
-        117
-      ],
+      "from": [19, 112],
+      "to": [19, 117],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",
@@ -190,28 +112,16 @@
     },
     {
       "id": "q14",
-      "from": [
-        20,
-        0
-      ],
-      "to": [
-        20,
-        89
-      ],
+      "from": [20, 0],
+      "to": [20, 89],
       "text": "Cursed be he that lieth with his father’s wife; because he uncovereth his father’s skirt.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q15",
-      "from": [
-        20,
-        120
-      ],
-      "to": [
-        20,
-        125
-      ],
+      "from": [20, 120],
+      "to": [20, 125],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",
@@ -219,28 +129,16 @@
     },
     {
       "id": "q16",
-      "from": [
-        21,
-        0
-      ],
-      "to": [
-        21,
-        49
-      ],
+      "from": [21, 0],
+      "to": [21, 49],
       "text": "Cursed be he that lieth with any manner of beast.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q17",
-      "from": [
-        21,
-        80
-      ],
-      "to": [
-        21,
-        85
-      ],
+      "from": [21, 80],
+      "to": [21, 85],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",
@@ -248,28 +146,16 @@
     },
     {
       "id": "q18",
-      "from": [
-        22,
-        0
-      ],
-      "to": [
-        22,
-        99
-      ],
+      "from": [22, 0],
+      "to": [22, 99],
       "text": "Cursed be he that lieth with his sister, the daughter of his father, or the daughter of his mother.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q19",
-      "from": [
-        22,
-        130
-      ],
-      "to": [
-        22,
-        135
-      ],
+      "from": [22, 130],
+      "to": [22, 135],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",
@@ -277,28 +163,16 @@
     },
     {
       "id": "q20",
-      "from": [
-        23,
-        0
-      ],
-      "to": [
-        23,
-        47
-      ],
+      "from": [23, 0],
+      "to": [23, 47],
       "text": "Cursed be he that lieth with his mother in law.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q21",
-      "from": [
-        23,
-        78
-      ],
-      "to": [
-        23,
-        83
-      ],
+      "from": [23, 78],
+      "to": [23, 83],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",
@@ -306,28 +180,16 @@
     },
     {
       "id": "q22",
-      "from": [
-        24,
-        0
-      ],
-      "to": [
-        24,
-        49
-      ],
+      "from": [24, 0],
+      "to": [24, 49],
       "text": "Cursed be he that smiteth his neighbour secretly.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q23",
-      "from": [
-        24,
-        80
-      ],
-      "to": [
-        24,
-        85
-      ],
+      "from": [24, 80],
+      "to": [24, 85],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",
@@ -335,28 +197,16 @@
     },
     {
       "id": "q24",
-      "from": [
-        25,
-        0
-      ],
-      "to": [
-        25,
-        59
-      ],
+      "from": [25, 0],
+      "to": [25, 59],
       "text": "Cursed be he that taketh reward to slay an innocent person.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q25",
-      "from": [
-        25,
-        90
-      ],
-      "to": [
-        25,
-        95
-      ],
+      "from": [25, 90],
+      "to": [25, 95],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",
@@ -364,28 +214,16 @@
     },
     {
       "id": "q26",
-      "from": [
-        26,
-        0
-      ],
-      "to": [
-        26,
-        70
-      ],
+      "from": [26, 0],
+      "to": [26, 70],
       "text": "Cursed be he that confirmeth not all the words of this law to do them.",
       "label": "the Levites",
       "within": "q3"
     },
     {
       "id": "q27",
-      "from": [
-        26,
-        101
-      ],
-      "to": [
-        26,
-        106
-      ],
+      "from": [26, 101],
+      "to": [26, 106],
       "text": "Amen.",
       "who": "israel",
       "label": "all the people",

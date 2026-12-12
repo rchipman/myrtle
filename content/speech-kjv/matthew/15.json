@@ -4,343 +4,187 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        0
-      ],
-      "to": [
-        2,
-        111
-      ],
+      "from": [2, 0],
+      "to": [2, 111],
       "text": "Why do thy disciples transgress the tradition of the elders? for they wash not their hands when they eat bread.",
       "label": "the Pharisees and scribes"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        36
-      ],
-      "to": [
-        9,
-        79
-      ],
+      "from": [3, 36],
+      "to": [9, 79],
       "text": "Why do ye also transgress the commandment of God by your tradition? For God commanded, saying, Honour thy father and mother: and, He that curseth father or mother, let him die the death. But ye say, Whosoever shall say to his father or his mother, It is a gift, by whatsoever thou mightest be profited by me; And honour not his father or his mother, he shall be free. Thus have ye made the commandment of God of none effect by your tradition. Ye hypocrites, well did Esaias prophesy of you, saying, This people draweth nigh unto me with their mouth, and honoureth me with their lips; but their heart is far from me. But in vain they do worship me, teaching for doctrines the commandments of men.",
       "who": "jesus"
     },
     {
       "id": "q3",
-      "from": [
-        4,
-        27
-      ],
-      "to": [
-        4,
-        55
-      ],
+      "from": [4, 27],
+      "to": [4, 55],
       "text": "Honour thy father and mother",
       "who": "lord",
       "within": "q2"
     },
     {
       "id": "q4",
-      "from": [
-        4,
-        57
-      ],
-      "to": [
-        4,
-        118
-      ],
+      "from": [4, 57],
+      "to": [4, 118],
       "text": "and, He that curseth father or mother, let him die the death.",
       "who": "lord",
       "within": "q2"
     },
     {
       "id": "q5",
-      "from": [
-        5,
-        61
-      ],
-      "to": [
-        5,
-        121
-      ],
+      "from": [5, 61],
+      "to": [5, 121],
       "text": "It is a gift, by whatsoever thou mightest be profited by me;",
       "label": "someone",
       "within": "q2"
     },
     {
       "id": "q6",
-      "from": [
-        8,
-        0
-      ],
-      "to": [
-        9,
-        79
-      ],
+      "from": [8, 0],
+      "to": [9, 79],
       "text": "This people draweth nigh unto me with their mouth, and honoureth me with their lips; but their heart is far from me. But in vain they do worship me, teaching for doctrines the commandments of men.",
       "who": "lord",
       "within": "q2"
     },
     {
       "id": "q7",
-      "from": [
-        10,
-        49
-      ],
-      "to": [
-        11,
-        112
-      ],
+      "from": [10, 49],
+      "to": [11, 112],
       "text": "Hear, and understand: Not that which goeth into the mouth defileth a man; but that which cometh out of the mouth, this defileth a man.",
       "who": "jesus"
     },
     {
       "id": "q8",
-      "from": [
-        12,
-        44
-      ],
-      "to": [
-        12,
-        120
-      ],
+      "from": [12, 44],
+      "to": [12, 120],
       "text": "Knowest thou that the Pharisees were offended, after they heard this saying?",
       "label": "the disciples"
     },
     {
       "id": "q9",
-      "from": [
-        13,
-        26
-      ],
-      "to": [
-        14,
-        116
-      ],
+      "from": [13, 26],
+      "to": [14, 116],
       "text": "Every plant, which my heavenly Father hath not planted, shall be rooted up. Let them alone: they be blind leaders of the blind. And if the blind lead the blind, both shall fall into the ditch.",
       "who": "jesus"
     },
     {
       "id": "q10",
-      "from": [
-        15,
-        39
-      ],
-      "to": [
-        15,
-        68
-      ],
+      "from": [15, 39],
+      "to": [15, 68],
       "text": "Declare unto us this parable.",
       "who": "peter"
     },
     {
       "id": "q11",
-      "from": [
-        16,
-        16
-      ],
-      "to": [
-        16,
-        54
-      ],
+      "from": [16, 16],
+      "to": [16, 54],
       "text": "Are ye also yet without understanding?",
       "who": "jesus"
     },
     {
       "id": "q12",
-      "from": [
-        17,
-        0
-      ],
-      "to": [
-        20,
-        91
-      ],
+      "from": [17, 0],
+      "to": [20, 91],
       "text": "Do not ye yet understand, that whatsoever entereth in at the mouth goeth into the belly, and is cast out into the draught? But those things which proceed out of the mouth come forth from the heart; and they defile the man. For out of the heart proceed evil thoughts, murders, adulteries, fornications, thefts, false witness, blasphemies: These are the things which defile a man: but to eat with unwashen hands defileth not a man.",
       "who": "jesus"
     },
     {
       "id": "q13",
-      "from": [
-        22,
-        88
-      ],
-      "to": [
-        22,
-        178
-      ],
+      "from": [22, 88],
+      "to": [22, 178],
       "text": "Have mercy on me, O Lord, thou Son of David; my daughter is grievously vexed with a devil.",
       "label": "the Canaanite woman"
     },
     {
       "id": "q14",
-      "from": [
-        23,
-        81
-      ],
-      "to": [
-        23,
-        120
-      ],
+      "from": [23, 81],
+      "to": [23, 120],
       "text": "Send her away; for she crieth after us.",
       "label": "the disciples"
     },
     {
       "id": "q15",
-      "from": [
-        24,
-        26
-      ],
-      "to": [
-        24,
-        87
-      ],
+      "from": [24, 26],
+      "to": [24, 87],
       "text": "I am not sent but unto the lost sheep of the house of Israel.",
       "who": "jesus"
     },
     {
       "id": "q16",
-      "from": [
-        25,
-        42
-      ],
-      "to": [
-        25,
-        56
-      ],
+      "from": [25, 42],
+      "to": [25, 56],
       "text": "Lord, help me.",
       "label": "the Canaanite woman"
     },
     {
       "id": "q17",
-      "from": [
-        26,
-        26
-      ],
-      "to": [
-        26,
-        94
-      ],
+      "from": [26, 26],
+      "to": [26, 94],
       "text": "It is not meet to take the children’s bread, and to cast it to dogs.",
       "who": "jesus"
     },
     {
       "id": "q18",
-      "from": [
-        27,
-        14
-      ],
-      "to": [
-        27,
-        25
-      ],
+      "from": [27, 14],
+      "to": [27, 25],
       "text": "Truth, Lord",
       "label": "the Canaanite woman"
     },
     {
       "id": "q19",
-      "from": [
-        27,
-        27
-      ],
-      "to": [
-        27,
-        95
-      ],
+      "from": [27, 27],
+      "to": [27, 95],
       "text": "yet the dogs eat of the crumbs which fall from their masters’ table.",
       "label": "the Canaanite woman"
     },
     {
       "id": "q20",
-      "from": [
-        28,
-        39
-      ],
-      "to": [
-        28,
-        46
-      ],
+      "from": [28, 39],
+      "to": [28, 46],
       "text": "O woman",
       "who": "jesus"
     },
     {
       "id": "q21",
-      "from": [
-        28,
-        48
-      ],
-      "to": [
-        28,
-        102
-      ],
+      "from": [28, 48],
+      "to": [28, 102],
       "text": "great is thy faith: be it unto thee even as thou wilt.",
       "who": "jesus"
     },
     {
       "id": "q22",
-      "from": [
-        32,
-        52
-      ],
-      "to": [
-        32,
-        225
-      ],
+      "from": [32, 52],
+      "to": [32, 225],
       "text": "I have compassion on the multitude, because they continue with me now three days, and have nothing to eat: and I will not send them away fasting, lest they faint in the way.",
       "who": "jesus"
     },
     {
       "id": "q23",
-      "from": [
-        33,
-        32
-      ],
-      "to": [
-        33,
-        119
-      ],
+      "from": [33, 32],
+      "to": [33, 119],
       "text": "Whence should we have so much bread in the wilderness, as to fill so great a multitude?",
       "label": "the disciples"
     },
     {
       "id": "q24",
-      "from": [
-        34,
-        27
-      ],
-      "to": [
-        34,
-        51
-      ],
+      "from": [34, 27],
+      "to": [34, 51],
       "text": "How many loaves have ye?",
       "who": "jesus"
     },
     {
       "id": "q25",
-      "from": [
-        34,
-        67
-      ],
-      "to": [
-        34,
-        72
-      ],
+      "from": [34, 67],
+      "to": [34, 72],
       "text": "Seven",
       "label": "the disciples"
     },
     {
       "id": "q26",
-      "from": [
-        34,
-        74
-      ],
-      "to": [
-        34,
-        98
-      ],
+      "from": [34, 74],
+      "to": [34, 98],
       "text": "and a few little fishes.",
       "label": "the disciples"
     }

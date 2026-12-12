@@ -4,118 +4,64 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        0
-      ],
-      "to": [
-        3,
-        114
-      ],
+      "from": [2, 0],
+      "to": [3, 114],
       "text": "I have compassion on the multitude, because they have now been with me three days, and have nothing to eat: And if I send them away fasting to their own houses, they will faint by the way: for divers of them came from far.",
       "who": "jesus"
     },
     {
       "id": "q2",
-      "from": [
-        4,
-        32
-      ],
-      "to": [
-        4,
-        106
-      ],
+      "from": [4, 32],
+      "to": [4, 106],
       "text": "From whence can a man satisfy these men with bread here in the wilderness?",
       "label": "the disciples"
     },
     {
       "id": "q3",
-      "from": [
-        5,
-        19
-      ],
-      "to": [
-        5,
-        43
-      ],
+      "from": [5, 19],
+      "to": [5, 43],
       "text": "How many loaves have ye?",
       "who": "jesus"
     },
     {
       "id": "q4",
-      "from": [
-        5,
-        59
-      ],
-      "to": [
-        5,
-        65
-      ],
+      "from": [5, 59],
+      "to": [5, 65],
       "text": "Seven.",
       "label": "the disciples"
     },
     {
       "id": "q5",
-      "from": [
-        12,
-        47
-      ],
-      "to": [
-        12,
-        164
-      ],
+      "from": [12, 47],
+      "to": [12, 164],
       "text": "Why doth this generation seek after a sign? verily I say unto you, There shall no sign be given unto this generation.",
       "who": "jesus"
     },
     {
       "id": "q6",
-      "from": [
-        15,
-        29
-      ],
-      "to": [
-        15,
-        38
-      ],
+      "from": [15, 29],
+      "to": [15, 38],
       "text": "Take heed",
       "who": "jesus"
     },
     {
       "id": "q7",
-      "from": [
-        15,
-        40
-      ],
-      "to": [
-        15,
-        106
-      ],
+      "from": [15, 40],
+      "to": [15, 106],
       "text": "beware of the leaven of the Pharisees, and of the leaven of Herod.",
       "who": "jesus"
     },
     {
       "id": "q8",
-      "from": [
-        17,
-        44
-      ],
-      "to": [
-        19,
-        96
-      ],
+      "from": [17, 44],
+      "to": [19, 96],
       "text": "Why reason ye, because ye have no bread? perceive ye not yet, neither understand? have ye your heart yet hardened? Having eyes, see ye not? and having ears, hear ye not? and do ye not remember? When I brake the five loaves among five thousand, how many baskets full of fragments took ye up?",
       "who": "jesus"
     },
     {
       "id": "q9",
-      "from": [
-        18,
-        0
-      ],
-      "to": [
-        18,
-        54
-      ],
+      "from": [18, 0],
+      "to": [18, 54],
       "text": "Having eyes, see ye not? and having ears, hear ye not?",
       "who": "jesus",
       "within": "q8",
@@ -123,184 +69,100 @@
     },
     {
       "id": "q10",
-      "from": [
-        19,
-        116
-      ],
-      "to": [
-        19,
-        123
-      ],
+      "from": [19, 116],
+      "to": [19, 123],
       "text": "Twelve.",
       "label": "the disciples"
     },
     {
       "id": "q11",
-      "from": [
-        20,
-        0
-      ],
-      "to": [
-        20,
-        86
-      ],
+      "from": [20, 0],
+      "to": [20, 86],
       "text": "And when the seven among four thousand, how many baskets full of fragments took ye up?",
       "who": "jesus"
     },
     {
       "id": "q12",
-      "from": [
-        20,
-        102
-      ],
-      "to": [
-        20,
-        108
-      ],
+      "from": [20, 102],
+      "to": [20, 108],
       "text": "Seven.",
       "label": "the disciples"
     },
     {
       "id": "q13",
-      "from": [
-        21,
-        23
-      ],
-      "to": [
-        21,
-        59
-      ],
+      "from": [21, 23],
+      "to": [21, 59],
       "text": "How is it that ye do not understand?",
       "who": "jesus"
     },
     {
       "id": "q14",
-      "from": [
-        23,
-        130
-      ],
-      "to": [
-        23,
-        159
-      ],
+      "from": [23, 130],
+      "to": [23, 159],
       "text": "he asked him if he saw ought.",
       "who": "jesus"
     },
     {
       "id": "q15",
-      "from": [
-        24,
-        28
-      ],
-      "to": [
-        24,
-        56
-      ],
+      "from": [24, 28],
+      "to": [24, 56],
       "text": "I see men as trees, walking.",
       "label": "the blind man of Bethsaida"
     },
     {
       "id": "q16",
-      "from": [
-        26,
-        43
-      ],
-      "to": [
-        26,
-        100
-      ],
+      "from": [26, 43],
+      "to": [26, 100],
       "text": "Neither go into the town, nor tell it to any in the town.",
       "who": "jesus"
     },
     {
       "id": "q17",
-      "from": [
-        27,
-        132
-      ],
-      "to": [
-        27,
-        158
-      ],
+      "from": [27, 132],
+      "to": [27, 158],
       "text": "Whom do men say that I am?",
       "who": "jesus"
     },
     {
       "id": "q18",
-      "from": [
-        28,
-        19
-      ],
-      "to": [
-        28,
-        90
-      ],
+      "from": [28, 19],
+      "to": [28, 90],
       "text": "John the Baptist: but some say, Elias; and others, One of the prophets.",
       "label": "the disciples"
     },
     {
       "id": "q19",
-      "from": [
-        29,
-        0
-      ],
-      "to": [
-        29,
-        22
-      ],
+      "from": [29, 0],
+      "to": [29, 22],
       "text": "And he saith unto them",
       "who": "jesus",
       "unsure": true
     },
     {
       "id": "q20",
-      "from": [
-        29,
-        24
-      ],
-      "to": [
-        29,
-        50
-      ],
+      "from": [29, 24],
+      "to": [29, 50],
       "text": "But whom say ye that I am?",
       "who": "jesus"
     },
     {
       "id": "q21",
-      "from": [
-        29,
-        91
-      ],
-      "to": [
-        29,
-        111
-      ],
+      "from": [29, 91],
+      "to": [29, 111],
       "text": "Thou art the Christ.",
       "who": "peter"
     },
     {
       "id": "q22",
-      "from": [
-        33,
-        84
-      ],
-      "to": [
-        33,
-        191
-      ],
+      "from": [33, 84],
+      "to": [33, 191],
       "text": "Get thee behind me, Satan: for thou savourest not the things that be of God, but the things that be of men.",
       "who": "jesus"
     },
     {
       "id": "q23",
-      "from": [
-        34,
-        87
-      ],
-      "to": [
-        38,
-        209
-      ],
+      "from": [34, 87],
+      "to": [38, 209],
       "text": "Whosoever will come after me, let him deny himself, and take up his cross, and follow me. For whosoever will save his life shall lose it; but whosoever shall lose his life for my sake and the gospel’s, the same shall save it. For what shall it profit a man, if he shall gain the whole world, and lose his own soul? Or what shall a man give in exchange for his soul? Whosoever therefore shall be ashamed of me and of my words in this adulterous and sinful generation; of him also shall the Son of man be ashamed, when he cometh in the glory of his Father with the holy angels.",
       "who": "jesus"
     }

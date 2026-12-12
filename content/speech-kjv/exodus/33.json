@@ -4,214 +4,118 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        30
-      ],
-      "to": [
-        3,
-        150
-      ],
+      "from": [1, 30],
+      "to": [3, 150],
       "text": "Depart, and go up hence, thou and the people which thou hast brought up out of the land of Egypt, unto the land which I sware unto Abraham, to Isaac, and to Jacob, saying, Unto thy seed will I give it: And I will send an angel before thee; and I will drive out the Canaanite, the Amorite, and the Hittite, and the Perizzite, the Hivite, and the Jebusite: Unto a land flowing with milk and honey: for I will not go up in the midst of thee; for thou art a stiffnecked people: lest I consume thee in the way.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        1,
-        202
-      ],
-      "to": [
-        1,
-        231
-      ],
+      "from": [1, 202],
+      "to": [1, 231],
       "text": "Unto thy seed will I give it:",
       "who": "lord",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        5,
-        34
-      ],
-      "to": [
-        5,
-        249
-      ],
+      "from": [5, 34],
+      "to": [5, 249],
       "text": "Say unto the children of Israel, Ye are a stiffnecked people: I will come up into the midst of thee in a moment, and consume thee: therefore now put off thy ornaments from thee, that I may know what to do unto thee.",
       "who": "lord"
     },
     {
       "id": "q4",
-      "from": [
-        5,
-        67
-      ],
-      "to": [
-        5,
-        249
-      ],
+      "from": [5, 67],
+      "to": [5, 249],
       "text": "Ye are a stiffnecked people: I will come up into the midst of thee in a moment, and consume thee: therefore now put off thy ornaments from thee, that I may know what to do unto thee.",
       "who": "lord",
       "within": "q3"
     },
     {
       "id": "q5",
-      "from": [
-        12,
-        56
-      ],
-      "to": [
-        13,
-        187
-      ],
+      "from": [12, 56],
+      "to": [13, 187],
       "text": "Bring up this people: and thou hast not let me know whom thou wilt send with me. Yet thou hast said, I know thee by name, and thou hast also found grace in my sight. Now therefore, I pray thee, if I have found grace in thy sight, shew me now thy way, that I may know thee, that I may find grace in thy sight: and consider that this nation is thy people.",
       "who": "moses"
     },
     {
       "id": "q6",
-      "from": [
-        12,
-        56
-      ],
-      "to": [
-        12,
-        76
-      ],
+      "from": [12, 56],
+      "to": [12, 76],
       "text": "Bring up this people",
       "who": "lord",
       "within": "q5"
     },
     {
       "id": "q7",
-      "from": [
-        12,
-        157
-      ],
-      "to": [
-        12,
-        221
-      ],
+      "from": [12, 157],
+      "to": [12, 221],
       "text": "I know thee by name, and thou hast also found grace in my sight.",
       "who": "lord",
       "within": "q5"
     },
     {
       "id": "q8",
-      "from": [
-        14,
-        13
-      ],
-      "to": [
-        14,
-        71
-      ],
+      "from": [14, 13],
+      "to": [14, 71],
       "text": "My presence shall go with thee, and I will give thee rest.",
       "who": "lord"
     },
     {
       "id": "q9",
-      "from": [
-        15,
-        22
-      ],
-      "to": [
-        15,
-        52
-      ],
+      "from": [15, 22],
+      "to": [15, 52],
       "text": "If thy presence go not with me",
       "who": "moses"
     },
     {
       "id": "q10",
-      "from": [
-        15,
-        54
-      ],
-      "to": [
-        16,
-        226
-      ],
+      "from": [15, 54],
+      "to": [16, 226],
       "text": "carry us not up hence. For wherein shall it be known here that I and thy people have found grace in thy sight? is it not in that thou goest with us? so shall we be separated, I and thy people, from all the people that are upon the face of the earth.",
       "who": "moses"
     },
     {
       "id": "q11",
-      "from": [
-        17,
-        30
-      ],
-      "to": [
-        17,
-        142
-      ],
+      "from": [17, 30],
+      "to": [17, 142],
       "text": "I will do this thing also that thou hast spoken: for thou hast found grace in my sight, and I know thee by name.",
       "who": "lord",
       "unsure": true
     },
     {
       "id": "q12",
-      "from": [
-        18,
-        13
-      ],
-      "to": [
-        18,
-        47
-      ],
+      "from": [18, 13],
+      "to": [18, 47],
       "text": "I beseech thee, shew me thy glory.",
       "who": "moses"
     },
     {
       "id": "q13",
-      "from": [
-        19,
-        13
-      ],
-      "to": [
-        19,
-        57
-      ],
+      "from": [19, 13],
+      "to": [19, 57],
       "text": "I will make all my goodness pass before thee",
       "who": "lord"
     },
     {
       "id": "q14",
-      "from": [
-        19,
-        59
-      ],
-      "to": [
-        19,
-        208
-      ],
+      "from": [19, 59],
+      "to": [19, 208],
       "text": "and I will proclaim the name of the LORD before thee; and will be gracious to whom I will be gracious, and will shew mercy on whom I will shew mercy.",
       "who": "lord"
     },
     {
       "id": "q15",
-      "from": [
-        20,
-        13
-      ],
-      "to": [
-        20,
-        81
-      ],
+      "from": [20, 13],
+      "to": [20, 81],
       "text": "Thou canst not see my face: for there shall no man see me, and live.",
       "who": "lord"
     },
     {
       "id": "q16",
-      "from": [
-        21,
-        19
-      ],
-      "to": [
-        23,
-        96
-      ],
+      "from": [21, 19],
+      "to": [23, 96],
       "text": "Behold, there is a place by me, and thou shalt stand upon a rock: And it shall come to pass, while my glory passeth by, that I will put thee in a clift of the rock, and will cover thee with my hand while I pass by: And I will take away mine hand, and thou shalt see my back parts: but my face shall not be seen.",
       "who": "lord"
     }

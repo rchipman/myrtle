@@ -4,80 +4,44 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        0
-      ],
-      "to": [
-        2,
-        155
-      ],
+      "from": [2, 0],
+      "to": [2, 155],
       "text": "Go unto the house of the Rechabites, and speak unto them, and bring them into the house of the LORD, into one of the chambers, and give them wine to drink.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        5,
-        108
-      ],
-      "to": [
-        5,
-        122
-      ],
+      "from": [5, 108],
+      "to": [5, 122],
       "text": "Drink ye wine.",
       "who": "jeremiah"
     },
     {
       "id": "q3",
-      "from": [
-        6,
-        15
-      ],
-      "to": [
-        6,
-        36
-      ],
+      "from": [6, 15],
+      "to": [6, 36],
       "text": "We will drink no wine",
       "label": "the Rechabites"
     },
     {
       "id": "q4",
-      "from": [
-        6,
-        101
-      ],
-      "to": [
-        11,
-        232
-      ],
+      "from": [6, 101],
+      "to": [11, 232],
       "text": "Ye shall drink no wine, neither ye, nor your sons for ever: Neither shall ye build house, nor sow seed, nor plant vineyard, nor have any: but all your days ye shall dwell in tents; that ye may live many days in the land where ye be strangers. Thus have we obeyed the voice of Jonadab the son of Rechab our father in all that he hath charged us, to drink no wine all our days, we, our wives, our sons, nor our daughters; Nor to build houses for us to dwell in: neither have we vineyard, nor field, nor seed: But we have dwelt in tents, and have obeyed, and done according to all that Jonadab our father commanded us. But it came to pass, when Nebuchadrezzar king of Babylon came up into the land, that we said, Come, and let us go to Jerusalem for fear of the army of the Chaldeans, and for fear of the army of the Syrians: so we dwell at Jerusalem.",
       "label": "the Rechabites"
     },
     {
       "id": "q5",
-      "from": [
-        6,
-        101
-      ],
-      "to": [
-        7,
-        182
-      ],
+      "from": [6, 101],
+      "to": [7, 182],
       "text": "Ye shall drink no wine, neither ye, nor your sons for ever: Neither shall ye build house, nor sow seed, nor plant vineyard, nor have any: but all your days ye shall dwell in tents; that ye may live many days in the land where ye be strangers.",
       "who": "jonadab",
       "within": "q4"
     },
     {
       "id": "q6",
-      "from": [
-        11,
-        94
-      ],
-      "to": [
-        11,
-        205
-      ],
+      "from": [11, 94],
+      "to": [11, 205],
       "text": "Come, and let us go to Jerusalem for fear of the army of the Chaldeans, and for fear of the army of the Syrians",
       "label": "the Rechabites",
       "within": "q4",
@@ -85,55 +49,31 @@
     },
     {
       "id": "q7",
-      "from": [
-        13,
-        0
-      ],
-      "to": [
-        17,
-        301
-      ],
+      "from": [13, 0],
+      "to": [17, 301],
       "text": "Thus saith the LORD of hosts, the God of Israel; Go and tell the men of Judah and the inhabitants of Jerusalem, Will ye not receive instruction to hearken to my words? saith the LORD. The words of Jonadab the son of Rechab, that he commanded his sons not to drink wine, are performed; for unto this day they drink none, but obey their father’s commandment: notwithstanding I have spoken unto you, rising early and speaking; but ye hearkened not unto me. I have sent also unto you all my servants the prophets, rising up early and sending them, saying, Return ye now every man from his evil way, and amend your doings, and go not after other gods to serve them, and ye shall dwell in the land which I have given to you and to your fathers: but ye have not inclined your ear, nor hearkened unto me. Because the sons of Jonadab the son of Rechab have performed the commandment of their father, which he commanded them; but this people hath not hearkened unto me: Therefore thus saith the LORD God of hosts, the God of Israel; Behold, I will bring upon Judah and upon all the inhabitants of Jerusalem all the evil that I have pronounced against them: because I have spoken unto them, but they have not heard; and I have called unto them, but they have not answered.",
       "who": "lord"
     },
     {
       "id": "q8",
-      "from": [
-        13,
-        112
-      ],
-      "to": [
-        13,
-        167
-      ],
+      "from": [13, 112],
+      "to": [13, 167],
       "text": "Will ye not receive instruction to hearken to my words?",
       "who": "lord",
       "within": "q7"
     },
     {
       "id": "q9",
-      "from": [
-        15,
-        98
-      ],
-      "to": [
-        15,
-        283
-      ],
+      "from": [15, 98],
+      "to": [15, 283],
       "text": "Return ye now every man from his evil way, and amend your doings, and go not after other gods to serve them, and ye shall dwell in the land which I have given to you and to your fathers",
       "who": "lord",
       "within": "q7"
     },
     {
       "id": "q10",
-      "from": [
-        17,
-        44
-      ],
-      "to": [
-        17,
-        301
-      ],
+      "from": [17, 44],
+      "to": [17, 301],
       "text": "the God of Israel; Behold, I will bring upon Judah and upon all the inhabitants of Jerusalem all the evil that I have pronounced against them: because I have spoken unto them, but they have not heard; and I have called unto them, but they have not answered.",
       "who": "lord",
       "within": "q7",
@@ -141,27 +81,15 @@
     },
     {
       "id": "q11",
-      "from": [
-        18,
-        52
-      ],
-      "to": [
-        19,
-        134
-      ],
+      "from": [18, 52],
+      "to": [19, 134],
       "text": "Thus saith the LORD of hosts, the God of Israel; Because ye have obeyed the commandment of Jonadab your father, and kept all his precepts, and done according unto all that he hath commanded you: Therefore thus saith the LORD of hosts, the God of Israel; Jonadab the son of Rechab shall not want a man to stand before me for ever.",
       "who": "jeremiah"
     },
     {
       "id": "q12",
-      "from": [
-        18,
-        82
-      ],
-      "to": [
-        19,
-        134
-      ],
+      "from": [18, 82],
+      "to": [19, 134],
       "text": "the God of Israel; Because ye have obeyed the commandment of Jonadab your father, and kept all his precepts, and done according unto all that he hath commanded you: Therefore thus saith the LORD of hosts, the God of Israel; Jonadab the son of Rechab shall not want a man to stand before me for ever.",
       "who": "lord",
       "within": "q11",

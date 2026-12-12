@@ -4,67 +4,37 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        1,
-        48
-      ],
-      "to": [
-        1,
-        162
-      ],
+      "from": [1, 48],
+      "to": [1, 162],
       "text": "Jacob hath taken away all that was our father’s; and of that which was our father’s hath he gotten all this glory.",
       "label": "Laban's sons"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        30
-      ],
-      "to": [
-        3,
-        111
-      ],
+      "from": [3, 30],
+      "to": [3, 111],
       "text": "Return unto the land of thy fathers, and to thy kindred; and I will be with thee.",
       "who": "lord"
     },
     {
       "id": "q3",
-      "from": [
-        5,
-        20
-      ],
-      "to": [
-        13,
-        177
-      ],
+      "from": [5, 20],
+      "to": [13, 177],
       "text": "I see your father’s countenance, that it is not toward me as before; but the God of my father hath been with me. And ye know that with all my power I have served your father. And your father hath deceived me, and changed my wages ten times; but God suffered him not to hurt me. If he said thus, The speckled shall be thy wages; then all the cattle bare speckled: and if he said thus, The ringstraked shall be thy hire; then bare all the cattle ringstraked. Thus God hath taken away the cattle of your father, and given them to me. And it came to pass at the time that the cattle conceived, that I lifted up mine eyes, and saw in a dream, and, behold, the rams which leaped upon the cattle were ringstraked, speckled, and grisled. And the angel of God spake unto me in a dream, saying, Jacob: And I said, Here am I. And he said, Lift up now thine eyes, and see, all the rams which leap upon the cattle are ringstraked, speckled, and grisled: for I have seen all that Laban doeth unto thee. I am the God of Beth-el, where thou anointedst the pillar, and where thou vowedst a vow unto me: now arise, get thee out from this land, and return unto the land of thy kindred.",
       "who": "jacob"
     },
     {
       "id": "q4",
-      "from": [
-        8,
-        17
-      ],
-      "to": [
-        8,
-        48
-      ],
+      "from": [8, 17],
+      "to": [8, 48],
       "text": "The speckled shall be thy wages",
       "who": "laban",
       "within": "q3"
     },
     {
       "id": "q5",
-      "from": [
-        8,
-        106
-      ],
-      "to": [
-        8,
-        139
-      ],
+      "from": [8, 106],
+      "to": [8, 139],
       "text": "The ringstraked shall be thy hire",
       "who": "laban",
       "within": "q3",
@@ -72,241 +42,133 @@
     },
     {
       "id": "q6",
-      "from": [
-        11,
-        55
-      ],
-      "to": [
-        11,
-        60
-      ],
+      "from": [11, 55],
+      "to": [11, 60],
       "text": "Jacob",
       "label": "the angel of God",
       "within": "q3"
     },
     {
       "id": "q7",
-      "from": [
-        11,
-        74
-      ],
-      "to": [
-        11,
-        84
-      ],
+      "from": [11, 74],
+      "to": [11, 84],
       "text": "Here am I.",
       "who": "jacob",
       "within": "q3"
     },
     {
       "id": "q8",
-      "from": [
-        12,
-        13
-      ],
-      "to": [
-        12,
-        35
-      ],
+      "from": [12, 13],
+      "to": [12, 35],
       "text": "Lift up now thine eyes",
       "label": "the angel of God",
       "within": "q3"
     },
     {
       "id": "q9",
-      "from": [
-        12,
-        37
-      ],
-      "to": [
-        13,
-        177
-      ],
+      "from": [12, 37],
+      "to": [13, 177],
       "text": "and see, all the rams which leap upon the cattle are ringstraked, speckled, and grisled: for I have seen all that Laban doeth unto thee. I am the God of Beth-el, where thou anointedst the pillar, and where thou vowedst a vow unto me: now arise, get thee out from this land, and return unto the land of thy kindred.",
       "label": "the angel of God",
       "within": "q3"
     },
     {
       "id": "q10",
-      "from": [
-        14,
-        48
-      ],
-      "to": [
-        16,
-        140
-      ],
+      "from": [14, 48],
+      "to": [16, 140],
       "text": "Is there yet any portion or inheritance for us in our father’s house? Are we not counted of him strangers? for he hath sold us, and hath quite devoured also our money. For all the riches which God hath taken from our father, that is ours, and our children’s: now then, whatsoever God hath said unto thee, do.",
       "label": "Rachel and Leah"
     },
     {
       "id": "q11",
-      "from": [
-        24,
-        73
-      ],
-      "to": [
-        24,
-        131
-      ],
+      "from": [24, 73],
+      "to": [24, 131],
       "text": "Take heed that thou speak not to Jacob either good or bad.",
       "who": "lord"
     },
     {
       "id": "q12",
-      "from": [
-        26,
-        25
-      ],
-      "to": [
-        30,
-        137
-      ],
+      "from": [26, 25],
+      "to": [30, 137],
       "text": "What hast thou done, that thou hast stolen away unawares to me, and carried away my daughters, as captives taken with the sword? Wherefore didst thou flee away secretly, and steal away from me; and didst not tell me, that I might have sent thee away with mirth, and with songs, with tabret, and with harp? And hast not suffered me to kiss my sons and my daughters? thou hast now done foolishly in so doing. It is in the power of my hand to do you hurt: but the God of your father spake unto me yesternight, saying, Take thou heed that thou speak not to Jacob either good or bad. And now, though thou wouldest needs be gone, because thou sore longedst after thy father’s house, yet wherefore hast thou stolen my gods?",
       "who": "laban"
     },
     {
       "id": "q13",
-      "from": [
-        29,
-        108
-      ],
-      "to": [
-        29,
-        171
-      ],
+      "from": [29, 108],
+      "to": [29, 171],
       "text": "Take thou heed that thou speak not to Jacob either good or bad.",
       "who": "lord",
       "within": "q12"
     },
     {
       "id": "q14",
-      "from": [
-        31,
-        38
-      ],
-      "to": [
-        31,
-        58
-      ],
+      "from": [31, 38],
+      "to": [31, 58],
       "text": "Because I was afraid",
       "who": "jacob"
     },
     {
       "id": "q15",
-      "from": [
-        31,
-        72
-      ],
-      "to": [
-        32,
-        133
-      ],
+      "from": [31, 72],
+      "to": [32, 133],
       "text": "Peradventure thou wouldest take by force thy daughters from me. With whomsoever thou findest thy gods, let him not live: before our brethren discern thou what is thine with me, and take it to thee.",
       "who": "jacob"
     },
     {
       "id": "q16",
-      "from": [
-        35,
-        28
-      ],
-      "to": [
-        35,
-        127
-      ],
+      "from": [35, 28],
+      "to": [35, 127],
       "text": "Let it not displease my lord that I cannot rise up before thee; for the custom of women is upon me.",
       "who": "rachel",
       "unsure": true
     },
     {
       "id": "q17",
-      "from": [
-        36,
-        81
-      ],
-      "to": [
-        36,
-        101
-      ],
+      "from": [36, 81],
+      "to": [36, 101],
       "text": "What is my trespass?",
       "who": "jacob"
     },
     {
       "id": "q18",
-      "from": [
-        36,
-        102
-      ],
-      "to": [
-        42,
-        219
-      ],
+      "from": [36, 102],
+      "to": [42, 219],
       "text": "what is my sin, that thou hast so hotly pursued after me? Whereas thou hast searched all my stuff, what hast thou found of all thy household stuff? set it here before my brethren and thy brethren, that they may judge betwixt us both. This twenty years have I been with thee; thy ewes and thy she goats have not cast their young, and the rams of thy flock have I not eaten. That which was torn of beasts I brought not unto thee; I bare the loss of it; of my hand didst thou require it, whether stolen by day, or stolen by night. Thus I was; in the day the drought consumed me, and the frost by night; and my sleep departed from mine eyes. Thus have I been twenty years in thy house; I served thee fourteen years for thy two daughters, and six years for thy cattle: and thou hast changed my wages ten times. Except the God of my father, the God of Abraham, and the fear of Isaac, had been with me, surely thou hadst sent me away now empty. God hath seen mine affliction and the labour of my hands, and rebuked thee yesternight.",
       "who": "jacob"
     },
     {
       "id": "q19",
-      "from": [
-        43,
-        40
-      ],
-      "to": [
-        44,
-        109
-      ],
+      "from": [43, 40],
+      "to": [44, 109],
       "text": "These daughters are my daughters, and these children are my children, and these cattle are my cattle, and all that thou seest is mine: and what can I do this day unto these my daughters, or unto their children which they have born? Now therefore come thou, let us make a covenant, I and thou; and let it be for a witness between me and thee.",
       "who": "laban"
     },
     {
       "id": "q20",
-      "from": [
-        46,
-        34
-      ],
-      "to": [
-        46,
-        47
-      ],
+      "from": [46, 34],
+      "to": [46, 47],
       "text": "Gather stones",
       "who": "jacob"
     },
     {
       "id": "q21",
-      "from": [
-        48,
-        16
-      ],
-      "to": [
-        48,
-        68
-      ],
+      "from": [48, 16],
+      "to": [48, 68],
       "text": "This heap is a witness between me and thee this day.",
       "who": "laban"
     },
     {
       "id": "q22",
-      "from": [
-        49,
-        25
-      ],
-      "to": [
-        50,
-        150
-      ],
+      "from": [49, 25],
+      "to": [50, 150],
       "text": "The LORD watch between me and thee, when we are absent one from another. If thou shalt afflict my daughters, or if thou shalt take other wives beside my daughters, no man is with us; see, God is witness betwixt me and thee.",
       "who": "laban"
     },
     {
       "id": "q23",
-      "from": [
-        51,
-        25
-      ],
-      "to": [
-        53,
-        84
-      ],
+      "from": [51, 25],
+      "to": [53, 84],
       "text": "Behold this heap, and behold this pillar, which I have cast betwixt me and thee; This heap be witness, and this pillar be witness, that I will not pass over this heap to thee, and that thou shalt not pass over this heap and this pillar unto me, for harm. The God of Abraham, and the God of Nahor, the God of their father, judge betwixt us.",
       "who": "laban"
     }

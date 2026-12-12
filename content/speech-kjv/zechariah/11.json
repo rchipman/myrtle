@@ -4,81 +4,45 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        4,
-        28
-      ],
-      "to": [
-        6,
-        246
-      ],
+      "from": [4, 28],
+      "to": [6, 246],
       "text": "Feed the flock of the slaughter; Whose possessors slay them, and hold themselves not guilty: and they that sell them say, Blessed be the LORD; for I am rich: and their own shepherds pity them not. For I will no more pity the inhabitants of the land, saith the LORD: but, lo, I will deliver the men every one into his neighbour’s hand, and into the hand of his king: and they shall smite the land, and out of their hand I will not deliver them.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        5,
-        89
-      ],
-      "to": [
-        5,
-        123
-      ],
+      "from": [5, 89],
+      "to": [5, 123],
       "text": "Blessed be the LORD; for I am rich",
       "label": "those who sell the flock",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        9,
-        13
-      ],
-      "to": [
-        9,
-        166
-      ],
+      "from": [9, 13],
+      "to": [9, 166],
       "text": "I will not feed you: that that dieth, let it die; and that that is to be cut off, let it be cut off; and let the rest eat every one the flesh of another.",
       "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q4",
-      "from": [
-        12,
-        22
-      ],
-      "to": [
-        12,
-        78
-      ],
+      "from": [12, 22],
+      "to": [12, 78],
       "text": "If ye think good, give me my price; and if not, forbear.",
       "who": "zechariah-ezra-5-1",
       "unsure": true
     },
     {
       "id": "q5",
-      "from": [
-        13,
-        27
-      ],
-      "to": [
-        13,
-        50
-      ],
+      "from": [13, 27],
+      "to": [13, 50],
       "text": "Cast it unto the potter",
       "who": "lord"
     },
     {
       "id": "q6",
-      "from": [
-        15,
-        27
-      ],
-      "to": [
-        17,
-        183
-      ],
+      "from": [15, 27],
+      "to": [17, 183],
       "text": "Take unto thee yet the instruments of a foolish shepherd. For, lo, I will raise up a shepherd in the land, which shall not visit those that be cut off, neither shall seek the young one, nor heal that that is broken, nor feed that that standeth still: but he shall eat the flesh of the fat, and tear their claws in pieces. Woe to the idol shepherd that leaveth the flock! the sword shall be upon his arm, and upon his right eye: his arm shall be clean dried up, and his right eye shall be utterly darkened.",
       "who": "lord"
     }

@@ -4,228 +4,126 @@
   "quotes": [
     {
       "id": "q1",
-      "from": [
-        2,
-        0
-      ],
-      "to": [
-        6,
-        268
-      ],
+      "from": [2, 0],
+      "to": [6, 268],
       "text": "The LORD hath been sore displeased with your fathers. Therefore say thou unto them, Thus saith the LORD of hosts; Turn ye unto me, saith the LORD of hosts, and I will turn unto you, saith the LORD of hosts. Be ye not as your fathers, unto whom the former prophets have cried, saying, Thus saith the LORD of hosts; Turn ye now from your evil ways, and from your evil doings: but they did not hear, nor hearken unto me, saith the LORD. Your fathers, where are they? and the prophets, do they live for ever? But my words and my statutes, which I commanded my servants the prophets, did they not take hold of your fathers? and they returned and said, Like as the LORD of hosts thought to do unto us, according to our ways, and according to our doings, so hath he dealt with us.",
       "who": "lord"
     },
     {
       "id": "q2",
-      "from": [
-        3,
-        102
-      ],
-      "to": [
-        3,
-        152
-      ],
+      "from": [3, 102],
+      "to": [3, 152],
       "text": "and I will turn unto you, saith the LORD of hosts.",
       "who": "lord",
       "within": "q1"
     },
     {
       "id": "q3",
-      "from": [
-        4,
-        107
-      ],
-      "to": [
-        4,
-        165
-      ],
+      "from": [4, 107],
+      "to": [4, 165],
       "text": "Turn ye now from your evil ways, and from your evil doings",
       "who": "lord",
       "within": "q1"
     },
     {
       "id": "q4",
-      "from": [
-        6,
-        142
-      ],
-      "to": [
-        6,
-        268
-      ],
+      "from": [6, 142],
+      "to": [6, 268],
       "text": "Like as the LORD of hosts thought to do unto us, according to our ways, and according to our doings, so hath he dealt with us.",
       "label": "your fathers",
       "within": "q1"
     },
     {
       "id": "q5",
-      "from": [
-        9,
-        13
-      ],
-      "to": [
-        9,
-        39
-      ],
+      "from": [9, 13],
+      "to": [9, 39],
       "text": "O my lord, what are these?",
       "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q6",
-      "from": [
-        9,
-        88
-      ],
-      "to": [
-        9,
-        119
-      ],
+      "from": [9, 88],
+      "to": [9, 119],
       "text": "I will shew thee what these be.",
       "label": "the interpreting angel"
     },
     {
       "id": "q7",
-      "from": [
-        10,
-        65
-      ],
-      "to": [
-        10,
-        141
-      ],
+      "from": [10, 65],
+      "to": [10, 141],
       "text": "These are they whom the LORD hath sent to walk to and fro through the earth.",
       "label": "the angel of the LORD"
     },
     {
       "id": "q8",
-      "from": [
-        11,
-        85
-      ],
-      "to": [
-        11,
-        187
-      ],
+      "from": [11, 85],
+      "to": [11, 187],
       "text": "We have walked to and fro through the earth, and, behold, all the earth sitteth still, and is at rest.",
       "label": "the riders"
     },
     {
       "id": "q9",
-      "from": [
-        12,
-        46
-      ],
-      "to": [
-        12,
-        209
-      ],
+      "from": [12, 46],
+      "to": [12, 209],
       "text": "O LORD of hosts, how long wilt thou not have mercy on Jerusalem and on the cities of Judah, against which thou hast had indignation these threescore and ten years?",
       "label": "the angel of the LORD"
     },
     {
       "id": "q10",
-      "from": [
-        14,
-        67
-      ],
-      "to": [
-        17,
-        172
-      ],
+      "from": [14, 67],
+      "to": [17, 172],
       "text": "Thus saith the LORD of hosts; I am jealous for Jerusalem and for Zion with a great jealousy. And I am very sore displeased with the heathen that are at ease: for I was but a little displeased, and they helped forward the affliction. Therefore thus saith the LORD; I am returned to Jerusalem with mercies: my house shall be built in it, saith the LORD of hosts, and a line shall be stretched forth upon Jerusalem. Cry yet, saying, Thus saith the LORD of hosts; My cities through prosperity shall yet be spread abroad; and the LORD shall yet comfort Zion, and shall yet choose Jerusalem.",
       "label": "the interpreting angel"
     },
     {
       "id": "q11",
-      "from": [
-        14,
-        97
-      ],
-      "to": [
-        15,
-        139
-      ],
+      "from": [14, 97],
+      "to": [15, 139],
       "text": "I am jealous for Jerusalem and for Zion with a great jealousy. And I am very sore displeased with the heathen that are at ease: for I was but a little displeased, and they helped forward the affliction.",
       "who": "lord",
       "within": "q10"
     },
     {
       "id": "q12",
-      "from": [
-        16,
-        31
-      ],
-      "to": [
-        16,
-        179
-      ],
+      "from": [16, 31],
+      "to": [16, 179],
       "text": "I am returned to Jerusalem with mercies: my house shall be built in it, saith the LORD of hosts, and a line shall be stretched forth upon Jerusalem.",
       "who": "lord",
       "within": "q10"
     },
     {
       "id": "q13",
-      "from": [
-        17,
-        47
-      ],
-      "to": [
-        17,
-        172
-      ],
+      "from": [17, 47],
+      "to": [17, 172],
       "text": "My cities through prosperity shall yet be spread abroad; and the LORD shall yet comfort Zion, and shall yet choose Jerusalem.",
       "who": "lord",
       "within": "q10"
     },
     {
       "id": "q14",
-      "from": [
-        19,
-        47
-      ],
-      "to": [
-        19,
-        61
-      ],
+      "from": [19, 47],
+      "to": [19, 61],
       "text": "What be these?",
       "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q15",
-      "from": [
-        19,
-        82
-      ],
-      "to": [
-        19,
-        152
-      ],
+      "from": [19, 82],
+      "to": [19, 152],
       "text": "These are the horns which have scattered Judah, Israel, and Jerusalem.",
       "label": "the interpreting angel"
     },
     {
       "id": "q16",
-      "from": [
-        21,
-        13
-      ],
-      "to": [
-        21,
-        35
-      ],
+      "from": [21, 13],
+      "to": [21, 35],
       "text": "What come these to do?",
       "who": "zechariah-ezra-5-1"
     },
     {
       "id": "q17",
-      "from": [
-        21,
-        58
-      ],
-      "to": [
-        21,
-        279
-      ],
+      "from": [21, 58],
+      "to": [21, 279],
       "text": "These are the horns which have scattered Judah, so that no man did lift up his head: but these are come to fray them, to cast out the horns of the Gentiles, which lifted up their horn over the land of Judah to scatter it.",
       "who": "lord"
     }
