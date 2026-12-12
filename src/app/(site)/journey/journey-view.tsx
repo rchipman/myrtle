@@ -49,6 +49,7 @@ import { canonGenre, GENRE_LABEL } from "@/lib/content/read";
 import type { Award } from "@/lib/content/schema";
 import { addDays, localDay, type Day } from "@/lib/progress/dates";
 import { CollectibleCard } from "@/components/progress/collectible-card";
+import { FixedFace } from "@/components/progress/card-face";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import {
   useFetchedJson,
@@ -506,30 +507,40 @@ export type BookCoverArt = {
 };
 
 /** One card in an at-a-glance fan: earned ones in colour, the rest muted. */
-type FanItem = { key: string; got: boolean; face: ReactNode };
+/** `card`: a whole key-idea card (5:7, its own frame), not a 4:5 picture. */
+type FanItem = { key: string; got: boolean; face: ReactNode; card?: boolean };
 
 const FAN_IMG = (got: boolean) =>
   cn("object-cover", !got && "opacity-45 grayscale");
 
-/** Collected cards first, newest on top, then cards still to collect. */
+/**
+ * Collected cards first, newest on top, then cards still to collect: the
+ * real cards in miniature (Rob, 2026-12-11), the uncollected grey and faded
+ * as on the Cards page.
+ */
 function cardFan(earned: CardFaceDisplay[], all: CardFaceDisplay[]) {
   const got = new Set(earned.map((f) => f.idea));
-  return [
-    ...earned.filter((f) => f.image),
-    ...all.filter((f) => f.image && !got.has(f.idea)),
-  ]
+  return [...earned, ...all.filter((f) => !got.has(f.idea))]
     .slice(0, 3)
     .map<FanItem>((f) => ({
       key: f.idea,
       got: got.has(f.idea),
+      card: true,
       face: (
-        <Image
-          src={f.image!.src}
-          alt=""
-          fill
-          sizes="112px"
-          className={FAN_IMG(got.has(f.idea))}
-        />
+        <div
+          inert
+          className={cn(
+            "[&_.animate-bounce]:hidden",
+            !got.has(f.idea) && "opacity-45 grayscale",
+          )}
+        >
+          <FixedFace
+            face={f}
+            width={112}
+            scene={false}
+            className="rounded-lg border-0 shadow-none"
+          />
+        </div>
       ),
     }));
 }
@@ -676,13 +687,22 @@ function Glance({
               return (
                 <span
                   key={it.key}
-                  className="absolute top-0 w-24 overflow-hidden rounded-lg border border-rule bg-surface-raised shadow-raised sm:w-28"
+                  className={cn(
+                    "absolute top-0 overflow-hidden rounded-lg border border-rule bg-surface-raised shadow-raised",
+                    it.card ? "w-28" : "w-24 sm:w-28",
+                  )}
                   style={{
                     transform: `translateX(${d * 34}px) translateY(${Math.abs(d) * 8}px) rotate(${d * 9}deg)`,
                     zIndex: 10 - i,
                   }}
                 >
-                  <span className="relative block aspect-[4/5]">{it.face}</span>
+                  {it.card ? (
+                    it.face
+                  ) : (
+                    <span className="relative block aspect-[4/5]">
+                      {it.face}
+                    </span>
+                  )}
                 </span>
               );
             })}
