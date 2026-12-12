@@ -1,7 +1,14 @@
 "use client";
 
-import { useCallback, useEffect, useId, useRef, useState } from "react";
-import type { CSSProperties, ReactNode } from "react";
+import {
+  cloneElement,
+  useCallback,
+  useEffect,
+  useId,
+  useRef,
+  useState,
+} from "react";
+import type { CSSProperties, ReactElement, ReactNode } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Flower } from "@/components/myrtle/brand";
 import { PAPER, Stamp } from "./stamp";
@@ -318,6 +325,10 @@ const STAMPING = `
   48% { opacity: .95; transform: scale(1.02); filter: blur(.5px) }
   100% { opacity: 1; transform: scale(1); filter: blur(0) }
 }
+@keyframes ps-under {
+  0%, 39% { opacity: 1 }
+  41%, 100% { opacity: 0 }
+}
 @keyframes ps-thud {
   0%, 40% { transform: none }
   44% { transform: translateY(1.5px) }
@@ -327,6 +338,7 @@ const STAMPING = `
   .ps-3d { display: none }
   .ps-ink { animation: ps-fade .6s ease both !important }
   .ps-thud { animation: none !important }
+  .ps-under { animation: ps-fade .6s ease reverse both !important }
 }
 @keyframes ps-fade { from { opacity: 0 } to { opacity: 1 } }
 `;
@@ -338,14 +350,26 @@ function Inking({
 }: {
   id: string;
   on: boolean;
-  children: ReactNode;
+  children: ReactElement<{ id: string; state?: string }>;
 }) {
   return (
     <div
       data-stamp={id}
-      className={on ? "ps-thud" : undefined}
+      className={on ? "ps-thud relative" : undefined}
       style={on ? { animation: `ps-thud ${STAMP_MS}ms both` } : undefined}
     >
+      {/* the empty spot stays until the hand stamp is down over it */}
+      {on && (
+        <div
+          className="ps-under absolute inset-0"
+          style={{ animation: `ps-under ${STAMP_MS}ms both` }}
+        >
+          {cloneElement(children, {
+            id: `${children.props.id}-under`,
+            state: "empty",
+          })}
+        </div>
+      )}
       <div
         className={on ? "ps-ink" : undefined}
         style={
