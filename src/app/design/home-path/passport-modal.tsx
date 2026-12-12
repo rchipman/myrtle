@@ -36,6 +36,21 @@ export function MiniPassport({
     ease: false,
   });
   const [turn, setTurn] = useState(0);
+  const turnRef = useRef(0);
+  /** Leaf by leaf through the pages between, not all at once (Rob, 2026-12-12); returns the time it takes. */
+  const riffle = (to: number, start = 0) => {
+    const from = turnRef.current;
+    const step = to > from ? 1 : -1;
+    const each = reduce() ? 0 : 300;
+    let t = start;
+    for (let k = from + step; step > 0 ? k <= to : k >= to; k += step) {
+      const leaf = k;
+      later(t, () => setTurn(leaf));
+      t += each;
+    }
+    turnRef.current = to;
+    return t - start + (from === to || reduce() ? 0 : 700 - each);
+  };
   const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const later = (ms: number, f: () => void) =>
     timers.current.push(setTimeout(f, ms));
@@ -64,13 +79,13 @@ export function MiniPassport({
     requestAnimationFrame(() =>
       requestAnimationFrame(() => setAt({ t: `scale(${fit()})`, ease: true })),
     );
-    later(reduce() ? 0 : 520, () => setTurn(openAt));
+    turnRef.current = 0;
+    riffle(openAt, reduce() ? 0 : 560);
   };
   const hide = () => {
     if (phase !== "up") return;
     setPhase("down");
-    setTurn(0);
-    const wait = reduce() || turn === 0 ? 0 : 760;
+    const wait = riffle(0);
     later(wait, () => setAt({ t: from(), ease: true }));
     later(wait + 480, () => setPhase("closed"));
   };

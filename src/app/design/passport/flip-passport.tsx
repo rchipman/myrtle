@@ -92,8 +92,11 @@ export function Cover({
   arcs,
   seal,
   fresh,
+  simple = false,
 }: {
   arcs: Arc[];
+  /** Plain, as the small one on the home card: the flower, the name and one foil line, no tracker (Rob, 2026-12-12). */
+  simple?: boolean;
   /** The Scholar seal on its ribbon, once pressed; the cover is unchanged under it. */
   seal: SealTier | null;
   fresh: string | null;
@@ -110,14 +113,16 @@ export function Cover({
         className="relative flex h-full flex-col items-center px-6 pt-7 text-center"
         style={{ color: FOIL }}
       >
-        <p className="font-ui text-[0.6rem] uppercase tracking-[0.32em] opacity-80">
-          Myrtle
-        </p>
+        {!simple && (
+          <p className="font-ui text-[0.6rem] uppercase tracking-[0.32em] opacity-80">
+            Myrtle
+          </p>
+        )}
         <svg
           viewBox="-24 -24 48 48"
-          width={44}
-          height={44}
-          className="mt-2"
+          width={simple ? 70 : 44}
+          height={simple ? 70 : 44}
+          className={simple ? "mt-10" : "mt-2"}
           aria-hidden
         >
           <g
@@ -133,68 +138,82 @@ export function Cover({
           </g>
         </svg>
         <h3
-          className="mt-2 text-[1.35rem] leading-tight tracking-[0.12em]"
+          className={`${simple ? "mt-4 text-[1.9rem]" : "mt-2 text-[1.35rem]"} leading-tight tracking-[0.12em]`}
           style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
         >
           THE WHOLE STORY
         </h3>
-        <p className="font-ui text-[0.6rem] uppercase tracking-[0.3em] opacity-80">
-          Passport
-        </p>
+        {simple ? (
+          <span className="mb-10 mt-auto block h-[6px] w-[9.5rem] overflow-hidden rounded-full bg-[#d4b56a33]">
+            <span
+              className="block h-full rounded-full"
+              style={{ width: `${(total / of) * 100}%`, background: FOIL }}
+            />
+          </span>
+        ) : (
+          <>
+            <p className="font-ui text-[0.6rem] uppercase tracking-[0.3em] opacity-80">
+              Passport
+            </p>
 
-        {/* The tracker: one row per arc, a pip per stop, a small diamond per side stop. */}
-        <ul className="mt-5 w-full space-y-[7px]">
-          {arcs.map((a) => {
-            const c = count(a);
-            return (
-              <li
-                key={a.n}
-                className="grid grid-cols-[1.6rem_1fr_auto] items-center gap-2 text-left"
-              >
-                <span
-                  className="text-right text-[0.7rem]"
-                  style={{
-                    fontFamily: "var(--font-im-fell), Georgia, serif",
-                    opacity: c.got ? 1 : 0.6,
-                  }}
-                >
-                  {a.n}
-                </span>
-                <span className="flex items-center gap-[5px]">
-                  {a.stops.map((x) => (
-                    <span key={x.id} className="flex items-center gap-[3px]">
-                      <span
-                        className="block size-[9px] rounded-full border"
-                        style={{
-                          borderColor: FOIL,
-                          background: x.got ? FOIL : "transparent",
-                          opacity: x.got ? 1 : 0.55,
-                        }}
-                      />
-                      {(x.side ?? []).map((y) => (
+            {/* The tracker: one row per arc, a pip per stop, a small diamond per side stop. */}
+            <ul className="mt-5 w-full space-y-[7px]">
+              {arcs.map((a) => {
+                const c = count(a);
+                return (
+                  <li
+                    key={a.n}
+                    className="grid grid-cols-[1.6rem_1fr_auto] items-center gap-2 text-left"
+                  >
+                    <span
+                      className="text-right text-[0.7rem]"
+                      style={{
+                        fontFamily: "var(--font-im-fell), Georgia, serif",
+                        opacity: c.got ? 1 : 0.6,
+                      }}
+                    >
+                      {a.n}
+                    </span>
+                    <span className="flex items-center gap-[5px]">
+                      {a.stops.map((x) => (
                         <span
-                          key={y.id}
-                          className="block size-[6px] rotate-45 border"
-                          style={{
-                            borderColor: FOIL,
-                            background: y.got ? FOIL : "transparent",
-                            opacity: y.got ? 1 : 0.55,
-                          }}
-                        />
+                          key={x.id}
+                          className="flex items-center gap-[3px]"
+                        >
+                          <span
+                            className="block size-[9px] rounded-full border"
+                            style={{
+                              borderColor: FOIL,
+                              background: x.got ? FOIL : "transparent",
+                              opacity: x.got ? 1 : 0.55,
+                            }}
+                          />
+                          {(x.side ?? []).map((y) => (
+                            <span
+                              key={y.id}
+                              className="block size-[6px] rotate-45 border"
+                              style={{
+                                borderColor: FOIL,
+                                background: y.got ? FOIL : "transparent",
+                                opacity: y.got ? 1 : 0.55,
+                              }}
+                            />
+                          ))}
+                        </span>
                       ))}
                     </span>
-                  ))}
-                </span>
-                <span className="font-ui text-[0.58rem] tabular-nums opacity-75">
-                  {c.all ? "✓" : `${c.got}/${c.main}`}
-                </span>
-              </li>
-            );
-          })}
-        </ul>
-        <p className="mt-auto pb-6 font-ui text-[0.6rem] uppercase tracking-[0.2em] opacity-75">
-          {total === of ? "Path complete" : `${total} of ${of} stamps`}
-        </p>
+                    <span className="font-ui text-[0.58rem] tabular-nums opacity-75">
+                      {c.all ? "✓" : `${c.got}/${c.main}`}
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+            <p className="mt-auto pb-6 font-ui text-[0.6rem] uppercase tracking-[0.2em] opacity-75">
+              {total === of ? "Path complete" : `${total} of ${of} stamps`}
+            </p>
+          </>
+        )}
       </div>
       {seal && (
         // Every step stamped and the path test passed: the wax seal set on the
@@ -1051,6 +1070,7 @@ export function FlipPassport({
       arcs={arcs}
       seal={got.has("seal") ? tier : null}
       fresh={fresh}
+      simple={bare}
     />,
     <InsideCover key="inside" />,
     ...arcs.map((a, i) => (
