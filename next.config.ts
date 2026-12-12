@@ -23,6 +23,9 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/generated-art": ["public/art/covers/sketch/**"],
   },
+  // Rob opens the dev server at 127.0.0.1 too; without this its client
+  // scripts are refused there and nothing hydrates (menus, theme, maps).
+  allowedDevOrigins: ["127.0.0.1"],
   // Threads became Paths (Rob, 2026-12-06): one theme, person or place
   // through the Bible, walked step by step.
   redirects() {
