@@ -1,0 +1,80 @@
+{
+  "kind": "place",
+  "id": "kushan-empire",
+  "name": "Kushan Empire",
+  "say": {
+    "respell": "KOO-shahn"
+  },
+  "aliases": ["Kushans", "Kushana"],
+  "placeholder": "king-foreign",
+  "summary": "An empire founded by the Yuezhi people that ruled from Bactria into northern India, from about AD 30 to 375. Its kings backed Buddhism and linked the trade of Rome and China.",
+  "years": {
+    "from": 30,
+    "to": 375
+  },
+  "tags": {},
+  "location": {
+    "lat": 34.01,
+    "lon": 71.58,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Kushan Empire was founded in the 1st century AD by the Yuezhi, a people who had been driven west by the Xiongnu.[^wikipedia-kushan-empire] From Bactria, in what is now Afghanistan and Uzbekistan, its kings ruled south into Pakistan and northern India.[^wikipedia-kushan-empire] They stood on the trade routes between Rome and China, and under them Buddhism spread toward Central Asia and China.[^ebsco-kanishka][^wikipedia-kushan-empire]"
+      ],
+      "period": [
+        "The Yuezhi were pushed west by the Xiongnu between about 176 and 160 BC and settled in Bactria.[^wikipedia-kushan-empire] Kujula Kadphises, chief of the Kushans, brought the other Yuezhi clans under his rule and founded the empire.[^wikipedia-kushan-empire]"
+      ],
+      "height": [
+        "The empire was greatest under Kanishka, who began to reign about AD 127.[^wikipedia-kushan-empire][^ebsco-kanishka] It then reached from the Oxus River in Central Asia to Varanasi on the Ganges.[^ebsco-kanishka] Huvishka ruled from about 150 for some thirty years, and Vasudeva I was the last great king.[^wikipedia-kushan-empire]"
+      ],
+      "capital": [
+        "Under Kanishka the empire had two capitals.[^wikipedia-kushan-empire] One was Purushapura, now Peshawar in Pakistan. The other was Mathura in northern India, used in winter.[^wikipedia-kushan-empire][^ebsco-kanishka] The summer capital was Kapisa, near Bagram in Afghanistan. A hoard of art from as far away as Greece and China was found there.[^wikipedia-kushan-empire]"
+      ],
+      "trade": [
+        "Kushan lands were a vital link in the trade between the Roman Empire and China.[^ebsco-kanishka] The Kushans had dealings with Rome, Persia, Aksum and Han China.[^wikipedia-kushan-empire]"
+      ],
+      "religion": [
+        "Kanishka backed Buddhism, and a great council of Buddhist monks met in his reign.[^ebsco-kanishka] Some of the earliest known images of the Buddha were made in Kushan times, in Gandhara with a Greek and Roman look and at Mathura in an Indian style.[^uw-silkroad-kushan-buddha][^ebsco-kanishka] Kushan coins show more than thirty gods, Greek, Iranian and Indian, and the Buddha himself.[^wikipedia-kushan-empire]"
+      ],
+      "language": [
+        "At first the Kushans wrote in Greek. An inscription found at Rabatak in Afghanistan in 1993 says Kanishka changed the language of government from Greek to Bactrian.[^wikipedia-kushan-empire] Most of what we know comes from inscriptions, coins and the reports of foreign writers.[^wikipedia-kushan-empire]"
+      ],
+      "fall": [
+        "The empire broke apart in the 3rd century.[^wikipedia-kushan-empire] The Sasanian kings of Persia took Bactria in the west, the Gupta Empire took Mathura in the east, and small Kushan kingdoms lingered on in the Punjab.[^wikipedia-kushan-empire]"
+      ]
+    },
+    "hover": {
+      "capital": "Purushapura and Mathura",
+      "gifts": "Early images of the Buddha"
+    },
+    "eras": {
+      "early-church": "Kujula Kadphises founds the empire",
+      "after-the-bible": "Kanishka backs Buddhism"
+    },
+    "stats": {
+      "religion": [
+        {
+          "value": "30+",
+          "label": "gods shown on Kushan coins",
+          "source": "wikipedia-kushan-empire"
+        }
+      ]
+    },
+    "figures": {
+      "religion": {
+        "src": "/art/sheets/kushan-empire/picture.webp",
+        "alt": "Both faces of a small gold coin: on one, a crowned king with a halo, bordered by Greek letters; on the other, a standing god.",
+        "title": "Gold coin of the Kushan king Huvishka, 2nd century AD; Cleveland Museum of Art",
+        "credit": "Cleveland Museum of Art, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_coin_of_the_Kushan_empire,_king_Havishka_-_1999.227_-_Cleveland_Museum_of_Art.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

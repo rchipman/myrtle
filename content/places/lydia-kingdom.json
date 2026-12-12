@@ -1,0 +1,117 @@
+{
+  "kind": "place",
+  "id": "lydia-kingdom",
+  "name": "Lydia",
+  "say": {
+    "respell": "LID-ee-uh"
+  },
+  "placeholder": "king-foreign",
+  "aliases": [
+    "Lydian kingdom",
+    "Kingdom of Lydia",
+    "Lydians",
+    "Maeonia",
+    "Sparda"
+  ],
+  "summary": "A rich kingdom of western Anatolia ruled from Sardis, from about 685 to 546 BC. Its kings made some of the first coins, and its last king, Croesus, lost it to Cyrus of Persia.",
+  "claims": [],
+  "tags": {
+    "passages": ["Rev 3:1-6", "Ezra 1:1"],
+    "people": ["cyrus"],
+    "places": ["sardis"]
+  },
+  "years": {
+    "from": -685,
+    "to": -546
+  },
+  "location": {
+    "lat": 38.49,
+    "lon": 28.04,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Lydia was a rich kingdom in western Anatolia, now Turkey, ruled from the city of Sardis from about 685 to 546 BC. Its kings made some of the first coins in the world, and its last king, Croesus, became a byword for wealth. Cyrus the Great of Persia took Sardis in about 546 BC. Sardis later had one of the seven churches of Revelation."
+      ],
+      "period": [
+        "Gyges, who ruled from about 680 to 644 BC, is the first Lydian king known from records of his own time, and he had dealings with Assyria.[^wikipedia-lydia] Cimmerian raiders sacked Sardis in 644 BC.[^wikipedia-lydia] Alyattes, who ruled from about 635 to 585 BC, fought the Medes until the Battle of the Eclipse in 585 BC.[^wikipedia-lydia]"
+      ],
+      "capital": [
+        "Sardis lies near the village of Sart, about 72 km east of İzmir.[^wikipedia-sardis] Its kings were buried under great earth mounds at Bin Tepe, among the largest in the world.[^wikipedia-lydia] Harvard and Cornell have dug at Sardis since 1958, and found a workshop where gold was refined.[^wikipedia-sardis]"
+      ],
+      "leaders": [
+        "Croesus ruled from about 585 to 546 BC.[^wikipedia-lydia] His wealth gave English the saying \"rich as Croesus\".[^wikipedia-croesus] He paid for much of the Temple of Artemis at Ephesus and sent rich gifts to the Greek oracle at Delphi, among them a gold lion.[^wikipedia-lydia][^wikipedia-croesus] The famous story that the oracle said he would \"destroy a great empire\" if he attacked Persia, and he destroyed his own, is likely legend.[^wikipedia-croesus]"
+      ],
+      "gifts": [
+        "The earliest coins were made of electrum, a natural mix of gold and silver from the Pactolus river at Sardis.[^sardis-expedition-kroll-coins] Ninety-three electrum coins from the late 600s BC were found under the Temple of Artemis at Ephesus.[^sardis-expedition-kroll-coins] Under Alyattes the metal was quietly cut to about 54 percent gold, giving the king a profit of 15 to 20 percent.[^sardis-expedition-kroll-coins]",
+        "Croesus brought in coins of pure gold and pure silver, once Lydian refiners had learned to part the two metals.[^sardis-expedition-kroll-coins][^wikipedia-lydia] The Greek historian Herodotus also said the Lydians opened the first shops.[^wikipedia-lydia]"
+      ],
+      "religion": [
+        "Lydian gods included Artimus, their form of Artemis.[^wikipedia-lydia]"
+      ],
+      "language": [
+        "Lydian was an Indo-European language of Anatolia; about 100 texts survive, and it had died out by the 1st century BC.[^wikipedia-lydia]"
+      ],
+      "fall": [
+        "Cyrus the Great of Persia captured Sardis in about 547 or 546 BC, though some scholars date it later.[^wikipedia-lydia] Lydia became a Persian province, called Sparda.[^wikipedia-lydia] Cyrus kept minting the lion-and-bull coins for about thirty years, until Darius brought in the Persian daric in about 515 BC.[^sardis-expedition-kroll-coins]"
+      ],
+      "survives": [
+        "Sardis passed to the kingdom of Pergamum and, in 133 BC, to Rome.[^wikipedia-lydia] After an earthquake in AD 17, Rome gave 10 million sesterces to rebuild it.[^wikipedia-sardis] It stood at the end of the Persian Royal Road.[^wikipedia-sardis]"
+      ],
+      "israel": [
+        "The same Cyrus who took Sardis later let the exiled Jews go home to rebuild the temple (Ezra 1:1-4).",
+        "Sardis is one of the seven churches addressed in Revelation, where the risen Jesus tells it, \"thou hast a name that thou livest, and art dead\" (Revelation 3:1).[^wikipedia-sardis] A large synagogue at Sardis was in use from the 300s to the 500s AD.[^wikipedia-sardis]"
+      ]
+    },
+    "hover": {
+      "capital": "Sardis, in western Turkey",
+      "gifts": "Some of the first coins"
+    },
+    "eras": {
+      "divided-kingdom": "Gyges founds a rich new dynasty",
+      "exile": "Croesus rules; Cyrus takes Sardis"
+    },
+    "stats": {
+      "gifts": [
+        {
+          "value": "93",
+          "label": "electrum coins found at Ephesus",
+          "source": "sardis-expedition-kroll-coins"
+        },
+        {
+          "value": "8.06 g",
+          "label": "weight of a gold coin of Croesus",
+          "source": "sardis-expedition-kroll-coins"
+        }
+      ],
+      "fall": [
+        {
+          "value": "about 546 BC",
+          "label": "Cyrus captures Sardis",
+          "source": "wikipedia-lydia"
+        }
+      ]
+    },
+    "callouts": {
+      "gifts": {
+        "kind": "did-you-know",
+        "text": "When the Persians took Sardis, pure gold and silver coins of Croesus were buried in the burned debris, where excavators later found them. A jar of 30 gold coins turned up in 1922.[^sardis-expedition-kroll-coins]"
+      }
+    },
+    "figures": {
+      "gifts": {
+        "src": "/art/sheets/lydia-kingdom/picture.webp",
+        "alt": "A small, lumpy oval gold coin on dark cloth: a roaring lion's head and forepaw face a bull's head and leg.",
+        "title": "Gold stater of King Croesus, Sardis, about 560 to 547 BC, British Museum",
+        "credit": "Photo: ArchaiOptix, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lydia_-_king_Kroisos_-_560-547_BC_-_gold_stater_-_foreparts_of_lion_and_bull_-_two_quadrata_incusa_-_London_BM.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

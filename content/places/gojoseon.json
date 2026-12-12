@@ -1,0 +1,99 @@
+{
+  "kind": "place",
+  "id": "gojoseon",
+  "name": "Gojoseon",
+  "say": {
+    "respell": "koh-JOH-sun"
+  },
+  "placeholder": "king-foreign",
+  "aliases": [
+    "Old Joseon",
+    "Ancient Joseon",
+    "Joseon (ancient)",
+    "Wiman Joseon",
+    "Dangun Joseon"
+  ],
+  "summary": "The first known kingdom of Korea, in the north of the peninsula and nearby Manchuria. Legend dates it to 2333 BC; Chinese records name it from about the 600s BC. Han China conquered it in 108 BC.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": []
+  },
+  "years": {
+    "from": -700,
+    "to": -108
+  },
+  "location": {
+    "lat": 39.02,
+    "lon": 125.75,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Gojoseon was the first known kingdom of Korea, in the north of the peninsula and nearby Manchuria. Legend says the god-born king Dangun founded it in 2333 BC, but that story was written down in 1281 AD, and Chinese records first mention the kingdom in about the 600s BC. The Han empire of China conquered it in 108 BC."
+      ],
+      "period": [
+        "The legend of Dangun, son of a heavenly prince and a bear who became a woman, is told in the Samguk yusa, a book of 1281.[^wikipedia-gojoseon] The earliest written mention of Gojoseon is in the Chinese book Guanzi, from about the 600s BC, which calls it an important kingdom.[^archaeology-korea-city-of-daggers] A man named Wiman took power in about 194 BC.[^wikipedia-gojoseon]"
+      ],
+      "capital": [
+        "Its last capital was Wanggeom, long placed near modern Pyongyang.[^archaeology-korea-city-of-daggers] Some scholars argue that its center lay in Liaoning, in China, at least before about 300 BC.[^wikipedia-gojoseon][^archaeology-korea-city-of-daggers]"
+      ],
+      "culture": [
+        "Bronze daggers with a curved, lute-shaped blade, called Liaoning-type daggers, help scholars map Gojoseon's reach.[^archaeology-korea-city-of-daggers][^wikipedia-gojoseon] Korea's Bronze Age also left more than 35,000 dolmens, stone tombs, the largest weighing almost 300 tons.[^libretexts-gojoseon-bronze-age]"
+      ],
+      "government": [
+        "A law code of eight prohibitions protected property.[^wikipedia-gojoseon]"
+      ],
+      "fall": [
+        "Emperor Wu of Han attacked in 109 BC, and after almost a year of war Wanggeom fell in 108 BC.[^wikipedia-gojoseon][^libretexts-gojoseon-bronze-age] Han set up four commanderies to rule the land.[^wikipedia-gojoseon] Later Korean kingdoms, such as Buyeo and Goguryeo, rose in the north.[^wikipedia-gojoseon]"
+      ]
+    },
+    "hover": {
+      "capital": "Wanggeom, perhaps near Pyongyang",
+      "gifts": "Bronze daggers, dolmen tombs"
+    },
+    "eras": {
+      "divided-kingdom": "Named in China's Guanzi book",
+      "exile": "Bronze dagger culture in the north",
+      "return": "A kingdom in Liaoning and Korea"
+    },
+    "stats": {
+      "culture": [
+        {
+          "value": "35,000+",
+          "label": "dolmens in Korea",
+          "source": "libretexts-gojoseon-bronze-age"
+        }
+      ],
+      "fall": [
+        {
+          "value": "108 BC",
+          "label": "Wanggeom falls to the Han empire",
+          "source": "wikipedia-gojoseon"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "When and where was Gojoseon? The 2333 BC founding is legend, first written down over 3,500 years later. Chinese records point to a later start, and scholars still debate whether its heart lay near Pyongyang or in Liaoning, China.[^archaeology-korea-city-of-daggers][^wikipedia-gojoseon]"
+      }
+    },
+    "figures": {
+      "culture": {
+        "src": "/art/sheets/gojoseon/picture.webp",
+        "alt": "A tall dark bronze dagger on a green board; its blade swells in a lute-like curve along a raised spine, and its separate hilt is covered in fine geometric patterns.",
+        "title": "Liaoning-type bronze dagger, National Museum of Korea",
+        "credit": "Photo: Gary Lee Todd, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liaoning-type_bronze_dagger.National_Museum_of_Korea.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

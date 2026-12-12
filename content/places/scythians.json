@@ -1,0 +1,114 @@
+{
+  "kind": "place",
+  "id": "scythians",
+  "name": "Scythians",
+  "say": {
+    "respell": "SITH-ee-unz"
+  },
+  "placeholder": "group-mesopotamian",
+  "aliases": ["Scythia", "Scyths", "Saka", "Ashkenaz"],
+  "summary": "Horse-riding nomads who ruled the grasslands north of the Black Sea from about 800 to 200 BC. Famous for gold work and burial mounds, they raided as far as Egypt in the 600s BC.",
+  "claims": [],
+  "tags": {
+    "passages": ["Col 3:11", "Gen 10:3"],
+    "people": ["paul"],
+    "places": []
+  },
+  "years": {
+    "from": -800,
+    "to": -200
+  },
+  "location": {
+    "lat": 47.5,
+    "lon": 34.5,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Scythians were horse-riding nomads who spoke an Iranian language and ruled the grasslands north of the Black Sea from about 800 to 200 BC. They built few cities but buried their chiefs under huge earth mounds, called kurgans, filled with gold. In the 600s BC their raiders reached Assyria and the borders of Egypt. Paul names them once, in Colossians 3:11."
+      ],
+      "period": [
+        "The Scythians moved west from Central Asia to the steppe north of the Black Sea in the 800s and 700s BC.[^wikipedia-scythians] Their name probably meant \"archers\".[^wikipedia-scythians] Steppe nomads like them left no cities, only burial mounds stretching from Mongolia to the Black Sea.[^natgeo-scythian-gold-kurgan]"
+      ],
+      "height": [
+        "In the 600s BC Scythian armies raided western Asia.[^wikipedia-scythians] Their king Bartatua asked to marry a daughter of Esarhaddon of Assyria in about 672 BC, and under Madyes the Scythians helped Assyria and held power in the region for nearly thirty years.[^wikipedia-scythians]",
+        "Between about 626 and 616 BC they raided through the Levant as far as Egypt's border, where Pharaoh Psamtik I turned them back with gifts.[^wikipedia-scythians] They helped bring down Nineveh in 612 BC, and were pushed out of western Asia by about 600 BC.[^wikipedia-scythians]"
+      ],
+      "capital": [
+        "Their chief center was a large fortified site at Kamianka, in southern Ukraine, used from about the 500s BC to about 200 BC.[^wikipedia-scythians]"
+      ],
+      "army": [
+        "Scythians fought from horseback, and horses made up about 40 percent of their herds.[^wikipedia-scythians] Some women were warriors too.[^wikipedia-scythians] The Persian king Darius I marched against them in 513 BC, but the outcome is unclear.[^wikipedia-scythians]"
+      ],
+      "culture": [
+        "Scythian craftsmen worked in what is called the Animal Style, showing deer, big cats and birds of prey in gold and bronze.[^wikipedia-scythians] Greek goldsmiths also made treasures for Scythian chiefs, such as the great gold chest ornament from the Tovsta Mohyla mound, from the later 300s BC.[^wikipedia-scythians]"
+      ],
+      "religion": [
+        "The Greek historian Herodotus wrote that Scythians breathed in the smoke of burning hemp.[^natgeo-scythian-gold-kurgan][^wikipedia-scythians] In 2013 archaeologists digging a kurgan in Russia's Caucasus found gold vessels, about 2,400 years old, with traces of opium and cannabis inside.[^natgeo-scythian-gold-kurgan]"
+      ],
+      "fall": [
+        "Another Iranian-speaking people, the Sarmatians, took over the steppe in the 200s and 100s BC.[^wikipedia-scythians]"
+      ],
+      "survives": [
+        "The Ossetian language, spoken today in the Caucasus, is the last living descendant of the Scythian family of languages.[^wikipedia-scythians]"
+      ],
+      "israel": [
+        "Paul writes that in Christ all are one, naming the \"Barbarian, Scythian\" among them (Colossians 3:11). Here the Scythian stands for the people Greeks thought most foreign.",
+        "The name Ashkenaz, a grandson of Japheth (Genesis 10:3), probably comes from the Assyrian name for the Scythians, through a one-letter copying slip.[^wikipedia-scythians]"
+      ]
+    },
+    "hover": {
+      "capital": "Kamianka, on the Ukrainian steppe",
+      "gifts": "Animal-style gold, mounted archers"
+    },
+    "eras": {
+      "divided-kingdom": "Raiders reach Egypt's border",
+      "exile": "Masters of the Black Sea steppe",
+      "return": "Darius marches against them"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "about 672 BC",
+          "label": "Bartatua seeks an Assyrian bride",
+          "source": "wikipedia-scythians"
+        }
+      ],
+      "army": [
+        {
+          "value": "40%",
+          "label": "share of horses in their herds",
+          "source": "wikipedia-scythians"
+        }
+      ],
+      "religion": [
+        {
+          "value": "3.2 kg",
+          "label": "of gold vessels from one kurgan",
+          "source": "natgeo-scythian-gold-kurgan"
+        }
+      ]
+    },
+    "callouts": {
+      "culture": {
+        "kind": "look-closer",
+        "text": "Look closer at the gold comb from the Solokha mound, made in the early 300s BC: a rider on a rearing horse and two men on foot fight over a fallen horse, each detail of armour and shield worked in gold.[^wikipedia-scythians]"
+      }
+    },
+    "figures": {
+      "culture": {
+        "src": "/art/sheets/scythians/picture.webp",
+        "alt": "The gold top of a comb: a rider on a rearing horse with a scaly shield, a bearded foot soldier in a helmet and a bare-headed bearded man with a shield fight above a fallen horse.",
+        "title": "Gold comb from the Solokha kurgan, Ukraine, 430 to 390 BC, State Hermitage Museum",
+        "credit": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scythian_gold_comb_with_the_image_of_a_battle_scene,_from_the_Solokha_kurgan,_430-390_BC_(47362587962).jpg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}

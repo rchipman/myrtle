@@ -1,0 +1,81 @@
+{
+  "kind": "place",
+  "id": "satavahana",
+  "name": "Satavahana dynasty",
+  "say": {
+    "respell": "sah-tah-VAH-huh-nuh"
+  },
+  "aliases": ["Satavahanas", "Andhras", "Satavahana Empire"],
+  "placeholder": "king-foreign",
+  "summary": "A dynasty that ruled the Deccan of central India from about the 2nd century BC to about AD 225. It traded with Rome and gave to Buddhist shrines.",
+  "years": {
+    "from": -180,
+    "to": 220
+  },
+  "tags": {},
+  "location": {
+    "lat": 19.48,
+    "lon": 75.38,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Satavahanas were a royal family who ruled the Deccan, the high plateau of central India.[^wikipedia-satavahana-dynasty] Most scholars date their rule from the late 2nd century BC to about AD 225.[^wikipedia-satavahana-dynasty] They grew rich on trade with Rome and gave land and gifts to Buddhist monks as well as to Hindu priests.[^livehistoryindia-cotton-road][^wikipedia-satavahana-dynasty]"
+      ],
+      "period": [
+        "The first king named in their inscriptions is Simuka.[^wikipedia-satavahana-dynasty] Old Hindu writings called the Puranas name the family the Andhras.[^wikipedia-satavahana-dynasty]"
+      ],
+      "height": [
+        "They ruled what are now Andhra Pradesh, Telangana and Maharashtra.[^wikipedia-satavahana-dynasty] At times their lands reached into Gujarat, Madhya Pradesh and Karnataka.[^wikipedia-satavahana-dynasty] The greatest king was Gautamiputra Satakarni, in the early 2nd century AD.[^wikipedia-satavahana-dynasty] His mother, Gautami Balashri, carved an inscription at Nashik. It says he destroyed the Sakas, the Greeks and the Parthians.[^wikipedia-satavahana-dynasty]"
+      ],
+      "capital": [
+        "Their capitals included Pratishthana, now Paithan, and later Amaravati in the east.[^wikipedia-satavahana-dynasty] The Greek geographer Ptolemy names Pratishthana as a royal seat.[^wikipedia-satavahana-dynasty]"
+      ],
+      "trade": [
+        "Rome was their main trading partner.[^livehistoryindia-cotton-road] Cotton cloth from towns such as Paithan and Ter went out through ports like Sopara, Kalyan and Bharuch, and Indian cotton of the 1st century AD has been found at Berenike, an Egyptian port on the Red Sea.[^livehistoryindia-cotton-road] In AD 77 the Roman writer Pliny called India \"the sink of the world's gold\".[^livehistoryindia-cotton-road] An Indian ivory statuette, probably from the Satavahana town of Bhokardan, was found in the ruins of Pompeii.[^wikipedia-satavahana-dynasty]"
+      ],
+      "religion": [
+        "The kings supported the Brahmin priests and held Vedic sacrifices, and they also supported Buddhism.[^wikipedia-satavahana-dynasty] A gateway of the great stupa at Sanchi carries the words \"Gift of Ananda\", foreman of the craftsmen of King Satakarni.[^wikipedia-satavahana-dynasty] Rock-cut halls like the Great Chaitya at Karla, carved about AD 50 to 70 near a trade route, were paid for by traders and kings alike.[^wikipedia-karla-caves]"
+      ],
+      "gifts": [
+        "The Satavahanas were among the first Indian rulers to put their own portraits on their coins.[^wikipedia-satavahana-dynasty] Some of their coins show ships with two masts.[^wikipedia-satavahana-dynasty]"
+      ],
+      "language": [
+        "Their inscriptions are in Prakrit, the official language of the court.[^wikipedia-satavahana-dynasty] One form of it, Maharashtri Prakrit, is an ancestor of Marathi, still spoken in the region today.[^wikipedia-satavahana-dynasty][^wikipedia-satavahana-dynasty]"
+      ],
+      "fall": [
+        "After long wars with the Saka rulers called the Western Satraps, the kingdom weakened.[^wikipedia-satavahana-dynasty][^livehistoryindia-cotton-road] After the last king, Pulumavi IV, about AD 225, it broke into five smaller kingdoms.[^wikipedia-satavahana-dynasty]"
+      ]
+    },
+    "hover": {
+      "capital": "Pratishthana, now Paithan",
+      "gifts": "Coins with royal portraits"
+    },
+    "eras": {
+      "jesus": "Deccan trade with Rome grows",
+      "early-church": "Gautamiputra Satakarni rules",
+      "after-the-bible": "Splits into five realms"
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "When did the Satavahanas begin? Most scholars say the late 2nd century BC. Some, following the Puranas, put the start in the 3rd century BC, but archaeology does not back this up.[^wikipedia-satavahana-dynasty]"
+      }
+    },
+    "figures": {
+      "religion": {
+        "src": "/art/sheets/satavahana/picture.webp",
+        "alt": "A hillside of dark rock with carved cave openings and doorways; visitors stand at a railing in front.",
+        "title": "Karla Caves, Maharashtra, India: Buddhist rock-cut shrines from the 2nd century BC on",
+        "credit": "Photo: Oleg Yunakov, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karla_Caves_-_2025_-_02.jpg",
+        "focus": [0.6, 0.55],
+        "status": "draft"
+      }
+    }
+  }
+}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Fragment } from "react";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import { ArrowRight, BookOpen, MapPin } from "lucide-react";
@@ -24,6 +25,8 @@ import { atlasPowers } from "@/lib/atlas";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { isVisible } from "@/lib/content/load";
 import { eraLines, sheetView } from "@/lib/content/one-sheet-view";
+import { erasDuring } from "@/lib/content/era-door";
+import { formatYears } from "@/lib/world-events";
 import { claimSourceIds } from "@/lib/content/read";
 import type { Entity } from "@/lib/content/schema";
 import {
@@ -271,6 +274,46 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
   const rest = sheet.sections.filter((s) => s.key !== "short");
   const spot = e.kind === "place" ? e.location : undefined;
   const eras = eraLines(e);
+  // a power far from Israel still gets placed in the story: the eras that
+  // ran while it lasted (Rob, 2026-12-12), unless its sheet already says
+  // how it met Israel
+  const years = e.kind === "place" ? e.years : undefined;
+  const during =
+    sheet.type === "power" &&
+    years &&
+    !sheet.sections.some((s) => s.key === "israel")
+      ? erasDuring(years)
+      : [];
+  const duringAfter = rest.some((s) => s.key === "period") ? "period" : "";
+  const meanwhile =
+    during.length > 0 && years ? (
+      <section aria-labelledby="meanwhile" className="mt-8">
+        <h2 id="meanwhile" className={HEADING}>
+          Meanwhile in the Bible&apos;s story
+        </h2>
+        <p className="prose-myrtle">
+          In the same years,{" "}
+          {formatYears(years.from, years.to, true).replace(/^About/, "about")},
+          the Bible&apos;s story ran through{" "}
+          {during.length === 1 ? "this part" : "these parts"}:
+        </p>
+        <ul className="mt-3 space-y-3 font-sans text-sm">
+          {during.map((x) => (
+            <li key={x.id}>
+              {x.href ? (
+                <Link href={x.href} className={LINK}>
+                  {x.label}
+                </Link>
+              ) : (
+                <span className="font-medium">{x.label}</span>
+              )}
+              <span className="text-ink-muted"> · {x.span}</span>
+              {x.dek && <span className="block text-ink-muted">{x.dek}</span>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ) : null;
   const atlas = atlasHref(e, sheet.type);
   // the powers its map can name, each opening its sheet, else its card on
   // the Atlas (Rob, 2026-12-08: "put the power for the era so the user can
@@ -362,7 +405,15 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
     ...(!spot && eras.length > 0
       ? [{ id: "eras", title: "Through the story" }]
       : []),
-    ...rest.map((s) => ({ id: `s-${s.key}`, title: s.title })),
+    ...(meanwhile && !duringAfter
+      ? [{ id: "meanwhile", title: "Meanwhile in the Bible's story" }]
+      : []),
+    ...rest.flatMap((s) => [
+      { id: `s-${s.key}`, title: s.title },
+      ...(meanwhile && s.key === duringAfter
+        ? [{ id: "meanwhile", title: "Meanwhile in the Bible's story" }]
+        : []),
+    ]),
     ...(sheet.loose.length > 0
       ? [
           {
@@ -496,44 +547,45 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
               </section>
             )}
 
+            {!duringAfter && meanwhile}
+
             {rest.map((s) => (
-              <section
-                key={s.key}
-                aria-labelledby={`s-${s.key}`}
-                className="mt-8"
-              >
-                <h2 id={`s-${s.key}`} className={HEADING}>
-                  {s.title}
-                </h2>
-                <SheetStats stats={s.stats} notes={notes} />
-                {s.paragraphs.length > 0 && (
-                  <div className="prose-myrtle">
-                    {s.paragraphs.map((_, i) => (
-                      <p key={i}>{para(s.key)}</p>
-                    ))}
-                  </div>
-                )}
-                {s.callout && (
-                  <SheetCallout kind={s.callout.kind}>
-                    {para(s.key)}
-                  </SheetCallout>
-                )}
-                {s.claims.length > 0 && (
-                  <div className="mt-3 space-y-4">
-                    {s.claims.map((c) => (
-                      <ClaimLine key={c.text} claim={c} notes={notes} />
-                    ))}
-                  </div>
-                )}
-                {s.figure && (
-                  <OutsidePicture
-                    img={s.figure}
-                    sizes="(min-width: 768px) 42rem, 100vw"
-                    aspect="aspect-[16/9]"
-                    className="mt-6"
-                  />
-                )}
-              </section>
+              <Fragment key={s.key}>
+                <section aria-labelledby={`s-${s.key}`} className="mt-8">
+                  <h2 id={`s-${s.key}`} className={HEADING}>
+                    {s.title}
+                  </h2>
+                  <SheetStats stats={s.stats} notes={notes} />
+                  {s.paragraphs.length > 0 && (
+                    <div className="prose-myrtle">
+                      {s.paragraphs.map((_, i) => (
+                        <p key={i}>{para(s.key)}</p>
+                      ))}
+                    </div>
+                  )}
+                  {s.callout && (
+                    <SheetCallout kind={s.callout.kind}>
+                      {para(s.key)}
+                    </SheetCallout>
+                  )}
+                  {s.claims.length > 0 && (
+                    <div className="mt-3 space-y-4">
+                      {s.claims.map((c) => (
+                        <ClaimLine key={c.text} claim={c} notes={notes} />
+                      ))}
+                    </div>
+                  )}
+                  {s.figure && (
+                    <OutsidePicture
+                      img={s.figure}
+                      sizes="(min-width: 768px) 42rem, 100vw"
+                      aspect="aspect-[16/9]"
+                      className="mt-6"
+                    />
+                  )}
+                </section>
+                {s.key === duringAfter && meanwhile}
+              </Fragment>
             ))}
           </ReadingSurface>
 

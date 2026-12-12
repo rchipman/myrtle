@@ -1,0 +1,80 @@
+{
+  "kind": "place",
+  "id": "zapotec",
+  "name": "Zapotec civilization",
+  "say": { "respell": "ZAH-poh-tek" },
+  "aliases": ["Zapotecs", "Zapotec", "Monte Albán"],
+  "placeholder": "king-foreign",
+  "summary": "A people of the Valley of Oaxaca in southern Mexico whose mountaintop capital, Monte Albán, founded about 500 BC, was one of the first cities in Mesoamerica. They had an early writing system.",
+  "years": { "from": -500, "to": 850 },
+  "tags": {},
+  "location": {
+    "lat": 17.04,
+    "lon": -96.77,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Zapotecs lived in the Valley of Oaxaca in southern Mexico.[^wikipedia-zapotec-civilization] About 500 BC they founded Monte Albán on a leveled mountaintop, one of the first cities in Mesoamerica.[^wikipedia-monte-alban] For nearly a thousand years it was the capital of a Zapotec state that ruled much of what is now Oaxaca.[^wikipedia-monte-alban][^wikipedia-zapotec-civilization] The Zapotec peoples of Oaxaca today are their descendants.[^wikipedia-zapotec-civilization]"
+      ],
+      "period": [
+        "Before Monte Albán, the largest town in the valley was San José Mogote.[^wikipedia-monte-alban] About 500 BC a new city rose on hills in the empty land between rival chiefdoms, while San José Mogote shrank; its leaders probably helped found it.[^wikipedia-monte-alban] By about 300 BC some 5,000 people lived there.[^wikipedia-monte-alban]"
+      ],
+      "height": [
+        "By about 100 BC Monte Albán had about 17,000 people, one of the largest cities in Mesoamerica.[^wikipedia-monte-alban] It became the center of a state that pushed beyond the valley by war, alliance and settlement.[^wikipedia-monte-alban] It traded and dealt with distant Teotihuacan.[^wikipedia-monte-alban]"
+      ],
+      "capital": [
+        "Monte Albán stands about 400 meters above the valley floor, near today's Oaxaca City.[^wikipedia-monte-alban] At its heart is the Main Plaza, about 300 by 150 meters, cut level from the mountaintop and once paved in white plaster.[^wikipedia-monte-alban] Temples, palaces and a ball court surround it.[^wikipedia-monte-alban]"
+      ],
+      "government": [
+        "In the middle of the plaza stands Building J, shaped like an arrowhead.[^wikipedia-monte-alban] More than 40 carved stones set in its walls name places; the archaeologist Alfonso Caso read them as a list of towns the city claimed to have conquered.[^wikipedia-monte-alban] As many as fifty such \"conquest\" stones were carved at Monte Albán.[^ebsco-zapotec-civilization]"
+      ],
+      "gifts": [
+        "The Zapotecs had one of the earliest writing systems in Mesoamerica.[^wikipedia-zapotec-civilization] They wrote numbers with bars and dots and kept two calendars, one of them a sacred year of 260 days.[^ebsco-zapotec-civilization]"
+      ],
+      "religion": [
+        "By about 100 BC the Zapotecs had a state religion with full-time priests and temples set apart for worship.[^ebsco-zapotec-civilization]"
+      ],
+      "fall": [
+        "Monte Albán lost its power in the late Classic period, about AD 500 to 750, and was soon largely empty.[^wikipedia-monte-alban] Its people spread out to other towns in the valley, such as Mitla and Zaachila.[^wikipedia-monte-alban] Zapotec kingdoms lasted there, though the Aztecs conquered the valley in 1458, until the Spanish conquest of 1521.[^wikipedia-zapotec-civilization]"
+      ],
+      "today": [
+        "Treasures from Monte Albán's tombs can be seen in museums in Oaxaca City and Mexico City.[^wikipedia-monte-alban] Among them are the riches of Tomb 7, a Zapotec tomb later reused for Mixtec nobles.[^wikipedia-monte-alban]"
+      ]
+    },
+    "hover": {
+      "capital": "Monte Albán, on a leveled mountain",
+      "gifts": "An early writing system"
+    },
+    "eras": {
+      "return": "Monte Albán is founded",
+      "jesus": "Monte Albán rules much of Oaxaca",
+      "early-church": "Monte Albán at its height",
+      "after-the-bible": "Monte Albán is left, about 750"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "17,000",
+          "label": "people at Monte Albán by about 100 BC",
+          "source": "wikipedia-monte-alban"
+        }
+      ]
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/zapotec/picture.webp",
+        "alt": "A wide grassy plaza on a mountaintop, edged by stone platforms and stairways; the arrow-shaped Building J stands in the middle, with hazy mountains behind.",
+        "title": "Main Plaza of Monte Albán, with Building J and the North Platform, Oaxaca, Mexico",
+        "credit": "Photo: Arian Zwegers, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_Alban,_Main_Plaza,_Building_J,_and_the_North_Platform_(20498776500).jpg",
+        "focus": [0.5, 0.55],
+        "status": "draft"
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "kind": "place",
+  "id": "xiongnu",
+  "name": "Xiongnu",
+  "say": {
+    "respell": "SHYUNG-noo"
+  },
+  "aliases": ["Xiongnu Empire", "Hsiung-nu"],
+  "placeholder": "crowd",
+  "summary": "A union of horse-riding peoples on the steppe of what is now Mongolia, from about 209 BC to the 2nd century AD. For a time they held the upper hand over Han China.",
+  "years": {
+    "from": -209,
+    "to": 155
+  },
+  "tags": {},
+  "location": {
+    "lat": 48.35,
+    "lon": 107.53,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Xiongnu were a union of herding peoples on the steppe north of China, centered on what is now Mongolia.[^wikipedia-xiongnu][^libretexts-gustlin-xiongnu] In 209 BC their leader Modu built them into an empire, and for a time they had the upper hand over Han China.[^wikipedia-xiongnu][^uw-silkroad-xiongnu] After long wars with the Han they split, and by the 2nd century AD their power had passed to other peoples.[^wikipedia-xiongnu]"
+      ],
+      "height": [
+        "At its height in the 2nd century BC the Xiongnu realm held Mongolia and parts of Siberia, Kazakhstan, Kyrgyzstan and northern China.[^wikipedia-xiongnu] In 200 BC they surrounded the first Han emperor, Gaozu, at Baideng for seven days.[^wikipedia-xiongnu] Under the treaty that followed, the Han sent a bride and yearly gifts of silk, wine and rice.[^wikipedia-xiongnu][^libretexts-gustlin-xiongnu]"
+      ],
+      "government": [
+        "The supreme ruler was called the chanyu.[^wikipedia-xiongnu] Below him, the realm was split into a left and a right half, each under its own kings, and the leaders met every year at a gathering place called Longcheng.[^wikipedia-xiongnu]"
+      ],
+      "culture": [
+        "The Xiongnu herded horses, cattle and sheep; they did not farm and built no large cities.[^libretexts-gustlin-xiongnu] They fought as mounted archers.[^libretexts-gustlin-xiongnu] Their craftsmen made gold belt buckles shaped like animals.[^libretexts-gustlin-xiongnu]"
+      ],
+      "trade": [
+        "The Xiongnu played a key part in the trade that crossed the steppe.[^uw-silkroad-xiongnu] Their noble tombs at Noin-Ula and elsewhere held Chinese silk, lacquer and mirrors, Roman glass, Greek silver and woven cloth from Persia and Bactria.[^libretexts-gustlin-xiongnu][^uw-silkroad-xiongnu][^wikipedia-xiongnu]"
+      ],
+      "language": [
+        "The Xiongnu left no writing of their own, and their language is unknown.[^wikipedia-xiongnu] Scholars have linked it to Turkic, Iranian, Mongolic or Yeniseian languages, but none of these is proven.[^wikipedia-xiongnu]"
+      ],
+      "fall": [
+        "From 133 BC Emperor Wu of Han made war on the Xiongnu, and in 119 BC his generals drove their court north of the Gobi Desert.[^wikipedia-xiongnu] In 53 BC one chanyu, Huhanye, submitted to the Han.[^wikipedia-xiongnu] About AD 48 the Xiongnu split into a southern and a northern people; in 89 a Han army crushed the northern Xiongnu, and most of them were taken in by a rising people, the Xianbei.[^wikipedia-xiongnu]"
+      ],
+      "survives": [
+        "In the 1920s the explorer Pyotr Kozlov dug Xiongnu tombs at Noin-Ula in Mongolia.[^wikipedia-xiongnu] Among the finds were wool carpets stitched partly with silk thread.[^uw-silkroad-xiongnu]"
+      ]
+    },
+    "hover": {
+      "then": "Steppe rivals of Han China",
+      "capital": "A yearly gathering at Longcheng"
+    },
+    "eras": {
+      "jesus": "Weakened by long wars with Han",
+      "early-church": "The Xiongnu split in two",
+      "after-the-bible": "Absorbed by the Xianbei"
+    },
+    "callouts": {
+      "language": {
+        "kind": "in-dispute",
+        "text": "Were the Xiongnu the ancestors of the Huns who later attacked Rome? Some studies of ancient DNA point to a link, but scholars still debate it.[^wikipedia-xiongnu]"
+      }
+    },
+    "figures": {
+      "trade": {
+        "src": "/art/sheets/xiongnu/picture.webp",
+        "alt": "A worn embroidered wool hanging showing a row of standing men in long coats, a man on horseback, and a fire altar at the right.",
+        "title": "Embroidered woolen hanging from tomb 31 at Noin-Ula, Mongolia, about 1st century AD; probably made in Bactria",
+        "credit": "Photo: Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noin-Ula_carpet_(museum_shot).jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

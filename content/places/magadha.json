@@ -1,0 +1,111 @@
+{
+  "kind": "place",
+  "id": "magadha",
+  "name": "Magadha",
+  "say": {
+    "respell": "MUG-uh-duh"
+  },
+  "placeholder": "king-foreign",
+  "aliases": [
+    "Magadha kingdom",
+    "Kingdom of Magadha",
+    "Nanda Empire",
+    "Haryanka dynasty",
+    "Rajagriha"
+  ],
+  "summary": "A kingdom of the eastern Ganges plain in India, now Bihar. From about 544 BC its kings conquered their neighbors; the Buddha taught there, and the Maurya empire grew from it.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": []
+  },
+  "years": {
+    "from": -545,
+    "to": -321
+  },
+  "location": {
+    "lat": 25.03,
+    "lon": 85.42,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Magadha was a kingdom in the eastern Ganges plain of India, in what is now Bihar. Under strong kings from about 544 BC it swallowed its neighbors and became the leading power of northern India. The Buddha and Mahavira, the great teacher of Jainism, both taught there. Its last kings, the Nandas, fell in about 321 BC, and the Maurya empire grew out of it."
+      ],
+      "period": [
+        "Three dynasties ruled Magadha: the Haryanka, from about 544 to 413 BC, the Shishunaga, from about 413 to 345 BC, and the Nanda, from about 345 to 321 BC.[^wikipedia-magadha] These dates are uncertain, and some scholars place them later.[^wikipedia-magadha]"
+      ],
+      "capital": [
+        "The first capital was Rajagriha, now Rajgir, ringed by five hills.[^inflibnet-rise-of-magadha] A stone wall about 40 km long, built in about 600 to 400 BC, ran around it; tradition says Bimbisara began it and Ajatashatru finished it.[^wikipedia-cyclopean-wall-of-rajgir] Ajatashatru also built a fort on the Ganges, and King Kalashoka later moved the capital there, to Pataliputra.[^inflibnet-rise-of-magadha]"
+      ],
+      "leaders": [
+        "Bimbisara, who ruled from about 544 to 495 BC, took the land of Anga and made marriage alliances; one bride from Kosala brought the region of Kasi as her dowry.[^inflibnet-rise-of-magadha] His son Ajatashatru, who ruled from about 495 to 461 BC, beat Kosala and fought about fifteen years against the Vajji league.[^inflibnet-rise-of-magadha] Mahapadma Nanda was called ekarat, sole ruler.[^inflibnet-rise-of-magadha]"
+      ],
+      "trade": [
+        "Magadha had copper and iron, fertile soil and timber.[^inflibnet-rise-of-magadha] It used punch-marked coins called karshapanas.[^wikipedia-magadha]"
+      ],
+      "religion": [
+        "The Buddha reached enlightenment at Bodh Gaya, in Magadha, and the first Buddhist council met at Rajagriha.[^wikipedia-magadha] Bimbisara and Ajatashatru lived in the time of both the Buddha and Mahavira.[^wikipedia-magadha]"
+      ],
+      "language": [
+        "Magadhi Prakrit, the speech of Magadha, grew into the modern Magahi, Maithili and Bhojpuri languages.[^wikipedia-magadha] Buddhists long identified Pali, the language of their early scriptures, with Magadhi.[^wikipedia-magadha]"
+      ],
+      "army": [
+        "The last Nanda king was known for his wealth and his heavy taxes, and the Greeks called him Agrammes.[^inflibnet-rise-of-magadha] The Roman writer Curtius gave his army as 20,000 horsemen, 200,000 foot soldiers, 2,000 chariots and 3,000 elephants.[^inflibnet-rise-of-magadha] When Alexander crossed the Indus in 326 BC, his tired soldiers soon refused to march further east.[^inflibnet-rise-of-magadha]"
+      ],
+      "fall": [
+        "The Maurya dynasty overthrew the Nandas in about 321 BC, and Magadha became the heart of the Maurya empire.[^wikipedia-magadha]"
+      ]
+    },
+    "hover": {
+      "capital": "Rajagriha, then Pataliputra",
+      "gifts": "Cradle of Buddhism and Jainism"
+    },
+    "eras": {
+      "return": "Haryanka kings rise; Buddha teaches"
+    },
+    "stats": {
+      "capital": [
+        {
+          "value": "about 40 km",
+          "label": "length of the stone wall of Rajgir",
+          "source": "wikipedia-cyclopean-wall-of-rajgir"
+        }
+      ],
+      "army": [
+        {
+          "value": "3,000",
+          "label": "war elephants of the last Nanda king",
+          "source": "inflibnet-rise-of-magadha"
+        },
+        {
+          "value": "326 BC",
+          "label": "Alexander crosses the Indus",
+          "source": "inflibnet-rise-of-magadha"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "The dates of Magadha's early kings are uncertain. The usual dates follow Buddhist tradition, and some scholars place them decades later.[^wikipedia-magadha]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/magadha/picture.webp",
+        "alt": "A low wall of flat stones fitted together runs down a grassy hill, with another stretch on the far slope and a wide green plain under a big blue sky.",
+        "title": "The Cyclopean Wall of Rajgir, around ancient Rajagriha, Bihar, India",
+        "credit": "Photo: Sumitsurai, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyclopean_Wall_-_Rajgir_01.jpg",
+        "focus": [0.5, 0.6],
+        "status": "draft"
+      }
+    }
+  }
+}

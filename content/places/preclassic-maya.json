@@ -1,0 +1,120 @@
+{
+  "kind": "place",
+  "id": "preclassic-maya",
+  "name": "Preclassic Maya",
+  "say": {
+    "respell": "MY-uh"
+  },
+  "placeholder": "king-foreign",
+  "aliases": [
+    "Maya",
+    "Early Maya",
+    "El Mirador",
+    "Kan kingdom",
+    "Mirador Basin"
+  ],
+  "summary": "The first Maya cities, in the forests of Guatemala and Mexico, from about 1000 BC to AD 250. El Mirador raised some of the largest pyramids ever built, and Maya writing began.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": []
+  },
+  "years": {
+    "from": -800,
+    "to": 250
+  },
+  "location": {
+    "lat": 17.76,
+    "lon": -89.92,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Maya of the Preclassic period built the first great cities of the lowland forests of Guatemala and Mexico, from about 1000 BC to AD 250. El Mirador, deep in the forest, had some of the largest pyramids ever raised. Maya writing began in these centuries. Around AD 100 many of these cities were abandoned, for reasons still debated, before the Classic Maya rose."
+      ],
+      "period": [
+        "Scholars divide the Preclassic into the Middle Preclassic, about 1000 to 400 BC, the Late Preclassic, about 400 BC to AD 100, and the Terminal Preclassic, about AD 100 to 250.[^wikipedia-preclassic-maya] Maya farmers were growing crops by about 3000 BC.[^wikipedia-preclassic-maya] Nakbe had the first known Maya ballcourt and raised roads, and Kaminaljuyu, in the Guatemalan highlands, became the first true city-state.[^wikipedia-preclassic-maya]"
+      ],
+      "capital": [
+        "El Mirador, in northern Guatemala, was the capital of a kingdom later called Kan.[^wikipedia-preclassic-maya] Its center covered about 26 km², with thousands of buildings.[^wikipedia-el-mirador] Its La Danta pyramid rises about 72 m and holds about 2.8 million m³ of stone and fill.[^wikipedia-el-mirador]"
+      ],
+      "height": [
+        "A laser survey from the air, published in 2022, found more than 1,000 settlements across about 650 square miles (1,700 km²) around El Mirador, linked by up to 110 miles (177 km) of raised roads.[^phys-org-mirador-lidar] Thirteen of these causeways lead from El Mirador itself, and one runs 12 km to Nakbe.[^wikipedia-el-mirador]"
+      ],
+      "religion": [
+        "In 2001 the archaeologist William Saturno found a buried room at San Bartolo with walls painted in about 100 BC.[^archaeology-san-bartolo-murals] The murals show the maize god, and they tie the rule of the king, the ajaw, to him.[^archaeology-san-bartolo-murals] Giant stucco masks of gods decorated the temples of El Mirador.[^wikipedia-el-mirador]"
+      ],
+      "language": [
+        "The oldest known Maya writing, also from San Bartolo, dates to about 300 to 200 BC.[^snexplores-early-maya-writing] It includes an early sign for ajaw, \"lord\".[^snexplores-early-maya-writing]"
+      ],
+      "fall": [
+        "Around AD 100 many lowland cities declined, and El Mirador was almost abandoned; most sites in its basin were empty by about AD 150.[^wikipedia-preclassic-maya][^wikipedia-el-mirador] Scholars do not agree on why.[^wikipedia-preclassic-maya] Classic Maya civilization followed, from about AD 250.[^wikipedia-preclassic-maya]"
+      ],
+      "survives": [
+        "The archaeologist Richard Hansen has led excavations at El Mirador since 2003.[^wikipedia-el-mirador]"
+      ]
+    },
+    "hover": {
+      "capital": "El Mirador, northern Guatemala",
+      "gifts": "Early writing, giant pyramids"
+    },
+    "eras": {
+      "divided-kingdom": "Nakbe and the first lowland cities",
+      "exile": "Villages grow into city-states",
+      "return": "Late Preclassic cities grow",
+      "jesus": "San Bartolo murals; Mirador strong",
+      "early-church": "El Mirador emptied, about AD 150",
+      "after-the-bible": "Classic Maya rise after AD 250"
+    },
+    "stats": {
+      "capital": [
+        {
+          "value": "72 m",
+          "label": "height of the La Danta pyramid",
+          "source": "wikipedia-el-mirador"
+        },
+        {
+          "value": "26 km²",
+          "label": "civic center of El Mirador",
+          "source": "wikipedia-el-mirador"
+        }
+      ],
+      "height": [
+        {
+          "value": "1,000+",
+          "label": "settlements found by laser survey",
+          "source": "phys-org-mirador-lidar"
+        }
+      ],
+      "language": [
+        {
+          "value": "300-200 BC",
+          "label": "earliest Maya writing, San Bartolo",
+          "source": "snexplores-early-maya-writing"
+        }
+      ]
+    },
+    "callouts": {
+      "fall": {
+        "kind": "in-dispute",
+        "text": "Why did El Mirador and its neighbors empty out around AD 100 to 150? Scholars have no agreed answer.[^wikipedia-preclassic-maya]"
+      }
+    },
+    "figures": {
+      "capital": {
+        "src": "/art/sheets/preclassic-maya/picture.webp",
+        "alt": "Seen from the air, a stepped grey stone pyramid rises out of thick green forest, with trees growing on its terraces and a railed platform on top.",
+        "title": "La Danta pyramid, El Mirador, Petén, Guatemala",
+        "credit": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pir%C3%A1mide_de_la_Danta,_Pet%C3%A9n.jpg",
+        "focus": [0.5, 0.4],
+        "status": "draft"
+      }
+    }
+  }
+}

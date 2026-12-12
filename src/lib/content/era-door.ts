@@ -258,3 +258,25 @@ export function eraDoor(era: EraId) {
 }
 
 export type EraDoor = NonNullable<ReturnType<typeof eraDoor>>;
+
+/**
+ * The parts of the Bible's story that took place while a power lasted, for
+ * its sheet's "Meanwhile in the Bible's story" (Rob, 2026-12-12): each era
+ * whose span meets its years, with the era's span and its one-line dek.
+ */
+export function erasDuring(years: { from: number; to: number }) {
+  return ERAS.flatMap(({ id, label }) => {
+    const y = ERA_YEARS[id];
+    const door = parsed.eras[id];
+    if (!y || y[0] > years.to || y[1] < years.from) return [];
+    return [
+      {
+        id,
+        label,
+        span: eraSpan(id)!,
+        dek: door && isVisible(door) ? door.dek : undefined,
+        href: door && isVisible(door) ? `/eras/${id}` : undefined,
+      },
+    ];
+  });
+}

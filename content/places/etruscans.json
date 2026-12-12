@@ -1,0 +1,116 @@
+{
+  "kind": "place",
+  "id": "etruscans",
+  "name": "Etruscans",
+  "say": {
+    "respell": "ih-TRUS-kunz"
+  },
+  "placeholder": "group-greco-roman",
+  "aliases": [
+    "Etruria",
+    "Etruscan civilization",
+    "Rasenna",
+    "Tyrrhenians",
+    "Tusci"
+  ],
+  "summary": "A people of central Italy, in what is now Tuscany, from before 800 BC. Their rich cities shaped early Rome and gave it kings, before Rome took them over one by one.",
+  "claims": [],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": []
+  },
+  "years": {
+    "from": -800,
+    "to": -100
+  },
+  "location": {
+    "lat": 42.25,
+    "lon": 11.76,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Etruscans lived in central Italy, in what is now Tuscany, from before 800 BC. Their cities grew rich from metals and trade, and for a time Etruscan kings ruled Rome. Rome later took their cities one by one, and they slowly became Romans. Many Roman customs, from the toga to the symbols of power, came from them."
+      ],
+      "period": [
+        "Etruscan civilization lasted from about 900 BC until about 27 BC, and was at its height around 500 BC.[^wikipedia-etruscan-civilization] Most scholars now think the Etruscans were native to Italy, though the Greek historian Herodotus said they came from Lydia; a 2021 DNA study of 48 people supported local roots.[^wikipedia-etruscan-civilization]",
+        "They called themselves Rasenna; the Greeks called them Tyrrhenians, and the Romans Tusci, the root of the name Tuscany.[^wikipedia-etruscan-civilization]"
+      ],
+      "government": [
+        "Twelve leading cities formed a league whose leaders met at a shrine called the Fanum Voltumnae, the Roman historian Livy wrote.[^wikipedia-etruscan-civilization] The last king of Rome, Tarquinius Superbus, was an Etruscan, and the Romans drove him out in 510 BC.[^wikipedia-etruscan-civilization]"
+      ],
+      "religion": [
+        "Their chief gods included Tinia, Uni and Menrva.[^wikipedia-etruscan-civilization] Priests called haruspices read the will of the gods in the livers of sacrificed animals, and a bronze model, the Liver of Piacenza, marks out the gods' regions on it.[^wikipedia-etruscan-civilization]"
+      ],
+      "language": [
+        "About 13,000 Etruscan inscriptions survive, from about 700 BC to AD 50, written in an alphabet borrowed from Greeks of Euboea.[^wikipedia-etruscan-civilization] Gold tablets from Pyrgi carry a dedication in both Etruscan and the Punic language of Carthage.[^wikipedia-etruscan-civilization] The longest text, about 1,400 words, is written on a linen book.[^wikipedia-etruscan-civilization]"
+      ],
+      "culture": [
+        "Etruscan women had more freedom than Greek women, and men and women dined together.[^smarthistory-sarcophagus-of-the-spouses] The Sarcophagus of the Spouses, from about 520 BC, shows a husband and wife reclining together at a banquet.[^smarthistory-sarcophagus-of-the-spouses] It is made of painted terracotta, comes from a cemetery at Cerveteri, and once held cremated remains.[^smarthistory-sarcophagus-of-the-spouses]"
+      ],
+      "trade": [
+        "Etruscans mined iron on the island of Elba and smelted it at Populonia on the mainland.[^wikipedia-etruscan-civilization]"
+      ],
+      "gifts": [
+        "Rome took much from the Etruscans: the toga, gladiator games, the alphabet, roof tiles of baked clay and a style of column.[^ashmolean-italy-before-rome] Roman symbols of power, including the crown, the scepter, the chair of office and the fasces, a bundle of rods, also came from them.[^wikipedia-etruscan-civilization]"
+      ],
+      "fall": [
+        "Rome besieged the Etruscan city of Veii from 406 BC and destroyed it in 396 BC.[^wikipedia-etruscan-civilization] One by one the other cities came under Rome, and in 90 BC the Etruscans were given Roman citizenship.[^wikipedia-etruscan-civilization]"
+      ]
+    },
+    "hover": {
+      "capital": "A league of twelve cities",
+      "gifts": "Toga, alphabet, symbols of power"
+    },
+    "eras": {
+      "divided-kingdom": "Cities grow rich in Tuscany",
+      "exile": "Etruscan kings rule Rome",
+      "return": "Rome drives out its last king"
+    },
+    "stats": {
+      "period": [
+        {
+          "value": "about 500 BC",
+          "label": "height of Etruscan power",
+          "source": "wikipedia-etruscan-civilization"
+        }
+      ],
+      "language": [
+        {
+          "value": "13,000",
+          "label": "Etruscan inscriptions known",
+          "source": "wikipedia-etruscan-civilization"
+        }
+      ],
+      "fall": [
+        {
+          "value": "396 BC",
+          "label": "Rome destroys Veii",
+          "source": "wikipedia-etruscan-civilization"
+        }
+      ]
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "Where did the Etruscans come from? Herodotus said they sailed from Lydia, in Turkey. Most scholars now think they were native to Italy, and a 2021 DNA study found them local.[^wikipedia-etruscan-civilization]"
+      }
+    },
+    "figures": {
+      "culture": {
+        "src": "/art/sheets/etruscans/picture.webp",
+        "alt": "A terracotta couch on carved legs where a smiling man and woman recline on cushions, his arm around her shoulders, her hands raised as if holding something.",
+        "title": "Sarcophagus of the Spouses, Cerveteri, about 520 BC, National Etruscan Museum of Villa Giulia, Rome",
+        "credit": "Photo: Sailko, CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcophagus_of_the_Spouses_from_Villa_Giulia_in_Rome.jpg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}

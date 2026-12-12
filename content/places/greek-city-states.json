@@ -1,0 +1,134 @@
+{
+  "kind": "place",
+  "id": "greek-city-states",
+  "name": "Greek city-states",
+  "say": {
+    "respell": "greek SIT-eez"
+  },
+  "placeholder": "group-greco-roman",
+  "aliases": [
+    "Ancient Greece",
+    "Classical Greece",
+    "Hellas",
+    "Polis",
+    "Poleis",
+    "Greeks",
+    "Athens and Sparta"
+  ],
+  "summary": "Hundreds of small, self-governing Greek cities, from about 800 to 338 BC. Athens, Sparta and Corinth fought Persia and each other, and gave the world democracy, drama and philosophy.",
+  "claims": [],
+  "tags": {
+    "passages": [
+      "Gen 10:2",
+      "Dan 8:21",
+      "Acts 17:16-34",
+      "1Cor 1:2",
+      "1Thess 1:1"
+    ],
+    "people": ["paul"],
+    "places": ["athens", "corinth", "thessalonica"]
+  },
+  "years": {
+    "from": -800,
+    "to": -338
+  },
+  "location": {
+    "lat": 37.97,
+    "lon": 23.73,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "From about 800 BC Greece was made up of hundreds of small, independent city-states, each called a polis. Athens, Sparta, Corinth and the rest often fought each other, but joined together to drive back Persia. Their thinkers, builders and writers shaped Rome and much of the later world. Their freedom ended when Philip II of Macedon won at Chaeronea in 338 BC."
+      ],
+      "period": [
+        "The Archaic period began in about the 700s BC, when Greeks founded colonies from the Black Sea to Spain, Egypt and Libya.[^wikipedia-ancient-greece] Syracuse in Sicily, for example, was founded by Corinth in 733 or 732 BC.[^wikipedia-polis] The Classical period runs from about 480 to 323 BC.[^wikipedia-classical-greece]"
+      ],
+      "government": [
+        "A polis governed itself, and usually had a marketplace, called an agora, temples, walls and its own coins.[^lumen-rise-of-classical-greece] Scholars know of about 1,500 of them, and most were tiny: 60 percent covered 100 km² or less, while Athens covered about 2,500 km².[^wikipedia-polis] Citizenship passed from parents to children; women, foreigners and enslaved people were left out.[^wikipedia-polis]",
+        "In Athens, the reforms of Cleisthenes in 508 or 507 BC laid the ground for democracy.[^lumen-rise-of-classical-greece] Only adult men who were citizens could take part: perhaps 30,000 to 50,000 out of 250,000 to 300,000 people.[^lumen-rise-of-classical-greece]"
+      ],
+      "army": [
+        "Persia conquered the Greek cities of Ionia, on the coast of Turkey, in 547 BC.[^lumen-rise-of-classical-greece] In 490 BC Athens beat a Persian army at Marathon.[^lumen-rise-of-classical-greece] Xerxes of Persia invaded in 480 BC and burned Athens, but the Greeks won at sea at Salamis that year and on land at Plataea in 479 BC.[^wikipedia-classical-greece][^lumen-rise-of-classical-greece]",
+        "Athens then led the Delian League, an alliance against Persia.[^wikipedia-classical-greece] Athens and Sparta later fought the long Peloponnesian War, from 431 to 404 BC, which Sparta won.[^wikipedia-classical-greece]"
+      ],
+      "culture": [
+        "The Parthenon on the Acropolis of Athens was built from 447 to 432 BC as a temple of the goddess Athena.[^wikipedia-parthenon] Comedies were first staged at a festival in Athens in 486 BC.[^wikipedia-ancient-greece] Herodotus, often called the \"father of history\", wrote in the 400s BC.[^wikipedia-ancient-greece]"
+      ],
+      "religion": [
+        "The city-states shared their gods, and by the 500s BC the twelve gods of Olympus were worshipped across the Greek world.[^wikipedia-ancient-greece]"
+      ],
+      "gifts": [
+        "The philosophers Socrates, Plato and Aristotle and the doctor Hippocrates, the \"father of medicine\", came from this world.[^wikipedia-ancient-greece] Greek culture became a foundation for Rome and for the later West.[^wikipedia-ancient-greece]"
+      ],
+      "language": [
+        "After Alexander's conquests, a shared Greek called Koine grew out of the speech of Athens and spread across the East.[^wikipedia-koine-greek] The Septuagint, the Greek translation of the Hebrew Bible, and the New Testament were written in it.[^wikipedia-koine-greek]"
+      ],
+      "fall": [
+        "Philip II of Macedon won the battle of Chaeronea in 338 BC.[^wikipedia-classical-greece] The cities kept their own governments in the League of Corinth, but no longer acted freely.[^wikipedia-ancient-greece] Rome ended Greek independence for good in 146 BC, the year it sacked Corinth.[^wikipedia-ancient-greece]"
+      ],
+      "israel": [
+        "Genesis lists Javan among the sons of Japheth (Genesis 10:2), a name linked with the Ionians, the Greeks of the Aegean coast.[^wikipedia-javan] The \"king of Greece\" in Daniel 8:21 is usually read as Alexander the Great.[^wikipedia-javan]",
+        "Centuries after the city-states lost their freedom, Paul preached in Athens (Acts 17:16-34) and wrote letters to churches in the Greek cities of Corinth and Thessalonica."
+      ]
+    },
+    "hover": {
+      "capital": "Athens, Sparta and hundreds more",
+      "gifts": "Democracy, drama, philosophy"
+    },
+    "eras": {
+      "divided-kingdom": "City-states rise, colonies spread",
+      "exile": "Persia takes the Ionian Greeks",
+      "return": "Persian Wars; Athens at its height"
+    },
+    "stats": {
+      "government": [
+        {
+          "value": "about 1,500",
+          "label": "city-states known to scholars",
+          "source": "wikipedia-polis"
+        }
+      ],
+      "army": [
+        {
+          "value": "490 BC",
+          "label": "Athens defeats Persia at Marathon",
+          "source": "lumen-rise-of-classical-greece"
+        },
+        {
+          "value": "431-404 BC",
+          "label": "the Peloponnesian War",
+          "source": "wikipedia-classical-greece"
+        }
+      ],
+      "culture": [
+        {
+          "value": "447-432 BC",
+          "label": "years the Parthenon was built",
+          "source": "wikipedia-parthenon"
+        }
+      ]
+    },
+    "callouts": {
+      "government": {
+        "kind": "did-you-know",
+        "text": "Each year the Athenians could vote to send one powerful man away from the city for ten years. They called it ostracism.[^lumen-rise-of-classical-greece]"
+      }
+    },
+    "figures": {
+      "culture": {
+        "src": "/art/sheets/greek-city-states/picture.webp",
+        "alt": "The rocky Acropolis hill with tall stone walls, the columns of the Parthenon on top, cranes over one end, and modern rooftops below.",
+        "title": "The Parthenon on the Acropolis of Athens, built 447 to 432 BC",
+        "credit": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acropolis_Parthenon_Athens_Greece.jpg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}

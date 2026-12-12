@@ -1,0 +1,112 @@
+{
+  "kind": "place",
+  "id": "han-dynasty",
+  "name": "Han dynasty",
+  "say": {
+    "respell": "HAHN"
+  },
+  "aliases": ["Han", "Han China", "Western Han", "Eastern Han"],
+  "placeholder": "king-foreign",
+  "summary": "The dynasty that ruled China from about 206 BC to AD 220, from Chang'an and then Luoyang. In its day silk went west on the Silk Road and paper came into wide use.",
+  "years": {
+    "from": -206,
+    "to": 220
+  },
+  "tags": {},
+  "location": {
+    "lat": 34.27,
+    "lon": 108.95,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Han dynasty ruled China for about four hundred years, from about 206 BC to AD 220, with a short break from AD 9 to 23.[^wikipedia-han-dynasty][^asianart-han-intro] Its capital was first Chang'an and then Luoyang.[^asianart-han-intro] Under the Han, silk went west along the Silk Road and paper came into wide use.[^asianart-han-intro] Most people in China still call themselves the Han people, after this dynasty.[^wikipedia-han-dynasty]"
+      ],
+      "period": [
+        "Liu Bang won China's civil war at Gaixia in 202 BC and became Emperor Gaozu.[^wikipedia-han-dynasty] Historians count his dynasty from 206 or 202 BC.[^asianart-han-intro][^wikipedia-han-dynasty] The Western Han lasted until AD 9, when the official Wang Mang took the throne for his own Xin dynasty.[^wikipedia-han-dynasty] A member of the Han family, Liu Xiu, won it back and became Emperor Guangwu in AD 25, beginning the Eastern Han.[^wikipedia-han-dynasty]"
+      ],
+      "height": [
+        "Emperor Wu, who reigned from 141 to 87 BC, pushed the borders far out.[^wikipedia-han-dynasty] His armies fought the Xiongnu from 133 BC, took Nanyue in the south in 111 BC and conquered Gojoseon in Korea in 108 BC.[^wikipedia-han-dynasty] He also brought prized horses from Ferghana in Central Asia.[^asianart-han-intro]",
+        "A census in AD 2, the first taken across the whole empire, counted about 57.7 million people.[^wikipedia-han-dynasty]"
+      ],
+      "capital": [
+        "The Western Han ruled from Chang'an, and the Eastern Han moved the court east to Luoyang in AD 25.[^asianart-han-intro][^wikipedia-han-dynasty] In its last years, from 196 to 220, the court was held at Xuchang.[^wikipedia-han-dynasty]"
+      ],
+      "government": [
+        "The emperor ruled through trained officials.[^asianart-han-intro] Emperor Wu made the teachings of Confucius the state's way of thinking, and officials came to be chosen for their learning in the five Confucian classics.[^wikipedia-han-dynasty][^asianart-han-intro] An Imperial University founded in 124 BC grew to more than 30,000 students by the 2nd century AD.[^wikipedia-han-dynasty] In 117 BC the state took over the making of salt and iron.[^wikipedia-han-dynasty]"
+      ],
+      "army": [
+        "Men were called up for army service at 23, and later at 20.[^wikipedia-han-dynasty] The great danger was the Xiongnu of the northern steppe. In 200 BC they trapped Gaozu at Baideng, and for decades after, the Han sent brides and gifts to keep the peace.[^wikipedia-han-dynasty] Emperor Wu turned to war, and his generals won a great victory at Mobei in 119 BC.[^wikipedia-han-dynasty]"
+      ],
+      "trade": [
+        "In 139 BC Emperor Wu sent the envoy Zhang Qian west; his journeys, which ended in 125 BC, opened the routes later called the Silk Road.[^wikipedia-han-dynasty] Silk was so valuable that it was used to pay taxes, and it reached Rome along these roads.[^asianart-han-intro]",
+        "The Chinese called Rome Daqin. In AD 97 a Han envoy, Gan Ying, set out to find it. He reached the Persian Gulf, but the Parthians told him the sea voyage would take about two years, and he turned back.[^wikipedia-sino-roman-relations] Roman glass has been found in a Han tomb in southern China, and Roman medallions in what is now Vietnam.[^wikipedia-sino-roman-relations]"
+      ],
+      "gifts": [
+        "Paper is a gift of Han China.[^wikipedia-han-dynasty] The court official Cai Lun reported a way of making it from plant fibers such as hemp and bark in AD 105, but older pieces show it was being made about 200 years before.[^gatech-early-papermaking] From China, papermaking later spread to Korea, Japan and Baghdad.[^gatech-early-papermaking]",
+        "Han inventors also made ship rudders, raised-relief maps and an instrument that sensed distant earthquakes, and Han mathematicians worked with negative numbers.[^wikipedia-han-dynasty]"
+      ],
+      "culture": [
+        "The historian Sima Qian, who died about 86 BC, wrote the Records of the Grand Historian, the Shiji.[^wikipedia-han-dynasty] About AD 100 a dictionary, the Shuowen, explained more than 9,000 written characters.[^asianart-han-intro] The silk banner from the tomb of Lady Dai, who died in 168 BC, has survived from the Han.[^asianart-han-intro][^wikipedia-han-dynasty]"
+      ],
+      "religion": [
+        "Han rulers honored Confucian teaching, and families cared for their dead with goods placed in their tombs.[^asianart-han-intro] Buddhism began to reach China in the Eastern Han.[^asianart-han-intro]"
+      ],
+      "fall": [
+        "Peasant uprisings, among them the Yellow Turban rebellion of 184, and a breakdown of government brought the end.[^wikipedia-han-dynasty][^asianart-han-intro] In 220 the warlord Cao Pi took the throne, and China split into the Three Kingdoms.[^wikipedia-han-dynasty]"
+      ],
+      "survives": [
+        "Some Han princes were buried in suits made of jade, like those of Liu Sheng and Dou Wan found at Mancheng.[^asianart-han-intro] Small figures and models called mingqi were placed in tombs for the next life.[^asianart-han-intro]"
+      ],
+      "today": [
+        "Chinese people often still call themselves the Han people, and Chinese characters are called Han characters.[^wikipedia-han-dynasty] The dynasty is remembered as a golden age.[^wikipedia-han-dynasty]"
+      ]
+    },
+    "hover": {
+      "capital": "Chang'an, then Luoyang",
+      "gifts": "Paper, rudders, an earthquake sensor"
+    },
+    "eras": {
+      "jesus": "Wang Mang seizes the Han throne",
+      "early-church": "Eastern Han rules from Luoyang",
+      "after-the-bible": "Han falls in AD 220"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "57.7 million",
+          "label": "people counted in the census of AD 2",
+          "source": "wikipedia-han-dynasty"
+        }
+      ],
+      "government": [
+        {
+          "value": "30,000+",
+          "label": "Imperial University students by the 2nd century",
+          "source": "wikipedia-han-dynasty"
+        }
+      ]
+    },
+    "callouts": {
+      "trade": {
+        "kind": "in-dispute",
+        "text": "Did Rome and Han China ever meet? In AD 166 men who said they came from the Roman ruler Andun reached the Han court with ivory, rhinoceros horn and tortoiseshell. Scholars debate whether Andun was Antoninus Pius or Marcus Aurelius, and several historians think the visitors were merchants, not true envoys.[^wikipedia-sino-roman-relations]"
+      }
+    },
+    "figures": {
+      "survives": {
+        "src": "/art/sheets/han-dynasty/picture.webp",
+        "alt": "A full-length burial suit made of hundreds of small green-grey jade plates joined with gold thread, laid out in a museum case.",
+        "title": "Jade burial suit of Liu Xiu, King of Zhongshan (died 55 BC), Western Han; from Dingxian, Hebei; National Museum of China",
+        "credit": "Photo: Gary Todd, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_Han_Jade_Burial_Suit_-1.jpg",
+        "focus": [0.5, 0.55],
+        "status": "draft"
+      }
+    }
+  }
+}

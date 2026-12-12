@@ -1,0 +1,127 @@
+{
+  "kind": "place",
+  "id": "carthage",
+  "name": "Carthage",
+  "say": {
+    "respell": "KAR-thij"
+  },
+  "placeholder": "group-canaanite",
+  "aliases": [
+    "Qart-Hadasht",
+    "Carthaginians",
+    "Punic Carthage",
+    "Carthaginian Empire"
+  ],
+  "summary": "A Phoenician city in what is now Tunisia, founded from Tyre in about 814 BC. It ruled the trade of the western Mediterranean until Rome destroyed it in 146 BC.",
+  "claims": [],
+  "tags": {
+    "passages": ["1Kgs 5:1"],
+    "people": ["hiram"],
+    "places": ["tyre"]
+  },
+  "years": {
+    "from": -814,
+    "to": -146
+  },
+  "location": {
+    "lat": 36.85,
+    "lon": 10.32,
+    "confidence": "certain",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Carthage was a Phoenician city on the coast of what is now Tunisia, founded by settlers from Tyre in about 814 BC. It grew into the leading sea and trading power of the western Mediterranean for about three hundred years. It fought three long wars with Rome, the Punic Wars, and lost the last in 146 BC, when Rome destroyed the city."
+      ],
+      "period": [
+        "Greek writers dated the founding to 814 or 813 BC and a Roman writer, Justin, to 825 BC; radiocarbon dates point to the last quarter of the 800s BC.[^livius-carthage] Its name, Qart-Hadasht, means \"New City\".[^wikipedia-ancient-carthage][^penn-fragments-of-carthage] Legend says it was founded by Elissa, also called Dido, a princess of Tyre who fled after her brother Pygmalion killed her husband.[^livius-carthage]",
+        "Carthage was independent of Tyre by the middle of the 500s BC, and it led the western Mediterranean for about three centuries.[^wikipedia-ancient-carthage]"
+      ],
+      "height": [
+        "By about 300 BC Carthage held the coast of northwest Africa, southern and eastern Spain, and the islands of Sicily, Sardinia, Corsica, Malta and the Balearics.[^wikipedia-ancient-carthage] By the 200s BC the city may have had about a quarter of a million people, and its empire some 3 to 4 million.[^wikipedia-ancient-carthage]"
+      ],
+      "government": [
+        "Carthage had kings until the 500s BC.[^livius-carthage] After that, two officials called sufetes, or \"judges\", were chosen every year.[^livius-carthage][^wikipedia-ancient-carthage] A council of elders and a court of 104 judges checked their power.[^wikipedia-ancient-carthage] The Greek thinker Aristotle praised the balance of this system.[^wikipedia-ancient-carthage]"
+      ],
+      "religion": [
+        "The chief gods were Baal Hammon and the goddess Tanit, called \"Face of Baal\".[^wikipedia-ancient-carthage] Carthage had sacred burial grounds, called tophets, where the burned remains of infants and young animals were buried under stone markers, and inscriptions there speak of a sacrifice called molk.[^penn-fragments-of-carthage] Whether Carthage sacrificed children is debated: many scholars now think most of these infants died naturally or were stillborn, though that is not certain for every case.[^penn-fragments-of-carthage]"
+      ],
+      "trade": [
+        "Carthage traded gold, silver, ivory, glass, oil, grain, wine and fish products.[^penn-fragments-of-carthage] It held a near monopoly on tin and was the ancient world's largest producer of silver.[^wikipedia-ancient-carthage] Its purple dye could be worth 15 to 20 times its weight in gold.[^wikipedia-ancient-carthage] Its sailor Hanno explored the west coast of Africa.[^wikipedia-ancient-carthage]"
+      ],
+      "army": [
+        "Carthage was above all a sea power, and its round inner harbour, the cothon, could shelter up to 220 warships.[^wikipedia-ancient-carthage] Its general Hannibal invaded Italy in the Second Punic War, from 218 to 201 BC.[^livius-carthage][^wikipedia-ancient-carthage] At Cannae in 216 BC he destroyed a Roman army, with about 60,000 Roman losses.[^wikipedia-ancient-carthage]"
+      ],
+      "fall": [
+        "Carthage fought Rome in three Punic Wars from 264 to 146 BC.[^wikipedia-ancient-carthage] It lost Sicily in the first war, and after the second it had to pay Rome 10,000 talents of silver.[^livius-carthage][^wikipedia-ancient-carthage] In the third war Rome besieged the city, and in 146 BC it destroyed Carthage, killing or enslaving tens of thousands of its people.[^wikipedia-ancient-carthage][^livius-carthage]"
+      ],
+      "survives": [
+        "Rome later built a new Carthage on the site; Augustus refounded it in 29 BC, and it grew into one of the largest cities of the western Roman empire.[^penn-fragments-of-carthage][^wikipedia-ancient-carthage] Augustine wrote that the Punic language was still spoken in North Africa in the 400s AD.[^wikipedia-ancient-carthage] The ruins near Tunis are now a UNESCO World Heritage Site.[^penn-fragments-of-carthage]"
+      ],
+      "israel": [
+        "Carthage is not named in the Bible, but its founders came from Tyre, the Phoenician city whose king Hiram traded with Solomon (1 Kings 5:1-12).[^livius-carthage][^penn-fragments-of-carthage]"
+      ]
+    },
+    "hover": {
+      "capital": "Carthage, near Tunis in Tunisia",
+      "gifts": "Sea trade, silver, tin and purple"
+    },
+    "eras": {
+      "divided-kingdom": "Tyre founds Carthage, about 814 BC",
+      "exile": "Rules the western Mediterranean",
+      "return": "Wars with the Greeks of Sicily"
+    },
+    "stats": {
+      "height": [
+        {
+          "value": "3-4 million",
+          "label": "people in its empire, an estimate",
+          "source": "wikipedia-ancient-carthage"
+        }
+      ],
+      "army": [
+        {
+          "value": "220",
+          "label": "warships the round harbour could hold",
+          "source": "wikipedia-ancient-carthage"
+        },
+        {
+          "value": "216 BC",
+          "label": "Hannibal defeats Rome at Cannae",
+          "source": "wikipedia-ancient-carthage"
+        }
+      ],
+      "fall": [
+        {
+          "value": "146 BC",
+          "label": "Rome destroys Carthage",
+          "source": "wikipedia-ancient-carthage"
+        }
+      ]
+    },
+    "callouts": {
+      "religion": {
+        "kind": "in-dispute",
+        "text": "Did Carthage sacrifice children? Inscriptions in the tophets speak of offerings, and Greek and Roman writers said so. Yet many scholars now think most of the infants buried there died naturally or were stillborn. The question is not settled.[^penn-fragments-of-carthage]"
+      },
+      "trade": {
+        "kind": "did-you-know",
+        "text": "A Carthaginian named Mago wrote a farming handbook in 28 books. After Carthage fell, the Roman Senate ordered it translated into Latin.[^wikipedia-ancient-carthage]"
+      }
+    },
+    "figures": {
+      "army": {
+        "src": "/art/sheets/carthage/picture.webp",
+        "alt": "A calm lagoon seen past green reeds, with a low wooded island and a few ruined stones in the distance under a pale sky.",
+        "title": "The Punic harbours of Carthage, Tunisia; the round island held the naval base",
+        "credit": "Photo: Sharon Hahn Darlin, CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Punic_Ports_(Ports_Puniques)_of_Carthage,_Tunisia_January_2024_-_1.jpg",
+        "focus": [0.5, 0.5],
+        "status": "draft"
+      }
+    }
+  }
+}

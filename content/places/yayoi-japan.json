@@ -1,0 +1,73 @@
+{
+  "kind": "place",
+  "id": "yayoi-japan",
+  "name": "Yayoi Japan",
+  "say": {
+    "respell": "YAH-yoy"
+  },
+  "aliases": ["Yayoi", "Yayoi period", "Yayoi culture", "Wa", "Wo"],
+  "placeholder": "crowd",
+  "summary": "The age when rice farming, bronze and iron came to Japan, from about 300 BC (perhaps much earlier) to the mid-3rd century AD. By its end, Chinese records name the queen Himiko.",
+  "years": {
+    "from": -300,
+    "to": 250
+  },
+  "tags": {},
+  "location": {
+    "lat": 33.32,
+    "lon": 130.38,
+    "confidence": "likely",
+    "sources": []
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "The Yayoi period is the age when farmers growing rice in wet paddy fields spread across Japan.[^wikipedia-yayoi-period] In its later centuries large regional powers rose in western Japan, and by the end of the 2nd century AD they had formed a realm the Chinese called Wa.[^wikipedia-yayoi-period] Its people learned to work bronze and iron, wove hemp and lived in raised houses with thatched roofs.[^wikipedia-yayoi-period] It is named after a district of Tokyo where its pottery was first found.[^wikipedia-yayoi-period]"
+      ],
+      "period": [
+        "The newcomers who brought rice farming came from the Korean Peninsula and lands to the south, and over time they mixed with the Jomon people who already lived in Japan.[^wikipedia-yayoi-period] Together they formed the roots of the Japanese people.[^wikipedia-yayoi-period]"
+      ],
+      "places": [
+        "Yoshinogari, in Saga on the island of Kyushu, was one of the largest Yayoi settlements.[^wikipedia-yoshinogari-site] In its later years a deep outer ditch about 2.5 kilometers long enclosed some 40 hectares, guarded by fences and watchtowers.[^wikipedia-yoshinogari-site] Bronze mirrors from China, bronze daggers and bells, and iron tools have been dug up there.[^wikipedia-yoshinogari-site]"
+      ],
+      "leaders": [
+        "In AD 57 the Han emperor Guangwu gave a gold seal to the \"King of Na of Wa\".[^wikipedia-yayoi-period] A gold seal with those words was found in northern Kyushu in the 1700s.[^wikipedia-yayoi-period]",
+        "A Chinese history of the 3rd century, the Wei Zhi, tells of Queen Himiko.[^wikipedia-yayoi-period] She became ruler of Wa after a civil war. She led as a spiritual figure, and her younger brother ran the government.[^wikipedia-yayoi-period]"
+      ],
+      "religion": [
+        "Yayoi people cast bronze bells called dotaku.[^kyoto-museum-dotaku] Many are decorated with scenes of rice granaries, rice being pounded and deer, and most scholars think they were used in farming rites at sowing and harvest.[^kyoto-museum-dotaku] Most were found buried together on lonely hillsides away from villages.[^kyoto-museum-dotaku]"
+      ],
+      "fall": [
+        "In the mid-3rd century AD the Yayoi period gave way to the Kofun period, named for its great keyhole-shaped burial mounds.[^wikipedia-yayoi-period]"
+      ]
+    },
+    "hover": {
+      "then": "Rice farming comes to Japan",
+      "gifts": "Bronze dotaku bells"
+    },
+    "eras": {
+      "jesus": "Rice villages spread across Japan",
+      "early-church": "Han gives a gold seal to Na, AD 57",
+      "after-the-bible": "Queen Himiko rules Wa"
+    },
+    "callouts": {
+      "period": {
+        "kind": "in-dispute",
+        "text": "When did the Yayoi age begin? It has long been dated to about 300 BC. Radiocarbon dates now put the start as early as the 10th to 8th century BC, but this is still debated.[^wikipedia-yayoi-period] At Yoshinogari, the oldest Yayoi remains date to before 400 BC.[^wikipedia-yoshinogari-site]"
+      }
+    },
+    "figures": {
+      "religion": {
+        "src": "/art/sheets/yayoi-japan/picture.webp",
+        "alt": "A tall bronze bell, green with age, with a flat arched handle on top; bands of spirals, triangles and crosshatching run around its body.",
+        "title": "Bronze bell (dotaku), Yayoi Japan, 200 BC to AD 20; British Museum, London",
+        "credit": "Photo: Daderot, CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bell_(dotaku),_Yayoi_people,_Japan,_200_BC_to_20_AD,_bronze_-_British_Museum_-_DSC01441.jpg",
+        "focus": [0.5, 0.45],
+        "status": "draft"
+      }
+    }
+  }
+}
