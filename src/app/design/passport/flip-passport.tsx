@@ -1016,7 +1016,10 @@ const START = new Set([
 export function FlipPassport({
   bare = false,
   openAt = 0,
+  openTo,
 }: {
+  /** Turn to this spread when it changes (the home card's passport opens and closes this way). */
+  openTo?: number;
   /** Without the mock's demo buttons (finish a step, path test), as in the home card's modal. */
   bare?: boolean;
   /** The spread to open at: 0 the cover, 2 Arc II on the left. */
@@ -1095,6 +1098,9 @@ export function FlipPassport({
     },
     [n],
   );
+  useEffect(() => {
+    if (openTo !== undefined) go(openTo);
+  }, [openTo, go]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -1307,7 +1313,10 @@ export function FlipPassport({
           </div>
         </div>
       </div>
-      <div className="flex items-center gap-3 font-ui text-sm text-ink-muted">
+      <div
+        className="flex items-center gap-3 font-ui text-sm text-ink-muted"
+        hidden={bare}
+      >
         <button
           type="button"
           onClick={() => go(open - 1)}

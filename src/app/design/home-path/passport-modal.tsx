@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import type { CSSProperties } from "react";
 import { X } from "lucide-react";
 import { Flower } from "@/components/myrtle/brand";
@@ -26,21 +27,68 @@ export function MiniPassport({
   /** The spread the modal opens at: the reader's arc. */
   openAt: number;
 }) {
-  const [open, setOpen] = useState(false);
-  const dialog = useRef<HTMLDialogElement>(null);
+  const btn = useRef<HTMLButtonElement>(null);
+  // closed: only the small cover; up: the full cover grown out of it to the
+  // middle of the screen, then opened at the reader's arc; down: the reverse
+  const [phase, setPhase] = useState<"closed" | "up" | "down">("closed");
+  const [at, setAt] = useState<{ t: string; ease: boolean }>({
+    t: "",
+    ease: false,
+  });
+  const [turn, setTurn] = useState(0);
+  const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
+  const later = (ms: number, f: () => void) =>
+    timers.current.push(setTimeout(f, ms));
+  useEffect(() => () => timers.current.forEach(clearTimeout), []);
+
+  /** Where the full cover (260 by 370, centred on screen) sits over the small one. */
+  const from = () => {
+    const m = btn.current!.getBoundingClientRect();
+    const dx = m.left + m.width / 2 - window.innerWidth / 2;
+    const dy = m.top + m.height / 2 - window.innerHeight / 2;
+    return `translate(${dx}px, ${dy}px) scale(${m.width / 260})`;
+  };
+  const fit = () =>
+    Math.min(
+      1,
+      (window.innerWidth - 24) / 520,
+      (window.innerHeight - 96) / 370,
+    );
+  const reduce = () =>
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const show = () => {
+    setTurn(0);
+    setAt({ t: from(), ease: false });
+    setPhase("up");
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => setAt({ t: `scale(${fit()})`, ease: true })),
+    );
+    later(reduce() ? 0 : 520, () => setTurn(openAt));
+  };
+  const hide = () => {
+    if (phase !== "up") return;
+    setPhase("down");
+    setTurn(0);
+    const wait = reduce() || turn === 0 ? 0 : 760;
+    later(wait, () => setAt({ t: from(), ease: true }));
+    later(wait + 480, () => setPhase("closed"));
+  };
 
   useEffect(() => {
-    const d = dialog.current;
-    if (!d) return;
-    if (open && !d.open) d.showModal();
-    if (!open && d.open) d.close();
-  }, [open]);
+    if (phase !== "up") return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && hide();
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
 
   return (
     <>
       <button
         type="button"
-        onClick={() => setOpen(true)}
+        ref={btn}
+        onClick={show}
+        style={{ visibility: phase === "closed" ? "visible" : "hidden" }}
         aria-label={`Open your ${name} passport: ${got} of ${of} stamps`}
         className="group shrink-0 rounded-[3px_7px_7px_3px] transition-transform hover:-translate-y-0.5 hover:-rotate-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
       >
@@ -86,25 +134,44 @@ export function MiniPassport({
         </span>
       </button>
 
-      <dialog
-        ref={dialog}
-        onClose={() => setOpen(false)}
-        onClick={(e) => {
-          if (e.target === dialog.current) setOpen(false);
-        }}
-        aria-label={`Your ${name} passport`}
-        className="m-auto max-h-[92vh] max-w-[min(92vw,44rem)] overflow-auto rounded-lg border border-rule bg-surface p-5 pt-12 shadow-raised backdrop:bg-black/50 backdrop:backdrop-blur-sm"
-      >
-        <button
-          type="button"
-          onClick={() => setOpen(false)}
-          aria-label="Close"
-          className="absolute right-3 top-3 grid size-9 place-items-center rounded-full text-ink-muted hover:bg-surface-raised hover:text-ink"
-        >
-          <X aria-hidden className="size-5" />
-        </button>
-        {open && <FlipPassport bare openAt={openAt} />}
-      </dialog>
+      {phase !== "closed" &&
+        createPortal(
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={`Your ${name} passport`}
+            className="fixed inset-0 z-50 grid place-items-center"
+          >
+            <button
+              type="button"
+              aria-label="Close the passport"
+              onClick={hide}
+              className="absolute inset-0 cursor-default bg-black/55 backdrop-blur-[2px] transition-opacity duration-500"
+              style={{ opacity: phase === "up" && at.ease ? 1 : 0 }}
+            />
+            <div
+              className="relative w-[520px]"
+              style={{
+                transform: at.t,
+                transition: at.ease
+                  ? "transform .48s cubic-bezier(.2,.7,.2,1)"
+                  : "none",
+              }}
+            >
+              <FlipPassport bare openTo={turn} />
+            </div>
+            <button
+              type="button"
+              onClick={hide}
+              aria-label="Close"
+              className="absolute right-4 top-4 grid size-10 place-items-center rounded-full text-white/80 transition-opacity hover:bg-white/10 hover:text-white"
+              style={{ opacity: phase === "up" && at.ease ? 1 : 0 }}
+            >
+              <X aria-hidden className="size-6" />
+            </button>
+          </div>,
+          document.body,
+        )}
     </>
   );
 }

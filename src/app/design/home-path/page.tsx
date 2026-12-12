@@ -339,7 +339,7 @@ export default function HomePathMock() {
 
       <Row
         title="C · A small passport that opens"
-        note="The painting stays. A small, plain cover (the flower, the path's name, one foil line for the stamps so far) sits beside the stamp this step will give you. Click the cover: the whole passport opens in a modal at your arc, to flip through. The reader here is on step 8, as in the passport mock."
+        note="The painting stays. A small, plain cover (the flower, the path's name, one foil line for the stamps so far) sits beside the stamp this step will give you. Click the cover: the full cover grows out of it to the middle of the screen and falls open at your arc, no box around it; flip by clicking a page or with the arrow keys. Esc, the cross or a click outside closes it back into the card. The reader here is on step 8, as in the passport mock."
       >
         <W w="36rem" label="Step 8, home width">
           <Small n={8} />

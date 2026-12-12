@@ -850,7 +850,7 @@ export const DESIGN_MOCKS: {
     title: "Home path card as a passport",
     href: "/design/home-path",
     status: "draft",
-    note: "C, the lead: a small plain passport beside the next stamp, opening in a modal to flip through; A and B were the first tries",
+    note: "C, the lead: a small plain passport beside the next stamp, that grows out of the card and opens to flip through; A and B were the first tries",
     made: "2026-12-12",
   },
   {
