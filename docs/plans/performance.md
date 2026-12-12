@@ -42,6 +42,16 @@ off here as they ship.
       each kind on myrtlebible.org, and note the slowest. Check Vercel usage
       (`vercel billing usage`) every few days while Google crawls. Record the
       numbers here so later steps show their gain.
+      - 2026-12-11, local production build of dev (`next build`, 9 workers,
+        then `next start`, one request at a time): the build took 3 min 25 s.
+        First visit to a page not made ahead of time: book page 2.9 s, scene
+        2.9 to 3.1 s, chapter 3.2 to 3.3 s, glossary person 2.4 s, reference
+        2.3 s. Pages made ahead of time (home, Atlas, era front doors, paths,
+        My Journey, /generated-art): 2 to 30 ms. After the first visit every
+        page came from the cache in 2 to 7 ms (x-nextjs-cache HIT). So the
+        pages made on demand are just over the 2-second target. A chapter
+        page is 890 KB to 1.5 MB of HTML, about 110 KB compressed; two
+        thirds of it is the page's data repeated for the browser.
 - [ ] **2. Find where the time goes.** Profile the slowest pages locally (a
       production build with `next start` and Node's profiler). Likely causes:
       - parsing the big content and data files on every page instead of once;
