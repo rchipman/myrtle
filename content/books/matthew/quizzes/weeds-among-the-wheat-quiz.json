@@ -1,0 +1,64 @@
+{
+  "id": "weeds-among-the-wheat-quiz",
+  "idea": "weeds-among-the-wheat",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Who sowed the weeds among the wheat?",
+      "choices": [
+        "The owner's servants, by mistake",
+        "An enemy, while everyone was asleep",
+        "Birds carrying seed from another field",
+        "A neighbor clearing his own land"
+      ],
+      "answer": 1,
+      "explanation": "While everyone was asleep, his enemy came and sowed weeds among the wheat.",
+      "ref": "Matt 13:25",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did the owner tell his servants not to pull up the weeds?",
+      "choices": [
+        "The weeds would die on their own",
+        "It was the Sabbath",
+        "They might uproot the wheat with them",
+        "He wanted to sell the weeds"
+      ],
+      "answer": 2,
+      "explanation": "If you pull the weeds now, you might uproot the wheat with them.",
+      "ref": "Matt 13:29",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "In Jesus' explanation, what is the harvest?",
+      "choices": [
+        "The end of the age",
+        "The next Passover",
+        "The day the disciples are sent out",
+        "The rebuilding of the temple"
+      ],
+      "answer": 0,
+      "explanation": "The harvest is the end of the age, and the harvesters are angels.",
+      "ref": "Matt 13:39",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What will the righteous do in their Father's kingdom?",
+      "choices": [
+        "Sit on twelve thrones",
+        "Gather the weeds",
+        "Rest in the barn",
+        "Shine like the sun"
+      ],
+      "answer": 3,
+      "explanation": "Then the righteous will shine like the sun in the kingdom of their Father.",
+      "ref": "Matt 13:43",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

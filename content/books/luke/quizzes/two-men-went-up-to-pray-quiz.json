@@ -1,0 +1,59 @@
+{
+  "id": "two-men-went-up-to-pray-quiz",
+  "idea": "two-men-went-up-to-pray",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "To whom did Jesus tell this story?",
+      "choices": [
+        "To the twelve only",
+        "To some who trusted in their own righteousness and looked down on others",
+        "To the tax collectors",
+        "To the crowds at the lake"
+      ],
+      "answer": 1,
+      "explanation": "To some who trusted in their own righteousness and viewed others with contempt, He also told this parable.",
+      "ref": "Luke 18:9",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How often did the Pharisee say he fasted?",
+      "choices": ["Once a year", "Every Sabbath", "Twice a week", "Every day"],
+      "answer": 2,
+      "explanation": "‘I fast twice a week and pay tithes of all that I acquire.’",
+      "ref": "Luke 18:12",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the tax collector pray?",
+      "choices": [
+        "God, have mercy on me, a sinner!",
+        "God, I thank you that I am not like others",
+        "Lord, make me rich",
+        "Lord, teach me to pray"
+      ],
+      "answer": 0,
+      "explanation": "He beat his breast and said, ‘God, have mercy on me, a sinner!’",
+      "ref": "Luke 18:13",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Who went home justified?",
+      "choices": [
+        "The Pharisee",
+        "Both men",
+        "Neither man",
+        "The tax collector"
+      ],
+      "answer": 3,
+      "explanation": "I tell you, this man, rather than the Pharisee, went home justified.",
+      "ref": "Luke 18:14",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

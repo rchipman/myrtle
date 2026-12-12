@@ -1,0 +1,64 @@
+{
+  "id": "the-last-will-be-first-quiz",
+  "idea": "the-last-will-be-first",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What wage did the landowner agree to pay the first workers?",
+      "choices": [
+        "A talent",
+        "A denarius for the day",
+        "Two drachmas",
+        "Half of the harvest"
+      ],
+      "answer": 1,
+      "explanation": "He agreed to pay them a denarius for the day and sent them into his vineyard.",
+      "ref": "Matt 20:2",
+      "page": 2
+    },
+    {
+      "id": "q2",
+      "prompt": "Why were the last workers standing around at the eleventh hour?",
+      "choices": [
+        "They were resting from the heat",
+        "They refused to work",
+        "No one had hired them",
+        "They were waiting for the foreman"
+      ],
+      "answer": 2,
+      "explanation": "‘Because no one has hired us,’ they answered.",
+      "ref": "Matt 20:7",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Who was paid first that evening?",
+      "choices": [
+        "The last ones hired",
+        "The first ones hired",
+        "The foreman",
+        "Those who had worked longest"
+      ],
+      "answer": 0,
+      "explanation": "Call the workers and pay them their wages, starting with the last ones hired and moving on to the first.",
+      "ref": "Matt 20:8",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What did the owner ask the workers who grumbled?",
+      "choices": [
+        "Why did you come so early?",
+        "Will you work tomorrow?",
+        "Who told you to stop?",
+        "Are you envious because I am generous?"
+      ],
+      "answer": 3,
+      "explanation": "Do I not have the right to do as I please with what is mine? Or are you envious because I am generous?",
+      "ref": "Matt 20:15",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

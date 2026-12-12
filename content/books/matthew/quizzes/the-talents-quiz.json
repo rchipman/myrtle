@@ -1,0 +1,64 @@
+{
+  "id": "the-talents-quiz",
+  "idea": "the-talents",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many talents did the master give his three servants?",
+      "choices": [
+        "Ten, five and one",
+        "Five, two and one",
+        "Three each",
+        "Seven, three and one"
+      ],
+      "answer": 1,
+      "explanation": "To one he gave five talents, to another two talents, and to another one talent, each according to his own ability.",
+      "ref": "Matt 25:15",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the servant with one talent do with it?",
+      "choices": [
+        "Traded with it",
+        "Gave it to the poor",
+        "Dug a hole and hid it",
+        "Lent it to a friend"
+      ],
+      "answer": 2,
+      "explanation": "He went off, dug a hole in the ground, and hid his master's money.",
+      "ref": "Matt 25:18",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the master say to the servants who doubled their money?",
+      "choices": [
+        "Well done, good and faithful servant",
+        "Why did you take so long?",
+        "Give it all back to me",
+        "Now share it with the others"
+      ],
+      "answer": 0,
+      "explanation": "‘Well done, good and faithful servant! You have been faithful with a few things; I will put you in charge of many things.’",
+      "ref": "Matt 25:21",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does the master say the third servant should at least have done?",
+      "choices": [
+        "Buried it deeper",
+        "Spent it on a feast",
+        "Given it to the first servant",
+        "Deposited it with the bankers"
+      ],
+      "answer": 3,
+      "explanation": "You should have deposited my money with the bankers, and on my return I would have received it back with interest.",
+      "ref": "Matt 25:27",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

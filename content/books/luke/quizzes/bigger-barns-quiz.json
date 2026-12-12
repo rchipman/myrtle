@@ -1,0 +1,64 @@
+{
+  "id": "bigger-barns-quiz",
+  "idea": "bigger-barns",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did the man in the crowd ask Jesus to do?",
+      "choices": [
+        "Heal his brother",
+        "Tell his brother to divide the inheritance with him",
+        "Bless his harvest",
+        "Settle a debt with a neighbor"
+      ],
+      "answer": 1,
+      "explanation": "“Teacher, tell my brother to divide the inheritance with me.”",
+      "ref": "Luke 12:13",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Jesus said a person's life does not consist in what?",
+      "choices": [
+        "The length of his days",
+        "The work of his hands",
+        "The abundance of his possessions",
+        "The honor of his family"
+      ],
+      "answer": 2,
+      "explanation": "One's life does not consist in the abundance of his possessions.",
+      "ref": "Luke 12:15",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the rich man plan to do with his big crop?",
+      "choices": [
+        "Tear down his barns and build bigger ones",
+        "Give it to the poor",
+        "Sell it in Jerusalem",
+        "Leave the land unplowed"
+      ],
+      "answer": 0,
+      "explanation": "I will tear down my barns and will build bigger ones, and there I will store up all my grain and my goods.",
+      "ref": "Luke 12:18",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did God say to the rich man?",
+      "choices": [
+        "Well done",
+        "Share with your brother",
+        "Build one more barn",
+        "You fool! This very night your life will be required of you"
+      ],
+      "answer": 3,
+      "explanation": "‘You fool! This very night your life will be required of you.’",
+      "ref": "Luke 12:20",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

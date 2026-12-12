@@ -1,0 +1,59 @@
+{
+  "id": "the-unforgiving-servant-quiz",
+  "idea": "the-unforgiving-servant",
+  "book": "matthew",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "How many times did Peter suggest he might forgive his brother?",
+      "choices": ["Three times", "Seven times", "Ten times", "Forty times"],
+      "answer": 1,
+      "explanation": "“Lord, how many times shall I forgive my brother who sins against me? Up to seven times?”",
+      "ref": "Matt 18:21",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "How much did the first servant owe the king?",
+      "choices": [
+        "A hundred denarii",
+        "Two drachmas",
+        "Ten thousand talents",
+        "Thirty pieces of silver"
+      ],
+      "answer": 2,
+      "explanation": "A debtor owing ten thousand talents was brought to him.",
+      "ref": "Matt 18:24",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did the forgiven servant do to the man who owed him a hundred denarii?",
+      "choices": [
+        "Had him thrown into prison",
+        "Forgave him gladly",
+        "Gave him more time",
+        "Took him to the king"
+      ],
+      "answer": 0,
+      "explanation": "He refused. Instead, he went and had the man thrown into prison until he could pay his debt.",
+      "ref": "Matt 18:30",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "How does Jesus end the story?",
+      "choices": [
+        "Forgive seven times and no more",
+        "Pay what you owe",
+        "Do not lend to your brother",
+        "Forgive your brother from your heart"
+      ],
+      "answer": 3,
+      "explanation": "That is how My heavenly Father will treat each of you unless you forgive your brother from your heart.",
+      "ref": "Matt 18:35",
+      "page": 4
+    }
+  ],
+  "status": "draft"
+}

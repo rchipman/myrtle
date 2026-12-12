@@ -2880,6 +2880,26 @@
     "status": "draft"
   },
   {
+    "id": "path-the-parables",
+    "title": "Well done",
+    "kind": "path",
+    "rule": {
+      "type": "path-complete",
+      "path": "the-parables"
+    },
+    "summary": "You heard twelve of the stories Jesus told, from the sower by the lake to the talents on the Mount of Olives.",
+    "meaning": [
+      "Jesus taught in stories from fields, kitchens, vineyards and roads: seed and weeds, a lost coin, a runaway son, a debt, a day's wage. Each one turns an everyday scene into a window on God's kingdom, and many leave the ending for the listener to finish.",
+      "The last of them, told days before the cross, ends with a master's welcome to servants who used what he gave them."
+    ],
+    "quote": {
+      "ref": "Matt 25:21",
+      "translation": "BSB",
+      "text": "His master replied, ‘Well done, good and faithful servant! You have been faithful with a few things; I will put you in charge of many things. Enter into the joy of your master!’"
+    },
+    "status": "draft"
+  },
+  {
     "id": "margin-notes-1",
     "title": "A note in the margin",
     "kind": "marks",

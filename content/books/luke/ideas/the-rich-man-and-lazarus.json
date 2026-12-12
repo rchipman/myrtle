@@ -1,0 +1,123 @@
+{
+  "id": "the-rich-man-and-lazarus",
+  "book": "luke",
+  "arc": "road-to-jerusalem",
+  "order": 5,
+  "title": "The rich man and Lazarus",
+  "body": [
+    "Some Pharisees who love money scoff when Jesus says no one can serve both God and money. He tells them a story. A rich man dresses in purple and fine linen and lives in splendor every day. At his gate lies a beggar named Lazarus, covered with sores, longing for the crumbs from the rich man's table. Even the dogs come and lick his sores.",
+    "Both men die. Angels carry Lazarus to Abraham's side. The rich man is buried, and in Hades, in torment, he looks up and sees Abraham far away with Lazarus beside him. He begs for Lazarus to dip a finger in water and cool his tongue. Abraham answers: in your life you had good things and he had bad things. And **a great chasm** now lies between us that no one can cross.",
+    "Then send Lazarus to my father's house, the rich man begs, to warn my five brothers. They have Moses and the Prophets, Abraham says; let them listen to them. No, father Abraham, but if someone goes to them from the dead, they will repent. If they will not listen to Moses and the Prophets, Abraham replies, they will not be persuaded even if someone rises from the dead."
+  ],
+  "heads": ["A great chasm", "Moses and the Prophets"],
+  "verses": ["Luke 16:19-21", "Luke 16:22-26", "Luke 16:27-31"],
+  "deeper": [
+    "Purple cloth was dyed with a pigment from murex sea snails. It was so costly that purple clothing marked the very rich. Abraham's side, called Abraham's bosom in older translations, was a picture of comfort for the dead; the phrase first appears in Jewish writings of the time. It comes from the way guests reclined close together at a feast.",
+    "Is it a parable or an account of real people? Lazarus is the only character in Jesus' stories to be given a name, and Jerome and others took it as a real event. Many others read it as a parable. Readers also differ on what it teaches about life after death: some see a real picture of comfort and torment just after death, and others think Jesus used familiar Jewish pictures to make a point about wealth and listening.",
+    "The rich man never speaks to Lazarus. Even from far off he asks for him to be sent, like a servant. Abraham's last words leave the brothers, and the reader, with Moses and the Prophets."
+  ],
+  "quotes": [
+    {
+      "ref": "Luke 16:25",
+      "translation": "BSB",
+      "text": "But Abraham answered, ‘Child, remember that during your lifetime you received your good things, while Lazarus received bad things. But now he is comforted here, while you are in agony."
+    },
+    {
+      "ref": "Luke 16:31",
+      "translation": "BSB",
+      "text": "Then Abraham said to him, ‘If they do not listen to Moses and the Prophets, they will not be persuaded even if someone rises from the dead.’”"
+    }
+  ],
+  "whereToRead": ["Luke 16:14-31"],
+  "claims": [
+    {
+      "text": "The Pharisees, who were lovers of money, scoffed at Jesus.",
+      "certainty": "scripture",
+      "refs": ["Luke 16:14"]
+    },
+    {
+      "text": "A rich man dressed in purple and fine linen, and a beggar named Lazarus lay at his gate.",
+      "certainty": "scripture",
+      "refs": ["Luke 16:19-21"]
+    },
+    {
+      "text": "Lazarus was carried by the angels to Abraham's side; the rich man was in torment in Hades.",
+      "certainty": "scripture",
+      "refs": ["Luke 16:22-23"]
+    },
+    {
+      "text": "Abraham said a great chasm was fixed between them.",
+      "certainty": "scripture",
+      "refs": ["Luke 16:26"]
+    },
+    {
+      "text": "Abraham said the brothers have Moses and the Prophets, and would not be persuaded even if someone rose from the dead.",
+      "certainty": "scripture",
+      "refs": ["Luke 16:29-31"]
+    },
+    {
+      "text": "Tyrian purple was made from murex snails and was so expensive that purple textiles became status symbols.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tyrian-purple"]
+    },
+    {
+      "text": "The Bosom of Abraham refers to the place of comfort in the biblical Sheol; the concept first occurs in Jewish papyri of the Second Temple period and occurs only once in the New Testament.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bosom-of-abraham"]
+    },
+    {
+      "text": "The phrase comes from the custom of reclining at a feast.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bosom-of-abraham"]
+    },
+    {
+      "text": "In all other parables Jesus refers to a central character by a description, not a personal name.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rich-man-and-lazarus"]
+    },
+    {
+      "text": "Is the story a parable or an account of a real event?",
+      "certainty": "debated",
+      "sources": ["wikipedia-rich-man-and-lazarus", "barry-parables-cathen"],
+      "positions": [
+        {
+          "label": "A real event",
+          "text": "Jerome and others view it as an actual event that Jesus related; the Catholic Encyclopedia of 1911 notes it has no hidden meaning and so does not strictly fit the definition of a parable.",
+          "sources": ["wikipedia-rich-man-and-lazarus", "barry-parables-cathen"]
+        },
+        {
+          "label": "A parable",
+          "text": "Others read it as a parable that uses the framework of Jewish views of the Bosom of Abraham.",
+          "sources": ["wikipedia-rich-man-and-lazarus"]
+        }
+      ]
+    },
+    {
+      "text": "What does the story teach about life after death?",
+      "certainty": "debated",
+      "sources": ["wikipedia-rich-man-and-lazarus"],
+      "positions": [
+        {
+          "label": "Comfort and torment now",
+          "text": "Many read it as a real picture of comfort and torment just after death.",
+          "sources": ["wikipedia-rich-man-and-lazarus"]
+        },
+        {
+          "label": "Familiar pictures",
+          "text": "Christian mortalists, who hold that the dead sleep until the general judgment, read it as a parable built on Jewish pictures of the afterlife.",
+          "sources": ["wikipedia-rich-man-and-lazarus"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 16:19-31"],
+    "people": ["jesus", "abraham"],
+    "themes": ["law", "righteousness"]
+  },
+  "card": {
+    "summary": "A rich man feasts while a beggar starves at his gate. After death a great chasm lies between them, and Moses and the Prophets were warning enough.",
+    "quote": 1
+  },
+  "status": "draft"
+}

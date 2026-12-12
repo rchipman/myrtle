@@ -1,0 +1,64 @@
+{
+  "id": "the-rich-man-and-lazarus-quiz",
+  "idea": "the-rich-man-and-lazarus",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Lazarus long for at the rich man's gate?",
+      "choices": [
+        "A place to sleep",
+        "The crumbs from the rich man's table",
+        "A new robe",
+        "A doctor for his sores"
+      ],
+      "answer": 1,
+      "explanation": "He was longing to be fed with the crumbs that fell from the rich man's table.",
+      "ref": "Luke 16:21",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where was Lazarus carried when he died?",
+      "choices": [
+        "To the temple",
+        "To his father's house",
+        "By the angels to Abraham's side",
+        "To a tomb in Bethany"
+      ],
+      "answer": 2,
+      "explanation": "The beggar died and was carried by the angels to Abraham's side.",
+      "ref": "Luke 16:22",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Abraham say lay between them?",
+      "choices": [
+        "A great chasm",
+        "A high wall",
+        "A river of fire",
+        "A locked gate"
+      ],
+      "answer": 0,
+      "explanation": "A great chasm has been fixed between us and you.",
+      "ref": "Luke 16:26",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Abraham say the rich man's brothers already had?",
+      "choices": [
+        "Lazarus",
+        "A messenger from the dead",
+        "The temple priests",
+        "Moses and the Prophets"
+      ],
+      "answer": 3,
+      "explanation": "‘They have Moses and the Prophets; let your brothers listen to them.’",
+      "ref": "Luke 16:29",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

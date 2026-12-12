@@ -1,0 +1,64 @@
+{
+  "id": "a-sheep-and-a-coin-quiz",
+  "idea": "a-sheep-and-a-coin",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did the Pharisees and scribes grumble about Jesus?",
+      "choices": [
+        "He healed on the Sabbath",
+        "He welcomed sinners and ate with them",
+        "He taught in a boat",
+        "He would not pay the temple tax"
+      ],
+      "answer": 1,
+      "explanation": "“This man welcomes sinners and eats with them.”",
+      "ref": "Luke 15:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the shepherd do when he finds the lost sheep?",
+      "choices": [
+        "Ties it to a post",
+        "Sells it at market",
+        "Joyfully puts it on his shoulders",
+        "Leaves it with the others"
+      ],
+      "answer": 2,
+      "explanation": "When he finds it, he joyfully puts it on his shoulders.",
+      "ref": "Luke 15:5",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What does the woman do to find her lost coin?",
+      "choices": [
+        "Lights a lamp and sweeps the house",
+        "Asks her neighbors to look",
+        "Waits for morning",
+        "Borrows another coin"
+      ],
+      "answer": 0,
+      "explanation": "She lights a lamp, sweeps her house, and searches carefully until she finds it.",
+      "ref": "Luke 15:8",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Jesus say happens over one sinner who repents?",
+      "choices": [
+        "The angels are silent",
+        "The temple bells ring",
+        "A feast is held in Jerusalem",
+        "There is joy in the presence of God's angels"
+      ],
+      "answer": 3,
+      "explanation": "There is joy in the presence of God's angels over one sinner who repents.",
+      "ref": "Luke 15:10",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

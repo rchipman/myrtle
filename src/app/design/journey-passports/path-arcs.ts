@@ -170,12 +170,34 @@ const WOMEN = [
   ]),
 ];
 
+const PARABLES = [
+  part("I", "By the Lake", "Mark 4, Matthew 13", INK.green, [
+    ["the-sower", "THE LAKE", "In Galilee", "tekoa"],
+    ["weeds-and-wheat", "GALILEE", "In Galilee", "wisdom"],
+    ["treasure-and-pearl", "GALILEE", "In Galilee", "keys"],
+    ["who-is-my-neighbor", "THE JERICHO ROAD", "On the road", "jericho"],
+  ]),
+  part("II", "Lost and Found", "Luke 12 to 15, Matthew 18", INK.blue, [
+    ["rich-toward-god", "JUDEA", "On the road", "songbook"],
+    ["one-lost-sheep", "JUDEA", "On the road", "tekoa"],
+    ["the-father-runs", "JUDEA", "On the road", "arch"],
+    ["seventy-seven-times", "CAPERNAUM", "In Galilee", "fish"],
+  ]),
+  part("III", "The Last Days", "Luke 16 to 18, Matthew 20, 25", INK.gold, [
+    ["the-eleventh-hour", "JUDEA", "On the road", "lily"],
+    ["a-great-chasm", "JUDEA", "On the road", "uz"],
+    ["two-men-at-prayer", "THE TEMPLE", "On the road", "menorah"],
+    ["well-done", "MOUNT OF OLIVES", "His last week", "mount"],
+  ]),
+];
+
 const PARTS: Record<string, Arc[]> = {
   christmas: reached(CHRISTMAS, 0),
   "the-exodus": reached(EXODUS, 0),
   "jesus-in-the-old-testament": reached(JESUS_OT, 0),
   "how-we-got-the-bible": reached(HOW_WE_GOT, 0),
   "women-of-the-bible": reached(WOMEN, 0),
+  "the-parables": reached(PARABLES, 0),
 };
 
 /**
