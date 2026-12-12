@@ -12,6 +12,10 @@ import { cn } from "@/lib/cn";
  * with the card back. Type scales with the card's width (1em = width / 18).
  * `onFit` reports whether everything fits; in the mock an overflowing card
  * gets a red edge.
+ *
+ * The portrait sits in a gilt ring on a gilt rule that the ring breaks, with
+ * no soft edge (Rob, 2026-12-11), and the book's scene shows faintly along
+ * the foot, the same painting as the card's back.
  */
 export function FixedFace({
   face,
@@ -19,6 +23,7 @@ export function FixedFace({
   verse = true,
   onFit,
   showOverflow = true,
+  scene,
   className,
 }: {
   face: CardFaceDisplay;
@@ -26,6 +31,8 @@ export function FixedFace({
   verse?: boolean;
   onFit?: (fits: boolean) => void;
   showOverflow?: boolean;
+  /** The book's painting, shown faintly along the foot. */
+  scene?: { src: string; focus: [number, number] };
   className?: string;
 }) {
   const body = useRef<HTMLDivElement>(null);
@@ -50,23 +57,51 @@ export function FixedFace({
       )}
       style={{ width, fontSize: width / 18, padding: "1.1em 1.1em 0.9em" }}
     >
-      <div ref={body} className="flex min-h-0 flex-1 flex-col overflow-hidden">
+      {scene && (
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[42%]"
+          style={{
+            maskImage: "linear-gradient(to top, #000 35%, transparent)",
+          }}
+        >
+          <Image
+            src={scene.src}
+            alt=""
+            fill
+            sizes={`${width}px`}
+            className="object-cover opacity-[0.16]"
+            style={{ objectPosition: `${scene.focus[0]}% ${scene.focus[1]}%` }}
+          />
+        </div>
+      )}
+      <div
+        ref={body}
+        className="relative flex min-h-0 flex-1 flex-col overflow-hidden"
+      >
         {face.image && (
-          <div
-            className="relative mx-auto mb-[0.5em] shrink-0"
-            style={{ width: art, height: art }}
-          >
-            <Image
-              src={face.image.src}
-              alt=""
-              fill
-              sizes={`${art}px`}
-              className="object-cover"
+          <div className="mb-[0.5em] flex shrink-0 items-center gap-[0.35em]">
+            <span className="h-px flex-1 bg-gilt/70" />
+            <span
+              className="relative shrink-0 overflow-hidden rounded-full"
               style={{
-                maskImage:
-                  "radial-gradient(closest-side, #000 72%, transparent 100%)",
+                width: art,
+                height: art,
+                border: "1px solid var(--gilt)",
+                outline:
+                  "1px solid color-mix(in srgb, var(--gilt) 60%, transparent)",
+                outlineOffset: 2,
               }}
-            />
+            >
+              <Image
+                src={face.image.src}
+                alt=""
+                fill
+                sizes={`${art}px`}
+                className="object-cover"
+              />
+            </span>
+            <span className="h-px flex-1 bg-gilt/70" />
           </div>
         )}
         <p className="font-ui text-[0.62em] font-semibold tracking-wide uppercase">
@@ -97,7 +132,7 @@ export function FixedFace({
         )}
       </div>
       {verse && (
-        <p className="shrink-0 pt-[0.4em] font-ui text-[0.6em] text-ink-muted">
+        <p className="relative shrink-0 pt-[0.4em] font-ui text-[0.6em] text-ink-muted">
           <cite className="font-semibold text-ink not-italic">
             {face.verse.refLabel}
           </cite>{" "}
