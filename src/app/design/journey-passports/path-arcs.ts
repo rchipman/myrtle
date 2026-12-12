@@ -197,17 +197,29 @@ const EASTER = [
     ["the-temple-cleared", "THE TEMPLE", "Monday", "menorah"],
     ["a-beautiful-deed", "BETHANY", "Wednesday", "lily"],
   ]),
-  part("II", "The Longest Night", "Mark 14, Luke 22 to 23, John 13, 18", INK.violet, [
-    ["the-upper-room", "THE UPPER ROOM", "Thursday evening", "songbook"],
-    ["the-garden-at-night", "GETHSEMANE", "Thursday night", "wisdom"],
-    ["trials-at-dawn", "THE PRAETORIUM", "Friday dawn", "keys"],
-  ]),
-  part("III", "Three Days", "Mark 15 to 16, Matt 27, Luke 23 to 24, John 19 to 20", INK.gold, [
-    ["the-place-of-the-skull", "GOLGOTHA", "Friday", "golgotha"],
-    ["the-sabbath-of-the-tomb", "THE TOMB", "Saturday", "tomb"],
-    ["the-stone-rolled-away", "THE GARDEN", "Sunday dawn", "lily"],
-    ["the-road-to-emmaus", "EMMAUS", "Sunday evening", "fish"],
-  ]),
+  part(
+    "II",
+    "The Longest Night",
+    "Mark 14, Luke 22 to 23, John 13, 18",
+    INK.violet,
+    [
+      ["the-upper-room", "THE UPPER ROOM", "Thursday evening", "songbook"],
+      ["the-garden-at-night", "GETHSEMANE", "Thursday night", "wisdom"],
+      ["trials-at-dawn", "THE PRAETORIUM", "Friday dawn", "keys"],
+    ],
+  ),
+  part(
+    "III",
+    "Three Days",
+    "Mark 15 to 16, Matt 27, Luke 23 to 24, John 19 to 20",
+    INK.gold,
+    [
+      ["the-place-of-the-skull", "GOLGOTHA", "Friday", "golgotha"],
+      ["the-sabbath-of-the-tomb", "THE TOMB", "Saturday", "tomb"],
+      ["the-stone-rolled-away", "THE GARDEN", "Sunday dawn", "lily"],
+      ["the-road-to-emmaus", "EMMAUS", "Sunday evening", "fish"],
+    ],
+  ),
 ];
 
 const PAUL = [
@@ -215,7 +227,12 @@ const PAUL = [
     ["damascus-road-light", "DAMASCUS", "Three days blind", "flames"],
     ["barnabas-finds-saul", "ANTIOCH", "A whole year", "letter"],
     ["cyprus-and-galatia", "LYSTRA", "The next day", "arch"],
-    ["the-question-at-jerusalem", "JERUSALEM", "After much discussion", "davidcity"],
+    [
+      "the-question-at-jerusalem",
+      "JERUSALEM",
+      "After much discussion",
+      "davidcity",
+    ],
   ]),
   part("II", "Across the Sea", "Acts 16 to 20", INK.blue, [
     ["come-over-to-macedonia", "PHILIPPI", "About midnight", "keys"],
