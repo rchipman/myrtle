@@ -4,6 +4,36 @@
   "summary": "The Bible's grand story in order, one short step at a time. Pilot: Genesis and Mark.",
   "kind": "whole-story",
   "scene": "scene-creation",
+  "arcs": [
+    {
+      "id": "in-the-beginning-arc",
+      "title": "In the Beginning"
+    },
+    {
+      "id": "out-of-egypt",
+      "title": "Out of Egypt"
+    },
+    {
+      "id": "a-land-and-a-king",
+      "title": "A Land and a King"
+    },
+    {
+      "id": "kingdoms-fall-and-rise",
+      "title": "Kingdoms Fall and Rise"
+    },
+    {
+      "id": "the-king-has-come",
+      "title": "The King Has Come"
+    },
+    {
+      "id": "to-the-ends-of-the-earth",
+      "title": "To the Ends of the Earth"
+    },
+    {
+      "id": "all-things-new-arc",
+      "title": "All Things New"
+    }
+  ],
   "sessions": [
     {
       "id": "in-the-beginning",
