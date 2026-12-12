@@ -1,6 +1,5 @@
 "use client";
 
-import { ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { EraArt } from "@/components/atlas/atlas-timeline";
@@ -10,12 +9,31 @@ import type { EraId } from "@/lib/story";
 export type RoloBook = { id: string; title: string; src?: string };
 type RoloEra = { id: EraId; label: string };
 
-/** Distance from the middle (0 to 4) → where it sits and how it looks. */
-/** As a share of half the line's width. */
-const X = [0, 0.3, 0.56, 0.78, 0.96];
-const SCALE = [1, 0.7, 0.56, 0.46, 0.38];
-const FADE = [1, 0.85, 0.55, 0.25, 0];
-const SIDE = 3;
+/**
+ * Rob, 2026-12-11: "it needs to fit in the spot it already sits in, meaning
+ * it looks the same but is scrollable", and the line fades with the
+ * medallions so it never shows through them. So the line is today's line
+ * exactly (middle, one each side, named), plus two smaller, fainter
+ * medallions further out. Each stretch of line runs only between two
+ * medallions and wears the fainter one's fade.
+ */
+const FAR = [
+  { scale: 0.72, fade: 0.5 },
+  { scale: 0.5, fade: 0.22 },
+];
+
+type Look = {
+  kind: "book" | "era";
+  /** Middle and neighbour sizes, as on the live page. */
+  mid: number;
+  near: number;
+  /** The gilt stretch between the middle and a neighbour. */
+  inner: string;
+  /** The fading tail past the last medallion (eras have one today). */
+  tail?: string;
+  sides: string;
+  art: (i: number, px: number, on: boolean) => ReactNode;
+};
 
 export function RolodexMock({
   books,
@@ -25,8 +43,37 @@ export function RolodexMock({
   eras: RoloEra[];
 }) {
   const [tap, setTap] = useState<"turn" | "open">("turn");
+  const bookItems = books.map((b) => ({ id: b.id, label: b.title }));
+  const eraItems = eras.map((e) => ({ id: e.id, label: e.label }));
+  const bookLook: Look = {
+    kind: "book",
+    mid: 52,
+    near: 34,
+    inner: "w-4 sm:w-8",
+    sides: "grid-cols-[1fr_auto_1fr]",
+    art: (i, px) => <BookThumb book={books[i]} px={px} />,
+  };
+  const eraLook: Look = {
+    kind: "era",
+    mid: 60,
+    near: 36,
+    inner: "w-5 sm:w-8",
+    tail: "w-8 sm:w-14",
+    sides: "grid-cols-[1fr_auto_1fr] sm:grid-cols-[13rem_auto_13rem]",
+    art: (i, px, on) => <EraArt era={eras[i].id} on={on} px={px} />,
+  };
+  const exodus = Math.max(
+    0,
+    books.findIndex((b) => b.id === "exodus"),
+  );
+  const exile = Math.max(
+    0,
+    eras.findIndex((e) => e.id === "exile"),
+  );
+
   return (
     <div className="mt-8 space-y-12">
+      <style>{KEYFRAMES}</style>
       <fieldset className="flex flex-wrap items-center gap-3 font-ui text-sm">
         <legend className="sr-only">Tapping a book at the side</legend>
         <span className="text-ink-muted">Tap a book at the side:</span>
@@ -60,56 +107,67 @@ export function RolodexMock({
 
       <Panel
         title="Book page: Exodus"
-        note="Under the framed painting, where the book either side sits today."
+        note="Under the framed painting, the same width it has today. Top: today. Bottom: the Rolodex."
       >
-        <Rolodex
-          items={books.map((b) => ({ id: b.id, label: b.title }))}
-          current={Math.max(
-            0,
-            books.findIndex((b) => b.id === "exodus"),
-          )}
-          kind="book"
-          tap={tap}
-          size={52}
-          render={(i) => <BookThumb book={books[i]} />}
-        />
+        <div className="mx-auto max-w-[30rem] space-y-10">
+          <Line items={bookItems} current={exodus} look={bookLook} depth={1} />
+          <Line
+            items={bookItems}
+            current={exodus}
+            look={bookLook}
+            depth={3}
+            tap={tap}
+          />
+        </div>
       </Panel>
 
       <Panel
         title="Book page: Genesis, the first book"
-        note="At either end the line simply stops."
+        note="At either end the line simply stops, as it does today."
       >
-        <Rolodex
-          items={books.map((b) => ({ id: b.id, label: b.title }))}
-          current={0}
-          kind="book"
-          tap={tap}
-          size={52}
-          render={(i) => <BookThumb book={books[i]} />}
-        />
+        <div className="mx-auto max-w-[30rem]">
+          <Line
+            items={bookItems}
+            current={0}
+            look={bookLook}
+            depth={3}
+            tap={tap}
+          />
+        </div>
       </Panel>
 
       <Panel
         title="Era front door: Exile"
-        note="On the cover, in the frosted pill that holds the medallions today."
+        note="In the frosted pill on the cover. Top: today. Bottom: the Rolodex."
       >
-        <div className="rounded-md bg-linear-to-br from-ink/85 to-gilt/70 p-8">
-          <div className="mx-auto max-w-2xl rounded-full bg-surface-raised/85 px-2 py-1.5 shadow-raised backdrop-blur-sm">
-            <Rolodex
-              items={eras.map((e) => ({ id: e.id, label: e.label }))}
-              current={eras.findIndex((e) => e.id === "exile")}
-              kind="era"
-              tap={tap}
-              size={60}
-              compact
-              render={(i) => <EraArt era={eras[i].id} on px={60} />}
-            />
-          </div>
+        <div className="space-y-10 rounded-md bg-linear-to-br from-ink/85 to-gilt/70 p-8">
+          {[1, 3].map((depth) => (
+            <div
+              key={depth}
+              className="mx-auto w-fit rounded-full bg-surface-raised/85 px-(--space-2) py-1.5 shadow-raised backdrop-blur-sm"
+            >
+              <Line
+                items={eraItems}
+                current={exile}
+                look={eraLook}
+                depth={depth}
+                tap={depth > 1 ? tap : undefined}
+              />
+            </div>
+          ))}
         </div>
       </Panel>
     </div>
   );
 }
+
+const KEYFRAMES = `
+@keyframes rolo-from-right { from { transform: translateX(14px); opacity: .5 } }
+@keyframes rolo-from-left { from { transform: translateX(-14px); opacity: .5 } }
+@media (prefers-reduced-motion: no-preference) {
+  .rolo-from-right { animation: rolo-from-right 180ms ease-out }
+  .rolo-from-left { animation: rolo-from-left 180ms ease-out }
+}`;
 
 function Panel({
   title,
@@ -124,266 +182,274 @@ function Panel({
     <section>
       <h2 className="type-ui-label">{title}</h2>
       <p className="mb-4 font-ui text-sm text-ink-muted">{note}</p>
-      <div className="rounded-md border border-rule bg-surface-raised p-4 shadow-raised">
+      <div className="rounded-md border border-rule bg-surface-raised p-6 shadow-raised">
         {children}
       </div>
     </section>
   );
 }
 
-function BookThumb({ book }: { book: RoloBook }) {
+function BookThumb({ book, px }: { book: RoloBook; px: number }) {
   return (
-    <span className="relative grid size-full place-items-center overflow-hidden rounded-full border-2 border-gilt bg-surface-sunken font-read text-ink-muted">
+    <span
+      className="relative grid shrink-0 place-items-center overflow-hidden rounded-full border-2 border-gilt bg-surface-sunken font-read text-ink-muted"
+      style={{ width: px, height: px }}
+    >
       {book.src ? (
         <Image
           src={book.src}
           alt=""
           fill
-          sizes="52px"
-          className="object-cover"
+          sizes={`${px}px`}
+          className="rounded-full object-cover p-[2px]"
         />
       ) : (
-        <span className="text-lg">{book.title[0]}</span>
+        book.title[0]
       )}
     </span>
   );
 }
 
-function Rolodex({
+/**
+ * Today's line when depth is 1; with depth 3 it turns through every item.
+ * The middle and its neighbours sit where they do today; the far
+ * medallions are clipped at the edge when there is no room.
+ */
+function Line({
   items,
   current,
-  kind,
+  look,
+  depth,
   tap,
-  size,
-  compact,
-  render,
 }: {
   items: { id: string; label: string }[];
   current: number;
-  kind: "book" | "era";
-  tap: "turn" | "open";
-  size: number;
-  compact?: boolean;
-  render: (i: number) => ReactNode;
+  look: Look;
+  depth: number;
+  tap?: "turn" | "open";
 }) {
   const [at, setAt] = useState(current);
+  const [dir, setDir] = useState<"left" | "right">();
   const [opened, setOpened] = useState<string>();
   const box = useRef<HTMLDivElement>(null);
-  const [half, setHalf] = useState(200);
   const wheel = useRef(0);
-  const drag = useRef<{ x: number; from: number } | null>(null);
+  const drag = useRef<{ x: number; moved: boolean } | null>(null);
+  const live = depth > 1;
   const last = items.length - 1;
-  const go = (i: number) => setAt(Math.max(0, Math.min(last, i)));
 
-  // the line spreads to its width (up to 680px)
+  const go = (to: number) => {
+    const next = Math.max(0, Math.min(last, to));
+    if (next === at) return;
+    setDir(next > at ? "right" : "left");
+    setAt(next);
+    setOpened(undefined);
+  };
+  const goRef = useRef(go);
+  useEffect(() => {
+    goRef.current = go;
+  });
+
+  // Only a sideways scroll (or shift + wheel) turns the line; an up-down
+  // scroll is left to the page.
   useEffect(() => {
     const el = box.current;
-    if (!el) return;
-    const ro = new ResizeObserver(([e]) =>
-      setHalf(Math.min(e.contentRect.width / 2, 340)),
-    );
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, [size]);
-
-  // sideways scrolling (a trackpad, or shift + wheel) turns the line; an
-  // up-and-down wheel is left to scroll the page
-  useEffect(() => {
-    const el = box.current;
-    if (!el) return;
+    if (!el || !live) return;
     const onWheel = (e: WheelEvent) => {
-      const dx = e.shiftKey ? e.deltaY : e.deltaX;
-      if (Math.abs(dx) < Math.abs(e.deltaY) && !e.shiftKey) return;
+      const dx = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : 0;
+      const d = dx || (e.shiftKey ? e.deltaY : 0);
+      if (!d) return;
       e.preventDefault();
-      wheel.current += dx;
-      if (Math.abs(wheel.current) > 50) {
-        const step = Math.sign(wheel.current);
+      wheel.current += d;
+      if (Math.abs(wheel.current) > 40) {
+        goRef.current(Number(el.dataset.at ?? 0) + Math.sign(wheel.current));
         wheel.current = 0;
-        setAt((a) => Math.max(0, Math.min(last, a + step)));
       }
     };
     el.addEventListener("wheel", onWheel, { passive: false });
     return () => el.removeEventListener("wheel", onWheel);
-  }, [last]);
+  }, [live]);
 
-  const open = (i: number) =>
-    setOpened(
-      i === current
-        ? undefined
-        : `Would open ${kind === "book" ? `/read/${items[i].id}` : `/eras/${items[i].id}`}`,
-    );
-  const choose = (i: number) => {
-    if (tap === "open" || i === at) open(i);
+  const pick = (i: number) => {
+    if (drag.current?.moved) return;
+    if (i === at) {
+      if (live) setOpened(items[i].label);
+      return;
+    }
+    if (!live || tap === "open") setOpened(items[i].label);
     else go(i);
   };
 
-  const what = kind === "book" ? "books" : "eras";
-  const height = size + (compact ? 8 : 34);
-
-  return (
-    <div>
-      <div className="flex items-center gap-1">
-        <Arrow
-          side="before"
-          disabled={at === 0}
-          onClick={() => go(at - 1)}
-          label={`Earlier ${what}`}
-        />
-        <div
-          ref={box}
-          role="listbox"
-          tabIndex={0}
-          aria-label={`All the ${what}, turned to ${items[at].label}`}
-          aria-activedescendant={`rolo-${kind}-${items[at].id}`}
-          onKeyDown={(e) => {
-            if (e.key === "ArrowLeft") {
-              e.preventDefault();
-              go(at - 1);
-            }
-            if (e.key === "ArrowRight") {
-              e.preventDefault();
-              go(at + 1);
-            }
-            if (e.key === "Home") {
-              e.preventDefault();
-              go(0);
-            }
-            if (e.key === "End") {
-              e.preventDefault();
-              go(last);
-            }
-            if (e.key === "Enter") open(at);
-          }}
-          onPointerDown={(e) => {
-            drag.current = { x: e.clientX, from: at };
-          }}
-          onPointerMove={(e) => {
-            if (!drag.current || e.buttons === 0) return;
-            const steps = Math.round((drag.current.x - e.clientX) / 44);
-            go(drag.current.from + steps);
-          }}
-          onPointerUp={() => (drag.current = null)}
-          className="relative min-w-0 flex-1 touch-pan-y overflow-hidden rounded-md select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-          style={{
-            height,
-            maskImage:
-              "linear-gradient(to right, transparent, black 18%, black 82%, transparent)",
-          }}
-        >
-          {/* the gilt line the medallions hang on */}
-          <span
-            aria-hidden
-            className="absolute inset-x-0 h-px bg-gilt"
-            style={{ top: size / 2 + 4 }}
-          />
-          {items.map((it, i) => {
-            const d = i - at;
-            const n = Math.min(Math.abs(d), SIDE + 1);
-            const hidden = Math.abs(d) > SIDE;
-            const x = Math.sign(d) * X[n] * half;
-            return (
-              <button
-                key={it.id}
-                id={`rolo-${kind}-${it.id}`}
-                type="button"
-                role="option"
-                aria-selected={i === at}
-                aria-current={i === current ? "page" : undefined}
-                tabIndex={-1}
-                title={it.label}
-                aria-hidden={hidden}
-                onClick={() => choose(i)}
-                className="absolute top-1 left-1/2 transition-[transform,opacity] duration-300 ease-out motion-reduce:transition-none"
-                style={{
-                  width: size,
-                  marginLeft: -size / 2,
-                  transform: `translateX(${x}px) scale(${SCALE[n]})`,
-                  transformOrigin: "50% 50%",
-                  opacity: hidden ? 0 : FADE[n],
-                  zIndex: 10 - n,
-                  pointerEvents: hidden ? "none" : undefined,
-                }}
-              >
-                <span
-                  className={cn(
-                    "block rounded-full",
-                    i === current &&
-                      "ring-2 ring-gilt ring-offset-2 ring-offset-surface-raised",
-                  )}
-                  style={{ width: size, height: size }}
-                >
-                  {render(i)}
-                </span>
-              </button>
-            );
-          })}
-          {!compact &&
-            [-1, 0, 1].map((d) => {
-              const it = items[at + d];
-              if (!it) return null;
-              return (
-                <span
-                  key={it.id}
-                  aria-hidden={d !== 0}
-                  className={cn(
-                    "absolute bottom-0 left-1/2 w-28 -translate-x-1/2 truncate text-center font-sans text-xs",
-                    d === 0 ? "text-ink" : "text-ink-muted",
-                  )}
-                  style={{ marginLeft: d * X[1] * half }}
-                >
-                  {it.label}
-                </span>
-              );
-            })}
-        </div>
-        <Arrow
-          side="after"
-          disabled={at === last}
-          onClick={() => go(at + 1)}
-          label={`Later ${what}`}
-        />
-      </div>
-      <p className="mt-2 flex min-h-5 flex-wrap items-center justify-center gap-x-3 font-ui text-xs text-ink-muted">
-        {compact && <span className="text-ink">{items[at].label}</span>}
-        <span>
-          {at + 1} of {items.length}
-        </span>
-        {at !== current && (
-          <button
-            type="button"
-            onClick={() => (go(current), setOpened(undefined))}
-            className="underline underline-offset-4 hover:text-ink"
-          >
-            Back to {items[current].label}
-          </button>
-        )}
-        {opened && <span className="text-gilt">{opened}</span>}
-      </p>
-    </div>
+  const seg = (d: 1 | -1, key: string, cls: string, fade = 1, grad = false) => (
+    <span
+      key={key}
+      aria-hidden
+      className={cn(
+        "h-px shrink-0",
+        grad
+          ? d < 0
+            ? "bg-linear-to-r from-transparent to-gilt"
+            : "bg-linear-to-l from-transparent to-gilt"
+          : "bg-gilt",
+        cls,
+      )}
+      style={{ opacity: fade }}
+    />
   );
-}
 
-function Arrow({
-  side,
-  disabled,
-  onClick,
-  label,
-}: {
-  side: "before" | "after";
-  disabled: boolean;
-  onClick: () => void;
-  label: string;
-}) {
-  const Icon = side === "before" ? ChevronLeft : ChevronRight;
+  const side = (d: 1 | -1) => {
+    const near = items[at + d];
+    if (!near) return null;
+    const parts: ReactNode[] = [seg(d, "in", look.inner)];
+    parts.push(
+      <button
+        key={near.id}
+        type="button"
+        tabIndex={-1}
+        onClick={() => pick(at + d)}
+        className={cn(
+          "group flex shrink-0 items-center gap-2 rounded-full p-1",
+          d < 0 && "flex-row-reverse",
+        )}
+      >
+        <span className="shrink-0 transition-transform group-hover:scale-110 motion-safe:duration-200">
+          {look.art(at + d, look.near, false)}
+        </span>
+        <span
+          className={cn(
+            "max-w-[9rem] truncate font-sans text-xs whitespace-nowrap text-ink-muted group-hover:text-ink group-hover:underline",
+            look.kind === "era" && "max-sm:hidden",
+          )}
+        >
+          {near.label}
+        </span>
+      </button>,
+    );
+    let fade = 1;
+    if (live) {
+      FAR.forEach((f, k) => {
+        const i = at + d * (k + 2);
+        if (!items[i]) return;
+        fade = f.fade;
+        parts.push(seg(d, `s${k}`, "w-2 sm:w-4", f.fade));
+        parts.push(
+          <button
+            key={items[i].id}
+            type="button"
+            tabIndex={-1}
+            onClick={() => pick(i)}
+            className="shrink-0 rounded-full"
+            style={{ opacity: f.fade }}
+            aria-label={items[i].label}
+            title={items[i].label}
+          >
+            {look.art(i, Math.round(look.near * f.scale), false)}
+          </button>,
+        );
+      });
+    }
+    if (look.tail) parts.push(seg(d, "tail", look.tail, fade, true));
+    return parts;
+  };
+
   return (
-    <button
-      type="button"
-      aria-label={label}
-      disabled={disabled}
-      onClick={onClick}
-      className="grid size-11 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink disabled:opacity-30 focus-visible:outline-2 focus-visible:outline-focus"
-    >
-      <Icon className="size-5" aria-hidden />
-    </button>
+    <div className="relative">
+      <div
+        ref={box}
+        data-at={at}
+        role={live ? "group" : undefined}
+        tabIndex={live ? 0 : undefined}
+        aria-label={
+          live
+            ? `Every ${look.kind}, turned to ${items[at].label}. Use the arrow keys to turn.`
+            : undefined
+        }
+        onKeyDown={(e) => {
+          if (!live) return;
+          const k = e.key;
+          if (k === "ArrowLeft") {
+            e.preventDefault();
+            go(at - 1);
+          } else if (k === "ArrowRight") {
+            e.preventDefault();
+            go(at + 1);
+          } else if (k === "Home") {
+            e.preventDefault();
+            go(0);
+          } else if (k === "End") {
+            e.preventDefault();
+            go(last);
+          } else if (k === "Enter") setOpened(items[at].label);
+        }}
+        onPointerDown={(e) => {
+          if (live) drag.current = { x: e.clientX, moved: false };
+        }}
+        onPointerMove={(e) => {
+          const g = drag.current;
+          if (!g) return;
+          const dx = e.clientX - g.x;
+          if (Math.abs(dx) > 36) {
+            go(at - Math.sign(dx));
+            drag.current = { x: e.clientX, moved: true };
+          }
+        }}
+        onPointerUp={() => {
+          setTimeout(() => (drag.current = null), 0);
+        }}
+        onPointerLeave={() => (drag.current = null)}
+        className={cn(
+          "grid items-center rounded-full select-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus",
+          live && "touch-pan-y",
+          look.sides,
+        )}
+      >
+        <span
+          key={`l${at}`}
+          className={cn(
+            "flex min-w-0 flex-row-reverse items-center overflow-hidden",
+            dir && `rolo-from-${dir}`,
+          )}
+        >
+          {side(-1)}
+        </span>
+        <button
+          type="button"
+          tabIndex={-1}
+          onClick={() => pick(at)}
+          aria-current={at === current ? "page" : undefined}
+          aria-label={`${look.kind === "book" ? "This book" : "This era"}: ${items[at].label}`}
+          className="rounded-full"
+        >
+          <span
+            key={`m${at}`}
+            className={cn("block", dir && `rolo-from-${dir}`)}
+          >
+            {look.art(at, look.mid, true)}
+          </span>
+        </button>
+        <span
+          key={`r${at}`}
+          className={cn(
+            "flex min-w-0 items-center overflow-hidden",
+            dir && `rolo-from-${dir}`,
+          )}
+        >
+          {side(1)}
+        </span>
+      </div>
+      {live && (at !== current || opened) && (
+        <p className="absolute inset-x-0 top-full mt-1 text-center font-sans text-[11px] text-ink-muted">
+          {opened ? <>Would open {opened}. </> : null}
+          {at !== current && (
+            <button
+              type="button"
+              onClick={() => go(current)}
+              className="underline underline-offset-2 hover:text-ink"
+            >
+              Back to {items[current].label}
+            </button>
+          )}
+        </p>
+      )}
+    </div>
   );
 }

@@ -31,10 +31,11 @@ export default function Page() {
       </h1>
       <p className="mt-2 max-w-prose font-ui text-ink-muted">
         Today the book and era pages show only the one before and the one after.
-        Here the line holds them all: scroll, swipe, drag, use the arrows or the
-        arrow keys, and the line turns like a Rolodex. Three show on each side,
-        fading and shrinking toward the edges. The gilt ring marks the page you
-        are on, and &ldquo;Back to&rdquo; returns the line to it.
+        Here the same line, in the same spot and at the same size, turns
+        through them all: swipe, drag, scroll sideways or use the arrow keys.
+        Two smaller medallions fade out past each neighbour, and each bit of
+        line fades with the medallion it leads to, so it never shows through.
+        &ldquo;Back to&rdquo; returns the line to the page you are on.
       </p>
       <RolodexMock books={books} eras={eras} />
     </main>
