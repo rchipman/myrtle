@@ -385,22 +385,25 @@ function Line({
       </div>
 
       {!picker && (at !== current || opened) && (
-        <p className="absolute inset-x-0 top-full mt-1 text-center font-sans text-[11px] text-ink-muted">
-          {opened ? <>Would open {opened}. </> : null}
-          {at !== current && !opened && (
-            // once turned, the middle is no longer the page's own book, so
-            // it says which one it is (Rob, 2026-12-12)
-            <span className="font-medium text-ink">{items[at].label} · </span>
-          )}
-          {at !== current && (
-            <button
-              type="button"
-              onClick={() => go(current)}
-              className="underline underline-offset-2 hover:text-ink"
-            >
-              Back to {items[current].label}
-            </button>
-          )}
+        // its own frosted chip, so it reads on a page or on a dark era cover
+        <p className="absolute inset-x-0 top-full mt-1.5 text-center font-sans text-[11px] text-ink-muted">
+          <span className="inline-block rounded-full bg-surface-raised/90 px-2.5 py-0.5 shadow-raised backdrop-blur-sm">
+            {opened ? <>Would open {opened}. </> : null}
+            {at !== current && !opened && (
+              // once turned, the middle is no longer the page's own book, so
+              // it says which one it is (Rob, 2026-12-12)
+              <span className="font-medium text-ink">{items[at].label} · </span>
+            )}
+            {at !== current && (
+              <button
+                type="button"
+                onClick={() => go(current)}
+                className="underline underline-offset-2 hover:text-ink"
+              >
+                Back to {items[current].label}
+              </button>
+            )}
+          </span>
         </p>
       )}
 
