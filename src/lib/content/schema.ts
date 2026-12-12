@@ -308,6 +308,15 @@ const entityBase = {
   /** Which stand-in medallion to show while there is no portrait. */
   placeholder: z.enum(PLACEHOLDER_KINDS).optional(),
   claims: z.array(Claim).default([]),
+  /**
+   * When the scholarly rigor pass last read this entry against its sources
+   * and fixed what was wrong or overstated (YYYY-MM-DD; docs/plans/mvp.md
+   * row 16).
+   */
+  checked: z
+    .string()
+    .regex(/^\d{4}-\d{2}-\d{2}$/)
+    .optional(),
   tags: Tags.default(Tags.parse({})),
   status: Status,
   /**

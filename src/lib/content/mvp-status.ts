@@ -465,6 +465,8 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
     id?: string;
     summary?: string;
     say?: unknown;
+    checked?: string;
+    portrait?: string;
     claims?: unknown[];
   };
   const glossary = [
@@ -810,11 +812,10 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       return {
         id: "rigor",
         title: "Scholarly rigor pass",
-        done: "Near the end: an agent with no other context reads each glossary entry and one sheet, then the era and book pages and Beyond, against their sources only, and fixes what is wrong or overstated. Every glossary entry cites at least one source besides Wikipedia.",
-        n: glossary.filter(cites).length,
+        done: "Near the end: an agent with no other context reads each glossary entry and one sheet against its sources only, fixes what is wrong or overstated, and adds sources (read, cited to the page) where an entry is thin. Major names (on a path, an era page, or named often; about 100 to 150) get a full one sheet of 500 to 800 words in the sheet layout; the rest 150 to 300 words, only as far as the sources go. Every entry: a tooltip line of 25 words or fewer, a source besides Wikipedia, and an openly licensed picture, credited, or marked none found. Then the era and book pages and Beyond.",
+        n: glossary.filter((e) => e.checked).length,
         of: glossary.length,
-        detail:
-          "Counted: glossary entries citing a source besides Wikipedia. Review not started; it runs at the end (Rob, 2026-12-12)",
+        detail: `Checked so far, of ${glossary.length}. Cite a source besides Wikipedia: ${glossary.filter(cites).length}. Have a picture: ${glossary.filter((e) => e.portrait).length}. Runs at the end (Rob, 2026-12-12)`,
       };
     })(),
   ];
