@@ -34,6 +34,8 @@ import { Disclosure } from "@/components/myrtle/disclosure";
 import { JourneyStation } from "@/components/myrtle/journey-station";
 import { ReviewPip } from "@/components/shell/journey-menu";
 import { PrefsRow } from "@/components/path/first-visit";
+import { PassportShelf } from "@/components/path/passport-shelf";
+import type { PathInfo } from "@/lib/progress/path";
 import { RuledHeading } from "@/components/myrtle/ornament";
 import { Flower } from "@/components/myrtle/brand";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
@@ -123,7 +125,7 @@ export function JourneyView({
   backs = {},
   cardBacks = {},
   section,
-  pathCount = 0,
+  paths = [],
 }: {
   /** Each book's painting, by slug (the hub's Books fan). */
   covers?: Record<string, BookCoverArt>;
@@ -132,8 +134,8 @@ export function JourneyView({
   /** Each book's card back, by slug (the Cards page's face-down decks). */
   cardBacks?: Record<string, CardBackView>;
   section?: JourneySection;
-  /** How many paths there are to walk (the hub's Paths row). */
-  pathCount?: number;
+  /** Every path, for the hub's passports (what their progress needs). */
+  paths?: PathInfo[];
 }) {
   // fetched once per tab (/api/journey/…), each only where it is used
   const data = useJourneyData();
@@ -228,7 +230,7 @@ export function JourneyView({
           covers={covers}
           review={review!}
           title={title}
-          pathCount={pathCount}
+          paths={paths}
         />
       )}
     </div>
@@ -244,7 +246,7 @@ function Hub({
   covers,
   review,
   title,
-  pathCount,
+  paths,
 }: {
   j: Journey;
   data: JourneyData;
@@ -252,7 +254,7 @@ function Hub({
   covers: Record<string, BookCoverArt>;
   review: Record<string, ReviewQuestion>;
   title: string;
-  pathCount: number;
+  paths: PathInfo[];
 }) {
   const pos = j.station!;
   const s = pos.current;
@@ -472,17 +474,11 @@ function Hub({
             title="Awards"
             detail={`${awardsEarned} of ${awards.length} earned`}
           />
-          {pathCount > 0 && (
-            <HubRow
-              href="/paths"
-              sketch="paths"
-              icon={Footprints}
-              title="Paths"
-              detail={`${pathCount} guided ${pathCount === 1 ? "path" : "paths"}, a few minutes a step`}
-            />
-          )}
         </ul>
       </nav>
+
+      {/* the paths as passports, in place of a Paths row (Rob, 2026-12-12) */}
+      {paths.length > 0 && <PassportShelf paths={paths} />}
 
       <ul className={cn(CARD, "mt-6 p-0")}>
         <HubRow

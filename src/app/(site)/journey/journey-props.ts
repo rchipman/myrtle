@@ -2,7 +2,7 @@ import { bookArt, eraSketchSrc } from "@/lib/book-art";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { swapPart } from "@/components/myrtle/art-swap";
 import { displayFace } from "@/lib/card-faces";
-import { visiblePaths } from "@/lib/content/paths";
+import { pathIndex, visiblePaths } from "@/lib/content/paths";
 import {
   cardFaces,
   quizView,
@@ -96,6 +96,6 @@ export function journeyProps() {
         ];
       }),
     ) as Record<string, DeckStandins>,
-    pathCount: visiblePaths().length,
+    paths: visiblePaths().flatMap((p) => pathIndex(p.id) ?? []),
   };
 }
