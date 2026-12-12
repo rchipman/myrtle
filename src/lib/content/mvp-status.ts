@@ -658,7 +658,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
     {
       id: "paths",
       title: "10 to 15 paths",
-      done: "Story and topic paths, The Whole Story first. Each stop has one AI sketch with an openly licensed (Commons) art swap.",
+      done: "Story and topic paths, The Whole Story first. Each stop has one AI sketch with an openly licensed (Commons) art swap, and each path is a passport.",
       n: paths.filter((p) => !entityKinds.includes(p.kind ?? "")).length,
       of: 10,
       detail: paths
@@ -711,8 +711,8 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       const drawn = steps.filter((s) => s.stamp?.drawing).length;
       return {
         id: "passports",
-        title: "A passport for every path",
-        done: "Each path is a little flippable passport, and every step (side stops too) stamps a page with its place, its date and a line drawing. The cover tracks the stamps per arc. Finishing a step opens the passport to its page and a wooden hand stamp, the Myrtle flower burned into its knob, presses the new stamp in (a fade with reduced motion). Mock at /design/passport; Rob approved the drawings, the book and the stamping 2026-12-11.",
+        title: "Paths: a passport for each path",
+        done: 'Part of the paths goal: making a path includes its passport. Each path is a little flippable passport, and every step (side stops too) stamps a page with its place, its date and a line drawing. The cover tracks the stamps per arc. Finishing a step opens the passport to its page and a wooden hand stamp, the Myrtle flower burned into its knob, presses the new stamp in (a fade with reduced motion). Finishing the path stamps the back page "Path complete"; in Scholar mode a seal on a ribbon is set on the cover\'s corner, bronze, silver or gold. Mock at /design/passport; Rob approved the drawings, the book, the stamping and the seal 2026-12-11.',
         n: drawn,
         of: steps.length,
         detail: `${drawn} of ${steps.length} steps have a stamp drawing; the passport and its stamping are a mock, not yet on the path pages, the step finish or My Journey`,
@@ -860,6 +860,7 @@ export const NEEDS_ROB = [
   "Before the donation button goes live: a Myrtle team on Vercel Pro, paid personally; then the project and domains move into it",
   "Spend: art (the quizzes were checked by hand on 2026-12-11, so the paid quiz checker isn't needed)",
   "Whether entity paths (goal 3) mean what we took them to mean",
+  "What decides a path's Scholar seal (bronze, silver, gold): a path test at the end, the arc reviews, or something else. The passport mock uses the lowest arc review for now",
   "Card backs: the look of one deck's back (book scene and cast medallions), mocked up for you before the other 65. Cards not yet collected lie face down, collected ones face up, so progress shows at a glance",
 ];
 
