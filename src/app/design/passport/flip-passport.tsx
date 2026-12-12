@@ -5,12 +5,15 @@ import type { CSSProperties, ReactNode } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Flower } from "@/components/myrtle/brand";
 import { PAPER, Stamp } from "./stamp";
-import { ARCS, FRAMES, type Arc } from "./arcs";
+import { ARCS, FRAMES, type Arc, type Stop } from "./arcs";
 
 /**
  * Mock (Rob, 2026-12-11): the passport as a little book you can flip
  * through. The cover tracks the stamps for each arc; inside, one page per
  * arc. Dev only.
+ *
+ * Rob, 2026-12-11: finishing a step opens the passport to its page and
+ * stamps it, a wooden hand stamp coming down and lifting away.
  */
 
 const LEATHER = "#2f4a35";
@@ -77,9 +80,9 @@ function Leather({
   );
 }
 
-function Cover() {
-  const total = ARCS.reduce((n, a) => n + count(a).got + count(a).sidesGot, 0);
-  const of = ARCS.reduce((n, a) => n + count(a).main + count(a).sides, 0);
+function Cover({ arcs }: { arcs: Arc[] }) {
+  const total = arcs.reduce((n, a) => n + count(a).got + count(a).sidesGot, 0);
+  const of = arcs.reduce((n, a) => n + count(a).main + count(a).sides, 0);
   return (
     <Leather side="right">
       <div
@@ -124,7 +127,7 @@ function Cover() {
 
         {/* The tracker: one row per arc, a pip per stop, a small diamond per side stop. */}
         <ul className="mt-5 w-full space-y-[7px]">
-          {ARCS.map((a) => {
+          {arcs.map((a) => {
             const c = count(a);
             return (
               <li
@@ -213,10 +216,12 @@ function ArcPage({
   arc,
   index,
   side,
+  fresh,
 }: {
   arc: Arc;
   index: number;
   side: "left" | "right";
+  fresh: string | null;
 }) {
   const c = count(arc);
   let k = 0;
@@ -234,30 +239,32 @@ function ArcPage({
         <div className="mt-2 grid flex-1 grid-cols-3 content-start items-center justify-items-center gap-x-1 gap-y-1">
           {arc.stops.flatMap((x) => {
             const main = (
-              <Stamp
-                key={x.id}
-                id={`fp-${x.id}`}
-                place={x.place}
-                date={x.date}
-                drawing={x.drawing ?? "uz"}
-                frame={x.frame ?? FRAMES[(index * 2 + k++) % FRAMES.length]}
-                ink={arc.ink}
-                state={x.got ? "inked" : "empty"}
-                size={80}
-              />
+              <Inking key={x.id} on={fresh === x.id} size={80} ink={arc.ink}>
+                <Stamp
+                  id={`fp-${x.id}`}
+                  place={x.place}
+                  date={x.date}
+                  drawing={x.drawing ?? "uz"}
+                  frame={x.frame ?? FRAMES[(index * 2 + k++) % FRAMES.length]}
+                  ink={arc.ink}
+                  state={x.got ? "inked" : "empty"}
+                  size={80}
+                />
+              </Inking>
             );
             const sides = (x.side ?? []).map((y) => (
-              <Stamp
-                key={y.id}
-                id={`fp-${y.id}`}
-                place={y.place}
-                date={y.date}
-                drawing={y.drawing ?? "uz"}
-                frame={y.frame ?? "circle"}
-                ink={arc.ink}
-                state={y.got ? "inked" : "empty"}
-                size={58}
-              />
+              <Inking key={y.id} on={fresh === y.id} size={58} ink={arc.ink}>
+                <Stamp
+                  id={`fp-${y.id}`}
+                  place={y.place}
+                  date={y.date}
+                  drawing={y.drawing ?? "uz"}
+                  frame={y.frame ?? "circle"}
+                  ink={arc.ink}
+                  state={y.got ? "inked" : "empty"}
+                  size={58}
+                />
+              </Inking>
             ));
             return [main, ...sides];
           })}
@@ -280,6 +287,82 @@ function ArcPage({
         </div>
       </div>
     </Paper>
+  );
+}
+
+// ---- the stamping: a wooden hand stamp drops, presses, lifts away, and the
+// ink is there. Reduced motion: the ink simply fades in.
+
+const STAMPING = `
+@keyframes ps-hand {
+  0% { transform: translate(-50%, -150%) rotate(-8deg); opacity: 0 }
+  14% { opacity: 1 }
+  38% { transform: translate(-50%, -6%) rotate(0deg) }
+  44% { transform: translate(-50%, 0) scaleY(.95) }
+  54% { transform: translate(-50%, -4%) rotate(0deg); opacity: 1 }
+  100% { transform: translate(-50%, -170%) rotate(6deg); opacity: 0 }
+}
+@keyframes ps-ink {
+  0%, 42% { opacity: 0; transform: scale(1.06); filter: blur(1.2px) }
+  50% { opacity: .95; transform: scale(1.02); filter: blur(.5px) }
+  100% { opacity: 1; transform: scale(1); filter: blur(0) }
+}
+@keyframes ps-thud {
+  0%, 42% { transform: none }
+  46% { transform: translateY(1.5px) }
+  56%, 100% { transform: none }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ps-hand { display: none }
+  .ps-ink { animation: ps-fade .6s ease both !important }
+  .ps-thud { animation: none !important }
+}
+@keyframes ps-fade { from { opacity: 0 } to { opacity: 1 } }
+`;
+
+function Inking({
+  on,
+  size,
+  ink,
+  children,
+}: {
+  on: boolean;
+  size: number;
+  ink: string;
+  children: ReactNode;
+}) {
+  if (!on) return <>{children}</>;
+  const w = size * 0.92;
+  return (
+    <div
+      className="ps-thud relative"
+      style={{ animation: "ps-thud 1.5s both" }}
+    >
+      <div
+        className="ps-ink"
+        style={{ animation: "ps-ink 1.5s ease-out both" }}
+      >
+        {children}
+      </div>
+      <svg
+        aria-hidden
+        className="ps-hand pointer-events-none absolute bottom-[4%] left-1/2 z-10"
+        viewBox="0 0 60 80"
+        width={w}
+        height={w * (80 / 60)}
+        style={{
+          animation: "ps-hand 1.5s cubic-bezier(.45,.05,.3,1) both",
+          filter: "drop-shadow(0 6px 6px rgba(40,25,10,.35))",
+        }}
+      >
+        <ellipse cx="30" cy="11" rx="10" ry="9" fill="#8a5a33" />
+        <ellipse cx="27" cy="8" rx="4" ry="3" fill="#a87447" />
+        <path d="M25 18 h10 l2 22 h-14 Z" fill="#74492a" />
+        <rect x="6" y="40" width="48" height="26" rx="3" fill="#8a5a33" />
+        <rect x="6" y="40" width="48" height="6" rx="3" fill="#a87447" />
+        <rect x="4" y="66" width="52" height="10" rx="2" fill={ink} />
+      </svg>
+    </div>
   );
 }
 
@@ -321,16 +404,37 @@ function BackCover() {
 const W = 260;
 const H = 370;
 
+// Every step in reading order: each stop, then its side stops
+const ORDER = ARCS.flatMap((a, i) =>
+  a.stops.flatMap((x) =>
+    [x, ...(x.side ?? [])].map((y) => ({ id: y.id, arc: i })),
+  ),
+);
+const START = new Set(
+  ARCS.flatMap((a) => a.stops.flatMap((x) => [x, ...(x.side ?? [])]))
+    .filter((x) => x.got)
+    .map((x) => x.id),
+);
+
 export function FlipPassport() {
+  const [got, setGot] = useState<Set<string>>(START);
+  const [fresh, setFresh] = useState<string | null>(null);
+  const mark = (x: Stop): Stop => ({
+    ...x,
+    got: got.has(x.id),
+    side: x.side?.map(mark),
+  });
+  const arcs = ARCS.map((a) => ({ ...a, stops: a.stops.map(mark) }));
   const pages: ReactNode[] = [
-    <Cover key="cover" />,
+    <Cover key="cover" arcs={arcs} />,
     <InsideCover key="inside" />,
-    ...ARCS.map((a, i) => (
+    ...arcs.map((a, i) => (
       <ArcPage
         key={a.n}
         arc={a}
         index={i}
         side={i % 2 === 0 ? "right" : "left"}
+        fresh={fresh}
       />
     )),
     <Endpaper key="notes" side="left">
@@ -374,11 +478,52 @@ export function FlipPassport() {
     return () => window.removeEventListener("keydown", onKey);
   }, [go, open]);
 
+  // Finish the next step: open to its arc's page (arc i is page i + 2), let
+  // the page settle, then stamp it.
+  const stampTimers = useRef<ReturnType<typeof setTimeout>[]>([]);
+  const next = ORDER.find((x) => !got.has(x.id));
+  const finish = () => {
+    if (!next || fresh) return;
+    const page = next.arc + 2;
+    const to = Math.floor((page + 1) / 2);
+    const wait = to === open ? 150 : 900;
+    go(to);
+    stampTimers.current.push(
+      setTimeout(() => {
+        setFresh(next.id);
+        setGot((g) => new Set(g).add(next.id));
+      }, wait),
+      setTimeout(() => setFresh(null), wait + 1600),
+    );
+  };
+  useEffect(() => () => stampTimers.current.forEach(clearTimeout), []);
+
   // Closed, the cover sits centred; open, the spread; at the end, the back cover centred.
   const shift = open === 0 ? -W / 2 : open === n ? W / 2 : 0;
 
   return (
     <div className="flex flex-col items-center gap-4">
+      <style>{STAMPING}</style>
+      <div className="flex flex-wrap items-center justify-center gap-2 font-ui text-sm">
+        <button
+          type="button"
+          onClick={finish}
+          disabled={!next || !!fresh}
+          className="rounded-full bg-[#2f4a35] px-4 py-1.5 text-[#f6eedd] disabled:opacity-40"
+        >
+          {next ? "Finish the next step" : "Every step stamped"}
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            setGot(START);
+            go(0);
+          }}
+          className="rounded-full border border-rule px-3 py-1.5 text-ink-muted"
+        >
+          Reset
+        </button>
+      </div>
       <div className="overflow-x-auto pb-2">
         <div
           style={{ width: W * 2, height: H, perspective: 2000 }}
