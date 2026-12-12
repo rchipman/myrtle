@@ -401,7 +401,7 @@ function Hub({
               >
                 Review
                 {reviewLink.count > 0 && (
-                  <span className="ml-1.5 rounded-full bg-ink px-1.5 text-xs leading-5 font-medium text-surface tabular-nums">
+                  <span className="ml-1.5 rounded-full bg-ink px-1.5 text-xs leading-5 font-medium text-on-ink tabular-nums">
                     {reviewLink.count}
                   </span>
                 )}
@@ -760,7 +760,7 @@ function HubRow({
           <span className="flex items-center gap-2 font-reading text-xl leading-tight">
             {title}
             {badge !== undefined && (
-              <span className="inline-flex min-w-6 items-center justify-center rounded-pill bg-ink px-1.5 font-ui text-xs leading-6 text-surface tabular-nums">
+              <span className="inline-flex min-w-6 items-center justify-center rounded-pill bg-ink px-1.5 font-ui text-xs leading-6 text-on-ink tabular-nums">
                 {badge}
               </span>
             )}

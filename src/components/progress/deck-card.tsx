@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import { useEffect, useState, type CSSProperties } from "react";
 import { CardBack } from "@/components/myrtle/card-back";
 import { Sprig } from "@/components/myrtle/ornament";
@@ -84,7 +83,8 @@ function BlankBack({ width }: { width: number }) {
  *
  * Collected, it lies face up (the face: FixedFace, its gilt edge growing with
  * each review) and a tap lifts and turns it to its book's back and again.
- * Not collected, it lies face down, with a way to open the idea under it.
+ * Not collected, it shows its face grey and faded, linking to the idea; a
+ * hover or focus says what it is and how to collect it.
  * The back and the verse's audio and other translation come per book from
  * /api/cards/[book].
  */
@@ -113,26 +113,36 @@ export function DeckCard({
   ) : (
     <BlankBack width={width} />
   );
-  const H = heading;
 
+  // Not collected: the face, grey and faded, its controls asleep; a hover
+  // or focus says what it is and how to collect it (Rob, 2026-12-11).
   if (!collected)
     return (
-      <article
-        className={cn("flex flex-col gap-2", className)}
-        style={{ width }}
-      >
-        {back}
-        <H className="font-reading text-base leading-snug text-ink-muted">
-          {face.title}
-          <span className="sr-only"> (not yet collected)</span>
-        </H>
+      <article className={cn("relative", className)} style={{ width }}>
         <Link
           href={`/read/${face.book}/open/${face.idea}`}
-          className="inline-flex items-center gap-1 self-start font-ui text-xs text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink"
+          className="group relative block rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
         >
-          Answer its questions to collect it
-          <ArrowRight aria-hidden className="size-3" />
-          <span className="sr-only">: {face.title}</span>
+          <div
+            inert
+            aria-hidden
+            className="opacity-45 grayscale transition-opacity duration-200 group-hover:opacity-60 group-focus-visible:opacity-60"
+          >
+            <FixedFace face={face} width={width} heading={heading} />
+          </div>
+          <span
+            role="tooltip"
+            className="pointer-events-none absolute inset-x-3 bottom-3 rounded-md bg-ink px-3 py-2 text-left font-ui text-xs leading-snug text-on-ink opacity-0 shadow-raised transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100"
+          >
+            <span className="block font-reading text-sm">{face.title}</span>
+            <span className="mt-0.5 block opacity-80">
+              Not collected yet. Read this key idea and answer its questions to
+              collect the card.
+            </span>
+          </span>
+          <span className="sr-only">
+            {face.title}: not collected yet. Open the key idea to collect it.
+          </span>
         </Link>
       </article>
     );
