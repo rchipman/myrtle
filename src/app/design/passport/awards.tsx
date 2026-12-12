@@ -28,7 +28,7 @@ export function Visa({
   state?: "inked" | "empty";
 }) {
   const w = 220;
-  const h = 70;
+  const h = 80;
   if (state === "empty")
     return (
       <svg
@@ -60,7 +60,14 @@ export function Visa({
       </svg>
     );
   const tilt = (hash(id) % 2 ? 1 : -1) * (1.5 + (hash(id) % 3));
-  const long = title.length > 18;
+  // The title sits between the roundel and the right rule. IM Fell caps at
+  // 12px run about 8.4px a letter; a title too long for one line is broken
+  // into two lines as even as can be, and a line still too long is squeezed.
+  const room = w - 84;
+  const cx = (64 + w - 14) / 2;
+  const fits = (t: string) => t.length * 8.4 <= room;
+  const lines = fitLines(title.toUpperCase(), fits);
+  const mid = h / 2 + 1;
   return (
     <svg
       viewBox={`0 0 ${w} ${h}`}
@@ -95,7 +102,7 @@ export function Visa({
           strokeDasharray="1.6 1.6"
         />
         <path
-          d={`M64 ${h / 2 - 9} H${w - 14} M64 ${h / 2 + 11} H${w - 14}`}
+          d={`M64 22 H${w - 14} M64 ${h - 21} H${w - 14}`}
           strokeWidth={0.7}
         />
       </g>
@@ -104,30 +111,33 @@ export function Visa({
           {n}
         </text>
         <text
-          x={(64 + w - 14) / 2}
-          y={h / 2 - 14}
-          fontSize={8}
+          x={cx}
+          y={17}
+          fontSize={7.5}
           letterSpacing={3}
           fontWeight={600}
           style={SANS}
         >
           ADMITTED
         </text>
+        {lines.map((t, i) => (
+          <text
+            key={t}
+            x={cx}
+            y={mid + 4.5 + (i - (lines.length - 1) / 2) * 13}
+            fontSize={12}
+            letterSpacing={0.5}
+            style={FELL}
+            {...(fits(t)
+              ? {}
+              : { textLength: room, lengthAdjust: "spacingAndGlyphs" })}
+          >
+            {t}
+          </text>
+        ))}
         <text
-          x={(64 + w - 14) / 2}
-          y={h / 2 + 6}
-          fontSize={long ? 12 : 14}
-          letterSpacing={0.6}
-          style={FELL}
-          {...(long
-            ? { textLength: w - 104, lengthAdjust: "spacingAndGlyphs" }
-            : {})}
-        >
-          {title.toUpperCase()}
-        </text>
-        <text
-          x={(64 + w - 14) / 2}
-          y={h / 2 + 22}
+          x={cx}
+          y={h - 11}
           fontSize={6.5}
           letterSpacing={1.6}
           fontWeight={500}
@@ -138,6 +148,21 @@ export function Visa({
       </g>
     </svg>
   );
+}
+
+/** One line if it fits, else two lines split at the most even space. */
+function fitLines(t: string, fits: (t: string) => boolean): string[] {
+  if (fits(t)) return [t];
+  const words = t.split(" ");
+  let best = [t];
+  let worst = Infinity;
+  for (let i = 1; i < words.length; i++) {
+    const a = words.slice(0, i).join(" ");
+    const b = words.slice(i).join(" ");
+    const m = Math.max(a.length, b.length);
+    if (m < worst) [worst, best] = [m, [a, b]];
+  }
+  return best;
 }
 
 /** A wobbly round edge for the wax, the same every time for a given seed. */

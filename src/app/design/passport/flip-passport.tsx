@@ -581,7 +581,7 @@ function BurnedFlower() {
     <svg
       viewBox="-26 -26 52 52"
       className="absolute inset-[6%]"
-      style={{ opacity: 0.72, mixBlendMode: "multiply" }}
+      style={{ opacity: 0.5, mixBlendMode: "multiply" }}
       aria-hidden
     >
       <defs>
@@ -604,7 +604,7 @@ function BurnedFlower() {
         fill="none"
         stroke="#4a2410"
         strokeWidth={4.5}
-        opacity={0.45}
+        opacity={0.28}
         filter={`url(#${id}h)`}
       >
         {shape}
@@ -612,11 +612,11 @@ function BurnedFlower() {
       </g>
       <g filter={`url(#${id}r)`}>
         {/* petals toasted lightly inside, lines burned dark */}
-        <g fill="#6b3818" fillOpacity={0.28} stroke="#2e1406" strokeWidth={1.9}>
+        <g fill="#6b3818" fillOpacity={0.16} stroke="#4a2611" strokeWidth={1.9}>
           {shape}
         </g>
         <g
-          stroke="#2e1406"
+          stroke="#4a2611"
           strokeWidth={0.9}
           strokeLinecap="round"
           opacity={0.85}
@@ -632,7 +632,7 @@ function BurnedFlower() {
             />
           ))}
         </g>
-        <g fill="#24100a">
+        <g fill="#43210e">
           {stamens.map((r) => (
             <circle
               key={r}
@@ -939,12 +939,22 @@ const ORDER = ARCS.flatMap((a, i) =>
     [x, ...(x.side ?? [])].map((y) => ({ id: y.id, arc: i })),
   ),
 );
+/** Every stamp on an arc's page, side steps too: the visa waits for all. */
+const pageIds = (a: Arc) =>
+  a.stops.flatMap((x) => [x.id, ...(x.side ?? []).map((y) => y.id)]);
+const START_IDS = new Set(
+  ARCS.flatMap((a) => a.stops.flatMap((x) => [x, ...(x.side ?? [])]))
+    .filter((x) => x.got)
+    .map((x) => x.id),
+);
 const START = new Set([
   ...ARCS.flatMap((a) => a.stops.flatMap((x) => [x, ...(x.side ?? [])]))
     .filter((x) => x.got)
     .map((x) => x.id),
   // an arc already finished has its visa
-  ...ARCS.filter((a) => a.stops.every((x) => x.got)).map((a) => `visa-${a.n}`),
+  ...ARCS.filter((a) => pageIds(a).every((id) => START_IDS.has(id))).map(
+    (a) => `visa-${a.n}`,
+  ),
 ]);
 
 export function FlipPassport() {
@@ -1074,7 +1084,7 @@ export function FlipPassport() {
     const arc = ARCS[next.arc];
     const done = new Set(got).add(next.id);
     let p = press(0, open, next.id, next.arc + 2, arc.ink);
-    if (arc.stops.every((x) => done.has(x.id)) && !got.has(`visa-${arc.n}`))
+    if (pageIds(arc).every((id) => done.has(id)) && !got.has(`visa-${arc.n}`))
       p = press(p.t, p.leaf, `visa-${arc.n}`, next.arc + 2, arc.ink);
     let t = p.t;
     if (ORDER.every((x) => done.has(x.id))) {
@@ -1110,7 +1120,7 @@ export function FlipPassport() {
             const g = new Set(got);
             for (const x of rest) g.add(x.id);
             for (const a of ARCS)
-              if (a.stops.every((x) => g.has(x.id))) g.add(`visa-${a.n}`);
+              if (pageIds(a).every((id) => g.has(id))) g.add(`visa-${a.n}`);
             setGot(g);
           }}
           className="rounded-full border border-rule px-3 py-1.5 text-ink-muted disabled:opacity-40"
