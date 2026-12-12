@@ -1,7 +1,8 @@
 // Mock for Rob's request (2026-12-11): the path award, kept in the passport
 // theme. Finishing an arc stamps a visa across the foot of its page; stamping
-// every step presses a red wax seal, the Myrtle flower in it, on the inside
-// back page, and the cover's flower turns gold.
+// every step presses the path stamp on the inside back page and the cover's
+// flower turns gold; in Scholar mode a red wax seal on a ribbon then goes on
+// the cover, gilded bronze, silver or gold by how the reviews went.
 
 import type { CSSProperties } from "react";
 import { Flower } from "@/components/myrtle/brand";
@@ -191,17 +192,35 @@ function blob(r: number, seed: number) {
  * rim, the path's name round the ring and the Myrtle flower raised in the
  * middle. Empty, a dashed circle waiting for it.
  */
+export type SealTier = "bronze" | "silver" | "gold";
+
+/**
+ * What is rubbed into the pressed wax for each Scholar tier, and its rings,
+ * in the book seals' order: bronze one dashed ring, silver one solid ring,
+ * gold a solid ring inside a dashed one.
+ */
+const GILD: Record<SealTier, { metal: string; deep: string }> = {
+  bronze: { metal: "#c08a5a", deep: "#7c4f2c" },
+  silver: { metal: "#d3d7dc", deep: "#7d848c" },
+  gold: { metal: "#e0bd66", deep: "#8a6a2c" },
+};
+
 export function WaxSeal({
   id,
   label,
   size = 120,
   state = "inked",
+  tier,
 }: {
   id: string;
   label: string;
   size?: number;
   state?: "inked" | "empty";
+  /** A Scholar tier gilds the pressed design; without one it is plain wax. */
+  tier?: SealTier;
 }) {
+  const gild = tier ? GILD[tier] : null;
+  const press = gild?.deep ?? "#5a130e";
   if (state === "empty")
     return (
       <svg
@@ -286,13 +305,25 @@ export function WaxSeal({
         cy={60}
         r={20}
         fill="none"
-        stroke="#5a130e"
-        strokeWidth={0.8}
+        stroke={gild?.metal ?? "#5a130e"}
+        strokeWidth={tier ? 1.3 : 0.8}
+        strokeDasharray={tier === "bronze" ? "3 2.2" : undefined}
       />
+      {tier === "gold" && (
+        <circle
+          cx={60}
+          cy={60}
+          r={23.5}
+          fill="none"
+          stroke={gild?.metal}
+          strokeWidth={1.1}
+          strokeDasharray="3 2.2"
+        />
+      )}
       <text
         fontSize={6.4}
         letterSpacing={1.3}
-        fill="#5a130e"
+        fill={gild?.metal ?? "#5a130e"}
         fontWeight={600}
         style={SANS}
       >
@@ -304,9 +335,9 @@ export function WaxSeal({
         transform="translate(60 60) scale(.72)"
         style={
           {
-            "--gilt": "#b8463a",
-            "--flower-line": "#5a130e",
-            "--flower-heart": "#5a130e",
+            "--gilt": gild?.metal ?? "#b8463a",
+            "--flower-line": press,
+            "--flower-heart": press,
             filter: "drop-shadow(-.6px -.6px 0 rgba(255,200,180,.35))",
           } as CSSProperties
         }
@@ -321,6 +352,221 @@ export function WaxSeal({
         strokeWidth={2.2}
         strokeLinecap="round"
       />
+    </svg>
+  );
+}
+
+/**
+ * The wax seal on the passport's cover, hung on a ribbon: two swallow-tailed
+ * tails coming out from under the wax. Earned in Scholar mode; the tier is
+ * rubbed into the pressed design.
+ */
+export function RibbonSeal({
+  id,
+  label,
+  tier,
+  size = 76,
+}: {
+  id: string;
+  label: string;
+  tier: SealTier;
+  size?: number;
+}) {
+  const tail = (flip: 1 | -1) => {
+    // a tail 0..1 wide, hanging down and out from the seal's centre
+    const a = (flip * 22 * Math.PI) / 180;
+    const len = 0.95;
+    const w = 0.17;
+    const dx = Math.sin(a);
+    const dy = Math.cos(a);
+    const nx = dy * w;
+    const ny = -dx * w;
+    const ex = 0.5 + dx * len;
+    const ey = 0.5 + dy * len;
+    const p = (x: number, y: number) =>
+      `${(x * 100).toFixed(1)} ${(y * 100).toFixed(1)}`;
+    return [
+      `M${p(0.5 + nx, 0.5 + ny)}`,
+      `L${p(ex + nx, ey + ny)}`,
+      `L${p(ex - dx * 0.12, ey - dy * 0.12)}`,
+      `L${p(ex - nx, ey - ny)}`,
+      `L${p(0.5 - nx, 0.5 - ny)} Z`,
+    ].join(" ");
+  };
+  return (
+    <div
+      className="relative"
+      style={{ width: size, height: size * 1.55 }}
+      role="img"
+      aria-label={`${label}: sealed, ${tier}`}
+    >
+      <svg
+        viewBox="0 0 100 155"
+        width={size}
+        height={size * 1.55}
+        className="absolute inset-0"
+        aria-hidden
+      >
+        <defs>
+          <linearGradient id={`${id}-rb`} x1="0" x2="1">
+            <stop offset="0" stopColor="#24392a" />
+            <stop offset=".5" stopColor="#3b5a43" />
+            <stop offset="1" stopColor="#24392a" />
+          </linearGradient>
+        </defs>
+        {([-1, 1] as const).map((f) => (
+          <g key={f}>
+            <path
+              d={tail(f)}
+              fill="rgba(0,0,0,.35)"
+              transform="translate(1.5 2)"
+            />
+            <path
+              d={tail(f)}
+              fill={`url(#${id}-rb)`}
+              stroke="#b89a55"
+              strokeWidth={0.9}
+              strokeOpacity={0.7}
+            />
+          </g>
+        ))}
+      </svg>
+      <div className="absolute left-0 top-0">
+        <WaxSeal id={id} label={label} size={size} tier={tier} />
+      </div>
+    </div>
+  );
+}
+
+/** A point on a circle round the stamp's centre, 0° at the top, clockwise. */
+function at(r: number, deg: number) {
+  const a = (deg * Math.PI) / 180;
+  return `${(60 + r * Math.sin(a)).toFixed(2)} ${(60 - r * Math.cos(a)).toFixed(2)}`;
+}
+
+/**
+ * The stamp for a finished path (Rob, 2026-12-11): the Myrtle flower, the
+ * path's name over the top in the Myrtle serif, PATH COMPLETE along the foot
+ * in sans, inside a solid, a dashed and a solid ring.
+ */
+export function PathStamp({
+  id,
+  name,
+  ink,
+  size = 140,
+  state = "inked",
+}: {
+  id: string;
+  name: string;
+  ink: string;
+  size?: number;
+  state?: "inked" | "empty";
+}) {
+  if (state === "empty")
+    return (
+      <svg
+        viewBox="0 0 120 120"
+        width={size}
+        height={size}
+        aria-label={`${name}: path not yet complete`}
+      >
+        <circle
+          cx={60}
+          cy={60}
+          r={56}
+          fill="none"
+          stroke="#c2b391"
+          strokeDasharray="4 3"
+        />
+        <text
+          x={60}
+          y={64}
+          textAnchor="middle"
+          fontSize={10}
+          fill="#a3967a"
+          style={SANS}
+        >
+          Path stamp
+        </text>
+      </svg>
+    );
+  const uid = `path-${id}`;
+  const h = hash(id);
+  const tilt = (h % 17) - 8;
+  return (
+    <svg
+      viewBox="0 0 120 120"
+      width={size}
+      height={size}
+      aria-label={`${name}: path complete`}
+    >
+      <InkTransfer id={`${uid}-ink`} seed={h} />
+      <defs>
+        {/* the name rides over the top; the foot line reads along the bottom */}
+        <path
+          id={`${uid}-top`}
+          d={`M${at(38, -112)} A38 38 0 1 1 ${at(38, 112)}`}
+        />
+        <path
+          id={`${uid}-foot`}
+          d={`M${at(45.5, -122)} A45.5 45.5 0 0 0 ${at(45.5, 122)}`}
+        />
+      </defs>
+      <g
+        filter={`url(#${uid}-ink)`}
+        transform={`rotate(${tilt} 60 60)`}
+        fill="none"
+        stroke={ink}
+      >
+        <circle cx={60} cy={60} r={57} strokeWidth={2.2} />
+        <circle
+          cx={60}
+          cy={60}
+          r={53.3}
+          strokeWidth={1.1}
+          strokeDasharray="3.2 2.4"
+        />
+        <circle cx={60} cy={60} r={49.6} strokeWidth={1.4} />
+        <text
+          fill={ink}
+          stroke="none"
+          fontSize={11.5}
+          letterSpacing={1}
+          textAnchor="middle"
+          style={FELL}
+        >
+          <textPath href={`#${uid}-top`} startOffset="50%">
+            {name.toUpperCase()}
+          </textPath>
+        </text>
+        <text
+          fill={ink}
+          stroke="none"
+          fontSize={6.6}
+          letterSpacing={1.6}
+          fontWeight={600}
+          textAnchor="middle"
+          style={SANS}
+        >
+          <textPath href={`#${uid}-foot`} startOffset="50%">
+            PATH COMPLETE
+          </textPath>
+        </text>
+        <circle cx={60 - 34} cy={60 + 21} r={1.2} fill={ink} stroke="none" />
+        <circle cx={60 + 34} cy={60 + 21} r={1.2} fill={ink} stroke="none" />
+        <g
+          transform="translate(60 59) scale(1.05)"
+          style={
+            {
+              "--gilt": "transparent",
+              "--flower-line": ink,
+              "--flower-heart": ink,
+            } as CSSProperties
+          }
+        >
+          <Flower />
+        </g>
+      </g>
     </svg>
   );
 }

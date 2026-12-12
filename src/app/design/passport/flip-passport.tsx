@@ -11,8 +11,8 @@ import {
 import type { CSSProperties, ReactElement, ReactNode } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Flower } from "@/components/myrtle/brand";
-import { PAPER, Stamp } from "./stamp";
-import { Visa, WaxSeal } from "./awards";
+import { INK, PAPER, Stamp } from "./stamp";
+import { PathStamp, RibbonSeal, Visa, type SealTier } from "./awards";
 import { ARCS, FRAME_OF, type Arc, type Stop } from "./arcs";
 
 /**
@@ -88,7 +88,16 @@ function Leather({
   );
 }
 
-function Cover({ arcs, sealed }: { arcs: Arc[]; sealed: boolean }) {
+function Cover({
+  arcs,
+  seal,
+  fresh,
+}: {
+  arcs: Arc[];
+  /** The Scholar seal on its ribbon, once pressed; the cover is unchanged under it. */
+  seal: SealTier | null;
+  fresh: string | null;
+}) {
   const total = arcs.reduce((n, a) => n + count(a).got + count(a).sidesGot, 0);
   const of = arcs.reduce((n, a) => n + count(a).main + count(a).sides, 0);
   return (
@@ -114,13 +123,13 @@ function Cover({ arcs, sealed }: { arcs: Arc[]; sealed: boolean }) {
           <g
             style={
               {
-                "--gilt": sealed ? FOIL : "transparent",
-                "--flower-line": sealed ? "#a88a45" : FOIL,
-                "--flower-heart": sealed ? LEATHER : FOIL,
+                "--gilt": "transparent",
+                "--flower-line": FOIL,
+                "--flower-heart": FOIL,
               } as CSSProperties
             }
           >
-            <Flower detail={sealed} />
+            <Flower detail={false} />
           </g>
         </svg>
         <h3
@@ -184,9 +193,30 @@ function Cover({ arcs, sealed }: { arcs: Arc[]; sealed: boolean }) {
           })}
         </ul>
         <p className="mt-auto pb-6 font-ui text-[0.6rem] uppercase tracking-[0.2em] opacity-75">
-          {sealed ? "Sealed · every step stamped" : `${total} of ${of} stamps`}
+          {total === of ? "Path complete" : `${total} of ${of} stamps`}
         </p>
       </div>
+      {seal && (
+        // Every step stamped and the reviews passed: the wax seal set on the
+        // cover's top left corner, on its ribbon
+        <div
+          className="absolute left-[-2px] top-[2px]"
+          style={{
+            transform: "rotate(16deg)",
+            animation:
+              fresh === "seal"
+                ? "ps-drop .7s cubic-bezier(.3,.1,.3,1) both"
+                : undefined,
+          }}
+        >
+          <RibbonSeal
+            id="cover-seal"
+            label="The Whole Story"
+            tier={seal}
+            size={74}
+          />
+        </div>
+      )}
     </Leather>
   );
 }
@@ -377,6 +407,7 @@ const STAMPING = `
   .ps-thud { animation: none !important }
   .ps-under { animation: ps-fade .6s ease reverse both !important }
 }
+@keyframes ps-drop { 0% { transform: translate(-16px, -28px) rotate(0deg) scale(1.35); opacity: 0 } 60% { transform: rotate(18deg) scale(.96); opacity: 1 } 100% { transform: rotate(16deg) } }
 @keyframes ps-fade { from { opacity: 0 } to { opacity: 1 } }
 `;
 
@@ -909,18 +940,12 @@ function Endpaper({
   );
 }
 
-function SealPage({
-  sealed,
-  fresh,
-}: {
-  sealed: boolean;
-  fresh: string | null;
-}) {
+function DonePage({ done, fresh }: { done: boolean; fresh: string | null }) {
   return (
     <Paper side="right">
       <div className="flex h-full flex-col items-center justify-center gap-3 px-8 text-center text-[#7a6b4f]">
         <p className="font-ui text-[0.6rem] uppercase tracking-[0.25em]">
-          {sealed ? "Every step stamped" : "When every step is stamped"}
+          {done ? "Every step stamped" : "When every step is stamped"}
         </p>
         <p
           className="text-[1.2rem] leading-tight text-[#5e5240]"
@@ -928,17 +953,15 @@ function SealPage({
         >
           The Whole Story
         </p>
-        <Inking id="seal" on={fresh === "seal"}>
-          <WaxSeal
-            id="seal"
-            label="The Whole Story"
-            size={132}
-            state={sealed ? "inked" : "empty"}
+        <Inking id="done" on={fresh === "done"}>
+          <PathStamp
+            id="done"
+            name="The Whole Story"
+            ink={INK.green}
+            size={150}
+            state={done ? "inked" : "empty"}
           />
         </Inking>
-        <p className="font-ui text-[0.6rem] uppercase tracking-[0.2em] text-[#a3967a]">
-          {sealed ? "Sealed 11 December 2026" : "this page takes the seal"}
-        </p>
       </div>
     </Paper>
   );
@@ -992,6 +1015,9 @@ const START = new Set([
 
 export function FlipPassport() {
   const [got, setGot] = useState<Set<string>>(START);
+  // Explorer has no reviews; in Scholar mode the lowest arc review decides
+  // the seal, as for a book: 80% bronze, 90% silver, every answer gold.
+  const [tier, setTier] = useState<SealTier | null>("gold");
   const [fresh, setFresh] = useState<string | null>(null);
   const [hit, setHit] = useState<{
     x: number;
@@ -1008,7 +1034,12 @@ export function FlipPassport() {
   });
   const arcs = ARCS.map((a) => ({ ...a, stops: a.stops.map(mark) }));
   const pages: ReactNode[] = [
-    <Cover key="cover" arcs={arcs} sealed={got.has("seal")} />,
+    <Cover
+      key="cover"
+      arcs={arcs}
+      seal={got.has("seal") ? tier : null}
+      fresh={fresh}
+    />,
     <InsideCover key="inside" />,
     ...arcs.map((a, i) => (
       <ArcPage
@@ -1028,7 +1059,7 @@ export function FlipPassport() {
         The story goes on.
       </p>
     </Endpaper>,
-    <SealPage key="seal" sealed={got.has("seal")} fresh={fresh} />,
+    <DonePage key="done" done={got.has("done")} fresh={fresh} />,
     <BackCover key="back" />,
   ];
   const leaves: [ReactNode, ReactNode][] = [];
@@ -1068,7 +1099,8 @@ export function FlipPassport() {
   // Finish the next step: open to its arc's page (arc i is page i + 2), let
   // the page settle, then stamp it. If that was the arc's last stop, its visa
   // is stamped next; if it was the last step of all, the passport turns to
-  // the back and the wax seal is pressed, then it closes on the gold cover.
+  // the back page and the path's own stamp is pressed, then it closes on the
+  // gold cover, and in Scholar mode the wax seal comes down on its ribbon.
   const stampTimers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const next = ORDER.find((x) => !got.has(x.id));
   const later = (ms: number, f: () => void) =>
@@ -1121,9 +1153,17 @@ export function FlipPassport() {
       p = press(p.t, p.leaf, `visa-${arc.n}`, next.arc + 2, arc.ink);
     let t = p.t;
     if (ORDER.every((x) => done.has(x.id))) {
-      t = press(t, p.leaf, "seal", ARCS.length + 3, "#8e2a20").t;
+      t = press(t, p.leaf, "done", ARCS.length + 3, INK.green).t;
       later(t + 400, () => go(0));
       t += 1300;
+      if (tier) {
+        later(t, () => {
+          setFresh("seal");
+          setGot((g) => new Set(g).add("seal"));
+        });
+        later(t + 900, () => setFresh(null));
+        t += 900;
+      }
     }
     setBusy(true);
     later(t, () => setBusy(false));
@@ -1170,6 +1210,27 @@ export function FlipPassport() {
         >
           Reset
         </button>
+      </div>
+      <div className="flex flex-wrap items-center justify-center gap-1.5 font-ui text-xs text-ink-muted">
+        <span className="mr-1">Reviews:</span>
+        {(
+          [
+            [null, "Explorer, no seal"],
+            ["bronze", "Scholar 80%+"],
+            ["silver", "Scholar 90%+"],
+            ["gold", "Scholar 100%"],
+          ] as const
+        ).map(([t, name]) => (
+          <button
+            key={name}
+            type="button"
+            disabled={busy}
+            onClick={() => setTier(t)}
+            className={`rounded-full border px-2.5 py-1 ${tier === t ? "border-ink bg-ink text-paper" : "border-rule"}`}
+          >
+            {name}
+          </button>
+        ))}
       </div>
       <div ref={stage} className="relative">
         {hit && <HandStamp {...hit} />}
