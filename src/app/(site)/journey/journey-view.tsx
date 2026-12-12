@@ -542,7 +542,7 @@ function cardFan(earned: CardFaceDisplay[], all: CardFaceDisplay[]) {
             face={f}
             width={112}
             scene={false}
-            className="rounded-lg border-0 shadow-none"
+            className="rounded-md border-0 shadow-none"
           />
         </div>
       ),
@@ -678,7 +678,7 @@ function Glance({
     <li>
       <Link
         href={href}
-        className="group flex flex-col items-center rounded-lg pb-2 text-center focus-visible:outline-2 focus-visible:outline-focus"
+        className="group flex flex-col items-center rounded-md pb-2 text-center focus-visible:outline-2 focus-visible:outline-focus"
       >
         <span
           aria-hidden
@@ -692,7 +692,7 @@ function Glance({
                 <span
                   key={it.key}
                   className={cn(
-                    "absolute top-0 overflow-hidden rounded-lg border border-rule bg-surface-raised shadow-raised",
+                    "absolute top-0 overflow-hidden rounded-md border border-rule bg-surface-raised shadow-raised",
                     it.card ? "w-28" : "w-24 sm:w-28",
                   )}
                   style={{
@@ -1217,7 +1217,7 @@ function StreakBadge({ j }: { j: Journey }) {
   return (
     <aside
       aria-label="Streak and progress file"
-      className="w-64 shrink-0 overflow-hidden rounded-lg border border-rule bg-surface-raised font-ui shadow-sm"
+      className="w-64 shrink-0 overflow-hidden rounded-md border border-rule bg-surface-raised font-ui shadow-sm"
     >
       <div className="px-4 pt-3 pb-3">
         <div className="flex items-center justify-between gap-3">
