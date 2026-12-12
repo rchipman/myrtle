@@ -230,7 +230,7 @@ function Spread({
               >
                 {/* a solid base, so a faded card doesn't show those behind it */}
                 {mid ? (
-                  <div className="rounded-md bg-surface-raised">
+                  <div className={cn(!c && "rounded-md bg-surface-raised")}>
                     <DeckCard
                       face={f}
                       collected={!!c}

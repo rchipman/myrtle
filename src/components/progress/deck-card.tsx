@@ -210,14 +210,10 @@ export function DeckCard({
           </div>
         </div>
       </div>
-      {(practice || s > 0) && (
+      {practice && (
         <p className="flex items-center gap-1.5 font-ui text-xs text-ink-muted">
-          {practice && (
-            <>
-              <span aria-hidden className="size-1.5 rounded-full bg-ink" />
-              Ready for practice
-            </>
-          )}
+          <span aria-hidden className="size-1.5 rounded-full bg-ink" />
+          Ready for practice
         </p>
       )}
       <span className="sr-only">
