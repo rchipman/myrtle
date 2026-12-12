@@ -387,6 +387,11 @@ function Line({
       {!picker && (at !== current || opened) && (
         <p className="absolute inset-x-0 top-full mt-1 text-center font-sans text-[11px] text-ink-muted">
           {opened ? <>Would open {opened}. </> : null}
+          {at !== current && !opened && (
+            // once turned, the middle is no longer the page's own book, so
+            // it says which one it is (Rob, 2026-12-12)
+            <span className="font-medium text-ink">{items[at].label} · </span>
+          )}
           {at !== current && (
             <button
               type="button"
