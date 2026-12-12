@@ -23,7 +23,38 @@ import {
   type CastMember,
   type Ref,
   type StandInOption,
+  STAND_IN_GROUPS,
 } from "./board";
+
+const NATIONS =
+  /^placeholder-(egyptian|babylonian|roman|greek|king-foreign|champion-foreign|idol)/;
+const FIRST_CENTURY =
+  /first-century|^placeholder-(jesus|fisherman|disciple|pharisee|tax-collector|beggar|soldier-roman|woman-wealthy|sanhedrin)/;
+const GROUP = /^placeholder-(group-|crowd|shepherds|elders$|sanhedrin)/;
+const FIGURE =
+  /^placeholder-(angel|adversary|unclean-spirit|heavenly-creature|voice|serpent|donkey|wisdom|city-woman|idol)/;
+
+/** Which dropdown group a portrait sits in: its era, one person or a group. */
+function standInGroup(id: string): (typeof STAND_IN_GROUPS)[number] {
+  if (!id.startsWith("placeholder-")) return "Own sketches (one named person)";
+  if (FIGURE.test(id)) return "Angels, spirits and other figures";
+  const group = GROUP.test(id);
+  if (
+    /^placeholder-group-(egyptian|mesopotamian|canaanite|sea-peoples|greco-roman|desert)/.test(
+      id,
+    )
+  )
+    return "Other nations: groups";
+  if (FIRST_CENTURY.test(id))
+    return group ? "First century: groups" : "First century: one person";
+  if (NATIONS.test(id)) return "Other nations: one person";
+  if (/patriarchs/.test(id)) return "Patriarchs (Genesis): one person";
+  if (/^placeholder-(man|woman|boy|girl)(-b)?$/.test(id))
+    return "Any era: one person";
+  return group
+    ? "Israel, Exodus to exile: groups"
+    : "Israel, Exodus to exile: one person";
+}
 
 export const metadata: Metadata = {
   title: "Portraits · Design system",
@@ -53,6 +84,9 @@ type Rating = {
   confidence: number;
   why: string;
   suggest?: string;
+  suggestConfidence?: number;
+  suggestWhy?: string;
+  needsNew?: string;
 };
 type RatingsFile = { rated: string; ratings: Record<string, Rating> };
 
@@ -221,6 +255,9 @@ function load() {
       stale,
       suggest: r?.suggest ?? null,
       suggestName: r?.suggest ? nameOf(r.suggest) : null,
+      suggestConfidence: r?.suggestConfidence ?? null,
+      suggestWhy: r?.suggestWhy ?? null,
+      needsNew: r?.needsNew ?? null,
       lines: castRefs.get(e.id)?.length ?? 0,
       refs,
     };
@@ -244,6 +281,9 @@ function load() {
       stale,
       suggest: r?.suggest ?? null,
       suggestName: r?.suggest ? nameOf(r.suggest) : null,
+      suggestConfidence: r?.suggestConfidence ?? null,
+      suggestWhy: r?.suggestWhy ?? null,
+      needsNew: r?.needsNew ?? null,
       lines: s.refs.length,
       refs: verses(s.refs),
       label: s.label,
@@ -251,10 +291,8 @@ function load() {
   });
 
   const standIns: StandInOption[] = allPortraits()
-    .filter(
-      (p) => p.id.startsWith("placeholder-") && p.entity.startsWith("person:"),
-    )
-    .map((p) => ({ id: p.id, name: nameOf(p.id) }))
+    .filter((p) => p.entity.startsWith("person:"))
+    .map((p) => ({ id: p.id, name: nameOf(p.id), group: standInGroup(p.id) }))
     .sort((a, b) => a.name.localeCompare(b.name));
 
   return { cast, speakers, standIns, rated, speakersRated };
@@ -282,13 +320,16 @@ export default function PortraitsPage() {
             portrait they wear, the AI sketch on the left and what a reader with
             AI sketches off sees on the right. The number is my confidence that
             the portrait fits the name and the person’s part in the Bible (rated{" "}
-            {rated}, {low.length} below 60), so the shakiest come first. Tick
-            “Looks wrong” where it does, pick AI on or AI off for the person, or
-            pick “Something else” and choose another stand-in; where I have one
-            in mind it is already chosen there. Your changes stay on this
-            device. When you are done, copy or download the JSON from the box at
-            the bottom right and hand it back. Nothing here changes a portrait
-            until the JSON is applied.
+            {rated}, {low.length} below 60). Every person also has my pick, with
+            how sure I am of it, and the list runs from my least sure pick to my
+            surest. The stand-ins in “Something else” are grouped by era and by
+            one person or a group. Where nothing we have fits, the card says
+            what new sketch would, and the “Needs a new sketch” filter shows
+            just those. Tick “Looks wrong” where it does, pick AI on or AI off
+            for the person, or pick “Something else” and choose another
+            stand-in. Your changes stay on this device. When you are done, copy
+            or download the JSON from the box at the bottom right and hand it
+            back. Nothing here changes a portrait until the JSON is applied.
           </p>
           <p className="mt-2 max-w-3xl font-ui text-sm text-ink-muted">
             The second tab holds the {speakers.length} speakers without a person

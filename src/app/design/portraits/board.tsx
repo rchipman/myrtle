@@ -38,9 +38,14 @@ export type CastMember = {
   why: string;
   /** The rating was made for an image this person no longer wears. */
   stale: boolean;
-  /** A stand-in I think fits better, if any. */
+  /** My pick: the portrait I think fits best (may be what they wear now). */
   suggest: string | null;
   suggestName: string | null;
+  /** 0 to 100: how well my pick fits; the board sorts by it. */
+  suggestConfidence: number | null;
+  suggestWhy: string | null;
+  /** Nothing we have fits well: what a new faceless sketch should show. */
+  needsNew: string | null;
   /** How many tagged lines they speak, and in which verses. */
   lines: number;
   refs: Ref[];
@@ -48,7 +53,21 @@ export type CastMember = {
   label?: boolean;
 };
 
-export type StandInOption = { id: string; name: string };
+export type StandInOption = { id: string; name: string; group: string };
+
+/** The order the dropdown's groups come in: eras, one person before groups. */
+export const STAND_IN_GROUPS = [
+  "Own sketches (one named person)",
+  "Patriarchs (Genesis): one person",
+  "Israel, Exodus to exile: one person",
+  "Israel, Exodus to exile: groups",
+  "Other nations: one person",
+  "Other nations: groups",
+  "First century: one person",
+  "First century: groups",
+  "Any era: one person",
+  "Angels, spirits and other figures",
+] as const;
 
 type Choice = "ai-on" | "ai-off" | "other";
 type Pick = {
@@ -115,10 +134,15 @@ function update(id: string, change: Partial<Pick>) {
 
 /** What I would pick for this person, as the pre-marked choice. */
 function recommended(m: CastMember): Choice | null {
-  if (m.suggest) return "other";
+  if (m.suggest && m.suggest !== m.portrait) return "other";
   if (!m.portrait) return null;
   if (m.confidence !== null && m.confidence < LOW) return "ai-off";
   return "ai-on";
+}
+
+/** How sure I am of the best pick; no pick sorts first. */
+function pickScore(m: CastMember): number {
+  return m.suggestConfidence ?? m.confidence ?? -1;
 }
 
 type Band = "none" | "low" | "middling" | "high" | "unrated";
@@ -156,13 +180,14 @@ const LOCAL_CSS = `
 `;
 
 type Filter =
-  "all" | "none" | "low" | "middling" | "high" | "flagged" | "changed";
+  "all" | "none" | "low" | "middling" | "high" | "new" | "flagged" | "changed";
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "All" },
   { id: "none", label: "No portrait" },
   { id: "low", label: `Low (under ${LOW})` },
   { id: "middling", label: `Middling (${LOW} to ${HIGH - 1})` },
   { id: "high", label: `High (${HIGH} and up)` },
+  { id: "new", label: "Needs a new sketch" },
   { id: "flagged", label: "Flagged by you" },
   { id: "changed", label: "Changed by you" },
 ];
@@ -185,12 +210,12 @@ export function PortraitBoard({
   const [limit, setLimit] = useState(PAGE);
   const list = section === "cast" ? cast : speakers;
 
-  // shakiest first; among equals, those heard most
+  // shakiest pick first; among equals, those heard most
   const sorted = useMemo(
     () =>
       [...list].sort(
         (a, b) =>
-          (a.portrait ? 1 : 0) - (b.portrait ? 1 : 0) ||
+          pickScore(a) - pickScore(b) ||
           (a.confidence ?? -1) - (b.confidence ?? -1) ||
           b.lines - a.lines ||
           a.name.localeCompare(b.name),
@@ -209,6 +234,7 @@ export function PortraitBoard({
     const p = picks[m.id];
     if (filter === "flagged" && !p?.wrong) return false;
     if (filter === "changed" && !p) return false;
+    if (filter === "new" && !m.needsNew) return false;
     if (
       (filter === "none" ||
         filter === "low" ||
@@ -230,7 +256,9 @@ export function PortraitBoard({
     ["cast", `People with a page (${cast.length})`],
     ["speaker", `Speakers without a page (${speakers.length})`],
   ];
+  const fresh = list.filter((m) => m.needsNew).length;
   const summary = [
+    fresh ? `${fresh} need a new sketch` : "",
     counts.none ? `${counts.none} with no portrait` : "",
     `${counts.low} low`,
     `${counts.middling} middling`,
@@ -383,6 +411,11 @@ function MemberCard({
           {m.confidence ?? "?"}
         </span>
       </header>
+      {m.needsNew ? (
+        <p className="mt-2 rounded-md border border-dashed border-ink px-2.5 py-1.5 font-ui text-xs text-ink">
+          <span className="font-medium">Needs a new sketch:</span> {m.needsNew}
+        </p>
+      ) : null}
       <p className="mt-2 font-ui text-sm text-ink">
         {m.stale ? "Rated against an older image. " : ""}
         {m.why}
@@ -437,15 +470,26 @@ function MemberCard({
             aria-label={`Another stand-in for ${m.name}`}
           >
             <option value="">Choose a stand-in</option>
-            {standIns.map((s) => (
-              <option key={s.id} value={s.id}>
-                {s.name}
-              </option>
+            {STAND_IN_GROUPS.map((g) => (
+              <optgroup key={g} label={g}>
+                {standIns
+                  .filter((s) => s.group === g)
+                  .map((s) => (
+                    <option key={s.id} value={s.id}>
+                      {s.name}
+                    </option>
+                  ))}
+              </optgroup>
             ))}
           </select>
           {m.suggestName ? (
             <p className="mt-1 font-ui text-[11px] text-ink-faint">
-              My suggestion: {m.suggestName}
+              My pick
+              {m.suggestConfidence !== null
+                ? ` (${m.suggestConfidence})`
+                : ""}:{" "}
+              {m.suggest === m.portrait ? "keep what they wear" : m.suggestName}
+              {m.suggestWhy ? `. ${m.suggestWhy}` : ""}
             </p>
           ) : null}
         </Tile>
@@ -652,6 +696,8 @@ function ExportBar({
         confidence: m.confidence,
         recommended: recommended(m),
         suggest: m.suggest,
+        suggestConfidence: m.suggestConfidence,
+        needsNew: m.needsNew,
         pick: p.pick ?? null,
         swapTo: p.pick === "other" ? (p.swapTo ?? null) : null,
         wrong: Boolean(p.wrong),
@@ -663,7 +709,6 @@ function ExportBar({
     return JSON.stringify(
       {
         page: "/design/portraits",
-        exported: new Date().toISOString(),
         castSize: cast.length,
         speakersSize: speakers.length,
         touched: Object.keys(out).length,
@@ -675,14 +720,21 @@ function ExportBar({
     );
   }, [picks, byId, cast.length, speakers.length, flagged]);
 
+  // the time goes on when it leaves the page, not while it renders
+  const stamped = () =>
+    JSON.stringify(
+      { exported: new Date().toISOString(), ...JSON.parse(json) },
+      null,
+      2,
+    );
   const copy = async () => {
-    await navigator.clipboard.writeText(json);
+    await navigator.clipboard.writeText(stamped());
     setCopied(true);
     window.setTimeout(() => setCopied(false), 1500);
   };
   const download = () => {
     const url = URL.createObjectURL(
-      new Blob([json], { type: "application/json" }),
+      new Blob([stamped()], { type: "application/json" }),
     );
     const a = document.createElement("a");
     a.href = url;
