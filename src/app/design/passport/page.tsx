@@ -2,9 +2,11 @@ import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 
 /**
- * Mock (Rob, 2026-12-11): The Whole Story's passport, a stamp for every stop,
- * main road and side stops alike, each with a simple line drawing. Claude
- * draws them first; if they don't work, Gemini tries. Dev only.
+ * Mock (Rob, 2026-12-11): every path gets a passport, every step its own
+ * stamp. Frames come from the book stamp and seals: circles plain, dashed and
+ * many-lined, diamonds and squares, each with the place and the date and a
+ * simple line drawing. Claude draws first; if the drawings don't work, Gemini
+ * tries. A place on more than one path shares its drawing. Dev only.
  */
 
 // ---- the line drawings: a 64 by 64 box, strokes only (fills only to hide what's behind)
@@ -114,20 +116,23 @@ const DRAWINGS: Record<string, Drawing> = {
   ),
 };
 
-// ---- a stamp
+// ---- a stamp, in the book stamp's hand: IM Fell capitals, thin lines, the
+// ring broken where the words cross it
 
-type Shape = "circle" | "rect" | "oval" | "octagon";
+type Frame = "circle" | "dashed" | "rings" | "seal" | "diamond" | "square";
 type State = "inked" | "ghost" | "empty";
 
 const INK = {
-  green: "#4f6a4b",
-  blue: "#33508a",
-  red: "#9a3a31",
-  violet: "#5f4a8b",
-  brown: "#6e4a2a",
+  green: "#5d7458",
+  bronze: "#7c4f2c",
+  blue: "#3f5a80",
+  red: "#8e3b33",
+  silver: "#6c737c",
+  violet: "#5f4f80",
+  gold: "#8a6a2c",
 } as const;
 
-const PAPER = "#f4ecda";
+const PAPER = "#f6eedd";
 
 function hash(s: string) {
   let h = 0;
@@ -140,7 +145,7 @@ function Stamp({
   place,
   date,
   drawing,
-  shape = "circle",
+  frame = "circle",
   ink = INK.green,
   state = "inked",
   size = 132,
@@ -149,117 +154,42 @@ function Stamp({
   place: string;
   date: string;
   drawing: keyof typeof DRAWINGS;
-  shape?: Shape;
+  frame?: Frame;
   ink?: string;
   state?: State;
   size?: number;
 }) {
+  const uid = `st-${id}`;
   const h = hash(id);
-  const tilt = state === "empty" ? 0 : ((h % 17) - 8) * 1.1;
-  const color = state === "ghost" ? "#a49d90" : ink;
-  const fid = `wear-${id}`;
-  const text = {
+  const tilt = state === "empty" ? 0 : -6 - (h % 9);
+  const color = state === "ghost" ? "#b3ab9c" : ink;
+  const round =
+    frame === "circle" ||
+    frame === "dashed" ||
+    frame === "rings" ||
+    frame === "seal";
+  const face = {
     fill: color,
     stroke: "none",
-    fontSize: 11,
-    letterSpacing: 1.4,
-    style: { fontFamily: "var(--font-ui)", fontWeight: 650 },
     textAnchor: "middle" as const,
+    style: { fontFamily: "var(--font-im-fell), Georgia, serif" },
   };
-  const small = {
-    ...text,
-    fontSize: 8.5,
-    letterSpacing: 1,
-    style: { ...text.style, fontWeight: 550 },
-  };
+  const placeText = { ...face, fontSize: 14, letterSpacing: 1 };
+  const dateText = { ...face, fontSize: 10, letterSpacing: 0.8 };
 
-  // Frame and text per shape.
-  let frame: ReactNode;
-  let words: ReactNode;
-  let art = { x: 60, y: 60, s: 0.78 };
-  if (shape === "circle") {
-    frame = (
-      <>
-        <circle cx="60" cy="60" r="56" />
-        <circle cx="60" cy="60" r="38" strokeWidth={1.2} />
-      </>
-    );
-    words = (
-      <>
-        <defs>
-          <path id={`${id}-top`} d="M 13 60 A 47 47 0 0 1 107 60" />
-          <path id={`${id}-foot`} d="M 13 60 A 47 47 0 0 0 107 60" />
-        </defs>
-        <text {...text} dominantBaseline="central">
-          <textPath href={`#${id}-top`} startOffset="50%">
-            {place}
-          </textPath>
-        </text>
-        <text {...small} dominantBaseline="central">
-          <textPath href={`#${id}-foot`} startOffset="50%">
-            {date.toUpperCase()}
-          </textPath>
-        </text>
-        <path d="M 10 60 h5 M 105 60 h5" strokeWidth={1.4} />
-      </>
-    );
-    art = { x: 60, y: 60, s: 1.02 };
-  } else {
-    if (shape === "rect")
-      frame = (
-        <>
-          <rect x="5" y="14" width="110" height="92" rx="9" />
-          <rect
-            x="10"
-            y="19"
-            width="100"
-            height="82"
-            rx="5"
-            strokeWidth={1.1}
-          />
-        </>
-      );
-    else if (shape === "oval")
-      frame = (
-        <>
-          <ellipse cx="60" cy="60" rx="56" ry="47" />
-          <ellipse cx="60" cy="60" rx="50" ry="41" strokeWidth={1.1} />
-        </>
-      );
-    else
-      frame = (
-        <>
-          <path d="M38 6 H82 L114 38 V82 L82 114 H38 L6 82 V38 Z" />
-          <path
-            d="M40 11 H80 L109 40 V80 L80 109 H40 L11 80 V40 Z"
-            strokeWidth={1.1}
-          />
-        </>
-      );
-    const top = shape === "octagon" ? 26 : shape === "oval" ? 36 : 32;
-    const foot = shape === "octagon" ? 95 : shape === "oval" ? 88 : 93;
-    words = (
-      <>
-        <text {...text} x="60" y={top}>
-          {place}
-        </text>
-        <text
-          {...small}
-          x="60"
-          y={foot}
-          {...(date.length > (shape === "rect" ? 13 : 9)
-            ? {
-                textLength: shape === "rect" ? 84 : 62,
-                lengthAdjust: "spacingAndGlyphs" as const,
-              }
-            : {})}
-        >
-          {date.toUpperCase()}
-        </text>
-      </>
-    );
-    art = { x: 60, y: 61, s: 0.86 };
-  }
+  // The outline, also used for the empty space.
+  const r = 47;
+  const outline = round ? (
+    <circle
+      cx="60"
+      cy="60"
+      r={frame === "seal" ? r + 9.5 : r + (frame === "rings" ? 9 : 0)}
+    />
+  ) : frame === "diamond" ? (
+    <path d="M60 3 L117 60 L60 117 L3 60 Z" />
+  ) : (
+    <rect x="8" y="8" width="104" height="104" rx="6" />
+  );
 
   if (state === "empty")
     return (
@@ -271,22 +201,140 @@ function Stamp({
       >
         <g
           fill="none"
-          stroke="#b9b1a2"
-          strokeWidth={1.3}
+          stroke="#c4bba9"
+          strokeWidth={1.2}
           strokeDasharray="3 3.5"
         >
-          {shape === "circle" ? (
-            <circle cx="60" cy="60" r="56" />
-          ) : shape === "rect" ? (
-            <rect x="5" y="14" width="110" height="92" rx="9" />
-          ) : shape === "oval" ? (
-            <ellipse cx="60" cy="60" rx="56" ry="47" />
-          ) : (
-            <path d="M38 6 H82 L114 38 V82 L82 114 H38 L6 82 V38 Z" />
-          )}
+          {outline}
         </g>
       </svg>
     );
+
+  let rings: ReactNode;
+  let words: ReactNode;
+  let art = { x: 60, y: 60, s: 0.9 };
+  if (round) {
+    // Place along the top, date along the foot, both reading upright.
+    const top = `M ${60 - r} 60 A ${r} ${r} 0 0 1 ${60 + r} 60`;
+    const foot = `M ${60 - r} 60 A ${r} ${r} 0 0 0 ${60 + r} 60`;
+    const text = (fill: string, stroke?: number) => (
+      <>
+        <text
+          {...placeText}
+          fill={fill}
+          {...(stroke ? { stroke: fill, strokeWidth: stroke } : {})}
+          dominantBaseline="central"
+        >
+          <textPath href={`#${uid}-top`} startOffset="50%">
+            {place}
+          </textPath>
+        </text>
+        <text
+          {...dateText}
+          fill={fill}
+          {...(stroke ? { stroke: fill, strokeWidth: stroke } : {})}
+          dominantBaseline="central"
+        >
+          <textPath href={`#${uid}-foot`} startOffset="50%">
+            {date.toUpperCase()}
+          </textPath>
+        </text>
+      </>
+    );
+    words = (
+      <>
+        <defs>
+          <path id={`${uid}-top`} d={top} />
+          <path id={`${uid}-foot`} d={foot} />
+          <mask id={`${uid}-gap`} maskUnits="userSpaceOnUse">
+            <rect width="120" height="120" fill="white" />
+            {text("black", 9)}
+          </mask>
+        </defs>
+        {text(color)}
+      </>
+    );
+    const main = (
+      <circle
+        cx="60"
+        cy="60"
+        r={r}
+        strokeDasharray={frame === "dashed" ? "3.4 2.8" : undefined}
+        mask={`url(#${uid}-gap)`}
+      />
+    );
+    rings =
+      frame === "rings" ? (
+        <>
+          {main}
+          <circle cx="60" cy="60" r={r + 9} strokeWidth={1.2} />
+          <circle cx="60" cy="60" r={r + 11.5} strokeWidth={0.8} />
+          <circle cx="60" cy="60" r={r - 9} strokeWidth={0.8} />
+        </>
+      ) : frame === "seal" ? (
+        <>
+          {main}
+          <circle
+            cx="60"
+            cy="60"
+            r={r + 9.5}
+            strokeWidth={1.2}
+            strokeDasharray="3 2.6"
+          />
+        </>
+      ) : (
+        main
+      );
+    art = { x: 60, y: 60, s: frame === "rings" ? 0.95 : 1.05 };
+  } else {
+    const diamond = frame === "diamond";
+    const fit = (n: number, max: number) =>
+      n > max
+        ? { textLength: max * 6.4, lengthAdjust: "spacingAndGlyphs" as const }
+        : {};
+    words = diamond ? (
+      <>
+        {/* A band across the middle carries the place; the date sits below. */}
+        <text {...placeText} x="60" y="64.5" {...fit(place.length, 9)}>
+          {place}
+        </text>
+        <text {...dateText} fontSize={8} x="60" y="84" {...fit(date.length, 9)}>
+          {date.toUpperCase()}
+        </text>
+      </>
+    ) : (
+      <>
+        <text {...placeText} x="60" y="28">
+          {place}
+        </text>
+        <text {...dateText} x="60" y="100" {...fit(date.length, 13)}>
+          {date.toUpperCase()}
+        </text>
+      </>
+    );
+    rings = diamond ? (
+      <>
+        <path d="M60 3 L117 60 L60 117 L3 60 Z" />
+        <path
+          d="M60 10 L110 60 L60 110 L10 60 Z"
+          strokeWidth={0.8}
+          strokeDasharray="2.6 2.2"
+        />
+        <path d="M14 52 H106 M14 70 H106" strokeWidth={1.1} />
+      </>
+    ) : (
+      <>
+        <rect x="8" y="8" width="104" height="104" rx="6" />
+        <rect x="13" y="13" width="94" height="94" rx="3" strokeWidth={0.8} />
+        <path
+          d="M24 36 H96 M24 89 H96"
+          strokeWidth={0.8}
+          strokeDasharray="2.6 2.2"
+        />
+      </>
+    );
+    art = diamond ? { x: 60, y: 32, s: 0.56 } : { x: 60, y: 62, s: 0.8 };
+  }
 
   return (
     <svg
@@ -297,43 +345,22 @@ function Stamp({
       aria-label={`${place} stamp, ${date}`}
       style={{
         transform: `rotate(${tilt}deg)`,
-        opacity: state === "ghost" ? 0.55 : 0.92,
-        mixBlendMode: "multiply",
+        opacity: state === "ghost" ? 0.6 : 1,
       }}
     >
-      <defs>
-        {/* Worn ink: knock small specks out of the stamp, different for each. */}
-        <filter id={fid} x="-5%" y="-5%" width="110%" height="110%">
-          <feTurbulence
-            type="fractalNoise"
-            baseFrequency="1.3"
-            numOctaves="1"
-            seed={h % 97}
-            result="n"
-          />
-          <feColorMatrix
-            in="n"
-            type="matrix"
-            values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -9 6.2"
-            result="m"
-          />
-          <feComposite in="SourceGraphic" in2="m" operator="in" />
-        </filter>
-      </defs>
       <g
-        filter={state === "inked" ? `url(#${fid})` : undefined}
         fill="none"
         stroke={color}
-        strokeWidth={2}
+        strokeWidth={1.6}
         strokeLinecap="round"
         strokeLinejoin="round"
         style={{ color }}
       >
-        {frame}
+        {rings}
         {words}
         <g
           transform={`translate(${art.x - 32 * art.s} ${art.y - 32 * art.s}) scale(${art.s})`}
-          strokeWidth={2.3}
+          strokeWidth={1.9}
         >
           {DRAWINGS[drawing](PAPER)}
         </g>
@@ -349,7 +376,7 @@ type Stop = {
   place: string;
   date: string;
   drawing: keyof typeof DRAWINGS;
-  shape: Shape;
+  frame: Frame;
   side?: Stop;
 };
 
@@ -359,41 +386,41 @@ const ARC1: Stop[] = [
     place: "EDEN",
     date: "Before history",
     drawing: "eden",
-    shape: "circle",
+    frame: "seal",
   },
   {
     id: "babel",
     place: "BABEL",
     date: "The distant past",
     drawing: "babel",
-    shape: "rect",
+    frame: "square",
   },
   {
     id: "moriah",
     place: "MORIAH",
     date: "About 2000 BC",
     drawing: "moriah",
-    shape: "oval",
+    frame: "dashed",
   },
   {
     id: "peniel",
     place: "PENIEL",
-    date: "Two generations on",
+    date: "Jacob's day",
     drawing: "peniel",
-    shape: "octagon",
+    frame: "diamond",
   },
   {
     id: "egypt",
     place: "EGYPT",
-    date: "One generation on",
+    date: "Joseph's day",
     drawing: "egypt",
-    shape: "circle",
+    frame: "rings",
     side: {
       id: "uz",
       place: "UZ",
-      date: "The patriarchs' age",
+      date: "Long ago",
       drawing: "uz",
-      shape: "oval",
+      frame: "circle",
     },
   },
 ];
@@ -404,73 +431,98 @@ const ARC2: Stop[] = [
     place: "HOREB",
     date: "1400s or 1200s BC",
     drawing: "horeb",
-    shape: "rect",
+    frame: "square",
   },
   {
     id: "sea",
     place: "THE SEA",
     date: "Months later",
     drawing: "sea",
-    shape: "circle",
+    frame: "circle",
   },
   {
     id: "sinai",
     place: "SINAI",
     date: "Three months on",
     drawing: "sinai",
-    shape: "octagon",
+    frame: "diamond",
   },
   {
     id: "moab",
     place: "MOAB",
     date: "Forty years on",
     drawing: "moab",
-    shape: "oval",
+    frame: "seal",
+  },
+];
+
+/** The Exodus path's own passport: the same places share their drawings. */
+const EXODUS: Stop[] = [
+  {
+    id: "ex-egypt",
+    place: "GOSHEN",
+    date: "Many years on",
+    drawing: "egypt",
+    frame: "circle",
+  },
+  {
+    id: "ex-horeb",
+    place: "HOREB",
+    date: "Forty years on",
+    drawing: "horeb",
+    frame: "dashed",
+  },
+  {
+    id: "ex-sea",
+    place: "THE SEA",
+    date: "The night of escape",
+    drawing: "sea",
+    frame: "rings",
+  },
+  {
+    id: "ex-sinai",
+    place: "SINAI",
+    date: "The third month",
+    drawing: "sinai",
+    frame: "square",
+  },
+  {
+    id: "ex-moab",
+    place: "MOAB",
+    date: "The fortieth year",
+    drawing: "moab",
+    frame: "diamond",
   },
 ];
 
 function PassportPage({
-  arc,
-  title,
+  heading,
   stops,
   ink,
   states,
-  uniform = false,
   page,
+  award = "Arc award",
 }: {
-  arc: number;
-  title: string;
+  heading: string;
   stops: Stop[];
   ink: string;
   states: State[];
-  uniform?: boolean;
   page: number;
+  award?: string;
 }) {
   return (
     <div
-      className="relative w-full max-w-[34rem] overflow-hidden rounded-md px-5 pb-10 pt-6 shadow-md"
-      style={{
-        background: PAPER,
-        backgroundImage:
-          "repeating-radial-gradient(circle at 30% 20%, rgba(120,100,60,.045) 0 1px, transparent 1px 7px), repeating-radial-gradient(circle at 80% 90%, rgba(80,100,120,.04) 0 1px, transparent 1px 9px)",
-        border: "1px solid #ddd0b4",
-      }}
+      className="relative w-full max-w-[34rem] overflow-hidden rounded-md px-5 pb-8 pt-6 shadow-md"
+      style={{ background: PAPER, border: "1px solid #ddd0b4" }}
     >
       <div className="flex items-baseline justify-between border-b border-[#d8caa9] pb-2 font-ui text-[0.7rem] uppercase tracking-[0.18em] text-[#7a6b4f]">
-        <span>
-          Arc {arc} · {title}
-        </span>
+        <span>{heading}</span>
         <span>{page}</span>
       </div>
       <div className="mt-5 grid grid-cols-2 gap-x-2 gap-y-4 sm:grid-cols-3">
         {stops.flatMap((s, i) => [
           <div key={s.id} className="flex justify-center">
-            <Stamp
-              {...s}
-              shape={uniform ? "circle" : s.shape}
-              ink={ink}
-              state={states[i] ?? "empty"}
-            />
+            <Stamp {...s} ink={ink} state={states[i] ?? "empty"} />
           </div>,
           ...(s.side
             ? [
@@ -480,7 +532,6 @@ function PassportPage({
                 >
                   <Stamp
                     {...s.side}
-                    shape={uniform ? "circle" : s.side.shape}
                     ink={ink}
                     state={states[i] ?? "empty"}
                     size={96}
@@ -494,9 +545,9 @@ function PassportPage({
         ])}
         <div className="flex flex-col items-center justify-center gap-1 text-center font-ui text-[0.7rem] text-[#8a7b5f]">
           <div className="grid size-[5.5rem] place-items-center rounded-full border border-dashed border-[#c2b391]">
-            Arc award
+            {award}
           </div>
-          <span>waits at the end of the page</span>
+          <span>waits at the end</span>
         </div>
       </div>
     </div>
@@ -523,38 +574,72 @@ function Section({
   );
 }
 
+const FRAMES: { frame: Frame; name: string }[] = [
+  { frame: "circle", name: "Circle, like the Explorer stamp" },
+  { frame: "dashed", name: "Dashed circle, like the bronze seal" },
+  { frame: "seal", name: "Circle in a dashed ring, like the gold seal" },
+  { frame: "rings", name: "Many-lined circle" },
+  { frame: "diamond", name: "Diamond" },
+  { frame: "square", name: "Square" },
+];
+
 export default function PassportMock() {
   if (process.env.NODE_ENV === "production") notFound();
   const all = [...ARC1, ARC1[4].side!, ...ARC2];
+  const inked = (n: number) =>
+    Array.from({ length: n }, () => "inked" as State);
   return (
     <main className="mx-auto max-w-6xl space-y-12 px-6 py-10">
       <header className="max-w-prose space-y-2">
-        <p className="type-kicker">Mock · The Whole Story</p>
-        <h1 className="type-headline-m">The passport</h1>
+        <p className="type-kicker">Mock · Paths</p>
+        <h1 className="type-headline-m">A passport for every path</h1>
         <p className="font-reading text-lg text-ink-muted">
-          A stamp for every stop: the place, when it happens and a simple line
-          drawing. Side stops get a smaller stamp tucked beside the stop they
-          branch from. One page per arc, with the arc&rsquo;s award at the end.
-          The drawings here are Claude&rsquo;s; if they don&rsquo;t work, Gemini
-          tries.
+          Each path has its own passport, and each step has its own stamp: the
+          place, when it happens and a simple line drawing. The frames come from
+          the book stamp and the seals. On the Whole Story, side stops get a
+          smaller stamp beside their stop, and each arc gets a page with its
+          award at the end.
         </p>
       </header>
 
       <Section
-        title="A. Like real passport stamps"
-        note="Different shapes, one ink colour per arc, each pressed a little crooked with worn ink. Arc 1 is done up to Egypt with the Job side stop; Arc 2 is reached as far as the sea."
+        title="The frames"
+        note="Six frames from the stamp and seal family, all the same place so you can compare. Each step on a path takes one, mixed down the page."
+      >
+        <div
+          className="grid grid-cols-2 gap-6 rounded-md p-5 sm:grid-cols-3"
+          style={{ background: PAPER }}
+        >
+          {FRAMES.map(({ frame, name }) => (
+            <figure key={frame} className="flex flex-col items-center gap-2">
+              <Stamp
+                id={`f-${frame}`}
+                place="SINAI"
+                date="Three months on"
+                drawing="sinai"
+                frame={frame}
+              />
+              <figcaption className="max-w-[10rem] text-center font-ui text-xs text-ink-muted">
+                {name}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </Section>
+
+      <Section
+        title="The Whole Story's passport"
+        note="One page per arc, one ink per arc. Arc 1 is done, with the Job side stop; Arc 2 is reached as far as the sea."
       >
         <PassportPage
-          arc={1}
-          title="In the Beginning"
+          heading="Arc 1 · In the Beginning"
           stops={ARC1}
           ink={INK.green}
-          states={["inked", "inked", "inked", "inked", "inked"]}
+          states={inked(5)}
           page={1}
         />
         <PassportPage
-          arc={2}
-          title="Out of Egypt"
+          heading="Arc 2 · Out of Egypt"
           stops={ARC2}
           ink={INK.blue}
           states={["inked", "inked", "ghost", "empty"]}
@@ -563,23 +648,22 @@ export default function PassportMock() {
       </Section>
 
       <Section
-        title="B. One shape, like the Explorer stamp"
-        note="Every stamp a circle, so the passport reads as one set with the book stamps. Calmer, less like travel."
+        title="Another path's passport"
+        note="The Exodus has its own passport in its own ink. Horeb, the sea and Sinai reuse the Whole Story's drawings with their own frame and date. Its award sits at the end."
       >
         <PassportPage
-          arc={1}
-          title="In the Beginning"
-          stops={ARC1}
-          ink={INK.green}
-          states={["inked", "inked", "inked", "inked", "inked"]}
-          uniform
+          heading="The Exodus"
+          stops={EXODUS}
+          ink={INK.bronze}
+          states={["inked", "inked", "inked", "ghost", "empty"]}
           page={1}
+          award="Path award"
         />
       </Section>
 
       <Section
-        title="Stops not reached yet"
-        note="Left: a faint grey stamp, like the quiz stamp before you answer, so you can see what's ahead. Right: an empty dashed space, so each stamp is a surprise."
+        title="Steps not reached yet"
+        note="Left: a faint stamp, so you can see what's ahead. Right: an empty dashed outline, so each stamp is a surprise."
       >
         <div
           className="flex gap-6 rounded-md p-4"
@@ -590,7 +674,7 @@ export default function PassportMock() {
             place="SINAI"
             date="Three months on"
             drawing="sinai"
-            shape="octagon"
+            frame="diamond"
             state="ghost"
           />
           <Stamp
@@ -598,15 +682,15 @@ export default function PassportMock() {
             place="SINAI"
             date="Three months on"
             drawing="sinai"
-            shape="octagon"
+            frame="diamond"
             state="empty"
           />
         </div>
       </Section>
 
       <Section
-        title="Ink colours"
-        note="One per arc in A. Seven arcs need seven inks; these five are a start."
+        title="Inks"
+        note="One per arc on the Whole Story (seven arcs, seven inks) and one per path elsewhere."
       >
         <div
           className="flex flex-wrap gap-3 rounded-md p-4"
@@ -619,7 +703,6 @@ export default function PassportMock() {
               place={name.toUpperCase()}
               date="Ink"
               drawing="sea"
-              shape="circle"
               ink={ink}
               size={104}
             />
@@ -629,7 +712,7 @@ export default function PassportMock() {
 
       <Section
         title="The drawings on their own"
-        note="Ten so far: Arc 1, Arc 2 and the Job side stop. Judge these: if they read as clumsy, Gemini gets the job."
+        note="Ten so far. Judge these: if they read as clumsy, Gemini gets the job."
       >
         <div
           className="grid grid-cols-2 gap-4 rounded-md p-4 sm:grid-cols-5"
@@ -642,11 +725,11 @@ export default function PassportMock() {
                 width={120}
                 height={120}
                 fill="none"
-                stroke={INK.brown}
+                stroke={INK.bronze}
                 strokeWidth={1.8}
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                style={{ color: INK.brown }}
+                style={{ color: INK.bronze }}
                 aria-label={s.place}
               >
                 {DRAWINGS[s.drawing](PAPER)}
