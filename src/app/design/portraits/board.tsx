@@ -232,6 +232,21 @@ export function PortraitBoard({
     );
   });
 
+  const tabs: [CastMember["section"], string][] = [
+    ["cast", `People with a page (${cast.length})`],
+    ["speaker", `Speakers without a page (${speakers.length})`],
+  ];
+  const summary = [
+    counts.none ? `${counts.none} with no portrait` : "",
+    `${counts.low} low`,
+    `${counts.middling} middling`,
+    `${counts.high} high`,
+    counts.unrated ? `${counts.unrated} not rated` : "",
+  ]
+    .filter(Boolean)
+    .join(", ")
+    .concat(`. Showing ${Math.min(limit, shown.length)} of ${shown.length}.`);
+
   return (
     <>
       <style>{LOCAL_CSS}</style>
@@ -240,12 +255,7 @@ export function PortraitBoard({
         role="tablist"
         aria-label="Which speakers"
       >
-        {(
-          [
-            ["cast", `People with a page (${cast.length})`],
-            ["speaker", `Speakers without a page (${speakers.length})`],
-          ] as const
-        ).map(([id, label]) => (
+        {tabs.map(([id, label]) => (
           <button
             key={id}
             type="button"
@@ -296,12 +306,7 @@ export function PortraitBoard({
           className="ml-auto w-64 rounded-full border border-rule bg-page px-3 py-1.5 text-ink placeholder:text-ink-faint focus:border-ink focus:outline-none"
         />
       </div>
-      <p className="mb-6 font-ui text-sm text-ink-muted">
-        {counts.none ? `${counts.none} with no portrait, ` : ""}
-        {counts.low} low, {counts.middling} middling, {counts.high} high
-        {counts.unrated ? `, ${counts.unrated} not rated` : ""}. Showing{" "}
-        {Math.min(limit, shown.length)} of {shown.length}.
-      </p>
+      <p className="mb-6 font-ui text-sm text-ink-muted">{summary}</p>
       <div className="grid gap-5 md:grid-cols-2 2xl:grid-cols-3">
         {shown.slice(0, limit).map((m) => (
           <MemberCard key={m.id} m={m} pick={picks[m.id]} standIns={standIns} />
@@ -336,6 +341,19 @@ function MemberCard({
   const chosen = pick?.pick;
   const swapTo = pick?.swapTo ?? m.suggest ?? "";
   const b = band(m);
+  const title = m.label ? `“${m.name}”` : m.name;
+  const meta = [
+    m.section === "cast"
+      ? m.id
+      : m.label
+        ? "label"
+        : m.id.replace(/^name:/, "name index: "),
+    m.portrait ? `wears ${m.wears}` : "no portrait",
+    m.sharedBy > 1 ? `worn by ${m.sharedBy}` : "",
+    m.own ? "own sketch" : "",
+  ]
+    .filter(Boolean)
+    .join(" · ");
   return (
     <article
       className={
@@ -355,22 +373,11 @@ function MemberCard({
               >
                 {m.name}
               </Link>
-            ) : m.label ? (
-              `“${m.name}”`
             ) : (
-              m.name
+              title
             )}
           </h2>
-          <p className="mt-0.5 font-ui text-xs text-ink-faint">
-            {m.section === "cast"
-              ? m.id
-              : m.label
-                ? "label"
-                : m.id.replace(/^name:/, "name index: ")}{" "}
-            · {m.portrait ? `wears ${m.wears}` : "no portrait"}
-            {m.sharedBy > 1 ? ` · worn by ${m.sharedBy}` : ""}
-            {m.own ? " · own sketch" : ""}
-          </p>
+          <p className="mt-0.5 font-ui text-xs text-ink-faint">{meta}</p>
         </div>
         <span
           className={
@@ -508,7 +515,6 @@ function Verses({ m }: { m: CastMember }) {
     );
   const link = (r: Ref) => (
     <Link
-      key={r.href}
       href={r.href}
       target="_blank"
       rel="noreferrer"
@@ -518,17 +524,18 @@ function Verses({ m }: { m: CastMember }) {
     </Link>
   );
   const join = (refs: Ref[]) =>
-    refs.flatMap((r, i) =>
-      i ? [<span key={`and-${r.href}`}>, </span>, link(r)] : [link(r)],
-    );
+    refs.map((r, i) => (
+      <span key={r.href}>
+        {i ? ", " : ""}
+        {link(r)}
+      </span>
+    ));
   const rest = m.refs.slice(FIRST);
+  const heading = `Speaks ${m.lines} ${m.lines === 1 ? "line" : "lines"} in ${m.refs.length} ${m.refs.length === 1 ? "verse" : "verses"}: `;
   return (
     <div className="mt-2 font-ui text-xs text-ink-muted">
       <p>
-        <span className="text-ink">
-          Speaks {m.lines} {m.lines === 1 ? "line" : "lines"} in {m.refs.length}{" "}
-          {m.refs.length === 1 ? "verse" : "verses"}:
-        </span>{" "}
+        <span className="text-ink">{heading}</span>
         {join(m.refs.slice(0, FIRST))}
         {rest.length ? "" : "."}
       </p>
@@ -636,6 +643,7 @@ function ExportBar({
   );
   const touched = Object.keys(picks).filter((id) => byId.has(id));
   const flagged = touched.filter((id) => picks[id]?.wrong).length;
+  const status = `${touched.length} of ${cast.length + speakers.length} changed, ${flagged} flagged`;
 
   const json = useMemo(() => {
     const out: Record<string, unknown> = {};
@@ -694,10 +702,7 @@ function ExportBar({
 
   return (
     <div className="fixed right-4 bottom-4 z-50 w-[min(26rem,calc(100vw-2rem))] rounded-xl border border-rule bg-surface-raised p-4 shadow-lift">
-      <p className="font-ui text-sm text-ink">
-        {touched.length} of {cast.length + speakers.length} changed, {flagged}{" "}
-        flagged
-      </p>
+      <p className="font-ui text-sm text-ink">{status}</p>
       <div className="mt-3 flex flex-wrap gap-2">
         <button type="button" onClick={copy} className={BUTTON}>
           {copied ? <Check size={14} /> : <Copy size={14} />}
