@@ -1,0 +1,64 @@
+{
+  "id": "priscilla-and-aquila-quiz",
+  "idea": "priscilla-and-aquila",
+  "book": "acts",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why had Aquila and Priscilla recently come to Corinth from Italy?",
+      "choices": [
+        "They were sent by the church in Rome",
+        "Claudius had ordered all the Jews to leave Rome",
+        "They were looking for Paul",
+        "A famine had struck Italy"
+      ],
+      "answer": 1,
+      "explanation": "They had come from Italy “because Claudius had ordered all the Jews to leave Rome.”",
+      "ref": "Acts 18:2",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Why did Paul stay and work with them?",
+      "choices": [
+        "They were tentmakers by trade, as he was",
+        "They owned the synagogue",
+        "They were his relatives",
+        "They paid him to teach"
+      ],
+      "answer": 0,
+      "explanation": "He stayed and worked with them “because they were tentmakers by trade, just as he was.”",
+      "ref": "Acts 18:3",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Priscilla and Aquila do when they heard Apollos speak in Ephesus?",
+      "choices": [
+        "They argued with him in the synagogue",
+        "They sent him back to Alexandria",
+        "They took him aside and explained the way of God more accurately",
+        "They wrote to Paul to complain"
+      ],
+      "answer": 2,
+      "explanation": "Not in public: “they took him aside and explained to him the way of God more accurately.”",
+      "ref": "Acts 18:26",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does Paul say about Prisca and Aquila in Romans?",
+      "choices": [
+        "They had left the faith",
+        "They had risked their lives for him, and a church met at their house",
+        "They were the first believers in Rome",
+        "They carried his letter to Rome"
+      ],
+      "answer": 1,
+      "explanation": "They “have risked their lives for me,” and Paul greets “the church that meets at their house.”",
+      "ref": "Rom 16:3-5",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

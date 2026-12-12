@@ -150,11 +150,32 @@ const HOW_WE_GOT = [
 ];
 
 /** Each path's parts, nothing stamped yet (the Whole Story's are the passport mock's ARCS). */
+const WOMEN = [
+  part("I", "Mothers of the Promise", "Genesis, Exodus, Judges", INK.violet, [
+    ["sarah-laughs", "MAMRE", "Abraham's day", "peniel"],
+    ["miriam-sings", "THE RED SEA", "The crossing", "sea"],
+    ["deborah-judges", "MOUNT TABOR", "The judges", "mount"],
+  ]),
+  part("II", "Faith in Hard Times", "Ruth, Samuel, Esther", INK.red, [
+    ["ruth-chooses", "BETHLEHEM", "The judges", "bethlehem"],
+    ["hannah-prays", "SHILOH", "Samuel's birth", "songbook"],
+    ["esther-goes-in", "SUSA", "Persian rule", "susa"],
+  ]),
+  part("III", "Witnesses", "Luke, John, Acts", INK.gold, [
+    ["mary-says-yes", "NAZARETH", "Herod's day", "lily"],
+    ["the-woman-at-the-well", "SYCHAR", "Noon", "samaria"],
+    ["mary-magdalene-sees", "JERUSALEM", "The third day", "tomb"],
+    ["lydia-opens-her-home", "PHILIPPI", "Paul's road", "letter"],
+    ["priscilla-teaches", "CORINTH", "Paul's road", "keys"],
+  ]),
+];
+
 const PARTS: Record<string, Arc[]> = {
   christmas: reached(CHRISTMAS, 0),
   "the-exodus": reached(EXODUS, 0),
   "jesus-in-the-old-testament": reached(JESUS_OT, 0),
   "how-we-got-the-bible": reached(HOW_WE_GOT, 0),
+  "women-of-the-bible": reached(WOMEN, 0),
 };
 
 /**
