@@ -14,6 +14,10 @@ export type RoloItem = {
   focus?: [number, number];
   /** For an era: the book whose painting it borrows. */
   from?: string;
+  /** For an era: the books set in it, "Exod to Deut · 4 books". */
+  books?: string;
+  /** For an era: its rough span, "About 1500 to 1200 BC". */
+  years?: string;
 };
 
 /**
@@ -70,7 +74,7 @@ export function RolodexMock({
         note="The same line, in the frosted pill on the cover. Tap Exile for every era."
       >
         <div className="rounded-md bg-linear-to-br from-ink/85 to-gilt/70 p-8 pb-24">
-          <div className="mx-auto max-w-[30rem] rounded-full bg-surface-raised/85 px-(--space-2) py-1.5 shadow-raised backdrop-blur-sm">
+          <div className="relative z-10 mx-auto max-w-[30rem] rounded-full bg-surface-raised/85 px-(--space-2) py-1.5 shadow-raised backdrop-blur-sm">
             <Line items={eras} current={at(eras, "exile")} kind="era" />
           </div>
         </div>
@@ -290,7 +294,7 @@ function Line({
   );
 
   return (
-    <div ref={wrap} className="relative">
+    <div ref={wrap} className={cn("relative", picker && "z-30")}>
       <div
         ref={box}
         data-at={at}
@@ -399,7 +403,12 @@ function Line({
         <div
           role="dialog"
           aria-label={`Every ${word}`}
-          className="rolo-open absolute top-full left-1/2 z-20 mt-3 max-h-[26rem] w-[min(36rem,calc(100vw-2rem))] -translate-x-1/2 overflow-y-auto rounded-md border border-rule bg-surface-raised p-4 text-left shadow-raised"
+          className={cn(
+            "rolo-open absolute top-full left-1/2 z-20 mt-3 max-h-[26rem] -translate-x-1/2 overflow-y-auto rounded-md border border-rule bg-surface-raised p-4 text-left shadow-raised",
+            kind === "book"
+              ? "w-[min(36rem,calc(100vw-2rem))]"
+              : "w-[min(44rem,calc(100vw-2rem))]",
+          )}
         >
           <div className="mb-2 flex items-center justify-between">
             <span className="type-ui-label">
@@ -421,7 +430,12 @@ function Line({
                   {g.name}
                 </p>
               )}
-              <ul className="grid grid-cols-2 gap-x-2 gap-y-0.5 sm:grid-cols-3">
+              <ul
+                className={cn(
+                  "grid gap-x-2 gap-y-0.5 sm:grid-cols-3",
+                  kind === "book" ? "grid-cols-2" : "grid-cols-1",
+                )}
+              >
                 {g.list.map((i) => (
                   <li key={items[i].id}>
                     <button
@@ -429,14 +443,33 @@ function Line({
                       onClick={() => open(i)}
                       aria-current={i === current ? "page" : undefined}
                       className={cn(
-                        "flex w-full items-center gap-2 rounded-full p-1 pr-3 text-left font-sans text-xs hover:bg-surface-sunken",
+                        "flex w-full items-center gap-2 p-1 pr-3 text-left font-sans text-xs hover:bg-surface-sunken",
+                        kind === "book" ? "rounded-full" : "rounded-2xl",
                         i === current
                           ? "bg-surface-sunken font-medium text-ink"
                           : "text-ink-muted hover:text-ink",
                       )}
                     >
                       <Pic item={items[i]} px={kind === "book" ? 24 : 30} />
-                      <span className="truncate">{items[i].label}</span>
+                      {items[i].books || items[i].years ? (
+                        <span className="min-w-0 py-0.5">
+                          <span className="block truncate">
+                            {items[i].label}
+                          </span>
+                          {items[i].books && (
+                            <span className="block text-[11px] leading-snug whitespace-nowrap text-ink-muted">
+                              {items[i].books}
+                            </span>
+                          )}
+                          {items[i].years && (
+                            <span className="block text-[11px] leading-snug whitespace-nowrap text-ink-muted tabular-nums">
+                              {items[i].years}
+                            </span>
+                          )}
+                        </span>
+                      ) : (
+                        <span className="truncate">{items[i].label}</span>
+                      )}
                     </button>
                   </li>
                 ))}

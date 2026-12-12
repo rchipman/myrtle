@@ -4,6 +4,8 @@ import { bookArt } from "@/lib/book-art";
 import { GENRE_LABEL } from "@/lib/content/read";
 import { visibleBooks } from "@/lib/content/site-content";
 import { ERAS, type EraId } from "@/lib/story";
+import { eraSpan } from "@/lib/content/era-door";
+import { BOOKS } from "@/lib/bible/books";
 import { RolodexMock, type RoloItem } from "./rolodex-mock";
 
 export const metadata: Metadata = {
@@ -38,7 +40,8 @@ const ERA_BOOK: Record<EraId, { book: string; focus?: [number, number] }> = {
  */
 export default function Page() {
   if (process.env.NODE_ENV === "production") notFound();
-  const books: RoloItem[] = visibleBooks().map((b) => {
+  const shelf = visibleBooks();
+  const books: RoloItem[] = shelf.map((b) => {
     const img = bookArt(b.id, "hero")?.image;
     return {
       id: b.id,
@@ -57,6 +60,8 @@ export default function Page() {
       src: img?.src,
       focus: pick.focus ?? (img?.focus as [number, number] | undefined),
       from: books.find((b) => b.id === pick.book)?.label,
+      books: bookRange(shelf.filter((b) => b.storyPlace === e.id)),
+      years: eraSpan(e.id),
     };
   });
   return (
@@ -84,4 +89,25 @@ export default function Page() {
       <RolodexMock books={books} eras={eras} />
     </main>
   );
+}
+
+/**
+ * A book's usual short name, as Bibles and study notes print it (SBL style:
+ * Exod, Deut, 1 Sam, Zeph): its OSIS id with a space after the number.
+ */
+const abbr = (title: string) => {
+  const b = BOOKS.find((x) => x.name === title);
+  return b ? b.osis.replace(/^(\d)/, "$1 ") : title;
+};
+
+/**
+ * The books an era covers, by the era each is set in (Rob, 2026-12-12: "not
+ * every book but like book start - book end (# books)", then "needs to fit
+ * on one line - can we use the three letter abbreviation? ... or whatever
+ * the convention bibles use"), in Bible order: "Exod to Deut · 4 books". A lone book keeps its full name.
+ */
+function bookRange(list: { title: string }[]): string | undefined {
+  if (list.length === 0) return undefined;
+  if (list.length === 1) return list[0].title;
+  return `${abbr(list[0].title)} to ${abbr(list.at(-1)!.title)} · ${list.length} books`;
 }
