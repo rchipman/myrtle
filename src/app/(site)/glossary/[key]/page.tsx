@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Fragment } from "react";
+import { EraArt } from "@/components/atlas/atlas-timeline";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import { ArrowRight, BookOpen, MapPin } from "lucide-react";
@@ -297,21 +298,51 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
           the Bible&apos;s story ran through{" "}
           {during.length === 1 ? "this part" : "these parts"}:
         </p>
-        <ul className="mt-3 space-y-3 font-sans text-sm">
-          {during.map((x) => (
-            <li key={x.id}>
-              {x.href ? (
-                <Link href={x.href} className={LINK}>
-                  {x.label}
-                </Link>
-              ) : (
-                <span className="font-medium">{x.label}</span>
-              )}
-              <span className="text-ink-muted"> · {x.span}</span>
-              {x.dek && <span className="block text-ink-muted">{x.dek}</span>}
-            </li>
-          ))}
-        </ul>
+        <ol className="relative mt-4 space-y-4 font-sans text-sm">
+          {/* the gilt line the medallions sit on, from the first to the last */}
+          {during.length > 1 && (
+            <span
+              aria-hidden
+              className="absolute top-6 bottom-6 left-6 w-px -translate-x-1/2 bg-gilt"
+            />
+          )}
+          {during.map((x) => {
+            const row = (
+              <>
+                <EraArt era={x.id} on={false} px={48} />
+                <span className="min-w-0 pt-1">
+                  <span
+                    className={
+                      x.href
+                        ? "font-medium text-ink underline decoration-gilt underline-offset-4 group-hover:decoration-ink"
+                        : "font-medium text-ink"
+                    }
+                  >
+                    {x.label}
+                  </span>
+                  <span className="text-ink-muted"> · {x.span}</span>
+                  {x.dek && (
+                    <span className="mt-0.5 block text-ink-muted">{x.dek}</span>
+                  )}
+                </span>
+              </>
+            );
+            return (
+              <li key={x.id} className="relative">
+                {x.href ? (
+                  <Link
+                    href={x.href}
+                    className="group flex items-start gap-4 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
+                  >
+                    {row}
+                  </Link>
+                ) : (
+                  <div className="flex items-start gap-4">{row}</div>
+                )}
+              </li>
+            );
+          })}
+        </ol>
       </section>
     ) : null;
   const atlas = atlasHref(e, sheet.type);
