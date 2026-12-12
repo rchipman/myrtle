@@ -324,7 +324,10 @@ export function Stamp({
 }) {
   const uid = `st-${id}`;
   const h = hash(id);
-  const tilt = state === "empty" ? 0 : -6 - (h % 9);
+  // Either way, 3° to 14° left or right, picked by the id so a stamp keeps
+  // its angle; never quite straight, like a hand stamp
+  const lean = (h >>> 3) % 24;
+  const tilt = state === "empty" ? 0 : lean < 12 ? -3 - lean : lean - 9;
   const color = state === "ghost" ? "#b3ab9c" : ink;
   const round =
     frame === "circle" ||
