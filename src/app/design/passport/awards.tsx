@@ -6,6 +6,7 @@
 
 import type { CSSProperties } from "react";
 import { Flower } from "@/components/myrtle/brand";
+import { BookAward } from "@/components/myrtle/book-stamp";
 import { hash, InkTransfer } from "./stamp";
 
 const FELL = { fontFamily: "var(--font-im-fell), Georgia, serif" };
@@ -358,9 +359,18 @@ export function WaxSeal({
 
 /**
  * The wax seal on the passport's cover, hung on a ribbon: two swallow-tailed
- * tails coming out from under the wax. Earned in Scholar mode; the tier is
- * rubbed into the pressed design.
+ * tails coming out from under it in the tier's colour. Earned in Scholar
+ * mode: only every review answer right (gold) gets the red wax; bronze and
+ * silver get the book seal's plain cream disc.
  */
+/** The ribbon takes the tier's colour. */
+const RIBBON: Record<SealTier, { dark: string; light: string; edge: string }> =
+  {
+    bronze: { dark: "#6a4222", light: "#a8703f", edge: "#4a2c14" },
+    silver: { dark: "#7d848c", light: "#c9ced4", edge: "#5a6068" },
+    gold: { dark: "#94722c", light: "#dcb862", edge: "#6e5220" },
+  };
+
 export function RibbonSeal({
   id,
   label,
@@ -409,9 +419,9 @@ export function RibbonSeal({
       >
         <defs>
           <linearGradient id={`${id}-rb`} x1="0" x2="1">
-            <stop offset="0" stopColor="#24392a" />
-            <stop offset=".5" stopColor="#3b5a43" />
-            <stop offset="1" stopColor="#24392a" />
+            <stop offset="0" stopColor={RIBBON[tier].dark} />
+            <stop offset=".5" stopColor={RIBBON[tier].light} />
+            <stop offset="1" stopColor={RIBBON[tier].dark} />
           </linearGradient>
         </defs>
         {([-1, 1] as const).map((f) => (
@@ -424,7 +434,7 @@ export function RibbonSeal({
             <path
               d={tail(f)}
               fill={`url(#${id}-rb)`}
-              stroke="#b89a55"
+              stroke={RIBBON[tier].edge}
               strokeWidth={0.9}
               strokeOpacity={0.7}
             />
@@ -432,7 +442,28 @@ export function RibbonSeal({
         ))}
       </svg>
       <div className="absolute left-0 top-0">
-        <WaxSeal id={id} label={label} size={size} tier={tier} />
+        {tier === "gold" ? (
+          <WaxSeal id={id} label={label} size={size} tier={tier} />
+        ) : (
+          // bronze and silver: the book seal's plain cream disc
+          <div
+            className="grid place-items-center"
+            style={{
+              width: size,
+              height: size,
+              filter: "drop-shadow(1px 2px 1.5px rgba(0,0,0,.35))",
+            }}
+          >
+            <BookAward
+              book={id}
+              label={label}
+              tier={tier}
+              tested
+              earned
+              size={Math.round(size * 0.84)}
+            />
+          </div>
+        )}
       </div>
     </div>
   );
