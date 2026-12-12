@@ -1,5 +1,5 @@
 import { INK } from "../passport/stamp";
-import { FRAMES, type Arc, type Stop } from "../passport/arcs";
+import { ARCS, FRAMES, type Arc, type Stop } from "../passport/arcs";
 
 /**
  * Mock parts for the topic paths' passports (Rob, 2026-12-12: "im guessing
@@ -98,6 +98,100 @@ const EXODUS = [
     ["from-the-mountaintop", "NEBO", "Moses dies", "mount"],
   ]),
 ];
+
+const JESUS_OT = [
+  part("I", "The Promise Begins", "Genesis to Deuteronomy", INK.violet, [
+    ["the-first-promise", "EDEN", "Before history", "eden"],
+    ["god-will-provide-the-lamb", "MORIAH", "Abraham's day", "moriah"],
+    ["the-passover-lamb", "EGYPT", "The last night", "egypt"],
+    ["in-the-wilderness", "THE WILDERNESS", "Forty years", "moab"],
+    ["the-day-of-atonement", "SINAI", "Once a year", "menorah"],
+    ["a-prophet-like-moses", "MOAB", "Moses speaks", "horeb"],
+  ]),
+  part("II", "Kings and Prophets", "Samuel, Psalms, Isaiah", INK.gold, [
+    ["davids-son-on-davids-throne", "JERUSALEM", "David's day", "davidcity"],
+    ["forsaken-and-pierced", "ZION", "A psalm of David", "songbook"],
+    ["priest-and-king", "SALEM", "Abraham's day", "keys"],
+    ["immanuel-from-bethlehem", "BETHLEHEM", "Isaiah and Micah", "bethlehem"],
+    ["the-suffering-servant", "BABYLON", "Isaiah's word", "lily"],
+  ]),
+  part("III", "The One to Come", "Jeremiah to Luke", INK.red, [
+    ["the-new-covenant", "JERUSALEM", "Jeremiah's day", "letter"],
+    ["one-like-a-son-of-man", "BABYLON", "Daniel's day", "babylon"],
+    ["three-days-in-the-fish", "JOPPA", "Jonah's day", "joppa"],
+    ["the-king-on-a-donkey", "JERUSALEM", "Zechariah's word", "wisdom"],
+    [
+      "beginning-with-moses-and-the-prophets",
+      "EMMAUS",
+      "The third day",
+      "tomb",
+    ],
+  ]),
+];
+
+const HOW_WE_GOT = [
+  part("I", "Spoken and Written", "Moses to Josiah", INK.bronze, [
+    ["before-writing", "SINAI", "Told by heart", "sinai"],
+    ["writing-it-down", "JERUSALEM", "The kings' day", "letter"],
+    ["scrolls-ink-and-letters", "THE SCRIBES", "Reed and ink", "wisdom"],
+    ["a-book-found", "THE TEMPLE", "Josiah's day", "menorah"],
+  ]),
+  part("II", "Gathered", "Ezra to the Greek Bible", INK.blue, [
+    ["read-and-explained", "WATER GATE", "Ezra's day", "watergate"],
+    ["law-prophets-writings", "JERUSALEM", "Three parts", "songbook"],
+    ["the-bible-in-greek", "ALEXANDRIA", "Before Jesus", "sea"],
+  ]),
+  part("III", "Copied and Kept", "The first churches on", INK.green, [
+    ["letters-read-aloud", "THE CHURCHES", "Paul's day", "letter"],
+    ["the-gospels-written-down", "THE GOSPELS", "AD 60s to 90s", "lily"],
+    ["from-scroll-to-book", "THE CODEX", "Pages, not scrolls", "keys"],
+    ["the-earliest-copies", "THE SANDS", "Found in Egypt", "egypt"],
+  ]),
+];
+
+/** Each path's parts, nothing stamped yet (the Whole Story's are the passport mock's ARCS). */
+const PARTS: Record<string, Arc[]> = {
+  christmas: reached(CHRISTMAS, 0),
+  "the-exodus": reached(EXODUS, 0),
+  "jesus-in-the-old-testament": reached(JESUS_OT, 0),
+  "how-we-got-the-bible": reached(HOW_WE_GOT, 0),
+};
+
+/**
+ * A path's passport with the reader's own stamps: one for every step done
+ * (Rob, 2026-12-12: clicking the passport on My Journey opens it). The Whole
+ * Story's stamps line up with its steps in order, and a side stop is stamped
+ * with the step it hangs from. Null for a path with no passport yet.
+ */
+export function passportArcs(
+  id: string,
+  steps: { id: string; complete: boolean }[],
+): Arc[] | null {
+  const done = new Set(steps.filter((s) => s.complete).map((s) => s.id));
+  if (id === "whole-story") {
+    let i = 0;
+    return ARCS.map((a) => ({
+      ...a,
+      stops: a.stops.map((x) => {
+        const got = done.has(steps[i++]?.id ?? "");
+        return { ...x, got, side: x.side?.map((y) => ({ ...y, got })) };
+      }),
+    }));
+  }
+  const parts = PARTS[id];
+  if (!parts) return null;
+  return parts.map((a) => ({
+    ...a,
+    stops: a.stops.map((x) => ({ ...x, got: done.has(x.id) })),
+  }));
+}
+
+/** The spread a passport opens at: the part the reader is in, or the end once all are done. */
+export function openingSpread(arcs: Arc[]): number {
+  const at = arcs.findIndex((a) => a.stops.some((x) => !x.got));
+  const i = at === -1 ? arcs.length : at;
+  return Math.floor((i + 1) / 2) + 1;
+}
 
 /** A reader done with Christmas and five steps into the Exodus. */
 export const PATH_ARCS: Record<string, Arc[]> = {

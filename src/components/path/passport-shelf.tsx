@@ -5,16 +5,19 @@
  * /design/journey-passports). Every path has its own passport, as every book
  * has its own card back: its own leather, foil emblem and border. A started
  * one lies in colour with its share on the cover; the rest wait, dim, until
- * the first step. Each opens its path, with a Start, Continue or Walk again
- * under it.
+ * the first step. A cover opens the passport to flip through, stamped for
+ * the steps done; the Start, Continue or Walk again under it opens the path.
  *
- * The covers are the passport mock's own (src/app/design/passport). Opening
- * one to flip through its stamps waits until the paths have their real
- * stamps and parts; until then a passport opens its path.
+ * The passports are the mock's own (src/app/design/passport and
+ * journey-passports); the parts, places and drawings are draft.
  */
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { PlainCover } from "@/app/design/passport/flip-passport";
+import { MiniPassport } from "@/app/design/home-path/passport-modal";
+import {
+  openingSpread,
+  passportArcs,
+} from "@/app/design/journey-passports/path-arcs";
 import { cn } from "@/lib/cn";
 import { pathHref } from "@/lib/path-href";
 import { useProgress } from "@/lib/progress/hooks";
@@ -36,7 +39,7 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
       finished: !!p?.finished,
       completed: p?.completed ?? 0,
       total: p?.total ?? path.sessions.length,
-      share: p ? p.percent / 100 : 0,
+      arcs: passportArcs(path.id, p?.sessions ?? []),
     };
   });
   const done = shelf.filter((s) => s.finished).length;
@@ -85,55 +88,44 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
               ? "Continue"
               : "Start";
           return (
-            <li key={s.path.id}>
+            <li key={s.path.id} className="flex flex-col items-center">
+              {/* the cover opens the passport to flip through; the button
+                  under it goes to the path (Rob, 2026-12-12) */}
+              <span
+                className={cn(
+                  "block",
+                  !s.started && "opacity-55 grayscale-[.5]",
+                )}
+              >
+                <MiniPassport
+                  name={s.path.title}
+                  look={s.path.id}
+                  got={s.completed}
+                  of={s.total}
+                  arcs={s.arcs ?? undefined}
+                  openAt={s.arcs ? openingSpread(s.arcs) : 1}
+                  tilt={TILTS[i % TILTS.length]}
+                  width={WIDTH}
+                />
+              </span>
+              <span className="mt-3 mb-2 block max-w-[7.5rem] text-center font-ui text-xs leading-snug">
+                <span className="block font-medium text-ink">
+                  {s.path.title}
+                </span>
+                <span className="block text-ink-muted">{status}</span>
+              </span>
               <Link
                 href={pathHref(s.path.id)}
-                aria-label={`${cta}: ${s.path.title}, ${status}`}
-                className="group flex h-full flex-col items-center focus-visible:outline-none"
+                aria-label={`${cta}: ${s.path.title}`}
+                className={cn(
+                  "group mt-auto inline-flex min-h-8 items-center gap-1 rounded-pill px-3 font-ui text-xs transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink motion-reduce:transition-none",
+                  s.started && !s.finished
+                    ? "border border-ink bg-ink text-on-ink hover:bg-ink/85"
+                    : "border border-rule-strong text-ink hover:bg-ink/5",
+                )}
               >
-                <span
-                  aria-hidden
-                  className={cn(
-                    "block overflow-hidden rounded-[1px_3px_3px_1px] transition-[transform,box-shadow] duration-200 [rotate:var(--tilt)] group-hover:-translate-y-1 group-hover:[rotate:calc(var(--tilt)-1deg)] group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-ink motion-reduce:transition-none",
-                    s.started
-                      ? "shadow-[0_3px_8px_rgba(40,30,10,.28)] group-hover:shadow-[0_8px_16px_rgba(40,30,10,.3)]"
-                      : "opacity-55 grayscale-[.5] shadow-[0_2px_5px_rgba(40,30,10,.2)]",
-                  )}
-                  style={{
-                    width: WIDTH,
-                    height: (WIDTH * 370) / 260,
-                    ["--tilt" as string]: `${TILTS[i % TILTS.length]}deg`,
-                  }}
-                >
-                  <span
-                    className="block origin-top-left"
-                    style={{ transform: `scale(${WIDTH / 260})` }}
-                  >
-                    <PlainCover
-                      title={s.path.title}
-                      look={s.path.id}
-                      fraction={s.share}
-                    />
-                  </span>
-                </span>
-                <span className="mt-3 mb-2 block max-w-[7.5rem] text-center font-ui text-xs leading-snug">
-                  <span className="block font-medium text-ink">
-                    {s.path.title}
-                  </span>
-                  <span className="block text-ink-muted">{status}</span>
-                </span>
-                <span
-                  aria-hidden
-                  className={cn(
-                    "mt-auto inline-flex min-h-8 items-center gap-1 rounded-pill px-3 font-ui text-xs transition-colors motion-reduce:transition-none",
-                    s.started && !s.finished
-                      ? "border border-ink bg-ink text-on-ink group-hover:bg-ink/85"
-                      : "border border-rule-strong text-ink group-hover:bg-ink/5",
-                  )}
-                >
-                  {cta}
-                  <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none" />
-                </span>
+                {cta}
+                <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none" />
               </Link>
             </li>
           );
