@@ -916,6 +916,14 @@ export function reviews(): Review[] {
       blocks: "the other 65 card backs",
     },
     {
+      title: "Deck and card flip",
+      href: "/design/deck",
+      decide:
+        "How a key-idea card turns over (four motions), its size, and the front: ringed portrait, verse, faint scene. 4 of 747 cards overflow with the verse.",
+      state: "Mock waiting on you",
+      blocks: "the card flip on My Journey and the paths",
+    },
+    {
       title: "Key-idea check findings",
       href: "https://github.com/rchipman/myrtle/pull/2",
       decide: "Read the scripture and sources findings; keep, fix or close.",
