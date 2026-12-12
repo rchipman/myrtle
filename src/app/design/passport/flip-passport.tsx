@@ -159,6 +159,19 @@ const EMBLEM: Record<string, ReactNode> = {
   ),
 };
 
+/** A small word in a cover's name ("the", "in the"), set between two foil rules. */
+function Small({ children }: { children: string }) {
+  return (
+    <span
+      className={`mx-auto my-1.5 flex items-center gap-2 whitespace-nowrap ${children.length > 6 ? "w-[11.5rem] text-[0.45em] tracking-[0.22em]" : "w-[10.5rem] text-[0.55em] tracking-[0.3em]"}`}
+    >
+      <span className="h-px flex-1 bg-current opacity-60" />
+      {children}
+      <span className="h-px flex-1 bg-current opacity-60" />
+    </span>
+  );
+}
+
 /** The foil border inside the cover's edge: one rule, or the path's own. */
 function CoverFrame({ look }: { look: string }) {
   const line = `${FOIL}66`;
@@ -229,6 +242,12 @@ function CoverFrame({ look }: { look: string }) {
 
 const LEATHER_DARK = "rgba(0,0,0,.35)";
 
+/** The open passport's path: its name and the ink of its last stamp. */
+const PathOf = createContext({
+  name: "The Whole Story",
+  ink: INK.green as string,
+});
+
 /** The open passport's leather, so every lining, cover and back matches its path. */
 const ToneOf = createContext<Tone>(TONES["whole-story"]);
 
@@ -281,7 +300,11 @@ export function Cover({
   const total = arcs.reduce((n, a) => n + count(a).got + count(a).sidesGot, 0);
   const of = arcs.reduce((n, a) => n + count(a).main + count(a).sides, 0);
   const share = fraction ?? total / of;
-  const long = title.length > 16;
+  // a long name with "in the" stacks in three lines: Jesus / in the / Old Testament
+  const split = /^(.+?) (in the) (.+)$/i.exec(title);
+  // and a leading "The" goes small above the name (Rob, 2026-12-12)
+  const lead = split ? null : /^(the|how we got) (.+)$/i.exec(title);
+  const long = title.length > 16 && !split && !lead;
   return (
     <Leather side="right" tone={TONES[look] ?? TONES["whole-story"]}>
       <CoverFrame look={look} />
@@ -319,7 +342,29 @@ export function Cover({
           className={`${simple ? (long ? "mt-4 text-[1.45rem]" : "mt-4 text-[1.9rem]") : "mt-2 text-[1.35rem]"} leading-tight tracking-[0.12em] uppercase`}
           style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
         >
-          {title}
+          {split ? (
+            <>
+              <span
+                className={split[1].length > 6 ? "block text-[0.8em]" : "block"}
+              >
+                {split[1]}
+              </span>
+              {/* "in the" small between rules (Rob, 2026-12-12) */}
+              <Small>{split[2]}</Small>
+              <span
+                className={split[3].length > 6 ? "block text-[0.8em]" : "block"}
+              >
+                {split[3]}
+              </span>
+            </>
+          ) : lead ? (
+            <>
+              <Small>{lead[1]}</Small>
+              {lead[2]}
+            </>
+          ) : (
+            title
+          )}
         </h3>
         {simple ? (
           <span className="mb-10 mt-auto block h-[6px] w-[9.5rem] overflow-hidden rounded-full bg-[#d4b56a33]">
@@ -425,6 +470,7 @@ function Tracker({ arcs, ink }: { arcs: Arc[]; ink: string }) {
 }
 
 function InsideCover({ arcs }: { arcs?: Arc[] }) {
+  const { name } = useContext(PathOf);
   if (arcs) {
     // the plain cover's tracker moves to this first page, foil on the
     // leather of the cover's inside, as it was on the cover (Rob, 2026-12-12)
@@ -450,8 +496,9 @@ function InsideCover({ arcs }: { arcs?: Arc[] }) {
             className="mt-2 text-[0.95rem] leading-snug"
             style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
           >
-            Every stop on the Whole Story stamps a page; side stops leave a
-            smaller stamp beside it.
+            {name === "The Whole Story"
+              ? "Every stop on the Whole Story stamps a page; side stops leave a smaller stamp beside it."
+              : "Each step on this path leaves a stamp, and each part ends with its own visa."}
           </p>
           <Tracker arcs={arcs} ink={FOIL} />
           <p className="mt-auto pb-7 font-ui text-[0.6rem] uppercase tracking-[0.2em] opacity-80">
@@ -525,6 +572,7 @@ function ArcPage({
   fresh: string | null;
   visa: boolean;
 }) {
+  const path = useContext(PathOf);
   const c = count(arc);
   const fit = fitGrid(
     arc.stops.reduce((k, x) => k + 1 + (x.side?.length ?? 0), 0),
@@ -556,7 +604,7 @@ function ArcPage({
                   place={x.place}
                   date={x.date}
                   drawing={x.drawing ?? "uz"}
-                  frame={FRAME_OF[x.id]}
+                  frame={FRAME_OF[x.id] ?? x.frame}
                   ink={arc.ink}
                   state={x.got ? "inked" : "empty"}
                   size={fit.size}
@@ -570,7 +618,7 @@ function ArcPage({
                   place={y.place}
                   date={y.date}
                   drawing={y.drawing ?? "uz"}
-                  frame={FRAME_OF[y.id]}
+                  frame={FRAME_OF[y.id] ?? y.frame}
                   ink={arc.ink}
                   state={y.got ? "inked" : "empty"}
                   size={Math.round(fit.size * 0.72)}
@@ -587,6 +635,7 @@ function ArcPage({
               n={arc.n}
               title={arc.title}
               ink={arc.ink}
+              path={path.name}
               state={visa ? "inked" : "empty"}
             />
           </Inking>
@@ -1219,6 +1268,7 @@ function DonePage({
   fresh: string | null;
   side?: "left" | "right";
 }) {
+  const path = useContext(PathOf);
   return (
     <Paper side={side}>
       <div className="flex h-full flex-col items-center justify-center gap-3 px-8 text-center text-[#7a6b4f]">
@@ -1229,13 +1279,13 @@ function DonePage({
           className="text-[1.2rem] leading-tight text-[#5e5240]"
           style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
         >
-          The Whole Story
+          {path.name}
         </p>
         <Inking id="done" on={fresh === "done"}>
           <PathStamp
             id="done"
-            name="The Whole Story"
-            ink={INK.green}
+            name={path.name}
+            ink={path.ink}
             size={150}
             state={done ? "inked" : "empty"}
           />
@@ -1276,20 +1326,21 @@ const ORDER = ARCS.flatMap((a, i) =>
 /** Every stamp on an arc's page, side steps too: the visa waits for all. */
 const pageIds = (a: Arc) =>
   a.stops.flatMap((x) => [x.id, ...(x.side ?? []).map((y) => y.id)]);
-const START_IDS = new Set(
-  ARCS.flatMap((a) => a.stops.flatMap((x) => [x, ...(x.side ?? [])]))
-    .filter((x) => x.got)
-    .map((x) => x.id),
-);
-const START = new Set([
-  ...ARCS.flatMap((a) => a.stops.flatMap((x) => [x, ...(x.side ?? [])]))
-    .filter((x) => x.got)
-    .map((x) => x.id),
-  // an arc already finished has its visa
-  ...ARCS.filter((a) => pageIds(a).every((id) => START_IDS.has(id))).map(
-    (a) => `visa-${a.n}`,
-  ),
-]);
+/** What the reader holds at the start: their stamps, the visa of every finished arc, and the path's own stamp once all are in. */
+function startOf(arcs: Arc[]) {
+  const ids = new Set(
+    arcs
+      .flatMap((a) => a.stops.flatMap((x) => [x, ...(x.side ?? [])]))
+      .filter((x) => x.got)
+      .map((x) => x.id),
+  );
+  const visas = arcs
+    .filter((a) => pageIds(a).every((id) => ids.has(id)))
+    .map((a) => `visa-${a.n}`);
+  const all = visas.length === arcs.length && arcs !== ARCS;
+  return new Set([...ids, ...visas, ...(all ? ["done"] : [])]);
+}
+const START = startOf(ARCS);
 
 /** The plain cover alone at full size (260 by 370), as the home card shows it scaled down: the same drawing as the open passport's, so nothing jumps between them. */
 export function PlainCover({
@@ -1319,9 +1370,12 @@ export function FlipPassport({
   title,
   look = "whole-story",
   fraction,
+  arcs: given,
 }: {
   /** Another path's passport: its name, look (leather, emblem, border) and share on the cover. */
   title?: string;
+  /** Its own parts and stamps (the Whole Story's arcs when left out). */
+  arcs?: Arc[];
   look?: string;
   fraction?: number;
   /** Turn to this spread when it changes (the home card's passport opens and closes this way). */
@@ -1331,7 +1385,10 @@ export function FlipPassport({
   /** The spread to open at: 0 the cover, 2 Arc II on the left. */
   openAt?: number;
 } = {}) {
-  const [got, setGot] = useState<Set<string>>(START);
+  const base = given ?? ARCS;
+  const [got, setGot] = useState<Set<string>>(() =>
+    given ? startOf(given) : START,
+  );
   // Explorer takes no test; in Scholar mode the path test decides the seal,
   // as a book's test does (Rob, 2026-12-11): 80% bronze, 90% silver, every
   // answer gold.
@@ -1350,7 +1407,7 @@ export function FlipPassport({
     got: got.has(x.id),
     side: x.side?.map(mark),
   });
-  const arcs = ARCS.map((a) => ({ ...a, stops: a.stops.map(mark) }));
+  const arcs = base.map((a) => ({ ...a, stops: a.stops.map(mark) }));
   const pages: ReactNode[] = [
     <Cover
       key="cover"
@@ -1520,186 +1577,198 @@ export function FlipPassport({
   const shift = open === 0 ? -W / 2 : open === n ? W / 2 : 0;
 
   return (
-    <ToneOf.Provider value={TONES[look] ?? TONES["whole-story"]}>
-      <div className="flex flex-col items-center gap-4">
-        <style>{STAMPING}</style>
-        {!bare && (
-          <>
-            <div className="flex flex-wrap items-center justify-center gap-2 font-ui text-sm">
-              <button
-                type="button"
-                onClick={finish}
-                disabled={!next || busy}
-                className="rounded-full bg-[#2f4a35] px-4 py-1.5 text-[#f6eedd] disabled:opacity-40"
-              >
-                {next ? "Finish the next step" : "Every step stamped"}
-              </button>
-              <button
-                type="button"
-                disabled={busy || !next}
-                onClick={() => {
-                  const rest = ORDER.filter((x) => !got.has(x.id)).slice(0, -1);
-                  const g = new Set(got);
-                  for (const x of rest) g.add(x.id);
-                  for (const a of ARCS)
-                    if (pageIds(a).every((id) => g.has(id)))
-                      g.add(`visa-${a.n}`);
-                  setGot(g);
-                }}
-                className="rounded-full border border-rule px-3 py-1.5 text-ink-muted disabled:opacity-40"
-              >
-                Skip to the last step
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  setGot(START);
-                  go(0);
-                }}
-                className="rounded-full border border-rule px-3 py-1.5 text-ink-muted"
-              >
-                Reset
-              </button>
-            </div>
-            <div className="flex flex-wrap items-center justify-center gap-1.5 font-ui text-xs text-ink-muted">
-              <span className="mr-1">Path test:</span>
-              {(
-                [
-                  [null, "Explorer, no seal"],
-                  ["bronze", "Scholar 80%+"],
-                  ["silver", "Scholar 90%+"],
-                  ["gold", "Scholar 100%"],
-                ] as const
-              ).map(([t, name]) => (
+    <PathOf.Provider
+      value={{
+        name: title ?? "The Whole Story",
+        ink: base[0]?.ink ?? INK.green,
+      }}
+    >
+      <ToneOf.Provider value={TONES[look] ?? TONES["whole-story"]}>
+        <div className="flex flex-col items-center gap-4">
+          <style>{STAMPING}</style>
+          {!bare && (
+            <>
+              <div className="flex flex-wrap items-center justify-center gap-2 font-ui text-sm">
                 <button
-                  key={name}
                   type="button"
-                  disabled={busy}
-                  onClick={() => setTier(t)}
-                  className={`rounded-full border px-2.5 py-1 ${tier === t ? "border-ink bg-ink text-paper" : "border-rule"}`}
+                  onClick={finish}
+                  disabled={!next || busy}
+                  className="rounded-full bg-[#2f4a35] px-4 py-1.5 text-[#f6eedd] disabled:opacity-40"
                 >
-                  {name}
+                  {next ? "Finish the next step" : "Every step stamped"}
                 </button>
-              ))}
-            </div>
-          </>
-        )}
-        <div ref={stage} className="relative">
-          {hit && <HandStamp {...hit} />}
-          {/* a turning leaf leans out past the page's height: the scroller
+                <button
+                  type="button"
+                  disabled={busy || !next}
+                  onClick={() => {
+                    const rest = ORDER.filter((x) => !got.has(x.id)).slice(
+                      0,
+                      -1,
+                    );
+                    const g = new Set(got);
+                    for (const x of rest) g.add(x.id);
+                    for (const a of ARCS)
+                      if (pageIds(a).every((id) => g.has(id)))
+                        g.add(`visa-${a.n}`);
+                    setGot(g);
+                  }}
+                  className="rounded-full border border-rule px-3 py-1.5 text-ink-muted disabled:opacity-40"
+                >
+                  Skip to the last step
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setGot(START);
+                    go(0);
+                  }}
+                  className="rounded-full border border-rule px-3 py-1.5 text-ink-muted"
+                >
+                  Reset
+                </button>
+              </div>
+              <div className="flex flex-wrap items-center justify-center gap-1.5 font-ui text-xs text-ink-muted">
+                <span className="mr-1">Path test:</span>
+                {(
+                  [
+                    [null, "Explorer, no seal"],
+                    ["bronze", "Scholar 80%+"],
+                    ["silver", "Scholar 90%+"],
+                    ["gold", "Scholar 100%"],
+                  ] as const
+                ).map(([t, name]) => (
+                  <button
+                    key={name}
+                    type="button"
+                    disabled={busy}
+                    onClick={() => setTier(t)}
+                    className={`rounded-full border px-2.5 py-1 ${tier === t ? "border-ink bg-ink text-paper" : "border-rule"}`}
+                  >
+                    {name}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+          <div ref={stage} className="relative">
+            {hit && <HandStamp {...hit} />}
+            {/* a turning leaf leans out past the page's height: the scroller
             would clip it, so the home card's passport has none, and the
             mock's leaves it room above and below (Rob, 2026-12-12) */}
-          <div className={bare ? "" : "-my-10 overflow-x-auto py-10"}>
-            <div
-              style={{ width: W * 2, height: H, perspective: 2000 }}
-              className="relative"
-            >
+            <div className={bare ? "" : "-my-10 overflow-x-auto py-10"}>
               <div
-                className="absolute inset-0"
-                style={{
-                  transform: `translateX(${shift}px)`,
-                  transition: "transform .7s ease",
-                  transformStyle: "preserve-3d",
-                }}
+                style={{ width: W * 2, height: H, perspective: 2000 }}
+                className="relative"
               >
-                {leaves.map(([front, back], i) => {
-                  const turned = i < open;
-                  return (
-                    <div
-                      key={i}
-                      className="absolute top-0"
-                      style={{
-                        left: W,
-                        width: W,
-                        height: H,
-                        transformOrigin: "left center",
-                        transformStyle: "preserve-3d",
-                        transform: `rotateY(${turned ? -180 : 0}deg)`,
-                        transition: "transform .7s cubic-bezier(.3,.1,.25,1)",
-                        zIndex: moving === i ? 100 : turned ? i + 1 : n - i,
-                      }}
-                    >
-                      <button
-                        type="button"
-                        aria-label="Turn the page"
-                        onClick={() => go(i + 1)}
-                        className="absolute inset-0 cursor-pointer text-left"
+                <div
+                  className="absolute inset-0"
+                  style={{
+                    transform: `translateX(${shift}px)`,
+                    transition: "transform .7s ease",
+                    transformStyle: "preserve-3d",
+                  }}
+                >
+                  {leaves.map(([front, back], i) => {
+                    const turned = i < open;
+                    return (
+                      <div
+                        key={i}
+                        className="absolute top-0"
                         style={{
-                          backfaceVisibility: "hidden",
+                          left: W,
+                          width: W,
+                          height: H,
+                          transformOrigin: "left center",
+                          transformStyle: "preserve-3d",
+                          transform: `rotateY(${turned ? -180 : 0}deg)`,
+                          transition: "transform .7s cubic-bezier(.3,.1,.25,1)",
+                          zIndex: moving === i ? 100 : turned ? i + 1 : n - i,
                         }}
                       >
-                        {front}
-                        {/* turning away from the light: the free edge darkens as it lifts */}
-                        <span
-                          aria-hidden
-                          className="pointer-events-none absolute inset-0"
+                        <button
+                          type="button"
+                          aria-label="Turn the page"
+                          onClick={() => go(i + 1)}
+                          className="absolute inset-0 cursor-pointer text-left"
                           style={{
-                            background:
-                              "linear-gradient(to right, rgba(60,40,10,.04), rgba(60,40,10,.32))",
-                            opacity: turned ? 1 : 0,
-                            transition: "opacity .7s cubic-bezier(.3,.1,.25,1)",
+                            backfaceVisibility: "hidden",
                           }}
-                        />
-                      </button>
-                      <button
-                        type="button"
-                        aria-label="Turn back"
-                        onClick={() => go(i)}
-                        className="absolute inset-0 cursor-pointer text-left"
-                        style={{
-                          backfaceVisibility: "hidden",
-                          transform: "rotateY(180deg)",
-                        }}
-                      >
-                        {back}
-                        {/* and lightens again as it lands */}
-                        <span
-                          aria-hidden
-                          className="pointer-events-none absolute inset-0"
+                        >
+                          {front}
+                          {/* turning away from the light: the free edge darkens as it lifts */}
+                          <span
+                            aria-hidden
+                            className="pointer-events-none absolute inset-0"
+                            style={{
+                              background:
+                                "linear-gradient(to right, rgba(60,40,10,.04), rgba(60,40,10,.32))",
+                              opacity: turned ? 1 : 0,
+                              transition:
+                                "opacity .7s cubic-bezier(.3,.1,.25,1)",
+                            }}
+                          />
+                        </button>
+                        <button
+                          type="button"
+                          aria-label="Turn back"
+                          onClick={() => go(i)}
+                          className="absolute inset-0 cursor-pointer text-left"
                           style={{
-                            background:
-                              "linear-gradient(to left, rgba(60,40,10,.04), rgba(60,40,10,.32))",
-                            opacity: turned ? 0 : 1,
-                            transition: "opacity .7s cubic-bezier(.3,.1,.25,1)",
+                            backfaceVisibility: "hidden",
+                            transform: "rotateY(180deg)",
                           }}
-                        />
-                      </button>
-                    </div>
-                  );
-                })}
+                        >
+                          {back}
+                          {/* and lightens again as it lands */}
+                          <span
+                            aria-hidden
+                            className="pointer-events-none absolute inset-0"
+                            style={{
+                              background:
+                                "linear-gradient(to left, rgba(60,40,10,.04), rgba(60,40,10,.32))",
+                              opacity: turned ? 0 : 1,
+                              transition:
+                                "opacity .7s cubic-bezier(.3,.1,.25,1)",
+                            }}
+                          />
+                        </button>
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
             </div>
           </div>
-        </div>
-        <div
-          className="flex items-center gap-3 font-ui text-sm text-ink-muted"
-          hidden={bare}
-        >
-          <button
-            type="button"
-            onClick={() => go(open - 1)}
-            disabled={open === 0}
-            className="flex items-center gap-1 rounded-full border border-rule px-3 py-1 disabled:opacity-40"
+          <div
+            className="flex items-center gap-3 font-ui text-sm text-ink-muted"
+            hidden={bare}
           >
-            <ArrowLeft aria-hidden className="size-4" /> Back
-          </button>
-          <span className="tabular-nums">
-            {open === 0
-              ? "Cover"
-              : open === n
-                ? "Back cover"
-                : `Pages ${open * 2 - 1}–${open * 2}`}
-          </span>
-          <button
-            type="button"
-            onClick={() => go(open + 1)}
-            disabled={open === n}
-            className="flex items-center gap-1 rounded-full border border-rule px-3 py-1 disabled:opacity-40"
-          >
-            Turn <ArrowRight aria-hidden className="size-4" />
-          </button>
+            <button
+              type="button"
+              onClick={() => go(open - 1)}
+              disabled={open === 0}
+              className="flex items-center gap-1 rounded-full border border-rule px-3 py-1 disabled:opacity-40"
+            >
+              <ArrowLeft aria-hidden className="size-4" /> Back
+            </button>
+            <span className="tabular-nums">
+              {open === 0
+                ? "Cover"
+                : open === n
+                  ? "Back cover"
+                  : `Pages ${open * 2 - 1}–${open * 2}`}
+            </span>
+            <button
+              type="button"
+              onClick={() => go(open + 1)}
+              disabled={open === n}
+              className="flex items-center gap-1 rounded-full border border-rule px-3 py-1 disabled:opacity-40"
+            >
+              Turn <ArrowRight aria-hidden className="size-4" />
+            </button>
+          </div>
         </div>
-      </div>
-    </ToneOf.Provider>
+      </ToneOf.Provider>
+    </PathOf.Provider>
   );
 }

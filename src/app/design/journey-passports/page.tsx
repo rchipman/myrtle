@@ -4,6 +4,7 @@ import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { MiniPassport } from "../home-path/passport-modal";
 import { PlainCover } from "../passport/flip-passport";
+import { PATH_ARCS } from "./path-arcs";
 
 /**
  * Mock (Rob, 2026-12-12): the reader's path passports on My Journey. Each path
@@ -90,7 +91,8 @@ function Passports({ width }: { width: number }) {
               name={p.name}
               got={p.got}
               of={p.of}
-              openAt={p.id === "whole-story" ? 2 : 1}
+              openAt={p.id === "whole-story" ? 2 : p.got === p.of ? 3 : 1}
+              arcs={PATH_ARCS[p.id]}
               look={p.id}
               tilt={p.tilt}
               width={width}
@@ -114,8 +116,9 @@ export default function JourneyPassportsMock() {
       <p className="mt-2 max-w-prose font-ui text-sm text-ink-muted">
         Each path has its own passport, as each book has its own card back: its
         own leather, emblem and border. Started ones lie on the card and open to
-        flip through. The rest wait, dim, until the first step. Inside, every
-        passport shows the Whole Story pages for now.
+        flip through. The rest wait, dim, until the first step. Each has its own
+        count of steps, in three parts with a visa each; the stamps borrow the
+        Whole Story&apos;s drawings for now.
       </p>
 
       <h2 className="mt-10 type-kicker text-ink">

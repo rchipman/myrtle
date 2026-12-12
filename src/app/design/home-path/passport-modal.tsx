@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { X } from "lucide-react";
 import { FlipPassport, PlainCover } from "../passport/flip-passport";
+import type { Arc } from "../passport/arcs";
 
 /** The small cover's width, in px; its height keeps the passport's 260 by 370. */
 const MINI = 84;
@@ -21,7 +22,10 @@ export function MiniPassport({
   look,
   tilt = -2,
   width = MINI,
+  arcs,
 }: {
+  /** The path's own parts and stamps (the Whole Story's when left out). */
+  arcs?: Arc[];
   name: string;
   got: number;
   of: number;
@@ -175,6 +179,7 @@ export function MiniPassport({
               }}
             >
               <FlipPassport
+                arcs={arcs}
                 bare
                 openTo={turn}
                 title={name}

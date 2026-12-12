@@ -22,11 +22,14 @@ export function Visa({
   title,
   ink,
   state = "inked",
+  path = "The Whole Story",
 }: {
   id: string;
   n: string;
   title: string;
   ink: string;
+  /** The path whose passport it sits in. */
+  path?: string;
   state?: "inked" | "empty";
 }) {
   const w = 220;
@@ -147,7 +150,7 @@ export function Visa({
             fontWeight={500}
             style={SANS}
           >
-            ARC {n} · THE WHOLE STORY
+            ARC {n} · {path.toUpperCase()}
           </text>
         </g>
       </g>
@@ -660,7 +663,7 @@ export function PathStamp({
         <text
           fill={ink}
           stroke="none"
-          fontSize={11.5}
+          fontSize={Math.min(11.5, 150 / (name.length * 0.82))}
           letterSpacing={1}
           textAnchor="middle"
           style={FELL}
