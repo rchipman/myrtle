@@ -99,20 +99,36 @@ const MARK_SPRIG = "translate(-34.5 -15) scale(1.08)";
  */
 export function SprigPaths({
   transform = "translate(22 24) scale(0.88)",
+  extend = 0,
 }: {
   transform?: string;
+  /** Run the stem on past its foot this far, with more leaves along it (the Explorer stamp). */
+  extend?: number;
 }) {
+  // the stem's own line at its foot, carried straight on
+  const ux = -40 / Math.hypot(40, 70);
+  const uy = 70 / Math.hypot(40, 70);
+  const foot = `M${60 + ux * extend} ${350 + uy * extend} L60 350`;
+  const stem = `${extend ? foot : "M60 350"} C100 280 130 200 190 70`;
+  // leaf pairs on the new stem, spaced as the others, stopping well short of
+  // its end so the bare stem can cross the stamp's circle cleanly
+  const more: Array<[number, number, number, number]> = [];
+  for (let d = 2; d < extend - 60; d += 37)
+    more.push(
+      [60 + ux * d, 350 + uy * d, -115, 1.12],
+      [60 + ux * d, 350 + uy * d, -12, 1.12],
+    );
   return (
     <g transform={transform}>
       <path
-        d="M60 350 C100 280 130 200 190 70"
+        d={stem}
         fill="none"
         stroke="var(--page)"
         strokeWidth={10}
         strokeLinecap="round"
       />
       <path
-        d="M60 350 C100 280 130 200 190 70"
+        d={stem}
         fill="none"
         stroke="var(--ink)"
         strokeWidth={3.5}
@@ -124,7 +140,7 @@ export function SprigPaths({
         strokeWidth={3.5}
         style={{ paintOrder: "stroke" }}
       >
-        {LEAVES.map(([x, y, r, s], i) => (
+        {[...LEAVES, ...more].map(([x, y, r, s], i) => (
           <path
             key={i}
             d={LEAF}

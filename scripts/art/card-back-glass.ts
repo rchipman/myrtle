@@ -17,6 +17,11 @@ import { visibleBooks } from "@/lib/content/site-content";
 const OUT = "content/art/card-back-glass.json";
 /** Mean luminance (0–1) above which the patch counts as bright. */
 const BRIGHT = 0.42;
+/** Picks Rob made by eye where the numbers read wrong. */
+const BY_EYE: Record<string, "smoke" | "frost"> = {
+  /* the sun is hard to see on smoke over Eden's pale sky (Rob, 2026-12-12) */
+  genesis: "frost",
+};
 
 async function patchLuminance(src: string, focus: [number, number]) {
   const img = sharp(path.join("public", src));
@@ -51,7 +56,7 @@ async function main() {
     const back = cardBack(b.id);
     if (!back.painting) continue;
     const lum = await patchLuminance(back.painting.src, back.painting.focus);
-    out[b.id] = lum > BRIGHT ? "smoke" : "frost";
+    out[b.id] = BY_EYE[b.id] ?? (lum > BRIGHT ? "smoke" : "frost");
     console.log(`${b.id.padEnd(16)} ${lum.toFixed(2)} ${out[b.id]}`);
   }
   writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n");

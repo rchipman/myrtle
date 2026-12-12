@@ -652,7 +652,7 @@ export type AwardFacts = {
   chapters: Map<string, Set<number>>;
   /** Reflection sessions written (bookmarks). */
   notes: Set<string>;
-  /** Books whose every chapter has a quiz: their test standing (tiered bookmarks). */
+  /** Books whose every chapter has a quiz: their test standing, for the seal's tier. */
   bookTests?: Map<string, BookTestStanding>;
   /** Each deep dive's questions answered right, of its total. */
   dives: Map<string, { right: number; total: number }>;
@@ -714,18 +714,9 @@ export function awardProgress(
     case "bible-book": {
       const info = BOOKS.find((b) => bookSlug(b) === rule.book);
       if (!info) return { have: 0, need: 0 };
-      const test = f.bookTests?.get(rule.book);
-      if (test) {
-        // A tested book: 80% of the chapter questions right, 80% on the
-        // test, then the closing reflection.
-        const q = test.questions;
-        const steps = [
-          q.total > 0 && q.right / q.total >= PASS_SHARE,
-          (test.best?.share ?? 0) >= PASS_SHARE,
-          f.notes.has(bookReflectionKey(rule.book)),
-        ];
-        return { have: steps.filter(Boolean).length, need: steps.length };
-      }
+      // The stamp, in either mode, is every chapter read and the closing
+      // reflection (Rob, 2026-12-12). The book test earns the Scholar seal
+      // on top of it: its tier, never the stamp itself.
       return stretchProgress(
         f.chapters.get(rule.book),
         1,

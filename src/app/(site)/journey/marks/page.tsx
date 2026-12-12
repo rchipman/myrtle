@@ -3,7 +3,7 @@ import { journeyProps } from "../journey-props";
 import { JourneyView } from "../journey-view";
 
 export const metadata: Metadata = {
-  title: "Notes and highlights · My Journey",
+  title: "My journal · My Journey",
 };
 
 export default function Page() {

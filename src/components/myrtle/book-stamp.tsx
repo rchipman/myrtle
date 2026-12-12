@@ -124,14 +124,15 @@ export function BookStamp({
           >
             {name}
           </text>
-          {emblem === "globe" && (
-            <circle
-              cx={GLOBE_FLOWER[0]}
-              cy={GLOBE_FLOWER[1]}
-              r={8.5}
-              fill="black"
-            />
-          )}
+          {emblem === "globe" &&
+            (
+              [
+                [GLOBE_FLOWER, FLOWER_GAP],
+                [GLOBE_STEM, STEM_GAP],
+              ] as const
+            ).map(([[cx, cy], r]) => (
+              <circle key={cx} cx={cx} cy={cy} r={r} fill="black" />
+            ))}
         </mask>
         {/* The sprig stops short of the name. */}
         <mask id={`${id}-words`} maskUnits="userSpaceOnUse">
@@ -210,13 +211,28 @@ export function BookStamp({
 }
 
 /**
- * Where the sprig lies across the globe, in the stamp's 120×120 space: inside
- * the circle, its flower in a gap cut out of the circle (Rob, 2026-12-10).
+ * Where the sprig lies across the globe, in the stamp's 120×120 space: its
+ * flower in a gap cut out of the circle (Rob, 2026-12-10), and
+ * its stem run on, with more leaves (Rob, 2026-12-12), so it breaks the circle
+ * on the other side as far out as the flower does. The name cuts it where
+ * they meet.
  */
 /** Where the flower lands, worked out from GLOBE_SPRIG. */
-const GLOBE_FLOWER = [94.4, 31.4] as const;
+const GLOBE_FLOWER = [94.2, 31.6] as const;
+/** Where the stem crosses the circle, worked out from GLOBE_SPRIG and SPRIG_EXTEND. */
+const GLOBE_STEM = [20.2, 85.3] as const;
+/**
+ * The gaps cut in the circle, from each centre. The same room is left between
+ * the circle's ends and what shows, at both ends (Rob, 2026-12-12): the
+ * flower's petals reach 5.2 from its centre, the stem's line 0.4 either side,
+ * and it crosses the circle square on.
+ */
+const FLOWER_GAP = 8.5;
+const STEM_GAP = 0.4 + (FLOWER_GAP - 5.2);
 const GLOBE_SPRIG =
   "translate(66 53) rotate(28) scale(0.225) translate(-128 -205)";
+/** How far the stem runs on past its foot, in the sprig's own units. */
+const SPRIG_EXTEND = 122;
 
 /**
  * The Explorer's emblem (Rob, 2026-12-10): a globe, the whole world of the
@@ -261,7 +277,10 @@ function Globe({
           } as CSSProperties
         }
       >
-        <SprigPaths transform={`translate(-60 -57) ${GLOBE_SPRIG}`} />
+        <SprigPaths
+          transform={`translate(-60 -57) ${GLOBE_SPRIG}`}
+          extend={SPRIG_EXTEND}
+        />
       </g>
     </g>
   );

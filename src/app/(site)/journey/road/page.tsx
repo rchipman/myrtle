@@ -1,9 +1,6 @@
-import type { Metadata } from "next";
-import { journeyProps } from "../journey-props";
-import { JourneyView } from "../journey-view";
+import { permanentRedirect } from "next/navigation";
 
-export const metadata: Metadata = { title: "The road · My Journey" };
-
+/** The road is gone (Rob, 2026-12-12): its stations live on as levels on the hub. */
 export default function Page() {
-  return <JourneyView {...journeyProps()} section="road" />;
+  permanentRedirect("/journey");
 }

@@ -750,6 +750,14 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       detail: "Modes built; the Journal not yet",
     },
     {
+      id: "explorer-cards",
+      title: "Explorer cards: take a key idea's card without the questions",
+      done: "In Explorer mode a reader may skip a key idea's questions and still take its card, an Explorer card with an open diamond in its corner; answering the questions later turns the diamond gold. A full deck with even one Explorer card wears the open diamond on its bar; every card answered makes it gold. Scholar mode still asks every question. Asked by Rob 2026-12-12; mocked at /design/journey-rethink.",
+      n: 0,
+      of: 1,
+      detail: "Mocked; the card rule (every question right) is unchanged so far",
+    },
+    {
       id: "worlds",
       title: "Worlds: daily life in three eras",
       done: "About 12 to 16 rooms each for three eras.",
@@ -846,6 +854,13 @@ export const DESIGN_MOCKS: {
   note: string;
   made: string;
 }[] = [
+  {
+    title: "A book's states on the shelf",
+    href: "/design/book-states",
+    status: "draft",
+    note: "Ruth unread, in progress, stamped, and with the Scholar seal in bronze, silver and gold. The stamp is every chapter read and the reflection, in either mode; the book test adds the seal",
+    made: "2026-12-12",
+  },
   {
     title: "My Journey, rethought",
     href: "/design/journey-rethink",

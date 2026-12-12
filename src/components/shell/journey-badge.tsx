@@ -11,6 +11,8 @@ import {
 } from "react";
 import { usePathname } from "next/navigation";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
+import { levelStanding } from "@/lib/progress/levels";
+import { usePortrait } from "@/lib/progress/use-portrait";
 import {
   ReadingSettingsSheet,
   showReadingSheet,
@@ -55,10 +57,17 @@ export function JourneyBadge({
   const artRef = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
   const here = path === JOURNEY.href || path.startsWith(`${JOURNEY.href}/`);
-  const s = j?.station?.current;
-  const along = j?.station?.along ?? 0;
-  const next = j?.station?.next;
-  const reviewReady = !!(s && j.canReview && j.pending.length > 0);
+  // the levels and the chosen portrait (Rob, 2026-12-12), as on the hub
+  const lv = j ? levelStanding(j.xp.total) : null;
+  const portrait = usePortrait(lv?.level ?? 1);
+  const s = lv && {
+    traveler: lv.here.title,
+    order: lv.level,
+    portrait,
+  };
+  const along = lv?.along ?? 0;
+  const next = lv?.next;
+  const reviewReady = !!(s && j?.canReview && j.pending.length > 0);
   // Equal 2px bands inside the 42px pill (Rob, 2026-12-06): margin from the
   // pill's edge, the ring, the gap to the medallion. Phones the same.
   const band = 2;
@@ -104,7 +113,7 @@ export function JourneyBadge({
         aria-expanded={open}
         aria-label={
           s
-            ? `${JOURNEY.label}: ${name ? `${name}, ` : ""}${s.traveler}, level ${s.order}, ${j.xp.total} XP${next ? `, ${j.station!.toNext} XP to the next level` : ""}${reviewReady ? ", a review is ready" : ""}. Menu`
+            ? `${JOURNEY.label}: ${name ? `${name}, ` : ""}${s.traveler}, level ${s.order}, ${j!.xp.total} XP${next ? `, ${lv!.toNext} XP to the next level` : ""}${reviewReady ? ", a review is ready" : ""}. Menu`
             : `${JOURNEY.label} menu`
         }
         className={cn(

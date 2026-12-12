@@ -14,7 +14,7 @@ let noise: AudioBuffer | null = null;
 /** How loud a turn is at a scene level of 1: under everything else. */
 const LEVEL = 0.05;
 
-function context() {
+export function context() {
   if (typeof AudioContext === "undefined") return null;
   ctx ??= new AudioContext();
   void ctx.resume();
@@ -27,10 +27,11 @@ function context() {
   return ctx;
 }
 
-const vary = (x: number, by: number) => x * (1 + (Math.random() * 2 - 1) * by);
+export const vary = (x: number, by: number) =>
+  x * (1 + (Math.random() * 2 - 1) * by);
 
 /** One burst of noise through a filter, shaped by a gain envelope. */
-function burst(
+export function burst(
   a: AudioContext,
   at: number,
   type: BiquadFilterType,
@@ -54,6 +55,15 @@ function burst(
   const end = env[env.length - 1][0];
   src.start(at, Math.random() * 0.3);
   src.stop(at + end + 0.05);
+}
+
+/** The reader's scene level; 0 when sound is off. */
+export function sceneLevel() {
+  try {
+    return readMix().sound;
+  } catch {
+    return 1;
+  }
 }
 
 /** One leaf: lift and cross, then land. */
@@ -97,4 +107,51 @@ export function pageTurn(leaves = 1) {
   const now = a.currentTime + 0.01;
   for (let i = 0; i < Math.min(leaves, 3); i++)
     leaf(a, now + i * vary(0.11, 0.2), i ? level * 0.7 : level);
+}
+
+/**
+ * The hand stamp pressing down (Rob, 2026-12-12: "add a sound for the
+ * stamper as well"): a soft, low thump of the rubber on paper with a little
+ * wooden knock of the handle in it, then a faint peel as it lifts.
+ */
+export function stampPress() {
+  const level = sceneLevel();
+  if (!level) return;
+  const a = context();
+  if (!a) return;
+  const at = a.currentTime + 0.01;
+  const peak = vary(LEVEL * level * 2.4, 0.15);
+  burst(
+    a,
+    at,
+    "lowpass",
+    [
+      [0, vary(260, 0.1)],
+      [0.12, 120],
+    ],
+    0.7,
+    [
+      [0.005, peak],
+      [0.14, 0],
+    ],
+  );
+  burst(a, at, "bandpass", [[0, vary(950, 0.1)]], 2.5, [
+    [0.003, peak * 0.45],
+    [0.05, 0],
+  ]);
+  // the lift: rubber leaving the page
+  burst(
+    a,
+    at + vary(0.2, 0.1),
+    "bandpass",
+    [
+      [0, 2200],
+      [0.08, 3200],
+    ],
+    0.9,
+    [
+      [0.03, peak * 0.12],
+      [0.09, 0],
+    ],
+  );
 }

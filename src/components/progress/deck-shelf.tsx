@@ -1,6 +1,7 @@
 "use client";
 
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { MODAL_CLOSE } from "./modal-chrome";
 import { useEffect, useRef, useState } from "react";
 import { CardBack } from "@/components/myrtle/card-back";
 import type { CardFaceDisplay } from "@/lib/card-faces";
@@ -9,6 +10,8 @@ import type { CardBackView } from "@/lib/content/card-back";
 import { ERAS } from "@/lib/story";
 import { FixedFace } from "./card-face";
 import { DeckCard } from "./deck-card";
+import { DeckCard as DeckCover } from "./journey-row";
+import { deckWon } from "./won";
 
 type Standing = { strength?: number; practice?: boolean };
 
@@ -33,6 +36,7 @@ function Stack({
 }) {
   const none = got === 0;
   const total = deck.faces.length;
+  const won = deckWon(got, total);
   return (
     <li>
       <button
@@ -59,7 +63,17 @@ function Stack({
           ))}
           {/* solid behind, so a faded deck isn't see-through */}
           <span className="relative block rounded-md bg-surface-raised">
-            {deck.back ? (
+            {deck.back && won ? (
+              /* a full deck wears its award, as on the hub's row: the gold
+                 bar with its diamonds, and the sheen (Rob, 2026-12-12) */
+              <DeckCover
+                back={deck.back}
+                has={got}
+                all={total}
+                won={won}
+                width={STACK}
+              />
+            ) : deck.back ? (
               <CardBack
                 back={deck.back}
                 width={STACK}
@@ -164,7 +178,7 @@ function Spread({
         if (e.key === "ArrowLeft") go(at - 1);
         else if (e.key === "ArrowRight") go(at + 1);
       }}
-      className="m-0 h-dvh max-h-none w-screen max-w-none overflow-hidden bg-transparent p-0 backdrop:bg-ink/80 backdrop:backdrop-blur-sm"
+      className="m-0 h-dvh max-h-none w-screen max-w-none overflow-hidden bg-transparent p-0 backdrop:bg-ink/80 backdrop:backdrop-blur-sm" /* as MODAL_DIM, on the native backdrop */
     >
       <div className="pointer-events-none flex h-full flex-col items-center justify-center gap-4 overflow-hidden px-4">
         <div className="pointer-events-auto flex w-full max-w-3xl items-center justify-between text-on-ink">
@@ -178,7 +192,7 @@ function Spread({
             type="button"
             onClick={() => ref.current?.close()}
             aria-label="Close the deck"
-            className="grid size-10 place-items-center rounded-full border border-on-ink/40 hover:bg-on-ink/10 focus-visible:outline-2 focus-visible:outline-focus"
+            className={MODAL_CLOSE}
           >
             <X aria-hidden className="size-5" />
           </button>

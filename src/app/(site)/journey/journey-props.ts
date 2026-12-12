@@ -1,6 +1,5 @@
 import { bookArt, eraSketchSrc } from "@/lib/book-art";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
-import { swapPart } from "@/components/myrtle/art-swap";
 import { displayFace } from "@/lib/card-faces";
 import { pathIndex, visiblePaths } from "@/lib/content/paths";
 import {
@@ -11,11 +10,7 @@ import {
   visibleQuizzes,
 } from "@/lib/content/site-content";
 import { questionKey } from "@/lib/progress/rules";
-import type {
-  BookCoverArt,
-  DeckStandins,
-  ReviewQuestion,
-} from "./journey-view";
+import type { DeckStandins, ReviewQuestion } from "./journey-view";
 
 /**
  * Every question that could come up for review, by question key. Served by
@@ -60,24 +55,6 @@ export function journeyFaces() {
  */
 export function journeyProps() {
   return {
-    // each book's painting, for the hub's Books fan (Rob, 2026-12-07)
-    covers: Object.fromEntries(
-      visibleBooks().flatMap((b) => {
-        const img = bookArt(b.id, "hero")?.image;
-        return img
-          ? [
-              [
-                b.id,
-                {
-                  src: img.src,
-                  focus: img.focus,
-                  ...swapPart(img),
-                },
-              ],
-            ]
-          : [];
-      }),
-    ) as Record<string, BookCoverArt>,
     // every book's deck-back stand-ins, written up or not (Rob, 2026-12-08)
     backs: Object.fromEntries(
       BOOKS.map((info) => {

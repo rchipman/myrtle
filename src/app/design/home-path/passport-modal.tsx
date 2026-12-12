@@ -1,11 +1,17 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { cn } from "@/lib/cn";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
-import { X } from "lucide-react";
+import {
+  ModalClose,
+  ModalDim,
+  useFollow,
+} from "@/components/progress/modal-chrome";
 import { FlipPassport, PlainCover } from "../passport/flip-passport";
 import type { Arc } from "../passport/arcs";
 import type { SealTier } from "../passport/awards";
+import { PassportCard, type BookWon } from "@/components/progress/journey-row";
 
 /** The small cover's width, in px; its height keeps the passport's 260 by 370. */
 const MINI = 84;
@@ -25,7 +31,10 @@ export function MiniPassport({
   width = MINI,
   arcs,
   seal,
+  won,
 }: {
+  /** Once every step is stamped: the cover in its metal, with the diamonds on its bar (and the sheen, in gold), as on the hub's row. */
+  won?: BookWon;
   /** The Scholar seal on the cover, once earned. */
   seal?: SealTier;
   /** The path's own parts and stamps (the Whole Story's when left out). */
@@ -42,6 +51,87 @@ export function MiniPassport({
   /** The small cover's width in px. */
   width?: number;
 }) {
+  return (
+    <LiftBook
+      label={`Open your ${name} passport: ${got} of ${of} stamps`}
+      title={`Your ${name} passport`}
+      openAt={openAt}
+      tilt={tilt}
+      width={width}
+      cover={
+        won && look ? (
+          <PassportCard
+            id={look}
+            title={name}
+            share={got / of}
+            won={won}
+            width={260}
+          />
+        ) : (
+          <PlainCover
+            title={name}
+            seal={seal}
+            look={look}
+            fraction={look ? got / of : undefined}
+          />
+        )
+      }
+      book={(turn) => (
+        <FlipPassport
+          arcs={arcs}
+          seal={seal}
+          bare
+          openTo={turn}
+          title={name}
+          look={look}
+          fraction={look ? got / of : undefined}
+        />
+      )}
+    />
+  );
+}
+
+/**
+ * A small book on the page that is picked up, grows to the middle of the
+ * screen and opens at a spread, leaf by leaf; Escape or a click outside sets
+ * it down again. The passports and the books of the Bible on My Journey.
+ */
+export function LiftBook({
+  label,
+  title,
+  openAt,
+  tilt = -2,
+  width = MINI,
+  w = 260,
+  h = 370,
+  cover,
+  book,
+  under,
+  below = under ? 72 : 0,
+}: {
+  /** The small book's label, as a button. */
+  label: string;
+  /** The open book's, as a dialog. */
+  title: string;
+  /** The leaf to open at. */
+  openAt: number;
+  tilt?: number;
+  /** The small book's width in px. */
+  width?: number;
+  /** The full page's width and height in px. */
+  w?: number;
+  h?: number;
+  /** The full cover, w by h; the small book is it scaled down. */
+  cover: ReactNode;
+  /** The open book, turned to the leaf given; settled once it has landed and opened. */
+  book: (turn: number, settled: boolean) => ReactNode;
+  /** Shown under the open book (a link to read on, say). */
+  under?: ReactNode;
+  /** How far the controls hang below the book, in px: room is kept for them.
+   * They hang outside its box, so the book alone is centred and lands back
+   * exactly where it left (Rob, 2026-12-12). */
+  below?: number;
+}) {
   const btn = useRef<HTMLButtonElement>(null);
   // closed: only the small cover; up: the full cover grown out of it to the
   // middle of the screen, then opened at the reader's arc; down: the reverse
@@ -52,6 +142,12 @@ export function MiniPassport({
   });
   const [turn, setTurn] = useState(0);
   const turnRef = useRef(0);
+  /** Landed and open: the controls round it fade in only then, and out as it is set down (Rob, 2026-12-12). */
+  const [settled, setSettled] = useState(false);
+  /** On its way back down: it follows its place if the page is scrolled meanwhile. */
+  const [landing, setLanding] = useState(false);
+  const [home, setHome] = useState<HTMLElement | null>(null);
+  const follow = useFollow(home, landing);
   /** Leaf by leaf through the pages between, not all at once (Rob, 2026-12-12); returns the time it takes. */
   const riffle = (to: number, start = 0) => {
     const from = turnRef.current;
@@ -78,14 +174,14 @@ export function MiniPassport({
     const dy = m.top + m.height / 2 - window.innerHeight / 2;
     // set down on the card a little crooked, 2° (Rob, 2026-12-12): the
     // bounding box of a turned cover is wider, so scale by its own width
-    const w = btn.current!.offsetWidth;
-    return `translate(${dx}px, ${dy}px) rotate(${tilt}deg) scale(${w / 260})`;
+    const bw = btn.current!.offsetWidth;
+    return `translate(${dx}px, ${dy}px) rotate(${tilt}deg) scale(${bw / w})`;
   };
   const fit = () =>
     Math.min(
       1,
-      (window.innerWidth - 24) / 520,
-      (window.innerHeight - 96) / 370,
+      (window.innerWidth - 24) / (w * 2),
+      (window.innerHeight - 48 - 2 * below) / h,
     );
   const reduce = () =>
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -103,14 +199,24 @@ export function MiniPassport({
       ),
     );
     turnRef.current = 0;
-    riffle(openAt, reduce() ? 0 : 560);
+    const start = reduce() ? 0 : 560;
+    const t = riffle(openAt, start);
+    later(Math.max(reduce() ? 0 : 480, start + t), () => setSettled(true));
   };
   const hide = () => {
     if (phase !== "up") return;
     setPhase("down");
+    setSettled(false);
     const wait = riffle(0);
-    later(wait, () => setAt({ t: from(), ease: true }));
-    later(wait + 480, () => setPhase("closed"));
+    later(wait, () => {
+      setAt({ t: from(), ease: true });
+      setHome(btn.current);
+      setLanding(true);
+    });
+    later(wait + 480, () => {
+      setPhase("closed");
+      setLanding(false);
+    });
   };
 
   useEffect(() => {
@@ -128,10 +234,10 @@ export function MiniPassport({
         type="button"
         ref={btn}
         onClick={show}
-        aria-label={`Open your ${name} passport: ${got} of ${of} stamps`}
+        aria-label={label}
         style={{
           width,
-          height: (width * 370) / 260,
+          height: (width * h) / w,
           ["--tilt" as string]: `${tilt}deg`,
           visibility: phase === "closed" ? "visible" : "hidden",
         }}
@@ -142,14 +248,9 @@ export function MiniPassport({
         <span
           aria-hidden
           className="block origin-top-left"
-          style={{ transform: `scale(${width / 260})` }}
+          style={{ transform: `scale(${width / w})` }}
         >
-          <PlainCover
-            title={name}
-            seal={seal}
-            look={look}
-            fraction={look ? got / of : undefined}
-          />
+          {cover}
         </span>
       </button>
 
@@ -158,50 +259,42 @@ export function MiniPassport({
           <div
             role="dialog"
             aria-modal="true"
-            aria-label={`Your ${name} passport`}
+            aria-label={title}
             className="fixed inset-0 z-50 grid place-items-center"
           >
-            <button
-              type="button"
-              aria-label="Close the passport"
-              onClick={hide}
-              className="absolute inset-0 cursor-default bg-black/40 backdrop-blur-[2px] transition-opacity duration-500"
-              style={{ opacity: phase === "up" && at.ease ? 1 : 0 }}
-            />
-            <div
-              className="relative w-[520px]"
-              style={{
-                transform: at.t,
-                // the shadow deepens as it is picked up and settles as it
-                // is set down; it scales with the book, so the resting
-                // one is the small cover's, divided by its scale
-                filter: lifted
-                  ? "drop-shadow(0 6px 8px rgba(0,0,0,.35)) drop-shadow(0 34px 44px rgba(0,0,0,.55))"
-                  : "drop-shadow(0 3px 4px rgba(40,30,10,.25)) drop-shadow(0 9px 12px rgba(40,30,10,.3))",
-                transition: at.ease
-                  ? "transform .48s cubic-bezier(.2,.7,.2,1), filter .48s cubic-bezier(.2,.7,.2,1)"
-                  : "none",
-              }}
-            >
-              <FlipPassport
-                arcs={arcs}
-                seal={seal}
-                bare
-                openTo={turn}
-                title={name}
-                look={look}
-                fraction={look ? got / of : undefined}
-              />
+            <ModalDim shown={lifted} label="Close" onClose={hide} />
+            <div style={{ transform: follow }}>
+              <div
+                className="relative"
+                style={{
+                  width: w * 2,
+                  transform: at.t,
+                  // the shadow deepens as it is picked up and settles as it
+                  // is set down; it scales with the book, so the resting
+                  // one is the small cover's, divided by its scale
+                  filter: lifted
+                    ? "drop-shadow(0 6px 8px rgba(0,0,0,.35)) drop-shadow(0 34px 44px rgba(0,0,0,.55))"
+                    : "drop-shadow(0 3px 4px rgba(40,30,10,.25)) drop-shadow(0 9px 12px rgba(40,30,10,.3))",
+                  transition: at.ease
+                    ? "transform .48s cubic-bezier(.2,.7,.2,1), filter .48s cubic-bezier(.2,.7,.2,1)"
+                    : "none",
+                }}
+              >
+                {book(turn, settled)}
+                {under && (
+                  <div
+                    className={cn(
+                      "absolute inset-x-0 top-full mt-5 flex justify-center transition-opacity duration-300",
+                      !settled && "pointer-events-none",
+                    )}
+                    style={{ opacity: settled ? 1 : 0 }}
+                  >
+                    {under}
+                  </div>
+                )}
+              </div>
             </div>
-            <button
-              type="button"
-              onClick={hide}
-              aria-label="Close"
-              className="absolute right-4 top-4 grid size-10 place-items-center rounded-full text-white/80 transition-opacity hover:bg-white/10 hover:text-white"
-              style={{ opacity: phase === "up" && at.ease ? 1 : 0 }}
-            >
-              <X aria-hidden className="size-6" />
-            </button>
+            <ModalClose shown={lifted} label="Close" onClose={hide} />
           </div>,
           document.body,
         )}

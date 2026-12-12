@@ -1,0 +1,126 @@
+"use client";
+
+import { useEffect, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
+import { ModalClose, ModalDim, useFollow } from "./modal-chrome";
+
+/**
+ * The frame every celebration shares (Rob, 2026-12-12): the page dims, the
+ * thing won lifts from where it lies on the page to the middle, plays its
+ * part, and is set back down where it came from when closed. The caption
+ * hangs below it, outside its box, so the thing alone is centred and lands
+ * back exactly where it left. Clicking anywhere but the thing closes it (Rob:
+ * no button under the caption), as does the X, styled as the deck modal's.
+ */
+export function LiftShell({
+  origin,
+  tilt = -2,
+  homeWidth,
+  fit,
+  caption,
+  captionShown,
+  closeLabel,
+  onClose,
+  children,
+}: {
+  /** The small one on the page it is lifted from and set back on; else it rises in the middle. */
+  origin?: HTMLElement | null;
+  /** How crooked the small one lies, in degrees. */
+  tilt?: number;
+  /** The width, in the stage's own px, of what matches `origin` (centred in the stage). */
+  homeWidth: number;
+  /** The stage's scale in the middle of the screen. */
+  fit: number;
+  caption: { title: string; line: string };
+  captionShown: boolean;
+  onClose: () => void;
+  /** Names the X for screen readers, e.g. "Back to my decks". */
+  closeLabel: string;
+  /** The stage, at its own size, centred on the screen. */
+  children: ReactNode;
+}) {
+  const [reduce] = useState(
+    () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+  );
+  const [shown, setShown] = useState(false);
+  /** Where the stage sits over the small one it was lifted from. */
+  const home = () => {
+    if (!origin) return `scale(${0.85 * fit})`;
+    const m = origin.getBoundingClientRect();
+    const dx = m.left + m.width / 2 - window.innerWidth / 2;
+    const dy = m.top + m.height / 2 - window.innerHeight / 2;
+    return `translate(${dx}px, ${dy}px) rotate(${tilt}deg) scale(${origin.offsetWidth / homeWidth})`;
+  };
+  const [pos, setPos] = useState(() => ({ t: home(), ease: false }));
+  const [leaving, setLeaving] = useState(false);
+  const follow = useFollow(origin, leaving);
+  const close = () => {
+    if (leaving) return;
+    setLeaving(true);
+    setPos({ t: home(), ease: true });
+    setTimeout(onClose, reduce ? 0 : 500);
+  };
+  useEffect(() => {
+    const raf = requestAnimationFrame(() =>
+      requestAnimationFrame(() => {
+        setShown(true);
+        setPos({
+          t: `translate(0px, 0px) rotate(0deg) scale(${fit})`,
+          ease: true,
+        });
+      }),
+    );
+    return () => cancelAnimationFrame(raf);
+  }, [fit]);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
+
+  return createPortal(
+    <div
+      role="dialog"
+      aria-modal="true"
+      aria-label={caption.title}
+      className="fixed inset-0 z-50 grid place-items-center"
+    >
+      <ModalDim shown={shown && !leaving} label={closeLabel} onClose={close} />
+      <div style={{ transform: follow }}>
+        <div
+          className="relative"
+          style={{
+            transform: pos.t,
+            opacity: origin || (shown && !leaving) ? 1 : 0,
+            transition: pos.ease
+              ? "transform .5s cubic-bezier(.2,.7,.2,1), opacity .4s ease-out"
+              : "none",
+          }}
+        >
+          {children}
+          <div
+            className="pointer-events-none absolute top-full left-1/2 mt-8 -ml-[13rem] w-[26rem] text-center text-on-ink transition-[opacity,transform] duration-500"
+            style={{
+              opacity: captionShown && !leaving ? 1 : 0,
+              transform: captionShown ? "none" : "translateY(6px)",
+            }}
+          >
+            <p
+              className="text-3xl"
+              style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
+            >
+              {caption.title}
+            </p>
+            <p className="mt-2 font-reading text-on-ink/75">{caption.line}</p>
+          </div>
+        </div>
+      </div>
+      <ModalClose
+        shown={shown && !leaving}
+        label={closeLabel}
+        onClose={close}
+      />
+    </div>,
+    document.body,
+  );
+}

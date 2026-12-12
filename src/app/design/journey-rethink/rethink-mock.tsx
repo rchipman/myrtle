@@ -1,14 +1,6 @@
 "use client";
 
-import {
-  useCallback,
-  useId,
-  useLayoutEffect,
-  useRef,
-  useState,
-  type ReactNode,
-  type SVGProps,
-} from "react";
+import { useCallback, useId, useRef, useState, type ReactNode } from "react";
 import {
   BookA,
   Bookmark,
@@ -24,21 +16,39 @@ import {
   Pencil,
   type LucideIcon,
 } from "lucide-react";
-import { PlainCover } from "@/app/design/passport/flip-passport";
-import type { SealTier } from "@/app/design/passport/awards";
-import { bibleHref } from "@/lib/bible/bible-href";
-import { pathHref } from "@/lib/path-href";
-import { Popover, Poppable, type PopInfo } from "./progress-pop";
-import { CardBack } from "@/components/myrtle/card-back";
+import {
+  Popover,
+  Poppable,
+  type PopInfo,
+} from "@/components/progress/progress-pop";
+import {
+  BookCover,
+  GILT,
+  Glance,
+  PassportCard,
+  CardMark,
+  DeckCard,
+  type BookWon,
+  bookPop,
+  pathPop,
+  type PopBook,
+  type PopPath,
+} from "@/components/progress/journey-row";
 import { spineSketch } from "@/components/myrtle/bookshelf";
 import type { CardBackView } from "@/lib/content/card-back";
-import { AwardBadge, TIER_NAMES, type BadgeTier } from "./award-badge";
+import {
+  AwardBadge,
+  TIER_NAMES,
+  type BadgeTier,
+} from "@/components/progress/award-badge";
 import { Portrait } from "@/components/myrtle/portrait";
 import { FixedFace } from "@/components/progress/card-face";
+import { DeckCelebration } from "@/components/progress/deck-celebration";
+import type { Arc } from "@/app/design/passport/arcs";
+import { passportArcs } from "@/app/design/journey-passports/path-arcs";
+import { PassportCelebration } from "@/components/progress/passport-celebration";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { cn } from "@/lib/cn";
-import { EraMark } from "@/components/myrtle/era-marks";
-import { spineArt } from "@/lib/spine-sketch";
 import type { EraId } from "@/lib/story";
 import { CARD } from "@/lib/ui";
 
@@ -330,73 +340,6 @@ const AWARD_GOT = AWARDS.reduce(
   0,
 );
 
-/** One column of the row, as on My Journey (journey-view Glance). */
-function Glance({
-  items = [],
-  art,
-  value,
-  label,
-  sub,
-  now,
-}: {
-  items?: ReactNode[];
-  /** The one in progress: what, then how far. */
-  now?: [string, string, string];
-  /** In place of the fan: its own picture, unfaded. */
-  art?: ReactNode;
-  value: number;
-  label: string;
-  sub?: string;
-}) {
-  const order = [1, 0, 2].filter((i) => i < items.length);
-  const mid = (order.length - 1) / 2;
-  return (
-    <li className="flex flex-col items-center text-center">
-      <span className="relative block h-36 w-full overflow-x-clip sm:h-52">
-        <span className="absolute inset-x-0 top-2 flex origin-top scale-[0.62] justify-center sm:scale-100">
-          {art}
-          {order.map((i, k) => {
-            const d = k - mid;
-            return (
-              <span
-                key={i}
-                className="absolute top-0 hover:z-20! has-[[aria-expanded=true]]:z-20!"
-                style={{
-                  transform: `translateX(${d * 34}px) translateY(${Math.abs(d) * 8}px) rotate(${d * 9}deg)`,
-                  zIndex: 10 - i,
-                }}
-              >
-                {items[i]}
-              </span>
-            );
-          })}
-        </span>
-      </span>
-      <span className="relative -mt-7 block font-reading sm:-mt-9 text-4xl leading-none tabular-nums sm:text-5xl">
-        {value}
-      </span>
-      <span className="mt-1.5 block font-ui text-sm text-ink-muted">
-        {label}
-      </span>
-      {sub && (
-        <span className="mt-0.5 block font-ui text-xs text-ink-muted">
-          {sub}
-        </span>
-      )}
-      {now && (
-        <span className="mt-2.5 block max-w-full border-t border-rule px-1 pt-2 font-ui text-xs leading-snug">
-          <span className="block font-medium text-ink">
-            {/* the verb only where there's room; the label above says it */}
-            <span className="hidden sm:inline">{now[0]} </span>
-            {now[1]}
-          </span>
-          <span className="block text-ink-muted tabular-nums">{now[2]}</span>
-        </span>
-      )}
-    </li>
-  );
-}
-
 /** A spine as the Read page and homepage shelf draw it (bookshelf.tsx). */
 export type MockSpine = {
   osis: string;
@@ -410,7 +353,6 @@ export type MockSpine = {
 };
 
 /** One sketched spine; a red ribbon while part read, dim until begun. */
-const GILT = "#e9c86a";
 
 function ShelfSpine({
   s,
@@ -566,414 +508,29 @@ function BookShelf({
   );
 }
 
-/** A plain iron bookend, for the current book to lean on before there is anything else. */
-/** A book's leather, from its spine's binding so the cover and the shelf agree: light, body and shade. */
-const COVER_TONE: Record<string, [string, string, string]> = {
-  "dark-1": ["#4b3b2d", "#32261c", "#1d1510"],
-  "dark-2": ["#7d3527", "#5a221a", "#38140e"],
-  "dark-3": ["#5b5739", "#413e28", "#282618"],
+/**
+ * What each finished book has won in the mock (Rob, 2026-12-12), so the
+ * fans show every metal: a deck wears its book's, once every card is in.
+ */
+const WON: Record<string, BookWon> = {
+  Gen: "gold",
+  Exod: "silver",
+  Lev: "stamp",
+  Num: "bronze",
+  Deut: "stamp",
+  Ruth: "bronze",
 };
-const COVER_FOIL = "#cfae62";
-const ORDINAL = ["", "first", "second", "third"];
 
 /**
- * What a cover says: small words over the name, and now and then under it,
- * by the kind of book ("the book of", "the prophet", "a letter to the").
+ * A full deck's mark (Rob, 2026-12-12): an Explorer may skip an idea's
+ * questions and still take its card, an Explorer card. Every card answered
+ * makes the deck gold; even one Explorer card in it leaves the open diamond.
  */
-function coverTitle(
-  name: string,
-  genre?: string,
-): { above?: string; big: string; below?: string } {
-  const m = name.match(/^([123]) (.+)$/);
-  const nth = m ? ORDINAL[Number(m[1])] : undefined;
-  const big = m ? m[2] : name;
-  switch (genre) {
-    case "gospels-acts":
-      return big === "Acts"
-        ? { above: "the", big, below: "of the apostles" }
-        : { above: "the gospel of", big };
-    case "letters":
-      if (["James", "Peter", "John", "Jude"].includes(big))
-        return { above: nth ? `the ${nth} letter of` : "a letter from", big };
-      if (["Timothy", "Titus", "Philemon"].includes(big))
-        return { above: nth ? `the ${nth} letter to` : "a letter to", big };
-      return {
-        above: nth ? `the ${nth} letter to the` : "a letter to the",
-        big,
-      };
-    case "apocalypse":
-      return { above: "the", big, below: "to John" };
-    case "prophets":
-      return big === "Lamentations"
-        ? { above: "the", big }
-        : { above: "the prophet", big };
-    case "wisdom":
-      return ["Psalms", "Proverbs", "Song of Songs"].includes(big)
-        ? { above: "the", big }
-        : { above: "the book of", big };
-    default:
-      return { above: nth ? `the ${nth} book of` : "the book of", big };
-  }
-}
-
-/** Each kind of book has its own framing, tooled on the board in foil. */
-function CoverFrame({
-  genre,
-  w,
-  h,
-  ink,
-}: {
-  genre?: string;
-  w: number;
-  h: number;
-  ink: string;
-}) {
-  const x0 = 14;
-  const x1 = w - 7;
-  const y0 = 7;
-  const y1 = h - 7;
-  const mx = (x0 + x1) / 2;
-  const line = { fill: "none", stroke: ink, strokeWidth: 0.8 };
-  const fine = { ...line, strokeWidth: 0.5, opacity: 0.7 };
-  const diamond = (x: number, y: number, r = 3) => (
-    <path
-      key={`${x}-${y}`}
-      d={`M${x} ${y - r}L${x + r} ${y}L${x} ${y + r}L${x - r} ${y}Z`}
-      fill={ink}
-    />
-  );
-  const box = (i: number, style: SVGProps<SVGRectElement> = line) => (
-    <rect
-      x={x0 + i}
-      y={y0 + i}
-      width={x1 - x0 - 2 * i}
-      height={y1 - y0 - 2 * i}
-      {...style}
-    />
-  );
-  switch (genre) {
-    /* Law: a double rule, the plainest and oldest */
-    case "law":
-      return (
-        <>
-          {box(0)}
-          {box(3.5, fine)}
-        </>
-      );
-    /* History: a rule with a diamond set at each corner */
-    case "history":
-      return (
-        <>
-          {box(2)}
-          {[
-            [x0 + 2, y0 + 2],
-            [x1 - 2, y0 + 2],
-            [x0 + 2, y1 - 2],
-            [x1 - 2, y1 - 2],
-          ].map(([x, y]) => diamond(x, y, 3.5))}
-        </>
-      );
-    /* Wisdom: an arched window */
-    case "wisdom": {
-      const r = (x1 - x0) / 2;
-      const arch = (i: number) =>
-        `M${x0 + i} ${y1 - i}V${y0 + r}A${r - i} ${r - i} 0 0 1 ${x1 - i} ${y0 + r}V${y1 - i}Z`;
-      return (
-        <>
-          <path d={arch(0)} {...line} />
-          <path d={arch(3.5)} {...fine} />
-        </>
-      );
-    }
-    /* Prophets: bands across the top and foot, no sides */
-    case "prophets":
-      return (
-        <>
-          {[y0 + 4, y1 - 4].map((y) => (
-            <g key={y}>
-              <line x1={x0} x2={x1} y1={y - 2.5} y2={y - 2.5} {...line} />
-              <line x1={x0} x2={x1} y1={y + 2.5} y2={y + 2.5} {...line} />
-              {diamond(mx, y, 2.2)}
-            </g>
-          ))}
-        </>
-      );
-    /* Gospels and Acts: a panel with its corners cut in */
-    case "gospels-acts": {
-      const c = 7;
-      const cut = (i: number) =>
-        `M${x0 + c} ${y0 + i}H${x1 - c}A${c - i} ${c - i} 0 0 0 ${x1 - i} ${y0 + c}V${y1 - c}A${c - i} ${c - i} 0 0 0 ${x1 - c} ${y1 - i}H${x0 + c}A${c - i} ${c - i} 0 0 0 ${x0 + i} ${y1 - c}V${y0 + c}A${c - i} ${c - i} 0 0 0 ${x0 + c} ${y0 + i}Z`;
-      return (
-        <>
-          <path d={cut(0)} {...line} />
-          <path d={cut(2.5)} {...fine} />
-        </>
-      );
-    }
-    /* Letters: a stitched edge, as a folded sheet sewn in */
-    case "letters":
-      return (
-        <>
-          {box(1, { ...line, strokeDasharray: "2.5 2" })}
-          {box(4.5, fine)}
-        </>
-      );
-    /* Revelation: a rule with rays from each corner */
-    default:
-      return (
-        <>
-          {box(3)}
-          {[
-            [x0 + 3, y0 + 3, -1, -1],
-            [x1 - 3, y0 + 3, 1, -1],
-            [x0 + 3, y1 - 3, -1, 1],
-            [x1 - 3, y1 - 3, 1, 1],
-          ].map(([x, y, sx, sy]) =>
-            [0, 1, 2].map((k) => {
-              const a = (Math.PI / 2) * (k / 2);
-              return (
-                <line
-                  key={`${x}-${y}-${k}`}
-                  x1={x}
-                  y1={y}
-                  x2={x + sx * 4 * Math.cos(a)}
-                  y2={y + sy * 4 * Math.sin(a)}
-                  {...line}
-                />
-              );
-            }),
-          )}
-        </>
-      );
-  }
-}
-
-/**
- * A cover's name, measured once its letters are set: as large as fits the
- * room inside the framing, and below the floor set in narrower letters rather
- * than tinier ones. Three words or more go one to a line.
- */
-function FitTitle({
-  text,
-  room,
-  max,
-  floor,
-}: {
-  text: string;
-  room: number;
-  max: number;
-  floor: number;
-}) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const [fit, setFit] = useState<{ size: number; squeeze: number }>({
-    size: max,
-    squeeze: 1,
-  });
-  useLayoutEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const measure = () => {
-      /* the widest line, scaled to what it would be at the largest size
-         (scrollWidth ignores the squeeze, and widths grow with the size) */
-      const now = parseFloat(getComputedStyle(el).fontSize);
-      const lines = [...el.children] as HTMLElement[];
-      const wide = (Math.max(...lines.map((l) => l.scrollWidth)) * max) / now;
-      const size = Math.min(max, (max * room) / wide);
-      const squeeze = size < floor ? Math.max(0.72, size / floor) : 1;
-      setFit({ size: size / squeeze, squeeze });
-    };
-    measure();
-    document.fonts?.ready.then(measure);
-  }, [text, room, max, floor]);
-  const lines = text.split(" ").length > 2 ? text.split(" ") : [text];
-  return (
-    <span
-      ref={ref}
-      data-cover-title
-      className="mt-1 flex flex-col items-center uppercase"
-      style={{
-        fontSize: fit.size,
-        letterSpacing: "0.05em",
-        lineHeight: 1.1,
-        transform: fit.squeeze < 1 ? `scaleX(${fit.squeeze})` : undefined,
-      }}
-    >
-      {lines.map((l) => (
-        <span key={l} className="block whitespace-nowrap">
-          {l}
-        </span>
-      ))}
-    </span>
-  );
-}
-
-/**
- * A book's front cover for the fan (Rob, 2026-12-12: "make book covers for
- * all the books similar to the passports", inspired by them, not the same).
- * A hardback, not a passport: a hinge down the left, the name in foil with
- * small words by the kind of book, a framing by the kind of book, the book's
- * era mark (its deck's), and its page edges. Being read, its ribbon hangs out
- * below; finished, the edges and foil turn gilt; not begun, dim.
- */
-function BookCover({
-  s,
-  read,
-  of,
-  width = 112,
-}: {
-  s: MockSpine;
-  read: number;
-  of: number;
-  width?: number;
-}) {
-  const h = Math.round(width * 1.38);
-  const u = width / 112;
-  const done = read >= of;
-  const begun = read > 0;
-  const tone = COVER_TONE[spineArt(s.osis, true)] ?? COVER_TONE["dark-1"];
-  const foil = done ? GILT : COVER_FOIL;
-  const title = coverTitle(s.name, s.genre);
-  /* the title keeps a clear margin inside the framing, as a real binder would */
-  const room = width - 46 * u;
-  const small = (text: string) =>
-    text.length > 16 ? (
-      /* a long phrase breaks after its "first" or "second", as a binder would set it */
-      <span
-        className="block italic leading-[1.15] whitespace-pre-line"
-        style={{ fontSize: 7.5 * u, opacity: 0.9 }}
-      >
-        {text.replace(/^(the (?:first|second|third)) /, "$1\n")}
-      </span>
-    ) : (
-      <span
-        className="flex items-center gap-1 italic"
-        style={{ fontSize: 7.5 * u, opacity: 0.9 }}
-      >
-        <span className="h-px w-2 bg-current opacity-60" />
-        {text}
-        <span className="h-px w-2 bg-current opacity-60" />
-      </span>
-    );
-  return (
-    <span
-      className={cn(
-        "relative block",
-        !begun && "grayscale-[.6] contrast-[.55] brightness-[1.2]",
-      )}
-      style={{ width: width + 3, height: h + 3 }}
-    >
-      {/* the page block behind the boards: plain paper, gilt once finished */}
-      <span
-        aria-hidden
-        className="absolute top-[3px] right-0 bottom-0 left-[6px] rounded-[1px_3px_3px_1px]"
-        style={{
-          background: done
-            ? `repeating-linear-gradient(0deg, #f3d98a 0 1px, #c9a24a 1px 2px)`
-            : `repeating-linear-gradient(0deg, #f1e8d2 0 1px, #d9ccae 1px 2px)`,
-          boxShadow: "0 3px 8px rgba(40,30,10,.28)",
-        }}
-      />
-      {/* the ribbon, while being read */}
-      {begun && !done && (
-        <span
-          aria-hidden
-          className="absolute -bottom-3 left-[62%] block w-[7px] bg-[#9e2a26]"
-          style={{
-            top: h - 6,
-            clipPath: "polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)",
-          }}
-        />
-      )}
-      {/* the front board */}
-      <span
-        className="absolute top-0 left-0 block overflow-hidden rounded-[2px_4px_4px_2px]"
-        style={{
-          width,
-          height: h,
-          background: `radial-gradient(130% 90% at 35% 18%, ${tone[0]} 0%, ${tone[1]} 55%, ${tone[2]} 100%)`,
-          boxShadow:
-            "inset 0 0 0 1px rgba(0,0,0,.3), inset 0 0 16px rgba(0,0,0,.35)",
-        }}
-      >
-        {/* the hinge: a groove where the board meets the spine */}
-        <span
-          aria-hidden
-          className="absolute inset-y-0 left-0 w-[9px]"
-          style={{
-            background:
-              "linear-gradient(90deg, rgba(0,0,0,.35), rgba(0,0,0,.1) 70%, rgba(255,255,255,.08))",
-            boxShadow: "1px 0 0 rgba(0,0,0,.35)",
-          }}
-        />
-        <svg
-          aria-hidden
-          className="absolute inset-0"
-          width={width}
-          height={h}
-          viewBox={`0 0 ${width} ${h}`}
-        >
-          <CoverFrame
-            genre={s.genre}
-            w={width}
-            h={h}
-            ink={`${foil}${done ? "cc" : "8c"}`}
-          />
-        </svg>
-        <span
-          className="absolute inset-y-0 right-[7px] left-[14px] flex flex-col items-center text-center leading-none"
-          style={{
-            color: foil,
-            fontFamily: "var(--font-im-fell), Georgia, serif",
-            textShadow: done ? "0 0 6px rgba(233,200,106,.35)" : undefined,
-            paddingTop: (s.genre === "wisdom" ? 34 : 24) * u,
-          }}
-        >
-          {title.above && small(title.above)}
-          <FitTitle text={title.big} room={room} max={14 * u} floor={9.5 * u} />
-          {title.below && <span className="mt-1">{small(title.below)}</span>}
-          {/* how far through, once begun (full when finished): the passports' bar, in foil */}
-          {begun && (
-            <span
-              aria-hidden
-              className="absolute left-1/2 block -translate-x-1/2 overflow-hidden rounded-full"
-              style={{
-                /* centred in the framing (the column runs frame edge to frame edge), as the title and mark are */
-                top: BAR.top * u,
-                width: BAR.width * u,
-                height: BAR.height * u,
-                background: `${foil}33`,
-              }}
-            >
-              <span
-                className="block h-full rounded-full"
-                style={{
-                  width: `${Math.min(1, read / of) * 100}%`,
-                  background: foil,
-                }}
-              />
-            </span>
-          )}
-          {/* the era mark, set well inside the framing */}
-          {s.era && (
-            <svg
-              aria-hidden
-              viewBox="-26 -26 52 52"
-              width={width * 0.27}
-              height={width * 0.27}
-              className="mt-auto"
-              style={{
-                ["--mark" as string]: foil,
-                marginBottom: (s.genre === "prophets" ? 34 : 30) * u,
-              }}
-            >
-              <EraMark era={s.era} />
-            </svg>
-          )}
-        </span>
-      </span>
-    </span>
-  );
-}
+const DECK_WON: Record<string, BookWon> = {
+  genesis: "gold",
+  exodus: "stamp",
+  ruth: "gold",
+};
 
 /** The books on the fan, the latest on top, at each stage. */
 const BOOK_FAN: Record<Stage, string[]> = {
@@ -1036,85 +593,6 @@ const READ: Record<Stage, Record<string, number>> = {
   3: { Gen: 99, Exod: 99, Lev: 99, Num: 99, Deut: 99 },
 };
 
-/** Each book and path on the row, for its popover (page.tsx). */
-export type PopBook = {
-  osis: string;
-  id?: string;
-  name: string;
-  chapters: number;
-  ideas: Array<{ id: string; title: string }>;
-};
-export type PopPath = {
-  id: string;
-  title: string;
-  stops: Array<{ id: string; title: string }>;
-};
-
-/** A book's popover: chapters and cards, and where to pick up. */
-function bookPop(
-  b: PopBook,
-  chapters: number,
-  cards: number,
-  kind: string,
-): PopInfo {
-  const done = chapters >= b.chapters;
-  const meters = [{ label: "Chapters read", n: chapters, of: b.chapters }];
-  if (b.ideas.length)
-    meters.push({ label: "Cards collected", n: cards, of: b.ideas.length });
-  if (kind === "Deck") meters.reverse();
-  const nextIdea = b.id && cards < b.ideas.length ? b.ideas[cards] : undefined;
-  const jumps: PopInfo["jumps"] = [];
-  if (nextIdea)
-    jumps.push({
-      href: `/read/${b.id}/open/${nextIdea.id}`,
-      label: `${cards ? "Next card" : "First card"}: ${nextIdea.title}`,
-    });
-  jumps.push(
-    done
-      ? { href: bibleHref(b.osis, 1), label: `Read again: ${b.name} 1` }
-      : {
-          href: bibleHref(b.osis, chapters + 1),
-          label: `${chapters ? "Next chapter" : "Start reading"}: ${b.name} ${chapters + 1}`,
-        },
-  );
-  if (kind === "Deck") jumps.reverse();
-  const all = done && cards >= b.ideas.length;
-  return {
-    title: b.name,
-    kind,
-    meters,
-    jumps,
-    note: all
-      ? "Read through, every card collected."
-      : !chapters && !cards
-        ? "Not started yet."
-        : undefined,
-  };
-}
-
-/** A passport's popover: stamps, and the next stop. */
-function pathPop(p: PopPath, stamps: number): PopInfo {
-  const next = p.stops[stamps];
-  return {
-    title: p.title,
-    kind: "Passport",
-    meters: [{ label: "Stamps", n: stamps, of: p.stops.length }],
-    note: next
-      ? stamps
-        ? undefined
-        : "Not started yet."
-      : "Every stop stamped.",
-    jumps: next
-      ? [
-          {
-            href: `/path/${next.id}`,
-            label: `${stamps ? "Next stop" : "Start"}: ${next.title}`,
-          },
-        ]
-      : [{ href: pathHref(p.id), label: "Walk it again" }],
-  };
-}
-
 /** How many of n at a stage: three quarters, or all. */
 const part = (n: number, stage: Stage) =>
   stage === 3 ? n : Math.round(n * 0.75);
@@ -1138,51 +616,6 @@ export type Totals = {
   passports: number;
   stamps: number;
 };
-
-/** The progress bar every fan item wears (deck, book, passport), in px at
-    the fan's width of 112: the same size and height on all three. */
-const BAR = { top: 132, width: 56, height: 4 };
-
-/** A passport cover, the hub shelf's, at the fan's card width. */
-function PassportCard({
-  id,
-  title,
-  share,
-  seal,
-}: {
-  id: string;
-  title: string;
-  share: number;
-  seal?: SealTier;
-}) {
-  const w = 112;
-  return (
-    <span
-      className={cn(
-        "block overflow-hidden rounded-[1px_3px_3px_1px] shadow-[0_3px_8px_rgba(40,30,10,.28)]",
-        share === 0 && "grayscale-[.6] contrast-[.55] brightness-[1.2]",
-      )}
-      style={{ width: w, height: (w * 370) / 260 }}
-    >
-      <span
-        className="block origin-top-left"
-        style={{ transform: `scale(${w / 260})` }}
-      >
-        <PlainCover
-          title={title}
-          look={id}
-          fraction={share}
-          seal={seal}
-          bar={{
-            top: (BAR.top * 260) / w,
-            width: (BAR.width * 260) / w,
-            height: (BAR.height * 260) / w,
-          }}
-        />
-      </span>
-    </span>
-  );
-}
 
 function Section({
   letter,
@@ -1209,6 +642,7 @@ function Section({
 export function RethinkMock({
   faces,
   backs,
+  deck,
   spines,
   allBooks,
   totals,
@@ -1224,8 +658,19 @@ export function RethinkMock({
   longest: Longest;
   faces: CardFaceDisplay[];
   backs: CardBackView[];
+  /** Every card in the first deck, for its celebration. */
+  deck: CardFaceDisplay[];
 }) {
   const [xp, setXp] = useState(MOCK_XP);
+  /** The Exodus passport with every step stamped, for its celebration. */
+  const exodusArcs =
+    passportArcs(
+      "the-exodus",
+      (popPaths["the-exodus"]?.stops ?? []).map((x) => ({
+        id: x.id,
+        complete: true,
+      })),
+    ) ?? [];
   const level = levelFor(xp);
   const [picked, setPicked] = useState("placeholder-egyptian");
   /** The avatar button while the portrait picker is open. */
@@ -1325,12 +770,13 @@ export function RethinkMock({
     setLeveled(level + 1);
   };
 
+  /* the first card answered (Scholar), the second taken as an Explorer card, the third not yet */
   const cardFan = faces.map((f, i) => (
     <span
       key={f.idea}
       inert
       className={cn(
-        "block overflow-hidden rounded-md shadow-raised [&_.animate-bounce]:hidden",
+        "relative block overflow-hidden rounded-md shadow-raised [&_.animate-bounce]:hidden",
         i === 2 && "grayscale-[.6] contrast-[.55] brightness-[1.2]",
       )}
     >
@@ -1340,6 +786,7 @@ export function RethinkMock({
         scene={false}
         className="rounded-md border-0 shadow-none"
       />
+      {i < 2 && <CardMark scholar={i === 0} />}
     </span>
   ));
 
@@ -1584,40 +1031,13 @@ export function RethinkMock({
                   const all = popBooks[id]?.ideas.length ?? 0;
                   return pop(
                     deckPop(b.book),
-                    <span
+                    <DeckCard
                       key={b.book}
-                      className={cn(
-                        "relative block",
-                        has > 0 &&
-                          has < all &&
-                          "contrast-[.8] brightness-[1.08]",
-                        has === 0 &&
-                          "grayscale-[.6] contrast-[.55] brightness-[1.2]",
-                      )}
-                    >
-                      <CardBack back={b} width={112} className="border-0" />
-                      {/* how far through, as on the books and passports */}
-                      {has > 0 && (
-                        <span
-                          aria-hidden
-                          className="absolute left-1/2 block -translate-x-1/2 overflow-hidden rounded-full"
-                          style={{
-                            ...BAR,
-                            /* dark under the foil, to read over the painting */
-                            background: "#1d1510b3",
-                            boxShadow: "0 0 0 1.5px #1d151066",
-                          }}
-                        >
-                          <span
-                            className="block h-full rounded-full"
-                            style={{
-                              width: `${Math.min(1, has / all) * 100}%`,
-                              background: COVER_FOIL,
-                            }}
-                          />
-                        </span>
-                      )}
-                    </span>,
+                      back={b}
+                      has={has}
+                      all={all}
+                      won={DECK_WON[id]}
+                    />,
                     b.book,
                   );
                 })}
@@ -1637,7 +1057,7 @@ export function RethinkMock({
             )}
             {stage === 0 ? (
               <Glance
-                items={BOOK_FAN[stage].map((osis) => {
+                items={BOOK_FAN[stage].map((osis, i) => {
                   const s = spines.find((x) => x.osis === osis)!;
                   const b = popBooks[osis];
                   return pop(
@@ -1647,6 +1067,8 @@ export function RethinkMock({
                       s={s}
                       read={chaptersOf(osis)}
                       of={b?.chapters ?? 1}
+                      ribbon={i === 0}
+                      won={WON[osis]}
                     />,
                     osis,
                   );
@@ -1657,7 +1079,7 @@ export function RethinkMock({
               />
             ) : (
               <Glance
-                items={BOOK_FAN[stage].map((osis) => {
+                items={BOOK_FAN[stage].map((osis, i) => {
                   const s = spines.find((x) => x.osis === osis)!;
                   const b = popBooks[osis];
                   return pop(
@@ -1667,6 +1089,8 @@ export function RethinkMock({
                       s={s}
                       read={chaptersOf(osis)}
                       of={b?.chapters ?? 1}
+                      ribbon={i === 0}
+                      won={WON[osis]}
                     />,
                     osis,
                   );
@@ -1733,7 +1157,7 @@ export function RethinkMock({
                       id="christmas"
                       title="The Christmas Story"
                       share={1}
-                      seal="gold"
+                      won="gold"
                     />,
                     "c",
                   ),
@@ -1744,7 +1168,7 @@ export function RethinkMock({
                       id="the-exodus"
                       title="The Exodus"
                       share={stage === 1 ? 5 / 19 : 1}
-                      seal={stage === 1 ? undefined : "silver"}
+                      won="silver"
                     />,
                     "x",
                   ),
@@ -1755,7 +1179,7 @@ export function RethinkMock({
                       id="whole-story"
                       title="The Whole Story"
                       share={stage === 1 ? 0 : stage === 2 ? 0.6 : 1}
-                      seal={stage === 3 ? "bronze" : undefined}
+                      won={stage === 3 ? "bronze" : "stamp"}
                     />,
                     "w",
                   ),
@@ -1931,6 +1355,212 @@ export function RethinkMock({
           The second number is how many portraits each level brings.
         </p>
       </Section>
+
+      <Section
+        letter="F"
+        title="Celebrations"
+        note="As the book's. A walked path's passport lifts off the shelf and opens at its last page, the path's own stamp is pressed in, and in Scholar mode the seal of the path test is set beside it; then it closes and the mark is drawn on the cover. A finished deck lifts and opens into a hand, each card turns face up in turn, and the hand turns back over and gathers, and the mark is drawn: gold when every card's questions were answered, the open diamond with even one Explorer card in it."
+      >
+        <ul className="flex flex-wrap items-end gap-x-8 gap-y-10">
+          {PASSPORT_PLAYS.map((p, i) => (
+            <PassportPlay
+              key={p.to}
+              {...p}
+              tilt={[-1.4, 1.2, -0.6, 1.8][i]}
+              arcs={exodusArcs}
+            />
+          ))}
+          {DECK_PLAYS.map((d, i) => (
+            <DeckPlay
+              key={d.label}
+              label={d.label}
+              caption={d.caption}
+              back={backs[0]}
+              cards={deck.map((face, k) => ({
+                face,
+                explorer: d.explorer.includes(k),
+              }))}
+              tilt={[1.6, -1.2][i]}
+            />
+          ))}
+        </ul>
+      </Section>
     </>
+  );
+}
+
+const PASSPORT_PLAYS: {
+  to: BookWon;
+  label: string;
+  caption: { title: string; line: string };
+}[] = [
+  {
+    to: "stamp",
+    label: "Explorer",
+    caption: {
+      title: "The Exodus, walked",
+      line: "Every step stamped. Its stamp is in the passport.",
+    },
+  },
+  {
+    to: "bronze",
+    label: "Scholar, bronze",
+    caption: {
+      title: "The Exodus, walked",
+      line: "Every step stamped, and the path test sealed in bronze.",
+    },
+  },
+  {
+    to: "silver",
+    label: "Scholar, silver",
+    caption: {
+      title: "The Exodus, walked",
+      line: "Every step stamped, and the path test sealed in silver.",
+    },
+  },
+  {
+    to: "gold",
+    label: "Scholar, gold",
+    caption: {
+      title: "The Exodus, walked",
+      line: "Every step stamped, and the path test sealed in gold.",
+    },
+  },
+];
+
+const DECK_PLAYS = [
+  {
+    label: "Deck, with Explorer cards",
+    explorer: [1, 4],
+    caption: {
+      title: "Every Genesis card",
+      line: "The deck is yours. Answer the open-diamond cards to make it gold.",
+    },
+  },
+  {
+    label: "Deck, all answered",
+    explorer: [],
+    caption: {
+      title: "Every Genesis card",
+      line: "Every card answered. The deck is gold.",
+    },
+  },
+];
+
+/** A passport on the shelf, with a button to play its celebration. */
+function PassportPlay({
+  to,
+  label,
+  caption,
+  tilt,
+  arcs,
+}: (typeof PASSPORT_PLAYS)[number] & { tilt: number; arcs: Arc[] }) {
+  const spot = useRef<HTMLDivElement>(null);
+  const [won, setWon] = useState(false);
+  const [origin, setOrigin] = useState<HTMLElement | null>(null);
+  return (
+    <li className="flex w-[130px] flex-col items-center text-center">
+      <div
+        ref={spot}
+        style={{
+          transform: `rotate(${tilt}deg)`,
+          visibility: origin ? "hidden" : "visible",
+        }}
+      >
+        <PassportCard
+          id="the-exodus"
+          title="The Exodus"
+          share={1}
+          won={won ? to : undefined}
+        />
+      </div>
+      <button
+        type="button"
+        onClick={() => {
+          setWon(false);
+          setOrigin(spot.current);
+        }}
+        className="mt-4 rounded-full border border-ink/20 px-4 py-1.5 font-ui text-sm hover:bg-ink/5"
+      >
+        {label}
+      </button>
+      {origin && (
+        <PassportCelebration
+          id="the-exodus"
+          title="The Exodus"
+          arcs={arcs}
+          to={to}
+          caption={caption}
+          origin={origin}
+          tilt={tilt}
+          onClose={() => {
+            setOrigin(null);
+            setWon(true);
+          }}
+        />
+      )}
+    </li>
+  );
+}
+
+/** A finished deck, with a button to play its celebration. */
+function DeckPlay({
+  label,
+  caption,
+  back,
+  cards,
+  tilt,
+}: {
+  label: string;
+  caption: { title: string; line: string };
+  back: CardBackView;
+  cards: { face: CardFaceDisplay; explorer?: boolean }[];
+  tilt: number;
+}) {
+  const spot = useRef<HTMLDivElement>(null);
+  const [won, setWon] = useState(false);
+  const [origin, setOrigin] = useState<HTMLElement | null>(null);
+  return (
+    <li className="flex w-[150px] flex-col items-center text-center">
+      <div
+        ref={spot}
+        style={{
+          transform: `rotate(${tilt}deg)`,
+          visibility: origin ? "hidden" : "visible",
+        }}
+      >
+        <DeckCard
+          back={back}
+          has={cards.length}
+          all={cards.length}
+          won={
+            won ? (cards.some((c) => c.explorer) ? "stamp" : "gold") : undefined
+          }
+        />
+      </div>
+      <button
+        type="button"
+        onClick={() => {
+          setWon(false);
+          setOrigin(spot.current);
+        }}
+        className="mt-4 rounded-full border border-ink/20 px-4 py-1.5 font-ui text-sm hover:bg-ink/5"
+      >
+        {label}
+      </button>
+      {origin && (
+        <DeckCelebration
+          back={back}
+          cards={cards}
+          caption={caption}
+          origin={origin}
+          tilt={tilt}
+          onClose={() => {
+            setOrigin(null);
+            setWon(true);
+          }}
+        />
+      )}
+    </li>
   );
 }

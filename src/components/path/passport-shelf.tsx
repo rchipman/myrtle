@@ -23,6 +23,7 @@ import { pathHref } from "@/lib/path-href";
 import { useProgress } from "@/lib/progress/hooks";
 import { pathProgress, type PathInfo } from "@/lib/progress/path";
 import { CARD } from "@/lib/ui";
+import { passportWon } from "@/components/progress/won";
 
 /** How wide a passport lies on the hub, in px (the cover is drawn at 260). */
 const WIDTH = 84;
@@ -94,7 +95,8 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
               <span
                 className={cn(
                   "block",
-                  !s.started && "opacity-55 grayscale-[.5]",
+                  !s.started &&
+                    "grayscale-[.6] contrast-[.55] brightness-[1.2]",
                 )}
               >
                 <MiniPassport
@@ -106,6 +108,7 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
                   openAt={s.arcs ? openingSpread(s.arcs) : 1}
                   tilt={TILTS[i % TILTS.length]}
                   width={WIDTH}
+                  won={passportWon(s.finished)}
                 />
               </span>
               <span className="mt-3 mb-2 block max-w-[7.5rem] text-center font-ui text-xs leading-snug">

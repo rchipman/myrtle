@@ -18,6 +18,8 @@ import {
   Plus,
 } from "lucide-react";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
+import { levelStanding } from "@/lib/progress/levels";
+import { usePortrait } from "@/lib/progress/use-portrait";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { usePath, usePathProgress } from "@/components/path/path-context";
 import { useLastChapter } from "@/lib/last-chapter";
@@ -47,8 +49,10 @@ export function JourneyMenuPanel({
   onReadingSettings: () => void;
   onArtSettings: () => void;
 }) {
-  const s = j?.station?.current;
-  const next = j?.station?.next;
+  const lv = j ? levelStanding(j.xp.total) : null;
+  const portrait = usePortrait(lv?.level ?? 1);
+  const s = lv && { traveler: lv.here.title, order: lv.level, portrait };
+  const next = lv?.next;
   return (
     <div className="flex flex-col gap-1 p-2 font-ui text-sm text-ink">
       <Link
@@ -70,7 +74,7 @@ export function JourneyMenuPanel({
           {s && j ? (
             <span className="text-xs text-ink-muted tabular-nums">
               Level {s.order} · {j.xp.total} XP
-              {next ? ` · ${j.station!.toNext} to level ${s.order + 1}` : ""}
+              {next ? ` · ${lv!.toNext} to level ${s.order + 1}` : ""}
             </span>
           ) : null}
           <span className="text-xs text-ink-muted underline decoration-rule-strong underline-offset-4">

@@ -86,6 +86,7 @@ export function CardBack({
   faded = false,
   mark = "era",
   glass: glassProp,
+  simple = false,
   className,
 }: {
   back: CardBackView;
@@ -95,9 +96,11 @@ export function CardBack({
   mark?: "era" | "flower";
   /** Overrides the book's picked glass (dark smoke with gilt lines, or frost with brown). */
   glass?: "smoke" | "frost";
+  /** The simple back at any size: no cast or name at the foot, as below 140px. */
+  simple?: boolean;
   className?: string;
 }) {
-  const foot = width >= 140;
+  const foot = width >= 140 && !simple;
   const frame = eraFrame(mark === "era" ? back.era : undefined);
   const glass = glassProp ?? back.glass;
   const pane = GLASS[glass];

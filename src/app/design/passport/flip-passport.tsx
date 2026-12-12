@@ -1,6 +1,7 @@
 "use client";
 
-import { pageTurn } from "./page-sound";
+import { cn } from "@/lib/cn";
+import { pageTurn, stampPress } from "./page-sound";
 import {
   cloneElement,
   createContext,
@@ -174,8 +175,8 @@ function Small({ children }: { children: string }) {
 }
 
 /** The foil border inside the cover's edge: one rule, or the path's own. */
-function CoverFrame({ look }: { look: string }) {
-  const line = `${FOIL}66`;
+function CoverFrame({ look, foil = FOIL }: { look: string; foil?: string }) {
+  const line = `${foil}66`;
   const box = "absolute rounded-[4px]";
   if (look === "christmas")
     return (
@@ -202,7 +203,7 @@ function CoverFrame({ look }: { look: string }) {
       <>
         <div
           className={`${box} inset-[9px] border`}
-          style={{ borderColor: `${FOIL}40` }}
+          style={{ borderColor: `${foil}40` }}
         />
         <div
           className={`${box} inset-[13px] border-2 border-dotted`}
@@ -228,7 +229,7 @@ function CoverFrame({ look }: { look: string }) {
           <span
             key={at}
             className={`absolute ${at} block size-[9px] rotate-45 border`}
-            style={{ borderColor: FOIL, background: LEATHER_DARK }}
+            style={{ borderColor: foil, background: LEATHER_DARK }}
           />
         ))}
       </>
@@ -287,8 +288,14 @@ export function Cover({
   look = "whole-story",
   fraction,
   bar,
+  foil = FOIL,
+  noBar = false,
 }: {
   arcs: Arc[];
+  /** The cover's foil: a finished passport's metal on My Journey. */
+  foil?: string;
+  /** No share bar of its own: the shelf draws one over it. */
+  noBar?: boolean;
   /** Where the share bar sits, in cover px from the top, to line up with other covers beside it. */
   bar?: { top: number; width: number; height: number };
   /** Another path's passport (the shelf on My Journey): its name, look and share stamped. */
@@ -312,10 +319,10 @@ export function Cover({
   const long = title.length > 16 && !split && !lead;
   return (
     <Leather side="right" tone={TONES[look] ?? TONES["whole-story"]}>
-      <CoverFrame look={look} />
+      <CoverFrame look={look} foil={foil} />
       <div
         className="relative flex h-full flex-col items-center px-6 pt-7 text-center"
-        style={{ color: FOIL }}
+        style={{ color: foil }}
       >
         {!simple && (
           <p className="font-ui text-[0.6rem] uppercase tracking-[0.32em] opacity-80">
@@ -334,8 +341,8 @@ export function Cover({
               style={
                 {
                   "--gilt": "transparent",
-                  "--flower-line": FOIL,
-                  "--flower-heart": FOIL,
+                  "--flower-line": foil,
+                  "--flower-heart": foil,
                 } as CSSProperties
               }
             >
@@ -371,7 +378,7 @@ export function Cover({
             title
           )}
         </h3>
-        {simple ? (
+        {simple && noBar ? null : simple ? (
           <span
             className={
               bar
@@ -668,9 +675,9 @@ function ArcPage({
 // presses, lifts away, and the ink is there. Reduced motion: the ink simply
 // fades in and the hand stamp stays away.
 
-const STAMP_MS = 1600;
+export const STAMP_MS = 1600;
 
-const STAMPING = `
+export const STAMPING = `
 @keyframes ps-3d {
   0% { transform: translateZ(300px) rotateX(24deg) rotateY(-16deg) rotateZ(-8deg) }
   36% { transform: translateZ(10px) rotateX(3deg) rotateY(-2deg) rotateZ(0deg) }
@@ -1117,7 +1124,7 @@ function WideBody({ w, d, ink }: { w: number; d: number; ink: string }) {
   );
 }
 
-function HandStamp({
+export function HandStamp({
   x,
   y,
   size,
@@ -1137,6 +1144,11 @@ function HandStamp({
   const neck = w * 0.34;
   const fw = wide?.w ?? w;
   const fd = wide?.d ?? w;
+  // the stamp meets the paper about 40% into its arc (ps-3d)
+  useEffect(() => {
+    const t = setTimeout(stampPress, STAMP_MS * 0.4);
+    return () => clearTimeout(t);
+  }, []);
   return (
     <div
       aria-hidden
@@ -1275,17 +1287,36 @@ function DonePage({
   done,
   fresh,
   side = "right",
+  seal,
 }: {
   done: boolean;
   fresh: string | null;
   side?: "left" | "right";
+  /** The Scholar seal set on the page after the stamp, in a celebration. */
+  seal?: ReactNode;
 }) {
   const path = useContext(PathOf);
   return (
     <Paper side={side}>
+      {seal && <div className="absolute right-5 bottom-6 z-10">{seal}</div>}
       <div className="flex h-full flex-col items-center justify-center gap-3 px-8 text-center text-[#7a6b4f]">
-        <p className="font-ui text-[0.6rem] uppercase tracking-[0.25em]">
-          {done ? "Every step stamped" : "When every step is stamped"}
+        {/* both lines hold the same cell, so the page doesn't shift as the
+            line changes when the stamp comes down */}
+        <p className="grid font-ui text-[0.6rem] uppercase tracking-[0.25em]">
+          <span
+            className="col-start-1 row-start-1 transition-opacity duration-500"
+            style={{ opacity: done ? 0 : 1 }}
+            aria-hidden={done}
+          >
+            When every step is stamped
+          </span>
+          <span
+            className="col-start-1 row-start-1 transition-opacity duration-500"
+            style={{ opacity: done ? 1 : 0 }}
+            aria-hidden={!done}
+          >
+            Every step stamped
+          </span>
         </p>
         <p
           className="text-[1.2rem] leading-tight text-[#5e5240]"
@@ -1361,11 +1392,15 @@ export function PlainCover({
   fraction,
   seal = null,
   bar,
+  foil,
+  noBar,
 }: {
   title?: string;
   look?: string;
   fraction?: number;
   bar?: { top: number; width: number; height: number };
+  foil?: string;
+  noBar?: boolean;
   /** The Scholar seal, once the path test is passed. */
   seal?: SealTier | null;
 } = {}) {
@@ -1380,6 +1415,8 @@ export function PlainCover({
         look={look}
         fraction={fraction}
         bar={bar}
+        foil={foil}
+        noBar={noBar}
       />
     </div>
   );
@@ -1496,38 +1533,7 @@ export function FlipPassport({
     leaves.push([pages[i], pages[i + 1]]);
   const n = leaves.length;
 
-  const [open, setOpen] = useState(openAt); // leaves turned
-  const [moving, setMoving] = useState<number | null>(null);
-  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
-
-  // The leaf the book is open at, readable from timers set before a re-render
-  const openRef = useRef(openAt);
-  const go = useCallback(
-    (to: number) => {
-      const from = openRef.current;
-      const next = Math.max(0, Math.min(n, to));
-      if (next === from) return;
-      openRef.current = next;
-      pageTurn(Math.abs(next - from));
-      setMoving(next > from ? from : next);
-      setOpen(next);
-      clearTimeout(timer.current);
-      timer.current = setTimeout(() => setMoving(null), 750);
-    },
-    [n],
-  );
-  useEffect(() => {
-    if (openTo !== undefined) go(openTo);
-  }, [openTo, go]);
-
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "ArrowRight") go(open + 1);
-      if (e.key === "ArrowLeft") go(open - 1);
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [go, open]);
+  const { open, moving, go } = useLeaves(n, openAt, openTo);
 
   // Finish the next step: open to its arc's page (arc i is page i + 2), let
   // the page settle, then stamp it. If that was the arc's last stop, its visa
@@ -1602,9 +1608,6 @@ export function FlipPassport({
     later(t, () => setBusy(false));
   };
   useEffect(() => () => stampTimers.current.forEach(clearTimeout), []);
-
-  // Closed, the cover sits centred; open, the spread; at the end, the back cover centred.
-  const shift = open === 0 ? -W / 2 : open === n ? W / 2 : 0;
 
   return (
     <PathOf.Provider
@@ -1682,123 +1685,321 @@ export function FlipPassport({
           )}
           <div ref={stage} className="relative">
             {hit && <HandStamp {...hit} />}
-            {/* a turning leaf leans out past the page's height: the scroller
-            would clip it, so the home card's passport has none, and the
-            mock's leaves it room above and below (Rob, 2026-12-12) */}
-            <div className={bare ? "" : "-my-10 overflow-x-auto py-10"}>
-              <div
-                style={{ width: W * 2, height: H, perspective: 2000 }}
-                className="relative"
-              >
-                <div
-                  className="absolute inset-0"
-                  style={{
-                    transform: `translateX(${shift}px)`,
-                    transition: "transform .7s ease",
-                    transformStyle: "preserve-3d",
-                  }}
-                >
-                  {leaves.map(([front, back], i) => {
-                    const turned = i < open;
-                    return (
-                      <div
-                        key={i}
-                        className="absolute top-0"
-                        style={{
-                          left: W,
-                          width: W,
-                          height: H,
-                          transformOrigin: "left center",
-                          transformStyle: "preserve-3d",
-                          transform: `rotateY(${turned ? -180 : 0}deg)`,
-                          transition: "transform .7s cubic-bezier(.3,.1,.25,1)",
-                          zIndex: moving === i ? 100 : turned ? i + 1 : n - i,
-                        }}
-                      >
-                        <button
-                          type="button"
-                          aria-label="Turn the page"
-                          onClick={() => go(i + 1)}
-                          className="absolute inset-0 cursor-pointer text-left"
-                          style={{
-                            backfaceVisibility: "hidden",
-                          }}
-                        >
-                          {front}
-                          {/* turning away from the light: the free edge darkens as it lifts */}
-                          <span
-                            aria-hidden
-                            className="pointer-events-none absolute inset-0"
-                            style={{
-                              background:
-                                "linear-gradient(to right, rgba(60,40,10,.04), rgba(60,40,10,.32))",
-                              opacity: turned ? 1 : 0,
-                              transition:
-                                "opacity .7s cubic-bezier(.3,.1,.25,1)",
-                            }}
-                          />
-                        </button>
-                        <button
-                          type="button"
-                          aria-label="Turn back"
-                          onClick={() => go(i)}
-                          className="absolute inset-0 cursor-pointer text-left"
-                          style={{
-                            backfaceVisibility: "hidden",
-                            transform: "rotateY(180deg)",
-                          }}
-                        >
-                          {back}
-                          {/* and lightens again as it lands */}
-                          <span
-                            aria-hidden
-                            className="pointer-events-none absolute inset-0"
-                            style={{
-                              background:
-                                "linear-gradient(to left, rgba(60,40,10,.04), rgba(60,40,10,.32))",
-                              opacity: turned ? 0 : 1,
-                              transition:
-                                "opacity .7s cubic-bezier(.3,.1,.25,1)",
-                            }}
-                          />
-                        </button>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
-            </div>
+            <Leaves
+              leaves={leaves}
+              open={open}
+              moving={moving}
+              go={go}
+              bare={bare}
+            />
           </div>
-          <div
-            className="flex items-center gap-3 font-ui text-sm text-ink-muted"
-            hidden={bare}
-          >
-            <button
-              type="button"
-              onClick={() => go(open - 1)}
-              disabled={open === 0}
-              className="flex items-center gap-1 rounded-full border border-rule px-3 py-1 disabled:opacity-40"
-            >
-              <ArrowLeft aria-hidden className="size-4" /> Back
-            </button>
-            <span className="tabular-nums">
-              {open === 0
-                ? "Cover"
-                : open === n
-                  ? "Back cover"
-                  : `Pages ${open * 2 - 1}–${open * 2}`}
-            </span>
-            <button
-              type="button"
-              onClick={() => go(open + 1)}
-              disabled={open === n}
-              className="flex items-center gap-1 rounded-full border border-rule px-3 py-1 disabled:opacity-40"
-            >
-              Turn <ArrowRight aria-hidden className="size-4" />
-            </button>
-          </div>
+          {!bare && <LeafNav open={open} n={n} go={go} />}
         </div>
       </ToneOf.Provider>
     </PathOf.Provider>
   );
 }
+
+/**
+ * The turning of a book's leaves, shared by the passports and the books of
+ * the Bible on My Journey (Rob, 2026-12-12): which leaf it is open at, the
+ * one turning, and the arrow keys. `keys` false leaves the arrows alone, for
+ * a celebration that turns the leaves itself (Rob: no turning by the reader
+ * during one).
+ */
+export function useLeaves(n: number, openAt = 0, openTo?: number, keys = true) {
+  const [open, setOpen] = useState(openAt); // leaves turned
+  const [moving, setMoving] = useState<number | null>(null);
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
+
+  // The leaf the book is open at, readable from timers set before a re-render
+  const openRef = useRef(openAt);
+  const go = useCallback(
+    (to: number) => {
+      const from = openRef.current;
+      const next = Math.max(0, Math.min(n, to));
+      if (next === from) return;
+      openRef.current = next;
+      pageTurn(Math.abs(next - from));
+      setMoving(next > from ? from : next);
+      setOpen(next);
+      clearTimeout(timer.current);
+      timer.current = setTimeout(() => setMoving(null), 750);
+    },
+    [n],
+  );
+  useEffect(() => {
+    if (openTo !== undefined) go(openTo);
+  }, [openTo, go]);
+
+  useEffect(() => {
+    if (!keys) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "ArrowRight") go(open + 1);
+      if (e.key === "ArrowLeft") go(open - 1);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [go, open, keys]);
+  return { open, moving, go };
+}
+
+/** The leaves themselves: each a right-hand page on its front and the next left-hand page on its back. */
+export function Leaves({
+  leaves,
+  open,
+  moving,
+  go,
+  bare = false,
+  w = W,
+  h = H,
+}: {
+  leaves: [ReactNode, ReactNode][];
+  open: number;
+  moving: number | null;
+  go: (to: number) => void;
+  bare?: boolean;
+  w?: number;
+  h?: number;
+}) {
+  const n = leaves.length;
+  // Closed, the cover sits centred; open, the spread; at the end, the back cover centred.
+  const shift = open === 0 ? -w / 2 : open === n ? w / 2 : 0;
+  return (
+    <>
+      {/* a turning leaf leans out past the page's height: the scroller
+            would clip it, so the home card's passport has none, and the
+            mock's leaves it room above and below (Rob, 2026-12-12) */}
+      <div className={bare ? "" : "-my-10 overflow-x-auto py-10"}>
+        <div
+          style={{ width: w * 2, height: h, perspective: 2000 }}
+          className="relative"
+        >
+          <div
+            className="absolute inset-0"
+            style={{
+              transform: `translateX(${shift}px)`,
+              transition: "transform .7s ease",
+              transformStyle: "preserve-3d",
+            }}
+          >
+            {leaves.map(([front, back], i) => {
+              const turned = i < open;
+              return (
+                <div
+                  key={i}
+                  className="absolute top-0"
+                  style={{
+                    left: w,
+                    width: w,
+                    height: h,
+                    transformOrigin: "left center",
+                    transformStyle: "preserve-3d",
+                    transform: `rotateY(${turned ? -180 : 0}deg)`,
+                    transition: "transform .7s cubic-bezier(.3,.1,.25,1)",
+                    zIndex: moving === i ? 100 : turned ? i + 1 : n - i,
+                  }}
+                >
+                  <button
+                    type="button"
+                    aria-label="Turn the page"
+                    onClick={() => go(i + 1)}
+                    className="absolute inset-0 cursor-pointer text-left"
+                    style={{
+                      backfaceVisibility: "hidden",
+                    }}
+                  >
+                    {front}
+                    {/* turning away from the light: the free edge darkens as it lifts */}
+                    <span
+                      aria-hidden
+                      className="pointer-events-none absolute inset-0"
+                      style={{
+                        background:
+                          "linear-gradient(to right, rgba(60,40,10,.04), rgba(60,40,10,.32))",
+                        opacity: turned ? 1 : 0,
+                        transition: "opacity .7s cubic-bezier(.3,.1,.25,1)",
+                      }}
+                    />
+                  </button>
+                  <button
+                    type="button"
+                    aria-label="Turn back"
+                    onClick={() => go(i)}
+                    className="absolute inset-0 cursor-pointer text-left"
+                    style={{
+                      backfaceVisibility: "hidden",
+                      transform: "rotateY(180deg)",
+                    }}
+                  >
+                    {back}
+                    {/* and lightens again as it lands */}
+                    <span
+                      aria-hidden
+                      className="pointer-events-none absolute inset-0"
+                      style={{
+                        background:
+                          "linear-gradient(to left, rgba(60,40,10,.04), rgba(60,40,10,.32))",
+                        opacity: turned ? 0 : 1,
+                        transition: "opacity .7s cubic-bezier(.3,.1,.25,1)",
+                      }}
+                    />
+                  </button>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}
+
+/** Back and Turn under the book, with where it is open. */
+export function LeafNav({
+  open,
+  n,
+  go,
+  onDark = false,
+}: {
+  open: number;
+  n: number;
+  go: (to: number) => void;
+  /** Over a dimmed page, as when a book is lifted: cream pills, light label. */
+  onDark?: boolean;
+}) {
+  const pill = onDark
+    ? "flex items-center gap-1 rounded-full bg-[#f6eedd] px-3 py-1 text-[#2f2a20] shadow disabled:opacity-35"
+    : "flex items-center gap-1 rounded-full border border-rule px-3 py-1 disabled:opacity-40";
+  return (
+    <div
+      className={cn(
+        "flex items-center gap-3 font-ui text-sm",
+        onDark ? "text-[#f6eedd]" : "text-ink-muted",
+      )}
+    >
+      <button
+        type="button"
+        onClick={() => go(open - 1)}
+        disabled={open === 0}
+        className={pill}
+      >
+        <ArrowLeft aria-hidden className="size-4" /> Back
+      </button>
+      <span className="tabular-nums">
+        {open === 0
+          ? "Cover"
+          : open === n
+            ? "Back cover"
+            : `Pages ${open * 2 - 1}–${open * 2}`}
+      </span>
+      <button
+        type="button"
+        onClick={() => go(open + 1)}
+        disabled={open === n}
+        className={pill}
+      >
+        Turn <ArrowRight aria-hidden className="size-4" />
+      </button>
+    </div>
+  );
+}
+
+/** The leaf a walked passport is open at to show its last page, the path's own stamp. */
+export const finishLeaf = (arcs: Arc[]) => Math.ceil((arcs.length + 3) / 2);
+
+/**
+ * A walked passport, every step stamped, for its celebration (Rob,
+ * 2026-12-12): the cover the caller draws (its metal and bar change at the
+ * end), the inside cover, every part's page with its stamps and visa, the
+ * closing endpaper and the last page, where the path's own stamp goes.
+ * Turned by `open`, one leaf at a time to flip through it.
+ */
+export function PassportFinish({
+  title,
+  look,
+  arcs,
+  open: openTo,
+  cover,
+  stamped,
+  fresh,
+  seal,
+  sealDrop,
+}: {
+  title: string;
+  look: string;
+  /** Its parts, every stop stamped. */
+  arcs: Arc[];
+  open: number;
+  cover: ReactNode;
+  /** The path's own stamp is on the last page. */
+  stamped: boolean;
+  /** It is being pressed in now. */
+  fresh: boolean;
+  /** The Scholar seal set on the page after it. */
+  seal?: SealTier | null;
+  /** The seal is coming down now. */
+  sealDrop?: boolean;
+}) {
+  const L = arcs.length;
+  /** The last page is a right-hand page when it falls on a leaf's front. */
+  const doneSide = (L + 3) % 2 === 0 ? "right" : "left";
+  const pages: ReactNode[] = [
+    cover,
+    <InsideCover key="inside" arcs={arcs} />,
+    ...arcs.map((a, i) => (
+      <ArcPage
+        key={a.n}
+        arc={a}
+        index={i}
+        side={i % 2 === 0 ? "right" : "left"}
+        fresh={null}
+        visa
+      />
+    )),
+    <Endpaper key="notes" side={doneSide === "right" ? "left" : "right"}>
+      <p
+        className="text-[0.95rem]"
+        style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
+      >
+        The story goes on.
+      </p>
+    </Endpaper>,
+    <DonePage
+      key="done"
+      side={doneSide}
+      done={stamped}
+      fresh={fresh ? "done" : null}
+      seal={
+        seal && (
+          <div
+            style={{
+              animation: sealDrop
+                ? "ps-drop .7s cubic-bezier(.3,.1,.3,1) both"
+                : undefined,
+              transform: "rotate(6deg)",
+            }}
+          >
+            <RibbonSeal id="finish-seal" label={title} tier={seal} size={64} />
+          </div>
+        )
+      }
+    />,
+    <BackCover key="back" />,
+  ];
+  const leaves: [ReactNode, ReactNode][] = [];
+  for (let i = 0; i < pages.length; i += 2)
+    leaves.push([pages[i], pages[i + 1]]);
+  const { open, moving, go } = useLeaves(leaves.length, 0, openTo, false);
+  return (
+    <PathOf.Provider value={{ name: title, ink: INK.green }}>
+      <ToneOf.Provider value={TONES[look] ?? TONES["whole-story"]}>
+        <div className="pointer-events-none">
+          <Leaves leaves={leaves} open={open} moving={moving} go={go} bare />
+        </div>
+      </ToneOf.Provider>
+    </PathOf.Provider>
+  );
+}
+
+export { Paper, W as LEAF_W, H as LEAF_H };

@@ -95,6 +95,7 @@ export default function Page() {
     <main className="mx-auto max-w-5xl px-5 pb-24 sm:px-8">
       <RethinkMock
         faces={faces}
+        deck={all.map(displayFace).filter((f) => f.book === "genesis")}
         backs={BOOKS.map((id) => cardBack(id))}
         totals={totals}
         longest={longest}

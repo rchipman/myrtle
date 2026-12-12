@@ -186,6 +186,21 @@ export function passportArcs(
   }));
 }
 
+/** A finished path's parts, every stop stamped (its celebration). */
+export function fullArcs(id: string): Arc[] | null {
+  const arcs = id === "whole-story" ? ARCS : PARTS[id];
+  return (
+    arcs?.map((a) => ({
+      ...a,
+      stops: a.stops.map((x) => ({
+        ...x,
+        got: true,
+        side: x.side?.map((y) => ({ ...y, got: true })),
+      })),
+    })) ?? null
+  );
+}
+
 /** The spread a passport opens at: the part the reader is in, or the end once all are done. */
 export function openingSpread(arcs: Arc[]): number {
   const at = arcs.findIndex((a) => a.stops.some((x) => !x.got));

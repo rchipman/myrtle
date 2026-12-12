@@ -62,6 +62,14 @@ export type Prefs = {
    * setting should be, none, underline, underline + icons"). Icons by default.
    */
   marks: Marks;
+  /**
+   * The portrait the reader chose from the levels reached (Rob, 2026-12-12),
+   * or null for their level's first. Never a portrait of Jesus or of God:
+   * no level offers one.
+   */
+  portrait: string | null;
+  /** The highest level whose new portraits the reader has been shown. */
+  levelSeen: number;
 };
 
 export const AI_ART = ["on", "off"] as const;
@@ -76,6 +84,8 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   aiArt: "on",
   hideNudity: false,
   marks: "icons",
+  portrait: null,
+  levelSeen: 0,
 }) as Prefs;
 
 /** Longest name kept; anything longer is cut. */
@@ -134,6 +144,14 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
       o.marks === "none" || o.marks === "underline" || o.marks === "icons"
         ? o.marks
         : "icons",
+    portrait:
+      typeof o.portrait === "string" && /^[a-z0-9-]{1,80}$/.test(o.portrait)
+        ? o.portrait
+        : null,
+    levelSeen:
+      typeof o.levelSeen === "number" && o.levelSeen >= 0
+        ? Math.min(99, Math.floor(o.levelSeen))
+        : 0,
   };
 }
 
@@ -209,6 +227,16 @@ export function dismissFirstVisit(at: number = Date.now()) {
 /** Sets or clears the reader's name. */
 export function setName(name: string | null) {
   write({ ...getPrefs(), name: cleanName(name) });
+}
+
+/** Sets the reader's portrait (null: their level's first). */
+export function setPortrait(id: string | null) {
+  write({ ...getPrefs(), portrait: id });
+}
+
+/** Notes that the reader has seen a level's new portraits. */
+export function setLevelSeen(level: number) {
+  write({ ...getPrefs(), levelSeen: Math.max(getPrefs().levelSeen, level) });
 }
 
 /** Sets which AI-assisted art shows, at once, on every page. */

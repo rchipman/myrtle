@@ -33,6 +33,7 @@ import { NAME_MAX, setName, useReaderName } from "@/lib/prefs";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { nextMoment, type Moment } from "./moments";
+import { AwardLift, nextLift } from "./award-lifts";
 
 /**
  * A short, quiet note when the reader reaches a new station, collects a card,
@@ -60,6 +61,10 @@ export function Celebrations({ data: given }: { data?: JourneyData }) {
         })
       : null;
   const era = useHereEra(data?.bookEras);
+  // the big celebrations come first, one at a time, where they are earned
+  const lift = j && data ? nextLift(j, data, j.progress.seen) : null;
+  if (lift && j && data)
+    return <AwardLift key={lift.keys.join()} lift={lift} j={j} data={data} />;
   return (
     <div
       aria-live="polite"

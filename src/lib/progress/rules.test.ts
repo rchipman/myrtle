@@ -466,6 +466,38 @@ describe("bookmarks", () => {
     });
   });
 
+  it("stamps a fully quizzed book from reading and reflection, in either mode", () => {
+    // Ruth with a quiz on every chapter: a tested book, for Scholars
+    const quizzed: Catalog = {
+      books: [
+        {
+          ...catalog.books[0],
+          chapters: [1, 2, 3, 4].map((chapter) => ({
+            chapter,
+            quiz: `ruth-${chapter}`,
+            questions: ["a", "b"],
+          })),
+        },
+      ],
+    };
+    const done = {
+      chapters: allRuth,
+      reflections: [note(bookReflectionKey("ruth"), "Loyalty that costs.")],
+    };
+    const got = (over: Partial<ProgressState>) =>
+      summarize(state(over), quizzed, [], [ruth], "2026-12-01").earned.map(
+        (a) => a.id,
+      );
+    expect(got(done)).toEqual(["ruth-read"]);
+    expect(got({ ...done, mode: { mode: "scholar", at: T0 } })).toEqual([
+      "ruth-read",
+    ]);
+    // No quiz answered: a stamp, no seal tier
+    const s = summarize(state(done), quizzed, [], [ruth], "2026-12-01");
+    expect(s.facts.bookTests?.get("ruth")?.tier ?? null).toBeNull();
+    expect(got({ ...done, reflections: [] })).toEqual([]);
+  });
+
   it("earns an arc from its own chapters and reflection", () => {
     const arcNote = note(arcReflectionKey("ruth", 1), "Where you go.");
     expect(earned({ chapters: allRuth.slice(0, 2) })).toEqual([]);
