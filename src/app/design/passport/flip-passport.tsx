@@ -200,9 +200,9 @@ function Cover({
         // Every step stamped and the reviews passed: the wax seal set on the
         // cover's top left corner, on its ribbon
         <div
-          className="absolute left-[-2px] top-[2px]"
+          className="absolute left-[12px] top-[8px]"
           style={{
-            transform: "rotate(16deg)",
+            transform: "rotate(6deg)",
             animation:
               fresh === "seal"
                 ? "ps-drop .7s cubic-bezier(.3,.1,.3,1) both"
@@ -213,7 +213,7 @@ function Cover({
             id="cover-seal"
             label="The Whole Story"
             tier={seal}
-            size={74}
+            size={56}
           />
         </div>
       )}
@@ -407,7 +407,7 @@ const STAMPING = `
   .ps-thud { animation: none !important }
   .ps-under { animation: ps-fade .6s ease reverse both !important }
 }
-@keyframes ps-drop { 0% { transform: translate(-16px, -28px) rotate(0deg) scale(1.35); opacity: 0 } 60% { transform: rotate(18deg) scale(.96); opacity: 1 } 100% { transform: rotate(16deg) } }
+@keyframes ps-drop { 0% { transform: translate(-16px, -28px) rotate(0deg) scale(1.35); opacity: 0 } 60% { transform: rotate(8deg) scale(.96); opacity: 1 } 100% { transform: rotate(6deg) } }
 @keyframes ps-fade { from { opacity: 0 } to { opacity: 1 } }
 `;
 

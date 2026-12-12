@@ -37,6 +37,7 @@ export function BookStamp({
   size = 120,
   face = "fell",
   tilt = kind === "stamp" ? -stampTilt(book) : 0,
+  bare = false,
   palette,
   disc = false,
   dashed = false,
@@ -61,6 +62,8 @@ export function BookStamp({
   face?: "fell" | "ui";
   /** Degrees; by default the stamp leans 15 to 25 degrees, the seal sits straight. */
   tilt?: number;
+  /** Rings and emblem only, no name: for a seal drawn too small to read. */
+  bare?: boolean;
   className?: string;
 }) {
   const id = useId().replace(/:/g, "");
@@ -71,7 +74,7 @@ export function BookStamp({
   const foot = `M 60 ${60 - r} A ${r} ${r} 0 0 0 60 ${60 + r} A ${r} ${r} 0 0 0 60 ${60 - r}`;
   const name = (
     <textPath href={`#${id}-foot`} startOffset="50%" textAnchor="middle">
-      {(label ?? book).toUpperCase()}
+      {bare ? "" : (label ?? book).toUpperCase()}
     </textPath>
   );
   const textProps = {
@@ -344,10 +347,16 @@ export function BookAward({
   tested = false,
   earned,
   size,
+  tilt,
+  bare,
   className,
 }: {
   book: string;
   label?: string;
+  /** No name round the rim, only the rings and flower. */
+  bare?: boolean;
+  /** Override the stamp's own tilt, e.g. 0 when something else turns it. */
+  tilt?: number;
   /** The seal's tier, for a tested book; none for a stamp. */
   tier?: SealTier | null;
   /** A tested book: what there is to earn is a seal, not a stamp. */
@@ -379,6 +388,8 @@ export function BookAward({
         dashed={!earned || tier === "bronze"}
         palette={METAL[earned && tier ? tier : "bronze"]}
         size={size}
+        tilt={tilt}
+        bare={bare}
         className={cn(!earned && "opacity-35 grayscale", className)}
       />
     );

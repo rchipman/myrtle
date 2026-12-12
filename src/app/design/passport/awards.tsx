@@ -212,11 +212,14 @@ export function WaxSeal({
   size = 120,
   state = "inked",
   tier,
+  bare = false,
 }: {
   id: string;
   label: string;
   size?: number;
   state?: "inked" | "empty";
+  /** Rings and flower only, no words: for a seal drawn small. */
+  bare?: boolean;
   /** A Scholar tier gilds the pressed design; without one it is plain wax. */
   tier?: SealTier;
 }) {
@@ -304,7 +307,7 @@ export function WaxSeal({
       <circle
         cx={60}
         cy={60}
-        r={20}
+        r={bare ? 30.5 : 20}
         fill="none"
         stroke={gild?.metal ?? "#5a130e"}
         strokeWidth={tier ? 1.3 : 0.8}
@@ -314,7 +317,7 @@ export function WaxSeal({
         <circle
           cx={60}
           cy={60}
-          r={23.5}
+          r={bare ? 33.5 : 23.5}
           fill="none"
           stroke={gild?.metal}
           strokeWidth={1.1}
@@ -329,11 +332,11 @@ export function WaxSeal({
         style={SANS}
       >
         <textPath href={`#${uid}-ring`} startOffset="0">
-          {ringText}
+          {bare ? "" : ringText}
         </textPath>
       </text>
       <g
-        transform="translate(60 60) scale(.72)"
+        transform={`translate(60 60) scale(${bare ? 1.3 : 0.72})`}
         style={
           {
             "--gilt": gild?.metal ?? "#b8463a",
@@ -357,20 +360,57 @@ export function WaxSeal({
   );
 }
 
-/**
- * The wax seal on the passport's cover, hung on a ribbon: two swallow-tailed
- * tails coming out from under it in the tier's colour. Earned in Scholar
- * mode: only every review answer right (gold) gets the red wax; bronze and
- * silver get the book seal's plain cream disc.
- */
-/** The ribbon takes the tier's colour. */
-const RIBBON: Record<SealTier, { dark: string; light: string; edge: string }> =
+/** The ribbon takes the tier's colour, and grows grander with it. */
+const RIBBON: Record<
+  SealTier,
   {
-    bronze: { dark: "#6a4222", light: "#a8703f", edge: "#4a2c14" },
-    silver: { dark: "#7d848c", light: "#c9ced4", edge: "#5a6068" },
-    gold: { dark: "#94722c", light: "#dcb862", edge: "#6e5220" },
-  };
+    dark: string;
+    light: string;
+    edge: string;
+    /** degrees each tail swings out, length and half width, in 100ths of the seal */
+    spread: number;
+    len: number;
+    w: number;
+    end: "slant" | "notch";
+  }
+> = {
+  bronze: {
+    dark: "#6a4222",
+    light: "#a8703f",
+    edge: "#4a2c14",
+    spread: 15,
+    len: 62,
+    w: 10,
+    end: "slant",
+  },
+  silver: {
+    dark: "#7d848c",
+    light: "#d3d7dc",
+    edge: "#5a6068",
+    spread: 19,
+    len: 66,
+    w: 11.5,
+    end: "notch",
+  },
+  gold: {
+    dark: "#94722c",
+    light: "#e2bf66",
+    edge: "#6e5220",
+    spread: 22,
+    len: 70,
+    w: 13,
+    end: "notch",
+  },
+};
 
+/**
+ * The seal on the passport's cover, set on its top left corner and hung on a
+ * ribbon in the tier's colour. Earned in Scholar mode: only every review
+ * answer right (gold) gets the red wax; bronze and silver get the book
+ * seal's plain cream disc. Each tier's ribbon is its own: bronze plain with
+ * slanted ends; silver notched with a stripe down the middle; gold notched,
+ * edged in pale gold, with a pleated rosette behind the wax.
+ */
 export function RibbonSeal({
   id,
   label,
@@ -382,47 +422,72 @@ export function RibbonSeal({
   tier: SealTier;
   size?: number;
 }) {
-  const tail = (flip: 1 | -1) => {
-    // a tail 0..1 wide, hanging down and out from the seal's centre
-    const a = (flip * 22 * Math.PI) / 180;
-    const len = 0.95;
-    const w = 0.17;
+  const r = RIBBON[tier];
+  const pt = (x: number, y: number) => `${x.toFixed(1)} ${y.toFixed(1)}`;
+  // A tail from the seal's centre, down and out; `off` and `half` cut a
+  // narrower band along it for stripes.
+  const tail = (flip: 1 | -1, half = r.w, off = 0, short = 0) => {
+    const a = (flip * r.spread * Math.PI) / 180;
     const dx = Math.sin(a);
     const dy = Math.cos(a);
-    const nx = dy * w;
-    const ny = -dx * w;
-    const ex = 0.5 + dx * len;
-    const ey = 0.5 + dy * len;
-    const p = (x: number, y: number) =>
-      `${(x * 100).toFixed(1)} ${(y * 100).toFixed(1)}`;
+    const nx = dy;
+    const ny = -dx;
+    const len = r.len - short;
+    const ex = 50 + dx * len;
+    const ey = 50 + dy * len;
+    const side = (k: number, along: number) =>
+      pt(ex + nx * k + dx * along, ey + ny * k + dy * along);
+    const lo = off - half;
+    const hi = off + half;
+    const start = [
+      `M${pt(50 + nx * hi, 50 + ny * hi)}`,
+      `L${side(hi, r.end === "slant" ? 5 * flip : 0)}`,
+    ];
+    const end =
+      r.end === "notch" && !short ? [`L${pt(ex - dx * 12, ey - dy * 12)}`] : [];
     return [
-      `M${p(0.5 + nx, 0.5 + ny)}`,
-      `L${p(ex + nx, ey + ny)}`,
-      `L${p(ex - dx * 0.12, ey - dy * 0.12)}`,
-      `L${p(ex - nx, ey - ny)}`,
-      `L${p(0.5 - nx, 0.5 - ny)} Z`,
+      ...start,
+      ...end,
+      `L${side(lo, r.end === "slant" ? -5 * flip : 0)}`,
+      `L${pt(50 + nx * lo, 50 + ny * lo)} Z`,
     ].join(" ");
   };
+  // gold's rosette: a pleated ring standing out round the wax
+  const rosette = (() => {
+    const n = 30;
+    const pts: string[] = [];
+    for (let i = 0; i < n * 2; i++) {
+      const ang = (i / (n * 2)) * Math.PI * 2;
+      const rr = i % 2 ? 44 : 49;
+      pts.push(pt(50 + rr * Math.cos(ang), 50 + rr * Math.sin(ang)));
+    }
+    return `M${pts.join(" L")} Z`;
+  })();
+  const h = 50 + r.len + r.w + 6;
   return (
     <div
       className="relative"
-      style={{ width: size, height: size * 1.55 }}
+      style={{ width: size, height: (size * h) / 100 }}
       role="img"
       aria-label={`${label}: sealed, ${tier}`}
     >
       <svg
-        viewBox="0 0 100 155"
+        viewBox={`0 0 100 ${h}`}
         width={size}
-        height={size * 1.55}
-        className="absolute inset-0"
+        height={(size * h) / 100}
+        className="absolute inset-0 overflow-visible"
         aria-hidden
       >
         <defs>
           <linearGradient id={`${id}-rb`} x1="0" x2="1">
-            <stop offset="0" stopColor={RIBBON[tier].dark} />
-            <stop offset=".5" stopColor={RIBBON[tier].light} />
-            <stop offset="1" stopColor={RIBBON[tier].dark} />
+            <stop offset="0" stopColor={r.dark} />
+            <stop offset=".5" stopColor={r.light} />
+            <stop offset="1" stopColor={r.dark} />
           </linearGradient>
+          <radialGradient id={`${id}-ro`}>
+            <stop offset=".8" stopColor={r.dark} />
+            <stop offset="1" stopColor={r.light} />
+          </radialGradient>
         </defs>
         {([-1, 1] as const).map((f) => (
           <g key={f}>
@@ -434,16 +499,40 @@ export function RibbonSeal({
             <path
               d={tail(f)}
               fill={`url(#${id}-rb)`}
-              stroke={RIBBON[tier].edge}
+              stroke={r.edge}
               strokeWidth={0.9}
               strokeOpacity={0.7}
             />
+            {tier === "silver" && (
+              <path d={tail(f, 2.2, 0, 14)} fill={r.edge} opacity={0.75} />
+            )}
+            {tier === "gold" && (
+              <>
+                <path d={tail(f, 0.9, 9.5, 14)} fill="#f6e3a8" />
+                <path d={tail(f, 0.9, -9.5, 14)} fill="#f6e3a8" />
+              </>
+            )}
           </g>
         ))}
+        {tier === "gold" && (
+          <>
+            <path
+              d={rosette}
+              fill="rgba(0,0,0,.3)"
+              transform="translate(1.2 1.8)"
+            />
+            <path
+              d={rosette}
+              fill={`url(#${id}-ro)`}
+              stroke={r.edge}
+              strokeWidth={0.7}
+            />
+          </>
+        )}
       </svg>
       <div className="absolute left-0 top-0">
         {tier === "gold" ? (
-          <WaxSeal id={id} label={label} size={size} tier={tier} />
+          <WaxSeal id={id} label={label} size={size} tier={tier} bare />
         ) : (
           // bronze and silver: the book seal's plain cream disc
           <div
@@ -460,6 +549,8 @@ export function RibbonSeal({
               tier={tier}
               tested
               earned
+              tilt={0}
+              bare
               size={Math.round(size * 0.84)}
             />
           </div>
