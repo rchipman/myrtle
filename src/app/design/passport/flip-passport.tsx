@@ -197,7 +197,7 @@ function Cover({
         </p>
       </div>
       {seal && (
-        // Every step stamped and the reviews passed: the wax seal set on the
+        // Every step stamped and the path test passed: the wax seal set on the
         // cover's top left corner, on its ribbon
         <div
           className="absolute left-[12px] top-[8px]"
@@ -1015,8 +1015,9 @@ const START = new Set([
 
 export function FlipPassport() {
   const [got, setGot] = useState<Set<string>>(START);
-  // Explorer has no reviews; in Scholar mode the lowest arc review decides
-  // the seal, as for a book: 80% bronze, 90% silver, every answer gold.
+  // Explorer takes no test; in Scholar mode the path test decides the seal,
+  // as a book's test does (Rob, 2026-12-11): 80% bronze, 90% silver, every
+  // answer gold.
   const [tier, setTier] = useState<SealTier | null>("gold");
   const [fresh, setFresh] = useState<string | null>(null);
   const [hit, setHit] = useState<{
@@ -1212,7 +1213,7 @@ export function FlipPassport() {
         </button>
       </div>
       <div className="flex flex-wrap items-center justify-center gap-1.5 font-ui text-xs text-ink-muted">
-        <span className="mr-1">Reviews:</span>
+        <span className="mr-1">Path test:</span>
         {(
           [
             [null, "Explorer, no seal"],

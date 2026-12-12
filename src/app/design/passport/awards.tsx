@@ -1,8 +1,8 @@
 // Mock for Rob's request (2026-12-11): the path award, kept in the passport
 // theme. Finishing an arc stamps a visa across the foot of its page; stamping
-// every step presses the path stamp on the inside back page and the cover's
-// flower turns gold; in Scholar mode a red wax seal on a ribbon then goes on
-// the cover, gilded bronze, silver or gold by how the reviews went.
+// every step presses the path stamp on the inside back page; in Scholar mode
+// a seal on a ribbon then goes on the cover, bronze, silver or gold by how the
+// path test went.
 
 import type { CSSProperties } from "react";
 import { Flower } from "@/components/myrtle/brand";
@@ -411,7 +411,7 @@ const RIBBON: Record<
 
 /**
  * The seal on the passport's cover, set on its top left corner and hung on a
- * ribbon in the tier's colour. Earned in Scholar mode: only every review
+ * ribbon in the tier's colour. Earned in Scholar mode by the path test: only every
  * answer right (gold) gets the red wax; bronze and silver get the book
  * seal's plain cream disc. Each tier's ribbon is its own: bronze plain with
  * slanted ends; silver notched with a stripe down the middle; gold notched,
