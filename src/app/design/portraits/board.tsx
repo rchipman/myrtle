@@ -156,13 +156,7 @@ const LOCAL_CSS = `
 `;
 
 type Filter =
-  | "all"
-  | "none"
-  | "low"
-  | "middling"
-  | "high"
-  | "flagged"
-  | "changed";
+  "all" | "none" | "low" | "middling" | "high" | "flagged" | "changed";
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "All" },
   { id: "none", label: "No portrait" },
