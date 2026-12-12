@@ -712,10 +712,10 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       return {
         id: "passports",
         title: "A passport for every path",
-        done: "Each path is a little flippable passport, and every step (side stops too) stamps a page with its place, its date and a line drawing. The cover tracks the stamps per arc. Mock at /design/passport; Rob approved the drawings and the book 2026-12-11.",
+        done: "Each path is a little flippable passport, and every step (side stops too) stamps a page with its place, its date and a line drawing. The cover tracks the stamps per arc. Finishing a step opens the passport to its page and a wooden hand stamp, the Myrtle flower burned into its knob, presses the new stamp in (a fade with reduced motion). Mock at /design/passport; Rob approved the drawings, the book and the stamping 2026-12-11.",
         n: drawn,
         of: steps.length,
-        detail: `${drawn} of ${steps.length} steps have a stamp drawing; the passport is a mock, not yet on the path pages or My Journey`,
+        detail: `${drawn} of ${steps.length} steps have a stamp drawing; the passport and its stamping are a mock, not yet on the path pages, the step finish or My Journey`,
       };
     })(),
     {
