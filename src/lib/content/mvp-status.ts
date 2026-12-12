@@ -847,6 +847,13 @@ export const DESIGN_MOCKS: {
   made: string;
 }[] = [
   {
+    title: "Passports on My Journey",
+    href: "/design/journey-passports",
+    status: "draft",
+    note: "Every path its own passport, as every book its own card back: own leather, foil emblem and border; started ones open to flip through, the rest lie dim. A: a shelf on the hub; B: larger, on their own page",
+    made: "2026-12-12",
+  },
+  {
     title: "Home path card as a passport",
     href: "/design/home-path",
     status: "draft",

@@ -18,12 +18,21 @@ export function MiniPassport({
   got,
   of,
   openAt,
+  look,
+  tilt = -2,
+  width = MINI,
 }: {
   name: string;
   got: number;
   of: number;
   /** The spread the modal opens at: the reader's arc. */
   openAt: number;
+  /** The path's look (leather, emblem, border), for the shelf on My Journey. */
+  look?: string;
+  /** How crooked it lies where it was set down, in degrees. */
+  tilt?: number;
+  /** The small cover's width in px. */
+  width?: number;
 }) {
   const btn = useRef<HTMLButtonElement>(null);
   // closed: only the small cover; up: the full cover grown out of it to the
@@ -62,7 +71,7 @@ export function MiniPassport({
     // set down on the card a little crooked, 2° (Rob, 2026-12-12): the
     // bounding box of a turned cover is wider, so scale by its own width
     const w = btn.current!.offsetWidth;
-    return `translate(${dx}px, ${dy}px) rotate(-2deg) scale(${w / 260})`;
+    return `translate(${dx}px, ${dy}px) rotate(${tilt}deg) scale(${w / 260})`;
   };
   const fit = () =>
     Math.min(
@@ -113,20 +122,25 @@ export function MiniPassport({
         onClick={show}
         aria-label={`Open your ${name} passport: ${got} of ${of} stamps`}
         style={{
-          width: MINI,
-          height: (MINI * 370) / 260,
+          width,
+          height: (width * 370) / 260,
+          ["--tilt" as string]: `${tilt}deg`,
           visibility: phase === "closed" ? "visible" : "hidden",
         }}
-        className="group shrink-0 overflow-hidden rounded-[1px_3px_3px_1px] shadow-[0_3px_8px_rgba(40,30,10,.28)] transition-[transform,box-shadow] duration-200 -rotate-2 hover:-translate-y-1 hover:-rotate-3 hover:shadow-[0_8px_16px_rgba(40,30,10,.3)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+        className="group shrink-0 overflow-hidden rounded-[1px_3px_3px_1px] shadow-[0_3px_8px_rgba(40,30,10,.28)] transition-[transform,box-shadow] duration-200 [rotate:var(--tilt)] hover:-translate-y-1 hover:[rotate:calc(var(--tilt)-1deg)] hover:shadow-[0_8px_16px_rgba(40,30,10,.3)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
       >
         {/* the open passport's own cover, scaled down, so it lands back
             exactly as it left (Rob, 2026-12-12) */}
         <span
           aria-hidden
           className="block origin-top-left"
-          style={{ transform: `scale(${MINI / 260})` }}
+          style={{ transform: `scale(${width / 260})` }}
         >
-          <PlainCover />
+          <PlainCover
+            title={name}
+            look={look}
+            fraction={look ? got / of : undefined}
+          />
         </span>
       </button>
 
@@ -160,7 +174,13 @@ export function MiniPassport({
                   : "none",
               }}
             >
-              <FlipPassport bare openTo={turn} />
+              <FlipPassport
+                bare
+                openTo={turn}
+                title={name}
+                look={look}
+                fraction={look ? got / of : undefined}
+              />
             </div>
             <button
               type="button"
