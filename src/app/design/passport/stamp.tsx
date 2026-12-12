@@ -456,6 +456,25 @@ export function hash(s: string) {
   return h;
 }
 
+// Rough widths in stamp units, for the place (IM Fell capitals at 14, spaced
+// 1) and the date (Geist at the given size, spaced 1.1). Generous on purpose:
+// a line a little narrower than it could be beats one that hits the frame.
+function placeWidth(t: string) {
+  let w = 0;
+  for (const c of t)
+    w += (c === " " ? 4.5 : c === "I" ? 6 : "MW".includes(c) ? 14 : 11) + 1;
+  return w;
+}
+function dateWidth(t: string, size: number) {
+  let w = 0;
+  for (const c of t)
+    w +=
+      (c === " " ? 0.32 : /[0-9]/.test(c) ? 0.62 : c === "–" ? 0.6 : 0.72) *
+        size +
+      1.1;
+  return w;
+}
+
 export function Stamp({
   id,
   place,
@@ -627,14 +646,15 @@ export function Stamp({
     art = { x: 60, y: 60, s: frame === "rings" ? 0.95 : 1.05 };
   } else {
     const diamond = frame === "diamond";
-    const fit = (n: number, max: number) =>
-      n > max
-        ? { textLength: max * 6.4, lengthAdjust: "spacingAndGlyphs" as const }
+    // Squeeze a line only when its rough width would cross the frame
+    const fit = (est: number, max: number) =>
+      est > max
+        ? { textLength: max, lengthAdjust: "spacingAndGlyphs" as const }
         : {};
     words = diamond ? (
       <>
         {/* A band across the middle carries the place; the date sits below. */}
-        <text {...placeText} x="60" y="64.5" {...fit(place.length, 9)}>
+        <text {...placeText} x="60" y="64.5" {...fit(placeWidth(place), 80)}>
           {place}
         </text>
         <text
@@ -642,17 +662,22 @@ export function Stamp({
           fontSize={8}
           x="60"
           y="84"
-          {...fit(dateLine.length, 9)}
+          {...fit(dateWidth(dateLine, 8), 46)}
         >
           {dateLine}
         </text>
       </>
     ) : (
       <>
-        <text {...placeText} x="60" y="28">
+        <text {...placeText} x="60" y="28" {...fit(placeWidth(place), 80)}>
           {place}
         </text>
-        <text {...dateText} x="60" y="100" {...fit(dateLine.length, 13)}>
+        <text
+          {...dateText}
+          x="60"
+          y="100"
+          {...fit(dateWidth(dateLine, 8.5), 74)}
+        >
           {dateLine}
         </text>
       </>
