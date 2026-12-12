@@ -42,6 +42,13 @@ function count(arc: Arc) {
 
 // ---- pages
 
+const PAPER_GRAIN = [
+  // fine grain
+  `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.27 0 0 0 0 0.15 0 0 0 0.9 -0.32'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E")`,
+  // soft mottling
+  `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='370'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0.55 0 0 0 0 0.45 0 0 0 0 0.25 0 0 0 0.5 -0.18'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E")`,
+].join(", ");
+
 function Paper({
   children,
   side,
@@ -61,6 +68,16 @@ function Paper({
         borderRadius: side === "right" ? "0 6px 6px 0" : "6px 0 0 6px",
       }}
     >
+      {/* a little tooth to the paper: fine grain and a soft, uneven tone (Rob, 2026-12-12) */}
+      <span
+        aria-hidden
+        className="pointer-events-none absolute inset-0"
+        style={{
+          backgroundImage: PAPER_GRAIN,
+          mixBlendMode: "multiply",
+          opacity: 0.35,
+        }}
+      />
       {children}
     </div>
   );
