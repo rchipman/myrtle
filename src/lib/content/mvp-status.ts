@@ -1107,6 +1107,8 @@ export type Review = {
   state: string;
   /** Holding up other work, or the next go-live. */
   blocks?: string;
+  /** Set once the review is settled: how it closed. Shown under Completed. */
+  closed?: string;
 };
 
 export function reviews(): Review[] {
@@ -1123,12 +1125,33 @@ export function reviews(): Review[] {
   const drafts = steps.filter((x) => x.status === "draft").length;
   return [
     {
+      title: "Guided reflections: the Genesis and Ruth sets",
+      href: "/design/reflections",
+      decide:
+        "Read the questions for tone and length, and whether they land; say what to change.",
+      state: "2 of 66 books written, as drafts",
+      blocks: "the sets for the other 64 books",
+    },
+    {
+      title: "Tier metal colours",
+      href: "/design/consolidation#tiers",
+      decide: "The award metals disagree between files: pick one set.",
+      state: "Shown side by side",
+    },
+    {
+      title: "58 new stand-in faces",
+      href: "/generated-art#pro-stand-ins",
+      decide: "Flag any face that looks wrong; Claude picked them.",
+      state: "Live; picks moved without asking, as agreed",
+    },
+    {
       title: "The Whole Story, Arcs 1 to 7",
       href: "/path/in-the-beginning",
       decide:
         "Read the path from creation to new creation; say what to change, and whether it goes live as a draft now.",
       state: `${steps.length} steps written, ${drafts} marked draft; on dev only`,
       blocks: "the next go-live, and the path test",
+      closed: "Live as a draft on main, 2026-12-13 (a32ad038)",
     },
     {
       title: "Passport and path awards",
@@ -1136,6 +1159,8 @@ export function reviews(): Review[] {
       decide:
         "Approved 2026-12-11. Next: the path test that sets the Scholar seal.",
       state: "Mock done; on dev only",
+      closed:
+        "Approved 2026-12-11; passports and the path test live 2026-12-13",
     },
     {
       title: "Elsewhere in the world: live on an era",
@@ -1143,6 +1168,7 @@ export function reviews(): Review[] {
       decide:
         'See the map with powers among the events, and "Part of:" linking an event to its power.',
       state: "On dev, waiting on you",
+      closed: "Live on main 2026-12-13; the mock was approved 2026-12-12",
     },
     {
       title: "A power sheet",
@@ -1150,6 +1176,7 @@ export function reviews(): Review[] {
       decide:
         'One of the 47 "Kingdom or empire" sheets, with "Events in its time". Powers with no link to Israel also get "Meanwhile in the Bible\'s story" (try /glossary/place-olmec).',
       state: "47 drafts; on dev only",
+      closed: "Live as drafts on main 2026-12-13",
     },
     {
       title: "Music under each chapter",
@@ -1173,27 +1200,57 @@ export function reviews(): Review[] {
 }
 
 /** What should be on dev and checked before the next go-live to main. */
-export const NEXT_LIVE: readonly { item: string; state: string }[] = [
+export const NEXT_LIVE: readonly {
+  item: string;
+  state: string;
+  /** Set once it is on main. Shown under Completed. */
+  shipped?: string;
+}[] = [
+  {
+    item: "Fast pages: every page made in under 2 s, popular pages made ahead of time (docs/plans/next-release.md, Part A)",
+    state: "Starting: measure the live site",
+  },
+  {
+    item: "Glossary: the last 38 entries get a summary and a sourced claim",
+    state: "To do",
+  },
+  {
+    item: "The 71 missing names in the narrator's voice",
+    state: "Waiting on the voice batch quote",
+  },
+  {
+    item: "Atlas pin sizes on the book, era and place maps",
+    state: "To do",
+  },
+  {
+    item: "Click through the production build, then npm run build:main",
+    state: "To do, about 2026-12-19",
+  },
   {
     item: "Speed pass: art through the image resizer, home hero loads first",
     state: "On dev, ready",
+    shipped: "a32ad038, 2026-12-13",
   },
   {
     item: "Explorer stamp inks in through the quiz; an idea's sources behind a quiet link",
     state: "On dev, ready",
+    shipped: "a32ad038, 2026-12-13",
   },
   {
     item: "The Whole Story, Arcs 1 to 7, as a draft",
     state: "Your call: now or later",
+    shipped: "a32ad038, 2026-12-13",
   },
   {
     item: "Vercel builds main only (vercel.json)",
     state: "On dev, ready",
+    shipped: "a32ad038, 2026-12-13",
   },
   {
     item: "Passports live: the Whole Story and each path get theirs, and My Journey shows them",
     state:
       "On dev, ready (the topic paths borrow the Whole Story's stamp drawings for now)",
+    shipped: "a32ad038, 2026-12-13",
   },
   {
     item: "Key-idea cards flip: the card back on the deck and in My Journey, one card size, every idea checked to fit",
@@ -1202,18 +1259,22 @@ export const NEXT_LIVE: readonly { item: string; state: string }[] = [
   {
     item: "Page skeletons: each page holds its shape while it loads, so nothing jumps (less layout shift)",
     state: "On dev: 8 pages measured, only the book page jumped, now fixed",
+    shipped: "a32ad038, 2026-12-13",
   },
   {
     item: "Four new faces: Solomon, Jeremiah, Baruch and Jonah get their own sketch",
     state: "On dev, on the portraits page for you",
+    shipped: "a32ad038, 2026-12-13",
   },
   {
     item: "Click through dev: home, a chapter, a book, an idea, the quiz, the Whole Story and a step",
     state: "To do before the build",
+    shipped: "a32ad038, 2026-12-13",
   },
   {
     item: "npm run build:main passes, then main moves and the live site is checked",
     state: "To do",
+    shipped: "a32ad038, 2026-12-13",
   },
 ];
 
@@ -1225,6 +1286,7 @@ export const NEEDS_ROB = [
   "Before the donation button goes live: a Myrtle team on Vercel Pro, paid personally; then the project and domains move into it",
   "Spend: art (the quizzes were checked by hand on 2026-12-11, so the paid quiz checker isn't needed)",
   "Whether entity paths (goal 3) mean what we took them to mean",
+  "Turn on Speed Insights for the myrtle project in the Vercel dashboard (real phone speed numbers for the fast-pages work)",
 ];
 
 /**

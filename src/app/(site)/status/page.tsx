@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type React from "react";
 import Link from "@/components/myrtle/link";
 import {
   AUDIT,
@@ -12,6 +13,7 @@ import {
   RECENT,
   bookMatrix,
   mvpGoals,
+  type Goal,
   type Cell,
   type ColumnId,
 } from "@/lib/content/mvp-status";
@@ -105,6 +107,12 @@ export default async function Page({
   const rows = tab === "goals" || tab === "books" ? bookMatrix() : [];
   const atlas = tab === "books" ? atlasStatus() : { layers: [], journeys: [] };
   const goals = tab === "goals" ? mvpGoals(rows) : [];
+  const goalDone = (g: Goal) => (g.of ? g.n >= g.of : false);
+  const openGoals = goals.filter((g) => !goalDone(g));
+  const doneGoals = goals.filter(goalDone);
+  const allReviews = tab === "review" ? reviews() : [];
+  const openReviews = allReviews.filter((r) => !r.closed);
+  const closedReviews = allReviews.filter((r) => r.closed);
   const groups = [...new Set(COLUMNS.map((c) => c.group))];
 
   return (
@@ -162,7 +170,7 @@ export default async function Page({
                   </tr>
                 </thead>
                 <tbody>
-                  {reviews().map((r) => (
+                  {openReviews.map((r) => (
                     <tr
                       key={r.title}
                       className="border-t border-rule align-top"
@@ -195,7 +203,7 @@ export default async function Page({
               Design mocks
             </h2>
             <ul className="divide-y divide-rule rounded-lg border border-rule text-sm">
-              {DESIGN_MOCKS.map((m) => (
+              {DESIGN_MOCKS.filter((m) => m.status !== "approved").map((m) => (
                 <li key={m.href} className="flex items-start gap-3 px-3 py-2">
                   <span
                     className={`mt-0.5 shrink-0 rounded-full px-2 py-0.5 text-xs font-medium ${
@@ -225,7 +233,7 @@ export default async function Page({
               Next go-live
             </h2>
             <ul className="space-y-1 text-sm">
-              {NEXT_LIVE.map((x) => (
+              {NEXT_LIVE.filter((x) => !x.shipped).map((x) => (
                 <li key={x.item} className="flex justify-between gap-4">
                   <span>{x.item}</span>
                   <span className="shrink-0 text-ink-muted">{x.state}</span>
@@ -237,6 +245,43 @@ export default async function Page({
           <section className="max-w-3xl">
             <List title="Needs Rob" items={NEEDS_ROB} />
           </section>
+
+          <Completed
+            count={
+              closedReviews.length +
+              DESIGN_MOCKS.filter((m) => m.status === "approved").length +
+              NEXT_LIVE.filter((x) => x.shipped).length
+            }
+          >
+            <DoneList
+              title="Reviews"
+              items={closedReviews.map((r) => ({
+                key: r.title,
+                title: r.title,
+                href: r.href,
+                note: r.closed!,
+              }))}
+            />
+            <DoneList
+              title="Design mocks, approved"
+              items={DESIGN_MOCKS.filter((m) => m.status === "approved").map(
+                (m) => ({
+                  key: m.href,
+                  title: m.title,
+                  href: m.href,
+                  note: m.note,
+                }),
+              )}
+            />
+            <DoneList
+              title="Went live"
+              items={NEXT_LIVE.filter((x) => x.shipped).map((x) => ({
+                key: x.item,
+                title: x.item,
+                note: x.shipped!,
+              }))}
+            />
+          </Completed>
         </>
       )}
 
@@ -247,55 +292,19 @@ export default async function Page({
               Goals
             </h2>
             <ol className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {goals.map((g, i) => {
-                const share = g.of ? Math.min(1, g.n / g.of) : undefined;
-                return (
-                  <li key={g.id} className={cn(PANEL_RAISED, "space-y-2 p-4")}>
-                    <div className="flex items-baseline justify-between gap-3">
-                      <h3 className="font-medium">
-                        <span className="text-ink-muted">{i + 1}. </span>
-                        {GOAL_LINK[g.id] ? (
-                          <Link
-                            href={find(GOAL_LINK[g.id])}
-                            className="hover:underline"
-                          >
-                            {g.title}
-                          </Link>
-                        ) : (
-                          g.title
-                        )}
-                      </h3>
-                      <span className="shrink-0 tabular-nums">
-                        {g.n.toLocaleString()}
-                        {g.of !== undefined && (
-                          <span className="text-ink-muted">
-                            {" "}
-                            / {g.of.toLocaleString()}
-                          </span>
-                        )}
-                      </span>
-                    </div>
-                    {share !== undefined && (
-                      <div
-                        className="h-1.5 overflow-hidden rounded-full bg-surface-sunken"
-                        role="img"
-                        aria-label={`${Math.round(share * 100)}% done`}
-                      >
-                        <div
-                          className={`h-full rounded-full ${share >= 1 ? "bg-ink" : "bg-gilt"}`}
-                          style={{ width: `${share * 100}%` }}
-                        />
-                      </div>
-                    )}
-                    <p className="text-sm text-ink-muted">{g.done}</p>
-                    {g.detail && (
-                      <p className="text-xs text-ink-muted">{g.detail}</p>
-                    )}
-                  </li>
-                );
-              })}
+              {openGoals.map((g, i) => (
+                <GoalCard key={g.id} g={g} i={i} />
+              ))}
             </ol>
           </section>
+
+          <Completed count={doneGoals.length}>
+            <ol className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {doneGoals.map((g, i) => (
+                <GoalCard key={g.id} g={g} i={openGoals.length + i} />
+              ))}
+            </ol>
+          </Completed>
         </>
       )}
 
@@ -500,6 +509,94 @@ export default async function Page({
         </>
       )}
     </div>
+  );
+}
+
+function GoalCard({ g, i }: { g: Goal; i: number }) {
+  const share = g.of ? Math.min(1, g.n / g.of) : undefined;
+  return (
+    <li className={cn(PANEL_RAISED, "space-y-2 p-4")}>
+      <div className="flex items-baseline justify-between gap-3">
+        <h3 className="font-medium">
+          <span className="text-ink-muted">{i + 1}. </span>
+          {GOAL_LINK[g.id] ? (
+            <Link href={find(GOAL_LINK[g.id])} className="hover:underline">
+              {g.title}
+            </Link>
+          ) : (
+            g.title
+          )}
+        </h3>
+        <span className="shrink-0 tabular-nums">
+          {g.n.toLocaleString()}
+          {g.of !== undefined && (
+            <span className="text-ink-muted"> / {g.of.toLocaleString()}</span>
+          )}
+        </span>
+      </div>
+      {share !== undefined && (
+        <div
+          className="h-1.5 overflow-hidden rounded-full bg-surface-sunken"
+          role="img"
+          aria-label={`${Math.round(share * 100)}% done`}
+        >
+          <div
+            className={`h-full rounded-full ${share >= 1 ? "bg-ink" : "bg-gilt"}`}
+            style={{ width: `${share * 100}%` }}
+          />
+        </div>
+      )}
+      <p className="text-sm text-ink-muted">{g.done}</p>
+      {g.detail && <p className="text-xs text-ink-muted">{g.detail}</p>}
+    </li>
+  );
+}
+
+/** Settled items, folded away at the bottom of a tab. */
+function Completed({
+  count,
+  children,
+}: {
+  count: number;
+  children: React.ReactNode;
+}) {
+  if (!count) return null;
+  return (
+    <details className="max-w-5xl border-t border-rule pt-4">
+      <summary className="cursor-pointer text-sm font-semibold tracking-wide text-ink-muted uppercase">
+        Completed ({count})
+      </summary>
+      <div className="mt-4 space-y-6">{children}</div>
+    </details>
+  );
+}
+
+function DoneList({
+  title,
+  items,
+}: {
+  title: string;
+  items: { key: string; title: string; href?: string; note: string }[];
+}) {
+  if (!items.length) return null;
+  return (
+    <section className="max-w-3xl space-y-2">
+      <h3 className="text-sm font-medium">{title}</h3>
+      <ul className="divide-y divide-rule rounded-lg border border-rule text-sm">
+        {items.map((x) => (
+          <li key={x.key} className="px-3 py-2">
+            {x.href ? (
+              <Link href={x.href} className="font-medium underline">
+                {x.title}
+              </Link>
+            ) : (
+              <span className="font-medium">{x.title}</span>
+            )}
+            <span className="block text-ink-muted">{x.note}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
