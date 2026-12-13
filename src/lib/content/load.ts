@@ -534,7 +534,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
 /**
  * An entity with no portrait of its own shows its stand-in medallion
  * (PLACEHOLDER_KINDS): objects an artifact, themes a concept, people and
- * places the one they name. Stand-ins still awaiting Rob's review show
+ * places the one they name (or the take they chose, standInTake). Stand-ins still awaiting Rob's review show
  * while drafts do (SHOW_DRAFTS).
  */
 /**
@@ -567,7 +567,7 @@ function fillPlaceholders(content: Content, faces: Map<string, string>) {
           ? "concept"
           : undefined);
     if (!kind || !ready.has(`placeholder-${kind}`)) continue;
-    const face = faces.get(`${e.kind}:${e.id}`);
+    const face = e.standInTake ?? faces.get(`${e.kind}:${e.id}`);
     e.portrait =
       face && ready.has(face) ? face : standInTake(`placeholder-${kind}`, e.id);
   }

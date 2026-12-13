@@ -4,8 +4,10 @@ import { SHOW_DRAFTS } from "./drafts";
 import {
   LABEL_SKETCHES,
   LABEL_STAND_INS,
+  LABEL_TAKES,
   NAME_SKETCHES,
   NAME_STAND_INS,
+  NAME_TAKES,
 } from "./speaker-stand-ins";
 import { GOD_LABEL } from "./speech-tags";
 
@@ -85,8 +87,9 @@ export function standIn(
 }
 
 /**
- * A painting's own sketch (its `sketch` id), or undefined while it is missing
- * or awaiting review with drafts hidden; the generic stand-in shows then.
+ * A painting's own sketch (its `sketch` id), or any portrait id chosen by
+ * hand, or undefined while it is missing or awaiting review with drafts
+ * hidden; the generic stand-in shows then.
  */
 export function namedSketch(id: string | undefined): string | undefined {
   const p = id && portraits.get(id);
@@ -118,6 +121,7 @@ export function standInTake(id: string, seed: string): string {
  * 2026-12-09: "like an artist trying out options").
  */
 export const TAKE_LETTERS = ["b", "c", "d", "e", "f", "g", "h"] as const;
+export type TakeLetter = (typeof TAKE_LETTERS)[number];
 
 /** The sections of the generated art page a portrait can sit in. */
 export type PortraitShelf =
@@ -363,23 +367,35 @@ export function speakerStandInKind(
 
 /**
  * The portrait a speaker named only by a label wears: their own sketch
- * ("Abraham", "Paul"), else the stand-in for their kind; undefined for God.
+ * ("Abraham", "Paul"), else the take chosen for them (LABEL_TAKES), else the
+ * stand-in for their kind; undefined for God.
  */
 export function speakerPortrait(label: string, book: string) {
+  const take = LABEL_TAKES[label];
   return (
     namedSketch(LABEL_SKETCHES[label]) ??
+    namedSketch(
+      typeof take === "object"
+        ? NT_BOOKS.has(book)
+          ? take.nt
+          : take.ot
+        : take,
+    ) ??
     standIn(speakerStandInKind(label, book))
   );
 }
 
 /**
  * The portrait a name from the Bible's name index wears (one with no page of
- * ours linked): a sketch of their own where there is one, else the stand-in
- * for their kind, seeded by their id so they keep the same take.
+ * ours linked): a sketch of their own where there is one, else the take
+ * chosen for them (NAME_TAKES), else the stand-in for their kind, seeded by
+ * their id so they keep the same take.
  */
 export function namePortrait(e: Parameters<typeof nameStandInKind>[0]) {
   return (
-    namedSketch(NAME_SKETCHES[e.id ?? ""]) ?? standIn(nameStandInKind(e), e.id)
+    namedSketch(NAME_SKETCHES[e.id ?? ""]) ??
+    namedSketch(NAME_TAKES[e.id ?? ""]) ??
+    standIn(nameStandInKind(e), e.id)
   );
 }
 

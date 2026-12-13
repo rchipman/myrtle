@@ -263,6 +263,7 @@ export const PLACEHOLDER_KINDS = [
   "artifact-altar",
   "artifact-harvest",
   "concept",
+  "fire",
   "place-patriarchs",
   "place-israel",
   "place-exile",
@@ -294,7 +295,7 @@ export const PLACEHOLDER_KINDS = [
   "place-greco-roman-small",
   "place-greco-roman-medium",
   "place-greco-roman-large",
-  // the "needs a new sketch" list on /design/portraits (2026-12-12)
+  // stand-ins added where none we had fitted (2026-12-12)
   "high-priest-old",
   "king-philistine",
   "desert-chief",
@@ -336,6 +337,12 @@ const entityBase = {
   portrait: Id.optional(), // id in content/art/portraits.json
   /** Which stand-in medallion to show while there is no portrait. */
   placeholder: z.enum(PLACEHOLDER_KINDS).optional(),
+  /**
+   * The one take of that stand-in to wear (a portrait id, such as
+   * "placeholder-man-b"), chosen by eye (Rob, 2026-12-12). npm run
+   * art:stand-ins keeps it and spreads everyone else around it.
+   */
+  standInTake: Id.optional(),
   claims: z.array(Claim).default([]),
   /**
    * When the scholarly rigor pass last read this entry against its sources

@@ -289,6 +289,12 @@ export function validate(
         "placeholder",
         `say which stand-in medallion shows until there is a portrait: one of ${PLACEHOLDER_KINDS.join(", ")}`,
       );
+  for (const e of content.entities)
+    if (
+      e.standInTake &&
+      !content.portraits.some((p) => p.placeholder && p.id === e.standInTake)
+    )
+      err(e.file, "standInTake", `no stand-in portrait "${e.standInTake}"`);
 
   // ---- hero scenes
   for (const s of content.scenes) {

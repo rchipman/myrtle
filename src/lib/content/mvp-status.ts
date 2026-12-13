@@ -934,13 +934,6 @@ export const DESIGN_MOCKS: {
     made: "2026-12-11",
   },
   {
-    title: "Cast portraits",
-    href: "/design/portraits",
-    status: "draft",
-    note: "Flag the faces that look wrong",
-    made: "2026-12-11",
-  },
-  {
     title: "Music under each chapter",
     href: "/design/sound-beds",
     status: "draft",
@@ -1101,12 +1094,6 @@ export function reviews(): Review[] {
       state: `${kept} of ${placed.toLocaleString()} chapters kept`,
     },
     {
-      title: "Cast portraits",
-      href: "/design/portraits",
-      decide: "Flag the faces that look wrong.",
-      state: "Waiting on you",
-    },
-    {
       title: "Key-idea check findings",
       href: "https://github.com/rchipman/myrtle/pull/2",
       decide: "Read the scripture and sources findings; keep, fix or close.",
@@ -1185,6 +1172,12 @@ export const RECENT: readonly {
   title: string;
   summary: string;
 }[] = [
+  {
+    date: "2026-12-12",
+    title: "Cast portraits settled",
+    summary:
+      "Rob went through the 21 portraits Claude was least sure of and agreed its picks: Barabbas now looks like a rough rebel, Diotrephes a plain church leader, and the ear, eye, foot and head of 1 Corinthians 12 a group, one body. With them go the 203 other suggested swaps, 55 people and 148 speakers who wear a better stand-in we already had. The portrait picker is retired. All draft.",
+  },
   {
     date: "2026-12-12",
     title: "Four Gospels, one life",

@@ -809,6 +809,23 @@
       "notes": "Stand-in medallion. Fields and village life: sheaves, a sickle, a winnowing fork, sandals."
     },
     {
+      "id": "placeholder-fire",
+      "entity": "theme:placeholder-fire",
+      "kind": "theme",
+      "source": "docs/art/reference/placeholder-fire-v1.png",
+      "accent": "#D9772B",
+      "accentName": "flame orange",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "scale": 1.5,
+      "model": "flash",
+      "review": "pending",
+      "placeholder": true,
+      "notes": "Stand-in medallion, draft. A crop of the burning bush from our own Flash sketch for the Exodus path (public/art/paths/sketch/the-burning-bush.webp), no one in it. Worn by the fire that never says 'Enough!' (Proverbs 30:16)."
+    },
+    {
       "id": "placeholder-concept",
       "entity": "theme:placeholder-concept",
       "kind": "theme",
