@@ -867,7 +867,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       return {
         id: "reflections",
         title: "Guided reflections for every chapter, book and path",
-        done: "2 or 3 questions at the end of each chapter, 4 to 6 per book, and a Notice question in each path session, with no right answers. They climb from Notice (what the text says) to Wonder (why it says it so) to Weigh (what it means, where readers disagree), and the last may turn to the reader's own life. Answers save to the Journal, and a later read can add a new answer beside the old one.",
+        done: "2 or 3 questions at the end of each chapter, 4 to 6 per book, and a Notice question in each path session, with no right answers. They climb from Notice (what the text says) to Wonder (why it says it so) to Weigh (what it means, where readers disagree), and every set ends with a personal spiritual question. Answers save to the Journal, and a later read can add a new answer beside the old one.",
         n: chapters,
         of: BOOKS.reduce((s, b) => s + b.chapters, 0),
         detail: `Rob, 2026-12-13. Chapters so far; books ${books} of ${BOOKS.length}. Written by Opus a book at a time in quiz order, marked draft. Never gates an award. Saving needs the Journal (row 9)`,
