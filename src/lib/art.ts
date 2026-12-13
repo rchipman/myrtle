@@ -123,6 +123,120 @@ export function standInTake(id: string, seed: string): string {
 export const TAKE_LETTERS = ["b", "c", "d", "e", "f", "g", "h"] as const;
 export type TakeLetter = (typeof TAKE_LETTERS)[number];
 
+/**
+ * Kinds that may lend each other a medallion, so no two people in one book
+ * or one chapter need share a face (Rob, 2026-12-12). Used by the solver
+ * (scripts/art/assign-stand-ins.ts) and by each chapter's scene (sceneTakes).
+ */
+export const STAND_IN_SIBLINGS: Record<string, string[]> = {
+  king: ["king-old", "king-young"],
+  "king-old": ["king", "king-young"],
+  "king-young": ["king", "king-old", "young-man"],
+  "king-foreign": ["babylonian", "king-philistine"],
+  babylonian: ["king-foreign", "official", "pharaoh"],
+  egyptian: ["pharaoh"],
+  pharaoh: ["egyptian"],
+  "king-herodian": ["king-foreign", "roman"],
+  roman: ["official", "king-herodian"],
+  official: ["babylonian", "elder"],
+  soldier: ["commander"],
+  commander: ["soldier"],
+  priest: ["high-priest-old", "elder", "prophet"],
+  "high-priest-old": ["priest", "elder"],
+  prophet: ["elder", "priest"],
+  elder: ["man-patriarchs", "prophet"],
+  man: ["man-patriarchs", "farmer", "shepherds"],
+  "man-patriarchs": ["man", "elder", "farmer"],
+  "young-man": ["man"],
+  woman: ["woman-young", "woman-patriarchs", "woman-old"],
+  "woman-young": ["woman", "woman-patriarchs"],
+  "woman-wealthy": ["woman-first-century", "woman"],
+  queen: ["woman-wealthy", "woman-persian", "woman-egyptian"],
+  greek: ["man-first-century", "disciple-old"],
+  "disciple-young": ["man-first-century", "greek"],
+  "disciple-old": ["man-first-century", "greek"],
+  boy: ["boy-patriarchs", "boy-first-century"],
+  crowd: ["group-israelite", "group-israelite-men", "group-israelite-women"],
+  "group-israelite": ["crowd", "group-israelite-men", "group-patriarchs-men"],
+  "group-israelite-men": [
+    "group-israelite",
+    "crowd",
+    "group-patriarchs-men",
+    "group-officials",
+  ],
+  "group-israelite-women": ["group-israelite", "crowd"],
+  "crowd-first-century": [
+    "group-first-century",
+    "group-first-century-men",
+    "group-first-century-women",
+  ],
+  "group-first-century": [
+    "crowd-first-century",
+    "group-first-century-men",
+    "group-greco-roman",
+  ],
+  "group-first-century-men": [
+    "group-first-century",
+    "crowd-first-century",
+    "group-greco-roman",
+    "group-pharisees",
+  ],
+  "group-greco-roman": ["group-first-century", "group-first-century-men"],
+  "group-pharisees": ["sanhedrin", "group-first-century-men", "group-priests"],
+  sanhedrin: ["group-pharisees", "group-priests"],
+  "group-priests": ["group-prophets", "sanhedrin"],
+  "group-prophets": ["group-priests"],
+  "group-foreign-men": [
+    "group-sea-peoples",
+    "group-canaanite",
+    "group-mesopotamian",
+  ],
+  "group-sea-peoples": ["group-foreign-men", "group-canaanite"],
+  "group-canaanite": ["group-foreign-men", "group-sea-peoples"],
+  "group-egyptian": ["group-foreign-men", "group-court-men"],
+  "group-mesopotamian": ["group-court-men", "group-foreign-men"],
+  "group-court-men": ["group-officials", "group-mesopotamian"],
+  "group-officials": ["group-court-men", "group-israelite-men"],
+  "group-roman-soldiers": ["soldier-roman"],
+  "soldier-roman": ["group-roman-soldiers", "roman"],
+  "man-first-century": ["disciple-old", "greek", "pharisee"],
+  "woman-first-century": ["woman-wealthy", "prophetess"],
+  farmer: ["man", "man-patriarchs", "shepherds"],
+  "desert-chief": ["king-foreign", "group-desert"],
+  "group-patriarchs-men": ["group-israelite-men", "shepherds"],
+  "woman-patriarchs": ["woman", "woman-old"],
+  "woman-old": ["woman", "woman-patriarchs"],
+  "group-nations": ["group-foreign-men", "crowd"],
+  "city-woman": ["woman-young", "woman"],
+  "artifact-scroll": ["artifact"],
+  artifact: ["artifact-scroll"],
+};
+
+/** A stand-in face's kind: "placeholder-king-young-b" is "king-young". */
+export const standInKindOf = (face: string) =>
+  face.replace(/^placeholder-/, "").replace(/-[b-h]$/, "");
+
+/**
+ * The faces a stand-in may change to when someone else in the same scene
+ * already wears it: the other takes of its kind, then its siblings' takes.
+ */
+export function sceneTakes(face: string): string[] {
+  const ok = (id: string) => {
+    const p = portraits.get(id);
+    return !!p && (p.review === "approved" || SHOW_DRAFTS);
+  };
+  const takesOf = (kind: string) =>
+    [
+      `placeholder-${kind}`,
+      ...TAKE_LETTERS.map((l) => `placeholder-${kind}-${l}`),
+    ].filter(ok);
+  const kind = standInKindOf(face);
+  return [
+    ...takesOf(kind),
+    ...(STAND_IN_SIBLINGS[kind] ?? []).flatMap(takesOf),
+  ].filter((f) => f !== face);
+}
+
 /** The sections of the generated art page a portrait can sit in. */
 export type PortraitShelf =
   | "portraits"

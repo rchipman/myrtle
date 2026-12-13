@@ -8,7 +8,9 @@
  * only chooses among that kind's takes (placeholder-<kind> and
  * placeholder-<kind>-b to -h), plus, at a small cost, a close sibling kind (a plain
  * king may wear the old or young king). An entity with a `standInTake` keeps
- * that take, and the rest are chosen around it.
+ * that take unless keeping it would repeat a face in its book; then it may
+ * move to another take of its kind, or a sibling's, at a cost. Each chapter
+ * counts as a cast as well, so two of ours in one scene never match.
  *
  * Writes content/art/stand-in-faces.json, keyed "person:<id>" and
  * "place:<id>", which load.ts reads. Run it again after casts change:
@@ -18,20 +20,22 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { getContent, visibleBooks } from "../../src/lib/content/site-content";
 import { openBook } from "../../src/lib/content/shelf";
-import { TAKE_LETTERS } from "../../src/lib/art";
+import { STAND_IN_SIBLINGS, TAKE_LETTERS } from "../../src/lib/art";
+import { BOOKS } from "../../src/lib/bible/books";
+import { chapterNames, nameLinks } from "../../src/lib/bible/names";
+import { isVisible } from "../../src/lib/content/load";
+import type { SpeechFile } from "../../src/lib/speech-tags";
 
 const TOP = { person: 8, place: 6 } as const;
 const W_TOP = 100; // a repeat among the key players or places
-const W_CAST = 1; // a repeat further down a cast
+const W_CAST = 60; // a repeat further down a cast (Rob, 2026-12-12: no shared face in one book)
+const W_PIN = 40; // a take chosen by eye moving to another take of its kind
 const W_LOAD = 0.05; // per medallion, times its use count squared
 const W_BORROW = 3; // wearing a sibling kind's medallion
 const W_MOVE = 10; // leaving the face the last run gave: only a key clash moves one
 
 /** Kinds that may borrow a sibling's medallion when their own run out. */
-const SIBLINGS: Record<string, string[]> = {
-  king: ["king-old", "king-young"],
-  soldier: ["commander"],
-};
+const SIBLINGS = STAND_IN_SIBLINGS;
 
 const content = getContent();
 const ready = new Set(
@@ -49,9 +53,22 @@ const options = new Map<string, Option[]>();
 for (const e of content.entities) {
   if ((e.kind !== "person" && e.kind !== "place") || !e.placeholder) continue;
   if (e.portrait && !e.portrait.startsWith("placeholder-")) continue;
-  // a take chosen by eye (the entity's standInTake) stays put
+  // a take chosen by eye (the entity's standInTake) stays put, unless it
+  // would share a face with someone else in the same book: then it may
+  // move to another take of the same kind
   if (e.standInTake && ready.has(e.standInTake)) {
-    options.set(`${e.kind}:${e.id}`, [{ face: e.standInTake, cost: 0 }]);
+    const kind = e.standInTake
+      .replace(/^placeholder-/, "")
+      .replace(/-[b-h]$/, "");
+    options.set(`${e.kind}:${e.id}`, [
+      { face: e.standInTake, cost: 0 },
+      ...takes(kind)
+        .filter((face) => face !== e.standInTake)
+        .map((face) => ({ face, cost: W_PIN })),
+      ...(SIBLINGS[kind] ?? []).flatMap((k) =>
+        takes(k).map((face) => ({ face, cost: W_PIN + W_BORROW })),
+      ),
+    ]);
     continue;
   }
   const own = takes(e.placeholder).map((face) => ({ face, cost: 0 }));
@@ -86,6 +103,53 @@ const casts: Cast[] = visibleBooks().flatMap((b) => {
     };
   });
 });
+// Each chapter is a scene too: our people who speak or are named in it
+// never share a face there (Rob, 2026-12-12: "definitely not in the same
+// scenes"). Names and labels with no page of ours are kept apart per
+// chapter as the page is built (sceneFaces in bible-chapter.ts).
+const links = nameLinks();
+const ourKey = new Map<string, string>();
+for (const e of content.entities)
+  if (e.kind === "person" && isVisible(e) && links[e.id])
+    ourKey.set(links[e.id], `person:${e.id}`);
+const ourFace = new Map(
+  content.entities.map((e) => [`${e.kind}:${e.id}`, e.portrait ?? ""]),
+);
+const SCENE_LIST = 12; // more of ours named than this is a list, not a scene
+for (const b of BOOKS)
+  for (let ch = 1; ch <= b.chapters; ch++) {
+    const ours = (ids: Iterable<string>) => [
+      ...new Set([...ids].flatMap((id) => ourKey.get(id) ?? [])),
+    ];
+    const book = content.books.find((x) => x.osis === b.osis)?.id;
+    const file =
+      book && join(process.cwd(), "content/speech", book, `${ch}.json`);
+    const speakers =
+      file && existsSync(file)
+        ? ours(
+            (
+              JSON.parse(readFileSync(file, "utf8")) as SpeechFile
+            ).quotes.flatMap((q) => q.who ?? []),
+          )
+        : [];
+    const named = ours(Object.values(chapterNames(b.osis, ch)).flat());
+    const scene = (keys: string[], tag: string, key: boolean) => {
+      const members = keys.filter((k) => options.has(k));
+      if (!members.length || keys.length < 2) return;
+      casts.push({
+        label: `${b.osis} ${ch} ${tag}`,
+        members,
+        top: key ? new Set(members) : new Set(),
+        fixed: key
+          ? keys.filter((k) => !options.has(k)).map((k) => ourFace.get(k)!)
+          : [],
+      });
+    };
+    // who speaks in a chapter never matches; who is named in it, rarely
+    scene(speakers, "speakers", true);
+    const all = [...new Set([...speakers, ...named])];
+    if (all.length <= SCENE_LIST) scene(all, "scene", false);
+  }
 const castsOf = new Map<string, Cast[]>();
 for (const c of casts)
   for (const m of c.members) castsOf.set(m, [...(castsOf.get(m) ?? []), c]);
@@ -97,9 +161,17 @@ const last: Record<string, string> = existsSync(OUT)
   ? (JSON.parse(readFileSync(OUT, "utf8")) as { faces: Record<string, string> })
       .faces
   : {};
+const pinnedKeys = new Set(
+  content.entities
+    .filter((e) => e.standInTake && ready.has(e.standInTake))
+    .map((e) => `${e.kind}:${e.id}`),
+);
 const pick = new Map<string, Option>();
 for (const [key, opts] of options) {
-  const was = opts.find((o) => o.face === last[key]);
+  // a take chosen by eye starts from that take, whatever the last run did
+  const was = pinnedKeys.has(key)
+    ? opts[0]
+    : opts.find((o) => o.face === last[key]);
   if (was) {
     pick.set(key, was);
     continue;
@@ -136,7 +208,7 @@ function localCost(key: string) {
   return (
     (castsOf.get(key) ?? []).reduce((s, c) => s + castCost(c), 0) +
     o.cost +
-    (last[key] && o.face !== last[key] ? W_MOVE : 0) +
+    (!pinnedKeys.has(key) && last[key] && o.face !== last[key] ? W_MOVE : 0) +
     W_LOAD * (n * n - (n - 1) * (n - 1))
   );
 }
@@ -147,9 +219,13 @@ function choose(key: string, o: Option) {
   pick.set(key, o);
 }
 
+// the unpinned move first, so a clash shifts them before a take chosen by eye
+const order = [...options].sort(
+  ([a], [b]) => Number(pinnedKeys.has(a)) - Number(pinnedKeys.has(b)),
+);
 for (let pass = 0; pass < 50; pass++) {
   let improved = false;
-  for (const [key, opts] of options) {
+  for (const [key, opts] of order) {
     const was = pick.get(key)!;
     let best = was;
     let bestCost = localCost(key);
@@ -181,7 +257,7 @@ writeFileSync(
   JSON.stringify(
     {
       $comment:
-        "Generated by npm run art:stand-ins (scripts/art/assign-stand-ins.ts): the stand-in medallion each person and place without art of its own wears, chosen so a book's key players and key places never share one. Rerun after casts change; do not edit by hand. To choose a take by eye, give the person or place a standInTake.",
+        "Generated by npm run art:stand-ins (scripts/art/assign-stand-ins.ts): the stand-in medallion each person and place without art of its own wears, chosen so no two people in one book or one chapter share one, nor a book's key places. Rerun after casts change; do not edit by hand. To choose a take by eye, give the person or place a standInTake.",
       faces,
     },
     null,

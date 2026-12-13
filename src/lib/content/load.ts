@@ -567,7 +567,7 @@ function fillPlaceholders(content: Content, faces: Map<string, string>) {
           ? "concept"
           : undefined);
     if (!kind || !ready.has(`placeholder-${kind}`)) continue;
-    const face = e.standInTake ?? faces.get(`${e.kind}:${e.id}`);
+    const face = faces.get(`${e.kind}:${e.id}`) ?? e.standInTake;
     e.portrait =
       face && ready.has(face) ? face : standInTake(`placeholder-${kind}`, e.id);
   }

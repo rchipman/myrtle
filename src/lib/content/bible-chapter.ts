@@ -25,7 +25,12 @@ import { isVisible } from "./load";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { atlasBookHref } from "@/lib/atlas-href";
 import { getContent, toEntityView } from "./site-content";
-import { namePortrait, speakerPortrait, stagePortrait } from "@/lib/art";
+import {
+  namePortrait,
+  sceneTakes,
+  speakerPortrait,
+  stagePortrait,
+} from "@/lib/art";
 import { chapterEra, featuredIn, nameWhere } from "./name-reach";
 import type { EraId } from "@/lib/story";
 import {
@@ -134,6 +139,91 @@ function spokenRanges(
   );
 }
 
+/** "a widow" and "the widow" are one speaker, and wear one face. */
+const sameLabel = (label: string) =>
+  label
+    .toLowerCase()
+    .replace(/[’']/g, "'")
+    .replace(/^(a|an|the|some of the|some of|some) /, "");
+
+const scenes = new Map<string, Map<string, string>>();
+/**
+ * The stand-in faces a chapter moves so no two people in it share one (Rob,
+ * 2026-12-12: "definitely not in the same scenes"). Our own people keep the
+ * face the book's cast gave them (the solver keeps those apart). Then names
+ * from the index and speakers named only by a label ("the crowd", "one
+ * member"), speakers first, each take the next free face of their kind or a
+ * sibling's. Keyed "n:<name id>" or "l:<label>"; only moved faces are in it.
+ */
+function sceneFaces(book: string, chapter: number): Map<string, string> {
+  const key = `${book}.${chapter}`;
+  const done = scenes.get(key);
+  if (done) return done;
+  const links = nameLinks();
+  const ours = new Map<string, string | undefined>();
+  const ourPlaces = new Set<string>();
+  for (const e of getContent().entities)
+    if (
+      (e.kind === "person" || e.kind === "place") &&
+      isVisible(e) &&
+      links[e.id]
+    ) {
+      ours.set(links[e.id], e.portrait);
+      if (e.kind === "place") ourPlaces.add(links[e.id]);
+    }
+  const order: { key: string; face?: string }[] = [];
+  const met = new Set<string>();
+  const meet = (key: string, face: () => string | undefined) => {
+    if (met.has(key)) return;
+    met.add(key);
+    order.push({ key, face: face() });
+  };
+  // a place counts when it speaks ("Philistia"), not when it is only named
+  const named = (id: string, speaks = false) => {
+    if (id === "lord" || id === "jesus") return;
+    if (ours.has(id)) {
+      if (speaks || !ourPlaces.has(id)) meet(`o:${id}`, () => ours.get(id));
+      return;
+    }
+    const e = nameEntry(id);
+    if (e && (speaks || e.kind !== "place"))
+      meet(`n:${id}`, () => namePortrait(e));
+  };
+  // speakers first, in the order they speak, then those only named
+  for (const q of tagged(book, chapter)?.quotes ?? [])
+    if (q.who) named(q.who, true);
+    else if (q.label)
+      meet(`l:${sameLabel(q.label)}`, () => speakerPortrait(q.label!, book));
+  const names = chapterNames(book, chapter);
+  for (const v of Object.keys(names).sort((a, b) => Number(a) - Number(b)))
+    for (const id of names[v]) named(id);
+  const worn = new Set(
+    order.filter((o) => o.key.startsWith("o:")).map((o) => o.face),
+  );
+  const moved = new Map<string, string>();
+  for (const o of order) {
+    if (o.key.startsWith("o:") || !o.face) continue;
+    let face = o.face;
+    if (face.startsWith("placeholder-") && worn.has(face))
+      face = sceneTakes(face).find((f) => !worn.has(f)) ?? face;
+    worn.add(face);
+    if (face !== o.face) moved.set(o.key, face);
+  }
+  scenes.set(key, moved);
+  return moved;
+}
+
+/** A name's view with its face for this chapter's scene (sceneFaces). */
+function inScene(
+  view: MentionView,
+  book: string,
+  chapter: number,
+): MentionView {
+  if (!view.key.startsWith("name-")) return view;
+  const face = sceneFaces(book, chapter).get(`n:${view.id}`);
+  return face ? { ...view, portrait: face } : view;
+}
+
 /** Each verse's speech: the BSB's own words of Jesus first, then the tags. */
 function chapterSpeech(
   translation: Translation,
@@ -176,7 +266,10 @@ function chapterSpeech(
       ...list.map((s) => {
         // a speaker named only by a label gets the sketch for their kind
         const p =
-          !s.who && s.speaker ? speakerPortrait(s.speaker, book) : undefined;
+          !s.who && s.speaker
+            ? (sceneFaces(book, chapter).get(`l:${sameLabel(s.speaker)}`) ??
+              speakerPortrait(s.speaker, book))
+            : undefined;
         return p ? { ...s, portrait: p } : s;
       }),
     ]);
@@ -232,7 +325,11 @@ export function chapterView(
       const e = nameEntry(p.id);
       if (!e) continue;
       const own = ours.has(e.id);
-      const base = staged(viewFor(e, ours), book, chapter, verse.v);
+      const base = inScene(
+        staged(viewFor(e, ours), book, chapter, verse.v),
+        book,
+        chapter,
+      );
       const featured = own ? featuredIn(base.kind, base.id) : [];
       const where = nameWhere(e.id, book, chapter);
       const view: MentionView = {
@@ -329,7 +426,11 @@ export function chapterVoices(
       const e = nameEntry(s.who);
       if (!e) continue;
       const mine = own(s.who);
-      const view = staged(mine ?? viewFor(e, new Map()), book, chapter, v);
+      const view = inScene(
+        staged(mine ?? viewFor(e, new Map()), book, chapter, v),
+        book,
+        chapter,
+      );
       speakers[s.who] = {
         name: view.name,
         kind: view.kind,
@@ -358,7 +459,11 @@ export function chapterSpeakers(
           }
           const e = nameEntry(s.who);
           if (!e) continue;
-          const view = staged(viewFor(e, ours), book, chapter, v.v);
+          const view = inScene(
+            staged(viewFor(e, ours), book, chapter, v.v),
+            book,
+            chapter,
+          );
           out[s.who] = {
             name: view.name,
             kind: view.kind,

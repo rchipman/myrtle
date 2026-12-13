@@ -6,7 +6,7 @@ import { Flower } from "@/components/myrtle/brand";
  * myrtle flower, always, same with jesus"): a ring in the gold of their
  * words, and the gilt myrtle flower set at its top centre, on the ring.
  */
-export const DIVINE_IDS = new Set(["jesus"]);
+export const DIVINE_IDS = new Set(["jesus", "god-mark"]);
 
 /** The gold ring's width for a medallion `size` across. */
 export function divineRing(size: number) {

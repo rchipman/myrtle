@@ -809,6 +809,22 @@
       "notes": "Stand-in medallion. Fields and village life: sheaves, a sickle, a winnowing fork, sandals."
     },
     {
+      "id": "god-mark",
+      "entity": "person:lord",
+      "kind": "person",
+      "source": "docs/art/reference/god-mark-v1.png",
+      "accent": "#C9A227",
+      "accentName": "burnished gold",
+      "focus": [
+        0.45,
+        0.45
+      ],
+      "scale": 2.2,
+      "model": "pro",
+      "review": "approved",
+      "notes": "God's mark, the hand reaching from the clouds (Rob chose it 2026-12-07; same art as public/art/marks/god-hand.webp). The LORD wears it wherever a portrait would sit (Rob, 2026-12-12). Never a face or a figure."
+    },
+    {
       "id": "placeholder-fire",
       "entity": "theme:placeholder-fire",
       "kind": "theme",

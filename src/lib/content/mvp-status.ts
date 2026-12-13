@@ -1174,6 +1174,12 @@ export const RECENT: readonly {
 }[] = [
   {
     date: "2026-12-12",
+    title: "No shared faces in a book or a scene",
+    summary:
+      "Stand-in faces may repeat across the Bible, but not inside one book's cast, and never among the people who speak in the same chapter. Shadrach, Meshach and Abednego now each have their own face. Book repeats went from 80 to 27 and speaker repeats in a chapter from 311 to 45; the rest need new stand-in takes (angels, kings, priests, Babylonians, crowds). The LORD's own page now shows God's mark, the hand, never a face. Draft.",
+  },
+  {
+    date: "2026-12-12",
     title: "Cast portraits settled",
     summary:
       "Rob went through the 21 portraits Claude was least sure of and agreed its picks: Barabbas now looks like a rough rebel, Diotrephes a plain church leader, and the ear, eye, foot and head of 1 Corinthians 12 a group, one body. With them go the 203 other suggested swaps, 55 people and 148 speakers who wear a better stand-in we already had. The portrait picker is retired. All draft.",
