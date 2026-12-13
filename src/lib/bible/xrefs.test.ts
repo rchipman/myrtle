@@ -42,3 +42,28 @@ describe("chapter cross-references", () => {
     expect(t).toBe("In the beginning God created…");
   });
 });
+
+describe("a pair's echoes", () => {
+  it("lists each verse of one book that links into another, in order", async () => {
+    const { pairEchoes } = await import("./xrefs");
+    const rows = pairEchoes("Gen", "Rom");
+    expect(rows.length).toBeGreaterThan(5);
+    const keys = rows.map((r) => r.from.chapter * 1000 + r.from.verse);
+    expect(keys).toEqual([...keys].sort((a, b) => a - b));
+    for (const r of rows) {
+      expect(r.from.label.startsWith("Genesis ")).toBe(true);
+      expect(r.from.text.length).toBeGreaterThan(0);
+      const votes = r.links.map((l) => l.votes);
+      expect(votes).toEqual([...votes].sort((a, b) => b - a));
+      for (const l of r.links) {
+        expect(l.label.startsWith("Romans ")).toBe(true);
+        expect(l.verses.length).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it("is empty for a pair with no links", async () => {
+    const { pairEchoes } = await import("./xrefs");
+    expect(pairEchoes("Gen", "Nope")).toEqual([]);
+  });
+});

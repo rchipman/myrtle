@@ -209,12 +209,16 @@ const ECHO_NOTE = (
   </>
 );
 
-const bookRows = (list: Array<{ osis: string; count: number }>): Row[] =>
+/** `href` leads each row somewhere other than the book's own page. */
+const bookRows = (
+  list: Array<{ osis: string; count: number }>,
+  href: (osis: string) => string | undefined = bookPage,
+): Row[] =>
   list.map((b) => ({
     label: bookName(b.osis),
     value: n(b.count),
     count: b.count,
-    href: bookPage(b.osis),
+    href: href(b.osis),
     book: {
       osis: b.osis,
       name: bookName(b.osis),
@@ -226,13 +230,23 @@ const bookRows = (list: Array<{ osis: string; count: number }>): Row[] =>
 
 export function BookEchoes({
   echoes: e,
+  osis,
   nt,
 }: {
   echoes: BookTally["echoes"];
+  osis: string;
   nt: boolean;
 }) {
   if (e.total === 0) return null;
   const same = nt ? e.nt : e.ot;
+  const from = BOOK_BY_OSIS.get(osis);
+  // each book opens the two books' linked verses side by side (Rob, 2026-12-13)
+  const pairPage = (to: string) => {
+    const b = BOOK_BY_OSIS.get(to);
+    return from && b
+      ? `/read/${bookSlug(from)}/echoes/${bookSlug(b)}`
+      : undefined;
+  };
   return (
     <div className="mt-(--space-7)">
       <Heading>Echoes in other books</Heading>
@@ -246,7 +260,11 @@ export function BookEchoes({
       </p>
       <div className="mt-(--space-4)">
         <BarList
-          list={{ title: "Linked most", rows: bookRows(e.books), wide: true }}
+          list={{
+            title: "Linked most",
+            rows: bookRows(e.books, pairPage),
+            wide: true,
+          }}
         />
       </div>
     </div>

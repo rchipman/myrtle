@@ -9,7 +9,7 @@ import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { bibleHref } from "./bible-href";
-import { formatRef, parseRef } from "./reference";
+import { expandRef, formatRef, parseRef } from "./reference";
 import { getVerse } from "./text";
 
 type BookXrefs = Record<string, Array<[string, number]>>;
@@ -97,4 +97,74 @@ export function chapterXrefs(
     });
   }
   return out.sort((a, b) => a.from - b.from || a.label.localeCompare(b.label));
+}
+
+export type EchoVerse = { chapter: number; verse: number; text: string };
+
+export type EchoPassage = {
+  /** "Romans 4:16–17" */
+  label: string;
+  href: string;
+  votes: number;
+  /** Every verse of the passage; a verse the BSB leaves out has empty text. */
+  verses: EchoVerse[];
+};
+
+export type EchoRow = {
+  /** The verse of `from` the links start from. */
+  from: EchoVerse & { label: string; href: string };
+  /** Its links into `to`, the most voted first. */
+  links: EchoPassage[];
+};
+
+/** Every verse of a parsed passage, with its BSB text. */
+const passageVerses = (ref: NonNullable<ReturnType<typeof parseRef>>) =>
+  expandRef(ref).map((v) => {
+    const got = getVerse("BSB", v);
+    return {
+      chapter: v.chapter,
+      verse: v.verse,
+      text: got && !got.omitted ? got.text : "",
+    };
+  });
+
+/**
+ * Each verse of book `from` that links into book `to`, in the order of
+ * `from`, with all its links there (the pair's "echoes" page). Only `from`'s
+ * own list is read, so the count matches the "Linked most" bars on its page.
+ */
+export function pairEchoes(from: string, to: string): EchoRow[] {
+  const rows: EchoRow[] = [];
+  for (const [key, links] of Object.entries(bookXrefs(from))) {
+    const [chapter, verse] = key.split(".").map(Number);
+    const found: EchoPassage[] = [];
+    for (const [target, votes] of links) {
+      if (target.split(".")[0] !== to) continue;
+      const ref = parseRef(toRef(target));
+      const start = ref?.ranges[0]?.start;
+      if (!ref || !start) continue;
+      found.push({
+        label: formatRef(ref),
+        href: `${bibleHref(start.book, start.chapter)}#bsb-v${start.verse}`,
+        votes,
+        verses: passageVerses(ref),
+      });
+    }
+    if (found.length === 0) continue;
+    found.sort((a, b) => b.votes - a.votes);
+    const text = getVerse("BSB", { book: from, chapter, verse });
+    rows.push({
+      from: {
+        chapter,
+        verse,
+        text: text && !text.omitted ? text.text : "",
+        label: formatRef(`${from}.${chapter}.${verse}`),
+        href: `${bibleHref(from, chapter)}#bsb-v${verse}`,
+      },
+      links: found,
+    });
+  }
+  return rows.sort(
+    (a, b) => a.from.chapter - b.from.chapter || a.from.verse - b.from.verse,
+  );
 }

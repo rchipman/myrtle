@@ -1902,6 +1902,8 @@ html[data-atlas-cinema] .cinema-show {
 }
 /* The trail map in full screen sits inside the page's isolated layer, so the
    Continue pill below would show over it: it steps aside (trail-map.tsx). */
+html[data-trail-still] [data-trail-ui],
+html[data-trail-still] .maplibregl-ctrl-attrib,
 html[data-trail-full] .continue-dock {
   display: none;
 }

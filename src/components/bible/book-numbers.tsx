@@ -357,6 +357,7 @@ export function BookNumbers({
           <PlaceTrail trail={tally.trail} osis={osis} />
           <BookEchoes
             echoes={tally.echoes}
+            osis={osis}
             nt={BOOK_BY_OSIS.get(osis)?.testament === "NT"}
           />
         </>

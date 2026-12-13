@@ -18,6 +18,7 @@ import { BookJump } from "@/components/myrtle/book-jump";
 import { EraAtlas } from "@/components/eras/era-atlas";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { TrailMap } from "@/components/bible/trail-map";
+import { trailStill } from "@/lib/trail-stills";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { atlasPlaces } from "@/lib/atlas";
 import { BORDER_YEARS } from "@/lib/borders";
@@ -456,15 +457,16 @@ export default async function BookOverviewPage({
             <>
               <p className="mt-1 max-w-prose type-ui-caption text-ink-muted">
                 Where the story moves: the place each chapter names most, in
-                order, with why it moves there and what happens. Step through,
-                or tap a place below to jump to it. Named is not always where
-                the story stands. <DraftBadge className="ml-1" />
+                order, with why it moves there and what happens. Walk it in full
+                screen, one stop at a time. Named is not always where the story
+                stands. <DraftBadge className="ml-1" />
               </p>
               <TrailMap
                 stops={walk}
                 era={eraId}
                 year={BORDER_YEARS[eraId]}
                 atlasHref={`/atlas?era=${eraId}`}
+                still={trailStill(book.id)}
               />
             </>
           ) : (
