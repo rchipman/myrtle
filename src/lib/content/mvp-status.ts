@@ -855,6 +855,24 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         detail: `Map live on era and book pages. Sheets written, of the ${shown.length} shown; powers on the maps: ${shown.filter((e) => e.power).length}. Marked draft, checked in the rigor pass (Rob, 2026-12-12)`,
       };
     })(),
+    (() => {
+      // content/reflections/{book}/{chapter}.json and content/reflections/{book}/book.json (planned)
+      const chapters = BOOKS.reduce(
+        (s, b) => s + chapterFiles("content/reflections", bookSlug(b)).size,
+        0,
+      );
+      const books = BOOKS.filter((b) =>
+        existsSync(at("content/reflections", bookSlug(b), "book.json")),
+      ).length;
+      return {
+        id: "reflections",
+        title: "Guided reflections for every chapter, book and path",
+        done: "2 or 3 questions at the end of each chapter, 4 to 6 per book, and a Notice question in each path session, with no right answers. They climb from Notice (what the text says) to Wonder (why it says it so) to Weigh (what it means, where readers disagree), and the last may turn to the reader's own life. Answers save to the Journal, and a later read can add a new answer beside the old one.",
+        n: chapters,
+        of: BOOKS.reduce((s, b) => s + b.chapters, 0),
+        detail: `Rob, 2026-12-13. Chapters so far; books ${books} of ${BOOKS.length}. Written by Opus a book at a time in quiz order, marked draft. Never gates an award. Saving needs the Journal (row 9)`,
+      };
+    })(),
   ];
 }
 
