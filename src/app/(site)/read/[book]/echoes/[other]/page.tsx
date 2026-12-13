@@ -208,8 +208,8 @@ function SwapBook({
   };
   return (
     <details className="group/swap relative">
-      <summary className="inline-flex h-8 cursor-pointer list-none items-center gap-1.5 rounded-full border border-rule bg-surface-raised px-3 font-sans text-xs font-medium text-ink-muted hover:text-ink select-none hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus [&::-webkit-details-marker]:hidden">
-        Swap book
+      <summary className="inline-flex h-8 cursor-pointer list-none items-center gap-1.5 rounded-full border border-white/30 bg-surface-raised/90 px-2.5 font-sans text-xs font-medium text-ink shadow-raised backdrop-blur-sm hover:bg-surface-raised sm:px-3 select-none hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus [&::-webkit-details-marker]:hidden">
+        <span className="max-sm:sr-only">Swap book</span>
         <ChevronDown
           aria-hidden
           className="size-3.5 transition-transform group-open/swap:rotate-180"
@@ -246,61 +246,63 @@ function BookSide({
   const cover = id ? coverOf(id) : undefined;
   const era = getContent().books.find((b) => b.osis === osis)?.storyPlace as
     EraId | undefined;
-  const picture = (
-    /* the book's picture, and its leather cover from My Journey standing on it (Rob, 2026-12-13) */
-    <span className="relative block pb-(--space-6)">
-      <BookCover
-        cover={cover}
-        sizes="(min-width: 768px) 24rem, 45vw"
-        className="aspect-[3/2] w-full rounded-md transition-shadow group-hover:shadow-[0_0_0_1px_var(--rule-strong)]"
-      />
+  /*
+   * The name, its count and the swap sit in the foot of the picture over a
+   * soft dark glow, beside the leather book (Rob, 2026-12-13). The name's
+   * link stretches over the whole picture; the swap sits above it.
+   */
+  return (
+    <div className="group relative min-w-0 pb-(--space-6)">
+      <div className="relative">
+        <BookCover
+          cover={cover}
+          sizes="(min-width: 768px) 24rem, 45vw"
+          className="aspect-[3/2] w-full rounded-md transition-shadow group-hover:shadow-[0_0_0_1px_var(--rule-strong)]"
+        />
+        <span
+          aria-hidden
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-3/5 rounded-b-md bg-linear-to-t from-black/80 via-black/40 to-transparent"
+        />
+        <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-(--space-2) p-(--space-2) pl-[4.75rem] sm:p-(--space-3) sm:pl-[8.25rem]">
+          {id ? (
+            <Link
+              href={`/read/${id}`}
+              className="min-w-0 text-white [text-shadow:0_1px_10px_rgba(0,0,0,.85)] after:absolute after:inset-0 after:rounded-md focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-focus"
+            >
+              <span className="block truncate font-read text-read-1 leading-tight font-medium group-hover:underline group-hover:decoration-white/50 group-hover:underline-offset-4 sm:text-read-2">
+                {name}
+              </span>
+              <span className="block type-ui-caption text-white/80 tabular-nums">
+                {count}
+              </span>
+            </Link>
+          ) : (
+            <div className="min-w-0 text-white [text-shadow:0_1px_10px_rgba(0,0,0,.85)]">
+              <span className="block truncate font-read text-read-1 leading-tight font-medium sm:text-read-2">
+                {name}
+              </span>
+              <span className="block type-ui-caption text-white/80 tabular-nums">
+                {count}
+              </span>
+            </div>
+          )}
+          <div className="relative z-10 shrink-0">{swap}</div>
+        </div>
+      </div>
+      {/* the book's leather cover from My Journey, standing askew on its picture */}
       <span
-        className="absolute bottom-0 left-(--space-3) origin-bottom-left scale-75 transition-transform duration-300 group-hover:-translate-y-1 group-hover:rotate-0! sm:left-(--space-4) sm:scale-100 motion-reduce:transition-none"
+        className="pointer-events-none absolute bottom-0 left-(--space-2) origin-bottom-left scale-[.6] transition-transform duration-300 group-hover:-translate-y-1 group-hover:rotate-0! sm:left-(--space-4) sm:scale-100 motion-reduce:transition-none"
         style={{ rotate: `${tilt}deg` }}
       >
         <LeatherBook
           s={{ osis, name, era, genre: canonGenre(osis) }}
           read={1}
           of={2}
-          width={76}
+          width={96}
           ribbon={false}
           bare
         />
       </span>
-    </span>
-  );
-  const label = (
-    <>
-      <span className="block font-read text-read-2 leading-tight font-medium text-ink group-hover:underline group-hover:decoration-rule group-hover:underline-offset-4">
-        {name}
-      </span>
-      <span className="block type-ui-caption text-ink-muted tabular-nums">
-        {count}
-      </span>
-    </>
-  );
-  const LINK =
-    "group block min-w-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus";
-  return (
-    <div className="relative min-w-0">
-      {id ? (
-        <Link href={`/read/${id}`} tabIndex={-1} aria-hidden className={LINK}>
-          {picture}
-        </Link>
-      ) : (
-        picture
-      )}
-      {/* the name and its count, with the swap at the row's end, as a comparison page sets each column's head */}
-      <div className="mt-(--space-2) flex flex-wrap items-end justify-between gap-x-(--space-3) gap-y-(--space-2)">
-        {id ? (
-          <Link href={`/read/${id}`} className={LINK}>
-            {label}
-          </Link>
-        ) : (
-          <div className="min-w-0">{label}</div>
-        )}
-        {swap}
-      </div>
       {/* the link count rides the gutter, level with the middle of the pictures */}
       {badge && (
         <span className="pointer-events-none absolute inset-x-0 top-0 aspect-[3/2]">
@@ -416,7 +418,7 @@ export default async function EchoesPage({
                   href={flip}
                   aria-label={`Swap sides: ${other.name} and ${book.title}`}
                   title="Swap sides"
-                  className="pointer-events-auto absolute top-[calc(100%+var(--space-6)+var(--space-2))] right-0 z-10 grid size-9 translate-x-[calc(50%+var(--space-2))] place-items-center rounded-full border border-rule bg-surface-raised text-ink-muted hover:border-gilt hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus md:translate-x-[calc(50%+var(--space-3))]"
+                  className="pointer-events-auto absolute bottom-(--space-3) right-0 z-10 grid size-9 translate-x-[calc(50%+var(--space-2))] place-items-center rounded-full border border-rule bg-surface-raised text-ink-muted hover:border-gilt hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus md:translate-x-[calc(50%+var(--space-3))]"
                 >
                   <ArrowLeftRight aria-hidden className="size-4" />
                 </Link>
@@ -429,7 +431,7 @@ export default async function EchoesPage({
           osis={other.osis}
           name={other.name}
           count={`${new Set(rows.flatMap((r) => r.links.map((l) => l.label))).size} passages`}
-          tilt={3}
+          tilt={-4}
           swap={
             <SwapBook current={other.osis} picks={rightPicks} align="right" />
           }
