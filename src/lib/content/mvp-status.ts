@@ -535,6 +535,15 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         "Rob, 2026-12-13. Built: 46 large, 80 medium, 150 small pins on the Atlas; the small ones come back from zoom 6. Clustering not needed so far. docs/plans/atlas-pins.md",
     },
     {
+      id: "next-release",
+      title: "Next release: fast pages, and closing the nearly-done rows",
+      done: "Part A (fast pages, the last glossary entries, the missing spoken names, pin sizes on every map) and Part B (the 10th path, CC art at path stops, more Elsewhere sheets, the first 5 entity paths) on main.",
+      n: 0,
+      of: 8,
+      detail:
+        "Rob approved 2026-12-13. Items done, of 8. docs/plans/next-release.md",
+    },
+    {
       id: "glossary",
       title: "Glossary fully baked",
       done: "Every tagged person, place, object and idea has a full entry.",
