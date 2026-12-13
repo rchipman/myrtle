@@ -2,6 +2,7 @@ import Link from "@/components/myrtle/link";
 import { GodMark } from "@/components/myrtle/god-mark";
 import { BookCover, type CoverBook } from "@/components/progress/journey-row";
 import { Portrait } from "@/components/myrtle/portrait";
+import { ThemeMedallion } from "@/components/myrtle/theme-medallion";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { ToneNumbers } from "./tone-numbers";
 import {
@@ -38,12 +39,16 @@ export type Row = {
   href?: string;
   /** A book of the Bible: shown as a small leather cover. */
   book?: CoverBook;
+  /** An idea: shown as its theme medallion. */
+  theme?: string;
 };
 export type List = {
   title: string;
   note?: string;
   rows: Row[];
   faces?: boolean;
+  /** Places: each row's portrait as the whole painted medallion. */
+  medallions?: boolean;
   /** Fill a full-width section: two columns from sm, reading down. */
   wide?: boolean;
 };
@@ -137,6 +142,7 @@ export function BookNumbers({
             title: "Places named most",
             note: "Verses that name them.",
             rows: tallied(tally.places, n),
+            medallions: true,
           },
         ]
       : [
@@ -177,6 +183,7 @@ export function BookNumbers({
               value: n(d.count),
               count: d.count,
               href: `/glossary/theme-${d.key}`,
+              theme: d.key,
             })),
           },
         ]
@@ -373,6 +380,18 @@ export function BarList({ list: l }: { list: List }) {
             className="flex items-center gap-2.5"
           >
             {l.faces && <Face face={r.face} size={32} />}
+            {l.medallions &&
+              (r.face?.portrait ? (
+                <Portrait
+                  id={r.face.portrait}
+                  size={32}
+                  variant="medallion"
+                  alt=""
+                />
+              ) : (
+                <Face size={32} />
+              ))}
+            {r.theme && <ThemeMedallion id={r.theme} size={32} />}
             {r.book && (
               /* the book itself, small: begun, so in its own leather, with no ribbon or bar */
               <span

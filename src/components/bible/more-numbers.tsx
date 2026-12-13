@@ -15,6 +15,7 @@ import type { Acts } from "@/lib/bible/stats-core";
 import type { BibleTally, BookTally, Heard } from "@/lib/content/book-tally";
 import { BarList, n, pct, type Row } from "./book-numbers";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
+import { Portrait } from "@/components/myrtle/portrait";
 
 const ACT_TEXT: Record<Act, { label: string; how: string }> = {
   command: { label: "Commands", how: "“you shall”, “do not”, or a verb first" },
@@ -313,8 +314,18 @@ export function PlaceTrail({
             )}
             <Link
               href={bibleHref(osis, t.from)}
-              className="rounded-full border border-rule px-2.5 py-0.5 font-read text-read--1 text-ink hover:border-ink-muted"
+              className="inline-flex items-center gap-1.5 rounded-full border border-rule bg-surface-raised py-0.5 pr-2.5 pl-0.5 font-read text-read--1 text-ink hover:border-ink-muted"
             >
+              {t.portrait ? (
+                <Portrait
+                  id={t.portrait}
+                  size={26}
+                  variant="medallion"
+                  alt=""
+                />
+              ) : (
+                <span className="w-1" />
+              )}
               {t.name}{" "}
               <span className="font-sans text-xs text-ink-muted tabular-nums">
                 {span(t.from, t.to)}

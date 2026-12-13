@@ -27,6 +27,8 @@ import {
 } from "@/lib/bible/listener-core";
 import { isVisible } from "@/lib/content/load";
 import { getContent } from "@/lib/content/site-content";
+import { atlasSketches, land } from "@/lib/atlas";
+import { sceneKind } from "@/lib/scene-kind";
 
 export type Tally = {
   key: string;
@@ -56,7 +58,13 @@ export type BookTally = {
   /** The other books its cross-references point to most. */
   echoes: Echoes;
   /** The place each run of chapters names most, in order. */
-  trail: Array<{ from: number; to: number; key: string; name: string }>;
+  trail: Array<{
+    from: number;
+    to: number;
+    key: string;
+    name: string;
+    portrait?: string;
+  }>;
 };
 
 export type Heard = {
@@ -213,6 +221,7 @@ function trailOf(perChapter: Array<Map<string, number>>, osis: string) {
         from: i + 1,
         to: i + 1,
         key: best[0],
+        portrait: placeFace(best[0]),
         name: said ?? nameEntry(best[0])?.name ?? best[0],
       });
     }
@@ -249,6 +258,31 @@ function faceOf(indexId: string): string | undefined {
   const e = nameEntry(indexId);
   return e ? namePortrait(e) : undefined;
 }
+
+/** Name-index id → our own place entity, where we wrote one. */
+let ourPlaces: Map<string, { id: string; portrait?: string }> | undefined;
+
+/** A place's medallion, as the reader and the Atlas show it (Rob,
+ * 2026-12-13: "use the place medallions"): our painted portrait, else the
+ * index's, else the sketch for its kind of place. */
+function placeFace(indexId: string): string | undefined {
+  if (!ourPlaces) {
+    const links = nameLinks();
+    ourPlaces = new Map();
+    for (const e of getContent().entities)
+      if (isVisible(e) && e.kind === "place" && links[e.id])
+        ourPlaces.set(links[e.id], e);
+  }
+  const own = ourPlaces.get(indexId);
+  if (own?.portrait && getPortrait(own.portrait)) return own.portrait;
+  const e = nameEntry(indexId);
+  const named = e && namePortrait(e);
+  if (named) return named;
+  return atlasSketches()[sceneKind(land(own?.id ?? indexId), undefined)];
+}
+
+const withPlaceFaces = (t: Tally[]): Tally[] =>
+  t.map((p) => ({ ...p, portrait: placeFace(p.key) }));
 
 /** Counted by key, so two people who share a name stay apart. */
 function top(
@@ -392,7 +426,7 @@ export function bookTally(
     })),
     spokenWords,
     people: top(people, n, osis, true),
-    places: top(places, n, osis, false),
+    places: withPlaceFaces(top(places, n, osis, false)),
     concepts: conceptsUsed,
     listeners: heard(listeners, n),
     echoes: echoes(echoCounts(osis), n),
@@ -482,7 +516,7 @@ export function bibleTally(
     books: books.map(({ id, osis, name }) => ({ id, osis, name })),
     spokenWords,
     people: top(people, n, "", true),
-    places: top(places, n, "", false),
+    places: withPlaceFaces(top(places, n, "", false)),
     concepts: rankConcepts(said, n),
     listeners: heard(listeners, n),
     echoes: {

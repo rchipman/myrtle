@@ -94,6 +94,7 @@ export function BibleNumbers({
       title: "Places named most",
       note: "Verses that name them.",
       rows: tallied(t.places, n),
+      medallions: true,
     },
     {
       title: "Ideas it names most",
@@ -103,6 +104,7 @@ export function BibleNumbers({
         value: n(d.count),
         count: d.count,
         href: `/glossary/theme-${d.key}`,
+        theme: d.key,
       })),
     },
     {
