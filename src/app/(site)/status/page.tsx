@@ -480,10 +480,11 @@ export default async function Page({
         <>
           <section className="max-w-3xl space-y-3">
             <h2 className="text-sm font-semibold tracking-wide text-ink-muted uppercase">
-              Recent work on dev
+              Recent work
             </h2>
             <p className="text-sm text-ink-muted">
-              Merged to dev; on the live site once dev is merged to main.
+              Newest first. Each line says whether it is live or only on dev;
+              dev reaches the live site when it is merged to main.
             </p>
             <ol className="space-y-3 text-sm">
               {RECENT.map((a) => (

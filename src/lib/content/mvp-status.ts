@@ -1038,6 +1038,14 @@ export const BUILT = [
   "Read-along with music and scene sound",
   "Listen on Bible quotes",
   "Speaking poses in Watch mode",
+  "Paths as passports, with stamps and the path test's Scholar seal",
+  "Book awards: the Explorer stamp, Explorer plus and the Scholar seals",
+  "Key-idea decks and chapter quizzes for all 66 books",
+  "The Atlas, with eras, journeys and pins sized by importance",
+  "Era front doors and Elsewhere in the world",
+  "The glossary: people, places and words",
+  "Guided reflections and the Journal",
+  "Look it up (the mini reader)",
 ];
 
 /**
@@ -1090,7 +1098,7 @@ export const AUDIT: readonly {
     date: "2026-12-09",
     title: "Still open from the audit",
     summary:
-      "The glossary page was 4.1 MB; it now sends only the links each entry shows (3.3 MB, about 320 KB compressed, images lazy). the Atlas page carries 717 KB of place data; about 330 KB of script loads on every page; the 66 book paintings are 24 MB at 1800px wide (re-encoding saves under 2%; a smaller size for phones would save more, but image resizing is off on the Hobby plan). A full link and console crawl of every page is still to run. None of these breaks a page.",
+      "Updated 2026-12-13. Fixed since: the glossary page sends only the links each entry shows; the Atlas sends only what the map draws (its details load later); image resizing is back on with Pro, so pictures come at the size a phone needs. Still open: about 330 KB of script on every page (fast pages, step 6), and a full link and console crawl of every page. None of these breaks a page.",
   },
 ];
 
@@ -1363,6 +1371,10 @@ export const CLAUDE_TRACKING: readonly Ask[] = [
     why: "Once Rob has read Genesis and Ruth",
   },
   {
+    item: "The audit's last open item: a link and console crawl of every page",
+    why: "Before Part A ships",
+  },
+  {
     item: "Speed Insights stays on the free tier until launch; Plus ($10 a month) reconsidered for launch month",
   },
 ];
@@ -1377,6 +1389,48 @@ export const RECENT: readonly {
   title: string;
   summary: string;
 }[] = [
+  {
+    date: "2026-12-13",
+    title: "Next release planned; /status shows what is open",
+    summary:
+      "Rob approved the next release: Part A (fast pages, the last 38 glossary entries, the 71 missing spoken names, pin sizes on every map) and Part B (the 10th path, CC art at path stops, more Elsewhere sheets, the first 5 entity paths), in docs/plans/next-release.md. /status now opens with Needs Rob and Claude is tracking, and settled items fold into Completed. npm run build:main stops if /status was not updated for the release. On dev.",
+  },
+  {
+    date: "2026-12-13",
+    title: "Released to the live site",
+    summary:
+      "Everything on dev since 2026-12-11 (214 commits) went to main at a32ad038 and is live on myrtlebible.org: passports and path awards, the new award rules, guided reflection cards, the design consolidation, the speed work and skeletons, the sized Atlas pins, portraits for every speaker, the Elsewhere maps and more.",
+  },
+  {
+    date: "2026-12-13",
+    title: "Atlas pins sized by importance",
+    summary:
+      "Pins come in three sizes by how often Scripture names a place, raised by the key ideas it appears in: 46 large, 80 medium, 150 small. Zoomed out, the small pins step back until zoom 6, unless one is the focus or in the moment. Live.",
+  },
+  {
+    date: "2026-12-13",
+    title: "Loading skeletons on every page",
+    summary:
+      'Each kind of page draws its shape while it loads instead of a blank or "Loading…", so nothing jumps. Layout shift measured on the production build at phone size: /journey 0.007 (was 0.77), the Ruth test 0.007, the Atlas 0.054, Genesis 1 0.001. Live.',
+  },
+  {
+    date: "2026-12-13",
+    title: "Pictures and maps load for speed",
+    summary:
+      "The maps on book, era and place pages load only when the reader scrolls near them, and each page's first big picture is fetched first. Genesis now sends 1.4 MB on load instead of 3.4 MB. Links prefetch on hover or touch only. Live.",
+  },
+  {
+    date: "2026-12-13",
+    title: "Guided reflection cards",
+    summary:
+      "At the end of an arc or a book, a short set of questions, one card at a time; answers are dated in the Journal and count toward Explorer plus (20 words in one answer, or 75 across a book). Sets written for Genesis and Ruth; the rest wait on Rob's read. Live, draft.",
+  },
+  {
+    date: "2026-12-13",
+    title: "Design review, last pass",
+    summary:
+      "/design is current: one recipe each for buttons, switches, filter pills, progress bars, panels, headings, toasts, the close button and the draft badge, plus an Atlas pins specimen. The eyebrows mock is gone now its picks are live. Live.",
+  },
   {
     date: "2026-12-12",
     title: "The Bible by the numbers",
