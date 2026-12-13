@@ -9,6 +9,9 @@ import {
   type ReactNode,
 } from "react";
 
+import { BOOKS, bookSlug } from "@/lib/bible/books";
+import { LookItUp } from "@/components/progress/look-it-up";
+
 const noSubscribe = () => () => {};
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
@@ -318,6 +321,17 @@ const ASK = {
   question: null,
 } as const;
 
+/** Where Look it up opens: the chapter the item names in its book, if any. */
+function lookupAt(item: ReviewItem, book: string | undefined) {
+  const name = BOOKS.find((b) => bookSlug(b) === book)?.name;
+  const m = name
+    ? new RegExp(`${name} (\\d+)(?::|\\b)`).exec(
+        `${item.promptRef ?? ""} ${item.prompt} ${item.explanation}`,
+      )
+    : null;
+  return { book, chapter: m ? Number(m[1]) : 1 };
+}
+
 function ItemStep({
   reason,
   item,
@@ -392,7 +406,11 @@ function ItemStep({
         />
       </div>
 
-      <div className="mt-6 rounded-xl border border-rule bg-surface p-5 sm:p-6">
+      <div className="mt-4 flex justify-end">
+        <LookItUp {...lookupAt(item, bookOf(item.idea))} />
+      </div>
+
+      <div className="mt-2 rounded-xl border border-rule bg-surface p-5 sm:p-6">
         <h1
           ref={heading}
           id="item-prompt"

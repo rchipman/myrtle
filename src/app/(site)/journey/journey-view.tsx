@@ -43,6 +43,7 @@ import type { CardBackView } from "@/lib/content/card-back";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { Collections } from "./collections";
 import { ReadyForYou } from "./ready-for-you";
+import { LookItUp } from "@/components/progress/look-it-up";
 import {
   USAGE_AWARDS,
   UsageAwards,
@@ -587,6 +588,7 @@ function ReviewNow({
               </span>
             )}
           </p>
+          <LookItUp className="mt-4" book={review[keys[0]].quiz.book} />
           <ol className="mt-4 max-w-3xl space-y-4">
             {keys.map((k) => {
               const r = review[k];
