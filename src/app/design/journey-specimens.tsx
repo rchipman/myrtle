@@ -370,8 +370,8 @@ export function ScreenSpecimen({
     id: string;
     label: string;
     src: string;
-    /** A button to press inside the frame as soon as it shows (by its text). */
-    press?: string;
+    /** Buttons to press inside the frame, in order, as each shows. */
+    press?: string[];
   }>;
 }) {
   const [on, setOn] = useState(false);
@@ -381,11 +381,12 @@ export function ScreenSpecimen({
         title={label}
         src={s.src}
         loading="lazy"
+        allow="autoplay"
         className="rounded-md border border-rule bg-page"
         style={{ width: w, height: h }}
         onLoad={
           s.press
-            ? (e) => pressWhenShown(e.currentTarget, s.press as string)
+            ? (e) => pressWhenShown(e.currentTarget, s.press ?? [])
             : undefined
         }
       />
@@ -417,22 +418,38 @@ export function ScreenSpecimen({
 }
 
 /**
- * Watch for a button inside a (same-origin) frame and press it once it
- * shows: the Atlas offers Watch only while a reading plays, so the frame
- * goes into watch mode the moment play is pressed there.
+ * Press buttons inside a (same-origin) frame until the last of them is
+ * pressed, matched by the start of a button's label or text: the furthest
+ * one showing is pressed, an earlier one at most every few seconds (the page
+ * may not answer until it has hydrated). The Atlas offers Watch only while a
+ * reading plays, so its frame presses Listen, then Watch. Gives up after 30s.
  */
-function pressWhenShown(frame: HTMLIFrameElement, text: string) {
+function pressWhenShown(frame: HTMLIFrameElement, labels: string[]) {
   const doc = frame.contentDocument;
-  if (!doc) return;
-  const find = () =>
-    [...doc.querySelectorAll("button")].find((b) =>
-      b.textContent?.trim().startsWith(text),
+  if (!doc || !labels.length) return;
+  const find = (label: string) => {
+    const all = [...doc.querySelectorAll("button")].filter(
+      (b) =>
+        (b.getAttribute("aria-label") ?? "").startsWith(label) ||
+        (b.textContent ?? "").trim().startsWith(label),
     );
-  const seen = new MutationObserver(() => {
-    const b = find();
-    if (!b) return;
-    seen.disconnect();
-    b.click();
-  });
-  seen.observe(doc.body, { childList: true, subtree: true });
+    return all.find((b) => b.offsetParent !== null) ?? all[0];
+  };
+  let last = 0;
+  const started = Date.now();
+  const tick = window.setInterval(() => {
+    if (Date.now() - started > 30_000) return window.clearInterval(tick);
+    for (let i = labels.length - 1; i >= 0; i--) {
+      const b = find(labels[i]);
+      if (!b) continue;
+      if (i === labels.length - 1) {
+        window.clearInterval(tick);
+        b.click();
+      } else if (Date.now() - last > 3000) {
+        last = Date.now();
+        b.click();
+      }
+      return;
+    }
+  }, 400);
 }

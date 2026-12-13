@@ -285,7 +285,8 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "keep",
     "One lift for every win: the thing rises, takes its mark, is set back.",
   ],
-  ["key-ideas", "Key ideas", "keep", "Framed live from a book page."],
+  ["key-ideas", "Key ideas", "keep", "Framed live: an idea, open."],
+  ["path-step", "Path step", "keep", "Framed live: one step of a path."],
   ["reading-mode", "Reading mode", "keep", "Framed live: the Bible reader."],
   ["atlas-mode", "Atlas mode", "keep", "Framed live: the Atlas."],
   [
@@ -1105,12 +1106,36 @@ export default function DesignPage() {
           <Section
             id="key-ideas"
             title="Key ideas"
-            note="A book's key ideas, in story order under its parts, each with its sketch and the reader's progress. Live from the book page; the idea itself reads as Idea cards (above)."
+            note="A key idea, open: its short pages one at a time under a progress bar, then its questions and the card to collect. Live, so it is always current; here Ruth's Call me Mara."
             height={120}
           >
             <ScreenSpecimen
               label="Key ideas"
-              screens={[{ id: "ruth", label: "Ruth", src: "/read/ruth#ideas" }]}
+              screens={[
+                {
+                  id: "mara",
+                  label: "Call me Mara",
+                  src: "/read/ruth/open/call-me-mara",
+                },
+              ]}
+            />
+          </Section>
+
+          <Section
+            id="path-step"
+            title="Path step"
+            note="One step of a path, full screen: its reading and what goes with it, step by step, ending in the stamp for the passport. Live, so it is always current; here the Whole Story's first step."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Path step"
+              screens={[
+                {
+                  id: "beginning",
+                  label: "In the beginning",
+                  src: "/path/in-the-beginning",
+                },
+              ]}
             />
           </Section>
 
@@ -1141,7 +1166,7 @@ export default function DesignPage() {
           <Section
             id="atlas-watch"
             title="Atlas watch mode"
-            note="Watch: everything but the map fades, letterbox bars close in, and the verse being read runs along the top as a subtitle, the spoken word lit. Offered only while a reading plays; Esc or Leave comes back. Here the frame goes into watch mode as soon as you press play (Listen) in it."
+            note="Watch: everything but the map fades, letterbox bars close in, and the verse being read runs along the top as a subtitle, the spoken word lit. Offered only while a reading plays; Esc or Leave comes back. Here the frame starts the reading and goes into watch mode by itself once loaded."
             height={120}
           >
             <ScreenSpecimen
@@ -1151,7 +1176,7 @@ export default function DesignPage() {
                   id: "atlas",
                   label: "Atlas",
                   src: "/atlas",
-                  press: "Watch",
+                  press: ["Listen to", "Watch"],
                 },
               ]}
             />
