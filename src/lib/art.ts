@@ -41,9 +41,26 @@ export function getPortrait(id: string | undefined): PortraitAsset | undefined {
   return p?.retired ? undefined : p;
 }
 
-/** Every portrait on the site: the retired paintings left out. */
+/** Every portrait on the site: the retired paintings and poses left out. */
 export function allPortraits(): PortraitAsset[] {
-  return [...portraits.values()].filter((p) => !p.retired);
+  return [...portraits.values()].filter((p) => !p.retired && !p.pose);
+}
+
+/** The speaking poses, each with the portrait it belongs to. */
+export function speakingPoses(): { pose: PortraitAsset; of: PortraitAsset }[] {
+  return allPortraits().flatMap((of) => {
+    const pose = of.speaking ? portraits.get(of.speaking) : undefined;
+    return pose ? [{ pose, of }] : [];
+  });
+}
+
+/** The speaking pose a portrait id draws, if it has one. */
+export function speakingPose(id: string | undefined): string | undefined {
+  const p = getPortrait(id);
+  const pose = p?.speaking ? portraits.get(p.speaking) : undefined;
+  return pose && (pose.review === "approved" || SHOW_DRAFTS)
+    ? pose.id
+    : undefined;
 }
 
 export function portraitSrc(
@@ -109,6 +126,7 @@ export type PortraitShelf =
   | "people"
   | "named-sketches"
   | "stages"
+  | "speaking"
   | "place"
   | "theme"
   | "canon"
@@ -122,6 +140,7 @@ export type PortraitShelf =
 export function portraitShelf(p: PortraitAsset): PortraitShelf | undefined {
   if (p.model === "pro") return p.placeholder ? "pro-stand-ins" : "portraits";
   if (p.model !== "flash") return undefined;
+  if (p.pose) return "speaking";
   if (p.id.startsWith("stage-")) return "stages";
   if (p.id.startsWith("sketch-")) return "named-sketches";
   if (!p.placeholder) return undefined;

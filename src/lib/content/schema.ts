@@ -706,6 +706,14 @@ export const PortraitAsset = z.object({
    * Paul is drawn as Paul (Rob, 2026-12-09).
    */
   sketch: Id.optional(),
+  /**
+   * The same sitter speaking (a portrait id): one hand raised, a slight
+   * lean. The medallion cross-fades to it while they speak in Watch mode
+   * and the read-along (Rob, 2026-12-12: "Go ahead with ... the speakers").
+   */
+  speaking: Id.optional(),
+  /** A speaking pose (another portrait's `speaking`), never shown alone. */
+  pose: z.literal(true).optional(),
   source: z.string(),
   accent: z.string().regex(/^#[0-9a-fA-F]{6}$/),
   accentName: z.string(),

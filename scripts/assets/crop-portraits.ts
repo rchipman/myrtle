@@ -21,6 +21,7 @@ type Entry = {
   review: string;
   kind?: string;
   placeholder?: boolean;
+  pose?: boolean;
 };
 type Manifest = {
   defaults: {
@@ -52,8 +53,14 @@ const lean = (f: number, c: number) =>
   c + Math.max(-LEAN, Math.min(LEAN, f - c));
 
 for (const p of manifest.portraits) {
-  // stand-ins and life stages are cropped while still in review (SHOW_DRAFTS)
-  if (p.review !== "approved" && !p.placeholder && !p.id.startsWith("stage-"))
+  // stand-ins, life stages and speaking poses are cropped while still in
+  // review (SHOW_DRAFTS)
+  if (
+    p.review !== "approved" &&
+    !p.placeholder &&
+    !p.pose &&
+    !p.id.startsWith("stage-")
+  )
     continue;
   const src = path.join(root, p.source);
   const { width = 0, height = 0 } = await sharp(src).metadata();

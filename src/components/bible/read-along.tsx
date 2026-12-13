@@ -1216,6 +1216,7 @@ export function ReadAlong({
                 size={36}
                 kind={said.kind}
                 variant="bust"
+                speaking={!!voice}
               />
             )}
           </span>

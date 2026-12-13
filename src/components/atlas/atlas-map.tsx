@@ -2324,6 +2324,7 @@ function Cinema({ scene, onLeave }: { scene: MiniScene; onLeave: () => void }) {
                       size={72}
                       kind={voice.kind}
                       variant="bust"
+                      speaking={!!voice.speaking}
                     />
                   )}
                   <svg

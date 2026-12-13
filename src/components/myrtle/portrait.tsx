@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { createElement } from "react";
-import { getPortrait, portraitSrc, standIn } from "@/lib/art";
+import { getPortrait, portraitSrc, speakingPose, standIn } from "@/lib/art";
 import { PLACEHOLDER_KINDS, type PlaceholderKind } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import {
@@ -44,6 +44,7 @@ export function Portrait({
   preload,
   readingScale = false,
   kind,
+  speaking,
 }: {
   id: string;
   size: number;
@@ -57,8 +58,14 @@ export function Portrait({
   readingScale?: boolean;
   /** What it stands for, for the placeholder's icon until there is art. */
   kind?: string;
+  /**
+   * Set (true or false) where someone may speak: their speaking pose sits
+   * over the portrait and fades in while true (Rob, 2026-12-12).
+   */
+  speaking?: boolean;
 }) {
   const asset = getPortrait(id);
+  const pose = speaking === undefined ? undefined : speakingPose(id);
   if (!asset)
     return (
       <PortraitPlaceholder
@@ -113,6 +120,32 @@ export function Portrait({
         className="reveal block size-full rounded-full object-cover"
         sizes={`${readingScale ? Math.round(size * 1.5) : size}px`}
       />
+      {pose && (
+        <Image
+          src={portraitSrc(
+            pose,
+            variant === "bust"
+              ? size <= 40
+                ? "face"
+                : "bust"
+              : size * (readingScale ? 1.5 : 1) <= 96
+                ? "medallion-sm"
+                : "medallion",
+          )}
+          alt=""
+          aria-hidden
+          width={size}
+          height={size}
+          data-speaking={speaking ? "" : undefined}
+          style={{
+            inset: ringWidth,
+            width: `calc(100% - ${ringWidth * 2}px)`,
+            height: `calc(100% - ${ringWidth * 2}px)`,
+          }}
+          className="absolute rounded-full object-cover opacity-0 transition-opacity duration-500 motion-reduce:transition-none data-speaking:opacity-100"
+          sizes={`${readingScale ? Math.round(size * 1.5) : size}px`}
+        />
+      )}
       <KindIcon id={id} kind={kind ?? asset.kind} size={size} />
       {divine && <DivineSeal size={size} />}
     </span>

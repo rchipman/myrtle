@@ -255,7 +255,8 @@
       "model": "pro",
       "review": "pending",
       "placeholder": true,
-      "notes": "Stand-in, unfinished on purpose and faceless. Any woman without her own portrait."
+      "notes": "Stand-in, unfinished on purpose and faceless. Any woman without her own portrait.",
+      "speaking": "speaking-woman"
     },
     {
       "id": "placeholder-boy",
@@ -306,7 +307,8 @@
       "model": "pro",
       "review": "pending",
       "placeholder": true,
-      "notes": "Stand-in medallion. A man of the patriarchs' time, in striped and zigzag wool as in the Beni Hasan tomb painting."
+      "notes": "Stand-in medallion. A man of the patriarchs' time, in striped and zigzag wool as in the Beni Hasan tomb painting.",
+      "speaking": "speaking-man-patriarchs"
     },
     {
       "id": "placeholder-woman-patriarchs",
@@ -323,7 +325,8 @@
       "model": "pro",
       "review": "pending",
       "placeholder": true,
-      "notes": "Stand-in medallion. A woman of the patriarchs' time, patterned wool dress, headband."
+      "notes": "Stand-in medallion. A woman of the patriarchs' time, patterned wool dress, headband.",
+      "speaking": "speaking-woman-patriarchs"
     },
     {
       "id": "placeholder-boy-patriarchs",
@@ -493,7 +496,8 @@
       "model": "pro",
       "review": "pending",
       "placeholder": true,
-      "notes": "Stand-in sketch for Jesus (Rob, 2026-12-08: \"We need a Jesus sketch\"): his painting's dress, curly hair and indigo mantle, faceless like the other sketches."
+      "notes": "Stand-in sketch for Jesus (Rob, 2026-12-08: \"We need a Jesus sketch\"): his painting's dress, curly hair and indigo mantle, faceless like the other sketches.",
+      "speaking": "speaking-jesus"
     },
     {
       "id": "placeholder-woman-first-century",
@@ -663,7 +667,8 @@
       "model": "pro",
       "review": "pending",
       "placeholder": true,
-      "notes": "Stand-in medallion. A man of the Babylonian and Persian courts: curled beard, fluted cap."
+      "notes": "Stand-in medallion. A man of the Babylonian and Persian courts: curled beard, fluted cap.",
+      "speaking": "speaking-babylonian"
     },
     {
       "id": "placeholder-babylonian-b",
@@ -680,7 +685,8 @@
       "model": "pro",
       "review": "pending",
       "placeholder": true,
-      "notes": "Second take of the babylonian stand-in (the unchosen Flash take), shown for about half the people who use it, by their id, for variety. Stand-in medallion. A man of the Babylonian and Persian courts: curled beard, fluted cap."
+      "notes": "Second take of the babylonian stand-in (the unchosen Flash take), shown for about half the people who use it, by their id, for variety. Stand-in medallion. A man of the Babylonian and Persian courts: curled beard, fluted cap.",
+      "speaking": "speaking-babylonian-b"
     },
     {
       "id": "placeholder-roman",
@@ -697,7 +703,8 @@
       "model": "pro",
       "review": "pending",
       "placeholder": true,
-      "notes": "Stand-in medallion. A Roman man in a toga."
+      "notes": "Stand-in medallion. A Roman man in a toga.",
+      "speaking": "speaking-roman"
     },
     {
       "id": "placeholder-artifact",
@@ -2159,7 +2166,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A king of Israel or Judah: gold circlet, purple mantle, wooden sceptre.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-king"
     },
     {
       "id": "placeholder-queen",
@@ -2176,7 +2184,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A queen of the ancient Near East: crimson and gold robe, diadem and linen veil.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-queen"
     },
     {
       "id": "placeholder-soldier",
@@ -2278,7 +2287,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A prophet: rough hair mantle, leather belt and a tall staff.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-prophet"
     },
     {
       "id": "placeholder-prophet-b",
@@ -2567,7 +2577,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Second take of the king-young stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A young king of Judah: black curls, slim circlet, blue mantle, sword.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-king-young-b"
     },
     {
       "id": "placeholder-king-foreign",
@@ -2601,7 +2612,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Second take of the king-foreign stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A king of a neighbouring land (Moab, Aram, Ammon): tall banded cap, curled beard, fringed robe.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-king-foreign-b"
     },
     {
       "id": "placeholder-woman-old",
@@ -2618,7 +2630,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. An elderly woman: grey hair under a plain head covering, dark shawl, walking stick.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-woman-old"
     },
     {
       "id": "placeholder-woman-young",
@@ -2635,7 +2648,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A young woman of ancient Israel: braided hair, red dress, water jar.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-woman-young"
     },
     {
       "id": "placeholder-woman-young-b",
@@ -2652,7 +2666,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Second take of the woman-young stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A young woman of ancient Israel: braided hair, red dress, water jar.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-woman-young-b"
     },
     {
       "id": "placeholder-prophetess",
@@ -2754,7 +2769,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Second take of the elder stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. An old man of Israel: white beard, head cloth, striped cloak, shepherd staff.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-elder-b"
     },
     {
       "id": "placeholder-young-man",
@@ -2771,7 +2787,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A young man of Israel: dark hair tied back, green tunic, sling.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-young-man"
     },
     {
       "id": "placeholder-young-man-b",
@@ -2788,7 +2805,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Second take of the young-man stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A young man of Israel: dark hair tied back, green tunic, sling.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-young-man-b"
     },
     {
       "id": "placeholder-farmer",
@@ -2805,7 +2823,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. A farmer of Israel: knotted head cloth, work tunic, winnowing fork, sheaves.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-farmer"
     },
     {
       "id": "placeholder-farmer-b",
@@ -2822,7 +2841,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Second take of the farmer stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. A farmer of Israel: knotted head cloth, work tunic, winnowing fork, sheaves.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-farmer-b"
     },
     {
       "id": "placeholder-commander",
@@ -2839,7 +2859,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless. An older army commander: bronze helmet, scale armour, greying beard.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-commander"
     },
     {
       "id": "placeholder-commander-b",
@@ -2856,7 +2877,8 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Second take of the commander stand-in, shown for about half the people who use it, for variety. Stand-in sketch (Flash), unfinished on purpose and faceless. An older army commander: bronze helmet, scale armour, greying beard.",
-      "scale": 1.55
+      "scale": 1.55,
+      "speaking": "speaking-commander-b"
     },
     {
       "id": "placeholder-champion-foreign",
@@ -3217,7 +3239,8 @@
       "scale": 1.3,
       "model": "flash",
       "review": "pending",
-      "notes": "Jacob the younger twin and wanderer. His default."
+      "notes": "Jacob the younger twin and wanderer. His default.",
+      "speaking": "speaking-stage-jacob-young"
     },
     {
       "id": "stage-jacob-old",
@@ -3246,7 +3269,8 @@
             26
           ]
         }
-      ]
+      ],
+      "speaking": "speaking-stage-jacob-old"
     },
     {
       "id": "stage-samuel-boy",
@@ -3291,7 +3315,8 @@
       "scale": 1.3,
       "model": "flash",
       "review": "pending",
-      "notes": "Samuel the old prophet with the horn of oil. His default."
+      "notes": "Samuel the old prophet with the horn of oil. His default.",
+      "speaking": "speaking-stage-samuel-old"
     },
     {
       "id": "stage-moses-prince",
@@ -3349,7 +3374,8 @@
             12
           ]
         }
-      ]
+      ],
+      "speaking": "speaking-stage-moses-old"
     },
     {
       "id": "stage-joseph-vizier",
@@ -3378,7 +3404,8 @@
             26
           ]
         }
-      ]
+      ],
+      "speaking": "speaking-stage-joseph-vizier"
     },
     {
       "id": "stage-david-youth",
@@ -3407,7 +3434,8 @@
             42
           ]
         }
-      ]
+      ],
+      "speaking": "speaking-stage-david-youth"
     },
     {
       "id": "stage-david-old",
@@ -3447,7 +3475,8 @@
             30
           ]
         }
-      ]
+      ],
+      "speaking": "speaking-stage-david-old"
     },
     {
       "id": "stage-jesus-baby",
@@ -3589,7 +3618,8 @@
             11
           ]
         }
-      ]
+      ],
+      "speaking": "speaking-stage-jesus-risen"
     },
     {
       "id": "stage-jesus-revelation",
@@ -3632,6 +3662,79 @@
       ]
     },
     {
+      "id": "stage-jesus-damascus",
+      "entity": "person:jesus",
+      "kind": "person",
+      "source": "docs/art/reference/stage-jesus-damascus-v1.png",
+      "accent": "#B8862B",
+      "accentName": "burnished gold",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "scale": 1.1,
+      "model": "flash",
+      "review": "pending",
+      "notes": "The risen Christ speaking to Paul, shown only as the light from heaven over the Damascus road (Acts 9, 22, 26), and in the night visions of Acts 18 and 23; no face, no figure, no hand. Candidate 1 of 2.",
+      "stages": [
+        {
+          "book": "Acts",
+          "from": [
+            9,
+            1
+          ],
+          "to": [
+            9,
+            22
+          ]
+        },
+        {
+          "book": "Acts",
+          "from": [
+            18,
+            9
+          ],
+          "to": [
+            18,
+            10
+          ]
+        },
+        {
+          "book": "Acts",
+          "from": [
+            22,
+            6
+          ],
+          "to": [
+            22,
+            21
+          ]
+        },
+        {
+          "book": "Acts",
+          "from": [
+            23,
+            11
+          ],
+          "to": [
+            23,
+            11
+          ]
+        },
+        {
+          "book": "Acts",
+          "from": [
+            26,
+            12
+          ],
+          "to": [
+            26,
+            23
+          ]
+        }
+      ]
+    },
+    {
       "id": "sketch-abraham",
       "entity": "person:abraham",
       "kind": "person",
@@ -3646,7 +3749,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09).",
+      "speaking": "speaking-abraham"
     },
     {
       "id": "sketch-david",
@@ -3663,7 +3767,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09).",
+      "speaking": "speaking-david"
     },
     {
       "id": "sketch-mary",
@@ -3697,7 +3802,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09).",
+      "speaking": "speaking-joseph"
     },
     {
       "id": "sketch-ruth",
@@ -3714,7 +3820,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09).",
+      "speaking": "speaking-ruth"
     },
     {
       "id": "sketch-jerusalem",
@@ -3748,7 +3855,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09)."
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09).",
+      "speaking": "speaking-moses"
     },
     {
       "id": "sketch-andrew",
@@ -3986,7 +4094,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09)."
+      "notes": "Own sketch, faceless like the stand-ins, so the apostles and close followers are not all the generic man (Rob, 2026-12-09).",
+      "speaking": "speaking-john-the-baptist"
     },
     {
       "id": "sketch-martha",
@@ -4122,7 +4231,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09). Drawn from the faceless stand-ins only: with the painting as a reference the first takes kept its face."
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09). Drawn from the faceless stand-ins only: with the painting as a reference the first takes kept its face.",
+      "speaking": "speaking-paul"
     },
     {
       "id": "sketch-peter",
@@ -4139,7 +4249,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09). Drawn from the faceless stand-ins only: with the painting as a reference the first takes kept its face."
+      "notes": "Own sketch for when the reader keeps only the AI sketches, drawn from the painting's dress and colours, faceless (Rob, 2026-12-09). Drawn from the faceless stand-ins only: with the painting as a reference the first takes kept its face.",
+      "speaking": "speaking-peter"
     },
     {
       "id": "sketch-noah",
@@ -4173,7 +4284,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch so the card has a face of its own, not a stand-in (Rob, 2026-12-11)."
+      "notes": "Own sketch so the card has a face of its own, not a stand-in (Rob, 2026-12-11).",
+      "speaking": "speaking-solomon"
     },
     {
       "id": "sketch-jeremiah",
@@ -4190,7 +4302,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch so the card has a face of its own, not a stand-in (Rob, 2026-12-11)."
+      "notes": "Own sketch so the card has a face of its own, not a stand-in (Rob, 2026-12-11).",
+      "speaking": "speaking-jeremiah"
     },
     {
       "id": "sketch-baruch",
@@ -4224,7 +4337,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch so the card has a face of its own, not a stand-in (Rob, 2026-12-11)."
+      "notes": "Own sketch so the card has a face of its own, not a stand-in (Rob, 2026-12-11).",
+      "speaking": "speaking-jonah"
     },
     {
       "id": "placeholder-high-priest-old",
@@ -4241,7 +4355,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless, from the portrait picker's \"needs a new sketch\" list (2026-12-12). Candidate 1 of 2."
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless, from the portrait picker's \"needs a new sketch\" list (2026-12-12). Candidate 1 of 2.",
+      "speaking": "speaking-high-priest-old"
     },
     {
       "id": "placeholder-king-philistine",
@@ -4258,7 +4373,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless, from the portrait picker's \"needs a new sketch\" list (2026-12-12). Candidate 1 of 2."
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless, from the portrait picker's \"needs a new sketch\" list (2026-12-12). Candidate 1 of 2.",
+      "speaking": "speaking-king-philistine"
     },
     {
       "id": "placeholder-desert-chief",
@@ -4343,7 +4459,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless, from the portrait picker's \"needs a new sketch\" list (2026-12-12). Candidate 1 of 2."
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless, from the portrait picker's \"needs a new sketch\" list (2026-12-12). Candidate 1 of 2.",
+      "speaking": "speaking-pharaoh"
     },
     {
       "id": "placeholder-king-herodian",
@@ -4394,7 +4511,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless, from the portrait picker's \"needs a new sketch\" list (2026-12-12). Candidate 1 of 2."
+      "notes": "Stand-in sketch (Flash), unfinished on purpose and faceless, from the portrait picker's \"needs a new sketch\" list (2026-12-12). Candidate 1 of 2.",
+      "speaking": "speaking-nazirite-strongman"
     },
     {
       "id": "placeholder-woman-persian",
@@ -4717,7 +4835,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2."
+      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2.",
+      "speaking": "speaking-job"
     },
     {
       "id": "sketch-daniel",
@@ -4734,7 +4853,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2."
+      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2.",
+      "speaking": "speaking-daniel"
     },
     {
       "id": "sketch-joshua",
@@ -4751,7 +4871,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2."
+      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2.",
+      "speaking": "speaking-joshua"
     },
     {
       "id": "sketch-elihu",
@@ -4785,7 +4906,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2."
+      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2.",
+      "speaking": "speaking-saul"
     },
     {
       "id": "sketch-eliphaz-job-2-11",
@@ -4819,7 +4941,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 2 of 2."
+      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 2 of 2.",
+      "speaking": "speaking-isaiah"
     },
     {
       "id": "sketch-hezekiah",
@@ -4836,7 +4959,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 2 of 2."
+      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 2 of 2.",
+      "speaking": "speaking-hezekiah"
     },
     {
       "id": "sketch-elisha",
@@ -4853,7 +4977,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 2 of 2."
+      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 2 of 2.",
+      "speaking": "speaking-elisha"
     },
     {
       "id": "sketch-elijah",
@@ -4870,7 +4995,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2."
+      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2.",
+      "speaking": "speaking-elijah"
     },
     {
       "id": "sketch-balaam",
@@ -4887,7 +5013,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 2 of 2."
+      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 2 of 2.",
+      "speaking": "speaking-balaam"
     },
     {
       "id": "sketch-nehemiah",
@@ -4904,7 +5031,8 @@
       "model": "flash",
       "review": "pending",
       "placeholder": true,
-      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2."
+      "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2.",
+      "speaking": "speaking-nehemiah"
     },
     {
       "id": "sketch-rabshakeh",
@@ -4922,6 +5050,941 @@
       "review": "pending",
       "placeholder": true,
       "notes": "Own sketch, faceless like the stand-ins: one of the top 25 by words spoken (Rob, 2026-12-12: \"all the top 25 in words spoken should have their own portraits\"). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-commander",
+      "entity": "person:placeholder-commander",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-commander-v1.png",
+      "accent": "#6E6E6E",
+      "accentName": "iron grey",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-commander: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-stage-david-old",
+      "entity": "person:david",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-stage-david-old-v1.png",
+      "accent": "#9E1B2C",
+      "accentName": "crimson",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of stage-david-old: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-isaiah",
+      "entity": "person:isaiah",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-isaiah-v1.png",
+      "accent": "#2E2F6E",
+      "accentName": "deep indigo",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-isaiah: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-woman-young",
+      "entity": "person:placeholder-woman-young",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-woman-young-v1.png",
+      "accent": "#B5534A",
+      "accentName": "rose madder",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-woman-young: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-solomon",
+      "entity": "person:solomon",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-solomon-v1.png",
+      "accent": "#5B3A6E",
+      "accentName": "deep royal purple",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-solomon: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-elijah",
+      "entity": "person:elijah",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-elijah-v1.png",
+      "accent": "#A0522D",
+      "accentName": "rust",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-elijah: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-king",
+      "entity": "person:placeholder-king",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-king-v1.png",
+      "accent": "#7A2E2A",
+      "accentName": "oxblood",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-king: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-elisha",
+      "entity": "person:elisha",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-elisha-v1.png",
+      "accent": "#6E6B3A",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-elisha: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-woman",
+      "entity": "person:placeholder-woman",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-woman-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.34
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-woman: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-high-priest-old",
+      "entity": "person:placeholder-high-priest-old",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-high-priest-old-v1.png",
+      "accent": "#2F5F9A",
+      "accentName": "jewel blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-high-priest-old: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-stage-samuel-old",
+      "entity": "person:samuel",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-stage-samuel-old-v1.png",
+      "accent": "#8C6A3F",
+      "accentName": "horn-of-oil ochre",
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of stage-samuel-old: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-young-man-b",
+      "entity": "person:placeholder-young-man-b",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-young-man-b-v1.png",
+      "accent": "#7A8450",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-young-man-b: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-stage-david-youth",
+      "entity": "person:david",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-stage-david-youth-v1.png",
+      "accent": "#6E7F3A",
+      "accentName": "shepherd olive",
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of stage-david-youth: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-commander-b",
+      "entity": "person:placeholder-commander-b",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-commander-b-v1.png",
+      "accent": "#6E6E6E",
+      "accentName": "iron grey",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-commander-b: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-king-philistine",
+      "entity": "person:placeholder-king-philistine",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-king-philistine-v1.png",
+      "accent": "#B5503C",
+      "accentName": "Aegean red",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-king-philistine: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-hezekiah",
+      "entity": "person:hezekiah",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-hezekiah-v1.png",
+      "accent": "#B8922E",
+      "accentName": "gold",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-hezekiah: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-paul",
+      "entity": "person:paul",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-paul-v1.png",
+      "accent": "#5D6B7A",
+      "accentName": "slate blue-grey",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-paul: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-king-young-b",
+      "entity": "person:placeholder-king-young-b",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-king-young-b-v1.png",
+      "accent": "#3A5A8A",
+      "accentName": "royal blue",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-king-young-b: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-young-man",
+      "entity": "person:placeholder-young-man",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-young-man-v1.png",
+      "accent": "#7A8450",
+      "accentName": "olive",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-young-man: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-stage-jesus-risen",
+      "entity": "person:jesus",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-stage-jesus-risen-v1.png",
+      "accent": "#3B4A8C",
+      "accentName": "indigo",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of stage-jesus-risen: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-john-the-baptist",
+      "entity": "person:john-the-baptist",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-john-the-baptist-v1.png",
+      "accent": "#8A6A44",
+      "accentName": "camel brown",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-john-the-baptist: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-daniel",
+      "entity": "person:daniel",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-daniel-v1.png",
+      "accent": "#2F4F9E",
+      "accentName": "royal blue",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-daniel: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-babylonian",
+      "entity": "person:placeholder-babylonian",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-babylonian-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-babylonian: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-stage-moses-old",
+      "entity": "person:moses",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-stage-moses-old-v1.png",
+      "accent": "#A8482A",
+      "accentName": "burnt terracotta",
+      "focus": [
+        0.5,
+        0.37
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of stage-moses-old: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-babylonian-b",
+      "entity": "person:placeholder-babylonian-b",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-babylonian-b-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-babylonian-b: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-queen",
+      "entity": "person:placeholder-queen",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-queen-v1.png",
+      "accent": "#9E1B2C",
+      "accentName": "crimson",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-queen: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-pharaoh",
+      "entity": "person:placeholder-pharaoh",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-pharaoh-v1.png",
+      "accent": "#D4A82E",
+      "accentName": "royal gold",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-pharaoh: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-joseph",
+      "entity": "person:joseph",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-joseph-v1.png",
+      "accent": "#B4562E",
+      "accentName": "many-colored robe",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-joseph: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-joshua",
+      "entity": "person:joshua",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-joshua-v1.png",
+      "accent": "#8C6A3A",
+      "accentName": "bronze",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-joshua: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-prophet",
+      "entity": "person:placeholder-prophet",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-prophet-v1.png",
+      "accent": "#C49A5A",
+      "accentName": "dusty ochre",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-prophet: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-abraham",
+      "entity": "person:abraham",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-abraham-v1.png",
+      "accent": "#D9A021",
+      "accentName": "saffron",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-abraham: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-woman-old",
+      "entity": "person:placeholder-woman-old",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-woman-old-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-woman-old: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-elder-b",
+      "entity": "person:placeholder-elder-b",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-elder-b-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-elder-b: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-man-patriarchs",
+      "entity": "person:placeholder-man-patriarchs",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-man-patriarchs-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-man-patriarchs: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-stage-jacob-young",
+      "entity": "person:jacob",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-stage-jacob-young-v1.png",
+      "accent": "#7A4E2A",
+      "accentName": "staff brown",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of stage-jacob-young: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-woman-patriarchs",
+      "entity": "person:placeholder-woman-patriarchs",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-woman-patriarchs-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.35
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-woman-patriarchs: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-woman-young-b",
+      "entity": "person:placeholder-woman-young-b",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-woman-young-b-v1.png",
+      "accent": "#B5534A",
+      "accentName": "rose madder",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-woman-young-b: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-stage-jacob-old",
+      "entity": "person:jacob",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-stage-jacob-old-v1.png",
+      "accent": "#A0522D",
+      "accentName": "striped-robe rust",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of stage-jacob-old: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-stage-joseph-vizier",
+      "entity": "person:joseph",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-stage-joseph-vizier-v1.png",
+      "accent": "#B8902E",
+      "accentName": "Egyptian gold",
+      "focus": [
+        0.5,
+        0.37
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of stage-joseph-vizier: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-jeremiah",
+      "entity": "person:jeremiah",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-jeremiah-v1.png",
+      "accent": "#5E7186",
+      "accentName": "slate blue",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-jeremiah: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-job",
+      "entity": "person:job",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-job-v1.png",
+      "accent": "#B07A7A",
+      "accentName": "dusty rose",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-job: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-roman",
+      "entity": "person:placeholder-roman",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-roman-v1.png",
+      "accent": "#C8A26B",
+      "accentName": "warm ochre",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-roman: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-jonah",
+      "entity": "person:jonah",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-jonah-v1.png",
+      "accent": "#5E8C76",
+      "accentName": "sea green",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-jonah: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-nazirite-strongman",
+      "entity": "person:placeholder-nazirite-strongman",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-nazirite-strongman-v1.png",
+      "accent": "#9A6A3A",
+      "accentName": "bronze",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-nazirite-strongman: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-farmer-b",
+      "entity": "person:placeholder-farmer-b",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-farmer-b-v1.png",
+      "accent": "#C9A445",
+      "accentName": "wheat gold",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-farmer-b: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-nehemiah",
+      "entity": "person:nehemiah",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-nehemiah-v1.png",
+      "accent": "#2F4E8C",
+      "accentName": "persian blue",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-nehemiah: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-king-foreign-b",
+      "entity": "person:placeholder-king-foreign-b",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-king-foreign-b-v1.png",
+      "accent": "#9A6A3A",
+      "accentName": "bronze",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-king-foreign-b: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-balaam",
+      "entity": "person:balaam",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-balaam-v1.png",
+      "accent": "#2F7C7A",
+      "accentName": "teal",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-balaam: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-ruth",
+      "entity": "person:ruth",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-ruth-v1.png",
+      "accent": "#C9A13B",
+      "accentName": "barley gold",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-ruth: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-farmer",
+      "entity": "person:placeholder-farmer",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-farmer-v1.png",
+      "accent": "#C9A445",
+      "accentName": "wheat gold",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-farmer: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-david",
+      "entity": "person:david",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-david-v1.png",
+      "accent": "#9E1B2C",
+      "accentName": "crimson",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-david: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-jesus",
+      "entity": "person:placeholder-jesus",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-jesus-v1.png",
+      "accent": "#3B4A8C",
+      "accentName": "indigo",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of placeholder-jesus: same sketch, one hand raised (Rob, 2026-12-12). Candidate 1 of 2."
+    },
+    {
+      "id": "speaking-moses",
+      "entity": "person:moses",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-moses-v1.png",
+      "accent": "#A8482A",
+      "accentName": "burnt terracotta",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-moses: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-saul",
+      "entity": "person:saul",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-saul-v1.png",
+      "accent": "#8E1F2C",
+      "accentName": "deep crimson",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-saul: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "speaking-peter",
+      "entity": "person:peter",
+      "kind": "person",
+      "source": "docs/art/reference/speaking-peter-v1.png",
+      "accent": "#2F7C7A",
+      "accentName": "sea teal",
+      "focus": [
+        0.5,
+        0.32
+      ],
+      "scale": 1.55,
+      "model": "flash",
+      "review": "pending",
+      "pose": true,
+      "notes": "Speaking pose of sketch-peter: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
     }
   ]
 }

@@ -9,7 +9,10 @@
 // `fetch` waits until the batch is done, then writes docs/art/candidates/<key>-batch-<n>.png.
 // Reference images are shrunk to 1024px JPEG first, to keep the inline batch small.
 import { execFileSync } from "node:child_process";
-import { mkdtemp, readFile, writeFile, mkdir } from "node:fs/promises";
+import { createWriteStream } from "node:fs";
+import { mkdtemp, readFile, mkdir, rm } from "node:fs/promises";
+import { Readable } from "node:stream";
+import { pipeline } from "node:stream/promises";
 import os from "node:os";
 import path from "node:path";
 
@@ -21,6 +24,32 @@ if (!key) {
 }
 const headers = { "Content-Type": "application/json", "x-goog-api-key": key };
 const [cmd, arg, countArg, modelArg] = process.argv.slice(2);
+
+/** Writes each response's image as <dir>/<key>.png from a finished job. */
+const EXTRACT = `
+import base64, json, os, sys
+job = json.load(open(sys.argv[1]))
+state = (job.get("metadata") or {}).get("state") or job.get("state") or ""
+if "SUCCEEDED" not in state:
+    import datetime
+    print(datetime.datetime.now().isoformat(timespec="seconds"), state)
+    sys.exit(0)
+out = job.get("response") or job.get("metadata", {}).get("output") or job.get("output") or {}
+lst = out.get("inlinedResponses") or []
+if isinstance(lst, dict): lst = lst.get("inlinedResponses") or []
+for i, r in enumerate(lst):
+    name = (r.get("metadata") or {}).get("key") or f"item-{i}"
+    parts = (((r.get("response") or {}).get("candidates") or [{}])[0].get("content") or {}).get("parts") or []
+    part = next((p.get("inlineData") or p.get("inline_data") for p in parts if p.get("inlineData") or p.get("inline_data")), None)
+    if not part:
+        print(f"{name}: no image", json.dumps(r.get("error") or r)[:300], file=sys.stderr)
+        continue
+    f = os.path.join(sys.argv[2], name + ".png")
+    open(f, "wb").write(base64.b64decode(part["data"]))
+    print("saved", f)
+stats = job.get("metadata", {}).get("batchStats")
+if stats: print("stats", json.dumps(stats))\nprint(state)
+`;
 
 async function shrink(p, dir) {
   const out = path.join(dir, `${path.basename(p).replace(/\.\w+$/, "")}.jpg`);
@@ -88,43 +117,29 @@ async function submit() {
 async function fetchResults() {
   if (!arg?.startsWith("batches/"))
     throw new Error("Give the batch name, batches/ID.");
-  for (;;) {
-    const res = await fetch(`${API}/${arg}`, { headers });
-    if (!res.ok) throw new Error(`HTTP ${res.status}: ${await res.text()}`);
-    const job = await res.json();
-    const state = job.metadata?.state || job.state;
-    if (/SUCCEEDED/.test(state)) {
-      const out = job.response || job.metadata?.output || job.output;
-      const list =
-        out?.inlinedResponses?.inlinedResponses || out?.inlinedResponses || [];
-      await mkdir("docs/art/candidates", { recursive: true });
-      for (const r of list) {
-        const name = r.metadata?.key || `item-${list.indexOf(r)}`;
-        const part = r.response?.candidates?.[0]?.content?.parts?.find(
-          (p) => p.inlineData || p.inline_data,
-        );
-        if (!part) {
-          console.error(
-            `${name}: no image`,
-            JSON.stringify(r.error || r).slice(0, 300),
-          );
-          continue;
-        }
-        const file = path.join("docs/art/candidates", `${name}.png`);
-        await writeFile(
-          file,
-          Buffer.from((part.inlineData || part.inline_data).data, "base64"),
-        );
-        console.log(`saved ${file}`);
-      }
-      const u = job.metadata?.batchStats || {};
-      if (Object.keys(u).length) console.log("stats", JSON.stringify(u));
-      return;
+  await mkdir("docs/art/candidates", { recursive: true });
+  const dir = await mkdtemp(path.join(os.tmpdir(), "myrtle-batch-"));
+  const raw = path.join(dir, "job.json");
+  try {
+    for (;;) {
+      // a finished batch is larger than a Node string can hold: stream it
+      // to disk and let Python read the state and pull the images out
+      const res = await fetch(`${API}/${arg}`, { headers });
+      if (!res.ok) throw new Error(`HTTP ${res.status}: ${await res.text()}`);
+      await pipeline(Readable.fromWeb(res.body), createWriteStream(raw));
+      const state = execFileSync(
+        "python3",
+        ["-I", "-c", EXTRACT, raw, "docs/art/candidates"],
+        { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] },
+      );
+      process.stdout.write(state);
+      if (/SUCCEEDED/.test(state)) return;
+      if (/FAILED|CANCELLED|EXPIRED/.test(state))
+        throw new Error(`batch ${state.trim()}`);
+      await new Promise((r) => setTimeout(r, 30000));
     }
-    if (/FAILED|CANCELLED|EXPIRED/.test(state))
-      throw new Error(`batch ${state}`);
-    console.log(`${new Date().toISOString()} ${state}`);
-    await new Promise((r) => setTimeout(r, 30000));
+  } finally {
+    await rm(dir, { recursive: true, force: true });
   }
 }
 

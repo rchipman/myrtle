@@ -6,7 +6,12 @@ import type { ReactNode } from "react";
 import { Portrait } from "@/components/myrtle/portrait";
 import { OpenOnHash } from "@/components/myrtle/open-on-hash";
 import { ScenePreview } from "@/components/myrtle/scene-preview";
-import { allPortraits, portraitShelf, type PortraitShelf } from "@/lib/art";
+import {
+  allPortraits,
+  portraitShelf,
+  speakingPoses,
+  type PortraitShelf,
+} from "@/lib/art";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { sceneUses } from "@/lib/content/chapter-scenes";
 import type { ImageModel } from "@/lib/content/schema";
@@ -197,6 +202,14 @@ export default async function Page() {
   const people = by("people");
   const namedSketches = by("named-sketches");
   const stages = by("stages");
+  const poses = speakingPoses()
+    .map(({ pose, of }) => ({
+      id: pose.id,
+      name: `${nameOfPortrait(of)}, speaking`,
+      draft: pose.review !== "approved",
+      uses: portraitWhere.get(of.id) ?? { links: [], counts: [] },
+    }))
+    .sort((a, b) => a.name.localeCompare(b.name));
   const placeSketches = by("place");
   const themes = by("theme");
   const canon = by("canon");
@@ -392,6 +405,19 @@ export default async function Page() {
           note="One person at different times of life, faceless like the stand-ins: Moses the prince and Moses at 120, Jesus as a baby and at twelve. The reader shows the stage that fits the passage; elsewhere the person's own portrait stands."
         >
           <Medallions items={stages} />
+        </Group>
+      ),
+    },
+    {
+      model: "flash",
+      images: poses.length,
+      node: (
+        <Group
+          id="flash-speaking"
+          title="Speaking poses"
+          note="The same sketch with one hand raised and a slight lean. In Watch mode and the read-along, the medallion fades to this pose while that person speaks, then back."
+        >
+          <Medallions items={poses} />
         </Group>
       ),
     },
