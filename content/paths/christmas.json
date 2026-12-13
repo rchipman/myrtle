@@ -18,6 +18,15 @@
       "quizzes": ["unto-us-a-child-quiz"],
       "reflect": "Which of the child's four names speaks most to you this season, and why?",
       "minutes": 12,
+      "claims": [
+        {
+          "text": "Isaiah spoke in the days of King Ahaz, about 735 BC, some seven centuries before Jesus was born.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-syro-ephraimite-war"],
+          "refs": ["Isa 7:1"],
+          "section": "recap"
+        }
+      ],
       "sketch": {
         "src": "/art/paths/sketch/a-child-is-promised.webp",
         "alt": "A sketch of the prophet Isaiah promising a child on David's throne.",
@@ -73,7 +82,7 @@
       "seeIt": {
         "place": "nazareth",
         "ref": "Luke 1:26",
-        "caption": "Nazareth, a small village in the hills of Galilee, far from the temple and the court."
+        "caption": "Nazareth, a small town in the hills of Galilee."
       },
       "spotlight": {
         "kind": "person",
@@ -208,14 +217,14 @@
       "id": "simeon-and-anna",
       "title": "Simeon and Anna",
       "era": "jesus",
-      "recap": "In the temple an old man holds the baby and sees God's salvation, and a widow of eighty-four gives thanks.",
+      "recap": "In the temple a devout man holds the baby and sees God's salvation, and a widow of eighty-four gives thanks.",
       "ideas": ["simeon-and-anna"],
       "quizzes": ["simeon-and-anna-quiz"],
       "reflect": "Who in your life has waited faithfully for a long time, and what could you learn from them?",
       "minutes": 12,
       "picture": {
         "src": "/art/paths/simeon-and-anna.webp",
-        "alt": "In a shaft of light in the temple, the old man Simeon holds the baby, while Anna raises her hands behind him and Mary and Joseph kneel close by.",
+        "alt": "In a shaft of light in the temple, Simeon holds the baby, while Anna raises her hands behind him and Mary and Joseph kneel close by.",
         "title": "Rembrandt, Simeon and Anna in the Temple, about 1627. Hamburger Kunsthalle, Hamburg",
         "credit": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_Simeon_and_Anna_in_the_Temple@Kunsthalle_Hamburg.jpg",
@@ -302,7 +311,7 @@
       "picture": {
         "src": "/art/chapters/john-1.webp",
         "alt": "A thick stack of brown papyrus leaves, ragged at the edges, its top page closely written in Greek capitals.",
-        "title": "Papyrus 66, about AD 200, one of the oldest copies of John's Gospel: its first leaf on the pages that follow. Bodmer Library, Geneva",
+        "title": "Papyrus 66, about AD 200, one of the oldest copies of John's Gospel: its first leaf, the opening of John. Bodmer Library, Geneva",
         "credit": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geneva,_Bodmer_Lab_Ms_Papyrus_66_(P.Bodmer_II_-_PB_2)_fol._1r.jpg",
         "focus": [0.5, 0.5],
