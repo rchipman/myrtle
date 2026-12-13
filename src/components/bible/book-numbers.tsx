@@ -2,6 +2,7 @@ import Link from "next/link";
 import { GodMark } from "@/components/myrtle/god-mark";
 import { Portrait } from "@/components/myrtle/portrait";
 import { bibleHref } from "@/lib/bible/bible-href";
+import { ToneNumbers } from "./tone-numbers";
 import type { BookStats } from "@/lib/bible/stats";
 import type { BookTally, Tally } from "@/lib/content/book-tally";
 
@@ -286,6 +287,32 @@ export function BookNumbers({
       </div>
 
       <HowItNamesGod divine={s.divine} />
+
+      <ToneNumbers
+        r={s}
+        stripTitle="Each chapter, affirming to negative"
+        strip={s.chapterTone.map((c) => ({
+          label: String(c.n),
+          tone: c,
+          href: bibleHref(osis, c.n),
+        }))}
+        cites={Object.fromEntries(
+          (["warm", "hard"] as const).flatMap((k) => {
+            const l = k === "warm" ? s.warmest : s.hardest;
+            return l
+              ? [
+                  [
+                    k,
+                    {
+                      ref: `${title} ${l.ref}`,
+                      href: bibleHref(osis, Number(l.ref.split(":")[0])),
+                    },
+                  ],
+                ]
+              : [];
+          }),
+        )}
+      />
     </section>
   );
 }

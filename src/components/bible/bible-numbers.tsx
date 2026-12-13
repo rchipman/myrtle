@@ -10,6 +10,8 @@ import {
   type List,
   type Row,
 } from "@/components/bible/book-numbers";
+import { bibleHref } from "@/lib/bible/bible-href";
+import { ToneNumbers } from "@/components/bible/tone-numbers";
 import type { BibleStats } from "@/lib/bible/stats";
 import type { BibleTally, Tally } from "@/lib/content/book-tally";
 
@@ -230,6 +232,35 @@ export function BibleNumbers({
       </div>
 
       <HowItNamesGod divine={s.divine} />
+
+      <ToneNumbers
+        r={s}
+        stripTitle="Each book, affirming to negative"
+        strip={s.books.map((b) => ({
+          label: b.osis,
+          tone: b.tone,
+          href: byOsis.get(b.osis)
+            ? `/read/${byOsis.get(b.osis)!.id}#numbers`
+            : undefined,
+        }))}
+        cites={Object.fromEntries(
+          (["warm", "hard"] as const).flatMap((k) => {
+            const l = k === "warm" ? s.warmest : s.hardest;
+            const osis = k === "warm" ? s.warmestIn : s.hardestIn;
+            return l && osis
+              ? [
+                  [
+                    k,
+                    {
+                      ref: `${nameOf(osis)} ${l.ref}`,
+                      href: bibleHref(osis, Number(l.ref.split(":")[0])),
+                    },
+                  ],
+                ]
+              : [];
+          }),
+        )}
+      />
     </div>
   );
 }

@@ -25,6 +25,22 @@ describe("countText", () => {
     ]);
     expect(c.divine).toEqual({ lord: 1, god: 2, lordGod: 1, lordTitle: 1 });
   });
+
+  it("tallies tone, questions and the verse leaning furthest", () => {
+    const c = countText([
+      ch(1, ["They sang with joy and praise.", "Where are you?"]),
+      ch(2, ["The sword and famine will destroy them."]),
+    ]);
+    expect(c.tone).toEqual({ warm: 1, neutral: 1, hard: 1 });
+    expect(c.chapterTone).toEqual([
+      { n: 1, warm: 1, neutral: 1, hard: 0 },
+      { n: 2, warm: 0, neutral: 0, hard: 1 },
+    ]);
+    expect(c.questions).toBe(1);
+    expect(c.sentences).toBe(3);
+    expect(c.warmest?.ref).toBe("1:1");
+    expect(c.hardest?.ref).toBe("2:1");
+  });
 });
 
 describe("bookStats", () => {

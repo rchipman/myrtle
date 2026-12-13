@@ -3,6 +3,7 @@
  * Words are runs of letters and apostrophes, with a trailing "'s" dropped.
  */
 import type { ChapterData } from "./text-core";
+import { readingGrade, syllables, toneScore } from "./tone-core";
 
 export type Counts = {
   chapters: Array<{ n: number; words: number; verses: number }>;
@@ -20,7 +21,20 @@ export type Counts = {
   divine: { lord: number; god: number; lordGod: number; lordTitle: number };
   chars: number;
   wjChars: number;
+  /** Verses by tone (tone-core's word list), and per chapter. */
+  tone: Tone3;
+  chapterTone: Array<{ n: number } & Tone3>;
+  /** The verse leaning furthest each way: "3:16", its margin and text. */
+  warmest?: Leaning;
+  hardest?: Leaning;
+  /** Verses that ask a question; sentences and syllables for a reading grade. */
+  questions: number;
+  sentences: number;
+  syllables: number;
 };
+
+export type Tone3 = { warm: number; neutral: number; hard: number };
+export type Leaning = { ref: string; by: number; text: string };
 
 /** Small words left out of the word lists (never out of the counts). */
 export const STOP = new Set(
@@ -52,15 +66,32 @@ export function countText(chapters: readonly ChapterData[]): Counts {
     divine: { lord: 0, god: 0, lordGod: 0, lordTitle: 0 },
     chars: 0,
     wjChars: 0,
+    tone: { warm: 0, neutral: 0, hard: 0 },
+    chapterTone: [],
+    questions: 0,
+    sentences: 0,
+    syllables: 0,
   };
   const add = (m: Map<string, number>, k: string) =>
     m.set(k, (m.get(k) ?? 0) + 1);
   for (const ch of chapters) {
     let words = 0;
     let verses = 0;
+    const tone: Tone3 = { warm: 0, neutral: 0, hard: 0 };
     for (const v of ch.verses) {
       if (v.omitted || !v.text) continue;
       verses++;
+      const { warm, hard } = toneScore(v.text);
+      const side = warm > hard ? "warm" : hard > warm ? "hard" : "neutral";
+      tone[side]++;
+      c.tone[side]++;
+      const lean = { ref: `${ch.chapter}:${v.v}`, text: v.text };
+      if (warm - hard > (c.warmest?.by ?? 0))
+        c.warmest = { ...lean, by: warm - hard };
+      if (hard - warm > (c.hardest?.by ?? 0))
+        c.hardest = { ...lean, by: hard - warm };
+      if (v.text.includes("?")) c.questions++;
+      c.sentences += (v.text.match(/[.?!]+(?=[\s”’"')]|$)/g) ?? []).length;
       c.chars += v.text.length;
       for (const [a, b] of v.wj ?? []) c.wjChars += b - a;
       // a number is not a word, but no phrase runs across one
@@ -75,6 +106,7 @@ export function countText(chapters: readonly ChapterData[]): Counts {
         const before = v.text.slice(0, m.index).trimEnd();
         const start = before === "" || /[.?!:“‘"(]$/.test(before);
         add(c.words, lower);
+        c.syllables += syllables(w);
         if (!start) {
           add(c.mid, lower);
           if (/^[A-Z]/.test(w)) add(c.caps, lower);
@@ -97,6 +129,7 @@ export function countText(chapters: readonly ChapterData[]): Counts {
       }
     }
     c.chapters.push({ n: ch.chapter, words, verses });
+    c.chapterTone.push({ n: ch.chapter, ...tone });
     c.total += words;
     c.verses += verses;
   }
@@ -122,7 +155,33 @@ export type BookStats = {
   divine: Counts["divine"];
   /** The share of the book's letters that are words of Jesus (BSB markup). */
   jesusShare?: number;
+} & Reading;
+
+/** Tone, questions and reading level: heuristics, and the page says so. */
+export type Reading = {
+  tone: Tone3;
+  chapterTone: Counts["chapterTone"];
+  warmest?: Leaning;
+  hardest?: Leaning;
+  questions: number;
+  /** Flesch–Kincaid grade, rounded to a tenth. */
+  grade: number;
+  /** Different words used. */
+  vocabulary: number;
 };
+
+const reading = (c: Counts): Reading => ({
+  tone: c.tone,
+  chapterTone: c.chapterTone,
+  warmest: c.warmest,
+  hardest: c.hardest,
+  questions: c.questions,
+  grade:
+    Math.round(
+      readingGrade(c.total, Math.max(1, c.sentences), c.syllables) * 10,
+    ) / 10,
+  vocabulary: c.words.size,
+});
 
 /** Whether a word is a name: capitalized nearly every time it is mid-sentence. */
 function nameWords(all: Iterable<Counts>) {
@@ -202,6 +261,7 @@ export function bookStats(
     phrases,
     divine: c.divine,
     jesusShare: c.wjChars ? c.wjChars / c.chars : undefined,
+    ...reading(c),
   };
 }
 
@@ -244,7 +304,7 @@ export type BibleStats = {
   verses: number;
   chapters: number;
   /** Each book's words, in Bible order. */
-  books: Array<{ osis: string; words: number; verses: number }>;
+  books: Array<{ osis: string; words: number; verses: number; tone: Tone3 }>;
   avgVerse: number;
   longest: { osis: string; words: number };
   shortest: { osis: string; words: number };
@@ -252,7 +312,10 @@ export type BibleStats = {
   phrases: BookStats["phrases"];
   divine: Counts["divine"];
   jesusShare: number;
-};
+  /** The warmest and hardest verse, with their book. */
+  warmestIn?: string;
+  hardestIn?: string;
+} & Reading;
 
 /** The whole Bible by the numbers: every book's counts added together. */
 export function bibleStats(bible: Map<string, Counts>): BibleStats {
@@ -268,13 +331,33 @@ export function bibleStats(bible: Map<string, Counts>): BibleStats {
     divine: { lord: 0, god: 0, lordGod: 0, lordTitle: 0 },
     chars: 0,
     wjChars: 0,
+    tone: { warm: 0, neutral: 0, hard: 0 },
+    chapterTone: [],
+    questions: 0,
+    sentences: 0,
+    syllables: 0,
   };
+  let warmestIn: string | undefined;
+  let hardestIn: string | undefined;
   const sum = (to: Map<string, number>, from: Map<string, number>) => {
     for (const [k, n] of from) to.set(k, (to.get(k) ?? 0) + n);
   };
   const books: BibleStats["books"] = [];
   for (const [osis, c] of bible) {
-    books.push({ osis, words: c.total, verses: c.verses });
+    books.push({ osis, words: c.total, verses: c.verses, tone: c.tone });
+    for (const k of ["warm", "neutral", "hard"] as const)
+      whole.tone[k] += c.tone[k];
+    whole.questions += c.questions;
+    whole.sentences += c.sentences;
+    whole.syllables += c.syllables;
+    if (c.warmest && c.warmest.by > (whole.warmest?.by ?? 0)) {
+      whole.warmest = c.warmest;
+      warmestIn = osis;
+    }
+    if (c.hardest && c.hardest.by > (whole.hardest?.by ?? 0)) {
+      whole.hardest = c.hardest;
+      hardestIn = osis;
+    }
     whole.chapters.push(...c.chapters);
     whole.total += c.total;
     whole.verses += c.verses;
@@ -302,6 +385,10 @@ export function bibleStats(bible: Map<string, Counts>): BibleStats {
     phrases: topPhrases(whole),
     divine: whole.divine,
     jesusShare: whole.chars ? whole.wjChars / whole.chars : 0,
+    ...reading(whole),
+    chapterTone: [],
+    warmestIn,
+    hardestIn,
   };
 }
 
