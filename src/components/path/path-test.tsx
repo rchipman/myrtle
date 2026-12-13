@@ -21,7 +21,7 @@ import {
   recordMilestoneReview,
 } from "@/lib/progress/store";
 import { pathHref } from "@/lib/path-href";
-import { fullArcs } from "@/app/design/journey-passports/path-arcs";
+import { fullArcs } from "@/components/passport/path-arcs";
 import { PassportCelebration } from "@/components/progress/passport-celebration";
 
 const SEAL_LINE: Record<BookmarkTier, string> = {

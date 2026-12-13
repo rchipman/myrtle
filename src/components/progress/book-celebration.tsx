@@ -5,7 +5,7 @@ import {
   HandStamp,
   STAMPING,
   STAMP_MS,
-} from "@/app/design/passport/flip-passport";
+} from "@/components/passport/flip-passport";
 import { cn } from "@/lib/cn";
 import { LiftShell } from "./lift-shell";
 import {

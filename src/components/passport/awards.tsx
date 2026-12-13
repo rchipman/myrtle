@@ -196,7 +196,8 @@ function blob(r: number, seed: number) {
  * rim, the path's name round the ring and the Myrtle flower raised in the
  * middle. Empty, a dashed circle waiting for it.
  */
-export type SealTier = "bronze" | "silver" | "gold";
+import type { Tier } from "@/lib/tiers";
+export type SealTier = Tier;
 
 /**
  * What is rubbed into the pressed wax for each Scholar tier, and its rings,
@@ -209,7 +210,7 @@ const GILD: Record<SealTier, { metal: string; deep: string }> = {
   gold: { metal: "#e0bd66", deep: "#8a6a2c" },
 };
 
-export function WaxSeal({
+export function PassportSeal({
   id,
   label,
   size = 120,
@@ -542,7 +543,7 @@ export function RibbonSeal({
       </svg>
       <div className="absolute left-0 top-0">
         {tier === "gold" ? (
-          <WaxSeal id={id} label={label} size={size} tier={tier} bare />
+          <PassportSeal id={id} label={label} size={size} tier={tier} bare />
         ) : (
           // bronze and silver: the book seal's plain cream disc
           <div

@@ -2,10 +2,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
-import { MiniPassport } from "../home-path/passport-modal";
-import { PlainCover } from "../passport/flip-passport";
-import { PATH_ARCS } from "./path-arcs";
-import type { SealTier } from "../passport/awards";
+import { MiniPassport } from "@/components/passport/passport-modal";
+import { PlainCover } from "@/components/passport/flip-passport";
+import { PATH_ARCS } from "@/components/passport/path-arcs";
+import type { SealTier } from "@/components/passport/awards";
 
 /**
  * Mock (Rob, 2026-12-12): the reader's path passports on My Journey. Each path

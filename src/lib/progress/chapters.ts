@@ -22,7 +22,8 @@ export type ChapterQuizRef = {
   questions: string[];
 };
 
-export type BookmarkTier = "bronze" | "silver" | "gold";
+import type { Tier } from "@/lib/tiers";
+export type BookmarkTier = Tier;
 
 export const TIERS: Array<{ tier: BookmarkTier; share: number }> = [
   { tier: "gold", share: 1 },

@@ -44,8 +44,8 @@ import {
 import { Portrait } from "@/components/myrtle/portrait";
 import { FixedFace } from "@/components/progress/card-face";
 import { DeckCelebration } from "@/components/progress/deck-celebration";
-import type { Arc } from "@/app/design/passport/arcs";
-import { passportArcs } from "@/app/design/journey-passports/path-arcs";
+import type { Arc } from "@/components/passport/arcs";
+import { passportArcs } from "@/components/passport/path-arcs";
 import { PassportCelebration } from "@/components/progress/passport-celebration";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { cn } from "@/lib/cn";

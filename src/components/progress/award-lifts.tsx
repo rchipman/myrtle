@@ -11,7 +11,7 @@
 import { useEffect } from "react";
 import { BookAward } from "@/components/myrtle/book-stamp";
 import type { LiftData } from "@/app/api/journey/lifts/route";
-import { fullArcs } from "@/app/design/journey-passports/path-arcs";
+import { fullArcs } from "@/components/passport/path-arcs";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import type { BookmarkTier } from "@/lib/progress/chapters";
 import {

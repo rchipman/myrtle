@@ -14,8 +14,8 @@ import {
   type SVGProps,
 } from "react";
 import Link from "next/link";
-import { PlainCover } from "@/app/design/passport/flip-passport";
-import type { SealTier } from "@/app/design/passport/awards";
+import { PlainCover } from "@/components/passport/flip-passport";
+import type { SealTier } from "@/components/passport/awards";
 import { CardBack } from "@/components/myrtle/card-back";
 import { EraMark } from "@/components/myrtle/era-marks";
 import type { PopInfo } from "@/components/progress/progress-pop";

@@ -8,9 +8,9 @@ import {
   ModalDim,
   useFollow,
 } from "@/components/progress/modal-chrome";
-import { FlipPassport, PlainCover } from "../passport/flip-passport";
-import type { Arc } from "../passport/arcs";
-import type { SealTier } from "../passport/awards";
+import { FlipPassport, PlainCover } from "./flip-passport";
+import type { Arc } from "./arcs";
+import type { SealTier } from "./awards";
 import { PassportCard, type BookWon } from "@/components/progress/journey-row";
 
 /** The small cover's width, in px; its height keeps the passport's 260 by 370. */

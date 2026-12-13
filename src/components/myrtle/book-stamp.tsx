@@ -289,7 +289,8 @@ function Globe({
 /** The gold design's colours pressed into the red wax. */
 const PRESSED = { ink: "#d8b35e", petal: "#d8b35e", line: "#7a5a22" };
 
-export type SealTier = "bronze" | "silver" | "gold";
+import type { Tier } from "@/lib/tiers";
+export type SealTier = Tier;
 
 /**
  * The gold Scholar seal (every answer on the book test right) pressed into a

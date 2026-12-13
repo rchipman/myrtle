@@ -2,6 +2,7 @@ import Image from "next/image";
 import { cn } from "@/lib/cn";
 import { TIER_LABEL, TIERS, type BookmarkTier } from "@/lib/progress/chapters";
 import { PANEL_RAISED } from "@/lib/ui";
+import { TIER_DIAMONDS } from "@/lib/tiers";
 
 /*
  * The pieces the book test and the path test share (Rob, 2026-12-13: "not
@@ -88,7 +89,7 @@ function Diamonds({
   won: boolean;
   fresh: boolean;
 }) {
-  const n = { bronze: 1, silver: 2, gold: 3 }[tier];
+  const n = TIER_DIAMONDS[tier];
   return (
     <svg
       aria-hidden

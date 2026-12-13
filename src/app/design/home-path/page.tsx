@@ -4,11 +4,11 @@ import type { ReactNode } from "react";
 import { pathPlain } from "@/lib/path-art";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
-import { PAPER, Stamp } from "../passport/stamp";
-import { PathStamp } from "../passport/awards";
-import { Cover } from "../passport/flip-passport";
-import { MiniPassport } from "./passport-modal";
-import { ARCS, FRAME_OF, type Arc } from "../passport/arcs";
+import { PAPER, Stamp } from "@/components/passport/stamp";
+import { PathStamp } from "@/components/passport/awards";
+import { Cover } from "@/components/passport/flip-passport";
+import { MiniPassport } from "@/components/passport/passport-modal";
+import { ARCS, FRAME_OF, type Arc } from "@/components/passport/arcs";
 
 /**
  * Mock (Rob, 2026-12-12): the home page's path card moves from "cards on this

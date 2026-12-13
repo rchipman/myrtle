@@ -2,13 +2,13 @@
 
 import type { ReactNode } from "react";
 import { Check } from "lucide-react";
-import { LiftBook } from "@/app/design/home-path/passport-modal";
+import { LiftBook } from "@/components/passport/passport-modal";
 import {
   LeafNav,
   Leaves,
   Paper,
   useLeaves,
-} from "@/app/design/passport/flip-passport";
+} from "@/components/passport/flip-passport";
 import {
   BookCover,
   COVER_TONE,

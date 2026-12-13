@@ -13,11 +13,8 @@
  */
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { MiniPassport } from "@/app/design/home-path/passport-modal";
-import {
-  openingSpread,
-  passportArcs,
-} from "@/app/design/journey-passports/path-arcs";
+import { MiniPassport } from "@/components/passport/passport-modal";
+import { openingSpread, passportArcs } from "@/components/passport/path-arcs";
 import { cn } from "@/lib/cn";
 import { pathHref, pathTestHref } from "@/lib/path-href";
 import { readerMode } from "@/lib/progress/rules";
@@ -143,7 +140,9 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
                 className={cn(
                   "group mt-auto gap-1",
                   buttonClass(
-                    (s.started && !s.finished) || toTest ? "primary" : "secondary",
+                    (s.started && !s.finished) || toTest
+                      ? "primary"
+                      : "secondary",
                     "sm",
                   ),
                 )}

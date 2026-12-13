@@ -1,5 +1,5 @@
-import { INK } from "../passport/stamp";
-import { ARCS, FRAMES, type Arc, type Stop } from "../passport/arcs";
+import { INK } from "./stamp";
+import { ARCS, FRAMES, type Arc, type Stop } from "./arcs";
 
 /**
  * Mock parts for the topic paths' passports (Rob, 2026-12-12: "im guessing

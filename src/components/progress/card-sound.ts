@@ -10,7 +10,7 @@ import {
   context,
   sceneLevel,
   vary,
-} from "@/app/design/passport/page-sound";
+} from "@/components/passport/page-sound";
 
 /** Under the page turn: cards are lighter than leaves. */
 const LEVEL = 0.035;

@@ -1,8 +1,15 @@
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
-import { DRAWINGS, INK, PAPER, Stamp, type Frame, type State } from "./stamp";
-import { FlipPassport } from "./flip-passport";
-import { ARCS, FRAME_OF } from "./arcs";
+import {
+  DRAWINGS,
+  INK,
+  PAPER,
+  Stamp,
+  type Frame,
+  type State,
+} from "@/components/passport/stamp";
+import { FlipPassport } from "@/components/passport/flip-passport";
+import { ARCS, FRAME_OF } from "@/components/passport/arcs";
 
 // ---- the stops in the mock
 

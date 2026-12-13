@@ -9,9 +9,9 @@ import {
   PassportFinish,
   STAMPING,
   STAMP_MS,
-} from "@/app/design/passport/flip-passport";
-import type { Arc } from "@/app/design/passport/arcs";
-import { INK } from "@/app/design/passport/stamp";
+} from "@/components/passport/flip-passport";
+import type { Arc } from "@/components/passport/arcs";
+import { INK } from "@/components/passport/stamp";
 import { DIAMOND_KEYFRAMES, PassportCard, type BookWon } from "./journey-row";
 import { LiftShell } from "./lift-shell";
 
