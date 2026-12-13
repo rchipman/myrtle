@@ -4,7 +4,7 @@
  * reader's reflections and every question they have answered, sitting by
  * sitting, right or wrong. All of it lives in the browser.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { useMemo, useState } from "react";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS, bookSlug } from "@/lib/bible/books";

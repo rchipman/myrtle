@@ -8,7 +8,7 @@
  */
 import { HoverFacts } from "@/components/myrtle/hover-facts";
 import { ArtSwap } from "@/components/myrtle/art-swap";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import {
   ArrowLeft,
   ArrowRight,

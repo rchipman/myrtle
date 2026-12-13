@@ -31,7 +31,7 @@ import {
   X,
 } from "lucide-react";
 import { GodMark } from "@/components/myrtle/god-mark";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import {
   useCallback,
   useEffect,

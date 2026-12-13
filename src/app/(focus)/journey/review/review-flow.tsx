@@ -1,6 +1,6 @@
 "use client";
 import { VerseLink, VerseRule } from "@/components/myrtle/verse-rule";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import {
   useEffect,
   useRef,

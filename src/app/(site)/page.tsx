@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { DidYouKnowCard } from "@/components/home/did-you-know-card";
 import { DoorCards } from "@/components/home/door-cards";

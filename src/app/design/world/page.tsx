@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import { ElsewhereMap } from "@/components/world/elsewhere-map";
 import { elsewhere } from "@/lib/content/elsewhere";

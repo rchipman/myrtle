@@ -5,7 +5,7 @@
  * BSB or KJV, reading settings), in one place instead of separate buttons
  * on every top bar.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { usePathname } from "next/navigation";
 import { useId, useState, type ReactNode } from "react";
 import {

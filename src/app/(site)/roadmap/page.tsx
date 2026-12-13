@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { Check } from "lucide-react";
 import { SectionHeading } from "@/components/myrtle/section-heading";
 import { DraftBadge } from "@/components/myrtle/draft-badge";

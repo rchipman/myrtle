@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ArrowRight } from "lucide-react";
 import { useProgress } from "@/lib/progress/hooks";
 import { buttonClass } from "@/components/myrtle/button";

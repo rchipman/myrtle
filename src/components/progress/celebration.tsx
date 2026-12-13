@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { usePathname } from "next/navigation";
 import { Award, MonitorSmartphone, UserRound } from "lucide-react";
 import {

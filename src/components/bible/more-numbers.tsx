@@ -4,7 +4,7 @@
  * books, and where a book's story moves. Each is a rough count, marked
  * Draft, and the note says how it is made.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { canonGenre } from "@/lib/content/read";
 import { getContent } from "@/lib/content/site-content";
 import type { EraId } from "@/lib/story";

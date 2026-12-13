@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ArrowUpRight } from "lucide-react";
 import { FEEDBACK_EMAIL, feedbackMailto, issueUrl } from "@/lib/feedback";
 import { buttonClass } from "@/components/myrtle/button";

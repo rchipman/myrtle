@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { useState, useSyncExternalStore } from "react";
 import {
   ArrowRight,

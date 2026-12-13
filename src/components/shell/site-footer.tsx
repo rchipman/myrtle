@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { MyrtleMarkSmall } from "@/components/myrtle/brand";
 import { cn } from "@/lib/cn";
 import { CONTAINER } from "@/lib/ui";

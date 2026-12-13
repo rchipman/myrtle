@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { Fragment } from "react";
 
 /** A plain trail back up the Read hierarchy. The last item is the current page. */

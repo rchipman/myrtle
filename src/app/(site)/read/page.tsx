@@ -14,7 +14,7 @@ import {
 import { glossed } from "@/components/myrtle/glossed";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import Image from "next/image";
 import { CoverFan } from "@/components/myrtle/cover-fan";
 import { BibleNumbers } from "@/components/bible/bible-numbers";

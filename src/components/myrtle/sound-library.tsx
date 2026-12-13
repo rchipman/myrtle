@@ -7,7 +7,7 @@
  * station lives on this page only for now; it stops when you leave.
  */
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ListMusic, Pause, Play } from "lucide-react";
 import { cn } from "@/lib/cn";
 import type { BedKind } from "@/components/bible/sound-bed";

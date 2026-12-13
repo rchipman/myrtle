@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { Disclosure } from "@/components/myrtle/disclosure";

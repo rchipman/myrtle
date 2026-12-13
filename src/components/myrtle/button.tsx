@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import type { ComponentProps } from "react";
 import { cn } from "@/lib/cn";
 
@@ -52,7 +52,9 @@ export function ButtonLink({
   className,
   ...props
 }: ComponentProps<typeof Link> & Look) {
-  return <Link className={cn(buttonClass(variant, size), className)} {...props} />;
+  return (
+    <Link className={cn(buttonClass(variant, size), className)} {...props} />
+  );
 }
 
 /** The same pill as a <button>, for actions that don't navigate. */

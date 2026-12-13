@@ -34,7 +34,7 @@ import {
   type PointerEvent,
   type ReactNode,
 } from "react";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import {
   ArrowRight,
   Box,

@@ -4,7 +4,7 @@
  * how sure the location is (as in the Atlas), and a link under it that opens
  * the full Atlas there. Server-rendered SVG: no map library, no tiles.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ArrowRight } from "lucide-react";
 import { CONFIDENCE_LABEL } from "@/components/atlas/types";
 import type { LocationConfidence } from "@/lib/content/schema";

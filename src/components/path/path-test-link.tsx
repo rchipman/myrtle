@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import type { PathInfo } from "@/lib/progress/path";
 import { pathTestHref } from "@/lib/path-href";
 import { useProgress } from "@/lib/progress/hooks";

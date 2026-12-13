@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { PathChoiceCard, pathAward } from "@/components/path/path-choice-card";
 import { visiblePaths } from "@/lib/content/paths";
 import { journeyAwards } from "@/lib/content/site-content";

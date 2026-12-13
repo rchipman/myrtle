@@ -10,7 +10,7 @@ import { AntiqueChart } from "@/components/myrtle/antique-chart";
 import { FocusBar } from "@/components/shell/focus-bar";
 import { chartFor } from "@/lib/chart/chart";
 import { pathStops } from "@/lib/content/path-stops";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { pathIndex, visiblePaths, type VisiblePath } from "@/lib/content/paths";
 import { MAIN_PATH } from "@/lib/path-href";
 import { PathJourney } from "./path-journey";

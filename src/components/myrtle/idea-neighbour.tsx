@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import type { BookArtImage } from "@/lib/content/schema";
 import { stripEmphasis } from "@/lib/emphasis";
@@ -32,6 +32,7 @@ export function IdeaNeighbour({
     <Link
       href={href}
       rel={dir}
+      prefetch={dir === "next" ? "auto" : undefined}
       className={cn(
         cn(
           PANEL_RAISED,

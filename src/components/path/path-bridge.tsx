@@ -5,7 +5,7 @@
  * view, not to a path reader already on that session, not when the reader
  * came here from the session itself, and not once closed (for this tab).
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { useState, useSyncExternalStore } from "react";
 import { usePath, usePathProgress } from "./path-context";
 import { useReturn } from "@/lib/path-return";

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { BOOKS, type Testament } from "@/lib/bible/books";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { ChapterGrid } from "@/components/bible/chapter-grid";

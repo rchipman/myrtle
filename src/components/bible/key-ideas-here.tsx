@@ -9,7 +9,7 @@
  * or which chapters it covers. Below, the setting for the offer at a
  * chapter's end.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { useEffect, useState } from "react";
 import { Check } from "lucide-react";
 import {

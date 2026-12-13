@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { NAV } from "@/lib/story";
 import { CARD_LINK } from "@/lib/ui";
 import { cn } from "@/lib/cn";

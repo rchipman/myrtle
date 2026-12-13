@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { X } from "lucide-react";
 import type { ReactNode } from "react";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";

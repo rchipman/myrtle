@@ -1,7 +1,7 @@
 import { bibleHref } from "@/lib/bible/bible-href";
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import type { ReactNode } from "react";
 import { Portrait } from "@/components/myrtle/portrait";
 import { OpenOnHash } from "@/components/myrtle/open-on-hash";

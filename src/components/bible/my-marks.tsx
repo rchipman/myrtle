@@ -7,7 +7,7 @@
  * there (verse-menu.tsx reads #mark-N). Nothing shows until there is a mark.
  */
 import { NotebookPen } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { useProgress } from "@/lib/progress/hooks";
 import { liveMarks, type MarkRecord } from "@/lib/progress/model";

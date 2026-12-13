@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { formatRef } from "@/lib/bible/reference";

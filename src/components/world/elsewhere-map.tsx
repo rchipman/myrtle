@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { ArtSwap } from "@/components/myrtle/art-swap";

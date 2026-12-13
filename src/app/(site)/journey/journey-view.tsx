@@ -1,7 +1,7 @@
 "use client";
 import type { SwapFields } from "@/components/myrtle/art-swap";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import {
   Award as AwardIcon,
   BookOpen,
@@ -956,6 +956,7 @@ function ShelfBook({
         under={
           <Link
             href={bibleHref(info.osis, next)}
+            prefetch="auto"
             className="rounded-full bg-[#f6eedd] px-4 py-1.5 font-ui text-sm text-[#2f2a20] shadow"
           >
             {book.chaptersRead >= book.chaptersTotal

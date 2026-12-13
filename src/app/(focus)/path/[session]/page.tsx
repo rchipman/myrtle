@@ -1,6 +1,6 @@
 import { glossed } from "@/components/myrtle/glossed";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import Image from "next/image";
 import { SourcesSheet } from "@/components/myrtle/sources-sheet";
 import { notFound } from "next/navigation";

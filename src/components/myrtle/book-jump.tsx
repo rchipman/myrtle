@@ -6,7 +6,7 @@
  * reader's chapter squares (ChapterGrid, as in ChapterJump); Key ideas opens
  * the book's ideas in story order under their parts, the ones read ticked.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { useEffect, useRef } from "react";
 import { Check, ChevronDown } from "lucide-react";
 import { ChapterGrid } from "@/components/bible/chapter-grid";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ArrowRight, MapPin } from "lucide-react";
 import { MapLink } from "@/components/bible/map-link";
 import type { EntityView } from "./entity-chip";

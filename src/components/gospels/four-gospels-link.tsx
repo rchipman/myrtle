@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ArrowRight } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { FOUR_GOSPELS_HREF } from "@/lib/content/four-gospels";

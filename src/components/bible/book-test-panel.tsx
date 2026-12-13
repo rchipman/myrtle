@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ArrowRight, Check, Lock } from "lucide-react";
 import { useProgress } from "@/lib/progress/hooks";
 import {

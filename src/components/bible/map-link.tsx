@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 
 /** What a "On the map" link asks for: a place (index id) or a key event. */
 export type MapAsk = {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ElsewhereMap } from "@/components/world/elsewhere-map";
 import { shareCard } from "@/lib/share";
 import { SectionNav } from "@/components/myrtle/section-nav";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Crown, MapPin } from "lucide-react";
 import { Medallion } from "@/components/myrtle/theme-medallion";

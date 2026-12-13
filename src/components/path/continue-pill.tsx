@@ -14,7 +14,7 @@
  * is in that book (they carry their own way on), when there is
  * nothing to continue, and for the rest of the tab once closed.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { usePathname } from "next/navigation";
 import { useSyncExternalStore } from "react";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
@@ -115,7 +115,7 @@ export function ContinuePill() {
       >
         <X aria-hidden className="size-4" />
       </button>
-      <Link href={href} className={cn(LINK, "pr-4 pl-2")}>
+      <Link href={href} prefetch="auto" className={cn(LINK, "pr-4 pl-2")}>
         <span className="truncate">{label}</span>
         <ArrowRight aria-hidden className="size-4 shrink-0" />
       </Link>

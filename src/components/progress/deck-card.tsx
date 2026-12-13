@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { useEffect, useState, type CSSProperties } from "react";
 import { CardBack } from "@/components/myrtle/card-back";
 import { Sprig } from "@/components/myrtle/ornament";

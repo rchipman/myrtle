@@ -6,7 +6,7 @@
  * there (verse-menu.tsx reads #mark-N). The marks live in the browser; the
  * verse text comes a chapter at a time from /api/verses.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { Bookmark, Highlighter, NotebookPen } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { bibleHref } from "@/lib/bible/bible-href";

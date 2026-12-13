@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ImageIcon } from "lucide-react";
 import { SceneVignette } from "@/components/myrtle/scene";
 import { PathChoiceProgress } from "@/components/path/path-choice-progress";

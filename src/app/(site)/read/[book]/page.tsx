@@ -3,7 +3,7 @@ import { shareCard } from "@/lib/share";
 import { SectionNav } from "@/components/myrtle/section-nav";
 import Image from "next/image";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ScrollText } from "lucide-react";
 import { BookTestPanel } from "@/components/bible/book-test-panel";

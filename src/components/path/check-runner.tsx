@@ -15,7 +15,7 @@
  * Feedback tone (docs/STYLE_GUIDE.md): "Not quite.", never "Wrong"; count
  * what is done; nothing earned is taken away.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowLeft, BookOpen, RotateCcw } from "lucide-react";
 import {

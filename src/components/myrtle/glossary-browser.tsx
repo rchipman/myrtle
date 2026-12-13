@@ -5,7 +5,7 @@
  * the original Hebrew or Greek (and its transliteration) and summaries, ignoring case and accents. An entry linked to directly
  * (/glossary#person-adam) is outlined, and the filters clear so it can show.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ArrowRight, ArrowUp, Search } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Portrait } from "./portrait";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { GodMark } from "@/components/myrtle/god-mark";
 import { BookCover, type CoverBook } from "@/components/progress/journey-row";
 import { Portrait } from "@/components/myrtle/portrait";

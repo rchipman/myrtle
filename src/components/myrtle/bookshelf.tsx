@@ -12,7 +12,7 @@
  * chapters, the people and themes its ideas turn on, and how far the reader
  * has got (Rob, 2026-12-07).
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { useRouter } from "next/navigation";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import {

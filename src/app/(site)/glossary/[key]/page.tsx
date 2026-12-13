@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { Fragment } from "react";
 import { EraArt } from "@/components/atlas/atlas-timeline";
 import { notFound } from "next/navigation";

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { FocusBar } from "@/components/shell/focus-bar";
 import { visiblePath } from "@/lib/content/paths";
 import { PathBoard } from "@/components/path/path-board";

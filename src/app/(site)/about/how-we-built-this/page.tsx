@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import type { ReactNode } from "react";
 import {
   SOURCE_KINDS,

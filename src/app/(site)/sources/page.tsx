@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { SourcesBrowser } from "@/components/myrtle/sources-browser";

@@ -4,7 +4,7 @@
  * verse leaning furthest each way is there so a reader can check the list.
  * Shared by the Read page's whole-Bible numbers and each book's own.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import type { Reading, Tone3 } from "@/lib/bible/stats-core";
 import { n, pct } from "./book-numbers";
 import { DraftBadge } from "@/components/myrtle/draft-badge";

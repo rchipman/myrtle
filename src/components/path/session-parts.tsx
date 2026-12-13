@@ -8,7 +8,7 @@
  * Feedback tone (docs/STYLE_GUIDE.md): count what is done, never what is
  * missing as a fault; nothing earned is taken away; nothing is locked.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import {
   useEffect,
   useId,
@@ -619,14 +619,14 @@ export function NextStep({
           </p>
           <div className="flex flex-wrap items-center gap-(--space-3)">
             <ButtonLink href="/journey/review">Review your cards</ButtonLink>
-            <ButtonLink href={nextHref} variant="secondary">
+            <ButtonLink href={nextHref} prefetch="auto" variant="secondary">
               {next ? "Go on to the next step" : "My Journey"}
             </ButtonLink>
           </div>
         </div>
       ) : (
         <div className="flex flex-wrap items-center gap-(--space-3)">
-          <ButtonLink href={nextHref}>
+          <ButtonLink href={nextHref} prefetch="auto">
             {next ? `Next: ${nextLabel}` : "See My Journey"}
             <ArrowRight aria-hidden className="size-4" />
           </ButtonLink>

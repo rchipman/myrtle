@@ -2,7 +2,7 @@
 
 import { Lightbulb, MapPin, Users } from "lucide-react";
 import { GodMark } from "@/components/myrtle/god-mark";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
 import { Portrait } from "@/components/myrtle/portrait";
 import { MapLink, MAP_EVENT, type MapAsk } from "./map-link";

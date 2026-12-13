@@ -5,7 +5,7 @@
  * new reader gets two places to start instead. Drawn only once progress has
  * loaded (it lives in the browser), so the server sends nothing here.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { useMemo } from "react";
 import type { ShelfBook } from "@/lib/content/shelf";
 import { useProgress } from "@/lib/progress/hooks";

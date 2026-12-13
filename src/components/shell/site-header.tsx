@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { Letterhead, MyrtleMarkSmall } from "@/components/myrtle/brand";
 import { JourneyBadge } from "./journey-badge";
 import { NavLinks } from "./nav-links";
@@ -22,7 +22,12 @@ export function SiteHeader() {
           "flex flex-wrap items-center gap-x-6 gap-y-2 py-4",
         )}
       >
-        <Link href="/" aria-label="Myrtle — home" className="rounded-md">
+        <Link
+          href="/"
+          prefetch="auto"
+          aria-label="Myrtle — home"
+          className="rounded-md"
+        >
           <span className="inline-flex items-center gap-3">
             <MyrtleMarkSmall size={40} />
             {/* On phones the mark alone, which leaves room for My Journey. */}

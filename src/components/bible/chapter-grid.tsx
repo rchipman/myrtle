@@ -8,7 +8,7 @@
  * and when the chapters run past them the last place is a stack, "+N", that
  * lays out the rest, as the deck of cards beside it does (Rob, 2026-12-07).
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Check, Headphones } from "lucide-react";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";

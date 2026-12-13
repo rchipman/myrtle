@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { BookOpen } from "lucide-react";
 import { PANEL_INSET } from "@/lib/ui";
 import { cn } from "@/lib/cn";

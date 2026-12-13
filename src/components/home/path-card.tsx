@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { ButtonLink } from "@/components/myrtle/button";
 import { Flower } from "@/components/myrtle/brand";

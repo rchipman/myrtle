@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { usePath, usePathProgress } from "@/components/path/path-context";
 import { ERAS } from "@/lib/story";
 import { cn } from "@/lib/cn";

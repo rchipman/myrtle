@@ -13,7 +13,7 @@ import {
   type ReactNode,
   type SVGProps,
 } from "react";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { PlainCover } from "@/components/passport/flip-passport";
 import type { SealTier } from "@/components/passport/awards";
 import { CardBack } from "@/components/myrtle/card-back";

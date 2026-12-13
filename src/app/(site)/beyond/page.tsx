@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ArrowRight } from "lucide-react";
 import { pathHref } from "@/lib/path-href";
 import { CARD } from "@/lib/ui";

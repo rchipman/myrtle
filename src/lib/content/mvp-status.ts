@@ -605,6 +605,15 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       detail: "Built 2026-12-10, marked draft",
     },
     {
+      id: "prefetch",
+      title: "Trim link prefetching",
+      done: "Links prefetch on hover, touch or focus instead of as they scroll into view; only the obvious next step (next chapter, next path session, the header nav) prefetches eagerly. Link-heavy pages no longer fire dozens of requests on scroll, and next-chapter and nav taps still feel instant. Before and after numbers in docs/plans/mvp.md row 19.",
+      n: 1,
+      of: 1,
+      detail:
+        "Rob, 2026-12-13. Built: prefetch requests over 8 pages, loaded and scrolled, fell from 240 to 79, and all requests from 1,050 to 850. Lighthouse barely moved (home 76 to 76-78); pictures are the next cut. Draft",
+    },
+    {
       id: "fast-pages",
       title: "Fast pages",
       done: "Every page is made in under 2 seconds of server time and opens from the cache after that; the build takes under 10 minutes; normal traffic uses under half of the free plan's server time; the home page, a chapter and a book page score 90 or more for speed on a phone. Steps in docs/plans/performance.md.",

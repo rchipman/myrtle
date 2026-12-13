@@ -1,6 +1,6 @@
 import { ImageIcon, MapPin } from "lucide-react";
 import { GodMark } from "@/components/myrtle/god-mark";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import type { ReactNode } from "react";
 import { ChartLocator } from "@/components/myrtle/chart-locator";
 import { MapLink } from "@/components/bible/map-link";

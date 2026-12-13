@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { shareCard } from "@/lib/share";
 import { bookArt } from "@/lib/book-art";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Info } from "lucide-react";
 import {

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { DiveArtFigure } from "@/components/deep-dive/dive-art";
 import { Portrait } from "@/components/myrtle/portrait";
 import { Breadcrumb } from "@/components/shell/breadcrumb";

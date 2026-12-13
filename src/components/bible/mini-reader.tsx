@@ -7,7 +7,7 @@
  * lit. Coming back to the chapter takes the reading back. With autoplay on
  * it goes on to the next chapter, as the chapter page does.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import {

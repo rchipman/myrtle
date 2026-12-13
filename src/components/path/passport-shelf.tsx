@@ -12,7 +12,7 @@
  * journey-passports); the parts, places and drawings are draft.
  */
 import { ArrowRight } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { MiniPassport } from "@/components/passport/passport-modal";
 import { openingSpread, passportArcs } from "@/components/passport/path-arcs";
 import { cn } from "@/lib/cn";

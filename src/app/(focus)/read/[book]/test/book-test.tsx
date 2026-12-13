@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { Check } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
@@ -206,7 +206,11 @@ export function BookTest({
           every chapter. You&apos;ve answered {q.answered} of {q.total} so far.
         </p>
         {next && (
-          <ButtonLink href={bibleHref(osis, next.chapter)} className="mt-6">
+          <ButtonLink
+            href={bibleHref(osis, next.chapter)}
+            prefetch="auto"
+            className="mt-6"
+          >
             Go to {title} {next.chapter}
           </ButtonLink>
         )}

@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { Check } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Button, ButtonLink } from "@/components/myrtle/button";

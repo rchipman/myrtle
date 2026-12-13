@@ -7,7 +7,7 @@
  * (/sources#source-wikipedia-book-of-ruth) is outlined, and the filters clear
  * so it can show.
  */
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { ExternalLink, Search } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import type { Source } from "@/lib/content/schema";

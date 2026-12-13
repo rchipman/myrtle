@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { BOOKS } from "@/lib/bible/books";
 import { INDEX_TYPES, statusIndex } from "@/lib/content/status-index";
 import { StatusFinder } from "./status-finder";

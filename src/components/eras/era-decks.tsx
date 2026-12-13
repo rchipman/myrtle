@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { Deck, type DeckArt } from "@/components/myrtle/deck";
 import { MetaBar } from "@/components/myrtle/meta-bar";
 import { useProgress } from "@/lib/progress/hooks";

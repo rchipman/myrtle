@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import { BookOpen, Compass, Footprints, Map } from "lucide-react";
@@ -31,6 +31,7 @@ export function NavLinks({ journey }: { journey: ReactNode }) {
           <li key={n.href}>
             <Link
               href={n.href}
+              prefetch="auto"
               aria-current={here ? "page" : undefined}
               className={cn(
                 "group relative inline-flex min-h-11 items-center gap-1.5 px-2.5 type-ui-label transition-colors duration-200 md:px-3",

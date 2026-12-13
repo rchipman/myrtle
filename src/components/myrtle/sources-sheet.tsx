@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { Library } from "lucide-react";
 import { useId, useRef } from "react";
 import type { Source } from "@/lib/content/schema";

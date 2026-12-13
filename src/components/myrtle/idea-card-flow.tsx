@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { useRouter } from "next/navigation";
 import { useCameFrom } from "@/components/shell/came-from";
 import { ArrowLeft, ArrowRight, RotateCcw } from "lucide-react";

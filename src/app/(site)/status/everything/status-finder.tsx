@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/myrtle/link";
 import { FilterPill } from "@/components/myrtle/filter-pill";
 import { buttonClass } from "@/components/myrtle/button";
 import { useEffect, useMemo, useState } from "react";
