@@ -25,7 +25,7 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
             line and the footer, covering neither (Rob, 2026-12-09). With no
             pill the rail is empty and its margin folds into the footer's. The rail
             spans the page, so only the pill takes clicks. */}
-        <div className="pointer-events-none sticky bottom-(--space-4) z-40 mt-(--space-6) px-(--space-4) print:hidden *:pointer-events-auto">
+        <div className="continue-dock pointer-events-none sticky bottom-(--space-4) z-40 mt-(--space-6) px-(--space-4) print:hidden *:pointer-events-auto">
           <ContinuePill />
         </div>
         <SiteFooter />

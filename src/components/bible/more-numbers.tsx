@@ -16,7 +16,6 @@ import type { BibleTally, BookTally, Heard } from "@/lib/content/book-tally";
 import { BarList, n, pct, type Row } from "./book-numbers";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { Portrait } from "@/components/myrtle/portrait";
-import { TrailMap } from "./trail-map";
 
 const ACT_TEXT: Record<Act, { label: string; how: string }> = {
   command: { label: "Commands", how: "“you shall”, “do not”, or a verb first" },
@@ -294,23 +293,6 @@ export function PlaceTrail({
   osis: string;
 }) {
   if (trail.length < 2) return null;
-  // A book with its stops written up walks the trail on a map (Rob,
-  // 2026-12-13: Genesis first, for review).
-  if (trail.some((t) => t.note && t.at))
-    return (
-      <div className="mt-(--space-7)">
-        <Heading>Where the story moves</Heading>
-        <Note>
-          The place each chapter names most, in order, with a line on what
-          happens there. Step through, or tap a place below to jump to it. Named
-          is not always where the story stands: Egypt is remembered long after
-          the people leave it.
-        </Note>
-        <TrailMap
-          stops={trail.map((t) => ({ ...t, href: bibleHref(osis, t.from) }))}
-        />
-      </div>
-    );
   return (
     <div className="mt-(--space-7)">
       <Heading>Where the story moves</Heading>
@@ -318,6 +300,15 @@ export function PlaceTrail({
         The place each chapter names most, in order; a run of chapters naming
         the same place is joined. Named is not always where the story stands:
         Egypt is remembered long after the people leave it.
+        {trail.some((t) => t.note && t.at) && (
+          <>
+            {" "}
+            <Link href="#map" className="text-ink link-underline">
+              Walk it on the map
+            </Link>
+            , with why it moves and what happens at each stop.
+          </>
+        )}
       </Note>
       {/* Each arrow sits in the gap before its place; the list is pulled
           left by one gap and clipped, so the arrow before the first place

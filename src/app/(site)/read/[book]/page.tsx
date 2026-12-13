@@ -16,6 +16,9 @@ import { ChapterListen } from "@/components/bible/chapter-grid";
 import { narratedChapters } from "@/lib/content/chapter-audio";
 import { BookJump } from "@/components/myrtle/book-jump";
 import { EraAtlas } from "@/components/eras/era-atlas";
+import { DraftBadge } from "@/components/myrtle/draft-badge";
+import { TrailMap } from "@/components/bible/trail-map";
+import { bibleHref } from "@/lib/bible/bible-href";
 import { atlasPlaces } from "@/lib/atlas";
 import { BORDER_YEARS } from "@/lib/borders";
 import { glossaryKey } from "@/lib/glossary";
@@ -156,6 +159,9 @@ export default async function BookOverviewPage({
   // 2026-12-12: "top speakers by word, top places by mentions")
   const stats = bookStats(book.osis);
   const tally = stats && bookTally(book.id, book.osis, chapters);
+  const walk =
+    tally?.trail.some((t) => t.note && t.at) &&
+    tally.trail.map((t) => ({ ...t, href: bibleHref(book.osis, t.from) }));
 
   // The Gospels link to where and why they differ (MVP goal 14).
   const gospels = GOSPEL_OSIS.has(book.osis) ? fourGospelsTeaser() : undefined;
@@ -444,16 +450,35 @@ export default async function BookOverviewPage({
           className="mt-(--space-8) scroll-mt-28"
         >
           <SectionHeading id="map-title" title="The map" />
-          <div className="mt-(--space-3)">
-            <EraAtlas
-              era={eraId}
-              places={mapPlaces}
-              year={BORDER_YEARS[eraId]}
-              // no count here: the facts' Places counts the key ideas' places,
-              // the map every place the book names, and two numbers jar
-              note={`The places ${book.title} names; the larger, the more often.`}
-            />
-          </div>
+          {walk ? (
+            // A book with its trail written up walks it here, so the page
+            // has one map, not two (Rob, 2026-12-13)
+            <>
+              <p className="mt-1 max-w-prose type-ui-caption text-ink-muted">
+                Where the story moves: the place each chapter names most, in
+                order, with why it moves there and what happens. Step through,
+                or tap a place below to jump to it. Named is not always where
+                the story stands. <DraftBadge className="ml-1" />
+              </p>
+              <TrailMap
+                stops={walk}
+                era={eraId}
+                year={BORDER_YEARS[eraId]}
+                atlasHref={`/atlas?era=${eraId}`}
+              />
+            </>
+          ) : (
+            <div className="mt-(--space-3)">
+              <EraAtlas
+                era={eraId}
+                places={mapPlaces}
+                year={BORDER_YEARS[eraId]}
+                // no count here: the facts' Places counts the key ideas' places,
+                // the map every place the book names, and two numbers jar
+                note={`The places ${book.title} names; the larger, the more often.`}
+              />
+            </div>
+          )}
         </section>
       )}
 
