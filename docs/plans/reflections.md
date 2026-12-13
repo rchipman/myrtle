@@ -126,4 +126,7 @@ detail (a word, a silence), but it still turns to now.
    Explorer plus counts each key's latest answer only.
 3. Done 2026-12-13: Journal view, one panel per book or arc, each question
    with its answers newest first (the question is saved with the answer).
-4. The rest of the books, in quiz order. Then path sessions.
+4. Done 2026-12-13: the other 64 books, written by two Opus agents in the
+   journal-prompt tone (Rob kept it over a study-group rewrite), then every
+   question checked against the BSB text by two more; quotes are BSB wording.
+   1,617 questions, all draft. Next: path sessions.

@@ -894,7 +894,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         done: "A set of 5 questions, with no right answers, when the reader finishes each arc of a book and in each path session, and a set of 8 at the end of each book. They climb from Notice (what the text says) to Wonder (why it says it so) to Weigh (what it means, where readers disagree), and every set ends with a personal spiritual question. Answers save to the Journal, and a later read can add a new answer beside the old one.",
         n: arcs.filter((f) => existsSync(f)).length,
         of: arcs.length,
-        detail: `Rob, 2026-12-13. Arcs so far; book sets ${books} of ${BOOKS.length}. None per chapter. Each arc's and book's existing reflection prompt becomes its closing question. The card is built (2026-12-13): wherever a book has a set, the arc's or book's finishing card offers its questions or a blank page, each answer saved on its own and dated, and the Journal groups them by book and arc with re-answers stacked (/design/reflections); so far only Genesis and Ruth have sets. Written by Opus a book at a time in quiz order, marked draft. All optional: the Explorer stamp is every chapter read, and an answer on the book of 20 words, or 75 across its answers, adds Explorer plus, a small diamond inside the open one (Rob, 2026-12-13). Saving needs the Journal (row 9)`,
+        detail: `Rob, 2026-12-13. Arcs so far; book sets ${books} of ${BOOKS.length}. None per chapter. Each arc's and book's existing reflection prompt becomes its closing question. The card is built (2026-12-13): wherever a book has a set, the arc's or book's finishing card offers its questions or a blank page, each answer saved on its own and dated, and the Journal groups them by book and arc with re-answers stacked (/design/reflections); all 66 books have sets (2026-12-13), each checked verse by verse against the BSB by a second agent. Written by Opus a book at a time in quiz order, marked draft. All optional: the Explorer stamp is every chapter read, and an answer on the book of 20 words, or 75 across its answers, adds Explorer plus, a small diamond inside the open one (Rob, 2026-12-13). Saving needs the Journal (row 9)`,
       };
     })(),
   ];
@@ -1302,8 +1302,8 @@ export type Ask = {
 
 export const NEEDS_ROB: readonly Ask[] = [
   {
-    item: "Read the Genesis and Ruth reflection sets",
-    why: "Holds up the sets for the other 64 books",
+    item: "Read the reflection sets, now in all 66 books (draft). Tone calls flagged by the writers: Nahum 3, Joel 3:3, Malachi 2 (divorce), Judges 19, 2 Samuel 13 (Tamar), Ezra 10 (foreign wives)",
+    why: "Draft until Rob has read them; any change of tone is a rewrite pass",
     href: "/design/reflections",
   },
   {
@@ -1352,10 +1352,6 @@ export const CLAUDE_TRACKING: readonly Ask[] = [
     why: "Agents in the background; done about 2026-12-23, then the one release to main",
   },
   {
-    item: "The other 64 books' reflection sets",
-    why: "Once Rob has read Genesis and Ruth",
-  },
-  {
     item: "The audit's last open item: a link and console crawl of every page",
     why: "Before the release to main",
   },
@@ -1374,6 +1370,12 @@ export const RECENT: readonly {
   title: string;
   summary: string;
 }[] = [
+  {
+    date: "2026-12-13",
+    title: "Guided reflections for all 66 books",
+    summary:
+      "The other 64 books now have reflection sets in the Genesis and Ruth journal-prompt tone: 221 arc sets of 5 and a set of 8 at the end of every book, 1,617 questions in all. Each arc's and book's old reflection prompt closes its set word for word. A second agent then checked every question against the Bible text and corrected 404 of them, mostly quotes put into BSB wording, a few dozen facts (who did what, numbers, refs). Draft, for Rob's read.",
+  },
   {
     date: "2026-12-13",
     title: "Reflections rewritten as journal prompts",

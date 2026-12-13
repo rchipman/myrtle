@@ -1,0 +1,46 @@
+{
+  "book": "psalms",
+  "arc": "book",
+  "title": "Psalms",
+  "range": "Ps 1-150",
+  "status": "draft",
+  "questions": [
+    {
+      "step": "me",
+      "text": "The Psalms move from Psalm 1's two roads to Psalm 150's praise. Which psalm do you want to return to? Why that one?"
+    },
+    {
+      "step": "god",
+      "text": "Psalm 139 says God knew you when you were formed in secret. What does it mean to you to be known that well?",
+      "ref": "Ps 139:13-16"
+    },
+    {
+      "step": "people",
+      "text": "The Psalms were sung together for centuries. What song do you sing, or wish you could sing, with others?"
+    },
+    {
+      "step": "world",
+      "text": "Psalm 146 says God gives justice to the oppressed, food to the hungry and freedom to prisoners. Where would you most like to see that happen?",
+      "ref": "Ps 146:7-9"
+    },
+    {
+      "step": "me",
+      "text": "Many psalms are complaints. Write your own short psalm of complaint about something real in your life."
+    },
+    {
+      "step": "god",
+      "text": "Psalm 22 begins, “My God, my God, why have You forsaken me?” When have you felt forsaken? What would you say to God now?",
+      "ref": "Ps 22:1-2"
+    },
+    {
+      "step": "world",
+      "text": "Psalm 19 says the heavens declare the glory of God, day after day, without words. What does the sky say to you?",
+      "ref": "Ps 19:1-4"
+    },
+    {
+      "step": "life",
+      "text": "The Psalms bring every feeling to God. Which psalm put words to something you feel?",
+      "from": "psalms-read"
+    }
+  ]
+}
