@@ -25,7 +25,7 @@ import {
 } from "@/lib/content/schema";
 import { getContent, sourcesById } from "@/lib/content/site-content";
 import { emphasise } from "@/lib/emphasis";
-import { PANEL_RAISED } from "@/lib/ui";
+import { PANEL_RAISED, KICKER } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -46,7 +46,6 @@ const KIND_LABEL: Record<GospelDifference["kind"], string> = {
   who: "Who was there",
 };
 
-const KICKER = "type-kicker text-ink";
 const PROSE =
   "max-w-(--read-measure) space-y-4 font-read text-read-1 leading-read";
 const LINK =

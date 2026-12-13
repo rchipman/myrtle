@@ -6,6 +6,7 @@ import {
   SOURCE_KIND_LABEL,
   sourceEntries,
 } from "@/lib/sources-index";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 
 export const metadata: Metadata = {
   title: "How we built this",
@@ -160,9 +161,7 @@ function Section({
 }) {
   return (
     <section aria-labelledby={id} className="space-y-4">
-      <h2 id={id} className="font-reading text-2xl font-medium">
-        {title}
-      </h2>
+      <SectionHeading id={id} title={title} />
       {children}
     </section>
   );

@@ -25,3 +25,9 @@ export const CARD = `${PANEL_RAISED} p-(--space-5)`;
 
 /** A clickable card: lifts 2px to shadow-lift on hover (200ms). */
 export const CARD_LINK = `${CARD} block transition duration-200 hover:shadow-lift motion-safe:hover:-translate-y-0.5 motion-reduce:transition-none`;
+
+/** Kicker: the small-caps line over a title or a group (type-kicker). */
+export const KICKER = "type-kicker text-ink";
+
+/** A heading inside a card or panel. A page's sections use SectionHeading. */
+export const PANEL_HEADING = "type-ui-heading text-ink";

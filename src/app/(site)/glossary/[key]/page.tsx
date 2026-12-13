@@ -47,7 +47,7 @@ import { chipParagraphs } from "@/lib/then-now";
 import { ProseText } from "@/components/myrtle/prose-text";
 import { glossaryKey } from "@/lib/glossary";
 import { prerenderFew } from "@/lib/prerender";
-import { PANEL_RAISED } from "@/lib/ui";
+import { PANEL_RAISED, PANEL_HEADING } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
 /**
@@ -78,7 +78,7 @@ export async function generateMetadata({
 /** The page depends wholly on the URL; opting out lets `notFound()` return a real 404. */
 export const instant = false;
 
-const HEADING = "mb-3 type-ui-heading text-ink";
+const HEADING = `mb-3 ${PANEL_HEADING}`;
 const LINK =
   "font-medium text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink";
 

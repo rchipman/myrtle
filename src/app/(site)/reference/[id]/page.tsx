@@ -18,7 +18,7 @@ import {
   THEN_NOW_KIND_LABEL,
 } from "@/lib/then-now";
 import { prerenderFew } from "@/lib/prerender";
-import { PANEL_RAISED } from "@/lib/ui";
+import { PANEL_RAISED, PANEL_HEADING } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
@@ -39,7 +39,7 @@ export async function generateMetadata({
 /** The page depends wholly on the URL; opting out lets `notFound()` return a real 404. */
 export const instant = false;
 
-const HEADING = "mb-3 type-ui-heading text-ink";
+const HEADING = `mb-3 ${PANEL_HEADING}`;
 
 export default async function Page({ params }: PageProps<"/reference/[id]">) {
   const entry = visibleReferenceEntry((await params).id);

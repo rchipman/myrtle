@@ -51,7 +51,8 @@ import { buttonClass } from "@/components/myrtle/button";
 import { prerenderFew } from "@/lib/prerender";
 import { FourGospelsLink } from "@/components/gospels/four-gospels-link";
 import { fourGospelsTeaser } from "@/lib/content/four-gospels";
-import { PANEL_RAISED } from "@/lib/ui";
+import { PANEL_RAISED, KICKER, PANEL_HEADING } from "@/lib/ui";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -78,9 +79,7 @@ export async function generateMetadata({
 /** Lets notFound() return a real 404, as on the book pages. */
 export const instant = false;
 
-const KICKER = "type-kicker text-ink";
 const GOSPEL_OSIS = new Set(["Matt", "Mark", "Luke", "John"]);
-const HEADING = "type-ui-heading text-ink";
 const LABEL = "type-ui-label-s text-ink-muted";
 
 /**
@@ -324,7 +323,7 @@ export default async function BookOverviewPage({
           aria-labelledby="about-title"
           className="mt-(--space-8) scroll-mt-28"
         >
-          <SectionHead id="about-title" title="About the book" />
+          <SectionHeading id="about-title" title="About the book" />
           <AboutBook
             book={book}
             chapters={chapters}
@@ -344,7 +343,7 @@ export default async function BookOverviewPage({
             aria-labelledby="stories-title"
             className="scroll-mt-28"
           >
-            <SectionHead id="stories-title" title="How it unfolds" />
+            <SectionHeading id="stories-title" title="How it unfolds" />
             <p className="mt-(--space-2) max-w-prose font-read text-read--1 leading-read text-ink-muted">
               Each story is one key idea. Open one to see what it holds, then
               read it in focus.
@@ -439,7 +438,7 @@ export default async function BookOverviewPage({
           aria-labelledby="map-title"
           className="mt-(--space-8) scroll-mt-28"
         >
-          <SectionHead id="map-title" title="The map" />
+          <SectionHeading id="map-title" title="The map" />
           <div className="mt-(--space-3)">
             <EraAtlas
               era={eraId}
@@ -459,7 +458,7 @@ export default async function BookOverviewPage({
           aria-labelledby="world-title"
           className="mt-(--space-8) scroll-mt-28"
         >
-          <SectionHead id="world-title" title="Elsewhere in the world" />
+          <SectionHeading id="world-title" title="Elsewhere in the world" />
           <div className="mt-(--space-3)">
             <ElsewhereMap
               events={world}
@@ -593,7 +592,7 @@ function AboutBook({
           "self-start bg-surface-raised/80 p-(--space-4)",
         )}
       >
-        <p className={HEADING}>At a glance</p>
+        <p className={PANEL_HEADING}>At a glance</p>
         <dl className="mt-(--space-2) divide-y divide-rule">
           {glance.map(([label, value]) => (
             <div key={label} className="py-(--space-2)">
@@ -669,19 +668,6 @@ function Label({ c }: { c: Context }) {
 }
 
 /** A section's title in the reading face, with a rule out to the edge. */
-function SectionHead({ id, title }: { id: string; title: string }) {
-  return (
-    <div className="flex items-end gap-(--space-4)">
-      <h2
-        id={id}
-        className="font-read text-read-2 leading-read-tight font-medium text-balance text-ink"
-      >
-        {title}
-      </h2>
-      <span aria-hidden className="mb-2.5 h-px flex-1 bg-rule" />
-    </div>
-  );
-}
 
 /** A story's medallion: its card picture in a gilt ring, else its number. */
 /**
@@ -795,7 +781,7 @@ function Cast({
 }) {
   return (
     <>
-      <h2 className={HEADING}>{title}</h2>
+      <h2 className={PANEL_HEADING}>{title}</h2>
       <ul className="mt-(--space-2) divide-y divide-rule border-y border-rule">
         {cast.map((c) => (
           <li key={c.id}>

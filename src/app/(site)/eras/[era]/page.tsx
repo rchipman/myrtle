@@ -23,8 +23,9 @@ import { FourGospelsLink } from "@/components/gospels/four-gospels-link";
 import { visibleFourGospels } from "@/lib/content/four-gospels";
 import { ERAS, type EraId } from "@/lib/story";
 import { cn } from "@/lib/cn";
-import { CONTAINER, PANEL_RAISED } from "@/lib/ui";
+import { CONTAINER, PANEL_RAISED, KICKER } from "@/lib/ui";
 import { buttonClass } from "@/components/myrtle/button";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -50,7 +51,6 @@ export async function generateMetadata({
 /** Lets notFound() return a real 404, as on the book pages. */
 export const instant = false;
 
-const KICKER = "type-kicker text-ink";
 const CARD = cn(PANEL_RAISED, "flex h-full flex-col overflow-hidden");
 
 /**
@@ -209,7 +209,7 @@ export default async function EraDoorPage({
         {/* the era's books beside In short (Rob, 2026-12-08) */}
         <div className="grid grid-cols-1 gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:gap-(--space-7)">
           <div>
-            <SectionHead id="short-title" title="In short" />
+            <SectionHeading id="short-title" title="In short" />
             <div className="mt-(--space-3) max-w-3xl space-y-(--space-3) font-read text-read-0 leading-read text-ink">
               {short.map((p, i) => (
                 <p key={i}>{p}</p>
@@ -218,7 +218,7 @@ export default async function EraDoorPage({
           </div>
           {door.shelf.length > 0 && (
             <div id="books" className="scroll-mt-28">
-              <SectionHead id="books-title" title="Read it in" />
+              <SectionHeading id="books-title" title="Read it in" />
               <div className="mt-(--space-3)">
                 <Bookshelf groups={door.shelf} />
               </div>
@@ -247,7 +247,7 @@ export default async function EraDoorPage({
           aria-labelledby="gospels-title"
           className="mt-(--space-8) scroll-mt-28"
         >
-          <SectionHead id="gospels-title" title={gospels.title} />
+          <SectionHeading id="gospels-title" title={gospels.title} />
           <p className="mt-(--space-3) max-w-3xl font-read text-read-0 leading-read text-ink">
             {gospels.short[0]}
           </p>
@@ -269,7 +269,7 @@ export default async function EraDoorPage({
           aria-labelledby="map-title"
           className="mt-(--space-8) scroll-mt-28"
         >
-          <SectionHead id="map-title" title="The map" />
+          <SectionHeading id="map-title" title="The map" />
           <div className="mt-(--space-3)">
             <EraAtlas
               era={door.era}
@@ -290,7 +290,7 @@ export default async function EraDoorPage({
               aria-labelledby="story-title"
               className="scroll-mt-28"
             >
-              <SectionHead id="story-title" title="How it unfolds" />
+              <SectionHeading id="story-title" title="How it unfolds" />
               {/* A medallion timeline, as "How the Bible came to be" on
                   the Read page (Rob, 2026-12-08). */}
               <ol className="relative mt-(--space-4) space-y-(--space-5) before:absolute before:top-2 before:bottom-2 before:left-[27px] before:w-0.5 before:bg-gilt/40">
@@ -328,7 +328,7 @@ export default async function EraDoorPage({
               aria-labelledby="voices-title"
               className="scroll-mt-28"
             >
-              <SectionHead id="voices-title" title="The voices" />
+              <SectionHeading id="voices-title" title="The voices" />
               <p className="mt-(--space-2) font-read text-read--1 leading-read text-ink-muted">
                 {door.voices.every((v) => v.genre === "prophets")
                   ? "The prophets who spoke to these kings and their people."
@@ -374,7 +374,7 @@ export default async function EraDoorPage({
           aria-labelledby="people-title"
           className="mt-(--space-8) scroll-mt-28"
         >
-          <SectionHead id="people-title" title="Who was there" />
+          <SectionHeading id="people-title" title="Who was there" />
           <ul className="mt-(--space-3) grid grid-cols-1 gap-(--space-3) sm:grid-cols-2 lg:grid-cols-3">
             {door.people.map((p) => (
               <li key={p.id}>
@@ -423,7 +423,7 @@ export default async function EraDoorPage({
           aria-labelledby="ideas-title"
           className="mt-(--space-8) scroll-mt-28"
         >
-          <SectionHead id="ideas-title" title="Key ideas" />
+          <SectionHeading id="ideas-title" title="Key ideas" />
           <EraDecks decks={door.decks} />
         </section>
       )}
@@ -434,7 +434,7 @@ export default async function EraDoorPage({
           aria-labelledby="world-title"
           className="mt-(--space-8) scroll-mt-28"
         >
-          <SectionHead id="world-title" title="Elsewhere in the world" />
+          <SectionHeading id="world-title" title="Elsewhere in the world" />
           <div className="mt-(--space-3)">
             <ElsewhereMap
               events={door.world}
@@ -452,7 +452,7 @@ export default async function EraDoorPage({
           aria-labelledby="sources-title"
           className="mt-(--space-8) scroll-mt-28"
         >
-          <SectionHead id="sources-title" title="Sources" />
+          <SectionHeading id="sources-title" title="Sources" />
           <div className="mt-(--space-3)">
             <SourcesList sources={door.sources} heading={null} />
           </div>
@@ -513,19 +513,6 @@ function RoundPic({
 }
 
 /** A section's title in the reading face, with a rule out to the edge. */
-function SectionHead({ id, title }: { id: string; title: string }) {
-  return (
-    <div className="flex items-end gap-(--space-4)">
-      <h2
-        id={id}
-        className="font-read text-read-2 leading-read-tight font-medium text-balance text-ink"
-      >
-        {title}
-      </h2>
-      <span aria-hidden className="mb-2.5 h-px flex-1 bg-rule" />
-    </div>
-  );
-}
 
 /** The plate on the cover, as on a book's: the flower between gilt rules, the era, the name. */
 function CoverPlate({ title, era }: { title: string; era: string }) {

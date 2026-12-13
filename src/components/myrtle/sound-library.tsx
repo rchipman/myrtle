@@ -13,6 +13,7 @@ import { cn } from "@/lib/cn";
 import type { BedKind } from "@/components/bible/sound-bed";
 import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_RAISED } from "@/lib/ui";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 
 export type LibraryClip = {
   id: string;
@@ -190,9 +191,7 @@ function Shelf({
   if (!clips.length) return null;
   return (
     <section aria-labelledby={id}>
-      <h2 id={id} className="font-reading text-2xl font-medium">
-        {title}
-      </h2>
+      <SectionHeading id={id} title={title} />
       <p className="mt-2 font-ui text-sm text-ink-muted">{blurb}</p>
       {GROUPS.map((g) => {
         const group = clips.filter((c) => c.selected === g.selected);

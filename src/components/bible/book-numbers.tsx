@@ -13,8 +13,8 @@ import {
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import type { BookStats } from "@/lib/bible/stats";
 import type { BookTally, Tally } from "@/lib/content/book-tally";
+import { PANEL_HEADING } from "@/lib/ui";
 
-const HEADING = "type-ui-heading text-ink";
 export const n = (x: number) => x.toLocaleString("en-US");
 const ordinal = (x: number) => {
   const s = ["th", "st", "nd", "rd"];
@@ -191,7 +191,7 @@ export function BookNumbers({
       aria-labelledby="numbers"
       className="mt-(--space-7) scroll-mt-28 border-t border-rule pt-(--space-5)"
     >
-      <h2 id="numbers" className={HEADING}>
+      <h2 id="numbers" className={PANEL_HEADING}>
         {title} by the numbers
       </h2>
       <p className="mt-2 max-w-prose font-sans text-sm text-ink-muted">

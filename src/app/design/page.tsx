@@ -25,7 +25,14 @@ import { ReadingSettingsControls } from "@/components/myrtle/reading-settings";
 import { Button } from "@/components/myrtle/button";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
 import { cn } from "@/lib/cn";
-import { PANEL_FLOATING, PANEL_INSET, PANEL_RAISED } from "@/lib/ui";
+import {
+  KICKER,
+  PANEL_FLOATING,
+  PANEL_HEADING,
+  PANEL_INSET,
+  PANEL_RAISED,
+} from "@/lib/ui";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
@@ -154,7 +161,7 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "type",
     "Type & reading tokens",
     "keep",
-    "Kickers and headings still come in several hand-made forms; Kicker and SectionHeading are next.",
+    "Three title recipes: KICKER over a title, SectionHeading for a page's sections, PANEL_HEADING inside a card. Uppercase overlines are gone.",
   ],
   [
     "buttons",
@@ -179,6 +186,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Progress bars",
     "one recipe",
     "Ten hand-made bars moved onto ProgressBar: one track, two heights, ink or gilt.",
+  ],
+  [
+    "headings",
+    "Kickers & headings",
+    "one recipe",
+    "SectionHead was copied twice, HEADING declared six times, KICKER five: now one of each.",
   ],
   [
     "panels",
@@ -543,6 +556,29 @@ export default function DesignPage() {
                     size="sm"
                     min={2}
                   />
+                </div>
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="headings"
+            title="Kickers & headings"
+            note="KICKER (lib/ui.ts): the small-caps line over a title or a group. SectionHeading: a page's sections, in the reading face with a rule out to the edge (book, era, sources and about pages). PANEL_HEADING (lib/ui.ts): a heading inside a card or panel. RuledHeading stays for the three ceremonial places; page titles keep type-headline-l."
+            height={260}
+          >
+            <Both>
+              <div className="max-w-md space-y-6">
+                <div>
+                  <p className={KICKER}>Book of Ruth</p>
+                  <p className="type-headline-s">A kicker over a title</p>
+                </div>
+                <SectionHeading title="Key ideas" />
+                <div className={cn(PANEL_RAISED, "p-4")}>
+                  <h3 className={PANEL_HEADING}>Your progress</h3>
+                  <p className="mt-1 font-ui text-sm text-ink-muted">
+                    A heading inside a panel.
+                  </p>
                 </div>
               </div>
             </Both>

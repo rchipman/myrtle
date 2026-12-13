@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Check } from "lucide-react";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 
 export const metadata: Metadata = {
   title: "Roadmap",
@@ -123,9 +124,7 @@ export default function RoadmapPage() {
       </header>
 
       <section aria-labelledby="first" className="space-y-4">
-        <h2 id="first" className="font-reading text-2xl font-medium">
-          The first full release
-        </h2>
+        <SectionHeading id="first" title="The first full release" />
         <p className="font-ui text-ink-muted">
           Target: early 2027. {done} of {FIRST.length} done.
         </p>
@@ -133,9 +132,7 @@ export default function RoadmapPage() {
       </section>
 
       <section aria-labelledby="after" className="space-y-4">
-        <h2 id="after" className="font-reading text-2xl font-medium">
-          After that
-        </h2>
+        <SectionHeading id="after" title="After that" />
         <p className="font-ui text-ink-muted">In no fixed order.</p>
         <List items={AFTER} />
       </section>

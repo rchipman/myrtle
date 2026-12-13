@@ -18,6 +18,7 @@ import type {
   ChapterWord,
 } from "@/lib/content/chapter-links";
 import type { ChapterThing } from "@/lib/content/chapter-cues";
+import { KICKER, PANEL_HEADING } from "@/lib/ui";
 
 /** A name as the follow-along shows it. */
 export type FollowName = {
@@ -53,9 +54,6 @@ export type FollowData = {
   book: string;
   chapter: number;
 };
-
-const HEADING = "type-ui-heading text-ink";
-const KICKER = "type-kicker text-ink";
 
 /**
  * The panel as the story goes (Rob, 2026-12-07: "a 'follow along' panel,
@@ -339,7 +337,7 @@ function Following({
       )}
 
       <section aria-label="Who" className="py-4">
-        <h3 className={HEADING}>Who</h3>
+        <h3 className={PANEL_HEADING}>Who</h3>
         <Sliding
           items={[
             ...(godHere && (!listening || inFocus("god"))
@@ -373,7 +371,7 @@ function Following({
           aria-label="Peoples and groups"
           className="border-t border-rule py-4"
         >
-          <h3 className={HEADING}>Peoples and groups</h3>
+          <h3 className={PANEL_HEADING}>Peoples and groups</h3>
           <Sliding
             items={groups.map((p) => ({
               key: p.id,
@@ -388,7 +386,7 @@ function Following({
           aria-label="In the story"
           className="border-t border-rule py-4"
         >
-          <h3 className={HEADING}>In the story</h3>
+          <h3 className={PANEL_HEADING}>In the story</h3>
           <Sliding
             items={[
               ...things.map((t) => ({
@@ -416,7 +414,7 @@ function Following({
           aria-label="Worth knowing"
           className="border-t border-rule py-4"
         >
-          <h3 className={HEADING}>Worth knowing</h3>
+          <h3 className={PANEL_HEADING}>Worth knowing</h3>
           <Sliding
             items={notes.map((n) => ({
               key: n.text,
@@ -440,7 +438,7 @@ function Following({
           aria-label="Then and now"
           className="border-t border-rule py-4"
         >
-          <h3 className={HEADING}>Then and now</h3>
+          <h3 className={PANEL_HEADING}>Then and now</h3>
           <Sliding
             items={words.map((w) => ({
               key: w.id,
@@ -466,7 +464,7 @@ function Following({
 
       {idea && (
         <section aria-label="The idea" className="border-t border-rule py-4">
-          <h3 className={HEADING}>The idea</h3>
+          <h3 className={PANEL_HEADING}>The idea</h3>
           <Link
             key={idea.href}
             href={idea.href}

@@ -396,9 +396,7 @@ export function Rolodex({
             {groups.map((g) => (
               <div key={g.name ?? "all"} className="mb-3 last:mb-0">
                 {g.name && (
-                  <p className="mb-1 font-sans text-[11px] tracking-wide text-ink-muted uppercase">
-                    {g.name}
-                  </p>
+                  <p className="mb-1 type-kicker text-ink-muted">{g.name}</p>
                 )}
                 <ul
                   className={cn(

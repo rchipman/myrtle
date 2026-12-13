@@ -14,6 +14,7 @@ import {
 import allSources from "../../../../content/sources.json";
 import { PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 
 export const metadata: Metadata = {
   title: "Our sources",
@@ -95,9 +96,7 @@ export default function Page() {
         </header>
 
         <section aria-labelledby="levels">
-          <h2 id="levels" className="font-reading text-2xl font-medium">
-            Five labels
-          </h2>
+          <SectionHeading id="levels" title="Five labels" />
           <p className="mt-3 max-w-prose font-ui text-ink-muted">
             Every factual statement that isn&rsquo;t a quotation carries one of
             these badges. Each has its own icon and border, so you can tell them
@@ -134,9 +133,7 @@ export default function Page() {
         </section>
 
         <section aria-labelledby="how" className="space-y-4">
-          <h2 id="how" className="font-reading text-2xl font-medium">
-            &ldquo;How do we know?&rdquo;
-          </h2>
+          <SectionHeading id="how" title="&ldquo;How do we know?&rdquo;" />
           <p className="max-w-prose font-ui text-ink-muted">
             Each card has an expander that lists the claims behind it and where
             they come from. Here is what one looks like:
@@ -151,9 +148,7 @@ export default function Page() {
           aria-labelledby="what"
           className="max-w-prose space-y-3 font-ui leading-relaxed"
         >
-          <h2 id="what" className="font-reading text-2xl font-medium">
-            What we cite
-          </h2>
+          <SectionHeading id="what" title="What we cite" />
           <p>
             We prefer primary sources and careful scholarship: museum collection
             pages, excavation reports, academic publishers, peer-reviewed
@@ -172,9 +167,7 @@ export default function Page() {
         </section>
 
         <section aria-labelledby="bible" className="space-y-4">
-          <h2 id="bible" className="font-reading text-2xl font-medium">
-            The Bible text
-          </h2>
+          <SectionHeading id="bible" title="The Bible text" />
           <p className="max-w-prose font-ui leading-relaxed">
             Quotations come from two translations that anyone may use freely:
             the Berean Standard Bible (the default) and the King James Version.
@@ -188,9 +181,7 @@ export default function Page() {
           aria-labelledby="wrong"
           className="max-w-prose font-ui leading-relaxed"
         >
-          <h2 id="wrong" className="font-reading text-2xl font-medium">
-            Spotted a mistake?
-          </h2>
+          <SectionHeading id="wrong" title="Spotted a mistake?" />
           <p className="mt-3">
             Please{" "}
             <Link href="/report" className="underline underline-offset-4">
@@ -202,9 +193,7 @@ export default function Page() {
       </article>
 
       <section aria-labelledby="all" className="scroll-mt-24 space-y-4">
-        <h2 id="all" className="font-reading text-2xl font-medium">
-          Every source we cite
-        </h2>
+        <SectionHeading id="all" title="Every source we cite" />
         <p className="max-w-prose font-ui text-ink-muted">
           From ancient texts to museum pages, with the pages that use each one.
           Pick a book to see what stands behind it.

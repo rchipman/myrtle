@@ -78,7 +78,7 @@ export function PortraitPicker({
                   <li key={i}>
                     <p
                       className={cn(
-                        "flex items-center gap-1 font-ui text-[0.6875rem] tracking-[0.08em] uppercase",
+                        "flex items-center gap-1 type-kicker",
                         open ? "text-ink-muted" : "text-ink-muted/70",
                       )}
                     >
@@ -171,9 +171,7 @@ export function LevelUp({ xp }: { xp: number }) {
         "mt-6 flex flex-col items-center gap-4 px-6 py-6 text-center",
       )}
     >
-      <p className="font-ui text-xs tracking-[0.2em] text-gilt uppercase">
-        Level {level}
-      </p>
+      <p className="type-kicker text-gilt">Level {level}</p>
       <p className="type-headline-m">{here.place}</p>
       <p className="font-ui text-sm text-ink-muted">
         New portraits to choose from

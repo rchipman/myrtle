@@ -7,6 +7,7 @@ import {
   hardStoriesPage,
   visibleHardChapters,
 } from "@/lib/content/site-content";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 
 export const metadata: Metadata = {
   title: "Why the Bible tells hard stories",
@@ -44,9 +45,7 @@ export default function Page() {
           aria-labelledby={`s${i}`}
           className="space-y-4"
         >
-          <h2 id={`s${i}`} className="font-reading text-2xl font-medium">
-            {s.heading}
-          </h2>
+          <SectionHeading id={`s${i}`} title={s.heading} />
           {s.paragraphs.map((t) => (
             <p key={t.slice(0, 40)} className={P}>
               {t}
@@ -56,9 +55,7 @@ export default function Page() {
       ))}
       {chapters.length > 0 && (
         <section aria-labelledby="chapters" className="space-y-4">
-          <h2 id="chapters" className="font-reading text-2xl font-medium">
-            The chapters with a note
-          </h2>
+          <SectionHeading id="chapters" title="The chapters with a note" />
           <p className={P}>
             {chapters.length} chapters, in Bible order. Turn the notes on or off
             in Reading settings, under the Aa button.
