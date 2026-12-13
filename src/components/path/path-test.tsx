@@ -23,7 +23,7 @@ import {
 import { pathHref } from "@/lib/path-href";
 import { fullArcs } from "@/components/passport/path-arcs";
 import { PassportCelebration } from "@/components/progress/passport-celebration";
-import { Loading } from "@/components/myrtle/loading";
+import { FlowSkeleton } from "@/components/myrtle/skeletons";
 
 const SEAL_LINE: Record<BookmarkTier, string> = {
   bronze: "You passed the path test.",
@@ -113,7 +113,12 @@ export function PathTest({
     });
   }
 
-  if (!progress) return <Loading what="your progress" />;
+  if (!progress)
+    return (
+      <div className="mt-10 min-h-dvh">
+        <FlowSkeleton label="your progress" />
+      </div>
+    );
 
   if (phase.name === "item") {
     const item = phase.items[phase.index];

@@ -24,7 +24,7 @@ import {
   markSeen,
   recordMilestoneReview,
 } from "@/lib/progress/store";
-import { Loading } from "@/components/myrtle/loading";
+import { FlowSkeleton } from "@/components/myrtle/skeletons";
 
 export type TestChapter = { chapter: number; quiz: QuizView };
 
@@ -121,7 +121,12 @@ export function BookTest({
     });
   }
 
-  if (!progress) return <Loading what="your progress" />;
+  if (!progress)
+    return (
+      <div className="mt-10 min-h-dvh">
+        <FlowSkeleton label="your progress" />
+      </div>
+    );
 
   if (phase.name === "item") {
     const item = phase.items[phase.index];

@@ -43,7 +43,7 @@ import {
 } from "@/lib/progress/store";
 import { cn } from "@/lib/cn";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
-import { Loading } from "@/components/myrtle/loading";
+import { FlowSkeleton } from "@/components/myrtle/skeletons";
 
 const LETTERS = "ABCDE";
 
@@ -168,7 +168,12 @@ export function MilestoneReview({
     });
   }
 
-  if (!j) return <Loading what="your cards" />;
+  if (!j)
+    return (
+      <div className="mt-10 min-h-dvh">
+        <FlowSkeleton label="your cards" />
+      </div>
+    );
 
   if (phase.name === "item")
     return (

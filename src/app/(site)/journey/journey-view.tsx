@@ -87,7 +87,8 @@ import { CARD, PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { bookWon } from "@/components/progress/won";
 import { bookPages } from "@/components/progress/book-pages";
-import { Loading } from "@/components/myrtle/loading";
+import { useSkeletonDone } from "@/components/myrtle/skeleton";
+import { JourneySkeleton } from "@/components/myrtle/skeletons";
 
 export type ReviewQuestion = {
   quiz: Pick<QuizView, "id" | "book" | "idea">;
@@ -148,6 +149,7 @@ export function JourneyView({
   const j = extrasIn ? journey : null;
   const name = useReaderName();
   const ready = !!j;
+  const settled = useSkeletonDone(ready);
 
   // The sections render after hydration, so a link to "#your-data" lands
   // here before its target exists: scroll once they are in.
@@ -179,10 +181,25 @@ export function JourneyView({
 
       {data?.stations.length === 0 ? (
         <p className="mt-10 font-ui text-ink-muted">The journey opens soon.</p>
-      ) : !j ? (
-        // a screen tall, so the footer doesn't jump when the journey draws
-        // (the audit: CLS 0.77 on /journey)
-        <Loading what="your journey" />
+      ) : !j || !settled ? (
+        // a screen tall, in the tab's shape, so nothing jumps when the
+        // journey draws (the audit: CLS 0.77 on /journey)
+        <div className="mt-8 min-h-dvh">
+          <JourneySkeleton
+            label="your journey"
+            variant={
+              section === "cards"
+                ? "deck"
+                : section === "books"
+                  ? "shelf"
+                  : section === "awards"
+                    ? "marks"
+                    : section
+                      ? "list"
+                      : "road"
+            }
+          />
+        </div>
       ) : section === "due" ? (
         <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
           <ReviewNow j={j} review={review!} />
