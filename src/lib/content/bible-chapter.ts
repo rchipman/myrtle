@@ -189,14 +189,16 @@ function sceneFaces(book: string, chapter: number): Map<string, string> {
     if (e && (speaks || e.kind !== "place"))
       meet(`n:${id}`, () => namePortrait(e));
   };
-  // speakers first, in the order they speak, then those only named
-  for (const q of tagged(book, chapter)?.quotes ?? [])
-    if (q.who) named(q.who, true);
-    else if (q.label)
-      meet(`l:${sameLabel(q.label)}`, () => speakerPortrait(q.label!, book));
+  // named people pick first (speakers, then those only named); the unnamed
+  // ("a man", "the crowd", angels) take what is left and may repeat (Rob, 2026-12-12)
+  const quotes = tagged(book, chapter)?.quotes ?? [];
+  for (const q of quotes) if (q.who) named(q.who, true);
   const names = chapterNames(book, chapter);
   for (const v of Object.keys(names).sort((a, b) => Number(a) - Number(b)))
     for (const id of names[v]) named(id);
+  for (const q of quotes)
+    if (!q.who && q.label)
+      meet(`l:${sameLabel(q.label)}`, () => speakerPortrait(q.label!, book));
   const worn = new Set(
     order.filter((o) => o.key.startsWith("o:")).map((o) => o.face),
   );
