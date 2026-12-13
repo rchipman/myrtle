@@ -64,6 +64,10 @@ export type BookTally = {
     key: string;
     name: string;
     portrait?: string;
+    /** Where it is, for the trail's map. */
+    at?: { lat: number; lon: number };
+    /** One plain line on what happens there (content/trails), where written. */
+    note?: string;
   }>;
 };
 
@@ -192,6 +196,22 @@ function heard(l: Listeners, n: number): Heard {
  * The most-named mapped place of each chapter, runs joined: "Jerusalem, 1–5", under
  * the name the chapter uses (Acts 27's "Crete", not the index's "Caphtor").
  */
+/** The trail's lines, for a book that has them (content/trails/{book}.json). */
+export function trailNotes(bookId: string): Record<string, string> | undefined {
+  const file = join(process.cwd(), "content", "trails", `${bookId}.json`);
+  if (!existsSync(file)) return undefined;
+  return (
+    JSON.parse(readFileSync(file, "utf8")) as { stops: Record<string, string> }
+  ).stops;
+}
+
+function withNotes(trail: BookTally["trail"], bookId: string) {
+  const notes = trailNotes(bookId);
+  return notes
+    ? trail.map((t) => ({ ...t, note: notes[String(t.from)] }))
+    : trail;
+}
+
 function trailOf(perChapter: Array<Map<string, number>>, osis: string) {
   const out: BookTally["trail"] = [];
   perChapter.forEach((m, i) => {
@@ -222,6 +242,10 @@ function trailOf(perChapter: Array<Map<string, number>>, osis: string) {
         to: i + 1,
         key: best[0],
         portrait: placeFace(best[0]),
+        at: nameEntry(best[0])?.location && {
+          lat: nameEntry(best[0])!.location!.lat,
+          lon: nameEntry(best[0])!.location!.lon,
+        },
         name: said ?? nameEntry(best[0])?.name ?? best[0],
       });
     }
@@ -430,7 +454,7 @@ export function bookTally(
     concepts: conceptsUsed,
     listeners: heard(listeners, n),
     echoes: echoes(echoCounts(osis), n),
-    trail: trailOf(placeChapters, osis),
+    trail: withNotes(trailOf(placeChapters, osis), bookId),
   };
 }
 
