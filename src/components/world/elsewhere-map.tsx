@@ -14,7 +14,7 @@ import { PANEL_RAISED, PANEL_FLOATING } from "@/lib/ui";
  * card lists them. On a laptop, pointing at a number opens its card and marks
  * its row; pointing at a row grows its number. On a phone a tap jumps to the
  * row. Drawn on the server from Natural Earth's land (public domain); no map
- * engine. Mocked at /design/world.
+ * engine. Mocked at /tfl/mocks/world.
  */
 
 /** The window of the world: the Americas to Japan, Peru to Scotland. */

@@ -72,7 +72,7 @@ function Frame({ style: f }: { style: FrameStyle }) {
 
 /**
  * A key-idea card seen from the back (Rob, 2026-12-10, mock at
- * /design/card-backs): the book's painting full-bleed, a thin gilt frame
+ * /tfl/mocks/card-backs): the book's painting full-bleed, a thin gilt frame
  * inset, the era's mark in a glass diamond, the book's cast medallions and
  * name along the foot, and the myrtle sprig breaking the frame's bottom line. Uncollected cards lie face down
  * on it; `faded` greys it, for a card still to earn.

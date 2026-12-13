@@ -119,7 +119,7 @@
 
 /* ---------- Reading tokens ----------
  * Reading Settings (M2) drives these by setting data attributes on <html>, or on
- * any container for a scoped preview (the /design page does this):
+ * any container for a scoped preview (the /tfl/design-system page does this):
  *   data-read-size="1".."7"                 body ≈16→28px at a 16px base
  *   data-read-leading="compact|normal|relaxed"
  *   data-read-measure="narrow|medium|wide"  ≈55 / 66 / 78 characters

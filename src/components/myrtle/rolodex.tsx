@@ -51,7 +51,7 @@ const NEAR = 34;
 
 /**
  * The book and era pages' line (approved by Rob, 2026-12-12, from
- * /design/rolodex): this one in the middle, its neighbours named, two
+ * /tfl/mocks/rolodex): this one in the middle, its neighbours named, two
  * fainter ones further out. Swipe, drag, scroll sideways or use the arrow
  * keys to turn it; a side medallion opens its page; the middle opens a
  * picker of every book or era.

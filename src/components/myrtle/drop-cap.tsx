@@ -17,7 +17,7 @@ export function splitDropCap(text: string): { lead: string; rest: string } {
  * "\" (along the thick diagonal of M, V, X), so the flower and the stem's
  * end sit at the same distance on every letter. Only the sideways shift, in
  * em of the initial, is set per letter: onto the left stem, the left curve
- * of a round letter, or the diagonal. Reviewed as a set on /design#dropcaps.
+ * of a round letter, or the diagonal. Reviewed as a set on /tfl/design-system#dropcaps.
  */
 export const SPRIG_PLACEMENT: Record<string, [x: number, slant: "/" | "\\"]> = {
   A: [-0.13, "/"],

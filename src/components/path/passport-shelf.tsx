@@ -2,13 +2,13 @@
 /**
  * The hub's passports, in place of its Paths row (Rob, 2026-12-12: "lets do
  * option A and see how it looks on the real page"; the mock is
- * /design/journey-passports). Every path has its own passport, as every book
+ * /tfl/mocks/journey-passports). Every path has its own passport, as every book
  * has its own card back: its own leather, foil emblem and border. A started
  * one lies in colour with its share on the cover; the rest wait, dim, until
  * the first step. A cover opens the passport to flip through, stamped for
  * the steps done; the Start, Continue or Walk again under it opens the path.
  *
- * The passports are the mock's own (src/app/design/passport and
+ * The passports are the mock's own (src/app/tfl/design-system/passport and
  * journey-passports); the parts, places and drawings are draft.
  */
 import { ArrowRight } from "lucide-react";

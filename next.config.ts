@@ -1,6 +1,14 @@
 import type { NextConfig } from "next";
+import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 
-const nextConfig: NextConfig = {
+const config = (phase: string): NextConfig => ({
+  // /tfl/* (status, design system, mocks, ideas) is for the team, never the
+  // live site (Rob, 2026-12-13): its pages are named page.dev.tsx and
+  // route.dev.ts, which only the dev server treats as routes.
+  pageExtensions:
+    phase === PHASE_DEVELOPMENT_SERVER
+      ? ["dev.tsx", "dev.ts", "tsx", "ts", "jsx", "js"]
+      : ["tsx", "ts", "jsx", "js"],
   /* config options here */
   cacheComponents: true,
   // Vercel's free build has one worker, and our pages are heavy to make,
@@ -66,6 +74,6 @@ const nextConfig: NextConfig = {
       },
     },
   },
-};
+});
 
-export default nextConfig;
+export default config;

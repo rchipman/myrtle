@@ -39,7 +39,7 @@ export function BookJump({
   name: string;
   parts: BookJumpPart[];
   className?: string;
-  /** Sets its sheets' ids apart where two show on one page (/design's themes). */
+  /** Sets its sheets' ids apart where two show on one page (/tfl/design-system's themes). */
   scope?: string;
 }) {
   const chaptersId = `book-chapters${scope}`;

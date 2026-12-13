@@ -17,7 +17,7 @@ export function Hero({
   contained = false,
 }: {
   as?: "h1" | "h2";
-  /** Keep the paintings inside the column (the /design specimen) rather than the screen's width. */
+  /** Keep the paintings inside the column (the /tfl/design-system specimen) rather than the screen's width. */
   contained?: boolean;
 }) {
   return (

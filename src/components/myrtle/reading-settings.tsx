@@ -220,7 +220,7 @@ function useThemePreference(): ThemePreference {
   );
 }
 
-/** The panel's contents. Exported so the /design page can show it inline. */
+/** The panel's contents. Exported so the /tfl/design-system page can show it inline. */
 export function ReadingSettingsControls() {
   const s = useReadingSettings();
   const theme = useThemePreference();

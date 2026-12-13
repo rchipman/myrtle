@@ -1,5 +1,5 @@
 /**
- * Awards for using Myrtle (Rob, 2026-12-12, from /design/journey-rethink):
+ * Awards for using Myrtle (Rob, 2026-12-12, from /tfl/ideas/journey-rethink):
  * "streaks, time spent listening, time spent in watch mode, notes,
  * highlights, reflections, tests taken/questions answered (even if they were
  * wrong), glossary entries read/visited, atlas places clicked into". Four

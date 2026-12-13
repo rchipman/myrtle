@@ -129,7 +129,7 @@ export default async function BookOverviewPage({
   let n = 0;
   const divesIn = diveFinder();
   // Every book on a line that turns (Rob, 2026-12-12, approved from
-  // /design/rolodex), in the spot the neighbours line held.
+  // /tfl/mocks/rolodex), in the spot the neighbours line held.
   const shelf = rolodexBooks();
   const at = Math.max(
     0,

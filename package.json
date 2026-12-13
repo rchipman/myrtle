@@ -23,8 +23,9 @@
     "quiz:decide": "tsx scripts/validate/quiz-decide.ts",
     "check:licenses": "tsx scripts/check/licenses.ts",
     "check:design": "tsx scripts/check/design-inventory.ts",
+    "check:status": "tsx scripts/check/status.ts",
     "hooks": "git config core.hooksPath .githooks",
-    "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run validate && npm run check:licenses && npm run check:design",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run validate && npm run check:licenses && npm run check:design && npm run check:status",
     "format:check": "prettier --check .",
     "check:links": "tsx scripts/check/links.ts",
     "verse": "tsx scripts/bible/verse.ts",
@@ -68,7 +69,8 @@
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1"
   },
   "type": "module"
 }

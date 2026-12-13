@@ -78,7 +78,7 @@ function savedFor(progress: ProgressState, session: string, n: number): Saved {
   return out;
 }
 
-/** The form itself; /design passes its own `saved` and `save`. */
+/** The form itself; /tfl/design-system passes its own `saved` and `save`. */
 export function GuidedForm({
   session,
   set,

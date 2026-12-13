@@ -31,7 +31,7 @@ export function ChapterJump({
   chapter: number;
   /** The book's name, for the button's label. */
   name: string;
-  /** Sets its sheet's id apart where two show on one page (/design's themes). */
+  /** Sets its sheet's id apart where two show on one page (/tfl/design-system's themes). */
   scope?: string;
 }) {
   const pop = useRef<HTMLDivElement>(null);

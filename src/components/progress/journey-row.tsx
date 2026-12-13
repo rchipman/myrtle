@@ -1,7 +1,7 @@
 "use client";
 /**
  * The My Journey row's pieces (Rob, 2026-12-12; the mock is
- * /design/journey-rethink): one column of three fans (decks, book covers,
+ * /tfl/ideas/journey-rethink): one column of three fans (decks, book covers,
  * passports), each item wearing the same progress bar, the latest on top,
  * and the popover each opens.
  */

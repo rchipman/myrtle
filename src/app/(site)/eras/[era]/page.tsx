@@ -136,7 +136,7 @@ export default async function EraDoorPage({
                 <CoverPlate title={door.title} era={overline} />
               </div>
               {/* Every era on a line that turns (Rob, 2026-12-12, approved
-                  from /design/rolodex), in the frosted pill on the cover. */}
+                  from /tfl/mocks/rolodex), in the frosted pill on the cover. */}
               <div className="relative z-10 mx-auto mb-(--space-2) w-full max-w-[30rem] rounded-full bg-surface-raised/85 px-(--space-2) py-1.5 shadow-raised backdrop-blur-sm max-sm:hidden">
                 <Rolodex items={eras} current={eraAt} kind="era" />
               </div>

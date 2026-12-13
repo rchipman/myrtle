@@ -6,7 +6,7 @@ import type { EraId } from "@/lib/story";
  * a different center piece per era?"). All line drawings in one weight, in
  * `--mark` (gilt on smoked glass, deep brown on frost), viewBox -26 -26 52 52.
  * Each era also gets its own frame line: solid, dashed, dotted, double or a
- * twin rule. Mock: /design/path-card.
+ * twin rule. Mock: /tfl/mocks/path-card.
  */
 export type FrameStyle = "solid" | "dashed" | "dotted" | "double" | "twin";
 

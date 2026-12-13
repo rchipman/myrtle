@@ -1,6 +1,6 @@
 "use client";
 /**
- * The hub's header (Rob, 2026-12-12, from /design/journey-rethink): the
+ * The hub's header (Rob, 2026-12-12, from /tfl/ideas/journey-rethink): the
  * reader's portrait, chosen from the levels reached, their level and place,
  * and how far to the next; and once, after a level up, its new portraits.
  */

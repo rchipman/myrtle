@@ -1,5 +1,5 @@
 /**
- * The levels (Rob, 2026-12-12, from /design/journey-rethink): seventeen
+ * The levels (Rob, 2026-12-12, from /tfl/ideas/journey-rethink): seventeen
  * places along the story, each with its title and the portraits it opens.
  * The XP for each grows a little every level. No level opens a portrait of
  * Jesus or of God, and none ever should.

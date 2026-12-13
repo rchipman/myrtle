@@ -40,7 +40,7 @@ export type ElsewhereEvent = AtlasWorldEvent & {
   power?: true;
   /**
    * Its own sheet, once written ("Read more" on the card and the row). None
-   * yet: the event one sheets are an MVP row on /status.
+   * yet: the event one sheets are an MVP row on /tfl/status.
    */
   href?: string;
   /** The power it belongs to, linked to that power's sheet. */
