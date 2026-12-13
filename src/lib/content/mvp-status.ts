@@ -555,9 +555,10 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       id: "hard-sweep",
       title: "Hard passages: key ideas and quizzes swept",
       done: "The key-idea pages and the quizzes follow the hard-passages rule the reader copy already does: name it once in plain words, no graphic detail, nothing pushed under the rug.",
-      n: 0,
+      n: 1,
       of: 1,
-      detail: "Rob, 2026-12-10: extend the sweep beyond the reader copy",
+      detail:
+        "Swept 2026-12-12: Tamar, the Levite's concubine and Bathsheba (named as abuse of power) reworded; no quiz dwells on gore. Draft",
     },
     {
       id: "own-domain",
