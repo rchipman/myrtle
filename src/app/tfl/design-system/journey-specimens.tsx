@@ -24,7 +24,12 @@ import type { CardFaceDisplay } from "@/lib/card-faces";
 import type { CardBackView } from "@/lib/content/card-back";
 import { Button } from "@/components/myrtle/button";
 import { Segmented } from "@/components/myrtle/segmented";
-import { Book, Celebrate, STATES, STEPS } from "@/app/tfl/mocks/book-states/book-states";
+import {
+  Book,
+  Celebrate,
+  STATES,
+  STEPS,
+} from "@/app/tfl/mocks/book-states/book-states";
 import { States } from "./kit";
 
 const CAPTION = "mt-2 font-ui text-xs text-ink-muted";

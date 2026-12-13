@@ -89,7 +89,11 @@ export const points = (i: Item) => SIZES[i.size] ?? 1;
 
 /** The mock and idea folders: each must be tied to an open item until retired. */
 export const TRIALS = ["mocks", "ideas"] as const;
-export function trialPages(): { kind: (typeof TRIALS)[number]; name: string; href: string }[] {
+export function trialPages(): {
+  kind: (typeof TRIALS)[number];
+  name: string;
+  href: string;
+}[] {
   return TRIALS.flatMap((kind) => {
     const dir = join(ROOT, "src/app/tfl", kind);
     if (!existsSync(dir)) return [];
@@ -111,9 +115,11 @@ export function validate(s: Status): string[] {
   if (!s.project) p.push("project: missing");
   const ms = new Set<string>();
   for (const m of s.milestones ?? []) {
-    if (!m.id || ms.has(m.id)) p.push(`milestone ${m.id}: missing or repeated id`);
+    if (!m.id || ms.has(m.id))
+      p.push(`milestone ${m.id}: missing or repeated id`);
     ms.add(m.id);
-    if (!m.name || !m.goal) p.push(`milestone ${m.id}: needs a name and a goal`);
+    if (!m.name || !m.goal)
+      p.push(`milestone ${m.id}: needs a name and a goal`);
     for (const k of ["start", "target", "planned", "done"] as const)
       if (m[k] !== undefined && !DATE.test(String(m[k])))
         p.push(`milestone ${m.id}: ${k} must be YYYY-MM-DD`);
@@ -123,11 +129,13 @@ export function validate(s: Status): string[] {
   const ids = new Set<string>();
   for (const i of s.items ?? []) {
     const at = `item ${i.id ?? "(no id)"}`;
-    if (!i.id || !ID.test(i.id)) p.push(`${at}: id must be lower-case-with-dashes`);
+    if (!i.id || !ID.test(i.id))
+      p.push(`${at}: id must be lower-case-with-dashes`);
     if (ids.has(i.id)) p.push(`${at}: id is used twice`);
     ids.add(i.id);
     if (!i.title) p.push(`${at}: needs a title`);
-    if (!STATES.includes(i.state)) p.push(`${at}: state must be one of ${STATES.join(", ")}`);
+    if (!STATES.includes(i.state))
+      p.push(`${at}: state must be one of ${STATES.join(", ")}`);
     if (!ss.has(i.stream)) p.push(`${at}: unknown stream "${i.stream}"`);
     if (i.milestone !== undefined && !ms.has(i.milestone))
       p.push(`${at}: unknown milestone "${i.milestone}"`);
@@ -137,8 +145,10 @@ export function validate(s: Status): string[] {
       p.push(`${at}: done items need done: YYYY-MM-DD`);
     if (i.state !== "done" && i.done !== undefined)
       p.push(`${at}: has a done date but is ${i.state}`);
-    if (i.state === "blocked" && !i.why) p.push(`${at}: blocked items need a why`);
-    if (i.waitingOn && !i.ask) p.push(`${at}: waiting on ${i.waitingOn}, so it needs an ask`);
+    if (i.state === "blocked" && !i.why)
+      p.push(`${at}: blocked items need a why`);
+    if (i.waitingOn && !i.ask)
+      p.push(`${at}: waiting on ${i.waitingOn}, so it needs an ask`);
     if (i.asked !== undefined && !DATE.test(String(i.asked)))
       p.push(`${at}: asked must be YYYY-MM-DD`);
     if (i.state === "review" && !i.waitingOn)
@@ -168,7 +178,10 @@ export function validate(s: Status): string[] {
 }
 
 /** When a path last changed: its last commit, or its file time if uncommitted. */
-export function lastChanged(path: string): { at: string; uncommitted: boolean } {
+export function lastChanged(path: string): {
+  at: string;
+  uncommitted: boolean;
+} {
   const rel = relative(ROOT, path);
   try {
     const dirty = execFileSync("git", ["status", "--porcelain", "--", rel], {
@@ -191,12 +204,18 @@ export function lastChanged(path: string): { at: string; uncommitted: boolean } 
 }
 
 /** Every /tfl page (page.dev.tsx), as a route, with when it last changed. */
-export function tflPages(): { href: string; dir: string; at: string; uncommitted: boolean }[] {
+export function tflPages(): {
+  href: string;
+  dir: string;
+  at: string;
+  uncommitted: boolean;
+}[] {
   const out: { href: string; dir: string }[] = [];
   const walk = (dir: string, route: string) => {
     for (const n of readdirSync(dir)) {
       const p = join(dir, n);
-      if (statSync(p).isDirectory()) walk(p, n.startsWith("(") ? route : `${route}/${n}`);
+      if (statSync(p).isDirectory())
+        walk(p, n.startsWith("(") ? route : `${route}/${n}`);
       else if (n === "page.dev.tsx") out.push({ href: route, dir });
     }
   };

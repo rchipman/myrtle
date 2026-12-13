@@ -70,7 +70,9 @@ for (const n of allow.backlog) {
   if (!defined.has(n))
     problems.push(`backlog lists ${n}, which no longer exists: remove it.`);
   else if (shown.has(n))
-    problems.push(`${n} is on /tfl/design-system now: remove it from the backlog.`);
+    problems.push(
+      `${n} is on /tfl/design-system now: remove it from the backlog.`,
+    );
 }
 for (const n of Object.keys(allow.notVisual))
   if (!defined.has(n))
