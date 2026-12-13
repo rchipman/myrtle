@@ -1286,43 +1286,51 @@ export default function DesignPage() {
             height={240}
           >
             <Both>
-              <div className="flex flex-wrap items-start gap-x-(--space-6) gap-y-(--space-5)">
-                {ruth && (
+              {(t) => (
+                <div className="flex flex-wrap items-start gap-x-(--space-6) gap-y-(--space-5)">
+                  {ruth && (
+                    <div>
+                      <p className="mb-2 font-ui text-xs text-ink-muted">
+                        BookJump
+                      </p>
+                      <BookJump
+                        book={ruth.id}
+                        osis={ruth.osis}
+                        name={ruth.title}
+                        parts={ruth.parts.map((p) => ({
+                          title: p.title,
+                          ideas: p.stories.map((st) => ({
+                            id: st.id,
+                            title: st.title,
+                            href: `/read/${ruth.id}/${st.id}`,
+                          })),
+                        }))}
+                        scope={`-${t}`}
+                      />
+                    </div>
+                  )}
                   <div>
                     <p className="mb-2 font-ui text-xs text-ink-muted">
-                      BookJump
+                      ChapterJump (reading mode: books and chapters)
                     </p>
-                    <BookJump
-                      book={ruth.id}
-                      osis={ruth.osis}
-                      name={ruth.title}
-                      parts={ruth.parts.map((p) => ({
-                        title: p.title,
-                        ideas: p.stories.map((st) => ({
-                          id: st.id,
-                          title: st.title,
-                          href: `/read/${ruth.id}/${st.id}`,
-                        })),
-                      }))}
+                    <ChapterJump
+                      osis="Ruth"
+                      chapter={1}
+                      name="Ruth"
+                      scope={`-${t}`}
                     />
                   </div>
-                )}
-                <div>
-                  <p className="mb-2 font-ui text-xs text-ink-muted">
-                    ChapterJump (reading mode: books and chapters)
-                  </p>
-                  <ChapterJump osis="Ruth" chapter={1} name="Ruth" />
+                  <div className="min-w-64 flex-1">
+                    <p className="mb-2 font-ui text-xs text-ink-muted">
+                      ChapterJumps
+                    </p>
+                    <ChapterJumps
+                      label="Genesis"
+                      chapters={[1, 2, 3, 6, 12, 15, 22, 28, 37, 50]}
+                    />
+                  </div>
                 </div>
-                <div className="min-w-64 flex-1">
-                  <p className="mb-2 font-ui text-xs text-ink-muted">
-                    ChapterJumps
-                  </p>
-                  <ChapterJumps
-                    label="Genesis"
-                    chapters={[1, 2, 3, 6, 12, 15, 22, 28, 37, 50]}
-                  />
-                </div>
-              </div>
+              )}
             </Both>
           </Section>
 

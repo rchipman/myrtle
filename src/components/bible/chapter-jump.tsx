@@ -25,11 +25,14 @@ export function ChapterJump({
   osis,
   chapter,
   name,
+  scope = "",
 }: {
   osis: string;
   chapter: number;
   /** The book's name, for the button's label. */
   name: string;
+  /** Sets its sheet's id apart where two show on one page (/design's themes). */
+  scope?: string;
 }) {
   const pop = useRef<HTMLDivElement>(null);
   // the book shown, and whether the list of books is open in its place
@@ -38,7 +41,7 @@ export function ChapterJump({
   const bible = useTranslation();
   const book = BOOK_BY_OSIS.get(shown)!;
   // a page left stays mounted, hidden: its sheet needs its own name
-  const id = `chapters-${osis.toLowerCase()}-${chapter}`;
+  const id = `chapters-${osis.toLowerCase()}-${chapter}${scope}`;
   const anchor = `--${id}`;
   return (
     <>

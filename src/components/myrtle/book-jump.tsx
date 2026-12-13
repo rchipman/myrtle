@@ -32,26 +32,31 @@ export function BookJump({
   name,
   parts,
   className,
+  scope = "",
 }: {
   book: string;
   osis: string;
   name: string;
   parts: BookJumpPart[];
   className?: string;
+  /** Sets its sheets' ids apart where two show on one page (/design's themes). */
+  scope?: string;
 }) {
+  const chaptersId = `book-chapters${scope}`;
+  const ideasId = `book-ideas${scope}`;
   const chapters = useRef<HTMLDivElement>(null);
   const progress = useProgress();
   const read = (id: string) =>
     !!progress?.reads.some((r) => r.book === book && r.idea === id);
   let n = 0;
-  useEdgeAware(["book-chapters", "book-ideas"]);
+  useEdgeAware([chaptersId, ideasId]);
 
   return (
     <div className={cn("flex flex-wrap items-center gap-2", className)}>
-      <Sheet id="book-chapters" label="Chapters" aria={`Chapters of ${name}`}>
+      <Sheet id={chaptersId} label="Chapters" aria={`Chapters of ${name}`}>
         <div
           ref={chapters}
-          id="book-chapters"
+          id={chaptersId}
           popover="auto"
           className={cn(SHEET, "w-[min(22rem,calc(100vw-2rem))]")}
         >
@@ -64,9 +69,9 @@ export function BookJump({
         </div>
       </Sheet>
       {parts.length > 0 && (
-        <Sheet id="book-ideas" label="Key ideas" aria={`Key ideas in ${name}`}>
+        <Sheet id={ideasId} label="Key ideas" aria={`Key ideas in ${name}`}>
           <div
-            id="book-ideas"
+            id={ideasId}
             popover="auto"
             className={cn(SHEET, "w-[min(24rem,calc(100vw-2rem))] p-2")}
           >
