@@ -11,9 +11,10 @@ import { FocusBar } from "@/components/shell/focus-bar";
 import { chartFor } from "@/lib/chart/chart";
 import { pathStops } from "@/lib/content/path-stops";
 import Link from "next/link";
-import { visiblePaths, type VisiblePath } from "@/lib/content/paths";
+import { pathIndex, visiblePaths, type VisiblePath } from "@/lib/content/paths";
 import { MAIN_PATH } from "@/lib/path-href";
 import { PathJourney } from "./path-journey";
+import { PathTestLink } from "./path-test-link";
 
 /** The chart behind the road: Egypt to Babylon, the Path's whole world. */
 /** Wide, for the panorama behind the road: from Italy's heel to Persia. */
@@ -21,6 +22,7 @@ const PATH_CHART = { west: 10, east: 54, south: 24.5, north: 40 };
 
 export function PathBoard({ path }: { path: VisiblePath }) {
   const main = path.id === MAIN_PATH;
+  const info = pathIndex(path.id);
   return (
     <div className="flex h-dvh flex-col">
       <FocusBar
@@ -43,6 +45,7 @@ export function PathBoard({ path }: { path: VisiblePath }) {
               </Link>
             )}
           </div>
+          {info && <PathTestLink path={info} />}
         </div>
       </FocusBar>
       <PathJourney
