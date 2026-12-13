@@ -693,7 +693,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         ["book stamp (Explorer)", true],
         ["book seals (Scholar: bronze, silver, gold wax)", true],
         ["testament and Bible awards", false],
-        ["path awards", false],
+        ["path awards (the passport and its seal)", true],
         ["Whole Story arc awards", false],
         ["Whole Story award (placeholder)", false],
       ];
@@ -711,19 +711,14 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       };
     })(),
     (() => {
-      type Stop = { stamp?: { drawing?: string } };
-      const steps = paths.flatMap((p) => [
-        ...((p.sessions ?? []) as Stop[]),
-        ...(((p as { sideStops?: Stop[] }).sideStops ?? []) as Stop[]),
-      ]);
-      const drawn = steps.filter((s) => s.stamp?.drawing).length;
       return {
         id: "passports",
         title: "Paths: a passport for each path",
         done: "Part of the paths goal: making a path includes its passport. Each path is a little flippable passport, and every step (side stops too) stamps a page with its place, its date and a line drawing. The cover tracks the stamps per arc. Finishing a step opens the passport to its page and a wooden hand stamp, the Myrtle flower burned into its knob, presses the new stamp in (a fade with reduced motion). Finishing the path stamps the back page \"Path complete\"; in Scholar mode a seal on a ribbon is set on the cover's corner, bronze, silver or gold by the path's own test, as each book has a test. Mock at /design/passport; Rob approved the drawings, the book, the stamping and the seal 2026-12-11.",
-        n: drawn,
-        of: steps.length,
-        detail: `${drawn} of ${steps.length} steps have a stamp drawing; the passport and its stamping are a mock, not yet on the path pages, the step finish or My Journey`,
+        n: 1,
+        of: 1,
+        detail:
+          "Live on My Journey (2026-12-12): every path's passport on the hub, stamped for the steps done; finishing a path lifts it, presses the hand stamp and sets the Scholar seal. Still draft: the parts and places, and the topic paths borrow the Whole Story's stamp drawings until each has its own",
       };
     })(),
     {
@@ -746,9 +741,10 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       id: "modes",
       title: "Explorer and Scholar modes, the Journal",
       done: "Both modes, switchable; notes, highlights and a Journal.",
-      n: 1,
+      n: 2,
       of: 2,
-      detail: "Modes built; the Journal not yet",
+      detail:
+        "Both built: the modes, and the Journal at /journey/marks (verses kept, reflections, every answer by sitting), draft",
     },
     {
       id: "explorer-cards",
@@ -757,7 +753,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       n: 0,
       of: 1,
       detail:
-        "Mocked; the card rule (every question right) is unchanged so far",
+        "The open diamond and the deck's look are built (2026-12-12); taking a card without its questions is not yet, so a card still needs every question right",
     },
     {
       id: "worlds",
@@ -1128,7 +1124,7 @@ export const NEXT_LIVE: readonly { item: string; state: string }[] = [
   },
   {
     item: "Passports live: the Whole Story and each path get theirs, and My Journey shows them",
-    state: "Mock My Journey first",
+    state: "On dev, ready (the topic paths borrow the Whole Story's stamp drawings for now)",
   },
   {
     item: "Key-idea cards flip: the card back on the deck and in My Journey, one card size, every idea checked to fit",
