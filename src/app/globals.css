@@ -1861,7 +1861,8 @@ html[data-atlas-cinema] .cinema-show {
 :is(html[data-mini-on] .atlas-pin[data-named], .atlas-pin[aria-pressed="true"])
   .atlas-medal {
   display: block;
-  margin-left: -20px;
+  /* centred where the dot was: half the dot, less half the medallion */
+  margin-left: calc(var(--dot, 16px) / 2 - 28px);
   border-radius: 9999px;
   box-shadow: var(--shadow-raised);
   animation: atlas-medal-in 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.25) both;

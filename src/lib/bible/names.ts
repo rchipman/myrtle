@@ -61,6 +61,24 @@ export function nameLinks(): Readonly<Record<string, string>> {
   return links!;
 }
 
+/** How many verses name each entry, across the whole Bible (built once). */
+let versesNaming: Map<string, number> | undefined;
+export function nameVerseCount(id: string): number {
+  if (!versesNaming) {
+    versesNaming = new Map();
+    for (const file of readdirSync(join(DIR, "verses"))) {
+      const chapters = JSON.parse(
+        readFileSync(join(DIR, "verses", file), "utf8"),
+      ) as Record<string, Record<string, string[]>>;
+      for (const verses of Object.values(chapters))
+        for (const ids of Object.values(verses))
+          for (const n of new Set(ids))
+            versesNaming.set(n, (versesNaming.get(n) ?? 0) + 1);
+    }
+  }
+  return versesNaming.get(id) ?? 0;
+}
+
 /** The chapters that name each entry ("Exod.17"), from every book's verses (built once). */
 let named: Map<string, Set<string>> | undefined;
 export function nameChapters(id: string): ReadonlySet<string> {

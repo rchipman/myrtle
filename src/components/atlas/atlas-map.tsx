@@ -112,6 +112,11 @@ import { CloseButton } from "@/components/myrtle/close-button";
 type Pinned = AtlasPlaceLite & { at: NonNullable<AtlasPlaceLite["at"]> };
 /** Anything framed on the map: a place's pin or a world event's. */
 type Spot = { at: { lat: number; lon: number } };
+/** A pin's dot, by its size (docs/plans/atlas-pins.md): three steps. */
+const DOT = { 1: 12, 2: 16, 3: 20 } as const;
+/** The zoom at which the smallest pins come back. */
+const SMALL_PINS_FROM = 6;
+
 const spotOf = (e: AtlasWorldEventLite): Spot => ({
   at: { lat: e.lat, lon: e.lon },
 });
@@ -202,6 +207,8 @@ export function AtlasMap({
   const [world, setWorld] = useState(false);
   const [eventId, setEventId] = useState<string | null>(null);
   const [shown, setShown] = useState<Set<string>>(new Set());
+  /** Whether the map is zoomed in far enough for the smallest pins. */
+  const [smallOn, setSmallOn] = useState(false);
   const [focus, setFocus] = useState<string | null>(null);
   const [failed, setFailed] = useState(false);
   const [era, setEra] = useState<EraId | null>(null);
@@ -897,24 +904,31 @@ export function AtlasMap({
     const m = map.current;
     if (!m) return;
     const order = pinned
-      .filter((p) => lit(p.id) || p.id === focus)
+      .filter(
+        (p) =>
+          (lit(p.id) || p.id === focus) &&
+          (smallOn || p.size > 1 || p.id === focus || stepsOf.has(p.id)),
+      )
       .sort(
         (a, b) =>
           Number(b.id === focus) - Number(a.id === focus) ||
           Number(b.id === current) - Number(a.id === current) ||
+          b.size - a.size ||
           b.eras.length - a.eras.length,
       );
     // every bright dot is taken first, so no label covers another place's
     // pin (a faded one may sit under a label)
     const taken = order.map((p) => {
       const { x, y } = m.project([p.at.lon, p.at.lat]);
-      return { id: p.id, x1: x - 9, y1: y - 9, x2: x + 9, y2: y + 9 };
+      const h = DOT[p.size] / 2 + 1;
+      return { id: p.id, x1: x - h, y1: y - h, x2: x + h, y2: y + h };
     });
     const next = new Set<string>();
     for (const p of order) {
       const { x, y } = m.project([p.at.lon, p.at.lat]);
       const w = p.name.length * 7 + 16;
-      const r = { x1: x + 8, y1: y - 9, x2: x + 8 + w, y2: y + 9 };
+      const h = DOT[p.size] / 2;
+      const r = { x1: x + h, y1: y - 9, x2: x + h + w, y2: y + 9 };
       if (
         taken.some(
           (t) =>
@@ -930,7 +944,7 @@ export function AtlasMap({
       next.add(p.id);
     }
     setShown(next);
-  }, [pinned, focus, current, lit]);
+  }, [pinned, focus, current, lit, smallOn, stepsOf]);
   const labelsRef = useRef(placeLabels);
   useEffect(() => {
     labelsRef.current = placeLabels;
@@ -988,11 +1002,12 @@ export function AtlasMap({
         const n = seen.get(key) ?? 0;
         seen.set(key, n + 1);
         const el = document.createElement("div");
+        const d = DOT[place.size];
         markers.push(
           new ml.Marker({
             element: el,
             anchor: "left",
-            offset: [n * 16 - 8, 0],
+            offset: [n * d - d / 2, 0],
           })
             .setLngLat([place.at.lon, place.at.lat])
             .addTo(m),
@@ -1013,8 +1028,11 @@ export function AtlasMap({
       );
       for (const { place, el } of made) pinEls.current.set(place.id, el);
       m.on("move", () => labelsRef.current());
+      const small = () => setSmallOn(m.getZoom() >= SMALL_PINS_FROM);
+      m.on("zoom", small);
       m.on("load", () => {
         setReady(true);
+        small();
         labelsRef.current();
         // the credit starts folded: the (i) opens it
         box.current
@@ -1537,6 +1555,17 @@ export function AtlasMap({
                 place.id !== focus)
             }
             steps={stepsOf.get(place.id)}
+            // the smallest pins step back until the map is zoomed in, unless
+            // the story, the reading or the reader points at them
+            tucked={
+              place.size === 1 &&
+              !smallOn &&
+              place.id !== focus &&
+              place.id !== current &&
+              !stepsOf.has(place.id) &&
+              !named.includes(place.id) &&
+              !scene.places?.includes(place.id)
+            }
             stops={trip?.stops.filter((st) => st.place === place.id)}
             hovered={place.id === hover}
             // the chosen place too: a pin clicked rises to its medallion,
@@ -1855,6 +1884,7 @@ function Pin({
   faded,
   away,
   steps,
+  tucked,
   stops,
   hovered,
   named,
@@ -1878,6 +1908,8 @@ function Pin({
    * out? incase the user wants to hover over them"); of the era only, the
    * rest off the map ("other dots for the era"). */
   away: boolean;
+  /** A small pin while the map is zoomed out: hidden, like `away`. */
+  tucked: boolean;
   /** Its stop numbers on the journey shown. */
   steps?: number[];
   /** Its stops on the journey shown, for the card. */
@@ -1890,7 +1922,7 @@ function Pin({
 }) {
   /** Where the card opens: below a pin near the top, leftward near the right. */
   const [at, setAt] = useState({ below: false, left: false });
-  const gone = away && faded;
+  const gone = (away && faded) || tucked;
   const show = (el: HTMLElement) => {
     const r = el.getBoundingClientRect();
     setAt({ below: r.top < 260, left: r.left > innerWidth - 320 });
@@ -1921,6 +1953,8 @@ function Pin({
           gone && "pointer-events-none opacity-0",
         )}
         data-confidence={place.at.confidence}
+        data-size={place.size}
+        style={{ "--dot": `${DOT[place.size]}px` } as React.CSSProperties}
         data-named={named || undefined}
         data-away={away || undefined}
       >
@@ -1932,7 +1966,8 @@ function Pin({
         <span
           aria-hidden
           className={cn(
-            "atlas-dot block size-4 shrink-0 rounded-full border-2 border-ink transition-transform",
+            "atlas-dot block size-(--dot) shrink-0 rounded-full border-ink transition-transform",
+            place.size === 1 ? "border-[1.5px]" : "border-2",
             chosen || here ? "bg-ink" : "bg-map-land",
             hovered && "scale-125",
           )}

@@ -60,6 +60,19 @@ import type {
   Settlement,
 } from "@/components/atlas/types";
 import { standIn } from "@/lib/art";
+import { nameLinks, nameVerseCount } from "@/lib/bible/names";
+
+/**
+ * A pin's size on the Atlas: how many verses name the place, with each key
+ * idea it appears in counting as four more, so Bethlehem and Golgotha rank
+ * with the busy cities (docs/plans/atlas-pins.md). Three steps, not a scale:
+ * 3 at 70 and over (46 of 276 places), 2 at 15 and over (80), else 1 (150).
+ */
+export const PIN_STEPS = { large: 70, medium: 15 } as const;
+export function pinSize(verses: number, ideas: number): 1 | 2 | 3 {
+  const score = verses + 4 * ideas;
+  return score >= PIN_STEPS.large ? 3 : score >= PIN_STEPS.medium ? 2 : 1;
+}
 import { PLACEHOLDER_KINDS } from "@/lib/content/schema";
 import { formatYears } from "@/lib/world-events";
 import { visiblePath } from "@/lib/content/paths";
@@ -105,7 +118,11 @@ export function atlasPlaces(): AtlasPlace[] {
             book.storyPlace) as EraId,
         })),
     }))
-    .map((p) => ({ ...p, eras: p.appears.map((a) => a.era) }))
+    .map((p) => ({
+      ...p,
+      eras: p.appears.map((a) => a.era),
+      size: pinSize(nameVerseCount(nameLinks()[p.id] ?? ""), p.appears.length),
+    }))
     .sort((a, b) => a.name.localeCompare(b.name, "en"));
 }
 

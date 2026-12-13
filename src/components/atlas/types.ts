@@ -31,6 +31,8 @@ export type AtlasPlace = EntityView & {
    * the number of ideas): enough for the map to filter and rank places
    * before the full `appears` list has loaded. */
   eras: EraId[];
+  /** Its pin's size, 1 to 3, by how often Scripture names it (pinSize). */
+  size: 1 | 2 | 3;
   /** Its glossary page; `full` when the one sheet has more than the summary. */
   sheet: { href: string; full: boolean };
 };
