@@ -46,6 +46,34 @@ function toVerseId(osis: string): VerseId {
 export function parseRef(input: string): ParsedRef | null {
   const text = input.trim();
   if (!text) return null;
+  if (parsed.has(text)) return parsed.get(text)!;
+  const out = freezeRef(parseUncached(text));
+  if (parsed.size >= PARSED_MAX) parsed.clear();
+  parsed.set(text, out);
+  return out;
+}
+
+/**
+ * Each reference parsed once per server (fast pages, step 2, 2026-12-13):
+ * the parser took about half of a page's server time, because the same
+ * references are parsed again on every page and in every list. Results are
+ * frozen, since they are shared. Capped so typed input can't grow it forever.
+ */
+const parsed = new Map<string, ParsedRef | null>();
+const PARSED_MAX = 50_000;
+
+function freezeRef(ref: ParsedRef | null): ParsedRef | null {
+  if (!ref) return null;
+  for (const r of ref.ranges) {
+    Object.freeze(r.start);
+    Object.freeze(r.end);
+    Object.freeze(r);
+  }
+  Object.freeze(ref.ranges);
+  return Object.freeze(ref);
+}
+
+function parseUncached(text: string): ParsedRef | null {
   const p = getParser().parse(text);
   const found: Array<{ osis: string; indices: [number, number] }> =
     p.osis_and_indices();

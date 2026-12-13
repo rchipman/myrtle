@@ -123,12 +123,20 @@ const PLAIN_ENGLISH_AFTER = new RegExp(
 const escapeForm = (form: string) =>
   form.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/['’]/g, "['’]");
 
+const patterns = new Map<string, RegExp>();
 function formPattern(form: string) {
   // Not inside a word, and not joined to one by a hyphen ("levirate-like").
-  return new RegExp(
-    `(?<![\\p{L}\\p{N}-])${escapeForm(form)}(?![\\p{L}\\p{N}]|-\\p{L})`,
-    "gu",
-  );
+  // Built once per form (fast pages, 2026-12-13); matchAll copies the regex,
+  // so sharing one is safe.
+  let re = patterns.get(form);
+  if (!re) {
+    re = new RegExp(
+      `(?<![\\p{L}\\p{N}-])${escapeForm(form)}(?![\\p{L}\\p{N}]|-\\p{L})`,
+      "gu",
+    );
+    patterns.set(form, re);
+  }
+  return re;
 }
 
 /**
@@ -215,12 +223,22 @@ function passesGuards(
 }
 
 /** Every Then & Now term in `text`, left to right, with no overlaps. */
+const firstWordsOf = new WeakMap<ChipEntry[], Set<string>>();
+function firstWords(entries: ChipEntry[]): Set<string> {
+  let known = firstWordsOf.get(entries);
+  if (!known) {
+    known = new Set(["God", "LORD", "Lord", "Christ", "Messiah"]);
+    for (const e of entries)
+      for (const f of [e.term, ...e.forms]) known.add(f.split(" ")[0]);
+    firstWordsOf.set(entries, known);
+  }
+  return known;
+}
+
 export function findTerms(text: string, entries: ChipEntry[]): TermMatch[] {
   const candidates: TermMatch[] = [];
   // the first word of every name, so "Jesus Christ" and "Egypt Joseph" read as two names
-  const known = new Set(["God", "LORD", "Lord", "Christ", "Messiah"]);
-  for (const e of entries)
-    for (const f of [e.term, ...e.forms]) known.add(f.split(" ")[0]);
+  const known = firstWords(entries);
   for (const entry of entries) {
     for (const form of new Set([entry.term, ...entry.forms])) {
       for (const m of text.matchAll(formPattern(form))) {

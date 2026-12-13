@@ -284,7 +284,7 @@ export type Thread = {
  */
 export function threads(n = 8): { themes: Thread[]; people: Thread[] } {
   const order = new Map(BOOKS.map((b, i) => [b.osis, i]));
-  const books = visibleBooks().sort(
+  const books = [...visibleBooks()].sort(
     (a, b) => (order.get(a.osis) ?? 0) - (order.get(b.osis) ?? 0),
   );
   const tally = new Map<string, { books: Map<string, string>; n: number }>();

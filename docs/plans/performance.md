@@ -38,7 +38,7 @@ off here as they ship.
 
 ## Steps
 
-- [ ] **1. Measure.** Time a first visit and a repeat visit for one page of
+- [x] **1. Measure.** Time a first visit and a repeat visit for one page of
       each kind on myrtlebible.org, and note the slowest. Check Vercel usage
       (`vercel billing usage`) every few days while Google crawls. Record the
       numbers here so later steps show their gain.
@@ -58,12 +58,45 @@ off here as they ship.
         10,000 data points on Pro). Rob and Claude agreed to stay free until
         launch and measure with Lighthouse and timed visits; reconsider Plus
         for launch month.
-- [ ] **2. Find where the time goes.** Profile the slowest pages locally (a
+      - 2026-12-13, myrtlebible.org at a32ad038 (curl, one request at a
+        time, pages nobody had opened since the release; raw numbers in the
+        session notes). First visit, time to first byte: chapter 6.7 to 7.5 s
+        (Romans 8, John 12, 1 Thessalonians 5); book page 3.7 to 10.2 s
+        (Colossians, John, Proverbs); key idea 3.6 to 3.8 s; glossary 3.1 to
+        4.3 s; reference 3.1 to 6.6 s. Second visit: 0.1 to 0.3 s from the
+        CDN (HIT). Era front doors, paths, home, the Atlas, the glossary
+        index, /read, /scenes and Genesis 1 are made ahead of time: 0.1 to
+        0.3 s on a first visit too. So on Vercel a page made on demand takes
+        2 to 3 times as long as on Rob's machine.
+- [x] **2. Find where the time goes.** Profile the slowest pages locally (a
       production build with `next start` and Node's profiler). Likely causes:
       - parsing the big content and data files on every page instead of once;
       - scanning every chapter or every name to build one page's lists
         (people in an era, verses for a person, art for a page);
       - pages that do work for sections the reader may never open.
+      - 2026-12-13, found and fixed (local production build, Node's CPU
+        profiler over 8 pages nobody had opened):
+        - About half of all server time went to the scripture reference
+          parser: the same references ("Ruth 1:16–17") were parsed again on
+          every page and in every list. parseRef now keeps each result
+          (src/lib/bible/reference.ts).
+        - A chapter page rebuilt the book list, the journey catalog and the
+          awards over and over (visibleBooks alone hundreds of times), about
+          0.7 s a page. They are now worked out once per content load and
+          shared, frozen (`once` and `frozen` in site-content.ts); also each
+          book's ideas and quizzes, the visible deep dives and reference
+          entries, each reference's chapter span and each Then & Now search
+          pattern.
+        - Result, first visit to a page nobody had opened (time to the last
+          byte, one request at a time): chapter 0.46 to 1.0 s (was 1.75 to
+          3.2), book 0.36 to 0.53 (was 1.6 to 2.9), key idea 0.24 to 0.37
+          (was 1.5 to 1.7), glossary 0.28 (was 1.5 to 2.0), reference 0.27
+          (was 1.5 to 1.9). The first page after the server starts is
+          still 0.8 to 2 s: that is loading the content (step 3). The build
+          went from 3 min 25 s (2026-12-11) to 2 min 27 s.
+        - Found for step 6: `verseHref` in src/lib/bible/bible-href.ts is the
+          only reason the reference parser (about 290 KB before compression)
+          ships to the browser, in at least 10 client components.
 - [ ] **3. Do the heavy work once, at build time.** Where a page scans
       everything, have a script write a small index file instead (for example
       era to people, person to verses), checked by `npm run validate`, so a
@@ -109,7 +142,7 @@ off here as they ship.
         every byte fetched before it on a slow line: 272 KB of fonts and
         about 450 KB of scripts come first. Measured in the browser, the
         picture paints at about 0.1 s on this machine.
-      - Still to do: the home page facts, the chapter page's hidden second
+      - Still to do: the reference parser in the browser (see step 2), the home page facts, the chapter page's hidden second
         translation, the font files (six, 272 KB, all preloaded), and the
         JavaScript sizes.
 - [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,

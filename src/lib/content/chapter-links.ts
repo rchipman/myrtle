@@ -34,7 +34,9 @@ import { isVisible } from "./load";
 import { visiblePaths } from "./paths";
 import type { BookArtImage, Echo, Entity } from "./schema";
 import {
+  frozen,
   getContent,
+  once,
   sourcesById,
   visibleDives,
   visibleIdeasByBook,
@@ -170,14 +172,26 @@ export function touchesChapter(
   osis: string,
   chapter: number,
 ): boolean {
-  const parsed = parseRef(ref);
-  if (!parsed) return false;
   const at = bookIndex(osis) * 1000 + chapter;
-  return parsed.ranges.some(
-    ({ start, end }) =>
-      bookIndex(start.book) * 1000 + start.chapter <= at &&
-      at <= bookIndex(end.book) * 1000 + end.chapter,
-  );
+  return refSpans(ref).some(([from, to]) => from <= at && at <= to);
+}
+
+/**
+ * Each reference's chapter spans as book*1000+chapter pairs, parsed once:
+ * every chapter page tests every reference in the content (fast pages,
+ * 2026-12-13).
+ */
+const spans = new Map<string, [number, number][]>();
+function refSpans(ref: string): [number, number][] {
+  let out = spans.get(ref);
+  if (!out) {
+    out = (parseRef(ref)?.ranges ?? []).map(({ start, end }) => [
+      bookIndex(start.book) * 1000 + start.chapter,
+      bookIndex(end.book) * 1000 + end.chapter,
+    ]);
+    spans.set(ref, out);
+  }
+  return out;
 }
 
 /** Our visible entities, keyed by the index id they are joined to. */
@@ -496,7 +510,9 @@ const withPortrait = (id: string | undefined) => (id ? { portrait: id } : {});
 
 /** The Then & Now entries a chapter's BSB text uses, by first appearance. */
 function chapterWords(osis: string, chapter: number): ChapterWord[] {
-  const entries = getContent().reference.filter(isVisible);
+  const entries = once("visibleReference", () =>
+    frozen(getContent().reference.filter(isVisible)),
+  );
   const found = new Map<string, ChapterWord>();
   for (const v of getChapter("BSB", osis, chapter).verses) {
     if (!v.text) continue;

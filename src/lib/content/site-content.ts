@@ -68,6 +68,29 @@ export const getContent = cache(() => {
 });
 
 /**
+ * Work that depends only on the content, done once per content load and then
+ * shared (fast pages, step 2, 2026-12-13: one chapter page rebuilt the book
+ * list hundreds of times, about 0.7 s of its first visit). Keyed on the loaded
+ * content, so dev's five-second reload drops it too. Lists come back frozen:
+ * copy before sorting or changing one.
+ */
+const derived = new WeakMap<object, Map<string, unknown>>();
+export function once<R>(key: string, make: () => R): R {
+  const content = getContent();
+  let made = derived.get(content);
+  if (!made) derived.set(content, (made = new Map()));
+  if (made.has(key)) return made.get(key) as R;
+  const value = make();
+  made.set(key, value);
+  return value;
+}
+
+/** Freezes a shared list so a caller can't change it for every other page. */
+export function frozen<T>(xs: T[]): T[] {
+  return Object.freeze(xs) as T[];
+}
+
+/**
  * Names the narrator says (Rob, 2026-12-08: "slice out pronunciations from
  * the narration"): each person and place with a clip in data/names/clips.json
  * gets it on its `say`, so every speaker button plays his voice and falls
@@ -117,7 +140,9 @@ export function hardStoriesPage() {
 }
 
 export function visibleBooks() {
-  return canonicalOrder(getContent().books.filter(isVisible));
+  return once("visibleBooks", () =>
+    frozen(canonicalOrder(getContent().books.filter(isVisible))),
+  );
 }
 
 export function visibleBook(id: string) {
@@ -126,12 +151,16 @@ export function visibleBook(id: string) {
 
 /** A book's visible ideas in reading order. Empty when the book itself is not visible. */
 export function visibleIdeas(bookId: string) {
-  const book = visibleBook(bookId);
-  if (!book) return [];
-  return ideasInReadingOrder(
-    book,
-    getContent().ideas.filter((i) => i.book === bookId && isVisible(i)),
-  );
+  return once(`visibleIdeas:${bookId}`, () => {
+    const book = visibleBook(bookId);
+    if (!book) return frozen([]);
+    return frozen(
+      ideasInReadingOrder(
+        book,
+        getContent().ideas.filter((i) => i.book === bookId && isVisible(i)),
+      ),
+    );
+  });
 }
 
 /**
@@ -473,17 +502,21 @@ function unlocate<T extends { file: string }>(item: T): Omit<T, "file"> {
  * they don't count towards a book's key-idea award.
  */
 export function visibleQuizzes(bookId: string): Quiz[] {
-  if (!visibleBook(bookId)) return [];
-  const ideas = new Set(visibleIdeas(bookId).map((i) => i.id));
-  return getContent()
-    .quizzes.filter(
-      (q) =>
-        q.book === bookId &&
-        q.chapter === undefined &&
-        isVisible(q) &&
-        (q.idea === undefined || ideas.has(q.idea)),
-    )
-    .map(unlocate);
+  return once(`visibleQuizzes:${bookId}`, () => {
+    if (!visibleBook(bookId)) return frozen([]);
+    const ideas = new Set(visibleIdeas(bookId).map((i) => i.id));
+    return frozen(
+      getContent()
+        .quizzes.filter(
+          (q) =>
+            q.book === bookId &&
+            q.chapter === undefined &&
+            isVisible(q) &&
+            (q.idea === undefined || ideas.has(q.idea)),
+        )
+        .map(unlocate),
+    );
+  });
 }
 
 /** The quiz id for one chapter of a book. */
@@ -492,12 +525,16 @@ export const chapterQuizId = (book: string, chapter: number) =>
 
 /** A book's visible chapter quizzes, in chapter order. */
 export function chapterQuizzes(bookId: string): Quiz[] {
-  return getContent()
-    .quizzes.filter(
-      (q) => q.book === bookId && q.chapter !== undefined && isVisible(q),
-    )
-    .sort((a, b) => a.chapter! - b.chapter!)
-    .map(unlocate);
+  return once(`chapterQuizzes:${bookId}`, () =>
+    frozen(
+      getContent()
+        .quizzes.filter(
+          (q) => q.book === bookId && q.chapter !== undefined && isVisible(q),
+        )
+        .sort((a, b) => a.chapter! - b.chapter!)
+        .map(unlocate),
+    ),
+  );
 }
 
 /** The quiz on one chapter, if there is a visible one. */
@@ -517,10 +554,14 @@ export function bookQuiz(bookId: string): Quiz | undefined {
 
 /** Deep dives that may be shown (drafts while SHOW_DRAFTS is on), A–Z by subject. */
 export function visibleDives(): DeepDive[] {
-  return getContent()
-    .deepDives.filter(isVisible)
-    .map(unlocate)
-    .sort((a, b) => a.id.localeCompare(b.id));
+  return once("visibleDives", () =>
+    frozen(
+      getContent()
+        .deepDives.filter(isVisible)
+        .map(unlocate)
+        .sort((a, b) => a.id.localeCompare(b.id)),
+    ),
+  );
 }
 
 export function visibleDive(id: string): DeepDive | undefined {
@@ -550,6 +591,10 @@ export function journeyBookEras(): Record<string, string> {
 
 /** Ids of everything the progress rules count: visible books, their ideas and quiz questions. */
 export function journeyCatalog(): Catalog {
+  return once("journeyCatalog", makeJourneyCatalog);
+}
+
+function makeJourneyCatalog(): Catalog {
   const dives = visibleDives().map((d) => ({
     id: d.id,
     quiz: diveQuizId(d.id),
@@ -638,6 +683,10 @@ export function journeyStations(): Station[] {
  * bookmarks; book, deep dive and path awards show only when those do.
  */
 export function journeyAwards(): Award[] {
+  return once("journeyAwards", () => frozen(makeJourneyAwards()));
+}
+
+function makeJourneyAwards(): Award[] {
   const books = new Set(visibleBooks().map((b) => b.id));
   const dives = new Set(visibleDives().map((d) => d.id));
   const paths = new Set(
