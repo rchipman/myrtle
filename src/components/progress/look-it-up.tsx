@@ -9,7 +9,7 @@ import { useProgress } from "@/lib/progress/hooks";
 import { readTranslation } from "@/lib/translation";
 import { buttonClass } from "@/components/myrtle/button";
 import { CloseButton } from "@/components/myrtle/close-button";
-import { Loading } from "@/components/myrtle/loading";
+import { Skeleton, SkRow, SkVerses } from "@/components/myrtle/skeleton";
 
 type Tab = "bible" | "journal";
 type Verses = Record<string, string> | "loading" | "failed";
@@ -111,7 +111,14 @@ export function LookItUp({
 
 function Journal() {
   const progress = useProgress();
-  if (!progress) return <Loading inline />;
+  if (!progress)
+    return (
+      <Skeleton label="your journal" className="mt-3 space-y-3">
+        <SkRow />
+        <SkRow />
+        <SkRow />
+      </Skeleton>
+    );
   return <AllMarks progress={progress} />;
 }
 
@@ -199,7 +206,9 @@ function BibleLookup({ book, chapter }: { book?: string; chapter: number }) {
         {info.name} {ch}
       </h3>
       {verses === "loading" ? (
-        <Loading inline className="mt-3" />
+        <Skeleton label={`${info.name} ${ch}`}>
+          <SkVerses verses={6} className="mt-3" />
+        </Skeleton>
       ) : verses === "failed" ? (
         <p className="mt-3 font-ui text-sm text-ink-muted">
           This chapter didn&apos;t load. Try again in a moment.

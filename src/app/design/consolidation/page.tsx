@@ -711,17 +711,18 @@ const GROUPS: Group[] = [
         ),
       },
       {
-        label: "Loading (holds the page's height)",
+        label: "Loading skeletons (one per page type)",
         node: (
           <span className="font-ui text-sm text-ink-muted">
-            Loading your progress…
+            Skeleton, then ArticleSkeleton, IndexSkeleton, ChapterSkeleton,
+            FlowSkeleton, MapSkeleton, JourneySkeleton
           </span>
         ),
       },
     ],
     change:
       "Three tiny components. Loading keeps the space its page will fill, so nothing jumps, which today four pages each solve alone.",
-    done: "Done: link-underline (a utility in globals.css, so tailwind-merge leaves it alone), DraftBadge, Loading.",
+    done: "Done: link-underline (a utility in globals.css, so tailwind-merge leaves it alone), DraftBadge. Loading gave way to the skeletons (2026-12-13): every client wait and every route's loading.tsx draws its page type's skeleton from src/components/myrtle/skeletons.tsx; a new page type gets one, or reuses one, in the same commit.",
   },
 ];
 

@@ -7,6 +7,7 @@
  * lit. Coming back to the chapter takes the reading back. With autoplay on
  * it goes on to the next chapter, as the chapter page does.
  */
+import { SkVerses } from "@/components/myrtle/skeleton";
 import Link from "@/components/myrtle/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useEffectEvent, useRef, useState } from "react";
@@ -755,8 +756,9 @@ export function MiniReader() {
               className="relative max-h-[min(22rem,45dvh)] space-y-1 overflow-y-auto border-b border-rule px-4 py-3 font-reading text-[1.0625rem] leading-relaxed"
             >
               {!text && (
-                <li className="py-6 text-center font-ui text-sm text-ink-muted">
-                  Opening the chapter…
+                <li role="status" aria-busy="true">
+                  <span className="sr-only">Opening the chapter…</span>
+                  <SkVerses verses={5} />
                 </li>
               )}
               {text &&

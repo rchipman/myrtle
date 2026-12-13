@@ -6,6 +6,7 @@
  * there (verse-menu.tsx reads #mark-N). The marks live in the browser; the
  * verse text comes a chapter at a time from /api/verses.
  */
+import { SkLine } from "@/components/myrtle/skeleton";
 import Link from "@/components/myrtle/link";
 import { Bookmark, Highlighter, NotebookPen } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -216,9 +217,9 @@ function MarkCard({
           ))}
         </span>
       ) : ch === "failed" ? null : (
-        <span aria-hidden className="mt-3 block space-y-2">
-          <span className="block h-3.5 w-full rounded bg-surface-sunken" />
-          <span className="block h-3.5 w-2/3 rounded bg-surface-sunken" />
+        <span aria-hidden className="mt-2 block">
+          <SkLine size="body" />
+          <SkLine size="body" w="2/3" />
         </span>
       )}
 

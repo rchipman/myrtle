@@ -1,6 +1,19 @@
 # Loading skeletons, per page type
 
-Draft plan, 2026-12-13. Step 1 built (abe69af8); step 2 begun (273dcb40).
+Draft plan, 2026-12-13. Steps 1 to 3 and 5 built; step 4 (measure) runs on the
+production build before the ship.
+
+- **Step 2, client waits:** journey tabs, book test, path test and review
+  (273dcb40); look it up's journal (SkRow) and chapter (SkVerses), the mini
+  reader's chapter text (SkVerses) and saved marks' verse text (SkLine). The
+  four maps already hold their shape with the land colour box (aspect or fixed
+  height), so they keep it. Small progress-gated bits (reading ticks, the
+  reflection box) stay `null`: they land in one frame, below the fold.
+- **Step 3, route files:** 36 `loading.tsx`, one per route folder, each a
+  one-line organism (IndexSkeleton grid or list, ArticleSkeleton,
+  JourneySkeleton per tab, FlowSkeleton, ChapterSkeleton, MapSkeleton over the
+  land colour on /atlas). Home has none: its hero is static.
+- **Step 5:** the consolidation page's Loading row now points here.
 
 ## Where Myrtle actually waits
 
