@@ -151,6 +151,18 @@ items:
       Extend scripts/trail-stills.ts (Genesis trail only so far) to the era atlas on era and book
       pages, the book trail map and the glossary sheet atlas, parchment and ink each. Reading mode's
       chapter map in the context panel stays live.
+  - id: design-review-together
+    title: Review the design system together and decide how to consolidate
+    state: todo
+    stream: design
+    milestone: release-2
+    size: m
+    owner: rob
+    waitingOn: rob
+    asked: 2026-12-13
+    quote: Add a task to review the design system together to figure out how we want to consolidate
+    ask: Pick a time to walk /tfl/design-system group by group and decide which recipes merge, and whether the unused components go.
+    ref: /tfl/design-system
   - id: design-catch-up
     title: Bring the design system up to date with the site, then list components to consolidate or retire
     state: review
