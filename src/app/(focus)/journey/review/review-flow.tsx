@@ -1,7 +1,15 @@
 "use client";
 import { VerseLink, VerseRule } from "@/components/myrtle/verse-rule";
 import Link from "next/link";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  useSyncExternalStore,
+  type ReactNode,
+} from "react";
+
+const noSubscribe = () => () => {};
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { QuizChoice, type ChoiceState } from "@/components/myrtle/quiz-choice";
@@ -82,6 +90,12 @@ export function MilestoneReview({
 }) {
   const j = useJourney(data);
   const [phase, setPhase] = useState<Phase>({ name: "intro" });
+  // ?m=book:genesis opens that review, from My Journey's "Ready for you"
+  const wanted = useSyncExternalStore(
+    noSubscribe,
+    () => new URLSearchParams(location.search).get("m"),
+    () => null,
+  );
 
   function start(milestone: OpenMilestone) {
     const sum = freshSummary(data);
@@ -195,7 +209,7 @@ export function MilestoneReview({
       />
     );
 
-  const milestone = j.pending[0];
+  const milestone = j.pending.find((m) => m.id === wanted) ?? j.pending[0];
   if (!milestone)
     return (
       <Intro overline="Milestone review" title="No review is waiting">

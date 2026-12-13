@@ -42,6 +42,7 @@ import { DeckShelf } from "@/components/progress/deck-shelf";
 import type { CardBackView } from "@/lib/content/card-back";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { Collections } from "./collections";
+import { ReadyForYou } from "./ready-for-you";
 import {
   USAGE_AWARDS,
   UsageAwards,
@@ -378,6 +379,13 @@ function Hub({
           </div>
         </div>
       )}
+
+      <ReadyForYou
+        progress={j.progress}
+        pending={j.pending}
+        canReview={j.canReview}
+        paths={paths}
+      />
 
       <nav aria-label="Your journey" className="mt-6">
         <ul className={cn(CARD, "divide-y divide-rule p-0")}>
