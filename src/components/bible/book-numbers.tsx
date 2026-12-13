@@ -454,9 +454,10 @@ export function BarList({ list: l }: { list: List }) {
 }
 
 /**
- * Where in the book something comes, chapter 1 at the left: a word as a
- * column per chapter as tall as its count there, a refrain as a mark in
- * each chapter it comes in (Rob, 2026-12-13). Each chapter is a link.
+ * Where in the book something comes, chapter 1 at the left, on a hairline:
+ * a dot in each chapter it comes in, a word's dot growing with its count
+ * there, a refrain's all one size (Rob, 2026-12-13: the earlier columns and
+ * ticks looked odd). Each chapter is a link.
  */
 function ChapterStrip({
   counts,
@@ -469,25 +470,27 @@ function ChapterStrip({
 }) {
   const top = Math.max(1, ...counts);
   return (
-    <div className="mt-1 flex h-4 items-end gap-px border-b border-rule/60">
-      {counts.map((c, i) => (
-        <Link
-          key={i}
-          href={bibleHref(osis, i + 1)}
-          aria-label={`Chapter ${i + 1}: ${c}`}
-          title={`Chapter ${i + 1}: ${c}`}
-          className="flex h-full min-w-0 flex-1 items-end hover:bg-rule/30"
-        >
-          {c > 0 && (
-            <span
-              className={`block w-full rounded-t-[1px] ${FILL}`}
-              style={{
-                height: ticks ? "100%" : `${Math.max(15, (c / top) * 100)}%`,
-              }}
-            />
-          )}
-        </Link>
-      ))}
+    <div className="relative mt-1 flex h-3 items-center">
+      <span aria-hidden className="absolute inset-x-0 h-px bg-rule" />
+      {counts.map((c, i) => {
+        const d = ticks ? 5 : 3 + Math.round(Math.sqrt(c / top) * 4);
+        return (
+          <Link
+            key={i}
+            href={bibleHref(osis, i + 1)}
+            aria-label={`Chapter ${i + 1}: ${c}`}
+            title={`Chapter ${i + 1}: ${c}`}
+            className="relative flex h-full min-w-0 flex-1 items-center justify-center rounded-sm hover:bg-rule/30"
+          >
+            {c > 0 && (
+              <span
+                className="block shrink-0 rounded-full bg-ink-muted/70"
+                style={{ width: d, height: d }}
+              />
+            )}
+          </Link>
+        );
+      })}
     </div>
   );
 }
