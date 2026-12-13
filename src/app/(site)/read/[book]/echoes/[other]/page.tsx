@@ -207,8 +207,8 @@ function SwapBook({
     );
   };
   return (
-    <details className="group/swap relative mt-(--space-2)">
-      <summary className="inline-flex h-8 cursor-pointer list-none items-center gap-1.5 rounded-full border border-rule bg-surface-raised px-3 font-sans text-sm text-ink select-none hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus [&::-webkit-details-marker]:hidden">
+    <details className="group/swap relative">
+      <summary className="inline-flex h-8 cursor-pointer list-none items-center gap-1.5 rounded-full border border-rule bg-surface-raised px-3 font-sans text-xs font-medium text-ink-muted hover:text-ink select-none hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus [&::-webkit-details-marker]:hidden">
         Swap book
         <ChevronDown
           aria-hidden
@@ -246,30 +246,32 @@ function BookSide({
   const cover = id ? coverOf(id) : undefined;
   const era = getContent().books.find((b) => b.osis === osis)?.storyPlace as
     EraId | undefined;
-  const inner = (
-    <>
-      {/* the book's picture, and its leather cover from My Journey standing on it (Rob, 2026-12-13) */}
-      <span className="relative block pb-(--space-6)">
-        <BookCover
-          cover={cover}
-          sizes="(min-width: 768px) 24rem, 45vw"
-          className="aspect-[3/2] w-full rounded-md transition-shadow group-hover:shadow-[0_0_0_1px_var(--rule-strong)]"
+  const picture = (
+    /* the book's picture, and its leather cover from My Journey standing on it (Rob, 2026-12-13) */
+    <span className="relative block pb-(--space-6)">
+      <BookCover
+        cover={cover}
+        sizes="(min-width: 768px) 24rem, 45vw"
+        className="aspect-[3/2] w-full rounded-md transition-shadow group-hover:shadow-[0_0_0_1px_var(--rule-strong)]"
+      />
+      <span
+        className="absolute bottom-0 left-(--space-3) origin-bottom-left scale-75 transition-transform duration-300 group-hover:-translate-y-1 group-hover:rotate-0! sm:left-(--space-4) sm:scale-100 motion-reduce:transition-none"
+        style={{ rotate: `${tilt}deg` }}
+      >
+        <LeatherBook
+          s={{ osis, name, era, genre: canonGenre(osis) }}
+          read={1}
+          of={2}
+          width={76}
+          ribbon={false}
+          bare
         />
-        <span
-          className="absolute bottom-0 left-(--space-3) origin-bottom-left scale-75 transition-transform duration-300 group-hover:-translate-y-1 group-hover:rotate-0! sm:left-(--space-4) sm:scale-100 motion-reduce:transition-none"
-          style={{ rotate: `${tilt}deg` }}
-        >
-          <LeatherBook
-            s={{ osis, name, era, genre: canonGenre(osis) }}
-            read={1}
-            of={2}
-            width={76}
-            ribbon={false}
-            bare
-          />
-        </span>
       </span>
-      <span className="mt-(--space-2) block font-read text-read-2 leading-tight font-medium text-ink group-hover:underline group-hover:decoration-rule group-hover:underline-offset-4">
+    </span>
+  );
+  const label = (
+    <>
+      <span className="block font-read text-read-2 leading-tight font-medium text-ink group-hover:underline group-hover:decoration-rule group-hover:underline-offset-4">
         {name}
       </span>
       <span className="block type-ui-caption text-ink-muted tabular-nums">
@@ -277,21 +279,29 @@ function BookSide({
       </span>
     </>
   );
-  const side = id ? (
-    <Link
-      href={`/read/${id}`}
-      className="group block min-w-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
-    >
-      {inner}
-    </Link>
-  ) : (
-    <div className="min-w-0">{inner}</div>
-  );
-  /* the link count rides the gutter, level with the middle of the pictures */
+  const LINK =
+    "group block min-w-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus";
   return (
     <div className="relative min-w-0">
-      {side}
-      {swap}
+      {id ? (
+        <Link href={`/read/${id}`} tabIndex={-1} aria-hidden className={LINK}>
+          {picture}
+        </Link>
+      ) : (
+        picture
+      )}
+      {/* the name and its count, with the swap at the row's end, as a comparison page sets each column's head */}
+      <div className="mt-(--space-2) flex flex-wrap items-end justify-between gap-x-(--space-3) gap-y-(--space-2)">
+        {id ? (
+          <Link href={`/read/${id}`} className={LINK}>
+            {label}
+          </Link>
+        ) : (
+          <div className="min-w-0">{label}</div>
+        )}
+        {swap}
+      </div>
+      {/* the link count rides the gutter, level with the middle of the pictures */}
       {badge && (
         <span className="pointer-events-none absolute inset-x-0 top-0 aspect-[3/2]">
           {badge}
@@ -390,24 +400,28 @@ export default async function EchoesPage({
           tilt={-4}
           swap={<SwapBook current={book.osis} picks={leftPicks} align="left" />}
           badge={
-            <span className="absolute top-1/2 right-0 z-10 flex translate-x-[calc(50%+var(--space-2))] -translate-y-1/2 flex-col items-center md:translate-x-[calc(50%+var(--space-3))]">
-              <span className="grid size-12 place-items-center rounded-full border-2 border-gilt bg-surface-raised font-read text-read-0 font-medium text-ink tabular-nums shadow-raised sm:size-14">
-                {links}
-              </span>
-              <span className="mt-1 rounded-full bg-surface-raised/90 px-2 type-ui-caption text-ink-muted">
-                {links === 1 ? "link" : "links"}
+            <>
+              <span className="absolute top-1/2 right-0 z-10 grid size-16 translate-x-[calc(50%+var(--space-2))] -translate-y-1/2 place-items-center rounded-full border-2 border-gilt bg-surface-raised text-center shadow-raised ring-4 ring-surface-raised/60 sm:size-20 md:translate-x-[calc(50%+var(--space-3))]">
+                <span className="leading-none">
+                  <span className="block font-read text-read-1 font-medium text-ink tabular-nums sm:text-read-2">
+                    {links}
+                  </span>
+                  <span className="mt-0.5 block font-sans text-[10px] tracking-[0.12em] text-ink-muted uppercase">
+                    {links === 1 ? "link" : "links"}
+                  </span>
+                </span>
               </span>
               {flip && (
                 <Link
                   href={flip}
                   aria-label={`Swap sides: ${other.name} and ${book.title}`}
                   title="Swap sides"
-                  className="pointer-events-auto mt-(--space-2) grid size-9 place-items-center rounded-full border border-rule bg-surface-raised text-ink-muted shadow-raised hover:border-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                  className="pointer-events-auto absolute top-[calc(100%+var(--space-6)+var(--space-2))] right-0 z-10 grid size-9 translate-x-[calc(50%+var(--space-2))] place-items-center rounded-full border border-rule bg-surface-raised text-ink-muted hover:border-gilt hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus md:translate-x-[calc(50%+var(--space-3))]"
                 >
                   <ArrowLeftRight aria-hidden className="size-4" />
                 </Link>
               )}
-            </span>
+            </>
           }
         />
         <BookSide
@@ -421,35 +435,40 @@ export default async function EchoesPage({
           }
         />
       </div>
-      <p className="mt-(--space-4) max-w-prose font-read text-read-1 leading-read-tight text-pretty text-ink-muted">
-        {links} {links === 1 ? "link" : "links"} from {rows.length}{" "}
-        {rows.length === 1 ? "verse" : "verses"} of {book.title} to {other.name}
-        , each beside the verses it points to.
-      </p>
-      <p className="mt-(--space-2) max-w-prose type-ui-caption text-ink-muted">
-        Cross-references from OpenBible.info, kept where readers voted them
-        useful. They link verses by theme and wording, so most are echoes rather
-        than quotations. Where a verse has more than one link, the most voted
-        comes first.
-      </p>
-
-      {chapters.length > 1 && (
-        <nav aria-label="Chapters" className="mt-(--space-5)">
-          <p className="type-ui-caption text-ink-muted">Chapters</p>
-          <ul className="mt-1 flex flex-wrap gap-x-3 gap-y-1 font-sans text-sm tabular-nums">
-            {chapters.map((c) => (
-              <li key={c}>
+      {/* what the page holds, where it comes from, and where to jump: one band before the echoes (Rob, 2026-12-13) */}
+      <div className="mt-(--space-6) border-y border-rule py-(--space-4) md:px-(--space-5)">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-(--space-6) gap-y-(--space-2)">
+          <p className="font-read text-read-1 leading-read-tight text-pretty text-ink">
+            {rows.length} {rows.length === 1 ? "verse" : "verses"} of{" "}
+            {book.title}, {links} {links === 1 ? "link" : "links"} into{" "}
+            {other.name}.
+          </p>
+          {chapters.length > 1 && (
+            <nav
+              aria-label={`${book.title} chapters`}
+              className="flex flex-wrap items-center gap-x-(--space-2) gap-y-1"
+            >
+              <span className="mr-1 type-ui-caption text-ink-muted">
+                Jump to chapter
+              </span>
+              {chapters.map((c) => (
                 <a
+                  key={c}
                   href={`#ch-${c}`}
-                  className="grid h-8 min-w-8 place-items-center rounded-full border border-rule bg-surface-raised px-2 text-ink hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                  className="grid h-7 min-w-7 place-items-center rounded-full border border-rule bg-surface-raised px-1.5 font-sans text-xs text-ink tabular-nums hover:border-gilt focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
                 >
                   {c}
                 </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-      )}
+              ))}
+            </nav>
+          )}
+        </div>
+        <p className="mt-(--space-2) max-w-prose type-ui-caption text-ink-muted">
+          Cross-references from OpenBible.info, kept where readers voted them
+          useful. They link by theme and wording, so most are echoes rather than
+          quotations; the most voted link comes first.
+        </p>
+      </div>
 
       {chapters.map((c) => (
         <section key={c} id={`ch-${c}`} className="mt-(--space-6) scroll-mt-24">
