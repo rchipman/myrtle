@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import Image from "next/image";
-import { ArrowLeft, ArrowLeftRight, ChevronDown } from "lucide-react";
+import { ArrowLeft, ArrowLeftRight } from "lucide-react";
 import { BookCover } from "@/components/myrtle/book-cover";
 import { bookSketchSrc } from "@/components/myrtle/era-sketch";
 import { RoundPic } from "@/components/myrtle/round-pic";
@@ -25,6 +25,7 @@ import {
   visibleBooks,
 } from "@/lib/content/site-content";
 import { echoNotes } from "@/lib/content/echo-notes";
+import { SwapBook, type SwapPick } from "@/components/bible/swap-book";
 import { prerenderFew } from "@/lib/prerender";
 import { KICKER, PANEL_RAISED } from "@/lib/ui";
 
@@ -151,80 +152,6 @@ function ConnectNotes({
   );
 }
 
-/** A book a side can swap to, with how many links the pair would show. */
-type Pick = {
-  osis: string;
-  name: string;
-  testament: string;
-  href: string;
-  count: number;
-};
-
-/**
- * Swap the book on one side, as on a device comparison page (Rob,
- * 2026-12-13): every book that links with the other side, by testament, each
- * with its count. Books with no links are left out.
- */
-function SwapBook({
-  current,
-  picks,
-  align,
-}: {
-  current: string;
-  picks: Pick[];
-  align: "left" | "right";
-}) {
-  const shown = picks.filter((p) => p.count > 0);
-  const most = Math.max(1, ...shown.map((p) => p.count));
-  const group = (t: string, title: string) => {
-    const list = shown.filter((p) => p.testament === t);
-    return list.length === 0 ? null : (
-      <div>
-        <p className="px-2 pb-1 type-ui-label-s text-ink-muted">{title}</p>
-        <ul className="grid grid-cols-1 gap-px sm:grid-cols-2">
-          {list.map((p) => (
-            <li key={p.osis}>
-              <Link
-                href={p.href}
-                aria-current={p.osis === current ? "page" : undefined}
-                className="relative flex items-baseline justify-between gap-2 overflow-hidden rounded-sm px-2 py-1 font-sans text-sm text-ink hover:bg-surface-sunken aria-[current=page]:bg-surface-sunken aria-[current=page]:font-semibold focus-visible:outline-2 focus-visible:outline-focus"
-              >
-                {/* a faint bar: how many links, against the most */}
-                <span
-                  aria-hidden
-                  className="absolute inset-y-1 left-0 rounded-r-sm bg-gilt/15"
-                  style={{ width: `${(p.count / most) * 100}%` }}
-                />
-                <span className="relative truncate">{p.name}</span>
-                <span className="relative shrink-0 text-xs text-ink-muted tabular-nums">
-                  {p.count}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </div>
-    );
-  };
-  return (
-    <details className="group/swap relative">
-      <summary className="inline-flex h-8 cursor-pointer list-none items-center gap-1.5 rounded-full border border-white/30 bg-surface-raised/90 px-2.5 font-sans text-xs font-medium text-ink shadow-raised backdrop-blur-sm hover:bg-surface-raised sm:px-3 select-none hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus [&::-webkit-details-marker]:hidden">
-        <span className="max-sm:sr-only">Swap book</span>
-        <ChevronDown
-          aria-hidden
-          className="size-3.5 transition-transform group-open/swap:rotate-180"
-        />
-      </summary>
-      <div
-        className={`absolute top-full z-30 mt-2 max-h-[22rem] w-[min(28rem,85vw)] space-y-(--space-3) overflow-y-auto rounded-md border border-rule bg-surface-raised p-(--space-2) shadow-raised ${align === "right" ? "right-0" : "left-0"}`}
-      >
-        {group("OT", "Old Testament")}
-        {group("NT", "New Testament")}
-      </div>
-    </details>
-  );
-}
-
 function BookSide({
   id,
   osis,
@@ -335,7 +262,7 @@ export default async function EchoesPage({
   const links = rows.reduce((a, r) => a + r.links.length, 0);
   const info = (osis: string) => BOOKS.find((b) => b.osis === osis);
   const mineOut = echoCounts(book.osis);
-  const leftPicks: Pick[] = visibleBooks()
+  const leftPicks: SwapPick[] = visibleBooks()
     .filter((b) => b.osis !== other.osis)
     .map((b) => ({
       osis: b.osis,
@@ -344,7 +271,7 @@ export default async function EchoesPage({
       href: `/read/${b.id}/echoes/${bookSlug(other)}`,
       count: echoCounts(b.osis)[other.osis] ?? 0,
     }));
-  const rightPicks: Pick[] = BOOKS.filter((b) => b.osis !== book.osis).map(
+  const rightPicks: SwapPick[] = BOOKS.filter((b) => b.osis !== book.osis).map(
     (b) => ({
       osis: b.osis,
       name: b.name,
@@ -400,7 +327,9 @@ export default async function EchoesPage({
           name={book.title}
           count={`${rows.length} ${rows.length === 1 ? "verse" : "verses"}`}
           tilt={-4}
-          swap={<SwapBook current={book.osis} picks={leftPicks} align="left" />}
+          swap={
+            <SwapBook current={book.osis} side={book.title} picks={leftPicks} />
+          }
           badge={
             <>
               <span className="absolute top-1/2 right-0 z-10 grid size-16 translate-x-[calc(50%+var(--space-2))] -translate-y-1/2 place-items-center rounded-full border-2 border-gilt bg-surface-raised text-center shadow-raised ring-4 ring-surface-raised/60 sm:size-20 md:translate-x-[calc(50%+var(--space-3))]">
@@ -433,7 +362,11 @@ export default async function EchoesPage({
           count={`${new Set(rows.flatMap((r) => r.links.map((l) => l.label))).size} passages`}
           tilt={-4}
           swap={
-            <SwapBook current={other.osis} picks={rightPicks} align="right" />
+            <SwapBook
+              current={other.osis}
+              side={other.name}
+              picks={rightPicks}
+            />
           }
         />
       </div>
