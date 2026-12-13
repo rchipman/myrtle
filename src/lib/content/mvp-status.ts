@@ -1224,7 +1224,7 @@ export const NEXT_LIVE: readonly {
   },
   {
     item: "The 71 missing names in the narrator's voice",
-    state: "Waiting on the voice batch quote",
+    state: "Quote sent: under $0.10; waiting on Rob",
   },
   {
     item: "Atlas pin sizes on the book, era and place maps",
@@ -1307,12 +1307,12 @@ export const NEEDS_ROB: readonly Ask[] = [
     href: "/design/reflections",
   },
   {
-    item: "Say yes or no to the voice batch quote for the 71 missing names",
-    why: "Holds up the names row (Part A). Claude sends the quote first",
+    item: "Voice the 71 missing names (12 people, 59 places) with Gemini Flash TTS through Batch, in the Whole Story voice (Sulafat): under $0.10 for two takes each. Yes or no?",
+    why: "Holds up the names row (Part A). It will not be Bob Souer's voice: his reading never says these names cleanly, and his voice can't be made",
   },
   {
-    item: "Pick the 10th path from Claude's shortlist",
-    why: "Holds up Part B. Claude sends the shortlist first",
+    item: "Pick the 10th path: The Line of David (Claude's pick: Ruth to Jesus in about 12 stops, filling the gap between the Exodus and the prophets), Prophets in a minute, The Psalms for life, or The Life of Jesus",
+    why: "Holds up Part B. The Life of Jesus overlaps Christmas, Easter Week and the Parables most",
   },
   {
     item: "Set the deep-dive format together (about 45 minutes)",
@@ -1348,12 +1348,8 @@ export const NEEDS_ROB: readonly Ask[] = [
 /** Claude's own queue, in order; the first line is what it works on next. */
 export const CLAUDE_TRACKING: readonly Ask[] = [
   {
-    item: "Send Rob the voice batch quote and the 10th path shortlist",
-    why: "Next",
-  },
-  {
     item: "Fast pages, steps 3 to 8, then Atlas pin sizes on the other maps",
-    why: "Part A done on dev about 2026-12-19",
+    why: "Next. Part A done on dev about 2026-12-19",
   },
   {
     item: "Part B: the 10th path, CC art at path stops, Elsewhere sheets, the first 5 entity paths",
