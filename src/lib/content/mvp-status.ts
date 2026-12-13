@@ -856,21 +856,24 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       };
     })(),
     (() => {
-      // content/reflections/{book}/{chapter}.json and content/reflections/{book}/book.json (planned)
-      const chapters = BOOKS.reduce(
-        (s, b) => s + chapterFiles("content/reflections", bookSlug(b)).size,
-        0,
+      // content/reflections/{book}/{arc id}.json, one per arc in the book's book.json
+      const arcs = BOOKS.flatMap((b) =>
+        (
+          json<{ arcs?: { id: string }[] }>(
+            "content/books",
+            bookSlug(b),
+            "book.json",
+          )?.arcs ?? []
+        ).map((a) => at("content/reflections", bookSlug(b), `${a.id}.json`)),
       );
-      const books = BOOKS.filter((b) =>
-        existsSync(at("content/reflections", bookSlug(b), "book.json")),
-      ).length;
       return {
         id: "reflections",
-        title: "Guided reflections for every chapter, book and path",
-        done: "2 or 3 questions at the end of each chapter, 4 to 6 per book, and a Notice question in each path session, with no right answers. They climb from Notice (what the text says) to Wonder (why it says it so) to Weigh (what it means, where readers disagree), and every set ends with a personal spiritual question. Answers save to the Journal, and a later read can add a new answer beside the old one.",
-        n: chapters,
-        of: BOOKS.reduce((s, b) => s + b.chapters, 0),
-        detail: `Rob, 2026-12-13. Chapters so far; books ${books} of ${BOOKS.length}. Written by Opus a book at a time in quiz order, marked draft. Never gates an award. Saving needs the Journal (row 9)`,
+        title: "Guided reflections for every arc and path",
+        done: "A set of 5 questions, with no right answers, when the reader finishes each arc of a book and in each path session. They climb from Notice (what the text says) to Wonder (why it says it so) to Weigh (what it means, where readers disagree), and every set ends with a personal spiritual question. Answers save to the Journal, and a later read can add a new answer beside the old one.",
+        n: arcs.filter((f) => existsSync(f)).length,
+        of: arcs.length,
+        detail:
+          "Rob, 2026-12-13. Arcs so far. None per chapter. Each arc's existing reflection prompt becomes its closing question. Written by Opus a book at a time in quiz order, marked draft. Never gates an award beyond today's arc reflection. Saving needs the Journal (row 9)",
       };
     })(),
   ];
