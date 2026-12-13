@@ -19,6 +19,7 @@ import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { ReadingSettingsControls } from "@/components/myrtle/reading-settings";
 import { Button } from "@/components/myrtle/button";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
+import { ChartTips } from "@/components/myrtle/chart-tips";
 import { cn } from "@/lib/cn";
 import {
   KICKER,
@@ -935,6 +936,32 @@ export default function DesignPage() {
                   />
                 </div>
               </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="chart-tips"
+            title="Chart tooltips"
+            note="ChartTips: the one tooltip for a graph's marks, in place of the browser's title. Wrap the graph and give each mark data-tip (and data-tip-note for the quieter second line); the tip is portaled to <body>, sits above the mark (below at the top of the screen) and stays inside the screen at the sides. Hover or focus a bar."
+            height={140}
+          >
+            <Both>
+              <ChartTips
+                as="ol"
+                className="flex h-16 max-w-80 items-end gap-[2px] border-b border-rule"
+              >
+                {[3, 7, 5, 9, 2, 6, 8, 4, 1, 5, 7, 3].map((w, i) => (
+                  <li key={i} className="flex h-full min-w-0 flex-1 items-end">
+                    <span
+                      tabIndex={0}
+                      data-tip={`Chapter ${i + 1}`}
+                      data-tip-note={`${w * 100} words`}
+                      className="block w-full rounded-t-[3px] bg-ink-muted/45 hover:bg-ink focus-visible:bg-ink"
+                      style={{ height: `${w * 10}%` }}
+                    />
+                  </li>
+                ))}
+              </ChartTips>
             </Both>
           </Section>
 

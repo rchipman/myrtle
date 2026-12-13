@@ -4,6 +4,7 @@
  * verse leaning furthest each way is there so a reader can check the list.
  * Shared by the Read page's whole-Bible numbers and each book's own.
  */
+import { ChartTips } from "@/components/myrtle/chart-tips";
 import Link from "@/components/myrtle/link";
 import type { Reading, Tone3 } from "@/lib/bible/stats-core";
 import { n, pct } from "./book-numbers";
@@ -131,7 +132,8 @@ export function ToneNumbers({
           <figcaption className="type-ui-caption text-ink-muted">
             {stripTitle}
           </figcaption>
-          <ol
+          <ChartTips
+            as="ol"
             className="mt-2 grid gap-x-1 gap-y-1.5"
             style={{
               gridTemplateColumns: `repeat(auto-fill, minmax(${strip.length > 40 ? "1.75rem" : "2.25rem"}, 1fr))`,
@@ -148,7 +150,11 @@ export function ToneNumbers({
               );
               const title = `${x.label}: ${say(x.tone)}`;
               return (
-                <li key={x.label} title={title}>
+                <li
+                  key={x.label}
+                  data-tip={x.label}
+                  data-tip-note={say(x.tone)}
+                >
                   {x.href ? (
                     <Link
                       href={x.href}
@@ -165,7 +171,7 @@ export function ToneNumbers({
                 </li>
               );
             })}
-          </ol>
+          </ChartTips>
         </figure>
       )}
 

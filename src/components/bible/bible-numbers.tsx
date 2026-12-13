@@ -1,3 +1,4 @@
+import { ChartTips } from "@/components/myrtle/chart-tips";
 import Link from "@/components/myrtle/link";
 import {
   BarList,
@@ -155,7 +156,10 @@ export function BibleNumbers({
             is {nameOf(s.shortest.osis)} ({n(s.shortest.words)}).
           </span>
         </figcaption>
-        <ol className="mt-(--space-3) flex h-32 items-end gap-[2px] border-b border-rule">
+        <ChartTips
+          as="ol"
+          className="mt-(--space-3) flex h-32 items-end gap-[2px] border-b border-rule"
+        >
           {s.books.map((b) => {
             const book = byOsis.get(b.osis);
             const style = { height: `${Math.max(2, (b.words / max) * 100)}%` };
@@ -165,14 +169,16 @@ export function BibleNumbers({
                 {book ? (
                   <Link
                     href={`/read/${book.id}#numbers`}
-                    title={label}
+                    data-tip={nameOf(b.osis)}
+                    data-tip-note={`${n(b.words)} words`}
                     aria-label={label}
                     className="block w-full rounded-t-[3px] bg-ink-muted/45 transition-colors hover:bg-ink focus-visible:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
                     style={style}
                   />
                 ) : (
                   <span
-                    title={label}
+                    data-tip={nameOf(b.osis)}
+                    data-tip-note={`${n(b.words)} words`}
                     className="block w-full rounded-t-[3px] bg-ink-muted/45"
                     style={style}
                   />
@@ -180,7 +186,7 @@ export function BibleNumbers({
               </li>
             );
           })}
-        </ol>
+        </ChartTips>
         <div className="mt-1 flex font-sans text-xs text-ink-muted">
           <span style={{ width: `${(ot / s.books.length) * 100}%` }}>
             Genesis, the Old Testament
@@ -198,7 +204,7 @@ export function BibleNumbers({
               words.
             </span>
           </figcaption>
-          <div className="mt-(--space-3) space-y-1.5">
+          <ChartTips className="mt-(--space-3) space-y-1.5">
             {t.voices.map((v) => (
               <div key={v.key} className="flex items-center gap-2.5">
                 <Face face={v} size={28} />
@@ -211,7 +217,8 @@ export function BibleNumbers({
                     return (
                       <li
                         key={i}
-                        title={label}
+                        data-tip={`${v.name}, ${t.books[i]?.name}`}
+                        data-tip-note={w ? `${n(w)} words` : "Does not speak"}
                         aria-label={label}
                         className="min-w-0 flex-1 rounded-[1px] bg-rule/40"
                       >
@@ -229,7 +236,7 @@ export function BibleNumbers({
                 </ol>
               </div>
             ))}
-          </div>
+          </ChartTips>
         </figure>
       )}
 

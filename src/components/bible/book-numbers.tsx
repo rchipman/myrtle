@@ -1,3 +1,4 @@
+import { ChartTips } from "@/components/myrtle/chart-tips";
 import Link from "@/components/myrtle/link";
 import { GodMark } from "@/components/myrtle/god-mark";
 import { BookEmblem, type CoverBook } from "@/components/progress/journey-row";
@@ -249,19 +250,23 @@ export function BookNumbers({
               is chapter {s.shortest.n} ({n(s.shortest.words)}).
             </span>
           </figcaption>
-          <ol className="book-bars mt-(--space-3) flex h-28 items-end gap-[2px] border-b border-rule">
+          <ChartTips
+            as="ol"
+            className="book-bars mt-(--space-3) flex h-28 items-end gap-[2px] border-b border-rule"
+          >
             {s.chapters.map((c) => (
               <li key={c.n} className="flex h-full min-w-0 flex-1 items-end">
                 <Link
                   href={bibleHref(osis, c.n)}
-                  title={`Chapter ${c.n}: ${n(c.words)} words`}
+                  data-tip={`Chapter ${c.n}`}
+                  data-tip-note={`${n(c.words)} words`}
                   aria-label={`Chapter ${c.n}, ${n(c.words)} words`}
                   className="block w-full rounded-t-[4px] bg-ink-muted/45 transition-colors hover:bg-ink focus-visible:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
                   style={{ height: `${Math.max(2, (c.words / max) * 100)}%` }}
                 />
               </li>
             ))}
-          </ol>
+          </ChartTips>
           <div className="mt-1 flex justify-between font-sans text-xs text-ink-muted tabular-nums">
             <span>1</span>
             <span>{s.chapters.length}</span>
@@ -277,7 +282,7 @@ export function BookNumbers({
               One square per chapter; the darker, the more words.
             </span>
           </figcaption>
-          <div className="mt-(--space-3) space-y-1.5">
+          <ChartTips className="mt-(--space-3) space-y-1.5">
             {voices.map((v) => (
               <div key={v.key} className="flex items-center gap-2.5">
                 <Face face={v} size={28} />
@@ -288,7 +293,8 @@ export function BookNumbers({
                   {v.chapters.map((w, i) => (
                     <li
                       key={i}
-                      title={`${v.name}, chapter ${i + 1}: ${n(w)} words`}
+                      data-tip={`${v.name}, chapter ${i + 1}`}
+                      data-tip-note={w ? `${n(w)} words` : "Does not speak"}
                       aria-label={`Chapter ${i + 1}, ${n(w)} words`}
                       className="min-w-0 flex-1 rounded-[2px] bg-rule/40"
                     >
@@ -307,7 +313,7 @@ export function BookNumbers({
                 </ol>
               </div>
             ))}
-          </div>
+          </ChartTips>
         </figure>
       )}
 
@@ -470,7 +476,7 @@ function ChapterStrip({
 }) {
   const top = Math.max(1, ...counts);
   return (
-    <div className="relative mt-1 flex h-3 items-center">
+    <ChartTips className="relative mt-1 flex h-3 items-center">
       <span aria-hidden className="absolute inset-x-0 h-px bg-rule" />
       {counts.map((c, i) => {
         const d = ticks ? 5 : 3 + Math.round(Math.sqrt(c / top) * 4);
@@ -479,7 +485,10 @@ function ChapterStrip({
             key={i}
             href={bibleHref(osis, i + 1)}
             aria-label={`Chapter ${i + 1}: ${c}`}
-            title={`Chapter ${i + 1}: ${c}`}
+            data-tip={`Chapter ${i + 1}`}
+            data-tip-note={
+              c === 1 ? "Once" : c ? `${c} times` : "Not in this chapter"
+            }
             className="relative flex h-full min-w-0 flex-1 items-center justify-center rounded-sm hover:bg-rule/30"
           >
             {c > 0 && (
@@ -491,7 +500,7 @@ function ChapterStrip({
           </Link>
         );
       })}
-    </div>
+    </ChartTips>
   );
 }
 

@@ -169,6 +169,15 @@ items:
     done: 2026-12-13
     quote: "Actually the whole change for genesis and the echoes piece needs to be done for the other books, the only piece I am not super happy with the is the frequency of phrases visual spark lines, they look a bit odd"
     detail: 71532493. The word columns and refrain ticks are now one dot strip; a word's dot grows with its count.
+  - id: chart-tooltips
+    title: Every mark in the book-page graphs gets a real tooltip, portaled and kept on screen, in place of the browser's
+    state: doing
+    stream: design
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-13
+    quote: "Graphs on there, each piece should have a real tooltip portaged and edge aware instead of just a browser tooltip"
   - id: static-map-stills
     title: Embedded maps show a static still until opened full screen
     state: todo
@@ -183,7 +192,7 @@ items:
     detail:
       Extend scripts/trail-stills.ts (Genesis trail only so far) to the era atlas on era and book
       pages, the book trail map and the glossary sheet atlas, parchment and ink each. Reading mode's
-      chapter map in the context panel stays live.
+      chapter map in the context panel stays live. Rob (2026-12-13), “You can do static maps on those pages as you do the build out”, so drawn maps (no image files) that open the Atlas there, made as each book is built out.
   - id: design-review-together
     title: Review the design system together and decide how to consolidate
     state: todo
