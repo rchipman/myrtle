@@ -114,3 +114,44 @@ export const readingGrade = (
   words && sentences
     ? 0.39 * (words / sentences) + 11.8 * (syl / words) - 15.59
     : 0;
+
+/**
+ * What a verse does, by its wording (Rob, 2026-12-13): commands, promises,
+ * warnings, blessings, woes and prophecy. A verse can do several. A future
+ * "I will" or "shall be" is a promise when the verse leans warm and a warning
+ * when it leans hard, by the tone list above.
+ */
+export const ACTS = [
+  "command",
+  "promise",
+  "warning",
+  "blessing",
+  "woe",
+  "prophecy",
+] as const;
+export type Act = (typeof ACTS)[number];
+
+const COMMAND =
+  /\b(?:you shall|you must|you are to|you are not to|do not|must not|shall not|you shall not)\b|(?:^|[.!?:;“‘]\s*)(?:go|come|take|keep|remember|observe|listen|hear|obey|bring|make|give|turn|seek|repent|follow|arise|stand|tell|speak|write|wash|trust|praise|sing|walk|watch|pray|honor|love|fear|return|consecrate|guard|teach|rejoice|ask|believe)\b(?! (?:the|a|an|of)\b(?=[^,]*,))/i;
+const FUTURE =
+  /\b(?:i will|he will|god will|the lord will|you will be|shall be|will surely|i have promised|will be given|will never)\b/i;
+const BLESSING =
+  /\bblessed (?:is|are|be)\b|\bmay the lord\b|\bthe lord bless\b/i;
+const WOE = /\bwoe\b|\bcursed (?:is|are|be)\b/i;
+const PROPHECY =
+  /\bthis is what the lord\b|\bdeclares the lord\b|\bsays the lord\b|\bthe word of the lord came\b|\bthe days are coming\b|\bin that day\b|\ban oracle\b|\bthe burden of\b|\bin the last days\b/i;
+
+/** The acts a verse does, by its wording. */
+export function verseActs(text: string): Act[] {
+  const acts: Act[] = [];
+  if (COMMAND.test(text)) acts.push("command");
+  if (FUTURE.test(text)) {
+    const { warm, hard } = toneScore(text);
+    if (warm > hard) acts.push("promise");
+    else if (hard > warm) acts.push("warning");
+  }
+  if (BLESSING.test(text)) acts.push("blessing");
+  if (WOE.test(text)) acts.push("woe");
+  if (PROPHECY.test(text)) acts.push("prophecy");
+  return acts;
+}

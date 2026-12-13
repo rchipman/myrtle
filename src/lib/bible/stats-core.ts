@@ -3,7 +3,14 @@
  * Words are runs of letters and apostrophes, with a trailing "'s" dropped.
  */
 import type { ChapterData } from "./text-core";
-import { readingGrade, syllables, toneScore } from "./tone-core";
+import {
+  ACTS,
+  readingGrade,
+  syllables,
+  toneScore,
+  verseActs,
+  type Act,
+} from "./tone-core";
 
 export type Counts = {
   chapters: Array<{ n: number; words: number; verses: number }>;
@@ -31,7 +38,12 @@ export type Counts = {
   questions: number;
   sentences: number;
   syllables: number;
+  /** Verses that command, promise, warn, bless, woe or prophesy. */
+  acts: Record<Act, number>;
 };
+
+export type Acts = Record<Act, number>;
+const noActs = (): Acts => Object.fromEntries(ACTS.map((a) => [a, 0])) as Acts;
 
 export type Tone3 = { warm: number; neutral: number; hard: number };
 export type Leaning = { ref: string; by: number; text: string };
@@ -71,6 +83,7 @@ export function countText(chapters: readonly ChapterData[]): Counts {
     questions: 0,
     sentences: 0,
     syllables: 0,
+    acts: noActs(),
   };
   const add = (m: Map<string, number>, k: string) =>
     m.set(k, (m.get(k) ?? 0) + 1);
@@ -91,6 +104,7 @@ export function countText(chapters: readonly ChapterData[]): Counts {
       if (hard - warm > (c.hardest?.by ?? 0))
         c.hardest = { ...lean, by: hard - warm };
       if (v.text.includes("?")) c.questions++;
+      for (const a of verseActs(v.text)) c.acts[a]++;
       c.sentences += (v.text.match(/[.?!]+(?=[\s”’"')]|$)/g) ?? []).length;
       c.chars += v.text.length;
       for (const [a, b] of v.wj ?? []) c.wjChars += b - a;
@@ -146,6 +160,9 @@ export type BookStats = {
   rank: number;
   avgVerse: number;
   bibleAvgVerse: number;
+  /** The whole Bible's verses that do each act, to set the book against. */
+  bibleActs: Acts;
+  bibleVerses: number;
   longest: { n: number; words: number };
   shortest: { n: number; words: number };
   /** Words used here far more than in the rest of the Bible. */
@@ -168,6 +185,7 @@ export type Reading = {
   grade: number;
   /** Different words used. */
   vocabulary: number;
+  acts: Acts;
 };
 
 const reading = (c: Counts): Reading => ({
@@ -181,6 +199,7 @@ const reading = (c: Counts): Reading => ({
       readingGrade(c.total, Math.max(1, c.sentences), c.syllables) * 10,
     ) / 10,
   vocabulary: c.words.size,
+  acts: c.acts,
 });
 
 /** Whether a word is a name: capitalized nearly every time it is mid-sentence. */
@@ -254,6 +273,10 @@ export function bookStats(
     rank,
     avgVerse: c.total / c.verses,
     bibleAvgVerse: bibleWords / bibleVerses,
+    bibleActs: Object.fromEntries(
+      ACTS.map((a) => [a, all.reduce((t, x) => t + x.acts[a], 0)]),
+    ) as Acts,
+    bibleVerses,
     longest: { n: longest.n, words: longest.words },
     shortest: { n: shortest.n, words: shortest.words },
     distinctive,
@@ -304,7 +327,13 @@ export type BibleStats = {
   verses: number;
   chapters: number;
   /** Each book's words, in Bible order. */
-  books: Array<{ osis: string; words: number; verses: number; tone: Tone3 }>;
+  books: Array<{
+    osis: string;
+    words: number;
+    verses: number;
+    tone: Tone3;
+    acts: Acts;
+  }>;
   avgVerse: number;
   longest: { osis: string; words: number };
   shortest: { osis: string; words: number };
@@ -336,6 +365,7 @@ export function bibleStats(bible: Map<string, Counts>): BibleStats {
     questions: 0,
     sentences: 0,
     syllables: 0,
+    acts: noActs(),
   };
   let warmestIn: string | undefined;
   let hardestIn: string | undefined;
@@ -344,7 +374,14 @@ export function bibleStats(bible: Map<string, Counts>): BibleStats {
   };
   const books: BibleStats["books"] = [];
   for (const [osis, c] of bible) {
-    books.push({ osis, words: c.total, verses: c.verses, tone: c.tone });
+    books.push({
+      osis,
+      words: c.total,
+      verses: c.verses,
+      tone: c.tone,
+      acts: c.acts,
+    });
+    for (const a of ACTS) whole.acts[a] += c.acts[a];
     for (const k of ["warm", "neutral", "hard"] as const)
       whole.tone[k] += c.tone[k];
     whole.questions += c.questions;

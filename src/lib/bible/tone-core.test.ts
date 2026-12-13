@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { readingGrade, syllables, toneScore, verseTone } from "./tone-core";
+import {
+  readingGrade,
+  syllables,
+  toneScore,
+  verseTone,
+  verseActs,
+} from "./tone-core";
 
 describe("tone by a word list", () => {
   it("weighs warm words against hard ones", () => {
@@ -30,5 +36,27 @@ describe("reading level", () => {
   it("gives short plain sentences a low grade", () => {
     expect(readingGrade(10, 2, 12)).toBeLessThan(3);
     expect(readingGrade(40, 1, 80)).toBeGreaterThan(10);
+  });
+});
+
+describe("verseActs", () => {
+  it("finds commands, blessings, woes and prophecy by their wording", () => {
+    expect(verseActs("You shall not steal.")).toContain("command");
+    expect(verseActs("“Go, wash in the Pool of Siloam.”")).toContain("command");
+    expect(
+      verseActs("Blessed are the meek, for they will inherit the earth."),
+    ).toContain("blessing");
+    expect(verseActs("Woe to those who call evil good.")).toContain("woe");
+    expect(verseActs("“Return to Me,” declares the LORD.")).toContain(
+      "prophecy",
+    );
+  });
+
+  it("splits a future by its tone into promise or warning", () => {
+    expect(verseActs("I will give you rest and great joy.")).toContain(
+      "promise",
+    );
+    expect(verseActs("I will destroy them in My wrath.")).toContain("warning");
+    expect(verseActs("And the man went home.")).toEqual([]);
   });
 });

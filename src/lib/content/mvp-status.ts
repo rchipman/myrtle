@@ -563,11 +563,11 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
     {
       id: "bible-numbers",
       title: "The Bible by the numbers",
-      done: "The Read page and each book show plain counts from the BSB: words, verses, who speaks, people, places, ideas, phrases, the names of God, plus tone by a word list (affirming, neutral, negative), questions asked, reading level and vocabulary, each marked as a heuristic.",
+      done: "The Read page and each book show plain counts from the BSB: words, verses, who speaks, people, places, ideas, phrases, the names of God, plus tone by a word list (affirming, neutral, negative), questions asked, reading level and vocabulary; what the verses do (commands, promises, warnings, blessings, woes, prophecy), who God speaks to, where each book's story moves, and the cross-references between books and Testaments, each marked as a heuristic.",
       n: 1,
       of: 1,
       detail:
-        "Shipped to dev 2026-12-12 (01147622, tone 7c678eb5): 20% affirming, 59% neutral, 21% negative overall; warmest and hardest verse shown so readers can check the list. Draft",
+        "Shipped to dev 2026-12-12 (01147622, tone 7c678eb5): 20% affirming, 59% neutral, 21% negative overall; warmest and hardest verse shown so readers can check the list. 2026-12-13: speech acts, who God speaks to (Moses 183 times), place trails, echoes (Psalms and Isaiah drawn on most). Draft",
     },
     {
       id: "own-domain",

@@ -1,0 +1,317 @@
+/**
+ * Four more heuristics for the numbers (Rob, 2026-12-13): what the verses do
+ * (commands to prophecy), who God speaks to, the cross-references between
+ * books, and where a book's story moves. Each is a rough count, marked
+ * Draft, and the note says how it is made.
+ */
+import Link from "next/link";
+import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
+import { bibleHref } from "@/lib/bible/bible-href";
+import { ACTS, type Act } from "@/lib/bible/tone-core";
+import type { Acts } from "@/lib/bible/stats-core";
+import type { BibleTally, BookTally, Heard } from "@/lib/content/book-tally";
+import { BarList, n, pct, type Row } from "./book-numbers";
+
+const ACT_TEXT: Record<Act, { label: string; how: string }> = {
+  command: { label: "Commands", how: "“you shall”, “do not”, or a verb first" },
+  promise: { label: "Promises", how: "a future “I will”, leaning warm" },
+  warning: { label: "Warnings", how: "a future “I will”, leaning hard" },
+  blessing: { label: "Blessings", how: "“blessed is”, “may the LORD”" },
+  woe: { label: "Woes", how: "“woe”, “cursed is”" },
+  prophecy: { label: "Prophecy", how: "“declares the LORD”, “in that day”" },
+};
+
+function Heading({ children }: { children: React.ReactNode }) {
+  return (
+    <h3 className="font-sans text-sm font-semibold text-ink">
+      {children}{" "}
+      <span className="ml-1 rounded-full border border-rule px-2 py-0.5 align-middle type-ui-caption font-normal text-ink-muted">
+        Draft
+      </span>
+    </h3>
+  );
+}
+
+const Note = ({ children }: { children: React.ReactNode }) => (
+  <p className="mt-1 max-w-prose type-ui-caption text-ink-muted">{children}</p>
+);
+
+const bookName = (osis: string) => BOOK_BY_OSIS.get(osis)?.name ?? osis;
+const bookPage = (osis: string) => {
+  const b = BOOK_BY_OSIS.get(osis);
+  return b ? `/read/${bookSlug(b)}#numbers` : undefined;
+};
+
+/** How often, against the Bible's own rate: "3× the Bible's rate". */
+function against(here: number, bible: number) {
+  if (bible <= 0 || here <= 0) return undefined;
+  const r = here / bible;
+  if (r >= 1.5)
+    return `${r >= 10 ? Math.round(r) : r.toFixed(1)}× the Bible’s rate`;
+  if (r <= 0.67) return `${pct(r)} of the Bible’s rate`;
+  return "About the Bible’s rate";
+}
+
+export function SpeechActs({
+  acts,
+  verses,
+  bible,
+  richest,
+}: {
+  acts: Acts;
+  verses: number;
+  /** For a book: the whole Bible's counts, to set it against. */
+  bible?: { acts: Acts; verses: number };
+  /** For the Bible: the book richest in each act. */
+  richest?: Partial<Record<Act, { osis: string; share: number }>>;
+}) {
+  const top = Math.max(0.01, ...ACTS.map((a) => acts[a] / verses));
+  return (
+    <div className="mt-(--space-7)">
+      <Heading>What the verses do</Heading>
+      <Note>
+        A verse counts by its wording alone, so a story that reports an order
+        counts as a command and a quiet promise without &ldquo;will&rdquo; is
+        missed. A verse can do more than one thing.
+      </Note>
+      <dl className="mt-(--space-4) grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-4) sm:grid-cols-2 lg:grid-cols-3">
+        {ACTS.map((a) => {
+          const share = acts[a] / Math.max(1, verses);
+          const rich = richest?.[a];
+          const vs = bible
+            ? against(share, bible.acts[a] / Math.max(1, bible.verses))
+            : undefined;
+          return (
+            <div key={a}>
+              <dt className="flex items-baseline justify-between gap-3">
+                <span className="font-read text-read--1">
+                  {ACT_TEXT[a].label}
+                </span>
+                <span className="font-sans text-xs text-ink-muted tabular-nums">
+                  {n(acts[a])} ·{" "}
+                  {share > 0 && share < 0.005 ? "<1%" : pct(share)}
+                </span>
+              </dt>
+              <dd aria-hidden className="mt-1 h-1.5 rounded-full bg-rule/40">
+                {acts[a] > 0 && (
+                  <span
+                    className="block h-full rounded-full bg-ink-muted/45"
+                    style={{ width: `${Math.max(2, (share / top) * 100)}%` }}
+                  />
+                )}
+              </dd>
+              <dd className="mt-1 type-ui-caption text-ink-muted">
+                {ACT_TEXT[a].how}
+                {vs && <>. {vs}</>}
+                {rich && (
+                  <>
+                    . Most in{" "}
+                    {bookPage(rich.osis) ? (
+                      <Link
+                        href={bookPage(rich.osis)!}
+                        className="underline underline-offset-2 hover:text-ink"
+                      >
+                        {bookName(rich.osis)}
+                      </Link>
+                    ) : (
+                      bookName(rich.osis)
+                    )}
+                    , {pct(rich.share)}
+                  </>
+                )}
+              </dd>
+            </div>
+          );
+        })}
+      </dl>
+    </div>
+  );
+}
+
+/** Spoken to someone named, through a prophet, or no listener in the text. */
+const HEARD = [
+  { key: "named", label: "To someone named", fill: "bg-(--speech)" },
+  { key: "prophetic", label: "Through a prophet", fill: "bg-(--speech)/45" },
+  { key: "unnamed", label: "No listener named", fill: "bg-ink-muted/25" },
+] as const;
+
+export function GodSpeaksTo({ heard: h }: { heard: Heard }) {
+  if (h.total < 3) return null;
+  const rows: Row[] = h.to.map((t) => ({
+    label: t.name,
+    value: n(t.count),
+    count: t.count,
+    face: { portrait: t.portrait },
+  }));
+  return (
+    <div className="mt-(--space-7)">
+      <Heading>Who God speaks to</Heading>
+      <Note>
+        Read from the narration around each of God&rsquo;s words: &ldquo;the
+        LORD said to Moses&rdquo;. A &ldquo;him&rdquo; is followed back to the
+        last one named. Words a prophet carries (&ldquo;declares the
+        LORD&rdquo;) count apart, and many have no listener in the text.
+      </Note>
+      <figure className="mt-(--space-4)">
+        <span
+          aria-hidden
+          className="flex h-3 w-full gap-0.5 overflow-hidden rounded-full"
+        >
+          {HEARD.map((s) =>
+            h[s.key] > 0 ? (
+              <span
+                key={s.key}
+                className={s.fill}
+                style={{ width: `${(h[s.key] / h.total) * 100}%` }}
+              />
+            ) : null,
+          )}
+        </span>
+        <figcaption className="mt-2 flex flex-wrap gap-x-(--space-5) gap-y-1">
+          {HEARD.map((s) => (
+            <span
+              key={s.key}
+              className="inline-flex items-center gap-2 font-sans text-sm text-ink"
+            >
+              <span aria-hidden className={`size-2.5 rounded-full ${s.fill}`} />
+              {s.label}
+              <span className="tabular-nums text-ink-muted">
+                {pct(h[s.key] / h.total)} · {n(h[s.key])}
+              </span>
+            </span>
+          ))}
+        </figcaption>
+      </figure>
+      {rows.length > 0 && (
+        <div className="mt-(--space-5) max-w-md">
+          <BarList
+            list={{
+              title: "Spoken to most",
+              note: "Times God's words are addressed to them.",
+              rows,
+              faces: true,
+            }}
+          />
+        </div>
+      )}
+    </div>
+  );
+}
+
+const ECHO_NOTE = (
+  <>
+    Cross-references from OpenBible.info, kept where readers voted them useful.
+    They link verses by theme and wording, so most are echoes rather than
+    quotations.
+  </>
+);
+
+const bookRows = (list: Array<{ osis: string; count: number }>): Row[] =>
+  list.map((b) => ({
+    label: bookName(b.osis),
+    value: n(b.count),
+    count: b.count,
+    href: bookPage(b.osis),
+  }));
+
+export function BookEchoes({
+  echoes: e,
+  nt,
+}: {
+  echoes: BookTally["echoes"];
+  nt: boolean;
+}) {
+  if (e.total === 0) return null;
+  const same = nt ? e.nt : e.ot;
+  return (
+    <div className="mt-(--space-7)">
+      <Heading>Echoes in other books</Heading>
+      <Note>{ECHO_NOTE}</Note>
+      <p className="mt-(--space-3) font-sans text-sm text-ink">
+        {n(e.total)} links out:{" "}
+        <span className="tabular-nums text-ink-muted">
+          {pct(same / e.total)} to the {nt ? "New" : "Old"} Testament,{" "}
+          {pct((e.total - same) / e.total)} to the {nt ? "Old" : "New"}
+        </span>
+      </p>
+      <div className="mt-(--space-4) max-w-md">
+        <BarList list={{ title: "Linked most", rows: bookRows(e.books) }} />
+      </div>
+    </div>
+  );
+}
+
+export function BibleEchoes({ echoes: e }: { echoes: BibleTally["echoes"] }) {
+  return (
+    <div className="mt-(--space-7)">
+      <Heading>Between the Testaments</Heading>
+      <Note>{ECHO_NOTE}</Note>
+      <p className="mt-(--space-3) font-sans text-sm text-ink">
+        {n(e.total)} links in all;{" "}
+        <span className="tabular-nums text-ink-muted">
+          {n(e.ntToOt)} from the New Testament back to the Old, {n(e.otToNt)}{" "}
+          from the Old forward to the New
+        </span>
+      </p>
+      <div className="mt-(--space-4) grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-7) sm:grid-cols-2">
+        <BarList
+          list={{
+            title: "The Old Testament books the New draws on",
+            rows: bookRows(e.otDrawnOn),
+          }}
+        />
+        <BarList
+          list={{
+            title: "The New Testament books that lean back most",
+            rows: bookRows(e.ntLeaning),
+          }}
+        />
+      </div>
+    </div>
+  );
+}
+
+const span = (a: number, b: number) => (a === b ? `${a}` : `${a}–${b}`);
+
+export function PlaceTrail({
+  trail,
+  osis,
+}: {
+  trail: BookTally["trail"];
+  osis: string;
+}) {
+  if (trail.length < 2) return null;
+  return (
+    <div className="mt-(--space-7)">
+      <Heading>Where the story moves</Heading>
+      <Note>
+        The place each chapter names most, in order; a run of chapters naming
+        the same place is joined. Named is not always where the story stands:
+        Egypt is remembered long after the people leave it.
+      </Note>
+      <ol className="mt-(--space-4) flex flex-wrap items-center gap-x-1.5 gap-y-2">
+        {trail.map((t, i) => (
+          <li
+            key={`${t.key}-${t.from}`}
+            className="inline-flex items-center gap-1.5"
+          >
+            {i > 0 && (
+              <span aria-hidden className="text-ink-muted">
+                →
+              </span>
+            )}
+            <Link
+              href={bibleHref(osis, t.from)}
+              className="rounded-full border border-rule px-2.5 py-0.5 font-read text-read--1 text-ink hover:border-ink-muted"
+            >
+              {t.name}{" "}
+              <span className="font-sans text-xs text-ink-muted tabular-nums">
+                {span(t.from, t.to)}
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}

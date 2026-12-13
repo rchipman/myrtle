@@ -12,6 +12,12 @@ import {
 } from "@/components/bible/book-numbers";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { ToneNumbers } from "@/components/bible/tone-numbers";
+import {
+  BibleEchoes,
+  GodSpeaksTo,
+  SpeechActs,
+} from "@/components/bible/more-numbers";
+import { ACTS } from "@/lib/bible/tone-core";
 import type { BibleStats } from "@/lib/bible/stats";
 import type { BibleTally, Tally } from "@/lib/content/book-tally";
 
@@ -261,6 +267,21 @@ export function BibleNumbers({
           }),
         )}
       />
+
+      <SpeechActs
+        acts={s.acts}
+        verses={s.verses}
+        richest={Object.fromEntries(
+          ACTS.map((a) => {
+            const b = s.books.reduce((x, y) =>
+              y.acts[a] / y.verses > x.acts[a] / x.verses ? y : x,
+            );
+            return [a, { osis: b.osis, share: b.acts[a] / b.verses }];
+          }),
+        )}
+      />
+      <GodSpeaksTo heard={t.listeners} />
+      <BibleEchoes echoes={t.echoes} />
     </div>
   );
 }

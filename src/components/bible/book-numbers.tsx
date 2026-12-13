@@ -3,6 +3,13 @@ import { GodMark } from "@/components/myrtle/god-mark";
 import { Portrait } from "@/components/myrtle/portrait";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { ToneNumbers } from "./tone-numbers";
+import {
+  BookEchoes,
+  GodSpeaksTo,
+  PlaceTrail,
+  SpeechActs,
+} from "./more-numbers";
+import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import type { BookStats } from "@/lib/bible/stats";
 import type { BookTally, Tally } from "@/lib/content/book-tally";
 
@@ -313,6 +320,23 @@ export function BookNumbers({
           }),
         )}
       />
+
+      <SpeechActs
+        acts={s.acts}
+        verses={s.verses}
+        bible={{ acts: s.bibleActs, verses: s.bibleVerses }}
+      />
+
+      {tally && (
+        <>
+          <GodSpeaksTo heard={tally.listeners} />
+          <PlaceTrail trail={tally.trail} osis={osis} />
+          <BookEchoes
+            echoes={tally.echoes}
+            nt={BOOK_BY_OSIS.get(osis)?.testament === "NT"}
+          />
+        </>
+      )}
     </section>
   );
 }

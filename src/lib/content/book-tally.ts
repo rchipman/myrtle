@@ -7,10 +7,24 @@
 import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { chapterNames, nameEntry, nameLinks } from "@/lib/bible/names";
+import {
+  chapterNames,
+  nameEntry,
+  nameForms,
+  nameLinks,
+} from "@/lib/bible/names";
 import { getPortrait, namePortrait, speakerPortrait } from "@/lib/art";
 import { getChapter } from "@/lib/bible/text";
 import { GOD_LABEL } from "@/lib/speech-tags";
+import { BOOK_BY_OSIS } from "@/lib/bible/books";
+import {
+  addListeners,
+  emptyListeners,
+  type ListenerChapter,
+  type ListenerLookups,
+  type Listeners,
+  type Quote,
+} from "@/lib/bible/listener-core";
 import { isVisible } from "@/lib/content/load";
 import { getContent } from "@/lib/content/site-content";
 
@@ -37,6 +51,28 @@ export type BookTally = {
   places: Tally[];
   /** Glossary concepts whose words the most verses use; key is the id. */
   concepts: Tally[];
+  /** Who God speaks to, read from the narration (listener-core). */
+  listeners: Heard;
+  /** The other books its cross-references point to most. */
+  echoes: Echoes;
+  /** The place each run of chapters names most, in order. */
+  trail: Array<{ from: number; to: number; key: string; name: string }>;
+};
+
+export type Heard = {
+  to: Tally[];
+  named: number;
+  prophetic: number;
+  unnamed: number;
+  total: number;
+};
+
+export type Echoes = {
+  books: Array<{ osis: string; count: number }>;
+  /** Links into each Testament (other books only). */
+  ot: number;
+  nt: number;
+  total: number;
 };
 
 /**
@@ -88,9 +124,101 @@ function concepts() {
   return conceptRes;
 }
 
-type SpeechFile = {
-  quotes: { text: string; who?: string; label?: string }[];
+type SpeechFile = { quotes: Quote[] };
+
+const isGodQuote = (q: Quote) =>
+  q.who === "lord" || (!q.who && !!q.label && GOD_LABEL.test(q.label));
+
+const lookups: ListenerLookups = {
+  isGod: isGodQuote,
+  isPerson: (id) => nameEntry(id)?.kind === "person",
+  forms: (id) => nameForms(id),
 };
+
+/** Cross-references from OpenBible.info, already trimmed to the voted ones. */
+function echoCounts(osis: string): Map<string, number> {
+  const m = new Map<string, number>();
+  const f = join(process.cwd(), "data/xrefs", `${osis}.json`);
+  if (!existsSync(f)) return m;
+  const x = JSON.parse(readFileSync(f, "utf8")) as Record<
+    string,
+    Array<[string, number]>
+  >;
+  for (const refs of Object.values(x))
+    for (const [ref] of refs) {
+      const to = ref.split(".")[0];
+      if (to !== osis) m.set(to, (m.get(to) ?? 0) + 1);
+    }
+  return m;
+}
+
+function echoes(m: Map<string, number>, n: number): Echoes {
+  let ot = 0;
+  let nt = 0;
+  for (const [o, c] of m)
+    if (BOOK_BY_OSIS.get(o)?.testament === "OT") ot += c;
+    else nt += c;
+  return {
+    books: [...m]
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .slice(0, n)
+      .map(([osis, count]) => ({ osis, count })),
+    ot,
+    nt,
+    total: ot + nt,
+  };
+}
+
+function heard(l: Listeners, n: number): Heard {
+  const named = [...l.to.values()].reduce((a, b) => a + b, 0);
+  return {
+    to: top(l.to, n, "", true),
+    named,
+    prophetic: l.prophetic,
+    unnamed: l.unnamed,
+    total: l.total,
+  };
+}
+
+/**
+ * The most-named mapped place of each chapter, runs joined: "Jerusalem, 1–5", under
+ * the name the chapter uses (Acts 27's "Crete", not the index's "Caphtor").
+ */
+function trailOf(perChapter: Array<Map<string, number>>, osis: string) {
+  const out: BookTally["trail"] = [];
+  perChapter.forEach((m, i) => {
+    // On the map, and named in two verses or more: a passing "out of Egypt"
+    // or the tabernacle's Holy Place is not where the story stands.
+    const best = [...m]
+      .filter(([id, c]) => c >= 2 && nameEntry(id)?.location)
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
+    if (!best) return;
+    const last = out.at(-1);
+    // Chapters naming no place do not break a run.
+    if (last && last.key === best[0]) last.to = i + 1;
+    else {
+      const text = getChapter("BSB", osis, i + 1)
+        .verses.map((v) => v.text)
+        .join(" ");
+      const own = nameEntry(best[0])?.name;
+      const forms = own
+        ? [own, ...nameForms(best[0]).filter((f) => f !== own)]
+        : nameForms(best[0]);
+      const said = forms.find((f) =>
+        new RegExp(`\\b${f.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(
+          text,
+        ),
+      );
+      out.push({
+        from: i + 1,
+        to: i + 1,
+        key: best[0],
+        name: said ?? nameEntry(best[0])?.name ?? best[0],
+      });
+    }
+  });
+  return out;
+}
 
 const wordCount = (text: string) =>
   text.match(/[\p{L}\p{N}’']+/gu)?.length ?? 0;
@@ -159,12 +287,23 @@ function counted(bookId: string, osis: string, chapters: number) {
   const speakers = new Map<string, number>();
   const perChapter = new Map<string, number[]>();
   let spokenWords = 0;
+  const listeners = emptyListeners();
   const dir = join(process.cwd(), "content/speech", bookId);
   if (existsSync(dir))
     for (const f of readdirSync(dir)) {
       if (!f.endsWith(".json")) continue;
       const file = JSON.parse(readFileSync(join(dir, f), "utf8")) as SpeechFile;
       const ch = Number.parseInt(f, 10);
+      if (ch >= 1 && ch <= chapters && file.quotes.some(isGodQuote)) {
+        const lc: ListenerChapter = {
+          verses: new Map(
+            getChapter("BSB", osis, ch).verses.map((v) => [v.v, v.text]),
+          ),
+          names: chapterNames(osis, ch),
+          quotes: file.quotes,
+        };
+        addListeners(listeners, [lc], lookups);
+      }
       for (const q of file.quotes) {
         const words = wordCount(q.text);
         spokenWords += words;
@@ -181,13 +320,20 @@ function counted(bookId: string, osis: string, chapters: number) {
 
   const people = new Map<string, number>();
   const places = new Map<string, number>();
-  for (let c = 1; c <= chapters; c++)
+  const placeChapters: Array<Map<string, number>> = [];
+  for (let c = 1; c <= chapters; c++) {
+    const here = new Map<string, number>();
+    placeChapters.push(here);
     for (const ids of Object.values(chapterNames(osis, c)))
       for (const id of new Set(ids)) {
         const e = nameEntry(id);
         if (e?.kind === "person") add(people, id, 1);
-        else if (e?.kind === "place") add(places, id, 1);
+        else if (e?.kind === "place") {
+          add(places, id, 1);
+          add(here, id, 1);
+        }
       }
+  }
 
   const said = new Map<string, number>();
   const known = concepts();
@@ -196,7 +342,16 @@ function counted(bookId: string, osis: string, chapters: number) {
       const text = v.text.toLowerCase();
       for (const k of known) if (k.re.test(text)) add(said, k.id, 1);
     }
-  return { speakers, perChapter, spokenWords, people, places, said };
+  return {
+    speakers,
+    perChapter,
+    spokenWords,
+    people,
+    places,
+    said,
+    listeners,
+    placeChapters,
+  };
 }
 
 function rankConcepts(said: Map<string, number>, n: number): Tally[] {
@@ -217,11 +372,16 @@ export function bookTally(
   chapters: number,
   n = 8,
 ): BookTally {
-  const { speakers, perChapter, spokenWords, people, places, said } = counted(
-    bookId,
-    osis,
-    chapters,
-  );
+  const {
+    speakers,
+    perChapter,
+    spokenWords,
+    people,
+    places,
+    said,
+    listeners,
+    placeChapters,
+  } = counted(bookId, osis, chapters);
   const conceptsUsed = rankConcepts(said, n);
   const speaking = top(speakers, n, osis, true);
   return {
@@ -234,10 +394,23 @@ export function bookTally(
     people: top(people, n, osis, true),
     places: top(places, n, osis, false),
     concepts: conceptsUsed,
+    listeners: heard(listeners, n),
+    echoes: echoes(echoCounts(osis), n),
+    trail: trailOf(placeChapters, osis),
   };
 }
 
-export type BibleTally = Omit<BookTally, "voices"> & {
+export type BibleTally = Omit<BookTally, "voices" | "echoes" | "trail"> & {
+  /** The Old Testament books the New points back to most, and the reverse. */
+  echoes: {
+    otDrawnOn: Array<{ osis: string; count: number }>;
+    ntLeaning: Array<{ osis: string; count: number }>;
+    /** New Testament links into the Old, and Old into the New. */
+    ntToOt: number;
+    otToNt: number;
+    total: number;
+  };
+
   /** The top voices' words book by book, in Bible order. */
   voices: Array<Tally & { books: number[] }>;
   /** The books in the order of each voice's strip. */
@@ -258,9 +431,30 @@ export function bibleTally(
   const people = new Map<string, number>();
   const places = new Map<string, number>();
   const said = new Map<string, number>();
+  const listeners = emptyListeners();
+  const drawn = new Map<string, number>();
+  const leaning = new Map<string, number>();
+  let ntToOt = 0;
+  let otToNt = 0;
+  let links = 0;
   let spokenWords = 0;
   books.forEach((b, i) => {
     const c = counted(b.id, b.osis, b.chapters);
+    for (const [k, v] of c.listeners.to) add(listeners.to, k, v);
+    listeners.prophetic += c.listeners.prophetic;
+    listeners.unnamed += c.listeners.unnamed;
+    listeners.total += c.listeners.total;
+    const nt = BOOK_BY_OSIS.get(b.osis)?.testament === "NT";
+    for (const [to, n] of echoCounts(b.osis)) {
+      links += n;
+      const toOt = BOOK_BY_OSIS.get(to)?.testament === "OT";
+      if (nt && toOt) {
+        ntToOt += n;
+        add(drawn, to, n);
+        add(leaning, b.osis, n);
+      } else if (!nt && !toOt) otToNt += n;
+    }
+
     spokenWords += c.spokenWords;
     for (const [k, w] of c.speakers) {
       const key = k.startsWith("label:")
@@ -290,5 +484,13 @@ export function bibleTally(
     people: top(people, n, "", true),
     places: top(places, n, "", false),
     concepts: rankConcepts(said, n),
+    listeners: heard(listeners, n),
+    echoes: {
+      otDrawnOn: echoes(drawn, n).books,
+      ntLeaning: echoes(leaning, n).books,
+      ntToOt,
+      otToNt,
+      total: links,
+    },
   };
 }
