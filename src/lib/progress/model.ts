@@ -92,6 +92,8 @@ export const ReflectionRecord = z.object({
   text: z.string().max(2000),
   at: At,
   day: Day,
+  /** The question as it was asked, for the Journal (guided reflections). */
+  prompt: z.string().max(500).optional(),
 });
 export type ReflectionRecord = z.infer<typeof ReflectionRecord>;
 
@@ -331,10 +333,13 @@ export function normalize(s: ProgressState): ProgressState {
   const milestones = new Map<string, MilestoneRecord>();
   for (const m of s.milestones ?? [])
     milestones.set(`${m.milestone}|${m.at}`, m);
-  // The latest note per session (ties: the longer text, so merging is order-independent).
+  // The latest note per session and day: a later day's answer stacks above the
+  // earlier ones (Rob, 2026-12-13), while saving again the same day replaces
+  // (ties: the longer text, so merging is order-independent).
   const reflections = new Map<string, ReflectionRecord>();
   for (const r of s.reflections ?? []) {
-    const prev = reflections.get(r.session);
+    const key = `${r.session}|${r.day}`;
+    const prev = reflections.get(key);
     if (
       !prev ||
       r.at > prev.at ||
@@ -343,7 +348,7 @@ export function normalize(s: ProgressState): ProgressState {
         r.text.length === prev.text.length &&
         r.text > prev.text)
     )
-      reflections.set(r.session, r);
+      reflections.set(key, r);
   }
   // The latest mark per chapter (ties: "read" wins, so merging is
   // order-independent). While it stays read, the ways it was finished add up.

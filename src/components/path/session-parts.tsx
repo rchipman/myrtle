@@ -379,7 +379,7 @@ export function Reflection({
   prompt: string;
 }) {
   const progress = useProgress();
-  const saved = progress?.reflections.find((r) => r.session === session);
+  const saved = progress?.reflections.findLast((r) => r.session === session);
   if (!progress) return null;
   return (
     <ReflectionForm

@@ -34,6 +34,7 @@ import { chapterMedals, chapterScenes } from "@/lib/content/chapter-scenes";
 import { ReadingScene } from "@/components/bible/reading-scene";
 import { VerseMenu } from "@/components/bible/verse-menu";
 import { chapterLinks } from "@/lib/content/chapter-links";
+import { bookReflectionSets } from "@/lib/content/reflection-sets";
 import { passageCards } from "@/lib/content/passage-cards";
 import type { Translation } from "@/lib/content/schema";
 import {
@@ -179,6 +180,23 @@ export default async function Page({
         title: a.title,
         reflect: a.reflect,
         art: a.art,
+      });
+  }
+  // Guided questions (docs/plans/reflections.md) join the bookmark arc that
+  // ends on the same chapter; an arc with no bookmark gets its own card.
+  const sets = bookReflectionSets(id, book.osis);
+  if (mark && sets.book) mark.guided = sets.book;
+  for (const g of sets.arcs) {
+    const same = arcs.find((a) => a.to === g.to);
+    if (same) same.guided = g.set;
+    else
+      arcs.push({
+        from: g.from,
+        to: g.to,
+        title: g.set.title,
+        reflect: g.set.questions.at(-1)!.text,
+        guided: g.set,
+        award: false,
       });
   }
   arcs.sort((a, b) => a.from - b.from);

@@ -11,6 +11,8 @@ import {
   REFLECT_WORDS_ALL,
   bookProgress,
   bookReflectionKey,
+  guidedKey,
+  parseReflectionKey,
   chaptersRead,
   diveProgress,
   dueReviewsFor,
@@ -676,5 +678,31 @@ describe("Explorer plus: a reflection of some length", () => {
     expect(
       bibleBookProgress(book).find((b) => b.id === "ruth")?.reflected,
     ).toBe(true);
+  });
+  it("counts guided answers, and an answer given again only once", () => {
+    const guided = Array.from({ length: 5 }, (_, i) =>
+      say(guidedKey("book-ruth-2", i + 1), 15),
+    );
+    expect(booksReflectedOn(state({ reflections: guided })).has("ruth")).toBe(
+      true,
+    );
+    const again = [0, 1, 2, 3].map((d) => ({
+      ...say("book-ruth-q1", 19),
+      at: T0 + d,
+      day: `2026-12-0${d + 1}`,
+    }));
+    expect(booksReflectedOn(state({ reflections: again })).has("ruth")).toBe(
+      false,
+    );
+    expect(parseReflectionKey("book-1-samuel-16-q3")).toEqual({
+      book: "1-samuel",
+      from: 16,
+      q: 3,
+    });
+    expect(parseReflectionKey("book-ruth")).toEqual({
+      book: "ruth",
+      from: undefined,
+      q: undefined,
+    });
   });
 });

@@ -95,7 +95,16 @@ whole story, then Life.
 ## Build steps
 
 1. Format, plus Genesis and Ruth as samples (one long book, one short). Rob reads them.
-2. The reflection card at arc end and book end (guided/open switch, optional
-   boxes, the extra open box), saving to the Journal with dates.
-3. Journal view: answers by book and arc, re-answers stacked by date.
+2. Done 2026-12-13: the reflection card at arc end and book end (guided/open
+   switch, optional boxes, the extra open box), saving to the Journal with
+   dates. `src/components/bible/guided-reflection.tsx`, sets read by
+   `src/lib/content/reflection-sets.ts`, specimen at /design/reflections.
+   Keys: each question `book-{book}[-{from}]-q{n}`; the open page and "Any
+   other thoughts?" share the plain key. An arc's set joins the bookmark arc
+   ending on the same chapter (Genesis 25:19-36 joins the 26-36 bookmark);
+   an arc with no bookmark gets a card without a stamp. One note is kept per
+   key per day, so saving again the same day replaces and a later day stacks.
+   Explorer plus counts each key's latest answer only.
+3. Done 2026-12-13: Journal view, one panel per book or arc, each question
+   with its answers newest first (the question is saved with the answer).
 4. The rest of the books, in quiz order. Then path sessions.

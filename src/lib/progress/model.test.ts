@@ -173,6 +173,25 @@ describe("reflections", () => {
       ab.reflections.find((r) => r.session === "in-the-beginning")?.text,
     ).toBe("Second thoughts.");
   });
+  it("stacks a later day's answer over the earlier one; the same day replaces", () => {
+    const sameDay = { ...NOTE, text: "Edited.", at: NOTE.at + 10 };
+    const nextDay = {
+      ...NOTE,
+      text: "Read it again.",
+      at: NOTE.at + 86_400_000,
+      day: "2026-12-02",
+      prompt: "What stayed with you?",
+    };
+    const ab = mergeProgress(GOOD, {
+      ...EMPTY_PROGRESS,
+      reflections: [sameDay, nextDay],
+    });
+    expect(ab.reflections.map((r) => r.text)).toEqual([
+      "Edited.",
+      "Read it again.",
+    ]);
+    expect(ab.reflections[1].prompt).toBe("What stayed with you?");
+  });
   it("travels in export and import", () => {
     const r = parseImportFile(toExportFile(GOOD, 0));
     expect(r.ok && r.state.reflections).toEqual([NOTE]);

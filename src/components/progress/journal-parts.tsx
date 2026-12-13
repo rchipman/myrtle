@@ -8,7 +8,8 @@ import Link from "@/components/myrtle/link";
 import { useMemo, useState } from "react";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
-import type { ProgressState } from "@/lib/progress/model";
+import type { ProgressState, ReflectionRecord } from "@/lib/progress/model";
+import { parseReflectionKey } from "@/lib/progress/rules";
 import type { PathInfo } from "@/lib/progress/path";
 import type { JourneyData } from "@/lib/progress/hooks";
 import { PANEL_RAISED } from "@/lib/ui";
@@ -30,18 +31,28 @@ const humanize = (id: string) =>
 function reflectionPlace(session: string, sessions: Map<string, string>) {
   const step = sessions.get(session);
   if (step) return { label: step, href: `/path/${session}` };
-  const m = /^book-(.+?)(?:-(\d+))?$/.exec(session);
-  const book = m && BOOK_BY_SLUG.get(m[1]);
+  const m = parseReflectionKey(session);
+  const book = m && BOOK_BY_SLUG.get(m.book);
   if (m && book) {
-    const from = m[2] ? Number(m[2]) : undefined;
     return {
-      label: from ? `${book.name}, from chapter ${from}` : book.name,
-      href: bibleHref(book.osis, from ?? 1),
+      label: m.from ? `${book.name}, from chapter ${m.from}` : book.name,
+      href: bibleHref(book.osis, m.from ?? 1),
     };
   }
   return { label: humanize(session), href: undefined };
 }
 
+/** The book's or arc's key a guided answer sits under ("book-ruth-2-q3" → "book-ruth-2"). */
+const placeKey = (session: string) => session.replace(/-q\d+$/, "");
+/** Questions in order, the open page ("Any other thoughts?") last. */
+const questionNo = (session: string) =>
+  Number(/-q(\d+)$/.exec(session)?.[1] ?? Infinity);
+
+/**
+ * The reader's reflections, one panel per place (a path step, a book, an arc),
+ * newest first; inside, each question with its answers, the latest on top and
+ * the earlier ones kept below (Rob, 2026-12-13).
+ */
 export function JournalReflections({
   progress,
   paths,
@@ -53,9 +64,17 @@ export function JournalReflections({
     () => new Map(paths.flatMap((p) => p.sessions.map((s) => [s.id, s.title]))),
     [paths],
   );
-  const list = progress.reflections
-    .filter((r) => r.text.trim())
-    .sort((a, b) => b.at - a.at);
+  const places = new Map<string, Map<string, ReflectionRecord[]>>();
+  for (const r of progress.reflections) {
+    if (!r.text.trim()) continue;
+    const place = placeKey(r.session);
+    if (!places.has(place)) places.set(place, new Map());
+    const answers = places.get(place)!;
+    answers.set(r.session, [r, ...(answers.get(r.session) ?? [])]);
+  }
+  const latest = (a: Map<string, ReflectionRecord[]>) =>
+    Math.max(...[...a.values()].map((rs) => rs[0].at));
+  const list = [...places].sort((a, b) => latest(b[1]) - latest(a[1]));
   if (!list.length)
     return (
       <p className="max-w-prose font-ui text-ink-muted">
@@ -65,10 +84,11 @@ export function JournalReflections({
     );
   return (
     <ul className="space-y-4">
-      {list.map((r) => {
-        const place = reflectionPlace(r.session, sessions);
+      {list.map(([key, answers]) => {
+        const place = reflectionPlace(key, sessions);
+        const guided = answers.size > 1 || !answers.has(key);
         return (
-          <li key={r.session} className={cn(PANEL_RAISED, "px-5 py-4")}>
+          <li key={key} className={cn(PANEL_RAISED, "px-5 py-4")}>
             <p className="flex flex-wrap items-baseline justify-between gap-x-3 font-ui text-sm">
               {place.href ? (
                 <Link
@@ -80,9 +100,41 @@ export function JournalReflections({
               ) : (
                 <span className="font-medium">{place.label}</span>
               )}
-              <span className="text-ink-muted">{dateLabel(r.at)}</span>
+              <span className="text-ink-muted">
+                {dateLabel(latest(answers))}
+              </span>
             </p>
-            <p className="mt-2 font-reading whitespace-pre-line">{r.text}</p>
+            <div className="mt-2 space-y-4">
+              {[...answers]
+                .sort((a, b) => questionNo(a[0]) - questionNo(b[0]))
+                .map(([session, rs]) => (
+                  <div key={session}>
+                    {guided && (
+                      <p className="font-ui text-sm text-ink-muted">
+                        {rs[0].prompt ?? "Any other thoughts?"}
+                      </p>
+                    )}
+                    {rs.map((r, i) => (
+                      <div
+                        key={r.at}
+                        className={cn(
+                          i > 0 &&
+                            "mt-2 border-l-2 border-rule pl-3 text-ink-muted",
+                        )}
+                      >
+                        {(i > 0 || rs.length > 1) && (
+                          <p className="type-ui-caption text-ink-muted">
+                            {dateLabel(r.at)}
+                          </p>
+                        )}
+                        <p className="mt-1 font-reading whitespace-pre-line">
+                          {r.text}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                ))}
+            </div>
           </li>
         );
       })}

@@ -885,7 +885,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         done: "A set of 5 questions, with no right answers, when the reader finishes each arc of a book and in each path session, and a set of 8 at the end of each book. They climb from Notice (what the text says) to Wonder (why it says it so) to Weigh (what it means, where readers disagree), and every set ends with a personal spiritual question. Answers save to the Journal, and a later read can add a new answer beside the old one.",
         n: arcs.filter((f) => existsSync(f)).length,
         of: arcs.length,
-        detail: `Rob, 2026-12-13. Arcs so far; book sets ${books} of ${BOOKS.length}. None per chapter. Each arc's and book's existing reflection prompt becomes its closing question. Written by Opus a book at a time in quiz order, marked draft. All optional: the Explorer stamp is every chapter read, and an answer on the book of 20 words, or 75 across its answers, adds Explorer plus, a small diamond inside the open one (Rob, 2026-12-13). Saving needs the Journal (row 9)`,
+        detail: `Rob, 2026-12-13. Arcs so far; book sets ${books} of ${BOOKS.length}. None per chapter. Each arc's and book's existing reflection prompt becomes its closing question. The card is built (2026-12-13): wherever a book has a set, the arc's or book's finishing card offers its questions or a blank page, each answer saved on its own and dated, and the Journal groups them by book and arc with re-answers stacked (/design/reflections); so far only Genesis and Ruth have sets. Written by Opus a book at a time in quiz order, marked draft. All optional: the Explorer stamp is every chapter read, and an answer on the book of 20 words, or 75 across its answers, adds Explorer plus, a small diamond inside the open one (Rob, 2026-12-13). Saving needs the Journal (row 9)`,
       };
     })(),
   ];
@@ -905,10 +905,17 @@ export const DESIGN_MOCKS: {
   made: string;
 }[] = [
   {
+    title: "Guided reflection",
+    href: "/design/reflections",
+    status: "draft",
+    note: "The end of Ruth 2: five questions or a blank page, every box optional, then Any other thoughts?. States: fresh, answered today, answered on an earlier read (the old answer shown dated above a new box), blank page",
+    made: "2026-12-13",
+  },
+  {
     title: "A book's states on the shelf",
     href: "/design/book-states",
     status: "draft",
-    note: "Ruth unread, in progress, stamped, and with the Scholar seal in bronze, silver and gold. The stamp is every chapter read and the reflection, in either mode; the book test adds the seal",
+    note: "Ruth unread, in progress, stamped, and with the Scholar seal in bronze, silver and gold. The stamp is every chapter read; a reflection of 20 words, or 75 across the book's, adds Explorer plus; the book test adds the seal",
     made: "2026-12-12",
   },
   {

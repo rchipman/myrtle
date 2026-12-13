@@ -5,7 +5,8 @@ import { BookOpenCheck, Check, Headphones } from "lucide-react";
 import { BookAward, type SealTier } from "@/components/myrtle/book-stamp";
 import { Button } from "@/components/myrtle/button";
 import { Flower } from "@/components/myrtle/brand";
-import { Reflection } from "@/components/path/session-parts";
+import { GuidedReflection } from "@/components/bible/guided-reflection";
+import type { GuidedSet } from "@/lib/content/reflection-sets";
 import { useProgress } from "@/lib/progress/hooks";
 import {
   arcReflectionKey,
@@ -14,6 +15,7 @@ import {
   chapterWays,
   chaptersRead,
   reflectedSessions,
+  wroteUnder,
 } from "@/lib/progress/rules";
 import {
   bookTestStanding,
@@ -35,6 +37,10 @@ export type ArcMark = {
   to: number;
   title: string;
   reflect: string;
+  /** Its guided questions, where written (content/reflections). */
+  guided?: GuidedSet;
+  /** False for an arc with questions but no bookmark: no stamp on its card. */
+  award?: boolean;
 };
 
 export type ChapterDoneProps = {
@@ -44,7 +50,7 @@ export type ChapterDoneProps = {
   chapter: number;
   chapters: number;
   /** The book's bookmark: its title and closing question. */
-  mark?: { title: string; reflect: string; art?: Art };
+  mark?: { title: string; reflect: string; art?: Art; guided?: GuidedSet };
   /** Bookmarks for the book's arcs, in order, where it is long enough to have them. */
   arcs?: ArcMark[];
   /**
@@ -102,7 +108,7 @@ export function ChapterDone({
   // An arc's card waits at its last chapter, and anywhere in the arc until its
   // reflection is written, so finishing out of order still finds it.
   const showArc =
-    arc && arcDone && (p.chapter === arc.to || !notes.has(arcKey));
+    arc && arcDone && (p.chapter === arc.to || !wroteUnder(notes, arcKey));
 
   return (
     <section aria-label={`Reading ${p.name}`} className="mt-14">
@@ -195,8 +201,10 @@ export function ChapterDone({
           book={`${p.name} ${arc.from}`}
           label={`${arc.from}–${arc.to}`}
           earned
+          stamp={arc.award !== false}
           session={arcKey}
           reflect={arc.reflect}
+          guided={arc.guided}
           done={`You've read ${p.name} ${arc.from}–${arc.to}.`}
           todo={null}
           hint="Reflect if you like. It's optional."
@@ -218,6 +226,7 @@ export function ChapterDone({
           earned={!!standing.tier}
           session={bookKey}
           reflect={p.mark.reflect}
+          guided={p.mark.guided}
           done={
             <>
               You&apos;ve finished {p.name}.{" "}
@@ -243,6 +252,7 @@ export function ChapterDone({
           earned
           session={bookKey}
           reflect={p.mark.reflect}
+          guided={p.mark.guided}
           done={`You've finished ${p.name}.`}
           todo={null}
           hint={
@@ -269,6 +279,9 @@ function MarkCard(c: {
   earned: boolean;
   session: string;
   reflect: string;
+  guided?: GuidedSet;
+  /** False: no stamp (an arc with questions but no bookmark). */
+  stamp?: boolean;
   done: ReactNode;
   todo: ReactNode;
   /** Above the reflection: that it is optional, and what it adds. */
@@ -276,15 +289,17 @@ function MarkCard(c: {
 }) {
   return (
     <div className={cn(CARD, "mt-4 flex gap-4 sm:gap-5")}>
-      <BookAward
-        book={c.book}
-        label={c.label}
-        earned={c.earned}
-        tier={c.tier}
-        tested={c.tested}
-        size={88}
-        className="shrink-0"
-      />
+      {c.stamp !== false && (
+        <BookAward
+          book={c.book}
+          label={c.label}
+          earned={c.earned}
+          tier={c.tier}
+          tested={c.tested}
+          size={88}
+          className="shrink-0"
+        />
+      )}
       <div className="min-w-0 flex-1">
         <p className="type-kicker text-ink">{c.overline}</p>
         <h2 className="mt-1 font-reading text-xl leading-tight">{c.title}</h2>
@@ -305,7 +320,11 @@ function MarkCard(c: {
           {c.hint && (
             <p className="mb-3 font-ui text-sm text-ink-muted">{c.hint}</p>
           )}
-          <Reflection session={c.session} prompt={c.reflect} />
+          <GuidedReflection
+            session={c.session}
+            prompt={c.reflect}
+            set={c.guided}
+          />
         </div>
       </div>
     </div>

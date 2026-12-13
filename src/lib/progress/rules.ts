@@ -393,6 +393,28 @@ export const bookReflectionKey = (book: string) => `book-${book}`;
 /** The key an arc's reflection is saved under: "book-genesis-12" for Genesis 12–25. */
 export const arcReflectionKey = (book: string, from: number) =>
   `book-${book}-${from}`;
+/** A guided question's key under a book's or arc's: "book-ruth-2-q3". Its
+ * "Any other thoughts?" box is the plain key itself, shared with the open page. */
+export const guidedKey = (key: string, n: number) => `${key}-q${n}`;
+/** The book, arc and question a reflection key names. */
+export function parseReflectionKey(session: string) {
+  const m = /^book-(.+?)(?:-(\d+))?(?:-q(\d+))?$/.exec(session);
+  if (!m) return null;
+  return {
+    book: m[1],
+    from: m[2] ? Number(m[2]) : undefined,
+    q: m[3] ? Number(m[3]) : undefined,
+  };
+}
+/** True when a key, or any guided question under it, has a note. */
+export const wroteUnder = (notes: Set<string>, key: string) =>
+  notes.has(key) || [...notes].some((s) => s.startsWith(`${key}-q`));
+/** Each key's latest note (reflections are kept in time order). */
+export function latestReflections(state: ProgressState) {
+  const out = new Map<string, ProgressState["reflections"][number]>();
+  for (const r of state.reflections) out.set(r.session, r);
+  return out;
+}
 
 /**
  * Explorer plus (Rob, 2026-12-13): one answer on the book of REFLECT_WORDS
@@ -414,13 +436,14 @@ const words = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
 export function booksReflectedOn(state: ProgressState): Set<string> {
   const out = new Set<string>();
   const total = new Map<string, number>();
-  for (const r of state.reflections) {
-    const m = /^book-(.+?)(?:-\d+)?$/.exec(r.session);
-    if (!m) continue;
+  // Each question's latest answer: answering again later does not count twice.
+  for (const r of latestReflections(state).values()) {
+    const book = parseReflectionKey(r.session)?.book;
+    if (!book) continue;
     const n = words(r.text);
-    const sum = (total.get(m[1]) ?? 0) + n;
-    total.set(m[1], sum);
-    if (n >= REFLECT_WORDS || sum >= REFLECT_WORDS_ALL) out.add(m[1]);
+    const sum = (total.get(book) ?? 0) + n;
+    total.set(book, sum);
+    if (n >= REFLECT_WORDS || sum >= REFLECT_WORDS_ALL) out.add(book);
   }
   return out;
 }

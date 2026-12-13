@@ -160,12 +160,14 @@ export function saveReflection(
   session: string,
   text: string,
   at: number = Date.now(),
+  prompt?: string,
 ) {
   const record: ReflectionRecord = {
     session,
     text: text.slice(0, 2000),
     at,
     day: localDay(at),
+    ...(prompt ? { prompt: prompt.slice(0, 500) } : {}),
   };
   update((p) => normalize({ ...p, reflections: [...p.reflections, record] }));
 }
