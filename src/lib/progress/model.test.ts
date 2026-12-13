@@ -56,6 +56,7 @@ const GOOD: ProgressState = {
   chapters: [CHAPTER],
   marks: [],
   takes: [],
+  uses: [],
   lastViewed: {
     kind: "idea",
     id: "ruth/loyal",

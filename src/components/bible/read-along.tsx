@@ -44,6 +44,7 @@ import { Portrait } from "@/components/myrtle/portrait";
 import { SheetClose } from "@/components/myrtle/then-now-chip";
 import { cn } from "@/lib/cn";
 import type { ChapterAudio } from "@/lib/content/chapter-audio";
+import { useTimeSpent } from "@/lib/progress/hooks";
 import type { Speaker } from "@/lib/content/bible-chapter";
 import type { VerseSpeech } from "@/lib/speech-tags";
 import { startedListening } from "@/lib/listen-tour";
@@ -272,6 +273,7 @@ export function ReadAlong({
   /** Started by the chapter before: the bar grows out of its ring. */
   const [grow, setGrow] = useState(false);
   const [playing, setPlaying] = useState(false);
+  useTimeSpent("listen", playing);
   const [failed, setFailed] = useState(false);
   const [now, setNow] = useState(0);
   const [speed, setSpeed] = useState(0);

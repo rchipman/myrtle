@@ -21,6 +21,7 @@ import { SheetCallout, SheetStats } from "@/components/myrtle/sheet-extras";
 import { OutsidePicture } from "@/components/myrtle/outside-picture";
 import { citedIds, numberNotes } from "@/lib/content/footnotes";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
+import { CountOpen } from "@/components/progress/count-open";
 import { getPortrait } from "@/lib/art";
 import { atlasPowers } from "@/lib/atlas";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
@@ -508,6 +509,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
 
   return (
     <div className="pb-16">
+      <CountOpen kind="glossary" id={glossaryKey(e.kind, e.id)} />
       <Breadcrumb
         items={[
           { label: "Glossary", href: `/glossary#${glossaryKey(e.kind, e.id)}` },

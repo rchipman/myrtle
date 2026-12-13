@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { autoplayOn } from "@/lib/chapter-finish";
+import { useTimeSpent } from "@/lib/progress/hooks";
 import { hardNotesOn } from "@/lib/prefs";
 import {
   DARK_UNTIL,
@@ -81,6 +82,7 @@ export function MiniReader() {
   const part = useRef(0);
   const [chapter, setChapter] = useState<MiniChapter>();
   const [playing, setPlaying] = useState(false);
+  useTimeSpent("listen", playing);
   const [now, setNow] = useState(0);
   const [open, setOpen] = useState(false);
   const [text, setText] = useState<Record<string, string>>();

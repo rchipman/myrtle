@@ -254,8 +254,8 @@ export function UsageAwards({
 }
 
 /**
- * Each kind's count from the reader's progress. Listening, watching, the
- * glossary and the Atlas are not counted yet, so they are left out.
+ * Each kind's count from the reader's progress. Listening and watching count
+ * whole hours; the glossary and the Atlas count each entry or place once.
  */
 export function usageCounts(
   progress: ProgressState,
@@ -269,8 +269,22 @@ export function usageCounts(
     notes: marks.note,
     highlights: marks.highlight,
     saved: marks.saved,
+    listen: hours(progress, "listen"),
+    watch: hours(progress, "watch"),
+    glossary: opened(progress, "glossary"),
+    atlas: opened(progress, "atlas"),
   };
 }
+
+const hours = (p: ProgressState, kind: "listen" | "watch") =>
+  Math.floor(
+    p.uses.reduce(
+      (n, u) => n + (u.kind === kind && "secs" in u ? u.secs : 0),
+      0,
+    ) / 3600,
+  );
+const opened = (p: ProgressState, kind: "glossary" | "atlas") =>
+  p.uses.filter((u) => u.kind === kind).length;
 
 /** How many of the usage awards' steps the counts reach. */
 export const usageEarned = (counts: Partial<Record<UsageKind, number>>) =>

@@ -18,7 +18,13 @@ import { localDay, type Day } from "./dates";
 import type { ProgressState } from "./model";
 import { journeySummary } from "./milestones";
 import { READ_CREDIT_SECONDS, type Catalog } from "./rules";
-import { getProgress, recordIdeaRead, subscribeProgress } from "./store";
+import {
+  addUseTime,
+  getProgress,
+  recordIdeaRead,
+  subscribeProgress,
+} from "./store";
+import type { TimeUse } from "./model";
 
 /** The reader's progress, or null before hydration. */
 export function useProgress(): ProgressState | null {
@@ -211,4 +217,26 @@ export function useReadCredit(
   }, [creditedToday, inView, idea, book, session, hydrated]);
 
   return creditedToday;
+}
+
+/**
+ * Counts the time something runs (a reading heard, Watch mode on) toward the
+ * usage awards: a slice every half minute, and what's left when it stops.
+ */
+export function useTimeSpent(kind: TimeUse, running: boolean) {
+  useEffect(() => {
+    if (!running) return;
+    let since = Date.now();
+    const tick = () => {
+      const now = Date.now();
+      // a sleeping laptop isn't listening: at most a slice and a bit
+      addUseTime(kind, Math.min(45, (now - since) / 1000), now);
+      since = now;
+    };
+    const t = setInterval(tick, 30_000);
+    return () => {
+      clearInterval(t);
+      tick();
+    };
+  }, [kind, running]);
 }

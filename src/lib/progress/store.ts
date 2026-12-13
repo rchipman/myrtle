@@ -29,7 +29,9 @@ import {
   type ReadRecord,
   type ReaderMode,
   type ReflectionRecord,
+  type OpenUse,
   type TakeRecord,
+  type TimeUse,
   type ViewRecord,
 } from "./model";
 import { chapterOpenedKey, dueReviewsFor, type ReviewCard } from "./rules";
@@ -197,6 +199,45 @@ export function markChapter(
 export function takeCard(idea: string, at: number = Date.now()) {
   const record: TakeRecord = { idea, at, day: localDay(at) };
   update((p) => normalize({ ...p, takes: [...p.takes, record] }));
+}
+
+/**
+ * Adds time spent listening or in Watch mode to the day's total (the usage
+ * awards). Called in small slices while it runs (`useTimeSpent`).
+ */
+export function addUseTime(
+  kind: TimeUse,
+  secs: number,
+  at: number = Date.now(),
+) {
+  const whole = Math.round(secs);
+  if (whole <= 0) return;
+  const day = localDay(at);
+  update((p) => {
+    const prev = p.uses.find((u) => u.kind === kind && u.day === day);
+    const had = prev && "secs" in prev ? prev.secs : 0;
+    const rest = p.uses.filter((u) => u !== prev);
+    return {
+      ...p,
+      uses: [...rest, { kind, secs: Math.min(86_400, had + whole), at, day }],
+    };
+  });
+}
+
+/** Notes the first opening of a glossary entry or an Atlas place. */
+export function recordOpen(
+  kind: OpenUse,
+  key: string,
+  at: number = Date.now(),
+) {
+  if (!/^[a-z0-9][a-z0-9-]{0,80}$/.test(key)) return;
+  const s = getProgress();
+  if (s.uses.some((u) => u.kind === kind && "key" in u && u.key === key))
+    return;
+  update((p) => ({
+    ...p,
+    uses: [...p.uses, { kind, key, at, day: localDay(at) }],
+  }));
 }
 
 /** Explorer or Scholar, from now on (switching changes no records). */

@@ -95,6 +95,8 @@ import {
   type MiniScene,
 } from "@/lib/mini-reader";
 import { ERA_YEARS, ERAS, type EraId } from "@/lib/story";
+import { useTimeSpent } from "@/lib/progress/hooks";
+import { recordOpen } from "@/lib/progress/store";
 import {
   BORDER_YEARS,
   EVENT_BORDERS_URL,
@@ -358,6 +360,7 @@ export function AtlasMap({
     /** `maxZoom`: no closer than this (following a reading, the region stays in view). */
     (id: string | null, maxZoom = 15) => {
       setFocus(id);
+      if (id) recordOpen("atlas", id);
       if (id && !wide()) setListOpen(false);
       cover.current.detail = Boolean(id) || cover.current.detail;
       setPowerName(null);
@@ -482,6 +485,7 @@ export function AtlasMap({
   // Only while the reading plays: a pause brings everything back.
   const [cinema, setCinema] = useState(false);
   const watching = cinema && scene.on;
+  useTimeSpent("watch", watching);
   useEffect(() => {
     if (!watching) return;
     const html = document.documentElement;

@@ -873,7 +873,7 @@ export const DESIGN_MOCKS: {
     title: "My Journey, rethought",
     href: "/design/journey-rethink",
     status: "approved",
-    note: "Road page cut, levels kept: pick a portrait, two or three new ones a level, named people from level 10, never Jesus or God. The row turns over to sets: cards to decks, chapters to books, stamps to passports, each a fan with the latest on top and one progress bar; a leather cover for every book, its words and framing by kind of book; awards for using Myrtle: days in a row, listening, watching, questions answered, reflections, notes, highlights, saved verses, words looked up, places visited",
+    note: "Road page cut, levels kept: pick a portrait, two or three new ones a level, named people from level 10, never Jesus or God. The row turns over to sets: cards to decks, chapters to books, stamps to passports, each a fan with the latest on top and one progress bar; a leather cover for every book, its words and framing by kind of book; awards for using Myrtle: days in a row, listening, watching, questions answered, reflections, notes, highlights, saved verses, words looked up, places visited. All ten are counted since 2026-12-13: listening and Watch mode by the hour, each glossary entry and Atlas place once",
     made: "2026-12-12",
   },
   {

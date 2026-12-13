@@ -165,6 +165,33 @@ export type MarkRecord = z.infer<typeof MarkRecord>;
 export const TakeRecord = z.object({ idea: Slug, at: At, day: Day });
 export type TakeRecord = z.infer<typeof TakeRecord>;
 
+/**
+ * Using Myrtle, for its usage awards (Rob, 2026-12-12): time spent hearing a
+ * reading or in the Atlas's Watch mode, kept as seconds a day; and the first
+ * opening of each glossary entry and each Atlas place. Two copies of the same
+ * day keep the longer time, so a merge never counts a day twice.
+ */
+export const TIME_USES = ["listen", "watch"] as const;
+export const OPEN_USES = ["glossary", "atlas"] as const;
+export type TimeUse = (typeof TIME_USES)[number];
+export type OpenUse = (typeof OPEN_USES)[number];
+export const UseRecord = z.union([
+  z.object({
+    kind: z.enum(TIME_USES),
+    secs: z.number().int().min(0).max(86_400),
+    at: At,
+    day: Day,
+  }),
+  z.object({
+    kind: z.enum(OPEN_USES),
+    /** The glossary key ("person-abraham") or the place's id. */
+    key: z.string().regex(/^[a-z0-9][a-z0-9-]{0,80}$/),
+    at: At,
+    day: Day,
+  }),
+]);
+export type UseRecord = z.infer<typeof UseRecord>;
+
 export const ProgressState = z.object({
   v: z.literal(PROGRESS_VERSION),
   reads: z.array(ReadRecord),
@@ -179,6 +206,8 @@ export const ProgressState = z.object({
   marks: z.array(MarkRecord).default([]),
   /** Added with Explorer cards; optional so earlier files still read. */
   takes: z.array(TakeRecord).default([]),
+  /** Added with the usage awards; optional so earlier files still read. */
+  uses: z.array(UseRecord).default([]),
   lastViewed: ViewRecord.nullable(),
   /** Added with Explorer and Scholar; optional so earlier files still read. */
   mode: ModeRecord.nullable().default(null),
@@ -228,6 +257,7 @@ export const EMPTY_PROGRESS: ProgressState = Object.freeze({
   chapters: [],
   marks: [],
   takes: [],
+  uses: [],
   lastViewed: null,
   mode: null,
   seen: {},
@@ -275,6 +305,7 @@ export function parseStored(raw: string | null | undefined): {
       chapters: keepValid(ChapterRecord, v.chapters),
       marks: keepValid(MarkRecord, v.marks),
       takes: keepValid(TakeRecord, v.takes),
+      uses: keepValid(UseRecord, v.uses),
       lastViewed: lastViewed.success ? lastViewed.data : null,
       mode: mode.success ? mode.data : null,
       seen: seen.success ? seen.data : {},
@@ -347,6 +378,19 @@ export function normalize(s: ProgressState): ProgressState {
     const prev = takes.get(t.idea);
     if (!prev || t.at < prev.at) takes.set(t.idea, t);
   }
+  // A day's time: the longest copy. An opening: the first.
+  const uses = new Map<string, UseRecord>();
+  for (const u of s.uses ?? []) {
+    const key = "secs" in u ? `${u.kind}|${u.day}` : `${u.kind}|${u.key}`;
+    const prev = uses.get(key);
+    if (
+      !prev ||
+      ("secs" in u && "secs" in prev
+        ? u.secs > prev.secs || (u.secs === prev.secs && u.at < prev.at)
+        : u.at < prev.at)
+    )
+      uses.set(key, u);
+  }
   const byTime = <T extends { at: number }>(a: T, b: T) => a.at - b.at;
   return {
     v: PROGRESS_VERSION,
@@ -357,6 +401,7 @@ export function normalize(s: ProgressState): ProgressState {
     chapters: [...chapters.values()].sort(byTime),
     marks: [...marks.values()].sort(byTime),
     takes: [...takes.values()].sort(byTime),
+    uses: [...uses.values()].sort(byTime),
     lastViewed: s.lastViewed,
     mode: s.mode ?? null,
     seen: s.seen,
@@ -389,6 +434,7 @@ export function mergeProgress(
     chapters: [...a.chapters, ...b.chapters],
     marks: [...a.marks, ...b.marks],
     takes: [...a.takes, ...b.takes],
+    uses: [...(a.uses ?? []), ...(b.uses ?? [])],
     lastViewed,
     mode,
     seen,
@@ -455,7 +501,8 @@ export function parseImportFile(text: string): ImportResult {
     (Array.isArray(p.milestones) && p.milestones.length > MAX_RECORDS) ||
     (Array.isArray(p.reflections) && p.reflections.length > MAX_RECORDS) ||
     (Array.isArray(p.chapters) && p.chapters.length > MAX_RECORDS) ||
-    (Array.isArray(p.marks) && p.marks.length > MAX_RECORDS)
+    (Array.isArray(p.marks) && p.marks.length > MAX_RECORDS) ||
+    (Array.isArray(p.uses) && p.uses.length > MAX_RECORDS)
   )
     return { ok: false, error: "This file has too many records." };
   const r = ProgressState.safeParse(p);
