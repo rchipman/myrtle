@@ -26,6 +26,7 @@ import {
 } from "@/lib/content/site-content";
 import { echoNotes } from "@/lib/content/echo-notes";
 import { SwapBook, type SwapPick } from "@/components/bible/swap-book";
+import { ChapterJumps } from "@/components/bible/chapter-jumps";
 import { prerenderFew } from "@/lib/prerender";
 import { KICKER, PANEL_RAISED } from "@/lib/ui";
 
@@ -213,7 +214,9 @@ function BookSide({
               </span>
             </div>
           )}
-          <div className="relative z-10 shrink-0">{swap}</div>
+          <div className="relative z-10 mr-1 mb-1 shrink-0 sm:mr-(--space-2) sm:mb-(--space-2)">
+            {swap}
+          </div>
         </div>
       </div>
       {/* the book's leather cover from My Journey, standing askew on its picture */}
@@ -379,23 +382,10 @@ export default async function EchoesPage({
             {other.name}.
           </p>
           {chapters.length > 1 && (
-            <nav
-              aria-label={`${book.title} chapters`}
-              className="flex flex-wrap items-center gap-x-(--space-2) gap-y-1"
-            >
-              <span className="mr-1 type-ui-caption text-ink-muted">
-                Jump to chapter
-              </span>
-              {chapters.map((c) => (
-                <a
-                  key={c}
-                  href={`#ch-${c}`}
-                  className="grid h-7 min-w-7 place-items-center rounded-full border border-rule bg-surface-raised px-1.5 font-sans text-xs text-ink tabular-nums hover:border-gilt focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-                >
-                  {c}
-                </a>
-              ))}
-            </nav>
+            <ChapterJumps
+              label={`${book.title} chapters`}
+              chapters={chapters}
+            />
           )}
         </div>
         <p className="mt-(--space-2) max-w-prose type-ui-caption text-ink-muted">
@@ -434,7 +424,7 @@ export default async function EchoesPage({
                     </Link>
                     <Verses verses={[r.from]} />
                   </div>
-                  <div className="space-y-(--space-4) max-md:border-t max-md:border-rule max-md:pt-(--space-4) md:border-l md:border-rule md:pl-(--space-6)">
+                  <div className="space-y-(--space-4) max-md:border-t max-md:border-rule max-md:pt-(--space-4) md:relative md:before:absolute md:before:inset-y-0 md:before:left-[calc(var(--space-6)/-2)] md:before:w-px md:before:bg-rule">
                     {r.links.map((l) => (
                       <Passage
                         key={l.label}
