@@ -1376,6 +1376,12 @@ export const RECENT: readonly {
 }[] = [
   {
     date: "2026-12-13",
+    title: "Reflections rewritten as invitations",
+    summary:
+      "After Rob's first read, every Genesis and Ruth question now names one thing from the passage and turns to the reader's life or the world now, with no right answers. Hard passages turn to God or the world, not the reader's own life. Draft, for Rob's second read.",
+  },
+  {
+    date: "2026-12-13",
     title: "Glossary whole: the last 38 entries have a sourced claim",
     summary:
       "The 38 entries left were the Elsewhere civilisations, from the Aztecs to the Zapotecs. Each already had a summary and a sourced sheet, so each now carries one claim taken from its own sheet with its source, chosen so its dates agree with the summary on the same page. Every tagged person, place and word is now whole. On dev; goes live with the next release.",

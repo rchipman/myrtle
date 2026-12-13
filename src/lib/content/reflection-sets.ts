@@ -12,7 +12,7 @@ import { parseRef } from "@/lib/bible/reference";
 import { getContent } from "./site-content";
 
 const Question = z.object({
-  step: z.enum(["notice", "wonder", "weigh", "life"]),
+  step: z.enum(["god", "people", "world", "me", "life"]),
   text: z.string().min(1),
   ref: z.string().optional(),
   from: z.string().optional(),

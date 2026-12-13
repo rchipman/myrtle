@@ -17,19 +17,33 @@ Draft plan, 2026-12-13. MVP row 18. Rob's calls are marked (Rob).
   again; the new answer sits above the earlier ones, which are kept (Rob).
 - **No right answers, no scoring.**
 
-## How a set climbs
+## How a question works (Rob, 2026-12-13)
 
-1. **Notice:** what the verses say. Concrete, answerable from the text.
-2. **Wonder:** why they say it this way: a detail, a choice of words, a silence.
-3. **Weigh:** what it means. Where readers disagree, say so in a plain clause and
-   leave the reader to decide (debated-passages rule).
-4. **Life (always last, Rob):** asks the reader to reflect on their own life in
-   the light of what they have just read. Personal and spiritual, never a test.
+Every question is a bridge, not a test (Rob: "clearly no right answers but
+instead an invitation to think and reflect on what they read and how they can
+apply or how it relates to their life or the world now"). The pattern follows
+Discovery Bible Study (God, people, obey) and SOAP (observation, application):
 
-An arc set has 5: Notice, Wonder, Weigh, plus one more of whichever step the
-arc gives most to, then Life. A book set has 8 and looks back over the whole
-book: how it begins and ends, what changes, its big idea, where it sits in the
-whole story, then Life.
+1. **Anchor:** one true thing from the passage, said plainly, so the question
+   reinforces what was just read. Never a quiz.
+2. **Turn:** where that shows up now, in the reader's life or in the world.
+
+Each question carries one lens as its `step`:
+
+- `god`: what this shows about God, and where the reader has met (or missed) that.
+- `people`: what this shows about people, and where the reader sees it in themselves or others.
+- `world`: where this still happens today. A reader unsure about faith can always answer these.
+- `me`: one personal, concrete turn.
+- `life`: the closing question; the existing bookmark or award `reflect` text where there is one.
+
+An arc set mixes the lenses and ends on `life`; a book set has 8 and looks
+back over the whole book. One question per set may stay curious about a
+detail (a word, a silence), but it still turns to now.
+
+- **Hard passages** turn to God or the world, never "where is this in your
+  life". Name the difficulty honestly (Gen 22: moving and troubling) and invite
+  the reader's own response.
+- **Scholarly debates** stay on the book page as claims, not in reflections.
 
 ## Existing prompts fold in
 
@@ -68,10 +82,10 @@ whole story, then Life.
   "range": "Gen 12:1-25:18",
   "status": "draft",
   "questions": [
-    { "step": "notice", "text": "…", "ref": "Gen 12:1-3" },
-    { "step": "wonder", "text": "…" },
-    { "step": "weigh", "text": "…" },
-    { "step": "weigh", "text": "…" },
+    { "step": "me", "text": "…", "ref": "Gen 12:1-4" },
+    { "step": "god", "text": "…" },
+    { "step": "people", "text": "…" },
+    { "step": "world", "text": "…" },
     { "step": "life", "text": "…", "from": "genesis-12-25" }
   ]
 }
@@ -88,13 +102,13 @@ whole story, then Life.
 - Opus writes, a book at a time in quiz order, all marked draft.
 - Plain words, short sentences, one question each, no leading answer inside.
 - Hard-passages rule: name it once in plain words, no graphic detail.
-- Debated-passages rule: say what scholars debate in a plain clause.
 - Never preachy, never assume the reader's faith: a seeker and a pastor should
   both find the Life question honest.
 
 ## Build steps
 
 1. Format, plus Genesis and Ruth as samples (one long book, one short). Rob reads them.
+   2026-12-13: rewritten as anchor-and-turn after Rob's first read.
 2. Done 2026-12-13: the reflection card at arc end and book end (guided/open
    switch, optional boxes, the extra open box), saving to the Journal with
    dates. `src/components/bible/guided-reflection.tsx`, sets read by
