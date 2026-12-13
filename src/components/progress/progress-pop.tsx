@@ -12,6 +12,7 @@ import {
 import { createPortal } from "react-dom";
 import { Jump, Meter } from "@/components/myrtle/book-progress";
 import { cn } from "@/lib/cn";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 /** What one thing on the row shows when pressed: how far, and where to pick up. */
 export type PopInfo = {
@@ -210,7 +211,7 @@ export function Popover({
       role="dialog"
       aria-label={label}
       className={cn(
-        "fixed z-50 rounded-lg border border-rule bg-surface-raised font-ui text-sm text-ink shadow-raised",
+        cn(PANEL_FLOATING, "fixed z-50 font-ui text-sm text-ink"),
         className,
       )}
       style={

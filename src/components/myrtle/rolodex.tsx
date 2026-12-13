@@ -13,6 +13,7 @@ import {
   type ReactNode,
 } from "react";
 import { cn } from "@/lib/cn";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 /** One book or era on the line. */
 export type RoloItem = {
@@ -373,7 +374,10 @@ export function Rolodex({
             ref={panel}
             role="dialog"
             aria-label={`Every ${word}`}
-            className="rolo-open fixed z-50 overflow-y-auto overscroll-contain rounded-md border border-rule bg-surface-raised p-4 text-left shadow-raised"
+            className={cn(
+              PANEL_FLOATING,
+              "rolo-open fixed z-50 overflow-y-auto overscroll-contain p-4 text-left",
+            )}
             style={place}
           >
             <div className="mb-2 flex items-center justify-between">

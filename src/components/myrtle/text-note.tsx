@@ -3,6 +3,8 @@
 import type { CSSProperties } from "react";
 import { Lightbulb } from "lucide-react";
 import { ChipHoverCard } from "./chip-hover-card";
+import { PANEL_FLOATING } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 function NoteBody({ text }: { text: string }) {
   return (
@@ -59,7 +61,10 @@ export function TextNoteMark({
             top: "anchor(bottom)",
           } as CSSProperties
         }
-        className="inset-auto mt-1 w-72 max-w-[calc(100vw-1rem)] -translate-x-1/2 rounded-xl border border-rule bg-surface-raised p-3 text-left shadow-raised"
+        className={cn(
+          PANEL_FLOATING,
+          "inset-auto mt-1 w-72 max-w-[calc(100vw-1rem)] -translate-x-1/2 p-3 text-left",
+        )}
       >
         <NoteBody text={text} />
       </span>

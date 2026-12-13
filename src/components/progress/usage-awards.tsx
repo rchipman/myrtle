@@ -24,6 +24,7 @@ import { AwardBadge, type BadgeTier } from "@/components/progress/award-badge";
 import { cn } from "@/lib/cn";
 import type { ProgressState } from "@/lib/progress/model";
 import { markCounts } from "@/lib/progress/rules";
+import { PANEL_RAISED } from "@/lib/ui";
 
 export type UsageKind =
   | "streak"
@@ -195,7 +196,7 @@ export function UsageAwards({
   const total = USAGE_AWARDS.length * 4;
   const got = usageEarned(counts);
   return (
-    <div className="rounded-lg border border-rule bg-surface-raised px-5 py-5 shadow-raised sm:px-6">
+    <div className={cn(PANEL_RAISED, "px-5 py-5 sm:px-6")}>
       <p className="text-right font-ui text-sm text-ink-muted">
         {got} of {total} earned
       </p>

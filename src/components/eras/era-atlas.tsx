@@ -16,6 +16,8 @@ import {
 } from "@/components/atlas/map-style";
 import { bordersUrl } from "@/lib/borders";
 import type { EraId } from "@/lib/story";
+import { PANEL_RAISED } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 export type EraAtlasPlace = {
   name: string;
@@ -211,7 +213,7 @@ export function EraAtlas({
   }, [era]);
 
   return (
-    <div className="overflow-hidden rounded-lg border border-rule bg-surface-raised shadow-raised">
+    <div className={cn(PANEL_RAISED, "overflow-hidden")}>
       <div className="relative aspect-[4/3] bg-map-land sm:aspect-[16/9]">
         <div className="absolute inset-0">
           <div ref={box} className="size-full" />

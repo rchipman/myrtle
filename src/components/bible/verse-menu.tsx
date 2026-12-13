@@ -25,6 +25,7 @@ import { newMarkId, removeMark, saveMark } from "@/lib/progress/store";
 import { sendNowVerse } from "@/lib/now-verse";
 import { readTranslation } from "@/lib/translation";
 import { buttonClass } from "@/components/myrtle/button";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 const VERSE_ID = /^(bsb|kjv)-v(\d+)$/;
 /** What inside a verse has a click of its own. */
@@ -332,7 +333,12 @@ export function VerseMenu({
         reading ? "bottom-36" : "bottom-20",
       )}
     >
-      <div className="w-full max-w-sm rounded-2xl border border-rule bg-surface-raised/95 p-3 font-ui shadow-raised backdrop-blur-sm">
+      <div
+        className={cn(
+          PANEL_FLOATING,
+          "w-full max-w-sm bg-surface-raised/95 p-3 font-ui backdrop-blur-sm",
+        )}
+      >
         <div className="flex items-center gap-2">
           <p className="flex-1 type-ui-label font-semibold text-ink">{ref}</p>
           <button

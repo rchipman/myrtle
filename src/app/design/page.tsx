@@ -24,6 +24,8 @@ import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { ReadingSettingsControls } from "@/components/myrtle/reading-settings";
 import { Button } from "@/components/myrtle/button";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
+import { cn } from "@/lib/cn";
+import { PANEL_FLOATING, PANEL_INSET, PANEL_RAISED } from "@/lib/ui";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
@@ -177,6 +179,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Progress bars",
     "one recipe",
     "Ten hand-made bars moved onto ProgressBar: one track, two heights, ink or gilt.",
+  ],
+  [
+    "panels",
+    "Panels",
+    "one recipe",
+    "Raised, inset, floating: 61 hand-built boxes in five radii moved onto three tones.",
   ],
   [
     "aa",
@@ -536,6 +544,30 @@ export default function DesignPage() {
                     min={2}
                   />
                 </div>
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="panels"
+            title="Panels"
+            note="One box in three tones (lib/ui.ts); padding is the caller's. Raised: a thing on the page, such as a card, a quiz, a disclosure or a map frame (CARD is raised with space-5 padding). Inset: a quiet box inside a page or card, such as the hard-chapter note or the path bridge. Floating: anything over the page, such as popovers, hover cards, the Atlas docks and the welcome. Over a map a floating panel may go glassy (bg /95 and a blur)."
+            height={260}
+          >
+            <Both>
+              <div className="flex flex-wrap items-start gap-4 font-ui text-sm">
+                {(
+                  [
+                    ["Raised", PANEL_RAISED, "A card, a quiz, a disclosure."],
+                    ["Inset", PANEL_INSET, "A note inside the flow."],
+                    ["Floating", PANEL_FLOATING, "A popover or hover card."],
+                  ] as const
+                ).map(([name, cls, says]) => (
+                  <div key={name} className={cn(cls, "w-52 p-4")}>
+                    <p className="type-kicker text-ink">{name}</p>
+                    <p className="mt-1 text-ink-muted">{says}</p>
+                  </div>
+                ))}
               </div>
             </Both>
           </Section>

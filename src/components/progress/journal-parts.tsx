@@ -11,6 +11,8 @@ import { BOOKS, bookSlug } from "@/lib/bible/books";
 import type { ProgressState } from "@/lib/progress/model";
 import type { PathInfo } from "@/lib/progress/path";
 import type { JourneyData } from "@/lib/progress/hooks";
+import { PANEL_RAISED } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 const BOOK_BY_SLUG = new Map(BOOKS.map((b) => [bookSlug(b), b]));
 
@@ -66,10 +68,7 @@ export function JournalReflections({
       {list.map((r) => {
         const place = reflectionPlace(r.session, sessions);
         return (
-          <li
-            key={r.session}
-            className="rounded-lg border border-rule bg-surface-raised px-5 py-4"
-          >
+          <li key={r.session} className={cn(PANEL_RAISED, "px-5 py-4")}>
             <p className="flex flex-wrap items-baseline justify-between gap-x-3 font-ui text-sm">
               {place.href ? (
                 <Link
@@ -189,7 +188,7 @@ export function JournalQuestions({
         {answered.toLocaleString()} {answered === 1 ? "question" : "questions"}{" "}
         answered, {right.toLocaleString()} right.
       </p>
-      <ul className="mt-4 divide-y divide-rule rounded-lg border border-rule bg-surface-raised">
+      <ul className={cn(PANEL_RAISED, "mt-4 divide-y divide-rule")}>
         {sittings.slice(0, shown).map((s) => (
           <li
             key={s.key}

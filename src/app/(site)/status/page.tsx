@@ -16,6 +16,8 @@ import {
   type ColumnId,
 } from "@/lib/content/mvp-status";
 import { ERAS } from "@/lib/story";
+import { PANEL_RAISED } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
   title: "MVP status",
@@ -248,10 +250,7 @@ export default async function Page({
               {goals.map((g, i) => {
                 const share = g.of ? Math.min(1, g.n / g.of) : undefined;
                 return (
-                  <li
-                    key={g.id}
-                    className="space-y-2 rounded-lg border border-rule bg-surface-raised p-4"
-                  >
+                  <li key={g.id} className={cn(PANEL_RAISED, "space-y-2 p-4")}>
                     <div className="flex items-baseline justify-between gap-3">
                       <h3 className="font-medium">
                         <span className="text-ink-muted">{i + 1}. </span>
@@ -383,10 +382,7 @@ export default async function Page({
             </h2>
             <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {atlas.layers.map((l) => (
-                <li
-                  key={l.id}
-                  className="space-y-2 rounded-lg border border-rule bg-surface-raised p-4"
-                >
+                <li key={l.id} className={cn(PANEL_RAISED, "space-y-2 p-4")}>
                   <div className="flex items-baseline justify-between gap-3">
                     <h3 className="font-medium">{l.title}</h3>
                     <span className="shrink-0 tabular-nums">

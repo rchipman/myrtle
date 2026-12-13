@@ -12,6 +12,7 @@ import { ChapterStart } from "./chapter-grid";
 import { cn } from "@/lib/cn";
 import { buttonClass } from "@/components/myrtle/button";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
+import { PANEL_RAISED } from "@/lib/ui";
 
 /**
  * The book test as the overview page's close (Rob, 2026-12-08: "the test
@@ -49,7 +50,10 @@ export function BookTestPanel({
       id={id}
       aria-labelledby="book-test-title"
       className={cn(
-        "relative isolate scroll-mt-28 overflow-hidden rounded-lg border border-rule bg-surface-raised px-(--space-5) py-(--space-6) text-ink shadow-raised md:px-(--space-7)",
+        cn(
+          PANEL_RAISED,
+          "relative isolate scroll-mt-28 overflow-hidden px-(--space-5) py-(--space-6) text-ink md:px-(--space-7)",
+        ),
         className,
       )}
     >

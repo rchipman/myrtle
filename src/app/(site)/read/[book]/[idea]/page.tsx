@@ -34,6 +34,8 @@ import { IdeaNeighbour } from "@/components/myrtle/idea-neighbour";
 import { bookArt } from "@/lib/book-art";
 import { bookSketchSrc } from "@/components/myrtle/era-sketch";
 import { prerenderFew } from "@/lib/prerender";
+import { PANEL_FLOATING } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 /** "In this idea", grouped as on the opened book's people-and-places page. */
 const GROUPS = [
@@ -268,7 +270,10 @@ export default async function Page({
           {/* the way in, floated right beside the summary (Rob, 2026-12-08) */}
           <aside
             aria-label="Start this idea"
-            className="overflow-hidden rounded-2xl border border-rule bg-surface-raised/90 shadow-raised backdrop-blur-[2px] max-lg:row-start-2 lg:sticky lg:top-24 lg:col-start-2 lg:row-span-2 lg:row-start-1"
+            className={cn(
+              PANEL_FLOATING,
+              "overflow-hidden bg-surface-raised/90 backdrop-blur-[2px] max-lg:row-start-2 lg:sticky lg:top-24 lg:col-start-2 lg:row-span-2 lg:row-start-1",
+            )}
           >
             {(slot || tile) && (
               <PagePicture

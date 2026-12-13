@@ -11,6 +11,8 @@ import { X } from "lucide-react";
 import { usePath, usePathProgress } from "./path-context";
 import { useReturn } from "@/lib/path-return";
 import { sessionForIdea } from "@/lib/progress/path";
+import { PANEL_INSET } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 const KEY = "myrtle-bridge-closed";
 const EVENT = "myrtle-bridge-change";
@@ -54,7 +56,10 @@ export function PathBridge({ idea }: { idea: string }) {
   return (
     <aside
       aria-label="The Path"
-      className="mt-(--space-5) flex max-w-3xl items-start gap-(--space-3) rounded-md border border-rule-strong bg-surface-sunken py-(--space-3) pr-(--space-2) pl-(--space-4)"
+      className={cn(
+        PANEL_INSET,
+        "mt-(--space-5) flex max-w-3xl items-start gap-(--space-3) py-(--space-3) pr-(--space-2) pl-(--space-4)",
+      )}
     >
       <p className="flex-1 py-1 type-ui-label leading-relaxed text-ink">
         This is part of Step {n} of {path.title}.{" "}

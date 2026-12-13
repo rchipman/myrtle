@@ -31,6 +31,7 @@ import {
   type AtlasPlaceLite,
 } from "./types";
 import { ERAS, type EraId } from "@/lib/story";
+import { PANEL_INSET } from "@/lib/ui";
 
 const RING: Record<LocationConfidence, string> = {
   certain: "border-solid",
@@ -589,7 +590,9 @@ export function PowerDetail({
       )}
       {part("How it ended", p.fall)}
       {p.story && (
-        <div className="mt-(--space-4) rounded-md border border-rule bg-surface-sunken/60 p-3">
+        <div
+          className={cn(PANEL_INSET, "mt-(--space-4) bg-surface-sunken/60 p-3")}
+        >
           <h3 className="type-ui-heading text-ink">A story</h3>
           <p className="mt-1 font-reading text-[1.0625rem] leading-relaxed text-ink">
             {p.story}

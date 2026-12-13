@@ -67,6 +67,7 @@ import {
   sendChapterFinished,
 } from "@/lib/chapter-finish";
 import { buttonClass } from "@/components/myrtle/button";
+import { PANEL_INSET, PANEL_FLOATING } from "@/lib/ui";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
@@ -1001,7 +1002,10 @@ export function ReadAlong({
         // buried in the credits (Rob, 2026-12-11: "with a call out")
         <p
           role="note"
-          className="mb-3 flex max-w-prose items-start gap-2 rounded-md border border-rule bg-surface-sunken px-3 py-2 type-ui-caption text-ink"
+          className={cn(
+            PANEL_INSET,
+            "mb-3 flex max-w-prose items-start gap-2 px-3 py-2 type-ui-caption text-ink",
+          )}
         >
           <Mic aria-hidden className="mt-0.5 size-4 shrink-0 text-ink-muted" />
           <span>{audio.note}</span>
@@ -1159,7 +1163,10 @@ export function ReadAlong({
                     popover="auto"
                     role="dialog"
                     aria-label="More for the reading"
-                    className="inset-auto mb-2 w-72 translate-x-[-50%] rounded-xl border border-rule bg-surface-raised p-2 font-ui text-ink shadow-raised [bottom:anchor(top)]"
+                    className={cn(
+                      PANEL_FLOATING,
+                      "inset-auto mb-2 w-72 translate-x-[-50%] p-2 font-ui text-ink [bottom:anchor(top)]",
+                    )}
                   >
                     <MoreRow
                       on={panelOn}
@@ -1590,7 +1597,10 @@ function HardHold({
       role="dialog"
       aria-labelledby="hard-hold-title"
       aria-describedby="hard-hold-note"
-      className="fixed inset-x-3 bottom-16 z-50 mx-auto max-w-md rounded-2xl border border-rule bg-surface-raised/95 p-4 font-ui shadow-raised backdrop-blur-sm transition-[opacity,translate] duration-300 motion-reduce:transition-none sm:bottom-20 starting:translate-y-2 starting:opacity-0"
+      className={cn(
+        PANEL_FLOATING,
+        "fixed inset-x-3 bottom-16 z-50 mx-auto max-w-md bg-surface-raised/95 p-4 font-ui backdrop-blur-sm transition-[opacity,translate] duration-300 motion-reduce:transition-none sm:bottom-20 starting:translate-y-2 starting:opacity-0",
+      )}
     >
       <p id="hard-hold-title" className="type-ui-label text-ink">
         Before this chapter

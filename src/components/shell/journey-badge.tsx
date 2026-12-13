@@ -27,6 +27,7 @@ import {
 import { JOURNEY } from "@/lib/story";
 import { useReaderName } from "@/lib/prefs";
 import { cn } from "@/lib/cn";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 /**
  * My Journey on every top bar: the reader's station medallion, traveler title
@@ -173,7 +174,10 @@ export function JourneyBadge({
         id={menuId}
         popover="auto"
         onToggle={(e) => setOpen(e.newState === "open")}
-        className="fixed inset-auto m-0 max-h-[calc(100dvh-5rem)] overflow-y-auto whitespace-normal rounded-2xl border border-rule bg-surface-raised p-0 text-ink shadow-card"
+        className={cn(
+          PANEL_FLOATING,
+          "fixed inset-auto m-0 max-h-[calc(100dvh-5rem)] overflow-y-auto whitespace-normal p-0 text-ink",
+        )}
       >
         <JourneyMenuPanel
           journey={j}

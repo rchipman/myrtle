@@ -51,6 +51,7 @@ import { buttonClass } from "@/components/myrtle/button";
 import { prerenderFew } from "@/lib/prerender";
 import { FourGospelsLink } from "@/components/gospels/four-gospels-link";
 import { fourGospelsTeaser } from "@/lib/content/four-gospels";
+import { PANEL_RAISED } from "@/lib/ui";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -587,7 +588,10 @@ function AboutBook({
       </div>
       <aside
         aria-label="At a glance"
-        className="self-start rounded-md border border-rule bg-surface-raised/80 p-(--space-4) shadow-raised"
+        className={cn(
+          PANEL_RAISED,
+          "self-start bg-surface-raised/80 p-(--space-4)",
+        )}
       >
         <p className={HEADING}>At a glance</p>
         <dl className="mt-(--space-2) divide-y divide-rule">
@@ -715,7 +719,10 @@ function GoDeeper({
   return (
     <Link
       href={`/deep-dives/${dive.id}`}
-      className="group mt-(--space-5) ml-16 flex items-center gap-(--space-4) rounded-xl border border-rule bg-surface p-(--space-4) transition-colors hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+      className={cn(
+        PANEL_RAISED,
+        "group mt-(--space-5) ml-16 flex items-center gap-(--space-4) p-(--space-4) transition-colors hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+      )}
     >
       {portrait && getPortrait(portrait) && (
         <Portrait id={portrait} size={56} />

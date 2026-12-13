@@ -1,6 +1,7 @@
 import { ChevronDown } from "lucide-react";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
+import { PANEL_RAISED } from "@/lib/ui";
 
 /**
  * A native <details>/<summary> disclosure: keyboard operable and working without
@@ -31,10 +32,7 @@ export function Disclosure({
     <details
       open={defaultOpen}
       data-depth={depth}
-      className={cn(
-        "group rounded-xl border border-rule bg-surface font-sans",
-        className,
-      )}
+      className={cn(cn(PANEL_RAISED, "group font-sans"), className)}
     >
       <summary className="flex cursor-pointer list-none items-center gap-2.5 rounded-xl px-4 py-3 text-[0.9375rem] font-medium marker:hidden hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden">
         <ChevronDown

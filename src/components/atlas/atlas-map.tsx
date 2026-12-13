@@ -106,6 +106,7 @@ import {
   rulersAt,
   type BorderFeature,
 } from "@/lib/borders";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 type Pinned = AtlasPlaceLite & { at: NonNullable<AtlasPlaceLite["at"]> };
 /** Anything framed on the map: a place's pin or a world event's. */
@@ -1473,7 +1474,10 @@ export function AtlasMap({
         // location card ... instead of having two cards showing")
         <div
           aria-hidden
-          className="pointer-events-none absolute z-20 w-max max-w-64 rounded-lg border border-rule bg-surface-raised px-3 py-2 shadow-raised"
+          className={cn(
+            PANEL_FLOATING,
+            "pointer-events-none absolute z-20 w-max max-w-64 px-3 py-2",
+          )}
           style={{
             top: power.y + 16,
             ...(power.flip
@@ -1963,7 +1967,10 @@ function Pin({
         <div
           aria-hidden
           className={cn(
-            "pointer-events-none absolute z-10 w-72 rounded-lg border border-rule bg-surface-raised p-3 text-left shadow-raised",
+            cn(
+              PANEL_FLOATING,
+              "pointer-events-none absolute z-10 w-72 p-3 text-left",
+            ),
             at.below ? "top-full mt-3" : "bottom-full mb-3",
             at.left ? "right-0" : "-left-2",
           )}
@@ -2133,7 +2140,10 @@ function EventPin({
         <div
           aria-hidden
           className={cn(
-            "pointer-events-none absolute z-10 w-72 rounded-lg border border-rule bg-surface-raised p-3 text-left shadow-raised",
+            cn(
+              PANEL_FLOATING,
+              "pointer-events-none absolute z-10 w-72 p-3 text-left",
+            ),
             at.below ? "top-full mt-3" : "bottom-full mb-3",
             at.left ? "right-0" : "-left-2",
           )}

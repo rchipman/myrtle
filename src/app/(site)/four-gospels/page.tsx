@@ -25,6 +25,8 @@ import {
 } from "@/lib/content/schema";
 import { getContent, sourcesById } from "@/lib/content/site-content";
 import { emphasise } from "@/lib/emphasis";
+import { PANEL_RAISED } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 export async function generateMetadata(): Promise<Metadata> {
   const page = visibleFourGospels();
@@ -335,7 +337,7 @@ function Views({
         {views.map((v) => (
           <li
             key={v.label}
-            className="flex flex-col rounded-lg border border-rule bg-surface p-4 font-ui"
+            className={cn(PANEL_RAISED, "flex flex-col p-4 font-ui")}
           >
             <p className="font-read text-xl leading-tight font-medium">
               {v.label}

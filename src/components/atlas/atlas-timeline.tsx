@@ -25,6 +25,7 @@ import { ERAS, type EraId } from "@/lib/story";
 import { FilterPill } from "@/components/myrtle/filter-pill";
 import { cn } from "@/lib/cn";
 import type { AtlasJourney, AtlasMoment } from "./types";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 type Stop = { id: EraId | null; label: string; count: number };
 
@@ -216,7 +217,7 @@ export function AtlasTimeline({
   return (
     <div
       className={cn(
-        "rounded-xl border border-rule bg-surface-raised/95 shadow-raised backdrop-blur-sm",
+        cn(PANEL_FLOATING, "bg-surface-raised/95 backdrop-blur-sm"),
         className,
       )}
     >
@@ -468,7 +469,10 @@ function EraTrack({
         <div
           aria-hidden
           style={{ left: tip.x }}
-          className="pointer-events-none absolute bottom-full mb-2 w-72 -translate-x-1/2 rounded-lg border border-rule bg-surface-raised p-3 shadow-raised"
+          className={cn(
+            PANEL_FLOATING,
+            "pointer-events-none absolute bottom-full mb-2 w-72 -translate-x-1/2 p-3",
+          )}
         >
           <p className="font-reading text-base leading-snug text-ink">
             {tip.m.title}

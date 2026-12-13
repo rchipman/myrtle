@@ -9,6 +9,8 @@ import {
   journeyAwards,
   visibleDives,
 } from "@/lib/content/site-content";
+import { PANEL_RAISED } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
   title: "Deep dives",
@@ -55,7 +57,10 @@ export default function Page() {
           <li key={dive.id}>
             <Link
               href={`/deep-dives/${dive.id}`}
-              className="block rounded-xl border border-rule bg-surface transition-colors hover:border-ink-muted"
+              className={cn(
+                PANEL_RAISED,
+                "block transition-colors hover:border-ink-muted",
+              )}
             >
               <DiveArtFigure art={dive.hero} shape="card" />
               <span className="flex items-start gap-4 p-5">

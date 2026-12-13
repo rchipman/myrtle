@@ -47,6 +47,8 @@ import { chipParagraphs } from "@/lib/then-now";
 import { ProseText } from "@/components/myrtle/prose-text";
 import { glossaryKey } from "@/lib/glossary";
 import { prerenderFew } from "@/lib/prerender";
+import { PANEL_RAISED } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 /**
  * An entry's one sheet (docs/plans/one-sheets.md, Rob, 2026-12-08: "a glossary
@@ -714,7 +716,10 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
                       <li key={i.href}>
                         <Link
                           href={i.href}
-                          className="group flex h-full items-center gap-3 rounded-lg border border-rule bg-surface-raised p-2 pr-3 transition-colors hover:border-rule-strong hover:bg-surface-sunken"
+                          className={cn(
+                            PANEL_RAISED,
+                            "group flex h-full items-center gap-3 p-2 pr-3 transition-colors hover:border-rule-strong hover:bg-surface-sunken",
+                          )}
                         >
                           <span className="relative flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-md bg-surface-sunken text-ink-muted/50">
                             {i.picture ? (

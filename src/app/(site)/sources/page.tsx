@@ -12,6 +12,8 @@ import {
   sourceEntries,
 } from "@/lib/sources-index";
 import allSources from "../../../../content/sources.json";
+import { PANEL_RAISED } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
   title: "Our sources",
@@ -139,7 +141,7 @@ export default function Page() {
             Each card has an expander that lists the claims behind it and where
             they come from. Here is what one looks like:
           </p>
-          <div className="space-y-4 rounded-md border border-rule bg-surface-raised p-5">
+          <div className={cn(PANEL_RAISED, "space-y-4 p-5")}>
             <ClaimLine claim={EXAMPLE_CLAIM} />
             <SourcesList sources={exampleSources} heading="Sources" />
           </div>

@@ -14,6 +14,7 @@ import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { cn } from "@/lib/cn";
 import { MINI_POP, type MiniPop } from "@/lib/mini-reader";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 const KIND: Record<MiniPop["kind"], string> = {
   scene: "Scene",
@@ -150,7 +151,12 @@ export function AtlasPops({
           )}
         >
           <div className="min-h-0">
-            <div className="pointer-events-auto overflow-hidden rounded-xl border border-rule bg-surface-raised/95 shadow-raised backdrop-blur-sm">
+            <div
+              className={cn(
+                PANEL_FLOATING,
+                "pointer-events-auto overflow-hidden bg-surface-raised/95 backdrop-blur-sm",
+              )}
+            >
               {p.image && (
                 <ArtSwap img={p.image}>
                   {(img) => (

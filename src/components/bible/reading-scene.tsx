@@ -17,6 +17,8 @@ import { setAiArt, useAiArt } from "@/lib/prefs";
 import { useSceneLook } from "@/lib/scene-look";
 import type { SceneRun } from "@/lib/content/chapter-scenes";
 import { buttonClass } from "@/components/myrtle/button";
+import { PANEL_FLOATING } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 /** Sent by the read-along: the verse being read, and the sound under it. */
 export const READ_SCENE = "myrtle:read-scene";
@@ -194,7 +196,10 @@ function ScenesInvite({ band }: { band?: string }) {
   return (
     <div
       role="status"
-      className="scenes-invite fixed right-3 bottom-52 z-40 max-w-[min(22rem,calc(100vw-1.5rem))] overflow-hidden rounded-xl border border-rule bg-surface-raised/95 p-3 font-ui text-sm shadow-raised backdrop-blur-sm transition-[opacity,translate] duration-300 ease-out motion-reduce:transition-none md:right-5 md:bottom-36 starting:translate-y-1.5 starting:opacity-0"
+      className={cn(
+        PANEL_FLOATING,
+        "scenes-invite fixed right-3 bottom-52 z-40 max-w-[min(22rem,calc(100vw-1.5rem))] overflow-hidden bg-surface-raised/95 p-3 font-ui text-sm backdrop-blur-sm transition-[opacity,translate] duration-300 ease-out motion-reduce:transition-none md:right-5 md:bottom-36 starting:translate-y-1.5 starting:opacity-0",
+      )}
     >
       {band && (
         <span

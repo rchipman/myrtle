@@ -32,6 +32,7 @@ import {
 import { EraSketch } from "@/components/myrtle/era-sketch";
 import { usePath } from "./path-context";
 import { cn } from "@/lib/cn";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 /** The welcome's two ways in. */
 export type Way = "story" | "look";
@@ -144,7 +145,10 @@ export function WelcomeCard({
         aria-modal="false"
         aria-labelledby={headingId}
         className={cn(
-          "pointer-events-auto relative w-full max-w-md overflow-hidden rounded-2xl border border-rule bg-surface-raised font-ui text-sm text-ink shadow-lift transition-[opacity,translate] duration-300 ease-out motion-reduce:transition-none",
+          cn(
+            PANEL_FLOATING,
+            "pointer-events-auto relative w-full max-w-md overflow-hidden font-ui text-sm text-ink transition-[opacity,translate] duration-300 ease-out motion-reduce:transition-none",
+          ),
           shown ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0",
         )}
       >

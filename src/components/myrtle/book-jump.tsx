@@ -12,6 +12,7 @@ import { Check, ChevronDown } from "lucide-react";
 import { ChapterGrid } from "@/components/bible/chapter-grid";
 import { useProgress } from "@/lib/progress/hooks";
 import { cn } from "@/lib/cn";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 export type BookJumpPart = {
   title: string;
@@ -20,8 +21,10 @@ export type BookJumpPart = {
 
 const PILL =
   "inline-flex h-8 shrink-0 items-center gap-1 rounded-full border border-rule bg-surface-raised/70 px-3 type-ui-label text-ink-muted hover:border-ink hover:text-ink focus-visible:outline-2 focus-visible:outline-focus";
-const SHEET =
-  "fixed inset-auto m-0 max-h-[min(32rem,calc(100dvh-6rem))] overflow-y-auto rounded-lg border border-rule bg-surface-raised p-4 shadow-raised";
+const SHEET = cn(
+  PANEL_FLOATING,
+  "fixed inset-auto m-0 max-h-[min(32rem,calc(100dvh-6rem))] overflow-y-auto p-4",
+);
 
 export function BookJump({
   book,

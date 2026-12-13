@@ -15,6 +15,7 @@ import type {
 } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { KIND_LABEL } from "@/lib/entity-kind";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 export type EntityView = {
   id: string;
@@ -98,7 +99,10 @@ export function EntityChip({
       <span
         id={tipId}
         role="tooltip"
-        className="pointer-events-none invisible absolute bottom-full group-has-[:popover-open]:hidden left-0 z-30 mb-2 w-72 translate-y-1 rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm opacity-0 shadow-raised transition duration-150 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 motion-reduce:transition-none"
+        className={cn(
+          PANEL_FLOATING,
+          "pointer-events-none invisible absolute bottom-full group-has-[:popover-open]:hidden left-0 z-30 mb-2 w-72 translate-y-1 p-3 font-ui text-sm opacity-0 transition duration-150 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 motion-reduce:transition-none",
+        )}
       >
         <Preview entity={entity} />
       </span>

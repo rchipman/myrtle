@@ -20,6 +20,7 @@ import { readTranslation } from "@/lib/translation";
 import { TONE_NAMES } from "@/components/bible/verse-menu";
 import { FilterPill } from "@/components/myrtle/filter-pill";
 import { cn } from "@/lib/cn";
+import { PANEL_RAISED } from "@/lib/ui";
 
 type Kind = "all" | "notes" | "highlights" | "saved";
 type Order = "bible" | "newest";
@@ -174,7 +175,10 @@ function MarkCard({
   return (
     <Link
       href={`${bibleHref(book.osis, m.chapter)}#mark-${m.from}`}
-      className="group block rounded-lg border border-rule bg-surface-raised px-5 py-4 shadow-raised transition-colors hover:border-rule-strong focus-visible:outline-2 focus-visible:outline-focus sm:px-6 sm:py-5"
+      className={cn(
+        PANEL_RAISED,
+        "group block px-5 py-4 transition-colors hover:border-rule-strong focus-visible:outline-2 focus-visible:outline-focus sm:px-6 sm:py-5",
+      )}
     >
       <span className="flex items-center justify-between gap-3 font-ui text-sm">
         <span className="font-medium text-ink">

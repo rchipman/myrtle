@@ -12,6 +12,7 @@ import { ListMusic, Pause, Play } from "lucide-react";
 import { cn } from "@/lib/cn";
 import type { BedKind } from "@/components/bible/sound-bed";
 import { buttonClass } from "@/components/myrtle/button";
+import { PANEL_RAISED } from "@/lib/ui";
 
 export type LibraryClip = {
   id: string;
@@ -110,7 +111,12 @@ export function SoundLibrary({
   return (
     <div className="space-y-12">
       {music.length > 1 && (
-        <div className="flex flex-wrap items-center gap-4 rounded-xl border border-rule bg-surface-raised p-4 font-ui">
+        <div
+          className={cn(
+            PANEL_RAISED,
+            "flex flex-wrap items-center gap-4 p-4 font-ui",
+          )}
+        >
           <button
             type="button"
             onClick={toggleStation}

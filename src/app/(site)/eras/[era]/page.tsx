@@ -23,7 +23,7 @@ import { FourGospelsLink } from "@/components/gospels/four-gospels-link";
 import { visibleFourGospels } from "@/lib/content/four-gospels";
 import { ERAS, type EraId } from "@/lib/story";
 import { cn } from "@/lib/cn";
-import { CONTAINER } from "@/lib/ui";
+import { CONTAINER, PANEL_RAISED } from "@/lib/ui";
 import { buttonClass } from "@/components/myrtle/button";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
@@ -51,8 +51,7 @@ export async function generateMetadata({
 export const instant = false;
 
 const KICKER = "type-kicker text-ink";
-const CARD =
-  "flex h-full flex-col overflow-hidden rounded-md border border-rule bg-surface-raised shadow-raised";
+const CARD = cn(PANEL_RAISED, "flex h-full flex-col overflow-hidden");
 
 /**
  * An era's front door (Rob, 2026-12-08: the story ribbon's eras open here),
@@ -169,7 +168,10 @@ export default async function EraDoorPage({
             )}
           </p>
           <div className="flex flex-wrap items-center gap-(--space-2)">
-            <Link href={`/atlas?era=${door.era}`} className={buttonClass("quiet")}>
+            <Link
+              href={`/atlas?era=${door.era}`}
+              className={buttonClass("quiet")}
+            >
               <MapPin aria-hidden className="size-4" />
               Open in the Atlas
             </Link>

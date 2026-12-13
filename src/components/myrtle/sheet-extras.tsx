@@ -7,6 +7,8 @@ import {
   type SheetSectionView,
 } from "@/lib/content/one-sheet-view";
 import { Footnote } from "./footnote";
+import { PANEL_RAISED } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 /**
  * A section's quick facts: two or three figures in a row above its prose,
@@ -25,7 +27,7 @@ export function SheetStats({
       {stats.map((s) => (
         <div
           key={s.label}
-          className="flex flex-col rounded-md border border-rule bg-surface-raised px-3 py-2.5"
+          className={cn(PANEL_RAISED, "flex flex-col px-3 py-2.5")}
         >
           <dt className="mt-1 font-sans text-xs leading-snug text-ink-muted">
             {s.label}

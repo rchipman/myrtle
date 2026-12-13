@@ -14,6 +14,7 @@ import { BOOKS, BOOK_BY_OSIS } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
 import { ChapterGrid } from "./chapter-grid";
 import { Segmented } from "@/components/myrtle/segmented";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 const TESTAMENTS = [
   { id: "OT", title: "Old Testament" },
@@ -81,7 +82,10 @@ export function ChapterJump({
           setShown(osis);
           setBooks(false);
         }}
-        className="m-0 mt-1 max-h-[min(32rem,calc(100dvh-6rem))] w-[min(22rem,calc(100vw-2rem))] overflow-y-auto rounded-lg border border-rule bg-surface-raised p-4 shadow-raised"
+        className={cn(
+          PANEL_FLOATING,
+          "m-0 mt-1 max-h-[min(32rem,calc(100dvh-6rem))] w-[min(22rem,calc(100vw-2rem))] overflow-y-auto p-4",
+        )}
       >
         <button
           type="button"

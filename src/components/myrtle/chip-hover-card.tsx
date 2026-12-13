@@ -9,6 +9,8 @@ import {
   type ReactNode,
 } from "react";
 import { createPortal } from "react-dom";
+import { PANEL_FLOATING } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 /** Gap between the chip and its card, and the least space kept from the screen's edge. */
 const GAP = 6;
@@ -157,7 +159,10 @@ export function ChipHoverCard({
     <span
       ref={card}
       aria-hidden
-      className="then-now-pop rounded-lg border border-rule bg-surface-raised p-3 font-ui text-sm text-ink shadow-raised"
+      className={cn(
+        PANEL_FLOATING,
+        "then-now-pop p-3 font-ui text-sm text-ink",
+      )}
       style={
         at
           ? { left: at.left, top: at.top }

@@ -52,6 +52,8 @@ import { ChapterJump } from "@/components/bible/chapter-jump";
 import { chapterWords } from "@/lib/content/bible-chapter";
 import { buttonClass } from "@/components/myrtle/button";
 import { prerenderFew } from "@/lib/prerender";
+import { PANEL_FLOATING } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 const TRANSLATIONS: Array<{ id: Translation; credit: string }> = [
   { id: "BSB", credit: "Berean Standard Bible" },
@@ -282,7 +284,10 @@ export default async function Page({
             <p
               id="reading-hint"
               popover="auto"
-              className="reading-hint m-0 max-w-72 rounded-lg border border-rule bg-surface-raised px-3 py-2 type-ui-caption text-ink shadow-raised"
+              className={cn(
+                PANEL_FLOATING,
+                "reading-hint m-0 max-w-72 px-3 py-2 type-ui-caption text-ink",
+              )}
             >
               {speechLegend(speaks)} Point at what someone says to see who says
               it. Tap an underlined name to see who or where it is.

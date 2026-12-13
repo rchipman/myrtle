@@ -12,6 +12,7 @@ import { cn } from "@/lib/cn";
 import { BED_KEY, MIX_KEY } from "./sound-bed";
 import { setAiArt, useAiArt } from "@/lib/prefs";
 import { saveLook, useSceneLook, type SceneLook } from "@/lib/scene-look";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 export type Mix = { voice: number; music: number; sound: number };
 const DEFAULT: Mix = { voice: 1, music: 0.7, sound: 1 };
@@ -114,7 +115,10 @@ export function SoundMix({
         role="dialog"
         aria-label="Sound and scene"
         className={cn(
-          "inset-auto mb-2 w-72 rounded-xl border border-rule bg-surface-raised p-4 font-ui text-ink shadow-raised [bottom:anchor(top)]",
+          cn(
+            PANEL_FLOATING,
+            "inset-auto mb-2 w-72 p-4 font-ui text-ink [bottom:anchor(top)]",
+          ),
           !end && "translate-x-[-50%]",
         )}
       >

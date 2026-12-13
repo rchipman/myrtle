@@ -33,6 +33,7 @@ import { BOOKS } from "@/lib/bible/books";
 import { spineArt } from "@/lib/spine-sketch";
 import { cn } from "@/lib/cn";
 import { Jump, Meter, pickUp } from "./book-progress";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 const TONES = ["spine-tone-0", "spine-tone-1", "spine-tone-2"];
 
@@ -389,7 +390,10 @@ function SpineFacts({
     <div
       ref={card}
       id="spine-facts"
-      className="spine-facts fixed z-50 w-[min(18.75rem,calc(100vw-1rem))] rounded-lg border border-rule bg-surface-raised px-4 py-3 font-ui text-sm text-ink shadow-raised"
+      className={cn(
+        PANEL_FLOATING,
+        "spine-facts fixed z-50 w-[min(18.75rem,calc(100vw-1rem))] px-4 py-3 font-ui text-sm text-ink",
+      )}
       style={
         at
           ? { left: at.left, top: at.top }

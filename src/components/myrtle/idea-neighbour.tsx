@@ -5,6 +5,7 @@ import type { BookArtImage } from "@/lib/content/schema";
 import { stripEmphasis } from "@/lib/emphasis";
 import { cn } from "@/lib/cn";
 import { ArtSwap } from "./art-swap";
+import { PANEL_RAISED } from "@/lib/ui";
 
 /**
  * The previous or next idea at the foot of an idea page (Rob, 2026-12-08:
@@ -32,7 +33,10 @@ export function IdeaNeighbour({
       href={href}
       rel={dir}
       className={cn(
-        "group flex items-center gap-(--space-4) rounded-md border border-rule bg-surface-raised p-(--space-4) shadow-raised transition duration-200 hover:shadow-lift focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-safe:hover:-translate-y-0.5 motion-reduce:transition-none sm:p-(--space-5)",
+        cn(
+          PANEL_RAISED,
+          "group flex items-center gap-(--space-4) p-(--space-4) transition duration-200 hover:shadow-lift focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-safe:hover:-translate-y-0.5 motion-reduce:transition-none sm:p-(--space-5)",
+        ),
         dir === "next" && "flex-row-reverse text-right",
       )}
     >

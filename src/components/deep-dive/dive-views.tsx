@@ -1,4 +1,6 @@
 import type { Source, TraditionView } from "@/lib/content/schema";
+import { PANEL_RAISED } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 /** How each tradition reads the subject, side by side, each with its source. */
 export function DiveViews({
@@ -15,7 +17,7 @@ export function DiveViews({
         {views.map((v) => (
           <li
             key={v.tradition}
-            className="flex flex-col rounded-lg border border-rule bg-surface p-4 font-ui"
+            className={cn(PANEL_RAISED, "flex flex-col p-4 font-ui")}
           >
             <p className="font-read text-xl leading-tight font-medium">
               {v.tradition}

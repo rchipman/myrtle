@@ -5,6 +5,7 @@ import { useProgress } from "@/lib/progress/hooks";
 import { quizScore } from "@/lib/progress/rules";
 import { cn } from "@/lib/cn";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
+import { PANEL_RAISED } from "@/lib/ui";
 
 /**
  * The parts of a deep dive page that read the reader's progress: the line
@@ -113,10 +114,7 @@ export function DiveFinish({
     .filter((s) => !s.score || s.score.correct < s.score.total);
 
   return (
-    <section
-      aria-labelledby="dive-finish"
-      className="rounded-xl border border-rule-strong bg-surface-raised p-6"
-    >
+    <section aria-labelledby="dive-finish" className={cn(PANEL_RAISED, "p-6")}>
       <p className="type-kicker text-ink">
         {complete ? "Award earned" : "The award for going deeper"}
       </p>

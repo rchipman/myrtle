@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { FOUR_GOSPELS_HREF } from "@/lib/content/four-gospels";
+import { PANEL_RAISED } from "@/lib/ui";
 
 /**
  * A card to "Four Gospels, one life" (MVP goal 14), shown on the Jesus era's
@@ -21,7 +22,10 @@ export function FourGospelsLink({
     <Link
       href={FOUR_GOSPELS_HREF}
       className={cn(
-        "group flex items-center gap-(--space-4) rounded-xl border border-rule bg-surface p-(--space-4) transition-colors hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+        cn(
+          PANEL_RAISED,
+          "group flex items-center gap-(--space-4) p-(--space-4) transition-colors hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+        ),
         className,
       )}
     >

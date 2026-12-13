@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { cn } from "@/lib/cn";
 import { TIER_LABEL, TIERS, type BookmarkTier } from "@/lib/progress/chapters";
+import { PANEL_RAISED } from "@/lib/ui";
 
 /*
  * The pieces the book test and the path test share (Rob, 2026-12-13: "not
@@ -137,7 +138,7 @@ export function TierStanding({
   const rank = (t: BookmarkTier) => TIERS.findIndex((x) => x.tier === t);
   const won = (t: BookmarkTier) => tier !== null && rank(t) >= rank(tier);
   return (
-    <div className="mt-5 rounded-xl border border-rule bg-surface p-4 font-ui">
+    <div className={cn(PANEL_RAISED, "mt-5 p-4 font-ui")}>
       <ul className="grid grid-cols-3 gap-2 text-center">
         {[...TIERS].reverse().map((t) => (
           <li

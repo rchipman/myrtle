@@ -10,6 +10,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
 import { LISTEN_TOUR } from "@/lib/listen-tour";
 import { buttonClass } from "@/components/myrtle/button";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 const STEPS: { title: string; text: string }[] = [
   {
@@ -62,7 +63,10 @@ export function ListenTour() {
       role="dialog"
       aria-labelledby={`${id}-t`}
       aria-describedby={`${id}-d`}
-      className="fixed inset-x-3 top-16 z-50 rounded-2xl border border-rule bg-surface-raised p-4 font-ui shadow-raised outline-none transition-[opacity,translate] duration-300 sm:inset-x-auto sm:top-auto sm:bottom-5 sm:left-5 sm:w-[23rem] starting:translate-y-2 starting:opacity-0"
+      className={cn(
+        PANEL_FLOATING,
+        "fixed inset-x-3 top-16 z-50 p-4 font-ui outline-none transition-[opacity,translate] duration-300 sm:inset-x-auto sm:top-auto sm:bottom-5 sm:left-5 sm:w-[23rem] starting:translate-y-2 starting:opacity-0",
+      )}
     >
       <div className="flex items-start gap-2">
         <p className="flex-1 type-ui-caption text-ink-muted tabular-nums">

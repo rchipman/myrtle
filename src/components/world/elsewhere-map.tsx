@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { cn } from "@/lib/cn";
 import type { ElsewhereEvent } from "@/lib/content/elsewhere";
+import { PANEL_RAISED, PANEL_FLOATING } from "@/lib/ui";
 
 /**
  * "Elsewhere in the world" (Rob, 2026-12-12): the events as numbered dots on
@@ -160,7 +161,10 @@ export function ElsewhereMap({
         {withCard && (
           <div
             className={cn(
-              "pointer-events-none invisible absolute w-80 group-focus-within:pointer-events-auto group-hover:pointer-events-auto rounded-md border border-rule bg-surface-raised p-3 opacity-0 shadow-raised transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100",
+              cn(
+                PANEL_FLOATING,
+                "pointer-events-none invisible absolute w-80 group-focus-within:pointer-events-auto group-hover:pointer-events-auto p-3 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100",
+              ),
               top < 50 ? "top-3" : "bottom-3",
               left < 22
                 ? "-left-3"
@@ -232,7 +236,7 @@ export function ElsewhereMap({
     <div className="elsewhere">
       <style>{link}</style>
       <div
-        className="relative mt-4 rounded-md border border-rule bg-surface-raised"
+        className={cn(PANEL_RAISED, "relative mt-4")}
         style={{ aspectRatio: `${cw} / ${ch}` }}
       >
         <svg

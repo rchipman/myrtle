@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { BookOpen } from "lucide-react";
+import { PANEL_INSET } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 /** Where every note links: why the Bible tells hard stories. */
 export const HARD_STORIES_HREF = "/about/hard-stories";
@@ -15,7 +17,10 @@ export function HardNote({ note }: { note: string }) {
   return (
     <aside
       aria-label="About this chapter"
-      className="hard-note mb-6 flex max-w-prose items-start gap-2.5 rounded-md border border-rule bg-surface-sunken px-3 py-2.5 font-ui type-ui-caption text-ink"
+      className={cn(
+        PANEL_INSET,
+        "hard-note mb-6 flex max-w-prose items-start gap-2.5 px-3 py-2.5 font-ui type-ui-caption text-ink",
+      )}
     >
       <BookOpen aria-hidden className="mt-0.5 size-4 shrink-0 text-ink-muted" />
       <p>

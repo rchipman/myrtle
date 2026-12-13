@@ -24,6 +24,7 @@ import { cn } from "@/lib/cn";
 import { EraArt } from "@/components/atlas/atlas-timeline";
 import type { EraId } from "@/lib/story";
 import { ChipHoverCard } from "./chip-hover-card";
+import { PANEL_RAISED } from "@/lib/ui";
 
 export type SheetAtlasPlace = {
   name: string;
@@ -266,7 +267,7 @@ export function SheetAtlas({
   }, [era, here.lat, here.lon]);
 
   return (
-    <div className="overflow-hidden rounded-lg border border-rule bg-surface-raised">
+    <div className={cn(PANEL_RAISED, "overflow-hidden")}>
       <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_16rem]">
         <div className="relative aspect-[4/3] bg-map-land md:aspect-auto md:min-h-96">
           {/* MapLibre makes its container position: relative, so it fills a box */}

@@ -83,7 +83,7 @@ import {
   replaceProgress,
 } from "@/lib/progress/store";
 import { useReaderName } from "@/lib/prefs";
-import { CARD } from "@/lib/ui";
+import { CARD, PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { bookWon } from "@/components/progress/won";
 import { bookPages } from "@/components/progress/book-pages";
@@ -671,7 +671,7 @@ function StreakBadge({ j }: { j: Journey }) {
   return (
     <aside
       aria-label="Streak and progress file"
-      className="w-64 shrink-0 overflow-hidden rounded-md border border-rule bg-surface-raised font-ui shadow-sm"
+      className={cn(PANEL_RAISED, "w-64 shrink-0 overflow-hidden font-ui")}
     >
       <div className="px-4 pt-3 pb-3">
         <div className="flex items-center justify-between gap-3">
@@ -1080,7 +1080,7 @@ function YourData({ data }: { data: JourneyData }) {
           <div
             role="region"
             aria-label="Confirm import"
-            className="mt-5 rounded-xl border border-rule-strong bg-surface-raised p-5"
+            className={cn(PANEL_RAISED, "mt-5 p-5")}
           >
             <p className="font-semibold">Import this file?</p>
             <p className="mt-1 text-sm">

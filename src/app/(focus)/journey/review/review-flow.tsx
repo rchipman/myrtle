@@ -11,6 +11,7 @@ import {
 
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { LookItUp } from "@/components/progress/look-it-up";
+import { PANEL_RAISED } from "@/lib/ui";
 
 const noSubscribe = () => () => {};
 import { Button, ButtonLink } from "@/components/myrtle/button";
@@ -403,7 +404,7 @@ function ItemStep({
         <LookItUp {...lookupAt(item, bookOf(item.idea))} />
       </div>
 
-      <div className="mt-2 rounded-xl border border-rule bg-surface p-5 sm:p-6">
+      <div className={cn(PANEL_RAISED, "mt-2 p-5 sm:p-6")}>
         <h1
           ref={heading}
           id="item-prompt"

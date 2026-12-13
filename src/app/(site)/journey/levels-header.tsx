@@ -13,6 +13,7 @@ import { setLevelSeen, setPortrait, usePrefs } from "@/lib/prefs";
 import { LEVELS, levelStanding } from "@/lib/progress/levels";
 import { usePortrait } from "@/lib/progress/use-portrait";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
+import { PANEL_RAISED } from "@/lib/ui";
 
 /** The reader's portrait; pressed, the picker of every portrait their levels open. */
 export function PortraitPicker({
@@ -165,7 +166,10 @@ export function LevelUp({ xp }: { xp: number }) {
   return (
     <div
       role="status"
-      className="mt-6 flex flex-col items-center gap-4 rounded-lg border border-rule bg-surface-raised px-6 py-6 text-center shadow-raised"
+      className={cn(
+        PANEL_RAISED,
+        "mt-6 flex flex-col items-center gap-4 px-6 py-6 text-center",
+      )}
     >
       <p className="font-ui text-xs tracking-[0.2em] text-gilt uppercase">
         Level {level}

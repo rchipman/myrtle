@@ -54,6 +54,7 @@ import { readNarrator } from "@/lib/narrator-pref";
 import { AtlasPops } from "./atlas-pops";
 import { MiniContextPanel } from "./mini-context";
 import { buttonClass } from "@/components/myrtle/button";
+import { PANEL_FLOATING } from "@/lib/ui";
 
 type Piece = { src: string; start: number; end: number; at: number };
 
@@ -677,7 +678,12 @@ export function MiniReader() {
             "bottom-32 sm:bottom-28 [html[data-eras-folded]_&]:bottom-16 sm:[html[data-eras-folded]_&]:bottom-5",
         )}
       >
-        <div className="overflow-hidden rounded-2xl border border-rule bg-surface-raised/95 shadow-raised backdrop-blur-sm">
+        <div
+          className={cn(
+            PANEL_FLOATING,
+            "overflow-hidden bg-surface-raised/95 backdrop-blur-sm",
+          )}
+        >
           {open && (
             <div
               role="tablist"
@@ -713,9 +719,13 @@ export function MiniReader() {
                 onChange={applyTranslation}
                 className="mb-1.5 ml-auto"
                 options={[
-          { value: "BSB", label: "BSB", title: "Berean Standard Bible" },
-          { value: "KJV", label: "KJV", title: "King James Version" },
-        ]}
+                  {
+                    value: "BSB",
+                    label: "BSB",
+                    title: "Berean Standard Bible",
+                  },
+                  { value: "KJV", label: "KJV", title: "King James Version" },
+                ]}
               />
             </div>
           )}

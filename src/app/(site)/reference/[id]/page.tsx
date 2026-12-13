@@ -18,6 +18,8 @@ import {
   THEN_NOW_KIND_LABEL,
 } from "@/lib/then-now";
 import { prerenderFew } from "@/lib/prerender";
+import { PANEL_RAISED } from "@/lib/ui";
+import { cn } from "@/lib/cn";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -68,7 +70,7 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
           </header>
 
           {modern && (
-            <dl className="mt-6 rounded-xl border border-rule bg-surface p-4 font-sans">
+            <dl className={cn(PANEL_RAISED, "mt-6 p-4 font-sans")}>
               <dt className="type-ui-label-s text-ink-muted">Today, about</dt>
               <dd className="mt-1 font-read text-2xl leading-snug">
                 {modern.assumed}

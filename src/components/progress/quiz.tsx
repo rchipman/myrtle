@@ -7,6 +7,7 @@ import { quizScore } from "@/lib/progress/rules";
 import { recordQuizAnswer } from "@/lib/progress/store";
 import { cn } from "@/lib/cn";
 import { useChoiceKeys } from "@/lib/choice-keys";
+import { PANEL_RAISED } from "@/lib/ui";
 
 export type QuestionView = {
   id: string;
@@ -103,10 +104,7 @@ export function QuestionCard({
       ref={group}
       role="group"
       aria-labelledby={promptId}
-      className={cn(
-        !bare && "rounded-xl border border-rule bg-surface p-5",
-        className,
-      )}
+      className={cn(!bare && cn(PANEL_RAISED, "p-5"), className)}
     >
       <p
         id={promptId}
@@ -231,7 +229,12 @@ export function Quiz({
         ))}
       </ol>
       {done === total && (
-        <div className="mt-5 flex flex-wrap items-center gap-4 rounded-xl border border-rule-strong bg-surface-raised p-5">
+        <div
+          className={cn(
+            PANEL_RAISED,
+            "mt-5 flex flex-wrap items-center gap-4 p-5",
+          )}
+        >
           <p className="font-ui text-base" role="status">
             <span className="font-semibold">
               You got {right} of {total}.
