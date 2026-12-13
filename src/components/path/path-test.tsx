@@ -21,6 +21,14 @@ import {
   recordMilestoneReview,
 } from "@/lib/progress/store";
 import { pathHref } from "@/lib/path-href";
+import { fullArcs } from "@/app/design/journey-passports/path-arcs";
+import { PassportCelebration } from "@/components/progress/passport-celebration";
+
+const SEAL_LINE: Record<BookmarkTier, string> = {
+  bronze: "You passed the path test.",
+  silver: "A better score on the path test.",
+  gold: "Every answer on the path test right.",
+};
 
 type Item = {
   step: number;
@@ -63,9 +71,11 @@ export function PathTest({
 }) {
   const progress = useProgress();
   const [phase, setPhase] = useState<Phase>({ name: "intro" });
+  const [partyDone, setPartyDone] = useState(false);
   const back = pathHref(path.id);
 
   function start() {
+    setPartyDone(false);
     const before = getProgress().milestones.filter(
       (m) => m.milestone === pathTestId(path.id),
     ).length;
@@ -154,18 +164,39 @@ export function PathTest({
     );
   }
 
-  if (phase.name === "result")
+  if (phase.name === "result") {
+    const tier = phase.standing.tier;
+    const arcs = fullArcs(path.id);
     return (
-      <Result
-        path={path}
-        back={back}
-        items={phase.items}
-        results={phase.results}
-        standing={phase.standing}
-        raised={phase.raised}
-        onRetry={start}
-      />
+      <>
+        <Result
+          path={path}
+          back={back}
+          items={phase.items}
+          results={phase.results}
+          standing={phase.standing}
+          raised={phase.raised}
+          onRetry={start}
+        />
+        {/* A seal won or bettered plays the passport's celebration, its
+            seal set on the last page (Rob, 2026-12-13). After the result so
+            the celebration, not the heading, takes focus. */}
+        {phase.raised && tier && arcs && !partyDone && (
+          <PassportCelebration
+            id={path.id}
+            title={path.title}
+            arcs={arcs}
+            to={tier}
+            caption={{
+              title: `A ${tier} seal for ${path.title}`,
+              line: SEAL_LINE[tier],
+            }}
+            onClose={() => setPartyDone(true)}
+          />
+        )}
+      </>
     );
+  }
 
   const s = pathTestStanding(progress, path);
   const title = `The ${path.title} test`.replace(/^The The /, "The ");

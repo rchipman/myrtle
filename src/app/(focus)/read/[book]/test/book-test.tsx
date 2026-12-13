@@ -18,7 +18,7 @@ import {
 } from "@/lib/progress/chapters";
 import { TestTally, TierStanding } from "@/components/progress/test-parts";
 import { useProgress } from "@/lib/progress/hooks";
-import { isPass } from "@/lib/progress/rules";
+import { bibleBookProgress, isPass, readerMode } from "@/lib/progress/rules";
 import {
   getProgress,
   markSeen,
@@ -43,6 +43,8 @@ type Phase =
       standing: BookTestStanding;
       /** The tier was raised by this sitting. */
       raised: boolean;
+      /** The book is won (every chapter read, its reflection written), so the seal shows. */
+      stamped: boolean;
     };
 
 const rank = (t: BookmarkTier | null) =>
@@ -107,7 +109,14 @@ export function BookTest({
       items,
       results: items.map((_, i) => !!right[i]),
       standing,
-      raised: rank(standing.tier) > rank(before),
+      // A seal is a Scholar's; an Explorer's sitting raises nothing to show.
+      raised:
+        readerMode(getProgress()) === "scholar" &&
+        rank(standing.tier) > rank(before),
+      stamped: (() => {
+        const b = bibleBookProgress(getProgress()).find((x) => x.id === book);
+        return !!b && b.have >= b.need;
+      })(),
     });
   }
 
@@ -173,6 +182,7 @@ export function BookTest({
         results={phase.results}
         standing={phase.standing}
         raised={phase.raised}
+        stamped={phase.stamped}
         onRetry={start}
       />
     );
@@ -241,6 +251,7 @@ function Result({
   results,
   standing,
   raised,
+  stamped,
   onRetry,
 }: {
   title: string;
@@ -250,6 +261,7 @@ function Result({
   results: boolean[];
   standing: BookTestStanding;
   raised: boolean;
+  stamped: boolean;
   onRetry: () => void;
 }) {
   const heading = useRef<HTMLHeadingElement>(null);
@@ -293,8 +305,10 @@ function Result({
       {raised && standing.tier && (
         <p className="mt-5 font-ui text-base leading-relaxed">
           Your {title} seal is now{" "}
-          <strong>{TIER_LABEL[standing.tier].toLowerCase()}</strong>. It sits on
-          the first page of the book, and its diamonds on the cover.
+          <strong>{TIER_LABEL[standing.tier].toLowerCase()}</strong>.{" "}
+          {stamped
+            ? "It sits on the first page of the book, and its diamonds on the cover."
+            : `It is set in the book with its stamp, once every chapter of ${title} is read and its closing reflection written.`}
         </p>
       )}
       <BookStanding s={standing} fresh={raised} />
