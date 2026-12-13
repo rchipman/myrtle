@@ -375,7 +375,10 @@ export function BarList({ list: l }: { list: List }) {
             {l.faces && <Face face={r.face} size={32} />}
             {r.book && (
               /* the book itself, small: begun, so in its own leather, with no ribbon or bar */
-              <span className="shrink-0">
+              <span
+                className="shrink-0"
+                style={{ transform: `rotate(${tilt(r.book.osis)}deg)` }}
+              >
                 <BookCover
                   s={r.book}
                   read={1}
@@ -417,6 +420,14 @@ export function BarList({ list: l }: { list: List }) {
     </div>
   );
 }
+
+/** A book's slight lean, set by its name so it stays put: about ±3.5°, never upright. */
+const tilt = (osis: string) => {
+  let h = 0;
+  for (const c of osis) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  const t = ((h % 9) - 4) * 0.85;
+  return t === 0 ? 1.7 : t;
+};
 
 /** Their face as the reader shows it; God the hand; else a quiet blank. */
 export function Face({
