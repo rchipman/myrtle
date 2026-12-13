@@ -335,7 +335,7 @@ export default async function EchoesPage({
           }
           badge={
             <>
-              <span className="absolute top-1/2 right-0 z-10 grid size-16 translate-x-[calc(50%+var(--space-2))] -translate-y-1/2 place-items-center rounded-full border-2 border-gilt bg-surface-raised text-center shadow-raised ring-4 ring-surface-raised/60 sm:size-20 md:translate-x-[calc(50%+var(--space-3))]">
+              <span className="absolute top-1/2 right-0 z-10 grid size-16 translate-x-[calc(50%+var(--space-4)/2)] -translate-y-1/2 place-items-center rounded-full border-2 border-gilt bg-surface-raised text-center shadow-raised ring-4 ring-surface-raised/60 sm:size-20 md:translate-x-[calc(50%+var(--space-6)/2)]">
                 <span className="leading-none">
                   <span className="block font-read text-read-1 font-medium text-ink tabular-nums sm:text-read-2">
                     {links}
@@ -350,7 +350,7 @@ export default async function EchoesPage({
                   href={flip}
                   aria-label={`Swap sides: ${other.name} and ${book.title}`}
                   title="Swap sides"
-                  className="pointer-events-auto absolute bottom-(--space-3) right-0 z-10 grid size-9 translate-x-[calc(50%+var(--space-2))] place-items-center rounded-full border border-rule bg-surface-raised text-ink-muted hover:border-gilt hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus md:translate-x-[calc(50%+var(--space-3))]"
+                  className="pointer-events-auto absolute bottom-(--space-3) right-0 z-10 grid size-9 translate-x-[calc(50%+var(--space-4)/2)] place-items-center rounded-full border border-rule bg-surface-raised text-ink-muted hover:border-gilt hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus md:translate-x-[calc(50%+var(--space-6)/2)]"
                 >
                   <ArrowLeftRight aria-hidden className="size-4" />
                 </Link>
