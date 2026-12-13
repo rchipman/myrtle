@@ -1,4 +1,6 @@
 "use client";
+
+import { CloseButton } from "@/components/myrtle/close-button";
 /**
  * The journey's things on /design (Rob, 2026-12-13: "design doesn't have
  * books, passports, or decks, awards, key ideas, reading mode, atlas mode, or
@@ -398,22 +400,30 @@ export function ScreenSpecimen({
         Load {label.toLowerCase()}
       </Button>
     );
+  // Closing unloads the frames, which stops any reading they play.
   return (
-    <States
-      label={label}
-      states={screens.flatMap((s) => [
-        {
-          id: `${s.id}-desk`,
-          label: `${s.label} · desk`,
-          node: frame(s, 1200, 760),
-        },
-        {
-          id: `${s.id}-phone`,
-          label: `${s.label} · phone`,
-          node: frame(s, 390, 760),
-        },
-      ])}
-    />
+    <div className="relative">
+      <CloseButton
+        label={`Close ${label.toLowerCase()}`}
+        onClick={() => setOn(false)}
+        className="absolute top-0 right-0"
+      />
+      <States
+        label={label}
+        states={screens.flatMap((s) => [
+          {
+            id: `${s.id}-desk`,
+            label: `${s.label} · desk`,
+            node: frame(s, 1200, 760),
+          },
+          {
+            id: `${s.id}-phone`,
+            label: `${s.label} · phone`,
+            node: frame(s, 390, 760),
+          },
+        ])}
+      />
+    </div>
   );
 }
 
