@@ -188,26 +188,23 @@ export function ChapterDone({
       </div>
       {showArc && (
         <MarkCard
-          overline={
-            notes.has(arcKey)
-              ? "Stamp earned"
-              : `${p.name} ${arc.from}–${arc.to} read`
-          }
+          overline={`${p.name} ${arc.from}–${arc.to} read`}
           title={arc.title}
           art={arc.art}
           book={`${p.name} ${arc.from}`}
           label={`${arc.from}–${arc.to}`}
-          earned={notes.has(arcKey)}
+          earned
           session={arcKey}
           reflect={arc.reflect}
           done={`You've read ${p.name} ${arc.from}–${arc.to}.`}
-          todo="Write a short reflection to earn this stamp."
+          todo={null}
+          hint="Reflect if you like. It's optional."
         />
       )}
       {showBook && p.mark && standing && (
         <MarkCard
           overline={
-            standing.tier && notes.has(bookKey)
+            standing.tier
               ? `${TIER_LABEL[standing.tier]} seal earned`
               : `Finishing ${p.name}`
           }
@@ -217,7 +214,7 @@ export function ChapterDone({
           label={p.name}
           tier={standing.tier}
           tested
-          earned={!!standing.tier && notes.has(bookKey)}
+          earned={!!standing.tier}
           session={bookKey}
           reflect={p.mark.reflect}
           done={
@@ -227,38 +224,31 @@ export function ChapterDone({
             </>
           }
           todo={
-            standing.tier ? (
-              <>
-                {TIER_LABEL[standing.tier]} earned. A closing reflection
-                finishes the seal.
-              </>
-            ) : (
-              <>
-                Get four in five of the chapter questions right and score 80% or
-                more on the {p.name} test to earn the seal: bronze at 80%,
-                silver at 90%, gold at 100%.{" "}
-                <TestLink book={p.book} name={p.name} />
-              </>
-            )
+            <>
+              Get four in five of the chapter questions right and score 80% or
+              more on the {p.name} test to earn the seal: bronze at 80%, silver
+              at 90%, gold at 100%. <TestLink book={p.book} name={p.name} />
+            </>
           }
         />
       )}
       {all && p.mark && !standing && (
         <MarkCard
-          overline={notes.has(bookKey) ? "Stamp earned" : `Finishing ${p.name}`}
+          overline="Stamp earned"
           title={p.mark.title}
           art={p.mark.art}
           book={p.name}
           label={p.name}
-          earned={notes.has(bookKey)}
+          earned
           session={bookKey}
           reflect={p.mark.reflect}
           done={`You've finished ${p.name}.`}
-          todo={`${
-            p.chapters === 1
-              ? "Its chapter is read."
-              : `All ${p.chapters} chapters are read.`
-          } A closing reflection earns the stamp.`}
+          todo={null}
+          hint={
+            notes.has(bookKey)
+              ? "Read and reflected: a small diamond sits inside your book's open one."
+              : "Optional: reflect, and a small diamond sets inside your book's open one."
+          }
         />
       )}
     </section>
@@ -280,6 +270,8 @@ function MarkCard(c: {
   reflect: string;
   done: ReactNode;
   todo: ReactNode;
+  /** Above the reflection: that it is optional, and what it adds. */
+  hint?: string;
 }) {
   return (
     <div className={cn(CARD, "mt-4 flex gap-4 sm:gap-5")}>
@@ -309,6 +301,9 @@ function MarkCard(c: {
           )}
         </p>
         <div className="mt-5 border-t border-rule pt-5">
+          {c.hint && (
+            <p className="mb-3 font-ui text-sm text-ink-muted">{c.hint}</p>
+          )}
           <Reflection session={c.session} prompt={c.reflect} />
         </div>
       </div>

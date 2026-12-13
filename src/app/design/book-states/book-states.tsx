@@ -28,12 +28,21 @@ type State = {
   tier?: SealTier;
   /** What the book holds out to earn, before it is won. */
   scholar?: boolean;
+  /** Explorer plus: read and reflected on (Rob, 2026-12-13). */
+  reflected?: boolean;
 };
 
 const STATES: State[] = [
   { label: "Unread", read: 0, quizzed: 0, earned: false },
   { label: "In progress", read: 2, quizzed: 1, earned: false },
   { label: "Stamped (Explorer award)", read: 4, quizzed: 0, earned: true },
+  {
+    label: "Explorer plus (read and reflected)",
+    read: 4,
+    quizzed: 0,
+    earned: true,
+    reflected: true,
+  },
   {
     label: "Bronze seal",
     read: 4,
@@ -99,7 +108,8 @@ function Book({ st, i }: { st: State; i: number }) {
         parts={PARTS}
         award={stamp(90)}
         won={st.earned ? (st.tier ?? "stamp") : undefined}
-        tilt={[-1.8, 1.2, -0.6, 2.4, -2.4, 0.6][i]}
+        reflected={st.reflected}
+        tilt={[-1.8, 1.2, -0.6, 0.9, 2.4, -2.4, 0.6][i]}
         next={next}
         width={120}
       />
@@ -108,7 +118,9 @@ function Book({ st, i }: { st: State; i: number }) {
         {st.earned
           ? st.tier
             ? `${TIER_LABEL[st.tier]} seal`
-            : "Stamped"
+            : st.reflected
+              ? "Stamped, reflected"
+              : "Stamped"
           : `${st.read} of 4`}
       </p>
       <p className="mt-2 font-ui text-xs font-medium">{st.label}</p>
@@ -128,7 +140,7 @@ const STEPS: Array<{
     to: "stamp",
     label: "Read → Explorer",
     title: "Ruth, explored",
-    line: "Every chapter read and your reflection written.",
+    line: "Every chapter read.",
   },
   {
     from: "stamp",
@@ -240,13 +252,14 @@ export function BookStates() {
         A book on the shelf, state by state
       </h1>
       <p className="mt-3 max-w-2xl font-reading text-ink-muted">
-        Ruth in each state. Read every chapter and write the closing reflection
-        to stamp a book, in Explorer or Scholar. In Scholar the book test adds a
-        wax seal on top: bronze, silver or gold by the score. The cover shows it
-        in diamonds on the bar (an open one for the stamp, one solid for bronze,
-        two for silver, three for gold), in pewter for the stamp and bronze,
-        silver or gold for a seal; the stamp or seal itself is inside the front
-        cover. Tap a cover to open it.
+        Ruth in each state. Read every chapter to stamp a book, in Explorer or
+        Scholar; reflecting is optional and sets a small diamond inside the open
+        one (Explorer plus). In Scholar the book test adds a wax seal on top:
+        bronze, silver or gold by the score. The cover shows it in diamonds on
+        the bar (an open one for the stamp, one solid for bronze, two for
+        silver, three for gold), in pewter for the stamp and bronze, silver or
+        gold for a seal; the stamp or seal itself is inside the front cover. Tap
+        a cover to open it.
       </p>
       <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-12">
         {STATES.map((st, i) => (

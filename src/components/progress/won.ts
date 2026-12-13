@@ -9,7 +9,8 @@ import { readerMode } from "@/lib/progress/rules";
 import type { BookWon } from "./journey-row";
 
 /**
- * A book of the Bible: the stamp once its closing reflection is written; a
+ * A book of the Bible: the stamp once every chapter is read (reflecting is
+ * optional, and adds Explorer plus's small diamond on the cover); a
  * Scholar who has passed its test wears the seal of that tier instead.
  */
 export function bookWon(

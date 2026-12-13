@@ -299,6 +299,7 @@ export function OpenBook({
   parts,
   award,
   won,
+  reflected,
   openTo,
   settled,
   under,
@@ -317,6 +318,8 @@ export function OpenBook({
   parts: BookPart[];
   award?: ReactNode;
   won?: BookWon;
+  /** Explorer plus: read and reflected on. */
+  reflected?: boolean;
   openTo: number;
   settled: boolean;
   under?: ReactNode;
@@ -332,6 +335,7 @@ export function OpenBook({
           width={COVER_W}
           ribbon={false}
           won={won}
+          reflected={reflected}
         />
       )}
     </div>,
@@ -409,6 +413,7 @@ export function OpeningBook({
   parts,
   award,
   won,
+  reflected,
   tilt = 0,
   next,
   width = 112,
@@ -425,6 +430,8 @@ export function OpeningBook({
   award?: ReactNode;
   /** What the book has won, shown as diamonds on the cover's bar. */
   won?: BookWon;
+  /** Explorer plus: read and reflected on, a small diamond inside the open one. */
+  reflected?: boolean;
   /** A slight lean, as books stand on a shelf. */
   tilt?: number;
   /** The chapter to open at: the first not yet read. */
@@ -447,7 +454,16 @@ export function OpeningBook({
       width={width}
       w={W}
       h={H}
-      cover={<BookCover s={s} read={read} of={of} width={COVER_W} won={won} />}
+      cover={
+        <BookCover
+          s={s}
+          read={read}
+          of={of}
+          width={COVER_W}
+          won={won}
+          reflected={reflected}
+        />
+      }
       book={(turn, settled) => (
         <OpenBook
           s={s}
@@ -458,6 +474,7 @@ export function OpeningBook({
           parts={parts}
           award={award}
           won={won}
+          reflected={reflected}
           openTo={turn}
           settled={settled}
           under={under}

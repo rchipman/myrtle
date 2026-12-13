@@ -2,7 +2,7 @@
 /**
  * The big celebrations, played where each award is earned (Rob, 2026-12-12:
  * "lets get them in context for each place you would earn them"): a book's
- * stamp when its closing reflection is written, its seal when its test is
+ * stamp when its last chapter is read, its seal when its test is
  * passed or bettered, a deck when its last card is collected, a passport
  * when its last step is done. Each lifts in the middle of the page the
  * reader is on, plays, and sets down; the quiet toast for it is skipped.

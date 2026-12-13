@@ -397,9 +397,12 @@ export function BookCover({
   width = 112,
   ribbon = true,
   won: awarded,
+  reflected,
   pop,
   bare,
 }: {
+  /** Explorer plus: read and reflected on, a small diamond inside the open one (Rob, 2026-12-13). */
+  reflected?: boolean;
   /** No bar or diamonds at all: a celebration takes the old bar off before it draws the new award in (Rob, 2026-12-12). */
   bare?: boolean;
   s: CoverBook;
@@ -559,9 +562,9 @@ export function BookCover({
               viewBox={`${-BAR.width / 2} -7 ${BAR.width} 14`}
             >
               {pop ? (
-                <DrawnBar won={won} ink={foil} />
+                <DrawnBar won={won} ink={foil} reflected={reflected} />
               ) : (
-                <WonDiamonds won={won} ink={foil} />
+                <WonDiamonds won={won} ink={foil} reflected={reflected} />
               )}
             </svg>
           )}
@@ -629,17 +632,39 @@ function barMask(won: BookWon, u: number) {
   return `linear-gradient(90deg, ${stops.join(", ")}, #000 0)`;
 }
 
-function WonDiamonds({ won, ink }: { won: BookWon; ink: string }) {
-  return DIAMONDS[won].map(([x, r, filled]) => (
-    <path
-      key={x}
-      d={`M${x} ${-r}L${x + r} 0L${x} ${r}L${x - r} 0Z`}
-      fill={filled ? ink : "none"}
-      stroke={filled ? "none" : ink}
-      strokeWidth={1.1}
-      strokeLinejoin="miter"
-    />
-  ));
+/** Explorer plus: the small solid diamond inside the open one. */
+const INNER_R = 1.8;
+const inner = (ink: string, style?: React.CSSProperties) => (
+  <path
+    key="inner"
+    d={`M0 ${-INNER_R}L${INNER_R} 0L0 ${INNER_R}L${-INNER_R} 0Z`}
+    fill={ink}
+    style={style}
+  />
+);
+
+function WonDiamonds({
+  won,
+  ink,
+  reflected,
+}: {
+  won: BookWon;
+  ink: string;
+  reflected?: boolean;
+}) {
+  return [
+    ...DIAMONDS[won].map(([x, r, filled]) => (
+      <path
+        key={x}
+        d={`M${x} ${-r}L${x + r} 0L${x} ${r}L${x - r} 0Z`}
+        fill={filled ? ink : "none"}
+        stroke={filled ? "none" : ink}
+        strokeWidth={1.1}
+        strokeLinejoin="miter"
+      />
+    )),
+    won === "stamp" && reflected ? inner(ink) : null,
+  ];
 }
 
 /* a celebration's bar, drawn as by two pens from the ends in toward the middle:
@@ -654,7 +679,15 @@ function penAt(x: number) {
   return PEN_START + (PEN_TIME * Math.acos(1 - 2 * f)) / Math.PI;
 }
 
-function DrawnBar({ won, ink }: { won: BookWon; ink: string }) {
+function DrawnBar({
+  won,
+  ink,
+  reflected,
+}: {
+  won: BookWon;
+  ink: string;
+  reflected?: boolean;
+}) {
   const half = BAR.width / 2;
   const marks: ReactNode[] = [];
   /* each stroke from a to b, in distance from the pen's end */
@@ -715,6 +748,12 @@ function DrawnBar({ won, ink }: { won: BookWon; ink: string }) {
     }
     if (at < half) draw(`b${side}end`, `M${X(at)} 0H0`, at, half, FULL_BAR);
   }
+  if (won === "stamp" && reflected)
+    marks.push(
+      inner(ink, {
+        animation: `diamond-fill .6s ease-out ${penAt(BAR.width / 2)}s both`,
+      }),
+    );
   return marks;
 }
 

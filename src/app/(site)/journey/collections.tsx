@@ -195,6 +195,7 @@ export function Collections({
         of={b.chaptersTotal || 1}
         ribbon={i === 0}
         won={bookWon(state, j.earned, b.id, j.facts.bookTests?.get(b.id))}
+        reflected={b.reflected}
       />
     );
     const pb = popBook(b.id);

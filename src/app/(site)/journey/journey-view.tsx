@@ -819,7 +819,7 @@ function journalDetail(progress: ProgressState) {
 type BookShelf = {
   book: BibleBookProgress;
   info: (typeof BOOKS)[number];
-  /** The bookmark: every chapter read, then a closing reflection. */
+  /** The stamp: every chapter read; a closing reflection is optional. */
   award?: Award;
   arcs: Award[];
 };
@@ -827,8 +827,8 @@ type BookShelf = {
 /**
  * The books of the Bible, each with one award that grows. Its deck of
  * key-idea cards comes into colour as the book's ideas are read; reading
- * every chapter and writing a closing reflection tucks its bookmark into the
- * deck. Long books also have bookmarks for their arcs along the way. One
+ * every chapter earns its stamp, and a closing reflection, optional, adds
+ * Explorer plus's small diamond. Long books also mark their arcs. One
  * sideways row per section of the Bible, as on the Read shelf.
  */
 function Bookmarks({ j, data }: { j: Journey; data: JourneyData }) {
@@ -949,6 +949,7 @@ function ShelfBook({
         parts={parts}
         award={stamp(90)}
         won={bookWon(j.progress, j.earned, book.id, test)}
+        reflected={book.reflected}
         tilt={lean(info.osis)}
         next={next}
         width={98}

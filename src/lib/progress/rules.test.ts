@@ -7,7 +7,6 @@ import {
   awardProgress,
   bibleBookProgress,
   bookProgress,
-  arcReflectionKey,
   bookReflectionKey,
   chaptersRead,
   diveProgress,
@@ -434,25 +433,20 @@ describe("bookmarks", () => {
       chaptersRead: 1,
       chaptersTotal: 4,
       have: 1,
-      need: 5,
+      need: 4,
       complete: false,
     });
   });
 
-  it("needs every chapter and a closing reflection, not key ideas or quizzes", () => {
+  it("needs every chapter, not a reflection, key ideas or quizzes", () => {
     const done = {
       chapters: allRuth,
       reflections: [note(bookReflectionKey("ruth"), "Loyalty that costs.")],
     };
     expect(earned(done, [ruth])).toEqual(["ruth-read"]);
     expect(earned({ ...done, chapters: allRuth.slice(1) }, [ruth])).toEqual([]);
-    expect(earned({ ...done, reflections: [] }, [ruth])).toEqual([]);
-    expect(
-      earned(
-        { ...done, reflections: [note(bookReflectionKey("ruth"), "   ")] },
-        [ruth],
-      ),
-    ).toEqual([]);
+    // Reflections are optional (Rob, 2026-12-13)
+    expect(earned({ ...done, reflections: [] }, [ruth])).toEqual(["ruth-read"]);
     const s = summarize(
       state({ chapters: [mark("jude", 1)] }),
       catalog,
@@ -462,11 +456,11 @@ describe("bookmarks", () => {
     );
     expect(awardProgress(jude.rule, s.facts)).toMatchObject({
       have: 1,
-      need: 2,
+      need: 1,
     });
   });
 
-  it("stamps a fully quizzed book from reading and reflection, in either mode", () => {
+  it("stamps a fully quizzed book from reading alone, in either mode", () => {
     // Ruth with a quiz on every chapter: a tested book, for Scholars
     const quizzed: Catalog = {
       books: [
@@ -495,22 +489,12 @@ describe("bookmarks", () => {
     // No quiz answered: a stamp, no seal tier
     const s = summarize(state(done), quizzed, [], [ruth], "2026-12-01");
     expect(s.facts.bookTests?.get("ruth")?.tier ?? null).toBeNull();
-    expect(got({ ...done, reflections: [] })).toEqual([]);
+    expect(got({ ...done, reflections: [] })).toEqual(["ruth-read"]);
   });
 
-  it("earns an arc from its own chapters and reflection", () => {
-    const arcNote = note(arcReflectionKey("ruth", 1), "Where you go.");
-    expect(earned({ chapters: allRuth.slice(0, 2) })).toEqual([]);
-    expect(
-      earned({ chapters: allRuth.slice(0, 2), reflections: [arcNote] }),
-    ).toEqual(["ruth-1-2"]);
-    // The book's closing reflection doesn't stand in for the arc's.
-    expect(
-      earned({
-        chapters: allRuth,
-        reflections: [note(bookReflectionKey("ruth"), "All of it.")],
-      }),
-    ).toEqual(["ruth-read"]);
+  it("earns an arc from its own chapters alone", () => {
+    expect(earned({ chapters: allRuth.slice(0, 1) })).toEqual([]);
+    expect(earned({ chapters: allRuth.slice(0, 2) })).toEqual(["ruth-1-2"]);
     const s = summarize(
       state({ chapters: [mark("ruth", 2), mark("ruth", 3)] }),
       catalog,
@@ -518,7 +502,7 @@ describe("bookmarks", () => {
       [ruthArc],
       "2026-12-01",
     );
-    expect(awardProgress(ruthArc.rule, s.facts)).toEqual({ have: 1, need: 3 });
+    expect(awardProgress(ruthArc.rule, s.facts)).toEqual({ have: 1, need: 2 });
   });
 
   it("gives chapter XP once for a chapter heard or read through, not a tap", () => {

@@ -1578,8 +1578,8 @@ export const AwardRule = z.discriminatedUnion("type", [
   z.object({ type: z.literal("book-complete"), book: Id }),
   /**
    * A bookmark: a book of the Bible read in full (`book` is its slug,
-   * "genesis", "1-samuel"): every chapter marked read in the Bible reader,
-   * then the closing reflection.
+   * "genesis", "1-samuel"): every chapter marked read in the Bible reader.
+   * The closing reflection is optional (Rob, 2026-12-13).
    */
   z.object({ type: z.literal("bible-book"), book: Id }),
   /**

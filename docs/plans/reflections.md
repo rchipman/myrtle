@@ -35,10 +35,19 @@ whole story, then Life.
 
 - Where an arc ends on the same chapter as a bookmark arc in
   `content/journey/awards.json` (65 of the 77 do), the bookmark's `reflect`
-  text becomes the arc's Life question, word for word. Answering it still
-  counts for the bookmark, so the bookmark rule is unchanged.
-- The book's bookmark (`{book}-read`) `reflect` text becomes the book set's
-  Life question, so the seal rule is unchanged.
+  text becomes the arc's Life question, word for word.
+- The book's award (`{book}-read`) `reflect` text becomes the book set's
+  Life question.
+
+## Awards: reflecting is optional (Rob, 2026-12-13)
+
+- There are no bookmarks any more. The Explorer stamp is every chapter of the
+  book read in Myrtle, nothing else; an arc is marked read the same way.
+- **Explorer plus:** a reader who also writes the book's closing reflection
+  gets a small solid diamond inside the open diamond on the cover's bar.
+  Today that is the saved closing reflection (the `book-{book}` key); once the
+  guided card is built, answering the book set's Life question saves it.
+- Scholar seals (bronze, silver, gold) come from the book test alone.
 - The 12 bookmark arcs that end mid-arc keep their own single reflection.
 
 ## Content files

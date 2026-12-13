@@ -450,19 +450,22 @@ const readIn = (read: Set<number> | undefined, from: number, to: number) =>
   read ? [...read].filter((c) => c >= from && c <= to).length : 0;
 
 /**
- * A stretch of a book read and reflected on: the whole book (a book
- * bookmark) or one of its arcs. Steps are chapters plus the reflection.
+ * A stretch of a book read: the whole book (its stamp) or one of its arcs.
+ * Steps are chapters; `reflected` says whether it was also reflected on,
+ * which no longer counts toward complete (Rob, 2026-12-13).
  */
 export function stretchProgress(
   read: Set<number> | undefined,
   from: number,
   to: number,
   reflected: boolean,
+  /** Whether the reflection counts toward complete. Since 2026-12-13 it never does (Rob: reflections are optional). */
+  required = false,
 ) {
   const chaptersRead = readIn(read, from, to);
   const chaptersTotal = to - from + 1;
-  const have = chaptersRead + (reflected ? 1 : 0);
-  const need = chaptersTotal + 1;
+  const have = chaptersRead + (required && reflected ? 1 : 0);
+  const need = chaptersTotal + (required ? 1 : 0);
   return {
     chaptersRead,
     chaptersTotal,
@@ -738,9 +741,10 @@ export function awardProgress(
     case "bible-book": {
       const info = BOOKS.find((b) => bookSlug(b) === rule.book);
       if (!info) return { have: 0, need: 0 };
-      // The stamp, in either mode, is every chapter read and the closing
-      // reflection (Rob, 2026-12-12). The book test earns the Scholar seal
-      // on top of it: its tier, never the stamp itself.
+      // The stamp, in either mode, is every chapter read (Rob, 2026-12-13:
+      // reflections are optional; reflecting adds the small diamond inside
+      // the open one, bookReflected in won.ts). The book test earns the
+      // Scholar seal on top of it: its tier, never the stamp itself.
       return stretchProgress(
         f.chapters.get(rule.book),
         1,
