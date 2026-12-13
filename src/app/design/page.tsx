@@ -1282,7 +1282,7 @@ export default function DesignPage() {
           <Section
             id="jumps"
             title="Jump menus"
-            note="The popover navs. BookJump: a book page's Chapters and Key ideas menus. ChapterJump: the reader's book and chapter picker (the book's name opens the list of books). ChapterJumps: a row of chapter pills that folds what won't fit into More."
+            note="The popover navs. BookJump: a book page's Chapters and Key ideas menus. ChapterJump: reading mode's book and chapter jump. Open Chapters, then tap the book's name at the top to turn the menu into every book, Old and New Testament, and jump to another book's chapters. ChapterJumps: a row of chapter pills that folds what won't fit into More."
             height={240}
           >
             <Both>
@@ -1309,7 +1309,7 @@ export default function DesignPage() {
                 )}
                 <div>
                   <p className="mb-2 font-ui text-xs text-ink-muted">
-                    ChapterJump
+                    ChapterJump (reading mode: books and chapters)
                   </p>
                   <ChapterJump osis="Ruth" chapter={1} name="Ruth" />
                 </div>
