@@ -202,7 +202,12 @@ function heard(l: Listeners, n: number): Heard {
 export function trailNotes(
   bookId: string,
 ):
-  | { stops: Record<string, string>; moves?: Record<string, string> }
+  | {
+      stops: Record<string, string>;
+      moves?: Record<string, string>;
+      /** Stops (by first chapter) that only mention a place, with why. */
+      skip?: Record<string, string>;
+    }
   | undefined {
   const file = join(process.cwd(), "content", "trails", `${bookId}.json`);
   if (!existsSync(file)) return undefined;
@@ -211,6 +216,19 @@ export function trailNotes(
 
 function withNotes(trail: BookTally["trail"], bookId: string) {
   const notes = trailNotes(bookId);
+  if (notes?.skip) {
+    // A skipped stop's chapters fold into the run before it, and two runs
+    // of one place then joined by the skip become one.
+    const kept: BookTally["trail"] = [];
+    for (const t of trail) {
+      const last = kept.at(-1);
+      if (String(t.from) in notes.skip!) {
+        if (last) last.to = t.to;
+      } else if (last && last.key === t.key) last.to = t.to;
+      else kept.push({ ...t });
+    }
+    trail = kept;
+  }
   return notes
     ? trail.map((t) => ({
         ...t,

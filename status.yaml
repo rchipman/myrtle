@@ -136,6 +136,39 @@ items:
     detail:
       "Plan: the kit carries the pages and a small neutral stylesheet of its own (not Myrtle's
       tokens), mounted at /tfl in each app; one status.yaml per repo. Folded into tfl-kit-port."
+  - id: trails-all-books
+    title: Where the story moves for every book with a trail, as Genesis has it
+    state: doing
+    stream: content
+    milestone: release-2
+    size: l
+    owner: claude
+    asked: 2026-12-13
+    quote: "Actually the whole change for genesis and the echoes piece needs to be done for the other books, the only piece I am not super happy with the is the frequency of phrases visual spark lines, they look a bit odd"
+    detail: >-
+      33 more books have a trail of two stops or more (361 stops). Each gets content/trails/{book}.json (a line per stop, a line per move, draft) and stills in both themes (npm run art:trail-stills).
+  - id: echo-notes-all
+    title: How-they-connect lines for the echoes of every book, as Genesis and Romans have them
+    state: todo
+    stream: content
+    milestone: release-2
+    size: l
+    owner: claude
+    waitingOn: rob
+    asked: 2026-12-13
+    quote: "Actually the whole change for genesis and the echoes piece needs to be done for the other books, the only piece I am not super happy with the is the frequency of phrases visual spark lines, they look a bit odd"
+    ask: All 24,598 links (2,381 pairs) is far too much to write by hand; which scope should the notes cover?
+  - id: chapter-strip-dots
+    title: By the numbers chapter strips redrawn as dots on a hairline
+    state: done
+    stream: design
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-13
+    done: 2026-12-13
+    quote: "Actually the whole change for genesis and the echoes piece needs to be done for the other books, the only piece I am not super happy with the is the frequency of phrases visual spark lines, they look a bit odd"
+    detail: 71532493. The word columns and refrain ticks are now one dot strip; a word's dot grows with its count.
   - id: static-map-stills
     title: Embedded maps show a static still until opened full screen
     state: todo
