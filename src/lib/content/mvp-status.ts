@@ -626,10 +626,10 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       id: "fast-pages",
       title: "Fast pages",
       done: "Every page is made in under 2 seconds of server time and opens from the cache after that; the build takes under 10 minutes; normal traffic uses under half of the free plan's server time; the home page, a chapter and a book page score 90 or more for speed on a phone. Steps in docs/plans/performance.md.",
-      n: 0,
+      n: 2,
       of: 8,
       detail:
-        "Rob, 2026-12-10. Today some pages take over a minute to make, so only one page of each kind is made ahead of time. Step 6 begun 2026-12-11: the Atlas page sends 615 KB instead of 1,096 KB; 2026-12-13: book pages load their map only when scrolled near, so Genesis sends 1.4 MB on load instead of 3.4 MB, and each page's first picture is fetched first; the home page facts, fonts and script sizes are next",
+        "Rob, 2026-12-10. Steps 1 and 2 done 2026-12-13: on the live site a page nobody had opened took 3 to 10 s; the reference parser and repeated list-building were most of it, and locally such a page now takes 0.25 to 1 s (was 1.5 to 3.2). Before that, some pages took over a minute to make, so only one page of each kind is made ahead of time. Step 6 begun 2026-12-11: the Atlas page sends 615 KB instead of 1,096 KB; 2026-12-13: book pages load their map only when scrolled near, so Genesis sends 1.4 MB on load instead of 3.4 MB, and each page's first picture is fetched first; the home page facts, fonts and script sizes are next",
     },
     {
       id: "launch-basics",
@@ -1348,12 +1348,8 @@ export const NEEDS_ROB: readonly Ask[] = [
 /** Claude's own queue, in order; the first line is what it works on next. */
 export const CLAUDE_TRACKING: readonly Ask[] = [
   {
-    item: "Fast pages, steps 1 and 2: time each page kind on the live site, then profile the slowest",
-    why: "Next. Sizes the rest of Part A",
-  },
-  {
     item: "Glossary: the last 38 entries get a summary and a sourced claim",
-    why: "A Sonnet agent, alongside the speed work",
+    why: "Next. A Sonnet agent, alongside the speed work",
   },
   {
     item: "Send Rob the voice batch quote and the 10th path shortlist",
@@ -1389,6 +1385,12 @@ export const RECENT: readonly {
   title: string;
   summary: string;
 }[] = [
+  {
+    date: "2026-12-13",
+    title: "Fast pages, steps 1 and 2: unopened pages made 3 to 4 times faster",
+    summary:
+      "Timed every page kind on myrtlebible.org: a page nobody had opened took 3 to 10 s, cached ones 0.1 to 0.3 s. Profiling showed the scripture reference parser re-reading the same references on every page, and the book list, journey and awards rebuilt again and again. Both are now worked out once and kept. Locally an unopened page takes 0.25 to 1 s (was 1.5 to 3.2) and the build 2 min 27 s (was 3 min 25 s). On dev; goes live with the next release.",
+  },
   {
     date: "2026-12-13",
     title: "Next release planned; /status shows what is open",
