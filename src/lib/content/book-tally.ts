@@ -154,12 +154,8 @@ function top(
     });
 }
 
-export function bookTally(
-  bookId: string,
-  osis: string,
-  chapters: number,
-  n = 8,
-): BookTally {
+/** The raw counts for one book, before they are ranked. */
+function counted(bookId: string, osis: string, chapters: number) {
   const speakers = new Map<string, number>();
   const perChapter = new Map<string, number[]>();
   let spokenWords = 0;
@@ -200,7 +196,12 @@ export function bookTally(
       const text = v.text.toLowerCase();
       for (const k of known) if (k.re.test(text)) add(said, k.id, 1);
     }
-  const conceptsUsed = [...said]
+  return { speakers, perChapter, spokenWords, people, places, said };
+}
+
+function rankConcepts(said: Map<string, number>, n: number): Tally[] {
+  const known = concepts();
+  return [...said]
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .slice(0, n)
     .map(([key, count]) => ({
@@ -208,7 +209,20 @@ export function bookTally(
       name: known.find((k) => k.id === key)?.name ?? key,
       count,
     }));
+}
 
+export function bookTally(
+  bookId: string,
+  osis: string,
+  chapters: number,
+  n = 8,
+): BookTally {
+  const { speakers, perChapter, spokenWords, people, places, said } = counted(
+    bookId,
+    osis,
+    chapters,
+  );
+  const conceptsUsed = rankConcepts(said, n);
   const speaking = top(speakers, n, osis, true);
   return {
     speakers: speaking,
@@ -220,5 +234,61 @@ export function bookTally(
     people: top(people, n, osis, true),
     places: top(places, n, osis, false),
     concepts: conceptsUsed,
+  };
+}
+
+export type BibleTally = Omit<BookTally, "voices"> & {
+  /** The top voices' words book by book, in Bible order. */
+  voices: Array<Tally & { books: number[] }>;
+  /** The books in the order of each voice's strip. */
+  books: Array<{ id: string; osis: string; name: string }>;
+};
+
+/**
+ * The whole Bible's voices, people, places and ideas: every book's counts
+ * added. Unnamed speakers ("the woman") are left out here, since one label
+ * across 66 books is many people; the labels that are God count as God.
+ */
+export function bibleTally(
+  books: Array<{ id: string; osis: string; name: string; chapters: number }>,
+  n = 8,
+): BibleTally {
+  const speakers = new Map<string, number>();
+  const perBook = new Map<string, number[]>();
+  const people = new Map<string, number>();
+  const places = new Map<string, number>();
+  const said = new Map<string, number>();
+  let spokenWords = 0;
+  books.forEach((b, i) => {
+    const c = counted(b.id, b.osis, b.chapters);
+    spokenWords += c.spokenWords;
+    for (const [k, w] of c.speakers) {
+      const key = k.startsWith("label:")
+        ? GOD_LABEL.test(k.slice(6))
+          ? "lord"
+          : undefined
+        : k;
+      if (!key) continue;
+      add(speakers, key, w);
+      const row = perBook.get(key) ?? Array<number>(books.length).fill(0);
+      row[i] += w;
+      perBook.set(key, row);
+    }
+    for (const [k, v] of c.people) add(people, k, v);
+    for (const [k, v] of c.places) add(places, k, v);
+    for (const [k, v] of c.said) add(said, k, v);
+  });
+  const speaking = top(speakers, n, "", true);
+  return {
+    speakers: speaking,
+    voices: speaking.slice(0, 6).map((t) => ({
+      ...t,
+      books: perBook.get(t.key) ?? [],
+    })),
+    books: books.map(({ id, osis, name }) => ({ id, osis, name })),
+    spokenWords,
+    people: top(people, n, "", true),
+    places: top(places, n, "", false),
+    concepts: rankConcepts(said, n),
   };
 }

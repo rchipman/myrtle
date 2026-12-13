@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { ChapterData } from "./text-core";
-import { bookStats, countText } from "./stats-core";
+import { bibleStats, bookStats, countText } from "./stats-core";
 
 const ch = (chapter: number, texts: string[]): ChapterData => ({
   translation: "BSB",
@@ -51,5 +51,28 @@ describe("bookStats", () => {
     expect(s.names.map((x) => x.name)).toEqual(["Boaz", "Ruth"]);
     expect(s.distinctive[0].word).toBe("glean");
     expect(s.rank).toBe(1);
+  });
+});
+
+describe("bibleStats", () => {
+  it("adds every book together", () => {
+    const a = countText([ch(1, ["Boaz said to Ruth, the LORD bless you."])]);
+    const b = countText([
+      ch(1, ["Ruth went out."]),
+      ch(2, ["And Boaz saw Ruth glean in the field of God."]),
+    ]);
+    const s = bibleStats(
+      new Map([
+        ["A", a],
+        ["B", b],
+      ]),
+    );
+    expect(s.words).toBe(a.total + b.total);
+    expect(s.chapters).toBe(3);
+    expect(s.longest.osis).toBe("B");
+    expect(s.shortest.osis).toBe("A");
+    expect(s.divine.lord).toBe(1);
+    expect(s.divine.god).toBe(1);
+    expect(s.names[0].name).toBe("Ruth");
   });
 });

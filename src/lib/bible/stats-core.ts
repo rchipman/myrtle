@@ -180,31 +180,8 @@ export function bookStats(
       times: Math.round(times),
     }));
 
-  const nameList = [...c.words]
-    .filter(
-      ([w]) => names.has(w) && !STOP.has(w) && !NOT_NAMES.has(w) && w !== "i",
-    )
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 8)
-    .map(([w, count]) => ({ name: shownName(w, c), count }));
-
-  const phrases: BookStats["phrases"] = [];
-  const picked: string[][] = [];
-  for (const [key, count] of [...c.phrases].sort((a, b) => b[1] - a[1])) {
-    if (count < 3 || phrases.length >= 5) break;
-    const ws = key.split(" ");
-    if (ws.filter((w) => !STOP.has(w)).length < 1) continue;
-    // a phrase sliding along one already picked says the same thing
-    const overlaps = picked.some(
-      (p) =>
-        p.slice(1).join(" ") === ws.slice(0, 3).join(" ") ||
-        p.slice(0, 3).join(" ") === ws.slice(1).join(" ") ||
-        p.join(" ") === key,
-    );
-    picked.push(ws);
-    if (overlaps) continue;
-    phrases.push({ text: c.shown.get(key) ?? key, count });
-  }
+  const nameList = topNames(c, names);
+  const phrases = topPhrases(c);
 
   const sized = c.chapters.filter((x) => x.words > 0);
   const longest = sized.reduce((a, b) => (b.words > a.words ? b : a));
@@ -225,6 +202,106 @@ export function bookStats(
     phrases,
     divine: c.divine,
     jesusShare: c.wjChars ? c.wjChars / c.chars : undefined,
+  };
+}
+
+/** The names a text uses most, as it writes them. */
+function topNames(c: Counts, names: Set<string>) {
+  return [...c.words]
+    .filter(
+      ([w]) => names.has(w) && !STOP.has(w) && !NOT_NAMES.has(w) && w !== "i",
+    )
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 8)
+    .map(([w, count]) => ({ name: shownName(w, c), count }));
+}
+
+/** Four-word phrases a text repeats, with no two sliding along each other. */
+function topPhrases(c: Counts) {
+  const phrases: BookStats["phrases"] = [];
+  const picked: string[][] = [];
+  for (const [key, count] of [...c.phrases].sort((a, b) => b[1] - a[1])) {
+    if (count < 3 || phrases.length >= 5) break;
+    const ws = key.split(" ");
+    if (ws.filter((w) => !STOP.has(w)).length < 1) continue;
+    // a phrase sliding along one already picked says the same thing
+    const overlaps = picked.some(
+      (p) =>
+        p.slice(1).join(" ") === ws.slice(0, 3).join(" ") ||
+        p.slice(0, 3).join(" ") === ws.slice(1).join(" ") ||
+        p.join(" ") === key,
+    );
+    picked.push(ws);
+    if (overlaps) continue;
+    phrases.push({ text: c.shown.get(key) ?? key, count });
+  }
+
+  return phrases;
+}
+
+export type BibleStats = {
+  words: number;
+  verses: number;
+  chapters: number;
+  /** Each book's words, in Bible order. */
+  books: Array<{ osis: string; words: number; verses: number }>;
+  avgVerse: number;
+  longest: { osis: string; words: number };
+  shortest: { osis: string; words: number };
+  names: BookStats["names"];
+  phrases: BookStats["phrases"];
+  divine: Counts["divine"];
+  jesusShare: number;
+};
+
+/** The whole Bible by the numbers: every book's counts added together. */
+export function bibleStats(bible: Map<string, Counts>): BibleStats {
+  const whole: Counts = {
+    chapters: [],
+    total: 0,
+    verses: 0,
+    words: new Map(),
+    caps: new Map(),
+    mid: new Map(),
+    phrases: new Map(),
+    shown: new Map(),
+    divine: { lord: 0, god: 0, lordGod: 0, lordTitle: 0 },
+    chars: 0,
+    wjChars: 0,
+  };
+  const sum = (to: Map<string, number>, from: Map<string, number>) => {
+    for (const [k, n] of from) to.set(k, (to.get(k) ?? 0) + n);
+  };
+  const books: BibleStats["books"] = [];
+  for (const [osis, c] of bible) {
+    books.push({ osis, words: c.total, verses: c.verses });
+    whole.chapters.push(...c.chapters);
+    whole.total += c.total;
+    whole.verses += c.verses;
+    whole.chars += c.chars;
+    whole.wjChars += c.wjChars;
+    sum(whole.words, c.words);
+    sum(whole.phrases, c.phrases);
+    for (const [k, v] of c.shown)
+      if (!whole.shown.has(k)) whole.shown.set(k, v);
+    for (const k of Object.keys(whole.divine) as Array<keyof Counts["divine"]>)
+      whole.divine[k] += c.divine[k];
+  }
+  const sized = books.filter((b) => b.words > 0);
+  const longest = sized.reduce((a, b) => (b.words > a.words ? b : a));
+  const shortest = sized.reduce((a, b) => (b.words < a.words ? b : a));
+  return {
+    words: whole.total,
+    verses: whole.verses,
+    chapters: whole.chapters.length,
+    books,
+    avgVerse: whole.total / whole.verses,
+    longest: { osis: longest.osis, words: longest.words },
+    shortest: { osis: shortest.osis, words: shortest.words },
+    names: topNames(whole, nameWords(bible.values())),
+    phrases: topPhrases(whole),
+    divine: whole.divine,
+    jesusShare: whole.chars ? whole.wjChars / whole.chars : 0,
   };
 }
 

@@ -17,6 +17,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { CoverFan } from "@/components/myrtle/cover-fan";
+import { BibleNumbers } from "@/components/bible/bible-numbers";
+import { bibleStats } from "@/lib/bible/stats";
+import { bibleTally } from "@/lib/content/book-tally";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { getPortrait } from "@/lib/art";
@@ -25,18 +28,15 @@ import { ReadingDesk } from "@/components/myrtle/reading-desk";
 import { RuledHeading } from "@/components/myrtle/ornament";
 import { PathChoiceCard, pathAward } from "@/components/path/path-choice-card";
 import { bibleHref } from "@/lib/bible/bible-href";
-import { bookSlug, type BookInfo } from "@/lib/bible/books";
+import { BOOK_BY_OSIS, bookSlug, type BookInfo } from "@/lib/bible/books";
 import { DEBATED, storyArc } from "@/lib/content/arc";
 import { visiblePath } from "@/lib/content/paths";
 import { eraPlain } from "@/lib/era-art";
-import {
-  coverOf,
-  shelfGroups,
-  threads,
-  type Thread,
-} from "@/lib/content/shelf";
+import { shelfGroups, threads, type Thread } from "@/lib/content/shelf";
 import { journeyAwards, visibleBooks } from "@/lib/content/site-content";
 import { CARD } from "@/lib/ui";
+import { canonGenre } from "@/lib/content/read";
+import type { EraId } from "@/lib/story";
 import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
@@ -160,6 +160,14 @@ export default function Page() {
   const arc = storyArc();
   const { themes, people } = threads(8);
   const path = visiblePath("how-we-got-the-bible");
+  const tally = bibleTally(
+    visibleBooks().map((b) => ({
+      id: b.id,
+      osis: b.osis,
+      name: BOOK_BY_OSIS.get(b.osis)?.name ?? b.osis,
+      chapters: BOOK_BY_OSIS.get(b.osis)?.chapters ?? 0,
+    })),
+  );
   // names and words marked, once each down the page (Rob, 2026-12-08)
   const say = glossed(
     [...VERSIONS.map((v) => v.text), ...CAME_TO_BE.map((s) => s.text)],
@@ -220,7 +228,7 @@ export default function Page() {
                       )}
                     </ArtSwap>
                   )}
-                  <CoverFan books={fanOf(era.books, written)} />
+                  <CoverFan books={fanOf(era.id, era.books, written)} />
                 </div>
                 <div className="p-(--space-5)">
                   <p className="type-kicker text-ink">
@@ -368,6 +376,14 @@ export default function Page() {
           )}
         </div>
       </section>
+
+      <section
+        aria-labelledby="numbers"
+        className="scroll-mt-28 space-y-(--space-5)"
+      >
+        <RuledHeading id="numbers">The Bible by the numbers</RuledHeading>
+        <BibleNumbers stats={bibleStats()} tally={tally} />
+      </section>
     </div>
   );
 }
@@ -432,22 +448,19 @@ function ThreadList({
 }
 
 /**
- * An era's fan: its written books first, then books with a painting of
- * their own (not an era sketch), in story order, up to three.
+ * An era's fan: its written books first, then the rest, in story order, up
+ * to three, each in its leather cover.
  */
-function fanOf(books: BookInfo[], written: Map<string, string>) {
-  const rank = (b: BookInfo) => {
-    const c = coverOf(bookSlug(b));
-    return written.has(b.osis) ? 0 : c && !c.src.includes("/sketch/") ? 1 : 2;
-  };
+function fanOf(era: EraId, books: BookInfo[], written: Map<string, string>) {
   return books
-    .map((b, i) => ({ b, i, r: rank(b) }))
+    .map((b, i) => ({ b, i, r: written.has(b.osis) ? 0 : 1 }))
     .sort((x, y) => x.r - y.r || x.i - y.i)
     .slice(0, 3)
     .map(({ b }) => ({
-      key: b.osis,
+      osis: b.osis,
       name: b.name,
-      cover: coverOf(bookSlug(b)),
+      era,
+      genre: canonGenre(b.osis),
     }));
 }
 

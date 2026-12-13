@@ -8,13 +8,15 @@ import "server-only";
 import { BOOKS, BOOK_BY_OSIS } from "./books";
 import { getChapter } from "./text";
 import {
+  bibleStats as wholeFrom,
   bookStats as fromCounts,
   countText,
+  type BibleStats,
   type BookStats,
   type Counts,
 } from "./stats-core";
 
-export type { BookStats };
+export type { BibleStats, BookStats };
 
 let bible: Map<string, Counts> | undefined;
 
@@ -35,4 +37,9 @@ function allCounts() {
 export function bookStats(osis: string): BookStats | undefined {
   if (!BOOK_BY_OSIS.has(osis)) return undefined;
   return fromCounts(osis, allCounts());
+}
+
+/** The whole Bible by the numbers, for the Read page. */
+export function bibleStats(): BibleStats {
+  return wholeFrom(allCounts());
 }

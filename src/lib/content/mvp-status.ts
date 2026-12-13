@@ -1172,6 +1172,12 @@ export const RECENT: readonly {
 }[] = [
   {
     date: "2026-12-12",
+    title: "The Bible by the numbers",
+    summary:
+      "The Read page now ends with the whole Bible by the numbers: 727,413 words, every book's length as a bar, where God, Jesus, Moses, David, Job and Solomon speak book by book, who speaks most, the people, places and ideas named most, and how the text names God. The story-in-order cards now show the leather book covers. Draft.",
+  },
+  {
+    date: "2026-12-12",
     title: "Explorer cards",
     summary:
       "In Explorer mode a reader can now take a key idea's card without answering its questions. Look for \"Take the card\" on the last page or beside a question. The card wears an open diamond until its questions are answered, then the diamond turns gold. A full deck with any Explorer card keeps the open diamond on its bar. Scholar mode still asks every question, and a Scholar's path counts only answered cards. Draft.",

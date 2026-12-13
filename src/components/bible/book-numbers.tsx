@@ -6,7 +6,7 @@ import type { BookStats } from "@/lib/bible/stats";
 import type { BookTally, Tally } from "@/lib/content/book-tally";
 
 const HEADING = "type-ui-heading text-ink";
-const n = (x: number) => x.toLocaleString("en-US");
+export const n = (x: number) => x.toLocaleString("en-US");
 const ordinal = (x: number) => {
   const s = ["th", "st", "nd", "rd"];
   const v = x % 100;
@@ -14,13 +14,13 @@ const ordinal = (x: number) => {
 };
 /** How much more often, rounded; very large ratios only mean "rare elsewhere". */
 const often = (t: number) => (t >= 20 ? "20× or more" : `${t}×`);
-const pct = (x: number) => `${Math.round(x * 100)}%`;
+export const pct = (x: number) => `${Math.round(x * 100)}%`;
 
 /** One bar's fill: the book's ink, God's words in their gold. */
-const FILL = "bg-ink-muted/45";
-const GOD_FILL = "bg-(--speech)";
+export const FILL = "bg-ink-muted/45";
+export const GOD_FILL = "bg-(--speech)";
 
-type Row = {
+export type Row = {
   label: string;
   value: string;
   count: number;
@@ -28,7 +28,12 @@ type Row = {
   /** Where the name leads: its glossary entry. */
   href?: string;
 };
-type List = { title: string; note?: string; rows: Row[]; faces?: boolean };
+export type List = {
+  title: string;
+  note?: string;
+  rows: Row[];
+  faces?: boolean;
+};
 
 /**
  * A book by the numbers (Rob, 2026-12-12: "needs more visuals"): counts from
@@ -92,14 +97,6 @@ export function BookNumbers({
       note: "of the text, as the BSB marks them",
       share: s.jesusShare,
     });
-
-  const divine = [
-    ["LORD", s.divine.lord, "God's personal name, YHWH, in small capitals"],
-    ["God", s.divine.god, ""],
-    ["Lord", s.divine.lordTitle, "a title, “master”"],
-    ["Lord GOD", s.divine.lordGod, "YHWH with “Lord” before it"],
-  ] as const;
-  const divineMax = Math.max(1, ...divine.map((d) => d[1]));
 
   const tallied = (t: Tally[], unit: (x: number) => string): Row[] =>
     t.map((d) => ({
@@ -288,42 +285,13 @@ export function BookNumbers({
         ))}
       </div>
 
-      <div className="mt-(--space-7)">
-        <h3 className="font-sans text-sm font-semibold text-ink">
-          How it names God
-        </h3>
-        <dl className="mt-2 grid grid-cols-1 gap-x-(--space-5) gap-y-3 sm:grid-cols-2 lg:grid-cols-4">
-          {divine.map(([word, count, note]) => (
-            <div key={word}>
-              <dt className="flex items-baseline justify-between gap-3">
-                <span className="font-read text-read--1">{word}</span>
-                <span className="font-sans text-xs text-ink-muted tabular-nums">
-                  {n(count)}
-                </span>
-              </dt>
-              <dd aria-hidden className="mt-1 h-1.5 rounded-full bg-rule/40">
-                {count > 0 && (
-                  <span
-                    className={`block h-full rounded-full ${GOD_FILL}`}
-                    style={{
-                      width: `${Math.max(2, (count / divineMax) * 100)}%`,
-                    }}
-                  />
-                )}
-              </dd>
-              {note && (
-                <dd className="mt-1 type-ui-caption text-ink-muted">{note}</dd>
-              )}
-            </div>
-          ))}
-        </dl>
-      </div>
+      <HowItNamesGod divine={s.divine} />
     </section>
   );
 }
 
 /** A list as bars, each against the list's longest, the count beside it. */
-function BarList({ list: l }: { list: List }) {
+export function BarList({ list: l }: { list: List }) {
   const top = Math.max(1, ...l.rows.map((r) => r.count));
   return (
     <div>
@@ -369,7 +337,7 @@ function BarList({ list: l }: { list: List }) {
 }
 
 /** Their face as the reader shows it; God the hand; else a quiet blank. */
-function Face({
+export function Face({
   face,
   size,
 }: {
@@ -384,5 +352,48 @@ function Face({
       className="block shrink-0 rounded-full bg-rule/40"
       style={{ width: size, height: size }}
     />
+  );
+}
+
+/** The four ways the BSB names God, as bars in God's gold. */
+export function HowItNamesGod({ divine: d }: { divine: BookStats["divine"] }) {
+  const divine = [
+    ["LORD", d.lord, "God's personal name, YHWH, in small capitals"],
+    ["God", d.god, ""],
+    ["Lord", d.lordTitle, "a title, “master”"],
+    ["Lord GOD", d.lordGod, "YHWH with “Lord” before it"],
+  ] as const;
+  const divineMax = Math.max(1, ...divine.map((x) => x[1]));
+  return (
+    <div className="mt-(--space-7)">
+      <h3 className="font-sans text-sm font-semibold text-ink">
+        How it names God
+      </h3>
+      <dl className="mt-2 grid grid-cols-1 gap-x-(--space-5) gap-y-3 sm:grid-cols-2 lg:grid-cols-4">
+        {divine.map(([word, count, note]) => (
+          <div key={word}>
+            <dt className="flex items-baseline justify-between gap-3">
+              <span className="font-read text-read--1">{word}</span>
+              <span className="font-sans text-xs text-ink-muted tabular-nums">
+                {n(count)}
+              </span>
+            </dt>
+            <dd aria-hidden className="mt-1 h-1.5 rounded-full bg-rule/40">
+              {count > 0 && (
+                <span
+                  className={`block h-full rounded-full ${GOD_FILL}`}
+                  style={{
+                    width: `${Math.max(2, (count / divineMax) * 100)}%`,
+                  }}
+                />
+              )}
+            </dd>
+            {note && (
+              <dd className="mt-1 type-ui-caption text-ink-muted">{note}</dd>
+            )}
+          </div>
+        ))}
+      </dl>
+    </div>
   );
 }
