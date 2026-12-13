@@ -128,7 +128,7 @@ It holds:
 - notes
 - highlights with their reflections
 - the existing book reflections
-- answers to the guided reflections (MVP row 18, 5 questions per arc and path session): each answer is dated; reading the chapter again lets the reader add a new answer, shown above the earlier ones, which stay (Rob, 2026-12-13)
+- answers to the guided reflections (MVP row 18, 5 questions per arc and path session, 8 per book): each answer is dated; reading the chapter again lets the reader add a new answer, shown above the earlier ones, which stay (Rob, 2026-12-13)
 
 Each item can be filtered by kind and by book, and searched. Each item
 links back to its page, and a highlight links to its verse. The journal
