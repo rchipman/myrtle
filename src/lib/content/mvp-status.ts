@@ -1174,6 +1174,12 @@ export const RECENT: readonly {
 }[] = [
   {
     date: "2026-12-12",
+    title: "58 new stand-in takes",
+    summary:
+      "Ten new Flash study sheets gave 58 more faceless takes: young kings, old kings, kings, foreign kings, Babylonians, priests, the high priest, young men, prophets and angels. Now no two named people in one book share a face, and no two named people in one chapter do either. Unnamed speakers, like a messenger or a voice from heaven, may still repeat. Cost about $0.20. Draft.",
+  },
+  {
+    date: "2026-12-12",
     title: "No shared faces in a book or a scene",
     summary:
       "Stand-in faces may repeat across the Bible, but not inside one book's cast, and never among the people who speak in the same chapter. Shadrach, Meshach and Abednego now each have their own face. Book repeats went from 80 to 27 and speaker repeats in a chapter from 311 to 45; the rest need new stand-in takes (angels, kings, priests, Babylonians, crowds). The LORD's own page now shows God's mark, the hand, never a face. Draft.",
