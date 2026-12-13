@@ -8,7 +8,13 @@
   "placeholder": "king-foreign",
   "aliases": ["Shang", "Yin", "Shang China"],
   "summary": "The first Chinese dynasty known from its own writing, about 1600 to 1046 BC. Its kings ruled from Anyang, asked questions on oracle bones and cast great ritual bronzes.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "A Chinese government project dated the Shang dynasty to about 1600 to 1046 BC, but scholars have proposed more than forty dates for its end.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shang-dynasty"]
+    }
+  ],
   "tags": {
     "passages": [],
     "people": [],

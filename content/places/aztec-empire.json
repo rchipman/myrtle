@@ -8,6 +8,13 @@
   "aliases": ["Aztecs", "Mexica", "Triple Alliance", "Tenochtitlan"],
   "placeholder": "king-foreign",
   "summary": "Three city-states in the Valley of Mexico, led by Tenochtitlan. Together they ruled much of central Mexico from 1428 until the Spanish took it in 1521.",
+  "claims": [
+    {
+      "text": "The Aztec Empire was an alliance of three city-states in the Valley of Mexico: Tenochtitlan, Tetzcoco and Tlacopan.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-aztec-empire"]
+    }
+  ],
   "years": {
     "from": 1428,
     "to": 1521

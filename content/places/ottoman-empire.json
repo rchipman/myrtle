@@ -8,6 +8,13 @@
   "aliases": ["Ottomans", "Ottoman Turks", "Sublime Porte"],
   "placeholder": "king-foreign",
   "summary": "A Turkish Muslim empire founded by Osman I in about 1299. From Constantinople, taken in 1453, it ruled much of southeast Europe, the Middle East and North Africa, and held Jerusalem for 400 years.",
+  "claims": [
+    {
+      "text": "The Ottoman Empire began in about 1299 as a small Turkish state in northwest Anatolia, led by Osman I.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ottoman-empire"]
+    }
+  ],
   "years": {
     "from": 1299,
     "to": 1922

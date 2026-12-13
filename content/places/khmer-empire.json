@@ -8,7 +8,13 @@
   "aliases": ["Khmer", "Angkor", "Angkorian Empire", "Kambuja", "Cambodia"],
   "placeholder": "king-foreign",
   "summary": "The empire of the Khmer kings of Angkor, in what is now Cambodia, from 802 to 1431. Its kings built Angkor Wat, the largest religious monument in the world, and a vast system of reservoirs.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "The Khmer Empire was a great kingdom of mainland Southeast Asia, centered on what is now northern Cambodia, that lasted from 802 to 1431.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-khmer-empire"]
+    }
+  ],
   "tags": {
     "passages": [],
     "people": [],

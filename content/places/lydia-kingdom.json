@@ -14,7 +14,13 @@
     "Sparda"
   ],
   "summary": "A rich kingdom of western Anatolia ruled from Sardis, from about 685 to 546 BC. Its kings made some of the first coins, and its last king, Croesus, lost it to Cyrus of Persia.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "Gyges, who ruled from about 680 to 644 BC, is the first Lydian king known from records of his own time, and he had dealings with Assyria.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-lydia"]
+    }
+  ],
   "tags": {
     "passages": ["Rev 3:1-6", "Ezra 1:1"],
     "people": ["cyrus"],

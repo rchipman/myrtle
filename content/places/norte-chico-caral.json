@@ -8,7 +8,13 @@
   "placeholder": "crowd",
   "aliases": ["Norte Chico", "Caral", "Caral–Supe civilization"],
   "summary": "The oldest known civilization in the Americas, on the coast of Peru, about 3000 to 1800 BC. Its towns, such as Caral, built great stone mounds and sunken plazas, but made no pottery.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "Archaeologists have found no evidence of warfare in Caral–Supe.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-caral-supe"]
+    }
+  ],
   "tags": {
     "passages": [],
     "people": [],

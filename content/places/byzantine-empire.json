@@ -14,7 +14,13 @@
   ],
   "placeholder": "group-greco-roman",
   "summary": "The eastern half of the Roman Empire, ruled from Constantinople from 330 to 1453. It was Christian, spoke Greek, held the Holy Land until the 630s and kept the Bible's oldest great codices.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "The Byzantine Empire was the Roman Empire in the east, which lived on for almost a thousand years after Rome itself fell in the west.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-byzantine-empire"]
+    }
+  ],
   "tags": {
     "passages": [],
     "people": [],

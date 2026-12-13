@@ -8,7 +8,13 @@
   "aliases": ["Gupta", "Guptas", "Gupta dynasty", "Gupta India"],
   "placeholder": "king-foreign",
   "summary": "An empire across northern India from about 320 to 550, remembered for Sanskrit poetry, Hindu and Buddhist art, and the mathematics of Aryabhata.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "The Gupta Empire ruled much of northern India from the early 300s to the mid 500s AD.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gupta-empire"]
+    }
+  ],
   "tags": {
     "passages": [],
     "people": [],

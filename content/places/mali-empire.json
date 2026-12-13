@@ -8,6 +8,13 @@
   "aliases": ["Mali", "Manden", "Manden Kurufaba"],
   "placeholder": "king-foreign",
   "summary": "A West African empire founded by Sundiata Keita in about 1235. Rich in gold and salt, it is famous for Mansa Musa's pilgrimage to Mecca and for the scholars of Timbuktu.",
+  "claims": [
+    {
+      "text": "The Mali Empire was the largest empire West Africa had seen, spread along the upper Niger River.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mali-empire"]
+    }
+  ],
   "years": {
     "from": 1235,
     "to": 1610

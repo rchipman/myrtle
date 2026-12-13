@@ -8,6 +8,13 @@
   "aliases": ["Inca", "Inka", "Incas", "Tawantinsuyu"],
   "placeholder": "king-foreign",
   "summary": "The largest empire of the Americas before Columbus, ruled from Cusco in the Andes from 1438 until the Spanish conquest in 1533. It was joined by a great network of mountain roads.",
+  "claims": [
+    {
+      "text": "The Inca Empire was the largest empire in the Americas before Europeans arrived.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-inca-empire"]
+    }
+  ],
   "years": {
     "from": 1438,
     "to": 1533

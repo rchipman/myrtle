@@ -8,6 +8,13 @@
   "aliases": ["Teotihuacán", "Teotihuacanos"],
   "placeholder": "crowd",
   "summary": "A great city in the Valley of Mexico, founded about 100 BC, with the Pyramids of the Sun and Moon. At its height it was the largest city in the Americas; its center burned about AD 550.",
+  "claims": [
+    {
+      "text": "Teotihuacan was a great city about 40 kilometers northeast of today's Mexico City, founded about 100 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-teotihuacan"]
+    }
+  ],
   "years": {
     "from": -100,
     "to": 550

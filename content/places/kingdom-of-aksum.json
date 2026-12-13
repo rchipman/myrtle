@@ -14,7 +14,13 @@
   ],
   "placeholder": "king-foreign",
   "summary": "A trading kingdom in what is now Eritrea and northern Ethiopia, from the 1st century AD to about 940. Under King Ezana it became Christian, and its Ge'ez Bible is still read in Ethiopia's churches.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "Aksum was a kingdom in the highlands of what is now Eritrea and northern Ethiopia, with its capital at the city of Aksum.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kingdom-of-aksum"]
+    }
+  ],
   "tags": {
     "passages": ["Acts 8:26-40"],
     "people": [],

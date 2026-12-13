@@ -13,7 +13,13 @@
     "Carthaginian Empire"
   ],
   "summary": "A Phoenician city in what is now Tunisia, founded from Tyre in about 814 BC. It ruled the trade of the western Mediterranean until Rome destroyed it in 146 BC.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "Greek writers dated the founding of Carthage to 814 or 813 BC; radiocarbon dates point to the last quarter of the 800s BC.",
+      "certainty": "consensus",
+      "sources": ["livius-carthage"]
+    }
+  ],
   "tags": {
     "passages": ["1Kgs 5:1"],
     "people": ["hiram"],

@@ -2,11 +2,23 @@
   "kind": "place",
   "id": "great-zimbabwe",
   "name": "Great Zimbabwe",
-  "say": { "respell": "zim-BAHB-way" },
+  "say": {
+    "respell": "zim-BAHB-way"
+  },
   "aliases": ["Kingdom of Zimbabwe", "Zimbabwe ruins"],
   "placeholder": "crowd",
   "summary": "A great stone city in southern Africa, built by ancestors of the Shona people from about 1100 to 1450. It grew rich on gold and cattle and gave its name to the country of Zimbabwe.",
-  "years": { "from": 1100, "to": 1450 },
+  "claims": [
+    {
+      "text": "Great Zimbabwe was the capital of a Shona trading kingdom in southern Africa, near the modern town of Masvingo.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-great-zimbabwe", "natgeo-education-great-zimbabwe"]
+    }
+  ],
+  "years": {
+    "from": 1100,
+    "to": 1450
+  },
   "tags": {},
   "location": {
     "lat": -20.27,

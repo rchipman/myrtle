@@ -8,7 +8,13 @@
   "placeholder": "group-mesopotamian",
   "aliases": ["Scythia", "Scyths", "Saka", "Ashkenaz"],
   "summary": "Horse-riding nomads who ruled the grasslands north of the Black Sea from about 800 to 200 BC. Famous for gold work and burial mounds, they raided as far as Egypt in the 600s BC.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "The Scythians moved west from Central Asia to the steppe north of the Black Sea in the 800s and 700s BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-scythians"]
+    }
+  ],
   "tags": {
     "passages": ["Col 3:11", "Gen 10:3"],
     "people": ["paul"],

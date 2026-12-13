@@ -8,7 +8,13 @@
   "placeholder": "crowd",
   "aliases": ["Minoans", "Minoan Crete", "Keftiu"],
   "summary": "A Bronze Age culture on the island of Crete, about 3000 to 1100 BC, known for palace centres such as Knossos, bright wall paintings and its unread script, Linear A.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "The Minoans' great palace centres stood at Knossos, Phaistos, Malia and Kato Zakros.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-minoan-civilization"]
+    }
+  ],
   "tags": {
     "passages": ["Amos 9:7", "Jer 47:4"],
     "people": ["philistines"],

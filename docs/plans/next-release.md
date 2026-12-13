@@ -30,7 +30,10 @@ Part A is about 2026-12-19 on dev, Part B about 2026-12-23, then one
    10 minutes, and Lighthouse 90+ on a phone for home, a chapter and a book
    page. The Lighthouse target may need more than these steps.
 2. **Glossary:** the last 38 entries get a summary and a sourced claim
-   (Sonnet, draft).
+   (Sonnet, draft). Done 2026-12-13, on dev: all 38 were Elsewhere
+   civilisations that already had a summary and a fully sourced sheet, so
+   each claim is one sentence from its own sheet with that sentence's
+   source, picked so its dates agree with the summary above it.
 3. **Names in the narrator's voice:** the 71 missing names, a voice batch
    (cost quoted first).
 4. **Atlas pin sizes on the other maps** (book pages, era front doors,

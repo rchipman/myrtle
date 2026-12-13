@@ -8,7 +8,13 @@
   "aliases": ["Song", "Sung", "Song China", "Northern Song", "Southern Song"],
   "placeholder": "king-foreign",
   "summary": "The dynasty that ruled China from 960 to 1279, first from Kaifeng, then from Hangzhou. It issued the world's first paper money, printed with movable type and first wrote down the formula for gunpowder.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "The Song dynasty ruled China from 960 to 1279, an age of booming trade, great cities and new inventions.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-song-dynasty", "smithsonian-song-dynasty"]
+    }
+  ],
   "tags": {
     "passages": [],
     "people": [],

@@ -2,11 +2,23 @@
   "kind": "place",
   "id": "zapotec",
   "name": "Zapotec civilization",
-  "say": { "respell": "ZAH-poh-tek" },
+  "say": {
+    "respell": "ZAH-poh-tek"
+  },
   "aliases": ["Zapotecs", "Zapotec", "Monte Albán"],
   "placeholder": "king-foreign",
   "summary": "A people of the Valley of Oaxaca in southern Mexico whose mountaintop capital, Monte Albán, founded about 500 BC, was one of the first cities in Mesoamerica. They had an early writing system.",
-  "years": { "from": -500, "to": 850 },
+  "claims": [
+    {
+      "text": "The Zapotecs lived in the Valley of Oaxaca in southern Mexico.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-zapotec-civilization"]
+    }
+  ],
+  "years": {
+    "from": -500,
+    "to": 850
+  },
   "tags": {},
   "location": {
     "lat": 17.04,

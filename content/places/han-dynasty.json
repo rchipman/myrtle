@@ -8,6 +8,13 @@
   "aliases": ["Han", "Han China", "Western Han", "Eastern Han"],
   "placeholder": "king-foreign",
   "summary": "The dynasty that ruled China from about 206 BC to AD 220, from Chang'an and then Luoyang. In its day silk went west on the Silk Road and paper came into wide use.",
+  "claims": [
+    {
+      "text": "The Han dynasty ruled China for about four hundred years, from about 206 BC to AD 220, with a short break from AD 9 to 23.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-han-dynasty", "asianart-han-intro"]
+    }
+  ],
   "years": {
     "from": -206,
     "to": 220

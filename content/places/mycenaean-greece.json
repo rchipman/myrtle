@@ -8,7 +8,13 @@
   "placeholder": "king-foreign",
   "aliases": ["Mycenaeans", "Ahhiyawa", "Achaeans"],
   "summary": "The first Greek-speaking civilization, about 1600 to 1100 BC, ruled from fortified palaces such as Mycenae and Pylos. It wrote the earliest Greek, in Linear B, then collapsed.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "The Mycenaeans wrote in Linear B, a script adapted from the Minoans of Crete and the oldest known form of written Greek.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mycenaean-greece"]
+    }
+  ],
   "tags": {
     "passages": [],
     "people": ["philistines"],

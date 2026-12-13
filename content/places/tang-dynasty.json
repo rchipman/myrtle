@@ -8,7 +8,13 @@
   "aliases": ["Tang", "Tang China", "Tang Empire", "T'ang"],
   "placeholder": "king-foreign",
   "summary": "The dynasty that ruled China from 618 to 907, from Chang'an, the largest city in the world. Poetry, Buddhism and Silk Road trade flourished, and Christians from the west reached China in 635.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "The Tang dynasty ruled China from 618 to 907 and is often called a golden age of Chinese culture.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tang-dynasty", "smithsonian-tang-dynasty"]
+    }
+  ],
   "tags": {
     "passages": [],
     "people": [],

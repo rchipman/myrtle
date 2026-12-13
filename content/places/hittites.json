@@ -8,7 +8,13 @@
   "placeholder": "king-foreign",
   "aliases": ["Hittites", "Hatti", "Children of Heth"],
   "summary": "A Bronze Age empire in Anatolia, now central Turkey, ruled from Hattusa from about 1650 to 1180 BC. It rivaled Egypt for Syria, and the Bible names Hittites many times.",
-  "claims": [],
+  "claims": [
+    {
+      "text": "About 30,000 clay tablets have been found at Hattusa, the Hittite capital.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hattusa"]
+    }
+  ],
   "tags": {
     "passages": [
       "Gen 23:10",

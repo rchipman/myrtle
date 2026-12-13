@@ -538,10 +538,10 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       id: "next-release",
       title: "Next release: fast pages, and closing the nearly-done rows",
       done: "Part A (fast pages, the last glossary entries, the missing spoken names, pin sizes on every map) and Part B (the 10th path, CC art at path stops, more Elsewhere sheets, the first 5 entity paths) on main.",
-      n: 0,
+      n: 1,
       of: 8,
       detail:
-        "Rob approved 2026-12-13. Items done, of 8. docs/plans/next-release.md",
+        "Rob approved 2026-12-13. Items done, of 8 (the glossary, on dev). docs/plans/next-release.md",
     },
     {
       id: "glossary",
@@ -1216,11 +1216,11 @@ export const NEXT_LIVE: readonly {
 }[] = [
   {
     item: "Fast pages: every page made in under 2 s, popular pages made ahead of time (docs/plans/next-release.md, Part A)",
-    state: "Starting: measure the live site",
+    state: "Steps 1 and 2 of 8 done on dev: unopened pages 3 to 4 times faster",
   },
   {
     item: "Glossary: the last 38 entries get a summary and a sourced claim",
-    state: "To do",
+    state: "Done on dev; live with the release",
   },
   {
     item: "The 71 missing names in the narrator's voice",
@@ -1348,11 +1348,8 @@ export const NEEDS_ROB: readonly Ask[] = [
 /** Claude's own queue, in order; the first line is what it works on next. */
 export const CLAUDE_TRACKING: readonly Ask[] = [
   {
-    item: "Glossary: the last 38 entries get a summary and a sourced claim",
-    why: "Next. A Sonnet agent, alongside the speed work",
-  },
-  {
     item: "Send Rob the voice batch quote and the 10th path shortlist",
+    why: "Next",
   },
   {
     item: "Fast pages, steps 3 to 8, then Atlas pin sizes on the other maps",
@@ -1385,6 +1382,12 @@ export const RECENT: readonly {
   title: string;
   summary: string;
 }[] = [
+  {
+    date: "2026-12-13",
+    title: "Glossary whole: the last 38 entries have a sourced claim",
+    summary:
+      "The 38 entries left were the Elsewhere civilisations, from the Aztecs to the Zapotecs. Each already had a summary and a sourced sheet, so each now carries one claim taken from its own sheet with its source, chosen so its dates agree with the summary on the same page. Every tagged person, place and word is now whole. On dev; goes live with the next release.",
+  },
   {
     date: "2026-12-13",
     title: "Fast pages, steps 1 and 2: unopened pages made 3 to 4 times faster",
