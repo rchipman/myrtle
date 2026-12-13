@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { GodMark } from "@/components/myrtle/god-mark";
+import { BookCover, type CoverBook } from "@/components/progress/journey-row";
 import { Portrait } from "@/components/myrtle/portrait";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { ToneNumbers } from "./tone-numbers";
@@ -35,6 +36,8 @@ export type Row = {
   face?: Pick<Tally, "portrait" | "god">;
   /** Where the name leads: its glossary entry. */
   href?: string;
+  /** A book of the Bible: shown as a small leather cover. */
+  book?: CoverBook;
 };
 export type List = {
   title: string;
@@ -370,6 +373,19 @@ export function BarList({ list: l }: { list: List }) {
             className="flex items-center gap-2.5"
           >
             {l.faces && <Face face={r.face} size={32} />}
+            {r.book && (
+              /* the book itself, small: begun, so in its own leather, with no ribbon or bar */
+              <span className="shrink-0">
+                <BookCover
+                  s={r.book}
+                  read={1}
+                  of={2}
+                  width={30}
+                  ribbon={false}
+                  bare
+                />
+              </span>
+            )}
             <div className="min-w-0 flex-1">
               <div className="flex items-baseline justify-between gap-3">
                 {r.href ? (

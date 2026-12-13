@@ -5,6 +5,9 @@
  * Draft, and the note says how it is made.
  */
 import Link from "next/link";
+import { canonGenre } from "@/lib/content/read";
+import { getContent } from "@/lib/content/site-content";
+import type { EraId } from "@/lib/story";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { ACTS, type Act } from "@/lib/bible/tone-core";
@@ -213,6 +216,13 @@ const bookRows = (list: Array<{ osis: string; count: number }>): Row[] =>
     value: n(b.count),
     count: b.count,
     href: bookPage(b.osis),
+    book: {
+      osis: b.osis,
+      name: bookName(b.osis),
+      era: getContent().books.find((x) => x.osis === b.osis)?.storyPlace as
+        EraId | undefined,
+      genre: canonGenre(b.osis),
+    },
   }));
 
 export function BookEchoes({
