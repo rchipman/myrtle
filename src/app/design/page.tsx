@@ -349,6 +349,61 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
   ],
 ] as const;
 
+/** The sidebar and the page, by page template: shared pieces first (Rob, 2026-12-13). Every SECTIONS id sits in exactly one group. */
+const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
+  [
+    "Everywhere: frame & controls",
+    [
+      "brand",
+      "shell",
+      "palette",
+      "type",
+      "headings",
+      "buttons",
+      "switches",
+      "filters",
+      "progress",
+      "small",
+      "skeletons",
+      "close",
+      "panels",
+      "toasts",
+    ],
+  ],
+  [
+    "Everywhere: in the text",
+    [
+      "chips",
+      "hover-cards",
+      "speech",
+      "dropcaps",
+      "portraits",
+      "scenes",
+      "idea-cards",
+    ],
+  ],
+  ["Book & era pages", ["rolodex", "jumps", "story-moves", "quiz"]],
+  ["Reading mode", ["reading-mode", "aa"]],
+  ["Key idea", ["key-ideas"]],
+  ["Path", ["path-step"]],
+  ["Atlas", ["atlas-mode", "atlas-watch", "pins"]],
+  [
+    "My Journey",
+    ["books", "passports", "decks", "cards", "awards", "celebrations"],
+  ],
+];
+if (
+  GROUPS.flatMap(([, ids]) => ids)
+    .sort()
+    .join() !==
+  SECTIONS.map(([id]) => id)
+    .sort()
+    .join()
+)
+  throw new Error(
+    "design: every SECTIONS id belongs in exactly one GROUPS entry",
+  );
+
 /** A real idea (and what its cards need) for the "Idea cards" specimens. */
 function designIdea(book: string, id: string) {
   const idea = visibleIdeas(book).find((i) => i.id === id);
@@ -425,23 +480,33 @@ export default function DesignPage() {
           aria-label="Components"
           className="mb-12 lg:sticky lg:top-6 lg:mb-0 lg:max-h-[calc(100vh-3rem)] lg:self-start lg:overflow-y-auto"
         >
-          <ol className="flex flex-wrap gap-x-4 gap-y-2 font-ui text-sm lg:flex-col lg:gap-y-1">
-            {SECTIONS.map(([id, label, rating]) => (
-              <li key={id}>
-                <a
-                  href={`#${id}`}
-                  className="flex items-baseline justify-between gap-2 rounded-md text-ink-muted underline-offset-4 hover:text-ink hover:underline lg:px-2 lg:py-1"
-                >
-                  {label}
-                  {rating !== "keep" && (
-                    <span className="hidden text-[0.6875rem] text-ink-faint lg:inline">
-                      {rating}
-                    </span>
-                  )}
-                </a>
-              </li>
-            ))}
-          </ol>
+          {GROUPS.map(([group, ids]) => (
+            <div key={group} className="mb-4">
+              <p className="mb-1 font-ui text-[0.6875rem] tracking-widest text-ink-faint uppercase lg:px-2">
+                {group}
+              </p>
+              <ol className="flex flex-wrap gap-x-4 gap-y-2 font-ui text-sm lg:flex-col lg:gap-y-1">
+                {ids.map((id) => {
+                  const [, label, rating] = SECTIONS.find(([k]) => k === id)!;
+                  return (
+                    <li key={id}>
+                      <a
+                        href={`#${id}`}
+                        className="flex items-baseline justify-between gap-2 rounded-md text-ink-muted underline-offset-4 hover:text-ink hover:underline lg:px-2 lg:py-1"
+                      >
+                        {label}
+                        {rating !== "keep" && (
+                          <span className="hidden text-[0.6875rem] text-ink-faint lg:inline">
+                            {rating}
+                          </span>
+                        )}
+                      </a>
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
+          ))}
           <p className="mt-4 hidden font-ui text-xs lg:block lg:px-2">
             <Link
               href="/design/consolidation"
@@ -453,6 +518,13 @@ export default function DesignPage() {
         </nav>
 
         <div className="space-y-16">
+          <h2
+            id="group-0"
+            className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"
+          >
+            Everywhere: frame & controls
+          </h2>
+
           <Section
             id="brand"
             title="Brand"
@@ -586,6 +658,29 @@ export default function DesignPage() {
                   />
                 </ReadingPreview>
               )}
+            </Both>
+          </Section>
+
+          <Section
+            id="headings"
+            title="Kickers & headings"
+            note="KICKER (lib/ui.ts): the small-caps line over a title or a group. SectionHeading: a page's sections, in the reading face with a rule out to the edge (book, era, sources and about pages). PANEL_HEADING (lib/ui.ts): a heading inside a card or panel. RuledHeading stays for the three ceremonial places; page titles keep type-headline-l."
+            height={260}
+          >
+            <Both>
+              <div className="max-w-md space-y-6">
+                <div>
+                  <p className={KICKER}>Book of Ruth</p>
+                  <p className="type-headline-s">A kicker over a title</p>
+                </div>
+                <SectionHeading title="Key ideas" />
+                <div className={cn(PANEL_RAISED, "p-4")}>
+                  <h3 className={PANEL_HEADING}>Your progress</h3>
+                  <p className="mt-1 font-ui text-sm text-ink-muted">
+                    A heading inside a panel.
+                  </p>
+                </div>
+              </div>
             </Both>
           </Section>
 
@@ -805,29 +900,6 @@ export default function DesignPage() {
           </Section>
 
           <Section
-            id="headings"
-            title="Kickers & headings"
-            note="KICKER (lib/ui.ts): the small-caps line over a title or a group. SectionHeading: a page's sections, in the reading face with a rule out to the edge (book, era, sources and about pages). PANEL_HEADING (lib/ui.ts): a heading inside a card or panel. RuledHeading stays for the three ceremonial places; page titles keep type-headline-l."
-            height={260}
-          >
-            <Both>
-              <div className="max-w-md space-y-6">
-                <div>
-                  <p className={KICKER}>Book of Ruth</p>
-                  <p className="type-headline-s">A kicker over a title</p>
-                </div>
-                <SectionHeading title="Key ideas" />
-                <div className={cn(PANEL_RAISED, "p-4")}>
-                  <h3 className={PANEL_HEADING}>Your progress</h3>
-                  <p className="mt-1 font-ui text-sm text-ink-muted">
-                    A heading inside a panel.
-                  </p>
-                </div>
-              </div>
-            </Both>
-          </Section>
-
-          <Section
             id="panels"
             title="Panels"
             note="One box in three tones (lib/ui.ts); padding is the caller's. Raised: a thing on the page, such as a card, a quiz, a disclosure or a map frame (CARD is raised with space-5 padding). Inset: a quiet box inside a page or card, such as the hard-chapter note or the path bridge. Floating: anything over the page, such as popovers, hover cards, the Atlas docks and the welcome. Over a map a floating panel may go glassy (bg /95 and a blur)."
@@ -852,36 +924,85 @@ export default function DesignPage() {
           </Section>
 
           <Section
-            id="aa"
-            title="Reading settings"
-            note="The reader's panel, as it shows in the My Journey menu and on the My Journey page. Settings are saved on this device and apply to every ReadingSurface at once; change anything and both panels below update."
+            id="toasts"
+            title="Welcome & award toasts"
+            note="Each button fires the real card in this page's corner, with its rise, timer and fade out. Pick an era to see the sketch an award earned there wears."
           >
-            <div className="mb-6 max-w-sm rounded-2xl border border-rule bg-surface-raised p-4 font-ui text-sm">
-              <ReadingSettingsControls />
-            </div>
+            <ToastSpecimens />
+          </Section>
+
+          <h2
+            id="group-1"
+            className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"
+          >
+            Everywhere: in the text
+          </h2>
+
+          <Section
+            id="chips"
+            title="Entity chips & certainty"
+            note="Hover or focus a chip for its preview. Certainty is shown by icon and border style, never by color."
+          >
             <Both>
-              <ReadingSurface>
-                <div className="prose-myrtle">
-                  <DropCapParagraph>
-                    In the days when the judges ruled, a famine came on the
-                    land, and a family from Bethlehem crossed the Jordan to wait
-                    it out in Moab. Ten years later only the women were left,
-                    and Naomi set out for home with nothing but a
-                    daughter-in-law who would not let her go alone.
-                  </DropCapParagraph>
+              <div className="flex flex-wrap gap-2">
+                {ENTITIES.map((e) => (
+                  <EntityChip key={e.id} entity={e} />
+                ))}
+              </div>
+              <div className="mt-8 flex flex-wrap gap-2">
+                {CERTAINTY_LEVELS.map((l) => (
+                  <CertaintyBadge key={l} level={l} />
+                ))}
+              </div>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {CERTAINTY_LEVELS.map((l) => (
+                  <CertaintyBadge key={l} level={l} compact />
+                ))}
+              </div>
+              <div className="mt-8">
+                <SourcesList sources={SOURCES} />
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="hover-cards"
+            title="Hover cards"
+            note="Every marked word in prose opens a card on hover or focus, and a sheet on tap: people and places (MentionChip, from the glossary), Then & Now words (ThenNowChip), and dates (DateChip, with how long ago). All share ChipHoverCard; the reader picks how they are marked in Reading settings."
+            height={220}
+          >
+            <Both>
+              {(t) => (
+                <div className="max-w-prose space-y-(--space-3) type-read">
+                  <p>{hover(t)[0]}</p>
                   <p>
-                    A second paragraph, to show line spacing, alignment and
-                    hyphenation at the chosen settings. Justified text turns
-                    hyphenation on, so long words break at the edge instead of
-                    leaving gaps.
+                    <DatedText text="The book is set in the days of the judges, about 1100 BC." />
                   </p>
                 </div>
-                <QuoteBlock
-                  className="mt-6 max-w-[var(--read-measure)]"
-                  quote={IDEA.quotes[0].quote}
-                  alternate={IDEA.quotes[0].alternate}
-                />
-              </ReadingSurface>
+              )}
+            </Both>
+          </Section>
+
+          <Section
+            id="speech"
+            title="Words of God and Jesus; key phrases"
+            note="Inside scripture, the words of God (authored spans on a quote) and of Jesus (the BSB's own markup) are semibold in --speech, a gold that passes 4.5:1 as body text (7:1 in high contrast). A legend sits by the gold wherever it shows. In our own prose, one **key phrase** per idea is semibold in ink."
+          >
+            <Both>
+              <div className="space-y-6">
+                {SPEECH_QUOTES.map((q) => (
+                  <QuoteBlock
+                    key={q.ref}
+                    className="max-w-[var(--read-measure)]"
+                    quote={{ ...q, segments: quoteSegments(q) }}
+                  />
+                ))}
+                <div className="prose-myrtle">
+                  <p>
+                    <ProseText segments="God speaks, and the world comes to be. The first chapter of the Bible is built on **a voice that makes things**, one day at a time." />
+                  </p>
+                </div>
+              </div>
             </Both>
           </Section>
 
@@ -944,29 +1065,6 @@ export default function DesignPage() {
                   </li>
                 ))}
               </ul>
-            </Both>
-          </Section>
-
-          <Section
-            id="speech"
-            title="Words of God and Jesus; key phrases"
-            note="Inside scripture, the words of God (authored spans on a quote) and of Jesus (the BSB's own markup) are semibold in --speech, a gold that passes 4.5:1 as body text (7:1 in high contrast). A legend sits by the gold wherever it shows. In our own prose, one **key phrase** per idea is semibold in ink."
-          >
-            <Both>
-              <div className="space-y-6">
-                {SPEECH_QUOTES.map((q) => (
-                  <QuoteBlock
-                    key={q.ref}
-                    className="max-w-[var(--read-measure)]"
-                    quote={{ ...q, segments: quoteSegments(q) }}
-                  />
-                ))}
-                <div className="prose-myrtle">
-                  <p>
-                    <ProseText segments="God speaks, and the world comes to be. The first chapter of the Bible is built on **a voice that makes things**, one day at a time." />
-                  </p>
-                </div>
-              </div>
             </Both>
           </Section>
 
@@ -1065,33 +1163,6 @@ export default function DesignPage() {
           </Section>
 
           <Section
-            id="chips"
-            title="Entity chips & certainty"
-            note="Hover or focus a chip for its preview. Certainty is shown by icon and border style, never by color."
-          >
-            <Both>
-              <div className="flex flex-wrap gap-2">
-                {ENTITIES.map((e) => (
-                  <EntityChip key={e.id} entity={e} />
-                ))}
-              </div>
-              <div className="mt-8 flex flex-wrap gap-2">
-                {CERTAINTY_LEVELS.map((l) => (
-                  <CertaintyBadge key={l} level={l} />
-                ))}
-              </div>
-              <div className="mt-3 flex flex-wrap gap-2">
-                {CERTAINTY_LEVELS.map((l) => (
-                  <CertaintyBadge key={l} level={l} compact />
-                ))}
-              </div>
-              <div className="mt-8">
-                <SourcesList sources={SOURCES} />
-              </div>
-            </Both>
-          </Section>
-
-          <Section
             id="idea-cards"
             title="Idea cards"
             note="One point per card: each paragraph, each quote, then 'Go further'. A deck under md and in the Paged layout, a stack otherwise. Card n takes tile n, else a tagged portrait, never the same image twice; a card without one is still complete. Placeholder tiles."
@@ -1127,193 +1198,12 @@ export default function DesignPage() {
             )}
           </Section>
 
-          <Section
-            id="quiz"
-            title="Quiz states"
-            note="No green or red: fill, weight, icon and strike-through carry right and wrong."
+          <h2
+            id="group-2"
+            className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"
           >
-            <Both>
-              <p className="mb-3 font-reading text-lg">Where was Ruth from?</p>
-              <div className="max-w-md space-y-2">
-                <QuizChoice letter="A" label="Bethlehem" state="idle" />
-                <QuizChoice letter="B" label="Moab" state="selected" />
-                <QuizChoice letter="C" label="Egypt" state="incorrect" />
-                <QuizChoice letter="D" label="Moab" state="revealed" />
-                <QuizChoice letter="E" label="Moab" state="correct" />
-              </div>
-            </Both>
-          </Section>
-
-          <Section
-            id="cards"
-            title="Collectible cards"
-            note="Face: art, book and arc, title, summary and verse. The gilt edge strengthens with each review the card comes through (0, 1, 3 shown); a card ready for practice carries a quiet ink dot, never red. Back: a ruled card with its title and an invitation."
-          >
-            <CardSpecimens />
-          </Section>
-
-          <Section
-            id="pins"
-            title="Atlas pins"
-            note="Score: the verses naming a place, plus 4 for each key idea it appears in. Large from 70 (46 places), medium from 15 (80), small below (150). Below zoom 6 the small ones fade and give up their labels, unless focused, a journey stop or named in the moment. A chosen pin fills with ink."
-          >
-            <Both>
-              <div className="flex flex-wrap items-center gap-8 rounded-xl bg-map-land p-6">
-                {(
-                  [
-                    [20, 2, "Jerusalem", "large"],
-                    [16, 2, "Hebron", "medium"],
-                    [12, 1.5, "Zoar", "small"],
-                    [16, 2, "Bethel", "chosen"],
-                  ] as const
-                ).map(([dot, border, name, kind]) => (
-                  <span key={kind} className="flex items-center gap-1">
-                    <span
-                      aria-hidden
-                      className={`block shrink-0 rounded-full border-ink ${kind === "chosen" ? "bg-ink" : "bg-map-land"}`}
-                      style={{ width: dot, height: dot, borderWidth: border }}
-                    />
-                    <span className="rounded-sm px-1 font-ui text-xs leading-5 font-semibold text-ink">
-                      {name}
-                    </span>
-                    <span className="font-ui text-[0.6875rem] text-ink-muted">
-                      {kind}
-                    </span>
-                  </span>
-                ))}
-              </div>
-            </Both>
-          </Section>
-
-          <Section
-            id="books"
-            title="Books"
-            note="OpeningBook: the one book, on My Journey's shelf and in its row. Leather by the book's spine; read chapters fill the bar. Stamped (Explorer) gives the cover pewter and an open diamond; a Scholar seal gives it bronze, silver or gold and one to three solid diamonds, the stamp or seal itself inside the front cover. Tap the cover to open it."
-            height={380}
-          >
-            <Both>
-              <BookSpecimen />
-            </Both>
-          </Section>
-
-          <Section
-            id="passports"
-            title="Passports"
-            note="MiniPassport on the shelf: every path a passport, every step a stamp. Its cover takes the path's leather and emblem, and its metal once every step is stamped; a Scholar seal goes on the last page. Open: FlipPassport, the spreads turned like a book."
-            height={520}
-          >
-            <Both>
-              <PassportSpecimen />
-            </Both>
-          </Section>
-
-          <Section
-            id="decks"
-            title="Decks"
-            note="DeckShelf: each book's cards bundled behind its card back (the book's painting with its cast), set on its era's shelf. Uncollected cards lie face down, collected ones face up; tap a deck to fan it. A sample: Ruth's deck."
-            height={520}
-          >
-            <DeckSpecimen faces={ruthFaces} back={ruthBack} />
-          </Section>
-
-          <Section
-            id="awards"
-            title="Awards"
-            note="BookAward: a book's Explorer stamp, then its Scholar seal by the book test (80% bronze, 90% silver, all right gold). Paths: PathStamp for each step, PassportSeal for the path test. Habits (days in a row, listening and the rest): AwardBadge in four tiers, on /journey/awards."
-            height={420}
-          >
-            <Both>
-              <AwardSpecimen />
-            </Both>
-          </Section>
-
-          <Section
-            id="celebrations"
-            title="Celebrations"
-            note="The one lift: the thing won rises off the page, opens to take its stamp or seal, closes in its new metal and is set back where it was. Books, passports and decks share it; reduced motion shows the end state. Small wins take a toast instead (below)."
-            height={420}
-          >
-            <CelebrationSpecimen faces={ruthFaces} back={ruthBack} />
-          </Section>
-
-          <Section
-            id="key-ideas"
-            title="Key ideas"
-            note="A key idea, open: its short pages one at a time under a progress bar, then its questions and the card to collect. Live, so it is always current; here Ruth's Call me Mara."
-            height={120}
-          >
-            <ScreenSpecimen
-              label="Key ideas"
-              screens={[
-                {
-                  id: "mara",
-                  label: "Call me Mara",
-                  src: "/read/ruth/open/call-me-mara",
-                },
-              ]}
-            />
-          </Section>
-
-          <Section
-            id="path-step"
-            title="Path step"
-            note="One step of a path, full screen: its reading and what goes with it, step by step, ending in the stamp for the passport. Live, so it is always current; here the Whole Story's first step."
-            height={120}
-          >
-            <ScreenSpecimen
-              label="Path step"
-              screens={[
-                {
-                  id: "beginning",
-                  label: "In the beginning",
-                  src: "/path/in-the-beginning",
-                },
-              ]}
-            />
-          </Section>
-
-          <Section
-            id="reading-mode"
-            title="Reading mode"
-            note="The Bible reader, full screen: the text with its read-along, the chapter panel beside it on a desk and in a sheet on a phone. Live, so it is always current."
-            height={120}
-          >
-            <ScreenSpecimen
-              label="Reading mode"
-              screens={[{ id: "ruth", label: "Ruth 1", src: "/bible/ruth/1" }]}
-            />
-          </Section>
-
-          <Section
-            id="atlas-mode"
-            title="Atlas mode"
-            note="The Atlas, full screen: the map with its pins, the bar and timeline over it, and the panel for a chosen place. Live, so it is always current."
-            height={120}
-          >
-            <ScreenSpecimen
-              label="Atlas mode"
-              screens={[{ id: "atlas", label: "Atlas", src: "/atlas" }]}
-            />
-          </Section>
-
-          <Section
-            id="atlas-watch"
-            title="Atlas watch mode"
-            note="Watch: everything but the map fades, letterbox bars close in, and the verse being read runs along the top as a subtitle, the spoken word lit. Offered only while a reading plays; Esc or Leave comes back. Here the frame starts the reading and goes into watch mode by itself once loaded."
-            height={120}
-          >
-            <ScreenSpecimen
-              label="Atlas watch mode"
-              screens={[
-                {
-                  id: "atlas",
-                  label: "Atlas",
-                  src: "/atlas",
-                  press: ["Listen to", "Watch"],
-                },
-              ]}
-            />
-          </Section>
+            Book & era pages
+          </h2>
 
           <Section
             id="rolodex"
@@ -1428,29 +1318,260 @@ export default function DesignPage() {
           </Section>
 
           <Section
-            id="hover-cards"
-            title="Hover cards"
-            note="Every marked word in prose opens a card on hover or focus, and a sheet on tap: people and places (MentionChip, from the glossary), Then & Now words (ThenNowChip), and dates (DateChip, with how long ago). All share ChipHoverCard; the reader picks how they are marked in Reading settings."
-            height={220}
+            id="quiz"
+            title="Quiz states"
+            note="No green or red: fill, weight, icon and strike-through carry right and wrong."
           >
             <Both>
-              {(t) => (
-                <div className="max-w-prose space-y-(--space-3) type-read">
-                  <p>{hover(t)[0]}</p>
+              <p className="mb-3 font-reading text-lg">Where was Ruth from?</p>
+              <div className="max-w-md space-y-2">
+                <QuizChoice letter="A" label="Bethlehem" state="idle" />
+                <QuizChoice letter="B" label="Moab" state="selected" />
+                <QuizChoice letter="C" label="Egypt" state="incorrect" />
+                <QuizChoice letter="D" label="Moab" state="revealed" />
+                <QuizChoice letter="E" label="Moab" state="correct" />
+              </div>
+            </Both>
+          </Section>
+
+          <h2
+            id="group-3"
+            className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"
+          >
+            Reading mode
+          </h2>
+
+          <Section
+            id="reading-mode"
+            title="Reading mode"
+            note="The Bible reader, full screen: the text with its read-along, the chapter panel beside it on a desk and in a sheet on a phone. Live, so it is always current."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Reading mode"
+              screens={[{ id: "ruth", label: "Ruth 1", src: "/bible/ruth/1" }]}
+            />
+          </Section>
+
+          <Section
+            id="aa"
+            title="Reading settings"
+            note="The reader's panel, as it shows in the My Journey menu and on the My Journey page. Settings are saved on this device and apply to every ReadingSurface at once; change anything and both panels below update."
+          >
+            <div className="mb-6 max-w-sm rounded-2xl border border-rule bg-surface-raised p-4 font-ui text-sm">
+              <ReadingSettingsControls />
+            </div>
+            <Both>
+              <ReadingSurface>
+                <div className="prose-myrtle">
+                  <DropCapParagraph>
+                    In the days when the judges ruled, a famine came on the
+                    land, and a family from Bethlehem crossed the Jordan to wait
+                    it out in Moab. Ten years later only the women were left,
+                    and Naomi set out for home with nothing but a
+                    daughter-in-law who would not let her go alone.
+                  </DropCapParagraph>
                   <p>
-                    <DatedText text="The book is set in the days of the judges, about 1100 BC." />
+                    A second paragraph, to show line spacing, alignment and
+                    hyphenation at the chosen settings. Justified text turns
+                    hyphenation on, so long words break at the edge instead of
+                    leaving gaps.
                   </p>
                 </div>
-              )}
+                <QuoteBlock
+                  className="mt-6 max-w-[var(--read-measure)]"
+                  quote={IDEA.quotes[0].quote}
+                  alternate={IDEA.quotes[0].alternate}
+                />
+              </ReadingSurface>
+            </Both>
+          </Section>
+
+          <h2
+            id="group-4"
+            className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"
+          >
+            Key idea
+          </h2>
+
+          <Section
+            id="key-ideas"
+            title="Key ideas"
+            note="A key idea, open: its short pages one at a time under a progress bar, then its questions and the card to collect. Live, so it is always current; here Ruth's Call me Mara."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Key ideas"
+              screens={[
+                {
+                  id: "mara",
+                  label: "Call me Mara",
+                  src: "/read/ruth/open/call-me-mara",
+                },
+              ]}
+            />
+          </Section>
+
+          <h2
+            id="group-5"
+            className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"
+          >
+            Path
+          </h2>
+
+          <Section
+            id="path-step"
+            title="Path step"
+            note="One step of a path, full screen: its reading and what goes with it, step by step, ending in the stamp for the passport. Live, so it is always current; here the Whole Story's first step."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Path step"
+              screens={[
+                {
+                  id: "beginning",
+                  label: "In the beginning",
+                  src: "/path/in-the-beginning",
+                },
+              ]}
+            />
+          </Section>
+
+          <h2
+            id="group-6"
+            className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"
+          >
+            Atlas
+          </h2>
+
+          <Section
+            id="atlas-mode"
+            title="Atlas mode"
+            note="The Atlas, full screen: the map with its pins, the bar and timeline over it, and the panel for a chosen place. Live, so it is always current."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Atlas mode"
+              screens={[{ id: "atlas", label: "Atlas", src: "/atlas" }]}
+            />
+          </Section>
+
+          <Section
+            id="atlas-watch"
+            title="Atlas watch mode"
+            note="Watch: everything but the map fades, letterbox bars close in, and the verse being read runs along the top as a subtitle, the spoken word lit. Offered only while a reading plays; Esc or Leave comes back. Here the frame starts the reading and goes into watch mode by itself once loaded."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Atlas watch mode"
+              screens={[
+                {
+                  id: "atlas",
+                  label: "Atlas",
+                  src: "/atlas",
+                  press: ["Listen to", "Watch"],
+                },
+              ]}
+            />
+          </Section>
+
+          <Section
+            id="pins"
+            title="Atlas pins"
+            note="Score: the verses naming a place, plus 4 for each key idea it appears in. Large from 70 (46 places), medium from 15 (80), small below (150). Below zoom 6 the small ones fade and give up their labels, unless focused, a journey stop or named in the moment. A chosen pin fills with ink."
+          >
+            <Both>
+              <div className="flex flex-wrap items-center gap-8 rounded-xl bg-map-land p-6">
+                {(
+                  [
+                    [20, 2, "Jerusalem", "large"],
+                    [16, 2, "Hebron", "medium"],
+                    [12, 1.5, "Zoar", "small"],
+                    [16, 2, "Bethel", "chosen"],
+                  ] as const
+                ).map(([dot, border, name, kind]) => (
+                  <span key={kind} className="flex items-center gap-1">
+                    <span
+                      aria-hidden
+                      className={`block shrink-0 rounded-full border-ink ${kind === "chosen" ? "bg-ink" : "bg-map-land"}`}
+                      style={{ width: dot, height: dot, borderWidth: border }}
+                    />
+                    <span className="rounded-sm px-1 font-ui text-xs leading-5 font-semibold text-ink">
+                      {name}
+                    </span>
+                    <span className="font-ui text-[0.6875rem] text-ink-muted">
+                      {kind}
+                    </span>
+                  </span>
+                ))}
+              </div>
+            </Both>
+          </Section>
+
+          <h2
+            id="group-7"
+            className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"
+          >
+            My Journey
+          </h2>
+
+          <Section
+            id="books"
+            title="Books"
+            note="OpeningBook: the one book, on My Journey's shelf and in its row. Leather by the book's spine; read chapters fill the bar. Stamped (Explorer) gives the cover pewter and an open diamond; a Scholar seal gives it bronze, silver or gold and one to three solid diamonds, the stamp or seal itself inside the front cover. Tap the cover to open it."
+            height={380}
+          >
+            <Both>
+              <BookSpecimen />
             </Both>
           </Section>
 
           <Section
-            id="toasts"
-            title="Welcome & award toasts"
-            note="Each button fires the real card in this page's corner, with its rise, timer and fade out. Pick an era to see the sketch an award earned there wears."
+            id="passports"
+            title="Passports"
+            note="MiniPassport on the shelf: every path a passport, every step a stamp. Its cover takes the path's leather and emblem, and its metal once every step is stamped; a Scholar seal goes on the last page. Open: FlipPassport, the spreads turned like a book."
+            height={520}
           >
-            <ToastSpecimens />
+            <Both>
+              <PassportSpecimen />
+            </Both>
+          </Section>
+
+          <Section
+            id="decks"
+            title="Decks"
+            note="DeckShelf: each book's cards bundled behind its card back (the book's painting with its cast), set on its era's shelf. Uncollected cards lie face down, collected ones face up; tap a deck to fan it. A sample: Ruth's deck."
+            height={520}
+          >
+            <DeckSpecimen faces={ruthFaces} back={ruthBack} />
+          </Section>
+
+          <Section
+            id="cards"
+            title="Collectible cards"
+            note="Face: art, book and arc, title, summary and verse. The gilt edge strengthens with each review the card comes through (0, 1, 3 shown); a card ready for practice carries a quiet ink dot, never red. Back: a ruled card with its title and an invitation."
+          >
+            <CardSpecimens />
+          </Section>
+
+          <Section
+            id="awards"
+            title="Awards"
+            note="BookAward: a book's Explorer stamp, then its Scholar seal by the book test (80% bronze, 90% silver, all right gold). Paths: PathStamp for each step, PassportSeal for the path test. Habits (days in a row, listening and the rest): AwardBadge in four tiers, on /journey/awards."
+            height={420}
+          >
+            <Both>
+              <AwardSpecimen />
+            </Both>
+          </Section>
+
+          <Section
+            id="celebrations"
+            title="Celebrations"
+            note="The one lift: the thing won rises off the page, opens to take its stamp or seal, closes in its new metal and is set back where it was. Books, passports and decks share it; reduced motion shows the end state. Small wins take a toast instead (below)."
+            height={420}
+          >
+            <CelebrationSpecimen faces={ruthFaces} back={ruthBack} />
           </Section>
         </div>
       </div>
