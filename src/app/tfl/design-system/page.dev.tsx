@@ -871,7 +871,7 @@ export default function DesignPage() {
           <Section
             id="progress"
             title="Progress bars"
-            note="ProgressBar: how far along. Ink for how far through a book, a path or a review; gilt for the way to an award (a level, a deck, a book's seal). md (6px) stands on its own; sm (4px) sits under a line of text. A start can keep a sliver showing. The read-along ring and the test's answer strip are their own controls."
+            note="ProgressBar: how far along. Ink for how far through a book, a path or a review; gilt for the way to an award (a level, a deck, a book's seal). md (6px) stands on its own; sm (4px) sits under a line of text; xs (2px) is the hairline under a count caption (muted, as MetaBar) or a playing clip (live; inverse over a dark scene). A start can keep a sliver showing. The read-along ring and the test's answer strip are their own controls."
             height={240}
           >
             <Both>
@@ -908,6 +908,30 @@ export default function DesignPage() {
                     tone="gilt"
                     size="sm"
                     min={2}
+                  />
+                </div>
+                <div className="grid grid-cols-[6rem_minmax(0,16rem)] items-center gap-3">
+                  <span className="font-ui text-xs text-ink-muted">
+                    xs · muted
+                  </span>
+                  <ProgressBar value={3} max={12} size="xs" tone="muted" />
+                </div>
+                <div className="grid grid-cols-[6rem_minmax(0,16rem)] items-center gap-3">
+                  <span className="font-ui text-xs text-ink-muted">
+                    xs · ink, live
+                  </span>
+                  <ProgressBar value={0.4} max={1} size="xs" live />
+                </div>
+                <div className="grid grid-cols-[6rem_minmax(0,16rem)] items-center gap-3 rounded-sm bg-black/85 p-2">
+                  <span className="font-ui text-xs text-white/70">
+                    xs · inverse
+                  </span>
+                  <ProgressBar
+                    value={0.6}
+                    max={1}
+                    size="xs"
+                    tone="inverse"
+                    live
                   />
                 </div>
               </div>

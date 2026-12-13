@@ -56,6 +56,7 @@ import { AtlasPops } from "./atlas-pops";
 import { MiniContextPanel } from "./mini-context";
 import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_FLOATING } from "@/lib/ui";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 type Piece = { src: string; start: number; end: number; at: number };
 
@@ -656,15 +657,14 @@ export function MiniReader() {
                   {failed ? "Wouldn’t play" : `Verse ${verse?.v ?? 1}`}
                 </span>
               </p>
-              <span
-                aria-hidden
-                className="mt-1.5 block h-0.5 overflow-hidden rounded-full bg-white/20"
-              >
-                <span
-                  className="block h-full bg-white/80 transition-[width] duration-300 ease-linear"
-                  style={{ width: `${progress * 100}%` }}
-                />
-              </span>
+              <ProgressBar
+                value={progress}
+                max={1}
+                size="xs"
+                tone="inverse"
+                live
+                className="mt-1.5"
+              />
             </div>
           </div>
         </div>
@@ -861,15 +861,13 @@ export function MiniReader() {
                   ? "The reading wouldn’t play"
                   : `Verse ${verse?.v ?? 1} · ${chapter.audio.narrator}${chapter.audio.ai ? " (AI voice)" : ""}`}
               </span>
-              <span
-                aria-hidden
-                className="mt-1 block h-0.5 overflow-hidden rounded-full bg-rule"
-              >
-                <span
-                  className="block h-full bg-ink transition-[width] duration-300 ease-linear"
-                  style={{ width: `${progress * 100}%` }}
-                />
-              </span>
+              <ProgressBar
+                value={progress}
+                max={1}
+                size="xs"
+                live
+                className="mt-1"
+              />
             </button>
             <MiniButton label="The verse before" onClick={() => step(-1)}>
               <SkipBack aria-hidden className="size-4" />

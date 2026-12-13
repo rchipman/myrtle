@@ -161,8 +161,10 @@ items:
     waitingOn: rob
     asked: 2026-12-13
     quote: Add a task to review the design system together to figure out how we want to consolidate
-    ask: Pick a time to walk /tfl/design-system group by group and decide which recipes merge, and whether the unused components go.
+    ask: Pick a time to walk /tfl/design-system group by group and decide the merges that change how things look (jump menus first, then metal colours).
     ref: /tfl/design-system
+    detail: >-
+      Done alone meanwhile (no visible change): thin ProgressBar (xs) for MetaBar and the playback bars; the settings sheet's private Segmented renamed ChoiceRow. Rechecked the ten unused candidates: eight are live inside their own files, ToastPreview is the design page's hook, HomeSkeleton a spare for the static home. Nothing to delete.
   - id: design-catch-up
     title: Bring the design system up to date with the site, then list components to consolidate or retire
     state: review

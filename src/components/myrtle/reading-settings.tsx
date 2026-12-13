@@ -11,7 +11,7 @@ import {
 } from "react";
 import { ChevronLeft, Minus, Plus } from "lucide-react";
 import { cn } from "@/lib/cn";
-import { Segmented as Choice } from "@/components/myrtle/segmented";
+import { Segmented } from "@/components/myrtle/segmented";
 import {
   SIZES,
   resetSettings,
@@ -77,7 +77,7 @@ function Row({
 }
 
 /** A labelled row holding the shared Segmented switch. Shared by every settings sheet. */
-export function Segmented<T extends string>({
+export function ChoiceRow<T extends string>({
   label,
   hint,
   value,
@@ -95,7 +95,7 @@ export function Segmented<T extends string>({
   const id = useId();
   return (
     <Row id={id} label={label} hint={hint}>
-      <Choice
+      <Segmented
         labelledBy={`${id}-l`}
         describedBy={hint ? `${id}-h` : undefined}
         value={value}
@@ -230,7 +230,7 @@ export function ReadingSettingsControls() {
   const set = updateSettings;
   return (
     <div className="divide-y divide-rule/60">
-      <Segmented<ThemePreference>
+      <ChoiceRow<ThemePreference>
         label="Theme"
         value={theme}
         valueLabel={cap(theme === "system" ? "match device" : theme)}
@@ -248,7 +248,7 @@ export function ReadingSettingsControls() {
       />
       {/* moved here from the My Journey menu with Glossary words (Rob,
           2026-12-08) */}
-      <Segmented<BibleTranslation>
+      <ChoiceRow<BibleTranslation>
         label="Bible text"
         hint="The Berean Standard Bible, or the King James Version of 1611."
         value={bible}
@@ -258,7 +258,7 @@ export function ReadingSettingsControls() {
           { value: "KJV", label: "KJV" },
         ]}
       />
-      <Segmented
+      <ChoiceRow
         label="Typeface"
         value={s.face}
         valueLabel={cap(s.face)}
@@ -285,7 +285,7 @@ export function ReadingSettingsControls() {
         ]}
       />
       <SizeControl size={s.size} onChange={(size) => set({ size })} />
-      <Segmented
+      <ChoiceRow
         label="Line spacing"
         value={s.leading}
         valueLabel={cap(s.leading)}
@@ -296,7 +296,7 @@ export function ReadingSettingsControls() {
           { value: "relaxed", label: "Relaxed" },
         ]}
       />
-      <Segmented
+      <ChoiceRow
         label="Line length"
         value={s.measure}
         valueLabel={cap(s.measure)}
@@ -307,7 +307,7 @@ export function ReadingSettingsControls() {
           { value: "wide", label: "Wide" },
         ]}
       />
-      <Segmented
+      <ChoiceRow
         label="Alignment"
         value={s.align}
         valueLabel={s.align === "left" ? "Left" : "Justified"}
@@ -317,7 +317,7 @@ export function ReadingSettingsControls() {
           { value: "justify", label: "Justified" },
         ]}
       />
-      <Segmented
+      <ChoiceRow
         label="Dialogue"
         hint={`How what people say is set. ${speechLegend()}`}
         value={s.dialogue}
@@ -329,7 +329,7 @@ export function ReadingSettingsControls() {
           { value: "italic", label: "Italic" },
         ]}
       />
-      <Segmented<Marks>
+      <ChoiceRow<Marks>
         label="Glossary words"
         hint="How people, places and old words with a card are marked: not at all, underlined, or underlined with a small icon for what each is."
         value={marks}
@@ -352,7 +352,7 @@ export function ReadingSettingsControls() {
         checked={s.dropcaps}
         onChange={(dropcaps) => set({ dropcaps })}
       />
-      <Segmented
+      <ChoiceRow
         label="Layout"
         hint="Paged shows idea cards one at a time. Small screens always page."
         value={s.layout}
@@ -363,7 +363,7 @@ export function ReadingSettingsControls() {
           { value: "paged", label: "Paged" },
         ]}
       />
-      <Segmented
+      <ChoiceRow
         label="Units"
         hint="For Then & Now: miles and kilograms, or cubits and shekels."
         value={s.units}

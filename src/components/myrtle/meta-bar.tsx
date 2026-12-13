@@ -1,4 +1,5 @@
 import { cn } from "@/lib/cn";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 /**
  * The hairline bar under a count caption ("3 of 12 cards read"). Decorative:
@@ -14,19 +15,13 @@ export function MetaBar({
   max: number;
   className?: string;
 }) {
-  const share = max > 0 ? Math.min(1, Math.max(0, value / max)) : 0;
   return (
-    <span
-      aria-hidden
-      className={cn(
-        "mt-1.5 block h-0.5 w-full max-w-48 overflow-hidden rounded-full bg-rule",
-        className,
-      )}
-    >
-      <span
-        className="block h-full rounded-full bg-ink-muted"
-        style={{ width: `${Math.round(share * 100)}%` }}
-      />
-    </span>
+    <ProgressBar
+      value={value}
+      max={max}
+      size="xs"
+      tone="muted"
+      className={cn("mt-1.5 w-full max-w-48", className)}
+    />
   );
 }

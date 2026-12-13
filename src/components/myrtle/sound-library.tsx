@@ -14,6 +14,7 @@ import type { BedKind } from "@/components/bible/sound-bed";
 import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_RAISED } from "@/lib/ui";
 import { SectionHeading } from "@/components/myrtle/section-heading";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 export type LibraryClip = {
   id: string;
@@ -299,15 +300,13 @@ function ClipList({
                 </p>
               )}
               {current && (
-                <div
-                  aria-hidden
-                  className="mt-2 h-0.5 overflow-hidden rounded-full bg-rule"
-                >
-                  <div
-                    className="h-full bg-ink transition-[width] duration-300 ease-linear"
-                    style={{ width: `${progress * 100}%` }}
-                  />
-                </div>
+                <ProgressBar
+                  value={progress}
+                  max={1}
+                  size="xs"
+                  live
+                  className="mt-2"
+                />
               )}
             </div>
           </li>

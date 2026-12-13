@@ -329,7 +329,7 @@ const GROUPS: Group[] = [
     ],
     change:
       "One ProgressBar: two heights, rule track, ink fill, always role=progressbar with a label. The shelf bars with diamonds, the test tally and the XP ring keep their own looks, since they say more than a fraction.",
-    done: "Done (5c370365): ProgressBar, ten bars moved onto it.",
+    done: "Done (5c370365): ProgressBar, ten bars moved onto it. 2026-12-13: the thin size followed as xs (2px); MetaBar and the three playback bars (sound library, read-along twice) now draw it.",
   },
   {
     id: "panels",
