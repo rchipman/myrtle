@@ -561,6 +561,15 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         "Swept 2026-12-12: Tamar, the Levite's concubine and Bathsheba (named as abuse of power) reworded; no quiz dwells on gore. Draft",
     },
     {
+      id: "bible-numbers",
+      title: "The Bible by the numbers",
+      done: "The Read page and each book show plain counts from the BSB: words, verses, who speaks, people, places, ideas, phrases, the names of God, plus tone by a word list (affirming, neutral, negative), questions asked, reading level and vocabulary, each marked as a heuristic.",
+      n: 1,
+      of: 1,
+      detail:
+        "Shipped to dev 2026-12-12 (01147622, tone 7c678eb5): 20% affirming, 59% neutral, 21% negative overall; warmest and hardest verse shown so readers can check the list. Draft",
+    },
+    {
       id: "own-domain",
       title: "Its own domain",
       done: "Myrtle lives on its own domain, apart from Tiny Forest Labs, and the site's links and feedback address use it. myrtlebible.org and myrtlebible.com bought 2026-12-10.",
