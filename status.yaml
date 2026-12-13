@@ -44,7 +44,8 @@ items:
   # Asks from Rob, logged as they came in (2026-12-13 session)
   - id: tfl-routes
     title: Status, design system, mocks and ideas move under /tfl, dev only
-    state: doing
+    state: done
+    done: 2026-12-13
     stream: tooling
     milestone: release-2
     size: m
@@ -55,7 +56,8 @@ items:
       gets into the prod build; put all mocks and working ideas in /tfl/ideas and /tfl/mocks, with a directory
   - id: status-dashboard
     title: "/tfl/status as a project dashboard: Now, Done, Roadmap, Needs you"
-    state: doing
+    state: done
+    done: 2026-12-13
     stream: tooling
     milestone: release-2
     size: l
@@ -66,7 +68,8 @@ items:
       need from me
   - id: tfl-overview
     title: /tfl as the master directory and project overview, with when each page last changed
-    state: doing
+    state: done
+    done: 2026-12-13
     stream: tooling
     milestone: release-2
     size: m
@@ -77,7 +80,8 @@ items:
       with a last updated timestamp for the pages under it
   - id: mocks-tied-to-asks
     title: Every mock and idea tied to an item waiting on Rob; approved ones retire into the design system
-    state: doing
+    state: done
+    done: 2026-12-13
     stream: tooling
     milestone: release-2
     size: s
@@ -88,7 +92,8 @@ items:
       approved, so nothing drifts or gets lost
   - id: ask-inbox
     title: "Log every ask as it comes in: status.yaml is the backup for Rob's stream of asks"
-    state: doing
+    state: done
+    done: 2026-12-13
     stream: tooling
     milestone: release-2
     size: s
@@ -97,7 +102,8 @@ items:
     quote: a project related workstream back up for my stream of consciousness asks, so nothing gets lost
   - id: milestone-backlog
     title: 'Goal-driven work: "continue toward MVP" works the MVP backlog in order'
-    state: doing
+    state: done
+    done: 2026-12-13
     stream: tooling
     milestone: release-2
     size: s
@@ -108,7 +114,8 @@ items:
       defined backlog to work from
   - id: roadmap-gantt
     title: "Roadmap: a Gantt of plan against reality, with a forecast for what is open"
-    state: doing
+    state: done
+    done: 2026-12-13
     stream: tooling
     milestone: release-2
     size: m
@@ -129,6 +136,34 @@ items:
     detail:
       "Plan: the kit carries the pages and a small neutral stylesheet of its own (not Myrtle's
       tokens), mounted at /tfl in each app; one status.yaml per repo. Folded into tfl-kit-port."
+  - id: static-map-stills
+    title: Embedded maps show a static still until opened full screen
+    state: todo
+    stream: speed
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-13
+    quote:
+      use the static map image wherever there is an embedded map on a page until opened to full
+      screen (except probably the reader view context panel map?)
+    detail:
+      Extend scripts/trail-stills.ts (Genesis trail only so far) to the era atlas on era and book
+      pages, the book trail map and the glossary sheet atlas, parchment and ink each. Reading mode's
+      chapter map in the context panel stays live.
+  - id: design-catch-up
+    title: Bring the design system up to date with the site, then list components to consolidate or retire
+    state: review
+    waitingOn: rob
+    ask: Talk through which components to consolidate, and whether to delete the ten no real page uses (list in the session report).
+    stream: design
+    milestone: release-2
+    size: l
+    owner: claude
+    asked: 2026-12-13
+    quote:
+      get the design system caught up to where we are, then we can discuss the components that need
+      consolidation or are not being used anywhere on a real Myrtle page
   - id: tfl-kit-port
     title: Port /tfl, status.yaml and its checks to the TFL kit and the five other repos
     state: todo
@@ -234,7 +269,8 @@ items:
     detail: So "continue toward MVP" always has a backlog. The counted goals stay on the Roadmap tab.
   - id: design-backlog
     title: Work off the design-system backlog (components not yet on /tfl/design-system)
-    state: todo
+    state: done
+    done: 2026-12-13
     stream: design
     milestone: mvp
     size: l

@@ -347,6 +347,52 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "one recipe",
     "Every floating notice wears PANEL_FLOATING, every inline note PANEL_INSET, and the X is one CloseButton.",
   ],
+  [
+    "library",
+    "The library",
+    "keep",
+    "Framed live: the Bible's books, the reading desk and the paths.",
+  ],
+  ["book-page", "Book page", "keep", "Framed live: a book's own page."],
+  [
+    "era-page",
+    "Era front door",
+    "keep",
+    "Framed live: an era's overview page.",
+  ],
+  ["echoes", "Echoes", "keep", "Framed live: where one book echoes another."],
+  [
+    "idea-page",
+    "Key idea page",
+    "keep",
+    "Framed live: a key idea's own page, closed.",
+  ],
+  ["path-board", "Path board", "keep", "Framed live: the path, step by step."],
+  ["path-test", "Tests", "keep", "Framed live: a path's test and a book's."],
+  [
+    "journey-page",
+    "My Journey page",
+    "keep",
+    "Framed live: the journey, its marks and journal.",
+  ],
+  [
+    "glossary-pages",
+    "Glossary",
+    "keep",
+    "Framed live: the glossary and one entry.",
+  ],
+  [
+    "deep-dive-pages",
+    "Deep dives",
+    "keep",
+    "Framed live: the dives and one dive.",
+  ],
+  [
+    "reference-pages",
+    "Sources, sounds & art",
+    "keep",
+    "Framed live: the credits-side pages.",
+  ],
 ] as const;
 
 /** The sidebar and the page, by page template: shared pieces first (Rob, 2026-12-13). Every SECTIONS id sits in exactly one group. */
@@ -382,15 +428,36 @@ const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
       "idea-cards",
     ],
   ],
-  ["Book & era pages", ["rolodex", "jumps", "story-moves", "quiz"]],
+  [
+    "Book & era pages",
+    [
+      "library",
+      "book-page",
+      "era-page",
+      "echoes",
+      "rolodex",
+      "jumps",
+      "story-moves",
+      "quiz",
+    ],
+  ],
   ["Reading mode", ["reading-mode", "aa"]],
-  ["Key idea", ["key-ideas"]],
-  ["Path", ["path-step"]],
+  ["Key idea", ["idea-page", "key-ideas"]],
+  ["Path", ["path-board", "path-step", "path-test"]],
   ["Atlas", ["atlas-mode", "atlas-watch", "pins"]],
   [
     "My Journey",
-    ["books", "passports", "decks", "cards", "awards", "celebrations"],
+    [
+      "journey-page",
+      "books",
+      "passports",
+      "decks",
+      "cards",
+      "awards",
+      "celebrations",
+    ],
   ],
+  ["Reference pages", ["glossary-pages", "deep-dive-pages", "reference-pages"]],
 ];
 if (
   GROUPS.flatMap(([, ids]) => ids)
@@ -1206,6 +1273,66 @@ export default function DesignPage() {
           </h2>
 
           <Section
+            id="library"
+            title="The library"
+            note="The Bible's books on their shelf, the reading desk with what to pick up next, and the way into the paths (CoverFan, ReadingDesk, BibleNumbers, PathChoiceCard). Live, so it is always current."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="The library"
+              screens={[{ id: "read", label: "Library", src: "/read" }]}
+            />
+          </Section>
+
+          <Section
+            id="book-page"
+            title="Book page"
+            note="A book's own page: its cover and credits, where its story moves, its era's atlas, what happened elsewhere at the time, the book test and the way to the next book (BookCredits, EraAtlas, ElsewhereMap, BookTestPanel, SectionNav). Live; here Ruth."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Book page"
+              screens={[{ id: "ruth", label: "Ruth", src: "/read/ruth" }]}
+            />
+          </Section>
+
+          <Section
+            id="era-page"
+            title="Era front door"
+            note="An era's overview: its cover, its books and their decks, its atlas, and the world around it (EraDecks, EraAtlas, ElsewhereMap). Live; here the Conquest and Judges."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Era front door"
+              screens={[
+                {
+                  id: "judges",
+                  label: "Conquest & Judges",
+                  src: "/eras/conquest-judges",
+                },
+              ]}
+            />
+          </Section>
+
+          <Section
+            id="echoes"
+            title="Echoes"
+            note="Where one book echoes in another, each pair side by side, with the swap to turn the pair round (SwapBook). Live; here Ruth and Genesis."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Echoes"
+              screens={[
+                {
+                  id: "genesis",
+                  label: "Ruth · Genesis",
+                  src: "/read/ruth/echoes/genesis",
+                },
+              ]}
+            />
+          </Section>
+
+          <Section
             id="rolodex"
             title="Rolodex"
             note="Rolodex: every book, or every era, on a line that turns. The current one sits in the middle with its picture; its neighbours fall away to each side. Drag, scroll or use the arrows to turn it; tap one to go. Books under a book's cover; eras in the frosted pill on an era's front door."
@@ -1395,6 +1522,24 @@ export default function DesignPage() {
           </h2>
 
           <Section
+            id="idea-page"
+            title="Key idea page"
+            note="A key idea's own page, before it is opened: what it is about, the ideas either side, how to start it, and the bridge into a path that uses it (IdeaStart, IdeaNeighbour, PathBridge). Live; here Ruth's Boaz notices."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Key idea page"
+              screens={[
+                {
+                  id: "boaz",
+                  label: "Boaz notices",
+                  src: "/read/ruth/boaz-notices",
+                },
+              ]}
+            />
+          </Section>
+
+          <Section
             id="key-ideas"
             title="Key ideas"
             note="A key idea, open: its short pages one at a time under a progress bar, then its questions and the card to collect. Live, so it is always current; here Ruth's Call me Mara."
@@ -1420,6 +1565,20 @@ export default function DesignPage() {
           </h2>
 
           <Section
+            id="path-board"
+            title="Path board"
+            note="The path as a board: the steps walked and to come, the passport it fills, and the way to its test (PathBoard, PathJourney, PathTestLink). Live; here the Whole Story."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Path board"
+              screens={[
+                { id: "board", label: "The Whole Story", src: "/path" },
+              ]}
+            />
+          </Section>
+
+          <Section
             id="path-step"
             title="Path step"
             note="One step of a path, full screen: its reading and what goes with it, step by step, ending in the stamp for the passport. Live, so it is always current; here the Whole Story's first step."
@@ -1433,6 +1592,21 @@ export default function DesignPage() {
                   label: "In the beginning",
                   src: "/path/in-the-beginning",
                 },
+              ]}
+            />
+          </Section>
+
+          <Section
+            id="path-test"
+            title="Tests"
+            note="A test, full screen over its own backdrop: the questions one at a time, the tally, and the standing it earns (PathTestPage, PathTest, TestBackdrop, TestTally, TierStanding). Live; the Whole Story's test and Ruth's book test."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Tests"
+              screens={[
+                { id: "path", label: "Path test", src: "/path/test" },
+                { id: "book", label: "Ruth test", src: "/read/ruth/test" },
               ]}
             />
           </Section>
@@ -1516,6 +1690,20 @@ export default function DesignPage() {
           </h2>
 
           <Section
+            id="journey-page"
+            title="My Journey page"
+            note="The journey: where you are, the passports on their shelf, your marks, the journal's questions and reflections, and what you have used (PassportShelf, AllMarks, LookItUp, JournalQuestions, JournalReflections, UsageAwards). Live, from this browser's own progress."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="My Journey page"
+              screens={[
+                { id: "journey", label: "My Journey", src: "/journey" },
+              ]}
+            />
+          </Section>
+
+          <Section
             id="books"
             title="Books"
             note="OpeningBook: the one book, on My Journey's shelf and in its row. Leather by the book's spine; read chapters fill the bar. Stamped (Explorer) gives the cover pewter and an open diamond; a Scholar seal gives it bronze, silver or gold and one to three solid diamonds, the stamp or seal itself inside the front cover. Tap the cover to open it."
@@ -1572,6 +1760,62 @@ export default function DesignPage() {
             height={420}
           >
             <CelebrationSpecimen faces={ruthFaces} back={ruthBack} />
+          </Section>
+          <h2
+            id="group-8"
+            className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"
+          >
+            Reference pages
+          </h2>
+
+          <Section
+            id="glossary-pages"
+            title="Glossary"
+            note="The glossary: every person, place and thing, filtered and searched, and one entry's sheet with its rail, stats, callouts, atlas and its place in the wider world (GlossaryBrowser, SheetRail, SheetStats, SheetCallout, SheetAtlas). Live; here Bethlehem."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Glossary"
+              screens={[
+                { id: "index", label: "Glossary", src: "/glossary" },
+                {
+                  id: "bethlehem",
+                  label: "Bethlehem",
+                  src: "/glossary/place-bethlehem",
+                },
+              ]}
+            />
+          </Section>
+
+          <Section
+            id="deep-dive-pages"
+            title="Deep dives"
+            note="The dives, and one dive: its views, timeline, art, progress line and section ticks, and its finish (DiveViews, DiveTimelineView, DiveArtFigure, DiveProgressLine, SectionTick, DiveFinish). Live; here Abraham."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Deep dives"
+              screens={[
+                { id: "index", label: "Deep dives", src: "/deep-dives" },
+                { id: "abraham", label: "Abraham", src: "/deep-dives/abraham" },
+              ]}
+            />
+          </Section>
+
+          <Section
+            id="reference-pages"
+            title="Sources, sounds & art"
+            note="The pages behind the credits: every source (SourcesBrowser), every sound (SoundLibrary) and every generated picture (ScenePreview). Live."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Sources, sounds & art"
+              screens={[
+                { id: "sources", label: "Sources", src: "/sources" },
+                { id: "sounds", label: "Sounds", src: "/sounds" },
+                { id: "art", label: "Generated art", src: "/generated-art" },
+              ]}
+            />
           </Section>
         </div>
       </div>
