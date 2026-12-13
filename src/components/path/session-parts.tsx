@@ -53,6 +53,11 @@ const count = (n: number, one: string, many: string) =>
   `${n < SMALL.length ? SMALL[n] : countWord(n)} ${n === 1 ? one : many}`;
 const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
+/** A session's progress, on the road or a side stop off it. */
+const stepOf = (p: ReturnType<typeof usePathProgress>, session: string) =>
+  p?.sessions.find((x) => x.id === session) ??
+  p?.sideStops.find((x) => x.id === session);
+
 /* ---------- the way back ---------- */
 
 /**
@@ -65,11 +70,15 @@ export function SessionFrame({
   session,
   n,
   title,
+  side = false,
   children,
 }: {
   session: string;
+  /** The step's place on the road (a side stop: the step it branches from). */
   n: number;
   title: string;
+  /** A side stop off the road. */
+  side?: boolean;
   children: ReactNode;
 }) {
   useEffect(() => {
@@ -77,10 +86,10 @@ export function SessionFrame({
     recordView({
       kind: "page",
       id: `path/${session}`,
-      title: `Step ${n} · ${title}`,
+      title: side ? `Side stop · ${title}` : `Step ${n} · ${title}`,
       href: `/path/${session}`,
     });
-  }, [session, n, title]);
+  }, [session, n, title, side]);
 
   function onClickCapture(e: MouseEvent<HTMLDivElement>) {
     const a = (e.target as Element).closest?.("a[href]");
@@ -167,7 +176,7 @@ function CheckpointDone({
   further?: ReactNode;
 }) {
   const p = usePathProgress();
-  const s = p?.sessions.find((x) => x.id === session);
+  const s = stepOf(p, session);
   // The card counts every question's latest answer, so a card earned on an
   // earlier visit stays earned.
   const earned =
@@ -328,7 +337,7 @@ function SessionCards({
   faces: CardFaceDisplay[];
 }) {
   const p = usePathProgress();
-  const s = p?.sessions.find((x) => x.id === session);
+  const s = stepOf(p, session);
   const collected = new Set(s?.collected ?? []);
   if (faces.length === 0) return null;
   return (
@@ -461,24 +470,29 @@ export type OnwardPath = {
  * the way on the journey, never the path); otherwise the next session. If
  * this session isn't done yet, it says kindly what is left, and still offers
  * the way on. After a path's last step there is no next session, so it
- * offers other paths to walk instead (`onward`).
+ * offers other paths to walk instead (`onward`). A side stop (`road`) leads
+ * back to the road instead: the road session after the one it branches
+ * from, or the board when there is none.
  */
 export function NextStep({
   session,
   next,
   onward = [],
   allHref = "/path",
+  road,
   data,
 }: {
   session: string;
   next: NextSession | null;
   onward?: OnwardPath[];
   allHref?: string;
+  /** Set on a side stop: where the road picks up again (null: the board). */
+  road?: { next: NextSession | null };
   data: JourneyData;
 }) {
   const j = useJourney(data);
   const p = usePathProgress();
-  const s = p?.sessions.find((x) => x.id === session);
+  const s = stepOf(p, session);
   const review = !!j && j.pending.length > 0;
 
   const left: string[] = [];
@@ -492,6 +506,46 @@ export function NextStep({
   }
   const nextHref = next ? `/path/${next.id}` : "/journey";
   const nextLabel = next ? `Step ${next.n}: ${next.title}` : "My Journey";
+
+  if (road) {
+    const back = road.next;
+    return (
+      <div className="space-y-(--space-5)">
+        <p className="font-reading text-lg leading-relaxed">
+          {s?.complete
+            ? "This side stop is done. "
+            : left.length > 0
+              ? `${left.join(", and ")}. You can come back to them any time. `
+              : ""}
+          A side stop is never needed to go on, so step back onto the road
+          whenever you like.
+        </p>
+        {back && (
+          <div className={cn(CARD, "max-w-xl")}>
+            <p className="type-kicker text-ink">
+              Back on the road · Step {back.n} · {back.era}
+            </p>
+            <p className="mt-(--space-1) type-headline-s">{back.title}</p>
+            <p className="mt-(--space-1) type-ui-caption text-ink-muted">
+              About {back.minutes} minutes
+            </p>
+          </div>
+        )}
+        <div className="flex flex-wrap items-center gap-(--space-3)">
+          <ButtonLink href={back ? `/path/${back.id}` : allHref}>
+            Back to the road
+            <ArrowRight aria-hidden className="size-4" />
+          </ButtonLink>
+          <Link
+            href={allHref}
+            className="type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+          >
+            All steps
+          </Link>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-(--space-5)">

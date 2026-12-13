@@ -13,6 +13,11 @@
  * panorama that slides a step along behind the road at each stop (parallax), and the cloud
  * floats and leans gently toward the cursor, the nearer items more.
  *
+ * Side stops (optional detours) branch off the road after a stop: a short
+ * dotted spur with a small diamond for each marks the place on the road, and
+ * the stop's caption offers "Step off the road" to each. They are never
+ * stops: not counted, never locked, never needed to open the next stop.
+ *
  * The rules live in lib/progress/stops.ts; the stops come from the server
  * (lib/content/path-stops.ts). Under reduced motion everything still moves
  * between states, just without travel, float or parallax.
@@ -42,7 +47,12 @@ import {
   UserRound,
 } from "lucide-react";
 import { Flower } from "@/components/myrtle/brand";
-import type { CloudItem, CloudKind, PathStop } from "@/lib/content/path-stops";
+import type {
+  CloudItem,
+  CloudKind,
+  PathStop,
+  SideStopCard,
+} from "@/lib/content/path-stops";
 import { useProgress } from "@/lib/progress/hooks";
 import { latestAnswers, sessionSide } from "@/lib/progress/rules";
 import { stopStates, type StopState } from "@/lib/progress/stops";
@@ -145,11 +155,22 @@ export function PathJourney({
   const narrow = width < 640;
   const { onPointerMove, onPointerLeave } = usePointerLean(reduced);
 
-  const { stops: states, current } = useMemo(() => {
+  const {
+    stops: states,
+    current,
+    sideDone,
+  } = useMemo(() => {
     const own = progress && sessionSide(progress);
     const latest = latestAnswers(own?.answers ?? []);
     const read = new Set((own?.reads ?? []).map((r) => r.idea));
-    return stopStates(stops, latest, read);
+    // Side stops stay out of the road's rules: only whether each is done.
+    const sideDone = new Set(
+      stops
+        .flatMap((s) => s.side ?? [])
+        .filter((x) => sideStopDone(x, latest, read))
+        .map((x) => x.id),
+    );
+    return { ...stopStates(stops, latest, read), sideDone };
   }, [progress, stops]);
 
   // null follows the reader's current stop until they choose one.
@@ -198,8 +219,10 @@ export function PathJourney({
   // Geometry, in stage pixels.
   const H = Math.max(400, height);
   const M = narrow ? 132 : Math.round(Math.min(220, Math.max(160, H * 0.32)));
-  // The medallion a little above the middle, leaving room for the caption.
-  const cy = Math.round(Math.min(H * 0.44, H - M / 2 - 128));
+  // The medallion a little above the middle, leaving room for the caption
+  // (and its side stop row, on a path that has any).
+  const hasSide = stops.some((s) => s.side?.length);
+  const cy = Math.round(Math.min(H * 0.44, H - M / 2 - (hasSide ? 168 : 128)));
   const S = Math.max(260, Math.min(620, width * 0.6));
   const A = Math.round(Math.min(narrow ? 70 : 110, H * 0.17));
   const x = (i: number) => (i + 1) * S;
@@ -307,6 +330,27 @@ export function PathJourney({
                 strokeWidth={2}
                 strokeDasharray="2 9"
               />
+              {stops.map(
+                (s, i) =>
+                  s.side && (
+                    <SideSpur
+                      key={s.id}
+                      side={s.side}
+                      done={sideDone}
+                      // the middle of the road to the next stop, where it
+                      // bends furthest (or a little past the last stop)
+                      at={
+                        i < stops.length - 1
+                          ? [
+                              x(i) + S / 2,
+                              cy + 0.75 * A * (i % 2 === 0 ? -1 : 1),
+                            ]
+                          : [x(i) + S * 0.4, cy]
+                      }
+                      reach={Math.max(34, A * 0.5)}
+                    />
+                  ),
+              )}
             </svg>
             {stops.map((s, i) => (
               <StopToken
@@ -361,6 +405,7 @@ export function PathJourney({
             {stop.title}
           </h2>
           <CardPips state={state} />
+          {stop.side && <SideLinks side={stop.side} done={sideDone} />}
         </div>
       </div>
 
@@ -627,6 +672,103 @@ function CloudToken({
         </span>
       </span>
     </li>
+  );
+}
+
+/** A side stop is done once its ideas are read and every card is collected. */
+function sideStopDone(
+  x: SideStopCard,
+  latest: Map<string, { correct: boolean }>,
+  read: Set<string>,
+) {
+  return (
+    x.ideas.every((id) => read.has(id)) &&
+    x.cards.every((k) => latest.get(k)?.correct)
+  );
+}
+
+/**
+ * Where side stops leave the road: a short dotted spur up from the road, one
+ * small diamond for each, filled once done. Drawn only: the caption under
+ * the stop holds the links.
+ */
+function SideSpur({
+  side,
+  done,
+  at: [mx, my],
+  reach,
+}: {
+  side: SideStopCard[];
+  done: Set<string>;
+  at: [number, number];
+  reach: number;
+}) {
+  const r = 7;
+  return (
+    <g>
+      {side.map((x, k) => {
+        const dx = (k - (side.length - 1) / 2) * 26;
+        const ex = mx + dx;
+        const ey = my - reach;
+        const got = done.has(x.id);
+        return (
+          <g key={x.id}>
+            <path
+              d={`M${mx} ${my} Q${mx} ${my - reach * 0.6} ${ex} ${ey + r}`}
+              stroke="var(--ink-muted)"
+              strokeWidth={1.5}
+              strokeDasharray="2 5"
+            />
+            <path
+              d={`M${ex} ${ey - r} L${ex + r} ${ey} L${ex} ${ey + r} L${ex - r} ${ey} Z`}
+              fill={got ? "var(--ink)" : "var(--surface-raised)"}
+              stroke="var(--ink-muted)"
+              strokeWidth={1.5}
+            />
+          </g>
+        );
+      })}
+    </g>
+  );
+}
+
+/** Under the stop: a small way off the road to each side stop after it. */
+function SideLinks({
+  side,
+  done,
+}: {
+  side: SideStopCard[];
+  done: Set<string>;
+}) {
+  return (
+    <ul
+      aria-label="Side stops"
+      className="mt-3 flex flex-wrap justify-center gap-2"
+    >
+      {side.map((x) => {
+        const got = done.has(x.id);
+        return (
+          <li key={x.id}>
+            <Link
+              href={`/path/${x.id}`}
+              className="inline-flex min-h-9 items-center gap-1.5 rounded-pill border border-dashed border-rule-strong bg-surface-raised/85 px-3 font-ui text-xs text-ink-muted transition-colors hover:border-ink hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+            >
+              <span
+                aria-hidden
+                className={cn(
+                  "block size-2 shrink-0 rotate-45 border border-ink-muted",
+                  got ? "bg-ink" : "bg-surface-raised",
+                )}
+              />
+              <span className="max-sm:sr-only">Step off the road ·</span>
+              <span className="font-medium text-ink">{x.title}</span>
+              <span>· {x.minutes} min</span>
+              {got && <span className="sr-only">, done</span>}
+            </Link>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 

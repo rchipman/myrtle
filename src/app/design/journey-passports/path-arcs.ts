@@ -262,12 +262,15 @@ const PARTS: Record<string, Arc[]> = {
 /**
  * A path's passport with the reader's own stamps: one for every step done
  * (Rob, 2026-12-12: clicking the passport on My Journey opens it). The Whole
- * Story's stamps line up with its steps in order, and a side stop is stamped
- * with the step it hangs from. Null for a path with no passport yet.
+ * Story's stamps line up with its steps in order. Its side stops are stamped
+ * only when walked, each beside the step it branches from (`sides`, in order
+ * after each step); one not walked stays an empty outline. Null for a path
+ * with no passport yet.
  */
 export function passportArcs(
   id: string,
   steps: { id: string; complete: boolean }[],
+  sides: { id: string; after: string; complete: boolean }[] = [],
 ): Arc[] | null {
   const done = new Set(steps.filter((s) => s.complete).map((s) => s.id));
   if (id === "whole-story") {
@@ -275,8 +278,13 @@ export function passportArcs(
     return ARCS.map((a) => ({
       ...a,
       stops: a.stops.map((x) => {
-        const got = done.has(steps[i++]?.id ?? "");
-        return { ...x, got, side: x.side?.map((y) => ({ ...y, got })) };
+        const step = steps[i++]?.id ?? "";
+        const off = sides.filter((y) => y.after === step);
+        return {
+          ...x,
+          got: done.has(step),
+          side: x.side?.map((y, k) => ({ ...y, got: !!off[k]?.complete })),
+        };
       }),
     }));
   }

@@ -16,6 +16,9 @@
  *    collected, across the path's (visible) sessions.
  *  - Sessions follow the draft rule: a session takes its path's status
  *    unless it sets its own, and a session in a draft path is always a draft.
+ *  - Side stops (optional detours off the road) are complete by the same
+ *    rule, but are never part of the road: they don't count toward the
+ *    current session, the total, the percentage, started or finished.
  *
  * All functions are pure.
  */
@@ -40,7 +43,10 @@ export type PathInfo = {
   id: string;
   title: string;
   summary: string;
+  /** The road. */
   sessions: PathSessionInfo[];
+  /** Optional detours, each after the road session `after`. Never required. */
+  sideStops?: Array<PathSessionInfo & { after: string }>;
 };
 
 /** A session's effective status: a draft path makes every session a draft. */
@@ -84,7 +90,10 @@ export type SessionProgress = {
 };
 
 export type PathProgress = {
+  /** The road's sessions. */
   sessions: SessionProgress[];
+  /** Each side stop's own progress (its `n` is the road session it branches from). Counted nowhere else. */
+  sideStops: SessionProgress[];
   /** The first session not complete, or null when the path is finished. */
   current: SessionProgress | null;
   completed: number;
@@ -96,14 +105,14 @@ export type PathProgress = {
   started: boolean;
 };
 
-const asCatalog = (path: PathInfo): Catalog => ({
+const asCatalog = (path: PathInfo, sessions: PathSessionInfo[]): Catalog => ({
   books: [
     {
       id: path.id,
       title: path.title,
       ideas: [],
       questions: [],
-      cards: path.sessions.flatMap((s) => s.cards),
+      cards: sessions.flatMap((s) => s.cards),
     },
   ],
 });
@@ -119,15 +128,14 @@ export function pathProgress(
   // An Explorer card counts on the way only while the reader explores:
   // a Scholar's path asks for the questions.
   const scholar = readerMode(state) === "scholar";
+  const sides = path.sideStops ?? [];
   const collected = new Set(
-    collectedCards(state, asCatalog(path))
+    collectedCards(state, asCatalog(path, [...path.sessions, ...sides]))
       .filter((c) => !(scholar && c.explorer))
       .map((c) => c.idea),
   );
   const latest = latestAnswers(state.answers);
-  let steps = 0;
-  let done = 0;
-  const sessions = path.sessions.map((s, i): SessionProgress => {
+  const row = (s: PathSessionInfo, n: number): SessionProgress => {
     const cardIdeas = new Set(s.cards.map((c) => c.idea));
     const readHere = s.ideas.filter((id) => read.has(id));
     const collectedHere = s.ideas.filter(
@@ -143,14 +151,12 @@ export function pathProgress(
           ).length,
         0,
       );
-    steps += s.ideas.length + cardIdeas.size;
-    done += readHere.length + collectedHere.length;
     const complete =
       readHere.length === s.ideas.length &&
       [...cardIdeas].every((id) => collected.has(id));
     return {
       id: s.id,
-      n: i + 1,
+      n,
       title: s.title,
       read: readHere,
       collected: collectedHere,
@@ -159,11 +165,24 @@ export function pathProgress(
       complete,
       started: readHere.length > 0 || collectedHere.length > 0,
     };
+  };
+  // The road alone makes the path's steps, share, current and finish.
+  let steps = 0;
+  let done = 0;
+  const sessions = path.sessions.map((s, i) => {
+    const r = row(s, i + 1);
+    steps += s.ideas.length + new Set(s.cards.map((c) => c.idea)).size;
+    done += r.read.length + r.collected.length;
+    return r;
   });
+  const sideStops = sides.map((s) =>
+    row(s, path.sessions.findIndex((x) => x.id === s.after) + 1),
+  );
   const current = sessions.find((s) => !s.complete) ?? null;
   const completed = sessions.filter((s) => s.complete).length;
   return {
     sessions,
+    sideStops,
     current,
     completed,
     total: sessions.length,

@@ -44,7 +44,16 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
       tier: state ? pathTestStanding(state, path).tier : null,
       completed: p?.completed ?? 0,
       total: p?.total ?? path.sessions.length,
-      arcs: passportArcs(path.id, p?.sessions ?? []),
+      // side stops stamp only when walked; never needed for the rest
+      arcs: passportArcs(
+        path.id,
+        p?.sessions ?? [],
+        (path.sideStops ?? []).map((x) => ({
+          id: x.id,
+          after: x.after,
+          complete: !!p?.sideStops.find((y) => y.id === x.id)?.complete,
+        })),
+      ),
     };
   });
   const scholar = !!state && readerMode(state) === "scholar";

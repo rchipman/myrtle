@@ -2,7 +2,8 @@
  * The Path front door's stops: one per visible session, each with its cards
  * (every question in its checks), a medallion picture, and the cloud of the
  * people, places, objects and ideas it is about, each weighted by how much
- * the stop leans on it (see `cloudFor`).
+ * the stop leans on it (see `cloudFor`). A stop with side stops branching
+ * after it carries them (`side`), small and apart from the road.
  */
 import { swapPart, type SwapFields } from "@/components/myrtle/art-swap";
 import "server-only";
@@ -29,6 +30,16 @@ export type CloudItem = {
 export const linkLabel = (link: string) =>
   link.charAt(0).toUpperCase() + link.slice(1);
 
+/** A side stop off the road: never one of the stops, never required. */
+export type SideStopCard = {
+  id: string;
+  title: string;
+  minutes: number;
+  /** questionKey for every question in its checks. */
+  cards: string[];
+  ideas: string[];
+};
+
 export type PathStop = {
   id: string;
   n: number;
@@ -50,6 +61,8 @@ export type PathStop = {
   cards: string[];
   ideas: string[];
   cloud: CloudItem[];
+  /** Side stops branching off the road after this stop, in order. */
+  side?: SideStopCard[];
 };
 
 const TAG_KINDS: Array<[keyof Tags, CloudKind]> = [
@@ -84,6 +97,16 @@ export function pathStops(pathId?: string): PathStop[] {
   );
   const quizzes = new Map(content.quizzes.map((q) => [q.id, q] as const));
   const faces = new Map(cardFaces().map((f) => [f.idea, f]));
+  const sideAfter = (id: string): SideStopCard[] =>
+    path.sideStops
+      .filter((x) => x.after === id)
+      .map((x) => ({
+        id: x.id,
+        title: x.title,
+        minutes: x.minutes,
+        cards: stopCards(x.quizzes.flatMap((q) => quizzes.get(q) ?? [])),
+        ideas: x.ideas,
+      }));
 
   return path.sessions.map((s, i) => {
     const qs = s.quizzes.flatMap((id) => quizzes.get(id) ?? []);
@@ -152,6 +175,8 @@ export function pathStops(pathId?: string): PathStop[] {
                 kind: "scene" as const,
               };
 
+    const side = sideAfter(s.id);
+
     // The cloud, less whoever the medallion already shows.
     const shown = image.src.match(
       /\/art\/portraits\/(.+)-medallion\.webp$/,
@@ -181,6 +206,7 @@ export function pathStops(pathId?: string): PathStop[] {
       cards: stopCards(qs),
       ideas: s.ideas,
       cloud,
+      ...(side.length > 0 && { side }),
     };
   });
 }

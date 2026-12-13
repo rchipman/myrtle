@@ -400,7 +400,9 @@ export function Cover({
 
             <Tracker arcs={arcs} ink={FOIL} />
             <p className="mt-auto pb-6 font-ui text-[0.6rem] uppercase tracking-[0.2em] opacity-75">
-              {total === of ? "Path complete" : `${total} of ${of} stamps`}
+              {arcs.every((a) => count(a).all)
+                ? "Path complete"
+                : `${total} of ${of} stamps`}
             </p>
           </>
         )}
@@ -521,7 +523,9 @@ function InsideCover({ arcs }: { arcs?: Arc[] }) {
           </p>
           <Tracker arcs={arcs} ink={FOIL} />
           <p className="mt-auto pb-7 font-ui text-[0.6rem] uppercase tracking-[0.2em] opacity-80">
-            {total === of ? "Path complete" : `${total} of ${of} stamps`}
+            {arcs.every((a) => count(a).all)
+              ? "Path complete"
+              : `${total} of ${of} stamps`}
           </p>
         </div>
       </Leather>
@@ -1366,9 +1370,8 @@ const ORDER = ARCS.flatMap((a, i) =>
     [x, ...(x.side ?? [])].map((y) => ({ id: y.id, arc: i })),
   ),
 );
-/** Every stamp on an arc's page, side steps too: the visa waits for all. */
-const pageIds = (a: Arc) =>
-  a.stops.flatMap((x) => [x.id, ...(x.side ?? []).map((y) => y.id)]);
+/** Every road stamp on an arc's page: the visa waits for those. Side stops are never needed, so the visa never waits on them (2026-12-13). */
+const pageIds = (a: Arc) => a.stops.map((x) => x.id);
 /** What the reader holds at the start: their stamps, the visa of every finished arc, and the path's own stamp once all are in. */
 function startOf(arcs: Arc[]) {
   const ids = new Set(

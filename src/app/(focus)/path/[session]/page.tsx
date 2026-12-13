@@ -33,7 +33,13 @@ import { cardVerse, ideaCheckItems, questionVerses } from "@/lib/check-items";
 import { displayFace } from "@/lib/card-faces";
 import { isVisible } from "@/lib/content/load";
 import { PathProvider } from "@/components/path/path-context";
-import { findSession, pathIndex, visiblePaths } from "@/lib/content/paths";
+import {
+  findSession,
+  pathIndex,
+  roadAfter,
+  sessionIds,
+  visiblePaths,
+} from "@/lib/content/paths";
 import { linkLabel } from "@/lib/content/path-stops";
 import { pathHref } from "@/lib/path-href";
 import { claimSourceIds } from "@/lib/content/read";
@@ -61,15 +67,16 @@ import { cn } from "@/lib/cn";
 import { backdropOf } from "@/components/myrtle/art-swap";
 import { prerenderFew } from "@/lib/prerender";
 
-/** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
+/**
+ * With Cache Components a dynamic route needs at least one param; a
+ * placeholder 404s. Every road session and side stop is listed.
+ */
 export function generateStaticParams() {
-  const params = visiblePaths().flatMap((p) =>
-    p.sessions.map((s) => ({ session: s.id })),
-  );
+  const params = sessionIds().map((session) => ({ session }));
   return params.length > 0 ? prerenderFew(params) : [{ session: "__none__" }];
 }
 
-/** Session ids are unique across paths, so the session names its path. */
+/** Session ids are unique across paths (side stops too), so the session names its path. */
 const find = findSession;
 
 export async function generateMetadata({
@@ -78,7 +85,9 @@ export async function generateMetadata({
   const found = find((await params).session);
   return found
     ? {
-        title: `Step ${found.n}: ${found.session.title} · ${found.path.title}`,
+        title: found.side
+          ? `Side stop: ${found.session.title} · ${found.path.title}`
+          : `Step ${found.n}: ${found.session.title} · ${found.path.title}`,
         description: found.session.recap.slice(0, 180),
       }
     : {};
@@ -97,8 +106,9 @@ const refLabel = (r: string) => (isValidRef(r) ? formatRef(r) : r);
 export default async function Page({ params }: PageProps<"/path/[session]">) {
   const found = find((await params).session);
   if (!found) notFound();
-  const { path, session, n } = found;
+  const { path, session, n, side } = found;
   const content = getContent();
+  // Steps count the road only: a side stop is never one of them.
   const total = path.sessions.length;
 
   // ---- what each step shows
@@ -176,9 +186,10 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     .filter((f) => session.ideas.includes(f.idea))
     .map(displayFace);
 
-  // Questions from earlier sessions that may come round for review.
+  // Questions from earlier sessions that may come round for review (for a
+  // side stop, the road up to and including the step it branches from).
   const pool: Record<string, ReviewPoolItem> = {};
-  for (const earlier of path.sessions.slice(0, n - 1))
+  for (const earlier of path.sessions.slice(0, side ? n : n - 1))
     for (const k of earlier.ideaViews) {
       const q = quizForIdea(k);
       if (!q) continue;
@@ -196,14 +207,17 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         };
     }
 
-  const nextSession = path.sessions[n];
-  const next = nextSession && {
+  // A side stop has no next step of its own: it leads back to the road, to
+  // the session after the one it branches from.
+  const nextSession = side ? roadAfter(path, session) : path.sessions[n];
+  const nextView = nextSession && {
     id: nextSession.id,
-    n: n + 1,
+    n: path.sessions.indexOf(nextSession) + 1,
     title: nextSession.title,
     era: eraLabel(nextSession.era),
     minutes: nextSession.minutes,
   };
+  const next = side ? null : nextView;
 
   // After the last step, where to go on (Rob, 2026-12-08): The Whole Story is
   // the spine and the other paths branch off it, so finishing it offers them,
@@ -216,19 +230,20 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   ];
   const rank = (id: string) =>
     ONWARD.includes(id) ? ONWARD.indexOf(id) : ONWARD.length;
-  const onward = next
-    ? []
-    : visiblePaths()
-        .filter((p) => p.id !== path.id)
-        .sort((a, b) => rank(a.id) - rank(b.id))
-        .slice(0, 3)
-        .map((p) => ({
-          id: p.id,
-          title: p.title,
-          summary: p.summary,
-          steps: p.sessions.length,
-          href: pathHref(p.id),
-        }));
+  const onward =
+    next || side
+      ? []
+      : visiblePaths()
+          .filter((p) => p.id !== path.id)
+          .sort((a, b) => rank(a.id) - rank(b.id))
+          .slice(0, 3)
+          .map((p) => ({
+            id: p.id,
+            title: p.title,
+            summary: p.summary,
+            steps: p.sessions.length,
+            href: pathHref(p.id),
+          }));
 
   // Each idea's checkpoint: its questions right after its cards. Every one
   // right earns the card and opens Go further.
@@ -495,13 +510,18 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       id: "next",
       label: "Next",
       backdrop: nextIdea ? ideaArt(nextIdea) : undefined,
-      title: next ? "What comes next" : "The end of the path",
+      title: side
+        ? "Back to the road"
+        : next
+          ? "What comes next"
+          : "The end of the path",
       content: (
         <NextStep
           session={session.id}
           next={next ?? null}
           onward={onward}
           allHref={pathHref(path.id)}
+          road={side ? { next: nextView ?? null } : undefined}
           data={{
             catalog: journeyCatalog(),
             stations: journeyStations(),
@@ -515,7 +535,12 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   // The session's own path, for its progress (the layout hands down the main one).
   return (
     <PathProvider path={pathIndex(path.id)}>
-      <SessionFrame session={session.id} n={n} title={session.title}>
+      <SessionFrame
+        session={session.id}
+        n={Math.max(1, n)}
+        title={session.title}
+        side={side}
+      >
         <div>
           <SessionSteps
             steps={steps}
@@ -525,7 +550,11 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             overline={
               <>
                 <span>
-                  Step {n} of {total}
+                  {side
+                    ? n > 0
+                      ? `Side stop after Step ${n}`
+                      : "Side stop"
+                    : `Step ${n} of ${total}`}
                   <span className="max-sm:hidden">
                     {" "}
                     · {eraLabel(session.era)}

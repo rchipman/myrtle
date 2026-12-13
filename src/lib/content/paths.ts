@@ -7,7 +7,7 @@
 import "server-only";
 import { MAIN_PATH } from "@/lib/path-href";
 import { isVisible } from "./load";
-import type { AnyQuote, KeyIdea, Path, Session } from "./schema";
+import type { AnyQuote, KeyIdea, Path, Session, SideStop } from "./schema";
 import {
   cardFaces,
   getContent,
@@ -35,6 +35,7 @@ export type PathIdea = Omit<KeyIdea, "quotes"> & {
 };
 
 export type SessionWithIdeas = Session & { ideaViews: PathIdea[] };
+export type SideStopWithIdeas = SideStop & { ideaViews: PathIdea[] };
 
 /** Visible key ideas by id, from the books and from Beyond. */
 function ideasById() {
@@ -54,9 +55,15 @@ function ideasById() {
   return out;
 }
 
-/** Side stops aren't shown yet (the passport and branch build come with The Whole Story rewrite). */
+/**
+ * A path as it can be shown. `sessions` is the road; `sideStops` are the
+ * optional detours off it, each after one road session. Side stops never
+ * count as the road: not in its steps, its progress, its opening rule or its
+ * award (lib/progress/path.ts, lib/progress/stops.ts).
+ */
 export type VisiblePath = Omit<Path, "sessions" | "sideStops"> & {
   sessions: SessionWithIdeas[];
+  sideStops: SideStopWithIdeas[];
 };
 
 /** A path with its visible sessions (each with its visible ideas), or null. */
@@ -64,12 +71,18 @@ export function visiblePath(id: string = PATH_ID): VisiblePath | null {
   const path = getContent().paths.find((p) => p.id === id);
   if (!path || !isVisible(path)) return null;
   const ideas = ideasById();
-  const sessions = visibleSessions(path, isVisible).flatMap((s) => {
-    const ideaViews = s.ideas.flatMap((id) => ideas.get(id) ?? []);
-    return ideaViews.length
-      ? [{ ...s, ideas: ideaViews.map((k) => k.id), ideaViews }]
-      : [];
-  });
+  // The same treatment for the road and the side stops: only visible ideas,
+  // and a stop left with none drops out.
+  const withIdeas = <S extends Session>(list: S[]) =>
+    visibleSessions({ status: path.status, sessions: list }, isVisible).flatMap(
+      (s) => {
+        const ideaViews = s.ideas.flatMap((id) => ideas.get(id) ?? []);
+        return ideaViews.length
+          ? [{ ...s, ideas: ideaViews.map((k) => k.id), ideaViews }]
+          : [];
+      },
+    );
+  const sessions = withIdeas(path.sessions);
   if (sessions.length === 0) return null;
   return {
     id: path.id,
@@ -80,6 +93,7 @@ export function visiblePath(id: string = PATH_ID): VisiblePath | null {
     ...(path.scene && { scene: path.scene }),
     arcs: path.arcs,
     sessions,
+    sideStops: withIdeas(path.sideStops),
   };
 }
 
@@ -91,15 +105,56 @@ export function visiblePaths(): VisiblePath[] {
   );
 }
 
-/** The visible session with this id, its path and its place on it. */
-export function findSession(
-  id: string,
-): { path: VisiblePath; session: SessionWithIdeas; n: number } | null {
+export type FoundSession =
+  | { path: VisiblePath; session: SessionWithIdeas; n: number; side: false }
+  | {
+      path: VisiblePath;
+      session: SideStopWithIdeas;
+      /** The place on the road of the session it branches from (0 if that isn't shown). */
+      n: number;
+      side: true;
+    };
+
+/**
+ * The visible session or side stop with this id, its path and its place on
+ * it. Ids are unique across paths, road and side stops alike, so the id
+ * names its path.
+ */
+export function findSession(id: string): FoundSession | null {
   for (const path of visiblePaths()) {
     const i = path.sessions.findIndex((s) => s.id === id);
-    if (i >= 0) return { path, session: path.sessions[i], n: i + 1 };
+    if (i >= 0)
+      return { path, session: path.sessions[i], n: i + 1, side: false };
+    const side = path.sideStops.find((s) => s.id === id);
+    if (side)
+      return {
+        path,
+        session: side,
+        n: path.sessions.findIndex((s) => s.id === side.after) + 1,
+        side: true,
+      };
   }
   return null;
+}
+
+/**
+ * Where a side stop leads back to: the road session after the one it
+ * branches from, or null (back to the board) when there is none.
+ */
+export function roadAfter(
+  path: Pick<VisiblePath, "sessions">,
+  side: { after: string },
+): SessionWithIdeas | null {
+  const i = path.sessions.findIndex((s) => s.id === side.after);
+  return i >= 0 ? (path.sessions[i + 1] ?? null) : null;
+}
+
+/** Every visible session and side stop id, for the /path/<id> pages. */
+export function sessionIds(): string[] {
+  return visiblePaths().flatMap((p) => [
+    ...p.sessions.map((s) => s.id),
+    ...p.sideStops.map((s) => s.id),
+  ]);
 }
 
 /** What the client needs to work out path progress (no prose beyond titles). */
@@ -107,28 +162,32 @@ export function pathIndex(id: string = PATH_ID): PathInfo | null {
   const path = visiblePath(id);
   if (!path) return null;
   const faces = new Map(cardFaces().map((f) => [f.idea, f]));
+  const info = (s: SessionWithIdeas): PathSessionInfo => ({
+    id: s.id,
+    title: s.title,
+    era: s.era,
+    minutes: s.minutes,
+    ideas: s.ideas,
+    cards: s.ideas.flatMap((id) => {
+      const f = faces.get(id);
+      return f
+        ? [
+            {
+              idea: id,
+              quiz: f.questions[0].quiz,
+              questions: f.questions.map((q) => q.id),
+            },
+          ]
+        : [];
+    }),
+  });
   return {
     id: path.id,
     title: path.title,
     summary: path.summary,
-    sessions: path.sessions.map((s): PathSessionInfo => ({
-      id: s.id,
-      title: s.title,
-      era: s.era,
-      minutes: s.minutes,
-      ideas: s.ideas,
-      cards: s.ideas.flatMap((id) => {
-        const f = faces.get(id);
-        return f
-          ? [
-              {
-                idea: id,
-                quiz: f.questions[0].quiz,
-                questions: f.questions.map((q) => q.id),
-              },
-            ]
-          : [];
-      }),
-    })),
+    sessions: path.sessions.map(info),
+    ...(path.sideStops.length > 0 && {
+      sideStops: path.sideStops.map((s) => ({ ...info(s), after: s.after })),
+    }),
   };
 }

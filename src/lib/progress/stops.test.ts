@@ -58,3 +58,16 @@ describe("path stops", () => {
     ).toEqual(["x-quiz/q1", "x-quiz/q2"]);
   });
 });
+
+describe("side stops on the board", () => {
+  it("are not stops: the road's 80% rule ignores them", () => {
+    // the board passes only road stops to stopStates; a side stop's cards
+    // answered do nothing to open the next stop
+    const road = [stop("a", 5), stop("b", 5)];
+    const side = stop("side", 5);
+    const r = stopStates(road, right(...side.cards), new Set(side.ideas));
+    expect(r.stops).toHaveLength(2);
+    expect(r.stops[1].open).toBe(false);
+    expect(r.current).toBe(0);
+  });
+});

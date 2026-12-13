@@ -203,3 +203,56 @@ describe("session visibility", () => {
     ).toHaveLength(2);
   });
 });
+
+describe("side stops", () => {
+  const WITH_SIDE: PathInfo = {
+    ...PATH,
+    sideStops: [
+      {
+        id: "detour",
+        after: "one",
+        title: "Detour",
+        era: "creation",
+        minutes: 8,
+        ideas: ["x"],
+        cards: [card("x")],
+      },
+    ],
+  };
+  it("are never needed to finish the path", () => {
+    const r = pathProgress(
+      state({
+        reads: [read("a"), read("b"), read("c"), read("d")],
+        answers: ["a", "b", "c"].flatMap((i) => [
+          answer(i, "q1"),
+          answer(i, "q2"),
+        ]),
+      }),
+      WITH_SIDE,
+    );
+    expect(r.finished).toBe(true);
+    expect(r.current).toBeNull();
+    expect(r.completed).toBe(2);
+    expect(r.total).toBe(2);
+    expect(r.percent).toBe(100);
+    expect(r.sideStops[0]).toMatchObject({ id: "detour", complete: false });
+  });
+
+  it("count nothing on the road when walked, but report their own progress", () => {
+    const s = state({
+      reads: [read("x")],
+      answers: [answer("x", "q1"), answer("x", "q2")],
+    });
+    const plain = pathProgress(state({}), WITH_SIDE);
+    const walked = pathProgress(s, WITH_SIDE);
+    for (const k of ["completed", "total", "percent", "finished"] as const)
+      expect(walked[k]).toEqual(plain[k]);
+    expect(walked.current?.id).toBe("one");
+    expect(walked.sessions.map((x) => x.id)).toEqual(["one", "two"]);
+    expect(walked.sideStops[0]).toMatchObject({
+      id: "detour",
+      n: 1,
+      complete: true,
+    });
+  });
+});
