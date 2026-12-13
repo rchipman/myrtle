@@ -101,7 +101,7 @@ export function ChapterCheck({
               ? `You've answered all ${total} questions on ${title} right. Try them again any time.`
               : `${hello}${total} questions on ${title}, one at a time. Stop whenever you like.`}
           </p>
-          <Button variant="secondary" className="mt-4" onClick={start}>
+          <Button className="mt-4" onClick={start}>
             {allRight ? "Ask me again" : "Try a question"}
           </Button>
         </>
@@ -137,11 +137,7 @@ export function ChapterCheck({
               ? "The ones you missed come back tomorrow, so they stick."
               : ""}
           </p>
-          <Button
-            variant="secondary"
-            className="ml-auto"
-            onClick={() => setOrder(null)}
-          >
+          <Button className="ml-auto" onClick={() => setOrder(null)}>
             Done
           </Button>
         </div>

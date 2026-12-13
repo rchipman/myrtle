@@ -303,7 +303,7 @@ export function BookDetail({
 
       <Link
         href={bibleHref(book.osis, chapter)}
-        className="mt-(--space-4) inline-flex items-center gap-1.5 rounded-full border border-rule-strong px-3 py-1.5 type-ui-caption text-ink hover:bg-surface-sunken focus-visible:outline-2 focus-visible:outline-focus"
+        className="mt-(--space-4) inline-flex items-center gap-1.5 rounded-full bg-ink px-3 py-1.5 type-ui-caption text-on-ink hover:bg-ink/85 focus-visible:outline-2 focus-visible:outline-focus"
       >
         <BookOpen aria-hidden className="size-3.5" />
         Read {book.name} {chapter}

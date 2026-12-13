@@ -435,7 +435,7 @@ function ReflectionForm({
         className="mt-(--space-3) block w-full max-w-2xl rounded-md border border-rule-strong bg-surface p-(--space-3) font-reading text-lg leading-relaxed text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
       />
       <div className="mt-(--space-3) flex items-center gap-(--space-4)">
-        <Button type="submit" variant="secondary" disabled={!changed}>
+        <Button type="submit" disabled={!changed}>
           Save note
         </Button>
         <span role="status" className="type-ui-caption text-ink-muted">

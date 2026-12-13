@@ -176,7 +176,7 @@ export function PathCard({
         </div>
       )}
       <div className="mt-auto flex flex-wrap items-center gap-x-(--space-4) gap-y-(--space-2) pt-(--space-5)">
-        <ButtonLink href={href} variant="secondary">
+        <ButtonLink href={href}>
           {p?.finished ? "See the path" : started ? "Continue" : "Begin"}{" "}
           <span aria-hidden>→</span>
         </ButtonLink>

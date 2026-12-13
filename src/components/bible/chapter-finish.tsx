@@ -249,7 +249,6 @@ export function ChapterFinish({
                   {finish.offer.map((c) => (
                     <ButtonLink
                       key={c.idea}
-                      variant="secondary"
                       href={`/read/${book}/open/${c.idea}`}
                       onClick={() => setFinish(null)}
                     >

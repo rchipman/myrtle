@@ -177,7 +177,7 @@ export function PathTest({
           path, and a good score earns a seal on the last page of your passport.
           You can switch to Scholar in Settings whenever you like.
         </p>
-        <ButtonLink href={back} variant="secondary" className="mt-6">
+        <ButtonLink href={back} className="mt-6">
           Back to {path.title}
         </ButtonLink>
       </Intro>

@@ -241,7 +241,6 @@ export function Quiz({
               : "The ones you missed come back tomorrow, so they stick."}
           </p>
           <Button
-            variant="secondary"
             className="ml-auto"
             onClick={() => {
               setResults({});
