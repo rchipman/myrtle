@@ -43,6 +43,7 @@ export function SceneVignette({
           {...(variant === "full" ? SCENE_SIZE : { fill: true })}
           sizes={sizes}
           preload={preload}
+          fetchPriority={preload ? "high" : undefined}
           className={cn(
             "block size-full",
             variant === "band" && "object-cover",

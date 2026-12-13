@@ -88,8 +88,24 @@ off here as they ship.
         /atlas/details (built with the site) when the browser is idle or a
         card opens. Geist Mono is no longer preloaded (only /design uses
         it).
+      - 2026-12-13, pictures and maps (local production build, Lighthouse
+        mobile, 3 runs): the maps on book pages, era front doors and place
+        sheets now load only when the reader scrolls near them
+        (src/lib/use-near-view.ts), so Genesis sends 1,393 KB on load
+        instead of 3,446 KB (map tiles 1.8 MB, scripts 724 KB to 455 KB),
+        and its unused JavaScript fell from 246 KB to 98 KB. Each page's
+        first big picture (the home hero, a book's cover sketch, the era
+        and idea paintings) is now fetched first (fetchPriority high, not
+        lazy); Lighthouse found the book sketch lazy-loaded before. The drop
+        cap font is no longer preloaded. Scores: home 76, 76, 75 (same),
+        Genesis 77, 77, 79 (was 75, 79, 76). Lighthouse's simulated phone
+        still puts the largest picture at about 6 s, because it counts
+        every byte fetched before it on a slow line: 272 KB of fonts and
+        about 450 KB of scripts come first. Measured in the browser, the
+        picture paints at about 0.1 s on this machine.
       - Still to do: the home page facts, the chapter page's hidden second
-        translation, and the JavaScript sizes from a local build.
+        translation, the font files (six, 272 KB, all preloaded), and the
+        JavaScript sizes.
 - [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,
       raise PRERENDER_EACH (or list the pages people open most: the book
       pages, first chapters, era front doors) and remove the 10-minute

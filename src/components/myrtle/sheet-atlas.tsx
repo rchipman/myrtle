@@ -5,6 +5,7 @@ import type { Map as MlMap } from "maplibre-gl";
 import Link from "@/components/myrtle/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
+import { useNearView } from "@/lib/use-near-view";
 import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import {
   addPatterns,
@@ -119,8 +120,10 @@ export function SheetAtlas({
   >([]);
   const year = era ? BORDER_YEARS[era] : undefined;
 
-  // the map, made once
+  // the map, made once it nears the screen
+  const inView = useNearView(box);
   useEffect(() => {
+    if (!inView) return;
     let alive = true;
     let m: MlMap | undefined;
     let theme: MutationObserver | undefined;
@@ -247,7 +250,7 @@ export function SheetAtlas({
     };
     // made once per place
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [here.lat, here.lon]);
+  }, [here.lat, here.lon, inView]);
 
   // the chosen era's powers
   useEffect(() => {

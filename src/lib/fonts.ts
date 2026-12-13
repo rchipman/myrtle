@@ -41,6 +41,7 @@ export const imFellCanon = IM_Fell_French_Canon({
   style: ["normal"],
   variable: "--font-im-fell-canon",
   display: "block",
+  preload: false, // drop caps only, on chapter pages: not worth a head start everywhere
 });
 
 /** High-legibility reading face (Reading Settings → Typeface → Legible). OFL. */

@@ -278,6 +278,7 @@ function CardPicture({
         fill
         sizes="(min-width: 48rem) 240px, 216px"
         preload={preload}
+        fetchPriority={preload ? "high" : undefined}
         className="object-cover"
       />
       {image.painted && (

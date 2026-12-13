@@ -5,6 +5,7 @@ import type { Map as MlMap } from "maplibre-gl";
 import Link from "@/components/myrtle/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { useNearView } from "@/lib/use-near-view";
 import { MapPin } from "lucide-react";
 import {
   addPatterns,
@@ -51,12 +52,14 @@ export function EraAtlas({
 }) {
   const router = useRouter();
   const box = useRef<HTMLDivElement>(null);
+  const near = useNearView(box);
   const [failed, setFailed] = useState(false);
   const [legend, setLegend] = useState<
     { name: string; tone: number; dark: boolean }[]
   >([]);
 
   useEffect(() => {
+    if (!near) return;
     let alive = true;
     let m: MlMap | undefined;
     let theme: MutationObserver | undefined;
@@ -210,7 +213,7 @@ export function EraAtlas({
     };
     // made once per era
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [era]);
+  }, [era, near]);
 
   return (
     <div className={cn(PANEL_RAISED, "overflow-hidden")}>

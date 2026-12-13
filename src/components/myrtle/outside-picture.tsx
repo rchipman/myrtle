@@ -40,6 +40,7 @@ export function OutsidePicture({
                 fill
                 sizes={sizes}
                 preload={preload && !paired}
+                fetchPriority={preload && !paired ? "high" : undefined}
                 loading={paired ? "lazy" : undefined}
                 style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
                 className="object-cover"

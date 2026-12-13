@@ -111,6 +111,7 @@ export default async function EraDoorPage({
                         fill
                         sizes="100vw"
                         preload={!paired}
+                        fetchPriority={!paired ? "high" : undefined}
                         loading={paired ? "lazy" : undefined}
                         style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
                         className="object-cover"

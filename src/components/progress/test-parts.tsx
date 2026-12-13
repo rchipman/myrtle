@@ -27,6 +27,8 @@ export function TestBackdrop({ src }: { src?: string }) {
         alt=""
         fill
         sizes="max(100vw, 64rem)"
+        preload
+        fetchPriority="high"
         className="object-cover object-[center_35%]"
       />
     </div>

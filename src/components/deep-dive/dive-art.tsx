@@ -87,6 +87,7 @@ export function DiveArtFigure({
           fill
           sizes={SIZES(shape)}
           preload={preload}
+          fetchPriority={preload ? "high" : undefined}
           style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
           className="object-cover"
         />

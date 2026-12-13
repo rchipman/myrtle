@@ -185,6 +185,10 @@ export default async function BookOverviewPage({
           alt=""
           fill
           sizes="max(100vw, 64rem)"
+          // the page's largest picture on a phone (its LCP): fetched first
+          // from a preload link, not lazily (2026-12-13)
+          preload
+          fetchPriority="high"
           className="object-cover object-[center_35%]"
         />
       </div>
@@ -285,6 +289,7 @@ export default async function BookOverviewPage({
                       alt={pic.alt}
                       fill
                       preload={!paired}
+                      fetchPriority={!paired ? "high" : undefined}
                       loading={paired ? "lazy" : undefined}
                       sizes="(min-width: 64rem) 36rem, 100vw"
                       style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}

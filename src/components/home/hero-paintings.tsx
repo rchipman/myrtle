@@ -95,6 +95,7 @@ export function HeroPaintings({
               // the head fetches it before the client code runs (Next 16's
               // preload; priority is deprecated)
               preload={i === 0}
+              fetchPriority={i === 0 ? "high" : undefined}
               sizes="100vw"
               className={cn(
                 "object-cover",

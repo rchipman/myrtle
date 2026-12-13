@@ -97,6 +97,7 @@ export function PagePicture({
                       : "(min-width: 48rem) 20rem, 100vw"
                   }
                   preload={preload && !paired}
+                  fetchPriority={preload && !paired ? "high" : undefined}
                   loading={paired ? "lazy" : undefined}
                   style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
                   className="object-cover"
@@ -134,6 +135,7 @@ export function PagePicture({
             width={320}
             height={320}
             preload={preload}
+            fetchPriority={preload ? "high" : undefined}
           />
           {tile.painted && (
             <Image

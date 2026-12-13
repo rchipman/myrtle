@@ -620,7 +620,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       n: 0,
       of: 8,
       detail:
-        "Rob, 2026-12-10. Today some pages take over a minute to make, so only one page of each kind is made ahead of time. Step 6 begun 2026-12-11: the Atlas page sends 615 KB instead of 1,096 KB; the home page facts, the chapter page and the script sizes are next",
+        "Rob, 2026-12-10. Today some pages take over a minute to make, so only one page of each kind is made ahead of time. Step 6 begun 2026-12-11: the Atlas page sends 615 KB instead of 1,096 KB; 2026-12-13: book pages load their map only when scrolled near, so Genesis sends 1.4 MB on load instead of 3.4 MB, and each page's first picture is fetched first; the home page facts, fonts and script sizes are next",
     },
     {
       id: "launch-basics",
