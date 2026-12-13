@@ -41,8 +41,8 @@ Part A is about 2026-12-19 on dev, Part B about 2026-12-23, then one
 
 ## Part B: content
 
-5. **The 10th path:** from the picks in docs/plans/mvp.md, with sketch prompts
-   for its stops.
+5. **The 10th path: The Line of David** (Rob, 2026-12-13), from Ruth to
+   Jesus in about 12 stops, with sketch prompts for its stops.
 6. **CC art for path stops:** 14 of 133 have it today.
 7. **Elsewhere in the world:** sheets for the next batch of the 157 events
    still missing one.

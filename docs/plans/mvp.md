@@ -79,7 +79,7 @@ Suggested story and topic paths:
 3. Jesus in the Old Testament
 4. The Life of Jesus
 5. Paul's Journeys
-6. The Line of David
+6. The Line of David (Rob, 2026-12-13: the 10th path, in the next release)
 7. Easter Week
 8. The Psalms for life
 9. Prophets in a minute

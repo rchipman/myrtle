@@ -1311,10 +1311,6 @@ export const NEEDS_ROB: readonly Ask[] = [
     why: "Holds up the names row (Part A). It will not be Bob Souer's voice: his reading never says these names cleanly, and his voice can't be made",
   },
   {
-    item: "Pick the 10th path: The Line of David (Claude's pick: Ruth to Jesus in about 12 stops, filling the gap between the Exodus and the prophets), Prophets in a minute, The Psalms for life, or The Life of Jesus",
-    why: "Holds up Part B. The Life of Jesus overlaps Christmas, Easter Week and the Parables most",
-  },
-  {
     item: "Set the deep-dive format together (about 45 minutes)",
     why: "Holds up deep dives 2 to 10 (after this release)",
   },
@@ -1352,7 +1348,7 @@ export const CLAUDE_TRACKING: readonly Ask[] = [
     why: "Next. Part A done on dev about 2026-12-19",
   },
   {
-    item: "Part B: the 10th path, CC art at path stops, Elsewhere sheets, the first 5 entity paths",
+    item: "Part B: the 10th path (The Line of David, Rob 2026-12-13), CC art at path stops, Elsewhere sheets, the first 5 entity paths",
     why: "Agents in the background; done about 2026-12-23, then the one release to main",
   },
   {
