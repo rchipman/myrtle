@@ -395,25 +395,32 @@ export const arcReflectionKey = (book: string, from: number) =>
   `book-${book}-${from}`;
 
 /**
- * Words an answer needs to earn Explorer plus (Rob, 2026-12-13: "an answer
- * to any of the optional guided or unguided questions that is more than...
- * 25 words?"). 20 is a couple of real sentences: enough to pass over "Good
- * chapter.", short enough not to feel like homework on a phone.
+ * Explorer plus (Rob, 2026-12-13): one answer on the book of REFLECT_WORDS
+ * words, "or maybe 75 words across all ... some reward for answering on
+ * average 10-15 words across the questions". 20 is a couple of real
+ * sentences, enough to pass over "Good chapter."; 75 across a book's answers
+ * rewards a reader who writes a line to each question.
  */
 export const REFLECT_WORDS = 20;
+export const REFLECT_WORDS_ALL = 75;
 
 const words = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
 
 /**
- * Books the reader has answered a reflection about at some length: the
- * book's closing reflection or any of its arcs' ("book-genesis",
- * "book-genesis-12"). Any one answer of REFLECT_WORDS words or more counts.
+ * Books the reader has reflected on: any answer saved under the book's key
+ * or one of its arcs' ("book-genesis", "book-genesis-12") reaches
+ * REFLECT_WORDS, or all of them together reach REFLECT_WORDS_ALL.
  */
 export function booksReflectedOn(state: ProgressState): Set<string> {
   const out = new Set<string>();
+  const total = new Map<string, number>();
   for (const r of state.reflections) {
     const m = /^book-(.+?)(?:-\d+)?$/.exec(r.session);
-    if (m && words(r.text) >= REFLECT_WORDS) out.add(m[1]);
+    if (!m) continue;
+    const n = words(r.text);
+    const sum = (total.get(m[1]) ?? 0) + n;
+    total.set(m[1], sum);
+    if (n >= REFLECT_WORDS || sum >= REFLECT_WORDS_ALL) out.add(m[1]);
   }
   return out;
 }

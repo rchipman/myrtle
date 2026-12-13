@@ -885,7 +885,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         done: "A set of 5 questions, with no right answers, when the reader finishes each arc of a book and in each path session, and a set of 8 at the end of each book. They climb from Notice (what the text says) to Wonder (why it says it so) to Weigh (what it means, where readers disagree), and every set ends with a personal spiritual question. Answers save to the Journal, and a later read can add a new answer beside the old one.",
         n: arcs.filter((f) => existsSync(f)).length,
         of: arcs.length,
-        detail: `Rob, 2026-12-13. Arcs so far; book sets ${books} of ${BOOKS.length}. None per chapter. Each arc's and book's existing reflection prompt becomes its closing question. Written by Opus a book at a time in quiz order, marked draft. All optional: the Explorer stamp is every chapter read, and any answer on the book of 20 words or more adds Explorer plus, a small diamond inside the open one (Rob, 2026-12-13). Saving needs the Journal (row 9)`,
+        detail: `Rob, 2026-12-13. Arcs so far; book sets ${books} of ${BOOKS.length}. None per chapter. Each arc's and book's existing reflection prompt becomes its closing question. Written by Opus a book at a time in quiz order, marked draft. All optional: the Explorer stamp is every chapter read, and an answer on the book of 20 words, or 75 across its answers, adds Explorer plus, a small diamond inside the open one (Rob, 2026-12-13). Saving needs the Journal (row 9)`,
       };
     })(),
   ];

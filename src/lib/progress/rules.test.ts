@@ -8,6 +8,7 @@ import {
   bibleBookProgress,
   booksReflectedOn,
   REFLECT_WORDS,
+  REFLECT_WORDS_ALL,
   bookProgress,
   bookReflectionKey,
   chaptersRead,
@@ -660,6 +661,17 @@ describe("Explorer plus: a reflection of some length", () => {
       reflections: [say("book-1-samuel-16", REFLECT_WORDS)],
     });
     expect([...booksReflectedOn(arc)]).toEqual(["1-samuel"]);
+    const shortEach = Array.from({ length: 5 }, (_, i) =>
+      say(`book-ruth-${i + 1}`, 15),
+    );
+    expect(
+      booksReflectedOn(state({ reflections: shortEach })).has("ruth"),
+    ).toBe(15 * 5 >= REFLECT_WORDS_ALL);
+    expect(
+      booksReflectedOn(state({ reflections: shortEach.slice(0, 4) })).has(
+        "ruth",
+      ),
+    ).toBe(false);
     const book = state({ reflections: [say("book-ruth", 40)] });
     expect(
       bibleBookProgress(book).find((b) => b.id === "ruth")?.reflected,

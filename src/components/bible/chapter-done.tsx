@@ -248,7 +248,7 @@ export function ChapterDone({
           hint={
             booksReflectedOn(progress).has(p.book)
               ? "Read and reflected: a small diamond sits inside your book's open one."
-              : "Optional: answer any reflection on this book in a couple of sentences, and a small diamond sets inside your book's open one."
+              : "Optional: answer this book's reflections in a few lines, and a small diamond sets inside your book's open one."
           }
         />
       )}

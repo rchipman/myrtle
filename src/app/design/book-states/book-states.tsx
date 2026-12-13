@@ -253,13 +253,14 @@ export function BookStates() {
       </h1>
       <p className="mt-3 max-w-2xl font-reading text-ink-muted">
         Ruth in each state. Read every chapter to stamp a book, in Explorer or
-        Scholar; reflecting is optional, and any answer on the book of 20 words
-        or more sets a small diamond inside the open one (Explorer plus). In
-        Scholar the book test adds a wax seal on top: bronze, silver or gold by
-        the score. The cover shows it in diamonds on the bar (an open one for
-        the stamp, one solid for bronze, two for silver, three for gold), in
-        pewter for the stamp and bronze, silver or gold for a seal; the stamp or
-        seal itself is inside the front cover. Tap a cover to open it.
+        Scholar; reflecting is optional, and an answer on the book of 20 words,
+        or 75 across its answers, sets a small diamond inside the open one
+        (Explorer plus). In Scholar the book test adds a wax seal on top:
+        bronze, silver or gold by the score. The cover shows it in diamonds on
+        the bar (an open one for the stamp, one solid for bronze, two for
+        silver, three for gold), in pewter for the stamp and bronze, silver or
+        gold for a seal; the stamp or seal itself is inside the front cover. Tap
+        a cover to open it.
       </p>
       <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-12">
         {STATES.map((st, i) => (
