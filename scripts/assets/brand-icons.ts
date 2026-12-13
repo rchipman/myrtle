@@ -15,7 +15,7 @@ import { join } from "node:path";
 import { createElement, type ComponentType } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import sharp from "sharp";
-import { MyrtleMark, MyrtleMarkSmall } from "../../src/components/myrtle/brand";
+import { MyrtleMarkSmall } from "../../src/components/myrtle/brand";
 
 const ROOT = join(import.meta.dirname, "../..");
 
@@ -94,7 +94,6 @@ function write(rel: string, data: string | Buffer) {
 }
 
 const marks: Record<string, Mark> = {
-  "myrtle-mark": MyrtleMark,
   "myrtle-mark-small": MyrtleMarkSmall,
 };
 for (const [name, mark] of Object.entries(marks)) {

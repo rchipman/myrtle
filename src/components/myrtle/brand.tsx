@@ -89,9 +89,6 @@ export function Flower({ detail = true }: { detail?: boolean }) {
   );
 }
 
-/** Where the sprig sits in the full mark: crossing the M, flower above it. */
-const MARK_SPRIG = "translate(-34.5 -15) scale(1.08)";
-
 /**
  * The flowering branch, in the logo's 400×400 coordinate space. The stem and
  * leaves carry a page-coloured halo so the branch reads over a letter.
@@ -170,29 +167,6 @@ type MarkProps = {
   style?: CSSProperties;
 };
 
-/** Full mark, the drop-cap composition: use at ≥ 96px. */
-export function MyrtleMark({
-  size = 120,
-  className,
-  title = "Myrtle",
-  style,
-}: MarkProps) {
-  return (
-    <svg
-      viewBox="0 0 400 400"
-      width={size}
-      height={size}
-      role="img"
-      aria-label={title}
-      className={className}
-      style={style}
-    >
-      <Letter x={75} y={322} size={300} />
-      <SprigPaths transform={MARK_SPRIG} />
-    </svg>
-  );
-}
-
 const APEX_SIZE = 360;
 
 /** Small mark, "Apex": a large gilded flower crowning the M's centre peak. For 16–64px. */
@@ -246,35 +220,6 @@ export function MyrtleMarkSmall({
   );
 }
 
-/** "Myrtle" in IM Fell English italic, with the letter-spaced tagline. */
-export function Wordmark({
-  className,
-  tagline = true,
-  taglineClassName,
-}: {
-  className?: string;
-  tagline?: boolean;
-  taglineClassName?: string;
-}) {
-  return (
-    <span className={cn("inline-flex flex-col leading-none", className)}>
-      <span className="font-display text-[1.9em] italic tracking-[0.005em]">
-        Myrtle
-      </span>
-      {tagline && (
-        <span
-          className={cn(
-            "font-display mt-[0.35em] text-[0.62em] tracking-[0.22em] text-ink-muted uppercase",
-            taglineClassName,
-          )}
-        >
-          Explore God’s Word in context
-        </span>
-      )}
-    </span>
-  );
-}
-
 /**
  * The header's letterhead (Rob, 2026-12-06): the name in plain, upright
  * serif capitals, set wide like a printed letterhead, over the tagline.
@@ -292,25 +237,26 @@ export function Letterhead({ className }: { className?: string }) {
   );
 }
 
-/** Mark + wordmark lockup. */
+/**
+ * The brand, as the header sets it (Rob, 2026-12-13: "the official brand is
+ * what is currently in the nav header"): the Apex mark beside the letterhead.
+ * On phones the header shows the mark alone.
+ */
 export function Lockup({
-  markSize = 56,
+  markSize = 40,
   className,
-  taglineClassName,
+  letterheadClassName,
 }: {
   markSize?: number;
   className?: string;
-  /** e.g. "max-sm:hidden" to drop the tagline on narrow headers */
-  taglineClassName?: string;
+  /** e.g. "max-md:hidden" for the mark alone on phones */
+  letterheadClassName?: string;
 }) {
   return (
     <span className={cn("inline-flex items-center gap-3", className)}>
-      {markSize >= 96 ? (
-        <MyrtleMark size={markSize} />
-      ) : (
-        <MyrtleMarkSmall size={markSize} />
-      )}
-      <Wordmark taglineClassName={taglineClassName} />
+      <MyrtleMarkSmall size={markSize} />
+      {/* centred on the M itself, not the M and flower: the M sits about 3px below the 40px mark's middle */}
+      <Letterhead className={cn("translate-y-[3px]", letterheadClassName)} />
     </span>
   );
 }

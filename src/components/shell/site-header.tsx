@@ -1,5 +1,5 @@
 import Link from "@/components/myrtle/link";
-import { Letterhead, MyrtleMarkSmall } from "@/components/myrtle/brand";
+import { Lockup } from "@/components/myrtle/brand";
 import { JourneyBadge } from "./journey-badge";
 import { NavLinks } from "./nav-links";
 import { StoryRibbon } from "./story-ribbon";
@@ -28,12 +28,8 @@ export function SiteHeader() {
           aria-label="Myrtle — home"
           className="rounded-md"
         >
-          <span className="inline-flex items-center gap-3">
-            <MyrtleMarkSmall size={40} />
-            {/* On phones the mark alone, which leaves room for My Journey. */}
-            {/* Centred on the M itself, not the M and flower: the M sits about 3px below the 40px mark's middle. */}
-            <Letterhead className="translate-y-[3px] max-md:hidden" />
-          </span>
+          {/* On phones the mark alone, which leaves room for My Journey. */}
+          <Lockup letterheadClassName="max-md:hidden" />
         </Link>
         <nav
           aria-label="Main"

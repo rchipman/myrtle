@@ -2,12 +2,7 @@ import type { Metadata } from "next";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
-import {
-  Lockup,
-  MyrtleMark,
-  MyrtleMarkSmall,
-  Wordmark,
-} from "@/components/myrtle/brand";
+import { Lockup, MyrtleMarkSmall } from "@/components/myrtle/brand";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import {
   DropCapParagraph,
@@ -158,7 +153,7 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "brand",
     "Brand",
     "keep",
-    "The marks are final; the header uses the letterhead.",
+    "One lockup, the header's; the italic wordmark and the drop-cap mark are retired.",
   ],
   ["palette", "Palettes", "keep", "Every colour comes from tokens.json."],
   [
@@ -291,7 +286,7 @@ export default function DesignPage() {
     <main className="mx-auto max-w-[96rem] px-5 py-10 sm:px-8">
       <header className="mb-10 flex flex-wrap items-center justify-between gap-6 border-b border-rule pb-8">
         <div>
-          <Lockup markSize={56} />
+          <Lockup />
           <h1 className="mt-6 font-reading text-4xl font-medium">
             Design system
           </h1>
@@ -348,19 +343,19 @@ export default function DesignPage() {
           <Section
             id="brand"
             title="Brand"
-            note="Final marks. The full mark is the drop-cap composition, for 96px and up; below that, the Apex mark."
+            note="As the header sets it: Lockup, the Apex mark (40px) beside the letterhead, the name in plain wide serif capitals over the tagline. On phones the mark stands alone. The mark alone also signs the footer (24px) and the tab icon."
           >
             <Both>
-              <div className="flex flex-wrap items-end gap-8">
-                <MyrtleMark size={160} />
-                <MyrtleMark size={96} />
-                <MyrtleMarkSmall size={64} />
-                <MyrtleMarkSmall size={32} />
-                <MyrtleMarkSmall size={16} />
-              </div>
-              <div className="mt-8 flex flex-wrap items-center gap-10">
-                <Lockup markSize={56} />
-                <Wordmark tagline={false} className="text-2xl" />
+              <Lockup />
+              <div className="mt-8 flex flex-wrap items-end gap-8">
+                {[64, 40, 24, 16].map((n) => (
+                  <span key={n} className="flex flex-col items-center gap-2">
+                    <MyrtleMarkSmall size={n} />
+                    <span className="font-ui text-xs text-ink-muted">
+                      {n}px
+                    </span>
+                  </span>
+                ))}
               </div>
             </Both>
           </Section>
