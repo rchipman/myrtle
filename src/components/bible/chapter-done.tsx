@@ -60,8 +60,7 @@ export type ChapterDoneProps = {
 const plural = (n: number, one: string, many = `${one}s`) =>
   `${n} ${n === 1 ? one : many}`;
 
-const LINK =
-  "underline decoration-rule-strong underline-offset-4 hover:decoration-ink";
+const LINK = "link-underline";
 
 /**
  * The foot of a chapter: mark it read (or undo) and see how far through the

@@ -54,7 +54,7 @@ function VerseLink({ r, children }: { r: string; children: string }) {
   return (
     <Link
       href={verseHref(r)?.href ?? "/bible"}
-      className="whitespace-nowrap text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+      className="whitespace-nowrap text-ink link-underline"
     >
       {children}
     </Link>
@@ -187,16 +187,13 @@ export default function Home() {
               Myrtle&rsquo;s writing was drafted with AI models. Every claim
               names its sources, but no Bible scholar has reviewed it yet, so if
               something is wrong or unclear,{" "}
-              <Link
-                href="/report"
-                className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-              >
+              <Link href="/report" className="text-ink link-underline">
                 please tell us
               </Link>
               .{" "}
               <Link
                 href="/about/how-we-built-this"
-                className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                className="text-ink link-underline"
               >
                 How we built this site
               </Link>
@@ -217,10 +214,7 @@ export default function Home() {
           <RuledHeading id="doors">Four ways in</RuledHeading>
           <DoorCards />
           <p className="type-ui-caption text-ink-muted">
-            <Link
-              href={JOURNEY.href}
-              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-            >
+            <Link href={JOURNEY.href} className="text-ink link-underline">
               {JOURNEY.label}
             </Link>{" "}
             · {JOURNEY.blurb}

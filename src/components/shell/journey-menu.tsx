@@ -78,7 +78,7 @@ export function JourneyMenuPanel({
               {next ? ` · ${lv!.toNext} to level ${s.order + 1}` : ""}
             </span>
           ) : null}
-          <span className="text-xs text-ink-muted underline decoration-rule-strong underline-offset-4">
+          <span className="text-xs text-ink-muted link-underline">
             Open {JOURNEY.label}
           </span>
         </span>

@@ -44,7 +44,7 @@ export function SourcesSheet({
           aria-hidden
           className={cn("size-3.5", count && "max-sm:size-4")}
         />
-        <span className="underline decoration-rule-strong underline-offset-4">
+        <span className="link-underline">
           {count ? (
             // A phone footer has room for the icon only.
             <span className="max-sm:sr-only">
@@ -82,10 +82,7 @@ export function SourcesSheet({
           <SourcesList sources={sources} heading={null} />
           <p className="mt-4 font-ui text-xs text-ink-muted">
             How we choose and weigh them:{" "}
-            <Link
-              href="/sources"
-              className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
-            >
+            <Link href="/sources" className="link-underline hover:text-ink">
               Our sources
             </Link>
           </p>

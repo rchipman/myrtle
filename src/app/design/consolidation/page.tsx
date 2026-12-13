@@ -641,6 +641,7 @@ const GROUPS: Group[] = [
     ],
     change:
       "lib/tiers.ts holds the tier type and metal colours; TierDiamonds draws them everywhere. The passport's WaxSeal is renamed, and the award pieces live code uses move out of src/app/design into src/components.",
+    done: "Partly done (998bf31e): one Tier type and diamond count in lib/tiers.ts; passport code moved to src/components/passport; WaxSeal renamed PassportSeal. The metal colours wait on Rob: they disagree from file to file. The bar diamonds stay drawn with the bar.",
   },
   {
     id: "small",
@@ -720,6 +721,7 @@ const GROUPS: Group[] = [
     ],
     change:
       "Three tiny components. Loading keeps the space its page will fill, so nothing jumps, which today four pages each solve alone.",
+    done: "Done: link-underline (a utility in globals.css, so tailwind-merge leaves it alone), DraftBadge, Loading.",
   },
 ];
 

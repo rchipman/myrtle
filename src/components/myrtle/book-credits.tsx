@@ -18,7 +18,7 @@ export function BookCredits({ book }: { book: OpenBook }) {
                   {pic.title} ·{" "}
                   <a
                     href={pic.sourceUrl}
-                    className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
+                    className="link-underline hover:text-ink"
                   >
                     {pic.credit}
                   </a>

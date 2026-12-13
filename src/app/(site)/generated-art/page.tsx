@@ -40,6 +40,7 @@ import {
   SCENE_BANDS,
   STORIES,
 } from "@/lib/scene-kind";
+import { DraftBadge } from "@/components/myrtle/draft-badge";
 
 export const metadata: Metadata = {
   title: "Generated art",
@@ -652,11 +653,7 @@ function Group({
 }
 
 function Draft({ draft }: { draft: boolean }) {
-  return draft ? (
-    <span className="ml-2 inline-block rounded-full border border-rule px-2 py-0.5 align-middle font-ui text-xs font-normal text-ink-muted">
-      Draft
-    </span>
-  ) : null;
+  return draft ? <DraftBadge className="ml-2" /> : null;
 }
 
 /**

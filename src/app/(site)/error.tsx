@@ -22,10 +22,7 @@ export default function SiteError({
       </h1>
       <p className="mt-(--space-4) font-ui leading-relaxed text-ink-muted">
         It may be a passing problem, so try again. If it keeps happening,{" "}
-        <a
-          href="/report"
-          className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-        >
+        <a href="/report" className="text-ink link-underline">
           please tell us
         </a>
         .

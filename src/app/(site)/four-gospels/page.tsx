@@ -48,8 +48,7 @@ const KIND_LABEL: Record<GospelDifference["kind"], string> = {
 
 const PROSE =
   "max-w-(--read-measure) space-y-4 font-read text-read-1 leading-read";
-const LINK =
-  "underline decoration-rule-strong underline-offset-4 hover:decoration-ink";
+const LINK = "link-underline";
 
 const view = (q: Quote): QuoteView => ({
   ref: formatRef(q.ref),

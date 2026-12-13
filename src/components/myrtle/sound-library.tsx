@@ -280,7 +280,7 @@ function ClipList({
                   href={c.sourceUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
+                  className="link-underline hover:text-ink"
                 >
                   {c.license}
                 </a>
@@ -291,10 +291,7 @@ function ClipList({
                   {c.chapters.map((ch, i) => (
                     <span key={ch.href}>
                       {i > 0 && ", "}
-                      <Link
-                        href={ch.href}
-                        className="text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
-                      >
+                      <Link href={ch.href} className="text-ink link-underline">
                         {ch.label}
                       </Link>
                     </span>

@@ -77,7 +77,7 @@ export function ChartLocator({
         <span>{CONFIDENCE_LABEL[place.confidence]}</span>
         <Link
           href={href}
-          className="inline-flex items-center gap-1 text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          className="inline-flex items-center gap-1 text-ink link-underline"
         >
           Open in the Atlas
           <ArrowRight aria-hidden className="size-3.5" />

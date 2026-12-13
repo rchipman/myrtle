@@ -26,6 +26,17 @@
   --leading-read-tight: var(--read-leading-tight);
 }
 
+/* The one text link (design review, 2026-12-13): a quiet underline that
+   darkens on hover. Muted links add hover:text-ink beside it. */
+@utility link-underline {
+  text-decoration-line: underline;
+  text-decoration-color: var(--color-rule-strong);
+  text-underline-offset: 4px;
+  &:hover {
+    text-decoration-color: var(--color-ink);
+  }
+}
+
 @layer base {
   html {
     background: var(--page);

@@ -116,10 +116,7 @@ export default function Page() {
 
       <p className="font-ui text-sm text-ink-muted">
         See everything that&rsquo;s planned on the{" "}
-        <Link
-          href="/roadmap"
-          className="text-ink underline decoration-rule-strong underline-offset-4"
-        >
+        <Link href="/roadmap" className="text-ink link-underline">
           roadmap
         </Link>
         .

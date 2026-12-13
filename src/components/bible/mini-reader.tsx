@@ -799,7 +799,7 @@ export function MiniReader() {
                 {chapter.hard}{" "}
                 <Link
                   href="/about/hard-stories"
-                  className="whitespace-nowrap underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                  className="whitespace-nowrap link-underline"
                 >
                   Why the Bible tells hard stories
                 </Link>

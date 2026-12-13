@@ -49,6 +49,7 @@ import { glossaryKey } from "@/lib/glossary";
 import { prerenderFew } from "@/lib/prerender";
 import { PANEL_RAISED, PANEL_HEADING } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+import { DraftBadge } from "@/components/myrtle/draft-badge";
 
 /**
  * An entry's one sheet (docs/plans/one-sheets.md, Rob, 2026-12-08: "a glossary
@@ -79,8 +80,7 @@ export async function generateMetadata({
 export const instant = false;
 
 const HEADING = `mb-3 ${PANEL_HEADING}`;
-const LINK =
-  "font-medium text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink";
+const LINK = "font-medium text-ink link-underline";
 
 /** The entries it is tagged with, as links to their own sheets. */
 /**
@@ -532,11 +532,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
               <div className="min-w-0 flex-1">
                 <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted tabular-nums">
                   <span>{sheet.label}</span>
-                  {e.status === "draft" && (
-                    <span className="rounded-sm border border-dashed border-ink-muted px-1">
-                      draft
-                    </span>
-                  )}
+                  {e.status === "draft" && <DraftBadge />}
                 </p>
                 <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
                   {e.name}

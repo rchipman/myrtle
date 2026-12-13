@@ -14,6 +14,7 @@ import { ACTS, type Act } from "@/lib/bible/tone-core";
 import type { Acts } from "@/lib/bible/stats-core";
 import type { BibleTally, BookTally, Heard } from "@/lib/content/book-tally";
 import { BarList, n, pct, type Row } from "./book-numbers";
+import { DraftBadge } from "@/components/myrtle/draft-badge";
 
 const ACT_TEXT: Record<Act, { label: string; how: string }> = {
   command: { label: "Commands", how: "“you shall”, “do not”, or a verb first" },
@@ -27,10 +28,7 @@ const ACT_TEXT: Record<Act, { label: string; how: string }> = {
 function Heading({ children }: { children: React.ReactNode }) {
   return (
     <h3 className="font-sans text-sm font-semibold text-ink">
-      {children}{" "}
-      <span className="ml-1 rounded-full border border-rule px-2 py-0.5 align-middle type-ui-caption font-normal text-ink-muted">
-        Draft
-      </span>
+      {children} <DraftBadge className="ml-1" />
     </h3>
   );
 }

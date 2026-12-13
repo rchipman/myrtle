@@ -38,6 +38,7 @@ import { CARD } from "@/lib/ui";
 import { canonGenre } from "@/lib/content/read";
 import type { EraId } from "@/lib/story";
 import { cn } from "@/lib/cn";
+import { DraftBadge } from "@/components/myrtle/draft-badge";
 
 export const metadata: Metadata = {
   title: "Read",
@@ -45,14 +46,9 @@ export const metadata: Metadata = {
     "Every book of the Bible, its arcs and its big ideas, boiled down.",
 };
 
-const LINK =
-  "text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink";
+const LINK = "text-ink link-underline";
 
-const Draft = () => (
-  <span className="ml-2 rounded-sm border border-dashed border-ink-muted px-1 align-middle font-ui text-xs font-normal tracking-normal text-ink-muted normal-case">
-    draft
-  </span>
-);
+const Draft = () => <DraftBadge className="ml-2" />;
 
 const VERSIONS = [
   {

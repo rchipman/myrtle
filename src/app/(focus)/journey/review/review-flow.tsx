@@ -43,6 +43,7 @@ import {
 } from "@/lib/progress/store";
 import { cn } from "@/lib/cn";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
+import { Loading } from "@/components/myrtle/loading";
 
 const LETTERS = "ABCDE";
 
@@ -167,12 +168,7 @@ export function MilestoneReview({
     });
   }
 
-  if (!j)
-    return (
-      <p className="mt-10 font-ui text-ink-muted" aria-busy="true">
-        Loading your cards…
-      </p>
-    );
+  if (!j) return <Loading what="your cards" />;
 
   if (phase.name === "item")
     return (

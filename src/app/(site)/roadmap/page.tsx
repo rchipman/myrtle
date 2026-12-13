@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Check } from "lucide-react";
 import { SectionHeading } from "@/components/myrtle/section-heading";
+import { DraftBadge } from "@/components/myrtle/draft-badge";
 
 export const metadata: Metadata = {
   title: "Roadmap",
@@ -112,9 +113,7 @@ export default function RoadmapPage() {
   return (
     <article className="max-w-3xl space-y-14 py-6">
       <header>
-        <p className="inline-flex rounded-full border border-rule-strong px-2 py-0.5 type-ui-label-s text-ink">
-          Draft
-        </p>
+        <DraftBadge />
         <h1 className="mt-1 font-reading text-4xl font-medium">Roadmap</h1>
         <p className="mt-4 font-reading text-xl text-ink-muted">
           Myrtle is free, and it will stay free. Here is what we are working on

@@ -39,7 +39,7 @@ export function PathBoard({ path }: { path: VisiblePath }) {
             {visiblePaths().length > 1 && (
               <Link
                 href="/paths"
-                className="shrink-0 type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink"
+                className="shrink-0 type-ui-caption text-ink-muted link-underline hover:text-ink"
               >
                 All paths
               </Link>

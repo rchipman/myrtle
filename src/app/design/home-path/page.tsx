@@ -79,7 +79,7 @@ function Buttons() {
       <span className="rounded-full border border-rule-strong px-5 py-2 font-ui">
         Continue <span aria-hidden>→</span>
       </span>
-      <span className="type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4">
+      <span className="type-ui-caption text-ink-muted link-underline">
         All {STEPS} steps
       </span>
     </div>

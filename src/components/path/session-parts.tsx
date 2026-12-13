@@ -537,7 +537,7 @@ export function NextStep({
           </ButtonLink>
           <Link
             href={allHref}
-            className="type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+            className="type-ui-caption text-ink-muted link-underline hover:text-ink"
           >
             All steps
           </Link>
@@ -632,7 +632,7 @@ export function NextStep({
           </ButtonLink>
           <Link
             href={allHref}
-            className="type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+            className="type-ui-caption text-ink-muted link-underline hover:text-ink"
           >
             All steps
           </Link>

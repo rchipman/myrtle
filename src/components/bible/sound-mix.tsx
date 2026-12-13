@@ -13,6 +13,7 @@ import { BED_KEY, MIX_KEY } from "./sound-bed";
 import { setAiArt, useAiArt } from "@/lib/prefs";
 import { saveLook, useSceneLook, type SceneLook } from "@/lib/scene-look";
 import { PANEL_FLOATING } from "@/lib/ui";
+import { DraftBadge } from "@/components/myrtle/draft-badge";
 
 export type Mix = { voice: number; music: number; sound: number };
 const DEFAULT: Mix = { voice: 1, music: 0.7, sound: 1 };
@@ -124,11 +125,7 @@ export function SoundMix({
       >
         <p className="type-ui-heading text-ink">
           Under the reading
-          {draft && (
-            <span className="ml-2 rounded-sm border border-dashed border-ink-muted px-1 tracking-normal normal-case">
-              draft
-            </span>
-          )}
+          {draft && <DraftBadge className="ml-2" />}
         </p>
         <ul className="mt-3 grid gap-3">
           {rows.map(([k, label]) => {

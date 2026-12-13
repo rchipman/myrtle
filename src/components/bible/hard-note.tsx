@@ -27,7 +27,7 @@ export function HardNote({ note }: { note: string }) {
         {note}{" "}
         <Link
           href={HARD_STORIES_HREF}
-          className="whitespace-nowrap text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          className="whitespace-nowrap text-ink link-underline"
         >
           Why the Bible tells hard stories
         </Link>

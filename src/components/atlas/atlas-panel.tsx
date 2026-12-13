@@ -160,7 +160,7 @@ export function PlaceList({
                 <button
                   type="button"
                   onClick={() => onChoose(p.id)}
-                  className="py-1 text-left font-reading text-[1.0625rem] text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                  className="py-1 text-left font-reading text-[1.0625rem] text-ink link-underline"
                 >
                   {p.name}
                 </button>
@@ -329,7 +329,7 @@ export function JourneyDetail({
                   type="button"
                   onClick={() => onStep(i)}
                   className={cn(
-                    "font-reading text-[1.0625rem] leading-snug text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink",
+                    "font-reading text-[1.0625rem] leading-snug text-ink link-underline",
                     here && "font-semibold",
                   )}
                 >
@@ -352,7 +352,7 @@ export function JourneyDetail({
                   <button
                     type="button"
                     onClick={() => onChoose(st.place)}
-                    className="mt-1 inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                    className="mt-1 inline-flex items-center gap-1 type-ui-caption text-ink link-underline"
                   >
                     More about {st.name}
                     <ArrowRight aria-hidden className="size-3.5" />
@@ -434,10 +434,7 @@ export function PlaceDetail({
           <ul className="mt-1 space-y-1">
             {p.appears.map((a) => (
               <li key={a.href} className="type-ui-body">
-                <Link
-                  href={a.href}
-                  className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-                >
+                <Link href={a.href} className="text-ink link-underline">
                   {a.title}
                 </Link>
                 <span className="type-ui-caption text-ink-muted">
@@ -451,7 +448,7 @@ export function PlaceDetail({
       )}
       <Link
         href={p.sheet.href}
-        className="mt-(--space-4) inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+        className="mt-(--space-4) inline-flex items-center gap-1 type-ui-caption text-ink link-underline"
       >
         {p.sheet.full ? "Read the full sheet" : "In the glossary"}
         <ArrowRight aria-hidden className="size-3.5" />
@@ -512,7 +509,7 @@ function PowerNames({
         <button
           type="button"
           onClick={() => onPower.open(n)}
-          className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink focus-visible:outline-2 focus-visible:outline-focus"
+          className="link-underline focus-visible:outline-2 focus-visible:outline-focus"
         >
           {n}
         </button>
@@ -566,7 +563,7 @@ export function PowerDetail({
       {p.sheet && (
         <Link
           href={p.sheet}
-          className="mt-(--space-3) inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          className="mt-(--space-3) inline-flex items-center gap-1 type-ui-caption text-ink link-underline"
         >
           Read the full sheet
           <ArrowRight aria-hidden className="size-3.5" />
@@ -609,7 +606,7 @@ export function PowerDetail({
                   href={s.url}
                   rel="noopener noreferrer"
                   target="_blank"
-                  className="type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                  className="type-ui-caption text-ink link-underline"
                 >
                   {s.title}
                 </a>
@@ -728,7 +725,7 @@ export function MomentDetail({
       {!!ruled?.names.length && <PowersOfTheDay {...ruled} onPower={onPower} />}
       <Link
         href={m.href}
-        className="mt-(--space-4) inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+        className="mt-(--space-4) inline-flex items-center gap-1 type-ui-caption text-ink link-underline"
       >
         Read it in The Whole Story
         <ArrowRight aria-hidden className="size-3.5" />
@@ -778,7 +775,7 @@ export function EventDetail({
                     href={pic.sourceUrl}
                     rel="noopener noreferrer"
                     target="_blank"
-                    className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                    className="link-underline"
                   >
                     {pic.credit}
                   </a>
@@ -829,7 +826,7 @@ export function EventDetail({
                   href={s.url}
                   rel="noopener noreferrer"
                   target="_blank"
-                  className="type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                  className="type-ui-caption text-ink link-underline"
                 >
                   {s.title}
                 </a>

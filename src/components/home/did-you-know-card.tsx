@@ -314,7 +314,7 @@ function FromLink({
   return (
     <Link
       href={href}
-      className="mt-(--space-3) inline-flex items-center gap-1 self-start type-ui-caption font-medium text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+      className="mt-(--space-3) inline-flex items-center gap-1 self-start type-ui-caption font-medium text-ink link-underline"
     >
       {children}
       <ArrowRight aria-hidden className="size-3.5" />

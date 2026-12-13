@@ -79,7 +79,7 @@ export function ChapterGrid({
             {last > 0 && (
               <Link
                 href={bibleHref(book.osis, last)}
-                className="text-xs text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+                className="text-xs text-ink-muted link-underline hover:text-ink"
               >
                 Pick up at chapter {last}
               </Link>

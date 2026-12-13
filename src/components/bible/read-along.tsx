@@ -68,6 +68,7 @@ import {
 } from "@/lib/chapter-finish";
 import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_INSET, PANEL_FLOATING } from "@/lib/ui";
+import { DraftBadge } from "@/components/myrtle/draft-badge";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
@@ -1322,7 +1323,7 @@ export function ReadAlong({
               type="button"
               popoverTarget="narrator-card"
               aria-haspopup="dialog"
-              className="underline decoration-rule-strong underline-offset-2 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+              className="link-underline hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
             >
               {audio.narrator}
             </button>
@@ -1340,24 +1341,16 @@ export function ReadAlong({
           {credited.length > 0 && (
             <>
               {" "}
-              <a
-                href="/sounds"
-                className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
-              >
+              <a href="/sounds" className="link-underline hover:text-ink">
                 Music and sound
               </a>
-              {bedStatus === "draft" && (
-                <span className="ml-1 rounded-sm border border-dashed border-ink-muted px-1">
-                  draft
-                </span>
-              )}
-              :{" "}
+              {bedStatus === "draft" && <DraftBadge className="ml-1" />}:{" "}
               {credited.map((c, i) => (
                 <span key={c.id}>
                   {i > 0 && "; "}
                   <a
                     href={c.sourceUrl}
-                    className="underline decoration-rule-strong underline-offset-2 hover:text-ink"
+                    className="link-underline hover:text-ink"
                   >
                     {c.title}
                   </a>
@@ -1609,7 +1602,7 @@ function HardHold({
         {note}{" "}
         <a
           href={HARD_STORIES_HREF}
-          className="whitespace-nowrap text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          className="whitespace-nowrap text-ink link-underline"
         >
           Why the Bible tells hard stories
         </a>

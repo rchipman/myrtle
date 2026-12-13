@@ -149,10 +149,7 @@ export function DiveFinish({
               <ul className="mt-3 space-y-1 text-sm">
                 {left.map((s) => (
                   <li key={s.id}>
-                    <a
-                      href={`#${s.id}`}
-                      className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-                    >
+                    <a href={`#${s.id}`} className="link-underline">
                       {s.title}
                     </a>
                     <span className="text-ink-muted">

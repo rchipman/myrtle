@@ -508,7 +508,7 @@ export function SettingsSheet({
               <button
                 type="button"
                 onClick={onReset}
-                className="inline-flex min-h-11 items-center rounded-lg px-2 text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+                className="inline-flex min-h-11 items-center rounded-lg px-2 text-ink-muted link-underline hover:text-ink"
               >
                 Reset
               </button>

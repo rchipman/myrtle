@@ -31,10 +31,7 @@ export default function Page() {
       {paths.length === 0 ? (
         <p className="type-lead text-ink-muted">
           The first paths open soon. Until then, every book is open to{" "}
-          <Link
-            href="/read"
-            className="text-ink underline decoration-rule-strong underline-offset-4"
-          >
+          <Link href="/read" className="text-ink link-underline">
             read
           </Link>
           .

@@ -46,7 +46,7 @@ export function SourcesList({
             <span>
               <a
                 href={s.url}
-                className="underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+                className="link-underline"
                 rel="noopener noreferrer"
                 target="_blank"
               >

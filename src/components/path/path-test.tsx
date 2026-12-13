@@ -23,6 +23,7 @@ import {
 import { pathHref } from "@/lib/path-href";
 import { fullArcs } from "@/components/passport/path-arcs";
 import { PassportCelebration } from "@/components/progress/passport-celebration";
+import { Loading } from "@/components/myrtle/loading";
 
 const SEAL_LINE: Record<BookmarkTier, string> = {
   bronze: "You passed the path test.",
@@ -112,12 +113,7 @@ export function PathTest({
     });
   }
 
-  if (!progress)
-    return (
-      <p className="mt-10 font-ui text-ink-muted" aria-busy="true">
-        Loading your progress…
-      </p>
-    );
+  if (!progress) return <Loading what="your progress" />;
 
   if (phase.name === "item") {
     const item = phase.items[phase.index];

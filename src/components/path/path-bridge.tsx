@@ -63,10 +63,7 @@ export function PathBridge({ idea }: { idea: string }) {
     >
       <p className="flex-1 py-1 type-ui-label leading-relaxed text-ink">
         This is part of Step {n} of {path.title}.{" "}
-        <Link
-          href={`/path/${session.id}`}
-          className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-        >
+        <Link href={`/path/${session.id}`} className="link-underline">
           Start the path here?
         </Link>
       </p>

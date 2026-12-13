@@ -80,7 +80,7 @@ export function KeyIdeasHere({
               className="-mx-2 flex items-start gap-3 rounded-md px-2 py-1.5 hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
             >
               <span className="min-w-0 flex-1">
-                <span className="type-ui-body text-ink underline decoration-rule-strong underline-offset-4">
+                <span className="type-ui-body text-ink link-underline">
                   {i.title}
                 </span>
                 <span className="block type-ui-caption text-ink-muted">

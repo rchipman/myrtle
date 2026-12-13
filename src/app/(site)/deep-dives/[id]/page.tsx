@@ -411,7 +411,7 @@ function DiveSection({
               <li>
                 <Link
                   href={`/atlas?journey=${journey.id}`}
-                  className="inline-flex items-center gap-2 underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                  className="inline-flex items-center gap-2 link-underline"
                 >
                   <Route aria-hidden className="size-4" />
                   Follow {journey.title} on the Atlas
@@ -422,7 +422,7 @@ function DiveSection({
               <li key={idea.href}>
                 <Link
                   href={idea.href}
-                  className="inline-flex items-center gap-2 underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                  className="inline-flex items-center gap-2 link-underline"
                 >
                   <ArrowRight aria-hidden className="size-4" />
                   Read {idea.title}

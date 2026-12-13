@@ -258,7 +258,7 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
                 {i > 0 && ", "}
                 <Link
                   href={a.href}
-                  className="relative z-10 text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                  className="relative z-10 text-ink link-underline"
                 >
                   {a.title}
                 </Link>
@@ -270,7 +270,7 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
         {e.dive && (
           <Link
             href={e.dive}
-            className="relative z-10 mt-1.5 inline-flex items-center gap-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            className="relative z-10 mt-1.5 inline-flex items-center gap-1 type-ui-caption text-ink link-underline"
           >
             Take the deep dive
             <ArrowRight aria-hidden className="size-3.5" />

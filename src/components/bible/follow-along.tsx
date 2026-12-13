@@ -449,7 +449,7 @@ function Following({
                   <p className="type-ui-body">
                     <Link
                       href={`/reference/${w.id}`}
-                      className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                      className="text-ink link-underline"
                     >
                       {w.term}
                     </Link>
@@ -468,7 +468,7 @@ function Following({
           <Link
             key={idea.href}
             href={idea.href}
-            className="follow-in mt-2 flex gap-2 type-ui-body text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            className="follow-in mt-2 flex gap-2 type-ui-body text-ink link-underline"
           >
             <Lightbulb
               aria-hidden
@@ -487,7 +487,7 @@ function Following({
           <MapLink
             href={atlasBookHref(data.book, data.chapter, focus)}
             focus={focus}
-            className="type-ui-label text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            className="type-ui-label text-ink link-underline"
           >
             See it on the map
           </MapLink>
@@ -570,10 +570,7 @@ function NameRow({
   group?: boolean;
 }) {
   const name = n.href ? (
-    <Link
-      href={n.href}
-      className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-    >
+    <Link href={n.href} className="link-underline">
       {n.name}
     </Link>
   ) : (

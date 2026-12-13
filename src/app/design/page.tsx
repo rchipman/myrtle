@@ -34,6 +34,8 @@ import {
 } from "@/lib/ui";
 import { SectionHeading } from "@/components/myrtle/section-heading";
 import { CloseButton } from "@/components/myrtle/close-button";
+import { DraftBadge } from "@/components/myrtle/draft-badge";
+import { Loading } from "@/components/myrtle/loading";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
@@ -187,6 +189,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Progress bars",
     "one recipe",
     "Ten hand-made bars moved onto ProgressBar: one track, two heights, ink or gilt.",
+  ],
+  [
+    "small",
+    "Links, draft badge, loading",
+    "one recipe",
+    "Link underlines typed about 90 times in a dozen variants, draft marks in four shapes, loading lines each solving the jump alone: now one of each.",
   ],
   [
     "close",
@@ -564,6 +572,29 @@ export default function DesignPage() {
                     min={2}
                   />
                 </div>
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="small"
+            title="Links, draft badge, loading"
+            note="link-underline (globals.css): the one text link, a quiet underline that darkens on hover; muted links add hover:text-ink. DraftBadge: the one mark for work shipped as a draft. Loading: the one loading line; a page-level one holds a screen's height so nothing jumps."
+            height={170}
+          >
+            <Both>
+              <div className="space-y-4 font-ui text-sm">
+                <p>
+                  Read{" "}
+                  <a href="#small" className="link-underline">
+                    why the Bible tells hard stories
+                  </a>
+                  .
+                </p>
+                <p className="type-headline-s">
+                  Tone, by a word list <DraftBadge className="ml-1" />
+                </p>
+                <Loading what="your progress" inline />
               </div>
             </Both>
           </Section>

@@ -361,7 +361,7 @@ export function ChapterMap({
         {!picture && (
           <Link
             href={atlasBookHref(book, chapter, focus ?? undefined)}
-            className="inline-flex items-center gap-1 rounded-full px-2 py-1 type-ui-caption text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+            className="inline-flex items-center gap-1 rounded-full px-2 py-1 type-ui-caption text-ink link-underline"
           >
             Open the Atlas
             <ArrowRight aria-hidden className="size-3.5" />
@@ -496,7 +496,7 @@ export function ChapterMap({
             <span className="block type-ui-caption text-ink-muted">
               {idea.card ? "Key idea · collect the card" : "Key idea"}
             </span>
-            <span className="block truncate type-ui-label text-ink underline decoration-rule-strong underline-offset-4">
+            <span className="block truncate type-ui-label text-ink link-underline">
               {idea.title}
             </span>
           </span>

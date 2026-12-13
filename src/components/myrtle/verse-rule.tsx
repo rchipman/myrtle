@@ -109,7 +109,7 @@ export function VerseLink({
     <Link
       href={to.href}
       className={cn(
-        "inline-flex items-center gap-1 font-ui text-xs text-ink-muted underline decoration-rule-strong underline-offset-4 not-italic hover:text-ink hover:decoration-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+        "inline-flex items-center gap-1 font-ui text-xs text-ink-muted link-underline not-italic hover:text-ink hover:decoration-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
         className,
       )}
     >

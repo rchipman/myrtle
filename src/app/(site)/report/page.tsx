@@ -39,10 +39,7 @@ export default function Page() {
       </p>
       <p className="max-w-prose font-ui text-sm text-ink-muted">
         No GitHub account? Email us at{" "}
-        <a
-          href={feedbackMailto()}
-          className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-        >
+        <a href={feedbackMailto()} className="text-ink link-underline">
           {FEEDBACK_EMAIL}
         </a>
         . Emails stay private.
@@ -52,7 +49,7 @@ export default function Page() {
         source if you have one. See{" "}
         <Link
           href="/about/how-we-built-this"
-          className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          className="text-ink link-underline"
         >
           how we built this site
         </Link>

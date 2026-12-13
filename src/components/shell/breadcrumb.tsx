@@ -18,7 +18,7 @@ export function Breadcrumb({
                 {item.href && !last ? (
                   <Link
                     href={item.href}
-                    className="underline decoration-rule-strong underline-offset-4 hover:text-fg hover:decoration-fg"
+                    className="link-underline hover:text-fg hover:decoration-fg"
                   >
                     {item.label}
                   </Link>

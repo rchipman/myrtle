@@ -56,7 +56,7 @@ export function OutsidePicture({
               <span className="text-ink">{pic.title}.</span> {pic.credit}, via{" "}
               <a
                 href={pic.sourceUrl}
-                className="underline decoration-rule-strong underline-offset-2 hover:text-ink hover:decoration-ink"
+                className="link-underline hover:text-ink"
                 target="_blank"
                 rel="noopener noreferrer"
               >

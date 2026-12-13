@@ -200,7 +200,7 @@ function Entry({ entry: e, where }: { entry: SourceEntry; where: string }) {
           href={e.url}
           rel="noopener noreferrer"
           target="_blank"
-          className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          className="link-underline"
         >
           {e.title}
           <ExternalLink
@@ -240,10 +240,7 @@ function Cited({
       <span key={`${c.where}/${c.title}`}>
         {i > 0 && ", "}
         {c.href ? (
-          <Link
-            href={c.href}
-            className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-          >
+          <Link href={c.href} className="text-ink link-underline">
             {c.title}
           </Link>
         ) : (

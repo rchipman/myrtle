@@ -139,7 +139,7 @@ export default function QuizAndSourcesMock() {
   const sources = idea ? sourcesById(claimSourceIds(idea.claims)) : [];
   const n = sources.length;
   const quietLink =
-    "inline-flex items-center gap-1.5 text-ink-muted underline decoration-rule-strong underline-offset-4";
+    "inline-flex items-center gap-1.5 text-ink-muted link-underline";
 
   return (
     <main className="mx-auto max-w-6xl px-6 py-12">

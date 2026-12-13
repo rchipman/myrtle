@@ -288,10 +288,7 @@ export function ElsewhereMap({
           <span className="inline-block size-3 rounded-full border border-dashed border-ink" />
           The Bible&rsquo;s story
         </span>
-        <Link
-          href={atlasHref}
-          className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-        >
+        <Link href={atlasHref} className="text-ink link-underline">
           See them in the Atlas
         </Link>
       </p>
@@ -344,7 +341,7 @@ function ReadMore({ e }: { e: ElsewhereEvent }) {
   return e.href ? (
     <Link
       href={e.href}
-      className="pointer-events-auto mt-1 inline-block type-ui-caption text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+      className="pointer-events-auto mt-1 inline-block type-ui-caption text-ink link-underline"
     >
       Read more
     </Link>

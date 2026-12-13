@@ -258,7 +258,7 @@ export function EraAtlas({
         </span>
         <Link
           href={href ?? `/atlas?era=${era}`}
-          className="inline-flex items-center gap-1 font-medium text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+          className="inline-flex items-center gap-1 font-medium text-ink link-underline"
         >
           <MapPin aria-hidden className="size-3.5" />
           Open in the Atlas

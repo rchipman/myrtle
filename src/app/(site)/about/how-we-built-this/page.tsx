@@ -266,10 +266,7 @@ export default function Page() {
             <span className="text-ink">Every claim, labelled.</span> A statement
             of fact carries one of five labels (Scripture, consensus, debated,
             tradition, reconstruction) and the sources it needs; see{" "}
-            <Link
-              href="/sources"
-              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-            >
+            <Link href="/sources" className="text-ink link-underline">
               Our sources
             </Link>
             . Where Christians disagree, the main views sit side by side.
@@ -292,10 +289,7 @@ export default function Page() {
             <span className="text-ink">Then readers check it.</span> No scholar
             has reviewed Myrtle yet. If you find a mistake, a missing source or
             a view left out,{" "}
-            <Link
-              href="/report"
-              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-            >
+            <Link href="/report" className="text-ink link-underline">
               please tell us
             </Link>
             .
@@ -386,10 +380,7 @@ export default function Page() {
           Myrtle&rsquo;s code is MIT licensed and its original writing is CC BY
           4.0, so others can learn from it and build on it. If you find a
           mistake, in a verse, a date, a map or a judgement,{" "}
-          <Link
-            href="/report"
-            className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-          >
+          <Link href="/report" className="text-ink link-underline">
             please tell us
           </Link>
           .

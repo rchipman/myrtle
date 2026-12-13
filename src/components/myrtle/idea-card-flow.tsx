@@ -556,7 +556,7 @@ function DonePage({
       )}
       <Link
         href={readMore}
-        className="mt-5 type-ui-label text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink"
+        className="mt-5 type-ui-label text-ink-muted link-underline hover:text-ink"
       >
         Read more: the whole idea on one page, with its passage
       </Link>

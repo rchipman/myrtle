@@ -204,10 +204,7 @@ function Round({
           {t.where && (
             <p className="mt-2 type-ui-caption text-ink-muted">
               From{" "}
-              <Link
-                href={t.where.href}
-                className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-              >
+              <Link href={t.where.href} className="text-ink link-underline">
                 {t.where.title}
               </Link>
             </p>

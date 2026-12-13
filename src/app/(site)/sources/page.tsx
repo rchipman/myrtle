@@ -84,10 +84,7 @@ export default function Page() {
             able to check where each piece comes from.
           </p>
           <p className="mt-4 font-ui text-sm text-ink-muted">
-            <a
-              href="#all"
-              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-            >
+            <a href="#all" className="text-ink link-underline">
               Every source we cite
             </a>
             , {entries.length} of them, is listed at the end of this page. Pick

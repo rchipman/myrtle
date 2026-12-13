@@ -24,6 +24,7 @@ import {
   markSeen,
   recordMilestoneReview,
 } from "@/lib/progress/store";
+import { Loading } from "@/components/myrtle/loading";
 
 export type TestChapter = { chapter: number; quiz: QuizView };
 
@@ -120,12 +121,7 @@ export function BookTest({
     });
   }
 
-  if (!progress)
-    return (
-      <p className="mt-10 font-ui text-ink-muted" aria-busy="true">
-        Loading your progress…
-      </p>
-    );
+  if (!progress) return <Loading what="your progress" />;
 
   if (phase.name === "item") {
     const item = phase.items[phase.index];

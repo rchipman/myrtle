@@ -368,7 +368,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             {ideaHref(k) && (
               <Link
                 href={ideaHref(k)!}
-                className="text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink hover:decoration-ink"
+                className="text-ink-muted link-underline hover:text-ink"
               >
                 <span className="sm:hidden">Full idea</span>
                 <span className="max-sm:hidden">
@@ -587,7 +587,7 @@ function FactSpotlight({ view }: { view: ReturnType<typeof factView> }) {
           {view.reference && (
             <Link
               href={view.reference.href}
-              className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+              className="text-ink link-underline"
             >
               {view.reference.term} in Then &amp; Now
             </Link>

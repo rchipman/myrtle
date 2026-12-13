@@ -87,6 +87,7 @@ import { CARD, PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { bookWon } from "@/components/progress/won";
 import { bookPages } from "@/components/progress/book-pages";
+import { Loading } from "@/components/myrtle/loading";
 
 export type ReviewQuestion = {
   quiz: Pick<QuizView, "id" | "book" | "idea">;
@@ -181,9 +182,7 @@ export function JourneyView({
       ) : !j ? (
         // a screen tall, so the footer doesn't jump when the journey draws
         // (the audit: CLS 0.77 on /journey)
-        <p className="mt-10 min-h-dvh font-ui text-ink-muted" aria-busy="true">
-          Loading your journey…
-        </p>
+        <Loading what="your journey" />
       ) : section === "due" ? (
         <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
           <ReviewNow j={j} review={review!} />

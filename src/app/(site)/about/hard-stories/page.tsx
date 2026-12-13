@@ -16,8 +16,7 @@ export const metadata: Metadata = {
 };
 
 const P = "max-w-prose font-ui text-ink-muted";
-const LINK =
-  "text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink";
+const LINK = "text-ink link-underline";
 
 /**
  * Why the Bible tells hard stories (MVP goal 13, Rob 2026-12-09): the page

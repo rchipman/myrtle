@@ -7,6 +7,7 @@
 import Link from "next/link";
 import type { Reading, Tone3 } from "@/lib/bible/stats-core";
 import { n, pct } from "./book-numbers";
+import { DraftBadge } from "@/components/myrtle/draft-badge";
 
 /** Blue against orange stays apart for colour-blind readers; always this order. */
 const SIDES = [
@@ -98,10 +99,7 @@ export function ToneNumbers({
   return (
     <div className="mt-(--space-7)">
       <h3 className="font-sans text-sm font-semibold text-ink">
-        Tone, by a word list{" "}
-        <span className="ml-1 rounded-full border border-rule px-2 py-0.5 align-middle type-ui-caption font-normal text-ink-muted">
-          Draft
-        </span>
+        Tone, by a word list <DraftBadge className="ml-1" />
       </h3>
       <p className="mt-1 max-w-prose type-ui-caption text-ink-muted">
         A rough count, not a reading. Each verse is weighed by a list of warm

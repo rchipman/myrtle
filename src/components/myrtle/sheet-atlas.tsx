@@ -301,7 +301,7 @@ export function SheetAtlas({
                     <Link
                       href={powerHref(p.name)}
                       data-hover-card={`${uid}-power-${p.name}`}
-                      className="text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+                      className="text-ink link-underline"
                     >
                       {p.name}
                     </Link>
@@ -324,7 +324,7 @@ export function SheetAtlas({
                         <span className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs">
                           <Link
                             href={powerHref(p.name)}
-                            className="inline-flex items-center gap-0.5 text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+                            className="inline-flex items-center gap-0.5 text-ink link-underline"
                           >
                             {powers[p.name]
                               ? "Read about it"
@@ -336,7 +336,7 @@ export function SheetAtlas({
                               href={`https://en.wikipedia.org/wiki/${encodeURIComponent(p.wiki.replaceAll(" ", "_"))}`}
                               target="_blank"
                               rel="noreferrer"
-                              className="inline-flex items-center gap-0.5 text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+                              className="inline-flex items-center gap-0.5 text-ink link-underline"
                             >
                               Wikipedia
                               <ArrowUpRight aria-hidden className="size-3" />
@@ -415,7 +415,7 @@ export function SheetAtlas({
                             {
                               <Link
                                 href={powerHref(r)}
-                                className="inline-flex items-center gap-0.5 font-medium text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+                                className="inline-flex items-center gap-0.5 font-medium text-ink link-underline"
                               >
                                 {r}
                                 <ArrowRight aria-hidden className="size-3" />
@@ -436,7 +436,7 @@ export function SheetAtlas({
         {atlasHref && (
           <Link
             href={atlasHref}
-            className="inline-flex items-center gap-1 font-medium text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+            className="inline-flex items-center gap-1 font-medium text-ink link-underline"
           >
             <MapPin aria-hidden className="size-3.5" />
             Open in the Atlas
@@ -451,7 +451,7 @@ export function SheetAtlas({
                 href={t.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                className="inline-flex items-center gap-1 text-ink link-underline"
               >
                 {t.label}
                 <ArrowUpRight aria-hidden className="size-3.5" />

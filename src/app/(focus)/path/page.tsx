@@ -26,10 +26,7 @@ export default function Page() {
             book is open to read.
           </p>
           <p className="mt-(--space-5) type-ui-label">
-            <Link
-              href="/read"
-              className="underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
-            >
+            <Link href="/read" className="link-underline">
               Open the books
             </Link>
           </p>

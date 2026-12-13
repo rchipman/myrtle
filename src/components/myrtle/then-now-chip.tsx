@@ -102,7 +102,7 @@ export function ThenNowChip({
         <CertaintyBadge level={view.certainty} compact />
         <Link
           href={`/reference/${view.id}`}
-          className="font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+          className="font-medium link-underline"
         >
           Read the entry
         </Link>

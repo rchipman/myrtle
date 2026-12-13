@@ -63,7 +63,7 @@ function Links({ links }: { links: ChapterLink[] }) {
             href={l.href}
             className="block rounded-md px-2 py-1.5 -mx-2 hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
           >
-            <span className="type-ui-body text-ink underline decoration-rule-strong underline-offset-4">
+            <span className="type-ui-body text-ink link-underline">
               {l.title}
             </span>
             {l.note && (
@@ -119,7 +119,7 @@ function Echoes({ echoes }: { echoes: EchoView[] }) {
                   href={s.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="underline decoration-rule-strong underline-offset-2 hover:text-ink hover:decoration-ink"
+                  className="link-underline hover:text-ink"
                 >
                   {s.title}
                 </a>
@@ -146,7 +146,7 @@ function Words({ words }: { words: ChapterWord[] }) {
           <p className="flex flex-wrap items-baseline gap-x-2">
             <Link
               href={`/reference/${w.id}`}
-              className="type-ui-body text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+              className="type-ui-body text-ink link-underline"
             >
               {w.term}
             </Link>
@@ -185,7 +185,7 @@ function CrossRefs({ refs }: { refs: CrossRef[] }) {
                   href={r.href}
                   className="-mx-2 block rounded-md px-2 py-1.5 hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
                 >
-                  <span className="type-ui-body text-ink underline decoration-rule-strong underline-offset-4">
+                  <span className="type-ui-body text-ink link-underline">
                     {r.label}
                   </span>
                   <span className="mt-0.5 block font-reading text-sm leading-snug text-ink-muted">
@@ -259,7 +259,7 @@ function Member({ m }: { m: CastMember }) {
               <Link
                 key={l.href}
                 href={l.href}
-                className="text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                className="text-ink link-underline"
               >
                 {l.title}
               </Link>
@@ -492,7 +492,7 @@ export function ChapterPanel({
                 <MapLink
                   href={atlasBookHref(links.bookId, links.chapter, e.id)}
                   focus={e.id}
-                  className="inline-flex items-center gap-1.5 font-reading text-base text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                  className="inline-flex items-center gap-1.5 font-reading text-base text-ink link-underline"
                 >
                   <MapPin aria-hidden className="size-4 shrink-0" />
                   {e.title}
@@ -521,7 +521,7 @@ export function ChapterPanel({
           )}
           <MapLink
             href={atlasBookHref(links.bookId, links.chapter)}
-            className="mb-3 inline-flex items-center gap-1.5 type-ui-caption text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+            className="mb-3 inline-flex items-center gap-1.5 type-ui-caption text-ink link-underline"
           >
             <MapPin aria-hidden className="size-3.5" />
             See this chapter on the map

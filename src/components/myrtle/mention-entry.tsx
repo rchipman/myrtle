@@ -12,8 +12,7 @@ import { OriginalName, SayName } from "./say-name";
 const BOOKS_SHOWN = 8;
 
 const heading = "type-ui-heading text-ink";
-const link =
-  "font-medium text-ink underline decoration-rule-strong underline-offset-2 hover:decoration-ink";
+const link = "font-medium text-ink link-underline";
 
 /**
  * The place as it looks today, in Google Maps (Rob, 2026-12-08: "a street

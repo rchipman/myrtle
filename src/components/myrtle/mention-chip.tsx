@@ -135,7 +135,7 @@ export function MentionCards({
           {view.glossary !== false && (
             <Link
               href={`/glossary/${view.key}`}
-              className="inline-flex items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+              className="inline-flex items-center gap-1 font-medium link-underline"
             >
               {compact ? "Full sheet" : "Read the full sheet"}
               <ArrowRight aria-hidden className="size-3.5" />
@@ -145,7 +145,7 @@ export function MentionCards({
             <MapLink
               href={view.map.href}
               focus={view.map.focus}
-              className="flex w-fit items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+              className="flex w-fit items-center gap-1 font-medium link-underline"
             >
               <MapPin aria-hidden className="size-3.5" />
               {compact ? "Map" : "On the map"}
@@ -154,7 +154,7 @@ export function MentionCards({
           {view.dive && (
             <Link
               href={`/deep-dives/${view.dive}`}
-              className="flex w-fit items-center gap-1 font-medium underline decoration-rule-strong underline-offset-2 hover:decoration-ink"
+              className="flex w-fit items-center gap-1 font-medium link-underline"
             >
               {compact ? "Deep dive" : "Take the deep dive"}
               <ArrowRight aria-hidden className="size-3.5" />

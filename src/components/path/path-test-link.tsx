@@ -23,7 +23,7 @@ export function PathTestLink({ path }: { path: PathInfo }) {
       href={pathTestHref(path.id)}
       className={
         t.tier
-          ? "shrink-0 type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink"
+          ? "shrink-0 type-ui-caption text-ink-muted link-underline hover:text-ink"
           : `shrink-0 ${buttonClass("primary", "sm")}`
       }
     >
