@@ -1124,7 +1124,8 @@ export const NEXT_LIVE: readonly { item: string; state: string }[] = [
   },
   {
     item: "Passports live: the Whole Story and each path get theirs, and My Journey shows them",
-    state: "On dev, ready (the topic paths borrow the Whole Story's stamp drawings for now)",
+    state:
+      "On dev, ready (the topic paths borrow the Whole Story's stamp drawings for now)",
   },
   {
     item: "Key-idea cards flip: the card back on the deck and in My Journey, one card size, every idea checked to fit",
