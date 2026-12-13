@@ -68,6 +68,8 @@ export type BookTally = {
     at?: { lat: number; lon: number };
     /** One plain line on what happens there (content/trails), where written. */
     note?: string;
+    /** Why the story moves there from the stop before, where written. */
+    why?: string;
   }>;
 };
 
@@ -197,18 +199,24 @@ function heard(l: Listeners, n: number): Heard {
  * the name the chapter uses (Acts 27's "Crete", not the index's "Caphtor").
  */
 /** The trail's lines, for a book that has them (content/trails/{book}.json). */
-export function trailNotes(bookId: string): Record<string, string> | undefined {
+export function trailNotes(
+  bookId: string,
+):
+  | { stops: Record<string, string>; moves?: Record<string, string> }
+  | undefined {
   const file = join(process.cwd(), "content", "trails", `${bookId}.json`);
   if (!existsSync(file)) return undefined;
-  return (
-    JSON.parse(readFileSync(file, "utf8")) as { stops: Record<string, string> }
-  ).stops;
+  return JSON.parse(readFileSync(file, "utf8"));
 }
 
 function withNotes(trail: BookTally["trail"], bookId: string) {
   const notes = trailNotes(bookId);
   return notes
-    ? trail.map((t) => ({ ...t, note: notes[String(t.from)] }))
+    ? trail.map((t) => ({
+        ...t,
+        note: notes.stops[String(t.from)],
+        why: notes.moves?.[String(t.from)],
+      }))
     : trail;
 }
 

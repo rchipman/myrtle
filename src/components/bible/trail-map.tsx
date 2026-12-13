@@ -19,6 +19,7 @@ export type TrailStop = {
   portrait?: string;
   at?: { lat: number; lon: number };
   note?: string;
+  why?: string;
   href: string;
 };
 
@@ -251,10 +252,12 @@ export function TrailMap({ stops }: { stops: TrailStop[] }) {
 
   const s = stops[step];
   const last = stops.length - 1;
-  const go = (i: number) => setStep(Math.max(0, Math.min(last, i)));
+  const clamp = (i: number) => Math.max(0, Math.min(last, i));
+  const go = (i: number) => setStep(clamp(i));
+  const by = (d: number) => setStep((k) => clamp(k + d));
 
   return (
-    <div className="mt-(--space-4) max-w-3xl">
+    <div className="mt-(--space-4)">
       <div className={cn(PANEL_RAISED, "overflow-hidden")}>
         <div className="relative aspect-[4/3] bg-map-land sm:aspect-[16/9]">
           <div className="absolute inset-0">
@@ -266,7 +269,32 @@ export function TrailMap({ stops }: { stops: TrailStop[] }) {
             </p>
           )}
         </div>
-        <div className="border-t border-rule px-4 py-3">
+        <div className="flex items-center justify-between gap-3 border-t border-rule px-4 py-2.5 font-sans text-sm">
+          <button
+            type="button"
+            onClick={() => by(-1)}
+            disabled={step === 0}
+            className="inline-flex items-center gap-1 rounded-full border border-rule px-3 py-1 text-ink hover:border-ink-muted disabled:opacity-40"
+          >
+            <ArrowLeft aria-hidden className="size-3.5" />
+            Back
+          </button>
+          <span className="text-ink-muted tabular-nums">
+            {step + 1} of {stops.length}
+          </span>
+          <button
+            type="button"
+            onClick={() => by(1)}
+            disabled={step === last}
+            className="inline-flex items-center gap-1 rounded-full bg-ink px-3 py-1 font-medium text-page hover:opacity-90 disabled:opacity-40"
+          >
+            Next
+            <ArrowRight aria-hidden className="size-3.5" />
+          </button>
+        </div>
+        {/* the controls sit right under the map and never move; the
+            words below may grow (Rob, 2026-12-13) */}
+        <div className="min-h-32 border-t border-rule px-4 py-3">
           <div className="flex items-start gap-3">
             {s.portrait ? (
               <Portrait id={s.portrait} size={48} variant="medallion" alt="" />
@@ -281,10 +309,14 @@ export function TrailMap({ stops }: { stops: TrailStop[] }) {
                   {span(s.from, s.to)}
                 </span>
               </p>
-              {s.note && (
-                <p className="mt-0.5 font-read text-read--1 text-ink-muted">
-                  {s.note}
+              {s.why && (
+                <p className="mt-0.5 font-sans text-sm text-ink-muted">
+                  <span className="font-medium text-ink">Why here:</span>{" "}
+                  {s.why}
                 </p>
+              )}
+              {s.note && (
+                <p className="mt-1 font-read text-read--1 text-ink">{s.note}</p>
               )}
               <Link
                 href={s.href}
@@ -293,29 +325,6 @@ export function TrailMap({ stops }: { stops: TrailStop[] }) {
                 Read chapter {s.from}
               </Link>
             </div>
-          </div>
-          <div className="mt-3 flex items-center justify-between gap-3 font-sans text-sm">
-            <button
-              type="button"
-              onClick={() => go(step - 1)}
-              disabled={step === 0}
-              className="inline-flex items-center gap-1 rounded-full border border-rule px-3 py-1 text-ink hover:border-ink-muted disabled:opacity-40"
-            >
-              <ArrowLeft aria-hidden className="size-3.5" />
-              Back
-            </button>
-            <span className="text-ink-muted tabular-nums">
-              {step + 1} of {stops.length}
-            </span>
-            <button
-              type="button"
-              onClick={() => go(step + 1)}
-              disabled={step === last}
-              className="inline-flex items-center gap-1 rounded-full bg-ink px-3 py-1 font-medium text-page hover:opacity-90 disabled:opacity-40"
-            >
-              Next
-              <ArrowRight aria-hidden className="size-3.5" />
-            </button>
           </div>
         </div>
       </div>
