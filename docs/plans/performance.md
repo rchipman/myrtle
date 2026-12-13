@@ -52,6 +52,12 @@ off here as they ship.
         pages made on demand are just over the 2-second target. A chapter
         page is 890 KB to 1.5 MB of HTML, about 110 KB compressed; two
         thirds of it is the page's data repeated for the browser.
+      - 2026-12-13: Speed Insights is on (free tier). Its numbers show in
+        the Vercel dashboard only: reading them with `vercel metrics` needs
+        Speed Insights Plus ($10 a month for the project plus $0.65 per
+        10,000 data points on Pro). Rob and Claude agreed to stay free until
+        launch and measure with Lighthouse and timed visits; reconsider Plus
+        for launch month.
 - [ ] **2. Find where the time goes.** Profile the slowest pages locally (a
       production build with `next start` and Node's profiler). Likely causes:
       - parsing the big content and data files on every page instead of once;

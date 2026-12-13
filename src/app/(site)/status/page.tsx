@@ -8,6 +8,8 @@ import {
   COLUMNS,
   DESIGN_MOCKS,
   NEEDS_ROB,
+  CLAUDE_TRACKING,
+  type Ask,
   NEXT_LIVE,
   reviews,
   RECENT,
@@ -155,6 +157,20 @@ export default async function Page({
 
       {tab === "review" && (
         <>
+          <div className="grid gap-4 md:grid-cols-2">
+            <AskList
+              title="Needs Rob"
+              note="What Claude needs from you, and what each one holds up."
+              items={NEEDS_ROB}
+            />
+            <AskList
+              title="Claude is tracking"
+              note="Claude's own queue, in order; the first is next."
+              items={CLAUDE_TRACKING}
+              numbered
+            />
+          </div>
+
           <section className="space-y-3">
             <h2 className="text-sm font-semibold tracking-wide text-ink-muted uppercase">
               To review
@@ -240,10 +256,6 @@ export default async function Page({
                 </li>
               ))}
             </ul>
-          </section>
-
-          <section className="max-w-3xl">
-            <List title="Needs Rob" items={NEEDS_ROB} />
           </section>
 
           <Completed
@@ -549,6 +561,53 @@ function GoalCard({ g, i }: { g: Goal; i: number }) {
       <p className="text-sm text-ink-muted">{g.done}</p>
       {g.detail && <p className="text-xs text-ink-muted">{g.detail}</p>}
     </li>
+  );
+}
+
+function AskList({
+  title,
+  note,
+  items,
+  numbered,
+}: {
+  title: string;
+  note: string;
+  items: readonly Ask[];
+  numbered?: boolean;
+}) {
+  const ListTag = numbered ? "ol" : "ul";
+  return (
+    <section className={cn(PANEL_RAISED, "space-y-3 p-4")}>
+      <div>
+        <h2 className="text-sm font-semibold tracking-wide text-ink-muted uppercase">
+          {title} ({items.length})
+        </h2>
+        <p className="text-xs text-ink-muted">{note}</p>
+      </div>
+      <ListTag className="space-y-2 text-sm">
+        {items.map((a, i) => (
+          <li key={a.item} className="flex gap-2">
+            {numbered && (
+              <span className="shrink-0 text-ink-muted tabular-nums">
+                {i + 1}.
+              </span>
+            )}
+            <span>
+              {a.href ? (
+                <Link href={a.href} className="underline">
+                  {a.item}
+                </Link>
+              ) : (
+                a.item
+              )}
+              {a.why && (
+                <span className="block text-xs text-ink-muted">{a.why}</span>
+              )}
+            </span>
+          </li>
+        ))}
+      </ListTag>
+    </section>
   );
 }
 

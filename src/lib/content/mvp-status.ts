@@ -1278,15 +1278,93 @@ export const NEXT_LIVE: readonly {
   },
 ];
 
-export const NEEDS_ROB = [
-  "Click the confirmation link the registry emails for myrtlebible.org and .com",
-  "Hear the music under each chapter on /design/sound-beds and mark what to keep (1,189 chapters placed, all draft)",
-  "Flag the cast portraits that look wrong on /design/portraits",
-  "The donation account (Ko-fi or GitHub Sponsors)",
-  "Before the donation button goes live: a Myrtle team on Vercel Pro, paid personally; then the project and domains move into it",
-  "Spend: art (the quizzes were checked by hand on 2026-12-11, so the paid quiz checker isn't needed)",
-  "Whether entity paths (goal 3) mean what we took them to mean",
-  "Turn on Speed Insights for the myrtle project in the Vercel dashboard (real phone speed numbers for the fast-pages work)",
+/**
+ * The two halves of the work, side by side at the top of /status: what Claude
+ * needs from Rob, and what Claude is tracking for itself. Kept by hand (Rob,
+ * 2026-12-13); a line leaves when it is settled. Reviews with a page to look
+ * at live in reviews() instead.
+ */
+export type Ask = {
+  item: string;
+  /** What it holds up, or why it matters. */
+  why?: string;
+  /** A page or link to act on. */
+  href?: string;
+};
+
+export const NEEDS_ROB: readonly Ask[] = [
+  {
+    item: "Read the Genesis and Ruth reflection sets",
+    why: "Holds up the sets for the other 64 books",
+    href: "/design/reflections",
+  },
+  {
+    item: "Say yes or no to the voice batch quote for the 71 missing names",
+    why: "Holds up the names row (Part A). Claude sends the quote first",
+  },
+  {
+    item: "Pick the 10th path from Claude's shortlist",
+    why: "Holds up Part B. Claude sends the shortlist first",
+  },
+  {
+    item: "Set the deep-dive format together (about 45 minutes)",
+    why: "Holds up deep dives 2 to 10 (after this release)",
+  },
+  {
+    item: "The look for the testament and whole-Bible awards (about 30 minutes)",
+    why: "Holds up the awards row (after this release)",
+  },
+  {
+    item: "The donation account (Ko-fi or GitHub Sponsors)",
+    why: "Holds up the Keep Myrtle free page",
+  },
+  {
+    item: "Before the donation button goes live: a Myrtle team on Vercel Pro, paid personally, with the project and domains moved into it",
+    why: "Tell Claude if this is already done",
+  },
+  {
+    item: "Click the confirmation link the registry emails for myrtlebible.org and .com",
+    why: "Tell Claude if this is already done",
+  },
+  {
+    item: "Whether entity paths (goal 3) mean what we took them to mean",
+    why: "Before the first 5 are written (Part B)",
+  },
+  {
+    item: "Flag cast portraits or stand-in faces that look wrong",
+    why: "Nothing waits; Claude picks and moves them meanwhile",
+    href: "/generated-art",
+  },
+];
+
+/** Claude's own queue, in order; the first line is what it works on next. */
+export const CLAUDE_TRACKING: readonly Ask[] = [
+  {
+    item: "Fast pages, steps 1 and 2: time each page kind on the live site, then profile the slowest",
+    why: "Next. Sizes the rest of Part A",
+  },
+  {
+    item: "Glossary: the last 38 entries get a summary and a sourced claim",
+    why: "A Sonnet agent, alongside the speed work",
+  },
+  {
+    item: "Send Rob the voice batch quote and the 10th path shortlist",
+  },
+  {
+    item: "Fast pages, steps 3 to 8, then Atlas pin sizes on the other maps",
+    why: "Part A ships about 2026-12-19",
+  },
+  {
+    item: "Part B: the 10th path, CC art at path stops, Elsewhere sheets, the first 5 entity paths",
+    why: "Agents in the background; ships about 2026-12-23",
+  },
+  {
+    item: "The other 64 books' reflection sets",
+    why: "Once Rob has read Genesis and Ruth",
+  },
+  {
+    item: "Speed Insights stays on the free tier until launch; Plus ($10 a month) reconsidered for launch month",
+  },
 ];
 
 /**
