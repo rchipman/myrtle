@@ -26,12 +26,16 @@ export function bookWon(
 }
 
 /**
- * A deck: every card collected. A card is collected only with its questions
- * right, so a full deck is gold; the open diamond waits on Explorer cards,
- * which aren't built yet.
+ * A deck: every card collected (Rob, 2026-12-12). Every card answered makes
+ * it gold; even one Explorer card in it, taken without its questions, leaves
+ * the open diamond until those are answered.
  */
-export const deckWon = (has: number, all: number): BookWon | undefined =>
-  all > 0 && has >= all ? "gold" : undefined;
+export const deckWon = (
+  has: number,
+  all: number,
+  explorer = 0,
+): BookWon | undefined =>
+  all > 0 && has >= all ? (explorer > 0 ? "stamp" : "gold") : undefined;
 
 /** A passport: every step stamped. The seal's tiers wait on a path test. */
 export const passportWon = (finished: boolean): BookWon | undefined =>

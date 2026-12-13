@@ -164,6 +164,21 @@ describe("path progress", () => {
   });
 });
 
+describe("Explorer cards on a path", () => {
+  const taken = (idea: string) => ({ idea, at: clock++, day: "2026-12-01" });
+  const s = state({
+    reads: [read("d"), read("c")],
+    takes: [taken("c")],
+  });
+  it("count while the reader explores", () => {
+    expect(pathProgress(s, PATH).sessions[1].complete).toBe(true);
+  });
+  it("don't count for a Scholar, whose path asks for the questions", () => {
+    const scholar = { ...s, mode: { mode: "scholar" as const, at: clock++ } };
+    expect(pathProgress(scholar, PATH).sessions[1].complete).toBe(false);
+  });
+});
+
 describe("session visibility", () => {
   const sessions = [{ id: "x" }, { id: "y", status: "draft" as const }];
   const production = (i: { status: string }) => i.status === "approved";

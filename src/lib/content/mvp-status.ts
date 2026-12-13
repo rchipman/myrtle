@@ -750,10 +750,10 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       id: "explorer-cards",
       title: "Explorer cards: take a key idea's card without the questions",
       done: "In Explorer mode a reader may skip a key idea's questions and still take its card, an Explorer card with an open diamond in its corner; answering the questions later turns the diamond gold. A full deck with even one Explorer card wears the open diamond on its bar; every card answered makes it gold. Scholar mode still asks every question. Asked by Rob 2026-12-12; mocked at /design/journey-rethink.",
-      n: 0,
+      n: 1,
       of: 1,
       detail:
-        "The open diamond and the deck's look are built (2026-12-12); taking a card without its questions is not yet, so a card still needs every question right",
+        "Built 2026-12-12: \"Take the card\" at the end of a key idea's pages and beside its questions, in Explorer mode only; the card shows its open diamond until every question is answered. A Scholar's path still counts only answered cards. Draft",
     },
     {
       id: "worlds",
@@ -1169,6 +1169,12 @@ export const RECENT: readonly {
   title: string;
   summary: string;
 }[] = [
+  {
+    date: "2026-12-12",
+    title: "Explorer cards",
+    summary:
+      "In Explorer mode a reader can now take a key idea's card without answering its questions. Look for \"Take the card\" on the last page or beside a question. The card wears an open diamond until its questions are answered, then the diamond turns gold. A full deck with any Explorer card keeps the open diamond on its bar. Scholar mode still asks every question, and a Scholar's path counts only answered cards. Draft.",
+  },
   {
     date: "2026-12-12",
     title: "58 new stand-in takes",

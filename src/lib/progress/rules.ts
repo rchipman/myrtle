@@ -604,14 +604,25 @@ export function stationFor<S extends Pick<Station, "xp">>(
 
 // ---------- collected cards ----------
 
-export type CollectedCard = { idea: string; book: string; at: number };
+export type CollectedCard = {
+  idea: string;
+  book: string;
+  at: number;
+  /** Taken by an Explorer without its questions, and not all answered since. */
+  explorer?: true;
+};
 
 export const allCards = (catalog: Catalog) =>
   [...catalog.books, ...(catalog.eras ?? [])].flatMap((b) =>
     (b.cards ?? []).map((c) => ({ ...c, book: b.id })),
   );
 
-/** Collected cards in the order they were collected. */
+/**
+ * Collected cards in the order they were collected: a card whose every
+ * question has a right latest answer, never taken away once held, or one an
+ * Explorer took without its questions (an Explorer card, until they are all
+ * answered right).
+ */
 export function collectedCards(
   state: ProgressState,
   catalog: Catalog,
@@ -636,8 +647,21 @@ export function collectedCards(
         got.set(c.idea, { idea: c.idea, book: c.book, at: a.at });
     }
   }
-  return [...got.values()];
+  const byIdea = new Map(cards.map((c) => [c.idea, c]));
+  for (const t of state.takes) {
+    const c = byIdea.get(t.idea);
+    if (!c) continue;
+    const answered = got.get(t.idea);
+    if (!answered)
+      got.set(t.idea, { idea: t.idea, book: c.book, at: t.at, explorer: true });
+    else if (t.at < answered.at) answered.at = t.at;
+  }
+  return [...got.values()].sort((a, b) => a.at - b.at);
 }
+
+/** Only the cards collected by answering every question (Scholar's cards). */
+export const answeredCards = (state: ProgressState, catalog: Catalog) =>
+  collectedCards(state, catalog).filter((c) => !c.explorer);
 
 // ---------- awards ----------
 

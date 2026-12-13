@@ -162,6 +162,59 @@ describe("collecting cards", () => {
   });
 });
 
+describe("Explorer cards", () => {
+  const take = (idea: string, at: number) => ({ idea, at, day: localDay(at) });
+
+  it("a taken card is collected, marked as an Explorer card", () => {
+    const s = state({ takes: [take("idea-2", T0)] });
+    expect(collectedCards(s, catalog)).toEqual([
+      { idea: "idea-2", book: "genesis", at: T0, explorer: true },
+    ]);
+  });
+
+  it("answering every question later makes it an answered card, kept from the take", () => {
+    const s = state({
+      takes: [take("idea-1", T0)],
+      answers: [
+        answer("idea-1", "q1", true, T0 + MIN),
+        answer("idea-1", "q2", true, T0 + 2 * MIN),
+      ],
+    });
+    expect(collectedCards(s, catalog)).toEqual([
+      { idea: "idea-1", book: "genesis", at: T0 },
+    ]);
+  });
+
+  it("a half-answered taken card stays an Explorer card", () => {
+    const s = state({
+      takes: [take("idea-1", T0)],
+      answers: [answer("idea-1", "q1", true, T0 + MIN)],
+    });
+    expect(collectedCards(s, catalog)[0].explorer).toBe(true);
+  });
+
+  it("a take for an idea without a card is ignored", () => {
+    const s = state({ takes: [take("nothing-here", T0)] });
+    expect(collectedCards(s, catalog)).toEqual([]);
+  });
+
+  it("cards come out in the order they were won, taken or answered", () => {
+    const s = state({
+      takes: [take("idea-3", T0 + 5 * MIN)],
+      answers: [answer("idea-2", "q1", true, T0)],
+    });
+    expect(collectedCards(s, catalog).map((c) => c.idea)).toEqual([
+      "idea-2",
+      "idea-3",
+    ]);
+  });
+
+  it("the card standings carry the Explorer mark", () => {
+    const s = state({ takes: [take("idea-4", T0)] });
+    expect(cardStandings(s, catalog, localDay(T0))[0].explorer).toBe(true);
+  });
+});
+
 describe("milestone gates", () => {
   it("holds the reader at a station until its review is passed", () => {
     // 3 cards = 30 read-free XP from quizzes + 2 active-day XP: past ur (20).

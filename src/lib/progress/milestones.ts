@@ -23,7 +23,6 @@ import {
   collectedCards,
   dueReviewsFor,
   isPass,
-  questionKey,
   reviewLog,
   stationFor,
   summarize,
@@ -169,6 +168,8 @@ export type CardStanding = {
   idea: string;
   book: string;
   collectedAt: number;
+  /** An Explorer card: taken without its questions, not all answered since. */
+  explorer?: true;
   /** 0–MAX_STRENGTH: milestone reviews that showed this card without a miss. */
   strength: number;
   /** Missed in its last review, or one of its questions is due for review. */
@@ -216,6 +217,7 @@ export function cardStandings(
       idea: c.idea,
       book: c.book,
       collectedAt: c.at,
+      ...(c.explorer && { explorer: true as const }),
       strength,
       practice: missedLast || due.has(c.idea),
       weakness,

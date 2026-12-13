@@ -29,6 +29,7 @@ import {
   type ReadRecord,
   type ReaderMode,
   type ReflectionRecord,
+  type TakeRecord,
   type ViewRecord,
 } from "./model";
 import { chapterOpenedKey, dueReviewsFor, type ReviewCard } from "./rules";
@@ -187,6 +188,15 @@ export function markChapter(
     ...(how && read ? { how: [how] } : {}),
   };
   update((p) => normalize({ ...p, chapters: [...p.chapters, record] }));
+}
+
+/**
+ * Takes an idea's card without its questions: an Explorer card (Rob,
+ * 2026-12-12). Answering them later turns it gold; a second take is ignored.
+ */
+export function takeCard(idea: string, at: number = Date.now()) {
+  const record: TakeRecord = { idea, at, day: localDay(at) };
+  update((p) => normalize({ ...p, takes: [...p.takes, record] }));
 }
 
 /** Explorer or Scholar, from now on (switching changes no records). */

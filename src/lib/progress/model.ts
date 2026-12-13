@@ -157,6 +157,14 @@ export const MarkRecord = z
   .refine((m) => m.to >= m.from, "to before from");
 export type MarkRecord = z.infer<typeof MarkRecord>;
 
+/**
+ * An Explorer card (Rob, 2026-12-12): a card an Explorer took without its
+ * questions, once the idea was read. Only the first take of an idea counts;
+ * answering every question later turns it into an answered card.
+ */
+export const TakeRecord = z.object({ idea: Slug, at: At, day: Day });
+export type TakeRecord = z.infer<typeof TakeRecord>;
+
 export const ProgressState = z.object({
   v: z.literal(PROGRESS_VERSION),
   reads: z.array(ReadRecord),
@@ -169,6 +177,8 @@ export const ProgressState = z.object({
   chapters: z.array(ChapterRecord).default([]),
   /** Added with highlights and notes; optional so earlier files still read. */
   marks: z.array(MarkRecord).default([]),
+  /** Added with Explorer cards; optional so earlier files still read. */
+  takes: z.array(TakeRecord).default([]),
   lastViewed: ViewRecord.nullable(),
   /** Added with Explorer and Scholar; optional so earlier files still read. */
   mode: ModeRecord.nullable().default(null),
@@ -217,6 +227,7 @@ export const EMPTY_PROGRESS: ProgressState = Object.freeze({
   reflections: [],
   chapters: [],
   marks: [],
+  takes: [],
   lastViewed: null,
   mode: null,
   seen: {},
@@ -263,6 +274,7 @@ export function parseStored(raw: string | null | undefined): {
       reflections: keepValid(ReflectionRecord, v.reflections),
       chapters: keepValid(ChapterRecord, v.chapters),
       marks: keepValid(MarkRecord, v.marks),
+      takes: keepValid(TakeRecord, v.takes),
       lastViewed: lastViewed.success ? lastViewed.data : null,
       mode: mode.success ? mode.data : null,
       seen: seen.success ? seen.data : {},
@@ -329,6 +341,12 @@ export function normalize(s: ProgressState): ProgressState {
     const prev = marks.get(m.id);
     if (!prev || later(m, prev)) marks.set(m.id, m);
   }
+  // The first take of each idea.
+  const takes = new Map<string, TakeRecord>();
+  for (const t of s.takes ?? []) {
+    const prev = takes.get(t.idea);
+    if (!prev || t.at < prev.at) takes.set(t.idea, t);
+  }
   const byTime = <T extends { at: number }>(a: T, b: T) => a.at - b.at;
   return {
     v: PROGRESS_VERSION,
@@ -338,6 +356,7 @@ export function normalize(s: ProgressState): ProgressState {
     reflections: [...reflections.values()].sort(byTime),
     chapters: [...chapters.values()].sort(byTime),
     marks: [...marks.values()].sort(byTime),
+    takes: [...takes.values()].sort(byTime),
     lastViewed: s.lastViewed,
     mode: s.mode ?? null,
     seen: s.seen,
@@ -369,6 +388,7 @@ export function mergeProgress(
     reflections: [...a.reflections, ...b.reflections],
     chapters: [...a.chapters, ...b.chapters],
     marks: [...a.marks, ...b.marks],
+    takes: [...a.takes, ...b.takes],
     lastViewed,
     mode,
     seen,

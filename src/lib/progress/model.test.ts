@@ -55,6 +55,7 @@ const GOOD: ProgressState = {
   reflections: [NOTE],
   chapters: [CHAPTER],
   marks: [],
+  takes: [],
   lastViewed: {
     kind: "idea",
     id: "ruth/loyal",
@@ -115,6 +116,30 @@ describe("merge", () => {
     expect(ab.lastViewed?.href).toBe("/read/ruth");
     expect(ab.seen).toEqual({ "station:ur": 100, "award:seven-days": 200 });
     expect(mergeProgress(GOOD, GOOD)).toEqual(GOOD);
+  });
+});
+
+describe("Explorer card takes", () => {
+  const TAKE = { idea: "glean", at: 3000, day: "2026-12-01" };
+  it("reads older values that have none", () => {
+    const old: Record<string, unknown> = { ...GOOD };
+    delete old.takes;
+    expect(parseStored(JSON.stringify(old)).state.takes).toEqual([]);
+  });
+  it("keeps the first take of each idea, and merges by union", () => {
+    const other: ProgressState = {
+      ...EMPTY_PROGRESS,
+      takes: [
+        { ...TAKE, at: 2000 },
+        { ...TAKE, idea: "redeemer" },
+      ],
+    };
+    const ab = mergeProgress({ ...GOOD, takes: [TAKE] }, other);
+    expect(ab).toEqual(mergeProgress(other, { ...GOOD, takes: [TAKE] }));
+    expect(ab.takes).toEqual([
+      { ...TAKE, at: 2000 },
+      { ...TAKE, idea: "redeemer" },
+    ]);
   });
 });
 

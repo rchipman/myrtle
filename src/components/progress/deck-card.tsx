@@ -9,6 +9,7 @@ import { cn } from "@/lib/cn";
 import type { DeckView } from "@/lib/content/card-deck";
 import { MAX_STRENGTH } from "@/lib/progress/milestones";
 import { FixedFace } from "./card-face";
+import { CardMark } from "./journey-row";
 
 /** Each book's deck, fetched once per tab (/api/cards/[book]). */
 const decks = new Map<string, DeckView | null>();
@@ -94,6 +95,7 @@ export function DeckCard({
   width = 240,
   strength = 0,
   practice = false,
+  explorer = false,
   heading = "h3",
   className,
 }: {
@@ -102,6 +104,8 @@ export function DeckCard({
   width?: number;
   strength?: number;
   practice?: boolean;
+  /** Taken without its questions: the open diamond, not the gold one. */
+  explorer?: boolean;
   heading?: "h2" | "h3" | "h4";
   className?: string;
 }) {
@@ -187,6 +191,7 @@ export function DeckCard({
         >
           <div
             inert={!up}
+            className="relative"
             style={{ gridArea: "1/1", backfaceVisibility: "hidden" }}
           >
             <FixedFace
@@ -197,6 +202,7 @@ export function DeckCard({
               heading={heading}
               edge={edge(s)}
             />
+            <CardMark scholar={!explorer} />
           </div>
           <div
             inert={up}
@@ -216,8 +222,14 @@ export function DeckCard({
           Ready for practice
         </p>
       )}
+      {explorer && (
+        <p className="font-ui text-xs text-ink-muted">
+          Explorer card: answer its questions to turn the diamond gold.
+        </p>
+      )}
       <span className="sr-only">
-        Collected. Strength {s} of {MAX_STRENGTH}.
+        {explorer ? "Taken as an Explorer card" : "Collected"}. Strength {s} of{" "}
+        {MAX_STRENGTH}.
       </span>
     </article>
   );

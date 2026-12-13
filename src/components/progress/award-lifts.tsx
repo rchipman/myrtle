@@ -101,17 +101,26 @@ export function nextLift(
       };
     }
 
-  // a deck whose last card was just collected
+  // a deck whose last card was just collected: gold when every card is
+  // answered, the open diamond while any is an Explorer card ("deck:x:open"),
+  // and gold again later once those are answered
   for (const b of data.catalog.books) {
     const all = b.cards?.length ?? 0;
     if (!all || `deck:${b.id}` in seen) continue;
     const mine = j.cards.filter((c) => c.book === b.id);
+    if (mine.length < all) continue;
     const fresh = mine.filter((c) => !(`card:${c.idea}` in seen));
-    if (mine.length >= all && fresh.length > 0)
+    const open = `deck:${b.id}:open`;
+    const gold = !mine.some((c) => c.explorer);
+    if (gold ? fresh.length > 0 || open in seen : !(open in seen))
       return {
         kind: "deck",
         book: b.id,
-        keys: [`deck:${b.id}`, ...fresh.map((c) => `card:${c.idea}`)],
+        keys: [
+          ...(gold ? [`deck:${b.id}`] : []),
+          open,
+          ...fresh.map((c) => `card:${c.idea}`),
+        ],
       };
   }
   return null;
@@ -206,14 +215,17 @@ export function AwardLift({
     const back = extra?.backs[lift.book];
     const deck = faces?.filter((f) => f.book === lift.book);
     if (!back || !deck?.length) return null;
+    const taken = new Set(j.cards.filter((c) => c.explorer).map((c) => c.idea));
     return (
       <DeckCelebration
         key={lift.keys.join()}
         back={back}
-        cards={deck.map((face) => ({ face }))}
+        cards={deck.map((face) => ({ face, explorer: taken.has(face.idea) }))}
         caption={{
           title: `Every ${back.name} card`,
-          line: "Every card answered. The deck is gold.",
+          line: taken.size
+            ? "Every card in the deck. Answer the Explorer cards' questions to make it gold."
+            : "Every card answered. The deck is gold.",
         }}
         onClose={done}
       />

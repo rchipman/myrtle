@@ -13,7 +13,7 @@ import { DeckCard } from "./deck-card";
 import { DeckCard as DeckCover } from "./journey-row";
 import { deckWon } from "./won";
 
-type Standing = { strength?: number; practice?: boolean };
+type Standing = { strength?: number; practice?: boolean; explorer?: true };
 
 type Deck = {
   id: string;
@@ -28,15 +28,18 @@ const STACK = 150;
 function Stack({
   deck,
   got,
+  explorer = 0,
   onOpen,
 }: {
   deck: Deck;
   got: number;
+  /** How many of those are Explorer cards. */
+  explorer?: number;
   onOpen: () => void;
 }) {
   const none = got === 0;
   const total = deck.faces.length;
-  const won = deckWon(got, total);
+  const won = deckWon(got, total, explorer);
   return (
     <li>
       <button
@@ -253,6 +256,7 @@ function Spread({
                       collected={!!c}
                       strength={c?.strength}
                       practice={c?.practice}
+                      explorer={!!c?.explorer}
                       width={CARD}
                       heading="h3"
                     />
@@ -343,6 +347,8 @@ export function DeckShelf({
   ] as const;
   const shown = decks.find((d) => d.id === open);
   const gotIn = (d: Deck) => d.faces.filter((f) => standing.has(f.idea)).length;
+  const explorerIn = (d: Deck) =>
+    d.faces.filter((f) => standing.get(f.idea)?.explorer).length;
   const started = decks.filter((d) => gotIn(d) > 0).length;
   // Only the decks begun, unless asked or none are (Rob, 2026-12-11).
   const [all, setAll] = useState(false);
@@ -392,6 +398,7 @@ export function DeckShelf({
                     key={d.id}
                     deck={d}
                     got={gotIn(d)}
+                    explorer={explorerIn(d)}
                     onOpen={() => setOpen(d.id)}
                   />
                 ))}

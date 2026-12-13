@@ -12,6 +12,7 @@ export function CollectibleCard({
   collected,
   strength,
   practice,
+  explorer,
   heading = "h3",
   width = 240,
   className,
@@ -20,6 +21,8 @@ export function CollectibleCard({
   collected: boolean;
   strength?: number;
   practice?: boolean;
+  /** An Explorer card, taken without its questions. */
+  explorer?: boolean;
   heading?: "h2" | "h3" | "h4";
   /** 180 small, 240 in a grid, 300 alone. */
   width?: number;
@@ -31,6 +34,7 @@ export function CollectibleCard({
       collected={collected}
       strength={strength}
       practice={practice}
+      explorer={explorer}
       heading={heading}
       width={width}
       className={className}

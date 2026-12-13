@@ -9,7 +9,9 @@ import type { QuizView } from "@/components/progress/quiz";
 import { ReadTracker } from "@/components/progress/reading";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import type { Source } from "@/lib/content/schema";
-import { markSeen, recordQuizAnswer } from "@/lib/progress/store";
+import { useProgress } from "@/lib/progress/hooks";
+import { readerMode } from "@/lib/progress/rules";
+import { markSeen, recordQuizAnswer, takeCard } from "@/lib/progress/store";
 import { FOCUS_PRIMARY, FOCUS_QUIET } from "@/lib/ui";
 import { useChoiceKeys } from "@/lib/choice-keys";
 import { FocusCard } from "./focus-card";
@@ -33,6 +35,9 @@ const LETTERS = "ABCDE";
  * a miss offers to go back to the page that explains it, then to try again,
  * and never shows the answer. Each right answer unfurls leaves on a myrtle
  * sprig; when all are right the card is collected and the sprig flowers.
+ * An Explorer may take the card instead, after the last page or at any
+ * question (Rob, 2026-12-12): an Explorer card, its diamond open until the
+ * questions are answered.
  */
 export function IdeaCardFlow({
   idea,
@@ -90,6 +95,9 @@ export function IdeaCardFlow({
   );
   // Sent back to a page from a question: the question to come back to.
   const [returnTo, setReturnTo] = useState<number | null>(null);
+  // Taken here as an Explorer card, without the questions.
+  const [taken, setTaken] = useState(false);
+  const progress = useProgress();
   const scroller = useRef<HTMLDivElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const first = useRef(true);
@@ -153,6 +161,35 @@ export function IdeaCardFlow({
       all.map((a, i) => (i === q ? { ...a, picked: null } : a)),
     );
 
+  // An Explorer can take the card without the questions, unless it is
+  // already theirs (taken before, or every question answered right).
+  const had = (() => {
+    if (!progress || !face || !quiz) return true;
+    if (progress.takes.some((t) => t.idea === idea)) return true;
+    const right = new Map<string, boolean>();
+    for (const a of progress.answers)
+      if (a.quiz === quiz.id) right.set(a.q, a.correct);
+    return questions.every((q) => right.get(q.id));
+  })();
+  const canTake =
+    !taken &&
+    !had &&
+    Q > 0 &&
+    !!progress &&
+    readerMode(progress) === "explorer";
+  const take = () => {
+    takeCard(idea);
+    // this page celebrates it, as with the last right answer
+    markSeen([`card:${idea}`]);
+    setTaken(true);
+    go(DONE);
+  };
+  const takeButton = (
+    <button type="button" onClick={take} className={FOCUS_QUIET}>
+      Take the card
+    </button>
+  );
+
   const review = (q: number, page: number) => {
     setReturnTo(P + 1 + q);
     retry(q);
@@ -205,6 +242,13 @@ export function IdeaCardFlow({
           : Q > 0
             ? primary("Check your understanding", () => go(P + 1))
             : primary("Finish", () => go(DONE));
+    if (step === P && canTake && face)
+      forward = (
+        <div className="ml-auto flex min-w-0 items-center gap-1">
+          {takeButton}
+          {forward}
+        </div>
+      );
   } else if (!done) {
     back = quiet(qi === 0 ? "Back to the pages" : "Previous question", () =>
       go(step - 1),
@@ -213,6 +257,14 @@ export function IdeaCardFlow({
       forward = primary(
         qi < Q - 1 ? "Next question" : face ? "Collect your card" : "Finish",
         () => go(step + 1),
+      );
+    // the card is still to be won here: an Explorer may simply take it
+    if (canTake && face && solved < Q)
+      forward = (
+        <div className="ml-auto flex min-w-0 items-center gap-1">
+          {takeButton}
+          {forward}
+        </div>
       );
   } else {
     const to = next ?? finish;
@@ -264,7 +316,13 @@ export function IdeaCardFlow({
     );
   else
     content = (
-      <DonePage face={face} solved={solved} total={Q} readMore={readMore} />
+      <DonePage
+        face={face}
+        solved={solved}
+        total={Q}
+        taken={taken && solved < Q}
+        readMore={readMore}
+      />
     );
 
   const segments = DONE;
@@ -451,11 +509,14 @@ function DonePage({
   face,
   solved,
   total,
+  taken,
   readMore,
 }: {
   face?: CardFaceDisplay;
   solved: number;
   total: number;
+  /** Taken as an Explorer card, without every question. */
+  taken?: boolean;
   readMore: string;
 }) {
   // The flower opens a moment after the page arrives.
@@ -472,19 +533,22 @@ function DonePage({
         size={112}
       />
       <p className="mt-3 type-kicker text-ink">
-        {face ? "Card collected" : "Idea finished"}
+        {taken ? "Explorer card" : face ? "Card collected" : "Idea finished"}
       </p>
       <p className="mt-1 font-reading text-[1.375rem] leading-snug text-ink">
-        {face
-          ? total === 1
-            ? "You got the question right."
-            : `All ${total} questions right.`
-          : "You've read every page."}
+        {taken
+          ? "The card is yours. Answer its questions anytime to turn its diamond gold."
+          : face
+            ? total === 1
+              ? "You got the question right."
+              : `All ${total} questions right.`
+            : "You've read every page."}
       </p>
       {face && (
         <CollectibleCard
           face={face}
           collected
+          explorer={taken}
           heading="h3"
           width={300}
           className="mt-5 text-left"

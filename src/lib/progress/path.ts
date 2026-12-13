@@ -7,8 +7,9 @@
  * The rules (recorded in docs/DECISIONS.md):
  *  - A session is complete when every idea in it has a read record and every
  *    idea's card is collected (collectedCards: every question of the idea's
- *    quiz has a right latest answer, never taken away once held). An idea
- *    without a card only needs reading.
+ *    quiz has a right latest answer, never taken away once held; or, while
+ *    the reader explores, taken as an Explorer card). An idea without a card
+ *    only needs reading.
  *  - The current session is the first one not complete. When every session
  *    is complete the path is finished and there is no current session.
  *  - The percentage counts steps: one per idea read and one per card
@@ -21,7 +22,7 @@
 import type { Status } from "@/lib/content/schema";
 import { collectedCards } from "./milestones";
 import { sessionSide, type ProgressState } from "./model";
-import { latestAnswers, questionKey, type Catalog } from "./rules";
+import { latestAnswers, questionKey, readerMode, type Catalog } from "./rules";
 
 /** What the path rules need about one session: ids, plus what the UI shows. */
 export type PathSessionInfo = {
@@ -115,8 +116,13 @@ export function pathProgress(
   // Only what was done inside the sessions: the books keep their own.
   state = sessionSide(state);
   const read = new Set(state.reads.map((r) => r.idea));
+  // An Explorer card counts on the way only while the reader explores:
+  // a Scholar's path asks for the questions.
+  const scholar = readerMode(state) === "scholar";
   const collected = new Set(
-    collectedCards(state, asCatalog(path)).map((c) => c.idea),
+    collectedCards(state, asCatalog(path))
+      .filter((c) => !(scholar && c.explorer))
+      .map((c) => c.idea),
   );
   const latest = latestAnswers(state.answers);
   let steps = 0;
