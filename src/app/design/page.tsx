@@ -842,7 +842,7 @@ export default function DesignPage() {
             <h3 className="mb-3 font-ui text-sm font-semibold">
               Opening screen
             </h3>
-            <Hero as="h2" />
+            <Hero as="h2" contained />
 
             <h3 className="mt-12 mb-3 font-ui text-sm font-semibold">
               Era header (band crop around each scene&rsquo;s focus)

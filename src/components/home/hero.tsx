@@ -3,6 +3,7 @@ import { Sprig } from "@/components/myrtle/ornament";
 import { ButtonLink } from "@/components/myrtle/button";
 import { bookArt } from "@/lib/book-art";
 import { HeroPaintings, type HeroPainting } from "./hero-paintings";
+import { cn } from "@/lib/cn";
 
 /**
  * The home hero: the tagline, one lead line and the two choices over the
@@ -11,15 +12,34 @@ import { HeroPaintings, type HeroPainting } from "./hero-paintings";
  * version of the homepage"; the painted AI scenes it once showed beside the
  * words were retired the same day.
  */
-export function Hero({ as: Heading = "h1" }: { as?: "h1" | "h2" }) {
+export function Hero({
+  as: Heading = "h1",
+  contained = false,
+}: {
+  as?: "h1" | "h2";
+  /** Keep the paintings inside the column (the /design specimen) rather than the screen's width. */
+  contained?: boolean;
+}) {
   return (
-    <section className="hero-painted relative isolate grid grid-cols-1 items-center gap-x-(--space-6) gap-y-(--space-6) lg:grid-cols-12">
+    <section
+      className={cn(
+        "hero-painted relative isolate grid grid-cols-1 items-center gap-x-(--space-6) gap-y-(--space-6) lg:grid-cols-12",
+        contained && "overflow-hidden rounded-md px-(--space-6) py-(--space-7)",
+      )}
+    >
       {/* the books' paintings behind it all, the whole width of the screen,
           from under the header to the cards */}
-      <div className="absolute -top-(--space-6) -bottom-(--space-6) left-1/2 -z-10 w-screen -translate-x-1/2 lg:-top-(--space-7)">
+      <div
+        className={
+          contained
+            ? "absolute inset-0 -z-10"
+            : "absolute -top-(--space-6) -bottom-(--space-6) left-1/2 -z-10 w-screen -translate-x-1/2 lg:-top-(--space-7)"
+        }
+      >
         <HeroPaintings paintings={PAINTINGS} className="h-full" />
         {/* the band's foot: a rule with the sprig on it, as between sections */}
         <div
+          hidden={contained}
           aria-hidden
           className="absolute inset-x-0 bottom-0 flex translate-y-1/2 items-center"
         >
