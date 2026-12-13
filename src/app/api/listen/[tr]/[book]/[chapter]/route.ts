@@ -7,6 +7,7 @@ import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { bibleHref, bookFromSlug, neighbours } from "@/lib/bible/bible-href";
 import { chapterAudio } from "@/lib/content/chapter-audio";
 import { chapterBeds } from "@/lib/content/sound-beds";
+import { hardNote } from "@/lib/content/site-content";
 import type { MiniChapter } from "@/lib/mini-reader";
 
 export function generateStaticParams() {
@@ -33,6 +34,7 @@ export async function GET(
   if (!version || !book || !audio)
     return new Response("Not found", { status: 404 });
   const after = neighbours(book.osis, chapter).next;
+  const hard = hardNote(book.osis, chapter);
   const body: MiniChapter = {
     version,
     book: book.osis.toLowerCase(),
@@ -45,6 +47,7 @@ export async function GET(
       href: bibleHref(after.osis, after.chapter),
       label: `${BOOK_BY_OSIS.get(after.osis)!.name} ${after.chapter}`,
     },
+    ...(hard && { hard }),
   };
   return Response.json(body);
 }

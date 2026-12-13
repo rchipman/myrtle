@@ -925,6 +925,40 @@ export const WorldEventList = z.object({
 });
 
 /**
+ * Hard chapters (content/hard-chapters.json; MVP goal 13, Rob 2026-12-09):
+ * a one-line note above a chapter that tells of war, abuse or grief, saying
+ * what happens and why the Bible tells it, and the short page they link to
+ * (/about/hard-stories). Readers turn the notes off in Reading settings.
+ */
+export const HardChapter = z.object({
+  /** One whole chapter: "Judg 19". */
+  ref: Ref,
+  /** One or two plain sentences; names the hard thing once, no detail. */
+  note: z.string().min(40).max(320),
+  status: Status,
+});
+export type HardChapter = z.infer<typeof HardChapter>;
+export const HardStoriesPage = z.object({
+  status: Status,
+  title: z.string().min(5),
+  intro: z.string().min(40),
+  sections: z
+    .array(
+      z.object({
+        heading: z.string().min(3),
+        paragraphs: z.array(z.string().min(20)).min(1),
+      }),
+    )
+    .min(1),
+});
+export type HardStoriesPage = z.infer<typeof HardStoriesPage>;
+export const HardChapterList = z.object({
+  $comment: z.string().optional(),
+  page: HardStoriesPage,
+  chapters: z.array(HardChapter).min(1),
+});
+
+/**
  * A key event in one book, pinned on the Atlas's "Follow a book" view
  * (content/books/<id>/map.json): a battle, a crossing, a covenant, a death.
  * What happens is the text's own account, so it cites the verses, not a
@@ -1702,3 +1736,86 @@ export const IdeaArtManifest = z.object({
   ),
 });
 export type IdeaArtManifest = z.infer<typeof IdeaArtManifest>;
+
+// ---------- Four Gospels, one life ----------
+
+/** The four Gospels, in Bible order, by book id. */
+export const GOSPELS = ["matthew", "mark", "luke", "john"] as const;
+export type GospelId = (typeof GOSPELS)[number];
+
+/**
+ * One Gospel's telling of a moment: its own words, verbatim (a Quote, checked
+ * like any other), and a short plain note on what it says. A Gospel that
+ * doesn't tell the moment has no quote, only the note saying so.
+ */
+export const GospelAccount = z.object({
+  quote: Quote.optional(),
+  note: z.string().min(5).max(260),
+});
+export type GospelAccount = z.infer<typeof GospelAccount>;
+
+/**
+ * One way scholars explain a difference, at its strongest (docs/plans/
+ * debates.md: "each side gets about the same space and its strongest case";
+ * no winner named). `who` names who holds it: traditions and scholars, not a
+ * head count.
+ */
+export const GospelView = z.object({
+  label: z.string().min(3).max(80),
+  who: z.string().min(5).max(200),
+  text: z.string().min(20).max(700),
+  sources: z.array(Id).min(1),
+});
+export type GospelView = z.infer<typeof GospelView>;
+
+/** What kind of difference: when it happened, how it is worded, who was there. */
+export const GospelDifferenceKind = z.enum(["order", "wording", "who"]);
+
+/** One place the Gospels differ, set side by side, with the ways it is explained. */
+export const GospelDifference = z.object({
+  /** Its anchor on the page. */
+  id: Id,
+  kind: GospelDifferenceKind,
+  title: z.string().min(3).max(80),
+  /** The question, asked plainly. */
+  question: z.string().min(10).max(160),
+  /** In short: what differs, a paragraph or two. */
+  short: z.array(z.string().min(20)).min(1).max(3),
+  accounts: z.object({
+    matthew: GospelAccount,
+    mark: GospelAccount,
+    luke: GospelAccount,
+    john: GospelAccount,
+  }),
+  views: z.array(GospelView).min(2).max(4),
+  /** What is and isn't at stake, in a sentence or two. */
+  stake: z.string().min(20).optional(),
+  claims: z.array(Claim).default([]),
+});
+export type GospelDifference = z.infer<typeof GospelDifference>;
+
+/**
+ * "Four Gospels, one life" (content/four-gospels.json; MVP goal 14, Rob,
+ * 2026-12-10): the four accounts side by side where they differ, with what
+ * scholars say about why, each view at its strongest, and the reader left to
+ * decide. Shaped like a debate page (docs/plans/debates.md).
+ */
+export const FourGospels = z.object({
+  $comment: z.string().optional(),
+  title: z.string().min(5).max(80),
+  dek: z.string().min(20).max(260),
+  short: z.array(z.string().min(20)).min(1).max(3),
+  /** Why four tellings differ at all: the general reasons, before the cases. */
+  why: z.object({
+    title: z.string().min(3).max(80),
+    body: z.array(z.string().min(20)).min(1).max(4),
+    quotes: z.array(Quote).default([]),
+    views: z.array(GospelView).min(2).max(4),
+    claims: z.array(Claim).default([]),
+  }),
+  differences: z.array(GospelDifference).min(1),
+  /** The closing question for the reader; no answer is "right". */
+  decide: z.string().min(20),
+  status: Status,
+});
+export type FourGospels = z.infer<typeof FourGospels>;

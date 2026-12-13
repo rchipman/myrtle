@@ -38,7 +38,7 @@ import {
   type ReactNode,
 } from "react";
 import { createPortal } from "react-dom";
-import { useAiArt } from "@/lib/prefs";
+import { hardNotesOn, useAiArt } from "@/lib/prefs";
 import { useSceneLook } from "@/lib/scene-look";
 import { Portrait } from "@/components/myrtle/portrait";
 import { SheetClose } from "@/components/myrtle/then-now-chip";
@@ -51,6 +51,7 @@ import { readTranslation, subscribeTranslation } from "@/lib/translation";
 import { sendNowVerse } from "@/lib/now-verse";
 import { claimFromMini, handToMini, stopMini } from "@/lib/mini-reader";
 import { PLAY_FROM } from "./verse-menu";
+import { HARD_STORIES_HREF } from "./hard-note";
 import { useSoundBed, type Bed, type BedKind } from "./sound-bed";
 import { SoundMix, readMix, saveMix, type Mix } from "./sound-mix";
 import { READ_SCENE, type ReadScene } from "./reading-scene";
@@ -175,7 +176,11 @@ export function ReadAlong({
   bedCredits = [],
   bedStatus = "draft",
   scenes = false,
+  hard,
 }: {
+  /** A hard chapter's note (content/hard-chapters.json): autoplay waits on
+   * it before reading this chapter, while the reader's notes are on. */
+  hard?: string;
   /** The voices that can read this chapter, for the picker under the
    * player (read-along-voices.tsx). One or none: no picker. */
   voices?: VoiceChoice[];
@@ -261,6 +266,9 @@ export function ReadAlong({
    * (Rob, 2026-12-07: "they animate closed into a circle and then count
    * down ... then they regrow"). */
   const [left, setLeft] = useState<number | null>(null);
+  /** Autoplay arrived at a hard chapter: the reading waits on its note
+   * (MVP goal 13), the music and the sound of the scene play on. */
+  const [holding, setHolding] = useState(false);
   /** Started by the chapter before: the bar grows out of its ring. */
   const [grow, setGrow] = useState(false);
   const [playing, setPlaying] = useState(false);
@@ -356,11 +364,16 @@ export function ReadAlong({
       return () => clearTimeout(id);
     }
     sessionStorage.removeItem(AUTOSTART_KEY);
+    // a hard chapter: its note first, and the reader decides (MVP goal 13)
+    if (hard && hardNotesOn()) {
+      setHolding(true);
+      return;
+    }
     setGrow(true);
     setOpen(true);
     // a browser that won't play unasked leaves the button to press
     void player.current?.play().catch(() => setOpen(false));
-  }, [version]);
+  }, [version, hard]);
   /** Three layers, each with its own level, kept per device (Rob,
    * 2026-12-08: "three layers, music, effects, narration - with volume
    * controls or toggling off"): the music and the sound of the scene on
@@ -381,8 +394,9 @@ export function ReadAlong({
   }, [mix.voice, version]);
   const musicBeds = beds.filter((b) => b.clip.kind === "music");
   const soundBeds = beds.filter((b) => b.clip.kind === "sound");
-  // through the countdown the bed plays on, into the next chapter
-  const counting = left !== null;
+  // through the countdown the bed plays on, into the next chapter, and
+  // while a hard chapter's note waits on the reader
+  const counting = left !== null || holding;
   const music = useSoundBed({
     kind: "music",
     beds: musicBeds,
@@ -835,6 +849,7 @@ export function ReadAlong({
   }
 
   function start() {
+    setHolding(false);
     music.prime();
     sound.prime();
     setOpen(true);
@@ -906,6 +921,7 @@ export function ReadAlong({
   }
   function goNext() {
     if (!next) return;
+    setHolding(false);
     // the page to start on, so an ask no player takes up goes stale
     sessionStorage.setItem(AUTOSTART_KEY, next.href);
     music.handOff();
@@ -986,6 +1002,17 @@ export function ReadAlong({
           <Mic aria-hidden className="mt-0.5 size-4 shrink-0 text-ink-muted" />
           <span>{audio.note}</span>
         </p>
+      )}
+      {holding && hard && (
+        <HardHold
+          note={hard}
+          next={next?.label}
+          onRead={() => {
+            setGrow(true);
+            start();
+          }}
+          onSkip={goNext}
+        />
       )}
       {!open && (
         <button
@@ -1544,5 +1571,68 @@ function IconButton({
     >
       {children}
     </button>
+  );
+}
+
+/**
+ * Autoplay has reached a hard chapter (MVP goal 13, Rob 2026-12-09): the
+ * reading waits, the music and the sound of the scene play on, and the
+ * chapter's note shows with the choice to hear it or go on to the next.
+ * Only while the reader's "Notes on hard chapters" are on.
+ */
+function HardHold({
+  note,
+  next,
+  onRead,
+  onSkip,
+}: {
+  note: string;
+  next?: string;
+  onRead: () => void;
+  onSkip: () => void;
+}) {
+  const first = useRef<HTMLButtonElement>(null);
+  useEffect(() => first.current?.focus({ preventScroll: true }), []);
+  return (
+    <div
+      role="dialog"
+      aria-labelledby="hard-hold-title"
+      aria-describedby="hard-hold-note"
+      className="fixed inset-x-3 bottom-16 z-50 mx-auto max-w-md rounded-2xl border border-rule bg-surface-raised/95 p-4 font-ui shadow-raised backdrop-blur-sm transition-[opacity,translate] duration-300 motion-reduce:transition-none sm:bottom-20 starting:translate-y-2 starting:opacity-0"
+    >
+      <p id="hard-hold-title" className="type-ui-label text-ink">
+        Before this chapter
+      </p>
+      <p id="hard-hold-note" className="mt-1.5 type-ui-caption text-ink">
+        {note}{" "}
+        <a
+          href={HARD_STORIES_HREF}
+          className="whitespace-nowrap text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+        >
+          Why the Bible tells hard stories
+        </a>
+      </p>
+      <div className="mt-3 flex flex-wrap gap-2">
+        <button
+          ref={first}
+          type="button"
+          onClick={onRead}
+          className="inline-flex items-center gap-1.5 rounded-full bg-ink px-4 py-1.5 type-ui-label text-on-ink hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        >
+          <Play aria-hidden className="size-3.5 fill-current" />I understand
+        </button>
+        {next && (
+          <button
+            type="button"
+            onClick={onSkip}
+            title={`Go on to ${next}`}
+            className="inline-flex items-center gap-1.5 rounded-full border border-rule px-4 py-1.5 type-ui-label text-ink hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            Skip to the next chapter
+            <ChevronRight aria-hidden className="size-3.5" />
+          </button>
+        )}
+      </div>
+    </div>
   );
 }

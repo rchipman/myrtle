@@ -1,0 +1,41 @@
+{
+  "id": "one-angel-or-two-at-the-tomb",
+  "title": "The Gospels count the angels at the empty tomb differently",
+  "claim": {
+    "text": "On Easter morning, Mark tells of one young man in white inside the tomb and Matthew of one angel on the stone. Luke has two men in shining clothes, and John has two angels. Augustine thought the women saw different angels at different moments. Many modern scholars see the story retold as it passed from Mark to the later Gospels.",
+    "certainty": "debated",
+    "refs": ["Mark 16:5", "Matt 28:2", "Luke 24:4", "John 20:12"],
+    "sources": [
+      "augustine-harmony-of-the-gospels-3-24",
+      "wikipedia-empty-tomb"
+    ],
+    "positions": [
+      {
+        "label": "Different moments",
+        "text": "The women saw one angel outside and two inside, at different moments.",
+        "sources": ["augustine-harmony-of-the-gospels-3-24"]
+      },
+      {
+        "label": "A story retold",
+        "text": "Matthew, Luke and John each retold Mark's account in their own way.",
+        "sources": ["wikipedia-empty-tomb"]
+      }
+    ]
+  },
+  "tags": {
+    "passages": ["Mark 16:5", "Matt 28:2", "Luke 24:4", "John 20:12"],
+    "people": ["jesus", "mary-magdalene"],
+    "themes": ["resurrection"]
+  },
+  "from": "/four-gospels#easter-morning",
+  "status": "draft",
+  "image": {
+    "src": "/art/ideas/mark/bouguereau-tomb.webp",
+    "alt": "Three women draw back in awe from an angel in white seated at the open tomb.",
+    "title": "William-Adolphe Bouguereau, The Holy Women at the Tomb, 1890. Royal Museum of Fine Arts, Antwerp",
+    "credit": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_Le_saintes_femmes_au_tombeau_(1890)_img_2.jpg",
+    "focus": [0.5, 0.35],
+    "status": "draft"
+  }
+}

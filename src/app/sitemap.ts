@@ -2,6 +2,10 @@ import type { MetadataRoute } from "next";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS } from "@/lib/bible/books";
 import { eraDoorIds } from "@/lib/content/era-door";
+import {
+  FOUR_GOSPELS_HREF,
+  visibleFourGospels,
+} from "@/lib/content/four-gospels";
 import { isVisible } from "@/lib/content/load";
 import { visiblePaths } from "@/lib/content/paths";
 import {
@@ -34,6 +38,7 @@ const STATIC = [
   "/beyond",
   "/roadmap",
   "/about/how-we-built-this",
+  "/about/hard-stories",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -45,6 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const i of visibleIdeas(b.id)) paths.push(`/read/${b.id}/${i.id}`);
   }
   for (const e of eraDoorIds()) paths.push(`/eras/${e}`);
+  if (visibleFourGospels()) paths.push(FOUR_GOSPELS_HREF);
   for (const d of visibleDives()) paths.push(`/deep-dives/${d.id}`);
   for (const t of visibleReference()) paths.push(`/reference/${t.id}`);
   for (const e of getContent().entities.filter(isVisible))

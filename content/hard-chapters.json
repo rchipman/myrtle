@@ -1,0 +1,304 @@
+{
+  "$comment": "Hard chapters (MVP goal 13; Rob, 2026-12-09): a one-line note above the chapter text saying what happens and why the Bible tells it, linked to the page below (/about/hard-stories). Name it once in plain words, no graphic detail; for sexual violence say 'forced himself on' or 'violated'. No warning labels and no advice to skip. Readers turn the notes off in Reading settings. Checked by npm run validate (scripts/validate/validate.ts).",
+  "page": {
+    "status": "draft",
+    "title": "Why the Bible tells hard stories",
+    "intro": "The Bible does not hide the worst things people do. Some chapters tell of war, murder, abuse and grief in plain words. In Myrtle, about fifty of these chapters carry a short note at the top. Here is why the notes are there, and why the stories are.",
+    "sections": [
+      {
+        "heading": "It tells the truth about people",
+        "paragraphs": [
+          "The Bible's heroes are not cleaned up. Abraham lies to save himself, David takes another man's wife and has him killed, and the tribes of Israel turn on each other. A book of only good stories would be easier to read, but harder to trust. Jews and Christians have long read these chapters as honest about what people can do, God's own people included."
+        ]
+      },
+      {
+        "heading": "Telling is not the same as approving",
+        "paragraphs": [
+          "Many hard stories are told so that readers will see them as wrong. Judges ends with some of the worst crimes in the Bible, and it says why they happened: there was no king in Israel, and everyone did what was right in his own eyes. Sometimes the Bible gives its verdict out loud, as when the prophet Nathan confronts David. Sometimes it tells the story and leaves the reader to judge."
+        ]
+      },
+      {
+        "heading": "Some are hard for other reasons",
+        "paragraphs": [
+          "Other chapters are hard because God commands or brings the harm: the flood, the last plague on Egypt, the wars of Joshua. Readers have wrestled with these for centuries. Some read them as judgment on great evil, some as the way ancient war stories were told, and some as one part of a longer story that ends in mercy. Scholars also debate how much of the conquest happened as written. We set out the views and let you decide."
+        ]
+      },
+      {
+        "heading": "Grief has a place",
+        "paragraphs": [
+          "Lamentations and some of the psalms are prayers from people who had lost everything. They say terrible things, even angry things, to God. The Bible keeps them, and so tells its readers that grief and anger can be brought to God and do not have to be hidden."
+        ]
+      },
+      {
+        "heading": "How the notes work",
+        "paragraphs": [
+          "Each note says in a line what happens in the chapter and why the Bible tells it. It names hard things once, in plain words, with no graphic detail. The notes are on unless you turn them off in Reading settings.",
+          "When the Bible is read aloud and autoplay reaches a chapter with a note, the reading waits while the music plays on, and the note comes up first. You choose whether to hear the chapter or go on to the next one.",
+          "The notes are drafts, like the rest of Myrtle. If one is wrong or unfair, or a chapter needs one that does not have it, please tell us."
+        ]
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "ref": "Gen 7",
+      "note": "God sends a flood, and every person and animal outside the ark dies. The Bible tells it as judgment on a world filled with violence, and it goes on to God's promise never to flood the earth again.",
+      "status": "draft"
+    },
+    {
+      "ref": "Gen 19",
+      "note": "The men of Sodom try to violate Lot's guests, and Lot offers them his daughters instead; later his daughters get him drunk and sleep with him. The Bible tells it to show how far the city, and Lot's own house, had fallen.",
+      "status": "draft"
+    },
+    {
+      "ref": "Gen 22",
+      "note": "God tells Abraham to offer his son Isaac as a sacrifice, then stops him at the last moment. Jews and Christians have wrestled with this test for centuries; many read it as God turning away from the child sacrifice other peoples practiced.",
+      "status": "draft"
+    },
+    {
+      "ref": "Gen 34",
+      "note": "Shechem forces himself on Dinah, and her brothers Simeon and Levi answer by killing every man in his city. The Bible tells it plainly, and Jacob later curses their anger as cruel.",
+      "status": "draft"
+    },
+    {
+      "ref": "Exod 1",
+      "note": "Pharaoh makes the Israelites slaves and orders every Hebrew baby boy thrown into the Nile. The Bible tells it to show the cruelty God will rescue his people from, and it names the two midwives who refused to obey.",
+      "status": "draft"
+    },
+    {
+      "ref": "Exod 12",
+      "note": "In the last plague, the firstborn son in every Egyptian home dies in one night. The Bible tells it as God's judgment on a Pharaoh who had killed Israel's sons, and the rescue that follows is still kept at Passover.",
+      "status": "draft"
+    },
+    {
+      "ref": "Exod 32",
+      "note": "After the people worship a golden calf, Moses calls the Levites to arms, and about three thousand people are killed. The Bible tells it to show how gravely the new covenant with God had been broken.",
+      "status": "draft"
+    },
+    {
+      "ref": "Num 16",
+      "note": "Korah and his followers rise against Moses; the ground swallows them and their households, fire kills 250 men, and a plague follows. The Bible tells it as a warning against seizing a place God has not given.",
+      "status": "draft"
+    },
+    {
+      "ref": "Num 25",
+      "note": "Israelite men join the worship of Baal at Peor, a plague kills thousands, and Phinehas kills an Israelite man and a Midianite woman with a spear. The Bible tells it to show the danger of turning to other gods.",
+      "status": "draft"
+    },
+    {
+      "ref": "Num 31",
+      "note": "Israel goes to war on Midian, and at Moses' order they kill the boys and the women and keep the young girls as captives. The Bible ties it to Peor; many readers, Jewish and Christian, find it among the hardest chapters in the Bible.",
+      "status": "draft"
+    },
+    {
+      "ref": "Deut 20",
+      "note": "Among Moses' laws of war is the order to leave no one alive in the cities of Canaan. The Bible gives it as a guard against their gods; scholars debate whether it was ever carried out as written, and readers still wrestle with it.",
+      "status": "draft"
+    },
+    {
+      "ref": "Deut 22",
+      "note": "Some of these laws are hard to read: a bride found not to be a virgin is to be stoned, and a man who violates a young woman must pay her father and marry her. Scholars debate how far such laws protected women in a world that gave them little power.",
+      "status": "draft"
+    },
+    {
+      "ref": "Josh 6",
+      "note": "Israel takes Jericho and kills everyone in the city, young and old, but Rahab and her family. The Bible tells it as God giving Israel the land. Scholars debate what really happened at Jericho, and how literally such war stories were meant.",
+      "status": "draft"
+    },
+    {
+      "ref": "Josh 7",
+      "note": "Achan keeps plunder from Jericho, and he and his family are stoned to death. The Bible tells it as a warning that one person's sin can bring harm on a whole people.",
+      "status": "draft"
+    },
+    {
+      "ref": "Josh 10",
+      "note": "Joshua's army defeats five kings, puts them to death, and destroys city after city, leaving no one alive. The Bible tells it as God fighting for Israel; scholars debate how literally these sweeping war reports were meant.",
+      "status": "draft"
+    },
+    {
+      "ref": "Judg 4",
+      "note": "Jael kills Sisera, the enemy general, with a tent peg while he sleeps in her tent. The Bible tells it as God freeing Israel through a woman's courage, and the song in the next chapter praises her.",
+      "status": "draft"
+    },
+    {
+      "ref": "Judg 9",
+      "note": "Abimelech murders seventy of his brothers to make himself king, and later burns about a thousand people in a tower. The Bible tells it to show where grabbing power leads, and he dies at a woman's hand.",
+      "status": "draft"
+    },
+    {
+      "ref": "Judg 11",
+      "note": "Jephthah makes a rash vow, and keeps it at the cost of his only daughter. The Bible does not praise him; readers have long debated whether he killed her or gave her to a life without marriage.",
+      "status": "draft"
+    },
+    {
+      "ref": "Judg 19",
+      "note": "A Levite hands his concubine to a mob in Gibeah; they violate her through the night, and she dies. The Bible tells it to show how low Israel had sunk in the days when there was no king.",
+      "status": "draft"
+    },
+    {
+      "ref": "Judg 20",
+      "note": "The tribes go to war on Benjamin over the crime at Gibeah, and tens of thousands die on both sides. The Bible tells it as a people turning on itself in the days before Israel had a king.",
+      "status": "draft"
+    },
+    {
+      "ref": "Judg 21",
+      "note": "To find wives for Benjamin's men, Israel kills the people of Jabesh-gilead but for four hundred young women, and lets the men seize more at Shiloh. The book ends here, with everyone doing as they saw fit: a warning, not an example.",
+      "status": "draft"
+    },
+    {
+      "ref": "1Sam 15",
+      "note": "God, through Samuel, tells Saul to destroy the Amalekites, people and animals alike; Saul spares their king, and Samuel puts him to death. The Bible ties the order to Amalek's attack on Israel in the desert, and readers still wrestle with it.",
+      "status": "draft"
+    },
+    {
+      "ref": "1Sam 22",
+      "note": "At Saul's command, Doeg kills eighty-five priests at Nob, and then the town's men, women and children. The Bible tells it to show how far Saul had fallen as he hunted David.",
+      "status": "draft"
+    },
+    {
+      "ref": "1Sam 31",
+      "note": "Saul, badly wounded in battle, takes his own life, and the Philistines hang his body on a city wall. The Bible tells it plainly as the end of Israel's first king, and honors the men who brought his body home.",
+      "status": "draft"
+    },
+    {
+      "ref": "2Sam 11",
+      "note": "King David takes Bathsheba, a soldier's wife, and sleeps with her; when she is pregnant, he has her husband killed in battle. Scholars debate how much say she had before a king; the Bible says what David did was evil in the Lord's sight.",
+      "status": "draft"
+    },
+    {
+      "ref": "2Sam 12",
+      "note": "The prophet Nathan confronts David, and the baby born to Bathsheba falls ill and dies. The Bible tells it as the cost of David's sin, and shows both his grief and his turning back to God.",
+      "status": "draft"
+    },
+    {
+      "ref": "2Sam 13",
+      "note": "David's son Amnon forces himself on his half-sister Tamar, then throws her out. The Bible tells it plainly and gives her grief a voice, and David's failure to act leads to a killing and a revolt.",
+      "status": "draft"
+    },
+    {
+      "ref": "2Sam 21",
+      "note": "To end a famine, David hands seven of Saul's sons and grandsons to the Gibeonites, who put them to death. The Bible ties it to Saul's broken treaty, and honors Rizpah, the mother who guarded their bodies until the rain came.",
+      "status": "draft"
+    },
+    {
+      "ref": "1Kgs 18",
+      "note": "After fire falls on Elijah's altar, he has the prophets of Baal seized and killed. The Bible tells it as Israel's choice between the Lord and Baal; many readers today find the killing hard.",
+      "status": "draft"
+    },
+    {
+      "ref": "1Kgs 21",
+      "note": "Queen Jezebel has Naboth falsely accused and stoned to death so King Ahab can take his vineyard. The Bible tells it as power used against the weak, and God sends Elijah to condemn it.",
+      "status": "draft"
+    },
+    {
+      "ref": "2Kgs 2",
+      "note": "Boys mock the prophet Elisha, he curses them, and two bears attack forty-two of them. Readers have long found this one hard; some note the Hebrew can mean youths, and the Bible tells it to show the weight of a prophet's word.",
+      "status": "draft"
+    },
+    {
+      "ref": "2Kgs 3",
+      "note": "With his city under siege, the king of Moab offers his eldest son as a sacrifice on the wall, and Israel's army goes home. The Bible tells it briefly, and readers still debate what the great fury against Israel was.",
+      "status": "draft"
+    },
+    {
+      "ref": "2Kgs 6",
+      "note": "In a siege of Samaria the hunger is so great that a mother tells the king she and another woman ate her son. The Bible tells it to show the horror of war and a king with no answer.",
+      "status": "draft"
+    },
+    {
+      "ref": "2Kgs 9",
+      "note": "Jehu kills two kings, and has Queen Jezebel thrown from a window to her death. The Bible tells it as the judgment Elijah had spoken against Ahab's house.",
+      "status": "draft"
+    },
+    {
+      "ref": "2Kgs 10",
+      "note": "Jehu has Ahab's seventy sons killed, then kills the worshippers of Baal in their temple. The Bible tells it as Elijah's word coming true, though the prophet Hosea later condemns the bloodshed at Jezreel.",
+      "status": "draft"
+    },
+    {
+      "ref": "2Kgs 19",
+      "note": "The Assyrian army surrounds Jerusalem, and in one night the angel of the Lord strikes down 185,000 of its soldiers. The Bible tells it as God answering King Hezekiah's prayer and defending his city.",
+      "status": "draft"
+    },
+    {
+      "ref": "2Kgs 25",
+      "note": "Babylon breaks into Jerusalem after a long siege and famine, kills King Zedekiah's sons in front of him, blinds him, and burns the temple. The Bible tells it as the end the prophets had warned of, and closes with a small sign of hope.",
+      "status": "draft"
+    },
+    {
+      "ref": "Esth 9",
+      "note": "Allowed by the king to defend themselves, the Jews kill those who attacked them, 75,000 across the empire, and Haman's ten sons are hanged. The Bible tells it as a people saved from a plot to wipe them out, and Purim remembers the rescue.",
+      "status": "draft"
+    },
+    {
+      "ref": "Job 1",
+      "note": "With God's permission, Satan takes everything Job has, and a storm kills all ten of his children. The book does not hide the pain; through Job's own questions it asks why good people suffer.",
+      "status": "draft"
+    },
+    {
+      "ref": "Ps 137",
+      "note": "Exiles in Babylon mourn Jerusalem, and the psalm ends by wishing death on Babylon's children. The Bible keeps this raw cry of grief and anger; many readers take it as pain handed over to God, not a command.",
+      "status": "draft"
+    },
+    {
+      "ref": "Lam 2",
+      "note": "A poem of grief over Jerusalem's fall: children faint from hunger, mothers eat their children, and priests are killed in the temple. The Bible keeps it as a lament, giving words to grief that has no easy answer.",
+      "status": "draft"
+    },
+    {
+      "ref": "Lam 4",
+      "note": "The poet looks back on the siege of Jerusalem, when the hunger was so great that mothers ate their own children. The Bible keeps the memory as grief and as a confession that the city had turned from God.",
+      "status": "draft"
+    },
+    {
+      "ref": "Lam 5",
+      "note": "A closing prayer from a ruined land: women violated, leaders hanged, the young forced into hard labor. It ends with a plea and no answer, and the Bible leaves it that way.",
+      "status": "draft"
+    },
+    {
+      "ref": "Ezek 16",
+      "note": "God pictures Jerusalem as an unfaithful wife who will be stripped and punished before her lovers. Many readers today find this picture of a woman troubling, and scholars debate how to read it; the chapter ends with a promise to restore her.",
+      "status": "draft"
+    },
+    {
+      "ref": "Ezek 23",
+      "note": "Two sisters stand for Samaria and Jerusalem. They are pictured as women who take foreign lovers and are cruelly punished. The prophet uses shocking sexual pictures to condemn the cities' idols and foreign deals, and many readers today find them troubling.",
+      "status": "draft"
+    },
+    {
+      "ref": "Hos 2",
+      "note": "God, through Hosea, threatens to strip and shame his unfaithful wife, a picture of Israel turning to Baal. Some scholars read it as a troubling picture of an angry husband, others as a covenant charge in pictures; it ends in a promise of tender love.",
+      "status": "draft"
+    },
+    {
+      "ref": "Nah 3",
+      "note": "Nineveh, the capital of Assyria, is pictured as a woman stripped and shamed, and its fall is cheered. The Bible gives it as justice on an empire known for its cruelty; many readers today find the picture of a shamed woman hard.",
+      "status": "draft"
+    },
+    {
+      "ref": "Matt 2",
+      "note": "King Herod, afraid of a rival king, orders every boy two years old and under in Bethlehem killed. Matthew tells it to show Jesus born into danger, as Moses was; historians debate it, since no other source records it.",
+      "status": "draft"
+    },
+    {
+      "ref": "Mark 6",
+      "note": "Herod has John the Baptist beheaded in prison to keep a promise made at a feast. Mark tells it plainly, between the sending out of the twelve and their return, as a sign of what faithful people may face.",
+      "status": "draft"
+    },
+    {
+      "ref": "Acts 5",
+      "note": "Ananias and his wife Sapphira lie about a gift to the church, and each falls dead. Luke tells it as a warning that lying to God is serious; readers have long found the sudden deaths hard.",
+      "status": "draft"
+    },
+    {
+      "ref": "Acts 7",
+      "note": "Stephen, one of the first church leaders, is stoned to death by an angry crowd, with Saul, later Paul, looking on. Luke tells it as the death of the first Christian martyr, who dies praying for those who kill him.",
+      "status": "draft"
+    },
+    {
+      "ref": "Rev 17",
+      "note": "John sees a woman named Babylon, drunk on the blood of God's people, who is stripped and burned by the beast she rides. The picture stands for a cruel empire, many think Rome; many readers today find the image of a woman destroyed hard.",
+      "status": "draft"
+    }
+  ]
+}

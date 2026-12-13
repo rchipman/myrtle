@@ -90,6 +90,32 @@ function withClips(c: ReturnType<typeof loadContentOrThrow>) {
   };
 }
 
+/**
+ * The note above a hard chapter (content/hard-chapters.json), when it has a
+ * visible one: what happens and why the Bible tells it.
+ */
+export function hardNote(osis: string, chapter: number): string | undefined {
+  return visibleHardChapters().find(
+    (h) => h.book === osis && h.chapter === chapter,
+  )?.note;
+}
+
+/** Every visible hard-chapter note, in the file's (canonical) order. */
+export function visibleHardChapters() {
+  return (getContent().hardChapters?.list ?? [])
+    .filter(isVisible)
+    .flatMap((h) => {
+      const start = parseRef(h.ref)?.ranges[0]?.start;
+      return start ? [{ ...h, book: start.book, chapter: start.chapter }] : [];
+    });
+}
+
+/** The short page on why the Bible tells hard stories, when visible. */
+export function hardStoriesPage() {
+  const page = getContent().hardChapters?.page;
+  return page && isVisible(page) ? page : undefined;
+}
+
 export function visibleBooks() {
   return canonicalOrder(getContent().books.filter(isVisible));
 }

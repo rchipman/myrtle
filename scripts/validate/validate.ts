@@ -28,9 +28,11 @@ import {
 import {
   CARD_QUOTE_MAX,
   DEEP_DIVE_LENSES,
+  GOSPELS,
   PLACEHOLDER_KINDS,
   isWorkQuote,
   type Claim,
+  type GospelView,
   type Quote,
   type WorkQuote,
   type BookArtImage,
@@ -731,6 +733,43 @@ export function validate(
     });
   }
 
+  // ---- hard chapters: one whole chapter each, once, in plain words
+  if (content.hardChapters) {
+    const { file, list, page } = content.hardChapters;
+    const dash = (path: string, text: string) => {
+      if (text.includes("\u2014")) err(file, path, "no em dashes");
+    };
+    const seen = new Set<string>();
+    list.forEach((h, i) => {
+      const at = `chapters.${i}`;
+      const p = parseRef(h.ref);
+      if (!p || !/^\S+ \d+$/.test(h.ref.trim()) || p.ranges.length !== 1)
+        err(file, `${at}.ref`, `"${h.ref}" is not one whole chapter`);
+      else {
+        const k = `${p.ranges[0].start.book} ${p.ranges[0].start.chapter}`;
+        if (seen.has(k)) err(file, `${at}.ref`, `${h.ref} is noted twice`);
+        seen.add(k);
+      }
+      dash(`${at}.note`, h.note);
+      if (/trigger warning|content warning|\bskip\b|\brape/i.test(h.note))
+        err(
+          file,
+          `${at}.note`,
+          "no warning labels, no advice to skip; say 'forced himself on' or 'violated'",
+        );
+      prose(file, `${at}.note`, [h.note]);
+    });
+    dash("page.intro", page.intro);
+    prose(file, "page.intro", [page.intro]);
+    page.sections.forEach((sec, i) => {
+      dash(`page.sections.${i}.heading`, sec.heading);
+      sec.paragraphs.forEach((t, j) =>
+        dash(`page.sections.${i}.paragraphs.${j}`, t),
+      );
+      prose(file, `page.sections.${i}.paragraphs`, sec.paragraphs);
+    });
+  }
+
   // ---- world events for the date card: sourced, unique, outside scripture
   if (content.worldEvents) {
     const { file, list } = content.worldEvents;
@@ -1125,6 +1164,62 @@ export function validate(
       ref(j.file, `stops.${i}.ref`, st.ref);
     });
     prose(j.file, "summary", [j.summary, ...j.stops.map((s) => s.note)]);
+  }
+
+  // ---- four Gospels, one life (MVP goal 14): every account's words verbatim
+  // and from its own Gospel, every view sourced, and the prose plain.
+  if (content.fourGospels) {
+    const g = content.fourGospels;
+    const f = g.file;
+    const GOSPEL_OSIS = {
+      matthew: "Matt",
+      mark: "Mark",
+      luke: "Luke",
+      john: "John",
+    };
+    prose(f, "dek", [g.dek]);
+    prose(f, "short", g.short);
+    prose(f, "decide", [g.decide]);
+    const views = (at: string, list: GospelView[]) =>
+      list.forEach((v, i) => {
+        prose(f, `${at}.${i}.text`, [v.text]);
+        v.sources.forEach((id, j) => source(f, `${at}.${i}.sources.${j}`, id));
+      });
+    prose(f, "why.body", g.why.body);
+    emphasis(f, "why.body", g.why.body);
+    g.why.quotes.forEach((q, i) => quote(f, `why.quotes.${i}`, q));
+    g.why.claims.forEach((c, i) => claim(f, `why.claims.${i}`, c));
+    views("why.views", g.why.views);
+    const ids = new Set<string>();
+    g.differences.forEach((d, i) => {
+      const at = `differences.${i}`;
+      if (ids.has(d.id))
+        err(f, `${at}.id`, `duplicate difference id "${d.id}"`);
+      ids.add(d.id);
+      prose(f, `${at}.short`, d.short);
+      emphasis(f, `${at}.short`, d.short);
+      if (d.stake) prose(f, `${at}.stake`, [d.stake]);
+      d.claims.forEach((c, j) => claim(f, `${at}.claims.${j}`, c));
+      views(`${at}.views`, d.views);
+      let told = 0;
+      for (const gospel of GOSPELS) {
+        const a = d.accounts[gospel];
+        const aat = `${at}.accounts.${gospel}`;
+        prose(f, `${aat}.note`, [a.note]);
+        if (!a.quote) continue;
+        told++;
+        quote(f, `${aat}.quote`, a.quote);
+        const parsed = parseRef(a.quote.ref);
+        if (parsed && parsed.ranges[0].start.book !== GOSPEL_OSIS[gospel])
+          err(f, `${aat}.quote.ref`, `${a.quote.ref} is not in ${gospel}`);
+      }
+      if (told < 2)
+        err(
+          f,
+          `${at}.accounts`,
+          "a difference needs at least two Gospels' words to set side by side",
+        );
+    });
   }
 
   // ---- deep dives: all four lenses, everything they point at exists, quotes

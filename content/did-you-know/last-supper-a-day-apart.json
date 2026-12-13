@@ -1,0 +1,43 @@
+{
+  "id": "last-supper-a-day-apart",
+  "title": "John seems to date the Last Supper a day before the others",
+  "claim": {
+    "text": "Matthew, Mark and Luke make the Last Supper a Passover meal. In John, the leaders have not yet eaten the Passover on the morning of Jesus' trial, and He dies on the day of Preparation, as the lambs were killed. Some read John's timing as a picture of Jesus as the Lamb of God. Others think two calendars were in use.",
+    "certainty": "debated",
+    "refs": ["Mark 14:12", "John 18:28", "John 19:14"],
+    "sources": ["wikipedia-chronology-of-jesus", "wikipedia-last-supper"],
+    "positions": [
+      {
+        "label": "John's theology",
+        "text": "John set Jesus' death at the hour of the Passover lambs to show Him as the Lamb of God.",
+        "sources": ["wikipedia-chronology-of-jesus"]
+      },
+      {
+        "label": "Two calendars",
+        "text": "Different groups kept Passover by different calendars, as Annie Jaubert proposed.",
+        "sources": ["wikipedia-last-supper"]
+      },
+      {
+        "label": "One calendar",
+        "text": "John's words can mean the whole Passover week, so he agrees with the others.",
+        "sources": ["wikipedia-chronology-of-jesus"]
+      }
+    ]
+  },
+  "tags": {
+    "passages": ["Mark 14:12", "Luke 22:15", "John 18:28", "John 19:14"],
+    "people": ["jesus"],
+    "themes": ["passover"]
+  },
+  "from": "/four-gospels#last-supper",
+  "status": "draft",
+  "image": {
+    "src": "/art/ideas/mark/leonardo-last-supper.webp",
+    "alt": "Jesus sits at the centre of a long table with his disciples, who turn to one another in alarm.",
+    "title": "Leonardo da Vinci, The Last Supper, 1495–98. Santa Maria delle Grazie, Milan",
+    "credit": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_The_Last_Supper_high_res.jpg",
+    "focus": [0.5, 0.5],
+    "status": "draft"
+  }
+}

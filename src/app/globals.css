@@ -1210,6 +1210,14 @@ html:not([data-nudity="hide"]) [data-art-swap] {
   display: none !important;
 }
 
+/* ---------- Hard chapters ----------
+ * The note above a hard chapter (components/bible/hard-note.tsx) hides when
+ * the reader turns the notes off: <html data-hard-notes="off"> is set by the
+ * prefs (lib/prefs.ts) and before first paint (lib/ai-art.ts). */
+html[data-hard-notes="off"] .hard-note {
+  display: none !important;
+}
+
 /* ---------- Toast timer ----------
  * The bar along a toast's top running down its time (celebration.tsx,
  * ToastTimer); the card leaves when it ends. Paused while the reader hovers

@@ -24,6 +24,9 @@ export type MiniChapter = {
   next?: { href: string; label: string };
   /** The music and the sound of the scene under it, by stretch of verses. */
   beds?: Bed[];
+  /** A hard chapter's note (content/hard-chapters.json): autoplay waits on
+   * it, as the chapter page's does (MVP goal 13). */
+  hard?: string;
 };
 
 /** A place or person the chapter names, for the mini reader's "In this chapter". */

@@ -25,7 +25,14 @@ import {
 } from "@/lib/theme";
 import { useReadingSettings } from "@/lib/use-reading-settings";
 import { applyTranslation, type BibleTranslation } from "@/lib/translation";
-import { DEFAULT_PREFS, setMarks, useMarks, type Marks } from "@/lib/prefs";
+import {
+  DEFAULT_PREFS,
+  setHardNotes,
+  setMarks,
+  useHardNotes,
+  useMarks,
+  type Marks,
+} from "@/lib/prefs";
 import { useTranslation } from "./translation-switch";
 import { ReadingSurface } from "./reading-surface";
 
@@ -234,6 +241,7 @@ export function ReadingSettingsControls() {
   const theme = useThemePreference();
   const bible = useTranslation();
   const marks = useMarks();
+  const hardNotes = useHardNotes();
   const set = updateSettings;
   return (
     <div className="divide-y divide-rule/60">
@@ -347,6 +355,13 @@ export function ReadingSettingsControls() {
           { value: "icons", label: "+ Icons" },
         ]}
       />
+      {/* MVP goal 13 (Rob, 2026-12-09): on by default */}
+      <Switch
+        label="Notes on hard chapters"
+        hint="A line above chapters that tell of war, abuse or grief, saying what happens and why the Bible tells it. When the Bible is read aloud, autoplay waits at these chapters."
+        checked={hardNotes}
+        onChange={setHardNotes}
+      />
       <Switch
         label="Drop caps"
         checked={s.dropcaps}
@@ -383,6 +398,7 @@ function resetAll() {
   applyPreference("system");
   applyTranslation("BSB");
   setMarks(DEFAULT_PREFS.marks);
+  setHardNotes(DEFAULT_PREFS.hardNotes);
 }
 
 /** Live sample in the current settings, so changes are visible even when the sheet covers the page. */

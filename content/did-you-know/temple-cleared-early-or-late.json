@@ -1,0 +1,41 @@
+{
+  "id": "temple-cleared-early-or-late",
+  "title": "The temple clearing comes first in John, last in the others",
+  "claim": {
+    "text": "Matthew, Mark and Luke place Jesus' clearing of the temple in His last week. John places it at the start of His work, at the first of three Passovers he mentions. Augustine held that it happened twice. Others, such as Craig Keener, think John moved one event to the front, as ancient biographers sometimes arranged events by theme.",
+    "certainty": "debated",
+    "refs": ["Mark 11:15", "John 2:13-15"],
+    "sources": [
+      "augustine-harmony-of-the-gospels-2-67",
+      "wikipedia-cleansing-of-the-temple"
+    ],
+    "positions": [
+      {
+        "label": "Two clearings",
+        "text": "Jesus cleared the temple at the start and again at the end.",
+        "sources": ["augustine-harmony-of-the-gospels-2-67"]
+      },
+      {
+        "label": "One clearing",
+        "text": "John placed a single event first for his own purpose.",
+        "sources": ["wikipedia-cleansing-of-the-temple"]
+      }
+    ]
+  },
+  "tags": {
+    "passages": ["Matt 21:12", "Mark 11:15", "Luke 19:45", "John 2:13-15"],
+    "people": ["jesus"],
+    "places": ["jerusalem-temple"]
+  },
+  "from": "/four-gospels#temple",
+  "status": "draft",
+  "image": {
+    "src": "/art/ideas/mark/el-greco-temple.webp",
+    "alt": "Jesus, in red, swings a whip as traders tumble and shrink back from him in the temple court.",
+    "title": "El Greco, The Purification of the Temple, about 1600",
+    "credit": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Purification_of_the_Temple_-_WGA10542.jpg",
+    "focus": [0.5, 0.45],
+    "status": "draft"
+  }
+}

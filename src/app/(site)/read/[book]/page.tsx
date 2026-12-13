@@ -49,6 +49,8 @@ import { elsewhereForBook } from "@/lib/content/elsewhere";
 import { ElsewhereMap } from "@/components/world/elsewhere-map";
 import { FOCUS_QUIET } from "@/lib/ui";
 import { prerenderFew } from "@/lib/prerender";
+import { FourGospelsLink } from "@/components/gospels/four-gospels-link";
+import { fourGospelsTeaser } from "@/lib/content/four-gospels";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -76,6 +78,7 @@ export async function generateMetadata({
 export const instant = false;
 
 const KICKER = "type-kicker text-ink";
+const GOSPEL_OSIS = new Set(["Matt", "Mark", "Luke", "John"]);
 const HEADING = "type-ui-heading text-ink";
 const LABEL = "type-ui-label-s text-ink-muted";
 
@@ -153,6 +156,9 @@ export default async function BookOverviewPage({
   // 2026-12-12: "top speakers by word, top places by mentions")
   const stats = bookStats(book.osis);
   const tally = stats && bookTally(book.id, book.osis, chapters);
+
+  // The Gospels link to where and why they differ (MVP goal 14).
+  const gospels = GOSPEL_OSIS.has(book.osis) ? fourGospelsTeaser() : undefined;
 
   const contents = [
     book.context.length > 0 && ["about", "About the book"],
@@ -323,6 +329,9 @@ export default async function BookOverviewPage({
             chapters={chapters}
             className="mt-(--space-5)"
           />
+          {gospels && (
+            <FourGospelsLink teaser={gospels} className="mt-(--space-5)" />
+          )}
         </section>
       )}
 

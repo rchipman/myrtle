@@ -537,18 +537,19 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       id: "hard",
       title: "Hard chapters: a note, then the reader decides",
       done: "About 40 to 60 hand-picked chapters carry a one-line note above the text saying what happens and why the Bible tells it, linked to a short page on why the Bible tells hard stories. A Settings switch turns the notes off. In autoplay the narration pauses before a noted chapter, music and sound keep playing, and a card offers I understand or Skip to the next chapter.",
-      n: 0,
+      n: 1,
       of: 1,
       detail:
-        "Rob, 2026-12-09: address it for today's audience, but let the reader decide",
+        "Rob, 2026-12-09: address it for today's audience, but let the reader decide. 52 chapters noted in content/hard-chapters.json, page /about/hard-stories; all draft (2026-12-12)",
     },
     {
       id: "gospels-differ",
       title: "Where and why the Gospels differ",
       done: 'The Jesus era front door has a short "Four Gospels, one life" section, and a full page sets the four accounts side by side where they differ (order, wording, who was there), with what scholars say about why, each view at its strongest. The "Did you know?" notes and the four Gospel book pages link to it.',
-      n: 0,
+      n: 1,
       of: 1,
-      detail: "Rob, 2026-12-10: yes, on the plan and here",
+      detail:
+        "Rob, 2026-12-10: yes, on the plan and here. Built 2026-12-12 at /four-gospels: six differences side by side; draft. The reader's own Did you know? notes do not link to it yet",
     },
     {
       id: "hard-sweep",
@@ -1184,6 +1185,18 @@ export const RECENT: readonly {
   title: string;
   summary: string;
 }[] = [
+  {
+    date: "2026-12-12",
+    title: "Four Gospels, one life",
+    summary:
+      "A new page sets Matthew, Mark, Luke and John side by side where they differ: when Jesus cleared the temple, the two family trees, the woman with the perfume, the day of the Last Supper, the sign on the cross and who came to the tomb. Each gives what scholars say about why, every view at its strongest, and leaves the call to the reader. Linked from the Jesus era front door, the four Gospel book pages and three new Did you know? cards. All draft.",
+  },
+  {
+    date: "2026-12-12",
+    title: "Notes on hard chapters",
+    summary:
+      "52 chapters, from Judges 19 and 2 Samuel 13 to the 2 Kings sieges and Lamentations, now carry a short note above the text: what happens and why the Bible tells it, linked to a new page, Why the Bible tells hard stories. When autoplay reaches one, the reading waits on a card with I understand or Skip to the next chapter, while music and scene sound keep playing. A switch in Reading settings turns the notes and the pause off. All draft.",
+  },
   {
     date: "2026-12-12",
     title: "Speaking poses in Watch mode",

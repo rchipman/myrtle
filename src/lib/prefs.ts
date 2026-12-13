@@ -57,6 +57,12 @@ export type Prefs = {
    */
   hideNudity: boolean;
   /**
+   * The note above a hard chapter, and the pause before one in the
+   * read-along's autoplay (Rob, 2026-12-09: "address it for today's
+   * audience, but let the reader decide"). On by default.
+   */
+  hardNotes: boolean;
+  /**
    * How glossary names and Then & Now words are marked in the text, each with
    * its card (Rob, 2026-12-08: everywhere "as a rule", and "the decorations
    * setting should be, none, underline, underline + icons"). Icons by default.
@@ -83,6 +89,7 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   name: null,
   aiArt: "on",
   hideNudity: false,
+  hardNotes: true,
   marks: "icons",
   portrait: null,
   levelSeen: 0,
@@ -140,6 +147,7 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
     // three-way setting's, both "on" now
     aiArt: o.aiArt === false || o.aiArt === "off" ? "off" : "on",
     hideNudity: o.hideNudity === true,
+    hardNotes: o.hardNotes !== false,
     marks:
       o.marks === "none" || o.marks === "underline" || o.marks === "icons"
         ? o.marks
@@ -265,6 +273,24 @@ function applyHideNudity(v: boolean) {
   else delete document.documentElement.dataset.nudity;
 }
 
+/** Shows or hides the notes on hard chapters, at once, on every page. */
+export function setHardNotes(v: boolean) {
+  write({ ...getPrefs(), hardNotes: v });
+  applyHardNotes(v);
+}
+
+/** Whether the notes on hard chapters are on, outside React. */
+export function hardNotesOn(): boolean {
+  return getPrefs().hardNotes;
+}
+
+/** The root attribute the CSS keys on (see globals.css, "Hard chapters"). */
+function applyHardNotes(v: boolean) {
+  if (typeof document === "undefined") return;
+  if (v) delete document.documentElement.dataset.hardNotes;
+  else document.documentElement.dataset.hardNotes = "off";
+}
+
 /** Changes how glossary words are marked, at once, on every page. */
 export function setMarks(v: Marks) {
   write({ ...getPrefs(), marks: v });
@@ -283,6 +309,7 @@ export function subscribePrefs(onChange: () => void) {
     if (e.key === null || e.key === PREFS_KEY) {
       applyAiArt(getPrefs().aiArt);
       applyHideNudity(getPrefs().hideNudity);
+      applyHardNotes(getPrefs().hardNotes);
       applyMarks(getPrefs().marks);
       onChange();
     }
@@ -308,6 +335,11 @@ export function useAiArt(): AiArt {
 /** Whether artworks with nudity are swapped (false on the server and before hydration). */
 export function useHideNudity(): boolean {
   return usePrefs()?.hideNudity ?? false;
+}
+
+/** Whether the notes on hard chapters show (true on the server and before hydration). */
+export function useHardNotes(): boolean {
+  return usePrefs()?.hardNotes ?? true;
 }
 
 /** How glossary words are marked ("icons" on the server and before hydration). */

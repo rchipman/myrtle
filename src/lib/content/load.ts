@@ -22,6 +22,8 @@
  *   content/did-you-know/<id>.json       DidYouKnow
  *   content/verses.json                  VerseList (verses for the Did you know card)
  *   content/world-events.json            WorldEventList (the date card's "Around the same time")
+ *   content/hard-chapters.json           HardChapterList (notes above hard chapters, and their page)
+ *   content/four-gospels.json            FourGospels (where and why the Gospels differ)
  *   content/powers.json                  PowerList (the Atlas's powers, by Cliopatria name)
  *   content/echoes/<id>.json             Echo (modern media asides)
  *   content/reference/<id>.json          ThenNow
@@ -55,6 +57,9 @@ import {
   type VerseOfTheDay,
   WorldEventList,
   type WorldEvent,
+  HardChapterList,
+  type HardChapter,
+  type HardStoriesPage,
   PowerList,
   BookMap,
   Reception,
@@ -66,6 +71,7 @@ import {
   Path,
   Journey,
   DeepDive,
+  FourGospels,
   PortraitAsset,
   Quiz,
   SceneManifest,
@@ -110,6 +116,12 @@ export type Content = {
   /** Verses for the Did you know card, and the source they were picked from. */
   verses: { source: string; list: VerseOfTheDay[]; file: string } | null;
   worldEvents: { list: WorldEvent[]; file: string } | null;
+  /** Notes above hard chapters, and the page on why the Bible tells them. */
+  hardChapters: {
+    list: HardChapter[];
+    page: HardStoriesPage;
+    file: string;
+  } | null;
   powers: { list: Power[]; file: string } | null;
   /** Each book's key events on the Atlas, by book id. */
   bookMaps: Located<{ book: string; events: BookMapEvent[] }>[];
@@ -119,6 +131,8 @@ export type Content = {
   paths: Located<Path>[];
   journeys: Located<Journey>[];
   deepDives: Located<DeepDive>[];
+  /** Where and why the four Gospels differ (content/four-gospels.json). */
+  fourGospels: Located<FourGospels> | null;
   /** Journey stations, in file order (the validator checks `order`). */
   stations: Located<Station>[];
   awards: Located<Award>[];
@@ -155,6 +169,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     facts: [],
     verses: null,
     worldEvents: null,
+    hardChapters: null,
     powers: null,
     bookMaps: [],
     receptions: [],
@@ -163,6 +178,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     paths: [],
     journeys: [],
     deepDives: [],
+    fourGospels: null,
     stations: [],
     awards: [],
   };
@@ -314,10 +330,27 @@ export function loadContent(root = join(process.cwd(), "content")): {
       };
   }
 
+  const gospelsFile = join(root, "four-gospels.json");
+  if (existsSync(gospelsFile)) {
+    const g = read(gospelsFile, FourGospels);
+    if (g) content.fourGospels = { ...g, file: rel(gospelsFile) };
+  }
+
   const eventsFile = join(root, "world-events.json");
   if (existsSync(eventsFile)) {
     const w = read(eventsFile, WorldEventList);
     if (w) content.worldEvents = { list: w.events, file: rel(eventsFile) };
+  }
+
+  const hardFile = join(root, "hard-chapters.json");
+  if (existsSync(hardFile)) {
+    const h = read(hardFile, HardChapterList);
+    if (h)
+      content.hardChapters = {
+        list: h.chapters,
+        page: h.page,
+        file: rel(hardFile),
+      };
   }
 
   const powersFile = join(root, "powers.json");

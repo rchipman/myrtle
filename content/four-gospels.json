@@ -1,0 +1,631 @@
+{
+  "$comment": "MVP goal 14 (Rob, 2026-12-10): where and why the Gospels differ. Four accounts side by side, each explanation at its strongest, no winner named. Shown at /four-gospels; linked from the Jesus era front door, the four Gospel book pages and Did you know? cards.",
+  "title": "Four Gospels, one life",
+  "dek": "Matthew, Mark, Luke and John tell the same life, but not always in the same order or the same words. Here are six places they differ, side by side, with what scholars say about why.",
+  "short": [
+    "The Bible gives us four accounts of Jesus, not one. They agree on the big things: who He was, what He taught, how He died and that His tomb was found empty. But when you read them side by side, the details do not always line up.",
+    "Some events come at a different time. Some words are worded differently. Sometimes a different number of people are there. Christians and scholars have noticed this for at least 1,800 years, and they explain it in more than one way. This page sets out the main answers fairly, and leaves the choice to you."
+  ],
+  "why": {
+    "title": "Why would four accounts differ?",
+    "body": [
+      "Matthew, Mark and Luke are very alike. They often tell the same stories in the same order, sometimes in nearly the same words. For that reason they are called the **Synoptic Gospels**, from a Greek word for seeing together. John is quite different. He tells many stories the others leave out, and he follows his own order.",
+      "Luke says plainly that he was not the first to write. He gathered what eyewitnesses handed down and then wrote his own orderly account. John says he chose only some of the signs Jesus did, so that readers would believe. So each Gospel writer chose what to tell and how to arrange it.",
+      "People have explained the differences in three main ways. Many readers hold more than one of them at once."
+    ],
+    "quotes": [
+      {
+        "ref": "Luke 1:1-3",
+        "text": "Many have undertaken to compose an account of the things that have been fulfilled among us, just as they were handed down to us by the initial eyewitnesses and servants of the word. Therefore, having carefully investigated everything from the beginning, it seemed good also to me to write an orderly account for you, most excellent Theophilus,"
+      },
+      {
+        "ref": "John 20:30-31",
+        "text": "Jesus performed many other signs in the presence of His disciples, which are not written in this book. But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name."
+      }
+    ],
+    "views": [
+      {
+        "label": "They fit together",
+        "who": "Augustine of Hippo, who wrote The Harmony of the Gospels about AD 400, and many readers since",
+        "text": "The four accounts are true and can be fitted into one story. Where they seem to clash, there is usually a simple answer. Jesus may have done something twice. A writer may leave out a person without denying that person was there. Augustine said each writer told things in the order God brought them to mind, and that writers may use different words with the same meaning without saying anything false.",
+        "sources": [
+          "augustine-harmony-of-the-gospels-2-21",
+          "augustine-harmony-of-the-gospels-2-12",
+          "wikipedia-gospel-harmony"
+        ]
+      },
+      {
+        "label": "Each writer shaped shared material",
+        "who": "Most modern scholars of the Gospels, who hold that Mark wrote first",
+        "text": "The most widely held view today is that Mark came first and that Matthew and Luke both used Mark, along with other sources. They changed his wording and order to suit their own aims. John wrote more on his own. On this view the differences show each writer's purpose. That is why modern study sets the Gospels in parallel columns rather than weaving them into one story.",
+        "sources": ["wikipedia-synoptic-gospels", "wikipedia-gospel-harmony"]
+      },
+      {
+        "label": "Ancient biography worked this way",
+        "who": "Scholars such as Richard Burridge, Craig Keener and Michael Licona",
+        "text": "The Gospels belong to a kind of writing called ancient biography. Writers of that time, such as Plutarch, sometimes moved events around, joined them together or gave the sense of someone's words rather than the exact words. Readers then expected this. On this view the differences are normal for the kind of book the Gospels are, and do not mean the writers were careless.",
+        "sources": [
+          "wikipedia-historical-reliability-of-the-gospels",
+          "wikipedia-cleansing-of-the-temple"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "Matthew, Mark and Luke share so much that they are called the Synoptic Gospels, while John is largely distinct.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-synoptic-gospels"]
+      },
+      {
+        "text": "That Mark wrote first and Matthew and Luke used him is the most widely accepted answer to how the first three Gospels are related; others hold that Matthew came first.",
+        "certainty": "debated",
+        "sources": ["wikipedia-synoptic-gospels"],
+        "positions": [
+          {
+            "label": "Mark first",
+            "text": "Mark came first, and Matthew and Luke both used Mark along with a second shared source or each other.",
+            "sources": ["wikipedia-synoptic-gospels"]
+          },
+          {
+            "label": "Matthew first",
+            "text": "Matthew came first, as Augustine held; this older view still has defenders.",
+            "sources": [
+              "wikipedia-synoptic-gospels",
+              "augustine-harmony-of-the-gospels-1-2"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Tatian wove the four Gospels into a single story, the Diatessaron, about AD 160.",
+        "certainty": "consensus",
+        "sources": ["wikipedia-gospel-harmony"]
+      },
+      {
+        "text": "Augustine wrote that the evangelists may use different words with the same meaning, and that this is not falsehood.",
+        "certainty": "consensus",
+        "sources": ["augustine-harmony-of-the-gospels-2-12"]
+      }
+    ]
+  },
+  "differences": [
+    {
+      "id": "temple",
+      "kind": "order",
+      "title": "When Jesus cleared the temple",
+      "question": "Did Jesus drive the traders out of the temple at the start of His work, or near the end?",
+      "short": [
+        "In Matthew, Mark and Luke, Jesus clears the temple in His last week, just after He rides into Jerusalem. In John it happens in chapter 2, at the very start of His public work, two or three years earlier.",
+        "John also mentions **more than one Passover** during Jesus' ministry. The other three tell of only one trip to Jerusalem, at the end."
+      ],
+      "accounts": {
+        "matthew": {
+          "note": "Near the end, the day He rides into Jerusalem.",
+          "quote": {
+            "ref": "Matt 21:12",
+            "text": "Then Jesus entered the temple courts and drove out all who were buying and selling there. He overturned the tables of the money changers and the seats of those selling doves."
+          }
+        },
+        "mark": {
+          "note": "Near the end, the day after He rides into Jerusalem.",
+          "quote": {
+            "ref": "Mark 11:15",
+            "text": "When they arrived in Jerusalem, Jesus entered the temple courts and began to drive out those who were buying and selling there. He overturned the tables of the money changers and the seats of those selling doves."
+          }
+        },
+        "luke": {
+          "note": "Near the end, as He arrives in Jerusalem. Luke tells it in one short verse.",
+          "quote": {
+            "ref": "Luke 19:45",
+            "text": "Then Jesus entered the temple courts and began to drive out those who were selling there."
+          }
+        },
+        "john": {
+          "note": "At the start, at the first Passover John mentions. Only John has the whip of cords.",
+          "quote": {
+            "ref": "John 2:13-15",
+            "text": "When the Jewish Passover was near, Jesus went up to Jerusalem. In the temple courts He found men selling cattle, sheep, and doves, and money changers seated at their tables. So He made a whip out of cords and drove all from the temple courts, both sheep and cattle. He poured out the coins of the money changers and overturned their tables."
+          }
+        }
+      },
+      "views": [
+        {
+          "label": "It happened twice",
+          "who": "Augustine, and some scholars today",
+          "text": "Jesus cleared the temple once at the start of His work and again at the end. John tells the first time and the other three tell the last. The accounts differ in their details, such as the whip and the words Jesus spoke, which fits two events. John's mention of several Passovers shows Jesus went to Jerusalem more than once, so a second visit to the temple is not hard to picture.",
+          "sources": [
+            "augustine-harmony-of-the-gospels-2-67",
+            "wikipedia-cleansing-of-the-temple"
+          ]
+        },
+        {
+          "label": "It happened once, and John moved it to the front",
+          "who": "Scholars such as Craig Keener",
+          "text": "There was one clearing of the temple. John placed it at the start on purpose, so that his whole story is framed by Jesus' death and the new temple of His body. Ancient biographers like Plutarch often arranged events by theme rather than by date, and readers of the time would not have been surprised.",
+          "sources": ["wikipedia-cleansing-of-the-temple"]
+        }
+      ],
+      "stake": "All four agree that Jesus cleared the temple and that it angered the leaders. The question is when, and whether He did it more than once.",
+      "claims": [
+        {
+          "text": "Matthew, Mark and Luke place the clearing of the temple in Jesus' last week; John places it at the start of His ministry.",
+          "certainty": "scripture",
+          "refs": ["Matt 21:12", "Mark 11:15", "Luke 19:45", "John 2:13-15"]
+        },
+        {
+          "text": "John mentions at least three Passovers during Jesus' ministry.",
+          "certainty": "scripture",
+          "refs": ["John 2:13", "John 6:4", "John 11:55"]
+        },
+        {
+          "text": "Whether there were one or two clearings of the temple is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-cleansing-of-the-temple"],
+          "positions": [
+            {
+              "label": "Two clearings",
+              "text": "Jesus cleared the temple at the start and again at the end, as Augustine held.",
+              "sources": [
+                "augustine-harmony-of-the-gospels-2-67",
+                "wikipedia-cleansing-of-the-temple"
+              ]
+            },
+            {
+              "label": "One clearing",
+              "text": "There was one event, which John placed first for his own purpose, as ancient biographers sometimes did.",
+              "sources": ["wikipedia-cleansing-of-the-temple"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genealogies",
+      "kind": "who",
+      "title": "Two family trees",
+      "question": "Why do Matthew and Luke give Jesus two different family lines?",
+      "short": [
+        "Only Matthew and Luke list Jesus' ancestors. Matthew starts with Abraham and goes forward to Jesus. Luke starts with Jesus and goes all the way back to Adam.",
+        "From Abraham to David the two lists agree. After David they split. Matthew follows David's son **Solomon**, and Luke follows his son **Nathan**. They even name different fathers for Joseph: Jacob in Matthew, Heli in Luke."
+      ],
+      "accounts": {
+        "matthew": {
+          "note": "Joseph's father is Jacob. The line runs through King Solomon.",
+          "quote": {
+            "ref": "Matt 1:16",
+            "text": "and Jacob the father of Joseph, the husband of Mary, of whom was born Jesus, who is called Christ."
+          }
+        },
+        "mark": {
+          "note": "Mark gives no family tree. His story begins with John the Baptist."
+        },
+        "luke": {
+          "note": "Joseph's father is Heli. The line runs through David's son Nathan, back to Adam.",
+          "quote": {
+            "ref": "Luke 3:23",
+            "text": "Jesus Himself was about thirty years old when He began His ministry. He was regarded as the son of Joseph, the son of Heli,"
+          }
+        },
+        "john": {
+          "note": "John gives no family tree. He begins before time: “In the beginning was the Word.”"
+        }
+      },
+      "views": [
+        {
+          "label": "A legal father and a natural father",
+          "who": "Julius Africanus in the 200s, followed by the church historian Eusebius",
+          "text": "Under the Jewish custom of levirate marriage, if a man died childless his brother married the widow, and the child counted as the dead man's son. Africanus said Jacob and Heli were half-brothers, so Joseph had a natural father and a legal father. One list follows each. This is the oldest answer on record.",
+          "sources": ["wikipedia-genealogy-of-jesus"]
+        },
+        {
+          "label": "Luke gives Mary's line",
+          "who": "An old Christian reading, first recorded in the 400s, revived in 1498 and still held by some",
+          "text": "Matthew traces Joseph's line, the legal line of the kings. Luke traces Mary's line, and Heli was Mary's father. Luke's careful words, that Jesus was “regarded as” the son of Joseph, leave room for this. Critics such as D. A. Carson find it strained, but it would explain why the lists share almost no names after David.",
+          "sources": ["wikipedia-genealogy-of-jesus"]
+        },
+        {
+          "label": "Each list is built to teach",
+          "who": "Many modern scholars, such as Raymond Brown",
+          "text": "Each writer shaped his list to say who Jesus is. Matthew starts with Abraham and sets the names in three groups of fourteen, to show Jesus as the son of David and heir of Israel's promises. Luke goes back to Adam and ends with “the son of God,” to show Jesus belongs to all people. On this view the lists teach about Jesus more than they record his grandparents.",
+          "sources": ["wikipedia-genealogy-of-jesus"]
+        }
+      ],
+      "stake": "Both lists agree that Jesus came from Abraham and King David, and both say Joseph was not His natural father.",
+      "claims": [
+        {
+          "text": "Matthew's genealogy runs forward from Abraham through Solomon; Luke's runs back to Adam through Nathan.",
+          "certainty": "scripture",
+          "refs": ["Matt 1:1", "Matt 1:6", "Luke 3:31", "Luke 3:38"]
+        },
+        {
+          "text": "Matthew arranges the generations in three groups of fourteen.",
+          "certainty": "scripture",
+          "refs": ["Matt 1:17"]
+        },
+        {
+          "text": "Why the two genealogies differ is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-genealogy-of-jesus"],
+          "positions": [
+            {
+              "label": "Levirate marriage",
+              "text": "Joseph had a legal father and a natural father, as Julius Africanus proposed and Eusebius accepted.",
+              "sources": ["wikipedia-genealogy-of-jesus"]
+            },
+            {
+              "label": "Mary's line",
+              "text": "Luke traces Mary's family; first recorded in the 400s and revived by Annius of Viterbo in 1498.",
+              "sources": ["wikipedia-genealogy-of-jesus"]
+            },
+            {
+              "label": "Built to teach",
+              "text": "Each list is shaped to make a point about Jesus; Raymond Brown says they tell us nothing certain about his grandparents.",
+              "sources": ["wikipedia-genealogy-of-jesus"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anointing",
+      "kind": "who",
+      "title": "The woman with the perfume",
+      "question": "Who poured perfume on Jesus, where was it, and was it one event or more?",
+      "short": [
+        "All four Gospels tell of a woman who poured costly perfume on Jesus at a meal. But the details move around. In Matthew and Mark she is not named, it is in the home of Simon the Leper in Bethany, and she pours it on His head.",
+        "In John she is **Mary of Bethany**, the sister of Martha and Lazarus, and she pours it on His feet. In Luke she is a sinful woman in the home of a Pharisee, much earlier and up in Galilee, and she washes His feet with her tears."
+      ],
+      "accounts": {
+        "matthew": {
+          "note": "Bethany, Simon the Leper's house, in the last week. An unnamed woman; perfume on His head.",
+          "quote": {
+            "ref": "Matt 26:6-7",
+            "text": "While Jesus was in Bethany in the home of Simon the Leper, a woman came to Him with an alabaster jar of expensive perfume, which she poured on His head as He reclined at the table."
+          }
+        },
+        "mark": {
+          "note": "Same as Matthew, two days before Passover. Mark adds that it was pure nard.",
+          "quote": {
+            "ref": "Mark 14:3",
+            "text": "While Jesus was in Bethany reclining at the table in the home of Simon the Leper, a woman came with an alabaster jar of expensive perfume, made of pure nard. She broke open the jar and poured it on Jesus’ head."
+          }
+        },
+        "luke": {
+          "note": "Galilee, early in His ministry, at a Pharisee's house. A sinful woman; tears and perfume on His feet.",
+          "quote": {
+            "ref": "Luke 7:37-38",
+            "text": "When a sinful woman from that town learned that Jesus was dining there, she brought an alabaster jar of perfume. As she stood behind Him at His feet weeping, she began to wet His feet with her tears and wipe them with her hair. Then she kissed His feet and anointed them with the perfume."
+          }
+        },
+        "john": {
+          "note": "Bethany, six days before Passover, with Lazarus at the table. Mary, Martha's sister; perfume on His feet.",
+          "quote": {
+            "ref": "John 12:3",
+            "text": "Then Mary took about a pint of expensive perfume, made of pure nard, and she anointed Jesus’ feet and wiped them with her hair. And the house was filled with the fragrance of the perfume."
+          }
+        }
+      },
+      "views": [
+        {
+          "label": "Two different events",
+          "who": "Augustine, and many readers and scholars since",
+          "text": "Luke's story is a separate event, earlier and in Galilee, with a different host and a different lesson about forgiveness. Matthew, Mark and John tell one later meal in Bethany. John names the woman, Mary, and Mark and Matthew do not. She may have anointed both His head and His feet. Augustine even thought the same Mary acted on two different occasions.",
+          "sources": [
+            "augustine-harmony-of-the-gospels-2-79",
+            "wikipedia-anointing-of-jesus"
+          ]
+        },
+        {
+          "label": "One story, told for different purposes",
+          "who": "Scholars such as J. K. Elliott",
+          "text": "The four accounts share striking details: an alabaster jar, a costly perfume, a meal, a host named Simon in two of them, and wiping with hair in two. That suggests one remembered event. Each writer then adapted it for his own aims. Luke uses it to teach about forgiveness, and Mark uses it to point ahead to Jesus' burial.",
+          "sources": ["wikipedia-anointing-of-jesus"]
+        }
+      ],
+      "stake": "In every telling a woman honours Jesus with costly perfume and He defends her against those who object.",
+      "claims": [
+        {
+          "text": "Matthew and Mark place the anointing in Simon the Leper's house in Bethany, on Jesus' head; John names Mary and says His feet; Luke tells of a sinful woman at a Pharisee's house.",
+          "certainty": "scripture",
+          "refs": ["Matt 26:6-7", "Mark 14:3", "John 12:1-3", "Luke 7:36-38"]
+        },
+        {
+          "text": "Whether these are one event or more is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-anointing-of-jesus"],
+          "positions": [
+            {
+              "label": "Separate events",
+              "text": "Luke's anointing is a different occasion from the one in Bethany, as Augustine held.",
+              "sources": [
+                "augustine-harmony-of-the-gospels-2-79",
+                "wikipedia-anointing-of-jesus"
+              ]
+            },
+            {
+              "label": "One event adapted",
+              "text": "The writers adapted one story for their own purposes, as J. K. Elliott argues.",
+              "sources": ["wikipedia-anointing-of-jesus"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "last-supper",
+      "kind": "order",
+      "title": "The day of the Last Supper",
+      "question": "Was Jesus' last meal the Passover meal, or was He crucified on the day before Passover?",
+      "short": [
+        "Matthew, Mark and Luke make the Last Supper a **Passover meal**. The disciples prepare it on the day the Passover lambs were sacrificed, so Jesus dies the next day, during the feast.",
+        "John seems to tell it a day earlier. On the morning of Jesus' trial, the leaders still had not eaten the Passover. Jesus is crucified on “the day of Preparation,” about the hour the lambs were being killed in the temple."
+      ],
+      "accounts": {
+        "matthew": {
+          "note": "The disciples prepare the Passover, and Jesus eats it with them that evening.",
+          "quote": {
+            "ref": "Matt 26:17",
+            "text": "On the first day of the Feast of Unleavened Bread, the disciples came to Jesus and asked, “Where do You want us to prepare for You to eat the Passover?”"
+          }
+        },
+        "mark": {
+          "note": "Mark adds that it was the day the Passover lamb was sacrificed.",
+          "quote": {
+            "ref": "Mark 14:12",
+            "text": "On the first day of the Feast of Unleavened Bread, when the Passover lamb was to be sacrificed, Jesus’ disciples asked Him, “Where do You want us to prepare for You to eat the Passover?”"
+          }
+        },
+        "luke": {
+          "note": "Jesus calls the meal “this Passover.”",
+          "quote": {
+            "ref": "Luke 22:15",
+            "text": "And He said to them, “I have eagerly desired to eat this Passover with you before My suffering."
+          }
+        },
+        "john": {
+          "note": "The morning after the supper, the Passover is still to come. Jesus dies on the day of Preparation.",
+          "quote": {
+            "ref": "John 18:28",
+            "text": "Then they led Jesus away from Caiaphas into the Praetorium. By now it was early morning, and the Jews did not enter the Praetorium, to avoid being defiled and unable to eat the Passover."
+          }
+        }
+      },
+      "views": [
+        {
+          "label": "John is making a point",
+          "who": "Scholars such as William Barclay",
+          "text": "The first three Gospels give the date. John sets the story so that Jesus dies just as the Passover lambs are killed, because for John, Jesus is “the Lamb of God” from the very first chapter. John wants readers to see Jesus' death as the true Passover sacrifice.",
+          "sources": ["wikipedia-chronology-of-jesus"]
+        },
+        {
+          "label": "Both fit one calendar",
+          "who": "Scholars such as D. A. Carson",
+          "text": "“Passover” could mean the whole week-long feast, not only the one meal. So when the leaders wanted to stay clean “to eat the Passover,” they meant the later meals of the feast. And “the day of Preparation” was the usual name for Friday, the day before the Sabbath. Read this way, John agrees with the others.",
+          "sources": ["wikipedia-chronology-of-jesus"]
+        },
+        {
+          "label": "Two calendars were in use",
+          "who": "Annie Jaubert in 1957, and later Colin Humphreys",
+          "text": "Not every Jewish group kept the same calendar. The Dead Sea Scrolls show a group that used a different one. Jesus may have kept Passover by one calendar, earlier in the week, while the temple leaders kept it by another. Then both the first three Gospels and John would be right.",
+          "sources": ["wikipedia-last-supper", "wikipedia-chronology-of-jesus"]
+        }
+      ],
+      "stake": "All four agree that Jesus shared a last meal with His disciples, was crucified on a Friday near Passover, and rose on the first day of the week.",
+      "claims": [
+        {
+          "text": "The first three Gospels present the Last Supper as a Passover meal; John places the crucifixion on the day of Preparation for the Passover.",
+          "certainty": "scripture",
+          "refs": ["Mark 14:12", "Luke 22:15", "John 18:28", "John 19:14"]
+        },
+        {
+          "text": "How to fit John's date with the other three is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-chronology-of-jesus", "wikipedia-last-supper"],
+          "positions": [
+            {
+              "label": "John's theology",
+              "text": "John set Jesus' death at the hour of the Passover lambs to show Him as the Lamb of God, as William Barclay argued.",
+              "sources": ["wikipedia-chronology-of-jesus"]
+            },
+            {
+              "label": "One calendar",
+              "text": "John's words can refer to the whole Passover week, as D. A. Carson argues.",
+              "sources": ["wikipedia-chronology-of-jesus"]
+            },
+            {
+              "label": "Two calendars",
+              "text": "Different groups kept different calendars, as Annie Jaubert and Colin Humphreys proposed.",
+              "sources": [
+                "wikipedia-last-supper",
+                "wikipedia-chronology-of-jesus"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sign",
+      "kind": "wording",
+      "title": "The sign on the cross",
+      "question": "What exactly did the sign above Jesus' head say?",
+      "short": [
+        "Pilate had a notice fixed to the cross giving the charge against Jesus. All four Gospels quote it, and all four use different words.",
+        "Mark's is the shortest: “The King of the Jews.” John's is the longest, and only John says it was written in **three languages**: Hebrew, Latin and Greek."
+      ],
+      "accounts": {
+        "matthew": {
+          "note": "Matthew calls it the charge against Him.",
+          "quote": {
+            "ref": "Matt 27:37",
+            "text": "Above His head they posted the written charge against Him: THIS IS JESUS, THE KING OF THE JEWS."
+          }
+        },
+        "mark": {
+          "note": "The shortest wording.",
+          "quote": {
+            "ref": "Mark 15:26",
+            "text": "And the charge inscribed against Him read: THE KING OF THE JEWS."
+          }
+        },
+        "luke": {
+          "note": "Luke calls it an inscription.",
+          "quote": {
+            "ref": "Luke 23:38",
+            "text": "Above Him was posted an inscription: THIS IS THE KING OF THE JEWS."
+          }
+        },
+        "john": {
+          "note": "The longest wording, in three languages. The leaders ask Pilate to change it, and he refuses.",
+          "quote": {
+            "ref": "John 19:19-20",
+            "text": "Pilate also had a notice posted on the cross. It read: JESUS OF NAZARETH, THE KING OF THE JEWS. Many of the Jews read this sign, because the place where Jesus was crucified was near the city, and it was written in Hebrew, Latin, and Greek."
+          }
+        }
+      },
+      "views": [
+        {
+          "label": "Same meaning, different words",
+          "who": "Augustine, and scholars who read the Gospels as ancient biography",
+          "text": "Ancient writers did not use quotation marks, and they often gave the sense of words rather than an exact copy. All four agree on the heart of the sign, “the King of the Jews.” Augustine said that when writers use different words with the same meaning, none of them is saying anything false. The aim is to grasp what was meant.",
+          "sources": [
+            "augustine-harmony-of-the-gospels-2-12",
+            "wikipedia-historical-reliability-of-the-gospels"
+          ]
+        },
+        {
+          "label": "Each writer built on what came before",
+          "who": "Scholars who hold that Mark wrote first",
+          "text": "Mark's short wording may be the earliest form. Matthew and Luke, who used Mark, each added a few words. John, writing on his own, gives the fullest form and adds the three languages and Pilate's refusal to change it. Matthew Henry saw in the three languages a sign that Jesus was offered to every nation.",
+          "sources": [
+            "wikipedia-synoptic-gospels",
+            "wikipedia-inri",
+            "matthew-henry-john-19"
+          ]
+        }
+      ],
+      "stake": "Every Gospel agrees that Jesus was crucified under the charge of being “the King of the Jews.”",
+      "claims": [
+        {
+          "text": "The four Gospels word the sign on the cross differently, and all include “the King of the Jews.”",
+          "certainty": "scripture",
+          "refs": ["Matt 27:37", "Mark 15:26", "Luke 23:38", "John 19:19"]
+        },
+        {
+          "text": "Only John says the sign was written in Hebrew, Latin and Greek; the same note appears in some later copies of Luke, perhaps added to match John.",
+          "certainty": "consensus",
+          "refs": ["John 19:20"],
+          "sources": ["wikipedia-inri"]
+        },
+        {
+          "text": "Matthew Henry read the three languages as a sign that Christ was offered to all nations, not only the Jews.",
+          "certainty": "tradition",
+          "sources": ["matthew-henry-john-19"]
+        }
+      ]
+    },
+    {
+      "id": "easter-morning",
+      "kind": "who",
+      "title": "Who came to the tomb",
+      "question": "On Easter morning, who went to the tomb, and whom did they see there?",
+      "short": [
+        "All four Gospels say that women found Jesus' tomb empty early on the first day of the week. But they name different women, and they tell of different messengers.",
+        "Mark has three women and **one young man** in white. Matthew has two women and **an angel** sitting on the stone. Luke has several women and **two men** in shining clothes. John tells of Mary Magdalene alone, who later sees **two angels**."
+      ],
+      "accounts": {
+        "matthew": {
+          "note": "Two women. One angel, who rolls back the stone and sits on it.",
+          "quote": {
+            "ref": "Matt 28:1-2",
+            "text": "After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the other Mary went to see the tomb. Suddenly there was a great earthquake, for an angel of the Lord descended from heaven, rolled away the stone, and sat on it."
+          }
+        },
+        "mark": {
+          "note": "Three women, just after sunrise. Inside: one young man in a white robe.",
+          "quote": {
+            "ref": "Mark 16:1-2",
+            "text": "When the Sabbath was over, Mary Magdalene, Mary the mother of James, and Salome bought spices so they could go and anoint the body of Jesus. Very early on the first day of the week, just after sunrise, they went to the tomb."
+          }
+        },
+        "luke": {
+          "note": "Mary Magdalene, Joanna, Mary the mother of James and other women. Two men in radiant clothes.",
+          "quote": {
+            "ref": "Luke 24:10",
+            "text": "It was Mary Magdalene, Joanna, Mary the mother of James, and the other women with them who told this to the apostles."
+          }
+        },
+        "john": {
+          "note": "Mary Magdalene, while it was still dark. Later she sees two angels inside.",
+          "quote": {
+            "ref": "John 20:1",
+            "text": "Early on the first day of the week, while it was still dark, Mary Magdalene went to the tomb and saw that the stone had been removed from the entrance."
+          }
+        }
+      },
+      "views": [
+        {
+          "label": "Each tells part of the whole",
+          "who": "Augustine, and many readers since",
+          "text": "A group of women went, and each Gospel names those it chose to. John names only Mary Magdalene, but she then says “we do not know where they have put Him,” as if others were with her. The women may have seen one angel outside and then two inside, at different moments. Augustine worked through the accounts this way and found no real clash.",
+          "sources": [
+            "augustine-harmony-of-the-gospels-3-24",
+            "wikipedia-empty-tomb"
+          ]
+        },
+        {
+          "label": "Mark's account was retold and grew",
+          "who": "Scholars such as Daniel Harrington",
+          "text": "Mark's short account came first. Matthew revised it, turning the young man into an angel who comes down with an earthquake. Luke and John retold it again in their own ways. On this view, the differences show how the story was told and shaped as it passed from one writer to the next.",
+          "sources": ["wikipedia-empty-tomb"]
+        },
+        {
+          "label": "Separate early memories",
+          "who": "Scholars such as Geza Vermes and John Alsup",
+          "text": "The accounts come from different early strands of memory, told by different groups. That is why they do not match neatly. Some scholars note that an invented story would likely be tidier, and would not rest on women as its first witnesses. Vermes called the women's discovery clearly an early tradition.",
+          "sources": ["wikipedia-empty-tomb"]
+        }
+      ],
+      "stake": "All four agree that women, with Mary Magdalene among them, found the tomb empty early on the first day of the week.",
+      "claims": [
+        {
+          "text": "Mark names three women and one young man; Matthew two women and an angel; Luke several women and two men; John Mary Magdalene and two angels.",
+          "certainty": "scripture",
+          "refs": [
+            "Mark 16:1-5",
+            "Matt 28:1-2",
+            "Luke 24:4",
+            "Luke 24:10",
+            "John 20:1",
+            "John 20:12"
+          ]
+        },
+        {
+          "text": "Mary Magdalene says “we do not know” in John's account, which some scholars read as a trace of a larger group.",
+          "certainty": "debated",
+          "refs": ["John 20:2"],
+          "sources": ["wikipedia-empty-tomb"],
+          "positions": [
+            {
+              "label": "A larger group",
+              "text": "John's “we” may be a remnant of the group of women the others name, as Carolyn Osiek suggests.",
+              "sources": ["wikipedia-empty-tomb"]
+            },
+            {
+              "label": "Not to be harmonized",
+              "text": "John's account is too different to be fitted to the others, as Adams and Evans hold.",
+              "sources": ["wikipedia-empty-tomb"]
+            }
+          ]
+        },
+        {
+          "text": "Augustine argued that the women saw different angels at different moments, and that John named Mary Magdalene alone without excluding the others.",
+          "certainty": "consensus",
+          "sources": ["augustine-harmony-of-the-gospels-3-24"]
+        }
+      ]
+    }
+  ],
+  "decide": "Do the differences look to you like four witnesses telling one story from where they stood, or like four writers shaping a story to teach? Could it be some of both? Read the accounts side by side, and decide for yourself.",
+  "status": "draft"
+}

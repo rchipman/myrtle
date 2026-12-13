@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { autoplayOn } from "@/lib/chapter-finish";
+import { hardNotesOn } from "@/lib/prefs";
 import {
   DARK_UNTIL,
   MINI_CLAIM,
@@ -87,6 +88,9 @@ export function MiniReader() {
   const [tab, setTab] = useState<"text" | "context">("text");
   const [context, setContext] = useState<{ key: string; c?: MiniContext }>();
   const [failed, setFailed] = useState(false);
+  /** Autoplay reached a hard chapter: the reading waits on its note, the
+   * music and the sound of the scene play on (MVP goal 13). */
+  const [held, setHeld] = useState(false);
   const list = useRef<HTMLOListElement>(null);
 
   const pieces = chapter ? piecesOf(chapter) : [];
@@ -116,14 +120,14 @@ export function MiniReader() {
     kind: "music",
     beds: beds.filter((b) => b.clip.kind === "music"),
     verse: verse?.v ?? 0,
-    playing,
+    playing: playing || held,
     level: mix.music,
   });
   const sound = useSoundBed({
     kind: "sound",
     beds: beds.filter((b) => b.clip.kind === "sound"),
     verse: verse?.v ?? 0,
-    playing,
+    playing: playing || held,
     level: mix.sound,
   });
 
@@ -169,6 +173,7 @@ export function MiniReader() {
     if (!(giveBack && el.current === adopted.current)) el.current?.pause();
     letGo();
     setPlaying(false);
+    setHeld(false);
     setChapter(undefined);
     setOpen(false);
     setText(undefined);
@@ -251,25 +256,41 @@ export function MiniReader() {
       return;
     }
     const next = chapter?.next;
-    if (chapter && next && autoplayOn()) {
-      music.handOff();
-      sound.handOff();
-      const c = await fetchChapter(chapter.version, next.href);
-      if (c) {
-        // the next chapter plays on an audio of its own
-        letGo();
-        setText(undefined);
-        load(
-          c,
-          c.audio.verses[0]?.start ?? c.audio.start ?? 0,
-          el.current?.playbackRate,
-        );
-        return;
-      }
-    }
+    if (chapter && next && autoplayOn() && (await onTo(next.href))) return;
     el.current?.pause();
     setPlaying(false);
   });
+  /** On to the chapter at href, on an audio of its own; a hard one waits
+   * on its note while the reader's notes are on. False if it won't load. */
+  async function onTo(href: string) {
+    if (!chapter) return false;
+    music.handOff();
+    sound.handOff();
+    const c = await fetchChapter(chapter.version, href);
+    if (!c) return false;
+    const wait = !!c.hard && hardNotesOn();
+    letGo();
+    setText(undefined);
+    load(
+      c,
+      c.audio.verses[0]?.start ?? c.audio.start ?? 0,
+      el.current?.playbackRate,
+      !wait,
+    );
+    setHeld(wait);
+    return true;
+  }
+  /** The hard chapter's note read: on with its reading. */
+  function readOn() {
+    setHeld(false);
+    void el.current?.play().catch(() => setFailed(true));
+  }
+  /** Past the hard chapter, to the one after (which may wait too). */
+  async function skipOn() {
+    const next = chapter?.next;
+    setHeld(false);
+    if (!next || !(await onTo(next.href))) setPlaying(false);
+  }
   const tick = useEffectEvent(() => {
     const a = el.current;
     if (!a || !chapter) return;
@@ -288,6 +309,7 @@ export function MiniReader() {
     const t = () => tick();
     const on = () => {
       setPlaying(true);
+      setHeld(false);
       startedListening();
     };
     const off = () => setPlaying(false);
@@ -762,6 +784,44 @@ export function MiniReader() {
                   );
                 })}
             </ol>
+          )}
+          {held && chapter.hard && (
+            // autoplay reached a hard chapter: its note, and the reader
+            // decides (MVP goal 13), as on the chapter page
+            <div
+              role="group"
+              aria-label={`Before ${chapter.label}`}
+              className="border-b border-rule px-4 py-3"
+            >
+              <p className="type-ui-caption text-ink">
+                {chapter.hard}{" "}
+                <Link
+                  href="/about/hard-stories"
+                  className="whitespace-nowrap underline decoration-rule-strong underline-offset-4 hover:decoration-ink"
+                >
+                  Why the Bible tells hard stories
+                </Link>
+              </p>
+              <div className="mt-2.5 flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  onClick={readOn}
+                  className="rounded-full bg-ink px-3.5 py-1 text-xs font-medium text-on-ink hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                >
+                  I understand
+                </button>
+                {chapter.next && (
+                  <button
+                    type="button"
+                    onClick={() => void skipOn()}
+                    title={`Go on to ${chapter.next.label}`}
+                    className="rounded-full border border-rule px-3.5 py-1 text-xs font-medium text-ink hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-focus"
+                  >
+                    Skip to the next chapter
+                  </button>
+                )}
+              </div>
+            </div>
           )}
           <div className="flex items-center gap-2 p-2">
             <button

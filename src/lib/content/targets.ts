@@ -16,7 +16,13 @@ export type SiteTarget = {
 
 type Lookup = Pick<
   Content,
-  "books" | "ideas" | "paths" | "entities" | "reference" | "deepDives"
+  | "books"
+  | "ideas"
+  | "paths"
+  | "entities"
+  | "reference"
+  | "deepDives"
+  | "fourGospels"
 >;
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -60,6 +66,14 @@ export function siteTarget(href: string, c: Lookup): SiteTarget | undefined {
       const [kind, id] = d.entity.split(":");
       const e = c.entities.find((x) => x.kind === kind && x.id === id);
       return at(`Deep dive: ${e?.name ?? d.id}`);
+    }
+    case "four-gospels": {
+      // the page, or one of its differences: "/four-gospels#temple"
+      const g = c.fourGospels;
+      if (!g || parts.length !== 1) return;
+      if (!hash) return at(g.title);
+      const d = g.differences.find((x) => x.id === hash);
+      return d && at(`${g.title}: ${d.title}`);
     }
     case "bible": {
       const book = parts[1] && bookFromSlug(parts[1]);

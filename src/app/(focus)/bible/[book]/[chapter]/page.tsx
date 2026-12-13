@@ -39,10 +39,12 @@ import type { Translation } from "@/lib/content/schema";
 import {
   chapterQuiz,
   chapterQuizzes,
+  hardNote,
   journeyAwards,
   journeyCatalog,
   quizView,
 } from "@/lib/content/site-content";
+import { HardNote } from "@/components/bible/hard-note";
 import { ChapterCheck } from "@/components/progress/chapter-check";
 import { bookSketchSrc } from "@/components/myrtle/era-sketch";
 import { ChapterFinish } from "@/components/bible/chapter-finish";
@@ -185,6 +187,9 @@ export default async function Page({
     label: `${BOOK_BY_OSIS.get(after.osis)!.name} ${after.chapter}`,
   };
   const links = chapterLinks(book.osis, chapter);
+  // a hard chapter's note: above the text, and the read-along's autoplay
+  // waits on it (MVP goal 13)
+  const hard = hardNote(book.osis, chapter);
   const {
     beds,
     credits: bedCredits,
@@ -285,6 +290,7 @@ export default async function Page({
             <ChapterJump osis={book.osis} chapter={chapter} name={book.name} />
           </div>
         </header>
+        {hard && <HardNote note={hard} />}
         <ChapterMentions texts={texts} scope={scope}>
           {TRANSLATIONS.map((t, i) => {
             const { blocks, views } = texts[i];
@@ -317,6 +323,7 @@ export default async function Page({
                       scenes={scenes.length > 0}
                       prefix={t.id.toLowerCase()}
                       next={next || undefined}
+                      hard={hard}
                     />
                   )}
                   <ChapterText

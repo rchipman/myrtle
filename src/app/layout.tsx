@@ -1,6 +1,7 @@
 import {
   aiArtBootScript,
   glossBootScript,
+  hardNotesBootScript,
   nudityBootScript,
 } from "@/lib/ai-art";
 import { translationBootScript } from "@/lib/translation";
@@ -56,6 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               translationBootScript +
               aiArtBootScript +
               nudityBootScript +
+              hardNotesBootScript +
               glossBootScript,
           }}
         />

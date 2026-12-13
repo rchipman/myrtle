@@ -19,6 +19,8 @@ import { Portrait } from "@/components/myrtle/portrait";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { eraDoor, eraDoorIds } from "@/lib/content/era-door";
+import { FourGospelsLink } from "@/components/gospels/four-gospels-link";
+import { visibleFourGospels } from "@/lib/content/four-gospels";
 import { ERAS, type EraId } from "@/lib/story";
 import { cn } from "@/lib/cn";
 import { CONTAINER, FOCUS_QUIET } from "@/lib/ui";
@@ -74,9 +76,12 @@ export default async function EraDoorPage({
   });
   const overline = `Era ${door.index + 1} of ${ERAS.length}${door.span ? ` · ${door.span}` : ""}`;
   const first = door.books[0];
+  // Four Gospels, one life (MVP goal 14): on the Jesus era's door only.
+  const gospels = door.era === "jesus" ? visibleFourGospels() : undefined;
 
   const contents = [
     ["short", "In short"],
+    gospels && ["gospels", gospels.title],
     door.books.length > 0 && ["books", "Read it in"],
     door.mapPlaces.length > 0 && ["map", "The map"],
     door.story.length > 0 && ["story", "How it unfolds"],
@@ -232,6 +237,28 @@ export default async function EraDoorPage({
           </dl>
         )}
       </section>
+
+      {gospels && (
+        <section
+          id="gospels"
+          aria-labelledby="gospels-title"
+          className="mt-(--space-8) scroll-mt-28"
+        >
+          <SectionHead id="gospels-title" title={gospels.title} />
+          <p className="mt-(--space-3) max-w-3xl font-read text-read-0 leading-read text-ink">
+            {gospels.short[0]}
+          </p>
+          <FourGospelsLink
+            teaser={{
+              title: "Where and why the Gospels differ",
+              dek: gospels.dek,
+              topics: gospels.differences.map((d) => d.title),
+            }}
+            kicker="Side by side"
+            className="mt-(--space-4) max-w-3xl"
+          />
+        </section>
+      )}
 
       {door.mapPlaces.length > 0 && (
         <section
