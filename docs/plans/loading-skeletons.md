@@ -1,6 +1,6 @@
 # Loading skeletons, per page type
 
-Draft plan, 2026-12-13. Nothing built yet.
+Draft plan, 2026-12-13. Step 1 built (abe69af8); step 2 begun (273dcb40).
 
 ## Where Myrtle actually waits
 
@@ -100,7 +100,7 @@ the device, and draw only the tab body.
 
 ## Open calls for Rob
 
-- Pulse or perfectly still blocks? (Recommend: a slow pulse, off under reduced motion.)
+- ~~Pulse or still?~~ A light pulse, so readers can tell something is happening (Rob, 2026-12-13). Built: opacity 1 to 0.55 over 1.6s, still under reduced motion.
 - On static article and index pages, do we want route skeletons at all, or
   only on the pages that really wait (journey, flows, maps, chapter)?
   (Recommend: all, since they are prefetched and cost nothing to readers.)
