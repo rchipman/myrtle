@@ -52,6 +52,7 @@ describe("parsePrefs", () => {
       name: null,
       aiArt: "on",
       hideNudity: false,
+      hardNotes: true,
       marks: "icons",
       portrait: null,
       levelSeen: 0,
