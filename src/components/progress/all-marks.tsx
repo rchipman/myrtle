@@ -18,6 +18,7 @@ import {
 } from "@/lib/progress/model";
 import { readTranslation } from "@/lib/translation";
 import { TONE_NAMES } from "@/components/bible/verse-menu";
+import { FilterPill } from "@/components/myrtle/filter-pill";
 import { cn } from "@/lib/cn";
 
 type Kind = "all" | "notes" | "highlights" | "saved";
@@ -67,21 +68,15 @@ export function AllMarks({ progress }: { progress: ProgressState }) {
           {kinds
             .filter(([k]) => k === "all" || count(k) > 0)
             .map(([k, label]) => (
-              <button
+              <FilterPill
                 key={k}
-                type="button"
-                aria-pressed={kind === k}
+                size="lg"
+                on={kind === k}
+                count={count(k)}
                 onClick={() => setKind(k)}
-                className={cn(
-                  "inline-flex min-h-11 items-center gap-1.5 rounded-pill border px-4 font-ui text-sm transition-colors focus-visible:outline-2 focus-visible:outline-focus",
-                  kind === k
-                    ? "border-ink bg-ink text-surface-raised"
-                    : "border-rule-strong text-ink-muted hover:text-ink",
-                )}
               >
                 {label}
-                <span className="tabular-nums opacity-70">{count(k)}</span>
-              </button>
+              </FilterPill>
             ))}
         </div>
         <label className="flex items-center gap-2 font-ui text-sm text-ink-muted">

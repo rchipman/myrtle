@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Segmented } from "@/components/myrtle/segmented";
+import { FilterPill } from "@/components/myrtle/filter-pill";
 
 /**
  * Mounts its children only once they come near the screen, and keeps them
@@ -94,5 +95,33 @@ export function SwitchSample({
       value={v}
       onChange={setV}
     />
+  );
+}
+
+/** A row of filter pills that really toggle, several on at once. */
+export function FilterSample({
+  options,
+  size,
+}: {
+  options: Array<[string, number?]>;
+  size?: "sm" | "md" | "lg";
+}) {
+  const [on, setOn] = useState<string[]>([options[0][0]]);
+  return (
+    <div className="flex flex-wrap gap-1.5">
+      {options.map(([o, n]) => (
+        <FilterPill
+          key={o}
+          size={size}
+          on={on.includes(o)}
+          count={n}
+          onClick={() =>
+            setOn(on.includes(o) ? on.filter((x) => x !== o) : [...on, o])
+          }
+        >
+          {o}
+        </FilterPill>
+      ))}
+    </div>
   );
 }

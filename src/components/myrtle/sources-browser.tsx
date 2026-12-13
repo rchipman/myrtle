@@ -12,7 +12,7 @@ import { ExternalLink, Search, X } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import type { Source } from "@/lib/content/schema";
 import type { SourceEntry } from "@/lib/sources-index";
-import { cn } from "@/lib/cn";
+import { FilterPill } from "@/components/myrtle/filter-pill";
 
 const fold = (s: string) =>
   s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
@@ -132,27 +132,14 @@ export function SourcesBrowser({
           {kinds
             .filter((k) => counts.get(k.type))
             .map((k) => (
-              <button
+              <FilterPill
                 key={k.type}
-                type="button"
-                aria-pressed={kind === k.type}
+                on={kind === k.type}
+                count={counts.get(k.type)}
                 onClick={() => setKind(kind === k.type ? null : k.type)}
-                className={cn(
-                  "inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 type-ui-caption transition-colors",
-                  kind === k.type
-                    ? "border-ink bg-ink text-page"
-                    : "border-rule bg-surface-raised text-ink hover:border-ink-muted",
-                )}
               >
                 {k.label}
-                <span
-                  className={
-                    kind === k.type ? "text-page/70" : "text-ink-muted"
-                  }
-                >
-                  {counts.get(k.type)}
-                </span>
-              </button>
+              </FilterPill>
             ))}
         </div>
       </div>

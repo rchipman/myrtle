@@ -22,6 +22,7 @@ import { portraitSrc } from "@/lib/art";
 import { eraPlain } from "@/lib/era-art";
 import { getScene, sceneSrc } from "@/lib/scenes";
 import { ERAS, type EraId } from "@/lib/story";
+import { FilterPill } from "@/components/myrtle/filter-pill";
 import { cn } from "@/lib/cn";
 import type { AtlasJourney, AtlasMoment } from "./types";
 
@@ -387,20 +388,14 @@ function EraTrack({
           <ul aria-label="Journeys" className="flex flex-wrap gap-1.5">
             {journeys.map((j) => (
               <li key={j.id}>
-                <button
-                  type="button"
-                  aria-pressed={j.id === journey}
+                <FilterPill
+                  size="sm"
+                  on={j.id === journey}
                   onClick={() => onJourney(j.id === journey ? null : j.id)}
-                  className={cn(
-                    "inline-flex h-7 items-center gap-1 rounded-full border px-2.5 type-ui-caption focus-visible:outline-2 focus-visible:outline-focus",
-                    j.id === journey
-                      ? "border-ink bg-ink text-page"
-                      : "border-rule-strong text-ink hover:bg-surface-sunken",
-                  )}
                 >
                   <Route aria-hidden className="size-3.5" />
                   {j.title}
-                </button>
+                </FilterPill>
               </li>
             ))}
           </ul>

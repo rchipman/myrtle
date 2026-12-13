@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import { FilterPill } from "@/components/myrtle/filter-pill";
+import { buttonClass } from "@/components/myrtle/button";
 import { useEffect, useMemo, useState } from "react";
 import type { IndexItem } from "@/lib/content/status-index";
 
@@ -79,13 +81,6 @@ export function StatusFinder({
         (!f.has || i.has.includes(f.has)),
     ).length;
 
-  const chip = (on: boolean) =>
-    `rounded-full border px-3 py-1 text-sm ${
-      on
-        ? "border-ink bg-ink text-on-ink"
-        : "border-rule bg-surface-raised hover:border-ink"
-    }`;
-
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2">
@@ -126,28 +121,22 @@ export function StatusFinder({
       </div>
 
       <div className="flex flex-wrap gap-2" role="group" aria-label="Type">
-        <button
-          type="button"
-          className={chip(!f.type)}
-          onClick={() => set({ type: "" })}
-        >
+        <FilterPill on={!f.type} onClick={() => set({ type: "" })}>
           All
-        </button>
+        </FilterPill>
         {types.map((t) => {
           const n = count(t.id);
           return (
-            <button
+            <FilterPill
               key={t.id}
-              type="button"
-              className={chip(f.type === t.id)}
+              on={f.type === t.id}
+              count={n}
               onClick={() => set({ type: f.type === t.id ? "" : t.id })}
               disabled={!n}
+              className="disabled:opacity-40"
             >
-              {t.label}{" "}
-              <span className="tabular-nums opacity-70">
-                {n.toLocaleString()}
-              </span>
-            </button>
+              {t.label}
+            </FilterPill>
           );
         })}
       </div>
@@ -193,7 +182,7 @@ export function StatusFinder({
         <button
           type="button"
           onClick={() => setShown(shown + PAGE)}
-          className={chip(false)}
+          className={buttonClass("secondary", "sm")}
         >
           Show {Math.min(PAGE, found.length - shown)} more
         </button>

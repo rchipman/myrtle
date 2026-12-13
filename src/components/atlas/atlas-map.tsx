@@ -85,6 +85,7 @@ import { CONFIDENCE_LABEL } from "./types";
 import { fullEvent, fullPlace, loadDetails } from "./load-details";
 import { Portrait } from "@/components/myrtle/portrait";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
+import { FilterPill } from "@/components/myrtle/filter-pill";
 import { cn } from "@/lib/cn";
 import {
   MINI_ERA,
@@ -1596,43 +1597,27 @@ export function AtlasMap({
         <h1 className="pr-1 font-display text-xl leading-none text-ink">
           Atlas
         </h1>
-        <button
-          type="button"
+        <FilterPill
+          on={listOpen}
           onClick={toggleList}
           aria-expanded={listOpen}
           aria-controls="atlas-list"
-          className={cn(
-            "inline-flex h-9 items-center gap-1.5 rounded-full px-3 type-ui-caption focus-visible:outline-2 focus-visible:outline-focus",
-            listOpen
-              ? "bg-ink text-page"
-              : "border border-rule-strong text-ink hover:bg-surface-sunken",
-          )}
         >
           <List aria-hidden className="size-4" />
           {/* Icon only on phones, to leave room for My Journey on the right. */}
           <span className="max-sm:sr-only">Places and journeys</span>
-        </button>
+        </FilterPill>
         {events.length > 0 && (
-          <button
-            type="button"
-            onClick={toggleWorld}
-            aria-pressed={world}
-            className={cn(
-              "inline-flex h-9 items-center gap-1.5 rounded-full px-3 type-ui-caption focus-visible:outline-2 focus-visible:outline-focus",
-              world
-                ? "bg-ink text-page"
-                : "border border-rule-strong text-ink hover:bg-surface-sunken",
-            )}
-          >
+          <FilterPill on={world} onClick={toggleWorld}>
             <Globe2 aria-hidden className="size-4" />
             <span className="max-sm:sr-only">Elsewhere in the world</span>
-          </button>
+          </FilterPill>
         )}
         {scene.on && (
           <button
             type="button"
             onClick={() => setCinema(true)}
-            className="inline-flex h-9 items-center gap-1.5 rounded-full border border-rule-strong px-3 type-ui-caption text-ink hover:bg-surface-sunken focus-visible:outline-2 focus-visible:outline-focus"
+            className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-rule-strong px-3 type-ui-caption text-ink hover:bg-surface-sunken focus-visible:outline-2 focus-visible:outline-focus"
           >
             <Clapperboard aria-hidden className="size-4" />
             <span className="max-sm:sr-only">Watch</span>

@@ -44,7 +44,7 @@ import { CERTAINTY_LEVELS } from "@/lib/content/schema";
 import { CARD_TILES, ENTITIES, IDEA, SOURCES, SPEECH_QUOTES } from "./fixtures";
 import { ReadingPreview } from "./reading-preview";
 import { Swatches } from "./swatches";
-import { Lazy, States, SwitchSample } from "./kit";
+import { FilterSample, Lazy, States, SwitchSample } from "./kit";
 import { ToastDemo } from "./toast-demo";
 import { journeyStations } from "@/lib/content/site-content";
 
@@ -163,7 +163,13 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "switches",
     "Switches",
     "one recipe",
-    "Every single choice uses Segmented; filter pills (several on) come next as FilterPill.",
+    "Every single choice uses Segmented, the read-along speed included.",
+  ],
+  [
+    "filters",
+    "Filter pills",
+    "one recipe",
+    "Glossary, sources, marks, the Atlas bar and timeline, the status finder: one FilterPill.",
   ],
   [
     "aa",
@@ -194,7 +200,7 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "chips",
     "Entity chips & certainty",
     "keep",
-    "One chip recipe; filter chips will join FilterPill.",
+    "One chip recipe; filters moved to FilterPill.",
   ],
   ["idea-cards", "Idea cards", "keep", "The live idea pages use this deck."],
   ["quiz", "Quiz states", "keep", "Right and wrong without green or red."],
@@ -430,6 +436,52 @@ export default function DesignPage() {
                     icon
                   </span>
                   <ThemeToggle />
+                </div>
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="filters"
+            title="Filter pills"
+            note="FilterPill: turns a filter or a layer on and off; several can be on, or none. Ink when on, with an optional count. sm (28px) in the Atlas timeline; md (36px) on browse pages and the Atlas bar; lg (44px) where the filter is the page's main control. One choice that is always set → Segmented instead."
+            height={260}
+          >
+            <Both>
+              <div className="space-y-4">
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="w-10 font-ui text-xs text-ink-muted">
+                    lg
+                  </span>
+                  <FilterSample
+                    size="lg"
+                    options={[
+                      ["All", 42],
+                      ["Highlights", 30],
+                      ["Notes", 12],
+                    ]}
+                  />
+                </div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="w-10 font-ui text-xs text-ink-muted">
+                    md
+                  </span>
+                  <FilterSample
+                    options={[
+                      ["People", 18],
+                      ["Places", 24],
+                      ["Objects", 7],
+                    ]}
+                  />
+                </div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="w-10 font-ui text-xs text-ink-muted">
+                    sm
+                  </span>
+                  <FilterSample
+                    size="sm"
+                    options={[["Exodus"], ["Return from exile"]]}
+                  />
                 </div>
               </div>
             </Both>

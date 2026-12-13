@@ -3,7 +3,7 @@
 import { useRef, type CSSProperties, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
-export type SegmentedOption<T extends string> = {
+export type SegmentedOption<T extends string | number> = {
   value: T;
   label: ReactNode;
   title?: string;
@@ -24,7 +24,7 @@ const SIZES = {
  * keys moving the choice as the pattern asks. The one recipe for every
  * single-choice switch (theme, mode, BSB/KJV, reading settings).
  */
-export function Segmented<T extends string>({
+export function Segmented<T extends string | number>({
   options,
   value,
   onChange,

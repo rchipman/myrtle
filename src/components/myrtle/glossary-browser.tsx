@@ -11,6 +11,7 @@ import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Portrait } from "./portrait";
 import { OriginalName, SayName } from "./say-name";
 import type { GlossaryEntry, GlossaryGroup } from "@/lib/glossary";
+import { FilterPill } from "@/components/myrtle/filter-pill";
 import { cn } from "@/lib/cn";
 
 const fold = (s: string) =>
@@ -118,25 +119,14 @@ export function GlossaryBrowser({
           {groups
             .filter((g) => counts.get(g))
             .map((g) => (
-              <button
+              <FilterPill
                 key={g}
-                type="button"
-                aria-pressed={group === g}
+                on={group === g}
+                count={counts.get(g)}
                 onClick={() => setGroup(group === g ? null : g)}
-                className={cn(
-                  "inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 type-ui-caption transition-colors",
-                  group === g
-                    ? "border-ink bg-ink text-page"
-                    : "border-rule bg-surface-raised text-ink hover:border-ink-muted",
-                )}
               >
                 {g}
-                <span
-                  className={group === g ? "text-page/70" : "text-ink-muted"}
-                >
-                  {counts.get(g)}
-                </span>
-              </button>
+              </FilterPill>
             ))}
         </div>
 

@@ -14,6 +14,7 @@
  * The verse menu's "Play from here" (verse-menu.tsx) starts it at a verse.
  */
 import { useRouter } from "next/navigation";
+import { Segmented } from "@/components/myrtle/segmented";
 import { GodMark } from "@/components/myrtle/god-mark";
 import {
   Ellipsis,
@@ -1185,28 +1186,16 @@ export function ReadAlong({
                     )}
                     <div className="flex items-center justify-between gap-3 px-2 pt-2 pb-1">
                       <span className="text-sm">Speed</span>
-                      <span
-                        role="group"
-                        aria-label="Speed"
-                        className="flex rounded-full bg-surface-sunken p-0.5"
-                      >
-                        {ORDER.map((i) => (
-                          <button
-                            key={i}
-                            type="button"
-                            aria-pressed={speed === i}
-                            onClick={() => setSpeedTo(i)}
-                            className={cn(
-                              "min-w-10 rounded-full px-1.5 py-1 type-ui-caption tabular-nums focus-visible:outline-2 focus-visible:outline-focus",
-                              speed === i
-                                ? "bg-surface-raised text-ink shadow-raised"
-                                : "text-ink-muted hover:text-ink",
-                            )}
-                          >
-                            {SPEEDS[i]}×
-                          </button>
-                        ))}
-                      </span>
+                      <Segmented
+                        label="Speed"
+                        options={ORDER.map((i) => ({
+                          value: i,
+                          label: `${SPEEDS[i]}×`,
+                        }))}
+                        value={speed}
+                        onChange={setSpeedTo}
+                        optionClassName="tabular-nums"
+                      />
                     </div>
                   </div>
                   <IconButton label="Stop listening" onClick={close}>
