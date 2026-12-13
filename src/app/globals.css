@@ -570,6 +570,67 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   }
 }
 
+/* A test answer (quiz-choice.tsx, lively): quick and quiet enough to see
+ * thirty times in a sitting (Rob, 2026-12-13). Right settles in with its check
+ * drawn; a miss gives one small sideways nudge; the right answer then shows. */
+@keyframes choice-settle {
+  from {
+    transform: scale(0.985);
+  }
+}
+@keyframes choice-check {
+  from {
+    stroke-dashoffset: 24;
+  }
+}
+@keyframes choice-nudge {
+  25% {
+    transform: translateX(-3px);
+  }
+  60% {
+    transform: translateX(2px);
+  }
+}
+@keyframes choice-reveal {
+  from {
+    border-color: transparent;
+  }
+}
+@keyframes tally-in {
+  from {
+    transform: scaleY(0.4);
+  }
+}
+@keyframes tier-fresh {
+  from {
+    fill-opacity: 0;
+    transform: scale(0.6);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .choice-lively[data-state="correct"] {
+    animation: choice-settle 220ms ease-out;
+  }
+  .choice-lively[data-state="correct"] svg path {
+    stroke-dasharray: 24; /* lucide's check is about 23 long */
+    animation: choice-check 260ms 60ms ease-out both;
+  }
+  .choice-lively[data-state="incorrect"] {
+    animation: choice-nudge 260ms ease-in-out;
+  }
+  .choice-lively[data-state="revealed"] {
+    animation: choice-reveal 300ms 180ms ease-out both;
+  }
+  .tally-in {
+    animation: tally-in 240ms ease-out;
+  }
+  .tier-fresh {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: tier-fresh 420ms cubic-bezier(0.3, 1.4, 0.5, 1) both;
+  }
+}
+
 /* A card's painting: centred above the text on narrow screens, floated beside it
  * on wide ones; grows with the reading size. The edge fades to transparent in
  * both themes, so a tile's cream canvas or a medallion's corners never show as a

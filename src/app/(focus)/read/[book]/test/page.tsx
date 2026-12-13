@@ -10,6 +10,8 @@ import {
 } from "@/lib/content/site-content";
 import { BookTest } from "./book-test";
 import { prerenderFew } from "@/lib/prerender";
+import { bookSketchSrc } from "@/components/myrtle/era-sketch";
+import { TestBackdrop } from "@/components/progress/test-parts";
 
 /** Books with chapter quizzes; a placeholder 404s when there are none. */
 export function generateStaticParams() {
@@ -43,7 +45,8 @@ export default async function Page({ params }: PageProps<"/read/[book]/test">) {
   if (!found || !info || quizzes.length === 0) notFound();
   const back = `/read/${found.id}#test`;
   return (
-    <div className="pb-16">
+    <div className="relative isolate pb-16">
+      <TestBackdrop src={bookSketchSrc(found.id)} />
       <FocusBar
         leaveHref={back}
         leaveLabel={`Leave the test: back to ${found.title}`}

@@ -1,9 +1,11 @@
 "use client";
 import Link from "next/link";
+import { Check } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import { QuestionCard, type QuizView } from "@/components/progress/quiz";
-import { TIER_LABEL, TIERS } from "@/lib/progress/chapters";
+import { TIER_LABEL, TIERS, type BookmarkTier } from "@/lib/progress/chapters";
+import { TestTally, TierStanding } from "@/components/progress/test-parts";
 import { useProgress } from "@/lib/progress/hooks";
 import type { PathInfo } from "@/lib/progress/path";
 import {
@@ -36,13 +38,15 @@ type Phase =
     }
   | {
       name: "result";
-      right: number;
-      total: number;
-      missed: number[];
+      items: Item[];
+      results: boolean[];
       standing: PathTestStanding;
+      /** The tier was raised by this sitting. */
+      raised: boolean;
     };
 
-const pct = (n: number) => `${Math.round(n * 100)}%`;
+const rank = (t: BookmarkTier | null) =>
+  t ? TIERS.length - TIERS.findIndex((x) => x.tier === t) : 0;
 
 /**
  * The path test (lib/progress/path-test.ts): for a Scholar whose passport is
@@ -76,6 +80,7 @@ export function PathTest({
   function finish(items: Item[], right: Record<number, boolean>) {
     const got = items.filter((_, i) => right[i]).length;
     const res = { right: got, total: items.length };
+    const before = pathTestStanding(getProgress(), path).tier;
     recordMilestoneReview({
       milestone: pathTestId(path.id),
       ...res,
@@ -87,13 +92,13 @@ export function PathTest({
     });
     // This screen is the celebration: don't repeat it as a note.
     if (isPass(res)) markSeen([`milestone:${pathTestId(path.id)}`]);
+    const standing = pathTestStanding(getProgress(), path);
     setPhase({
       name: "result",
-      ...res,
-      missed: [
-        ...new Set(items.filter((_, i) => !right[i]).map((x) => x.step)),
-      ],
-      standing: pathTestStanding(getProgress(), path),
+      items,
+      results: items.map((_, i) => !!right[i]),
+      standing,
+      raised: rank(standing.tier) > rank(before),
     });
   }
 
@@ -108,31 +113,24 @@ export function PathTest({
     const item = phase.items[phase.index];
     const answered = phase.index in phase.right;
     const n = phase.items.length;
-    const done = phase.index + (answered ? 1 : 0);
     return (
       <section aria-label={`${path.title} test`} className="mt-8 max-w-2xl">
         <p className="type-kicker text-ink">
           {path.title} test · Question {phase.index + 1} of {n}
         </p>
-        <div
-          role="progressbar"
-          aria-label="Test progress"
-          aria-valuemin={0}
-          aria-valuemax={n}
-          aria-valuenow={done}
-          className="mt-2 h-1 overflow-hidden rounded-full bg-rule"
-        >
-          <div
-            className="h-full bg-ink transition-[width]"
-            style={{ width: `${(done / n) * 100}%` }}
-          />
-        </div>
+        <TestTally
+          className="mt-3"
+          results={phase.items.map((_, i) => phase.right[i])}
+          current={phase.index}
+        />
         <p className="mt-6 type-ui-caption text-ink-muted">
           From step {item.step}: {path.sessions[item.step - 1]?.title}
         </p>
         <QuestionCard
           key={phase.index}
           className="mt-2"
+          lively
+          keys
           quiz={item.quiz}
           question={item.q}
           onAnswer={(ok) =>
@@ -161,10 +159,10 @@ export function PathTest({
       <Result
         path={path}
         back={back}
-        right={phase.right}
-        total={phase.total}
-        missed={phase.missed}
+        items={phase.items}
+        results={phase.results}
         standing={phase.standing}
+        raised={phase.raised}
         onRetry={start}
       />
     );
@@ -202,7 +200,7 @@ export function PathTest({
         A fresh set of questions from across the path, about two from each step,
         drawn from the cards you collected along the way.
       </p>
-      <Standing s={s} />
+      <PathStanding s={s} />
       <p className="mt-3 text-ink-muted">
         Take it as often as you like; your best score counts.
       </p>
@@ -214,60 +212,49 @@ export function PathTest({
 }
 
 /** Where the reader stands on the seal, and what each tier asks. */
-function Standing({ s }: { s: PathTestStanding }) {
-  const q = s.questions;
+function PathStanding({ s, fresh }: { s: PathTestStanding; fresh?: boolean }) {
   return (
-    <div className="mt-4 rounded-xl border border-rule bg-surface p-4 text-sm">
-      <p>
-        Card questions right: <strong>{pct(q.right / q.total)}</strong> (
-        {q.right} of {q.total})
-      </p>
-      <p className="mt-1">
-        Best test:{" "}
-        <strong>
-          {s.best
-            ? `${pct(s.best.share)} (${s.best.right} of ${s.best.total})`
-            : "not taken yet"}
-        </strong>
-      </p>
-      <p className="mt-1">
-        Seal: <strong>{s.tier ? TIER_LABEL[s.tier] : "not yet earned"}</strong>
-      </p>
-      <p className="mt-2 text-ink-muted">
-        Both at{" "}
-        {TIERS.map(
-          (t) => `${pct(t.share)} for ${TIER_LABEL[t.tier].toLowerCase()}`,
-        )
-          .reverse()
-          .join(", ")}
-        .
-      </p>
-    </div>
+    <TierStanding
+      tier={s.tier}
+      fresh={fresh}
+      questions={s.questions}
+      questionsLabel="Card questions right"
+      best={s.best}
+      award="seal"
+    />
   );
 }
 
 function Result({
   path,
   back,
-  right,
-  total,
-  missed,
+  items,
+  results,
   standing,
+  raised,
   onRetry,
 }: {
   path: PathInfo;
   back: string;
-  right: number;
-  total: number;
-  missed: number[];
+  items: Item[];
+  results: boolean[];
   standing: PathTestStanding;
+  raised: boolean;
   onRetry: () => void;
 }) {
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => heading.current?.focus(), []);
+  const right = results.filter(Boolean).length;
+  const total = results.length;
   const passed = isPass({ right, total });
   // Every path's steps open at /path/<session>.
   const stepHref = (n: number) => `/path/${path.sessions[n - 1].id}`;
+  // The questions missed, by step in the path's order.
+  const missed = new Map<number, Item[]>();
+  items
+    .filter((_, i) => !results[i])
+    .sort((a, b) => a.step - b.step)
+    .forEach((x) => missed.set(x.step, [...(missed.get(x.step) ?? []), x]));
   return (
     <section aria-labelledby="result-title" className="mt-8 max-w-2xl">
       <p className="type-kicker text-ink">{path.title} test</p>
@@ -279,33 +266,65 @@ function Result({
       >
         {passed ? "Test passed" : "Let's go over these once more"}
       </h1>
-      <p className="mt-4 font-ui text-base leading-relaxed" role="status">
-        You got {right} of {total}.{" "}
-        {right === total
-          ? "Every one right."
-          : passed
-            ? "Well remembered."
-            : "Four in five passes. Look back over the steps below, then take a fresh set whenever you're ready."}
-      </p>
-      <Standing s={standing} />
-      {missed.length > 0 && (
-        <>
-          <p className="mt-5 font-ui text-sm text-ink-muted">
-            Worth another look:
-          </p>
-          <ul className="mt-2 flex flex-wrap gap-2">
-            {missed.map((n) => (
-              <li key={n}>
+      <div className="mt-5 flex items-baseline gap-3" role="status">
+        <p className="font-reading text-5xl leading-none tabular-nums">
+          {right}
+          <span className="text-ink-muted"> / {total}</span>
+        </p>
+        <p className="font-ui text-base text-ink-muted">
+          {right === total
+            ? "Every one right."
+            : passed
+              ? "Well remembered."
+              : "Four in five passes."}
+        </p>
+      </div>
+      <TestTally className="mt-4" results={results} />
+      {raised && standing.tier && (
+        <p className="mt-5 font-ui text-base leading-relaxed">
+          Your seal for {path.title} is now{" "}
+          <strong>{TIER_LABEL[standing.tier].toLowerCase()}</strong>. It sits on
+          the last page of your passport.
+        </p>
+      )}
+      <PathStanding s={standing} fresh={raised} />
+      {missed.size > 0 && (
+        <section aria-labelledby="again-title" className="mt-8">
+          <h2 id="again-title" className="type-headline-s">
+            Worth another look
+          </h2>
+          <ul className="mt-3 divide-y divide-rule border-y border-rule">
+            {[...missed].map(([n, qs]) => (
+              <li key={n} className="py-3 font-ui">
                 <Link
                   href={stepHref(n)}
-                  className="inline-flex min-h-10 items-center rounded-pill border border-rule-strong px-4 font-ui text-sm hover:border-ink"
+                  className="text-sm font-semibold underline-offset-4 hover:underline"
                 >
-                  {path.sessions[n - 1].title}
+                  Step {n}: {path.sessions[n - 1].title}
                 </Link>
+                {qs.map((x) => (
+                  <div
+                    key={x.q.id}
+                    className="mt-1.5 text-[0.9375rem] leading-snug"
+                  >
+                    <p className="text-ink-muted">{x.q.prompt}</p>
+                    <p className="mt-0.5 flex items-start gap-1.5">
+                      <Check
+                        aria-hidden
+                        className="mt-0.5 size-4 shrink-0"
+                        strokeWidth={2.5}
+                      />
+                      <span>
+                        <span className="sr-only">Answer: </span>
+                        {x.q.choices[x.q.answer]}
+                      </span>
+                    </p>
+                  </div>
+                ))}
               </li>
             ))}
           </ul>
-        </>
+        </section>
       )}
       <div className="mt-8 flex flex-wrap items-center gap-4">
         <Button onClick={onRetry} variant={passed ? "secondary" : "primary"}>

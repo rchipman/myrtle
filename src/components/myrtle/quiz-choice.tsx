@@ -13,10 +13,13 @@ export function QuizChoice({
   label,
   state,
   letter,
+  lively = false,
 }: {
   label: string;
   state: ChoiceState;
   letter: string;
+  /** A small, quick motion as the answer is marked (the tests). */
+  lively?: boolean;
 }) {
   const icon = {
     idle: <Circle aria-hidden className="size-4 text-ink-faint" />,
@@ -34,7 +37,9 @@ export function QuizChoice({
   }[state];
   return (
     <div
+      data-state={state}
       className={cn(
+        lively && "choice-lively",
         "flex items-center gap-3 rounded-lg border px-4 py-3 font-ui text-[0.9375rem]",
         state === "idle" && "border-rule bg-surface-raised",
         state === "selected" && "border-ink bg-surface-raised font-medium",

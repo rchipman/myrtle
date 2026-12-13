@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { Check } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Button, ButtonLink } from "@/components/myrtle/button";
 import { QuestionCard, type QuizView } from "@/components/progress/quiz";
@@ -11,9 +12,11 @@ import {
   drawBookTest,
   TIER_LABEL,
   TIERS,
+  type BookmarkTier,
   type BookTestStanding,
   type ChapterQuizRef,
 } from "@/lib/progress/chapters";
+import { TestTally, TierStanding } from "@/components/progress/test-parts";
 import { useProgress } from "@/lib/progress/hooks";
 import { isPass } from "@/lib/progress/rules";
 import {
@@ -36,12 +39,14 @@ type Phase =
   | {
       name: "result";
       items: Item[];
-      right: number;
-      missed: number[];
+      results: boolean[];
       standing: BookTestStanding;
+      /** The tier was raised by this sitting. */
+      raised: boolean;
     };
 
-const pct = (n: number) => `${Math.round(n * 100)}%`;
+const rank = (t: BookmarkTier | null) =>
+  t ? TIERS.length - TIERS.findIndex((x) => x.tier === t) : 0;
 
 /**
  * The book test: a fresh draw from the chapter quizzes each sitting, spread
@@ -87,6 +92,7 @@ export function BookTest({
       ...new Set(items.filter((_, i) => !right[i]).map((x) => x.chapter)),
     ];
     const res = { right: got, total: items.length };
+    const before = bookTestStanding(getProgress(), book, refs).tier;
     recordMilestoneReview({
       milestone: bookTestId(book),
       ...res,
@@ -95,12 +101,13 @@ export function BookTest({
     });
     // This screen is the celebration: don't repeat it as a note.
     if (isPass(res)) markSeen([`milestone:${bookTestId(book)}`]);
+    const standing = bookTestStanding(getProgress(), book, refs);
     setPhase({
       name: "result",
       items,
-      right: got,
-      missed,
-      standing: bookTestStanding(getProgress(), book, refs),
+      results: items.map((_, i) => !!right[i]),
+      standing,
+      raised: rank(standing.tier) > rank(before),
     });
   }
 
@@ -120,27 +127,19 @@ export function BookTest({
         <p className="type-kicker text-ink">
           {title} test · Question {phase.index + 1} of {n}
         </p>
-        <div
-          role="progressbar"
-          aria-label="Test progress"
-          aria-valuemin={0}
-          aria-valuemax={n}
-          aria-valuenow={phase.index + (answered ? 1 : 0)}
-          className="mt-2 h-1 overflow-hidden rounded-full bg-rule"
-        >
-          <div
-            className="h-full bg-ink transition-[width]"
-            style={{
-              width: `${((phase.index + (answered ? 1 : 0)) / n) * 100}%`,
-            }}
-          />
-        </div>
+        <TestTally
+          className="mt-3"
+          results={phase.items.map((_, i) => phase.right[i])}
+          current={phase.index}
+        />
         <p className="mt-6 type-ui-caption text-ink-muted">
           From {title} {item.chapter}
         </p>
         <QuestionCard
           key={phase.index}
           className="mt-2"
+          lively
+          keys
           quiz={item.quiz}
           question={item.q}
           onAnswer={(ok) =>
@@ -170,10 +169,10 @@ export function BookTest({
         title={title}
         osis={osis}
         book={book}
-        right={phase.right}
-        total={phase.items.length}
-        missed={phase.missed}
+        items={phase.items}
+        results={phase.results}
         standing={phase.standing}
+        raised={phase.raised}
         onRetry={start}
       />
     );
@@ -209,7 +208,7 @@ export function BookTest({
         A fresh set of questions from across {title}, drawn from the chapter
         questions you&apos;ve answered.
       </p>
-      <Standing s={s} />
+      <BookStanding s={s} />
       <p className="mt-3 text-ink-muted">
         Take it as often as you like; your best score counts.
       </p>
@@ -220,37 +219,17 @@ export function BookTest({
   );
 }
 
-/** Where the reader stands on the bookmark, and what each tier asks. */
-function Standing({ s }: { s: BookTestStanding }) {
-  const q = s.questions;
+/** Where the reader stands on the seal, and what each tier asks. */
+function BookStanding({ s, fresh }: { s: BookTestStanding; fresh?: boolean }) {
   return (
-    <div className="mt-4 rounded-xl border border-rule bg-surface p-4 text-sm">
-      <p>
-        Chapter questions right: <strong>{pct(q.right / q.total)}</strong> (
-        {q.right} of {q.total})
-      </p>
-      <p className="mt-1">
-        Best test:{" "}
-        <strong>
-          {s.best
-            ? `${pct(s.best.share)} (${s.best.right} of ${s.best.total})`
-            : "not taken yet"}
-        </strong>
-      </p>
-      <p className="mt-1">
-        Seal:{" "}
-        <strong>{s.tier ? `${TIER_LABEL[s.tier]}` : "not yet earned"}</strong>
-      </p>
-      <p className="mt-2 text-ink-muted">
-        Both at{" "}
-        {TIERS.map(
-          (t) => `${pct(t.share)} for ${TIER_LABEL[t.tier].toLowerCase()}`,
-        )
-          .reverse()
-          .join(", ")}
-        .
-      </p>
-    </div>
+    <TierStanding
+      tier={s.tier}
+      fresh={fresh}
+      questions={s.questions}
+      questionsLabel="Chapter questions right"
+      best={s.best}
+      award="seal"
+    />
   );
 }
 
@@ -258,24 +237,34 @@ function Result({
   title,
   osis,
   book,
-  right,
-  total,
-  missed,
+  items,
+  results,
   standing,
+  raised,
   onRetry,
 }: {
   title: string;
   osis: string;
   book: string;
-  right: number;
-  total: number;
-  missed: number[];
+  items: Item[];
+  results: boolean[];
   standing: BookTestStanding;
+  raised: boolean;
   onRetry: () => void;
 }) {
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => heading.current?.focus(), []);
+  const right = results.filter(Boolean).length;
+  const total = results.length;
   const passed = isPass({ right, total });
+  // The questions missed, by chapter in the book's order.
+  const missed = new Map<number, Item[]>();
+  items
+    .filter((_, i) => !results[i])
+    .sort((a, b) => a.chapter - b.chapter)
+    .forEach((x) =>
+      missed.set(x.chapter, [...(missed.get(x.chapter) ?? []), x]),
+    );
   return (
     <section aria-labelledby="result-title" className="mt-8 max-w-2xl">
       <p className="type-kicker text-ink">{title} test</p>
@@ -287,33 +276,65 @@ function Result({
       >
         {passed ? "Test passed" : "Let's go over these once more"}
       </h1>
-      <p className="mt-4 font-ui text-base leading-relaxed" role="status">
-        You got {right} of {total}.{" "}
-        {right === total
-          ? "Every one right."
-          : passed
-            ? "Well remembered."
-            : "Four in five passes. Read back over the chapters below, then take a fresh set whenever you're ready."}
-      </p>
-      <Standing s={standing} />
-      {missed.length > 0 && (
-        <>
-          <p className="mt-5 font-ui text-sm text-ink-muted">
-            Worth another look:
-          </p>
-          <ul className="mt-2 flex flex-wrap gap-2">
-            {missed.map((c) => (
-              <li key={c}>
+      <div className="mt-5 flex items-baseline gap-3" role="status">
+        <p className="font-reading text-5xl leading-none tabular-nums">
+          {right}
+          <span className="text-ink-muted"> / {total}</span>
+        </p>
+        <p className="font-ui text-base text-ink-muted">
+          {right === total
+            ? "Every one right."
+            : passed
+              ? "Well remembered."
+              : "Four in five passes."}
+        </p>
+      </div>
+      <TestTally className="mt-4" results={results} />
+      {raised && standing.tier && (
+        <p className="mt-5 font-ui text-base leading-relaxed">
+          Your {title} seal is now{" "}
+          <strong>{TIER_LABEL[standing.tier].toLowerCase()}</strong>. It sits on
+          the first page of the book, and its diamonds on the cover.
+        </p>
+      )}
+      <BookStanding s={standing} fresh={raised} />
+      {missed.size > 0 && (
+        <section aria-labelledby="again-title" className="mt-8">
+          <h2 id="again-title" className="type-headline-s">
+            Worth another look
+          </h2>
+          <ul className="mt-3 divide-y divide-rule border-y border-rule">
+            {[...missed].map(([c, qs]) => (
+              <li key={c} className="py-3 font-ui">
                 <Link
                   href={bibleHref(osis, c)}
-                  className="inline-flex min-h-10 items-center rounded-pill border border-rule-strong px-4 font-ui text-sm hover:border-ink"
+                  className="text-sm font-semibold underline-offset-4 hover:underline"
                 >
                   {title} {c}
                 </Link>
+                {qs.map((x) => (
+                  <div
+                    key={x.q.id}
+                    className="mt-1.5 text-[0.9375rem] leading-snug"
+                  >
+                    <p className="text-ink-muted">{x.q.prompt}</p>
+                    <p className="mt-0.5 flex items-start gap-1.5">
+                      <Check
+                        aria-hidden
+                        className="mt-0.5 size-4 shrink-0"
+                        strokeWidth={2.5}
+                      />
+                      <span>
+                        <span className="sr-only">Answer: </span>
+                        {x.q.choices[x.q.answer]}
+                      </span>
+                    </p>
+                  </div>
+                ))}
               </li>
             ))}
           </ul>
-        </>
+        </section>
       )}
       <div className="mt-8 flex flex-wrap items-center gap-4">
         <Button onClick={onRetry} variant={passed ? "secondary" : "primary"}>

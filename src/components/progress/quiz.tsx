@@ -46,6 +46,7 @@ export function QuestionCard({
   onAnswer,
   keys = false,
   bare = false,
+  lively = false,
   className,
 }: {
   quiz: Pick<QuizView, "id" | "book" | "idea" | "dive" | "session">;
@@ -59,6 +60,8 @@ export function QuestionCard({
   /** No frame of its own, the question in the reading face: for a question
    * that already sits on a card (a Path session). */
   bare?: boolean;
+  /** A small, quick motion as the answer is marked (the tests). */
+  lively?: boolean;
   className?: string;
 }) {
   const [picked, setPicked] = useState<number | null>(null);
@@ -127,7 +130,12 @@ export function QuestionCard({
               onClick={() => choose(i)}
               className="block w-full cursor-pointer rounded-lg text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus disabled:cursor-default"
             >
-              <QuizChoice label={c} letter={LETTERS[i]} state={stateOf(i)} />
+              <QuizChoice
+                label={c}
+                letter={LETTERS[i]}
+                state={stateOf(i)}
+                lively={lively}
+              />
             </button>
           </li>
         ))}
