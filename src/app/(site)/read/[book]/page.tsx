@@ -29,6 +29,7 @@ import { bookSketchSrc } from "@/components/myrtle/era-sketch";
 import { Flower } from "@/components/myrtle/brand";
 import { FocusStart } from "@/components/myrtle/focus-start";
 import { Portrait } from "@/components/myrtle/portrait";
+import { RoundPic } from "@/components/myrtle/round-pic";
 import { BookProgressLine, IdeaStatus } from "@/components/progress/reading";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { getPortrait } from "@/lib/art";
@@ -701,7 +702,6 @@ function Label({ c }: { c: Context }) {
 
 /** A section's title in the reading face, with a rule out to the edge. */
 
-/** A story's medallion: its card picture in a gilt ring, else its number. */
 /**
  * The deep dives that grow out of a book's stories, each shown once, under
  * the first part whose stories one of its sections reads from (Rob,
@@ -762,43 +762,6 @@ function GoDeeper({
         className="size-5 shrink-0 text-ink-muted transition-transform group-hover:translate-x-0.5"
       />
     </Link>
-  );
-}
-
-function RoundPic({
-  src,
-  focus,
-  n,
-  size,
-}: {
-  src?: string;
-  focus?: [number, number];
-  n: number;
-  size: number;
-}) {
-  return (
-    <span
-      aria-hidden
-      className="relative grid shrink-0 place-items-center overflow-hidden rounded-full border-2 border-gilt bg-surface-sunken font-read text-read-0 text-ink-muted tabular-nums"
-      style={{ width: size, height: size }}
-    >
-      {src ? (
-        <Image
-          src={src}
-          alt=""
-          fill
-          sizes={`${size * 2}px`}
-          style={
-            focus && {
-              objectPosition: `${focus[0] * 100}% ${focus[1] * 100}%`,
-            }
-          }
-          className="rounded-full object-cover p-[3px]"
-        />
-      ) : (
-        n
-      )}
-    </span>
   );
 }
 

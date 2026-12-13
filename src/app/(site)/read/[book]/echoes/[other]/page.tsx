@@ -1,15 +1,30 @@
 import type { Metadata } from "next";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft } from "lucide-react";
+import Image from "next/image";
+import { ArrowLeft, ArrowLeftRight, ChevronDown } from "lucide-react";
+import { BookCover } from "@/components/myrtle/book-cover";
+import { bookSketchSrc } from "@/components/myrtle/era-sketch";
+import { RoundPic } from "@/components/myrtle/round-pic";
+import { chapterIdeas, type ChapterIdea } from "@/lib/content/chapter-ideas";
+import { coverOf } from "@/lib/content/shelf";
+import { canonGenre } from "@/lib/content/read";
+import type { EraId } from "@/lib/story";
+import { BookCover as LeatherBook } from "@/components/progress/journey-row";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import {
+  echoCounts,
   pairEchoes,
   type EchoPassage,
   type EchoVerse,
 } from "@/lib/bible/xrefs";
-import { visibleBook, visibleBooks } from "@/lib/content/site-content";
+import {
+  getContent,
+  visibleBook,
+  visibleBooks,
+} from "@/lib/content/site-content";
+import { echoNotes } from "@/lib/content/echo-notes";
 import { prerenderFew } from "@/lib/prerender";
 import { KICKER, PANEL_RAISED } from "@/lib/ui";
 
@@ -26,7 +41,8 @@ function find(bookId: string, otherSlug: string) {
   const other = BOOKS.find((b) => bookSlug(b) === otherSlug);
   if (!book || !other || other.osis === book.osis) return undefined;
   const rows = pairEchoes(book.osis, other.osis);
-  return rows.length > 0 ? { book, other, rows } : undefined;
+  const otherId = visibleBooks().find((b) => b.osis === other.osis)?.id;
+  return rows.length > 0 ? { book, other, otherId, rows } : undefined;
 }
 
 export async function generateMetadata({
@@ -73,13 +89,214 @@ function Verses({ verses }: { verses: EchoVerse[] }) {
   );
 }
 
-function Passage({ p }: { p: EchoPassage }) {
+/** The story a verse belongs to: its medallion and title, linked. */
+function StoryTag({ idea, size }: { idea?: ChapterIdea; size: number }) {
+  if (!idea) return null;
+  return (
+    <Link
+      href={idea.href}
+      className="group inline-flex max-w-full items-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+    >
+      <RoundPic src={idea.pic?.src} focus={idea.pic?.focus} size={size} />
+      <span className="min-w-0 truncate font-read text-read--1 text-ink-muted italic group-hover:text-ink group-hover:underline group-hover:decoration-rule group-hover:underline-offset-4">
+        {idea.title}
+      </span>
+    </Link>
+  );
+}
+
+function Passage({ p, idea }: { p: EchoPassage; idea?: ChapterIdea }) {
   return (
     <div>
-      <Link href={p.href} className={REF}>
-        {p.label}
-      </Link>
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+        <Link href={p.href} className={REF}>
+          {p.label}
+        </Link>
+        <StoryTag idea={idea} size={24} />
+      </div>
       <Verses verses={p.verses} />
+    </div>
+  );
+}
+
+/** One book of the pair: its picture, name and how much of it the page shows. */
+/**
+ * How a verse and its links connect, across both columns at the top of the
+ * row so it reads as the bridge between them (Rob, 2026-12-13). With more
+ * than one link, each line names the passage it is about.
+ */
+function ConnectNotes({
+  notes,
+  many,
+}: {
+  notes: Array<{ label: string; text: string }>;
+  many: boolean;
+}) {
+  if (notes.length === 0) return null;
+  return (
+    <div className="rounded-sm border-l-2 border-gilt bg-surface-sunken/60 px-(--space-3) py-(--space-2) md:col-span-2">
+      <p className="type-ui-label-s text-ink-muted">How they connect</p>
+      <ul className="mt-1 space-y-1">
+        {notes.map((n) => (
+          <li
+            key={n.label}
+            className="font-sans text-sm leading-snug text-pretty text-ink"
+          >
+            {many && <span className="font-semibold">{n.label}. </span>}
+            {n.text}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+/** A book a side can swap to, with how many links the pair would show. */
+type Pick = {
+  osis: string;
+  name: string;
+  testament: string;
+  href: string;
+  count: number;
+};
+
+/**
+ * Swap the book on one side, as on a device comparison page (Rob,
+ * 2026-12-13): every book that links with the other side, by testament, each
+ * with its count. Books with no links are left out.
+ */
+function SwapBook({
+  current,
+  picks,
+  align,
+}: {
+  current: string;
+  picks: Pick[];
+  align: "left" | "right";
+}) {
+  const shown = picks.filter((p) => p.count > 0);
+  const most = Math.max(1, ...shown.map((p) => p.count));
+  const group = (t: string, title: string) => {
+    const list = shown.filter((p) => p.testament === t);
+    return list.length === 0 ? null : (
+      <div>
+        <p className="px-2 pb-1 type-ui-label-s text-ink-muted">{title}</p>
+        <ul className="grid grid-cols-1 gap-px sm:grid-cols-2">
+          {list.map((p) => (
+            <li key={p.osis}>
+              <Link
+                href={p.href}
+                aria-current={p.osis === current ? "page" : undefined}
+                className="relative flex items-baseline justify-between gap-2 overflow-hidden rounded-sm px-2 py-1 font-sans text-sm text-ink hover:bg-surface-sunken aria-[current=page]:bg-surface-sunken aria-[current=page]:font-semibold focus-visible:outline-2 focus-visible:outline-focus"
+              >
+                {/* a faint bar: how many links, against the most */}
+                <span
+                  aria-hidden
+                  className="absolute inset-y-1 left-0 rounded-r-sm bg-gilt/15"
+                  style={{ width: `${(p.count / most) * 100}%` }}
+                />
+                <span className="relative truncate">{p.name}</span>
+                <span className="relative shrink-0 text-xs text-ink-muted tabular-nums">
+                  {p.count}
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    );
+  };
+  return (
+    <details className="group/swap relative mt-(--space-2)">
+      <summary className="inline-flex h-8 cursor-pointer list-none items-center gap-1.5 rounded-full border border-rule bg-surface-raised px-3 font-sans text-sm text-ink select-none hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus [&::-webkit-details-marker]:hidden">
+        Swap book
+        <ChevronDown
+          aria-hidden
+          className="size-3.5 transition-transform group-open/swap:rotate-180"
+        />
+      </summary>
+      <div
+        className={`absolute top-full z-30 mt-2 max-h-[22rem] w-[min(28rem,85vw)] space-y-(--space-3) overflow-y-auto rounded-md border border-rule bg-surface-raised p-(--space-2) shadow-raised ${align === "right" ? "right-0" : "left-0"}`}
+      >
+        {group("OT", "Old Testament")}
+        {group("NT", "New Testament")}
+      </div>
+    </details>
+  );
+}
+
+function BookSide({
+  id,
+  osis,
+  name,
+  count,
+  tilt = 0,
+  badge,
+  swap,
+}: {
+  swap?: React.ReactNode;
+  id?: string;
+  osis: string;
+  /** the leather book sits a little askew (Rob, 2026-12-13) */
+  tilt?: number;
+  badge?: React.ReactNode;
+  name: string;
+  count: string;
+}) {
+  const cover = id ? coverOf(id) : undefined;
+  const era = getContent().books.find((b) => b.osis === osis)?.storyPlace as
+    EraId | undefined;
+  const inner = (
+    <>
+      {/* the book's picture, and its leather cover from My Journey standing on it (Rob, 2026-12-13) */}
+      <span className="relative block pb-(--space-6)">
+        <BookCover
+          cover={cover}
+          sizes="(min-width: 768px) 24rem, 45vw"
+          className="aspect-[3/2] w-full rounded-md transition-shadow group-hover:shadow-[0_0_0_1px_var(--rule-strong)]"
+        />
+        <span
+          className="absolute bottom-0 left-(--space-3) origin-bottom-left scale-75 transition-transform duration-300 group-hover:-translate-y-1 group-hover:rotate-0! sm:left-(--space-4) sm:scale-100 motion-reduce:transition-none"
+          style={{ rotate: `${tilt}deg` }}
+        >
+          <LeatherBook
+            s={{ osis, name, era, genre: canonGenre(osis) }}
+            read={1}
+            of={2}
+            width={76}
+            ribbon={false}
+            bare
+          />
+        </span>
+      </span>
+      <span className="mt-(--space-2) block font-read text-read-2 leading-tight font-medium text-ink group-hover:underline group-hover:decoration-rule group-hover:underline-offset-4">
+        {name}
+      </span>
+      <span className="block type-ui-caption text-ink-muted tabular-nums">
+        {count}
+      </span>
+    </>
+  );
+  const side = id ? (
+    <Link
+      href={`/read/${id}`}
+      className="group block min-w-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
+    >
+      {inner}
+    </Link>
+  ) : (
+    <div className="min-w-0">{inner}</div>
+  );
+  /* the link count rides the gutter, level with the middle of the pictures */
+  return (
+    <div className="relative min-w-0">
+      {side}
+      {swap}
+      {badge && (
+        <span className="pointer-events-none absolute inset-x-0 top-0 aspect-[3/2]">
+          {badge}
+        </span>
+      )}
     </div>
   );
 }
@@ -99,12 +316,54 @@ export default async function EchoesPage({
   const p = await params;
   const found = find(p.book, p.other);
   if (!found) notFound();
-  const { book, other, rows } = found;
+  const { book, other, otherId, rows } = found;
+  const mine = chapterIdeas(book.osis);
+  const theirs = chapterIdeas(other.osis);
+  const notes = otherId ? echoNotes(book.id, otherId) : {};
   const links = rows.reduce((a, r) => a + r.links.length, 0);
+  const info = (osis: string) => BOOKS.find((b) => b.osis === osis);
+  const mineOut = echoCounts(book.osis);
+  const leftPicks: Pick[] = visibleBooks()
+    .filter((b) => b.osis !== other.osis)
+    .map((b) => ({
+      osis: b.osis,
+      name: b.title,
+      testament: info(b.osis)?.testament ?? "OT",
+      href: `/read/${b.id}/echoes/${bookSlug(other)}`,
+      count: echoCounts(b.osis)[other.osis] ?? 0,
+    }));
+  const rightPicks: Pick[] = BOOKS.filter((b) => b.osis !== book.osis).map(
+    (b) => ({
+      osis: b.osis,
+      name: b.name,
+      testament: b.testament,
+      href: `/read/${book.id}/echoes/${bookSlug(b)}`,
+      count: mineOut[b.osis] ?? 0,
+    }),
+  );
+  const self = info(book.osis);
+  /* the other way round reads the other book's own links, so its count may differ */
+  const flip =
+    otherId && self && (echoCounts(other.osis)[book.osis] ?? 0) > 0
+      ? `/read/${otherId}/echoes/${bookSlug(self)}`
+      : undefined;
   const chapters = [...new Set(rows.map((r) => r.from.chapter))];
 
   return (
-    <div className="pb-16">
+    <div className="relative pb-16">
+      {/* the first book's sketch, faint, as at the top of its page */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[30rem] w-screen -translate-x-1/2 opacity-30 mask-b-from-30% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
+      >
+        <Image
+          src={bookSketchSrc(book.id)}
+          alt=""
+          fill
+          sizes="max(100vw, 64rem)"
+          className="object-cover object-[center_35%]"
+        />
+      </div>
       <Link
         href={`/read/${book.id}#numbers`}
         className="group inline-flex items-center gap-1.5 font-sans text-sm text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
@@ -121,6 +380,47 @@ export default async function EchoesPage({
       <h1 className="mt-(--space-1) font-read text-4xl leading-tight font-medium text-ink md:text-5xl">
         {book.title} and {other.name}
       </h1>
+      {/* the two pictures sit over the two columns of verses below (Rob, 2026-12-13) */}
+      <div className="mt-(--space-5) grid grid-cols-2 gap-x-(--space-4) md:gap-x-(--space-6) md:px-(--space-5)">
+        <BookSide
+          id={book.id}
+          osis={book.osis}
+          name={book.title}
+          count={`${rows.length} ${rows.length === 1 ? "verse" : "verses"}`}
+          tilt={-4}
+          swap={<SwapBook current={book.osis} picks={leftPicks} align="left" />}
+          badge={
+            <span className="absolute top-1/2 right-0 z-10 flex translate-x-[calc(50%+var(--space-2))] -translate-y-1/2 flex-col items-center md:translate-x-[calc(50%+var(--space-3))]">
+              <span className="grid size-12 place-items-center rounded-full border-2 border-gilt bg-surface-raised font-read text-read-0 font-medium text-ink tabular-nums shadow-raised sm:size-14">
+                {links}
+              </span>
+              <span className="mt-1 rounded-full bg-surface-raised/90 px-2 type-ui-caption text-ink-muted">
+                {links === 1 ? "link" : "links"}
+              </span>
+              {flip && (
+                <Link
+                  href={flip}
+                  aria-label={`Swap sides: ${other.name} and ${book.title}`}
+                  title="Swap sides"
+                  className="pointer-events-auto mt-(--space-2) grid size-9 place-items-center rounded-full border border-rule bg-surface-raised text-ink-muted shadow-raised hover:border-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                >
+                  <ArrowLeftRight aria-hidden className="size-4" />
+                </Link>
+              )}
+            </span>
+          }
+        />
+        <BookSide
+          id={otherId}
+          osis={other.osis}
+          name={other.name}
+          count={`${new Set(rows.flatMap((r) => r.links.map((l) => l.label))).size} passages`}
+          tilt={3}
+          swap={
+            <SwapBook current={other.osis} picks={rightPicks} align="right" />
+          }
+        />
+      </div>
       <p className="mt-(--space-4) max-w-prose font-read text-read-1 leading-read-tight text-pretty text-ink-muted">
         {links} {links === 1 ? "link" : "links"} from {rows.length}{" "}
         {rows.length === 1 ? "verse" : "verses"} of {book.title} to {other.name}
@@ -141,7 +441,7 @@ export default async function EchoesPage({
               <li key={c}>
                 <a
                   href={`#ch-${c}`}
-                  className="text-ink underline decoration-rule underline-offset-4 hover:decoration-ink"
+                  className="grid h-8 min-w-8 place-items-center rounded-full border border-rule bg-surface-raised px-2 text-ink hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
                 >
                   {c}
                 </a>
@@ -151,16 +451,14 @@ export default async function EchoesPage({
         </nav>
       )}
 
-      <div className="mt-(--space-6) hidden grid-cols-2 gap-x-(--space-6) px-(--space-5) md:grid">
-        <p className="type-ui-label-s text-ink-muted">{book.title}</p>
-        <p className="type-ui-label-s text-ink-muted">{other.name}</p>
-      </div>
-
       {chapters.map((c) => (
         <section key={c} id={`ch-${c}`} className="mt-(--space-6) scroll-mt-24">
-          <h2 className="type-ui-heading text-ink">
-            {book.title} {c}
-          </h2>
+          <div className="flex flex-wrap items-center gap-x-(--space-4) gap-y-2 border-b border-rule pb-(--space-2)">
+            <h2 className="font-read text-read-1 leading-tight font-medium text-ink">
+              {book.title} {c}
+            </h2>
+            <StoryTag idea={mine.get(c)} size={36} />
+          </div>
           <ol className="mt-(--space-3) space-y-(--space-3)">
             {rows
               .filter((r) => r.from.chapter === c)
@@ -169,6 +467,13 @@ export default async function EchoesPage({
                   key={r.from.verse}
                   className={`${PANEL_RAISED} grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-4) p-(--space-5) md:grid-cols-2`}
                 >
+                  <ConnectNotes
+                    notes={r.links.flatMap((l) => {
+                      const n = notes[`${r.from.label} > ${l.label}`];
+                      return n ? [{ label: l.label, text: n }] : [];
+                    })}
+                    many={r.links.length > 1}
+                  />
                   <div>
                     <Link href={r.from.href} className={REF}>
                       {r.from.label}
@@ -177,7 +482,11 @@ export default async function EchoesPage({
                   </div>
                   <div className="space-y-(--space-4) max-md:border-t max-md:border-rule max-md:pt-(--space-4) md:border-l md:border-rule md:pl-(--space-6)">
                     {r.links.map((l) => (
-                      <Passage key={l.label} p={l} />
+                      <Passage
+                        key={l.label}
+                        p={l}
+                        idea={theirs.get(l.verses[0]?.chapter ?? 0)}
+                      />
                     ))}
                   </div>
                 </li>

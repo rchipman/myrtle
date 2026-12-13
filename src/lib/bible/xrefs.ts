@@ -168,3 +168,18 @@ export function pairEchoes(from: string, to: string): EchoRow[] {
     (a, b) => a.from.chapter - b.from.chapter || a.from.verse - b.from.verse,
   );
 }
+
+/**
+ * How many links book `from` makes into each other book, by osis: the counts
+ * on the echoes page's book pickers (Rob, 2026-12-13), read from the same list
+ * as pairEchoes so a picked pair always has what its number says.
+ */
+export function echoCounts(from: string): Record<string, number> {
+  const out: Record<string, number> = {};
+  for (const links of Object.values(bookXrefs(from)))
+    for (const [target] of links) {
+      const to = target.split(".")[0];
+      if (to !== from) out[to] = (out[to] ?? 0) + 1;
+    }
+  return out;
+}
