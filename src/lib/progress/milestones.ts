@@ -46,6 +46,9 @@ export function asOf(state: ProgressState, t: number): ProgressState {
     reads: state.reads.filter((r) => r.at <= t),
     answers: state.answers.filter((a) => a.at <= t),
     milestones: state.milestones.filter((m) => m.at <= t),
+    // Explorer cards count as collected; leaving them in let a deck taken
+    // whole stay open at every earlier moment (endless recursion below).
+    takes: state.takes.filter((x) => x.at <= t),
   };
 }
 
@@ -118,6 +121,8 @@ export function gatedStationIndex(
   let cap = byXp;
   for (const m of cardMilestones(collectedCards(s, catalog), catalog)) {
     if (isPassed(s, m)) continue;
+    // Look back only to strictly earlier moments, so this always ends.
+    if (!(m.openedAt - 1 < t)) continue;
     cap = Math.min(
       cap,
       gatedStationIndex(state, catalog, stations, m.openedAt - 1),

@@ -270,6 +270,17 @@ describe("milestone gates", () => {
     );
   });
 
+  it("cards taken in Explorer open milestones without looping forever", () => {
+    const takes = ideas.map((idea, i) => ({
+      idea,
+      at: T0 + i * MIN,
+      day: localDay(T0 + i * MIN),
+    }));
+    const s = state({ takes });
+    expect(() => gatedStationIndex(s, catalog, stations)).not.toThrow();
+    expect(pendingMilestones(s, catalog, stations).length).toBeGreaterThan(0);
+  });
+
   it("passing a later card milestone covers earlier ones", () => {
     const s = state({ milestones: [sitting("cards:30", 5, 5, T0)] });
     expect(isPassed(s, { id: "cards:10", kind: "cards", of: "10" })).toBe(true);
