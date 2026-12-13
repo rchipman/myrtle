@@ -301,39 +301,46 @@ export function PlaceTrail({
         the same place is joined. Named is not always where the story stands:
         Egypt is remembered long after the people leave it.
       </Note>
-      <ol className="mt-(--space-4) flex flex-wrap items-center gap-x-1.5 gap-y-2">
-        {trail.map((t, i) => (
-          <li
-            key={`${t.key}-${t.from}`}
-            className="inline-flex items-center gap-1.5"
-          >
-            {i > 0 && (
-              <span aria-hidden className="text-ink-muted">
+      {/* Each arrow sits in the gap before its place; the list is pulled
+          left by one gap and clipped, so the arrow before the first place
+          on each line falls outside and no line starts with a hanging
+          arrow (Rob, 2026-12-13). */}
+      <div className="mt-(--space-4) overflow-hidden py-1">
+        <ol className="-ml-7 flex flex-wrap items-center gap-y-2">
+          {trail.map((t) => (
+            <li
+              key={`${t.key}-${t.from}`}
+              className="relative inline-flex items-center pl-7"
+            >
+              <span
+                aria-hidden
+                className="absolute inset-y-0 left-0 grid w-7 place-items-center text-ink-muted"
+              >
                 →
               </span>
-            )}
-            <Link
-              href={bibleHref(osis, t.from)}
-              className="inline-flex items-center gap-1.5 rounded-full border border-rule bg-surface-raised py-0.5 pr-2.5 pl-0.5 font-read text-read--1 text-ink hover:border-ink-muted"
-            >
-              {t.portrait ? (
-                <Portrait
-                  id={t.portrait}
-                  size={26}
-                  variant="medallion"
-                  alt=""
-                />
-              ) : (
-                <span className="w-1" />
-              )}
-              {t.name}{" "}
-              <span className="font-sans text-xs text-ink-muted tabular-nums">
-                {span(t.from, t.to)}
-              </span>
-            </Link>
-          </li>
-        ))}
-      </ol>
+              <Link
+                href={bibleHref(osis, t.from)}
+                className="inline-flex items-center gap-1.5 rounded-full border border-rule bg-surface-raised py-0.5 pr-2.5 pl-0.5 font-read text-read--1 text-ink hover:border-ink-muted"
+              >
+                {t.portrait ? (
+                  <Portrait
+                    id={t.portrait}
+                    size={26}
+                    variant="medallion"
+                    alt=""
+                  />
+                ) : (
+                  <span className="w-1" />
+                )}
+                {t.name}{" "}
+                <span className="font-sans text-xs text-ink-muted tabular-nums">
+                  {span(t.from, t.to)}
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ol>
+      </div>
     </div>
   );
 }

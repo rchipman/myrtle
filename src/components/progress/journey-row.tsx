@@ -1053,3 +1053,35 @@ export function CardMark({ scholar }: { scholar: boolean }) {
     </svg>
   );
 }
+
+/**
+ * A book at list size: just its cover's era emblem in foil, on a round of its
+ * own leather, the size of the medallions beside it. A whole cover can't be
+ * read this small (Rob, 2026-12-13).
+ */
+export function BookEmblem({ s, size = 32 }: { s: CoverBook; size?: number }) {
+  const tone = COVER_TONE[spineArt(s.osis, true)] ?? COVER_TONE["dark-1"];
+  return (
+    <span
+      aria-hidden
+      className="grid shrink-0 place-items-center rounded-full"
+      style={{
+        width: size,
+        height: size,
+        background: `radial-gradient(120% 120% at 35% 25%, ${tone[0]} 0%, ${tone[1]} 55%, ${tone[2]} 100%)`,
+        boxShadow: `inset 0 0 0 1.5px ${COVER_FOIL}66, 0 1px 2px rgba(40,30,10,.25)`,
+      }}
+    >
+      {s.era && (
+        <svg
+          viewBox="-26 -26 52 52"
+          width={size * 0.6}
+          height={size * 0.6}
+          style={{ ["--mark" as string]: COVER_FOIL }}
+        >
+          <EraMark era={s.era} />
+        </svg>
+      )}
+    </span>
+  );
+}

@@ -1,6 +1,6 @@
 import Link from "@/components/myrtle/link";
 import { GodMark } from "@/components/myrtle/god-mark";
-import { BookCover, type CoverBook } from "@/components/progress/journey-row";
+import { BookEmblem, type CoverBook } from "@/components/progress/journey-row";
 import { Portrait } from "@/components/myrtle/portrait";
 import { ThemeMedallion } from "@/components/myrtle/theme-medallion";
 import { bibleHref } from "@/lib/bible/bible-href";
@@ -392,22 +392,7 @@ export function BarList({ list: l }: { list: List }) {
                 <Face size={32} />
               ))}
             {r.theme && <ThemeMedallion id={r.theme} size={32} />}
-            {r.book && (
-              /* the book itself, small: begun, so in its own leather, with no ribbon or bar */
-              <span
-                className="shrink-0"
-                style={{ transform: `rotate(${tilt(r.book.osis)}deg)` }}
-              >
-                <BookCover
-                  s={r.book}
-                  read={1}
-                  of={2}
-                  width={30}
-                  ribbon={false}
-                  bare
-                />
-              </span>
-            )}
+            {r.book && <BookEmblem s={r.book} />}
             <div className="min-w-0 flex-1">
               <div className="flex items-baseline justify-between gap-3">
                 {r.href ? (
@@ -439,14 +424,6 @@ export function BarList({ list: l }: { list: List }) {
     </div>
   );
 }
-
-/** A book's slight lean, set by its name so it stays put: about ±3.5°, never upright. */
-const tilt = (osis: string) => {
-  let h = 0;
-  for (const c of osis) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  const t = ((h % 9) - 4) * 0.85;
-  return t === 0 ? 1.7 : t;
-};
 
 /** Their face as the reader shows it; God the hand; else a quiet blank. */
 export function Face({
