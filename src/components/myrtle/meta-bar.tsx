@@ -3,7 +3,7 @@ import { cn } from "@/lib/cn";
 /**
  * The hairline bar under a count caption ("3 of 12 cards read"). Decorative:
  * the caption beside it carries the numbers. The "caption and a thin bar"
- * treatment Rob picked on /design/eyebrows (Dec 11, 2026).
+ * treatment Rob picked in the eyebrows review (Dec 11, 2026).
  */
 export function MetaBar({
   value,

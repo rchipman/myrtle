@@ -16,7 +16,7 @@ import { cn } from "@/lib/cn";
 /**
  * The picks on /design/sound-beds: swaps per stretch, chapters heard and
  * kept, notes, mood moves and requests, saved on this device and exported
- * as JSON to hand back (the same pattern as /design/eyebrows).
+ * as JSON to hand back (the pattern the eyebrows review used, 2026-12-11).
  */
 
 export type BoardClip = {

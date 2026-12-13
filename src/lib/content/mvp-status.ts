@@ -982,13 +982,6 @@ export const DESIGN_MOCKS: {
     made: "2026-12-13",
   },
   {
-    title: "Eyebrows",
-    href: "/design/eyebrows",
-    status: "draft",
-    note: "Section labels above headings",
-    made: "2026-12-11",
-  },
-  {
     title: "At a glance",
     href: "/design/glance",
     status: "draft",
@@ -1317,7 +1310,7 @@ export const RECENT: readonly {
     date: "2026-12-11",
     title: "Eyebrow labels, picked and applied",
     summary:
-      "/design/eyebrows laid out the 178 small all-caps labels (about 24 different styles) beside two or three alternatives each, and Rob's picks are now applied through four new type styles: sentence-case section headings, small-caps kickers, icons in place of chip labels, sentence-case counts and badges, and italic headings inside the Bible text. Map labels and the brand are unchanged. Then, at Rob's word, the kickers grew larger, heavier and full ink, with their icons centred.",
+      "The eyebrows review (since retired from /design) laid out the 178 small all-caps labels (about 24 different styles) beside two or three alternatives each, and Rob's picks are now applied through four new type styles: sentence-case section headings, small-caps kickers, icons in place of chip labels, sentence-case counts and badges, and italic headings inside the Bible text. Map labels and the brand are unchanged. Then, at Rob's word, the kickers grew larger, heavier and full ink, with their icons centred.",
   },
   {
     date: "2026-12-11",

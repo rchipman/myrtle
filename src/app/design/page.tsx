@@ -201,7 +201,7 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "skeletons",
     "Loading skeletons",
     "one recipe",
-    "New: atoms and molecules in skeleton.tsx, one organism per page type in skeletons.tsx. Not on any page yet; the look waits on Rob.",
+    "Atoms and molecules in skeleton.tsx, one organism per page type in skeletons.tsx; every client wait and every route's loading.tsx draws one.",
   ],
   [
     "close",
@@ -256,10 +256,16 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
   ["quiz", "Quiz states", "keep", "Right and wrong without green or red."],
   ["cards", "Collectible cards", "keep", "Step through its states."],
   [
+    "pins",
+    "Atlas pins",
+    "keep",
+    "Three sizes by importance (docs/plans/atlas-pins.md); the small ones wait for zoom 6.",
+  ],
+  [
     "toasts",
     "Welcome & award toasts",
-    "to consolidate",
-    "Notices and close buttons will share one recipe.",
+    "one recipe",
+    "Every floating notice wears PANEL_FLOATING, every inline note PANEL_INSET, and the X is one CloseButton.",
   ],
 ] as const;
 
@@ -295,14 +301,6 @@ export default function DesignPage() {
             monochrome; color comes only from the illustrations.
           </p>
           <p className="mt-2 font-ui text-sm">
-            <Link
-              href="/design/eyebrows"
-              className="text-ink-muted underline underline-offset-4 hover:text-ink"
-            >
-              Eyebrows: inventory and alternatives →
-            </Link>
-          </p>
-          <p className="mt-1 font-ui text-sm">
             <Link
               href="/design/sound-beds"
               className="text-ink-muted underline underline-offset-4 hover:text-ink"
@@ -981,6 +979,39 @@ export default function DesignPage() {
             note="Face: art, book and arc, title, summary and verse. The gilt edge strengthens with each review the card comes through (0, 1, 3 shown); a card ready for practice carries a quiet ink dot, never red. Back: a ruled card with its title and an invitation."
           >
             <CardSpecimens />
+          </Section>
+
+          <Section
+            id="pins"
+            title="Atlas pins"
+            note="Score: the verses naming a place, plus 4 for each key idea it appears in. Large from 70 (46 places), medium from 15 (80), small below (150). Below zoom 6 the small ones fade and give up their labels, unless focused, a journey stop or named in the moment. A chosen pin fills with ink."
+          >
+            <Both>
+              <div className="flex flex-wrap items-center gap-8 rounded-xl bg-map-land p-6">
+                {(
+                  [
+                    [20, 2, "Jerusalem", "large"],
+                    [16, 2, "Hebron", "medium"],
+                    [12, 1.5, "Zoar", "small"],
+                    [16, 2, "Bethel", "chosen"],
+                  ] as const
+                ).map(([dot, border, name, kind]) => (
+                  <span key={kind} className="flex items-center gap-1">
+                    <span
+                      aria-hidden
+                      className={`block shrink-0 rounded-full border-ink ${kind === "chosen" ? "bg-ink" : "bg-map-land"}`}
+                      style={{ width: dot, height: dot, borderWidth: border }}
+                    />
+                    <span className="rounded-sm px-1 font-ui text-xs leading-5 font-semibold text-ink">
+                      {name}
+                    </span>
+                    <span className="font-ui text-[0.6875rem] text-ink-muted">
+                      {kind}
+                    </span>
+                  </span>
+                ))}
+              </div>
+            </Both>
           </Section>
 
           <Section
