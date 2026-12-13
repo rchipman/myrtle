@@ -17,7 +17,12 @@
       },
       "quizzes": ["unto-us-a-child-quiz"],
       "reflect": "Which of the child's four names speaks most to you this season, and why?",
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/a-child-is-promised.webp",
+        "alt": "A sketch of the prophet Isaiah promising a child on David's throne.",
+        "status": "draft"
+      }
     },
     {
       "id": "immanuel-and-bethlehem",
@@ -32,7 +37,12 @@
       },
       "quizzes": ["sign-of-immanuel-quiz"],
       "reflect": "Where would you most like to know that God is with you right now?",
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/immanuel-and-bethlehem.webp",
+        "alt": "A sketch of Isaiah offering King Ahaz the sign of Immanuel.",
+        "status": "draft"
+      }
     },
     {
       "id": "a-silent-priest",
@@ -47,7 +57,12 @@
       },
       "quizzes": ["zechariah-in-the-temple-quiz"],
       "reflect": "Is there a prayer you have stopped expecting God to answer?",
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/a-silent-priest.webp",
+        "alt": "A sketch of the priest Zechariah in the holy place of the temple.",
+        "status": "draft"
+      }
     },
     {
       "id": "let-it-be",
@@ -75,7 +90,12 @@
       },
       "quizzes": ["gabriel-and-mary-quiz"],
       "reflect": "What might it look like for you to say “according to your word” this week?",
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/let-it-be.webp",
+        "alt": "A sketch of Gabriel's visit to Mary in Nazareth.",
+        "status": "draft"
+      }
     },
     {
       "id": "two-mothers-and-a-song",
@@ -85,7 +105,12 @@
       "ideas": ["marys-song"],
       "quizzes": ["marys-song-quiz"],
       "reflect": "Who are the humble and the hungry that Mary's song would point you towards?",
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/two-mothers-and-a-song.webp",
+        "alt": "A sketch of Mary visiting Elizabeth.",
+        "status": "draft"
+      }
     },
     {
       "id": "his-name-is-john",
@@ -95,7 +120,12 @@
       "ideas": ["his-name-is-john"],
       "quizzes": ["his-name-is-john-quiz"],
       "reflect": "Where are you waiting for the dawn from on high to break?",
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/his-name-is-john.webp",
+        "alt": "A sketch of the naming of John.",
+        "status": "draft"
+      }
     },
     {
       "id": "josephs-dream",
@@ -118,7 +148,12 @@
       },
       "quizzes": ["josephs-dream-quiz"],
       "reflect": "Joseph obeyed quietly and at cost. What does faithfulness without fanfare look like for you?",
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/josephs-dream.webp",
+        "alt": "A sketch of Joseph's dream.",
+        "status": "draft"
+      }
     },
     {
       "id": "no-room",
@@ -162,6 +197,11 @@
           "status": "draft"
         },
         "status": "draft"
+      },
+      "sketch": {
+        "src": "/art/paths/sketch/shepherds-and-angels.webp",
+        "alt": "A sketch of the shepherds and the angels.",
+        "status": "draft"
       }
     },
     {
@@ -180,6 +220,11 @@
         "credit": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_Simeon_and_Anna_in_the_Temple@Kunsthalle_Hamburg.jpg",
         "focus": [0.5, 0.4],
+        "status": "draft"
+      },
+      "sketch": {
+        "src": "/art/paths/sketch/simeon-and-anna.webp",
+        "alt": "A sketch of Simeon and Anna in the temple.",
         "status": "draft"
       }
     },
@@ -204,6 +249,11 @@
         "credit": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Tissot_-_Journey_of_the_Magi_-_70.21_-_Minneapolis_Institute_of_Arts.jpg",
         "focus": [0.6, 0.5],
+        "status": "draft"
+      },
+      "sketch": {
+        "src": "/art/paths/sketch/wise-men-and-a-star.webp",
+        "alt": "A sketch of the wise men from the east.",
         "status": "draft"
       }
     },
@@ -233,7 +283,12 @@
       },
       "quizzes": ["out-of-egypt-quiz"],
       "reflect": "Where have you seen God protect someone through a frightening time?",
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/egypt-then-nazareth.webp",
+        "alt": "A sketch of the flight into Egypt.",
+        "status": "draft"
+      }
     },
     {
       "id": "the-word-became-flesh",
@@ -251,6 +306,11 @@
         "credit": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geneva,_Bodmer_Lab_Ms_Papyrus_66_(P.Bodmer_II_-_PB_2)_fol._1r.jpg",
         "focus": [0.5, 0.5],
+        "status": "draft"
+      },
+      "sketch": {
+        "src": "/art/paths/sketch/the-word-became-flesh.webp",
+        "alt": "A sketch of the Word come to live among us.",
         "status": "draft"
       }
     }

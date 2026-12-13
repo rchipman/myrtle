@@ -454,13 +454,49 @@ export default async function Page() {
         <Group
           id="era-sketches"
           title="Era sketches"
-          note="Behind award cards, era front doors and books with no sketch of their own. Some eras share one."
+          note="Faint behind award cards and the welcome. Some eras share one."
         >
           <Pictures
             items={sketches.eras}
             thumb="aspect-[2/3] object-center"
             size={[848, 1264]}
             cols="grid-cols-2 sm:grid-cols-4"
+          />
+        </Group>
+      ),
+    },
+    {
+      model: SKETCH_MODEL.doors,
+      images: sketches.doors.length,
+      node: (
+        <Group
+          id="era-door-covers"
+          title="Era front door covers"
+          note="The wide sketch across the top of each era's front door."
+        >
+          <Pictures
+            items={sketches.doors}
+            thumb="aspect-[21/9] object-center"
+            size={[1584, 672]}
+            cols="grid-cols-1 sm:grid-cols-2"
+          />
+        </Group>
+      ),
+    },
+    {
+      model: SKETCH_MODEL.stops,
+      images: sketches.stops.length,
+      node: (
+        <Group
+          id="path-stop-sketches"
+          title="Path stop sketches"
+          note="One for each stop on a path, at the head of its session. With AI art off, the stop's painting or its era's scene shows instead."
+        >
+          <Pictures
+            items={sketches.stops}
+            thumb="aspect-video object-center"
+            size={[1376, 768]}
+            cols="grid-cols-2 sm:grid-cols-3"
           />
         </Group>
       ),

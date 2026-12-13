@@ -1,6 +1,7 @@
 import { glossed } from "@/components/myrtle/glossed";
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { SourcesSheet } from "@/components/myrtle/sources-sheet";
 import { notFound } from "next/navigation";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
@@ -274,6 +275,31 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   const ideaArt = (k: { book: string; id: string }) =>
     backdropOf(ideaPageArt(k.book, k.id).find((a) => a.image)?.image);
   const opening = backdropOf(session.picture) ?? sceneArt;
+  const sketch =
+    session.sketch && isVisible(session.sketch) ? session.sketch : undefined;
+  const plainLead = (
+    <>
+      {session.picture ? (
+        <OutsidePicture
+          img={session.picture}
+          aspect="aspect-[16/9]"
+          preload
+          sizes="(min-width: 42rem) 42rem, 100vw"
+        />
+      ) : (
+        scene && (
+          <SceneVignette
+            id={scene}
+            variant="band"
+            caption={false}
+            preload
+            sizes="(min-width: 42rem) 42rem, 100vw"
+            className="overflow-hidden rounded-md"
+          />
+        )
+      )}
+    </>
+  );
   const nextIdea = nextSession?.ideaViews[0];
   const steps: SessionStep[] = [
     {
@@ -282,28 +308,26 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       title: eraLabel(session.era),
       backdrop: opening,
       quietTitle: true,
-      lead: (
+      lead: sketch ? (
         <>
-          {session.picture ? (
-            <OutsidePicture
-              img={session.picture}
-              aspect="aspect-[16/9]"
-              preload
-              sizes="(min-width: 42rem) 42rem, 100vw"
-            />
-          ) : (
-            scene && (
-              <SceneVignette
-                id={scene}
-                variant="band"
-                caption={false}
+          {/* The stop's sketch; its openly licensed twin shows when the
+              reader has AI art off (globals.css, "AI art off"). */}
+          <figure data-ai-art-main>
+            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-md">
+              <Image
+                src={sketch.src}
+                alt={sketch.alt}
+                fill
                 preload
                 sizes="(min-width: 42rem) 42rem, 100vw"
-                className="overflow-hidden rounded-md"
+                className="object-cover"
               />
-            )
-          )}
+            </div>
+          </figure>
+          <div data-ai-art-alt>{plainLead}</div>
         </>
+      ) : (
+        plainLead
       ),
       content: (
         <>

@@ -39,7 +39,7 @@ import { allScenes, eraSceneId } from "@/lib/scenes";
 import { spineArt } from "@/lib/spine-sketch";
 import type { SpeechFile } from "@/lib/speech-tags";
 import { bookSketchSrc, eraSketchSrc } from "@/components/myrtle/era-sketch";
-import { ERAS } from "@/lib/story";
+import { ERAS, type EraId } from "@/lib/story";
 
 export const MODELS: Record<
   ImageModel,
@@ -72,6 +72,8 @@ export const BAND_MODEL = {
 /** The sketches in public/art/covers/sketch: all made with Flash. */
 export const SKETCH_MODEL = {
   eras: "flash",
+  doors: "flash",
+  stops: "flash",
   books: "flash",
   spines: "flash",
 } as const satisfies Record<string, ImageModel>;
@@ -438,6 +440,8 @@ export type SketchArt = {
 /** The era sketches and the books' own, each with where it shows. */
 export function coverSketches(): {
   eras: SketchArt[];
+  doors: SketchArt[];
+  stops: SketchArt[];
   books: SketchArt[];
   spines: SketchArt[];
 } {
@@ -527,7 +531,44 @@ export function coverSketches(): {
         : [],
     };
   });
-  return { eras, books: bookArt, spines };
+  // the era front doors' wide covers (content/era-doors.json, 2026-12-12)
+  const doors = files("era").map((id) => {
+    const src = `/art/covers/sketch/era/${id}.webp`;
+    return {
+      id,
+      name: eraDoor(id as EraId)?.title ?? capital(id),
+      src,
+      uses: uses.get(src) ?? [],
+    };
+  });
+
+  // each path stop's own sketch, at the head of its session (content/paths)
+  const pathDir = join(process.cwd(), "content/paths");
+  const stops: SketchArt[] = readdirSync(pathDir)
+    .filter((f) => f.endsWith(".json"))
+    .sort()
+    .flatMap((f) => {
+      const path = JSON.parse(readFileSync(join(pathDir, f), "utf8")) as {
+        title: string;
+        sessions: { id: string; title: string; sketch?: { src: string } }[];
+      };
+      return path.sessions.flatMap((s) =>
+        s.sketch
+          ? [
+              {
+                id: s.id,
+                name: s.title,
+                src: s.sketch.src,
+                uses: [
+                  { label: `${path.title}: ${s.title}`, href: `/path/${s.id}` },
+                ],
+              },
+            ]
+          : [],
+      );
+    });
+
+  return { eras, doors, stops, books: bookArt, spines };
 }
 
 /** Where God's mark shows (components/myrtle/god-mark.tsx). */

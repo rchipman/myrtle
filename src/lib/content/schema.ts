@@ -1191,8 +1191,8 @@ export const Session = z.object({
   /**
    * Optional: the stop's AI sketch (Flash, the sketch style). Every stop
    * should end up with both this and an openly licensed `picture`, so the
-   * reader's art setting can swap between them (Rob, 2026-12-09). Not shown
-   * yet.
+   * reader's art setting can swap between them (Rob, 2026-12-09). It heads
+   * the session; with AI art off, the picture or the era's scene shows instead.
    */
   sketch: z
     .object({
