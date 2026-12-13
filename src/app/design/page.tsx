@@ -58,6 +58,7 @@ import { CARD_TILES, ENTITIES, IDEA, SOURCES, SPEECH_QUOTES } from "./fixtures";
 import { ReadingPreview } from "./reading-preview";
 import { Swatches } from "./swatches";
 import { FilterSample, Lazy, States, SwitchSample } from "./kit";
+import { SkeletonSamples } from "./skeleton-samples";
 import { ToastDemo } from "./toast-demo";
 import { journeyStations } from "@/lib/content/site-content";
 
@@ -195,6 +196,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Links, draft badge, loading",
     "one recipe",
     "Link underlines typed about 90 times in a dozen variants, draft marks in four shapes, loading lines each solving the jump alone: now one of each.",
+  ],
+  [
+    "skeletons",
+    "Loading skeletons",
+    "one recipe",
+    "New: atoms and molecules in skeleton.tsx, one organism per page type in skeletons.tsx. Not on any page yet; the look waits on Rob.",
   ],
   [
     "close",
@@ -597,6 +604,15 @@ export default function DesignPage() {
                 <Loading what="your progress" inline />
               </div>
             </Both>
+          </Section>
+
+          <Section
+            id="skeletons"
+            title="Loading skeletons"
+            note="Quiet blocks in the shape of what is coming, so nothing jumps when it lands. Ink at 6% (10% on ink) with a slow 1.6s breath, still under reduced motion. Hidden for the first 150ms so fast loads never flash; once shown, held 300ms (useSkeletonDone). Screen readers hear one line, as Loading does."
+            height={900}
+          >
+            <SkeletonSamples />
           </Section>
 
           <Section

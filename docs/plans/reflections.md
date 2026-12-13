@@ -1,0 +1,86 @@
+# Guided reflections
+
+Draft plan, 2026-12-13. MVP row 18. Rob's calls are marked (Rob).
+
+## What the reader gets
+
+- **Where:** at the end of each arc of a book (the `arcs` in
+  `content/books/{book}/book.json`, 229 in all), at the end of each book, and in
+  each path session. Nothing per chapter (Rob).
+- **Guided or open (Rob):** when a set is offered, the reader chooses.
+  - **Guided:** 5 questions for an arc or path session, 8 for a book (Rob),
+    then one more open box, "Any other thoughts?", so 6 or 9 boxes in all (Rob).
+  - **Open:** one blank page, with the arc's title and range at the top.
+- **All optional (Rob):** any question can be left blank, and the whole set can
+  be skipped. Reading on is never blocked.
+- **Saved to the Journal,** dated. After a later read the reader can answer
+  again; the new answer sits above the earlier ones, which are kept (Rob).
+- **No right answers, no scoring.**
+
+## How a set climbs
+
+1. **Notice:** what the verses say. Concrete, answerable from the text.
+2. **Wonder:** why they say it this way: a detail, a choice of words, a silence.
+3. **Weigh:** what it means. Where readers disagree, say so in a plain clause and
+   leave the reader to decide (debated-passages rule).
+4. **Life (always last, Rob):** asks the reader to reflect on their own life in
+   the light of what they have just read. Personal and spiritual, never a test.
+
+An arc set has 5: Notice, Wonder, Weigh, plus one more of whichever step the
+arc gives most to, then Life. A book set has 8 and looks back over the whole
+book: how it begins and ends, what changes, its big idea, where it sits in the
+whole story, then Life.
+
+## Existing prompts fold in
+
+- Where an arc ends on the same chapter as a bookmark arc in
+  `content/journey/awards.json` (65 of the 77 do), the bookmark's `reflect`
+  text becomes the arc's Life question, word for word. Answering it still
+  counts for the bookmark, so the bookmark rule is unchanged.
+- The book's bookmark (`{book}-read`) `reflect` text becomes the book set's
+  Life question, so the seal rule is unchanged.
+- The 12 bookmark arcs that end mid-arc keep their own single reflection.
+
+## Content files
+
+`content/reflections/{book}/{arc id}.json` and `content/reflections/{book}/book.json`:
+
+```json
+{
+  "book": "genesis",
+  "arc": "abraham",
+  "title": "Abraham",
+  "range": "Gen 12:1-25:18",
+  "status": "draft",
+  "questions": [
+    { "step": "notice", "text": "…", "ref": "Gen 12:1-3" },
+    { "step": "wonder", "text": "…" },
+    { "step": "weigh", "text": "…" },
+    { "step": "weigh", "text": "…" },
+    { "step": "life", "text": "…", "from": "genesis-12-25" }
+  ]
+}
+```
+
+- `ref` is optional, a verse or range the question points at.
+- `from` names the bookmark whose `reflect` text the Life question reuses.
+- The book file has `"arc": "book"` and 8 questions.
+- Path sessions: `content/reflections/paths/{path}.json`, keyed by session id,
+  5 questions each; the session's existing `reflect` becomes its Life question.
+
+## Writing rules
+
+- Opus writes, a book at a time in quiz order, all marked draft.
+- Plain words, short sentences, one question each, no leading answer inside.
+- Hard-passages rule: name it once in plain words, no graphic detail.
+- Debated-passages rule: say what scholars debate in a plain clause.
+- Never preachy, never assume the reader's faith: a seeker and a pastor should
+  both find the Life question honest.
+
+## Build steps
+
+1. Format, plus Genesis and Ruth as samples (one long book, one short). Rob reads them.
+2. The reflection card at arc end and book end (guided/open switch, optional
+   boxes, the extra open box), saving to the Journal with dates.
+3. Journal view: answers by book and arc, re-answers stacked by date.
+4. The rest of the books, in quiz order. Then path sessions.
