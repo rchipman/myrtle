@@ -31,6 +31,7 @@ import { READER_MODES } from "@/lib/progress/model";
 import { JOURNEY } from "@/lib/story";
 import { NAME_MAX, setName, useReaderName } from "@/lib/prefs";
 import { cn } from "@/lib/cn";
+import { Segmented } from "@/components/myrtle/segmented";
 
 type Journey = ReturnType<typeof useJourney>;
 
@@ -312,34 +313,19 @@ function ModeToggle() {
   const progress = useProgress();
   const mode = progress ? readerMode(progress) : "explorer";
   return (
-    <div
-      role="radiogroup"
-      aria-label="Mode"
-      className="inline-flex rounded-pill border border-rule bg-surface-raised p-0.5"
-    >
-      {READER_MODES.map((m) => (
-        <button
-          key={m}
-          type="button"
-          role="radio"
-          aria-checked={mode === m}
-          title={
-            m === "explorer"
-              ? "Explorer: read and listen freely; questions are optional"
-              : "Scholar: answer a chapter's questions to pass it"
-          }
-          onClick={() => setMode(m)}
-          className={cn(
-            "inline-flex h-8 items-center rounded-pill px-3 font-ui text-xs capitalize transition-colors",
-            mode === m
-              ? "bg-surface-sunken text-ink"
-              : "text-ink-muted hover:text-ink",
-          )}
-        >
-          {m}
-        </button>
-      ))}
-    </div>
+    <Segmented
+      label="Mode"
+      value={mode}
+      onChange={setMode}
+      options={READER_MODES.map((m) => ({
+        value: m,
+        label: m === "explorer" ? "Explorer" : "Scholar",
+        title:
+          m === "explorer"
+            ? "Explorer: read and listen freely; questions are optional"
+            : "Scholar: answer a chapter's questions to pass it",
+      }))}
+    />
   );
 }
 

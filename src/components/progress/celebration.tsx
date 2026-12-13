@@ -32,6 +32,7 @@ import { readerMode } from "@/lib/progress/rules";
 import { NAME_MAX, setName, useReaderName } from "@/lib/prefs";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+import { Segmented } from "@/components/myrtle/segmented";
 import { nextMoment, type Moment } from "./moments";
 import { AwardLift, nextLift } from "./award-lifts";
 
@@ -493,29 +494,17 @@ function ChoiceCard({
         </div>
       </div>
       <p className="relative mt-2 text-sm text-ink-muted">{moment.text}</p>
-      <div
-        role="radiogroup"
-        aria-label="Mode"
-        className="mt-3 inline-flex rounded-pill border border-rule bg-surface-raised p-0.5"
-      >
-        {READER_MODES.map((m) => (
-          <button
-            key={m}
-            type="button"
-            role="radio"
-            aria-checked={j === m}
-            onClick={() => (onGone ? setTried(m) : setMode(m))}
-            className={cn(
-              "inline-flex min-h-11 items-center rounded-pill px-4 text-sm capitalize transition-colors focus-visible:outline-2 focus-visible:outline-focus",
-              j === m
-                ? "bg-surface-sunken text-ink"
-                : "text-ink-muted hover:text-ink",
-            )}
-          >
-            {m}
-          </button>
-        ))}
-      </div>
+      <Segmented
+        label="Mode"
+        size="lg"
+        className="mt-3"
+        value={j}
+        onChange={(m) => (onGone ? setTried(m) : setMode(m))}
+        options={READER_MODES.map((m) => ({
+          value: m,
+          label: m === "explorer" ? "Explorer" : "Scholar",
+        }))}
+      />
       <form
         className="mt-4"
         onSubmit={(e) => {

@@ -8,7 +8,7 @@ import {
   subscribePreference,
   type ThemePreference,
 } from "@/lib/theme";
-import { cn } from "@/lib/cn";
+import { Segmented } from "@/components/myrtle/segmented";
 
 const OPTIONS: Array<{
   value: ThemePreference;
@@ -28,33 +28,22 @@ export function ThemeToggle({ className }: { className?: string }) {
     () => "system",
   );
   return (
-    <div
-      role="radiogroup"
-      aria-label="Theme"
-      className={cn(
-        "inline-flex rounded-pill border border-rule bg-surface-raised p-0.5",
-        className,
-      )}
-    >
-      {OPTIONS.map(({ value, label, Icon }) => (
-        <button
-          key={value}
-          type="button"
-          role="radio"
-          aria-checked={pref === value}
-          title={label}
-          onClick={() => applyPreference(value)}
-          className={cn(
-            "inline-flex size-8 items-center justify-center rounded-pill transition-colors",
-            pref === value
-              ? "bg-surface-sunken text-ink"
-              : "text-ink-muted hover:text-ink",
-          )}
-        >
-          <Icon aria-hidden className="size-4" />
-          <span className="sr-only">{label}</span>
-        </button>
-      ))}
-    </div>
+    <Segmented
+      label="Theme"
+      size="icon"
+      value={pref}
+      onChange={applyPreference}
+      className={className}
+      options={OPTIONS.map(({ value, label, Icon }) => ({
+        value,
+        title: label,
+        label: (
+          <>
+            <Icon aria-hidden className="size-4" />
+            <span className="sr-only">{label}</span>
+          </>
+        ),
+      }))}
+    />
   );
 }

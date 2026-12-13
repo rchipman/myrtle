@@ -13,6 +13,7 @@ import { ArrowLeft, ChevronDown } from "lucide-react";
 import { BOOKS, BOOK_BY_OSIS } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
 import { ChapterGrid } from "./chapter-grid";
+import { Segmented } from "@/components/myrtle/segmented";
 
 const TESTAMENTS = [
   { id: "OT", title: "Old Testament" },
@@ -41,28 +42,17 @@ export function ChapterJump({
   return (
     <>
       {/* BSB or KJV, left of Chapters in the same pill (Rob, 2026-12-08) */}
-      <div
-        role="radiogroup"
-        aria-label="Bible text"
-        className="ml-auto inline-flex h-8 shrink-0 translate-y-0.75 items-center rounded-full border border-rule p-0.5"
-      >
-        {(["BSB", "KJV"] as const).map((t) => (
-          <button
-            key={t}
-            type="button"
-            role="radio"
-            aria-checked={bible === t}
-            onClick={() => applyTranslation(t)}
-            className={`inline-flex h-full items-center rounded-full px-2.5 type-ui-label transition-colors focus-visible:outline-2 focus-visible:outline-focus ${
-              bible === t
-                ? "bg-surface-sunken text-ink"
-                : "text-ink-muted hover:text-ink"
-            }`}
-          >
-            {t}
-          </button>
-        ))}
-      </div>
+      <Segmented
+        label="Bible text"
+        value={bible}
+        onChange={applyTranslation}
+        className="ml-auto shrink-0 translate-y-0.75 flex-nowrap"
+        optionClassName="h-6.5 px-2.5 type-ui-label"
+        options={[
+          { value: "BSB", label: "BSB", title: "Berean Standard Bible" },
+          { value: "KJV", label: "KJV", title: "King James Version" },
+        ]}
+      />
       <button
         type="button"
         popoverTarget={id}

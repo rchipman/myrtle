@@ -11,6 +11,7 @@ import {
 } from "react";
 import { ChevronLeft, Minus, Plus, X } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { Segmented as Choice } from "@/components/myrtle/segmented";
 import {
   SIZES,
   resetSettings,
@@ -74,7 +75,7 @@ function Row({
   );
 }
 
-/** A labelled group of native radios as a pill: arrow keys, checked state and grouping come from the browser. Shared by every settings sheet. */
+/** A labelled row holding the shared Segmented switch. Shared by every settings sheet. */
 export function Segmented<T extends string>({
   label,
   hint,
@@ -93,31 +94,14 @@ export function Segmented<T extends string>({
   const id = useId();
   return (
     <Row id={id} label={label} hint={hint}>
-      <div
-        role="radiogroup"
-        aria-labelledby={`${id}-l`}
-        aria-describedby={hint ? `${id}-h` : undefined}
-        className="inline-flex shrink-0 rounded-pill border border-rule bg-surface-raised p-0.5"
-      >
-        {options.map((o) => (
-          <label key={o.value} className="relative">
-            <input
-              type="radio"
-              name={id}
-              value={o.value}
-              checked={value === o.value}
-              onChange={() => onChange(o.value)}
-              className="peer sr-only"
-            />
-            <span
-              style={o.style}
-              className="inline-flex h-8 cursor-pointer items-center rounded-pill px-3 text-xs text-ink-muted transition-colors peer-checked:bg-surface-sunken peer-checked:text-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-1 peer-focus-visible:outline-focus hover:text-ink"
-            >
-              {o.label}
-            </span>
-          </label>
-        ))}
-      </div>
+      <Choice
+        labelledBy={`${id}-l`}
+        describedBy={hint ? `${id}-h` : undefined}
+        value={value}
+        options={options}
+        onChange={onChange}
+        className="shrink-0"
+      />
     </Row>
   );
 }

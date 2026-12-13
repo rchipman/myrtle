@@ -5,7 +5,7 @@ import {
   subscribeTranslation,
   type BibleTranslation,
 } from "@/lib/translation";
-import { cn } from "@/lib/cn";
+import { Segmented } from "@/components/myrtle/segmented";
 
 const TRANSLATIONS: Array<{ id: BibleTranslation; credit: string }> = [
   { id: "BSB", credit: "Berean Standard Bible" },
@@ -21,7 +21,7 @@ export function useTranslation(): BibleTranslation {
   );
 }
 
-/** BSB or KJV as two small pills. */
+/** BSB or KJV: the shared Segmented switch. */
 export function TranslationSwitch({
   value,
   onChange,
@@ -39,37 +39,17 @@ export function TranslationSwitch({
   className?: string;
 }) {
   return (
-    <div
-      role="radiogroup"
-      aria-label={label}
-      className={cn(
-        "inline-flex rounded-pill border border-rule bg-surface-raised p-0.5",
-        className,
-      )}
-    >
-      {TRANSLATIONS.map((t) => (
-        <button
-          key={t.id}
-          type="button"
-          role="radio"
-          aria-checked={value === t.id}
-          title={t.credit}
-          onClick={() => onChange(t.id)}
-          className={cn(
-            "inline-flex items-center rounded-pill font-ui transition-colors",
-            fluid
-              ? "h-[1.9em] px-[0.6em]"
-              : small
-                ? "h-6 px-2 text-[0.6875rem]"
-                : "h-8 px-3 text-xs",
-            value === t.id
-              ? "bg-surface-sunken text-ink"
-              : "text-ink-muted hover:text-ink",
-          )}
-        >
-          {t.id}
-        </button>
-      ))}
-    </div>
+    <Segmented
+      label={label}
+      size={fluid ? "fluid" : small ? "sm" : "md"}
+      value={value}
+      onChange={onChange}
+      className={className}
+      options={TRANSLATIONS.map((t) => ({
+        value: t.id,
+        label: t.id,
+        title: t.credit,
+      }))}
+    />
   );
 }

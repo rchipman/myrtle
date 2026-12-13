@@ -20,6 +20,7 @@ import {
   X,
 } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { Segmented } from "@/components/myrtle/segmented";
 import { autoplayOn } from "@/lib/chapter-finish";
 import { useTimeSpent } from "@/lib/progress/hooks";
 import { hardNotesOn } from "@/lib/prefs";
@@ -705,29 +706,17 @@ export function MiniReader() {
                   {name}
                 </button>
               ))}
-              <div
-                role="radiogroup"
-                aria-label="Bible text"
-                className="mb-1.5 ml-auto inline-flex items-center rounded-full border border-rule p-0.5"
-              >
-                {(["BSB", "KJV"] as const).map((t) => (
-                  <button
-                    key={t}
-                    type="button"
-                    role="radio"
-                    aria-checked={chapter.version === t}
-                    onClick={() => applyTranslation(t)}
-                    className={cn(
-                      "rounded-full px-2 py-0.5 text-[0.6875rem] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-focus",
-                      chapter.version === t
-                        ? "bg-surface-sunken text-ink"
-                        : "text-ink-muted hover:text-ink",
-                    )}
-                  >
-                    {t}
-                  </button>
-                ))}
-              </div>
+              <Segmented
+                label="Bible text"
+                size="sm"
+                value={chapter.version}
+                onChange={applyTranslation}
+                className="mb-1.5 ml-auto"
+                options={[
+          { value: "BSB", label: "BSB", title: "Berean Standard Bible" },
+          { value: "KJV", label: "KJV", title: "King James Version" },
+        ]}
+              />
             </div>
           )}
           {open && tab === "context" && (
