@@ -15,6 +15,18 @@ const SIDES = [
   { key: "hard", label: "Negative", fill: "bg-[#c0705a]" },
 ] as const;
 
+/** The verse as a quote: its own outer quote marks dropped, long ones cut. */
+const clip = (text: string) => {
+  // Only a quote that wraps the whole verse; one opened mid-verse stays.
+  const t = /^[“‘]/.test(text)
+    ? text
+        .replace(/^[“‘]+/, "")
+        .replace(/[”’]+$/, "")
+        .trim()
+    : text;
+  return t.length > 200 ? `${t.slice(0, 197).trimEnd()}…` : t;
+};
+
 const total = (t: Tone3) => Math.max(1, t.warm + t.neutral + t.hard);
 
 /** One stacked bar, affirming first, with a 2px gap between parts. */
@@ -167,11 +179,7 @@ export function ToneNumbers({
               <div key={which}>
                 <dt className="type-ui-caption text-ink-muted">{title}</dt>
                 <dd className="mt-1 font-read text-read--1 text-ink">
-                  &ldquo;
-                  {l!.text.length > 200
-                    ? `${l!.text.slice(0, 197).trimEnd()}…`
-                    : l!.text}
-                  &rdquo;{" "}
+                  &ldquo;{clip(l!.text)}&rdquo;{" "}
                   <Link
                     href={c.href}
                     className="font-sans text-sm whitespace-nowrap text-ink-muted underline underline-offset-2 hover:text-ink"

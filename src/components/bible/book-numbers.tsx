@@ -41,6 +41,8 @@ export type List = {
   note?: string;
   rows: Row[];
   faces?: boolean;
+  /** Fill a full-width section: two columns from sm, reading down. */
+  wide?: boolean;
 };
 
 /**
@@ -348,7 +350,20 @@ export function BarList({ list: l }: { list: List }) {
     <div>
       <h3 className="font-sans text-sm font-semibold text-ink">{l.title}</h3>
       {l.note && <p className="type-ui-caption text-ink-muted">{l.note}</p>}
-      <ol className="mt-3 space-y-2.5">
+      <ol
+        className={
+          l.wide
+            ? "mt-3 grid grid-cols-1 gap-x-(--space-6) gap-y-2.5 sm:grid-flow-col sm:grid-cols-2 sm:grid-rows-(--rows)"
+            : "mt-3 space-y-2.5"
+        }
+        style={
+          l.wide
+            ? ({
+                "--rows": `repeat(${Math.ceil(l.rows.length / 2)}, auto)`,
+              } as React.CSSProperties)
+            : undefined
+        }
+      >
         {l.rows.map((r) => (
           <li
             key={`${r.label}-${r.value}`}

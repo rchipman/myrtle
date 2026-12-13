@@ -183,13 +183,14 @@ export function GodSpeaksTo({ heard: h }: { heard: Heard }) {
         </figcaption>
       </figure>
       {rows.length > 0 && (
-        <div className="mt-(--space-5) max-w-md">
+        <div className="mt-(--space-5)">
           <BarList
             list={{
               title: "Spoken to most",
               note: "Times God's words are addressed to them.",
               rows,
               faces: true,
+              wide: true,
             }}
           />
         </div>
@@ -234,8 +235,10 @@ export function BookEchoes({
           {pct((e.total - same) / e.total)} to the {nt ? "Old" : "New"}
         </span>
       </p>
-      <div className="mt-(--space-4) max-w-md">
-        <BarList list={{ title: "Linked most", rows: bookRows(e.books) }} />
+      <div className="mt-(--space-4)">
+        <BarList
+          list={{ title: "Linked most", rows: bookRows(e.books), wide: true }}
+        />
       </div>
     </div>
   );
