@@ -526,6 +526,15 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       detail: `${files("content/journeys").length} journeys`,
     },
     {
+      id: "atlas-pins",
+      title: "Atlas pins sized by importance, less crowded zoomed out",
+      done: "Pins in three sizes by how often Scripture names a place, raised by the ideas it appears in. Zoomed out, the smallest step back until you zoom in; clustering only if that is not enough.",
+      n: 0,
+      of: 1,
+      detail:
+        "Rob, 2026-12-13. Estimate: sizing about half a day, hiding small pins 2 to 3 hours more, clustering (supercluster, numbered discs) 1 to 1½ days",
+    },
+    {
       id: "glossary",
       title: "Glossary fully baked",
       done: "Every tagged person, place, object and idea has a full entry.",
