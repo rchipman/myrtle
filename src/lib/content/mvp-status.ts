@@ -645,7 +645,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         n: said.filter((e) => e.id && e.id in clips).length,
         of: said.length,
         detail:
-          "Rerun npm run audio:name-clips once every book's words are timed; then add the KJV narrator as a fallback (Rob, 2026-12-09)",
+          "Rerun 2026-12-12 over all 66 timed books, with the KJV narrator as fallback (Rob, 2026-12-09). The rest are names the narrators never say cleanly in a timed verse",
       };
     })(),
     (() => {
@@ -979,6 +979,7 @@ export const BUILT = [
   "Feedback (/report)",
   "Read-along with music and scene sound",
   "Listen on Bible quotes",
+  "Speaking poses in Watch mode",
 ];
 
 /**
@@ -1183,6 +1184,12 @@ export const RECENT: readonly {
   title: string;
   summary: string;
 }[] = [
+  {
+    date: "2026-12-12",
+    title: "Speaking poses in Watch mode",
+    summary:
+      "55 people and stand-ins have a second sketch with one hand raised. In the Atlas's Watch mode and the read-along, a speaker's medallion fades to it while they talk, then back. They cover about 96% of the lines spoken by anyone but God, who is still shown only as the hand. Christ on the Damascus road is a light only. All draft; see Speaking poses on /generated-art.",
+  },
   {
     date: "2026-12-11",
     title: "Quiz check, applied",

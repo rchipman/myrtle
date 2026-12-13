@@ -58,55 +58,64 @@ const clips: Record<string, Clip> = {};
 const fallback: Record<string, Clip> = {};
 const PAD = 60; // ms either side, so the first and last sounds are whole
 
-for (const b of BOOKS) {
-  const osis = b.osis;
-  const names = join(NAMES, "verses", `${osis}.json`);
-  if (!existsSync(names)) continue;
-  const byChapter = read<Record<string, Record<string, string[]>>>(names);
-  for (let ch = 1; ch <= b.chapters; ch++) {
-    const timing = join("data/audio/bsb", osis, `${ch}.json`);
-    const text = join("data/bible/bsb", osis, `${ch}.json`);
-    if (!existsSync(timing) || !existsSync(text)) continue;
-    const t = read<Timing>(timing);
-    const verses = read<{ verses: { v: number; text?: string }[] }>(
-      text,
-    ).verses;
-    for (const verse of verses) {
-      const ids = (byChapter[String(ch)]?.[String(verse.v)] ?? []).filter(
-        (id) => wanted.has(id) && wanted.get(id)!.some((o) => !clips[o]),
-        // (an entry already heard under another spelling still looks for its own)
-      );
-      if (ids.length === 0 || !verse.text) continue;
-      const words = t.verses.find((x) => x.v === verse.v)?.words;
-      if (!words) continue;
-      let at = 0;
-      for (const p of markNames(verse.text, ids, forms, new Set())) {
-        if (typeof p === "string") {
-          at += p.length;
-          continue;
+// BSB first; the KJV reading then covers the names the BSB gave no clean clip
+// (Rob, 2026-12-09)
+function pass(tr: "bsb" | "kjv") {
+  for (const b of BOOKS) {
+    const osis = b.osis;
+    const names = join(NAMES, "verses", `${osis}.json`);
+    if (!existsSync(names)) continue;
+    const byChapter = read<Record<string, Record<string, string[]>>>(names);
+    for (let ch = 1; ch <= b.chapters; ch++) {
+      const timing = join("data/audio", tr, osis, `${ch}.json`);
+      const text = join("data/bible", tr, osis, `${ch}.json`);
+      if (!existsSync(timing) || !existsSync(text)) continue;
+      const t = read<Timing>(timing);
+      const verses = read<{ verses: { v: number; text?: string }[] }>(
+        text,
+      ).verses;
+      for (const verse of verses) {
+        const ids = (byChapter[String(ch)]?.[String(verse.v)] ?? []).filter(
+          (id) =>
+            wanted.has(id) &&
+            wanted
+              .get(id)!
+              .some((o) => !clips[o] && (tr === "bsb" || !fallback[o])),
+          // (an entry already heard under another spelling still looks for its own)
+        );
+        if (ids.length === 0 || !verse.text) continue;
+        const words = t.verses.find((x) => x.v === verse.v)?.words;
+        if (!words) continue;
+        let at = 0;
+        for (const p of markNames(verse.text, ids, forms, new Set())) {
+          if (typeof p === "string") {
+            at += p.length;
+            continue;
+          }
+          const from = at;
+          const to = at + p.text.length;
+          at = to;
+          const span = words.filter(([s, e]) => s < to && e > from);
+          if (span.length === 0) continue;
+          const start = span[0][2];
+          const end = span[span.length - 1][3];
+          if (end - start < 200 || end - start > 2000) continue;
+          const clip = {
+            src: t.src,
+            start: Math.max(0, start - PAD),
+            end: end + PAD,
+            ref: `${osis} ${ch}:${verse.v}`,
+          };
+          for (const ours of wanted.get(p.id)!)
+            if (p.text === ourName.get(ours)) clips[ours] ??= clip;
+            else fallback[ours] ??= clip;
         }
-        const from = at;
-        const to = at + p.text.length;
-        at = to;
-        const span = words.filter(([s, e]) => s < to && e > from);
-        if (span.length === 0) continue;
-        const start = span[0][2];
-        const end = span[span.length - 1][3];
-        if (end - start < 200 || end - start > 2000) continue;
-        const clip = {
-          src: t.src,
-          start: Math.max(0, start - PAD),
-          end: end + PAD,
-          ref: `${osis} ${ch}:${verse.v}`,
-        };
-        for (const ours of wanted.get(p.id)!)
-          if (p.text === ourName.get(ours)) clips[ours] ??= clip;
-          else fallback[ours] ??= clip;
       }
     }
   }
 }
-
+pass("bsb");
+pass("kjv");
 for (const [id, clip] of Object.entries(fallback)) clips[id] ??= clip;
 const sorted = Object.fromEntries(
   Object.entries(clips).sort(([a], [b]) => a.localeCompare(b)),
