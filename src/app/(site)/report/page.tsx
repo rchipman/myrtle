@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { FEEDBACK_EMAIL, feedbackMailto, issueUrl } from "@/lib/feedback";
+import { buttonClass } from "@/components/myrtle/button";
 
 export const metadata: Metadata = { title: "Report a problem" };
 
-const BUTTON =
-  "inline-flex min-h-11 items-center gap-2 rounded-pill border border-rule-strong px-5 type-ui-label text-ink hover:border-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+const BUTTON = buttonClass("secondary");
 
 /**
  * Corrections go to GitHub issues (lib/feedback.ts), through two forms in

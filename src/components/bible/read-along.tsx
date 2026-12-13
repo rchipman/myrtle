@@ -65,6 +65,7 @@ import {
   autoplayOn,
   sendChapterFinished,
 } from "@/lib/chapter-finish";
+import { buttonClass } from "@/components/myrtle/button";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
@@ -1619,7 +1620,7 @@ function HardHold({
           ref={first}
           type="button"
           onClick={onRead}
-          className="inline-flex items-center gap-1.5 rounded-full bg-ink px-4 py-1.5 type-ui-label text-on-ink hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+          className={buttonClass("primary", "sm")}
         >
           <Play aria-hidden className="size-3.5 fill-current" />I understand
         </button>
@@ -1628,7 +1629,7 @@ function HardHold({
             type="button"
             onClick={onSkip}
             title={`Go on to ${next}`}
-            className="inline-flex items-center gap-1.5 rounded-full border border-rule px-4 py-1.5 type-ui-label text-ink hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-focus"
+            className={buttonClass("secondary", "sm")}
           >
             Skip to the next chapter
             <ChevronRight aria-hidden className="size-3.5" />

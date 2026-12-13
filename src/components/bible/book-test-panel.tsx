@@ -10,6 +10,7 @@ import {
 } from "@/lib/progress/chapters";
 import { ChapterStart } from "./chapter-grid";
 import { cn } from "@/lib/cn";
+import { buttonClass } from "@/components/myrtle/button";
 
 /**
  * The book test as the overview page's close (Rob, 2026-12-08: "the test
@@ -41,8 +42,7 @@ export function BookTestPanel({
   const s = progress ? bookTestStanding(progress, book, chapters) : null;
   const q = s?.questions ?? { answered: 0, total: 0 };
   const share = q.total ? q.answered / q.total : 0;
-  const BUTTON =
-    "inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 font-ui font-medium text-on-ink shadow-raised transition-colors hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+  const BUTTON = buttonClass();
 
   return (
     <section

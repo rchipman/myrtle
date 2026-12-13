@@ -5,6 +5,7 @@ import type { PathInfo } from "@/lib/progress/path";
 import { pathTestHref } from "@/lib/path-href";
 import { useProgress } from "@/lib/progress/hooks";
 import { pathTestStanding } from "@/lib/progress/path-test";
+import { buttonClass } from "@/components/myrtle/button";
 
 const TIER = { bronze: "Bronze", silver: "Silver", gold: "Gold" } as const;
 
@@ -23,7 +24,7 @@ export function PathTestLink({ path }: { path: PathInfo }) {
       className={
         t.tier
           ? "shrink-0 type-ui-caption text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-ink"
-          : "shrink-0 rounded-full bg-ink px-3 py-1 type-ui-caption text-surface hover:bg-ink/85"
+          : `shrink-0 ${buttonClass("primary", "sm")}`
       }
     >
       {t.tier ? `${TIER[t.tier]} seal · Test again` : "Take the path test"}

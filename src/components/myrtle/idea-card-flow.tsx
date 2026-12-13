@@ -12,7 +12,7 @@ import type { Source } from "@/lib/content/schema";
 import { useProgress } from "@/lib/progress/hooks";
 import { readerMode } from "@/lib/progress/rules";
 import { markSeen, recordQuizAnswer, takeCard } from "@/lib/progress/store";
-import { FOCUS_PRIMARY, FOCUS_QUIET } from "@/lib/ui";
+import { buttonClass } from "@/components/myrtle/button";
 import { useChoiceKeys } from "@/lib/choice-keys";
 import { FocusCard } from "./focus-card";
 import type { Backdrop } from "./art-swap";
@@ -185,7 +185,7 @@ export function IdeaCardFlow({
     go(DONE);
   };
   const takeButton = (
-    <button type="button" onClick={take} className={FOCUS_QUIET}>
+    <button type="button" onClick={take} className={buttonClass("quiet")}>
       Take the card
     </button>
   );
@@ -208,7 +208,7 @@ export function IdeaCardFlow({
       <button
         type="button"
         onClick={onClick}
-        className={`${FOCUS_PRIMARY} ml-auto whitespace-nowrap`}
+        className={`${buttonClass()} ml-auto whitespace-nowrap`}
       >
         {label}
         <ArrowRight aria-hidden className="size-4" />
@@ -218,7 +218,7 @@ export function IdeaCardFlow({
   const quiet = (label: string, onClick: () => void) => {
     onBack = onClick;
     return (
-      <button type="button" onClick={onClick} className={FOCUS_QUIET}>
+      <button type="button" onClick={onClick} className={buttonClass("quiet")}>
         <ArrowLeft aria-hidden className="size-4" />
         <span className="max-sm:sr-only">{label}</span>
       </button>
@@ -273,7 +273,7 @@ export function IdeaCardFlow({
       <Link
         href={to.href}
         rel={next ? "next" : undefined}
-        className={`${FOCUS_PRIMARY} ml-auto min-w-0`}
+        className={`${buttonClass()} ml-auto min-w-0`}
       >
         <span className="truncate">
           {next ? (
@@ -289,7 +289,7 @@ export function IdeaCardFlow({
       </Link>
     );
     back = (
-      <Link href={`/read/${book}#stories`} className={FOCUS_QUIET}>
+      <Link href={`/read/${book}#stories`} className={buttonClass("quiet")}>
         <ArrowLeft aria-hidden className="size-4" />
         <span className="max-sm:sr-only">Back to the book</span>
       </Link>
@@ -483,7 +483,7 @@ function QuestionPage({
                 <button
                   type="button"
                   onClick={() => onReview(question.page!)}
-                  className="inline-flex min-h-10 items-center gap-2 rounded-pill border border-ink px-4 type-ui-label text-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                  className={buttonClass()}
                 >
                   <ArrowLeft aria-hidden className="size-4" />
                   Go back to page {question.page}
@@ -492,7 +492,7 @@ function QuestionPage({
               <button
                 type="button"
                 onClick={onRetry}
-                className="inline-flex min-h-10 items-center gap-2 rounded-pill border border-rule-strong px-4 type-ui-label text-ink hover:border-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                className={buttonClass("secondary")}
               >
                 <RotateCcw aria-hidden className="size-4" />
                 Try again

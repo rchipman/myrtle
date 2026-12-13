@@ -5,6 +5,7 @@ import { ArrowRight, Check } from "lucide-react";
 import { useProgress } from "@/lib/progress/hooks";
 import { collectedCards, type CatalogBook } from "@/lib/progress/rules";
 import { cn } from "@/lib/cn";
+import { buttonClass } from "@/components/myrtle/button";
 
 /**
  * The idea page's call to begin (Rob, 2026-12-08: the page shows highlights
@@ -75,7 +76,8 @@ export function IdeaStart({
       <Link
         href={href}
         className={cn(
-          "group inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-full bg-ink px-8 text-lg font-medium text-on-ink shadow-raised transition-colors hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+          buttonClass("primary", "lg"),
+          "group w-full gap-3",
           !full && "sm:w-auto",
         )}
       >

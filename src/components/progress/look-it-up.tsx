@@ -7,6 +7,7 @@ import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
 import { useProgress } from "@/lib/progress/hooks";
 import { readTranslation } from "@/lib/translation";
+import { buttonClass } from "@/components/myrtle/button";
 
 type Tab = "bible" | "journal";
 type Verses = Record<string, string> | "loading" | "failed";
@@ -37,7 +38,8 @@ export function LookItUp({
         aria-haspopup="dialog"
         onClick={() => box.current?.showModal()}
         className={cn(
-          "inline-flex min-h-11 items-center gap-1.5 rounded-pill border border-rule-strong px-4 font-ui text-sm text-ink hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+          buttonClass("secondary"),
+          "px-4",
           className,
         )}
       >

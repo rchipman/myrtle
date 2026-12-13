@@ -25,6 +25,7 @@ import {
 } from "@/components/progress/quiz";
 import { useFlowTarget } from "@/lib/flow";
 import { VerseLink, VerseRule } from "@/components/myrtle/verse-rule";
+import { buttonClass } from "@/components/myrtle/button";
 
 export type CheckItem = {
   /** questionKey(quiz, question) */
@@ -226,7 +227,7 @@ function Round({
               <button
                 type="button"
                 onClick={restart}
-                className="inline-flex min-h-11 items-center gap-2 rounded-pill px-4 type-ui-label text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                className={buttonClass("quiet")}
               >
                 <RotateCcw aria-hidden className="size-4" />
                 Go through them again
@@ -275,8 +276,7 @@ function HoldVerse({ turn }: { turn: Turn }) {
   );
 }
 
-const CHOICE =
-  "inline-flex min-h-11 items-center gap-2 rounded-pill border border-rule-strong px-4 type-ui-label text-ink hover:border-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+const CHOICE = buttonClass("secondary");
 
 /**
  * After a miss at a checkpoint: the verse to hold on to, then three ways to

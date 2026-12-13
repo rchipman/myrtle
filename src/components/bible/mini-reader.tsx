@@ -52,6 +52,7 @@ import { useSoundBed } from "./sound-bed";
 import { readNarrator } from "@/lib/narrator-pref";
 import { AtlasPops } from "./atlas-pops";
 import { MiniContextPanel } from "./mini-context";
+import { buttonClass } from "@/components/myrtle/button";
 
 type Piece = { src: string; start: number; end: number; at: number };
 
@@ -808,7 +809,7 @@ export function MiniReader() {
                 <button
                   type="button"
                   onClick={readOn}
-                  className="rounded-full bg-ink px-3.5 py-1 text-xs font-medium text-on-ink hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                  className={buttonClass("primary", "sm")}
                 >
                   I understand
                 </button>
@@ -817,7 +818,7 @@ export function MiniReader() {
                     type="button"
                     onClick={() => void skipOn()}
                     title={`Go on to ${chapter.next.label}`}
-                    className="rounded-full border border-rule px-3.5 py-1 text-xs font-medium text-ink hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-focus"
+                    className={buttonClass("secondary", "sm")}
                   >
                     Skip to the next chapter
                   </button>

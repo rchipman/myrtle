@@ -23,7 +23,8 @@ import { FourGospelsLink } from "@/components/gospels/four-gospels-link";
 import { visibleFourGospels } from "@/lib/content/four-gospels";
 import { ERAS, type EraId } from "@/lib/story";
 import { cn } from "@/lib/cn";
-import { CONTAINER, FOCUS_QUIET } from "@/lib/ui";
+import { CONTAINER } from "@/lib/ui";
+import { buttonClass } from "@/components/myrtle/button";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -168,12 +169,12 @@ export default async function EraDoorPage({
             )}
           </p>
           <div className="flex flex-wrap items-center gap-(--space-2)">
-            <Link href={`/atlas?era=${door.era}`} className={FOCUS_QUIET}>
+            <Link href={`/atlas?era=${door.era}`} className={buttonClass("quiet")}>
               <MapPin aria-hidden className="size-4" />
               Open in the Atlas
             </Link>
             {first && (
-              <Link href={first.href} className={FOCUS_QUIET}>
+              <Link href={first.href} className={buttonClass("quiet")}>
                 Start with {first.title}
                 <ArrowRight aria-hidden className="size-4" />
               </Link>
@@ -461,7 +462,7 @@ export default async function EraDoorPage({
         className="mt-(--space-7) flex flex-wrap items-center justify-between gap-(--space-3) border-t border-rule pt-(--space-5)"
       >
         {door.prev ? (
-          <Link href={door.prev.href} className={FOCUS_QUIET}>
+          <Link href={door.prev.href} className={buttonClass("quiet")}>
             <ArrowLeft aria-hidden className="size-4" />
             Before: {door.prev.label}
           </Link>
@@ -469,7 +470,7 @@ export default async function EraDoorPage({
           <span />
         )}
         {door.next && (
-          <Link href={door.next.href} className={FOCUS_QUIET}>
+          <Link href={door.next.href} className={buttonClass("quiet")}>
             After: {door.next.label}
             <ArrowRight aria-hidden className="size-4" />
           </Link>

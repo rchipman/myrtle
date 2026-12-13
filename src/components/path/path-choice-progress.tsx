@@ -7,6 +7,7 @@
 import { ArrowRight } from "lucide-react";
 import { useProgress } from "@/lib/progress/hooks";
 import { pathProgress, type PathInfo } from "@/lib/progress/path";
+import { buttonClass } from "@/components/myrtle/button";
 
 export function PathChoiceProgress({ path }: { path: PathInfo }) {
   const state = useProgress();
@@ -36,7 +37,7 @@ export function PathChoiceProgress({ path }: { path: PathInfo }) {
           <div className="h-full bg-ink" style={{ width: `${p.percent}%` }} />
         </div>
       )}
-      <span className="inline-flex min-h-11 items-center gap-2 rounded-pill border border-ink bg-ink px-5 type-ui-label text-on-ink shadow-raised transition duration-200 group-hover:bg-ink/85 group-hover:shadow-lift motion-reduce:transition-none">
+      <span className={`${buttonClass()} group-hover:bg-ink/85`}>
         {cta}
         <ArrowRight
           aria-hidden

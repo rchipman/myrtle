@@ -50,7 +50,7 @@ import { bookSketchSrc } from "@/components/myrtle/era-sketch";
 import { ChapterFinish } from "@/components/bible/chapter-finish";
 import { ChapterJump } from "@/components/bible/chapter-jump";
 import { chapterWords } from "@/lib/content/bible-chapter";
-import { FOCUS_QUIET } from "@/lib/ui";
+import { buttonClass } from "@/components/myrtle/button";
 import { prerenderFew } from "@/lib/prerender";
 
 const TRANSLATIONS: Array<{ id: Translation; credit: string }> = [
@@ -109,7 +109,7 @@ function ChapterNav({ osis, chapter }: { osis: string; chapter: number }) {
             href={bibleHref(prev.osis, prev.chapter)}
             rel="prev"
             prefetch
-            className={`-ml-3 ${FOCUS_QUIET}`}
+            className={`-ml-3 ${buttonClass("quiet")}`}
           >
             <ArrowLeft aria-hidden className="size-4" />
             <span className="chapter-nav-label sr-only sm:not-sr-only">
@@ -130,7 +130,7 @@ function ChapterNav({ osis, chapter }: { osis: string; chapter: number }) {
             href={bibleHref(next.osis, next.chapter)}
             rel="next"
             prefetch
-            className={`-mr-3 ${FOCUS_QUIET}`}
+            className={`-mr-3 ${buttonClass("quiet")}`}
           >
             <span className="chapter-nav-label sr-only sm:not-sr-only">
               {label(next)}

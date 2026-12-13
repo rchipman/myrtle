@@ -16,6 +16,7 @@ import { artBg } from "@/lib/art-bg";
 import { setAiArt, useAiArt } from "@/lib/prefs";
 import { useSceneLook } from "@/lib/scene-look";
 import type { SceneRun } from "@/lib/content/chapter-scenes";
+import { buttonClass } from "@/components/myrtle/button";
 
 /** Sent by the read-along: the verse being read, and the sound under it. */
 export const READ_SCENE = "myrtle:read-scene";
@@ -218,21 +219,21 @@ function ScenesInvite({ band }: { band?: string }) {
             setAiArt("on");
             markInvited(true);
           }}
-          className="rounded-full bg-ink px-3 py-1 text-xs font-medium text-on-ink hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+          className={buttonClass("primary", "sm")}
         >
           Show the sketches
         </button>
         <button
           type="button"
           onClick={() => markInvited(false)}
-          className="rounded-full px-2 py-1 text-xs text-ink-muted hover:text-ink"
+          className={buttonClass("quiet", "sm")}
         >
           Not now
         </button>
         <button
           type="button"
           onClick={() => markInvited(true)}
-          className="rounded-full px-2 py-1 text-xs text-ink-muted hover:text-ink"
+          className={buttonClass("quiet", "sm")}
         >
           Don&rsquo;t ask again
         </button>

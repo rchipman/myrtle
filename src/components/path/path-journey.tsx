@@ -57,6 +57,7 @@ import { useProgress } from "@/lib/progress/hooks";
 import { latestAnswers, sessionSide } from "@/lib/progress/rules";
 import { stopStates, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
+import { buttonClass } from "@/components/myrtle/button";
 
 const KIND_ICON: Record<CloudKind, typeof MapPin> = {
   person: UserRound,
@@ -751,7 +752,7 @@ function SideLinks({
           <li key={x.id}>
             <Link
               href={`/path/${x.id}`}
-              className="inline-flex min-h-9 items-center gap-1.5 rounded-pill border border-dashed border-rule-strong bg-surface-raised/85 px-3 font-ui text-xs text-ink-muted transition-colors hover:border-ink hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+              className={`${buttonClass("secondary", "sm")} bg-surface-raised/85`}
             >
               <span
                 aria-hidden
@@ -897,7 +898,7 @@ function Controls({
         {state.open ? (
           <Link
             href={`/path/${stop.id}`}
-            className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 font-ui text-base font-medium text-on-ink shadow-raised transition-transform hover:-translate-y-0.5"
+            className={buttonClass("primary", "lg")}
           >
             {state.mastered
               ? "Walk it again"

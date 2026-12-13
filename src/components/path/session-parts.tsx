@@ -17,7 +17,7 @@ import {
   type ReactNode,
 } from "react";
 import { ArrowLeft, ArrowRight, RotateCcw } from "lucide-react";
-import { Button, ButtonLink } from "@/components/myrtle/button";
+import { Button, ButtonLink, buttonClass } from "@/components/myrtle/button";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import { countWord } from "@/components/progress/moments";
 import type { QuestionView, QuizView } from "@/components/progress/quiz";
@@ -107,8 +107,7 @@ export function SessionFrame({
 
 /* ---------- checkpoint ---------- */
 
-const QUIET =
-  "inline-flex min-h-11 items-center gap-2 rounded-pill border border-rule-strong px-4 type-ui-label text-ink hover:border-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+const QUIET = buttonClass("secondary");
 
 /**
  * An idea's checkpoint on the Path: its questions one at a time, right after

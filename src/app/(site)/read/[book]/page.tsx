@@ -47,7 +47,7 @@ import { ideaPageArt } from "@/lib/idea-art";
 import { ERAS, type EraId } from "@/lib/story";
 import { elsewhereForBook } from "@/lib/content/elsewhere";
 import { ElsewhereMap } from "@/components/world/elsewhere-map";
-import { FOCUS_QUIET } from "@/lib/ui";
+import { buttonClass } from "@/components/myrtle/button";
 import { prerenderFew } from "@/lib/prerender";
 import { FourGospelsLink } from "@/components/gospels/four-gospels-link";
 import { fourGospelsTeaser } from "@/lib/content/four-gospels";
@@ -251,7 +251,7 @@ export default async function BookOverviewPage({
               <button
                 type="button"
                 popoverTarget="book-chapters"
-                className={FOCUS_QUIET}
+                className={buttonClass("quiet")}
               >
                 <ScrollText aria-hidden className="size-4" />
                 Read the Bible text
@@ -259,7 +259,7 @@ export default async function BookOverviewPage({
               <ChapterListen
                 osis={book.osis}
                 narrated={narratedChapters(book.osis)}
-                className={FOCUS_QUIET}
+                className={buttonClass("quiet")}
               />
             </div>
           </div>

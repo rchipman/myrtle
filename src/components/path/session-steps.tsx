@@ -6,6 +6,7 @@ import { FocusCard } from "@/components/myrtle/focus-card";
 import { cn } from "@/lib/cn";
 import type { Backdrop } from "@/components/myrtle/art-swap";
 import { FLOW_CHANGE, readFlow, sendFlow, type FlowSnapshot } from "@/lib/flow";
+import { buttonClass } from "@/components/myrtle/button";
 
 export type SessionStep = {
   /** The step's anchor ("where", "read-1", "check"…), kept in the URL hash. */
@@ -33,10 +34,8 @@ export type SessionStep = {
   quiz?: boolean;
 };
 
-const PRIMARY =
-  "inline-flex min-h-11 items-center gap-2 rounded-pill border border-ink bg-ink px-5 whitespace-nowrap type-ui-label text-on-ink shadow-raised transition duration-200 hover:bg-ink/85 hover:shadow-lift focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-reduce:transition-none";
-const QUIET =
-  "inline-flex min-h-11 items-center gap-2 rounded-pill px-4 type-ui-label text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+const PRIMARY = `${buttonClass()} whitespace-nowrap`;
+const QUIET = buttonClass("quiet");
 
 /**
  * A Path session, one step at a time, on a card like an idea's

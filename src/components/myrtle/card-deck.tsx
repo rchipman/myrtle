@@ -12,6 +12,7 @@ import {
 import { cn } from "@/lib/cn";
 import { useFlowTarget } from "@/lib/flow";
 import { CARD } from "@/lib/ui";
+import { buttonClass } from "@/components/myrtle/button";
 
 const KEY_SKIP = "input, textarea, select, [contenteditable], [popover]";
 
@@ -247,7 +248,8 @@ function DeckButton({
       aria-disabled={disabled}
       onClick={() => !disabled && onClick()}
       className={cn(
-        "inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-pill border border-rule-strong px-4 type-ui-label text-ink transition-colors duration-200 hover:border-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-reduce:transition-none",
+        buttonClass("secondary"),
+        "min-w-11 cursor-pointer px-4",
         "aria-disabled:cursor-default aria-disabled:opacity-40 aria-disabled:hover:border-rule-strong aria-disabled:hover:bg-transparent",
       )}
     >

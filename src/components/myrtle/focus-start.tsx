@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { useProgress } from "@/lib/progress/hooks";
-import { FOCUS_PRIMARY } from "@/lib/ui";
+import { buttonClass } from "@/components/myrtle/button";
 
 /**
  * The way back into focus mode from a book's overview: the first idea, or
@@ -37,7 +37,7 @@ export function FocusStart({
       href={`/read/${book}/open/${target.id}`}
       // min-w-0: a flex item will not shrink below its text without it, so a
       // long first idea pushed the button past a phone's edge.
-      className={`${FOCUS_PRIMARY} max-w-full min-w-0`}
+      className={`${buttonClass()} max-w-full min-w-0`}
     >
       <span className="min-w-0 truncate">{label}</span>
       <ArrowRight aria-hidden className="size-4 shrink-0" />

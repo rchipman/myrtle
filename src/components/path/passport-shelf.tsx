@@ -26,6 +26,7 @@ import { pathProgress, type PathInfo } from "@/lib/progress/path";
 import { pathTestStanding } from "@/lib/progress/path-test";
 import { CARD } from "@/lib/ui";
 import { passportWon } from "@/components/progress/won";
+import { buttonClass } from "@/components/myrtle/button";
 
 /** How wide a passport lies on the hub, in px (the cover is drawn at 260). */
 const WIDTH = 84;
@@ -140,10 +141,11 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
                 href={toTest ? pathTestHref(s.path.id) : pathHref(s.path.id)}
                 aria-label={`${cta}: ${s.path.title}`}
                 className={cn(
-                  "group mt-auto inline-flex min-h-8 items-center gap-1 rounded-pill px-3 font-ui text-xs transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink motion-reduce:transition-none",
-                  (s.started && !s.finished) || toTest
-                    ? "border border-ink bg-ink text-on-ink hover:bg-ink/85"
-                    : "border border-rule-strong text-ink hover:bg-ink/5",
+                  "group mt-auto gap-1",
+                  buttonClass(
+                    (s.started && !s.finished) || toTest ? "primary" : "secondary",
+                    "sm",
+                  ),
                 )}
               >
                 {cta}

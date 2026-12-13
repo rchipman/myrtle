@@ -24,6 +24,7 @@ import {
 import { newMarkId, removeMark, saveMark } from "@/lib/progress/store";
 import { sendNowVerse } from "@/lib/now-verse";
 import { readTranslation } from "@/lib/translation";
+import { buttonClass } from "@/components/myrtle/button";
 
 const VERSE_ID = /^(bsb|kjv)-v(\d+)$/;
 /** What inside a verse has a click of its own. */
@@ -479,7 +480,7 @@ function Action({
     <button
       type="button"
       onClick={onClick}
-      className="inline-flex items-center gap-1.5 rounded-full border border-rule px-3 py-1.5 type-ui-label text-ink hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-focus"
+      className={buttonClass("secondary", "sm")}
     >
       {children}
     </button>

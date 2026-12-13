@@ -9,6 +9,7 @@ import { X } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
 import { LISTEN_TOUR } from "@/lib/listen-tour";
+import { buttonClass } from "@/components/myrtle/button";
 
 const STEPS: { title: string; text: string }[] = [
   {
@@ -103,7 +104,7 @@ export function ListenTour() {
           <button
             type="button"
             onClick={() => setStep(step - 1)}
-            className="rounded-full px-3 py-1.5 text-sm text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+            className={buttonClass("quiet", "sm")}
           >
             Back
           </button>
@@ -111,7 +112,7 @@ export function ListenTour() {
         <button
           type="button"
           onClick={() => setStep(last ? null : step + 1)}
-          className="rounded-full bg-ink px-4 py-1.5 text-sm font-medium text-on-ink hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+          className={buttonClass("primary", "sm")}
         >
           {last ? "Done" : "Next"}
         </button>

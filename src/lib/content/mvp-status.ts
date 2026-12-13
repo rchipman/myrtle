@@ -935,6 +935,13 @@ export const DESIGN_MOCKS: {
     made: "2026-12-11",
   },
   {
+    title: "Design review: one recipe per job",
+    href: "/design/consolidation",
+    status: "approved",
+    note: "Each job done more than one way, today beside the one kept; Rob approved 2026-12-13, being applied",
+    made: "2026-12-13",
+  },
+  {
     title: "Eyebrows",
     href: "/design/eyebrows",
     status: "draft",

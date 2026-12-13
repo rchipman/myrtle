@@ -11,6 +11,7 @@ import Link from "next/link";
 import { ListMusic, Pause, Play } from "lucide-react";
 import { cn } from "@/lib/cn";
 import type { BedKind } from "@/components/bible/sound-bed";
+import { buttonClass } from "@/components/myrtle/button";
 
 export type LibraryClip = {
   id: string;
@@ -114,7 +115,7 @@ export function SoundLibrary({
             type="button"
             onClick={toggleStation}
             aria-pressed={stationOn}
-            className="inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-sm font-medium text-on-ink hover:bg-ink/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+            className={buttonClass()}
           >
             {stationOn ? (
               <Pause aria-hidden className="size-4" />
