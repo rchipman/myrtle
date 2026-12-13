@@ -3519,6 +3519,119 @@
       ]
     },
     {
+      "id": "stage-jesus-risen",
+      "entity": "person:jesus",
+      "kind": "person",
+      "source": "docs/art/reference/stage-jesus-risen-v1.png",
+      "accent": "#3B4A8C",
+      "accentName": "indigo",
+      "focus": [
+        0.5,
+        0.36
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "notes": "Jesus risen, at dawn, his hands open with the healed nail marks (the appearances after the resurrection: Matthew 28, Mark 16, Luke 24, John 20 to 21, Acts 1).",
+      "stages": [
+        {
+          "book": "Matt",
+          "from": [
+            28,
+            1
+          ],
+          "to": [
+            28,
+            20
+          ]
+        },
+        {
+          "book": "Mark",
+          "from": [
+            16,
+            1
+          ],
+          "to": [
+            16,
+            20
+          ]
+        },
+        {
+          "book": "Luke",
+          "from": [
+            24,
+            1
+          ],
+          "to": [
+            24,
+            53
+          ]
+        },
+        {
+          "book": "John",
+          "from": [
+            20,
+            1
+          ],
+          "to": [
+            21,
+            25
+          ]
+        },
+        {
+          "book": "Acts",
+          "from": [
+            1,
+            1
+          ],
+          "to": [
+            1,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-jesus-revelation",
+      "entity": "person:jesus",
+      "kind": "person",
+      "source": "docs/art/reference/stage-jesus-revelation-v1.png",
+      "accent": "#B8862B",
+      "accentName": "burnished gold",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "scale": 1.1,
+      "model": "flash",
+      "review": "pending",
+      "notes": "The risen Christ of John's vision, shown only by his hand holding seven stars above seven golden lampstands (Revelation 1:16, 20), no face or figure.",
+      "stages": [
+        {
+          "book": "Rev",
+          "from": [
+            1,
+            1
+          ],
+          "to": [
+            3,
+            22
+          ]
+        },
+        {
+          "book": "Rev",
+          "from": [
+            22,
+            1
+          ],
+          "to": [
+            22,
+            21
+          ]
+        }
+      ]
+    },
+    {
       "id": "sketch-abraham",
       "entity": "person:abraham",
       "kind": "person",
