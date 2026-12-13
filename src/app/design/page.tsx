@@ -45,6 +45,7 @@ import {
   cardFaces,
   sourcesById,
   taggedEntities,
+  visibleBook,
   visibleIdeas,
 } from "@/lib/content/site-content";
 import { ERAS } from "@/lib/story";
@@ -56,6 +57,21 @@ import { FilterSample, Lazy, States, SwitchSample } from "./kit";
 import { SkeletonSamples } from "./skeleton-samples";
 import { ToastDemo } from "./toast-demo";
 import { cardBack } from "@/lib/content/card-back";
+import { Rolodex } from "@/components/myrtle/rolodex";
+import { rolodexBooks, rolodexEras } from "@/lib/content/rolodex";
+import { BookJump } from "@/components/myrtle/book-jump";
+import { ChapterJump } from "@/components/bible/chapter-jump";
+import { ChapterJumps } from "@/components/bible/chapter-jumps";
+import { TrailMap } from "@/components/bible/trail-map";
+import { trailStill } from "@/lib/trail-stills";
+import { bookTally } from "@/lib/content/book-tally";
+import { bibleHref } from "@/lib/bible/bible-href";
+import { BORDER_YEARS } from "@/lib/borders";
+import { BOOK_BY_OSIS } from "@/lib/bible/books";
+import { openBook } from "@/lib/content/shelf";
+import { glossed } from "@/components/myrtle/glossed";
+import { DatedText } from "@/components/myrtle/date-chip";
+import type { EraId } from "@/lib/story";
 import {
   AwardSpecimen,
   BookSpecimen,
@@ -295,6 +311,25 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "keep",
     "Framed live: the map alone, letterboxed, the verse as a subtitle.",
   ],
+  ["rolodex", "Rolodex", "keep", "One turning line for books and eras."],
+  [
+    "jumps",
+    "Jump menus",
+    "to consolidate",
+    "Three popovers for one job; Rob's open question: one shared dropdown button.",
+  ],
+  [
+    "story-moves",
+    "Where the story moves",
+    "keep",
+    "New (2026-12-13): one map per book page, walked in full screen.",
+  ],
+  [
+    "hover-cards",
+    "Hover cards",
+    "one recipe",
+    "Mentions, Then & Now and dates all open through ChipHoverCard.",
+  ],
   [
     "toasts",
     "Welcome & award toasts",
@@ -324,6 +359,30 @@ export default function DesignPage() {
     .map(displayFace)
     .filter((f) => f.book === "ruth");
   const ruthBack = cardBack("ruth");
+  // The navs and the trail, from the pages that use them.
+  const books = rolodexBooks();
+  const eras = rolodexEras();
+  const ruthFound = visibleBook("ruth");
+  const ruth = ruthFound && openBook(ruthFound);
+  const genesis = visibleBook("genesis");
+  const genesisTally =
+    genesis &&
+    bookTally(
+      genesis.id,
+      genesis.osis,
+      BOOK_BY_OSIS.get(genesis.osis)?.chapters ?? 0,
+    );
+  const walk = genesisTally?.trail
+    .filter((t) => t.note && t.at)
+    .map((t) => ({ ...t, href: bibleHref(genesis!.osis, t.from) }));
+  const hover = (theme: string) =>
+    glossed(
+      [
+        "Ruth went with Naomi to Bethlehem, where Boaz let her glean in his field at the barley harvest. David was born of her line, and Matthew names her in the genealogy of Jesus.",
+      ],
+      `design-hover-${theme}`,
+      { passages: ["Ruth"] },
+    );
   const noArt = designIdea("genesis", "babel");
   return (
     <main className="mx-auto max-w-[96rem] px-5 py-10 sm:px-8">
@@ -1180,6 +1239,128 @@ export default function DesignPage() {
                 },
               ]}
             />
+          </Section>
+
+          <Section
+            id="rolodex"
+            title="Rolodex"
+            note="Rolodex: every book, or every era, on a line that turns. The current one sits in the middle with its picture; its neighbours fall away to each side. Drag, scroll or use the arrows to turn it; tap one to go. Books under a book's cover; eras in the frosted pill on an era's front door."
+            height={300}
+          >
+            <Both>
+              <div className="space-y-(--space-6)">
+                <div>
+                  <p className="mb-2 font-ui text-xs text-ink-muted">
+                    Books (on Ruth)
+                  </p>
+                  <Rolodex
+                    items={books}
+                    current={Math.max(
+                      0,
+                      books.findIndex((b) => b.id === "ruth"),
+                    )}
+                    kind="book"
+                  />
+                </div>
+                <div className="max-w-[30rem]">
+                  <p className="mb-2 font-ui text-xs text-ink-muted">
+                    Eras (on the Judges)
+                  </p>
+                  <Rolodex
+                    items={eras}
+                    current={Math.max(
+                      0,
+                      eras.findIndex((e) => e.id === ruthFound?.storyPlace),
+                    )}
+                    kind="era"
+                  />
+                </div>
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="jumps"
+            title="Jump menus"
+            note="The popover navs. BookJump: a book page's Chapters and Key ideas menus. ChapterJump: the reader's book and chapter picker (the book's name opens the list of books). ChapterJumps: a row of chapter pills that folds what won't fit into More."
+            height={240}
+          >
+            <Both>
+              <div className="flex flex-wrap items-start gap-x-(--space-6) gap-y-(--space-5)">
+                {ruth && (
+                  <div>
+                    <p className="mb-2 font-ui text-xs text-ink-muted">
+                      BookJump
+                    </p>
+                    <BookJump
+                      book={ruth.id}
+                      osis={ruth.osis}
+                      name={ruth.title}
+                      parts={ruth.parts.map((p) => ({
+                        title: p.title,
+                        ideas: p.stories.map((st) => ({
+                          id: st.id,
+                          title: st.title,
+                          href: `/read/${ruth.id}/${st.id}`,
+                        })),
+                      }))}
+                    />
+                  </div>
+                )}
+                <div>
+                  <p className="mb-2 font-ui text-xs text-ink-muted">
+                    ChapterJump
+                  </p>
+                  <ChapterJump osis="Ruth" chapter={1} name="Ruth" />
+                </div>
+                <div className="min-w-64 flex-1">
+                  <p className="mb-2 font-ui text-xs text-ink-muted">
+                    ChapterJumps
+                  </p>
+                  <ChapterJumps
+                    label="Genesis"
+                    chapters={[1, 2, 3, 6, 12, 15, 22, 28, 37, 50]}
+                  />
+                </div>
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="story-moves"
+            title="Where the story moves"
+            note="TrailMap: the place each chapter names most, in order, on the era's map, with why the story moves there and what happens. A still until opened; full screen walks it one stop at a time. On a book page when its trail is written (Genesis so far)."
+            height={560}
+          >
+            {walk && walk.length > 0 && genesis ? (
+              <TrailMap
+                stops={walk}
+                era={genesis.storyPlace as EraId}
+                year={BORDER_YEARS[genesis.storyPlace as EraId]}
+                atlasHref={`/atlas?era=${genesis.storyPlace}`}
+                still={trailStill(genesis.id)}
+              />
+            ) : (
+              <p className="font-ui text-sm">No trail written yet.</p>
+            )}
+          </Section>
+
+          <Section
+            id="hover-cards"
+            title="Hover cards"
+            note="Every marked word in prose opens a card on hover or focus, and a sheet on tap: people and places (MentionChip, from the glossary), Then & Now words (ThenNowChip), and dates (DateChip, with how long ago). All share ChipHoverCard; the reader picks how they are marked in Reading settings."
+            height={220}
+          >
+            <Both>
+              {(t) => (
+                <div className="max-w-prose space-y-(--space-3) type-read">
+                  <p>{hover(t)[0]}</p>
+                  <p>
+                    <DatedText text="The book is set in the days of the judges, about 1100 BC." />
+                  </p>
+                </div>
+              )}
+            </Both>
           </Section>
 
           <Section

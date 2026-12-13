@@ -507,6 +507,26 @@ export function AtlasMap({
       window.removeEventListener("keydown", key);
     };
   }, [watching]);
+  // Watching, the camera is the reading's: no dragging, scrolling or
+  // pinching the map, but hover still opens a place (Rob, 2026-12-13).
+  useEffect(() => {
+    const m = map.current;
+    if (!m) return;
+    const hands = [
+      m.dragPan,
+      m.scrollZoom,
+      m.boxZoom,
+      m.doubleClickZoom,
+      m.touchZoomRotate,
+      m.keyboard,
+    ];
+    if (!watching) return;
+    hands.forEach((h) => h.disable());
+    return () => {
+      hands.forEach((h) => h.enable());
+      m.touchZoomRotate.disableRotation();
+    };
+  }, [watching]);
 
   const chooseEra = useCallback(
     (e: EraId | null) => {
