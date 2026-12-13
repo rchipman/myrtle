@@ -6,6 +6,8 @@ import {
   activeDays,
   awardProgress,
   bibleBookProgress,
+  booksReflectedOn,
+  REFLECT_WORDS,
   bookProgress,
   bookReflectionKey,
   chaptersRead,
@@ -639,5 +641,28 @@ describe("path awards", () => {
     });
     const s2 = summarize(done, withPath, [], [award], "2026-12-01");
     expect(s2.earned.map((a) => a.id)).toEqual(["pilot-walked"]);
+  });
+});
+
+describe("Explorer plus: a reflection of some length", () => {
+  const say = (session: string, n: number) => ({
+    session,
+    text: Array.from({ length: n }, (_, i) => `word${i}`).join(" "),
+    at: T0,
+    day: "2026-12-01",
+  });
+  it("counts the book's or any arc's answer, once it is long enough", () => {
+    const short = state({
+      reflections: [say("book-genesis", REFLECT_WORDS - 1)],
+    });
+    expect(booksReflectedOn(short).has("genesis")).toBe(false);
+    const arc = state({
+      reflections: [say("book-1-samuel-16", REFLECT_WORDS)],
+    });
+    expect([...booksReflectedOn(arc)]).toEqual(["1-samuel"]);
+    const book = state({ reflections: [say("book-ruth", 40)] });
+    expect(
+      bibleBookProgress(book).find((b) => b.id === "ruth")?.reflected,
+    ).toBe(true);
   });
 });

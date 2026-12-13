@@ -394,6 +394,30 @@ export const bookReflectionKey = (book: string) => `book-${book}`;
 export const arcReflectionKey = (book: string, from: number) =>
   `book-${book}-${from}`;
 
+/**
+ * Words an answer needs to earn Explorer plus (Rob, 2026-12-13: "an answer
+ * to any of the optional guided or unguided questions that is more than...
+ * 25 words?"). 20 is a couple of real sentences: enough to pass over "Good
+ * chapter.", short enough not to feel like homework on a phone.
+ */
+export const REFLECT_WORDS = 20;
+
+const words = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
+
+/**
+ * Books the reader has answered a reflection about at some length: the
+ * book's closing reflection or any of its arcs' ("book-genesis",
+ * "book-genesis-12"). Any one answer of REFLECT_WORDS words or more counts.
+ */
+export function booksReflectedOn(state: ProgressState): Set<string> {
+  const out = new Set<string>();
+  for (const r of state.reflections) {
+    const m = /^book-(.+?)(?:-\d+)?$/.exec(r.session);
+    if (m && words(r.text) >= REFLECT_WORDS) out.add(m[1]);
+  }
+  return out;
+}
+
 /** Chapters of each book whose latest mark is "read". */
 export function chaptersRead(state: ProgressState): Map<string, Set<number>> {
   const out = new Map<string, Set<number>>();
@@ -482,11 +506,12 @@ export type BibleBookProgress = ReturnType<typeof stretchProgress> & {
   name: string;
 };
 
-/** All 66 books: chapters read and the closing reflection. */
+/** All 66 books: chapters read, and whether the reader has reflected on it
+ * (booksReflectedOn: Explorer plus). */
 export function bibleBookProgress(
   state: ProgressState,
   chapters: Map<string, Set<number>> = chaptersRead(state),
-  notes: Set<string> = reflectedSessions(state),
+  reflectedOn: Set<string> = booksReflectedOn(state),
 ): BibleBookProgress[] {
   return BOOKS.map((info) => {
     const id = bookSlug(info);
@@ -497,7 +522,7 @@ export function bibleBookProgress(
         chapters.get(id),
         1,
         info.chapters,
-        notes.has(bookReflectionKey(id)),
+        reflectedOn.has(id),
       ),
     };
   });
@@ -837,7 +862,7 @@ export function summarize<
   const books = bookProgress(state, catalog);
   const chapters = chaptersRead(state);
   const notes = reflectedSessions(state);
-  const bible = bibleBookProgress(state, chapters, notes);
+  const bible = bibleBookProgress(state, chapters);
   const steadyCache = new Map<number, number>();
   const facts: AwardFacts = {
     longestStreak: streak.longest,

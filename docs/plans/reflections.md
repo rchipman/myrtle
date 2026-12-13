@@ -43,10 +43,14 @@ whole story, then Life.
 
 - There are no bookmarks any more. The Explorer stamp is every chapter of the
   book read in Myrtle, nothing else; an arc is marked read the same way.
-- **Explorer plus:** a reader who also writes the book's closing reflection
-  gets a small solid diamond inside the open diamond on the cover's bar.
-  Today that is the saved closing reflection (the `book-{book}` key); once the
-  guided card is built, answering the book set's Life question saves it.
+- **Explorer plus:** a reader who also answers any reflection on the book,
+  guided or open, in 20 words or more gets a small solid diamond inside the
+  open diamond on the cover's bar (Rob, 2026-12-13: "more than... I dunno 25
+  words?"; 20 is a couple of real sentences, so "Good chapter." does not
+  count). Today that is any answer saved under the book's key or one of its
+  arcs' (`book-{book}`, `book-{book}-{from}`), counted by `booksReflectedOn`
+  with `REFLECT_WORDS` in rules.ts. The guided cards must save under those
+  keys too, so each guided answer counts on its own.
 - Scholar seals (bronze, silver, gold) come from the book test alone.
 - The 12 bookmark arcs that end mid-arc keep their own single reflection.
 

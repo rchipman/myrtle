@@ -10,6 +10,7 @@ import { useProgress } from "@/lib/progress/hooks";
 import {
   arcReflectionKey,
   bookReflectionKey,
+  booksReflectedOn,
   chapterWays,
   chaptersRead,
   reflectedSessions,
@@ -245,9 +246,9 @@ export function ChapterDone({
           done={`You've finished ${p.name}.`}
           todo={null}
           hint={
-            notes.has(bookKey)
+            booksReflectedOn(progress).has(p.book)
               ? "Read and reflected: a small diamond sits inside your book's open one."
-              : "Optional: reflect, and a small diamond sets inside your book's open one."
+              : "Optional: answer any reflection on this book in a couple of sentences, and a small diamond sets inside your book's open one."
           }
         />
       )}
