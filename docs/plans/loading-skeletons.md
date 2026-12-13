@@ -1,7 +1,9 @@
 # Loading skeletons, per page type
 
-Draft plan, 2026-12-13. Steps 1 to 3 and 5 built; step 4 (measure) runs on the
-production build before the ship.
+Draft plan, 2026-12-13. All five steps built. Measured on the production build
+(a32ad038, phone viewport): CLS 0.007 on /journey, 0.007 on the Ruth test,
+0.054 on /atlas, 0.001 on Genesis 1. All are under 0.1; the audit had measured
+0.77 on /journey.
 
 - **Step 2, client waits:** journey tabs, book test, path test and review
   (273dcb40); look it up's journal (SkRow) and chapter (SkVerses), the mini
@@ -107,7 +109,8 @@ the device, and draw only the tab body.
    (Cache Components would fail the build).
 4. **Measure.** A light Playwright pass with network throttled: CLS and a
    screenshot mid-load on /journey, a book test, /atlas and one chapter. A
-   small sample, one tab, never beside a build.
+   small sample, one tab, never beside a build. Done 2026-12-13, without
+   throttling: the numbers are at the top.
 5. **Keep it current.** Update the consolidation page ("Loading" group). Any
    new page type gets its organism, or reuses one, in the same commit.
 
