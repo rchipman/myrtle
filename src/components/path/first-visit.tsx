@@ -27,9 +27,6 @@ import {
   countWelcome,
   dismissFirstVisit,
   hasAnswered,
-  setAiArt,
-  setHideNudity,
-  type AiArt,
   usePrefs,
 } from "@/lib/prefs";
 import { EraSketch } from "@/components/myrtle/era-sketch";
@@ -239,77 +236,5 @@ function Choice({
         <span className="block text-xs text-ink-muted">{text}</span>
       </span>
     </button>
-  );
-}
-
-/** The small settings row on My Journey: pictures, changed any time. */
-export function PrefsRow() {
-  const prefs = usePrefs();
-  const nudityNote = useId();
-  if (!prefs) return null;
-  const group = (
-    legend: string,
-    name: string,
-    options: Array<[string, string]>,
-    value: string | null,
-    onPick: (v: string) => void,
-  ) => (
-    <fieldset className="flex flex-wrap items-center gap-x-(--space-3) gap-y-(--space-2)">
-      <legend className="float-left mr-(--space-2) type-ui-caption text-ink-muted">
-        {legend}
-      </legend>
-      {options.map(([v, label]) => (
-        <label
-          key={v}
-          className="inline-flex min-h-9 cursor-pointer items-center gap-1.5 rounded-pill border border-rule px-3 type-ui-caption text-ink has-checked:border-ink has-checked:bg-ink/5 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-focus"
-        >
-          <input
-            type="radio"
-            name={name}
-            value={v}
-            checked={value === v}
-            onChange={() => onPick(v)}
-            className="accent-ink"
-          />
-          {label}
-        </label>
-      ))}
-    </fieldset>
-  );
-  return (
-    <div
-      role="group"
-      aria-label="Pictures"
-      className="mt-(--space-4) flex flex-wrap gap-x-(--space-6) gap-y-(--space-3)"
-    >
-      {group(
-        "Pictures",
-        "ai-art",
-        [
-          ["on", "With AI sketches"],
-          ["off", "No AI art"],
-        ],
-        prefs.aiArt,
-        (v) => setAiArt(v as AiArt),
-      )}
-      {/* Rob, 2026-12-08: historical art shows as it is unless the reader
-          turns this on; each tagged artwork then shows its swap (art-swap.tsx). */}
-      <div className="flex flex-col gap-1">
-        <label className="inline-flex min-h-9 w-fit cursor-pointer items-center gap-1.5 rounded-pill border border-rule px-3 type-ui-caption text-ink has-checked:border-ink has-checked:bg-ink/5 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-focus">
-          <input
-            type="checkbox"
-            role="switch"
-            checked={prefs.hideNudity}
-            onChange={(e) => setHideNudity(e.target.checked)}
-            aria-describedby={nudityNote}
-            className="accent-ink"
-          />
-          Hide artworks with nudity
-        </label>
-        <p id={nudityNote} className="type-ui-caption text-ink-muted">
-          Shows another picture in place of paintings and statues with nudity.
-        </p>
-      </div>
-    </div>
   );
 }

@@ -9,13 +9,11 @@ import {
   Wordmark,
 } from "@/components/myrtle/brand";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
-import { CollectionShelf } from "@/components/myrtle/collection-shelf";
 import {
   DropCapParagraph,
   SPRIG_PLACEMENT,
 } from "@/components/myrtle/drop-cap";
 import { EntityChip } from "@/components/myrtle/entity-chip";
-import { IdeaCard } from "@/components/myrtle/idea-card";
 import { IdeaCards } from "@/components/myrtle/idea-cards";
 import { Hero } from "@/components/home/hero";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
@@ -23,7 +21,8 @@ import { SceneVignette } from "@/components/myrtle/scene";
 import { QuizChoice } from "@/components/myrtle/quiz-choice";
 import { ProseText } from "@/components/myrtle/prose-text";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
-import { ReadingSettings } from "@/components/myrtle/reading-settings";
+import { ReadingSettingsControls } from "@/components/myrtle/reading-settings";
+import { Button } from "@/components/myrtle/button";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
@@ -42,18 +41,10 @@ import {
 } from "@/lib/content/site-content";
 import { ERAS } from "@/lib/story";
 import { CERTAINTY_LEVELS } from "@/lib/content/schema";
-import {
-  CARD_TILES,
-  ENTITIES,
-  IDEA,
-  SHELF,
-  SOURCES,
-  SPEECH_QUOTES,
-} from "./fixtures";
-import { MockMap } from "./mock-map";
+import { CARD_TILES, ENTITIES, IDEA, SOURCES, SPEECH_QUOTES } from "./fixtures";
 import { ReadingPreview } from "./reading-preview";
 import { Swatches } from "./swatches";
-import { UnlockDemo } from "./unlock-demo";
+import { Lazy, States, SwitchSample } from "./kit";
 import { ToastDemo } from "./toast-demo";
 import { journeyStations } from "@/lib/content/site-content";
 
@@ -91,28 +82,49 @@ function Both({
   );
 }
 
+/** Where each component stands after the design review (2026-12-13). */
+type Rating = "keep" | "one recipe" | "to consolidate";
+
 function Section({
   id,
   title,
   note,
+  height = 520,
   children,
 }: {
-  id: string;
+  id: (typeof SECTIONS)[number][0];
   title: string;
   note?: string;
+  /** Space held until the section mounts near the screen. */
+  height?: number;
   children: ReactNode;
 }) {
+  const s = SECTIONS.find(([k]) => k === id);
   return (
     <section id={id} aria-labelledby={`${id}-h`} className="scroll-mt-6">
-      <h2 id={`${id}-h`} className="font-reading text-2xl font-medium">
-        {title}
-      </h2>
+      <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        <h2 id={`${id}-h`} className="font-reading text-2xl font-medium">
+          {title}
+        </h2>
+        {s && (
+          <span className="rounded-pill border border-rule px-2 py-0.5 font-ui text-xs text-ink-muted">
+            {s[2]}
+          </span>
+        )}
+      </div>
+      {s?.[3] && (
+        <p className="mt-1 max-w-3xl font-ui text-xs text-ink-muted italic">
+          Review: {s[3]}
+        </p>
+      )}
       {note && (
         <p className="mt-1 mb-4 max-w-3xl font-ui text-sm text-ink-muted">
           {note}
         </p>
       )}
-      <div className={note ? "" : "mt-4"}>{children}</div>
+      <div className={note ? "" : "mt-4"}>
+        <Lazy height={height}>{children}</Lazy>
+      </div>
     </section>
   );
 }
@@ -126,22 +138,73 @@ const TYPE_SCALE: Array<[string, string, string]> = [
   ["text-read--1", "font-ui", "UI small · step −1"],
 ];
 
-const SECTIONS = [
-  ["brand", "Brand"],
-  ["palette", "Palettes"],
-  ["type", "Type & reading tokens"],
-  ["aa", "Reading settings (Aa)"],
-  ["dropcaps", "Drop caps"],
-  ["speech", "Speech & key phrases"],
-  ["portraits", "Portraits"],
-  ["scenes", "Hero scenes"],
-  ["chips", "Entity chips & certainty"],
-  ["idea", "Idea card"],
-  ["idea-cards", "Idea cards"],
-  ["quiz", "Quiz states"],
-  ["map", "Map pins"],
-  ["journey", "Journey & collection"],
-  ["toasts", "Welcome & award toasts"],
+/** [id, sidebar label, rating, review note] */
+const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
+  [
+    "brand",
+    "Brand",
+    "keep",
+    "The marks are final; the header uses the letterhead.",
+  ],
+  ["palette", "Palettes", "keep", "Every colour comes from tokens.json."],
+  [
+    "type",
+    "Type & reading tokens",
+    "keep",
+    "Kickers and headings still come in several hand-made forms; Kicker and SectionHeading are next.",
+  ],
+  [
+    "buttons",
+    "Buttons",
+    "one recipe",
+    "Three sizes and three styles; 24 hand-built pills moved onto it.",
+  ],
+  [
+    "switches",
+    "Switches",
+    "one recipe",
+    "Every single choice uses Segmented; filter pills (several on) come next as FilterPill.",
+  ],
+  [
+    "aa",
+    "Reading settings",
+    "keep",
+    "Built from Segmented and the shared row.",
+  ],
+  ["dropcaps", "Drop caps", "keep", "Plain and illuminated only."],
+  [
+    "speech",
+    "Speech & key phrases",
+    "keep",
+    "The gold for speech waits on Rob after tagging.",
+  ],
+  [
+    "portraits",
+    "Portraits",
+    "keep",
+    "A sample; every portrait is on /design/portraits and /generated-art.",
+  ],
+  [
+    "scenes",
+    "Hero scenes",
+    "keep",
+    "A sample; every scene is on /generated-art.",
+  ],
+  [
+    "chips",
+    "Entity chips & certainty",
+    "keep",
+    "One chip recipe; filter chips will join FilterPill.",
+  ],
+  ["idea-cards", "Idea cards", "keep", "The live idea pages use this deck."],
+  ["quiz", "Quiz states", "keep", "Right and wrong without green or red."],
+  ["cards", "Collectible cards", "keep", "Step through its states."],
+  [
+    "toasts",
+    "Welcome & award toasts",
+    "to consolidate",
+    "Notices and close buttons will share one recipe.",
+  ],
 ] as const;
 
 /** A real idea (and what its cards need) for the "Idea cards" specimens. */
@@ -195,71 +258,194 @@ export default function DesignPage() {
         <ThemeToggle />
       </header>
 
-      <nav
-        aria-label="Sections"
-        className="mb-12 flex flex-wrap gap-x-4 gap-y-2 font-ui text-sm"
-      >
-        {SECTIONS.map(([id, label]) => (
-          <a
-            key={id}
-            href={`#${id}`}
-            className="text-ink-muted underline-offset-4 hover:text-ink hover:underline"
+      <div className="lg:grid lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-10">
+        <nav
+          aria-label="Components"
+          className="mb-12 lg:sticky lg:top-6 lg:mb-0 lg:max-h-[calc(100vh-3rem)] lg:self-start lg:overflow-y-auto"
+        >
+          <ol className="flex flex-wrap gap-x-4 gap-y-2 font-ui text-sm lg:flex-col lg:gap-y-1">
+            {SECTIONS.map(([id, label, rating]) => (
+              <li key={id}>
+                <a
+                  href={`#${id}`}
+                  className="flex items-baseline justify-between gap-2 rounded-md text-ink-muted underline-offset-4 hover:text-ink hover:underline lg:px-2 lg:py-1"
+                >
+                  {label}
+                  {rating !== "keep" && (
+                    <span className="hidden text-[0.6875rem] text-ink-faint lg:inline">
+                      {rating}
+                    </span>
+                  )}
+                </a>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-4 hidden font-ui text-xs lg:block lg:px-2">
+            <Link
+              href="/design/consolidation"
+              className="text-ink-muted underline underline-offset-4 hover:text-ink"
+            >
+              The review, side by side →
+            </Link>
+          </p>
+        </nav>
+
+        <div className="space-y-16">
+          <Section
+            id="brand"
+            title="Brand"
+            note="Final marks. The full mark is the drop-cap composition, for 96px and up; below that, the Apex mark."
           >
-            {label}
-          </a>
-        ))}
-      </nav>
+            <Both>
+              <div className="flex flex-wrap items-end gap-8">
+                <MyrtleMark size={160} />
+                <MyrtleMark size={96} />
+                <MyrtleMarkSmall size={64} />
+                <MyrtleMarkSmall size={32} />
+                <MyrtleMarkSmall size={16} />
+              </div>
+              <div className="mt-8 flex flex-wrap items-center gap-10">
+                <Lockup markSize={56} />
+                <Wordmark tagline={false} className="text-2xl" />
+              </div>
+            </Both>
+          </Section>
 
-      <div className="space-y-16">
-        <Section
-          id="brand"
-          title="Brand"
-          note="Final marks. The full mark is the drop-cap composition, for 96px and up; below that, the Apex mark."
-        >
-          <Both>
-            <div className="flex flex-wrap items-end gap-8">
-              <MyrtleMark size={160} />
-              <MyrtleMark size={96} />
-              <MyrtleMarkSmall size={64} />
-              <MyrtleMarkSmall size={32} />
-              <MyrtleMarkSmall size={16} />
-            </div>
-            <div className="mt-8 flex flex-wrap items-center gap-10">
-              <Lockup markSize={56} />
-              <Wordmark tagline={false} className="text-2xl" />
-            </div>
-          </Both>
-        </Section>
+          <Section
+            id="palette"
+            title="Palettes"
+            note="The design system’s colour roles (generated from tokens.json) and live WCAG contrast. ink-faint and gilt are decorative only."
+          >
+            <Both>
+              <Swatches />
+            </Both>
+          </Section>
 
-        <Section
-          id="palette"
-          title="Palettes"
-          note="The design system’s colour roles (generated from tokens.json) and live WCAG contrast. ink-faint and gilt are decorative only."
-        >
-          <Both>
-            <Swatches />
-          </Both>
-        </Section>
-
-        <Section
-          id="type"
-          title="Type & reading tokens"
-          note="Reading surfaces read only the --read-* variables. These controls set the same data attributes the M2 Reading Settings panel will set on <html>."
-        >
-          <Both>
-            {(theme) => (
-              <ReadingPreview theme={theme}>
-                <div className="space-y-2">
-                  {TYPE_SCALE.map(([size, face, label]) => (
-                    <p
-                      key={size}
-                      className={`${size} ${face} leading-read-tight`}
-                    >
-                      {label}
+          <Section
+            id="type"
+            title="Type & reading tokens"
+            note="Reading surfaces read only the --read-* variables. These controls set the same data attributes the M2 Reading Settings panel will set on <html>."
+          >
+            <Both>
+              {(theme) => (
+                <ReadingPreview theme={theme}>
+                  <div className="space-y-2">
+                    {TYPE_SCALE.map(([size, face, label]) => (
+                      <p
+                        key={size}
+                        className={`${size} ${face} leading-read-tight`}
+                      >
+                        {label}
+                      </p>
+                    ))}
+                  </div>
+                  <div className="prose-myrtle mt-8">
+                    <DropCapParagraph>
+                      In the days when the judges ruled, a famine came on the
+                      land, and a family from Bethlehem crossed the Jordan to
+                      wait it out in Moab. Ten years later only the women were
+                      left, and Naomi set out for home with nothing but a
+                      daughter-in-law who would not let her go alone.
+                    </DropCapParagraph>
+                    <p>
+                      This paragraph shows the measure, leading, alignment and
+                      hyphenation at the chosen settings. Turn on justification
+                      to see hyphenation take over the ragged edge, and try the
+                      largest size to check that nothing overflows its column.
                     </p>
-                  ))}
+                  </div>
+                  <QuoteBlock
+                    className="mt-6 max-w-[var(--read-measure)]"
+                    quote={IDEA.quotes[0].quote}
+                    alternate={IDEA.quotes[0].alternate}
+                  />
+                </ReadingPreview>
+              )}
+            </Both>
+          </Section>
+
+          <Section
+            id="buttons"
+            title="Buttons"
+            note="Button and ButtonLink, or buttonClass() on anything else. Filled for a lone or leading action; outlined only beside a filled one; quiet for a way out. md (44px) is the default; sm sits in toolbars and cards; lg is the one big call on a page."
+            height={360}
+          >
+            <Both>
+              <div className="space-y-5">
+                {(["lg", "md", "sm"] as const).map((size) => (
+                  <div key={size} className="flex flex-wrap items-center gap-3">
+                    <span className="w-8 font-ui text-xs text-ink-muted">
+                      {size}
+                    </span>
+                    <Button size={size}>Begin reading</Button>
+                    <Button size={size} variant="secondary">
+                      Not yet
+                    </Button>
+                    <Button size={size} variant="quiet">
+                      Skip
+                    </Button>
+                  </div>
+                ))}
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="w-8 font-ui text-xs text-ink-muted">
+                    off
+                  </span>
+                  <Button disabled>Begin reading</Button>
+                  <Button disabled variant="secondary">
+                    Not yet
+                  </Button>
                 </div>
-                <div className="prose-myrtle mt-8">
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="switches"
+            title="Switches"
+            note="Segmented: one choice from a few, as a radiogroup with arrow keys. sm and md sit in bars and menus; lg (44px) stands alone; fluid sizes to the text around it (a card's foot); icon for the theme."
+            height={320}
+          >
+            <Both>
+              <div className="space-y-4">
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="w-10 font-ui text-xs text-ink-muted">
+                    lg
+                  </span>
+                  <SwitchSample size="lg" options={["Explorer", "Scholar"]} />
+                </div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="w-10 font-ui text-xs text-ink-muted">
+                    md
+                  </span>
+                  <SwitchSample options={["Compact", "Normal", "Relaxed"]} />
+                </div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="w-10 font-ui text-xs text-ink-muted">
+                    sm
+                  </span>
+                  <SwitchSample size="sm" options={["BSB", "KJV"]} />
+                </div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="w-10 font-ui text-xs text-ink-muted">
+                    icon
+                  </span>
+                  <ThemeToggle />
+                </div>
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="aa"
+            title="Reading settings"
+            note="The reader's panel, as it shows in the My Journey menu and on the My Journey page. Settings are saved on this device and apply to every ReadingSurface at once; change anything and both panels below update."
+          >
+            <div className="mb-6 max-w-sm rounded-2xl border border-rule bg-surface-raised p-4 font-ui text-sm">
+              <ReadingSettingsControls />
+            </div>
+            <Both>
+              <ReadingSurface>
+                <div className="prose-myrtle">
                   <DropCapParagraph>
                     In the days when the judges ruled, a famine came on the
                     land, and a family from Bethlehem crossed the Jordan to wait
@@ -268,10 +454,10 @@ export default function DesignPage() {
                     daughter-in-law who would not let her go alone.
                   </DropCapParagraph>
                   <p>
-                    This paragraph shows the measure, leading, alignment and
-                    hyphenation at the chosen settings. Turn on justification to
-                    see hyphenation take over the ragged edge, and try the
-                    largest size to check that nothing overflows its column.
+                    A second paragraph, to show line spacing, alignment and
+                    hyphenation at the chosen settings. Justified text turns
+                    hyphenation on, so long words break at the edge instead of
+                    leaving gaps.
                   </p>
                 </div>
                 <QuoteBlock
@@ -279,346 +465,285 @@ export default function DesignPage() {
                   quote={IDEA.quotes[0].quote}
                   alternate={IDEA.quotes[0].alternate}
                 />
-              </ReadingPreview>
-            )}
-          </Both>
-        </Section>
+              </ReadingSurface>
+            </Both>
+          </Section>
 
-        <Section
-          id="aa"
-          title="Reading settings (Aa)"
-          note="The reader's panel: a popover on wide screens, a bottom sheet on phones. Settings are saved on this device and apply to every ReadingSurface at once. The theme control drives the page theme; the specimens below pin their own theme, so use the toggle in the header there."
-        >
-          <div className="mb-4 flex items-center gap-3 font-sans text-sm">
-            <ReadingSettings />
-            <span className="text-ink-muted">
-              Open it and change anything; both panels update live.
-            </span>
-          </div>
-          <Both>
-            <ReadingSurface>
-              <div className="prose-myrtle">
-                <DropCapParagraph>
-                  In the days when the judges ruled, a famine came on the land,
-                  and a family from Bethlehem crossed the Jordan to wait it out
-                  in Moab. Ten years later only the women were left, and Naomi
-                  set out for home with nothing but a daughter-in-law who would
-                  not let her go alone.
-                </DropCapParagraph>
-                <p>
-                  A second paragraph, to show line spacing, alignment and
-                  hyphenation at the chosen settings. Justified text turns
-                  hyphenation on, so long words break at the edge instead of
-                  leaving gaps.
-                </p>
+          <Section
+            id="dropcaps"
+            title="Drop caps"
+            note="Plain (IM Fell French Canon) for content openers; illuminated, with the myrtle sprig and gilded flower, for chapter-level openers only."
+          >
+            <Both>
+              <div className="grid grid-cols-1 gap-10 lg:grid-cols-2">
+                <div className="prose-myrtle">
+                  <p className="mb-2 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
+                    Plain
+                  </p>
+                  <DropCapParagraph>
+                    Abram was seventy-five years old when the call came to leave
+                    his country, his relatives and his father’s house, for a
+                    land he had never seen. He went, and the whole story of
+                    Israel begins with that departure.
+                  </DropCapParagraph>
+                </div>
+                <div className="prose-myrtle">
+                  <p className="mb-2 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
+                    Illuminated
+                  </p>
+                  <DropCapParagraph level="illuminated">
+                    Many readers come to the Bible expecting a rulebook and find
+                    a family story instead: sixty-six books, written across more
+                    than a thousand years, that keep returning to one promise
+                    and the people who carried it.
+                  </DropCapParagraph>
+                </div>
               </div>
-              <QuoteBlock
-                className="mt-6 max-w-[var(--read-measure)]"
-                quote={IDEA.quotes[0].quote}
-                alternate={IDEA.quotes[0].alternate}
-              />
-            </ReadingSurface>
-          </Both>
-        </Section>
+              <p className="mt-10 mb-4 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
+                The illuminated alphabet
+              </p>
+              <ul
+                aria-label="Illuminated initials, A to Z"
+                className="grid grid-cols-3 gap-x-6 gap-y-10 sm:grid-cols-5 2xl:grid-cols-6"
+              >
+                {Object.keys(SPRIG_PLACEMENT).map((l) => (
+                  <li key={l} className="prose-myrtle min-h-32 pt-4 pl-6">
+                    <DropCapParagraph level="illuminated">{l}</DropCapParagraph>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-10 mb-4 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
+                Medallions without a painting yet
+              </p>
+              <ul
+                aria-label="Stand-in medallions, by kind"
+                className="grid grid-cols-3 gap-4 sm:grid-cols-6"
+              >
+                {/* never a letter: the alphabet is for drop caps only (Rob, 2026-12-07) */}
+                {["person", "place", "concept"].map((k) => (
+                  <li key={k} className="flex flex-col items-center gap-2">
+                    <PortraitPlaceholder size={96} kind={k} />
+                    <PortraitPlaceholder size={48} kind={k} />
+                    <span className="font-ui text-xs text-ink-muted">{k}</span>
+                  </li>
+                ))}
+              </ul>
+            </Both>
+          </Section>
 
-        <Section
-          id="dropcaps"
-          title="Drop caps"
-          note="Plain (IM Fell French Canon) for content openers; illuminated, with the myrtle sprig and gilded flower, for chapter-level openers only."
-        >
-          <Both>
-            <div className="grid grid-cols-1 gap-10 lg:grid-cols-2">
-              <div className="prose-myrtle">
-                <p className="mb-2 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
-                  Plain
-                </p>
-                <DropCapParagraph>
-                  Abram was seventy-five years old when the call came to leave
-                  his country, his relatives and his father’s house, for a land
-                  he had never seen. He went, and the whole story of Israel
-                  begins with that departure.
-                </DropCapParagraph>
-              </div>
-              <div className="prose-myrtle">
-                <p className="mb-2 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
-                  Illuminated
-                </p>
-                <DropCapParagraph level="illuminated">
-                  Many readers come to the Bible expecting a rulebook and find a
-                  family story instead: sixty-six books, written across more
-                  than a thousand years, that keep returning to one promise and
-                  the people who carried it.
-                </DropCapParagraph>
-              </div>
-            </div>
-            <p className="mt-10 mb-4 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
-              The illuminated alphabet
-            </p>
-            <ul
-              aria-label="Illuminated initials, A to Z"
-              className="grid grid-cols-3 gap-x-6 gap-y-10 sm:grid-cols-5 2xl:grid-cols-6"
-            >
-              {Object.keys(SPRIG_PLACEMENT).map((l) => (
-                <li key={l} className="prose-myrtle min-h-32 pt-4 pl-6">
-                  <DropCapParagraph level="illuminated">{l}</DropCapParagraph>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-10 mb-4 font-ui text-xs font-semibold tracking-widest text-ink-muted uppercase">
-              Medallions without a painting yet
-            </p>
-            <ul
-              aria-label="Stand-in medallions, by kind"
-              className="grid grid-cols-3 gap-4 sm:grid-cols-6"
-            >
-              {/* never a letter: the alphabet is for drop caps only (Rob, 2026-12-07) */}
-              {["person", "place", "concept"].map((k) => (
-                <li key={k} className="flex flex-col items-center gap-2">
-                  <PortraitPlaceholder size={96} kind={k} />
-                  <PortraitPlaceholder size={48} kind={k} />
-                  <span className="font-ui text-xs text-ink-muted">{k}</span>
-                </li>
-              ))}
-            </ul>
-          </Both>
-        </Section>
-
-        <Section
-          id="speech"
-          title="Words of God and Jesus; key phrases"
-          note="Inside scripture, the words of God (authored spans on a quote) and of Jesus (the BSB's own markup) are semibold in --speech, a gold that passes 4.5:1 as body text (7:1 in high contrast). A legend sits by the gold wherever it shows. In our own prose, one **key phrase** per idea is semibold in ink."
-        >
-          <Both>
-            <div className="space-y-6">
-              {SPEECH_QUOTES.map((q) => (
-                <QuoteBlock
-                  key={q.ref}
-                  className="max-w-[var(--read-measure)]"
-                  quote={{ ...q, segments: quoteSegments(q) }}
-                />
-              ))}
-              <div className="prose-myrtle">
-                <p>
-                  <ProseText segments="God speaks, and the world comes to be. The first chapter of the Bible is built on **a voice that makes things**, one day at a time." />
-                </p>
-              </div>
-            </div>
-          </Both>
-        </Section>
-
-        <Section
-          id="portraits"
-          title="Portraits"
-          note="Approved reference art, circle-cropped by scripts/assets/crop-portraits.ts. Medallion (full painting) at 72px and up; face-centred bust below; the face alone at 40px and under."
-        >
-          <Both>
-            <div className="flex flex-wrap gap-6">
-              {portraits.map((p) => (
-                <figure key={p.id} className="flex flex-col items-center gap-2">
-                  <Portrait
-                    id={p.id}
-                    size={112}
-                    alt={`Illustration: ${p.id}`}
+          <Section
+            id="speech"
+            title="Words of God and Jesus; key phrases"
+            note="Inside scripture, the words of God (authored spans on a quote) and of Jesus (the BSB's own markup) are semibold in --speech, a gold that passes 4.5:1 as body text (7:1 in high contrast). A legend sits by the gold wherever it shows. In our own prose, one **key phrase** per idea is semibold in ink."
+          >
+            <Both>
+              <div className="space-y-6">
+                {SPEECH_QUOTES.map((q) => (
+                  <QuoteBlock
+                    key={q.ref}
+                    className="max-w-[var(--read-measure)]"
+                    quote={{ ...q, segments: quoteSegments(q) }}
                   />
-                  <figcaption className="font-ui text-xs text-ink-muted capitalize">
-                    {p.id}
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-            <div className="mt-8 flex flex-wrap items-end gap-4">
-              {portraits.map((p) => (
-                <span key={p.id} className="flex items-end gap-2">
-                  <Portrait id={p.id} size={48} accentRing />
-                  <Portrait id={p.id} size={32} />
-                  <Portrait id={p.id} size={20} ring={false} />
-                </span>
-              ))}
-            </div>
-          </Both>
-        </Section>
-
-        <Section
-          id="scenes"
-          title="Hero scenes"
-          note="16:9 paintings, one or more per era. scripts/assets/process-scenes.ts turns the cream canvas into transparency, so the brushed edges fade into either theme. Opening screen: the promise and first choice beside 2–3 scenes that crossfade with a slow Ken Burns; reduced motion shows one still."
-        >
-          <h3 className="mb-3 font-ui text-sm font-semibold">Opening screen</h3>
-          <Hero as="h2" />
-
-          <h3 className="mt-12 mb-3 font-ui text-sm font-semibold">
-            Era header (band crop around each scene&rsquo;s focus)
-          </h3>
-          <Both>
-            <p className="font-ui text-[0.6875rem] font-semibold tracking-[0.16em] text-ink-muted uppercase">
-              Era · Exodus
-            </p>
-            <SceneVignette
-              id="scene-red-sea"
-              variant="band"
-              sizes="(min-width: 80rem) 44rem, 100vw"
-              className="mt-2"
-            />
-            <h4 className="mt-3 font-reading text-3xl font-medium">
-              Out of Egypt
-            </h4>
-          </Both>
-
-          <h3 className="mt-12 mb-3 font-ui text-sm font-semibold">
-            All scenes ({scenes.length})
-          </h3>
-          <Both>
-            <div className="grid grid-cols-1 gap-x-4 gap-y-6 sm:grid-cols-2">
-              {scenes.map((s) => (
-                <div key={s.id}>
-                  <SceneVignette
-                    id={s.id}
-                    sizes="(min-width: 80rem) 22rem, (min-width: 40rem) 50vw, 100vw"
-                    caption={false}
-                  />
-                  <p className="mt-1 font-ui text-xs">
-                    <span className="font-semibold">{s.title}</span>{" "}
-                    <span className="text-ink-muted">
-                      · {s.era ? eraLabel(s.era) : "home door"} ·{" "}
-                      {s.refs.join("; ")} · calm: {s.calm}
-                    </span>
+                ))}
+                <div className="prose-myrtle">
+                  <p>
+                    <ProseText segments="God speaks, and the world comes to be. The first chapter of the Bible is built on **a voice that makes things**, one day at a time." />
                   </p>
                 </div>
-              ))}
-            </div>
-          </Both>
-        </Section>
-
-        <Section
-          id="chips"
-          title="Entity chips & certainty"
-          note="Hover or focus a chip for its preview. Certainty is shown by icon and border style, never by color."
-        >
-          <Both>
-            <div className="flex flex-wrap gap-2">
-              {ENTITIES.map((e) => (
-                <EntityChip key={e.id} entity={e} />
-              ))}
-            </div>
-            <div className="mt-8 flex flex-wrap gap-2">
-              {CERTAINTY_LEVELS.map((l) => (
-                <CertaintyBadge key={l} level={l} />
-              ))}
-            </div>
-            <div className="mt-3 flex flex-wrap gap-2">
-              {CERTAINTY_LEVELS.map((l) => (
-                <CertaintyBadge key={l} level={l} compact />
-              ))}
-            </div>
-            <div className="mt-8">
-              <SourcesList sources={SOURCES} />
-            </div>
-          </Both>
-        </Section>
-
-        <Section
-          id="idea"
-          title="Idea card"
-          note="Three depth layers; the opener takes a plain drop cap; 'How do we know?' opens the sources. Fixture content, not yet validated."
-        >
-          <Both>
-            <IdeaCard idea={IDEA} />
-          </Both>
-        </Section>
-
-        <Section
-          id="idea-cards"
-          title="Idea cards"
-          note="One point per card: each paragraph, each quote, then 'Go further'. A deck under md and in the Paged layout, a stack otherwise. Card n takes tile n, else a tagged portrait, never the same image twice; a card without one is still complete. Placeholder tiles."
-        >
-          {withArt && (
-            <Both>
-              {(t) => (
-                <IdeaCards
-                  idea={withArt.idea}
-                  art={{
-                    tiles: CARD_TILES,
-                    portrait: fallbackPortrait(withArt.entities),
-                  }}
-                  sources={withArt.sources}
-                  idPrefix={`design-${t}-art`}
-                />
-              )}
+              </div>
             </Both>
-          )}
-          {noArt && (
-            <div className="mt-8">
+          </Section>
+
+          <Section
+            id="portraits"
+            title="Portraits"
+            note="Approved reference art, circle-cropped by scripts/assets/crop-portraits.ts. Medallion (full painting) at 72px and up; face-centred bust below; the face alone at 40px and under."
+          >
+            <Both>
+              <div className="flex flex-wrap gap-6">
+                {portraits.slice(0, 6).map((p) => (
+                  <figure
+                    key={p.id}
+                    className="flex flex-col items-center gap-2"
+                  >
+                    <Portrait
+                      id={p.id}
+                      size={112}
+                      alt={`Illustration: ${p.id}`}
+                    />
+                    <figcaption className="font-ui text-xs text-ink-muted capitalize">
+                      {p.id}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+              <div className="mt-8 flex flex-wrap items-end gap-4">
+                {portraits.slice(0, 4).map((p) => (
+                  <span key={p.id} className="flex items-end gap-2">
+                    <Portrait id={p.id} size={48} accentRing />
+                    <Portrait id={p.id} size={32} />
+                    <Portrait id={p.id} size={20} ring={false} />
+                  </span>
+                ))}
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="scenes"
+            title="Hero scenes"
+            note="16:9 paintings, one or more per era. scripts/assets/process-scenes.ts turns the cream canvas into transparency, so the brushed edges fade into either theme. Opening screen: the promise and first choice beside 2–3 scenes that crossfade with a slow Ken Burns; reduced motion shows one still."
+          >
+            <h3 className="mb-3 font-ui text-sm font-semibold">
+              Opening screen
+            </h3>
+            <Hero as="h2" />
+
+            <h3 className="mt-12 mb-3 font-ui text-sm font-semibold">
+              Era header (band crop around each scene&rsquo;s focus)
+            </h3>
+            <Both>
+              <p className="font-ui text-[0.6875rem] font-semibold tracking-[0.16em] text-ink-muted uppercase">
+                Era · Exodus
+              </p>
+              <SceneVignette
+                id="scene-red-sea"
+                variant="band"
+                sizes="(min-width: 80rem) 44rem, 100vw"
+                className="mt-2"
+              />
+              <h4 className="mt-3 font-reading text-3xl font-medium">
+                Out of Egypt
+              </h4>
+            </Both>
+
+            <h3 className="mt-12 mb-3 font-ui text-sm font-semibold">
+              A sample of {scenes.length} scenes; all are on{" "}
+              <Link
+                href="/generated-art"
+                className="underline underline-offset-4"
+              >
+                /generated-art
+              </Link>
+            </h3>
+            <Both>
+              <div className="grid grid-cols-1 gap-x-4 gap-y-6 sm:grid-cols-2">
+                {scenes.slice(0, 4).map((s) => (
+                  <div key={s.id}>
+                    <SceneVignette
+                      id={s.id}
+                      sizes="(min-width: 80rem) 22rem, (min-width: 40rem) 50vw, 100vw"
+                      caption={false}
+                    />
+                    <p className="mt-1 font-ui text-xs">
+                      <span className="font-semibold">{s.title}</span>{" "}
+                      <span className="text-ink-muted">
+                        · {s.era ? eraLabel(s.era) : "home door"} ·{" "}
+                        {s.refs.join("; ")} · calm: {s.calm}
+                      </span>
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="chips"
+            title="Entity chips & certainty"
+            note="Hover or focus a chip for its preview. Certainty is shown by icon and border style, never by color."
+          >
+            <Both>
+              <div className="flex flex-wrap gap-2">
+                {ENTITIES.map((e) => (
+                  <EntityChip key={e.id} entity={e} />
+                ))}
+              </div>
+              <div className="mt-8 flex flex-wrap gap-2">
+                {CERTAINTY_LEVELS.map((l) => (
+                  <CertaintyBadge key={l} level={l} />
+                ))}
+              </div>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {CERTAINTY_LEVELS.map((l) => (
+                  <CertaintyBadge key={l} level={l} compact />
+                ))}
+              </div>
+              <div className="mt-8">
+                <SourcesList sources={SOURCES} />
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="idea-cards"
+            title="Idea cards"
+            note="One point per card: each paragraph, each quote, then 'Go further'. A deck under md and in the Paged layout, a stack otherwise. Card n takes tile n, else a tagged portrait, never the same image twice; a card without one is still complete. Placeholder tiles."
+          >
+            {withArt && (
               <Both>
                 {(t) => (
                   <IdeaCards
-                    idea={noArt.idea}
-                    art={{ tiles: [] }}
-                    sources={noArt.sources}
-                    idPrefix={`design-${t}-plain`}
+                    idea={withArt.idea}
+                    art={{
+                      tiles: CARD_TILES,
+                      portrait: fallbackPortrait(withArt.entities),
+                    }}
+                    sources={withArt.sources}
+                    idPrefix={`design-${t}-art`}
                   />
                 )}
               </Both>
-            </div>
-          )}
-        </Section>
+            )}
+            {noArt && (
+              <div className="mt-8">
+                <Both>
+                  {(t) => (
+                    <IdeaCards
+                      idea={noArt.idea}
+                      art={{ tiles: [] }}
+                      sources={noArt.sources}
+                      idPrefix={`design-${t}-plain`}
+                    />
+                  )}
+                </Both>
+              </div>
+            )}
+          </Section>
 
-        <Section
-          id="quiz"
-          title="Quiz states"
-          note="No green or red: fill, weight, icon and strike-through carry right and wrong."
-        >
-          <Both>
-            <p className="mb-3 font-reading text-lg">Where was Ruth from?</p>
-            <div className="max-w-md space-y-2">
-              <QuizChoice letter="A" label="Bethlehem" state="idle" />
-              <QuizChoice letter="B" label="Moab" state="selected" />
-              <QuizChoice letter="C" label="Egypt" state="incorrect" />
-              <QuizChoice letter="D" label="Moab" state="revealed" />
-              <QuizChoice letter="E" label="Moab" state="correct" />
-            </div>
-          </Both>
-        </Section>
+          <Section
+            id="quiz"
+            title="Quiz states"
+            note="No green or red: fill, weight, icon and strike-through carry right and wrong."
+          >
+            <Both>
+              <p className="mb-3 font-reading text-lg">Where was Ruth from?</p>
+              <div className="max-w-md space-y-2">
+                <QuizChoice letter="A" label="Bethlehem" state="idle" />
+                <QuizChoice letter="B" label="Moab" state="selected" />
+                <QuizChoice letter="C" label="Egypt" state="incorrect" />
+                <QuizChoice letter="D" label="Moab" state="revealed" />
+                <QuizChoice letter="E" label="Moab" state="correct" />
+              </div>
+            </Both>
+          </Section>
 
-        <Section
-          id="cards"
-          title="Collectible cards"
-          note="Face: art, book and arc, title, summary and verse. The gilt edge strengthens with each review the card comes through (0, 1, 3 shown); a card ready for practice carries a quiet ink dot, never red. Back: a ruled card with its title and an invitation."
-        >
-          <Both>
+          <Section
+            id="cards"
+            title="Collectible cards"
+            note="Face: art, book and arc, title, summary and verse. The gilt edge strengthens with each review the card comes through (0, 1, 3 shown); a card ready for practice carries a quiet ink dot, never red. Back: a ruled card with its title and an invitation."
+          >
             <CardSpecimens />
-          </Both>
-        </Section>
+          </Section>
 
-        <Section
-          id="map"
-          title="Map pins"
-          note="Mock basemap from the --map-* tokens. The real Atlas (MapLibre) arrives in M3."
-        >
-          <Both>
-            <MockMap />
-          </Both>
-        </Section>
-
-        <Section
-          id="journey"
-          title="Journey & collection"
-          note="Locked stations are sepia on Parchment and grey on Ink; unlocking reveals color (instant with reduced motion)."
-        >
-          <Both>
-            <UnlockDemo />
-            <div className="mt-8">
-              <CollectionShelf items={SHELF} />
-            </div>
-          </Both>
-        </Section>
-
-        <Section
-          id="toasts"
-          title="Welcome & award toasts"
-          note="Each button fires the real card in this page's corner, with its rise, timer and fade out. Pick an era to see the sketch an award earned there wears."
-        >
-          <ToastSpecimens />
-        </Section>
+          <Section
+            id="toasts"
+            title="Welcome & award toasts"
+            note="Each button fires the real card in this page's corner, with its rise, timer and fade out. Pick an era to see the sketch an award earned there wears."
+          >
+            <ToastSpecimens />
+          </Section>
+        </div>
       </div>
     </main>
   );
@@ -747,26 +872,77 @@ function ToastSpecimens() {
 
 function CardSpecimens() {
   const faces = cardFaces().map(displayFace);
-  const withArt = faces.find((f) => f.image) ?? faces[0];
-  const plain = faces.find((f) => !f.image && f !== withArt) ?? faces[1];
-  const other = faces.find((f) => f !== withArt && f !== plain) ?? faces[2];
-  if (!withArt) return <p className="font-ui text-sm">No card faces yet.</p>;
+  const face = faces.find((f) => f.image) ?? faces[0];
+  const plain = faces.find((f) => !f.image && f !== face);
+  if (!face) return <p className="font-ui text-sm">No card faces yet.</p>;
+  const one = (node: ReactNode) => (
+    <Both>
+      <div className="max-w-sm">{node}</div>
+    </Both>
+  );
   return (
-    <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-      <CollectibleCard face={withArt} collected strength={0} heading="h4" />
-      {plain && (
-        <CollectibleCard face={plain} collected strength={1} heading="h4" />
-      )}
-      {other && (
-        <CollectibleCard
-          face={other}
-          collected
-          strength={3}
-          practice
-          heading="h4"
-        />
-      )}
-      {plain && <CollectibleCard face={plain} collected={false} heading="h4" />}
-    </div>
+    <States
+      label="Card"
+      initial="new"
+      states={[
+        {
+          id: "locked",
+          label: "Not collected",
+          node: one(
+            <CollectibleCard face={face} collected={false} heading="h4" />,
+          ),
+        },
+        {
+          id: "new",
+          label: "Collected",
+          node: one(
+            <CollectibleCard face={face} collected strength={0} heading="h4" />,
+          ),
+        },
+        {
+          id: "once",
+          label: "Reviewed once",
+          node: one(
+            <CollectibleCard face={face} collected strength={1} heading="h4" />,
+          ),
+        },
+        {
+          id: "strong",
+          label: "Reviewed 3 times",
+          node: one(
+            <CollectibleCard face={face} collected strength={3} heading="h4" />,
+          ),
+        },
+        {
+          id: "practice",
+          label: "Ready to practise",
+          node: one(
+            <CollectibleCard
+              face={face}
+              collected
+              strength={1}
+              practice
+              heading="h4"
+            />,
+          ),
+        },
+        ...(plain
+          ? [
+              {
+                id: "plain",
+                label: "No art",
+                node: one(
+                  <CollectibleCard
+                    face={plain}
+                    collected
+                    strength={0}
+                    heading="h4"
+                  />,
+                ),
+              },
+            ]
+          : []),
+      ]}
+    />
   );
 }

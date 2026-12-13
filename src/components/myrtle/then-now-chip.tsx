@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { GlossChip } from "./gloss-chip";
 import {
   Clock,
   Coins,
@@ -18,7 +17,6 @@ import {
   rangeSentence,
   THEN_NOW_KIND_LABEL,
   type ModernText,
-  type Segment,
 } from "@/lib/then-now";
 
 export type ThenNowView = {
@@ -151,30 +149,4 @@ export function SheetClose({ popId }: { popId: string }) {
       <span className="sr-only">Close</span>
     </button>
   );
-}
-
-/** Prose with its Then & Now chips. Plain runs stay plain text. */
-export function ChippedText({
-  segments,
-  views,
-  idPrefix,
-}: {
-  segments: Segment[];
-  views: Map<string, ThenNowView>;
-  idPrefix: string;
-}) {
-  return segments.map((s, i) => {
-    if (typeof s === "string") return s;
-    const view = views.get(s.entry);
-    if (!view) return s.text;
-    return (
-      <GlossChip key={i} text={s.text}>
-        <ThenNowChip
-          text={s.text}
-          view={view}
-          popId={`${idPrefix}-tn-${s.entry}`}
-        />
-      </GlossChip>
-    );
-  });
 }

@@ -1318,7 +1318,6 @@ html[data-marks] .mention-glyph {
 }
 
 /* Back from focus mode (/read/genesis#idea-…): the idea you were reading. */
-[data-here] > .idea-row,
 :target > .idea-row {
   background: color-mix(in srgb, var(--surface-sunken) 80%, transparent);
   box-shadow: inset 3px 0 0 var(--ink);

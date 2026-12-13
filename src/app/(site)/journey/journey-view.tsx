@@ -21,7 +21,6 @@ import { OpeningBook } from "@/components/progress/book-open";
 import { TIER_LABEL } from "@/lib/progress/chapters";
 import type { DeckArt } from "@/components/myrtle/deck";
 import { Button, ButtonLink } from "@/components/myrtle/button";
-import {} from "@/components/myrtle/collection-shelf";
 import { ReviewPip } from "@/components/shell/journey-menu";
 import { ReadingSettingsControls } from "@/components/myrtle/reading-settings";
 import { ArtSettingsControls } from "@/components/myrtle/art-settings";

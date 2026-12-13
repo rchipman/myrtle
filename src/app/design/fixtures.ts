@@ -3,12 +3,29 @@
  * Quote wording is to be re-checked against data/bible once the BSB/KJV import
  * lands (the real Ruth sample idea in content/ goes through the validator).
  */
-import type { IdeaCardView } from "@/components/myrtle/idea-card";
 import type { EntityView } from "@/components/myrtle/entity-chip";
 import { Source } from "@/lib/content/schema";
 import allSources from "../../../content/sources.json";
 import { getPortrait } from "@/lib/art";
 import type { CardImage } from "@/lib/idea-cards";
+import type { Claim } from "@/lib/content/schema";
+import type { QuoteView } from "@/components/myrtle/quote-block";
+
+/** The shape of the sample idea (the retired IdeaCard's props, kept for its quotes and sources). */
+type IdeaCardView = {
+  id: string;
+  eyebrow: string;
+  title: string;
+  body: string[];
+  deeper: string[];
+  quotes: Array<{ quote: QuoteView; alternate?: QuoteView }>;
+  whereToRead: string[];
+  claims: Claim[];
+  sources: Source[];
+  entities: EntityView[];
+  hero?: { portrait: string; name: string };
+  draft?: boolean;
+};
 
 const accent = (id: string) => getPortrait(id)?.accent;
 
@@ -156,56 +173,6 @@ export const IDEA: IdeaCardView = {
   entities: ENTITIES,
   hero: { portrait: "ruth", name: "Ruth" },
 };
-
-export const STATIONS = [
-  {
-    number: 1,
-    place: "Ur",
-    title: "A call to leave",
-    portrait: "abraham",
-    locked: false,
-  },
-  {
-    number: 2,
-    place: "Egypt",
-    title: "Out of slavery",
-    portrait: "moses",
-    locked: false,
-    current: true,
-  },
-  {
-    number: 3,
-    place: "Jerusalem",
-    title: "The city of David",
-    portrait: "jerusalem",
-    locked: true,
-  },
-  {
-    number: 4,
-    place: "Galilee",
-    title: "Follow me",
-    portrait: "peter",
-    locked: true,
-  },
-];
-
-export const SHELF = [
-  {
-    id: "jerusalem",
-    name: "Jerusalem",
-    portrait: "jerusalem",
-    collected: true,
-  },
-  { id: "ark", name: "Noah's ark", portrait: "noah", collected: true },
-  {
-    id: "staff",
-    name: "Shepherd's staff",
-    portrait: "david",
-    collected: false,
-  },
-  { id: "scroll", name: "Dead Sea Scrolls", collected: false },
-  { id: "cylinder", name: "Cyrus Cylinder", collected: false },
-];
 
 /**
  * Placeholder idea-card tiles (design page only; content/art/cards.json holds
