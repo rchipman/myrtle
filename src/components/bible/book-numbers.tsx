@@ -41,6 +41,11 @@ export type Row = {
   book?: CoverBook;
   /** An idea: shown as its theme medallion. */
   theme?: string;
+  /** Where in the book, chapter by chapter, in place of the bar: as heights
+   * (a word) or as ticks (a refrain). */
+  strip?: { counts: number[]; ticks?: boolean; osis: string };
+  /** The first verse it comes in, quoted, and where it is. */
+  quote?: { text: string; ref: string; href: string };
 };
 export type List = {
   title: string;
@@ -157,20 +162,27 @@ export function BookNumbers({
         ]),
     {
       title: "Words it leans on",
-      note: "Used here far more often than in the rest of the Bible.",
+      note: "How many times as often as in the rest of the Bible; below, where in the book.",
       rows: s.distinctive.map((d) => ({
         label: d.word,
-        value: `${n(d.count)} times, ${often(d.times)}`,
+        value: `${often(d.times)} · ${n(d.count)} times`,
         count: d.count,
+        strip: { counts: d.perChapter, osis },
       })),
     },
     {
       title: "Phrases it repeats",
-      note: "Four words, the same each time.",
+      note: "The same words each time; a mark for each chapter it comes in.",
       rows: s.phrases.map((d) => ({
         label: `“${d.text}”`,
         value: `${n(d.count)}×`,
         count: d.count,
+        strip: d.perChapter && { counts: d.perChapter, ticks: true, osis },
+        quote: d.first && {
+          text: d.first.snippet,
+          ref: `${d.first.ch}:${d.first.v}`,
+          href: `${bibleHref(osis, d.first.ch)}#bsb-v${d.first.v}`,
+        },
       })),
     },
     ...(tally
@@ -411,16 +423,70 @@ export function BarList({ list: l }: { list: List }) {
                   {r.value}
                 </span>
               </div>
-              <div aria-hidden className="mt-1 h-1.5 rounded-full bg-rule/40">
-                <span
-                  className={`block h-full rounded-full ${r.face?.god ? GOD_FILL : FILL}`}
-                  style={{ width: `${Math.max(2, (r.count / top) * 100)}%` }}
-                />
-              </div>
+              {r.strip ? (
+                <ChapterStrip {...r.strip} />
+              ) : (
+                <div aria-hidden className="mt-1 h-1.5 rounded-full bg-rule/40">
+                  <span
+                    className={`block h-full rounded-full ${r.face?.god ? GOD_FILL : FILL}`}
+                    style={{ width: `${Math.max(2, (r.count / top) * 100)}%` }}
+                  />
+                </div>
+              )}
+              {r.quote && (
+                <p className="mt-1 font-read text-read--2 text-ink-muted italic">
+                  {r.quote.text}{" "}
+                  <Link
+                    href={r.quote.href}
+                    className="font-sans text-xs not-italic underline decoration-rule underline-offset-2 hover:decoration-ink"
+                  >
+                    {r.quote.ref}
+                  </Link>
+                </p>
+              )}
             </div>
           </li>
         ))}
       </ol>
+    </div>
+  );
+}
+
+/**
+ * Where in the book something comes, chapter 1 at the left: a word as a
+ * column per chapter as tall as its count there, a refrain as a mark in
+ * each chapter it comes in (Rob, 2026-12-13). Each chapter is a link.
+ */
+function ChapterStrip({
+  counts,
+  ticks,
+  osis,
+}: {
+  counts: number[];
+  ticks?: boolean;
+  osis: string;
+}) {
+  const top = Math.max(1, ...counts);
+  return (
+    <div className="mt-1 flex h-4 items-end gap-px border-b border-rule/60">
+      {counts.map((c, i) => (
+        <Link
+          key={i}
+          href={bibleHref(osis, i + 1)}
+          aria-label={`Chapter ${i + 1}: ${c}`}
+          title={`Chapter ${i + 1}: ${c}`}
+          className="flex h-full min-w-0 flex-1 items-end hover:bg-rule/30"
+        >
+          {c > 0 && (
+            <span
+              className={`block w-full rounded-t-[1px] ${FILL}`}
+              style={{
+                height: ticks ? "100%" : `${Math.max(15, (c / top) * 100)}%`,
+              }}
+            />
+          )}
+        </Link>
+      ))}
     </div>
   );
 }

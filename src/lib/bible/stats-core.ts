@@ -40,6 +40,9 @@ export type Counts = {
   syllables: number;
   /** Verses that command, promise, warn, bless, woe or prophesy. */
   acts: Record<Act, number>;
+  /** Each verse's words as written ("" where a number broke them), so a
+   * chosen word or phrase can be found again: which chapters, which verse first. */
+  texts: Array<{ ch: number; v: number; raw: string[]; text: string }>;
 };
 
 export type Acts = Record<Act, number>;
@@ -84,6 +87,7 @@ export function countText(chapters: readonly ChapterData[]): Counts {
     sentences: 0,
     syllables: 0,
     acts: noActs(),
+    texts: [],
   };
   const add = (m: Map<string, number>, k: string) =>
     m.set(k, (m.get(k) ?? 0) + 1);
@@ -132,6 +136,7 @@ export function countText(chapters: readonly ChapterData[]): Counts {
         raw.push(w);
       }
       words += raw.filter(Boolean).length;
+      c.texts.push({ ch: ch.chapter, v: v.v, raw, text: v.text });
       for (let i = 0; i + 4 <= raw.length; i++) {
         if (raw.slice(i, i + 4).includes("")) continue;
         const key = raw
@@ -165,10 +170,16 @@ export type BookStats = {
   bibleVerses: number;
   longest: { n: number; words: number };
   shortest: { n: number; words: number };
-  /** Words used here far more than in the rest of the Bible. */
-  distinctive: Array<{ word: string; count: number; times: number }>;
+  /** Words used here far more than in the rest of the Bible, a word and its
+   * plural as one ("brother, brothers"), with its count in each chapter. */
+  distinctive: Array<{
+    word: string;
+    count: number;
+    times: number;
+    perChapter: number[];
+  }>;
   names: Array<{ name: string; count: number }>;
-  phrases: Array<{ text: string; count: number }>;
+  phrases: Phrase[];
   divine: Counts["divine"];
   /** The share of the book's letters that are words of Jesus (BSB markup). */
   jesusShare?: number;
@@ -239,23 +250,32 @@ export function bookStats(
     all.reduce((n, x) => n + (x.words.get(w) ?? 0), 0);
 
   const rest = bibleWords - c.total;
-  const distinctive = [...c.words]
+  const distinctive = [...wordFamilies(c)]
     .filter(
-      ([w, n]) =>
-        n >= 4 && w.length > 2 && !STOP.has(w) && !names.has(w) && w !== "i",
+      ([w, { count }]) =>
+        count >= 4 &&
+        w.length > 2 &&
+        !STOP.has(w) &&
+        !names.has(w) &&
+        w !== "i",
     )
-    .map(([word, count]) => {
-      const r = everywhere(word) - count;
+    .map(([head, { forms, count }]) => {
+      const r = forms.reduce((n, f) => n + everywhere(f), 0) - count;
       const times = count / c.total / ((r + 0.5) / rest);
-      return { word, count, times, score: count * Math.log(times) };
+      return { head, forms, count, times, score: count * Math.log(times) };
     })
     .filter((x) => x.times >= 3)
     .sort((a, b) => b.score - a.score)
     .slice(0, 8)
-    .map(({ word, count, times }) => ({
-      word,
+    /* the eight that matter most, then by how much more often (Rob, 2026-12-13) */
+    .sort((a, b) => b.times - a.times)
+    .map(({ forms, count, times }) => ({
+      word: forms.join(", "),
       count,
       times: Math.round(times),
+      perChapter: perChapter(c, (raw, i) =>
+        forms.includes(raw[i].toLowerCase()) ? 1 : 0,
+      ),
     }));
 
   const nameList = topNames(c, names);
@@ -299,9 +319,198 @@ function topNames(c: Counts, names: Set<string>) {
     .map(([w, count]) => ({ name: shownName(w, c), count }));
 }
 
+/** A phrase a text repeats, grown to its whole refrain where it has one. */
+export type Phrase = {
+  text: string;
+  count: number;
+  /** Times in each chapter, and the first verse it comes in. */
+  perChapter?: number[];
+  first?: { ch: number; v: number; snippet: string };
+};
+
+/** A word and its plural counted as one: "brothers" joins "brother". */
+function wordFamilies(c: Counts) {
+  const fam = new Map<string, { forms: string[]; count: number }>();
+  const headOf = (w: string) => {
+    for (const [cut, put] of [
+      ["ies", "y"],
+      ["es", ""],
+      ["s", ""],
+    ] as const)
+      if (w.endsWith(cut) && w.length > cut.length + 2) {
+        const stem = w.slice(0, -cut.length) + put;
+        if (stem !== w && c.words.has(stem)) return stem;
+      }
+    return w;
+  };
+  for (const [w, n] of [...c.words].sort((a, b) => b[1] - a[1])) {
+    const head = headOf(w);
+    const f = fam.get(head) ?? { forms: [], count: 0 };
+    f.forms.push(w);
+    f.count += n;
+    fam.set(head, f);
+  }
+  return fam;
+}
+
+/** Times something comes in each chapter, in chapter order. */
+function perChapter(
+  c: Counts,
+  at: (raw: string[], i: number) => number,
+): number[] {
+  const idx = new Map(c.chapters.map((x, i) => [x.n, i]));
+  const out = c.chapters.map(() => 0);
+  for (const t of c.texts)
+    for (let i = 0; i < t.raw.length; i++)
+      if (t.raw[i]) out[idx.get(t.ch)!] += at(t.raw, i);
+  return out;
+}
+
+/** "became" and "become" are one refrain: a long word by its first letters. */
+const loose = (ws: string[]) =>
+  ws.map((w) => (w.length > 4 ? w.slice(0, 3) : w)).join(" ");
+
+/**
+ * Phrases a text repeats. Four words the same each time find them; each
+ * then grows a word at a time while nearly every time it comes the same
+ * word follows (or goes before), so a refrain is shown whole, and two that
+ * differ only in a verb's tense count as one (Rob, 2026-12-13).
+ */
+function topPhrases(c: Counts): Phrase[] {
+  if (!c.texts.length) return fourWords(c);
+  type Hit = { t: number; i: number };
+  type Pick = { ws: string[]; hits: Hit[]; key: string };
+  const lower = c.texts.map((t) => t.raw.map((w) => w.toLowerCase()));
+  const hitsOf = (ws: string[]): Hit[] => {
+    const out: Hit[] = [];
+    lower.forEach((raw, t) => {
+      for (let i = 0; i + ws.length <= raw.length; i++)
+        if (ws.every((w, k) => raw[i + k] === w)) out.push({ t, i });
+    });
+    return out;
+  };
+  const picks: Pick[] = [];
+  const candidates = [...c.phrases]
+    .filter(([, n]) => n >= 3)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 60);
+  for (const [key] of candidates) {
+    let ws = key.split(" ");
+    if (ws.every((w) => STOP.has(w))) continue;
+    let hits = hitsOf(ws);
+    // grow right, then left, while one word follows nearly every time
+    for (const side of [1, -1] as const) {
+      for (;;) {
+        if (ws.length >= 10) break;
+        const next = new Map<string, Hit[]>();
+        for (const h of hits) {
+          const w = lower[h.t][side > 0 ? h.i + ws.length : h.i - 1];
+          if (!w) continue;
+          next.set(w, [...(next.get(w) ?? []), h]);
+        }
+        const best = [...next].sort((a, b) => b[1].length - a[1].length)[0];
+        if (!best || best[1].length < hits.length * 0.8 || best[1].length < 3)
+          break;
+        ws = side > 0 ? [...ws, best[0]] : [best[0], ...ws];
+        hits = best[1].map((h) => (side > 0 ? h : { t: h.t, i: h.i - 1 }));
+      }
+    }
+    // a refrain does not start or end on its "and"
+    while (ws.length > 3 && ws[0] === "and") {
+      ws = ws.slice(1);
+      hits = hits.map((h) => ({ t: h.t, i: h.i + 1 }));
+    }
+    while (ws.length > 3 && ws[ws.length - 1] === "and") ws = ws.slice(0, -1);
+    const k = loose(ws);
+    const same = picks.find((p) => p.key === k);
+    if (same) {
+      // another tense of one already picked: its times join that one's
+      const seen = new Set(same.hits.map((h) => `${h.t}:${h.i}`));
+      same.hits.push(...hits.filter((h) => !seen.has(`${h.t}:${h.i}`)));
+      continue;
+    }
+    // part of one already picked, or mostly the same words ("in the land
+    // of", "the land of Canaan"): the list shows different refrains
+    if (
+      picks.some(
+        (p) => p.key.includes(k) || k.includes(p.key) || shared(p.ws, ws),
+      )
+    )
+      continue;
+    // the same verses as one already picked: one refrain, read further on
+    const verses = new Set(hits.map((h) => h.t));
+    if (
+      picks.some(
+        (p) =>
+          p.hits.filter((h) => verses.has(h.t)).length >= verses.size * 0.8,
+      )
+    )
+      continue;
+    if (picks.length < 5) picks.push({ ws, hits, key: k });
+  }
+  return picks
+    .map((p) => {
+      const first = p.hits.reduce((a, b) =>
+        b.t < a.t || (b.t === a.t && b.i < a.i) ? b : a,
+      );
+      const t = c.texts[first.t];
+      const text = t.raw.slice(first.i, first.i + p.ws.length).join(" ");
+      const counted = new Map<number, number>();
+      for (const h of p.hits)
+        counted.set(c.texts[h.t].ch, (counted.get(c.texts[h.t].ch) ?? 0) + 1);
+      return {
+        text,
+        count: p.hits.length,
+        perChapter: c.chapters.map((x) => counted.get(x.n) ?? 0),
+        first: {
+          ch: t.ch,
+          v: t.v,
+          snippet: around(t.text, p.ws),
+        },
+      };
+    })
+    .sort((a, b) => b.count - a.count);
+}
+
+/** Two phrases sharing a run of three words that is most of the shorter. */
+function shared(a: string[], b: string[]) {
+  const short = Math.min(a.length, b.length);
+  for (let n = short; n >= 3; n--) {
+    if (n < short * 0.75) return false;
+    for (let i = 0; i + n <= a.length; i++) {
+      const run = a.slice(i, i + n).join(" ");
+      for (let j = 0; j + n <= b.length; j++)
+        if (b.slice(j, j + n).join(" ") === run) return true;
+    }
+  }
+  return false;
+}
+
+/** The verse as written, cut to a few words either side of the phrase. */
+function around(verse: string, ws: string[]) {
+  const re = new RegExp(
+    ws.map((w) => w.replace(/'/g, "['’]")).join("[^A-Za-z0-9'’]+"),
+    "i",
+  );
+  const m = re.exec(verse);
+  if (!m) return verse;
+  const cut = (s: string, keep: number, end: boolean) => {
+    const words = s.split(/(?<=\s)/);
+    if (words.length <= keep) return s;
+    return end
+      ? words.slice(0, keep).join("").trimEnd() + "…"
+      : "…" + words.slice(-keep).join("");
+  };
+  return (
+    cut(verse.slice(0, m.index), 6, false) +
+    m[0] +
+    cut(verse.slice(m.index + m[0].length), 7, true)
+  );
+}
+
 /** Four-word phrases a text repeats, with no two sliding along each other. */
-function topPhrases(c: Counts) {
-  const phrases: BookStats["phrases"] = [];
+function fourWords(c: Counts): Phrase[] {
+  const phrases: Phrase[] = [];
   const picked: string[][] = [];
   for (const [key, count] of [...c.phrases].sort((a, b) => b[1] - a[1])) {
     if (count < 3 || phrases.length >= 5) break;
@@ -318,7 +527,6 @@ function topPhrases(c: Counts) {
     if (overlaps) continue;
     phrases.push({ text: c.shown.get(key) ?? key, count });
   }
-
   return phrases;
 }
 
@@ -366,6 +574,7 @@ export function bibleStats(bible: Map<string, Counts>): BibleStats {
     sentences: 0,
     syllables: 0,
     acts: noActs(),
+    texts: [],
   };
   let warmestIn: string | undefined;
   let hardestIn: string | undefined;
