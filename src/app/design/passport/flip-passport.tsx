@@ -95,6 +95,10 @@ export const TONES: Record<string, Tone> = {
   "the-exodus": ["#33476a", "#24344f", "#172338"],
   "jesus-in-the-old-testament": ["#5a3a58", "#432a42", "#2c1b2c"],
   "how-we-got-the-bible": ["#5a4632", "#433424", "#2c2218"],
+  "easter-week": ["#4b4470", "#373257", "#24203a"],
+  "pauls-journeys": ["#2f5d5f", "#22484a", "#163233"],
+  "the-parables": ["#5d5f2e", "#47491f", "#2f3014"],
+  "women-of-the-bible": ["#6e3a4a", "#552b39", "#3a1c26"],
 };
 
 /** A passport's look, as each deck has its own back (Rob, 2026-12-12): leather, foil emblem and border. */
@@ -157,6 +161,66 @@ const EMBLEM: Record<string, ReactNode> = {
         d="M-16 -3 C-12 -5 -7 -5 -4 -3 M-16 2 C-12 0 -7 0 -4 2 M16 -3 C12 -5 7 -5 4 -3 M16 2 C12 0 7 0 4 2"
         opacity=".7"
       />
+    </g>
+  ),
+  // the empty tomb at dawn, its stone rolled away
+  "easter-week": (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-21 16 H21" />
+      <path d="M-15 16 V2 A9 9 0 0 1 3 2 V16" />
+      <circle cx="12" cy="9" r="7" />
+      <path d="M-6 -12 V-19 M-15 -9 L-19 -14 M3 -9 L7 -14" opacity=".75" />
+    </g>
+  ),
+  // a sailing ship on the sea
+  "pauls-journeys": (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-19 7 H19 L13 15 H-13 Z" />
+      <path d="M0 7 V-21" />
+      <path d="M-12 -15 Q0 -12 12 -15 V1 Q0 4 -12 1 Z" />
+      <path d="M-20 20 q5 -3 10 0 t10 0 t10 0 t10 0" opacity=".6" />
+    </g>
+  ),
+  // a clay lamp, lit
+  "the-parables": (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-18 6 Q-18 14 0 14 Q14 14 20 4 L12 4 Q4 -1 -8 1 Q-18 2 -18 6 Z" />
+      <path d="M-18 7 Q-24 5 -21 0" />
+      <path d="M-4 4 A3 1.5 0 0 0 2 4" opacity=".7" />
+      <path d="M16 1 C13 -6 16 -12 17 -18 C21 -11 22 -5 17 1" />
+    </g>
+  ),
+  // a water jar, as carried to the well
+  "women-of-the-bible": (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-6 -19 H6" />
+      <path d="M-4 -19 V-12 C-14 -8 -15 6 -8 16 H8 C15 6 14 -8 4 -12 V-19" />
+      <path d="M-5 -10 C-14 -12 -14 -2 -9 -2 M5 -10 C14 -12 14 -2 9 -2" />
+      <path d="M-11 3 H11" opacity=".6" />
     </g>
   ),
 };
@@ -229,6 +293,56 @@ function CoverFrame({ look, foil = FOIL }: { look: string; foil?: string }) {
           <span
             key={at}
             className={`absolute ${at} block size-[9px] rotate-45 border`}
+            style={{ borderColor: foil, background: LEATHER_DARK }}
+          />
+        ))}
+      </>
+    );
+  if (look === "easter-week")
+    return (
+      <div
+        className="absolute inset-[10px] rounded-[16px] border"
+        style={{ borderColor: line }}
+      />
+    );
+  if (look === "women-of-the-bible")
+    return (
+      <div
+        className={`${box} inset-[9px] border-[3px] border-double`}
+        style={{ borderColor: line }}
+      />
+    );
+  if (look === "the-parables")
+    return (
+      <>
+        <div
+          className={`${box} inset-[10px] border`}
+          style={{ borderColor: line }}
+        />
+        <div
+          className={`${box} inset-[14px] border border-dotted`}
+          style={{ borderColor: `${foil}40` }}
+        />
+      </>
+    );
+  if (look === "pauls-journeys")
+    return (
+      <>
+        <div
+          className={`${box} inset-[10px] border`}
+          style={{ borderColor: line }}
+        />
+        {(
+          [
+            "top-[7px] left-[7px]",
+            "top-[7px] right-[7px]",
+            "bottom-[7px] left-[7px]",
+            "bottom-[7px] right-[7px]",
+          ] as const
+        ).map((at) => (
+          <span
+            key={at}
+            className={`absolute ${at} block size-[7px] rounded-full border`}
             style={{ borderColor: foil, background: LEATHER_DARK }}
           />
         ))}
@@ -1393,7 +1507,6 @@ export function PlainCover({
   title,
   look,
   fraction,
-  seal = null,
   bar,
   foil,
   noBar,
@@ -1404,14 +1517,12 @@ export function PlainCover({
   bar?: { top: number; width: number; height: number };
   foil?: string;
   noBar?: boolean;
-  /** The Scholar seal, once the path test is passed. */
-  seal?: SealTier | null;
 } = {}) {
   return (
     <div className="relative h-[370px] w-[260px]">
       <Cover
         arcs={ARCS}
-        seal={seal}
+        seal={null}
         fresh={null}
         simple
         title={title}
@@ -1435,7 +1546,7 @@ export function FlipPassport({
   arcs: given,
   seal,
 }: {
-  /** A Scholar seal already earned, on the cover (the shelf's examples). */
+  /** A Scholar seal already earned, set on the last page (the shelf's examples). */
   seal?: SealTier;
   /** Another path's passport: its name, look (leather, emblem, border) and share on the cover. */
   title?: string;
@@ -1478,10 +1589,12 @@ export function FlipPassport({
   });
   const arcs = base.map((a) => ({ ...a, stops: a.stops.map(mark) }));
   const pages: ReactNode[] = [
+    // the seal goes on the last page, never the cover: the cover's
+    // diamonds already show the tier (Rob, 2026-12-13)
     <Cover
       key="cover"
       arcs={arcs}
-      seal={got.has("seal") ? tier : null}
+      seal={null}
       fresh={fresh}
       simple={bare}
       title={title}
@@ -1508,6 +1621,16 @@ export function FlipPassport({
             done={got.has("done")}
             fresh={fresh}
             side="left"
+            seal={
+              got.has("seal") && tier ? (
+                <RibbonSeal
+                  id={`done-seal-${title ?? look}`}
+                  label={title ?? "The Whole Story"}
+                  tier={tier}
+                  size={64}
+                />
+              ) : undefined
+            }
           />,
           <Endpaper key="notes" side="right" leather>
             <p
@@ -1527,7 +1650,21 @@ export function FlipPassport({
               The story goes on.
             </p>
           </Endpaper>,
-          <DonePage key="done" done={got.has("done")} fresh={fresh} />,
+          <DonePage
+            key="done"
+            done={got.has("done")}
+            fresh={fresh}
+            seal={
+              got.has("seal") && tier ? (
+                <RibbonSeal
+                  id={`done-seal-${title ?? look}`}
+                  label={title ?? "The Whole Story"}
+                  tier={tier}
+                  size={64}
+                />
+              ) : undefined
+            }
+          />,
         ]),
     <BackCover key="back" />,
   ];

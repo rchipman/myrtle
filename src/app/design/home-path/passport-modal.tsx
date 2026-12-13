@@ -35,7 +35,7 @@ export function MiniPassport({
 }: {
   /** Once every step is stamped: the cover in its metal, with the diamonds on its bar (and the sheen, in gold), as on the hub's row. */
   won?: BookWon;
-  /** The Scholar seal on the cover, once earned. */
+  /** The Scholar seal, once earned: set on the passport's last page. */
   seal?: SealTier;
   /** The path's own parts and stamps (the Whole Story's when left out). */
   arcs?: Arc[];
@@ -70,7 +70,6 @@ export function MiniPassport({
         ) : (
           <PlainCover
             title={name}
-            seal={seal}
             look={look}
             fraction={look ? got / of : undefined}
           />
