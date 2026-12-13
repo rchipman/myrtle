@@ -199,9 +199,7 @@ function heard(l: Listeners, n: number): Heard {
  * the name the chapter uses (Acts 27's "Crete", not the index's "Caphtor").
  */
 /** The trail's lines, for a book that has them (content/trails/{book}.json). */
-export function trailNotes(
-  bookId: string,
-):
+export function trailNotes(bookId: string):
   | {
       stops: Record<string, string>;
       moves?: Record<string, string>;
