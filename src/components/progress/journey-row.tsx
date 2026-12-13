@@ -23,7 +23,7 @@ import { bibleHref } from "@/lib/bible/bible-href";
 import type { CardBackView } from "@/lib/content/card-back";
 import { cn } from "@/lib/cn";
 import { pathHref } from "@/lib/path-href";
-import { spineArt } from "@/lib/spine-sketch";
+import { COVER_TONE, spineArt } from "@/lib/spine-sketch";
 import type { EraId } from "@/lib/story";
 
 /** What a book cover needs: its name, its kind of book, and its era. */
@@ -131,12 +131,6 @@ function Count({
 export const GILT = "#e9c86a";
 
 /** A plain iron bookend, for the current book to lean on before there is anything else. */
-/** A book's leather, from its spine's binding so the cover and the shelf agree: light, body and shade. */
-export const COVER_TONE: Record<string, [string, string, string]> = {
-  "dark-1": ["#4b3b2d", "#32261c", "#1d1510"],
-  "dark-2": ["#7d3527", "#5a221a", "#38140e"],
-  "dark-3": ["#5b5739", "#413e28", "#282618"],
-};
 export const COVER_FOIL = "#cfae62";
 /**
  * A finished book's metal, by what it has won (Rob, 2026-12-12): a soft pewter

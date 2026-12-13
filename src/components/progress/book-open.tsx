@@ -9,13 +9,8 @@ import {
   Paper,
   useLeaves,
 } from "@/components/passport/flip-passport";
-import {
-  BookCover,
-  COVER_TONE,
-  type BookWon,
-  type CoverBook,
-} from "./journey-row";
-import { spineArt } from "@/lib/spine-sketch";
+import { BookCover, type BookWon, type CoverBook } from "./journey-row";
+import { COVER_TONE, spineArt } from "@/lib/spine-sketch";
 import { cn } from "@/lib/cn";
 
 /** One chapter on the book's pages: read or not, and its quiz's latest answers. */

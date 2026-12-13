@@ -11,6 +11,7 @@ import { coverOf } from "@/lib/content/shelf";
 import { canonGenre } from "@/lib/content/read";
 import type { EraId } from "@/lib/story";
 import { BookCover as LeatherBook } from "@/components/progress/journey-row";
+import { COVER_TONE, spineArt } from "@/lib/spine-sketch";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import {
@@ -153,6 +154,9 @@ function ConnectNotes({
   );
 }
 
+/** On phones, a verse block's wash: its book's leather, faint, with a ruled edge of it. */
+const WASH = "max-md:rounded-sm max-md:border-l-4 max-md:p-(--space-3)";
+
 function BookSide({
   id,
   osis,
@@ -179,8 +183,18 @@ function BookSide({
    * soft dark glow, beside the leather book (Rob, 2026-12-13). The name's
    * link stretches over the whole picture; the swap sits above it.
    */
+  const label = (
+    <>
+      <span className="block font-read text-read-1 leading-tight font-medium text-pretty sm:truncate sm:text-read-2">
+        {name}
+      </span>
+      <span className="block type-ui-caption tabular-nums opacity-80">
+        {count}
+      </span>
+    </>
+  );
   return (
-    <div className="group relative min-w-0 pb-(--space-6)">
+    <div className="group relative min-w-0 sm:pb-(--space-6)">
       <div className="relative">
         <BookCover
           cover={cover}
@@ -189,50 +203,51 @@ function BookSide({
         />
         <span
           aria-hidden
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-3/5 rounded-b-md bg-linear-to-t from-black/80 via-black/40 to-transparent"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-3/5 rounded-b-md bg-linear-to-t max-sm:hidden from-black/80 via-black/40 to-transparent"
         />
-        <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-(--space-2) p-(--space-2) pl-[4.75rem] sm:p-(--space-3) sm:pl-[8.25rem]">
+        <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-(--space-2) p-(--space-3) pl-[8.25rem] max-sm:hidden">
           {id ? (
             <Link
               href={`/read/${id}`}
-              className="min-w-0 text-white [text-shadow:0_1px_10px_rgba(0,0,0,.85)] after:absolute after:inset-0 after:rounded-md focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-focus"
+              className="min-w-0 text-white [text-shadow:0_1px_10px_rgba(0,0,0,.85)] after:absolute after:inset-0 after:rounded-md group-hover:[&>span:first-child]:underline group-hover:[&>span:first-child]:decoration-white/50 group-hover:[&>span:first-child]:underline-offset-4 focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-focus"
             >
-              <span className="block truncate font-read text-read-1 leading-tight font-medium group-hover:underline group-hover:decoration-white/50 group-hover:underline-offset-4 sm:text-read-2">
-                {name}
-              </span>
-              <span className="block type-ui-caption text-white/80 tabular-nums">
-                {count}
-              </span>
+              {label}
             </Link>
           ) : (
             <div className="min-w-0 text-white [text-shadow:0_1px_10px_rgba(0,0,0,.85)]">
-              <span className="block truncate font-read text-read-1 leading-tight font-medium sm:text-read-2">
-                {name}
-              </span>
-              <span className="block type-ui-caption text-white/80 tabular-nums">
-                {count}
-              </span>
+              {label}
             </div>
           )}
-          <div className="relative z-10 mr-1 mb-1 shrink-0 sm:mr-(--space-2) sm:mb-(--space-2)">
+          <div className="relative z-10 mr-(--space-2) mb-(--space-2) shrink-0">
             {swap}
           </div>
         </div>
+        {/* the book's leather cover from My Journey, standing askew on its picture; on phones it rests inside the picture's corner */}
+        <span
+          className="pointer-events-none absolute bottom-1 left-1 origin-bottom-left scale-[.42] transition-transform duration-300 group-hover:-translate-y-1 group-hover:rotate-0! sm:-bottom-(--space-6) sm:left-(--space-4) sm:scale-100 motion-reduce:transition-none"
+          style={{ rotate: `${tilt}deg` }}
+        >
+          <LeatherBook
+            s={{ osis, name, era, genre: canonGenre(osis) }}
+            read={1}
+            of={2}
+            width={96}
+            ribbon={false}
+            bare
+          />
+        </span>
       </div>
-      {/* the book's leather cover from My Journey, standing askew on its picture */}
-      <span
-        className="pointer-events-none absolute bottom-0 left-(--space-2) origin-bottom-left scale-[.6] transition-transform duration-300 group-hover:-translate-y-1 group-hover:rotate-0! sm:left-(--space-4) sm:scale-100 motion-reduce:transition-none"
-        style={{ rotate: `${tilt}deg` }}
-      >
-        <LeatherBook
-          s={{ osis, name, era, genre: canonGenre(osis) }}
-          read={1}
-          of={2}
-          width={96}
-          ribbon={false}
-          bare
-        />
-      </span>
+      {/* on phones the name, count and swap sit under the picture, where there's room to read them */}
+      <div className="mt-(--space-2) flex items-start justify-between gap-1 sm:hidden">
+        {id ? (
+          <Link href={`/read/${id}`} className="min-w-0 text-ink">
+            {label}
+          </Link>
+        ) : (
+          <div className="min-w-0 text-ink">{label}</div>
+        )}
+        <div className="shrink-0">{swap}</div>
+      </div>
       {/* the link count rides the gutter, level with the middle of the pictures */}
       {badge && (
         <span className="pointer-events-none absolute inset-x-0 top-0 aspect-[3/2]">
@@ -290,9 +305,23 @@ export default async function EchoesPage({
       ? `/read/${otherId}/echoes/${bookSlug(self)}`
       : undefined;
   const chapters = [...new Set(rows.map((r) => r.from.chapter))];
+  /*
+   * On phones the two books' verses stack, so each wears a wash of its own
+   * leather, as on its cover up top (Rob, 2026-12-13); two books bound alike
+   * take the next leather for the right side.
+   */
+  const toneKeys = Object.keys(COVER_TONE);
+  const leftKey = spineArt(book.osis, true);
+  let rightKey = spineArt(other.osis, true);
+  if (rightKey === leftKey)
+    rightKey = toneKeys[(toneKeys.indexOf(leftKey) + 1) % toneKeys.length];
+  const washes = {
+    "--wash-a": (COVER_TONE[leftKey] ?? COVER_TONE["dark-1"])[0],
+    "--wash-b": (COVER_TONE[rightKey] ?? COVER_TONE["dark-2"])[0],
+  } as React.CSSProperties;
 
   return (
-    <div className="relative pb-16">
+    <div className="relative pb-16" style={washes}>
       {/* the first book's sketch, faint, as at the top of its page */}
       <div
         aria-hidden
@@ -335,12 +364,12 @@ export default async function EchoesPage({
           }
           badge={
             <>
-              <span className="absolute top-1/2 right-0 z-10 grid size-16 translate-x-[calc(50%+var(--space-4)/2)] -translate-y-1/2 place-items-center rounded-full border-2 border-gilt bg-surface-raised text-center shadow-raised ring-4 ring-surface-raised/60 sm:size-20 md:translate-x-[calc(50%+var(--space-6)/2)]">
+              <span className="absolute top-1/2 right-0 z-10 grid size-14 translate-x-[calc(50%+var(--space-4)/2)] -translate-y-1/2 place-items-center rounded-full border-2 border-gilt bg-surface-raised text-center shadow-raised ring-4 ring-surface-raised/60 sm:size-20 max-sm:ring-2 md:translate-x-[calc(50%+var(--space-6)/2)]">
                 <span className="leading-none">
-                  <span className="block font-read text-read-1 font-medium text-ink tabular-nums sm:text-read-2">
+                  <span className="block font-read text-lg font-medium text-ink tabular-nums sm:text-read-2">
                     {links}
                   </span>
-                  <span className="mt-0.5 block font-sans text-[10px] tracking-[0.12em] text-ink-muted uppercase">
+                  <span className="mt-0.5 block font-sans text-[8px] tracking-[0.12em] text-ink-muted uppercase sm:text-[10px]">
                     {links === 1 ? "link" : "links"}
                   </span>
                 </span>
@@ -350,7 +379,7 @@ export default async function EchoesPage({
                   href={flip}
                   aria-label={`Swap sides: ${other.name} and ${book.title}`}
                   title="Swap sides"
-                  className="pointer-events-auto absolute bottom-(--space-3) right-0 z-10 grid size-9 translate-x-[calc(50%+var(--space-4)/2)] place-items-center rounded-full border border-rule bg-surface-raised text-ink-muted hover:border-gilt hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus md:translate-x-[calc(50%+var(--space-6)/2)]"
+                  className="pointer-events-auto absolute top-[calc(50%+2rem)] right-0 z-10 grid size-8 sm:top-auto sm:bottom-(--space-3) sm:size-9 translate-x-[calc(50%+var(--space-4)/2)] place-items-center rounded-full border border-rule bg-surface-raised text-ink-muted hover:border-gilt hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus md:translate-x-[calc(50%+var(--space-6)/2)]"
                 >
                   <ArrowLeftRight aria-hidden className="size-4" />
                 </Link>
@@ -411,7 +440,7 @@ export default async function EchoesPage({
               .map((r) => (
                 <li
                   key={r.from.verse}
-                  className={`${PANEL_RAISED} grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-4) p-(--space-5) md:grid-cols-2`}
+                  className={`${PANEL_RAISED} grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-3) p-(--space-3) md:grid-cols-2 md:gap-y-(--space-4) md:p-(--space-5)`}
                 >
                   <ConnectNotes
                     notes={r.links.flatMap((l) => {
@@ -420,13 +449,17 @@ export default async function EchoesPage({
                     })}
                     many={r.links.length > 1}
                   />
-                  <div>
+                  <div
+                    className={`${WASH} max-md:border-(--wash-a) max-md:bg-[color-mix(in_oklab,var(--wash-a)_10%,transparent)]`}
+                  >
                     <Link href={r.from.href} className={REF}>
                       {r.from.label}
                     </Link>
                     <Verses verses={[r.from]} />
                   </div>
-                  <div className="space-y-(--space-4) max-md:border-t max-md:border-rule max-md:pt-(--space-4) md:relative md:before:absolute md:before:inset-y-0 md:before:left-[calc(var(--space-6)/-2)] md:before:w-px md:before:bg-rule">
+                  <div
+                    className={`${WASH} space-y-(--space-4) max-md:border-(--wash-b) max-md:bg-[color-mix(in_oklab,var(--wash-b)_10%,transparent)] md:relative md:before:absolute md:before:inset-y-0 md:before:left-[calc(var(--space-6)/-2)] md:before:w-px md:before:bg-rule`}
+                  >
                     {r.links.map((l) => (
                       <Passage
                         key={l.label}
