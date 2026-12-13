@@ -6,7 +6,11 @@ same day. This one works the same way: everything lands on dev, one
 agents at a time (Sonnet for research, Opus for writing, no Fable). Gemini
 Flash through Batch only, with a price quote before any spend.
 
-It ships in two parts, so that speed goes live without waiting on content.
+It goes to main once, when both parts are done (Rob, 2026-12-13: the
+Vercel release credits are used up, so production releases are limited).
+Each piece is pushed to dev as it is finished; dev is not built by Vercel.
+Part A is about 2026-12-19 on dev, Part B about 2026-12-23, then one
+`npm run build:main` and one release.
 
 ## Part A: speed and the small rows
 

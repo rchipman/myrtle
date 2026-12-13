@@ -1232,7 +1232,7 @@ export const NEXT_LIVE: readonly {
   },
   {
     item: "Click through the production build, then npm run build:main",
-    state: "To do, about 2026-12-19",
+    state: "Once, when Parts A and B are both done (about 2026-12-23)",
   },
   {
     item: "Speed pass: art through the image resizer, home hero loads first",
@@ -1360,11 +1360,11 @@ export const CLAUDE_TRACKING: readonly Ask[] = [
   },
   {
     item: "Fast pages, steps 3 to 8, then Atlas pin sizes on the other maps",
-    why: "Part A ships about 2026-12-19",
+    why: "Part A done on dev about 2026-12-19",
   },
   {
     item: "Part B: the 10th path, CC art at path stops, Elsewhere sheets, the first 5 entity paths",
-    why: "Agents in the background; ships about 2026-12-23",
+    why: "Agents in the background; done about 2026-12-23, then the one release to main",
   },
   {
     item: "The other 64 books' reflection sets",
@@ -1372,7 +1372,7 @@ export const CLAUDE_TRACKING: readonly Ask[] = [
   },
   {
     item: "The audit's last open item: a link and console crawl of every page",
-    why: "Before Part A ships",
+    why: "Before the release to main",
   },
   {
     item: "Speed Insights stays on the free tier until launch; Plus ($10 a month) reconsidered for launch month",
