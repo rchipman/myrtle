@@ -866,10 +866,14 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
           )?.arcs ?? []
         ).map((a) => at("content/reflections", bookSlug(b), `${a.id}.json`)),
       );
+      // content/reflections/{book}/book.json: the 8-question set at the end of the book
+      const books = BOOKS.filter((b) =>
+        existsSync(at("content/reflections", bookSlug(b), "book.json")),
+      ).length;
       return {
         id: "reflections",
-        title: "Guided reflections for every arc and path",
-        done: "A set of 5 questions, with no right answers, when the reader finishes each arc of a book and in each path session. They climb from Notice (what the text says) to Wonder (why it says it so) to Weigh (what it means, where readers disagree), and every set ends with a personal spiritual question. Answers save to the Journal, and a later read can add a new answer beside the old one.",
+        title: "Guided reflections for every arc, book and path",
+        done: "A set of 5 questions, with no right answers, when the reader finishes each arc of a book and in each path session, and a set of 8 at the end of each book. They climb from Notice (what the text says) to Wonder (why it says it so) to Weigh (what it means, where readers disagree), and every set ends with a personal spiritual question. Answers save to the Journal, and a later read can add a new answer beside the old one.",
         n: arcs.filter((f) => existsSync(f)).length,
         of: arcs.length,
         detail:
