@@ -24,7 +24,7 @@ items:
     stream: speed
     milestone: release-2  # leave out for an untriaged inbox item
     size: s | m | l       # points 1, 2, 3
-    owner: claude | rob
+    owner: claude | rob | both   # both: work we do together, in a session
     waitingOn: rob        # with ask: what exactly Rob must decide
     ask: ...
     why: ...              # required when blocked
