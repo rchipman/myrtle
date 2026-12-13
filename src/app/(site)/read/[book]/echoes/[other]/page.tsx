@@ -380,6 +380,13 @@ export default async function EchoesPage({
             {rows.length} {rows.length === 1 ? "verse" : "verses"} of{" "}
             {book.title}, {links} {links === 1 ? "link" : "links"} into{" "}
             {other.name}.
+            <a
+              href="#source"
+              aria-label="Where the links come from"
+              className="ml-0.5 align-super font-sans text-xs text-ink-muted no-underline hover:text-ink"
+            >
+              *
+            </a>
           </p>
           {chapters.length > 1 && (
             <ChapterJumps
@@ -388,11 +395,6 @@ export default async function EchoesPage({
             />
           )}
         </div>
-        <p className="mt-(--space-2) max-w-prose type-ui-caption text-ink-muted">
-          Cross-references from OpenBible.info, kept where readers voted them
-          useful. They link by theme and wording, so most are echoes rather than
-          quotations; the most voted link comes first.
-        </p>
       </div>
 
       {chapters.map((c) => (
@@ -438,6 +440,15 @@ export default async function EchoesPage({
           </ol>
         </section>
       ))}
+      {/* where the links come from: a footnote, not a lead-in (Rob, 2026-12-13) */}
+      <p
+        id="source"
+        className="mt-(--space-7) max-w-prose scroll-mt-24 border-t border-rule pt-(--space-3) type-ui-caption text-ink-muted md:px-(--space-5)"
+      >
+        <span aria-hidden>* </span>Cross-references from OpenBible.info, kept
+        where readers voted them useful. They link by theme and wording, so most
+        are echoes rather than quotations; the most voted link comes first.
+      </p>
     </div>
   );
 }
