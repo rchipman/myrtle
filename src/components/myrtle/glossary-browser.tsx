@@ -6,13 +6,14 @@
  * (/glossary#person-adam) is outlined, and the filters clear so it can show.
  */
 import Link from "next/link";
-import { ArrowRight, ArrowUp, Search, X } from "lucide-react";
+import { ArrowRight, ArrowUp, Search } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Portrait } from "./portrait";
 import { OriginalName, SayName } from "./say-name";
 import type { GlossaryEntry, GlossaryGroup } from "@/lib/glossary";
 import { FilterPill } from "@/components/myrtle/filter-pill";
 import { cn } from "@/lib/cn";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 const fold = (s: string) =>
   s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
@@ -100,14 +101,11 @@ export function GlossaryBrowser({
             className="min-h-11 w-full rounded-full border border-rule bg-surface-raised py-2 pr-10 pl-10 type-ui-body text-ink placeholder:text-ink-muted focus-visible:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus [&::-webkit-search-cancel-button]:hidden"
           />
           {query && (
-            <button
-              type="button"
+            <CloseButton
+              label="Clear the search"
               onClick={() => setQuery("")}
-              className="absolute top-1/2 right-2 inline-flex size-8 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink"
-            >
-              <X aria-hidden className="size-4" />
-              <span className="sr-only">Clear the search</span>
-            </button>
+              className="absolute top-1/2 right-2 -translate-y-1/2"
+            />
           )}
         </label>
 

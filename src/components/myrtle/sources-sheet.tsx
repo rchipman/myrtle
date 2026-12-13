@@ -1,10 +1,11 @@
 "use client";
 import Link from "next/link";
-import { Library, X } from "lucide-react";
+import { Library } from "lucide-react";
 import { useId, useRef } from "react";
 import type { Source } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { SourcesList } from "./sources-list";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 /**
  * A quiet way to an idea's sources where the reading has no room for them
@@ -71,14 +72,11 @@ export function SourcesSheet({
           <h2 id={titleId} className="flex-1 type-ui-heading text-ink">
             Where this idea’s outside facts come from
           </h2>
-          <button
-            type="button"
+          <CloseButton
+            label="Close the sources"
             onClick={(e) => e.currentTarget.closest("dialog")?.close()}
-            aria-label="Close the sources"
-            className="grid size-11 place-items-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-          >
-            <X aria-hidden className="size-5" />
-          </button>
+            size="md"
+          />
         </div>
         <div className="overflow-y-auto overscroll-contain px-5 pt-3 pb-5">
           <SourcesList sources={sources} heading={null} />

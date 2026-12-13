@@ -12,7 +12,6 @@ import {
   Image as Picture,
   Lightbulb,
   Map as MapIcon,
-  X,
 } from "lucide-react";
 import type { BookArtImage } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
@@ -41,6 +40,7 @@ import type { AtlasBook } from "@/components/atlas/types";
 import { atlasBookHref } from "@/lib/atlas-href";
 import { BORDER_YEARS, bordersUrl } from "@/lib/borders";
 import type { EraId } from "@/lib/story";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 /** Each era's borders, fetched once. */
 const realms = new Map<EraId, Promise<GeoJSON.FeatureCollection>>();
@@ -367,14 +367,10 @@ export function ChapterMap({
             <ArrowRight aria-hidden className="size-3.5" />
           </Link>
         )}
-        <button
-          type="button"
+        <CloseButton
+          label={picture ? "Close the picture and map" : "Close the map"}
           onClick={panel?.closeMap}
-          aria-label={picture ? "Close the picture and map" : "Close the map"}
-          className="grid size-8 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-        >
-          <X aria-hidden className="size-4" />
-        </button>
+        />
       </header>
       <div className="relative h-64 bg-map-land">
         {/* MapLibre makes its container position: relative, so it fills a box */}

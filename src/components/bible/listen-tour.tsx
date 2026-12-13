@@ -5,12 +5,12 @@
  * presses play and again from the mini player. It sits in a corner and
  * leaves the reading playing.
  */
-import { X } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
 import { LISTEN_TOUR } from "@/lib/listen-tour";
 import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_FLOATING } from "@/lib/ui";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 const STEPS: { title: string; text: string }[] = [
   {
@@ -72,14 +72,11 @@ export function ListenTour() {
         <p className="flex-1 type-ui-caption text-ink-muted tabular-nums">
           How listening works · {step + 1} of {STEPS.length}
         </p>
-        <button
-          type="button"
+        <CloseButton
+          label="Close the tour"
           onClick={() => setStep(null)}
-          aria-label="Close the tour"
-          className="-mt-1 -mr-1 grid size-7 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-        >
-          <X aria-hidden className="size-4" />
-        </button>
+          className="-mt-1 -mr-1"
+        />
       </div>
       <h2 id={`${id}-t`} className="mt-1 font-display text-xl text-ink">
         {s.title}

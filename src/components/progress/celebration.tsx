@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Award, MonitorSmartphone, UserRound, X } from "lucide-react";
+import { Award, MonitorSmartphone, UserRound } from "lucide-react";
 import {
   useCallback,
   useEffect,
@@ -35,6 +35,7 @@ import { cn } from "@/lib/cn";
 import { Segmented } from "@/components/myrtle/segmented";
 import { nextMoment, type Moment } from "./moments";
 import { AwardLift, nextLift } from "./award-lifts";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 /**
  * A short, quiet note when the reader reaches a new station, collects a card,
@@ -207,14 +208,12 @@ function MomentCard({
           {moment.linkLabel ?? "See your journey"}
         </Link>
       </span>
-      <button
-        type="button"
+      <CloseButton
+        label="Dismiss"
         onClick={t.leave}
-        aria-label="Dismiss"
-        className="absolute top-2 right-2 inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-      >
-        <X aria-hidden className="size-4" />
-      </button>
+        size="md"
+        className="absolute top-2 right-2"
+      />
     </section>
   );
 }
@@ -322,14 +321,12 @@ export function NoteToast({
           {children}
         </div>
       )}
-      <button
-        type="button"
+      <CloseButton
+        label="Dismiss"
         onClick={t.leave}
-        aria-label="Dismiss"
-        className="absolute top-2 right-2 inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-      >
-        <X aria-hidden className="size-4" />
-      </button>
+        size="md"
+        className="absolute top-2 right-2"
+      />
     </section>
   );
 }
@@ -533,14 +530,12 @@ function ChoiceCard({
           Done
         </Button>
       </form>
-      <button
-        type="button"
+      <CloseButton
+        label="Dismiss"
         onClick={t.leave}
-        aria-label="Dismiss"
-        className="absolute top-2 right-2 inline-flex size-11 cursor-pointer items-center justify-center rounded-full text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-      >
-        <X aria-hidden className="size-4" />
-      </button>
+        size="md"
+        className="absolute top-2 right-2"
+      />
     </section>
   );
 }

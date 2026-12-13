@@ -7,12 +7,12 @@
  */
 import Link from "next/link";
 import { useState, useSyncExternalStore } from "react";
-import { X } from "lucide-react";
 import { usePath, usePathProgress } from "./path-context";
 import { useReturn } from "@/lib/path-return";
 import { sessionForIdea } from "@/lib/progress/path";
 import { PANEL_INSET } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 const KEY = "myrtle-bridge-closed";
 const EVENT = "myrtle-bridge-change";
@@ -70,17 +70,13 @@ export function PathBridge({ idea }: { idea: string }) {
           Start the path here?
         </Link>
       </p>
-      <button
-        type="button"
+      <CloseButton
+        label="Close"
         onClick={() => {
           setGone(true);
           close(session.id);
         }}
-        aria-label="Close"
-        className="grid size-9 shrink-0 cursor-pointer place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-      >
-        <X aria-hidden className="size-4" />
-      </button>
+      />
     </aside>
   );
 }

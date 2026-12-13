@@ -8,11 +8,12 @@
  * so it can show.
  */
 import Link from "next/link";
-import { ExternalLink, Search, X } from "lucide-react";
+import { ExternalLink, Search } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import type { Source } from "@/lib/content/schema";
 import type { SourceEntry } from "@/lib/sources-index";
 import { FilterPill } from "@/components/myrtle/filter-pill";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 const fold = (s: string) =>
   s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
@@ -97,14 +98,11 @@ export function SourcesBrowser({
               className="min-h-11 w-full rounded-full border border-rule bg-surface-raised py-2 pr-10 pl-10 type-ui-body text-ink placeholder:text-ink-muted focus-visible:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus [&::-webkit-search-cancel-button]:hidden"
             />
             {query && (
-              <button
-                type="button"
+              <CloseButton
+                label="Clear the search"
                 onClick={() => setQuery("")}
-                className="absolute top-1/2 right-2 inline-flex size-8 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink"
-              >
-                <X aria-hidden className="size-4" />
-                <span className="sr-only">Clear the search</span>
-              </button>
+                className="absolute top-1/2 right-2 -translate-y-1/2"
+              />
             )}
           </label>
           <label className="flex items-center gap-2 type-ui-caption text-ink-muted">

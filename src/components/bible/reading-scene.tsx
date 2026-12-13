@@ -11,7 +11,6 @@
  */
 import Image from "next/image";
 import { useEffect, useState, useSyncExternalStore } from "react";
-import { X } from "lucide-react";
 import { artBg } from "@/lib/art-bg";
 import { setAiArt, useAiArt } from "@/lib/prefs";
 import { useSceneLook } from "@/lib/scene-look";
@@ -19,6 +18,7 @@ import type { SceneRun } from "@/lib/content/chapter-scenes";
 import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 /** Sent by the read-along: the verse being read, and the sound under it. */
 export const READ_SCENE = "myrtle:read-scene";
@@ -246,14 +246,11 @@ function ScenesInvite({ band }: { band?: string }) {
       <p className="mt-2 text-xs text-ink-muted">
         You can change this any time in Art settings, from the My Journey menu.
       </p>
-      <button
-        type="button"
+      <CloseButton
+        label="Close"
         onClick={() => markInvited(false)}
-        aria-label="Close"
-        className="absolute top-2 right-2 grid size-6 place-items-center rounded-full text-ink-muted hover:text-ink"
-      >
-        <X aria-hidden className="size-4" />
-      </button>
+        className="absolute top-2 right-2"
+      />
     </div>
   );
 }

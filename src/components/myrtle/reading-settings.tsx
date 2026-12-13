@@ -9,7 +9,7 @@ import {
   type ReactNode,
   type Ref,
 } from "react";
-import { ChevronLeft, Minus, Plus, X } from "lucide-react";
+import { ChevronLeft, Minus, Plus } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { Segmented as Choice } from "@/components/myrtle/segmented";
 import {
@@ -36,6 +36,7 @@ import {
 } from "@/lib/prefs";
 import { useTranslation } from "./translation-switch";
 import { ReadingSurface } from "./reading-surface";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 type Option<T> = { value: T; label: string; style?: React.CSSProperties };
 
@@ -512,14 +513,11 @@ export function SettingsSheet({
                 Reset
               </button>
             )}
-            <button
-              type="button"
+            <CloseButton
+              label={`Close ${title.toLowerCase()}`}
               onClick={(e) => e.currentTarget.closest("dialog")?.close()}
-              aria-label={`Close ${title.toLowerCase()}`}
-              className="inline-flex size-11 items-center justify-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink"
-            >
-              <X aria-hidden className="size-5" />
-            </button>
+              size="md"
+            />
           </div>
         </div>
         {top}

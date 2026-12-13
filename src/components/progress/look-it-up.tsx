@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, X } from "lucide-react";
+import { BookOpen } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 import { AllMarks } from "@/components/progress/all-marks";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
@@ -8,6 +8,7 @@ import { cn } from "@/lib/cn";
 import { useProgress } from "@/lib/progress/hooks";
 import { readTranslation } from "@/lib/translation";
 import { buttonClass } from "@/components/myrtle/button";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 type Tab = "bible" | "journal";
 type Verses = Record<string, string> | "loading" | "failed";
@@ -37,11 +38,7 @@ export function LookItUp({
         type="button"
         aria-haspopup="dialog"
         onClick={() => box.current?.showModal()}
-        className={cn(
-          buttonClass("secondary"),
-          "px-4",
-          className,
-        )}
+        className={cn(buttonClass("secondary"), "px-4", className)}
       >
         <BookOpen aria-hidden className="size-4" />
         Look it up
@@ -61,14 +58,11 @@ export function LookItUp({
           <h2 id={titleId} className="flex-1 type-ui-heading">
             Look it up
           </h2>
-          <button
-            type="button"
+          <CloseButton
+            label="Close and go back to the review"
             onClick={(e) => e.currentTarget.closest("dialog")?.close()}
-            aria-label="Close and go back to the review"
-            className="grid size-11 place-items-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-          >
-            <X aria-hidden className="size-5" />
-          </button>
+            size="md"
+          />
         </div>
         <div
           role="tablist"

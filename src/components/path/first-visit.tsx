@@ -21,7 +21,6 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { X } from "lucide-react";
 import {
   answerWelcome,
   countWelcome,
@@ -33,6 +32,7 @@ import { EraSketch } from "@/components/myrtle/era-sketch";
 import { usePath } from "./path-context";
 import { cn } from "@/lib/cn";
 import { PANEL_FLOATING } from "@/lib/ui";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 /** The welcome's two ways in. */
 export type Way = "story" | "look";
@@ -159,14 +159,12 @@ export function WelcomeCard({
           aria-hidden
           className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-[radial-gradient(ellipse_at_3rem_3rem,color-mix(in_oklab,var(--gilt)_22%,transparent),transparent_70%)]"
         />
-        <button
-          type="button"
+        <CloseButton
+          label="Close the welcome"
           onClick={() => leave(onClose)}
-          aria-label="Close the welcome"
-          className="absolute top-2 right-2 z-10 grid size-11 cursor-pointer place-items-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-        >
-          <X aria-hidden className="size-4" />
-        </button>
+          size="md"
+          className="absolute top-2 right-2 z-10"
+        />
 
         <div className="relative flex items-center gap-3 px-4 pt-4 pr-14">
           <span

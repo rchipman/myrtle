@@ -1,6 +1,6 @@
 "use client";
 
-import { LayoutGrid, X } from "lucide-react";
+import { LayoutGrid } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { createPortal } from "react-dom";
@@ -14,6 +14,7 @@ import {
 } from "react";
 import { cn } from "@/lib/cn";
 import { PANEL_FLOATING } from "@/lib/ui";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 /** One book or era on the line. */
 export type RoloItem = {
@@ -384,14 +385,7 @@ export function Rolodex({
               <span className="type-ui-label">
                 {kind === "book" ? "Every book" : "Every era"}
               </span>
-              <button
-                type="button"
-                onClick={() => setPicker(false)}
-                aria-label="Close"
-                className="grid size-8 place-items-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink"
-              >
-                <X className="size-4" aria-hidden />
-              </button>
+              <CloseButton label="Close" onClick={() => setPicker(false)} />
             </div>
             {groups.map((g) => (
               <div key={g.name ?? "all"} className="mb-3 last:mb-0">

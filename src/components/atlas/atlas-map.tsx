@@ -107,6 +107,7 @@ import {
   type BorderFeature,
 } from "@/lib/borders";
 import { PANEL_FLOATING } from "@/lib/ui";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 type Pinned = AtlasPlaceLite & { at: NonNullable<AtlasPlaceLite["at"]> };
 /** Anything framed on the map: a place's pin or a world event's. */
@@ -1836,14 +1837,11 @@ function Slide({
       )}
       data-dodge={dodge || undefined}
     >
-      <button
-        type="button"
+      <CloseButton
+        label={`Close ${label}`}
         onClick={onClose}
-        aria-label={`Close ${label}`}
-        className="float-right -mt-1 -mr-2 ml-2 grid size-9 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-      >
-        <X aria-hidden className="size-4.5" />
-      </button>
+        className="float-right -mt-1 -mr-2 ml-2"
+      />
       {children}
     </aside>
   );

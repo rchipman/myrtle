@@ -33,6 +33,7 @@ import {
   PANEL_RAISED,
 } from "@/lib/ui";
 import { SectionHeading } from "@/components/myrtle/section-heading";
+import { CloseButton } from "@/components/myrtle/close-button";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
@@ -186,6 +187,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Progress bars",
     "one recipe",
     "Ten hand-made bars moved onto ProgressBar: one track, two heights, ink or gilt.",
+  ],
+  [
+    "close",
+    "Close button",
+    "one recipe",
+    "Fourteen hand-built X buttons in five sizes and two hover tints: now CloseButton, sm or md.",
   ],
   [
     "headings",
@@ -556,6 +563,26 @@ export default function DesignPage() {
                     size="sm"
                     min={2}
                   />
+                </div>
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="close"
+            title="Close button"
+            note="CloseButton: the one X that closes, dismisses or clears on parchment. sm (32px) in a header row or a field; md (44px) in the corner of a toast, sheet or card. Modals on the ink dim keep ModalClose; the picture lightbox keeps its white X."
+            height={140}
+          >
+            <Both>
+              <div className="flex items-center gap-6">
+                <div className="flex items-center gap-2">
+                  <CloseButton label="Close (sm)" />
+                  <span className="font-ui text-xs text-ink-muted">sm</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CloseButton label="Close (md)" size="md" />
+                  <span className="font-ui text-xs text-ink-muted">md</span>
                 </div>
               </div>
             </Both>

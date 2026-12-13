@@ -11,7 +11,7 @@
  * the BSB and the KJV show the same ones. They are drawn by setting data
  * attributes on the verse spans (globals.css), leaving the text untouched.
  */
-import { Check, Copy, NotebookPen, Play, Trash2, X } from "lucide-react";
+import { Check, Copy, NotebookPen, Play, Trash2 } from "lucide-react";
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
 import { useProgress } from "@/lib/progress/hooks";
@@ -26,6 +26,7 @@ import { sendNowVerse } from "@/lib/now-verse";
 import { readTranslation } from "@/lib/translation";
 import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_FLOATING } from "@/lib/ui";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 const VERSE_ID = /^(bsb|kjv)-v(\d+)$/;
 /** What inside a verse has a click of its own. */
@@ -341,14 +342,7 @@ export function VerseMenu({
       >
         <div className="flex items-center gap-2">
           <p className="flex-1 type-ui-label font-semibold text-ink">{ref}</p>
-          <button
-            type="button"
-            onClick={close}
-            aria-label="Close the verse menu"
-            className="grid size-8 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-          >
-            <X aria-hidden className="size-4" />
-          </button>
+          <CloseButton label="Close the verse menu" onClick={close} />
         </div>
         <p className="mb-2 type-ui-caption text-ink-muted">
           Tap another verse to take in the verses between.

@@ -11,8 +11,9 @@
  */
 import Image from "next/image";
 import { useRef, useState } from "react";
-import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { CloseButton } from "@/components/myrtle/close-button";
 
 export function ScenePreview({
   name,
@@ -140,14 +141,11 @@ export function ScenePreview({
             </button>
           )}
         </div>
-        <button
-          type="button"
+        <CloseButton
+          label="Close"
           onClick={() => box.current?.close()}
-          aria-label="Close"
-          className="absolute top-3 right-3 grid size-9 place-items-center rounded-full hover:bg-surface-sunken"
-        >
-          <X aria-hidden className="size-5" />
-        </button>
+          className="absolute top-3 right-3"
+        />
       </dialog>
     </>
   );
