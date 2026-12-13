@@ -12,6 +12,7 @@ import { FixedFace } from "./card-face";
 import { DeckCard } from "./deck-card";
 import { DeckCard as DeckCover } from "./journey-row";
 import { deckWon } from "./won";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 type Standing = { strength?: number; practice?: boolean; explorer?: true };
 
@@ -97,16 +98,12 @@ function Stack({
             </span>
           </span>
         </span>
-        <span
-          aria-hidden
-          className="block h-1.5 overflow-hidden rounded-full bg-rule"
+        <ProgressBar
+          value={got}
+          max={total}
+          tone="gilt"
           style={{ width: STACK }}
-        >
-          <span
-            className="block h-full rounded-full bg-gilt"
-            style={{ width: `${(got / total) * 100}%` }}
-          />
-        </span>
+        />
         <span>
           <span
             className="block font-reading text-lg leading-tight text-balance"

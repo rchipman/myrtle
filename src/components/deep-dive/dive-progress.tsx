@@ -4,6 +4,7 @@ import { QuoteBlock, type QuoteView } from "@/components/myrtle/quote-block";
 import { useProgress } from "@/lib/progress/hooks";
 import { quizScore } from "@/lib/progress/rules";
 import { cn } from "@/lib/cn";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 /**
  * The parts of a deep dive page that read the reader's progress: the line
@@ -59,19 +60,12 @@ export function DiveProgressLine({
           </>
         )}
       </p>
-      <div
-        className="mt-2 h-1.5 overflow-hidden rounded-full bg-rule"
-        role="progressbar"
-        aria-label="Deep dive progress"
-        aria-valuemin={0}
-        aria-valuemax={score.total}
-        aria-valuenow={score.correct}
-      >
-        <div
-          className="h-full rounded-full bg-ink transition-[width]"
-          style={{ width: `${(score.correct / score.total) * 100}%` }}
-        />
-      </div>
+      <ProgressBar
+        value={score.correct}
+        max={score.total}
+        label="Deep dive progress"
+        className="mt-2"
+      />
     </div>
   );
 }

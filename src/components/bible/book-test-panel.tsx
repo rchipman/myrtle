@@ -11,6 +11,7 @@ import {
 import { ChapterStart } from "./chapter-grid";
 import { cn } from "@/lib/cn";
 import { buttonClass } from "@/components/myrtle/button";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 /**
  * The book test as the overview page's close (Rob, 2026-12-08: "the test
@@ -41,7 +42,6 @@ export function BookTestPanel({
   const progress = useProgress();
   const s = progress ? bookTestStanding(progress, book, chapters) : null;
   const q = s?.questions ?? { answered: 0, total: 0 };
-  const share = q.total ? q.answered / q.total : 0;
   const BUTTON = buttonClass();
 
   return (
@@ -97,19 +97,14 @@ export function BookTestPanel({
                   </span>
                 )}
               </div>
-              <div
-                role="progressbar"
-                aria-label="Chapter questions answered"
-                aria-valuemin={0}
-                aria-valuemax={q.total}
-                aria-valuenow={q.answered}
-                className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-ink/10"
-              >
-                <div
-                  className="h-full rounded-full bg-gilt"
-                  style={{ width: `${Math.max(share * 100, 2)}%` }}
-                />
-              </div>
+              <ProgressBar
+                value={q.answered}
+                max={q.total}
+                label="Chapter questions answered"
+                tone="gilt"
+                min={2}
+                className="mt-1.5"
+              />
             </div>
           )}
         </div>

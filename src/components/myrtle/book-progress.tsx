@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArrowRight } from "lucide-react";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 /**
  * The small pieces a book's progress is shown with: on the spine card, and
@@ -24,15 +25,7 @@ export function Meter({
           {n} of {of}
         </span>
       </p>
-      <span
-        aria-hidden
-        className="mt-1 block h-1 rounded-full bg-surface-sunken"
-      >
-        <span
-          className="block h-full rounded-full bg-ink"
-          style={{ width: `${of ? Math.round((n / of) * 100) : 0}%` }}
-        />
-      </span>
+      <ProgressBar value={n} max={of} size="sm" className="mt-1" />
     </div>
   );
 }

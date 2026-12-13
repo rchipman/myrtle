@@ -12,6 +12,7 @@ import { cn } from "@/lib/cn";
 import { setLevelSeen, setPortrait, usePrefs } from "@/lib/prefs";
 import { LEVELS, levelStanding } from "@/lib/progress/levels";
 import { usePortrait } from "@/lib/progress/use-portrait";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 /** The reader's portrait; pressed, the picker of every portrait their levels open. */
 export function PortraitPicker({
@@ -140,19 +141,12 @@ export function LevelLine({ xp }: { xp: number }) {
             {toNext} XP to level {level + 1}, <strong>{next.place}</strong>:{" "}
             {next.portraits.length} new portraits
           </p>
-          <span
-            role="progressbar"
-            aria-label={`Progress to level ${level + 1}`}
-            aria-valuenow={Math.floor(along)}
-            aria-valuemin={0}
-            aria-valuemax={100}
-            className="mt-1.5 block h-1.5 overflow-hidden rounded-full bg-rule"
-          >
-            <span
-              className="block h-full rounded-full bg-gilt transition-[width] duration-500 motion-reduce:transition-none"
-              style={{ width: `${along}%` }}
-            />
-          </span>
+          <ProgressBar
+            value={Math.floor(along)}
+            label={`Progress to level ${level + 1}`}
+            tone="gilt"
+            className="mt-1.5"
+          />
         </div>
       )}
     </>

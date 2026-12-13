@@ -41,6 +41,7 @@ import {
   recordQuizAnswer,
 } from "@/lib/progress/store";
 import { cn } from "@/lib/cn";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 const LETTERS = "ABCDE";
 
@@ -390,21 +391,13 @@ function ItemStep({
       <p className="type-kicker text-ink">
         {reason} · Question {number} of {total}
       </p>
-      <div
-        role="progressbar"
-        aria-label="Review progress"
-        aria-valuemin={0}
-        aria-valuemax={total}
-        aria-valuenow={number - 1 + (answered ? 1 : 0)}
-        className="mt-2 h-1 overflow-hidden rounded-full bg-rule"
-      >
-        <div
-          className="h-full bg-ink"
-          style={{
-            width: `${((number - 1 + (answered ? 1 : 0)) / total) * 100}%`,
-          }}
-        />
-      </div>
+      <ProgressBar
+        value={number - 1 + (answered ? 1 : 0)}
+        max={total}
+        label="Review progress"
+        size="sm"
+        className="mt-2"
+      />
 
       <div className="mt-4 flex justify-end">
         <LookItUp {...lookupAt(item, bookOf(item.idea))} />

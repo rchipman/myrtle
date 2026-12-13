@@ -10,6 +10,7 @@ import {
 } from "@/lib/progress/rules";
 import { recordView } from "@/lib/progress/store";
 import type { ViewRecord } from "@/lib/progress/model";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 /** Remembers this page as the last one viewed (for "Pick up where you left off"). */
 export function ViewRecorder(view: Omit<ViewRecord, "at">) {
@@ -127,16 +128,11 @@ export function BookProgressLine({
           <span className="text-ink-muted">Quiz mastery {p.mastery}%</span>
         )}
       </p>
-      <div
-        role="progressbar"
-        aria-label={`${book.title}: ideas read`}
-        aria-valuemin={0}
-        aria-valuemax={100}
-        aria-valuenow={p.percent}
-        className="mt-2 h-1.5 overflow-hidden rounded-full bg-rule"
-      >
-        <div className="h-full bg-ink" style={{ width: `${p.percent}%` }} />
-      </div>
+      <ProgressBar
+        value={p.percent}
+        label={`${book.title}: ideas read`}
+        className="mt-2"
+      />
     </div>
   );
 }

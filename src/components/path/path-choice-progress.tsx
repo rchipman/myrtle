@@ -8,6 +8,7 @@ import { ArrowRight } from "lucide-react";
 import { useProgress } from "@/lib/progress/hooks";
 import { pathProgress, type PathInfo } from "@/lib/progress/path";
 import { buttonClass } from "@/components/myrtle/button";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 export function PathChoiceProgress({ path }: { path: PathInfo }) {
   const state = useProgress();
@@ -26,16 +27,11 @@ export function PathChoiceProgress({ path }: { path: PathInfo }) {
     <div className="space-y-(--space-3)">
       <p className="type-ui-caption text-ink-muted">{label}</p>
       {p?.started && (
-        <div
-          role="progressbar"
-          aria-label={`${path.title}: ${p.percent}% done`}
-          aria-valuenow={p.percent}
-          aria-valuemin={0}
-          aria-valuemax={100}
-          className="h-1 overflow-hidden rounded-full bg-rule"
-        >
-          <div className="h-full bg-ink" style={{ width: `${p.percent}%` }} />
-        </div>
+        <ProgressBar
+          value={p.percent}
+          label={`${path.title}: ${p.percent}% done`}
+          size="sm"
+        />
       )}
       <span className={`${buttonClass()} group-hover:bg-ink/85`}>
         {cta}

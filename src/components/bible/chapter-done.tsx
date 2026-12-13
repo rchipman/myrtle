@@ -23,6 +23,7 @@ import { markChapter, markOpened } from "@/lib/progress/store";
 import { useEffect, type ReactNode } from "react";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 /** One arc of a long book: its chapters, its bookmark's title and question. */
 type Art = { src: string; focus: number };
@@ -348,18 +349,14 @@ function BookStrip({
   label: string;
 }) {
   if (chapters > 30) {
-    const share = read.size / chapters;
     return (
-      <div
-        role="img"
-        aria-label={label}
-        className="mt-5 h-1.5 overflow-hidden rounded-full bg-surface-sunken"
-      >
-        <div
-          className="h-full rounded-full bg-(--gilt)"
-          style={{ width: `${share * 100}%` }}
-        />
-      </div>
+      <ProgressBar
+        value={read.size}
+        max={chapters}
+        label={label}
+        tone="gilt"
+        className="mt-5"
+      />
     );
   }
   return (

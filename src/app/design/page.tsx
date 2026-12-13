@@ -23,6 +23,7 @@ import { ProseText } from "@/components/myrtle/prose-text";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { ReadingSettingsControls } from "@/components/myrtle/reading-settings";
 import { Button } from "@/components/myrtle/button";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
@@ -170,6 +171,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Filter pills",
     "one recipe",
     "Glossary, sources, marks, the Atlas bar and timeline, the status finder: one FilterPill.",
+  ],
+  [
+    "progress",
+    "Progress bars",
+    "one recipe",
+    "Ten hand-made bars moved onto ProgressBar: one track, two heights, ink or gilt.",
   ],
   [
     "aa",
@@ -481,6 +488,52 @@ export default function DesignPage() {
                   <FilterSample
                     size="sm"
                     options={[["Exodus"], ["Return from exile"]]}
+                  />
+                </div>
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="progress"
+            title="Progress bars"
+            note="ProgressBar: how far along. Ink for how far through a book, a path or a review; gilt for the way to an award (a level, a deck, a book's seal). md (6px) stands on its own; sm (4px) sits under a line of text. A start can keep a sliver showing. The read-along ring and the test's answer strip are their own controls."
+            height={240}
+          >
+            <Both>
+              <div className="space-y-4">
+                <div className="grid grid-cols-[6rem_minmax(0,16rem)] items-center gap-3">
+                  <span className="font-ui text-xs text-ink-muted">
+                    md · ink
+                  </span>
+                  <ProgressBar value={40} label="Ideas read" />
+                </div>
+                <div className="grid grid-cols-[6rem_minmax(0,16rem)] items-center gap-3">
+                  <span className="font-ui text-xs text-ink-muted">
+                    md · gilt
+                  </span>
+                  <ProgressBar
+                    value={70}
+                    tone="gilt"
+                    label="Progress to level 4"
+                  />
+                </div>
+                <div className="grid grid-cols-[6rem_minmax(0,16rem)] items-center gap-3">
+                  <span className="font-ui text-xs text-ink-muted">
+                    sm · ink
+                  </span>
+                  <ProgressBar value={3} max={12} size="sm" />
+                </div>
+                <div className="grid grid-cols-[6rem_minmax(0,16rem)] items-center gap-3">
+                  <span className="font-ui text-xs text-ink-muted">
+                    sm · gilt, a start
+                  </span>
+                  <ProgressBar
+                    value={1}
+                    max={80}
+                    tone="gilt"
+                    size="sm"
+                    min={2}
                   />
                 </div>
               </div>

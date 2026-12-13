@@ -18,6 +18,7 @@ import { chaptersRead, chaptersOpened } from "@/lib/progress/rules";
 import { passedChapters, type ChapterQuizRef } from "@/lib/progress/chapters";
 import { cn } from "@/lib/cn";
 import { listenTo } from "@/lib/mini-reader";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 export function ChapterGrid({
   osis,
@@ -84,15 +85,12 @@ export function ChapterGrid({
               </Link>
             )}
           </p>
-          <div
-            aria-hidden
-            className="mt-1.5 h-1 overflow-hidden rounded-full bg-ink/10"
-          >
-            <div
-              className="h-full rounded-full bg-ink transition-[width] duration-500"
-              style={{ width: `${(read.size / book.chapters) * 100}%` }}
-            />
-          </div>
+          <ProgressBar
+            value={read.size}
+            max={book.chapters}
+            size="sm"
+            className="mt-1.5"
+          />
         </div>
       )}
       <ol
