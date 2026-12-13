@@ -58,6 +58,11 @@ import { SkeletonSamples } from "./skeleton-samples";
 import { ToastDemo } from "./toast-demo";
 import { cardBack } from "@/lib/content/card-back";
 import { Rolodex } from "@/components/myrtle/rolodex";
+import { SiteHeader } from "@/components/shell/site-header";
+import { SiteFooter } from "@/components/shell/site-footer";
+import { FocusBar } from "@/components/shell/focus-bar";
+import { Breadcrumb } from "@/components/shell/breadcrumb";
+import { LostPage } from "@/components/shell/lost-page";
 import { rolodexBooks, rolodexEras } from "@/lib/content/rolodex";
 import { BookJump } from "@/components/myrtle/book-jump";
 import { ChapterJump } from "@/components/bible/chapter-jump";
@@ -179,6 +184,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Brand",
     "keep",
     "One lockup, the header's; the italic wordmark and the drop-cap mark are retired.",
+  ],
+  [
+    "shell",
+    "Header, footer & bars",
+    "keep",
+    "The site's frame: header with nav, story ribbon and My Journey; focus bar; footer.",
   ],
   ["palette", "Palettes", "keep", "Every colour comes from tokens.json."],
   [
@@ -460,6 +471,69 @@ export default function DesignPage() {
                 ))}
               </div>
             </Both>
+          </Section>
+
+          <Section
+            id="shell"
+            title="Header, footer & bars"
+            note="The frame every page sits in. SiteHeader: the lockup, the main nav (NavLinks) and My Journey (JourneyBadge, which opens the journey menu), with the story ribbon under it; on phones the mark alone, the nav on its own row. FocusBar: the reader's and a session's top bar, an X out, the page's own controls, and the journey medallion. Breadcrumb: a deep page's way back. SiteFooter, and the lost page (404). Live, in the page's own theme; the framed home shows the header at phone width."
+            height={900}
+          >
+            <div className="space-y-(--space-6)">
+              <div>
+                <p className="mb-2 font-ui text-xs text-ink-muted">
+                  SiteHeader (with StoryRibbon and the journey menu)
+                </p>
+                <div className="relative overflow-hidden rounded-2xl border border-rule bg-page">
+                  <SiteHeader />
+                </div>
+              </div>
+              <div>
+                <p className="mb-2 font-ui text-xs text-ink-muted">
+                  FocusBar (reading mode, Ruth 1)
+                </p>
+                <div className="relative overflow-hidden rounded-2xl border border-rule bg-page px-6 md:px-12">
+                  <FocusBar
+                    leaveHref="/read/ruth"
+                    leaveLabel="Leave the reader: back to Ruth"
+                    measure
+                  >
+                    <span className="font-ui text-sm text-ink">Ruth 1</span>
+                  </FocusBar>
+                </div>
+              </div>
+              <div>
+                <p className="mb-2 font-ui text-xs text-ink-muted">
+                  Breadcrumb
+                </p>
+                <Breadcrumb
+                  items={[
+                    { label: "Glossary", href: "/glossary" },
+                    { label: "Ruth" },
+                  ]}
+                />
+              </div>
+              <div>
+                <p className="mb-2 font-ui text-xs text-ink-muted">
+                  SiteFooter
+                </p>
+                <div className="overflow-hidden rounded-2xl border border-rule bg-page [&>footer]:mt-0">
+                  <SiteFooter />
+                </div>
+              </div>
+              <div>
+                <p className="mb-2 font-ui text-xs text-ink-muted">
+                  LostPage (404)
+                </p>
+                <div className="rounded-2xl border border-rule bg-page px-6">
+                  <LostPage />
+                </div>
+              </div>
+              <ScreenSpecimen
+                label="Header at phone width"
+                screens={[{ id: "home", label: "Home", src: "/" }]}
+              />
+            </div>
           </Section>
 
           <Section
