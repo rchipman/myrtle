@@ -1376,9 +1376,9 @@ export const RECENT: readonly {
 }[] = [
   {
     date: "2026-12-13",
-    title: "Reflections rewritten as invitations",
+    title: "Reflections rewritten as journal prompts",
     summary:
-      "After Rob's first read, every Genesis and Ruth question now names one thing from the passage and turns to the reader's life or the world now, with no right answers. Hard passages turn to God or the world, not the reader's own life. Draft, for Rob's second read.",
+      "After Rob's first read, every Genesis and Ruth question now names one thing from the passage and gives a short journal prompt about the reader's life or the world now (Rob: “more like journal prompts than a literature class”), with no right answers. Hard passages turn to God or the world, not the reader's own life. Draft, for Rob's second read.",
   },
   {
     date: "2026-12-13",

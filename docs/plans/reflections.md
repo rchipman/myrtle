@@ -28,6 +28,11 @@ Discovery Bible Study (God, people, obey) and SOAP (observation, application):
    reinforces what was just read. Never a quiz.
 2. **Turn:** where that shows up now, in the reader's life or in the world.
 
+Write them as **journal prompts** (Rob, 2026-12-13: "more like journal prompts
+than a literature class or essay questions"): short, warm, one ask, often
+"Write about a time…", "Who…?", "Name it." About 30 words at most. No
+analysis of the text, no "why might the author…".
+
 Each question carries one lens as its `step`:
 
 - `god`: what this shows about God, and where the reader has met (or missed) that.
