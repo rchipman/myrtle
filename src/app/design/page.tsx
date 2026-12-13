@@ -55,6 +55,15 @@ import { Swatches } from "./swatches";
 import { FilterSample, Lazy, States, SwitchSample } from "./kit";
 import { SkeletonSamples } from "./skeleton-samples";
 import { ToastDemo } from "./toast-demo";
+import { cardBack } from "@/lib/content/card-back";
+import {
+  AwardSpecimen,
+  BookSpecimen,
+  CelebrationSpecimen,
+  DeckSpecimen,
+  PassportSpecimen,
+  ScreenSpecimen,
+} from "./journey-specimens";
 import { journeyStations } from "@/lib/content/site-content";
 
 export const metadata: Metadata = {
@@ -256,6 +265,35 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "keep",
     "Three sizes by importance (docs/plans/atlas-pins.md); the small ones wait for zoom 6.",
   ],
+  ["books", "Books", "keep", "The one book: shelf, journey and celebration."],
+  [
+    "passports",
+    "Passports",
+    "keep",
+    "Every path a passport, every step a stamp.",
+  ],
+  ["decks", "Decks", "keep", "A book's cards, bundled behind its back."],
+  [
+    "awards",
+    "Awards",
+    "keep",
+    "Stamp then seal, for books and paths alike; habits take the badge.",
+  ],
+  [
+    "celebrations",
+    "Celebrations",
+    "keep",
+    "One lift for every win: the thing rises, takes its mark, is set back.",
+  ],
+  ["key-ideas", "Key ideas", "keep", "Framed live from a book page."],
+  ["reading-mode", "Reading mode", "keep", "Framed live: the Bible reader."],
+  ["atlas-mode", "Atlas mode", "keep", "Framed live: the Atlas."],
+  [
+    "atlas-watch",
+    "Atlas watch mode",
+    "keep",
+    "Framed live: the map alone, letterboxed, the verse as a subtitle.",
+  ],
   [
     "toasts",
     "Welcome & award toasts",
@@ -281,6 +319,10 @@ export default function DesignPage() {
   const scenes = allScenes();
   const eraLabel = (id: string) => ERAS.find((e) => e.id === id)?.label ?? id;
   const withArt = designIdea("ruth", "line-to-david");
+  const ruthFaces = cardFaces()
+    .map(displayFace)
+    .filter((f) => f.book === "ruth");
+  const ruthBack = cardBack("ruth");
   const noArt = designIdea("genesis", "babel");
   return (
     <main className="mx-auto max-w-[96rem] px-5 py-10 sm:px-8">
@@ -1007,6 +1049,112 @@ export default function DesignPage() {
                 ))}
               </div>
             </Both>
+          </Section>
+
+          <Section
+            id="books"
+            title="Books"
+            note="OpeningBook: the one book, on My Journey's shelf and in its row. Leather by the book's spine; read chapters fill the bar. Stamped (Explorer) gives the cover pewter and an open diamond; a Scholar seal gives it bronze, silver or gold and one to three solid diamonds, the stamp or seal itself inside the front cover. Tap the cover to open it."
+            height={380}
+          >
+            <Both>
+              <BookSpecimen />
+            </Both>
+          </Section>
+
+          <Section
+            id="passports"
+            title="Passports"
+            note="MiniPassport on the shelf: every path a passport, every step a stamp. Its cover takes the path's leather and emblem, and its metal once every step is stamped; a Scholar seal goes on the last page. Open: FlipPassport, the spreads turned like a book."
+            height={520}
+          >
+            <Both>
+              <PassportSpecimen />
+            </Both>
+          </Section>
+
+          <Section
+            id="decks"
+            title="Decks"
+            note="DeckShelf: each book's cards bundled behind its card back (the book's painting with its cast), set on its era's shelf. Uncollected cards lie face down, collected ones face up; tap a deck to fan it. A sample: Ruth's deck."
+            height={520}
+          >
+            <DeckSpecimen faces={ruthFaces} back={ruthBack} />
+          </Section>
+
+          <Section
+            id="awards"
+            title="Awards"
+            note="BookAward: a book's Explorer stamp, then its Scholar seal by the book test (80% bronze, 90% silver, all right gold). Paths: PathStamp for each step, PassportSeal for the path test. Habits (days in a row, listening and the rest): AwardBadge in four tiers, on /journey/awards."
+            height={420}
+          >
+            <Both>
+              <AwardSpecimen />
+            </Both>
+          </Section>
+
+          <Section
+            id="celebrations"
+            title="Celebrations"
+            note="The one lift: the thing won rises off the page, opens to take its stamp or seal, closes in its new metal and is set back where it was. Books, passports and decks share it; reduced motion shows the end state. Small wins take a toast instead (below)."
+            height={420}
+          >
+            <CelebrationSpecimen faces={ruthFaces} back={ruthBack} />
+          </Section>
+
+          <Section
+            id="key-ideas"
+            title="Key ideas"
+            note="A book's key ideas, in story order under its parts, each with its sketch and the reader's progress. Live from the book page; the idea itself reads as Idea cards (above)."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Key ideas"
+              screens={[{ id: "ruth", label: "Ruth", src: "/read/ruth#ideas" }]}
+            />
+          </Section>
+
+          <Section
+            id="reading-mode"
+            title="Reading mode"
+            note="The Bible reader, full screen: the text with its read-along, the chapter panel beside it on a desk and in a sheet on a phone. Live, so it is always current."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Reading mode"
+              screens={[{ id: "ruth", label: "Ruth 1", src: "/bible/ruth/1" }]}
+            />
+          </Section>
+
+          <Section
+            id="atlas-mode"
+            title="Atlas mode"
+            note="The Atlas, full screen: the map with its pins, the bar and timeline over it, and the panel for a chosen place. Live, so it is always current."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Atlas mode"
+              screens={[{ id: "atlas", label: "Atlas", src: "/atlas" }]}
+            />
+          </Section>
+
+          <Section
+            id="atlas-watch"
+            title="Atlas watch mode"
+            note="Watch: everything but the map fades, letterbox bars close in, and the verse being read runs along the top as a subtitle, the spoken word lit. Offered only while a reading plays; Esc or Leave comes back. Here the frame goes into watch mode as soon as you press play (Listen) in it."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Atlas watch mode"
+              screens={[
+                {
+                  id: "atlas",
+                  label: "Atlas",
+                  src: "/atlas",
+                  press: "Watch",
+                },
+              ]}
+            />
           </Section>
 
           <Section

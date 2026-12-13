@@ -32,7 +32,7 @@ type State = {
   reflected?: boolean;
 };
 
-const STATES: State[] = [
+export const STATES: State[] = [
   { label: "Unread", read: 0, quizzed: 0, earned: false },
   { label: "In progress", read: 2, quizzed: 1, earned: false },
   { label: "Stamped (Explorer award)", read: 4, quizzed: 0, earned: true },
@@ -80,7 +80,7 @@ const LONG = [
   "2 Thessalonians",
 ];
 
-function Book({ st, i }: { st: State; i: number }) {
+export function Book({ st, i }: { st: State; i: number }) {
   const chapters: ChapterLine[] = [1, 2, 3, 4].map((n) => ({
     chapter: n,
     read: n <= st.read,
@@ -128,7 +128,7 @@ function Book({ st, i }: { st: State; i: number }) {
   );
 }
 
-const STEPS: Array<{
+export const STEPS: Array<{
   from: BookWon | null;
   to: BookWon;
   label: string;
@@ -186,7 +186,13 @@ function award(won: BookWon | null, size: number) {
 }
 
 /** A small book in its state before, lifted off the page for its celebration and set back in its new one. */
-function Celebrate({ st, i }: { st: (typeof STEPS)[number]; i: number }) {
+export function Celebrate({
+  st,
+  i,
+}: {
+  st: (typeof STEPS)[number];
+  i: number;
+}) {
   const spot = useRef<HTMLDivElement>(null);
   const [won, setWon] = useState(false);
   const [playing, setPlaying] = useState(false);
