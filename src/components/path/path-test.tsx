@@ -176,8 +176,8 @@ export function PathTest({
       <Intro title={title}>
         <p>
           The path test is for Scholars. It asks questions from across the whole
-          path, and a good score earns a seal on your passport. You can switch
-          to Scholar in Settings whenever you like.
+          path, and a good score earns a seal on the last page of your passport.
+          You can switch to Scholar in Settings whenever you like.
         </p>
         <ButtonLink href={back} variant="secondary" className="mt-6">
           Back to {path.title}
