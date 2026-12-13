@@ -19,9 +19,11 @@ import {
   passportArcs,
 } from "@/app/design/journey-passports/path-arcs";
 import { cn } from "@/lib/cn";
-import { pathHref } from "@/lib/path-href";
+import { pathHref, pathTestHref } from "@/lib/path-href";
+import { readerMode } from "@/lib/progress/rules";
 import { useProgress } from "@/lib/progress/hooks";
 import { pathProgress, type PathInfo } from "@/lib/progress/path";
+import { pathTestStanding } from "@/lib/progress/path-test";
 import { CARD } from "@/lib/ui";
 import { passportWon } from "@/components/progress/won";
 
@@ -38,11 +40,14 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
       path,
       started: !!p?.started,
       finished: !!p?.finished,
+      // a Scholar's seal, once the path test is passed
+      tier: state ? pathTestStanding(state, path).tier : null,
       completed: p?.completed ?? 0,
       total: p?.total ?? path.sessions.length,
       arcs: passportArcs(path.id, p?.sessions ?? []),
     };
   });
+  const scholar = !!state && readerMode(state) === "scholar";
   const done = shelf.filter((s) => s.finished).length;
   const going = shelf.filter((s) => s.started && !s.finished).length;
   const steps = shelf.reduce((n, s) => n + s.completed, 0);
@@ -83,11 +88,15 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
               : `${s.total} steps`;
           // a way in from here, started or not (Rob, 2026-12-12: "there needs
           // to be a way for the user to start the paths as well")
-          const cta = s.finished
-            ? "Walk again"
-            : s.started
-              ? "Continue"
-              : "Start";
+          // a Scholar's full passport waits on its test for the seal
+          const toTest = scholar && s.finished && !s.tier;
+          const cta = toTest
+            ? "Take the test"
+            : s.finished
+              ? "Walk again"
+              : s.started
+                ? "Continue"
+                : "Start";
           return (
             <li key={s.path.id} className="flex flex-col items-center">
               {/* the cover opens the passport to flip through; the button
@@ -108,7 +117,8 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
                   openAt={s.arcs ? openingSpread(s.arcs) : 1}
                   tilt={TILTS[i % TILTS.length]}
                   width={WIDTH}
-                  won={passportWon(s.finished)}
+                  won={passportWon(s.finished, s.tier)}
+                  seal={s.tier ?? undefined}
                 />
               </span>
               <span className="mt-3 mb-2 block max-w-[7.5rem] text-center font-ui text-xs leading-snug">
@@ -118,11 +128,11 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
                 <span className="block text-ink-muted">{status}</span>
               </span>
               <Link
-                href={pathHref(s.path.id)}
+                href={toTest ? pathTestHref(s.path.id) : pathHref(s.path.id)}
                 aria-label={`${cta}: ${s.path.title}`}
                 className={cn(
                   "group mt-auto inline-flex min-h-8 items-center gap-1 rounded-pill px-3 font-ui text-xs transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink motion-reduce:transition-none",
-                  s.started && !s.finished
+                  (s.started && !s.finished) || toTest
                     ? "border border-ink bg-ink text-on-ink hover:bg-ink/85"
                     : "border border-rule-strong text-ink hover:bg-ink/5",
                 )}

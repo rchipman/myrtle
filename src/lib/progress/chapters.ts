@@ -100,12 +100,14 @@ export const testSize = (chapters: number, pool: number) =>
 export function drawBookTest(
   chapters: ChapterQuizRef[],
   seed: string,
+  /** How many to ask; the book test's own size when left out (the path test sets it). */
+  ask?: number,
 ): Array<{ chapter: number; quiz: string; q: string }> {
   const rand = seeded(seed);
   const pick = <T>(xs: T[]) => xs[Math.floor(rand() * xs.length)];
   const pool = chapters.filter((c) => c.questions.length > 0);
   const total = pool.reduce((n, c) => n + c.questions.length, 0);
-  const size = testSize(pool.length, total);
+  const size = Math.min(total, ask ?? testSize(pool.length, total));
   const out: Array<{ chapter: number; quiz: string; q: string }> = [];
   const used = new Set<string>();
   const take = (c: ChapterQuizRef) => {

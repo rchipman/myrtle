@@ -29,6 +29,7 @@ import { cn } from "@/lib/cn";
 import type { useJourney } from "@/lib/progress/hooks";
 import { pathProgress, type PathInfo } from "@/lib/progress/path";
 import { bookWon, deckWon, passportWon } from "@/components/progress/won";
+import { pathTestStanding } from "@/lib/progress/path-test";
 
 type Journey = NonNullable<ReturnType<typeof useJourney>>;
 
@@ -230,7 +231,7 @@ export function Collections({
         id={p.id}
         title={p.title}
         share={pr.total ? pr.completed / pr.total : 0}
-        won={passportWon(pr.finished)}
+        won={passportWon(pr.finished, pathTestStanding(state, p).tier)}
       />,
       p.id,
     ),

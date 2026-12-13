@@ -728,7 +728,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
         n: 1,
         of: 1,
         detail:
-          "Live on My Journey (2026-12-12): every path's passport on the hub, stamped for the steps done; finishing a path lifts it, presses the hand stamp and sets the Scholar seal. Still draft: the parts and places, and the topic paths borrow the Whole Story's stamp drawings until each has its own",
+          "Live on My Journey (2026-12-12): every path's passport on the hub, stamped for the steps done; finishing a path lifts it, presses the hand stamp and sets the Scholar seal. The path test is built (2026-12-13): a Scholar with a full passport takes it at /path/test or /paths/<id>/test, about two questions a step, and its tier turns the cover bronze, silver or gold with the bar's diamonds, the books' rule. Still draft: the parts and places, and the topic paths borrow the Whole Story's stamp drawings until each has its own",
       };
     })(),
     {
@@ -901,7 +901,7 @@ export const DESIGN_MOCKS: {
     title: "Passport and path awards",
     href: "/design/passport",
     status: "approved",
-    note: "Approved 2026-12-11; the path test that sets the Scholar seal is next",
+    note: "Approved 2026-12-11; the path test that sets the Scholar seal is built (2026-12-13)",
     made: "2026-12-11",
   },
   {

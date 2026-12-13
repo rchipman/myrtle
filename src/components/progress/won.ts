@@ -3,7 +3,7 @@
  * (Rob, 2026-12-12): the hub's row, the shelves and the celebrations.
  */
 import type { Award } from "@/lib/content/schema";
-import type { BookTestStanding } from "@/lib/progress/chapters";
+import type { BookmarkTier, BookTestStanding } from "@/lib/progress/chapters";
 import type { ProgressState } from "@/lib/progress/model";
 import { readerMode } from "@/lib/progress/rules";
 import type { BookWon } from "./journey-row";
@@ -37,6 +37,12 @@ export const deckWon = (
 ): BookWon | undefined =>
   all > 0 && has >= all ? (explorer > 0 ? "stamp" : "gold") : undefined;
 
-/** A passport: every step stamped. The seal's tiers wait on a path test. */
-export const passportWon = (finished: boolean): BookWon | undefined =>
-  finished ? "stamp" : undefined;
+/**
+ * A passport: the stamp once every step is stamped; a Scholar who has passed
+ * the path test wears the seal of that tier instead (pathTestStanding gives a
+ * tier to Scholars only).
+ */
+export const passportWon = (
+  finished: boolean,
+  tier?: BookmarkTier | null,
+): BookWon | undefined => (finished ? (tier ?? "stamp") : undefined);

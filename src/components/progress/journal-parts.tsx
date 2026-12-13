@@ -130,6 +130,7 @@ export function JournalQuestions({
     const steps = new Map(
       paths.flatMap((p) => p.sessions.map((s) => [s.id, s.title])),
     );
+    const pathTitles = new Map(paths.map((p) => [p.id, p.title]));
     const byKey = new Map<string, Sitting>();
     for (const a of progress.answers) {
       const key = `${a.session ?? ""}|${a.quiz}|${a.day}`;
@@ -160,7 +161,11 @@ export function JournalQuestions({
             ? `${book.name} review`
             : kind === "cards"
               ? "Cards review"
-              : "Review",
+              : kind === "test" && book
+                ? `${book.name} test`
+                : kind === "pathtest" && pathTitles.get(id)
+                  ? `${pathTitles.get(id)} test`
+                  : "Review",
         right: m.right,
         total: m.total,
         at: m.at,
