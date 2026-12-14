@@ -192,6 +192,23 @@ with feedback asked for, since Rob can't review everything.
   network: ads would break the reading, bring tracking and a cookie banner,
   and put ads Myrtle can't choose next to Scripture.
   The account is Rob's to set up.
+  Duet's brief (2026-12-14), merged here: route /support, titled "Keep Myrtle
+  free", canonical and in the sitemap. A short note in Rob's voice (free, no
+  ads, no paywall; tips pay for hosting and narration and buy time for new
+  paths), one filled button "Leave a tip on Ko-fi" to ko-fi.com/myrtlebible
+  in a new tab, a line that tips are optional and every feature stays free.
+  Say "tip" or "support", not "donation". A footer link; no popups, banners
+  or nags in the reader. Ko-fi clicks counted as one custom event, which the
+  privacy page names along with Ko-fi. Kept from before, against the brief:
+  the page still says plainly that tips go to a person, not a charity (so
+  nobody takes them as tax-deductible), and the note says Myrtle is made
+  with AI models, as How we built this does. Not taken: a branch and PR
+  (Myrtle works on dev) and a settings-menu link (there is no about menu;
+  the footer and How we built this carry it). Waiting on Rob: that the Ko-fi
+  page exists at that address, whether the note is signed with his name
+  (Myrtle's brand keeps it to a byline), and whether the one gentle mention
+  after finishing a book stays. The monthly cost beside what came in and the
+  sponsor section come later, once there is something to show.
 
 ## Needs Rob
 
