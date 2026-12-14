@@ -13,6 +13,8 @@ import type { EraId } from "@/lib/story";
 import { BookCover as LeatherBook } from "@/components/progress/journey-row";
 import { COVER_TONE, spineArt } from "@/lib/spine-sketch";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
+import { QuoteBlock } from "@/components/myrtle/quote-block";
+import { passageQuote } from "@/lib/content/quote-listen";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import {
   echoCounts,
@@ -69,8 +71,14 @@ export const instant = false;
 const REF =
   "font-sans text-xs font-semibold text-ink-muted underline decoration-rule underline-offset-4 hover:text-ink hover:decoration-ink";
 
-/** A passage's verses in full, numbered when it runs past one verse. */
-function Verses({ verses }: { verses: EchoVerse[] }) {
+/**
+ * A passage's verses in full, as every other quote shows them: speech, the
+ * BSB/KJV switch and the narrator (Rob, 2026-12-13); the plain numbered
+ * verses only when the BSB leaves the passage out.
+ */
+function Verses({ label, verses }: { label: string; verses: EchoVerse[] }) {
+  const quote = passageQuote(label);
+  if (quote) return <QuoteBlock quote={quote} bare className="mt-1" />;
   const many = verses.length > 1;
   return (
     <p className="mt-1 font-read text-read-0 leading-read text-pretty text-ink">
@@ -117,7 +125,7 @@ function Passage({ p, idea }: { p: EchoPassage; idea?: ChapterIdea }) {
         </Link>
         <StoryTag idea={idea} size={24} />
       </div>
-      <Verses verses={p.verses} />
+      <Verses label={p.label} verses={p.verses} />
     </div>
   );
 }
@@ -466,7 +474,7 @@ export default async function EchoesPage({
                     <Link href={r.from.href} className={REF}>
                       {r.from.label}
                     </Link>
-                    <Verses verses={[r.from]} />
+                    <Verses label={r.from.label} verses={[r.from]} />
                   </div>
                   <div
                     className={`${WASH} space-y-(--space-4) max-md:border-(--wash-b) max-md:bg-[color-mix(in_oklab,var(--wash-b)_10%,transparent)] md:relative md:before:absolute md:before:inset-y-0 md:before:left-[calc(var(--space-6)/-2)] md:before:w-px md:before:bg-rule`}

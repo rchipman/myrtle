@@ -60,14 +60,27 @@ const CREDIT: Record<Translation, string> = {
 export function QuoteBlock({
   quote,
   alternate,
+  bare = false,
   className,
 }: {
   quote: QuoteView;
   /** Older form of `quote.alt`. */
   alternate?: QuoteView;
+  /**
+   * No rule, book mark or reference: the words and their controls alone, for
+   * a page that frames and names each passage itself, like the echoes page
+   * (Rob, 2026-12-13: "a borderless version of the quote component").
+   */
+  bare?: boolean;
   className?: string;
 }) {
   const alt = quote.alt ?? alternate;
+  if (bare)
+    return (
+      <figure className={className}>
+        <Passage quote={alt ? { ...quote, alt } : quote} bare />
+      </figure>
+    );
   return (
     <figure
       className={cn("relative border-b border-rule pt-6 pb-4 pl-6", className)}
@@ -118,7 +131,13 @@ export function QuoteStack({
 }
 
 /** One passage: its words, in the chosen translation, and its caption. */
-function Passage({ quote }: { quote: QuoteView }) {
+function Passage({
+  quote,
+  bare = false,
+}: {
+  quote: QuoteView;
+  bare?: boolean;
+}) {
   const alt = quote.alt;
   const versions = alt ? [quote, alt] : [quote];
   const global = useTranslation();
@@ -146,9 +165,11 @@ function Passage({ quote }: { quote: QuoteView }) {
         </blockquote>
       ))}
       <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted">
-        <cite className="font-semibold tracking-wide text-ink not-italic">
-          {quote.ref}
-        </cite>
+        {!bare && (
+          <cite className="font-semibold tracking-wide text-ink not-italic">
+            {quote.ref}
+          </cite>
+        )}
         {/* With a switch, the switch names the translation. */}
         {!alt && (
           <span data-tip={CREDIT[quote.translation]}>{quote.translation}</span>
@@ -161,7 +182,7 @@ function Passage({ quote }: { quote: QuoteView }) {
             className="leading-none"
           />
         )}
-        <VerseLink reference={quote.ref} />
+        {!bare && <VerseLink reference={quote.ref} />}
         {listen && (
           <ListenButton key={shown} listen={listen} label={quote.ref} />
         )}

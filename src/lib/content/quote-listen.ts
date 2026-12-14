@@ -9,7 +9,11 @@
 import "server-only";
 import type { Bed } from "@/components/bible/sound-bed";
 import { parseRef } from "@/lib/bible/reference";
-import { quoteAlternate, quoteSegments } from "@/lib/bible/text-core";
+import {
+  passageText,
+  quoteAlternate,
+  quoteSegments,
+} from "@/lib/bible/text-core";
 import { textNoteFor } from "@/lib/bible/text-notes";
 import type { SpeechSpan } from "@/lib/speech";
 import type { Translation } from "@/lib/content/schema";
@@ -77,4 +81,17 @@ export function quoteExtras(q: {
       ...(altNote && { note: altNote }),
     },
   };
+}
+
+/**
+ * A whole passage as a quote view, read from the BSB with all its extras, or
+ * undefined when the reference doesn't parse or the BSB leaves it out (the
+ * echoes page, Rob, 2026-12-13).
+ */
+export function passageQuote(ref: string) {
+  const parsed = parseRef(ref);
+  const text = parsed ? passageText("BSB", parsed) : "";
+  if (!text) return undefined;
+  const q = { ref, translation: "BSB" as const, text };
+  return { ...q, ...quoteExtras(q) };
 }
