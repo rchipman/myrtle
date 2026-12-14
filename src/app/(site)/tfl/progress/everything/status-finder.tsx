@@ -10,7 +10,7 @@ const PAGE = 200;
 
 type Filters = { q: string; type: string; book: string; has: string };
 
-/** The filters live in the address, so /tfl/status can link straight to a view. */
+/** The filters live in the address, so /tfl/progress can link straight to a view. */
 function readUrl(): Filters {
   const p = new URLSearchParams(window.location.search);
   return {

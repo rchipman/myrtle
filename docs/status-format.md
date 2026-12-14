@@ -1,8 +1,12 @@
 # status.yaml
 
-Myrtle's one list of work, read by `/tfl` and `/tfl/status` (dev only) and
-checked on every commit by `npm run check:status`. Claude keeps it; Rob reads
-the dashboard. `build:main` refuses a release unless this file changed since main.
+Myrtle's one list of work, read by the studio hub
+(`~/Projects/tfl/studio/hub`, always up at http://studio.localhost:4400) and
+checked on every commit by `npm run check:status` (the TFL kit's rules in
+`scripts/tfl-kit/status-lib.mjs`, plus Myrtle's mocks-and-ideas rule). Claude
+keeps it; Rob reads the hub. Agents may log a note or an answer through the
+hub too: `POST http://studio.localhost:4400/action` with JSON
+`{"kind":"note","product":"myrtle","text":"…","page":"…"}`. `build:main` refuses a release unless this file changed since main.
 
 ## Shape
 
@@ -43,7 +47,7 @@ items:
 - **File order is priority.** Within a milestone, items higher in the file
   come first.
 - **"Continue toward <milestone>"** means: take the first open item in that
-  milestone's backlog (`backlog()` in `src/lib/tfl/status.ts`: work in
+  milestone's backlog (`backlog()` in the hub's `plan.mjs`: work in
   progress first, then todo items not waiting on Rob, in file order), do it,
   mark it done, take the next. When the backlog is thin, break the goal into
   more items first (see `mvp-breakdown`).

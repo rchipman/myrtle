@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 /**
  * Everything built, searchable by type, book and what it has, each with a
- * link (Rob, 2026-12-09). The /tfl/status matrix and goals link here with the
+ * link (Rob, 2026-12-09). The /tfl/progress counts link here with the
  * filters set (?type=chapter&book=Gen&has=narrated). Not linked from the site.
  */
 export default function Page() {
@@ -19,8 +19,8 @@ export default function Page() {
     <div className="space-y-(--space-5) py-10">
       <header className="max-w-3xl space-y-2">
         <p className="text-sm">
-          <Link href="/tfl/status" className="text-ink-muted hover:underline">
-            ← MVP status
+          <Link href="/tfl/progress" className="text-ink-muted hover:underline">
+            ← Progress
           </Link>
         </p>
         <h1 className="font-reading text-4xl font-medium">Everything built</h1>

@@ -1,6 +1,6 @@
 /**
  * Everything built so far, one row each with a link, for the hidden index
- * behind /tfl/status (Rob, 2026-12-09: "add links to everything in the status
+ * behind /tfl/progress (Rob, 2026-12-09: "add links to everything in the status
  * page so its easy to find examples of things that are ready ... searchable
  * by type of thing ... like a index"). Read from the content files when the
  * page renders, like the matrix.

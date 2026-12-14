@@ -1,0 +1,227 @@
+/**
+ * tfl-kit status-lib: the status.yaml format every TFL product keeps, and the
+ * request loop's writes to it (Rob, 2026-12-14). Read and written by the
+ * studio hub (studio/hub); the format comes from Myrtle (docs/status-format.md
+ * there).
+ *
+ *   loadStatus(file)                     the parsed file
+ *   validate(status, { requestsDir })    the rules every product keeps
+ *   logFeedback(file, text, page)        Rob's note, as an inbox item
+ *   decide(file, id, decision, reply)    Rob's answer to a proposal
+ *
+ * Writes touch one item's lines and the updated: line only, so the
+ * hand-kept file keeps its shape, and a write that breaks a rule is refused.
+ * Source of truth: ~/Projects/tfl/studio/kit. Vendored per repo; don't edit the copy. Needs yaml.
+ */
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import YAML from "yaml";
+
+export const STATES = ["todo", "doing", "review", "blocked", "done"];
+export const SIZES = { s: 1, m: 2, l: 3 };
+export const DECISIONS = ["approved", "changes", "declined"];
+/** The request loop's rules hold for asks logged from this day on. */
+export const LOOP_FROM = "2026-12-14";
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const ID = /^[a-z0-9][a-z0-9-]*$/;
+
+export const isOpen = (i) => i.state !== "done";
+export const isInbox = (i) => isOpen(i) && !i.milestone;
+export const points = (i) => SIZES[i.size] ?? 1;
+
+export function loadStatus(file) {
+  return YAML.parse(readFileSync(file, "utf8"));
+}
+
+export function today(d = new Date()) {
+  const p = (n) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+}
+
+/**
+ * Every rule the format holds; an empty list means the file is good.
+ * A product may add its own (Myrtle ties mocks to open items).
+ */
+export function validate(s, { requestsDir } = {}) {
+  const p = [];
+  if (!s || typeof s !== "object") return ["status.yaml is empty or not a map"];
+  if (!s.project) p.push("project: missing");
+  const ms = new Set();
+  for (const m of s.milestones ?? []) {
+    if (!m.id || ms.has(m.id))
+      p.push(`milestone ${m.id}: missing or repeated id`);
+    ms.add(m.id);
+    if (!m.name || !m.goal)
+      p.push(`milestone ${m.id}: needs a name and a goal`);
+    for (const k of ["start", "target", "planned", "done"])
+      if (m[k] !== undefined && !DATE.test(String(m[k])))
+        p.push(`milestone ${m.id}: ${k} must be YYYY-MM-DD`);
+  }
+  const ss = new Set((s.streams ?? []).map((x) => x.id));
+  if (!ss.size) p.push("streams: list at least one");
+  const ids = new Set();
+  for (const i of s.items ?? []) {
+    const at = `item ${i.id ?? "(no id)"}`;
+    if (!i.id || !ID.test(i.id))
+      p.push(`${at}: id must be lower-case-with-dashes`);
+    if (ids.has(i.id)) p.push(`${at}: id is used twice`);
+    ids.add(i.id);
+    if (!i.title) p.push(`${at}: needs a title`);
+    if (!STATES.includes(i.state))
+      p.push(`${at}: state must be one of ${STATES.join(", ")}`);
+    if (!ss.has(i.stream)) p.push(`${at}: unknown stream "${i.stream}"`);
+    if (i.milestone !== undefined && !ms.has(i.milestone))
+      p.push(`${at}: unknown milestone "${i.milestone}"`);
+    if (!(i.size in SIZES)) p.push(`${at}: size must be s, m or l`);
+    if (!i.owner) p.push(`${at}: needs an owner`);
+    if (i.state === "done" && !DATE.test(String(i.done ?? "")))
+      p.push(`${at}: done items need done: YYYY-MM-DD`);
+    if (i.state !== "done" && i.done !== undefined)
+      p.push(`${at}: has a done date but is ${i.state}`);
+    if (i.state === "blocked" && !i.why)
+      p.push(`${at}: blocked items need a why`);
+    if (i.waitingOn && !i.ask)
+      p.push(`${at}: waiting on ${i.waitingOn}, so it needs an ask`);
+    if (i.asked !== undefined && !DATE.test(String(i.asked)))
+      p.push(`${at}: asked must be YYYY-MM-DD`);
+    if (i.state === "review" && !i.waitingOn)
+      p.push(`${at}: in review, so say who it waits on (waitingOn)`);
+    // The request loop: every ask carries Rob's words, every answered ask
+    // says what was done, and a proposal shows itself.
+    if (i.decision !== undefined && !DECISIONS.includes(i.decision))
+      p.push(`${at}: decision must be one of ${DECISIONS.join(", ")}`);
+    if (!!i.decision !== (i.decided !== undefined))
+      p.push(`${at}: a decision and its decided date go together`);
+    if (i.decided !== undefined && !DATE.test(String(i.decided)))
+      p.push(`${at}: decided must be YYYY-MM-DD`);
+    if (i.decision === "changes" && !i.reply)
+      p.push(`${at}: asked for changes, so keep Rob's reply`);
+    if (i.proposal && i.state !== "done" && !i.waitingOn && !i.decision)
+      p.push(`${at}: a proposal waits on rob (state: review, waitingOn: rob)`);
+    if ((i.before || i.after) && !i.proposal && i.state !== "done")
+      p.push(`${at}: before and after go with a proposal, or a done item`);
+    for (const k of ["before", "after"]) {
+      const v = i[k];
+      if (v && !v.startsWith("/") && !v.startsWith("http"))
+        if (
+          !/^[\w.-]+$/.test(v) ||
+          (requestsDir && !existsSync(join(requestsDir, v)))
+        )
+          p.push(`${at}: ${k} ${v} is not a file in docs/requests`);
+    }
+    if (
+      String(i.asked ?? "") >= LOOP_FROM ||
+      String(i.done ?? "") >= LOOP_FROM
+    ) {
+      if (i.asked && !i.quote && !i.ref)
+        p.push(`${at}: an ask keeps Rob's words (quote) or its source (ref)`);
+      if (i.quote && !i.asked)
+        p.push(`${at}: a quote needs the day it was asked`);
+      if (i.state === "done" && i.asked && !i.detail && !i.decision)
+        p.push(`${at}: done, so say what was done (detail) to close the loop`);
+    }
+  }
+  return p;
+}
+
+/** One item as a block of the file's lines (its "  - id:" line to the next). */
+export function findBlock(text, id) {
+  const lines = text.split("\n");
+  const start = lines.findIndex((l) => l === `  - id: ${id}`);
+  if (start < 0) return null;
+  let end = start + 1;
+  while (end < lines.length && !/^ {2}- |^\S/.test(lines[end])) end++;
+  return { lines, start, end };
+}
+
+/** An item as status.yaml writes it: a list entry indented under items. */
+export function toBlock(item) {
+  const out = YAML.stringify([item], { lineWidth: 0 }).trimEnd();
+  return out.split("\n").map((l) => `  ${l}`);
+}
+
+function save(file, text, opts) {
+  const next = text.replace(/^updated: .*$/m, `updated: ${today()}`);
+  const problems = validate(YAML.parse(next), opts);
+  if (problems.length) throw new Error(problems.join("; "));
+  writeFileSync(file, next);
+}
+
+const slug = (s) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "")
+    .split("-")
+    .slice(0, 6)
+    .join("-") || "note";
+
+/**
+ * Rob's note, logged as an inbox item (no milestone) for Claude: his words
+ * as the quote, the page as its ref. Returns the new id.
+ */
+export function logFeedback(file, text, page, opts = {}) {
+  const words = String(text ?? "")
+    .trim()
+    .replace(/\s+/g, " ");
+  if (!words) throw new Error("empty note");
+  if (words.length > 4000) throw new Error("a note is at most 4000 characters");
+  const s = loadStatus(file);
+  const taken = new Set(s.items.map((i) => i.id));
+  const base = `note-${slug(words)}`;
+  let id = base;
+  for (let n = 2; taken.has(id); n++) id = `${base}-${n}`;
+  const first = words.split(/(?<=[.!?])\s/)[0];
+  const item = {
+    id,
+    title: first.length > 90 ? `${first.slice(0, 87)}…` : first,
+    state: "todo",
+    stream: s.streams.some((x) => x.id === "tooling")
+      ? "tooling"
+      : s.streams[0].id,
+    size: "s",
+    owner: "claude",
+    asked: today(),
+    quote: words,
+    ...(page ? { ref: page } : {}),
+  };
+  const text0 = readFileSync(file, "utf8");
+  save(file, `${text0.trimEnd()}\n${toBlock(item).join("\n")}\n`, opts);
+  return id;
+}
+
+/**
+ * Rob's answer to a proposal. Approved or changes: back to Claude as to do,
+ * the reply kept. Declined: done, nothing built. Either way it stops waiting.
+ */
+export function decide(file, id, decision, reply = "", opts = {}) {
+  if (!DECISIONS.includes(decision)) throw new Error("unknown decision");
+  const words = String(reply ?? "")
+    .trim()
+    .replace(/\s+/g, " ");
+  if (decision === "changes" && !words) throw new Error("say what to change");
+  const text = readFileSync(file, "utf8");
+  const b = findBlock(text, id);
+  if (!b) throw new Error(`no item ${id}`);
+  const item = YAML.parse(
+    b.lines
+      .slice(b.start, b.end)
+      .map((l) => l.slice(2))
+      .join("\n"),
+  )[0];
+  if (!item || item.state !== "review" || item.waitingOn !== "rob")
+    throw new Error(`${id} is not waiting on Rob`);
+  delete item.waitingOn;
+  item.decision = decision;
+  item.decided = today();
+  if (words) item.reply = words;
+  if (decision === "declined") {
+    item.state = "done";
+    item.done = today();
+  } else {
+    item.state = "todo";
+    item.owner = "claude";
+  }
+  b.lines.splice(b.start, b.end - b.start, ...toBlock(item));
+  save(file, b.lines.join("\n"), opts);
+}

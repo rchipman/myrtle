@@ -1,5 +1,5 @@
 {
-  "$comment": "The TFL kit's checks (scripts/tfl-kit, from ~/Projects/tfl/studio/kit) as Myrtle runs them, read by /tfl and /tfl/kit. item = the status.yaml item; log = one JSON line a run.",
+  "$comment": "The TFL kit's checks (scripts/tfl-kit, from ~/Projects/tfl/studio/kit) as Myrtle runs them, read by the studio hub (~/Projects/tfl/studio/hub, products.json kit). item = the status.yaml item; log = one JSON line a run.",
   "checks": [
     {
       "id": "speed",

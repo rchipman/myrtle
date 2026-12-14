@@ -1,6 +1,6 @@
 /**
  * Where the MVP stands, counted from the content itself, for the hidden
- * /tfl/status page (Rob, 2026-12-09: "a matrix of each book with its
+ * /tfl/progress page (Rob, 2026-12-09: "a matrix of each book with its
  * completeness for each category of thing we are doing" and "include the
  * other pieces from the MVP list ... it will be our visual representation of
  * the MVP status"). The goals are docs/plans/mvp.md's table; the book
@@ -976,7 +976,7 @@ export const AUDIT: readonly {
 ];
 
 /**
- * The Atlas on /tfl/status (Rob, 2026-12-09: "the atlas is not represented in the
+ * The Atlas on /tfl/progress (Rob, 2026-12-09: "the atlas is not represented in the
  * status page ... places, powers, journeys, eras... whatever else we add"):
  * each layer the map draws, counted from the content, and every journey on
  * its own row for review.

@@ -1,5 +1,5 @@
 /**
- * The counted views behind the Roadmap tab of /tfl/status: the MVP goals in
+ * The counted views on /tfl/progress: the MVP goals in
  * docs/plans/mvp.md and every book against each kind of work, counted from
  * the content as it is now. They take a while, so each loads only when asked.
  */
@@ -59,7 +59,7 @@ const GOAL_LINK: Record<string, string> = {
   "deep-dives": "type=dive",
 };
 
-const find = (q: string) => `/tfl/status/everything?${q}`;
+const find = (q: string) => `/tfl/progress/everything?${q}`;
 
 function cellHref(id: ColumnId, r: { osis: string; slug: string }) {
   const to = CELL_LINK[id];

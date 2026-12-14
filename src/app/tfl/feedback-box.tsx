@@ -2,16 +2,17 @@
 
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import Link from "@/components/myrtle/link";
 import { Button } from "@/components/myrtle/button";
 import { PANEL_FLOATING } from "@/lib/ui";
 
 /**
- * A note for Claude from any /tfl page (Rob, 2026-12-14). It is written to
- * status.yaml as an inbox item, in his words, with the page as its ref, and
- * Claude picks it up the next time it works. Dev only: the route it posts to
- * exists only under next dev.
+ * A note for Claude from any /tfl page (Rob, 2026-12-14). It posts to the
+ * studio hub, always up on this machine, which writes it to status.yaml as
+ * an inbox item, in his words, with the page as its ref; Claude picks it up
+ * the next time it works. Dev only.
  */
+const HUB = "http://studio.localhost:4400";
+
 export function FeedbackBox() {
   const page = usePathname();
   const [open, setOpen] = useState(false);
@@ -24,17 +25,18 @@ export function FeedbackBox() {
     setBusy(true);
     setError(null);
     try {
-      const r = await fetch("/tfl/requests/action", {
+      const r = await fetch(`${HUB}/action`, {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ kind: "note", text, page }),
+        body: JSON.stringify({ kind: "note", product: "myrtle", text, page }),
       });
       const j = await r.json();
       if (!r.ok) throw new Error(j.error ?? r.statusText);
       setSent(j.id);
       setText("");
     } catch (e) {
-      setError((e as Error).message);
+      const m = (e as Error).message;
+      setError(m === "Failed to fetch" ? "the studio hub is not running" : m);
     } finally {
       setBusy(false);
     }
@@ -72,9 +74,9 @@ export function FeedbackBox() {
       {sent && (
         <p className="text-sm text-ink-muted" role="status">
           Logged as <code>{sent}</code>.{" "}
-          <Link href="/tfl/requests" prefetch={false} className="underline">
-            Requests
-          </Link>
+          <a href={`${HUB}/p/myrtle/status`} className="underline">
+            Studio
+          </a>
         </p>
       )}
       {error && (

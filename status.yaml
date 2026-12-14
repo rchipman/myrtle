@@ -1810,3 +1810,35 @@ items:
       (localStorage records, latest-wins and gone rules, export and import),
       the content files and their zod schemas, settings, the Atlas data. Then
       the five other repos in the kit's worktrees. Not yet in a milestone.
+  - id: studio-move
+    title: "Move Myrtle's generic /tfl pages (requests, kit checks, status board, overview) into the studio hub, and give the hub a proper design"
+    state: done
+    done: 2026-12-14
+    stream: tooling
+    size: m
+    owner: claude
+    asked: 2026-12-14
+    quote: "adn youll have to improve hte design of the studio app a bit, you can just grab a ui kit if its easier i dont care - agree withy our choices, lets make the move"
+    ref: ~/Projects/tfl/studio/hub
+    detail: "The hub now holds Myrtle's overview (/p/myrtle, with every working page under /tfl and the item that decides it), status (Now, Done, Roadmap with the plan-against-reality chart, Needs you) and checks (every run), on Pico CSS (jade theme, light and dark). /tfl redirects there. Deleted from Myrtle: /tfl/requests, /tfl/kit, /tfl/status, the /tfl, mocks and ideas indexes, src/lib/tfl. The counted goals, books and audit read Myrtle's content, so they stay at /tfl/progress. check:status runs on the kit's status-lib (vendored in scripts/tfl-kit) plus Myrtle's mocks-and-ideas rule. The note box posts to the hub. shot.mjs moved to the studio kit."
+  - id: studio-always-on
+    title: Keep the studio hub always up at studio.localhost, so agent sessions can always write to it
+    state: done
+    done: 2026-12-14
+    stream: tooling
+    size: s
+    owner: claude
+    asked: 2026-12-14
+    quote: "can it run permanently at studio.localhost.com so its always up and can always be pushed to by agent sessions?"
+    ref: ~/Projects/tfl/studio/hub/service.sh
+    detail: "A LaunchAgent (com.tinyforestlabs.studio-hub) starts the hub at login and restarts it if it stops: http://studio.localhost:4400. studio.localhost, not studio.localhost.com, which is a public domain someone else owns. The hub answers only to localhost names and refuses other Host headers and origins. sh hub/service.sh restart|uninstall|status."
+  - id: studio-own-data
+    title: Move status.yaml, the request pictures and the check logs out of Myrtle into the studio
+    state: todo
+    stream: tooling
+    size: m
+    owner: claude
+    waitingOn: rob
+    asked: 2026-12-14
+    quote: "i like this becuase it keeps work artifacts out of the project repos - for myrtle, being open source, that means our entire work pipline doesnt get exposed... not that i care about that in particular but its messy"
+    ask: "The pages moved, but the work data still sits in Myrtle's repo: status.yaml, docs/requests pictures, docs/plans check logs. Move them to ~/Projects/tfl/studio/products/myrtle (the hub would be their only writer, which also fixes two agents editing at once)?"

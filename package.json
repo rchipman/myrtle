@@ -26,7 +26,7 @@
     "quiz:decide": "tsx scripts/validate/quiz-decide.ts",
     "check:licenses": "tsx scripts/check/licenses.ts",
     "check:design": "tsx scripts/check/design-inventory.ts",
-    "check:status": "tsx scripts/check/status.ts",
+    "check:status": "node scripts/check/status.mjs",
     "hooks": "git config core.hooksPath .githooks",
     "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run validate && npm run check:licenses && npm run check:design && npm run check:status",
     "format:check": "prettier --check .",
