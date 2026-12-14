@@ -13,7 +13,7 @@
  *
  * Writes touch one item's lines and the updated: line only, so the
  * hand-kept file keeps its shape, and a write that breaks a rule is refused.
- * Source of truth: ~/Projects/tfl/studio/kit. Needs the yaml package.
+ * Source of truth: ~/Dev/studio/kit. Needs the yaml package.
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

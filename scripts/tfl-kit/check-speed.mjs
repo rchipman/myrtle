@@ -19,7 +19,7 @@
  *   - no page kind, opened cold, takes over 1800 ms to answer (speed.json
  *     limitMs may be stricter, never looser).
  * The baseline then guards against drift well inside the line.
- * Source of truth: ~/Projects/tfl/studio/kit. Vendored per repo by
+ * Source of truth: ~/Dev/studio/kit. Vendored per repo by
  * install.mjs; don't edit the copy.
  */
 import { spawn, execSync } from "node:child_process";

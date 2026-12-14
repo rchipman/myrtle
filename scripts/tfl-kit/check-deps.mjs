@@ -21,7 +21,7 @@
  *     no-derivatives): the "restricted" and "forbidden" bands most licence
  *     policies use. Weak copyleft (LGPL, MPL) or an unknown licence can be
  *     accepted with a reason.
- * Source of truth: ~/Projects/tfl/studio/kit. Vendored per repo by
+ * Source of truth: ~/Dev/studio/kit. Vendored per repo by
  * install.mjs; don't edit the copy.
  */
 import { execSync } from "node:child_process";

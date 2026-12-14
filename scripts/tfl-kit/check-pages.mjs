@@ -43,7 +43,7 @@
  *     and every page has a lang and a title (also WCAG 3.1.1 and 2.4.2).
  *   House rules below that (description length, one h1, a canonical, a
  *   share card) can be baselined with a reason, and only shrink from there.
- * Source of truth: ~/Projects/tfl/studio/kit. Vendored per repo by
+ * Source of truth: ~/Dev/studio/kit. Vendored per repo by
  * install.mjs; don't edit the copy.
  */
 import { spawn } from "node:child_process";

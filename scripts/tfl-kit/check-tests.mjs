@@ -23,7 +23,7 @@
  *   - every test passes (and every end-to-end test, with --e2e);
  *   - line coverage never falls below the last recorded release (more than
  *     0.1 point, for rounding). --update only ever raises the mark.
- * Source of truth: ~/Projects/tfl/studio/kit. Vendored per repo by
+ * Source of truth: ~/Dev/studio/kit. Vendored per repo by
  * install.mjs; don't edit the copy.
  */
 import { execSync, spawnSync } from "node:child_process";

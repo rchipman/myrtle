@@ -7,7 +7,7 @@ sha=$(git rev-parse HEAD)
 # (Rob, 2026-12-13). It lives in the studio repo now (Rob, 2026-12-14), so the
 # release stops unless status.yaml there was committed after main's last commit.
 git fetch --quiet origin main || true
-STATUS_DIR="$HOME/Projects/tfl/studio/products/myrtle"
+STATUS_DIR="$HOME/Dev/studio/products/myrtle"
 main_at=$(git log -1 --format=%ct origin/main 2>/dev/null || echo 0)
 status_at=$(git -C "$STATUS_DIR" log -1 --format=%ct -- status.yaml 2>/dev/null || echo 0)
 if [ "${status_at:-0}" -le "$main_at" ]; then
