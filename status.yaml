@@ -513,14 +513,15 @@ items:
     done: 2026-12-13
     quote: "there should be a per stamp celebration as well, it just stamps and closes"
   - id: home-card-for-latest-read
-    title: "The home continue card is for the path; a reader's latest thing may instead be a key idea or a book they were reading, which may want a card of its own"
+    title: "Home continue card for a book being read or a key idea, beside the path card"
     state: todo
     stream: design
     milestone: release-2
     size: m
-    owner: rob
-    asked: 2026-12-13
-    quote: "we might need a different card for a key idea or a read continue though since all three are possible most recent things for a reader"
+    owner: claude
+    asked: 2026-12-14
+    quote: "we still need a homepage card for continuing a book reading or a key idea (we have the path card as an example, it should look basically the same but use the deck or the book instead)"
+    detail: "Same build as the home path card, with the book (its cover) or the key idea's deck in place of the passport; shows whichever the reader touched last. Earlier ask 2026-12-13 said all three are possible latest things"
   - id: step-stamp-shows
     title: The home path card and each stop on the Path map show the step's stamp, grey with "finish this step to stamp it", pressed once earned, in place of the step's cards; the home card carries the path's passport (mock C)
     state: done
@@ -1222,16 +1223,16 @@ items:
     done: 2026-12-13
     detail: Deck back from the book's scene and cast medallions
   - id: mock-path-card
-    title: Card backs by era, and the path card
-    state: review
+    title: "Card backs by era, and the path card: superseded by the passport; mock retired"
+    state: done
     stream: design
     milestone: release-2
     size: s
-    owner: rob
-    waitingOn: rob
-    ask: Superseded by the passport (2026-12-12). OK to retire it?
-    ref: /tfl/mocks/path-card
-    detail: "Superseded: the home path card moves to the passport instead (Rob, 2026-12-12)"
+    owner: claude
+    done: 2026-12-14
+    asked: 2026-12-14
+    quote: this is fine to supersede, but we still need a homepage card for continuing a book reading or a key idea
+    detail: The continue card for a book or key idea goes on as home-card-for-latest-read
   - id: guided-reflections-for-all-66-books
     title: Guided reflections for all 66 books
     state: done

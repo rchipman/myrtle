@@ -9,8 +9,10 @@ import { MAIN_PATH } from "@/lib/path-href";
 import { isVisible } from "./load";
 import type { AnyQuote, KeyIdea, Path, Session, SideStop } from "./schema";
 import {
-  cardFaces,
+  cardQuizzes,
+  frozen,
   getContent,
+  once,
   visibleBeyondIdeas,
   visibleIdeasByBook,
 } from "./site-content";
@@ -38,7 +40,11 @@ export type SessionWithIdeas = Session & { ideaViews: PathIdea[] };
 export type SideStopWithIdeas = SideStop & { ideaViews: PathIdea[] };
 
 /** Visible key ideas by id, from the books and from Beyond. */
-function ideasById() {
+function ideasById(): ReadonlyMap<string, PathIdea> {
+  return once("pathIdeasById", buildIdeasById);
+}
+
+function buildIdeasById() {
   const out = new Map<string, PathIdea>();
   for (const { book, ideas } of visibleIdeasByBook())
     for (const k of ideas)
@@ -68,6 +74,11 @@ export type VisiblePath = Omit<Path, "sessions" | "sideStops"> & {
 
 /** A path with its visible sessions (each with its visible ideas), or null. */
 export function visiblePath(id: string = PATH_ID): VisiblePath | null {
+  // Pages ask for every path many times over (fast pages, 2026-12-14).
+  return once(`visiblePath:${id}`, () => buildVisiblePath(id));
+}
+
+function buildVisiblePath(id: string): VisiblePath | null {
   const path = getContent().paths.find((p) => p.id === id);
   if (!path || !isVisible(path)) return null;
   const ideas = ideasById();
@@ -99,10 +110,14 @@ export function visiblePath(id: string = PATH_ID): VisiblePath | null {
 
 /** Every path that can be shown, The Whole Story first. */
 export function visiblePaths(): VisiblePath[] {
-  const ids = getContent().paths.map((p) => p.id);
-  return [PATH_ID, ...ids.filter((id) => id !== PATH_ID)].flatMap(
-    (id) => visiblePath(id) ?? [],
-  );
+  return once("visiblePaths", () => {
+    const ids = getContent().paths.map((p) => p.id);
+    return frozen(
+      [PATH_ID, ...ids.filter((id) => id !== PATH_ID)].flatMap(
+        (id) => visiblePath(id) ?? [],
+      ),
+    );
+  });
 }
 
 export type FoundSession =
@@ -159,9 +174,14 @@ export function sessionIds(): string[] {
 
 /** What the client needs to work out path progress (no prose beyond titles). */
 export function pathIndex(id: string = PATH_ID): PathInfo | null {
+  // Every page's layout asks for this, so build it once per content load.
+  return once(`pathIndex:${id}`, () => buildPathIndex(id));
+}
+
+function buildPathIndex(id: string): PathInfo | null {
   const path = visiblePath(id);
   if (!path) return null;
-  const faces = new Map(cardFaces().map((f) => [f.idea, f]));
+  const cards = cardQuizzes();
   const info = (s: SessionWithIdeas): PathSessionInfo => ({
     id: s.id,
     title: s.title,
@@ -169,16 +189,8 @@ export function pathIndex(id: string = PATH_ID): PathInfo | null {
     minutes: s.minutes,
     ideas: s.ideas,
     cards: s.ideas.flatMap((id) => {
-      const f = faces.get(id);
-      return f
-        ? [
-            {
-              idea: id,
-              quiz: f.questions[0].quiz,
-              questions: f.questions.map((q) => q.id),
-            },
-          ]
-        : [];
+      const c = cards.get(id);
+      return c ? [{ idea: id, ...c }] : [];
     }),
   });
   return {

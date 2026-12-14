@@ -757,69 +757,122 @@ export function quizView(quiz: IdeaQuiz): QuizView {
 /**
  * Collectible card faces for every visible idea that has a `card` and an idea
  * quiz, in canonical book and reading order (the same cards journeyCatalog
- * counts). Art: tile 1 of the idea's sheet, else the medallion of the first
- * tagged person or place with an approved portrait.
+ * counts).
  */
 export function cardFaces(): CardFaceView[] {
-  return visibleBooks()
-    .flatMap((book) =>
-      visibleIdeas(book.id).flatMap((idea) => {
-        const quiz = ideaQuiz(book.id, idea.id);
-        const face = buildCardFace({
-          book,
-          idea,
-          quiz: quiz && quizView(quiz),
-          speech: quoteSegments,
-          art: idea.card
-            ? ideaCardArt(
-                book.id,
-                idea.id,
-                taggedEntities(idea.tags),
-                idea.card.portrait,
-                idea.verses?.[0],
-              )
-            : undefined,
-        });
-        return face ? [face] : [];
-      }),
-    )
-    .concat(beyondCardFaces());
+  return once("cardFaces", () => frozen(cardEntries().map(entryFace)));
 }
 
 /**
- * Beyond's card faces. Beyond ideas have no page of their own yet, so a card
- * links to the first visible Path step that teaches it.
+ * Each card's quiz and question ids by idea, without building the faces: the
+ * Path's progress needs only these, on every page (fast pages, 2026-12-14).
  */
-function beyondCardFaces(): CardFaceView[] {
-  const steps = new Map<string, string>();
-  for (const p of getContent().paths.filter(isVisible))
-    for (const s of visibleSessions(p, isVisible))
-      for (const id of s.ideas) if (!steps.has(id)) steps.set(id, s.id);
-  return visibleBeyondIdeas().flatMap(({ era, idea }) => {
-    const quiz = beyondQuiz(idea.id);
-    const quote = idea.card && idea.quotes[idea.card.quote];
-    const step = steps.get(idea.id);
-    // A card's verse must be a Bible verse; and with no step, nowhere to go.
-    if (!quote || isWorkQuote(quote) || !step) return [];
-    const face = buildCardFace({
-      book: { id: era.id, title: era.title, arcs: [] },
-      idea: {
-        ...idea,
-        arc: "",
-        quotes: [quote],
-        card: { ...idea.card!, quote: 0 },
+export function cardQuizzes(): ReadonlyMap<
+  string,
+  { quiz: string; questions: string[] }
+> {
+  return once(
+    "cardQuizzes",
+    () =>
+      new Map(
+        cardEntries().map((e) => [
+          e.idea.id,
+          { quiz: e.quiz.id, questions: e.quiz.questions.map((q) => q.id) },
+        ]),
+      ),
+  );
+}
+
+/**
+ * The ideas that make a card, in card order, with what a face is built from.
+ * A card needs a `card`, a quiz with questions and, in Beyond, a Bible verse
+ * and a Path step to link to (Beyond ideas have no page of their own yet).
+ */
+type CardEntry =
+  | {
+      kind: "book";
+      book: ReturnType<typeof visibleBooks>[number];
+      idea: ReturnType<typeof visibleIdeas>[number];
+      quiz: IdeaQuiz;
+    }
+  | {
+      kind: "beyond";
+      era: { id: string; title: string };
+      idea: BeyondIdea;
+      quiz: IdeaQuiz;
+      quote: Quote;
+      step: string;
+    };
+
+function cardEntries(): CardEntry[] {
+  return once("cardEntries", () => {
+    const books = visibleBooks().flatMap((book) =>
+      visibleIdeas(book.id).flatMap((idea): CardEntry[] => {
+        const quiz = ideaQuiz(book.id, idea.id);
+        return idea.card && quiz && quiz.questions.length > 0
+          ? [{ kind: "book", book, idea, quiz }]
+          : [];
+      }),
+    );
+    const steps = new Map<string, string>();
+    for (const p of getContent().paths.filter(isVisible))
+      for (const s of visibleSessions(p, isVisible))
+        for (const id of s.ideas) if (!steps.has(id)) steps.set(id, s.id);
+    const beyond = visibleBeyondIdeas().flatMap(
+      ({ era, idea }): CardEntry[] => {
+        const quiz = beyondQuiz(idea.id);
+        const quote = idea.card && idea.quotes[idea.card.quote];
+        const step = steps.get(idea.id);
+        // A card's verse must be a Bible verse; and with no step, nowhere to go.
+        if (!quote || isWorkQuote(quote) || !step) return [];
+        if (!quiz || quiz.questions.length === 0) return [];
+        return [{ kind: "beyond", era, idea, quiz, quote, step }];
       },
-      quiz: quiz && quizView(quiz),
+    );
+    return frozen([...books, ...beyond]);
+  });
+}
+
+/**
+ * A card's face. Art: tile 1 of the idea's sheet, else the medallion of the
+ * first tagged person or place with an approved portrait.
+ */
+function entryFace(e: CardEntry): CardFaceView {
+  if (e.kind === "book") {
+    const { book, idea, quiz } = e;
+    return buildCardFace({
+      book,
+      idea,
+      quiz: quizView(quiz),
       speech: quoteSegments,
       art: ideaCardArt(
-        era.id,
+        book.id,
         idea.id,
         taggedEntities(idea.tags),
-        idea.card?.portrait,
+        idea.card!.portrait,
+        idea.verses?.[0],
       ),
-    });
-    return face ? [{ ...face, href: `/path/${step}` }] : [];
-  });
+    })!;
+  }
+  const { era, idea, quiz, quote, step } = e;
+  const face = buildCardFace({
+    book: { id: era.id, title: era.title, arcs: [] },
+    idea: {
+      ...idea,
+      arc: "",
+      quotes: [quote],
+      card: { ...idea.card!, quote: 0 },
+    },
+    quiz: quizView(quiz),
+    speech: quoteSegments,
+    art: ideaCardArt(
+      era.id,
+      idea.id,
+      taggedEntities(idea.tags),
+      idea.card?.portrait,
+    ),
+  })!;
+  return { ...face, href: `/path/${step}` };
 }
 
 /** Card titles by idea id, for the celebrations. */

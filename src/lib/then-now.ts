@@ -235,12 +235,26 @@ function firstWords(entries: ChipEntry[]): Set<string> {
   return known;
 }
 
+/**
+ * Text every match of a form contains: the form up to its first apostrophe
+ * (the pattern lets ' and ’ stand for each other). A plain `includes` on it
+ * skips the regex for the many forms a text doesn't use (fast pages,
+ * 2026-12-14: 580 forms against every verse of a chapter).
+ */
+const needles = new Map<string, string>();
+function needleOf(form: string) {
+  let n = needles.get(form);
+  if (n === undefined) needles.set(form, (n = form.split(/['’]/)[0]));
+  return n;
+}
+
 export function findTerms(text: string, entries: ChipEntry[]): TermMatch[] {
   const candidates: TermMatch[] = [];
   // the first word of every name, so "Jesus Christ" and "Egypt Joseph" read as two names
   const known = firstWords(entries);
   for (const entry of entries) {
     for (const form of new Set([entry.term, ...entry.forms])) {
+      if (!text.includes(needleOf(form))) continue;
       for (const m of text.matchAll(formPattern(form))) {
         const start = m.index;
         const end = start + m[0].length;

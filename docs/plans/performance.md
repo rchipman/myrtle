@@ -101,6 +101,35 @@ off here as they ship.
       everything, have a script write a small index file instead (for example
       era to people, person to verses), checked by `npm run validate`, so a
       page reads only what it shows.
+      - 2026-12-14, first half (local production build, Node's CPU
+        profiler on a fresh server): before, the first chapter page after
+        a server start took 2.6 s. Loading the content was only about
+        0.6 s of it. The rest:
+        - The site layout built every collectible card face (art, verse
+          text, speech colours) on every request, only to read the quiz
+          ids for the Path's progress, about 1 s. `pathIndex` now reads a
+          light `cardQuizzes()` map, and the card faces, the path index
+          and each visible path are built once per content load.
+          Checked: the output of every path index and all card faces is
+          byte-identical to before.
+        - Each visible path rebuilt the map of every idea, and pages ask
+          for all of them; now built once.
+        - The chapter's Then & Now words ran 580 search patterns against
+          every verse, and `chapterLinks` ran three times per chapter page.
+          A plain text check now skips the patterns a verse can't match,
+          and `chapterLinks` is built once per request. Checked: the same
+          7,451 matches over all 31,086 BSB verses.
+        - Result, local, one request at a time: the first chapter after a
+          start went from 2.6 to 0.9 s, the next ones from 1.0 to 0.3 s.
+          The first glossary page went from 1.0 to 0.46 s, the next from
+          0.30 to 0.05 s. A path step or My Journey right after a start
+          takes 0.46 s. Making the static pages at build went from 62 to
+          28 s.
+        - Left for the second half: most of the 0.9 s is now reading and
+          checking all the content (about 0.25 to 0.6 s) and loading the
+          server code. A combined, already-checked content file written
+          at build would cut the first part. `npm run validate` already
+          checks every file before a commit.
 - [ ] **4. Cache what doesn't change.** Content changes only when we deploy,
       so mark the content loaders with `"use cache"` and a long cache life
       (Next's Cache Components), and keep each page's static shell as large

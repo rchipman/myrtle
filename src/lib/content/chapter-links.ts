@@ -6,6 +6,7 @@
  * exploring Myrtle are one place, not two.
  */
 import "server-only";
+import { cache } from "react";
 import { BOOK_BY_OSIS, bookIndex, bookSlug } from "@/lib/bible/books";
 import { parseRef } from "@/lib/bible/reference";
 import { chapterXrefs, type CrossRef } from "@/lib/bible/xrefs";
@@ -206,7 +207,13 @@ function oursByIndexId(): Map<string, Entity> {
   return out;
 }
 
-export function chapterLinks(osis: string, chapter: number): ChapterLinks {
+/**
+ * A chapter's links, built once per request: the page and its scenes each ask
+ * for them (fast pages, 2026-12-14).
+ */
+export const chapterLinks = cache(buildChapterLinks);
+
+function buildChapterLinks(osis: string, chapter: number): ChapterLinks {
   const touches = (ref: string) => touchesChapter(ref, osis, chapter);
   const bsb = getChapter("BSB", osis, chapter);
   const text = bsb.verses;

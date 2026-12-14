@@ -271,6 +271,10 @@ export function ItemRow({
           <span className="w-4 text-right uppercase">{i.size}</span>
         </span>
       </div>
+      {/* The id, so Rob can name an item in chat without a screenshot. */}
+      <div>
+        <code className="text-xs text-ink-muted select-all">{i.id}</code>
+      </div>
       {note && <p className="text-sm text-ink-muted">{note}</p>}
       {i.quote && show !== "none" && (
         <p className="text-sm text-ink-muted italic">
