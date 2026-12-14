@@ -230,7 +230,10 @@ export default async function EraDoorPage({
         {door.stats.length > 0 && (
           <dl className="mt-(--space-5) grid grid-cols-1 gap-(--space-4) sm:grid-cols-2 lg:grid-cols-4">
             {door.stats.map((s) => (
-              <div key={`${s.value} ${s.label}`} className={`${CARD} p-(--space-4)`}>
+              <div
+                key={`${s.value} ${s.label}`}
+                className={`${CARD} p-(--space-4)`}
+              >
                 <dt className="font-read text-read-2 leading-read-tight font-medium text-ink">
                   {s.value}
                 </dt>
