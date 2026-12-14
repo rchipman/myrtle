@@ -234,9 +234,14 @@ export function PathJourney({
   const H = Math.max(400, height);
   const M = narrow ? 132 : Math.round(Math.min(220, Math.max(160, H * 0.32)));
   // The medallion a little above the middle, leaving room for the caption
-  // (and its side stop row, on a path that has any).
+  // and below the side stop strip at the top, on a path that has any.
   const hasSide = stops.some((s) => s.side?.length);
-  const cy = Math.round(Math.min(H * 0.44, H - M / 2 - (hasSide ? 168 : 128)));
+  const cy = Math.round(
+    Math.max(
+      Math.min(H * 0.44, H - M / 2 - 128),
+      hasSide ? SIDE_STRIP + M / 2 + 12 : 0,
+    ),
+  );
   const capTop = cy + M / 2 + 18;
   const S = Math.max(260, Math.min(620, width * 0.6));
   const A = Math.round(Math.min(narrow ? 70 : 110, H * 0.17));
@@ -410,6 +415,7 @@ export function PathJourney({
               center={[width / 2, cy]}
               medallion={M}
               bounds={[width, H]}
+              top={stop.side?.length ? SIDE_STRIP : 0}
               narrow={narrow}
               reduced={reduced}
             />
@@ -452,8 +458,26 @@ export function PathJourney({
               className="mx-auto mt-2 w-fit border-t border-rule pt-2 text-left"
             />
           </div>
-          {shown.side && <SideLinks side={shown.side} done={sideDone} />}
         </div>
+
+        {/* Side stops: a strip that slides down from the top of the map once
+            the road settles, above the stop (Rob, 2026-12-13: "slide down
+            from the top above the step"); the cloud keeps clear of it. */}
+        {shown.side && (
+          <div
+            className="absolute inset-x-0 top-0 px-4 pt-3"
+            style={{
+              translate: isFanned ? "0 0" : "0 -110%",
+              transition: reduced
+                ? "none"
+                : isFanned
+                  ? "translate 380ms cubic-bezier(.2,.8,.3,1)"
+                  : "translate 220ms cubic-bezier(.55,0,.85,.35)",
+            }}
+          >
+            <SideLinks side={shown.side} done={sideDone} />
+          </div>
+        )}
       </div>
 
       <Controls
@@ -590,6 +614,9 @@ function StopToken({
   );
 }
 
+/** The side stop strip's height at the top of the map, kept clear. */
+const SIDE_STRIP = 60;
+
 /** Where cloud item k of n sits: around the medallion, clear of the caption below. */
 function placement(
   k: number,
@@ -599,6 +626,7 @@ function placement(
   medallion: number,
   bounds: [number, number],
   narrow: boolean,
+  top = 0,
 ) {
   // Angles run clockwise from lower left, over the top, to lower right,
   // leaving a wedge open below for the title.
@@ -619,7 +647,7 @@ function placement(
   const m = 8;
   dx = Math.max(-w / 2 + size / 2 + m, Math.min(w / 2 - size / 2 - m, dx));
   dy = Math.max(
-    -center[1] + size / 2 + m,
+    -center[1] + top + size / 2 + m,
     Math.min(h - center[1] - size - 40, dy),
   );
   return [dx, dy] as const;
@@ -633,6 +661,7 @@ function CloudToken({
   center,
   medallion,
   bounds,
+  top,
   narrow,
   reduced,
 }: {
@@ -643,6 +672,8 @@ function CloudToken({
   center: [number, number];
   medallion: number;
   bounds: [number, number];
+  /** Room kept free at the top of the map, for the side stop strip. */
+  top: number;
   narrow: boolean;
   reduced: boolean;
 }) {
@@ -655,6 +686,7 @@ function CloudToken({
     medallion,
     bounds,
     narrow,
+    top,
   );
   const Icon = KIND_ICON[item.kind];
   const depth = [0, 6, 10, 16][item.weight];
@@ -815,6 +847,10 @@ function StopScene({
   const [seen, setSeen] = useState<string[]>(near);
   const all = [...new Set([...seen, ...near])];
   if (all.length !== seen.length) setSeen(all);
+  // A band goes on only once its picture has loaded, so it always rises
+  // from below the map in one smooth slide, never painting partway up
+  // (Rob, 2026-12-13: "snapping in partly slid up already").
+  const [ready, setReady] = useState<ReadonlySet<string>>(() => new Set());
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0">
       {look.weather && (
@@ -840,7 +876,9 @@ function StopScene({
               alt=""
               fill
               sizes="max(100vw, min(42.5rem, 81vh))"
-              data-on={k === now?.band || undefined}
+              loading="eager"
+              onLoad={() => setReady((r) => (r.has(k) ? r : new Set(r).add(k)))}
+              data-on={(k === now?.band && ready.has(k)) || undefined}
             />
           ))}
         </div>
