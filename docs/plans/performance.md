@@ -273,7 +273,7 @@ off here as they ship.
 
 ## Step 8 done, 2026-12-14: keep it fast
 
-`npm run check:speed` (scripts/check/speed.mjs) starts the production server
+`npm run check:speed` (scripts/tfl-kit/check-speed.mjs, from the TFL kit) starts the production server
 after a build and opens one page nobody has opened for each kind: the first
 chapter after a start, a chapter, a key idea, a glossary entry, a reference
 entry (pages in scripts/check/speed.json). It fails when a kind takes more

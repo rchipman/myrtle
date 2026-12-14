@@ -697,7 +697,7 @@ items:
     owner: claude
     asked: 2026-12-14
     quote: can the results of fast pages be added to the tfl-kit?
-    detail: "Guide (kit templates): how to profile a production build, keep shared lists once per content load, keep per-request work in React cache, and keep file reads from tracing the whole project. Check: step 8 of the speed plan, built in Myrtle as a script that takes the app's own page list, then moved into the kit. Myrtle's code fixes themselves stay in Myrtle."
+    detail: "Guide (kit templates): how to profile a production build, keep shared lists once per content load, keep per-request work in React cache, and keep file reads from tracing the whole project. Check: step 8 of the speed plan, built in Myrtle as a script that takes the app's own page list, then moved into the kit. Myrtle's code fixes themselves stay in Myrtle. Moved into the kit 2026-12-14: ~/Projects/tfl/studio/kit/check-{speed,pages,deps}.mjs, vendored into scripts/tfl-kit by install.mjs --checks-only; Myrtle keeps its config and baselines in scripts/check and its logs in docs/plans (.tfl-kit.json). Other repos wait for tfl-kit-port."
   - id: tfl-kit-page
     title: "/tfl lists the kit's checks with status and what each does; run logs on /tfl/kit"
     state: done
@@ -718,7 +718,7 @@ items:
     owner: claude
     asked: 2026-12-14
     quote: lets also check and add tfl-kit-wcag, and tfl-kit-security, starting with myrtle
-    detail: "Myrtle first: an automated WCAG 2.2 AA scan of a sample of every page kind (axe in the browser, light and dark), fix what it finds, then a check that fails on new problems. Then into the kit at ~/Projects/tfl/studio/kit with the app's own page list. Automated scans catch about a third of WCAG; keyboard and screen-reader passes stay manual."
+    detail: "Myrtle first: an automated WCAG 2.2 AA scan of a sample of every page kind (axe in the browser, light and dark), fix what it finds, then a check that fails on new problems. Then into the kit at ~/Projects/tfl/studio/kit with the app's own page list. Automated scans catch about a third of WCAG; keyboard and screen-reader passes stay manual. Moved into the kit 2026-12-14: ~/Projects/tfl/studio/kit/check-{speed,pages,deps}.mjs, vendored into scripts/tfl-kit by install.mjs --checks-only; Myrtle keeps its config and baselines in scripts/check and its logs in docs/plans (.tfl-kit.json). Other repos wait for tfl-kit-port. Every WCAG 2.2 A/AA finding is now a line in the sand (tfl-kit-lines), so target size blocks the release (myrtle-target-size)."
   - id: tfl-kit-security
     title: "The TFL kit gets a security check, built and passed in Myrtle first"
     state: doing
@@ -728,7 +728,7 @@ items:
     owner: claude
     asked: 2026-12-14
     quote: lets also check and add tfl-kit-wcag, and tfl-kit-security, starting with myrtle
-    detail: "Myrtle first: dependency advisories (npm audit), response headers (CSP, HSTS, frame, referrer, content type), no secrets in the client bundle or repo (gitleaks already runs in pre-commit), API routes checked for input limits, then a check that fails on new problems. Then into the kit with the app's own settings."
+    detail: "Myrtle first: dependency advisories (npm audit), response headers (CSP, HSTS, frame, referrer, content type), no secrets in the client bundle or repo (gitleaks already runs in pre-commit), API routes checked for input limits, then a check that fails on new problems. Then into the kit with the app's own settings. Moved into the kit 2026-12-14: ~/Projects/tfl/studio/kit/check-{speed,pages,deps}.mjs, vendored into scripts/tfl-kit by install.mjs --checks-only; Myrtle keeps its config and baselines in scripts/check and its logs in docs/plans (.tfl-kit.json). Other repos wait for tfl-kit-port. The pass now also checks the OWASP headers on each page kind: Myrtle sends all of them."
   - id: tfl-kit-seo
     title: "The TFL kit gets a search check (SEO), built and passed in Myrtle first"
     state: doing
@@ -738,7 +738,7 @@ items:
     owner: claude
     asked: 2026-12-14
     quote: maybe tfl-kit-seo as well?
-    detail: "Rob said start 2026-12-14. Built in Myrtle inside npm run check:pages (light pass): unique title, 50 to 160 character description, canonical, share card, lang and one h1 per page kind; sitemap covers every indexable page and leaves out noindex and /tfl; robots.txt points at it. First run found 23, all fixed with no visible change: every indexable page now names its canonical (src/lib/seo.ts), long descriptions are cut at a word, My Journey, report and generated-art are noindex, and path steps are in the sitemap. Left: chapters share the site description (1,189 pages want their own line), structured data, then into the kit."
+    detail: "Rob said start 2026-12-14. Built in Myrtle inside npm run check:pages (light pass): unique title, 50 to 160 character description, canonical, share card, lang and one h1 per page kind; sitemap covers every indexable page and leaves out noindex and /tfl; robots.txt points at it. First run found 23, all fixed with no visible change: every indexable page now names its canonical (src/lib/seo.ts), long descriptions are cut at a word, My Journey, report and generated-art are noindex, and path steps are in the sitemap. Left: chapters share the site description (1,189 pages want their own line), structured data. Moved into the kit 2026-12-14: ~/Projects/tfl/studio/kit/check-{speed,pages,deps}.mjs, vendored into scripts/tfl-kit by install.mjs --checks-only; Myrtle keeps its config and baselines in scripts/check and its logs in docs/plans (.tfl-kit.json). Other repos wait for tfl-kit-port."
   - id: tfl-kit-db
     title: "The TFL kit gets a database check, planned for Myrtle's Supabase (Attic deferred)"
     state: todo
@@ -758,7 +758,7 @@ items:
     owner: claude
     asked: 2026-12-14
     quote: or other kit items you recommend?
-    detail: "Rob said yes 2026-12-14. Built in Myrtle: check:pages lists every host each page talks to and every cookie, and fails on a host outside pages.json's allow list (the CSP's hosts) or any cookie. First run clean: only the two map-tile hosts, no cookies. In build:main. Left: move into the kit."
+    detail: "Rob said yes 2026-12-14. Built in Myrtle: check:pages lists every host each page talks to and every cookie, and fails on a host outside pages.json's allow list (the CSP's hosts) or any cookie. First run clean: only the two map-tile hosts, no cookies. In build:main. Moved into the kit 2026-12-14: ~/Projects/tfl/studio/kit/check-{speed,pages,deps}.mjs, vendored into scripts/tfl-kit by install.mjs --checks-only; Myrtle keeps its config and baselines in scripts/check and its logs in docs/plans (.tfl-kit.json). Other repos wait for tfl-kit-port. Known tracker and ad hosts fail whatever the allow list says."
   - id: tfl-kit-deps
     title: "The TFL kit checks dependencies (known holes, licences, stale majors) before each release"
     state: doing
@@ -768,7 +768,41 @@ items:
     owner: claude
     asked: 2026-12-14
     quote: or other kit items you recommend?
-    detail: "Rob said yes 2026-12-14. Built in Myrtle: npm run check:deps, first in build:main. 0 known holes; 64 shipped packages, 2 accepted licences (sharp's libvips, LGPL, runs on the server only, nothing sent to readers); 3 a major behind (@types/node, maplibre-gl, typescript), reported only. Left: move into the kit."
+    detail: "Rob said yes 2026-12-14. Built in Myrtle: npm run check:deps, first in build:main. 0 known holes; 64 shipped packages, 2 accepted licences (sharp's libvips, LGPL, runs on the server only, nothing sent to readers); 3 a major behind (@types/node, maplibre-gl, typescript), reported only. Moved into the kit 2026-12-14: ~/Projects/tfl/studio/kit/check-{speed,pages,deps}.mjs, vendored into scripts/tfl-kit by install.mjs --checks-only; Myrtle keeps its config and baselines in scripts/check and its logs in docs/plans (.tfl-kit.json). Other repos wait for tfl-kit-port."
+  - id: tfl-kit-lines
+    title: "Each kit check has lines in the sand that no baseline or reason can accept, taken from industry standards"
+    state: done
+    done: 2026-12-14
+    stream: tooling
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-14
+    quote: kits should define lines in the sand for each caegory that cant be reasoned against; ideally industry standards where feasible
+    detail: "Fixed in the kit's scripts, the same in every repo, and listed in each header. Accessibility: every WCAG 2.2 A/AA violation axe finds. Security: the OWASP Secure Headers (nosniff, Referrer-Policy, frame protection, no X-Powered-By), no CSP report, no page error, 200 on each kind. Privacy: no cookie (ePrivacy art. 5(3); there is no consent banner) and no known tracker host. Search: robots.txt does not block the site, no noindex or private page in the sitemap, lang and a title on every page (Google Search Essentials, sitemaps.org). Speed: 200 and an answer within 1.8 s, opened cold (web.dev TTFB). Dependencies: no high or critical hole (CVSS 7+), no strong copyleft or source-available licence on a shipped package. House rules below the lines can still be baselined."
+  - id: myrtle-target-size
+    title: "Touch targets under 24 px on six page kinds block the release (WCAG 2.2 AA 2.5.8)"
+    state: todo
+    stream: tooling
+    milestone: release-2
+    size: m
+    owner: rob
+    asked: 2026-12-14
+    waitingOn: rob
+    quote: kits should define lines in the sand for each caegory that cant be reasoned against
+    detail: "check:pages finds 1,508 small targets on book, era, glossary, glossary entry, atlas and narrators (inline links and pins packed close together). They were baselined; under tfl-kit-lines they no longer can be, so build:main fails until they are fixed. Fixing them changes how those pages look."
+    ask: "Shall I fix the touch targets (more space or padding around inline links and pins), and show you before and after on the six page kinds?"
+  - id: tfl-kit-tests
+    title: "Does the TFL kit want a test check (the test pyramid and a coverage floor)?"
+    state: todo
+    stream: tooling
+    milestone: release-2
+    size: m
+    owner: rob
+    asked: 2026-12-14
+    waitingOn: rob
+    quote: do we need a tfl-kit-test-coverage/pyramid
+    ask: "My view: yes, as check:tests. Lines: every test passes, and coverage never falls from its last release. Reported: line coverage against Google's published bands (60% acceptable, 75% commendable, 90% exemplary) and the pyramid's shape (unit, then integration, then a few end-to-end). Build it in Myrtle first (vitest plus Playwright)?"
   - id: myrtle-api
     title: "Does Myrtle want a public API or MCP server? (an idea to weigh, not a plan)"
     state: todo
