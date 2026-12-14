@@ -813,6 +813,41 @@ items:
     done: 2026-12-14
     quote: yes, add the integration tests
     detail: "src/integration: a reader walks the Whole Story's first session through the real store (reads, wins both cards, the path moves on; session reads stay apart from the book's; an export restores into a fresh browser), and the verses, cards, journey and journey/tests routes answer against the real content, with a won card counted by the journey summary. 10 tests; the pyramid is now 536 unit, 10 integration, 28 end-to-end; the coverage mark rose from 18.1% to 19%."
+  - id: tfl-kit-request-loop
+    title: "The request loop: every ask logged, answered and closed, with proposals for Rob's OK (Myrtle first)"
+    state: done
+    done: 2026-12-14
+    stream: tooling
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-14
+    quote: "should we add a tfl-kit-request-loop as well? / yes and how you can submit a proposed solution for approval, or show the before and after in the tfl/requests page or whatever so i cans ee whats been done while i was away"
+    ref: /tfl/requests
+    after: loop-requests-page.jpg
+    detail: "Myrtle first. /tfl/requests shows proposals waiting on Rob (item fields proposal, before, after: a picture in docs/requests or a page) with Approve, Ask for changes and Decline, which write decision, decided and reply onto the item; then what was done or decided since his last visit to the page (this browser remembers it), with the commits folded below; then his open asks. scripts/tfl/shot.mjs takes the pictures. check:status now holds the loop's lines for asks from 2026-12-14 on: an ask keeps Rob's words or its source, a done ask says what was done, a decision has its date, a proposal waits on Rob, and pictures exist. The kit port waits on studio-hub."
+  - id: tfl-feedback-box
+    title: Every /tfl page takes a note from Rob, logged to status.yaml for Claude
+    state: done
+    done: 2026-12-14
+    stream: tooling
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-14
+    quote: the tfl pages need to be able to accept and log feedback from me async
+    ref: /tfl/requests
+    detail: "A Note for Claude button at the bottom right of every /tfl page (next dev only). A note becomes an inbox item: his words as the quote, the page as its ref, owner claude. Only status.yaml's new lines and updated: change, and a write that would fail check:status is refused. Works while the dev server runs on his machine."
+  - id: studio-hub
+    title: "Move the reusable /tfl pages into a studio app that links into each product for its design, mocks and reviews?"
+    state: review
+    stream: tooling
+    size: m
+    owner: rob
+    asked: 2026-12-14
+    waitingOn: rob
+    quote: does it make sens eto move some of this into its own app - the reusable stuff - with links into the app in question for the design and mocks and feature reviews?
+    ask: "Yes, I think so: one studio app (in ~/Projects/tfl/studio) reading every product's status.yaml, kit logs and requests, with the note box, approvals and since-you-were-here across all products in one place; design system, mocks and feature reviews stay in each app (they render its own components) and the hub links to them on that app's dev server. The kit then ships only the data format and check-status, not pages. Build it in place of copying /tfl/requests into each repo?"
   - id: myrtle-api
     title: "Does Myrtle want a public API or MCP server? (an idea to weigh, not a plan)"
     state: todo
@@ -832,6 +867,7 @@ items:
     milestone: release-2
     size: s
     owner: claude
+    ref: docs/plans/performance.md
     asked: 2026-12-14
     waitingOn: rob
     ask: "Every chapter sends the KJV hidden so the BSB/KJV switch is instant (11 to 32 KB compressed a chapter). OK to load it only for readers who pick KJV, fetched as the page opens once they have, so the switch waits a moment the first time?"
@@ -926,6 +962,7 @@ items:
     milestone: release-2
     size: s
     owner: claude
+    ref: /atlas
     asked: 2026-12-14
     detail:
       Rob's Search Console export (16 URLs, all /atlas?book=&chapter=&at=). The Atlas had no canonical, so every
@@ -938,6 +975,7 @@ items:
     milestone: mvp
     size: m
     owner: claude
+    ref: docs/plans/mvp.md
     asked: 2026-12-13
     detail:
       So "continue toward MVP" always has a backlog. The counted goals stay on the Roadmap tab.

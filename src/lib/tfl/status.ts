@@ -17,6 +17,13 @@ export const STATUS_FILE = join(ROOT, "status.yaml");
 export const STATES = ["todo", "doing", "review", "blocked", "done"] as const;
 export type State = (typeof STATES)[number];
 export const SIZES = { s: 1, m: 2, l: 3 } as const;
+/** Rob's answers to a proposal (the request loop, 2026-12-14). */
+export const DECISIONS = ["approved", "changes", "declined"] as const;
+export type Decision = (typeof DECISIONS)[number];
+/** Before and after pictures live here, served by /tfl/requests/img. */
+export const REQUESTS_DIR = join(ROOT, "docs/requests");
+/** The request loop's rules hold for asks logged from this day on. */
+export const LOOP_FROM = "2026-12-14";
 export type Size = keyof typeof SIZES;
 
 export type Milestone = {
@@ -57,6 +64,18 @@ export type Item = {
   asked?: string;
   /** Rob's words, close to as he said them. */
   quote?: string;
+  /** What Claude proposes (or has built) for Rob's OK; shown on /tfl/requests. */
+  proposal?: string;
+  /** A picture in docs/requests, or a page path: how it looked before. */
+  before?: string;
+  /** The same for after: the proposal, or what was built. */
+  after?: string;
+  /** Rob's answer to the proposal, given on /tfl/requests. */
+  decision?: Decision;
+  /** YYYY-MM-DD of the decision. */
+  decided?: string;
+  /** Rob's words with the decision. */
+  reply?: string;
 };
 export type Status = {
   project: string;
@@ -153,6 +172,38 @@ export function validate(s: Status): string[] {
       p.push(`${at}: asked must be YYYY-MM-DD`);
     if (i.state === "review" && !i.waitingOn)
       p.push(`${at}: in review, so say who it waits on (waitingOn)`);
+    // The request loop (Rob, 2026-12-14): every ask carries his words,
+    // every answered ask says what was done, and a proposal shows itself.
+    if (i.decision !== undefined && !DECISIONS.includes(i.decision))
+      p.push(`${at}: decision must be one of ${DECISIONS.join(", ")}`);
+    if (!!i.decision !== (i.decided !== undefined))
+      p.push(`${at}: a decision and its decided date go together`);
+    if (i.decided !== undefined && !DATE.test(String(i.decided)))
+      p.push(`${at}: decided must be YYYY-MM-DD`);
+    if (i.decision === "changes" && !i.reply)
+      p.push(`${at}: asked for changes, so keep Rob's reply`);
+    if (i.proposal && i.state !== "done" && !i.waitingOn && !i.decision)
+      p.push(`${at}: a proposal waits on rob (state: review, waitingOn: rob)`);
+    if ((i.before || i.after) && !i.proposal && i.state !== "done")
+      p.push(`${at}: before and after go with a proposal, or a done item`);
+    for (const k of ["before", "after"] as const) {
+      const v = i[k];
+      if (v && !v.startsWith("/") && !v.startsWith("http"))
+        if (!/^[\w.-]+$/.test(v) || !existsSync(join(REQUESTS_DIR, v)))
+          p.push(`${at}: ${k} ${v} is not a file in docs/requests`);
+    }
+    if (
+      String(i.asked ?? "") >= LOOP_FROM ||
+      String(i.done ?? "") >= LOOP_FROM
+    ) {
+      // Rob's own words, or the written plan the item came from.
+      if (i.asked && !i.quote && !i.ref)
+        p.push(`${at}: an ask keeps Rob's words (quote) or its source (ref)`);
+      if (i.quote && !i.asked)
+        p.push(`${at}: a quote needs the day it was asked`);
+      if (i.state === "done" && i.asked && !i.detail && !i.decision)
+        p.push(`${at}: done, so say what was done (detail) to close the loop`);
+    }
   }
   // Mocks and ideas never drift (Rob, 2026-12-13): each folder is tied to an
   // open item (waiting on Rob, or Claude moving it into the design system),

@@ -33,7 +33,10 @@ export const metadata: Metadata = { title: "TFL", robots: { index: false } };
 const SECTIONS = [
   [
     "Project",
-    (h: string) => h === "/tfl/status" || h.startsWith("/tfl/status/"),
+    (h: string) =>
+      h === "/tfl/status" ||
+      h.startsWith("/tfl/status/") ||
+      h === "/tfl/requests",
   ],
   ["Kit", (h: string) => h.startsWith("/tfl/kit")],
   ["Design system", (h: string) => h.startsWith("/tfl/design-system")],
@@ -73,7 +76,11 @@ export default async function Page() {
           <Link href="/tfl/status" prefetch={false} className="underline">
             the status page
           </Link>{" "}
-          reads it in full.
+          reads it in full, and{" "}
+          <Link href="/tfl/requests" prefetch={false} className="underline">
+            requests
+          </Link>{" "}
+          holds what waits on your OK and what changed since you looked.
         </p>
       </header>
 
