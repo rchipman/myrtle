@@ -8,6 +8,8 @@
  * Feedback tone (docs/STYLE_GUIDE.md): count what is done, never what is
  * missing as a fault; nothing earned is taken away; nothing is locked.
  */
+import { CardCelebration } from "@/components/progress/card-celebration";
+import { useDeck } from "@/components/progress/deck-card";
 import Link from "@/components/myrtle/link";
 import {
   useEffect,
@@ -180,37 +182,83 @@ function CheckpointDone({
   // earlier visit stays earned.
   const earned =
     !!s?.collected.includes(idea) || (total > 0 && right === total);
-  return (
-    <div className="space-y-(--space-6)">
-      <div role="status">
-        {earned ? (
-          <p className="font-reading text-lg leading-relaxed">
-            {right === total ? `Every one right: ${right} of ${total}. ` : ""}
-            This card is yours. It&rsquo;s in your deck in My Journey.
-          </p>
-        ) : (
-          <p className="font-reading text-lg leading-relaxed">
-            {right} of {total} right. Get every one right to earn this
-            idea&rsquo;s card.
-          </p>
-        )}
-      </div>
-      {!earned && (
-        <div className="flex flex-wrap gap-(--space-2)">
-          <button type="button" onClick={restart} className={QUIET}>
-            <RotateCcw aria-hidden className="size-4" />
-            Take the quiz again
-          </button>
-          <a href={ideaHref} className={QUIET}>
-            <ArrowLeft aria-hidden className="size-4" />
-            Back to the idea
-          </a>
-        </div>
-      )}
-      {face && <CollectibleCard face={face} collected={earned} heading="h4" />}
-      {earned && further && <div className={CARD}>{further}</div>}
-    </div>
+  // Earned just now, every question right: the card's own moment, once per card
+  const [moment, setMoment] = useState(
+    () => !!face && total > 0 && right === total && !celebrated(idea),
   );
+  const back = useDeck(face?.book ?? "")?.back;
+  return (
+    <>
+      {moment && face && back && (
+        <CardCelebration
+          face={face}
+          back={back}
+          caption={{
+            title: "You earned the card",
+            line: `“${face.title}” is in your ${face.bookTitle} deck now.`,
+          }}
+          onClose={() => {
+            markCelebrated(idea);
+            setMoment(false);
+          }}
+        />
+      )}
+      <div className="space-y-(--space-6)">
+        <div role="status">
+          {earned ? (
+            <p className="font-reading text-lg leading-relaxed">
+              {right === total ? `Every one right: ${right} of ${total}. ` : ""}
+              This card is yours. It&rsquo;s in your deck in My Journey.
+            </p>
+          ) : (
+            <p className="font-reading text-lg leading-relaxed">
+              {right} of {total} right. Get every one right to earn this
+              idea&rsquo;s card.
+            </p>
+          )}
+        </div>
+        {!earned && (
+          <div className="flex flex-wrap gap-(--space-2)">
+            <button type="button" onClick={restart} className={QUIET}>
+              <RotateCcw aria-hidden className="size-4" />
+              Take the quiz again
+            </button>
+            <a href={ideaHref} className={QUIET}>
+              <ArrowLeft aria-hidden className="size-4" />
+              Back to the idea
+            </a>
+          </div>
+        )}
+        {face && (
+          <CollectibleCard face={face} collected={earned} heading="h4" />
+        )}
+        {earned && further && <div className={CARD}>{further}</div>}
+      </div>
+    </>
+  );
+}
+
+const CELEBRATED = "myrtle:cards-celebrated";
+
+/** Whether a card's moment has played already (on this device). */
+function celebrated(idea: string) {
+  try {
+    return (
+      JSON.parse(localStorage.getItem(CELEBRATED) ?? "[]") as string[]
+    ).includes(idea);
+  } catch {
+    return false;
+  }
+}
+
+function markCelebrated(idea: string) {
+  try {
+    const all = JSON.parse(
+      localStorage.getItem(CELEBRATED) ?? "[]",
+    ) as string[];
+    if (!all.includes(idea))
+      localStorage.setItem(CELEBRATED, JSON.stringify([...all, idea]));
+  } catch {}
 }
 
 /* ---------- review ---------- */

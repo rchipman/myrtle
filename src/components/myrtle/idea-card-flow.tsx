@@ -340,6 +340,7 @@ export function IdeaCardFlow({
       caption={overline}
       status={label}
       tools={sources.length > 0 && <SourcesSheet sources={sources} />}
+      deck={book}
       leave={{ href: leaveTo, label: "Close the idea" }}
       progress={{
         count: segments,

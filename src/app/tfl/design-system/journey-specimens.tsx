@@ -16,6 +16,8 @@ import { ARCS } from "@/components/passport/arcs";
 import { PathStamp, PassportSeal } from "@/components/passport/awards";
 import { PassportCelebration } from "@/components/progress/passport-celebration";
 import { DeckCelebration } from "@/components/progress/deck-celebration";
+import { CardCelebration } from "@/components/progress/card-celebration";
+import { DeckButton } from "@/components/progress/deck-button";
 import { DeckShelf } from "@/components/progress/deck-shelf";
 import { AwardBadge, TIER_NAMES } from "@/components/progress/award-badge";
 import { USAGE_AWARDS } from "@/components/progress/usage-awards";
@@ -261,6 +263,7 @@ export function CelebrationSpecimen({
           { value: "book", label: "Book won" },
           { value: "passport", label: "Passport won" },
           { value: "deck", label: "Deck won" },
+          { value: "card", label: "Card earned" },
         ]}
         value={kind}
         onChange={setKind}
@@ -275,7 +278,41 @@ export function CelebrationSpecimen({
         )}
         {kind === "passport" && <PassportPlay />}
         {kind === "deck" && <DeckPlay faces={faces} back={back} />}
+        {kind === "card" && <CardPlay face={faces[0]} back={back} />}
       </div>
+    </div>
+  );
+}
+
+/** The card's moment, landing on the little deck of the top controls. */
+function CardPlay({
+  face,
+  back,
+}: {
+  face: CardFaceDisplay;
+  back: CardBackView;
+}) {
+  const [on, setOn] = useState(false);
+  return (
+    <div className="flex items-center gap-4">
+      <Button size="sm" variant="secondary" onClick={() => setOn(true)}>
+        Earn a card
+      </Button>
+      <span className="flex items-center gap-1 type-ui-caption text-ink-muted">
+        The deck in the top controls
+        <DeckButton book={face.book} />
+      </span>
+      {on && (
+        <CardCelebration
+          face={face}
+          back={back}
+          caption={{
+            title: "You earned the card",
+            line: `“${face.title}” is in your ${face.bookTitle} deck now.`,
+          }}
+          onClose={() => setOn(false)}
+        />
+      )}
     </div>
   );
 }

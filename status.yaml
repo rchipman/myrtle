@@ -186,6 +186,7 @@ items:
   - id: path-board-scene
     title: Path board, a painted scene along the foot under each stop, with weather
     state: todo
+    approved: 2026-12-13
     stream: paths
     milestone: release-2
     size: m
@@ -195,7 +196,7 @@ items:
       As on Read and Watch: the stop's place scene (public/art/atlas/band-*.webp, chosen by sceneKind from the stop's main place and era) faint along the bottom of /path and /paths/<id>, fading from stop to stop as the reader moves along the road. Weather from the same CSS overlays (storm, underwater, waves, crowd), set per stop by what happens there (the sea crossing waves, Jonah storm and deep, Pentecost crowd), with nothing playing. Same switches as Read: art off hides the painting, the weather switch turns weather off.
   - id: path-sketch-gaps
     title: Sketches for the 22 path steps that have none yet
-    state: todo
+    state: doing
     stream: art
     milestone: release-2
     size: m
@@ -203,6 +204,18 @@ items:
     asked: 2026-12-13
     detail: >-
       111 of 133 steps have a sketch at the head of their first card (not the background; that is the era scene or the idea paintings). Missing, the Exodus 4, Whole Story 10, Women of the Bible 4, Jesus in the OT 3, Christmas 1. About 6 can reuse a sketch another path already has (burning bush, Word became flesh, Rome at last, let it be, Immanuel and Bethlehem, road to Emmaus); the rest need new Flash sketches by Batch (spend asked first).
+  - id: card-earned-moment
+    title: Earning a card is its own moment, and the deck is one tap away on every path step and key idea
+    state: done
+    done: 2026-12-13
+    stream: paths
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-13
+    quote: "this should be a page, it should be an animation that brings the new card up, shows it, celebrates, and when the user closes it it should drop on to the deck and the deck can slide away - the user should be able to access their deck of cards (use the fan modal from my jouney) from any path stepper page or key idea page, where should we put it?"
+    detail: >-
+      The checkpoint's "Earn the card" no longer shows the card inline: the card rises, turns face up and is celebrated full screen; closing it drops the card onto its deck, which slides away into a deck button in the top controls beside My Journey. That button opens the book's deck in the My Journey fan modal, on every path step and key idea page.
   - id: place-matcher-false-hits
     title: The place counter mistakes names for places (Mary Magdalene, Roman, Jesus of Nazareth)
     state: todo

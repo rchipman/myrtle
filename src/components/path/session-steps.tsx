@@ -11,6 +11,8 @@ import { buttonClass } from "@/components/myrtle/button";
 export type SessionStep = {
   /** The step's anchor ("where", "read-1", "check"…), kept in the URL hash. */
   id: string;
+  /** The book of the idea the step is about: its deck sits in the top controls. */
+  book?: string;
   /** Short name for the progress bar and the Continue button. */
   label: string;
   /** The step's heading. */
@@ -138,6 +140,7 @@ export function SessionSteps({
   return (
     <FocusCard
       className="session-focus"
+      deck={here.book ?? steps.find((st) => st.book)?.book}
       label={title}
       caption={
         <span className="flex min-w-0 items-center gap-1.5">

@@ -2718,3 +2718,16 @@ html:has(dialog:modal) {
     animation: rolo-open 160ms ease-out;
   }
 }
+
+/* The little deck in the top controls answers as an earned card lands on it (Rob, 2026-12-13). */
+@keyframes deck-land {
+  0% {
+    transform: translateY(-3px) scale(1.18);
+  }
+  55% {
+    transform: translateY(1px) scale(0.94);
+  }
+  100% {
+    transform: none;
+  }
+}

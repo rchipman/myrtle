@@ -7,6 +7,7 @@ import { cn } from "@/lib/cn";
 import type { Backdrop } from "./art-swap";
 import { useAiArt, useHideNudity } from "@/lib/prefs";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
+import { DeckButton } from "@/components/progress/deck-button";
 
 export type FocusProgress = {
   /** How many segments the bar has. */
@@ -42,6 +43,7 @@ export function FocusCard({
   caption,
   status,
   tools,
+  deck,
   leave,
   progress,
   backdrop: picture,
@@ -60,6 +62,8 @@ export function FocusCard({
   status: ReactNode;
   /** A quiet control before the status (the idea's sources). */
   tools?: ReactNode;
+  /** The book whose deck sits small beside My Journey, a tap from its fan. */
+  deck?: string;
   leave: { href: string; label: string };
   progress: FocusProgress;
   /** The picture faint behind the card: the swap shows when the reader hides nudity. */
@@ -244,6 +248,7 @@ export function FocusCard({
             >
               {status}
             </p>
+            {deck && <DeckButton book={deck} />}
             <FocusJourneyBadge />
           </div>
           {select ? (

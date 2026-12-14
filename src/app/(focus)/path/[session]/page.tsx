@@ -256,6 +256,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     return [
       {
         id: `check-${i + 1}`,
+        book: k.book,
         label: ideas.length > 1 ? `Check ${i + 1}` : "Check",
         quiz: true,
         title: "Earn the card",
@@ -379,6 +380,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     ...ideas.flatMap((k, i): SessionStep[] => [
       {
         id: `read-${i + 1}`,
+        book: k.book,
         label: ideas.length > 1 ? `Read ${i + 1}` : "Read",
         title: k.title,
         quietTitle: true,

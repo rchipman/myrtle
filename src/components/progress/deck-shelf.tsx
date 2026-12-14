@@ -14,9 +14,9 @@ import { DeckCard as DeckCover } from "./journey-row";
 import { deckWon } from "./won";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
 
-type Standing = { strength?: number; practice?: boolean; explorer?: true };
+export type Standing = { strength?: number; practice?: boolean; explorer?: true };
 
-type Deck = {
+export type Deck = {
   id: string;
   title: string;
   back?: CardBackView;
@@ -131,7 +131,7 @@ const HAND = 5;
  * (tap to turn it over, or open the idea if not yet collected); a tap on a
  * card at the side, a swipe, the arrows or the arrow keys move through them.
  */
-function Spread({
+export function Spread({
   deck,
   standing,
   onClose,
