@@ -7,6 +7,8 @@
  *     WCAG; keyboard and screen-reader passes stay manual.
  *   - security: anything the Content Security Policy blocks or would block,
  *     plus page errors (status item tfl-kit-security).
+ *   - privacy: any host a page talks to that is not on the allow list in
+ *     pages.json, and any cookie it sets (status item tfl-kit-privacy).
  * Fails on any problem not accepted in scripts/check/pages-baseline.json.
  *
  *   npm run check:pages               after `npm run build`
@@ -73,6 +75,13 @@ const findings = [];
 const add = (f) =>
   findings.push({ ...f, key: `${f.kind} | ${f.theme} | ${f.rule}` });
 
+/** Privacy: hosts outside the allow list, and cookies, per page. */
+const allowed = (host) =>
+  (cfg.hosts ?? []).some((h) =>
+    h.startsWith("*.") ? host.endsWith(h.slice(1)) : host === h,
+  );
+const hostsSeen = new Set();
+
 const browser = await chromium.launch();
 try {
   for (const theme of ["light", "dark"]) {
@@ -82,6 +91,14 @@ try {
     });
     const page = await context.newPage();
     let kind = "";
+    let calls = new Set();
+    page.on("request", (r) => {
+      const u = new URL(r.url());
+      if (!u.protocol.startsWith("http") || u.host === `localhost:${cfg.port}`)
+        return;
+      hostsSeen.add(u.hostname);
+      calls.add(u.hostname);
+    });
     page.on("console", (m) => {
       const t = m.text();
       if (/Content Security Policy/i.test(t))
@@ -104,6 +121,7 @@ try {
     );
     for (const [k, path] of Object.entries(cfg.pages)) {
       kind = k;
+      calls = new Set();
       const res = await page.goto(base + path, { waitUntil: "load" });
       if (!res || res.status() !== 200)
         add({
@@ -114,6 +132,25 @@ try {
           text: `${path} answered ${res?.status()}`,
         });
       await page.waitForTimeout(800);
+      const strangers = [...calls].filter((h) => !allowed(h));
+      if (strangers.length)
+        add({
+          kind,
+          theme,
+          rule: "privacy-host",
+          impact: "privacy",
+          text: `talks to ${strangers.sort().join(", ")}`,
+        });
+      const cookies = await context.cookies();
+      if (cookies.length)
+        add({
+          kind,
+          theme,
+          rule: "privacy-cookie",
+          impact: "privacy",
+          text: `sets cookies ${cookies.map((c) => `${c.name} (${c.domain})`).join(", ")}`,
+        });
+      await context.clearCookies();
       await page.addScriptTag({ content: AXE });
       const result = await page.evaluate(
         (tags) =>
@@ -172,6 +209,7 @@ appendFileSync(
     known: findings.length - fresh.length,
     new: update ? 0 : fresh.length,
     rules: Object.fromEntries([...byRule].map(([rule, r]) => [rule, r.nodes])),
+    hosts: [...hostsSeen].sort(),
     baselined: update || undefined,
     ok: update || fresh.length === 0,
   }) + "\n",

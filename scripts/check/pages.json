@@ -1,5 +1,13 @@
 {
   "port": 3108,
+  "$hosts": "Privacy: the only hosts a page may talk to besides its own, the same as the CSP in next.config.ts. Pages may set no cookies.",
+  "hosts": [
+    "tiles.openfreemap.org",
+    "elevation-tiles-prod.s3.amazonaws.com",
+    "openbible.com",
+    "archive.org",
+    "*.archive.org"
+  ],
   "pages": {
     "home": "/",
     "chapter": "/bible/ruth/1",

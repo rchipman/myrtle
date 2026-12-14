@@ -12,9 +12,13 @@ if git diff --quiet origin/main "$sha" -- status.yaml; then
   echo "In status.yaml, mark what shipped (state: done, done: date) and what is next, then commit and run this again." >&2
   exit 1
 fi
+# No known high or critical holes, no new copyleft or unknown licence.
+npm run -s check:deps
 start=$(date +%s)
 npm run build --silent
 # Keep it fast: no page kind much slower than its baseline (speed plan step 8).
 BUILD_SECONDS=$(($(date +%s) - start)) npm run -s check:speed
+# Accessibility, security and privacy on every page kind, light and dark.
+npm run -s check:pages
 echo "$sha" > "$(git rev-parse --git-dir)/myrtle-built"
 echo "build passed for $(git log -1 --format='%h %s' "$sha")"

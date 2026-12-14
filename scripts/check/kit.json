@@ -35,19 +35,23 @@
       "id": "privacy",
       "name": "Privacy",
       "item": "tfl-kit-privacy",
-      "does": "Proposed: lists every host a page talks to and every cookie it sets, and fails on anything not on the allow list."
+      "does": "Lists every host a page talks to and every cookie it sets, in the same pass; fails on a host not on the allow list in pages.json (the CSP's hosts) or on any cookie.",
+      "command": "npm run check:pages",
+      "log": "docs/plans/pages-log.jsonl"
     },
     {
       "id": "deps",
       "name": "Dependencies",
       "item": "tfl-kit-deps",
-      "does": "Proposed: known holes (npm audit), licences that are copyleft or unknown, and packages a major version behind."
+      "does": "Known holes (npm audit, fails on high or critical), licences of every shipped package (fails on copyleft or unknown not yet accepted), and packages a major version behind (reported only).",
+      "command": "npm run check:deps",
+      "log": "docs/plans/deps-log.jsonl"
     },
     {
       "id": "db",
       "name": "Database",
       "item": "tfl-kit-db",
-      "does": "Proposed, Attic first: slow queries against a baseline, missing indexes and row-level security via the Supabase advisors. Myrtle has no database."
+      "does": "Planned with account sync (docs/plans/supabase-check.md): a reader sees only their own rows, Supabase's advisors clean, the app's queries fast against a seeded baseline, the live schema matches the migrations. Attic deferred."
     }
   ]
 }

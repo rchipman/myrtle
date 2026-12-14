@@ -740,41 +740,35 @@ items:
     quote: maybe tfl-kit-seo as well?
     detail: "Myrtle first: every page kind has a unique title and description, a canonical URL, Open Graph and share image, one h1, lang, and structured data where it fits; sitemap.xml and robots.txt cover every public page and leave out /tfl; no broken internal links (check:links exists). Added to the same browser pass as the WCAG and security checks (npm run check:pages), then into the kit."
   - id: tfl-kit-db
-    title: "The TFL kit gets a database check (slow queries, missing indexes), built in Attic first"
+    title: "The TFL kit gets a database check, planned for Myrtle's Supabase (Attic deferred)"
     state: todo
     stream: tooling
-    milestone: release-2
+    milestone: launch
     size: m
     owner: claude
     asked: 2026-12-14
-    waitingOn: rob
-    quote: do we need a tfl-kit-db-performance?
-    ask: "Myrtle has no database (accounts stay off), so this cannot be proven here. Build it in Attic first (Supabase - query timings, missing indexes, row-level security on every table via the Supabase advisors), then loam's SQLite index if it is ever slow. Start it in Attic?"
-    detail: "Same shape as check:speed: a baseline per query kind, fail when one gets much slower. Supabase's own performance and security advisors cover indexes and RLS; the kit only needs to run them and keep a baseline."
+    quote: you can defer the attic check for now, for myrtle plan one for supabase
+    detail: "Plan in docs/plans/supabase-check.md: a reader sees only their own rows (two test readers and a visitor against a local Supabase), the security and performance advisors clean, the app's queries timed against a seeded baseline with no full scans, the live schema matching the migrations. Built with account-sync and passing before the switch goes on."
   - id: tfl-kit-privacy
     title: "The TFL kit checks that pages call no one they should not (no trackers, no surprise hosts, no cookies)"
-    state: todo
+    state: doing
     stream: tooling
     milestone: release-2
     size: s
     owner: claude
     asked: 2026-12-14
-    waitingOn: rob
     quote: or other kit items you recommend?
-    ask: "Recommended: the browser pass records every host a page talks to and every cookie it sets, and fails on anything not on the allow list. Myrtle is free and tracks no one; this keeps that true as it grows. Add it?"
-    detail: "Small: check:pages already opens every page kind; it would also list network hosts and cookies against an allow list (the same hosts as the CSP). Goes into the kit with the WCAG, security and SEO checks."
+    detail: "Rob said yes 2026-12-14. Built in Myrtle: check:pages lists every host each page talks to and every cookie, and fails on a host outside pages.json's allow list (the CSP's hosts) or any cookie. First run clean: only the two map-tile hosts, no cookies. In build:main. Left: move into the kit."
   - id: tfl-kit-deps
     title: "The TFL kit checks dependencies (known holes, licences, stale majors) before each release"
-    state: todo
+    state: doing
     stream: tooling
     milestone: release-2
     size: s
     owner: claude
     asked: 2026-12-14
-    waitingOn: rob
     quote: or other kit items you recommend?
-    ask: "Recommended: npm audit (0 today), a licence list that fails on anything copyleft or unknown, and a note of dependencies a major version behind. Run in build:main beside check:speed. Add it?"
-    detail: "Part of security in spirit; kept apart so each product's release script can run it without a browser."
+    detail: "Rob said yes 2026-12-14. Built in Myrtle: npm run check:deps, first in build:main. 0 known holes; 64 shipped packages, 2 accepted licences (sharp's libvips, LGPL, runs on the server only, nothing sent to readers); 3 a major behind (@types/node, maplibre-gl, typescript), reported only. Left: move into the kit."
   - id: myrtle-api
     title: "Does Myrtle want a public API or MCP server? (an idea to weigh, not a plan)"
     state: todo
